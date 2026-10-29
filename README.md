@@ -398,6 +398,14 @@ grave paragraphs under two other site owners remain a recorded source question.
 Scoped name spellings do not claim externally established identities or final
 roster acceptance. Whole-corpus and runtime acceptance remain pending.
 
+Batch 069 adds the final 58 Last Autumn site fields. Complete paired/native author
+reads and 17 closure fields retain the herd, fugitives, crates, convoy, icy rails,
+Site 107 and bear cave. Matching English dilemmas establish Effie's feminine
+agreement and the missing lookout's masculine reference, without merging unrelated
+roles or revealing a name early. All 300 Builders site fields now have bounded
+draft dispositions: 297 Russian changes and three preserved French names.
+Whole-corpus and runtime acceptance remain pending.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
