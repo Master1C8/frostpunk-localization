@@ -299,6 +299,14 @@ storm/population goals, hazard numbers, Generator parts and settlement objective
 remain distinct. The expected-name predicate and achievement-label visibility
 remain open; whole-corpus and runtime acceptance are pending.
 
+Batch 056 adds 142 main-story, storm, law and promise objectives. Complete bounded
+paired/native author reads and 27 closure fields retain resource targets,
+staffing, law-plus-action requirements, distinct shift restrictions and strict
+safety thresholds. Three Amount fields remain exact. Scoped rescue-place names
+are based on English descriptions; singular Lens references use the existing
+Russian technology title. QuestsConfig now has 375 dispositions, including the
+22 preserved empties; 444 remain. Full-corpus and runtime acceptance are pending.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
