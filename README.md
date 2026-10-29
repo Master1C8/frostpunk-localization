@@ -406,6 +406,14 @@ roles or revealing a name early. All 300 Builders site fields now have bounded
 draft dispositions: 297 Russian changes and three preserved French names.
 Whole-corpus and runtime acceptance remain pending.
 
+Batch 070 adds 91 On the Edge site fields across thirteen locations. Complete
+paired/native author reads and 31 closure fields preserve the Nansen post's
+uncertain occupant, the bear/cubs distinction, Hot Springs' two greenhouses,
+Tesla's ruined city and ship, and the lake mirage. Three wording corrections
+were applied before the isolated build. All 91 newly changed values were read
+back with exact keys/order and no unrelated changes. This remains a partial
+draft, without whole-corpus or runtime acceptance.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
