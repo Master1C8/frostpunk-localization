@@ -6,9 +6,15 @@ The owner selected standard localization. On 2026-10-29, isolated runtime probes
 were authorized, then the owner explicitly skipped the remaining loader/font stage.
 A baseline title launch passed; target package/font behavior remains unverified.
 Read the recorded runtime decision before continuing. The owner subsequently
-requested the English source glossary: 316 included entries now have two editorial
-coverage layers. Whole-corpus speaker/selection and source-completeness gates remain
-open. The glossary request does not start locale translation, publication or deployment.
+requested the English source glossary. The 316-entry baseline has two editorial
+coverage layers; twelve separately authorized local additions now form a 328-entry
+working revision with two bounded self-audit layers and retained baseline evidence.
+The owner has requested an independent Russian text localization despite the official
+Russian localization; video and texture editing are excluded. The approved twelve-ID
+extensions are now integrated into all nineteen existing glossary layers, preserving
+their previous 316 entries; the global CLI check passes. No new publication occurred.
+Whole-corpus speaker/selection and source-completeness gates remain open. No publication,
+deployment or additional model workers are authorized by this task.
 
 Read `/Users/antonkrutov/.codex/instructions/sitefor-mods.md` before localization work.
 Use the current universal process and audit references recorded in `localization/project.json`.
@@ -37,6 +43,17 @@ Runtime/visual acceptance and mass-translation readiness remain separate gates.
   and timings. A byte search identifies candidate references, not a complete typed
   consumer graph or proof of runtime reachability. Random binary marker lookalikes
   must not inflate the missing-reference count.
+- Detect display text with Unicode letter categories, not Latin-only expressions.
+  Regression: the two Chinese Photo Mode greetings are display text; numeric/icon-only
+  values remain protected. Intentional native-language autonyms need locale-level
+  unchanged-text reasons rather than accidental script-based parser locks.
+- The reviewed 201-span credits contract permits headings and role descriptions while
+  preserving names, legal text, styles and padding. Source-bound span extraction must
+  never be called on edited target credits; use the dedicated target validator.
+- Conditional preservation checks compare branch-scoped tokens, not only a global
+  multiset. Regression: swapping Count and Time between unchanged if/else branches
+  must reject. Preserve and report the original nested/unclosed conditional in
+  `english.lang:22371`; do not silently repair its control bytes or certify runtime.
 - Bitmap-font table presence is not coverage. Page 255 is a non-rendering sentinel;
   require a valid page and nonempty ink rectangle before reporting a drawable glyph.
   Regression: Belgrad has over 40,000 codepoint records but only 59 drawable glyphs.

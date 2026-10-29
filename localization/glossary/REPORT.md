@@ -1,5 +1,11 @@
 # Frostpunk English source glossary — October 29, 2026
 
+This is the historical 316-entry baseline report. The current owner-approved
+328-entry local working revision and its source-extension evidence are recorded
+in `readiness/2026-10-29/ru-source-proposal/` and the project checkpoint. Its global
+integration is pending the nineteen existing locale layers' twelve new IDs each;
+the original report and baseline review receipts remain historical evidence.
+
 Created **316 English entries** for standard localization. The master source is
 `/Users/antonkrutov/Desktop/SiteForMods/data/games/frostpunk/glossary.json`;
 `localization/glossary/glossary.json` is its byte-identical game-project snapshot.

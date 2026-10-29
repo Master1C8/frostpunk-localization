@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "scope": "extracted LANG preservation only",
+  "archiveResourcesVerified": null,
+  "storedBytes": null,
+  "decodedBytes": null,
+  "installationFilesRehashed": 0,
+  "installationUnchanged": null,
+  "englishRecords": 23475,
+  "allLanguageTablesExactRoundTrip": 16,
+  "regressions": [
+    "legacy key bytes",
+    "duplicate key occurrences",
+    "UTF-16 supplementary characters",
+    "conditional token rejects changed flag",
+    "valid per-branch display edit",
+    "reject placeholder moved across conditional branches",
+    "valid display edit control",
+    "non-Latin visible greeting edits accepted",
+    "numeric/icon-only value remains locked",
+    "valid reviewed credit heading edit",
+    "reject changed protected credit name",
+    "reject changed technical key",
+    "valid subtitle prose edit control",
+    "reject changed subtitle timing",
+    "reject protected source directive",
+    "page255 sentinel not drawable"
+  ],
+  "runtime": "not-run",
+  "wholeGameTranslationReady": false,
+  "boundary": "LANG byte hashes/round trips and preservation regressions; full resource/original hashes only in full mode. No game consumer, rendering or semantic certification.",
+  "sourceConditionalAnomalies": [
+    {
+      "id": "english.lang:22371",
+      "key": "UI/OtherPanels/Economy/SteamhubsCountTag",
+      "issues": [
+        [
+          "nested if",
+          1
+        ],
+        [
+          "unclosed if",
+          [
+            0
+          ]
+        ]
+      ]
+    }
+  ],
+  "inputs": {
+    "englishLangSha256": "de699eadec1bae4a6e538be511cc0569946c6ed29383ddbdcf6115e6095bacd2",
+    "sourceInventorySha256": "462108912a07339d271aed04b73c223bc42ece2af4c7163c0987e735639356eb",
+    "preserveExactlySha256": "8310796c13a588ad85a1cf62b09fd835d3d96e2a6ab6d67d48634a4d77f23d39",
+    "creditsContractSha256": "1de01b6345f8f1c6533b02e6bbb731d8df49087b0f9441ecfa372636a377ca2f",
+    "codeSha256": {
+      "frostpunk_assets.py": "a5104a5c779b1b1cc15d184d996e52352433ab79f8d7e2062b56d2d505124186",
+      "prepare_source_handoff.py": "9291da4cb15ebb43823e21b445f5fcb69d450300d8d3d543fa86ab8981948061",
+      "frostpunk_credits.py": "5ed64b0e0e8b7e36be922d0492c8b919ee38e9d459734b8048dde2b513f3758b",
+      "validate_source.py": "b7511cf842c26824b0da3ab0f3ae0daada5d67c13da2a5886589faf62a860246"
+    }
+  }
+}

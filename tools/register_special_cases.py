@@ -3,6 +3,7 @@
 from pathlib import Path
 import json
 from frostpunk_assets import file_digest, write_json
+from validate_source import conditional_signature
 ROOT=Path(__file__).resolve().parents[1]
 SOURCE=ROOT/'localization/source/english-occurrences.jsonl'
 rows=[json.loads(l) for l in SOURCE.open()]
@@ -72,13 +73,62 @@ cases=[
       'Dedicated credits parser and explicit protected name/legal spans before editing.',
       ['All original names and legal text remain present in the rebuilt block.','Dropping one unchanged credit line fails exact protected-value validation.'],
       [dep('templates','ui/menu/mainmenucredits.binarytemplate','credits UI text consumer'),dep('templates','ui/menu/ingamemenucredits.binarytemplate','in-game credits consumer')],
-      ['Entire field currently held immutable; fine-grained heading/name classification pending.']),
+      ['The 201-span source contract and adapter are integrated into the shared preservation validator; target wording, game loading and layout remain unverified.']),
+ case('FP-AUNT-BERTHA','Suspicious engineer correspondence','name and alleged-code wordplay',
+      lambda r:r['key'].startswith('Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Letters] Spy/'),
+      'An alleged aunt with a German-sounding name triggers suspicion; rearranged letters supposedly yield engineering and absurd phrases. The engineer correspondence itself is not supplied.',
+      'Retain the allegation and paranoid false-positive joke, all four example phrases and the three responses. Do not confirm a spy, German nationality, actual kinship or a solved code.',
+      'After glossary readiness, settle the meaningful-name choice and adapt the full group into Russian without inventing a letter corpus or an anagram of the name.',
+      ['All example engineering and absurd phrases remain distinct and the evidence remains uncertain.',
+       'Intercept, dismiss and censor responses retain their exact choice identities, prerequisites and effects.'],
+      [dep('common','configs/frostpunkdilemmasconfig.bin','Builders [Letters] Spy event and response consumers')],
+      ['All eight table fields read; no concrete encoded message or player-input puzzle established. Runtime branch semantics not decoded.']),
+ case('FP-PLACEHOLDER-VERSE','Rhymed missing-text placeholder','verse and source defect',
+      lambda r:r['key'].startswith('Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Act III] Sickness overload/'),
+      'The event description is a two-line rhymed developer placeholder; its choice description separately reports a dynamic death count.',
+      'Preserve the fact that prose is missing and the verse is a placeholder; do not invent the absent sickness narrative or attach it to a character.',
+      'Resolve a source-defect disposition, then adapt the complete display group and verse after glossary readiness.',
+      ['The two-line placeholder remains recognizable and no new fictional event is invented.',
+       'The occupants placeholder and Roundups prerequisite remain exact identities.'],
+      [dep('common','configs/frostpunkdilemmasconfig.bin','Builders [Act III] Sickness overload event')],
+      ['All six table fields read. The placeholder is not proof the event is unreachable.']),
+ case('FP-REACTION-ALLUSIONS','Johnny and animal reaction lines','possible cultural allusions and voice attribution',
+      lambda r:r['ordinal'] in range(19675,19680),
+      'Five source lines span Automaton, Specialist and Worker pools; one mentions Johnny and another uses a first-person animal metaphor.',
+      'Preserve anonymous pool attribution, machine sound, local first person, question and tone. Do not import a named external speaker, confirm an allusion, or turn the metaphor into a biological identity.',
+      'Review and directly adapt all five source lines together after glossary readiness; reuse no existing official target wording.',
+      ['Johnny remains mentioned rather than assigned as the speaker of every line.',
+       'The lexical animal line and machine sound retain different functions.'],
+      [dep('common','configs/frostpunkpopulationconfig.bin','population reaction pool consumer; exact trigger still unresolved')],
+      ['All five complete fields read; external authorial intention and exact runtime trigger unverified.']),
+ case('FP-CN-GREETINGS','Chinese festive greetings in the original English table','multilingual original text',
+      lambda r:r['ordinal'] in [22486,22487],
+      'Two Photo Mode studio greetings contain Chinese prose in the original English LANG table; Latin-only classification incorrectly locked them.',
+      'Treat the displayed prose as original source content, retain studio attribution and distinct historical festive-year references, and do not convert them into current-year messages.',
+      'Direct source-language adaptation after glossary readiness; validate Unicode-letter classification, multiline text and original resource identity.',
+      ['Both Chinese greetings are classified as display text, while numeric/icon-only values stay protected.',
+       'Preserve the two distinct messages and studio sender; do not fabricate game speakers.'],
+      [dep('templates','ui/panels/general/photomodepanel.binarytemplate','Photo Mode UI; exact text binding still needs typed consumer tracing')],
+      ['Both complete fields read; actual Photo Mode display bindings and layout remain unverified.']),
 ]
+conditional_case=next(c for c in cases if c['id']=='FP-COND')
+conditional_case['sourceAnomalies']=[{'id':r['id'],'issues':conditional_signature(r['value'])[2],
+ 'disposition':'Preserve the exact original control skeleton; renderer interpretation remains needs-review.'}
+ for r in rows if conditional_signature(r['value'])[2]]
+credits_case=next(c for c in cases if c['id']=='FP-CREDITS')
+credits_case['sourceContract']={'path':'localization/source/credits-contract.json',
+ 'sha256':file_digest(ROOT/'localization/source/credits-contract.json'),'editableSpans':201,
+ 'targetValidator':'tools/frostpunk_credits.py:validate_credits'}
 report={'schemaVersion':1,'game':'Frostpunk','contentVersion':'1.6.1','sourceInventory':'localization/source/english-occurrences.jsonl',
  'sourceInventorySha256':file_digest(SOURCE),'discoveryCoverage':{'completeMechanicalFamilies':'all 31,354 archive entries and all 23,475 English records inventoried',
- 'semanticRead':'162 stratified table records, 5,127 raw whitespace words; preliminary only',
+ 'semanticRead':'Original 162-record preliminary sample plus the completed stored-source speaker census and bounded complete-field follow-ups; no exhaustive special-scene absence claim',
  'inspectedFamilies':'every catalog family represented in the sample except intentionally held test/demo content; credits separately read',
- 'pending':['complete scene/branch semantics','visual text in 4,149 texture resources','video burned-in text/audio meaning','hardcoded executable text and complete Lua consumer semantics'],
- 'absenceClaims':'No claim that these seven groups exhaust every language-dependent mechanic.'},'cases':cases}
+ 'pending':['complete scene/branch semantics','visual text in 4,149 texture resources; outside the current Russian text-only request','video burned-in text/audio meaning; outside the current Russian text-only request','hardcoded executable text; six Lua files already have a separate scoped read receipt'],
+ 'absenceClaims':'No claim that the registered groups exhaust every language-dependent mechanic.'},'cases':cases}
+target=ROOT/'localization/source/special-scenes.json'
+if target.exists():
+ previous=json.loads(target.read_text())
+ if any(c.get('localeDecisions') for c in previous['cases']):
+  raise ValueError('Reconcile and preserve accepted locale decisions before regenerating the registry')
 write_json(ROOT/'localization/source/special-scenes.json',report)
 print([(x['id'],len(x['sourceIds'])) for x in cases])

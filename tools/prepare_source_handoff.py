@@ -4,7 +4,9 @@ from pathlib import Path
 import collections
 import json
 import re
+import unicodedata
 from frostpunk_assets import file_digest, write_json
+from frostpunk_credits import DEFAULT_CONTRACT, contract_lines, protected_spans
 
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'localization/source';OUT.mkdir(exist_ok=True)
@@ -18,6 +20,8 @@ def family(row):
 
 def spans(row):
  text=row['value']; found=[]
+ if row['key']=='CREDITS':
+  return protected_spans(text,json.loads(DEFAULT_CONTRACT.read_text()))
  for m in TOKEN.finditer(text):
   found.append({'start':m.start(),'end':m.end(),'value':m.group(),'kind':'format-control-or-placeholder'})
  if row['key'].startswith('UI/IntroSubtitles/'):
@@ -34,8 +38,10 @@ def classify(row):
  if '[DO NOT TRANSLATE]' in v:return 'preserve-exactly','explicit source do-not-translate marker'
  if re.search(r'\[NOT USED(?:[^\]]*)\]|\[TO BE REMOVED\]',v,re.I):return 'held-display','source deprecated marker; reachability unverified'
  if key=='TEST_LONG' or key.startswith('DEMO/'):return 'held-display','test/demo family; reachability unverified'
- if key=='CREDITS':return 'held-mixed','credits include immutable real names, legal notices and headings; dedicated parser required'
- if not re.search('[A-Za-z\u00c0-\u02ff]',TOKEN.sub('',v)):
+ if key=='CREDITS':
+  contract_lines(v,json.loads(DEFAULT_CONTRACT.read_text()))
+  return 'mixed','reviewed credits headings editable; names, legal text, styles and padding protected by credits-contract.json'
+ if not any(unicodedata.category(c).startswith('L') for c in TOKEN.sub('',v)):
   return 'preserve-exactly','format-only or numeric source value; preserve literal display'
  return ('mixed' if spans(row) else 'display'),'typed localization-table value; key and markup remain technical'
 
@@ -56,6 +62,8 @@ def main():
         'sourceRowsSha256':file_digest(SOURCE),'orderedKeys':[{'id':r['id'],'key':r['key'],'sourceKeySpan':r['keySpan']} for r in ledger],
         'wholeValueLocks':[{'id':r['id'],'role':r['role'],'value':r['value']} for r in ledger if r['role'] not in ['display','mixed']],
         'spans':[{'id':r['id'],'spans':r['protectedSpans']} for r in ledger if r['protectedSpans']],
+        'creditsContract':{'path':'localization/source/credits-contract.json','sha256':file_digest(DEFAULT_CONTRACT),
+          'validator':'tools/frostpunk_credits.py:validate_credits; source offsets identify immutable context, target offsets may shift with translated headings'},
         'opaqueResources':'Every non-LANG resource is preserve-exactly during text-only edits; its complete SHA-256 is in the extraction manifest.'}
  write_json(OUT/'preserve-exactly.json',exact)
  sample=set()

@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "command": "./vnrevival glossary check",
+  "cwd": "/Users/antonkrutov/Desktop/SiteForMods",
+  "exitCode": 0,
+  "sourceEntries": 328,
+  "localeCount": 19,
+  "cliParsedSourceFingerprint": "eb81a152e9e07c75a3cd533def8b64025b8e005144b56f8405e7b85196de79aa",
+  "sourceRawSha256": "137dc08638889288c5a0ae22dd557b15034113ea394bf3ddd73dcd68b2541171",
+  "targetAggregateRawSha256": "92c2b52790090022c1c2689619bcf4f83bdc823b32f41c897f0a6493511a8b9a",
+  "editorialMeaning": "CLI establishes canonical bundle structure and fingerprints, not editorial or runtime correctness.",
+  "publication": "not performed",
+  "otherChecks": [
+    {
+      "command": "python3 -B tools/integrate_glossary_extensions.py --self-test",
+      "status": "passed",
+      "boundary": "per-file atomic write, injected failure between canonical and game snapshot; continuation and unknown-state rejection"
+    },
+    {
+      "command": "./vnrevival glossary work frostpunk ru",
+      "exitCode": 1,
+      "status": "expected incomplete: 328 source IDs, no Russian glossary drafted yet"
+    },
+    {
+      "command": "./vnrevival glossary size frostpunk --help",
+      "exitCode": 1,
+      "status": "unsupported help argument; inspected current CLI parser instead; no writes"
+    }
+  ]
+}

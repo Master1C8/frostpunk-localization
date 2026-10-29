@@ -3,18 +3,18 @@
   "game": "Frostpunk",
   "contentVersion": "1.6.1",
   "sourceInventory": "localization/source/english-occurrences.jsonl",
-  "sourceInventorySha256": "a24cf0c21ffd191ef3255cd8a75de8055df60856864caa7bc365aae0d7b46e25",
+  "sourceInventorySha256": "462108912a07339d271aed04b73c223bc42ece2af4c7163c0987e735639356eb",
   "discoveryCoverage": {
     "completeMechanicalFamilies": "all 31,354 archive entries and all 23,475 English records inventoried",
-    "semanticRead": "162 stratified table records, 5,127 raw whitespace words; preliminary only",
+    "semanticRead": "Original 162-record preliminary sample plus the completed stored-source speaker census and bounded complete-field follow-ups; no exhaustive special-scene absence claim",
     "inspectedFamilies": "every catalog family represented in the sample except intentionally held test/demo content; credits separately read",
     "pending": [
       "complete scene/branch semantics",
-      "visual text in 4,149 texture resources",
-      "video burned-in text/audio meaning",
-      "hardcoded executable text and complete Lua consumer semantics"
+      "visual text in 4,149 texture resources; outside the current Russian text-only request",
+      "video burned-in text/audio meaning; outside the current Russian text-only request",
+      "hardcoded executable text; six Lua files already have a separate scoped read receipt"
     ],
-    "absenceClaims": "No claim that these seven groups exhaust every language-dependent mechanic."
+    "absenceClaims": "No claim that the registered groups exhaust every language-dependent mechanic."
   },
   "cases": [
     {
@@ -155,7 +155,25 @@
         "runtimeVisual": "not-run"
       },
       "localeDecisions": {},
-      "translationEntryGate": "needs-review"
+      "translationEntryGate": "needs-review",
+      "sourceAnomalies": [
+        {
+          "id": "english.lang:22371",
+          "issues": [
+            [
+              "nested if",
+              1
+            ],
+            [
+              "unclosed if",
+              [
+                0
+              ]
+            ]
+          ],
+          "disposition": "Preserve the exact original control skeleton; renderer interpretation remains needs-review."
+        }
+      ]
     },
     {
       "id": "FP-DYNAMIC",
@@ -2522,7 +2540,174 @@
         }
       ],
       "completenessLimits": [
-        "Entire field currently held immutable; fine-grained heading/name classification pending."
+        "The 201-span source contract and adapter are integrated into the shared preservation validator; target wording, game loading and layout remain unverified."
+      ],
+      "status": {
+        "sourceAnalysis": "partial",
+        "editorial": "not-run",
+        "adapter": "not-run",
+        "structural": "source spans registered",
+        "runtimeVisual": "not-run"
+      },
+      "localeDecisions": {},
+      "translationEntryGate": "needs-review",
+      "sourceContract": {
+        "path": "localization/source/credits-contract.json",
+        "sha256": "1de01b6345f8f1c6533b02e6bbb731d8df49087b0f9441ecfa372636a377ca2f",
+        "editableSpans": 201,
+        "targetValidator": "tools/frostpunk_credits.py:validate_credits"
+      }
+    },
+    {
+      "id": "FP-AUNT-BERTHA",
+      "title": "Suspicious engineer correspondence",
+      "category": "name and alleged-code wordplay",
+      "sourceIds": [
+        "english.lang:4413",
+        "english.lang:4414",
+        "english.lang:4415",
+        "english.lang:4416",
+        "english.lang:4417",
+        "english.lang:4418",
+        "english.lang:4419",
+        "english.lang:4420"
+      ],
+      "sourceValuesBinding": "english-occurrences.jsonl ID + valueSpan, pinned by sourceInventorySha256",
+      "observation": "An alleged aunt with a German-sounding name triggers suspicion; rearranged letters supposedly yield engineering and absurd phrases. The engineer correspondence itself is not supplied.",
+      "invariant": "Retain the allegation and paranoid false-positive joke, all four example phrases and the three responses. Do not confirm a spy, German nationality, actual kinship or a solved code.",
+      "adaptationRoute": "After glossary readiness, settle the meaningful-name choice and adapt the full group into Russian without inventing a letter corpus or an anagram of the name.",
+      "acceptanceScenarios": [
+        "All example engineering and absurd phrases remain distinct and the evidence remains uncertain.",
+        "Intercept, dismiss and censor responses retain their exact choice identities, prerequisites and effects."
+      ],
+      "nonTextDependencies": [
+        {
+          "resource": "localization/assets/common/configs/frostpunkdilemmasconfig.bin",
+          "decodedSha256": "a21580d4e750f422b3b684ae0ed2c1e3d01e28d3de222b090557ac7d86ae9e7d",
+          "locator": "Builders [Letters] Spy event and response consumers",
+          "storage": "raw"
+        }
+      ],
+      "completenessLimits": [
+        "All eight table fields read; no concrete encoded message or player-input puzzle established. Runtime branch semantics not decoded."
+      ],
+      "status": {
+        "sourceAnalysis": "partial",
+        "editorial": "not-run",
+        "adapter": "not-run",
+        "structural": "source spans registered",
+        "runtimeVisual": "not-run"
+      },
+      "localeDecisions": {},
+      "translationEntryGate": "needs-review"
+    },
+    {
+      "id": "FP-PLACEHOLDER-VERSE",
+      "title": "Rhymed missing-text placeholder",
+      "category": "verse and source defect",
+      "sourceIds": [
+        "english.lang:4172",
+        "english.lang:4173",
+        "english.lang:4174",
+        "english.lang:4175",
+        "english.lang:4176",
+        "english.lang:4177"
+      ],
+      "sourceValuesBinding": "english-occurrences.jsonl ID + valueSpan, pinned by sourceInventorySha256",
+      "observation": "The event description is a two-line rhymed developer placeholder; its choice description separately reports a dynamic death count.",
+      "invariant": "Preserve the fact that prose is missing and the verse is a placeholder; do not invent the absent sickness narrative or attach it to a character.",
+      "adaptationRoute": "Resolve a source-defect disposition, then adapt the complete display group and verse after glossary readiness.",
+      "acceptanceScenarios": [
+        "The two-line placeholder remains recognizable and no new fictional event is invented.",
+        "The occupants placeholder and Roundups prerequisite remain exact identities."
+      ],
+      "nonTextDependencies": [
+        {
+          "resource": "localization/assets/common/configs/frostpunkdilemmasconfig.bin",
+          "decodedSha256": "a21580d4e750f422b3b684ae0ed2c1e3d01e28d3de222b090557ac7d86ae9e7d",
+          "locator": "Builders [Act III] Sickness overload event",
+          "storage": "raw"
+        }
+      ],
+      "completenessLimits": [
+        "All six table fields read. The placeholder is not proof the event is unreachable."
+      ],
+      "status": {
+        "sourceAnalysis": "partial",
+        "editorial": "not-run",
+        "adapter": "not-run",
+        "structural": "source spans registered",
+        "runtimeVisual": "not-run"
+      },
+      "localeDecisions": {},
+      "translationEntryGate": "needs-review"
+    },
+    {
+      "id": "FP-REACTION-ALLUSIONS",
+      "title": "Johnny and animal reaction lines",
+      "category": "possible cultural allusions and voice attribution",
+      "sourceIds": [
+        "english.lang:19675",
+        "english.lang:19676",
+        "english.lang:19677",
+        "english.lang:19678",
+        "english.lang:19679"
+      ],
+      "sourceValuesBinding": "english-occurrences.jsonl ID + valueSpan, pinned by sourceInventorySha256",
+      "observation": "Five source lines span Automaton, Specialist and Worker pools; one mentions Johnny and another uses a first-person animal metaphor.",
+      "invariant": "Preserve anonymous pool attribution, machine sound, local first person, question and tone. Do not import a named external speaker, confirm an allusion, or turn the metaphor into a biological identity.",
+      "adaptationRoute": "Review and directly adapt all five source lines together after glossary readiness; reuse no existing official target wording.",
+      "acceptanceScenarios": [
+        "Johnny remains mentioned rather than assigned as the speaker of every line.",
+        "The lexical animal line and machine sound retain different functions."
+      ],
+      "nonTextDependencies": [
+        {
+          "resource": "localization/assets/common/configs/frostpunkpopulationconfig.bin",
+          "decodedSha256": "0675ac6e38bdcd25a43c3124add669eb02f883e38ab76d19c58979588cb971cf",
+          "locator": "population reaction pool consumer; exact trigger still unresolved",
+          "storage": "raw"
+        }
+      ],
+      "completenessLimits": [
+        "All five complete fields read; external authorial intention and exact runtime trigger unverified."
+      ],
+      "status": {
+        "sourceAnalysis": "partial",
+        "editorial": "not-run",
+        "adapter": "not-run",
+        "structural": "source spans registered",
+        "runtimeVisual": "not-run"
+      },
+      "localeDecisions": {},
+      "translationEntryGate": "needs-review"
+    },
+    {
+      "id": "FP-CN-GREETINGS",
+      "title": "Chinese festive greetings in the original English table",
+      "category": "multilingual original text",
+      "sourceIds": [
+        "english.lang:22486",
+        "english.lang:22487"
+      ],
+      "sourceValuesBinding": "english-occurrences.jsonl ID + valueSpan, pinned by sourceInventorySha256",
+      "observation": "Two Photo Mode studio greetings contain Chinese prose in the original English LANG table; Latin-only classification incorrectly locked them.",
+      "invariant": "Treat the displayed prose as original source content, retain studio attribution and distinct historical festive-year references, and do not convert them into current-year messages.",
+      "adaptationRoute": "Direct source-language adaptation after glossary readiness; validate Unicode-letter classification, multiline text and original resource identity.",
+      "acceptanceScenarios": [
+        "Both Chinese greetings are classified as display text, while numeric/icon-only values stay protected.",
+        "Preserve the two distinct messages and studio sender; do not fabricate game speakers."
+      ],
+      "nonTextDependencies": [
+        {
+          "resource": "localization/assets/templates/ui/panels/general/photomodepanel.binarytemplate",
+          "decodedSha256": "72bffe059b578abfafa632b41a9ba148ab589a1ecd638589ae19379eadb7c436",
+          "locator": "Photo Mode UI; exact text binding still needs typed consumer tracing",
+          "storage": "raw"
+        }
+      ],
+      "completenessLimits": [
+        "Both complete fields read; actual Photo Mode display bindings and layout remain unverified."
       ],
       "status": {
         "sourceAnalysis": "partial",

@@ -67,13 +67,53 @@ are recorded in `localization/locales/ru/config.json`; current progress remains 
 the shared checkpoint. Standalone subtitle text inside LANG is included; no video
 bytes will be edited. Official Russian wording is not a translation source.
 
-Source preparation is not yet accepted. The proposed twelve source-glossary roster
-additions are in `localization/glossary/readiness/2026-10-29/ru-source-proposal/`.
-They are unapplied drafts: existing 316 entries and all nineteen locale layers
-remain unchanged. The exact patch and impact plan require protected-source
-authorization. Census reconciliation, credits classification and text-consumer
-completeness remain separate open requirements; this proposal alone closes none
-of those gates.
+Source preparation is not yet accepted. The twelve owner-approved source-glossary
+roster additions are recorded in
+`localization/glossary/readiness/2026-10-29/ru-source-proposal/`. They have been
+applied locally (316 → 328). The owner also authorized the twelve new IDs in each
+of the nineteen existing locale layers. All 228 additions now have two bounded
+coordinator self-audit layers and are integrated locally; the 6004 previous
+translations are unchanged. The public CLI's global glossary check passes.
+Nothing new has been published. Source-case reconciliation and text-consumer
+completeness remain separate open requirements. This does not yet establish the
+Russian glossary or ordinary game-text translation readiness.
+
+`tools/integrate_glossary_extensions.py` validates the pinned committed baseline,
+approved source and final extension receipts. Each output replacement is atomic;
+the canonical/game-snapshot pair is not a transaction. Its failure-injection test
+verifies continuation after interruption between writes, and refuses unexpected
+states before mutation. `--apply` only reconciles exact old/new outputs. Evidence
+and the source fingerprint are in the proposal directory's
+`locale-extension-integration.json` and `canonical-validation.json`.
+
+The source classifier now recognizes all Unicode scripts. Seven formerly locked
+values are display text: five native language-name labels and two Chinese festive
+Photo Mode greetings. The whole credits field is now a mixed text/control value
+with 201 explicitly reviewed editable spans. Everything outside those spans,
+including personal names, brands, legal notices, styles and column padding,
+remains exact. The complete original 23,475 IDs, keys, values and byte spans are
+unchanged; classification/protection metadata changed for eight records. The
+updated ordinary display-candidate count is 22,426, not the historical 22,418.
+
+```sh
+python3 -B tools/frostpunk_credits.py --self-test
+python3 -B tools/validate_source.py --preservation-only
+```
+
+The focused validator rechecks all sixteen extracted LANG hashes and byte-exact
+round trips, encoding/control regressions, credits preservation and branch-scoped
+placeholder identity. It writes a separate receipt and does not refresh original
+installation or full 31,354-resource integrity claims. The original conditional
+at `english.lang:22371` contains a nested/unclosed if. Its exact control skeleton
+is preserved and reported as a source anomaly, not silently corrected or accepted
+as runtime-valid. The old source ledger stays locally in its content-addressed
+history directory for existing census/review provenance.
+
+The special-scene registry now also covers the suspicious Aunt Bertha letter,
+rhymed missing-text placeholder, Johnny/animal reaction lines and Chinese studio
+greetings. Russian name choices are recorded in
+`localization/glossary/locales/ru/decisions.json`; no game-text adaptation or
+editorial acceptance is implied by registering them.
 
 The following bounded diagnostic checks the extracted English table, the L10n
 name-pool/ID prefix and the recorded serialized-reference ledger:
