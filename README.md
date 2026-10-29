@@ -376,6 +376,13 @@ All 176 resource-template fields have bounded draft dispositions. The partial
 draft contains 7,124 authored nonempty values and 6,957 Russian changes;
 whole-corpus and runtime acceptance remain pending.
 
+Batch 066 handles all 98 non-site world-map template fields: 62 Russian changes
+and 36 exact held markers. Complete paired/native author reads and 22 closure
+fields retain city narratives, distinct expedition/transport roles, survivor
+groups and Liverpool's default-home display draft. The partial corpus now has
+7,222 authored nonempty values and 7,019 Russian changes. Whole-corpus and runtime
+acceptance remain pending.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
