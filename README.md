@@ -493,6 +493,14 @@ three fresh wording corrections improve shelter and cliff descriptions. The buil
 changes only the 115 owned values. Shared-site completion, marker visibility,
 whole-corpus and runtime acceptance remain pending.
 
+Batch 081 adds 116 fields for sixteen further coastal and mountain sites:
+111 Russian changes and five exact removal markers held for reachability review.
+Complete paired/native author reads and 53 closure fields preserve the ice-boat
+conversion, avalanche risks, empty sites, uncertain survivors and crossed skis.
+Three corrections clarify exhausted supplies and improve native wording. Only
+the 111 owned values change in the rebuilt LANG; 633 shared-site fields remain.
+Whole-corpus editorial and runtime acceptance are still pending.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
