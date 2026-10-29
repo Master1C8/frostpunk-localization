@@ -443,6 +443,13 @@ yellow Snowcat. Three wording corrections precede the build. All 252 Refugees
 site fields now have Russian drafts. Exactly 144 owned values changed; full-corpus
 and runtime acceptance remain pending.
 
+Batch 075 adds 111 fields for twelve initial A New Home sites. Complete
+paired/native author reads and 42 closure fields retain the lost caravan,
+inscription, American camp, Hephaestus, Winterhome discovery and cave variants.
+Five wording corrections restore pool-edge references, modal force and uncertain
+observations. The build changes exactly 111 owned values and preserves all three
+USS prefixes. Whole-corpus and runtime acceptance remain pending.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
