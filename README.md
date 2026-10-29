@@ -470,6 +470,13 @@ corrections avoid assigned work or wounded-person posture and improve count
 phrases. All 348 Story site fields now have Russian drafts. Exactly 117 owned
 values changed; whole-corpus and runtime acceptance remain pending.
 
+Batch 078 adds all 95 Arks/TechHaven expedition-site fields across eleven sites.
+Complete paired/native author reads and 40 closure fields retain the Manchester
+state-name variation, New Manchester's uncertain survival, the lost expedition
+vehicles and the Factory-plan search. Three wording corrections precede the
+verified build. Exactly 95 owned values changed; whole-corpus and runtime
+acceptance remain pending.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
