@@ -5,41 +5,55 @@
   "cliSourceFingerprint": "d9711eb4acad4d75fdac1bdfcd32f99a09be0ef04eac945ac1840ecf712fa48a",
   "draftedEntries": 316,
   "expectedEntries": 316,
-  "targetLayerSha256": "f257fc51108ce324190a6b407fdc7b51eebc0ee671ac912d5d6be7e6bf0c5b61",
+  "targetLayerSha256": "35436e2264104856812370483180e1dad81e5446c5e6d3f494285459723b9674",
   "editorialLayers": {
     "1": {
-      "status": "not-run",
-      "fidelity": "pending complete read",
-      "nativeLanguage": "pending separate read"
+      "status": "passed",
+      "fidelity": "316 covered: 312 retained + 4 actual repair reads",
+      "nativeLanguage": "316 covered: 312 retained + 4 separate actual repair reads",
+      "coverageIndex": "review/final-coverage.json"
     },
     "2": {
-      "status": "not-run",
-      "fidelity": "pending complete read",
-      "nativeLanguage": "pending separate read"
+      "status": "passed",
+      "fidelity": "316 covered: 312 retained + 4 actual repair reads",
+      "nativeLanguage": "316 covered: 312 retained + 4 separate actual repair reads",
+      "coverageIndex": "review/final-coverage.json"
     }
   },
-  "reviewerPlan": "Coordinator-authored translation and two honestly labelled self-review layers; no additional reviewer agents authorized.",
+  "reviewerPlan": "Completed direct Codex CLI reviews, OpenAI gpt-6.1-sol/high, multi-agent features disabled.",
   "sourceRosterPrerequisite": "Owner directed existing-glossary translation in reply to explicit scope choice; full-game roster gate remains open.",
   "workingSourceReference": "localization/glossary/working-reference.txt",
   "workingSourceReferenceSha256": "b5b09558cc7d8bd5e91e3bf66b2a85cee35d1b82d8267b9b14adce6ef770a57c",
   "sourceReferenceLoad": "Complete compact source/rules read once; the tool-truncated foundry-through-after-hours range was recovered separately in complete fields.",
-  "status": "complete draft; not editorially accepted",
-  "updatedAtUtc": "2026-10-29T07:54:25.895991+00:00",
+  "status": "passed: both complete clean editorial layers",
+  "updatedAtUtc": "2026-10-29T08:41:20.077429+00:00",
   "size": {
-    "referenceTokens": 11628,
-    "referenceSha256": "f605175c6350f806d8250de64a87aaf36010b6a2101acf8834e9f495c06a627d",
-    "fileTokens": 15427,
+    "referenceTokens": 11632,
+    "referenceSha256": "378106a582e817987d77bc09f22113b3c167329468ebad24fc6c6defde86f899",
+    "fileTokens": 15431,
     "tokenizer": {
       "package": "js-tiktoken",
       "version": "1.0.21",
       "encoding": "o200k_base"
     },
-    "scope": "Complete es-419 draft; local text count, not model request usage.",
-    "largestMeaningInspection": "Largest entries retain source-required identity, agreement or function distinctions. No biography added; complete editorial review remains pending."
+    "scope": "Final complete es-419 reference; local count, not model request usage.",
+    "deltaFromDraftReferenceTokens": 4,
+    "largestMeaningInspection": "Source-required identity, agreement, agency and function distinctions retained; no biography or generic padding added."
   },
   "continuation": {
-    "next": "Start layer 1 complete fidelity and separate Spanish-native reads in bounded ranges, then independently repeat actual full coverage for layer 2.",
-    "contextLimit": "Working protocol plans about 80000 input tokens. Last measured request at 2026-10-29T07:54:29.191Z had 221005 input tokens; no editorial acceptance reads were begun in this oversized context. Check supported compaction/continuation before semantic review; a new turn alone is not proof of reset.",
-    "noNewAgentsAuthorized": true
+    "next": "Run final structural validation and size, commit/push matching repositories, then begin zh-TW."
+  },
+  "inputSnapshotNote": "style.json and decisions.json preserve their baseline drafting-era metadata; this ledger is authoritative for current editorial status.",
+  "structuralValidation": {
+    "command": "./vnrevival glossary check",
+    "exitCode": 0,
+    "localeWork": {
+      "entries": 316,
+      "idsAndOrder": "match",
+      "missing": 0,
+      "extra": 0,
+      "empty": 0
+    },
+    "log": "structural-check.log"
   }
 }

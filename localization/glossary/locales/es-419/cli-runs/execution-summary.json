@@ -1,0 +1,87 @@
+{
+  "route": "Owner-requested direct codex exec CLI commands; no collaboration subagents",
+  "model": "gpt-6.1-sol",
+  "reasoning": "high",
+  "provider": "openai",
+  "requestedServiceTier": "priority",
+  "multiAgentFeatures": false,
+  "baselineReceipts": [
+    "review/cli-layer-1.json",
+    "review/cli-layer-2.json"
+  ],
+  "repairReceipts": [
+    "review/cli-layer-1-repair-1.json",
+    "review/cli-layer-2-repair-1.json"
+  ],
+  "initialFailure": "Layer 1 capacity failure; original terminal process/group reconciled before exact-session resume using advertised priority tier.",
+  "modelProofs": [
+    {
+      "run": "layer-1",
+      "sessionId": "01a186b7-7cbc-71e1-b646-8ebb3910c533",
+      "sessionFile": "/Users/antonkrutov/.codex/sessions/2026/10/29/rollout-2026-10-29T15-12-14-01a186b7-7cbc-71e1-b646-8ebb3910c533.jsonl",
+      "provider": "openai",
+      "model": "gpt-6.1-sol",
+      "reasoning": "high",
+      "verifiedAtUtc": "2026-10-29T08:13:34.347683+00:00",
+      "source": "actual session_meta and turn_context, not inferred from prompt",
+      "rawEventStreams": [
+        {
+          "path": "localization/glossary/locales/es-419/cli-runs/layer-1/events.jsonl",
+          "sha256": "ee540bf2b8d16d7441249280f6f02f4de8acb95212e63638321755f975231b33"
+        },
+        {
+          "path": "localization/glossary/locales/es-419/cli-runs/layer-1/resume-1/events.jsonl",
+          "sha256": "6a9115769364ea6c32f748c93a2f2a240dedfa56ab7c33c637caab378540b4a7"
+        }
+      ]
+    },
+    {
+      "run": "layer-2",
+      "sessionId": "01a186bc-b365-7a71-9f46-4cb1c22b56e3",
+      "sessionFile": "/Users/antonkrutov/.codex/sessions/2026/10/29/rollout-2026-10-29T15-17-56-01a186bc-b365-7a71-9f46-4cb1c22b56e3.jsonl",
+      "provider": "openai",
+      "model": "gpt-6.1-sol",
+      "reasoning": "high",
+      "requestedServiceTier": "priority",
+      "verifiedAtUtc": "2026-10-29T08:18:34.584740+00:00",
+      "rawEventStreams": [
+        {
+          "path": "localization/glossary/locales/es-419/cli-runs/layer-2/events.jsonl",
+          "sha256": "514c6ed351c00080e0fecd772fbdcd3cd3b89de98a2b7d2b26e9604d718c98a7"
+        }
+      ]
+    },
+    {
+      "run": "layer-1-repair-1",
+      "sessionId": "01a186ca-80df-7d23-837f-18efd5c94b94",
+      "sessionFile": "/Users/antonkrutov/.codex/sessions/2026/10/29/rollout-2026-10-29T15-33-00-01a186ca-80df-7d23-837f-18efd5c94b94.jsonl",
+      "provider": "openai",
+      "model": "gpt-6.1-sol",
+      "reasoning": "high",
+      "requestedServiceTier": "priority",
+      "verifiedAtUtc": "2026-10-29T08:37:11.290006+00:00",
+      "rawEventStreams": [
+        {
+          "path": "localization/glossary/locales/es-419/cli-runs/layer-1-repair-1/events.jsonl",
+          "sha256": "bfe7452b139e6a04173249d495b5866e4c0bc91687473e1278abcc17e7a81b93"
+        }
+      ]
+    },
+    {
+      "run": "layer-2-repair-1",
+      "sessionId": "01a186ca-80df-7c20-9c42-e8d26698a6c4",
+      "sessionFile": "/Users/antonkrutov/.codex/sessions/2026/10/29/rollout-2026-10-29T15-33-00-01a186ca-80df-7c20-9c42-e8d26698a6c4.jsonl",
+      "provider": "openai",
+      "model": "gpt-6.1-sol",
+      "reasoning": "high",
+      "requestedServiceTier": "priority",
+      "verifiedAtUtc": "2026-10-29T08:37:11.300716+00:00",
+      "rawEventStreams": [
+        {
+          "path": "localization/glossary/locales/es-419/cli-runs/layer-2-repair-1/events.jsonl",
+          "sha256": "b42d7ceb7272ad3b239f48f3601cf3f99bea3323cea49e6a8c9a49c3f3b5f0fb"
+        }
+      ]
+    }
+  ]
+}

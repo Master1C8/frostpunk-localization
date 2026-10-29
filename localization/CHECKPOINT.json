@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-10-29T07:54:25.895991+00:00",
+  "updatedAt": "2026-10-29T08:41:20.077429+00:00",
   "game": "Frostpunk",
   "contentVersion": "1.6.1",
   "platform": "macOS x86_64 GOG",
@@ -162,7 +162,7 @@
       "status": "not-run"
     }
   },
-  "nextAction": "Complete both fidelity and separate Spanish-language reads in each of two editorial self-review layers for es-419, validate, and commit/push matching master/game snapshots before the next locale.",
+  "nextAction": "Commit/push the completed es-419 result and begin direct-English zh-TW authoring through explicitly pinned Codex CLI commands.",
   "permissions": {
     "gameLaunchOrModInstall": "Authorized only for isolated test copy; all test-owned game processes now stopped.",
     "publicationOrDeployment": "Owner authorized this English source glossary publication; game visibility, application deployment and server lifecycle changes were not authorized or performed."
@@ -251,11 +251,14 @@
       ],
       "expectedTranslatedPairs": 6004,
       "draftedPairs": 316,
-      "reviewedLocales": [],
-      "nextLocale": "es-419",
+      "reviewedLocales": [
+        "es-419"
+      ],
+      "nextLocale": "zh-TW",
       "prerequisite": "Proceed with the existing 316 per owner scope direction; whole-game roster gate deferred for this glossary-only task.",
-      "activeLocaleStatus": "es-419: complete 316-entry draft; both complete editorial layers pending",
-      "scopeDecision": "localization/glossary/locales/es-419/scope-decision.json"
+      "activeLocaleStatus": "es-419 passed both complete editorial layers and final structural checks; zh-TW is next",
+      "scopeDecision": "localization/glossary/locales/es-419/scope-decision.json",
+      "reviewedPairs": 316
     }
   }
 }

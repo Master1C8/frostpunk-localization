@@ -16,10 +16,15 @@ Target layers: SiteForMods/data/games/frostpunk/glossary-translations.json
 Locale rules/decisions: data/games/frostpunk/glossary-translation-reviews/<locale>/
 Matching game snapshot: localization/glossary/glossary-translations.json
 
-Execution requires owner authorization for fresh subagents; this brief itself
-grants none. Every authorized assignment must use fork_turns:none and explicit
-openai/gpt-6.1-sol/high. Verify actual session metadata before semantic work.
-NEVER use Astra, descendants, external translation services or another model.
+The owner requested direct CLI commands and rejected subagents on October 29.
+Use fresh noninteractive codex exec commands; do not use collaboration subagents,
+multi-agent features, worktrees, or inherited parent conversations. Same-task CLI
+resume may retain its own context after a reconciled terminal interruption.
+Pin --ignore-user-config, -m gpt-6.1-sol, model_provider=openai,
+model_reasoning_effort=high, service_tier=priority, and disable multi_agent,
+multi_agent_v2 and step_model_switching. Use --no-daemon and task-owned output paths.
+Check the exact allowed model and advertised tier before requests; verify actual
+session_meta/turn_context afterwards. NEVER use Astra or an unverified fallback.
 Root owns canonical target writes, adjudication, Git, and final acceptance.
 No source changes, publication, game execution or server lifecycle operations.
 
@@ -51,10 +56,9 @@ Review role, when authorized, assigned layer 1 or 2:
 - No claim of independence if the role authored that wording. No global completion
   from structural validation. Unknown telemetry remains unknown; root collects it.
 
-es-419 is a complete 316-entry draft. Its source-to-target layer hash and size
-are pinned in review-status.json and size-draft.json. Owner-approved Craven term:
-lord Craven. Two editorial layers have not yet begun. Both require fresh contexts.
-es-419 draft currently passes structural CLI checks; this is not editorial acceptance.
+es-419 passed both complete editorial layers with a four-entry repair closure,
+final structural validation and matching snapshots. See review/final-coverage.json.
+Owner-approved Craven term: lord Craven. Full-game roster/runtime gates remain open.
 
 Locales must finish sequentially:
 es-419, zh-TW, th, vi, id, uk, ar, cs, hu, nl, fa, ro, hi, fil, el, bg, sr, sw, he.
@@ -64,3 +68,32 @@ matching snapshots and root's canonical commits/pushes.
 
 This is a ready execution brief, not a completed review, an agent dispatch,
 translation publication permission or a downgrade of the two-layer standard.
+
+
+## Observed CLI recovery and bounded-context regression
+
+A standard-tier layer-1 invocation terminated with Selected model is at capacity.
+Its PID/process group and terminal event were reconciled before resuming the same
+session with the model-advertised priority tier. Never duplicate an unknown/live
+launch or silently switch model. Session counters remained cumulative across this
+resume: first resumed total input 369881 = prior 301475 + new request 68406.
+Do not add the failed-attempt subtotal again to the final same-session counter.
+
+The initial combined 316-entry fidelity/native jobs reached 107082 and 98044
+request-input tokens. The actual complete reads remain recorded honestly.
+Fresh four-entry repair jobs reached 75003 and 69859. Inspection found repeated
+loads of unchanged mandatory references, including sitefor-mods and the review
+protocol. For future commands keep a path/hash read ledger: read each required
+reference once per fresh context; when another reference points to it, reuse the
+already loaded identical version. Compare installed/canonical-copy hashes before
+reusing aliases; do not reread identical files or omit a required changed version.
+
+Separate full fidelity and native dimensions into fresh CLI commands when needed.
+Measure compact input text before launch and choose smaller complete ranges when
+the mandatory instructions plus work would approach 80000 tokens. Keep a safety
+margin for report generation. Provide full term mappings for cross-reference
+consistency; preserve every field and complete final unions across ranges.
+Do not emit full prior reports, 316 digest records or retained-ID lists into model
+context. Compute/link those structurally and print only hashes/counts/gaps.
+Checkpoint actual IDs before the ceiling; a fresh turn or shell call is not reset.
+This changes execution sizing, not semantic scope or required editorial coverage.

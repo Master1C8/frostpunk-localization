@@ -32,8 +32,8 @@ remain outside this census; no whole-game source or runtime acceptance is claime
 
 The published 316-entry English glossary is unchanged. Latin American Spanish has
 the owner-approved name decision lord Craven. The owner subsequently directed translation of the existing 316 instead of source
-expansion. A complete 316-entry es-419 draft now exists; both full editorial layers
-remain pending. Full-game source/roster acceptance stays open and is explicitly
+expansion. The 316-entry es-419 glossary has now passed both complete editorial layers
+with dependency-aware repairs and final structural validation. Full-game source/roster acceptance stays open and is explicitly
 deferred for this standalone glossary task. See the locale scope-decision.json.
 
 Read progress.json for coverage, evidence/ for compact receipts, dispatch records
