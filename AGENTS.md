@@ -2,8 +2,11 @@
 
 Canonical project: `/Users/antonkrutov/Desktop/frostpunk`.
 Source installation: `/Applications/Frostpunk.app`, GOG macOS x86_64, content 1.6.1.
-The owner selected standard localization. Current scope is asset extraction and
-feasibility/difficulty assessment, not translation, glossary creation or installation.
+The owner selected standard localization. On 2026-10-29, isolated runtime probes
+were authorized, then the owner explicitly skipped the remaining loader/font stage.
+A baseline title launch passed; target package/font behavior remains unverified.
+Read the recorded risk waiver before continuing. This does not start translation,
+glossary creation, publication or deployment.
 
 Read `/Users/antonkrutov/.codex/instructions/sitefor-mods.md` before localization work.
 Use the current universal process and audit references recorded in `localization/project.json`.
@@ -12,7 +15,8 @@ Never use an Astra model, inherit an unverified model, or launch workers implici
 
 Use `README.md` for reproduction and `localization/CHECKPOINT.json` for current status.
 Keep source game assets and saves unchanged. Generated archives under `localization/probe`
-are isolated test artifacts and have never been installed. A local rebuild/read-back
+are isolated test artifacts. A later synthetic overlay was installed only in the
+task-owned clone, which is now stopped. A local rebuild/read-back
 pass does not establish that Frostpunk loads it or renders any target script.
 Runtime/visual acceptance and mass-translation readiness remain separate gates.
 

@@ -6,7 +6,13 @@ Standard-localization asset research for Frostpunk, GOG macOS x86_64 content ver
 - Current assessment: [ASSESSMENT.md](localization/assessment/2026-10-29/ASSESSMENT.md).
 - Extraction handoff: [ASSET_HANDOFF.md](localization/ASSET_HANDOFF.md).
 - Current status: [CHECKPOINT.json](localization/CHECKPOINT.json).
+- Runtime checkpoint: [REPORT.md](localization/probe/runtime-control-20261029/REPORT.md).
 - Hidden VN Revival card: record 22, slug `frostpunk`.
+
+The isolated English title screen was confirmed on 2026-10-29. The owner then
+requested skipping the remaining package-loading and font-rendering checks.
+Those checks remain unverified; the original installation and saves are unchanged.
+The stopped test copy and native evidence remain in ignored `localization/runtime/`.
 
 The installation and saves remain unchanged. All 31,354 indexed resources were
 exported into `localization/assets/`. Large bitmap fonts and textures use lossless

@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-10-29T04:51:57.600656+00:00",
+  "status": "remaining stage skipped by owner; not a runtime pass",
+  "ownerInstruction": "Skip this stage; owner expects it will work. Received after the custom-overlay title/start interaction.",
+  "verified": {
+    "baselineGameLaunchedInIsolatedCopy": true,
+    "baselineEnglishTitleVisuallyReviewed": true,
+    "originalResourceFilesRehashedUnchanged": 49,
+    "originalExecutableAndInfoPlistUnchanged": true,
+    "originalSaveFilesByteAndMetadataUnchanged": 4,
+    "allRecordedGameProcessesStopped": true
+  },
+  "notVerified": [
+    "custom language archive marker displayed",
+    "separate native .lngp pack load",
+    "target-script glyph identity",
+    "font fallback in actual fields",
+    "shaping/bidi/marks",
+    "wrapping/clipping",
+    "gameplay progression"
+  ],
+  "customProbe": {
+    "package": "localization/runtime/2026-10-29/packages/custom-overlay-v1/manifest.json",
+    "installedOnlyIntoIsolatedClone": true,
+    "changes": [
+      "english.lang:330",
+      "english.lang:22133"
+    ],
+    "lastObservedState": "Press any key title; Space was posted after OCR guard. The old window ID became unavailable during the transition; no subsequent state or probe marker was verified."
+  },
+  "attempts": [
+    {
+      "receipt": "localization/runtime/2026-10-29/evidence/process-final.json",
+      "pid": 36954,
+      "exitCode": -15,
+      "startedAt": 1793248445.3950279,
+      "endedAt": 1793248518.678138
+    },
+    {
+      "receipt": "localization/runtime/2026-10-29/attempts/baseline-v2/process-final.json",
+      "pid": 37583,
+      "exitCode": 0,
+      "startedAt": 1793248568.499053,
+      "endedAt": 1793248769.2412548
+    },
+    {
+      "receipt": "localization/runtime/2026-10-29/attempts/custom-overlay-v1/process-final.json",
+      "pid": 44858,
+      "exitCode": 0,
+      "startedAt": 1793249083.4172218,
+      "endedAt": 1793249404.300498
+    }
+  ],
+  "captureReview": {
+    "baseline-main.png": "passed for English title only",
+    "otherNativeCaptures": "retained, unreviewed technical states; no acceptance claimed"
+  },
+  "isolation": {
+    "clone": "APFS copy-on-write with distinct file inodes",
+    "CocoaHomeOverride": "CFFIXED_USER_HOME; HOME unchanged",
+    "originalSaveReadAndWriteProtection": "sandboxed",
+    "network": "IP outbound/inbound denied in successful baseline; local IPC allowed"
+  },
+  "toolFindings": [
+    "Oculix 4.0.0 failed Mouse.init on this workstation; native exact-window capture used.",
+    "Vision OCR stalled and its verified task-owned process was stopped. Existing Tesseract 5.5.0 library fallback worked after accounting for headerless TSV output.",
+    "Fullscreen window activation required exact-PID System Events focus. Window identity must be reacquired after transitions."
+  ],
+  "nextAction": "Continue according to the owner risk decision; do not silently record the skipped renderer gate as passed."
+}

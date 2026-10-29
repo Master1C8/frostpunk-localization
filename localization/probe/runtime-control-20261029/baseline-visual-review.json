@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 1,
+  "scope": "One untouched English baseline discovery frame for isolated font/loader feasibility navigation planning; not release acceptance.",
+  "reviewedAt": "2026-10-29T11:41:26.892347+07:00",
+  "reviewer": {
+    "agent": "baseline_visual_review",
+    "provider": "openai",
+    "model": "gpt-6.1-sol",
+    "reasoning": "high",
+    "modelSelectionEvidence": "Explicitly pinned parent assignment; no alternate model or further agent used.",
+    "threadId": "01a185f5-6838-7d31-a2b3-e8e81e0841d9",
+    "environmentSessionId": "01a185c1-9c8c-7151-b7bf-ceef06b4c76e"
+  },
+  "source": {
+    "path": "/Users/antonkrutov/Desktop/frostpunk/localization/runtime/2026-10-29/captures/baseline-main.png",
+    "sha256": "696ef9b89d4a09d41d3633177798d9d0cfd3c5b09cb0917087044a53e3c28441",
+    "width": 2880,
+    "height": 1800,
+    "bytes": 6777546,
+    "hashAndDimensionsVerified": true,
+    "originalEmittedToModel": false
+  },
+  "prepared": {
+    "path": "/Users/antonkrutov/Desktop/frostpunk/localization/runtime/2026-10-29/captures/baseline-main-input.webp",
+    "sha256": "215ef2039a7d416f3ecaf606511f905fac9a47705de08e99b793a281e666a22f",
+    "width": 1280,
+    "height": 800,
+    "bytes": 74238,
+    "format": "WebP",
+    "quality": 80,
+    "hashAndDimensionsVerified": true,
+    "wholeFrameInspected": true,
+    "cropUsed": false,
+    "imagesInspected": 1
+  },
+  "restorationEvidence": {
+    "path": "/Users/antonkrutov/Desktop/frostpunk/localization/runtime/2026-10-29/evidence/baseline-restoration.json",
+    "status": "Parent supplied game-stopped and original-saves-unchanged verification; not independently reopened by review-only agent."
+  },
+  "scene": {
+    "state": "input-gated-title-screen",
+    "mainMenuReady": false,
+    "titlePromptVisible": true,
+    "introMovieVisible": false,
+    "loadingIndicatorVisible": false,
+    "dialogVisible": false,
+    "description": "Full-frame snowy artwork with a large centered FROSTPUNK logo and a bottom-centered PRESS ANY KEY TO START prompt. No main-menu option list or settings control is visible.",
+    "apparentLocale": "en",
+    "interactionReadiness": "A start input is visibly requested. Responsiveness and the resulting main-menu state remain untested."
+  },
+  "coordinateSystem": {
+    "origin": "top-left of complete original 2880x1800 frame",
+    "units": "fractions of full frame",
+    "method": "Approximate visual estimates from aspect-preserving 1280x800 prepared image; not native-pixel measurements.",
+    "boundsOrder": [
+      "left",
+      "top",
+      "right",
+      "bottom"
+    ],
+    "positionUncertaintyFraction": 0.006
+  },
+  "visibleText": [
+    {
+      "label": "FROSTPUNK",
+      "kind": "stylized title artwork, FROST over PUNK",
+      "center": [
+        0.5,
+        0.488
+      ],
+      "bounds": [
+        0.369,
+        0.191,
+        0.628,
+        0.784
+      ],
+      "interactive": false,
+      "readability": "Clear stylized English title."
+    },
+    {
+      "label": "PRESS ANY KEY TO START",
+      "kind": "input prompt",
+      "center": [
+        0.5,
+        0.89
+      ],
+      "bounds": [
+        0.418,
+        0.879,
+        0.583,
+        0.901
+      ],
+      "textOnlyApproxBounds": [
+        0.432,
+        0.881,
+        0.569,
+        0.899
+      ],
+      "interactive": "Keyboard input requested; not a proven mouse hit target.",
+      "readability": "All words legible with complete characters; small decorative flourishes flank the prompt."
+    }
+  ],
+  "visibleControls": {
+    "mainMenuLabels": [],
+    "settingsControlVisible": false,
+    "startPrompt": "PRESS ANY KEY TO START",
+    "safePlanningNote": "Guard on this exact title prompt before sending a single key, then require fresh evidence of the resulting menu before any further navigation. No click position for settings can be derived from this frame."
+  },
+  "checks": {
+    "layout": {
+      "status": "passed",
+      "observations": "Logo and bottom prompt remain within frame, with visible margins. No observed text overlap, lost first/last letters, clipping, truncation, wrapping problem, or off-screen line. No other UI panels are visible."
+    },
+    "glyphs": {
+      "status": "passed",
+      "observations": "Visible English title and start prompt have intact recognizable glyphs. No observed tofu, replacement characters, missing spaces, collapsed letters, or mismatched fallback. This examines English only; target-script support is unexercised."
+    },
+    "content": {
+      "status": "passed",
+      "observations": "Untouched English control is consistent with the supplied acceptance context. Visible text is FROSTPUNK and PRESS ANY KEY TO START. No placeholders, rich-text tags, debug text, or unexpected locale label observed."
+    },
+    "contamination": {
+      "status": "passed",
+      "observations": "No visible OS menu bar, native window titlebar, window controls, Dock, storefront overlay, notification, achievement banner, chat overlay, cursor, or added annotation. Artwork reaches all frame edges."
+    },
+    "rtl": {
+      "status": "not-applicable",
+      "observations": "LTR English baseline. No Arabic, Persian, Hebrew or mixed RTL/LTR run is visible; no RTL behavior can be accepted from this frame."
+    }
+  },
+  "findings": [],
+  "result": "baseline-title-prompt-observed",
+  "uncertainties": [
+    "A still image does not establish keyboard response or successful transition to the main menu.",
+    "Coordinates are approximate planning aids from the reduced prepared representation, not verified native hitboxes.",
+    "No installed probe pack, loader success, target-script glyph identity, shaping, bidi, dialogue, settings screen, save/load behavior, or mass-translation readiness is demonstrated."
+  ],
+  "nextAction": "If separately authorized, start from a fresh guarded title-prompt state, send one key, and capture the resulting state for a new bounded review. The game was not launched or interacted with by this agent.",
+  "tokenTelemetry": {
+    "input": null,
+    "cachedInput": null,
+    "output": null,
+    "reasoning": null,
+    "total": null,
+    "status": "unknown",
+    "reason": "Actual per-request token telemetry is not exposed to this review agent; no estimate made."
+  }
+}
