@@ -187,6 +187,12 @@ paired/native bounded author reads; twelve explicit conditional text views were
 read in both modes. These are text expansions, not running-engine evidence.
 Prototype-like source entries retain their own meaning and unverified reachability.
 
+Batch 041 adds 100 SocietyConfig dispositions: Londoner opposition, law categories
+and initial labour laws, with six held markers exact. Complete paired/native author
+reads and a twenty-field correction closure preserve permanent/temporary effects,
+workforce and shift limits, partial Dispensary recovery and outcome uncertainty.
+The remainder of SocietyConfig and whole-corpus acceptance remain pending.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
