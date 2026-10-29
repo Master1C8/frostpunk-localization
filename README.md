@@ -485,6 +485,14 @@ planning prerequisite and clarify the grave's probable occupants. Exactly 155
 owned values changed. All 1468 scenario-specific expedition-site fields now have
 bounded drafts; shared sites, whole-corpus and runtime acceptance remain pending.
 
+Batch 080 adds 129 dispositions for thirteen shared sites: 115 Russian changes
+and fourteen exact removal markers held for reachability review. Complete
+paired/native author reads and 50 closure fields cover the settlements, Prometheus
+and new coastal sites. Exact-English reuse has prior root batch/ID bindings;
+three fresh wording corrections improve shelter and cliff descriptions. The build
+changes only the 115 owned values. Shared-site completion, marker visibility,
+whole-corpus and runtime acceptance remain pending.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
