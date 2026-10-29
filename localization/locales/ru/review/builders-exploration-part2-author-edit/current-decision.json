@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "locale": "ru",
+  "reviewer": "root coordinator; bounded author editing, not independent or full-corpus acceptance",
+  "provider": "openai",
+  "model": "gpt-6.1-sol",
+  "reasoning": "high",
+  "scope": "121 expedition-site fields, 16171–16291: fourteen Last Autumn graves, tavern, rock, railway, warehouse, cabin, hill, kitchen and rapids sites; 118 Russian changes and three intentional unchanged French names.",
+  "actualInitialPairedReads": 121,
+  "actualInitialSeparateTargetReads": 121,
+  "actualPostEditPairedClosureReads": 22,
+  "actualPostEditSeparateNativeClosureReads": 22,
+  "editorialAcceptance": "Whole-corpus semantic and independent diff audits pending; no accepted full-corpus coverage credited",
+  "runtimeVisual": "not-run; no actual site discovery/state selection, French-name substitution, source-anomaly display or UI width acceptance",
+  "decisions": [
+    "Names on graves remain unknown persons, with working spellings Лоб, Пролофф and Белло. Nominative inscription wording avoids inventing gender through surname declension. No biography, franchise identity or authorial allusion is inserted. Final source-roster and independent spelling review remain pending.",
+    "Tavern sign translates the English Pole Star while preserving L'Étoile Polaire as the explicitly French second name. Crève-neige stays French under the existing FP-TRAIN decision, preserving non-understanding and the question. Explicit locomotive descriptions already present in English are translated; no added meaning gloss or explanation.",
+    "Nature’s Sculpture and Field Kitchen instant descriptions at 16192/16276 repeat the Three Graves body from 16176. All three occurrence bodies retain the same source meaning; no guessed repair based only on owner keys.",
+    "Keep rocks versus snow, north versus snow-covered plains, natural symmetry versus apparent construction, hundreds of heavy rails and relative knee-height/very-wide sleepers. No invented measurements or human builder.",
+    "Keep dozens of transport crates, most empty, the fleet-scale potential and the empty/locked state without inventing an actual inventory count. French food labels do not become an asserted country of manufacture.",
+    "Field Kitchen retains two large pots and the distinct recent-use/water versus pre-winter-use/ice variants. Rapids retain edge-of-gorge travel and audible water under ice.",
+    "Seventy-five literal English-to-Russian mappings were copied mechanically to occurrences. Complete actual paired/native reads covered all 121 fields; no source-census adjudication credit is added."
+  ],
+  "externalContextChecks": {
+    "scope": "Four bounded primary-publisher search queries, excluding official Russian game wording. Returned evidence does not establish the three grave identities or official Cyrillic book spellings.",
+    "publisherContext": "https://www.casterman.com/web/index.php/Media/Files/CASTERMAN-FRANKFURT-2018-BD-COMICS-RIGHTS-GUIDE",
+    "result": "Casterman catalog credits Jacques Lob in its Snowpiercer context. This is not evidence that any in-game grave is that author; no such identity inference used. Proloff/Belleau identity and canonical Russian spelling not established by returned primary results.",
+    "limitation": "ina.fr blocked by robots and not retried. Working transliterations remain explicitly scoped; no external lore claim credited."
+  },
+  "scopedNames": {
+    "Three Graves": "Три могилы",
+    "Closed Tavern": "Закрытая таверна",
+    "Nature’s Sculpture": "Изваяние природы",
+    "Rusting Rails": "Ржавеющие рельсы",
+    "Rock Arch": "Скальная арка",
+    "Trapper’s Cabin": "Хижина зверолова",
+    "Bald Hill": "Лысый холм",
+    "Freight Terminal": "Грузовой терминал",
+    "The Rapids": "Пороги"
+  },
+  "sourceLangSha256": "de699eadec1bae4a6e538be511cc0569946c6ed29383ddbdcf6115e6095bacd2",
+  "sourceInventorySha256": "462108912a07339d271aed04b73c223bc42ece2af4c7163c0987e735639356eb",
+  "artifactSha256": "f84ecb1ac6f22cb5514babcbcef6a51e8e8a05054c844a50a8be46da57a88c3a",
+  "targetGlossaryDraftSha256": "d007373471ddefb479a2e9f97fbc179df63c88ec64de49e8a0d8575ee35821f0",
+  "batch": {
+    "path": "localization/locales/ru/batches/068-builders-landmarks-and-french-railway.json",
+    "sha256": "95a383b7f803d97ee7973ca4f3d8a9a29e7001f8b4b7aeb0283ae339da41d76c"
+  },
+  "beforeInputs": [
+    {
+      "path": "localization/locales/ru/review/builders-exploration-part2-author-edit/before-068-builders-landmarks-and-french-railway.json",
+      "sha256": "272e77914cf0b55a2650971dfa6887a2ca1867d7c435dac68365680bb211ff32"
+    },
+    {
+      "path": "localization/locales/ru/review/builders-exploration-part2-author-edit/before-manifest.json",
+      "sha256": "f59498e0c3ee01dfb5c78fd10a59ddc6eba50bf76d11024510a798eac0efd7ec"
+    }
+  ],
+  "immediateEdits": {
+    "path": "localization/locales/ru/review/builders-exploration-part2-author-edit/immediate-edits.json",
+    "sha256": "29f968348fe1d206011be85b06f947e7d3f96917fc49ebf83219bea739e888cb"
+  },
+  "trainDecisionDependency": {
+    "path": "localization/locales/ru/special-cases/folio-train-reactions-greetings-review/current-decision.json",
+    "sha256": "178970a4460e8b44f03adbc208a4fb5964e385e134e5df935b2b257c21f384db"
+  },
+  "mechanicalVerification": {
+    "exactOwnedOrderedValueChanges": 118,
+    "intentionalUnchangedFrenchNames": 3,
+    "unrelatedChanges": 0,
+    "sameEnglishConsistency": "passed within batch",
+    "FrenchNameAndSignStrings": "exact occurrence counts preserved",
+    "sourceAnomalyBodies": "all three preserved identically",
+    "distinctSourceSites": 14,
+    "orderedKeysExact": true,
+    "sourceAndDependencyHashes": "passed",
+    "binaryReadBack": "passed",
+    "protectionValidation": "passed across every record"
+  }
+}

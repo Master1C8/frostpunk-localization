@@ -390,6 +390,14 @@ Site 120 and the unresolved guilt of its fugitives. All 121 ordered values were
 rebuilt/read back with no unrelated changes. Whole-corpus and runtime acceptance
 remain pending.
 
+Batch 068 handles 121 fields across fourteen Last Autumn landmark/railway sites:
+118 Russian changes and three intentionally French Crève-neige names. Complete
+paired/native author reads and 22 closure fields retain unknown grave identities,
+bilingual sign text, scale imagery, food labels and water/ice variants. Repeated
+grave paragraphs under two other site owners remain a recorded source question.
+Scoped name spellings do not claim externally established identities or final
+roster acceptance. Whole-corpus and runtime acceptance remain pending.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
