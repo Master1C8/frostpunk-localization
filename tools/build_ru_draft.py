@@ -18,6 +18,7 @@ import tempfile
 from frostpunk_assets import parse_lang, build_lang
 from prepare_source_handoff import TOKEN
 from validate_source import validate_target
+from frostpunk_credits import DEFAULT_CONTRACT, apply_authored_headings
 
 ROOT = Path(__file__).resolve().parents[1]
 LOCALE = ROOT / 'localization/locales/ru'
@@ -48,6 +49,7 @@ def main():
     target = copy.deepcopy(source)
     authored = {}
     batches = []
+    credits_headings = 0
     for path in sorted((LOCALE / 'batches').glob('*.json')):
         raw = path.read_bytes()
         batch = json.loads(raw, object_pairs_hook=unique_object)
@@ -57,7 +59,33 @@ def main():
             raise ValueError('Inventory binding differs: ' + str(path))
         if batch['sourceGlossaryRawSha256'] != glossary_sha:
             raise ValueError('English glossary binding differs: ' + str(path))
-        for identity, value in batch['translations'].items():
+        values = dict(batch['translations'])
+        derived_inputs = []
+        if 'creditsHeadings' in batch:
+            headings_path = (ROOT / batch['creditsHeadings']).resolve()
+            if not headings_path.is_relative_to(LOCALE.resolve()):
+                raise ValueError('Credits wording path is outside the locale')
+            headings_raw = headings_path.read_bytes()
+            headings = json.loads(headings_raw, object_pairs_hook=unique_object)
+            contract_raw = DEFAULT_CONTRACT.read_bytes()
+            contract = json.loads(contract_raw, object_pairs_hook=unique_object)
+            if (headings['locale'] != 'ru' or headings['sourceId'] != 'english.lang:330'
+                    or source[330]['key'] != 'CREDITS'
+                    or headings['sourceContractSha256'] != sha(contract_raw)
+                    or headings['sourceValueSha256'] != contract['sourceValueSha256']):
+                raise ValueError('Credits source/locale binding differs')
+            if set(headings['authoredSpans']) != {s['id'] for s in contract['editableSpans']}:
+                raise ValueError('Credits heading coverage differs')
+            if headings['targetGlossaryDraftSha256'] != sha((ROOT / 'localization/glossary/locales/ru/draft.json').read_bytes()):
+                raise ValueError('Credits target glossary binding differs')
+            if 'english.lang:330' in values:
+                raise ValueError('Credits supplied both directly and as headings')
+            values['english.lang:330'] = apply_authored_headings(
+                source[330]['value'], headings['authoredSpans'], contract)
+            credits_headings += len(headings['authoredSpans'])
+            derived_inputs.append({'path': str(headings_path.relative_to(ROOT)),
+                                   'sha256': sha(headings_raw)})
+        for identity, value in values.items():
             if identity in authored:
                 raise ValueError('Occurrence authored by multiple batches: ' + identity)
             if not re.fullmatch(r'english\.lang:\d+', identity):
@@ -74,8 +102,11 @@ def main():
                 raise ValueError('Plain digit runs changed: ' + identity)
             target[ordinal]['value'] = value
             authored[identity] = str(path.relative_to(ROOT))
-        batches.append({'path': str(path.relative_to(ROOT)), 'sha256': sha(raw),
-                        'strings': len(batch['translations'])})
+        evidence = {'path': str(path.relative_to(ROOT)), 'sha256': sha(raw),
+                    'strings': len(values)}
+        if derived_inputs:
+            evidence['derivedInputs'] = derived_inputs
+        batches.append(evidence)
     validate_target(source, target)
     built = build_lang(target)
     decoded = parse_lang(built)
@@ -107,6 +138,7 @@ def main():
             'tools/validate_source.py', 'localization/source/preserve-exactly.json',
             'localization/source/credits-contract.json')},
         'authoredStrings': len(authored), 'changedStrings': len(changed),
+        'authoredCreditsHeadings': credits_headings,
         'totalRecords': len(source),
         'knownDisplayCandidates': sum(r['role'] in ('display', 'mixed') for r in inventory),
         'heldClassificationUnits': sum(r['role'].startswith('held') for r in inventory),

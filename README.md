@@ -75,6 +75,14 @@ compile an isolated, hash-named partial LANG. The tracked draft manifest records
 the exact source/batch/artifact hashes. Unprocessed records retain English;
 the draft is not a complete localization, a runtime pass or a release.
 
+Credits wording lives in `localization/locales/ru/special-cases/credits-headings.json`.
+The credits batch invokes the existing span adapter at build time; edit the authored
+map, not a generated full-field copy. All 201 captions are covered; names, brands,
+legal strings, line count, markup and padding are protected. If the compiler yields
+an execution handle, wait for that same process to finish before reading its manifest.
+An existing manifest can describe the previous build: require its authored-input
+hashes to match current files before crediting a changed caption.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
@@ -82,9 +90,9 @@ editorial acceptance work remains explicit and is not certified by the compiler.
 The complete 328-entry Russian glossary draft is in
 `localization/glossary/locales/ru/draft.json`, assembled from directly authored
 batches by `python3 -B tools/build_ru_glossary_draft.py`. IDs/order and source
-metadata are preserved. Its first full fidelity/native self-audit layer is clean;
-the second layer and shared source roster gate are pending. The draft is not yet
-an approved translator reference. Unchanged rebuilds retain only exactly pinned
+metadata are preserved. Both full fidelity/native coordinator self-audit layers
+are clean. Shared source-roster readiness and canonical master locale integration
+remain pending; two included-entry reviews do not certify whole-game readiness. Unchanged rebuilds retain only exactly pinned
 review evidence; changed wording cannot inherit a clean layer count.
 
 Source preparation is not yet accepted. The twelve owner-approved source-glossary
