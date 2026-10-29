@@ -524,6 +524,15 @@ corrections improve tent wording, retain a possible landmark and avoid inferring
 an organised unit from a generic group. Only the 128 owned values change;
 130 shared-site fields remain. Full editorial/runtime acceptance is pending.
 
+Batch 085 adds the final 130 shared-site fields, covering survivors and two
+storm shelters. All paired/native fields and 48 post-edit descriptions were
+read. Four corrections improve native phrasing and make starvation explicit.
+The build changes exactly 130 owned values. All 878 shared-site fields now have
+bounded dispositions: 859 Russian changes and nineteen held removal markers.
+All 2346 expedition-site fields are drafted. The remaining 150 template fields
+belong to Graphics text; no texture work is implied. Whole-corpus editorial,
+source reachability and runtime acceptance remain pending.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
