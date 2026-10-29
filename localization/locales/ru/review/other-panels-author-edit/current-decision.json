@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "locale": "ru",
+  "reviewer": "root coordinator; immediate author editing, not independent or full game-text audit",
+  "provider": "openai",
+  "model": "gpt-6.1-sol",
+  "reasoning": "high",
+  "scope": "Complete current UI/OtherPanels family: 376 ordered occurrences, 374 newly authored and two exact reused greeting values",
+  "sourceInventorySha256": "462108912a07339d271aed04b73c223bc42ece2af4c7163c0987e735639356eb",
+  "sourceLangSha256": "de699eadec1bae4a6e538be511cc0569946c6ed29383ddbdcf6115e6095bacd2",
+  "targetGlossaryDraftSha256": "d007373471ddefb479a2e9f97fbc179df63c88ec64de49e8a0d8575ee35821f0",
+  "artifactSha256": "af6107b7feb1c4e63cceee448a2e29dd76a11ec466d9d9d46554b12de9bb518c",
+  "batches": [
+    {
+      "path": "localization/locales/ru/batches/019-construction-economy-and-londoners-ui.json",
+      "sha256": "8d778e80e97a837fda631eacaf583f7308462310923aa20948b14a7353da3bf3"
+    },
+    {
+      "path": "localization/locales/ru/batches/020-notifications-photomode-and-population-ui.json",
+      "sha256": "3cd28c4f74482cddcbf40f0f1b3571fb8307fa40378e84b8c1c168072aacfeec"
+    },
+    {
+      "path": "localization/locales/ru/batches/021-population-reports-laws-and-technology-ui.json",
+      "sha256": "f138519443e3a2a809abc00231a5ddcd9ef7f065ae56b7510919ba72e0bfa8a4"
+    }
+  ],
+  "actualInitialSourceTargetReads": 374,
+  "actualInitialSeparateNativeReads": 374,
+  "reusedUnchangedReadEvidence": {
+    "ids": [
+      "english.lang:22486",
+      "english.lang:22487"
+    ],
+    "evidence": "localization/locales/ru/special-cases/folio-train-reactions-greetings-review/current-decision.json",
+    "evidenceSha256": "178970a4460e8b44f03adbc208a4fb5964e385e134e5df935b2b257c21f384db",
+    "comparison": "Both current target values equal the preceding committed artifact exactly."
+  },
+  "immediateEdits": {
+    "path": "localization/locales/ru/review/other-panels-author-edit/immediate-edits.json",
+    "sha256": "bfb7108f9f0c81a49bdd4de63c86b9e9b0f52cf87c946943f8ee1a986baf77ae",
+    "changedFields": 22,
+    "beforeManifest": "localization/locales/ru/review/other-panels-author-edit/before-manifest.json",
+    "beforeManifestSha256": "60cf49bcd8471e46a0676cd8f918ec0b104268f2e6261a6330137b923b6c9ab0",
+    "beforeInputs": [
+      {
+        "path": "localization/locales/ru/review/other-panels-author-edit/before-019-construction-economy-and-londoners-ui.json",
+        "sha256": "f090e746d4190aed249564175ba1ad9b7b8b5322a0b884063303487fbdc91ac2",
+        "formatting": "Original input bytes retained, including original trailing blank line where present."
+      },
+      {
+        "path": "localization/locales/ru/review/other-panels-author-edit/before-020-notifications-photomode-and-population-ui.json",
+        "sha256": "24f4971dd29d5b0baf26d6cff8f4c73f3322051ede555b33f2547abab6fff291",
+        "formatting": "Original input bytes retained, including original trailing blank line where present."
+      },
+      {
+        "path": "localization/locales/ru/review/other-panels-author-edit/before-021-population-reports-laws-and-technology-ui.json",
+        "sha256": "76805add266fc2bdf358819376b0ac198a4382ab2991a67446a921b10693e185",
+        "formatting": "Original input bytes retained, including original trailing blank line where present."
+      }
+    ]
+  },
+  "actualPostEditSourceTargetClosureReads": 66,
+  "actualPostEditSeparateNativeClosureReads": 66,
+  "closure": {
+    "path": "localization/locales/ru/review/other-panels-author-edit/closure-ids.json",
+    "sha256": "9fabd2b6fb8327a7da570e4633cde8680147eaf9ef17bed8bb9f0619ab6ddb7c"
+  },
+  "intentionalUnchanged": {
+    "english.lang:22328": "Placeholder-only display format; preserve exactly.",
+    "english.lang:22331": "Placeholder-only display format; preserve exactly.",
+    "english.lang:22363": "Placeholder-only display format; preserve exactly.",
+    "english.lang:22519": "Placeholder-only display format; preserve exactly.",
+    "english.lang:22522": "Placeholder-only display format; preserve exactly.",
+    "english.lang:22525": "Placeholder-only display format; preserve exactly.",
+    "english.lang:22526": "Placeholder-only display format; preserve exactly.",
+    "english.lang:22533": "Placeholder-only display format; preserve exactly.",
+    "english.lang:22537": "Placeholder-only display format; preserve exactly.",
+    "english.lang:22540": "Placeholder-only display format; preserve exactly.",
+    "english.lang:22541": "Placeholder-only display format; preserve exactly.",
+    "english.lang:22629": "Placeholder-only display format; preserve exactly.",
+    "english.lang:22639": "Placeholder-only display format; preserve exactly."
+  },
+  "sourceAnomalies": {
+    "english.lang:22371": "Preserve both original if controls and the single endif. Source outer condition remains unclosed; renderer behavior unverified."
+  },
+  "decisions": [
+    "Use fixed category/count captions and abbreviations without requiring Russian plural selection from the engine. Retain each count, denominator, death cause, date/list and ownership. Preserve explicit player agency in exile and resource reports.",
+    "Keep death from illness separate from lack of treatment, hunger separate from starvation, routine treatment separate from palliative care and damaged/broken/fuelless automatons separate.",
+    "Do not narrow returning parties to cargo: the following source list is open-ended.",
+    "Keep Workers distinct from the whole workforce, generic prisoners distinct from Convicts, and Foragers distinct from Scouts in the existing TLA branch.",
+    "Keep unknown resource, building, temperature and settlement names in label or quoted positions without forcing declension. Greeting and shipment captions retain unverified consumer assembly as a runtime review item.",
+    "Keep the original conditional anomaly at 22371, complete token identities and scopes, original keyboard names WSAD/QE/Print Screen/Tab and time/ratio placeholders.",
+    "Keep generic resource status distinct from storage; do not infer undocumented consumer meaning.",
+    "Keep the Londoners default consequences text as a translated source placeholder, and preserve prototype Ice/pressure labels rather than inventing modern behavior.",
+    "White Frost is a separate lexical source name, provisionally Белый мороз; do not silently replace it with Great Frost/Великий мороз or Great Storm/Великая буря. Source-wide roster gate remains open."
+  ],
+  "linguisticSamples": "localization/locales/ru/review/other-panels-author-edit/static-substitution-samples.json",
+  "mechanicalChecks": {
+    "allRecords": 23475,
+    "fullFamilyAuthored": 376,
+    "newAuthored": 374,
+    "newChanged": 361,
+    "newIntentionalUnchanged": 13,
+    "unrelatedKeyValueChangesFromPreviousArtifact": 0,
+    "immediateEditDifferencesOnly": 22,
+    "fullProtectedValidationAndBinaryReadback": "passed",
+    "inputHashes": "all current source/batch/derived-input/validation dependency hashes matched"
+  },
+  "inputTransportObservation": "A 6396-byte Cyrillic Python dictionary source line was rejected as invalid UTF-8 at terminal input. The journaled authored literal was valid; bounded AST literal extraction recovered all 125 values without executing a historical command. One extraction attempt selected its own nonliteral recovery call and failed before writes; selection then required the exact 125-key literal. All recovered values received the full paired/native read. Subsequent batches used structured UTF-8 JSON file writes.",
+  "editorialAcceptance": "Complete corpus semantic and independent diff audits pending; this receipt adds no accepted full-corpus audit coverage",
+  "runtimeVisual": "not-run; samples are literal linguistic substitutions, not the real renderer or consumer graph",
+  "nextScope": "UI/SelectionPanel"
+}

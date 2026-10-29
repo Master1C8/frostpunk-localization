@@ -100,6 +100,23 @@ First Folio, Crève-neige, reaction and Chinese greeting groups are in batch 015
 Immediate author-read receipts remain bounded draft evidence; full semantic,
 independent diff and rendered-layout acceptance are still pending.
 
+All 376 current `UI/OtherPanels/` occurrences now have authored dispositions:
+batches 019–021 cover 374 fields, and the two Chinese greetings reuse batch 015
+unchanged. The author-read receipt records exact input hashes, 22 immediate edits,
+their 66-field closure and 13 intentionally unchanged format values. Count and
+opaque-name samples are linguistic previews, not renderer acceptance. The original
+unclosed condition at `english.lang:22371` remains preserved and explicitly open.
+
+Write new Cyrillic batches as structured UTF-8 JSON with bounded lines. A long
+terminal heredoc source line was rejected as invalid UTF-8 despite valid journaled
+input. The batch must decode strictly, contain the exact intended occurrence IDs
+and match its authored wording in compiled read-back before crediting delivery.
+Immutable before-input snapshots retain their original bytes and input hashes.
+For snapshots 020 and 021, an original extra EOF newline is intentional evidence:
+check their exact before-manifest hashes and run whitespace checks separately with
+only `blank-at-eof` disabled for those two files. Other changed files use the normal
+whitespace check; do not rewrite historical input bytes to satisfy formatting.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
