@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "locale": "ru",
+  "basis": "Root all-entry semantic comparison of the complete 328-entry source/before/after candidate; patterns enumerate candidates and explicit context seeds preserve the adjudicated dependency classes. No search is itself a semantic review.",
+  "components": [
+    {
+      "name": "medical-and-limbs",
+      "seedIds": [
+        "frostpunk-engineers",
+        "frostpunk-care-house",
+        "frostpunk-house-of-healing"
+      ],
+      "pattern": "heal|medical|amput|prosthe|limb|\\bsick\\b|\\bill\\b|illness|\\bcare\\b|surgery|infirmary|болезн|больн|лечени|медиц|ампут|протез|конечност|попечен",
+      "reason": "Bound limb-count wording and Engineer staff/treatment distinctions across all medical concepts and item references."
+    },
+    {
+      "name": "shipwreck-name",
+      "seedIds": [
+        "frostpunk-shipwreck-camp"
+      ],
+      "pattern": "shipwreck|кораблекруш|разбитого корабля",
+      "reason": "Every original/new settlement-name occurrence; source context kept separately."
+    },
+    {
+      "name": "labour-execution",
+      "seedIds": [
+        "frostpunk-labour",
+        "frostpunk-execution-place",
+        "frostpunk-execution-platform",
+        "frostpunk-terror",
+        "frostpunk-servitude"
+      ],
+      "pattern": "\\blabour\\b|radicalization|execution|\\bterror\\b|\\bservitude\\b",
+      "reason": "Labour category and competing final-path execution context; preserve class/law distinctions."
+    },
+    {
+      "name": "bodies-return",
+      "seedIds": [
+        "frostpunk-morgue",
+        "frostpunk-repatriation-bodies"
+      ],
+      "pattern": "\\bbody\\b|\\bbodies\\b|\\bdead\\b|corpse|burial|funeral|morgue|repatriation|\\bтел[ао]\\b|умерш|погреб|похорон|морг",
+      "reason": "Storage/repatriation contrasted with other body-disposition measures and care for living people."
+    },
+    {
+      "name": "neutral-named-authors",
+      "seedIds": [
+        "frostpunk-anonymous-speakers",
+        "frostpunk-first-folio"
+      ],
+      "pattern": "Wetherby|Stockton|Owens|Baker|Уэтерби|Стоктон|Оуэнс|Бейкер",
+      "reason": "Complete occurrences of the four owner-approved unknown-gender names and their joint voice."
+    },
+    {
+      "name": "recurring-people",
+      "seedIds": [
+        "frostpunk-anonymous-speakers",
+        "frostpunk-automaton-design-diarist"
+      ],
+      "pattern": "\\brecurring\\b|повторяющ",
+      "reason": "Entire recurring-person calque class; compare anonymous identity policy and distinct notebook author."
+    },
+    {
+      "name": "narrator-pronouns",
+      "seedIds": [
+        "frostpunk-anonymous-speakers",
+        "frostpunk-intro-narrators",
+        "frostpunk-ending-narrators"
+      ],
+      "pattern": "\\bCaptain\\b|\\bBoss\\b|retrospective voice|introductory narrat|ending narrat|narrator",
+      "reason": "I/we and anonymous narrative voice remain separate from named and scenario-local leaders."
+    },
+    {
+      "name": "creve-neige-context",
+      "seedIds": [
+        "frostpunk-creve-neige"
+      ],
+      "pattern": "Cr[eè]ve.?neige",
+      "reason": "French locomotive name and its construction-expedition context; no new ship identity."
+    }
+  ],
+  "nontranslatableContext": [
+    {
+      "inventoryPath": "localization/source/english-occurrences.jsonl",
+      "inventorySha256": "462108912a07339d271aed04b73c223bc42ece2af4c7163c0987e735639356eb",
+      "id": "english.lang:17526",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[settlement] Creve-Neige Ville/Components/ExpeditionSiteComponentTemplate728/Description",
+      "value": "We reach the settlement built around the shipwreck. We guess that before the arrival of Frost there must have been a sea here. The settlement is populous, but its inhabitants meet us with distrust, even hostility."
+    }
+  ]
+}

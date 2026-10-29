@@ -60,6 +60,24 @@ def main():
              'draftedEntries': len(ordered), 'draftSha256': digest(data),
              'batches': batches, 'editorialLayersAccepted': 0,
              'sourceRosterReadiness': 'needs-review', 'publication': 'not performed'}
+    # Rebuilding unchanged authored text must retain actual pinned review
+    # evidence. Changed text never inherits a clean editorial count.
+    previous = OUT / 'draft-state.json'
+    coverage = OUT / 'review/coverage-index.json'
+    if previous.exists() and coverage.exists():
+        old = json.loads(previous.read_bytes(), object_pairs_hook=unique)
+        coverage_raw = coverage.read_bytes()
+        if (old.get('sourceRawSha256') == SOURCE_SHA
+                and old.get('draftSha256') == digest(data)
+                and old.get('reviewCoverageIndexSha256') == digest(coverage_raw)):
+            index = json.loads(coverage_raw, object_pairs_hook=unique)
+            if (index['sourceRawSha256'] != SOURCE_SHA
+                    or index['targetDraftRawSha256'] != digest(data)):
+                raise ValueError('Pinned review inputs differ')
+            for key in ('editorialLayersAccepted', 'editorialScope',
+                        'reviewCoverageIndex', 'reviewCoverageIndexSha256'):
+                if key in old:
+                    state[key] = old[key]
     (OUT / 'draft-state.json').write_text(json.dumps(state, indent=2) + '\n')
     print(f"Russian glossary draft: {len(ordered)}/{len(source)} entries")
 

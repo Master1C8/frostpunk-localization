@@ -82,8 +82,10 @@ editorial acceptance work remains explicit and is not certified by the compiler.
 The complete 328-entry Russian glossary draft is in
 `localization/glossary/locales/ru/draft.json`, assembled from directly authored
 batches by `python3 -B tools/build_ru_glossary_draft.py`. IDs/order and source
-metadata are preserved. Its two full editorial layers and the shared source
-roster gate are pending; the draft is not an approved translator reference.
+metadata are preserved. Its first full fidelity/native self-audit layer is clean;
+the second layer and shared source roster gate are pending. The draft is not yet
+an approved translator reference. Unchanged rebuilds retain only exactly pinned
+review evidence; changed wording cannot inherit a clean layer count.
 
 Source preparation is not yet accepted. The twelve owner-approved source-glossary
 roster additions are recorded in
