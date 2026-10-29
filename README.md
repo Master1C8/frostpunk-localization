@@ -175,6 +175,13 @@ component costs and safety/heat levels. The original time-reduction versus speed
 discrepancy is flagged without numerical normalisation; remaining technologies and
 full-corpus acceptance are pending.
 
+Batch 038 adds the remaining 146 `Generated/TechnologiesConfig` fields; all 248
+fields in that family now have authored dispositions. The separate `Technologies`
+family remains to be drafted. Complete paired/native author reads cover costs,
+durations, range/heat effects and distinct repair abilities. The Advanced Docks
+copy/paste wording is repaired in Russian from its linked description only;
+original English, whole-corpus audit and runtime status remain unchanged.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
