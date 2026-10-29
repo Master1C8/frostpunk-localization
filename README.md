@@ -131,6 +131,15 @@ the digits are unchanged, while ordinary `100%` remains valid. This lexical guar
 does not prove an active engine consumer. Final inventory classification/spans
 still need reconciliation for occurrence 23031 before source readiness is claimed.
 
+Batches 027–029 cover the remaining 354 `UI/` occurrences. All 1507 occurrences
+with that prefix now have authored dispositions; four `[NOT USED]` source values
+remain unchanged and held. This prefix count does not cover other interface-visible
+`Generated/` text. The receipt records complete paired/native author reads and an
+84-field correction closure. A copied easy label in Hard/Society is corrected only
+in Russian from its hard description/sibling context; original English is intact.
+Historical placeholders, source conditions and twelve-hour clock numerals remain
+explicit. Full corpus editorial, source-readiness and runtime acceptance are pending.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
