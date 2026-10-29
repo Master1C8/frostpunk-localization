@@ -243,8 +243,16 @@ and runtime acceptance remain pending.
 Batch 049 translates all 129 EndlessModeConfig fields with complete bounded
 paired/native author reads and four closure fields. Construction sites remain
 distinct from built Generators; map numbers, color controls, difficulty effects
-and map constraints are retained. The next scope is DiaryConfig. Complete corpus
-editorial and runtime acceptance remain pending.
+and map constraints are retained. Complete corpus editorial and runtime acceptance
+remain pending.
+
+Batch 050 translates all 83 DiaryConfig fields: denunciations, worker proposals
+and colored decision labels. Complete bounded paired/native author reads and
+15 closure fields retain euphemisms, explicit kinship, worker political voice,
+technical proposals, the Aunt Sally game and distinct vote outcomes. All 28
+mixed rows preserve color/variable controls. These are journal records rather
+than continuous first-person memoirs. Full-corpus editorial and runtime
+acceptance remain pending; ModifiersConfig is next.
 
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
