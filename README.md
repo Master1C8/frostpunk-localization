@@ -477,6 +477,14 @@ vehicles and the Factory-plan search. Three wording corrections precede the
 verified build. Exactly 95 owned values changed; whole-corpus and runtime
 acceptance remain pending.
 
+Batch 079 adds all 155 Fall of Winterhome site fields across sixteen sites.
+Complete paired/native author reads and 51 closure fields retain the three
+Dreadnoughts, recalled engineers, bridge transport dependency, fish supplies,
+burials and iron-ore outpost. Three wording corrections avoid an absolute weather
+planning prerequisite and clarify the grave's probable occupants. Exactly 155
+owned values changed. All 1468 scenario-specific expedition-site fields now have
+bounded drafts; shared sites, whole-corpus and runtime acceptance remain pending.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
