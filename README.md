@@ -314,6 +314,13 @@ threshold and distinct settlement upgrades. QuestsConfig now has 487 disposition
 including 22 protected empties; 332 remain. The draft has 6,055 authored nonempty
 values and 5,922 Russian changes. Whole-corpus and runtime acceptance remain pending.
 
+Batch 058 handles all 132 Last Autumn quest fields: 129 Russian changes and three
+exact held deprecated values. Complete paired/native author reads and 24 closure
+fields retain construction stages, activation requirements, food quality, law
+references and the Safe-before-staffing condition. QuestsConfig now has 619
+dispositions, including 22 protected empties; 200 remain. Whole-corpus and runtime
+acceptance remain pending.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
