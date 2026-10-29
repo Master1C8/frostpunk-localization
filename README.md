@@ -517,6 +517,13 @@ templates. Binary comparison confirms exactly 134 owned value changes and no
 other changes; 258 shared-site fields remain. Full editorial/runtime acceptance
 is pending.
 
+Batch 084 adds 128 Russian changes for sixteen further resource and replacement
+sites. Complete paired/native reads and 48 post-edit description fields preserve
+inferred causes, differing survivor states and uncertain site contents. Three
+corrections improve tent wording, retain a possible landmark and avoid inferring
+an organised unit from a generic group. Only the 128 owned values change;
+130 shared-site fields remain. Full editorial/runtime acceptance is pending.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
