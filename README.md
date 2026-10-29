@@ -79,6 +79,12 @@ The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
 
+The complete 328-entry Russian glossary draft is in
+`localization/glossary/locales/ru/draft.json`, assembled from directly authored
+batches by `python3 -B tools/build_ru_glossary_draft.py`. IDs/order and source
+metadata are preserved. Its two full editorial layers and the shared source
+roster gate are pending; the draft is not an approved translator reference.
+
 Source preparation is not yet accepted. The twelve owner-approved source-glossary
 roster additions are recorded in
 `localization/glossary/readiness/2026-10-29/ru-source-proposal/`. They have been
