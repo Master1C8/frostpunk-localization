@@ -176,11 +176,16 @@ discrepancy is flagged without numerical normalisation; remaining technologies a
 full-corpus acceptance are pending.
 
 Batch 038 adds the remaining 146 `Generated/TechnologiesConfig` fields; all 248
-fields in that family now have authored dispositions. The separate `Technologies`
-family remains to be drafted. Complete paired/native author reads cover costs,
-durations, range/heat effects and distinct repair abilities. The Advanced Docks
+fields in that family now have authored dispositions. Complete paired/native
+author reads cover costs, durations, range/heat effects and distinct repair abilities. The Advanced Docks
 copy/paste wording is repaired in Russian from its linked description only;
 original English, whole-corpus audit and runtime status remain unchanged.
+
+Batches 039–040 cover all 231 `Technologies` fields, including ten mixed rows.
+Both named technology families now have 479 dispositions. All new fields have
+paired/native bounded author reads; twelve explicit conditional text views were
+read in both modes. These are text expansions, not running-engine evidence.
+Prototype-like source entries retain their own meaning and unverified reachability.
 
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
