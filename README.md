@@ -117,6 +117,20 @@ check their exact before-manifest hashes and run whitespace checks separately wi
 only `blank-at-eof` disabled for those two files. Other changed files use the normal
 whitespace check; do not rewrite historical input bytes to satisfy formatting.
 
+All 547 current `UI/SelectionPanel/` occurrences have authored dispositions in
+batches 022–026. Two deprecated `[NOT USED]` fields remain unchanged and held for
+final reachability/classification. The receipt records a complete paired/native
+author read, eleven immediate corrections and their fifty-field closure. The two
+older starvation captions now retain the glossary's severe dying-of-hunger state;
+count-friendly wording must not reduce it to ordinary hunger. Dismiss aliases use
+a provisional release/unassignment caption; patient/resident behavior is unverified.
+
+`validate_source.py` also preserves numbered percent markers such as `%1/%2`.
+Actual-field positive and negative checks reject a lost percent sign even when
+the digits are unchanged, while ordinary `100%` remains valid. This lexical guard
+does not prove an active engine consumer. Final inventory classification/spans
+still need reconciliation for occurrence 23031 before source readiness is claimed.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.

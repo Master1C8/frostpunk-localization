@@ -6,6 +6,7 @@ import argparse
 import copy
 import hashlib
 import json
+import re
 import struct
 import sys
 from frostpunk_assets import DEFAULT_INSTALL, archive_records, build_lang, file_digest, parse_lang, write_json
@@ -51,6 +52,12 @@ def validate_target(source,target):
   if role not in ['display','mixed'] and a['value']!=b['value']:raise ValueError('locked source value changed')
   ca=collections.Counter(TOKEN.findall(a['value']));cb=collections.Counter(TOKEN.findall(b['value']))
   if ca!=cb:raise ValueError('protected token changed')
+  # Retain numbered percent markers independently of brace/icon parsing. The
+  # original corpus has Workers: %1/%2; losing a percent sign keeps the digits
+  # unchanged and therefore escapes the draft compiler's plain-number guard.
+  # This conservative lexical guard does not establish an active consumer.
+  percent_markers=lambda value:collections.Counter(re.findall(r'%\d+',value))
+  if percent_markers(a['value'])!=percent_markers(b['value']):raise ValueError('numbered-percent marker changed')
   if conditional_signature(a['value'])!=conditional_signature(b['value']):raise ValueError('conditional-scoped protected token changed')
   # Source-bound credits spans cannot be regenerated from an edited target value.
   # Only subtitle fields own timed-cue checks; credits have their dedicated adapter above.
@@ -111,6 +118,16 @@ def main():
  scoped_bad=copy.deepcopy(scoped_good);scoped_bad[0]['value']='|#if TLA|FP-PROBE {Time}|#else|FP-PROBE {Count}|#endif|'
  must_reject(lambda:validate_target(scoped_source,scoped_bad),'conditional-scoped protected token changed')
  good=copy.deepcopy(rows);good[22133]['value']='FP-PROBE';validate_target(rows,good)
+ # Use the actual numbered-marker field and preserve all earlier guards. A
+ # matching positive prose edit passes; removing only '%' must be rejected.
+ percent_good=copy.deepcopy(rows)
+ assert rows[23031]['value']=='Workers: %1/%2'
+ percent_good[23031]['value']='FP-PROBE: %1/%2'
+ validate_target(rows,percent_good)
+ percent_bad=copy.deepcopy(percent_good)
+ percent_bad[23031]['value']='FP-PROBE: 1/%2'
+ must_reject(lambda:validate_target(rows,percent_bad),'numbered-percent marker changed')
+ assert re.findall(r'%\d+',rows[22915]['value'])==[] # ordinary 100% is not indexed
  # A real visible Chinese greeting must not be locked merely for lacking Latin letters.
  for ordinal in [22486,22487]:
   assert rows[ordinal]['key'].startswith('UI/OtherPanels/PhotoMode/')
@@ -144,6 +161,7 @@ def main():
   'regressions':['legacy key bytes','duplicate key occurrences','UTF-16 supplementary characters',
     'conditional token rejects changed flag','valid per-branch display edit','reject placeholder moved across conditional branches',
     'valid display edit control','non-Latin visible greeting edits accepted','numeric/icon-only value remains locked',
+    'actual numbered-percent prose edit accepted','reject lost percent with unchanged digits','ordinary trailing percentage is not indexed',
     'valid reviewed credit heading edit','reject changed protected credit name','reject changed technical key',
     'valid subtitle prose edit control','reject changed subtitle timing','reject protected source directive',
     'page255 sentinel not drawable'],'runtime':'not-run','wholeGameTranslationReady':False,
