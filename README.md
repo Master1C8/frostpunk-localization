@@ -414,6 +414,13 @@ were applied before the isolated build. All 91 newly changed values were read
 back with exact keys/order and no unrelated changes. This remains a partial
 draft, without whole-corpus or runtime acceptance.
 
+Batch 071 adds 106 fields for fifteen further On the Edge sites. Complete
+paired/native author reads and 43 closure fields preserve the settlement names,
+detention versus conviction, apparent versus inspected ruin condition, and
+Winterhome's stated causes of destruction. Five wording corrections precede
+the verified build. All 106 changes belong to this batch; keys, order and other
+values remain exact. Full-corpus and runtime acceptance remain pending.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
