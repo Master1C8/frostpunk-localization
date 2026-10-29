@@ -567,6 +567,14 @@ Errors, Interaction, Tutorial, Upgrades and UnlocksConfig now all have bounded
 dispositions, including earlier drafts. Held prose and identifier-shaped labels
 remain source-classification follow-ups; no final exclusion is inferred.
 
+Batch 089 adds all 78 base quest fields: 67 Russian changes and eleven exact
+unused markers. All paired/native fields and 67 post-edit targets were read.
+Five edits clarify labelled population members, maximum employment and item
+references. Additional quantities, changes by/to a value and minimum conditions
+remain distinct; placeholder counters are exact. Actual replacement contracts,
+fraction/list formatting, UI widths and full editorial/runtime acceptance remain
+pending. The English source and unrelated values are unchanged.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
