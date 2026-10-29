@@ -260,8 +260,16 @@ law-coverage quantities, building-specific insulation and ability effect scopes.
 Twenty-four incomplete quantity fragments are literal provisional drafts; their
 assembled case, agreement and predicate negation are not accepted. Source text
 12828/12829 says halved under a 0.75 owner key and remains a source/effect follow-up.
-The remaining 404 modifiers, whole-corpus editorial and runtime acceptance are
-pending.
+The remaining modifiers, whole-corpus editorial and runtime acceptance remained
+pending after this batch.
+
+Batch 052 adds 149 modifier dispositions through early builder upgrades: 143
+translated values and six exact held markers. Complete bounded paired/native
+author reads and 15 closure fields preserve strike outcomes, safety promises,
+Convict range/medical conditions and distinct security institutions. Thirty more
+quantity fragments remain provisional (54 total). ModifiersConfig has 288
+dispositions and 255 remaining fields; whole-corpus editorial and runtime
+acceptance remain pending.
 
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
