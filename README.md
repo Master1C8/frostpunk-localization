@@ -344,6 +344,14 @@ meanings. Preset visibility remains unresolved. The draft now contains 6,558
 nonempty authored values and 6,420 Russian changes. Whole-corpus and runtime
 acceptance remain pending.
 
+Batch 062 adds 103 Russian building-template values and records nineteen exact
+held building-category markers. Complete paired/native author reads cover all
+122 values, with 24 closure fields. Heating costs, colored construction limits,
+production, fishing, docks, Generator parts and forager deliveries preserve their
+source distinctions. BuildingsConfig now has all 23 dispositions. The partial
+draft contains 6,680 authored nonempty values and 6,523 Russian changes; full-corpus
+and runtime acceptance remain pending.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
