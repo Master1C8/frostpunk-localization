@@ -533,6 +533,14 @@ All 2346 expedition-site fields are drafted. The remaining 150 template fields
 belong to Graphics text; no texture work is implied. Whole-corpus editorial,
 source reachability and runtime acceptance remain pending.
 
+Batch 086 adds the remaining 150 Graphics-template LANG fields. Complete
+paired/native author reads and a nineteen-pattern closure preserve dock tiers,
+square descriptions, prerequisites and map labels. Nine exact-English patterns
+reuse prior root drafts with ID/hash bindings; no wording correction was needed.
+Twenty-four level-2 fishing descriptions retain the source's level-one text and
+remain an explicit source follow-up. All 3141 template fields now have bounded
+dispositions. No textures changed; full editorial/runtime acceptance is pending.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
