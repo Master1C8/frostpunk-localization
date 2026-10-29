@@ -368,6 +368,14 @@ Stockpiles' unexpected dining-capacity label remains a recorded source question.
 All 371 game-entity building-template fields now have bounded draft dispositions;
 whole-corpus and runtime acceptance remain pending.
 
+Batch 065 adds all 176 game-entity resource-template values. Complete paired/native
+author reads and 32 closure fields retain collection effort, material origins,
+ruin types and distinct mining/smelting/building requirements. Five destroyed-
+building groups displaying iron-ore wording remain a source/consumer question.
+All 176 resource-template fields have bounded draft dispositions. The partial
+draft contains 7,124 authored nonempty values and 6,957 Russian changes;
+whole-corpus and runtime acceptance remain pending.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
