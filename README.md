@@ -328,6 +328,14 @@ Five literal count views cover the shared relief template without claiming runti
 substitution. QuestsConfig now has 729 dispositions; 90 recurring promises remain.
 Whole-corpus and runtime acceptance remain pending.
 
+Batch 060 adds the final 90 recurring promises. Complete paired/native author
+reads and 24 closure fields preserve additional prepared food, treatment versus
+Triage, housing tiers and distinct temperature thresholds. Conflicting half-of-
+homeless versus half-of-citizens source wording is recorded without silently
+choosing one. All 819 QuestsConfig dispositions are drafted: 793 Russian changes,
+four held nonempty values and 22 protected empties. Whole-corpus and runtime
+acceptance remain pending.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
