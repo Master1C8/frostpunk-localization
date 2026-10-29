@@ -450,6 +450,14 @@ Five wording corrections restore pool-edge references, modal force and uncertain
 observations. The build changes exactly 111 owned values and preserves all three
 USS prefixes. Whole-corpus and runtime acceptance remain pending.
 
+Batch 076 adds 120 fields for eleven further A New Home sites. Complete
+paired/native author reads and 43 closure fields retain automated-mine pressure,
+Tesla's city and cave, Prometheus, research-station damage, the 1887 bridge plaque
+and Snow Cliff. Its own English dilemma establishes the scientist's male reference.
+Five wording corrections precede the build. Fishing Village's inconsistent state
+captions remain source questions. All 120 owned changes read back correctly;
+whole-corpus and runtime acceptance remain pending.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
