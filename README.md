@@ -67,6 +67,18 @@ are recorded in `localization/locales/ru/config.json`; current progress remains 
 the shared checkpoint. Standalone subtitle text inside LANG is included; no video
 bytes will be edited. Official Russian wording is not a translation source.
 
+Russian game-text drafting is active. Authored batches are in
+`localization/locales/ru/batches/`; the tracked manifest gives current
+counts for buildings, resources, production, heat, expeditions and related UI.
+Run `python3 -B tools/build_ru_draft.py` to validate every protected record and
+compile an isolated, hash-named partial LANG. The tracked draft manifest records
+the exact source/batch/artifact hashes. Unprocessed records retain English;
+the draft is not a complete localization, a runtime pass or a release.
+
+The owner directed moving from preparatory research to actual Russian text.
+Bounded drafts now take priority. Outstanding glossary, source, special-case and
+editorial acceptance work remains explicit and is not certified by the compiler.
+
 Source preparation is not yet accepted. The twelve owner-approved source-glossary
 roster additions are recorded in
 `localization/glossary/readiness/2026-10-29/ru-source-proposal/`. They have been

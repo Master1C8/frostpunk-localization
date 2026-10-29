@@ -1,0 +1,123 @@
+#!/usr/bin/env python3
+"""Compile coordinator-authored Russian batches into an isolated partial LANG.
+
+Unprocessed records retain English. This is a draft proof artifact, never a
+complete localization or runtime acceptance. No installation files are written.
+An immutable hash-named artifact is written before the atomic manifest; failure
+between writes leaves the previous manifest valid and the new artifact unclaimed.
+"""
+from pathlib import Path
+import collections
+import copy
+import hashlib
+import json
+import os
+import re
+import tempfile
+
+from frostpunk_assets import parse_lang, build_lang
+from prepare_source_handoff import TOKEN
+from validate_source import validate_target
+
+ROOT = Path(__file__).resolve().parents[1]
+LOCALE = ROOT / 'localization/locales/ru'
+SOURCE_SHA = 'de699eadec1bae4a6e538be511cc0569946c6ed29383ddbdcf6115e6095bacd2'
+
+
+def sha(data):
+    return hashlib.sha256(data).hexdigest()
+
+
+def unique_object(pairs):
+    result = {}
+    for key, value in pairs:
+        if key in result:
+            raise ValueError('Duplicate JSON key: ' + key)
+        result[key] = value
+    return result
+
+
+def main():
+    source_bytes = (ROOT / 'localization/assets/localizations/english.lang').read_bytes()
+    if sha(source_bytes) != SOURCE_SHA:
+        raise ValueError('Original English input differs')
+    inventory_bytes = (ROOT / 'localization/source/english-occurrences.jsonl').read_bytes()
+    inventory = [json.loads(line) for line in inventory_bytes.splitlines()]
+    glossary_sha = sha((ROOT / 'localization/glossary/glossary.json').read_bytes())
+    source = parse_lang(source_bytes)
+    target = copy.deepcopy(source)
+    authored = {}
+    batches = []
+    for path in sorted((LOCALE / 'batches').glob('*.json')):
+        raw = path.read_bytes()
+        batch = json.loads(raw, object_pairs_hook=unique_object)
+        if (batch['locale'], batch['sourceLocale']) != ('ru', 'en'):
+            raise ValueError('Unexpected locale: ' + str(path))
+        if batch['sourceInventorySha256'] != sha(inventory_bytes):
+            raise ValueError('Inventory binding differs: ' + str(path))
+        if batch['sourceGlossaryRawSha256'] != glossary_sha:
+            raise ValueError('English glossary binding differs: ' + str(path))
+        for identity, value in batch['translations'].items():
+            if identity in authored:
+                raise ValueError('Occurrence authored by multiple batches: ' + identity)
+            if not re.fullmatch(r'english\.lang:\d+', identity):
+                raise ValueError('Malformed occurrence identity: ' + identity)
+            ordinal = int(identity.split(':')[1])
+            if ordinal >= len(source) or source[ordinal]['ordinal'] != ordinal:
+                raise ValueError('Unknown occurrence: ' + identity)
+            if not isinstance(value, str) or not value.strip():
+                raise ValueError('Empty/non-text translation: ' + identity)
+            # Deliberately narrow: digit runs are a structural safeguard, not a
+            # numerical/semantic audit. Protected markup is compared separately.
+            digits = lambda text: collections.Counter(re.findall(r'\d+', TOKEN.sub('', text)))
+            if digits(source[ordinal]['value']) != digits(value):
+                raise ValueError('Plain digit runs changed: ' + identity)
+            target[ordinal]['value'] = value
+            authored[identity] = str(path.relative_to(ROOT))
+        batches.append({'path': str(path.relative_to(ROOT)), 'sha256': sha(raw),
+                        'strings': len(batch['translations'])})
+    validate_target(source, target)
+    built = build_lang(target)
+    decoded = parse_lang(built)
+    validate_target(source, decoded)
+    if [(r['key'], r['value']) for r in decoded] != [(r['key'], r['value']) for r in target]:
+        raise ValueError('Compiled LANG read-back differs')
+    changed = {f"english.lang:{a['ordinal']}" for a, b in zip(source, decoded)
+               if a['value'] != b['value']}
+    if not changed.issubset(authored):
+        raise ValueError('Unauthored source occurrence changed')
+    output = LOCALE / 'build'
+    output.mkdir(exist_ok=True)
+    artifact = output / ('draft.' + sha(built) + '.lang')
+    if artifact.exists():
+        if artifact.read_bytes() != built:
+            raise ValueError('Existing hash-named artifact differs')
+    else:
+        with artifact.open('xb') as handle:
+            handle.write(built)
+    if artifact.read_bytes() != built:
+        raise ValueError('Written artifact differs')
+    manifest = {
+        'schemaVersion': 1, 'status': 'partial draft; not release-ready',
+        'locale': 'ru', 'sourceLocale': 'en', 'sourceLangSha256': SOURCE_SHA,
+        'sourceInventorySha256': sha(inventory_bytes), 'sourceGlossaryRawSha256': glossary_sha,
+        'authoredStrings': len(authored), 'changedStrings': len(changed),
+        'totalRecords': len(source),
+        'knownDisplayCandidates': sum(r['role'] in ('display', 'mixed') for r in inventory),
+        'heldClassificationUnits': sum(r['role'].startswith('held') for r in inventory),
+        'batches': batches, 'artifact': str(artifact.relative_to(ROOT)),
+        'artifactSha256': sha(built), 'artifactBytes': len(built),
+        'protectionValidation': 'passed across every record', 'binaryReadBack': 'passed',
+        'unprocessedRecords': 'retain original English; no official Russian wording used',
+        'editorialAcceptance': 'pending full semantic and diff audits',
+        'runtime': 'not-run', 'installationChanged': False,
+    }
+    with tempfile.NamedTemporaryFile(dir=output, prefix='.ru-draft-manifest-', delete=False) as handle:
+        temporary = Path(handle.name)
+        handle.write((json.dumps(manifest, ensure_ascii=False, indent=2) + '\n').encode())
+    os.replace(temporary, output / 'draft-manifest.json')
+    print(json.dumps(manifest, ensure_ascii=False, indent=2))
+
+
+if __name__ == '__main__':
+    main()

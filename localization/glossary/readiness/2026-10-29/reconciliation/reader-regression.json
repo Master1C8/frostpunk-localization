@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "scope": "Read-only census representation; no source/game/translation mutation",
+  "oldGuard": "Omitted key when any id existed in the same dictionary",
+  "auditAttempt": "Whole-catalog structural check found one non-occurrence id/key dictionary, finding 521; the assertion that none existed failed.",
+  "affected": "finding 521, malfunction-ui-first-person, source english.lang:13380",
+  "priorCasePagerImpact": "None: pager renders only cases/speakerCases, while 521 is findings. Prior 154-finding read used a separate representation. Full raw finding 521, including its currently-repairing key and conclusion, was read again after discovery.",
+  "repair": "Only omit a technical key when id or sourceId exactly matches english.lang:<ordinal>; preserve semantic/case-level key fields.",
+  "regressions": "Current --self-test passes on actual finding 521, a matching positive occurrence-path omission, and noncontiguous ID ordering.",
+  "renderingOnly": true
+}
