@@ -92,6 +92,14 @@ The disposable fixture resolves its macOS temporary path before path containment
 checks. Playback, subtitle width and video synchronization remain unverified;
 no video assets are edited.
 
+All 226 occurrences in the current `UI/Menu/` family have authored dispositions
+in Russian batches 016–018, including complete historical patch notes, settings,
+save captions and difficulty descriptions. Native-language endonyms, HiDPI and
+placeholder-only values are deliberately retained with per-ID reasons. The linked
+First Folio, Crève-neige, reaction and Chinese greeting groups are in batch 015.
+Immediate author-read receipts remain bounded draft evidence; full semantic,
+independent diff and rendered-layout acceptance are still pending.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
