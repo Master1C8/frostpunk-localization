@@ -107,10 +107,15 @@ their 66-field closure and 13 intentionally unchanged format values. Count and
 opaque-name samples are linguistic previews, not renderer acceptance. The original
 unclosed condition at `english.lang:22371` remains preserved and explicitly open.
 
-Write new Cyrillic batches as structured UTF-8 JSON with bounded lines. A long
-terminal heredoc source line was rejected as invalid UTF-8 despite valid journaled
-input. The batch must decode strictly, contain the exact intended occurrence IDs
-and match its authored wording in compiled read-back before crediting delivery.
+Write Cyrillic batches and bilingual review data through structured UTF-8 file
+patches with bounded lines. Long terminal heredoc source lines have been rejected
+as invalid UTF-8 despite valid journaled input, including a later review receipt.
+Keep verification/receipt-generator heredocs ASCII-only; copy existing authored
+targets by occurrence ID instead of embedding Cyrillic literals in shell source.
+Regression: reject a non-ASCII command before execution, allow its ASCII-only
+counterpart, and strictly decode the resulting JSON with exact intended IDs and
+unchanged before-input hashes. Compiled values must match the authored wording
+before crediting delivery; a failed receipt write gives no verification credit.
 Immutable before-input snapshots retain their original bytes and input hashes.
 For snapshots 020 and 021, an original extra EOF newline is intentional evidence:
 check their exact before-manifest hashes and run whitespace checks separately with
@@ -457,6 +462,13 @@ and Snow Cliff. Its own English dilemma establishes the scientist's male referen
 Five wording corrections precede the build. Fishing Village's inconsistent state
 captions remain source questions. All 120 owned changes read back correctly;
 whole-corpus and runtime acceptance remain pending.
+
+Batch 077 adds the final 117 A New Home site fields. Complete paired/native
+author reads and 42 closure fields retain Nansen's camps, meteor research,
+unknown scientist fates, rescue shelters and abandoned structures. Four wording
+corrections avoid assigned work or wounded-person posture and improve count
+phrases. All 348 Story site fields now have Russian drafts. Exactly 117 owned
+values changed; whole-corpus and runtime acceptance remain pending.
 
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
