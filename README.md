@@ -509,6 +509,14 @@ correction was required in this bounded pass. The build changes exactly the 241
 owned values; 392 shared-site fields remain. Full editorial/runtime acceptance
 is pending.
 
+Batch 083 adds 134 Russian changes for nine Steam Core sites and ten resource
+or replacement sites. All paired/native fields and 57 post-edit description
+fields were read. Four corrections remove an unsupported spatial detail, improve
+Automaton wording and retain the definite value of supplies in both matching
+templates. Binary comparison confirms exactly 134 owned value changes and no
+other changes; 258 shared-site fields remain. Full editorial/runtime acceptance
+is pending.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
