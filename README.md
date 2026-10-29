@@ -222,7 +222,14 @@ and 21 exact held markers. The final 119 fields cover later Order, child labour,
 apprenticeships and Adaptation work laws, with full bounded paired/native author
 reads and 18 closure fields. The Labour Union source-label anomaly, complete
 corpus editorial audits and runtime acceptance remain pending. Citizen needs
-and status descriptions are the next draft scope.
+and status descriptions followed as the next draft scope.
+
+Batch 047 translates all 132 CitizenNeedsConfig fields with complete bounded
+paired/native author reads and 14 closure fields. It preserves work-safety and
+cold-severity distinctions, compensation labels, multiplication signs and the
+color marker. Two visible values disagree with their technical key labels
+(2124 and 2186); their English meanings remain intact pending source adjudication.
+Full-corpus editorial and runtime acceptance remain pending.
 
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
