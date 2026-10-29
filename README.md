@@ -164,6 +164,11 @@ The two economy variants, food-quality condition, difficulty levels, component
 labels and exact modifier layouts have complete paired/native bounded author reads.
 Overall corpus acceptance and loaded-game/rendering checks remain pending.
 
+Batch 036 covers all 86 `Generated/HintsConfig` bodies, including lore and The Last
+Autumn variants. Complete paired/native bounded author reads preserve temperature
+and safety labels, medical/food progression, uncertain lore and eight duplicate
+pairs. Five corrected fields have reread closure; full-corpus acceptance is pending.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
