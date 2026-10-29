@@ -421,6 +421,14 @@ Winterhome's stated causes of destruction. Five wording corrections precede
 the verified build. All 106 changes belong to this batch; keys, order and other
 values remain exact. Full-corpus and runtime acceptance remain pending.
 
+Batch 072 adds the final 121 On the Edge site fields. Complete paired/native
+author reads and 45 closure fields cover the prison ship, destroyed Automaton,
+springs, bones, rover, trailer, New London and nine Safe Route stages. Eleven
+field corrections improve three wording patterns. The source's Rock Bridge
+versus Rock Ridge state-name inconsistency is preserved and recorded. All 318
+Reconquest site fields now have Russian drafts. The build changes exactly the
+121 owned values; whole-corpus and runtime acceptance remain pending.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
