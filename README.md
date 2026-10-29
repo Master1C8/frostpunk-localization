@@ -159,6 +159,11 @@ The bounded paired/native author reads cover every new field and all six opposit
 upgrade references. A duplicated source reward sentence remains explicitly flagged;
 actual resource-label assembly, full editorial acceptance and runtime remain pending.
 
+Batch 035 covers all 91 `Generated/UIConfig` fields, including five mixed records.
+The two economy variants, food-quality condition, difficulty levels, component
+labels and exact modifier layouts have complete paired/native bounded author reads.
+Overall corpus acceptance and loaded-game/rendering checks remain pending.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
