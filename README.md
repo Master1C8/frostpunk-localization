@@ -383,6 +383,13 @@ groups and Liverpool's default-home display draft. The partial corpus now has
 7,222 authored nonempty values and 7,019 Russian changes. Whole-corpus and runtime
 acceptance remain pending.
 
+Batch 067 adds 121 fields across eleven Last Autumn exploration sites. Complete
+paired/native author reads and 27 closure fields retain wildlife evidence,
+frozen/unfrozen fishing variants, delivery destinations, avalanche uncertainty,
+Site 120 and the unresolved guilt of its fugitives. All 121 ordered values were
+rebuilt/read back with no unrelated changes. Whole-corpus and runtime acceptance
+remain pending.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
