@@ -116,6 +116,11 @@ Regression: reject a non-ASCII command before execution, allow its ASCII-only
 counterpart, and strictly decode the resulting JSON with exact intended IDs and
 unchanged before-input hashes. Compiled values must match the authored wording
 before crediting delivery; a failed receipt write gives no verification credit.
+Count reused wording against the current translated source literals, separately
+from held/protected templates; testing a prior occurrence ID against the current
+held-ID set does not classify the matching current value. Regression: an older
+`{siteName}` template is retained exactly but cannot become a twelfth reused
+resource wording pattern alongside eleven actual resource patterns.
 Immutable before-input snapshots retain their original bytes and input hashes.
 For snapshots 020 and 021, an original extra EOF newline is intentional evidence:
 check their exact before-manifest hashes and run whitespace checks separately with
@@ -540,6 +545,14 @@ reuse prior root drafts with ID/hash bindings; no wording correction was needed.
 Twenty-four level-2 fishing descriptions retain the source's level-one text and
 remain an explicit source follow-up. All 3141 template fields now have bounded
 dispositions. No textures changed; full editorial/runtime acceptance is pending.
+
+Batch 087 adds 33 Russian resource changes and records 60 exact values separately:
+48 held deprecated markers and twelve protected expedition templates. All 93
+paired/native occurrences and 46 closure values were read. Two corrections avoid
+an inflated workforce implication and an unsupported metal arrangement. All 114
+Expeditions and 35 Resources fields now have bounded dispositions. FoodLeft 564
+still has English prose after its removal marker and is explicitly unresolved;
+full source/editorial/runtime acceptance remains pending.
 
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
