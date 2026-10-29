@@ -287,7 +287,17 @@ notifications use invariant person-category headers; 24 nonzero synthetic
 examples were read. Six zero/empty examples remain needs-review for input bounds
 and dangling separators. The explicit singular clerk field is corrected locally
 without changing English source. Full-corpus and runtime acceptance remain
-pending; quest texts are next.
+pending.
+
+Batch 055 handles 233 quest dispositions through the custom-scenario settlement
+tasks: 210 Russian changes, one exact held expected-rename value and 22 protected
+empty descriptions. The compiler counts 211 new nonempty authored values;
+preservedEmpty declarations account for the empty descriptions separately, and
+LANG read-back proves they remain empty. Complete bounded paired/native author
+reads cover all 211 nonempty values, with 24 closure fields. Relic retrieval,
+storm/population goals, hazard numbers, Generator parts and settlement objectives
+remain distinct. The expected-name predicate and achievement-label visibility
+remain open; whole-corpus and runtime acceptance are pending.
 
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
