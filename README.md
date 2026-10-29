@@ -238,7 +238,13 @@ fields retain temperature levels, Generator stress terminology, state/range
 conditions, stability limits and number-independent population wording. Every
 placeholder/control and unrelated ordered value passes LANG read-back checks.
 This text work does not modify video, textures or fonts. Full-corpus editorial
-and runtime acceptance remain pending; EndlessModeConfig is next.
+and runtime acceptance remain pending.
+
+Batch 049 translates all 129 EndlessModeConfig fields with complete bounded
+paired/native author reads and four closure fields. Construction sites remain
+distinct from built Generators; map numbers, color controls, difficulty effects
+and map constraints are retained. The next scope is DiaryConfig. Complete corpus
+editorial and runtime acceptance remain pending.
 
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
