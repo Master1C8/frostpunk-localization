@@ -277,7 +277,17 @@ and 27 closure fields. Past/ongoing actions, political agency, promise labels,
 efficiency levels, freezing states and Generator malfunction effects remain
 distinct. Description/name source discrepancies and debug visibility are recorded
 for final adjudication. Whole-corpus editorial and runtime acceptance remain
-pending; citizen activities and population states are next.
+pending.
+
+Batch 054 covers all 70 PlaceActivityConfig and 78 PopulationConfig fields:
+147 changed drafts and one exact protected clock range. Complete bounded
+paired/native author reads and 20 closure fields retain work-risk levels,
+inspection/repair states, nominal charges and distinct loss causes. Count/name
+notifications use invariant person-category headers; 24 nonzero synthetic
+examples were read. Six zero/empty examples remain needs-review for input bounds
+and dangling separators. The explicit singular clerk field is corrected locally
+without changing English source. Full-corpus and runtime acceptance remain
+pending; quest texts are next.
 
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
