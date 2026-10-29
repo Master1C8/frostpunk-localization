@@ -140,6 +140,13 @@ in Russian from its hard description/sibling context; original English is intact
 Historical placeholders, source conditions and twelve-hour clock numerals remain
 explicit. Full corpus editorial, source-readiness and runtime acceptance are pending.
 
+Batches 030–031 add the remaining 48 artifact fields as sixteen linked documents.
+All 51 `WorldMapConfig/Artifacts` fields now have authored dispositions, with the
+existing First Folio group unchanged. The author-edit receipt records complete
+paired/native reads and six corrected fields. Document voices, uncertainty,
+separate handwritten notes and original measurements remain explicit; this is
+bounded draft evidence, not whole-corpus or runtime acceptance.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
