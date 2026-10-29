@@ -352,6 +352,14 @@ source distinctions. BuildingsConfig now has all 23 dispositions. The partial
 draft contains 6,680 authored nonempty values and 6,523 Russian changes; full-corpus
 and runtime acceptance remain pending.
 
+Batch 063 handles the remaining 143 Builders building-template fields: 140 Russian
+changes, two held markers and one token-only effect label. Complete paired/native
+author reads and 33 closure fields retain Generator components, resource handling,
+medical effects, local/camp-wide scope, inspection limits and opposite Discontent
+effects of ordinary versus armed Overseers. Five literal Agitator count views
+were read. All 246 Builders template fields have bounded draft dispositions;
+full-corpus and runtime acceptance remain pending.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
