@@ -151,7 +151,13 @@ Batch 032 adds 139 WorldMapConfig dispositions: controls, categories and fifty
 paired settlement upgrades. Twelve source-marked `[NOT USED]` fields remain exact
 and held. Shipment quantities and return direction, Safe Route prerequisites,
 source condition branches and the distinct control/partnership voices are covered
-by the bounded author-edit receipt; later settlement upgrades remain pending.
+by the bounded author-edit receipt.
+
+Batches 033–034 add the remaining 199 WorldMapConfig fields. The family now has
+389 dispositions (376 display, one mixed condition and twelve held source fields).
+The bounded paired/native author reads cover every new field and all six opposite-
+upgrade references. A duplicated source reward sentence remains explicitly flagged;
+actual resource-label assembly, full editorial acceptance and runtime remain pending.
 
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and

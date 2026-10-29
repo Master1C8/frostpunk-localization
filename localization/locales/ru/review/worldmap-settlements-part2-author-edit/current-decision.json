@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "locale": "ru",
+  "reviewer": "root coordinator; bounded author editing, not independent or full-corpus acceptance",
+  "provider": "openai",
+  "model": "gpt-6.1-sol",
+  "reasoning": "high",
+  "scope": "All 199 remaining WorldMapConfig fields, 18926–19124: scenario/endless upgrades, resource exchanges, settlement status and quantity labels.",
+  "sourceLangSha256": "de699eadec1bae4a6e538be511cc0569946c6ed29383ddbdcf6115e6095bacd2",
+  "sourceInventorySha256": "462108912a07339d271aed04b73c223bc42ece2af4c7163c0987e735639356eb",
+  "targetGlossaryDraftSha256": "d007373471ddefb479a2e9f97fbc179df63c88ec64de49e8a0d8575ee35821f0",
+  "artifactSha256": "0ece0a9da0e5c16a6fc7ced20046ff58fdfc150169bfcf9a8a7bee5cf68e19bd",
+  "batches": [
+    {
+      "path": "localization/locales/ru/batches/033-shipwreck-and-endless-settlement-improvements.json",
+      "sha256": "75289f50ab539417185a99f755ba5d730a5af99e9802399a66c44ddfaf48e750",
+      "strings": 100
+    },
+    {
+      "path": "localization/locales/ru/batches/034-endless-settlements-trade-and-resource-status.json",
+      "sha256": "a70d99583bc88af81ec1a72faf7cbc441acab4aacf16b52c9aa7adf377089e68",
+      "strings": 99
+    }
+  ],
+  "actualInitialPairedReads": 199,
+  "actualInitialSeparateNativeReads": 199,
+  "actualPostEditPairedClosureReads": 6,
+  "actualPostEditSeparateNativeClosureReads": 6,
+  "closureIds": [
+    "english.lang:18940",
+    "english.lang:18944",
+    "english.lang:19028",
+    "english.lang:19056",
+    "english.lang:19064",
+    "english.lang:19082"
+  ],
+  "immediateEdits": {
+    "path": "localization/locales/ru/review/worldmap-settlements-part2-author-edit/immediate-edits.json",
+    "sha256": "068eddd8e2c1084c2196a4e7de1146251fb6bad9a6dd7063e23f28773afeca00"
+  },
+  "beforeInputs": [
+    {
+      "path": "localization/locales/ru/review/worldmap-settlements-part2-author-edit/before-033-shipwreck-and-endless-settlement-improvements.json",
+      "sha256": "16a26bade3651c6e193953dda53c28dbc303468ad405ec95d322ba23cda30d70"
+    },
+    {
+      "path": "localization/locales/ru/review/worldmap-settlements-part2-author-edit/before-034-endless-settlements-trade-and-resource-status.json",
+      "sha256": "e4361848804369e347c48f8a024ced86d748f1e33734268255a7a0c243f8447c"
+    },
+    {
+      "path": "localization/locales/ru/review/worldmap-settlements-part2-author-edit/before-manifest.json",
+      "sha256": "937c2f8a1ae23bf58cd9ca79811e2149633cf389e2b21397eb7e438ffd540154"
+    }
+  ],
+  "decisions": [
+    "Each repeated or near-repeated source occurrence was read with its own numbers, recipient and source variant; scenario and endless values remain separate.",
+    "Preserve all six exclusions in the three mutually exclusive upgrade pairs and match the exact translated opposite-upgrade title.",
+    "Keep suspected sabotage, possibly unnecessary guards, potential aid and conditional protection distinct from confirmed events.",
+    "Keep transport improvements twice as fast, 125–175 Coal bounds, 50 Wood/50 Steel initial exchange and 50 Wood/30 Steel subsequent exchanges exact.",
+    "Source 19014 repeats the 100 Coal return promise. Both numeric occurrences remain, with final source/editorial adjudication pending; do not reinterpret as an additional 100 Coal.",
+    "Preserve Engineers title at 19055 beside its generic workers/families description, and translate healthcare visible fields despite Comfortable Housing technical key. No undocumented identity repair.",
+    "Preserve literal [dummy] qualifiers at 19093/19095; visible surrounding wording translated without proving whether these records are reachable.",
+    "Relationship states use abstract nouns to avoid agreement with settlement names of different genders/numbers. Favour levels agree with Благосклонность.",
+    "Resource quantity prefixes use colon-separated label forms to avoid forcing case onto opaque resource names. Actual assembled output and spacing remain unverified."
+  ],
+  "mechanicalChecks": {
+    "allRecords": 23475,
+    "newDispositions": 199,
+    "newChanged": 199,
+    "unrelatedKeyValueChanges": 0,
+    "worldMapFamilyDispositions": 389,
+    "worldMapFamilyRoles": {
+      "display": 376,
+      "held-display": 12,
+      "mixed": 1
+    },
+    "unprocessedWorldMapFields": 0,
+    "oppositeUpgradeCrossReferences": 6,
+    "duplicateRewardNumberOccurrences": 2,
+    "protectionValidation": "passed across every record",
+    "binaryReadBack": "passed",
+    "currentInputHashes": "matched"
+  },
+  "editorialAcceptance": "Whole-corpus semantic and independent diff audits pending; no accepted full-corpus coverage credited",
+  "runtimeVisual": "not-run; loaded package, resource-name assembly, glyphs and clipping remain unverified",
+  "nextScope": "Generated/UIConfig visible text, followed by source hint and technology families."
+}
