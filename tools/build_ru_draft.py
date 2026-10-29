@@ -19,6 +19,7 @@ from frostpunk_assets import parse_lang, build_lang
 from prepare_source_handoff import TOKEN
 from validate_source import validate_target
 from frostpunk_credits import DEFAULT_CONTRACT, apply_authored_headings
+from frostpunk_subtitles import TRACKS, cues, apply_authored_cues
 
 ROOT = Path(__file__).resolve().parents[1]
 LOCALE = ROOT / 'localization/locales/ru'
@@ -50,6 +51,7 @@ def main():
     authored = {}
     batches = []
     credits_headings = 0
+    subtitle_cues = 0
     for path in sorted((LOCALE / 'batches').glob('*.json')):
         raw = path.read_bytes()
         batch = json.loads(raw, object_pairs_hook=unique_object)
@@ -85,6 +87,32 @@ def main():
             credits_headings += len(headings['authoredSpans'])
             derived_inputs.append({'path': str(headings_path.relative_to(ROOT)),
                                    'sha256': sha(headings_raw)})
+        if 'subtitleCues' in batch:
+            cue_path = (ROOT / batch['subtitleCues']).resolve()
+            if not cue_path.is_relative_to(LOCALE.resolve()):
+                raise ValueError('Subtitle wording path is outside the locale')
+            cue_raw = cue_path.read_bytes()
+            wording = json.loads(cue_raw, object_pairs_hook=unique_object)
+            if (wording['locale'] != 'ru'
+                    or wording['sourceLangSha256'] != SOURCE_SHA
+                    or wording['sourceInventorySha256'] != sha(inventory_bytes)
+                    or wording['targetGlossaryDraftSha256'] != sha((ROOT / 'localization/glossary/locales/ru/draft.json').read_bytes())):
+                raise ValueError('Subtitle source/locale/glossary binding differs')
+            if set(wording['tracks']) != {f'english.lang:{i}' for i in TRACKS}:
+                raise ValueError('Subtitle track coverage differs')
+            for ordinal, (key, count) in TRACKS.items():
+                identity = f'english.lang:{ordinal}'
+                track = wording['tracks'][identity]
+                original = source[ordinal]['value']
+                if (source[ordinal]['key'] != 'UI/IntroSubtitles/' + key
+                        or track['sourceValueSha256'] != sha(original.encode('utf-8'))
+                        or len(cues(original)) != count):
+                    raise ValueError('Subtitle track source binding differs')
+                if identity in values:
+                    raise ValueError('Subtitle supplied both directly and as cues')
+                values[identity] = apply_authored_cues(original, track['cues'])
+                subtitle_cues += count
+            derived_inputs.append({'path': str(cue_path.relative_to(ROOT)), 'sha256': sha(cue_raw)})
         for identity, value in values.items():
             if identity in authored:
                 raise ValueError('Occurrence authored by multiple batches: ' + identity)
@@ -135,10 +163,12 @@ def main():
         'validationDependencies': {name: sha((ROOT / name).read_bytes()) for name in (
             'tools/build_ru_draft.py', 'tools/frostpunk_assets.py',
             'tools/prepare_source_handoff.py', 'tools/frostpunk_credits.py',
+            'tools/frostpunk_subtitles.py',
             'tools/validate_source.py', 'localization/source/preserve-exactly.json',
             'localization/source/credits-contract.json')},
         'authoredStrings': len(authored), 'changedStrings': len(changed),
         'authoredCreditsHeadings': credits_headings,
+        'authoredSubtitleCues': subtitle_cues,
         'totalRecords': len(source),
         'knownDisplayCandidates': sum(r['role'] in ('display', 'mixed') for r in inventory),
         'heldClassificationUnits': sum(r['role'].startswith('held') for r in inventory),

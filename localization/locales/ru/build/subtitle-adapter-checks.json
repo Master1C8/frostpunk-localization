@@ -1,0 +1,71 @@
+{
+  "scope": "Mechanical checks only; no editorial/layout/runtime acceptance",
+  "artifactSha256": "daa4aa8bf05d312254b81a69d96bbb886233281a4929bafe21ff51266c66a998",
+  "wordingSha256": "63b84ffc3dea66f6287fab490d92a1afe14837e01cbe59eebfc39eb49d6a521a",
+  "validationDependencies": {
+    "tools/build_ru_draft.py": "6359fdd83017182ef96b6a4b5a5622ce708878624e6d776399b9143d3909d36b",
+    "tools/frostpunk_assets.py": "a5104a5c779b1b1cc15d184d996e52352433ab79f8d7e2062b56d2d505124186",
+    "tools/prepare_source_handoff.py": "9291da4cb15ebb43823e21b445f5fcb69d450300d8d3d543fa86ab8981948061",
+    "tools/frostpunk_credits.py": "5ed64b0e0e8b7e36be922d0492c8b919ee38e9d459734b8048dde2b513f3758b",
+    "tools/frostpunk_subtitles.py": "8432792f9eaa7b730a356cf43a73a05153bc13261afeb586dcc40e57544ea999",
+    "tools/validate_source.py": "b7511cf842c26824b0da3ab0f3ae0daada5d67c13da2a5886589faf62a860246",
+    "localization/source/preserve-exactly.json": "8310796c13a588ad85a1cf62b09fd835d3d96e2a6ab6d67d48634a4d77f23d39",
+    "localization/source/credits-contract.json": "1de01b6345f8f1c6533b02e6bbb731d8df49087b0f9441ecfa372636a377ca2f"
+  },
+  "harnessSha256": "a2e9ad958f22ef8b097c7262c07ce4b184a1aeca21588c947e5213846c1a932c",
+  "priorHarnessAttempts": "Initial ad hoc attempts used a wrong expected error and an unresolved macOS temp path; corrected in this harness. No product change.",
+  "tests": [
+    {
+      "test": "59 compiled cues and exact original framing",
+      "result": "passed"
+    },
+    {
+      "test": "invalid cue ('3', None)",
+      "result": "passed",
+      "reason": "Subtitle cue coverage differs"
+    },
+    {
+      "test": "invalid cue ('18', 'Лишняя реплика.')",
+      "result": "passed",
+      "reason": "Subtitle cue coverage differs"
+    },
+    {
+      "test": "invalid cue ('3', 'Строка\\n2')",
+      "result": "passed",
+      "reason": "Unsupported subtitle wording/control"
+    },
+    {
+      "test": "invalid cue ('3', '<b>Строка</b>')",
+      "result": "passed",
+      "reason": "Unsupported subtitle wording/control"
+    },
+    {
+      "test": "timestamp tamper after valid prose control",
+      "result": "passed",
+      "reason": "subtitle cue/timing changed"
+    },
+    {
+      "test": "isolated complete builder positive control",
+      "result": "passed"
+    },
+    {
+      "test": "stale source value",
+      "result": "passed",
+      "reason": "Subtitle track source binding differs"
+    },
+    {
+      "test": "stale target glossary",
+      "result": "passed",
+      "reason": "Subtitle source/locale/glossary binding differs"
+    },
+    {
+      "test": "dual direct/cue input",
+      "result": "passed",
+      "reason": "Subtitle supplied both directly and as cues"
+    },
+    {
+      "test": "sole cue-map edit survives normal full rebuild",
+      "result": "passed"
+    }
+  ]
+}

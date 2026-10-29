@@ -83,6 +83,15 @@ an execution handle, wait for that same process to finish before reading its man
 An existing manifest can describe the previous build: require its authored-input
 hashes to match current files before crediting a changed caption.
 
+All 59 cues in the four intro tracks are authored in
+`localization/locales/ru/special-cases/intro-subtitles.json`. The compiler derives
+the four LANG values from that map and preserves their original index, timing and
+whitespace frames. Run `python3 -B tools/check_ru_subtitles.py` for compiled
+read-back, intended timing/control rejection and full-builder input-binding checks.
+The disposable fixture resolves its macOS temporary path before path containment
+checks. Playback, subtitle width and video synchronization remain unverified;
+no video assets are edited.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
