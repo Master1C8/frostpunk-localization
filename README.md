@@ -501,6 +501,14 @@ Three corrections clarify exhausted supplies and improve native wording. Only
 the 111 owned values change in the rebuilt LANG; 633 shared-site fields remain.
 Whole-corpus editorial and runtime acceptance are still pending.
 
+Batch 082 adds 241 Russian changes across fifteen repeated Dreadnought templates,
+thirty landmark sites and two outposts. All occurrences received paired/native
+author reads; an additional 53-field closure covers every distinct English
+literal. Nineteen reused literals retain root batch/ID/hash bindings. No wording
+correction was required in this bounded pass. The build changes exactly the 241
+owned values; 392 shared-site fields remain. Full editorial/runtime acceptance
+is pending.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
