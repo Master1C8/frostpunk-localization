@@ -193,6 +193,12 @@ reads and a twenty-field correction closure preserve permanent/temporary effects
 workforce and shift limits, partial Dispensary recovery and outcome uncertainty.
 The remainder of SocietyConfig and whole-corpus acceptance remain pending.
 
+Batch 042 adds 124 SocietyConfig dispositions through TERROR and Gruel; nine held
+markers remain exact. Complete paired/native author reads and a 28-field correction
+closure preserve scope, social accusations, injury risk versus definite executions,
+daily effects and source law consequences. The unusual Labour Union shift-building
+label remains an explicit source follow-up, not a resolved consumer claim.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
