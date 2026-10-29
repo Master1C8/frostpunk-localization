@@ -436,6 +436,13 @@ applied. A pass description under the dead Black Spire variant remains an open
 source inconsistency. Exactly 108 owned values changed; whole-corpus and runtime
 acceptance remain pending.
 
+Batch 074 adds the final 144 Refugees site fields. Complete paired/native author
+reads and 50 closure fields retain rescue variants, stolen ships, radio-mast
+geometry, salvage details, the hanged body, the novel flying machine and the
+yellow Snowcat. Three wording corrections precede the build. All 252 Refugees
+site fields now have Russian drafts. Exactly 144 owned values changed; full-corpus
+and runtime acceptance remain pending.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
