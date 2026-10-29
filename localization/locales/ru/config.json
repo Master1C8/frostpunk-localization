@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "game": "Frostpunk",
+  "contentVersion": "1.6.1",
+  "siteLocale": "ru",
+  "sourceLocale": "en",
+  "localizationType": "standard",
+  "model": {
+    "provider": "openai",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "workersAuthorized": false
+  },
+  "scope": {
+    "include": "All agreed standalone game-text resources, using original English meaning and an approved Russian glossary.",
+    "exclude": [
+      "video asset editing",
+      "texture/image text editing",
+      "voice dubbing",
+      "font production",
+      "installer application development",
+      "site publication",
+      "production deployment"
+    ],
+    "subtitlePolicy": "Separate textual subtitle tracks inside LANG are text resources; no video bytes will be changed.",
+    "officialRussianWording": "Not a source, pivot or wording reference; only key identities/format may be examined."
+  },
+  "ownerAuthorization": {
+    "request": "Independent complete Russian text localization despite the existing official Russian localization.",
+    "officialLanguageException": "Specific local task only; official-language facts and site availability policy remain unchanged.",
+    "dirtyCheckoutDecision": "Owner explicitly allowed continuing while preserving all-locales publication receipts unchanged and outside this task commits."
+  },
+  "inputs": {
+    "englishLang": "localization/assets/localizations/english.lang",
+    "englishLangSha256": "de699eadec1bae4a6e538be511cc0569946c6ed29383ddbdcf6115e6095bacd2",
+    "sourceOccurrences": "localization/source/english-occurrences.jsonl",
+    "sharedPreserveExactly": "localization/source/preserve-exactly.json",
+    "catalogAudit": "localization/source/catalog-audit.json",
+    "canonicalSourceGlossary": "/Users/antonkrutov/Desktop/SiteForMods/data/games/frostpunk/glossary.json",
+    "sourceGlossaryRawSha256": "915ca2a35d241cf40b32b11186484f3f958cea58a8f6415239f968954714ba05"
+  },
+  "runtimeBinding": {
+    "nativeLanguageName": "Russian",
+    "existingResource": "russian.lang",
+    "status": "Existing native language identity confirmed; new independent payload not built or tested.",
+    "packagingDecision": "pending source completeness and approved glossary; preserve original installation and unrelated archive resources."
+  },
+  "readiness": {
+    "source": "needs-review",
+    "glossary": "needs-review",
+    "translatedReviewedUnits": 0,
+    "finalSourceDenominator": null,
+    "englishStoredRecords": 23475,
+    "ordinaryDisplayCandidates": 22418,
+    "sourceProposal": "localization/glossary/readiness/2026-10-29/ru-source-proposal/plan.json",
+    "sourceProposalApplied": false,
+    "runtime": "not-run"
+  }
+}

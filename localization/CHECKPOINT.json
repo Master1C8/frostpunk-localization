@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-10-29T10:37:46.232454+00:00",
+  "updatedAt": "2026-10-29T11:11:08.898190+00:00",
   "game": "Frostpunk",
   "contentVersion": "1.6.1",
   "platform": "macOS x86_64 GOG",
   "type": "standard",
-  "currentRequest": "Publish all nineteen reviewed Frostpunk glossary translations to the production site",
+  "currentRequest": "Create an independent complete Russian localization from English under the standard workflow; standalone text only, excluding video and texture editing.",
   "researchResult": "baseline isolated game launch confirmed; package/font support unverified, remaining probe waived by owner",
   "archiveExtraction": {
     "status": "passed",
@@ -44,7 +44,8 @@
     "scriptMatrix": "localization/probe/feasibility-matrix.json",
     "specialCases": "localization/source/special-scenes.json",
     "runtimeControl": "localization/probe/runtime-control-20261029/result.json",
-    "sourceGlossary": "localization/glossary/REPORT.md"
+    "sourceGlossary": "localization/glossary/REPORT.md",
+    "catalogAudit": "localization/source/catalog-audit.json"
   },
   "locales": {
     "es-419": {
@@ -160,9 +161,43 @@
       "translatedReviewedUnits": 0,
       "sourceDenominator": "pending final source gate",
       "status": "not-run"
+    },
+    "ru": {
+      "runtimeLanguageId": "Russian",
+      "configuration": "localization/locales/ru/config.json",
+      "phase": "source",
+      "stages": {
+        "scope": "passed",
+        "probe": "needs-review",
+        "source": "needs-review",
+        "glossary": "needs-review",
+        "translate-edit": "not-run",
+        "editorial": "not-run",
+        "resources": "not-applicable",
+        "package": "not-run",
+        "runtime": "not-run",
+        "screenshot-upload": "not-applicable",
+        "screenshot-review": "not-applicable",
+        "delivery": "not-run"
+      },
+      "translatedReviewedUnits": 0,
+      "sourceDenominator": "pending shared text-source acceptance; 23,475 stored English records, 22,418 ordinary display candidates",
+      "catalogAudit": "localization/source/catalog-audit.json",
+      "protectedSourceRevisionProposal": "localization/glossary/readiness/2026-10-29/ru-source-proposal/plan.json",
+      "blockers": [
+        "Protected canonical source roster additions require separate owner authorization; 12 concrete additions proposed, not applied.",
+        "Reconcile the census findings and text-source/consumer gaps; no source readiness waiver has been given.",
+        "Russian glossary is absent and must pass both editorial coverage layers before ordinary game text."
+      ],
+      "status": "needs-review",
+      "applicability": {
+        "resources": "Owner requested text only; no font or texture production.",
+        "screenshot-upload": "Not requested.",
+        "screenshot-review": "No screenshots requested or uploaded."
+      }
     }
   },
-  "nextAction": "Standalone glossary translation and production publication complete; retain the existing separate full-game localization gates.",
+  "nextAction": "Obtain authorization for the exact protected-source glossary proposal, reconcile source findings, prepare and review the ru glossary and special-case decisions, then translate complete contextual batches directly from English. Do not publish or edit video/texture assets.",
   "permissions": {
     "gameLaunchOrModInstall": "Authorized only for isolated test copy; all test-owned game processes now stopped.",
     "publicationOrDeployment": "Owner authorized this English source glossary publication; game visibility, application deployment and server lifecycle changes were not authorized or performed."
