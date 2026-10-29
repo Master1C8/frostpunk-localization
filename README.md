@@ -121,6 +121,10 @@ from held/protected templates; testing a prior occurrence ID against the current
 held-ID set does not classify the matching current value. Regression: an older
 `{siteName}` template is retained exactly but cannot become a twelfth reused
 resource wording pattern alongside eleven actual resource patterns.
+Synthetic count fixtures must use role-appropriate sample names even when they
+test only grammar. Regression: housing uses House and stay assignment Infirmary;
+a generic Workshop fixture cannot establish those input semantics. Preserve and
+bind corrected fixtures without claiming engine or zero-count acceptance.
 Immutable before-input snapshots retain their original bytes and input hashes.
 For snapshots 020 and 021, an original extra EOF newline is intentional evidence:
 check their exact before-manifest hashes and run whitespace checks separately with
@@ -553,6 +557,15 @@ an inflated workforce implication and an unsupported metal arrangement. All 114
 Expeditions and 35 Resources fields now have bounded dispositions. FoodLeft 564
 still has English prose after its removal marker and is explicitly unresolved;
 full source/editorial/runtime acceptance remains pending.
+
+Batch 088 adds 34 Russian changes for command confirmations and tutorials, plus
+48 explicit held values and two preserved empty unlock fields. All 84 paired/native
+dispositions and 34 post-edit targets were read. Three edits clarify completed
+assignments. Forty synthetic count views and ten corrected housing/stay fixture
+views were read; input domains and runtime assembly remain unverified. Environment,
+Errors, Interaction, Tutorial, Upgrades and UnlocksConfig now all have bounded
+dispositions, including earlier drafts. Held prose and identifier-shaped labels
+remain source-classification follow-ups; no final exclusion is inferred.
 
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
