@@ -1,0 +1,15 @@
+{
+  "version": "he-self-review-v1",
+  "locale": "he",
+  "reviewer": "same author; self-review, not independent",
+  "model": {"provider":"openai","model":"gpt-6.1-sol","reasoning":"high","serviceTier":"priority"},
+  "sourceScope": "Owner-fixed 316 approved English entries; roster expansion deferred.",
+  "layers": ["layer-1", "layer-2"],
+  "dimensions": {
+    "fidelity": "Read complete source and target id, term and meaning for every assigned entry; check every fact, qualification, semantic relation, agency, referent, scenario, gender evidence, concept use and mapping.",
+    "native": "Separately read complete target id, term and meaning for every assigned entry; assess Hebrew idiom, grammar, agreement, clarity and punctuation, with source uncertainty preserved."
+  },
+  "corrections": "Collect findings for the complete layer before a single adjudicated correction batch. Invalidate changed entries and dependent concept uses/referents/rules in both layers. Reread full closure in both dimensions; retain only semantically unchanged verified receipts.",
+  "receipts": "Immutable JSON per actual bounded read. Semantic hashes are SHA256 of sorted compact ASCII JSON containing id,term,meaning. Hash checks prove identity, not editorial quality. Read receipts are authored attestations after actual model review; iteration alone does not confer review.",
+  "scopeLimits": "No independent reviewer, full-game census, runtime, font, game testing, publication or deployment claims."
+}

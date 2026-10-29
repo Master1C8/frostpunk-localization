@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "locale": "fil",
+  "reviewer": "same direct CLI author; self-review, not independent",
+  "model": {
+    "provider": "openai",
+    "model": "gpt-6.1-sol",
+    "reasoning": "high",
+    "serviceTier": "priority",
+    "launchEvidence": "cli-runs/parallel-language-1/launch.json"
+  },
+  "identities": {
+    "source": {
+      "path": "/Users/antonkrutov/Desktop/SiteForMods/data/games/frostpunk/glossary.json",
+      "sha256": "915ca2a35d241cf40b32b11186484f3f958cea58a8f6415239f968954714ba05"
+    },
+    "rules": {
+      "path": "localization/glossary/glossary-rules.md",
+      "sha256": "c55839aea87caef725e59c03e6006f1e8ced9007204d9be49cc1f81373f06c45"
+    },
+    "decision": {
+      "path": "localization/glossary/locales/fil/decisions.json",
+      "sha256": "78056e6ada0aeb32963c757358f8e75cd408c1fed2262be577161c391e55e285"
+    },
+    "skill": {
+      "path": "/Users/antonkrutov/.codex/skills/vn-glossary-localize/SKILL.md",
+      "sha256": "598a69706c03719df629a0edcfd325413e102708ddadca130352eca5e150b621"
+    },
+    "reviewContract": {
+      "path": "/Users/antonkrutov/.codex/skills/vn-glossary-localize/references/GLOSSARY-REVIEW.md",
+      "sha256": "5319d645d57ec7abc0c2b136d42ce4d2b14ce1e7f2e64a621bc64d62d63ef03a"
+    },
+    "editorialWorkflow": {
+      "path": "/Users/antonkrutov/Desktop/SiteForMods/docs/GLOSSARY-WORKFLOW.md",
+      "sha256": "ff539799f9791a10fc9a498b7afec98a95de6e53bfa1fa989af0828d9df6604a"
+    }
+  },
+  "dimensions": {
+    "fidelity": "Read complete English and Filipino terms and meanings, including cross-entry concept uses, referents, agency, uncertainty and qualifications.",
+    "native": "Separate traversal of complete Filipino terms and meanings for idiom, grammar, agreement and consistent usage."
+  },
+  "layers": [
+    "layer-1",
+    "layer-2"
+  ],
+  "correctionPolicy": "Collect findings across a full layer, adjudicate once; reread complete demonstrated dependency closures in both dimensions and layers. Retain only unchanged verified receipts."
+}
