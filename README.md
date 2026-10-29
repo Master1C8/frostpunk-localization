@@ -208,8 +208,15 @@ Complete corpus and runtime acceptance remain pending.
 Batch 044 adds 126 SocietyConfig dispositions through Organ Transplants, keeping
 six held markers exact. Full bounded paired/native author reads and 21 closure
 fields preserve coercive-law conditions, injury versus death, exclusive Convict
-staffing and the Adaptation Hope effects. SocietyConfig has 476 dispositions;
-its remaining fields, whole-corpus acceptance and runtime remain pending.
+staffing and the Adaptation Hope effects. After this batch, SocietyConfig had 476 dispositions;
+its remaining fields, whole-corpus acceptance and runtime remained pending.
+
+Batch 045 adds 123 fields: later Adaptation, all Faith laws and Order through
+Morning Gathering. Complete bounded paired/native author reads and a 25-field
+closure (nine Temple fields reread after an agreement correction) retain the
+seven mixed conditional rows, exact Triage fractions and distinct Londoner
+outcomes. SocietyConfig now has 599 dispositions; 119 remain. Full-corpus and
+runtime acceptance are pending.
 
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
