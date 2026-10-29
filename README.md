@@ -147,6 +147,12 @@ paired/native reads and six corrected fields. Document voices, uncertainty,
 separate handwritten notes and original measurements remain explicit; this is
 bounded draft evidence, not whole-corpus or runtime acceptance.
 
+Batch 032 adds 139 WorldMapConfig dispositions: controls, categories and fifty
+paired settlement upgrades. Twelve source-marked `[NOT USED]` fields remain exact
+and held. Shipment quantities and return direction, Safe Route prerequisites,
+source condition branches and the distinct control/partnership voices are covered
+by the bounded author-edit receipt; later settlement upgrades remain pending.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
