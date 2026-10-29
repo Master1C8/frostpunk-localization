@@ -231,6 +231,15 @@ color marker. Two visible values disagree with their technical key labels
 (2124 and 2186); their English meanings remain intact pending source adjudication.
 Full-corpus editorial and runtime acceptance remain pending.
 
+Batch 048 translates all 173 fields in seven generated families: ComponentSets,
+EconomyConfig, EnvironmentConfig, GameConfig, GameErrorsConfig, InteractionConfig
+and SettingsConfig. Complete bounded paired/native author reads and 11 closure
+fields retain temperature levels, Generator stress terminology, state/range
+conditions, stability limits and number-independent population wording. Every
+placeholder/control and unrelated ordered value passes LANG read-back checks.
+This text work does not modify video, textures or fonts. Full-corpus editorial
+and runtime acceptance remain pending; EndlessModeConfig is next.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
