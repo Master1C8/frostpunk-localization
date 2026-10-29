@@ -336,6 +336,14 @@ choosing one. All 819 QuestsConfig dispositions are drafted: 793 Russian changes
 four held nonempty values and 22 protected empties. Whole-corpus and runtime
 acceptance remain pending.
 
+Batch 061 handles all 175 scenario-configuration fields: 169 Russian changes,
+two held markers and four protected empties. Complete paired/native author reads
+cover 171 nonempty fields, with 32 closure fields. Scenario narratives, custom
+goals, law availability, starting resources and map presets retain their separate
+meanings. Preset visibility remains unresolved. The draft now contains 6,558
+nonempty authored values and 6,420 Russian changes. Whole-corpus and runtime
+acceptance remain pending.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
