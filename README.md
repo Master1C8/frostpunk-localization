@@ -360,6 +360,14 @@ effects of ordinary versus armed Overseers. Five literal Agitator count views
 were read. All 246 Builders template fields have bounded draft dispositions;
 full-corpus and runtime acceptance remain pending.
 
+Batch 064 handles the remaining 125 game-entity building fields: 118 Russian
+changes, four held markers and three token-only labels. Complete paired/native
+author reads and 26 closure fields retain cultural, expedition, settlement, Ark
+and society meanings. Six literal Temple-count views retain colored markup.
+Stockpiles' unexpected dining-capacity label remains a recorded source question.
+All 371 game-entity building-template fields now have bounded draft dispositions;
+whole-corpus and runtime acceptance remain pending.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
