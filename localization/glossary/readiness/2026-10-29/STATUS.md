@@ -1,40 +1,50 @@
 # Frostpunk source readiness census — October 29, 2026
 
-The owner authorized a read-only source-speaker census in fresh GPT-6.1 Sol/high
-contexts, at most three concurrent reviewers and eight packets per assignment.
-The immutable inventory contains 275 packets / 23,444 nonempty records, excluding
-only the 30 empty rows and credits/legal names block. Complete ordered reconstruction
-was verified. The 897,339 o200k_base packet tokens are a local representation count,
-not request usage or cost.
+The owner-authorized finite census is complete: 35 fresh OpenAI GPT-6.1 Sol/high
+assignments read all 275 packets and 23,444 included nonempty source records.
+Each assignment stayed within eight packets and three concurrent reviewers.
+Input hashes and declared complete fields/IDs reconcile without overlaps or gaps.
+The 897,339 o200k_base packet tokens are a local representation count, not request
+usage or cost. The separate credits review covers the complete excluded credits
+block; 30 empty values contain no source text.
 
-Twenty-four completed assignments cover packets 1–192: 15,478 complete source
-records with linked input hashes and actual reviewer declarations. The global speaker/source
-readiness gate remains open. The current in-flight packet range is 193–216;
-check current live state through collaboration tools before dispatching on resume.
-Dispatch records verify actual OpenAI GPT-6.1 Sol/high session metadata.
+This completes stored-English speaker discovery, not source/roster acceptance.
+The global gate remains needs-review while concrete cases are reconciled. No
+additional named human speaker was established beyond the known source roster.
+Recurring unnamed participants and documentary voices need explicit representation.
+roster-addition-candidates-01.json holds eight concrete candidates from targeted
+coordinator reads; it is not the complete proposed roster and no changes are approved.
+Ending-narrator scope, scenario-local leaders, collective correspondence and the
+Automaton-labelled lexical reaction pool also need final policy/roster adjudication.
+case-catalog.jsonl aggregates 649 reviewer-authored cases/findings/questions; these
+overlap and are not a character count or another editorial review.
 
-No new named speaker has been found in these first 192 packets. Effie matches the
-published source entry. Recurring unnamed speakers, including the Automaton Project
-engineer, Christmas petitioner, dissident engineer and New Manchester messenger,
-need explicit roster mapping, without inventing names or changing the protected source.
-Anonymous event speakers, telegram authors/messengers,
-collective versus singular voices, pronoun referents and conditional/held variants
-are recorded in the compact evidence receipts. Ending narrators require explicit
-policy mapping; no cross-scenario identity is inferred. A source arm/leg difference
-is retained as a game-text finding; the limb-neutral glossary definition is unaffected.
+Known uncertainty remains explicit: possession of a journal is not conclusive
+authorship evidence; a handwritten annotation has a separate voice without proving
+a different physical writer; addressees and quoted subjects are not the authors.
+Arks/Winterhome leader references remain scenario-local. Underlying English
+placeholders and arm/leg variants stay separate from the fixed glossary's meanings.
 
-All six exported Lua files were read independently and contain loaders/hooks,
-console/debug/animation and general utility code, with no authored character dialogue
-or new named speaker identification. This does not verify native binary strings,
-Assets.car, embedded image/video text or full consumer reachability.
+All six exported Lua files were read and contain loaders/hooks, console/debug,
+animation and utilities, with no authored dialogue or additional named speakers.
+Native binary/Assets.car strings, image/video text and full consumer reachability
+remain outside this census; no whole-game source or runtime acceptance is claimed.
 
-The 316-entry published English source remains unchanged. Latin American Spanish
-has one owner-approved name decision: lord Craven. No locale term/meaning layer has been drafted while the source/roster prerequisite
-remains open; the approved name decision is separate. The all-19-locale
-translation goal stays active; this census is a prerequisite, not substitute completion.
+The published 316-entry English glossary is unchanged. Latin American Spanish has
+the owner-approved name decision lord Craven. No locale term/meaning layer has been
+drafted. The 19-locale translation objective remains active; next reconcile the
+complete census and prepare any necessary protected-source correction for approval.
 
-Use progress.json for the current coverage index, evidence/ for compact reviewer
-receipts, and dispatch/usage records for session identity and measured token cutoffs.
-Raw review receipts and full source packets remain unchanged locally and are excluded
-from Git. The reconciliation helper checks linked identity/declared coverage only;
-it never decides that semantic review or readiness passed.
+Read progress.json for coverage, evidence/ for compact receipts, dispatch records
+for actual model verification and usage-interim records for measured cutoffs.
+Raw reviews and packets remain unchanged locally and ignored in Git. Mechanical
+reconciliation checks identity and declarations, never semantic readiness.
+
+During the final citizen-reaction cohort, shell heredoc creation failed with
+"no space left on device". Direct project write/read verification passed, and
+direct python -c writes recovered all three receipts without deletion or rereads.
+Future recovery should test the failed boundary, avoid shell temporary files when
+direct project writes work, and preserve live reviewer contexts. Regression:
+a heredoc fails before Python starts; a direct write/read of the same task-owned
+receipt succeeds and retains all ordered IDs/hash bindings. This was observed,
+not evidence that disk capacity was repaired.
