@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "locale": "nl",
+  "method": "Two distinct editorial self-review layers by the same author/model; no independence claim. Each layer reads complete English/Dutch term and meaning pairs for fidelity/concept uses, followed by a separate complete target-only traversal for native idiom, grammar and agreement. Findings accumulate through a full layer before one adjudicated correction batch.",
+  "dimensions": {
+    "bilingual": [
+      "fidelity",
+      "concept-uses",
+      "referents",
+      "qualifications",
+      "mechanic-distinction"
+    ],
+    "native": [
+      "idiom",
+      "grammar",
+      "agreement",
+      "readability"
+    ]
+  },
+  "fields": [
+    "term",
+    "meaning"
+  ],
+  "receiptPolicy": "Receipts are recorded only after full bounded output was actually read. Entries retain source and target semantic SHA256 identities. Immutable emitted snapshots and receipts; corrections require re-reading the affected dependency closure in both dimensions of both layers.",
+  "semanticHash": "SHA256 of compact UTF-8 JSON with ordered keys id,term,meaning; ensure_ascii=False; separators comma/colon",
+  "sourceRawSha256": "915ca2a35d241cf40b32b11186484f3f958cea58a8f6415239f968954714ba05",
+  "sourceParsedFingerprint": "d9711eb4acad4d75fdac1bdfcd32f99a09be0ef04eac945ac1840ecf712fa48a",
+  "rulesSha256": "c55839aea87caef725e59c03e6006f1e8ced9007204d9be49cc1f81373f06c45",
+  "decisionsSha256": "9203e296cf24fcad9a37f5a5a6058829f762119fa765bd63bfebcde09fc6fbe8",
+  "editorialContractSha256": "5319d645d57ec7abc0c2b136d42ce4d2b14ce1e7f2e64a621bc64d62d63ef03a",
+  "model": {
+    "provider": "openai",
+    "model": "gpt-6.1-sol",
+    "reasoning": "high",
+    "serviceTier": "priority"
+  }
+}

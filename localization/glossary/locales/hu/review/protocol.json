@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "locale": "hu",
+  "reviewerType": "self-review",
+  "model": {"provider":"openai","model":"gpt-6.1-sol","reasoning":"high","serviceTier":"priority"},
+  "layers": ["self-review-1","self-review-2"],
+  "dimensions": {
+    "fidelity-concept": "Read every complete English and Hungarian term and meaning; check facts, qualifications, agency, referents, conceptual uses and mappings.",
+    "native-language": "Separately read every complete Hungarian term and meaning; check idiom, grammar, agreement, inflection, spelling and terminology."
+  },
+  "packetPolicy": "Bounded complete rows; explicitly acknowledge only packets actually read without truncation. Save immutable receipts after the read.",
+  "correctionPolicy": "Collect findings for the full layer before one adjudicated correction batch. Invalidate all semantically affected entries and concept uses in both dimensions in both layers; actually reread the complete dependency closure. Retain only unchanged semantic hashes.",
+  "coveragePolicy": "Drafting is excluded. Structural validation is not editorial review. Unknown facts remain unknown. Both clean current layers are required for acceptance."
+}

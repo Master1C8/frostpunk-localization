@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "locale": "nl",
+  "status": "complete-clean-current",
+  "reviewType": "Two distinct full editorial SELF-REVIEW layers; same author/model; not independent.",
+  "sourceRawSha256": "915ca2a35d241cf40b32b11186484f3f958cea58a8f6415239f968954714ba05",
+  "targetArtifactSha256": "e52f0c2ad26a3d638c490a48e21196ec8fc555808c91b2df02b8cbfa84b9d281",
+  "protocolSha256": "5ba174533badd9e126cefa7a4821512b013c079863f5a19f1b1aa8256cfff75a",
+  "ruleSha256": "c55839aea87caef725e59c03e6006f1e8ced9007204d9be49cc1f81373f06c45",
+  "decisionSha256": "9203e296cf24fcad9a37f5a5a6058829f762119fa765bd63bfebcde09fc6fbe8",
+  "referenceSha256": "6d67e6631241940fc9d8948579b957a614e09483712d8df044d958b2227f08a3",
+  "sourceParsedFingerprint": "d9711eb4acad4d75fdac1bdfcd32f99a09be0ef04eac945ac1840ecf712fa48a",
+  "entryCount": 316,
+  "fields": [
+    "term",
+    "meaning"
+  ],
+  "model": {
+    "provider": "openai",
+    "model": "gpt-6.1-sol",
+    "reasoning": "high",
+    "serviceTier": "priority"
+  },
+  "layers": [
+    {
+      "path": "review/layer-1-current-coverage.json",
+      "sha256": "a750b23607e385a6dbe07a870fbb4cf8e6ae5b6d7bc2358205af3ba95b9d494e",
+      "layer": "layer-1",
+      "status": "complete-clean-current",
+      "bilingualEntries": 316,
+      "nativeEntries": 316
+    },
+    {
+      "path": "review/layer-2-current-coverage.json",
+      "sha256": "53b1b035d52b6afb2f4ef6ac763ae4bf0073d0632abe3215ea5908dc64e7c52e",
+      "layer": "layer-2",
+      "status": "complete-clean-current",
+      "bilingualEntries": 316,
+      "nativeEntries": 316
+    }
+  ],
+  "correctionBatches": [
+    {
+      "path": "review/layer-1-corrections.json",
+      "sha256": "91dadb4760349e0c5e1ef744df2786fd34b7c018ed2dea80ac47277003f79dcc"
+    },
+    {
+      "path": "review/layer-2-corrections.json",
+      "sha256": "54cd45aad64ca132c2f97ac6e2702ce1e5709380e2812a10bbff5b0d519402d4"
+    }
+  ],
+  "resolvedFindingCount": 6,
+  "remainingFindings": [],
+  "unreadIds": [],
+  "truncationGaps": [],
+  "authorNotes": {
+    "path": "author-notes.json",
+    "sha256": "b647b0a1d1e8f099417fb45260af6aca77319450146eb905e81cbfbceafe12c9"
+  },
+  "structuralValidation": {
+    "path": "review/structural-validation.json",
+    "sha256": "45d12d17ff67cb453bc6f8b57615e8918cf4140b6985e9675b8c6ca3ce46206f"
+  },
+  "sizeMeasurement": {
+    "path": "working/final-size.json",
+    "sha256": "afa83690ab42adc78759383a46a6fe862595e016097cb23541f19672f26cf855"
+  },
+  "interpretation": "Each layer manifest selects exactly 316 current semantic-hash-matching receipts per dimension. Original full traversals remain immutable, including resolved findings. Correction closure rereads supersede their invalidated coverage. Structural linking does not generate or substitute for editorial reading.",
+  "scope": "Editorial acceptance of the fixed approved 316 entries only. No claim of expanded full-game source coverage, runtime acceptance, translation integration or publication.",
+  "recordedAt": "2026-10-29T10:05:51.112135+00:00"
+}

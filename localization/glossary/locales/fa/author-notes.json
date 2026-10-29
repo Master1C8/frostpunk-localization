@@ -1,0 +1,103 @@
+{
+  "locale": "fa",
+  "status": "complete; two full distinct self-review layers clean",
+  "source": {
+    "path": "/Users/antonkrutov/Desktop/SiteForMods/data/games/frostpunk/glossary.json",
+    "rawSha256": "915ca2a35d241cf40b32b11186484f3f958cea58a8f6415239f968954714ba05",
+    "parsedFingerprint": "d9711eb4acad4d75fdac1bdfcd32f99a09be0ef04eac945ac1840ecf712fa48a",
+    "fixedEntryCount": 316,
+    "direction": "Direct English to Persian, authored by this task; scripts only serialize, hash, preserve identity/order and validate"
+  },
+  "model": {
+    "provider": "openai",
+    "model": "gpt-6.1-sol",
+    "reasoning": "high",
+    "serviceTier": "priority",
+    "verification": "cli-runs/parallel-language-1/launch.json",
+    "delegation": "none"
+  },
+  "scope": "Existing glossary only; owner deferred roster expansion. English source untouched. No game text, runtime/font testing, publication or canonical merge.",
+  "rules": [
+    "Use natural standard Persian, Persian yeh/kaf, normal half-spaces, Persian quotation marks and ordinary punctuation. Do not add display-only bidi controls.",
+    "Persian pronouns are grammatically neutral: explicitly preserve source he/him or she/her evidence in meanings without inventing gendered forms. When unestablished, state that gender/pronouns are unestablished and retain neutral wording.",
+    "Keep the prosthesis notes' joint plural voice, actual kinship and agency, the engineer husband, anonymous-speaker distinctions and separate scenario narrators.",
+    "Preserve source uncertainty, attribution, number, causal roles and qualifications; do not infer biography, motives or etymology.",
+    "Use the owner-approved Lord Craven form exactly; natural inflection only. Other personal and named vehicle identities use natural Persian forms.",
+    "Distinguish resource, technology, construction stage, law, building, ability and population functions; preserve cross-references and ordered temperature categories."
+  ],
+  "stableMappings": {
+    "Lord Craven": "لرد کریون",
+    "Generator": "مولد",
+    "Steam Core": "هستهٔ بخار",
+    "Automaton": "آدمک خودکار",
+    "Scouts": "دیده‌بانان",
+    "Frostland": "سرزمین یخبندان",
+    "Order": "نظم",
+    "Faith": "ایمان",
+    "Purpose": "هدف",
+    "Hope": "امید",
+    "Discontent": "نارضایتی",
+    "Motivation": "انگیزه",
+    "Devotion": "ایمان راسخ",
+    "The Arks": "کشتی‌های نجات",
+    "Seedling Ark": "خزانهٔ نهال",
+    "A New Home": "خانه‌ای نو",
+    "The Last Autumn": "آخرین پاییز",
+    "On the Edge": "بر لبه",
+    "The Fall of Winterhome": "سقوط وینترهوم",
+    "Prostheses / Prosthetics": "اندام‌های مصنوعی / اندام مصنوعی",
+    "House of Prayer / Chapel": "نمازخانه / کلیسای کوچک",
+    "Extended / Emergency Shift": "نوبت کاری طولانی / نوبت کاری اضطراری",
+    "Comfortable > Liveable > Chilly > Cold > Very Cold > Freezing": "مطبوع > قابل‌سکونت > خنک > سرد > بسیار سرد > یخبندان"
+  },
+  "namingDecision": "decisions.json is authoritative; the lost English adjective echo in Craven does not authorize a semantic rename or personality claim.",
+  "reviewProtocol": "review/protocol.json",
+  "sizeReports": {
+    "final": {
+      "path": "working/final-size-report.json",
+      "sha256": "da46910afb0747b341b69b94be96f03fa0cced4c9d010a49d462add2ada218bd"
+    },
+    "tokenizer": {
+      "package": "js-tiktoken",
+      "version": "1.0.21",
+      "encoding": "o200k_base"
+    },
+    "canonicalCompactTokens": 13622,
+    "prettyExportTokens": 17421,
+    "notice": {
+      "level": "warning",
+      "message": "Substantial context use. Review the largest descriptions and repeated guidance now."
+    },
+    "adjudication": "All descriptions and repeated guidance were actually read in both review layers. Required source facts and qualifications retained; no padding added to meet a size target.",
+    "limitation": "Local text size only; not model usage or billed tokens"
+  },
+  "candidateRawSha256": "61bf1dc3a6ff2b1e6798a1f07bcd6d82ba28bb07aed87ae6cf53c7e2f1fe57bc",
+  "provenance": {
+    "authorship": "All 316 terms and meanings translated directly from the approved English by this task; no pivot language, external service, delegation or generated wording",
+    "drafting": "Five coherent source batches: 64, 64, 64, 64, 60; full bounded reads and immediate batch editing",
+    "editorial": "Two distinct full self-review layers, each with complete bilingual fidelity/concept-use reading and a separate complete Persian-only native traversal",
+    "corrections": "Four finding groups, one 32-entry meaning correction batch, then actual full 316-entry closure rereads in both dimensions; second layer required no changes",
+    "independence": "Same model and task throughout; self-review, not independent review",
+    "sourceRules": {
+      "path": "/Users/antonkrutov/Desktop/frostpunk/localization/glossary/glossary-rules.md",
+      "sha256": "c55839aea87caef725e59c03e6006f1e8ced9007204d9be49cc1f81373f06c45"
+    },
+    "ownerDecision": {
+      "path": "/Users/antonkrutov/Desktop/frostpunk/localization/glossary/locales/fa/decisions.json",
+      "sha256": "ef48a0d0dc1b96df7cc6d940f9823764f3ee5c200071a54aa279cd2534ba715c"
+    },
+    "reviewProtocol": {
+      "path": "/Users/antonkrutov/Desktop/frostpunk/localization/glossary/locales/fa/review/protocol.json",
+      "sha256": "584de7661fe5a28a0631766db459e45fe8934bec685ad9f06a7471b067e3242e"
+    },
+    "editorialProtocol": {
+      "path": "/Users/antonkrutov/.codex/skills/vn-glossary-localize/references/GLOSSARY-REVIEW.md",
+      "sha256": "5319d645d57ec7abc0c2b136d42ce4d2b14ce1e7f2e64a621bc64d62d63ef03a"
+    }
+  },
+  "reviewCoverage": {
+    "path": "review/final-coverage.json",
+    "sha256": "6f79cbeabcb7aff4aeb967b8161959e924a59d65b368671e316361f776a7132d"
+  },
+  "outstandingEditorialIssues": []
+}
