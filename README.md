@@ -267,9 +267,17 @@ Batch 052 adds 149 modifier dispositions through early builder upgrades: 143
 translated values and six exact held markers. Complete bounded paired/native
 author reads and 15 closure fields preserve strike outcomes, safety promises,
 Convict range/medical conditions and distinct security institutions. Thirty more
-quantity fragments remain provisional (54 total). ModifiersConfig has 288
-dispositions and 255 remaining fields; whole-corpus editorial and runtime
-acceptance remain pending.
+quantity fragments remain provisional (54 total). This brought ModifiersConfig
+to 288 dispositions, with 255 fields remaining.
+
+Batch 053 completes all 543 modifier dispositions: 537 changed draft fields,
+including the earlier 54 provisional quantity fragments, and six exact held
+markers. The final 255 fields have complete bounded paired/native author reads
+and 27 closure fields. Past/ongoing actions, political agency, promise labels,
+efficiency levels, freezing states and Generator malfunction effects remain
+distinct. Description/name source discrepancies and debug visibility are recorded
+for final adjudication. Whole-corpus editorial and runtime acceptance remain
+pending; citizen activities and population states are next.
 
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and

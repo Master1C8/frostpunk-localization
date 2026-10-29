@@ -17,5 +17,10 @@
     "Whole-corpus semantic and diff audits",
     "Runtime/rendering status remains separate under recorded owner decision"
   ],
-  "draftManifest": "localization/locales/ru/build/draft-manifest.json"
+  "draftManifest": "localization/locales/ru/build/draft-manifest.json",
+  "artifactWritingRecipe": {
+    "data": "Write multilingual batch and review JSON through apply_patch or a structured data argument. Keep shell verification scripts ASCII and lines bounded; do not embed a long multilingual decision list in a terminal heredoc.",
+    "dependencyGate": "Inspect exec_command.exit_code and throw on failure before dependent checkpoint, staging or commit operations. A failed verifier does not undo later operations that already ran; reconcile each attempted step.",
+    "regressionScenario": "A long multilingual review note must survive structured JSON writing and byte/hash read-back. A verifier parsing failure must prevent dependent delivery mutations; reuse the existing batch, snapshots and completed builder instead of restarting authoring."
+  }
 }
