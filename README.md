@@ -203,7 +203,13 @@ Batch 043 adds 126 SocietyConfig medical, housing and engineer-institution field
 Complete paired/native author reads and a 33-field correction closure preserve
 partial/no treatment, costs and capacities, victim/spectator roles, fictional
 institutional claims, the wider repatriation effect and nearby-versus-global scope.
-SocietyConfig now has 350 dispositions; complete corpus and runtime remain pending.
+Complete corpus and runtime acceptance remain pending.
+
+Batch 044 adds 126 SocietyConfig dispositions through Organ Transplants, keeping
+six held markers exact. Full bounded paired/native author reads and 21 closure
+fields preserve coercive-law conditions, injury versus death, exclusive Convict
+staffing and the Adaptation Hope effects. SocietyConfig has 476 dispositions;
+its remaining fields, whole-corpus acceptance and runtime remain pending.
 
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
