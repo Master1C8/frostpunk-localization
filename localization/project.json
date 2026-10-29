@@ -19,6 +19,17 @@
       "reasoning": "high",
       "history": "none",
       "completed": true
+    },
+    "censusAuthorization": {
+      "scope": "Read-only full stored-English source-speaker census; no locale authoring or protected-source edits delegated",
+      "model": "gpt-6.1-sol",
+      "provider": "openai",
+      "reasoning": "high",
+      "history": "none",
+      "maximumConcurrent": 3,
+      "maximumPacketsPerAssignment": 8,
+      "totalPackets": 275,
+      "progress": "localization/glossary/readiness/2026-10-29/progress.json"
     }
   },
   "languageCatalog": {
@@ -103,10 +114,13 @@
     "resource discovery and extraction",
     "bounded standard-localization feasibility checks",
     "preliminary complexity assessment",
-    "English source glossary creation and bounded editorial review"
+    "English source glossary creation and bounded editorial review",
+    "Read-only English source-speaker census prerequisite",
+    "Translate and edit the published 316-entry glossary into 19 eligible locales sequentially"
   ],
   "runtime": "partial baseline launch; remaining verification skipped by owner, not passed",
   "translation": "not started",
   "glossary": "316 English entries created; included-entry editing passed two layers, exhaustive source/roster gate remains needs-review",
-  "runtimeRiskWaiver": "localization/probe/runtime-control-20261029/result.json"
+  "runtimeRiskWaiver": "localization/probe/runtime-control-20261029/result.json",
+  "glossaryTranslation": "not started: source/roster prerequisite open; es-419 name decision recorded"
 }
