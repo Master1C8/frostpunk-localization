@@ -7,15 +7,16 @@ only the 30 empty rows and credits/legal names block. Complete ordered reconstru
 was verified. The 897,339 o200k_base packet tokens are a local representation count,
 not request usage or cost.
 
-Twelve completed assignments cover packets 1–96: 7,650 complete source records with
-linked input hashes and actual reviewer declarations. The global speaker/source
-readiness gate remains open. The next packet range is 97–120;
+Twenty-four completed assignments cover packets 1–192: 15,478 complete source
+records with linked input hashes and actual reviewer declarations. The global speaker/source
+readiness gate remains open. The current in-flight packet range is 193–216;
 check current live state through collaboration tools before dispatching on resume.
 Dispatch records verify actual OpenAI GPT-6.1 Sol/high session metadata.
 
-No new named speaker has been found in these first 96 packets. Effie matches the
-published source entry. A stable unnamed Automaton Project engineer and dissident preacher need explicit
-roster mapping, without inventing names or changing the protected source.
+No new named speaker has been found in these first 192 packets. Effie matches the
+published source entry. Recurring unnamed speakers, including the Automaton Project
+engineer, Christmas petitioner, dissident engineer and New Manchester messenger,
+need explicit roster mapping, without inventing names or changing the protected source.
 Anonymous event speakers, telegram authors/messengers,
 collective versus singular voices, pronoun referents and conditional/held variants
 are recorded in the compact evidence receipts. Ending narrators require explicit
