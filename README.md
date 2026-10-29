@@ -252,7 +252,16 @@ and colored decision labels. Complete bounded paired/native author reads and
 technical proposals, the Aunt Sally game and distinct vote outcomes. All 28
 mixed rows preserve color/variable controls. These are journal records rather
 than continuous first-person memoirs. Full-corpus editorial and runtime
-acceptance remain pending; ModifiersConfig is next.
+acceptance remain pending.
+
+Batch 051 adds 139 ModifiersConfig drafts through Selfless Sacrifice. Full bounded
+paired/native author reads and 18 closure fields retain hazard percentages,
+law-coverage quantities, building-specific insulation and ability effect scopes.
+Twenty-four incomplete quantity fragments are literal provisional drafts; their
+assembled case, agreement and predicate negation are not accepted. Source text
+12828/12829 says halved under a 0.75 owner key and remains a source/effect follow-up.
+The remaining 404 modifiers, whole-corpus editorial and runtime acceptance are
+pending.
 
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
