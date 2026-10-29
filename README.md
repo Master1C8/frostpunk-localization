@@ -215,8 +215,14 @@ Batch 045 adds 123 fields: later Adaptation, all Faith laws and Order through
 Morning Gathering. Complete bounded paired/native author reads and a 25-field
 closure (nine Temple fields reread after an agreement correction) retain the
 seven mixed conditional rows, exact Triage fractions and distinct Londoner
-outcomes. SocietyConfig now has 599 dispositions; 119 remain. Full-corpus and
-runtime acceptance are pending.
+outcomes. This brought SocietyConfig to 599 dispositions, with 119 remaining.
+
+Batch 046 completes all 718 SocietyConfig dispositions: 697 translated fields
+and 21 exact held markers. The final 119 fields cover later Order, child labour,
+apprenticeships and Adaptation work laws, with full bounded paired/native author
+reads and 18 closure fields. The Labour Union source-label anomaly, complete
+corpus editorial audits and runtime acceptance remain pending. Citizen needs
+and status descriptions are the next draft scope.
 
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
