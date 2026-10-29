@@ -1,0 +1,338 @@
+{
+  "schemaVersion": 1,
+  "locale": "cs",
+  "status": "complete standalone fixed-roster candidate",
+  "source": {
+    "path": "/Users/antonkrutov/Desktop/SiteForMods/data/games/frostpunk/glossary.json",
+    "rawSha256": "915ca2a35d241cf40b32b11186484f3f958cea58a8f6415239f968954714ba05",
+    "parsedFingerprint": "d9711eb4acad4d75fdac1bdfcd32f99a09be0ef04eac945ac1840ecf712fa48a",
+    "entries": 316,
+    "direction": "Approved English directly to Czech; no pivot language or other locale input"
+  },
+  "candidate": {
+    "path": "candidate.json",
+    "sha256": "0debead07f5227fd12b0458e4e6e052f6b3ba507d9bfa6936fc11327fc95980f"
+  },
+  "author": {
+    "provider": "openai",
+    "model": "gpt-6.1-sol",
+    "reasoning": "high",
+    "serviceTier": "priority"
+  },
+  "modelSelectionEvidence": {
+    "path": "cli-runs/parallel-language-1/launch.json",
+    "sha256": "4583b59774025b0ec69ee661463a75504f8dcad1b1ac66d278473393ed194381"
+  },
+  "authorship": "Every Czech term and meaning authored and edited by this direct task model. Scripts only preserved identity/order, serialized manually authored text, measured size and checked hashes/structure/coverage.",
+  "scope": "Existing 316 entries only, as explicitly directed by the owner. No roster expansion, full-game translation, runtime/font/game testing, publication or deployment.",
+  "identities": {
+    "sharedSourceRules": "c55839aea87caef725e59c03e6006f1e8ced9007204d9be49cc1f81373f06c45",
+    "decisions": "93af0820a0a833337ee0aaacf9db48e302570a722cb040ad93ae05b874dc754e",
+    "protocol": "26f69d10ab50937aec0c48e4e77f05137e7d3b2693e35f881165eb2248a3f049"
+  },
+  "upstreamContracts": {
+    "workstationProjectInstructions": {
+      "path": "/Users/antonkrutov/Desktop/frostpunk/AGENTS.md",
+      "sha256": "1c91ca15854ec341c2f60820b293c80c9f1fb950235c61a024b6f95216fa3280"
+    },
+    "masterInstructions": {
+      "path": "/Users/antonkrutov/Desktop/SiteForMods/AGENTS.md",
+      "sha256": "f12f9aec0d8792a6eb09911ae7f0e21bd21f706b403b3b8b8329668a1c452bca"
+    },
+    "masterWorkflowInstructions": {
+      "path": "/Users/antonkrutov/.codex/instructions/sitefor-mods.md",
+      "sha256": "3ef8d75a62dd323cfa1bb536ee30a9c5e75ca3800af55729440e1f3a12894ebf"
+    },
+    "skill": {
+      "path": "/Users/antonkrutov/.codex/skills/vn-glossary-localize/SKILL.md",
+      "sha256": "598a69706c03719df629a0edcfd325413e102708ddadca130352eca5e150b621"
+    },
+    "common": {
+      "path": "/Users/antonkrutov/.codex/skills/vn-glossary-localize/references/COMMON.md",
+      "sha256": "0a3395e91ea72d756816a352a536d93fee48f94e1231904d5c7b2e6bc05dc541"
+    },
+    "workflow": {
+      "path": "/Users/antonkrutov/.codex/skills/vn-glossary-localize/references/WORKFLOW.md",
+      "sha256": "77a04e28614479ed38c4c524edb84cfb8c93054e4f8db30961156c0bc2fa076f"
+    },
+    "characters": {
+      "path": "/Users/antonkrutov/.codex/skills/vn-glossary-localize/references/CHARACTERS.md",
+      "sha256": "140cbbb3d598f8255e1442a8b13bfd24f6f0253934a68c486fe2b9821ac27de1"
+    },
+    "reviewContract": {
+      "path": "/Users/antonkrutov/.codex/skills/vn-glossary-localize/references/GLOSSARY-REVIEW.md",
+      "sha256": "5319d645d57ec7abc0c2b136d42ce4d2b14ce1e7f2e64a621bc64d62d63ef03a"
+    },
+    "handoff": {
+      "path": "/Users/antonkrutov/.codex/skills/vn-glossary-localize/references/HANDOFF.md",
+      "sha256": "0c10fcb4bb57055aae02e41a9d67301a734b41a6acb647bad030d09a83122b90"
+    },
+    "editorialWorkflow": {
+      "path": "/Users/antonkrutov/Desktop/SiteForMods/docs/GLOSSARY-WORKFLOW.md",
+      "sha256": "ff539799f9791a10fc9a498b7afec98a95de6e53bfa1fa989af0828d9df6604a"
+    }
+  },
+  "rules": [
+    "Use concise standard Czech with natural declension and agreement. Referenced glossary labels retain their recognizable initial capitals; inflect them naturally in sentences.",
+    "Apply the exact approved lord Craven form. Use ordinary Czech inflection in context, not a new Czech name or invented etymology.",
+    "Retain personal identity. Euphemia/Effie MacLachlanová uses natural Czech surname morphology; established Czech classical forms Héfaistos and Prométheus preserve the named transports. Preserve transport names Endurance, Righteous, Resolute and HM Resolution.",
+    "Preserve explicit he/him and she/her evidence, kinship, author/recipient agency and scenario-specific identities. Unknown gender/pronouns remain explicitly unestablished; use person-based or impersonal constructions rather than infer identity from names.",
+    "Keep Eleanor Owens and Francis Baker as joint authors with a shared plural voice. Neutral name constructions do not establish grammatical gender for either person.",
+    "Distinguish Captain, Boss and appointed Foreman; base-game and Last Autumn explicit masculine evidence does not assign gender to every scenario leader.",
+    "Preserve population classes, ordinary versus named faction uses, resources versus construction stages, items versus laws, buildings versus enabling laws/abilities, and scenario-specific functions.",
+    "Preserve uncertainty about alleged weapons, first-Generator claims and presumed note authors; do not convert source beliefs into facts.",
+    "Preserve complete ordered temperature and research-tier relationships. Use standard Czech quotation marks „…“. No display-only bidi controls are needed."
+  ],
+  "stableConceptGroups": {
+    "roles": [
+      {
+        "id": "frostpunk-captain",
+        "term": "Kapitán"
+      },
+      {
+        "id": "frostpunk-boss",
+        "term": "Šéf"
+      },
+      {
+        "id": "frostpunk-foreman",
+        "term": "Předák"
+      },
+      {
+        "id": "frostpunk-craven",
+        "term": "lord Craven"
+      }
+    ],
+    "population": [
+      {
+        "id": "frostpunk-workers",
+        "term": "Dělníci"
+      },
+      {
+        "id": "frostpunk-engineers",
+        "term": "Inženýři"
+      },
+      {
+        "id": "frostpunk-convicts",
+        "term": "Trestanci"
+      },
+      {
+        "id": "frostpunk-citizens",
+        "term": "Občané"
+      },
+      {
+        "id": "frostpunk-amputees",
+        "term": "Lidé po amputaci"
+      },
+      {
+        "id": "frostpunk-automaton",
+        "term": "Automat"
+      }
+    ],
+    "scenario": [
+      {
+        "id": "frostpunk-new-home",
+        "term": "Nový domov"
+      },
+      {
+        "id": "frostpunk-arks-scenario",
+        "term": "Archy"
+      },
+      {
+        "id": "frostpunk-refugees-scenario",
+        "term": "Uprchlíci"
+      },
+      {
+        "id": "frostpunk-winterhome-scenario",
+        "term": "Pád Winterhome"
+      },
+      {
+        "id": "frostpunk-last-autumn",
+        "term": "Poslední podzim"
+      },
+      {
+        "id": "frostpunk-on-the-edge",
+        "term": "Na hraně"
+      },
+      {
+        "id": "frostpunk-rifts",
+        "term": "Trhliny"
+      }
+    ],
+    "socialSystems": [
+      {
+        "id": "frostpunk-hope",
+        "term": "Naděje"
+      },
+      {
+        "id": "frostpunk-discontent",
+        "term": "Nespokojenost"
+      },
+      {
+        "id": "frostpunk-motivation",
+        "term": "Motivace"
+      },
+      {
+        "id": "frostpunk-obedience",
+        "term": "Poslušnost"
+      },
+      {
+        "id": "frostpunk-devotion",
+        "term": "Oddanost"
+      },
+      {
+        "id": "frostpunk-purpose",
+        "term": "Smysl"
+      },
+      {
+        "id": "frostpunk-order",
+        "term": "Řád"
+      },
+      {
+        "id": "frostpunk-faith",
+        "term": "Víra"
+      },
+      {
+        "id": "frostpunk-labour",
+        "term": "Práce"
+      }
+    ],
+    "foodAndProstheses": [
+      {
+        "id": "frostpunk-raw-food",
+        "term": "Syrové potraviny"
+      },
+      {
+        "id": "frostpunk-food-rations",
+        "term": "Příděly jídla"
+      },
+      {
+        "id": "frostpunk-soup",
+        "term": "Polévka"
+      },
+      {
+        "id": "frostpunk-gruel",
+        "term": "Řídká kaše"
+      },
+      {
+        "id": "frostpunk-hearty-meals",
+        "term": "Vydatná jídla"
+      },
+      {
+        "id": "frostpunk-prostheses",
+        "term": "Protézy"
+      },
+      {
+        "id": "frostpunk-prosthetics-law",
+        "term": "Protetika"
+      }
+    ],
+    "constructionAndHeat": [
+      {
+        "id": "frostpunk-generator",
+        "term": "Generátor"
+      },
+      {
+        "id": "frostpunk-steam-core",
+        "term": "Parní jádro"
+      },
+      {
+        "id": "frostpunk-core",
+        "term": "Jádro"
+      },
+      {
+        "id": "frostpunk-steam-pumps",
+        "term": "Parní čerpadla"
+      },
+      {
+        "id": "frostpunk-tower-pumps",
+        "term": "Věžová čerpadla"
+      },
+      {
+        "id": "frostpunk-overdrive",
+        "term": "Přetížení"
+      },
+      {
+        "id": "frostpunk-generator-stress",
+        "term": "Namáhání Generátoru"
+      }
+    ],
+    "temperaturesWarmToCold": [
+      {
+        "id": "frostpunk-comfortable",
+        "term": "Příjemně"
+      },
+      {
+        "id": "frostpunk-liveable",
+        "term": "Snesitelně"
+      },
+      {
+        "id": "frostpunk-chilly",
+        "term": "Chladno"
+      },
+      {
+        "id": "frostpunk-cold",
+        "term": "Zima"
+      },
+      {
+        "id": "frostpunk-very-cold",
+        "term": "Velká zima"
+      },
+      {
+        "id": "frostpunk-freezing",
+        "term": "Mrazivo"
+      }
+    ],
+    "researchTierOrder": [
+      {
+        "id": "frostpunk-drawing-boards",
+        "term": "Rýsovací prkna"
+      },
+      {
+        "id": "frostpunk-drafting-machines",
+        "term": "Rýsovací stroje"
+      },
+      {
+        "id": "frostpunk-mechanical-calculators",
+        "term": "Mechanické kalkulátory"
+      },
+      {
+        "id": "frostpunk-difference-engine",
+        "term": "Diferenční stroj"
+      },
+      {
+        "id": "frostpunk-automatic-prototyping",
+        "term": "Automatické prototypování"
+      }
+    ]
+  },
+  "review": {
+    "kind": "Two distinct full editorial self-review layers; no claim of independence",
+    "layers": [
+      {
+        "path": "review/L1-current-coverage.json",
+        "sha256": "e912ac0888e8e8a310f569d889a2f1b96f9819f8531b22a138c40289ebefe01c"
+      },
+      {
+        "path": "review/L2-current-coverage.json",
+        "sha256": "9c4cfc6b623e2da3df3486749f0826624bc031bc49b01ef6344aac8dcdafdc81"
+      }
+    ],
+    "L1": "Five corrected entries in one adjudicated batch, followed by actual complete reread of the 23-entry dependency closure in both dimensions; retained 293 unchanged rows per dimension.",
+    "L2": "All 316 entries read anew in both dimensions on the corrected candidate; no further material findings.",
+    "unresolvedFindings": []
+  },
+  "size": {
+    "report": {
+      "path": "working/size-final.json",
+      "sha256": "20c72c026b952dff4809ad02dbb8f38089bb7dd61f6189283f2f7e5521a8133f"
+    },
+    "referenceTokens": 13799,
+    "meaningTokensDiagnostic": 7176,
+    "notice": {
+      "level": "warning",
+      "message": "Substantial context use. Review the largest descriptions and repeated guidance now."
+    },
+    "disposition": "Largest descriptions and repeated instructions were read during editorial review. Required identity evidence, qualifications and functional distinctions were retained. Advisory context-size warning remains; token count is not editorial acceptance or model usage."
+  },
+  "limits": "Structural and receipt validation establishes identity/order/completeness and recorded coverage only. Editorial judgment came from the actual full reads; no runtime or full-game readiness is asserted."
+}

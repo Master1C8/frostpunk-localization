@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "locale": "cs",
+  "reviewer": "Direct task model; self-review, not independent review",
+  "model": {"provider": "openai", "model": "gpt-6.1-sol", "reasoning": "high", "serviceTier": "priority"},
+  "layers": ["L1", "L2"],
+  "dimensions": {
+    "fidelity": "Read every complete English and Czech term and meaning; check facts, qualifications, concept uses, referents, agency, number, uncertainty and stable mappings.",
+    "native": "Separately traverse every complete Czech term and meaning for idiom, grammar, agreement, register, punctuation and inflection."
+  },
+  "batching": "Bounded complete rows. Each receipt records displayed IDs and complete fields after actual reading. Numeric display positions map to immutable ordered source IDs in the receipt.",
+  "findings": "Collect findings across the full layer, then adjudicate one correction batch. Draft editing does not count as review.",
+  "invalidation": "Changes invalidate affected entries and the full semantic dependency closure in both layers and dimensions. Retain only receipts whose semantic hashes and dependencies are unchanged. Reread the complete closure in each affected dimension and layer.",
+  "coverage": "A clean layer requires all 316 current entries in both dimensions, no truncation/unread gaps, and no unresolved material findings.",
+  "scope": "The owner fixed the existing 316-entry source; excluded full-game census/runtime/font/publication work is not claimed."
+}

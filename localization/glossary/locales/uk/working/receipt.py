@@ -1,0 +1,8 @@
+from pathlib import Path
+import json,hashlib,sys,datetime
+L=Path('/Users/antonkrutov/Desktop/frostpunk/localization/glossary/locales/uk'); S=Path('/Users/antonkrutov/Desktop/SiteForMods/data/games/frostpunk/glossary.json'); R=Path('/Users/antonkrutov/Desktop/frostpunk/localization/glossary/glossary-rules.md'); P=Path('/Users/antonkrutov/Desktop/SiteForMods/tools/codex-skills/shared/GLOSSARY-REVIEW.md')
+def h(b):return hashlib.sha256(b).hexdigest()
+def sem(e):return h(json.dumps({k:e[k] for k in ['id','term','meaning']},ensure_ascii=False,sort_keys=True,separators=(',',':')).encode())
+layer,dim,a,b=sys.argv[1:5];a=int(a);b=int(b); s=json.loads(S.read_bytes());t=json.loads((L/'candidate.json').read_bytes())['entries'];out=L/'review'/layer;out.mkdir(parents=True,exist_ok=True); f=out/f'{dim}-{a:03}-{b:03}.json';assert not f.exists()
+r={'reviewType':'self-review','layer':layer,'dimension':dim,'fieldsRead':['id','term','meaning'],'sourceFieldsRead':dim=='fidelity','targetFieldsRead':True,'reviewer':'openai/gpt-6.1-sol/high; same author','timestamp':datetime.datetime.now(datetime.timezone.utc).isoformat(),'sourceRawSha256':h(S.read_bytes()),'candidateFileSha256':h((L/'candidate.json').read_bytes()),'rulesSha256':h(R.read_bytes()),'decisionSha256':h((L/'decisions.json').read_bytes()),'protocolSha256':h(P.read_bytes()),'entries':[{'id':s[i]['id'],'sourceSemanticSha256':sem(s[i]),'targetSemanticSha256':sem(t[i])} for i in range(a-1,b)],'unreadIds':[],'truncationGaps':[],'assessmentRecord':f'../{layer}-findings.json'}
+f.write_text(json.dumps(r,ensure_ascii=False,indent=2)+'\n');print(str(f))
