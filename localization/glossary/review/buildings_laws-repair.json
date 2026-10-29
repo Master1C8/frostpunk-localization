@@ -1,0 +1,875 @@
+{
+  "schemaVersion": 1,
+  "reviewer": {
+    "task": "/root/glossary_buildings_review",
+    "sessionId": "01a18611-a2c7-7a03-b1b8-0bc3de7f5f13",
+    "provider": "openai",
+    "model": "gpt-6.1-sol",
+    "reasoning": "high",
+    "verification": "Actual session turn_context model/effort read locally; coordinator independently verified provider.",
+    "independence": "Independent from glossary author; BOTH layers are my own reviews, not independent of each other.",
+    "descendantAgents": 0
+  },
+  "scope": {
+    "newlyReadIds": [
+      "frostpunk-house-of-healing",
+      "frostpunk-outpost-depot",
+      "frostpunk-medical-post",
+      "frostpunk-prison",
+      "frostpunk-watchtower",
+      "frostpunk-dispensary",
+      "frostpunk-security-outpost",
+      "frostpunk-guarded-outpost-depot",
+      "frostpunk-sustain-life",
+      "frostpunk-radical-treatment"
+    ],
+    "newlyReadCount": 10,
+    "completeFields": [
+      "term",
+      "meaning"
+    ],
+    "assignedBaselineUniverseCount": 104,
+    "finalWholeGlossaryCount": 316,
+    "wholeGameSelectionAndRosterAcceptance": "separate; not assessed"
+  },
+  "finalRawGlossarySha256": "fd9bf694753fdaad04c4e2722602ed716b487dc9e7921dfd9d6008fcc31b1c4a",
+  "inputRawSha256": {
+    "localization/glossary/review/buildings_laws-repair-packet.json": "d58f036f9f4cc94cd77006f7caac983bd1d87a31c90a7363d7f010f0f2ca80ea",
+    "localization/glossary/review/repair-packet.json": "521bb90d88e26cc1c298c3cbff7a2139808b1f2b167ee8c2056aaa08745dd35d",
+    "localization/glossary/review/changes.json": "9c20bdbb105e6d446c4c1bf134597c1bb014830452a2826ccf50d4a95241bb54",
+    "localization/source/english-occurrences.jsonl": "a24cf0c21ffd191ef3255cd8a75de8055df60856864caa7bc365aae0d7b46e25",
+    "localization/glossary/evidence-candidates.json": "2d24e4e076a1eb57b86c250967f23714d9de16dc05180c50c150780106ae14d5"
+  },
+  "ruleRawSha256": {
+    "/Users/antonkrutov/.codex/skills/vn-glossary-source/references/GLOSSARY-REVIEW.md": "5319d645d57ec7abc0c2b136d42ce4d2b14ce1e7f2e64a621bc64d62d63ef03a",
+    "/Users/antonkrutov/.codex/skills/vn-glossary-source/references/CHARACTERS.md": "140cbbb3d598f8255e1442a8b13bfd24f6f0253934a68c486fe2b9821ac27de1",
+    "/Users/antonkrutov/Desktop/SiteForMods/docs/GLOSSARY-WORKFLOW.md": "ff539799f9791a10fc9a498b7afec98a95de6e53bfa1fa989af0828d9df6604a"
+  },
+  "finalEntryContentDigests": {
+    "frostpunk-house-of-healing": "4aa4233606def303449bfd8d6524f13844d767a15e012e28bec15afc3c842c7a",
+    "frostpunk-outpost-depot": "3592143079543d64afd16a006c515624b2266d2b6020113649e2984cf52586de",
+    "frostpunk-medical-post": "f2560e99b0e8fd98de3211b604347c6ee55a5a3fd2354e65af8e6977745077e5",
+    "frostpunk-prison": "7b093c46ba781b5cb61aff9d6f74eb5f5dde7b9a7f83eec7bc479bdf89d59c2c",
+    "frostpunk-watchtower": "e448d7d66f2930c229cec30216e129e83d7fdf851f3622ee0be0a7304d71e08c",
+    "frostpunk-dispensary": "252e07c24f5d92dfb0939e32df526a053a13fcab32af30fe760b6e7483f9a65d",
+    "frostpunk-security-outpost": "5a0572a9745962e2b3c3bdabd3c95097f4c349993c147777369474ab886ba624",
+    "frostpunk-guarded-outpost-depot": "c339e7d080a0ce4d9bea41fff0fc4edce7ea5a60b0e275fa3aa8accd76e6e95d",
+    "frostpunk-sustain-life": "35b56d48d9675d5ef9fbf8966cc5597370ce783361b88ab271ca2175a794977d",
+    "frostpunk-radical-treatment": "8f833aaf4b8c7a09bfa3d40eae3a09d6a74aede03be78d9c432e9dcd3054b62f"
+  },
+  "finalTermMeaningDigests": {
+    "frostpunk-house-of-healing": "5c50b11db1535e84d173864acfeb32454bc302964d90d02c7423a296946979db",
+    "frostpunk-outpost-depot": "9f81bdf592317ee654dd118a0c11bfd7222ccdd38003c30825304fd8a62430a6",
+    "frostpunk-medical-post": "f654b82b66ef08e11a7fb14e970c717a3b0493b7ad9336ae07b2c0dd067d44f9",
+    "frostpunk-prison": "09a6d5381f7fa0c459c0e1b20bd381cc308053af2497052cd8d26afb8eb035a6",
+    "frostpunk-watchtower": "b9cef9486d16c9aa69f89b46fd3d7126e604e6e26d0cc272ed245f2fc8f6bedb",
+    "frostpunk-dispensary": "d9d3246e4b317d20a136e9d3917260c4b862bc7926515e449f1d5e8826439544",
+    "frostpunk-security-outpost": "69c8b111f95d56e306ae9884395f0e34a6b17c10d76d9531aa4744ab42f6426a",
+    "frostpunk-guarded-outpost-depot": "f92fb3bb5cd7f0dad0f5792091a4c05810050d7b12e870706759db3ece9d2e93",
+    "frostpunk-sustain-life": "40fb64fb2702b080e5203a86bf4802d1b3fa42536a126946a10463a3ce6c31e1",
+    "frostpunk-radical-treatment": "20956f69992d4ffcfa87349c2e6afe495b027b74fd5fb056ed38fceb028eb3a0"
+  },
+  "dependencyContextDigests": {
+    "frostpunk-outpost-team": "dfb46a8cfb90df6bdf27433feb4fb4c94d29fb916e1dcaec4a332dbdeb46d42f",
+    "frostpunk-guards": "072d70bc0f5232350eca8520a9cf1102e70c6526bf332f0d1e599b9506733d28",
+    "frostpunk-order": "89bec696de684e6e065b71d0aabeb643c752ecc292e4803fed1ab1709b8a8d59",
+    "frostpunk-faith-keepers": "c03549356d8cfce2545d10eb309e9cdcbea7386a9022a8248876c85ee2809e7f",
+    "frostpunk-care-house": "3a3373301c078714a131338f25f05007e08279fcfab46cce369270d13f184fcf",
+    "frostpunk-guard-station": "eb09f5b1b114444b1ff12b35bd5b97f3198605958778881f2b2360a775073b69",
+    "frostpunk-neighbourhood-watch": "0babb28a45a8503e69e801b613beb0a983e46e60158d8eeaf4d37f37859b0686",
+    "frostpunk-forceful-persuasion": "24e9e36ef8f068bec040ac49c0b025b139201fad18cab46aefa97c2221b82109",
+    "frostpunk-infirmary": "23f7210399d120a7065411d1bda8f2cf8bde421e2e9147fd6adfbc00945d2878",
+    "frostpunk-gravely-ill": "c0d840465197bcbbfee433d13c627dff29ad4c25e21f518c4caba86b072078f0"
+  },
+  "sourceEvidence": {
+    "refsActuallyUsedByAssignedId": {
+      "frostpunk-house-of-healing": [
+        "english.lang:214",
+        "english.lang:215",
+        "english.lang:15072",
+        "english.lang:15073",
+        "english.lang:15078"
+      ],
+      "frostpunk-outpost-depot": [
+        "english.lang:232",
+        "english.lang:233"
+      ],
+      "frostpunk-medical-post": [
+        "english.lang:243",
+        "english.lang:244",
+        "english.lang:14758",
+        "english.lang:14778"
+      ],
+      "frostpunk-prison": [
+        "english.lang:251",
+        "english.lang:252",
+        "english.lang:15148",
+        "english.lang:15149"
+      ],
+      "frostpunk-watchtower": [
+        "english.lang:322",
+        "english.lang:323",
+        "english.lang:15108",
+        "english.lang:15109"
+      ],
+      "frostpunk-dispensary": [
+        "english.lang:14571",
+        "english.lang:14572",
+        "english.lang:15692",
+        "english.lang:15693"
+      ],
+      "frostpunk-security-outpost": [
+        "english.lang:14873",
+        "english.lang:14874",
+        "english.lang:15732",
+        "english.lang:15733"
+      ],
+      "frostpunk-guarded-outpost-depot": [
+        "english.lang:15768",
+        "english.lang:15769"
+      ],
+      "frostpunk-sustain-life": [
+        "english.lang:14753",
+        "english.lang:14754",
+        "english.lang:14758",
+        "english.lang:14936",
+        "english.lang:14942",
+        "english.lang:19171",
+        "english.lang:14801",
+        "english.lang:14984"
+      ],
+      "frostpunk-radical-treatment": [
+        "english.lang:14773",
+        "english.lang:14774",
+        "english.lang:14775",
+        "english.lang:14777",
+        "english.lang:14778"
+      ]
+    },
+    "dependencyContextSourceRefs": [
+      "english.lang:183",
+      "english.lang:184",
+      "english.lang:15058",
+      "english.lang:15059",
+      "english.lang:742",
+      "english.lang:743",
+      "english.lang:15162",
+      "english.lang:15163",
+      "english.lang:15166",
+      "english.lang:19171"
+    ],
+    "rows": {
+      "english.lang:183": {
+        "key": "Buildings/Faith Keepers/description",
+        "rowContentDigest": "27798ed27a29e5aa88013c24f537e73e054473e807f84c403b6ec8e9d88762a0"
+      },
+      "english.lang:184": {
+        "key": "Buildings/Faith Keepers/name",
+        "rowContentDigest": "85e34f8d177e40cd6d894cd8c176d217ce168cbb426bd31a20d641f3ca6ef21f"
+      },
+      "english.lang:214": {
+        "key": "Buildings/HospitalOfTheCHurch/Description",
+        "rowContentDigest": "95db6fc13e1ea0ea5cd62a644321a36721b96c5f8f2baf638815a092ca6ff173"
+      },
+      "english.lang:215": {
+        "key": "Buildings/HospitalOfTheCHurch/Name",
+        "rowContentDigest": "8526dc14927419c5af73486459b0bcb5c6f93c650385fc59d1a825d01b85d629"
+      },
+      "english.lang:232": {
+        "key": "Buildings/JourneyDepot/Description",
+        "rowContentDigest": "168e331a332c59dc7952c30cc84e0a2418e3cadf590bfccc5b8062192676020d"
+      },
+      "english.lang:233": {
+        "key": "Buildings/JourneyDepot/Name",
+        "rowContentDigest": "47d2f181cba4797462318ab1e7c3181ba194c3385d6f0c6159677a7c949c667b"
+      },
+      "english.lang:243": {
+        "key": "Buildings/MedicalPost/Description",
+        "rowContentDigest": "698e2c9d96a31d431a5c6937c1acae3367dca142d7c3c090b160bedd664115ec"
+      },
+      "english.lang:244": {
+        "key": "Buildings/MedicalPost/Name",
+        "rowContentDigest": "4cd5b79a62e1690e95d5a8ef07c9455950dc996c53bb796b8fdd1a6eeb92cc47"
+      },
+      "english.lang:251": {
+        "key": "Buildings/Prison/Description",
+        "rowContentDigest": "3ea3fc0302910f200cadfd4f0dcd0584297e46f28eca6620bde68f202b4fcbd5"
+      },
+      "english.lang:252": {
+        "key": "Buildings/Prison/Name",
+        "rowContentDigest": "bb78c4372dd83cdddbafa75f951ccea123ab310fa2c7f524716c1644d8dc7449"
+      },
+      "english.lang:322": {
+        "key": "Buildings/Watchtower/Description",
+        "rowContentDigest": "408b833eedbcb5bd6553f58c86d4e5d0d5dbf3f7f503fc023c7c78800a0d9a47"
+      },
+      "english.lang:323": {
+        "key": "Buildings/Watchtower/Name",
+        "rowContentDigest": "68fb28bb017838217f87279f0aed9684626fecb1983c773e07fcfe97a759581c"
+      },
+      "english.lang:742": {
+        "key": "Generated/AbilitiesConfig/Abilities/Forceful persuasion/Description",
+        "rowContentDigest": "620a244682498567f73233cf4a81efb01329b3b62f8ec5c9d436fe234c0245ef"
+      },
+      "english.lang:743": {
+        "key": "Generated/AbilitiesConfig/Abilities/Forceful persuasion/Display name",
+        "rowContentDigest": "6ff32eb2cbed45b91505663c3a9e96e4099031f63e0c0ee834a40eee51ae850d"
+      },
+      "english.lang:14571": {
+        "key": "Generated/SocietyConfig/Sociotechs/Builders [Labour - level 0] Field pharmacy/Description",
+        "rowContentDigest": "67545c8f235a6664f0794757394ac3d39704680ae80a4cff3b0e26f7ae4cc2b6"
+      },
+      "english.lang:14572": {
+        "key": "Generated/SocietyConfig/Sociotechs/Builders [Labour - level 0] Field pharmacy/Display name",
+        "rowContentDigest": "51b58349a14a9175daee40e7e5aeef6c2d54ff49af49d055321f0f3d9fd63762"
+      },
+      "english.lang:14753": {
+        "key": "Generated/SocietyConfig/Sociotechs/Builders [LifeConditions - level 0] Life Sustain/Description",
+        "rowContentDigest": "59698e06e8934da51e4aa8a45a8d07c91487139953ea09259b94f909d430033b"
+      },
+      "english.lang:14754": {
+        "key": "Generated/SocietyConfig/Sociotechs/Builders [LifeConditions - level 0] Life Sustain/Display name",
+        "rowContentDigest": "8c798877d9d709d42ac41276a019d7cac2e3cbfca48f835811061971539babf9"
+      },
+      "english.lang:14758": {
+        "key": "Generated/SocietyConfig/Sociotechs/Builders [LifeConditions - level 0] Life Sustain/Positive effect descriptions/408",
+        "rowContentDigest": "417318443b66d6aca4989b55f3803f38d9136f79234915548252288cdefa0743"
+      },
+      "english.lang:14773": {
+        "key": "Generated/SocietyConfig/Sociotechs/Builders [LifeConditions - level 0] Radical Treatment/Description",
+        "rowContentDigest": "ae5361ba4815dbc208c468ee6aa1384fc68ad082a212d7165203be141cb06254"
+      },
+      "english.lang:14774": {
+        "key": "Generated/SocietyConfig/Sociotechs/Builders [LifeConditions - level 0] Radical Treatment/Display name",
+        "rowContentDigest": "91e80a84a40e3f27ad70c628e7324decbdd87b1d7817736418c56835106eadd0"
+      },
+      "english.lang:14775": {
+        "key": "Generated/SocietyConfig/Sociotechs/Builders [LifeConditions - level 0] Radical Treatment/Negative effect descriptions/290",
+        "rowContentDigest": "62877b9f454f20a276a440a953fb8e94f268fe4b94d968c57b9aa189b1f54cff"
+      },
+      "english.lang:14777": {
+        "key": "Generated/SocietyConfig/Sociotechs/Builders [LifeConditions - level 0] Radical Treatment/Popup notification text",
+        "rowContentDigest": "fe83d248eb493bbbbfa109d21319bd694c0cf5fc363dc0de57151ab2d922be9b"
+      },
+      "english.lang:14778": {
+        "key": "Generated/SocietyConfig/Sociotechs/Builders [LifeConditions - level 0] Radical Treatment/Positive effect descriptions/632",
+        "rowContentDigest": "f018711fb27d390af55ade9ba19bb7155db65a0e7c923ced13cf51a26a77160c"
+      },
+      "english.lang:14801": {
+        "key": "Generated/SocietyConfig/Sociotechs/Builders [LifeConditions - level 1] Care House/Positive effect descriptions/658",
+        "rowContentDigest": "d70e2d03fe723c16d853ff5d0a6f650de69eac6664dddbd59c2c5461f37cf1e0"
+      },
+      "english.lang:14873": {
+        "key": "Generated/SocietyConfig/Sociotechs/Builders [Right - level 2] Security Outpost/Description",
+        "rowContentDigest": "b5ed2dc389181f3f0200bb994a2e0863223e795e1c49b8aae596596531341ae9"
+      },
+      "english.lang:14874": {
+        "key": "Generated/SocietyConfig/Sociotechs/Builders [Right - level 2] Security Outpost/Display name",
+        "rowContentDigest": "5af8eb1296e455b71a38efc98cc61e1bd0302baff499725c2c7016e6fe381812"
+      },
+      "english.lang:14936": {
+        "key": "Generated/SocietyConfig/Sociotechs/[Adaptation- level 0] Life Sustain/Description",
+        "rowContentDigest": "c4d7e935cc95f95cfc91b3460c0b57da5f2582d503d9edb98c3bccac3fba22df"
+      },
+      "english.lang:14942": {
+        "key": "Generated/SocietyConfig/Sociotechs/[Adaptation- level 0] Life Sustain/Positive effect descriptions/154",
+        "rowContentDigest": "588dd26e050c0d3f7b49c7fd9973d1db53b9b03b3c232289b38f54004ba8445c"
+      },
+      "english.lang:14984": {
+        "key": "Generated/SocietyConfig/Sociotechs/[Adaptation- level 1] Care House/Positive effect descriptions/833",
+        "rowContentDigest": "e49acfe35d72da600689f9d0ad83d4c190a375a773cf8fced270f5f074d2852c"
+      },
+      "english.lang:15058": {
+        "key": "Generated/SocietyConfig/Sociotechs/[Faith - level 3] Faith keepers/Description",
+        "rowContentDigest": "47ba60bf2bd1c761d83ff08505ca1bb8aefbe976a40650db82a2ca0db0aeab90"
+      },
+      "english.lang:15059": {
+        "key": "Generated/SocietyConfig/Sociotechs/[Faith - level 3] Faith keepers/Display name",
+        "rowContentDigest": "df266607fce52136a7d229e643c95ddfe6d69e5f127fde4becf6736407de159b"
+      },
+      "english.lang:15072": {
+        "key": "Generated/SocietyConfig/Sociotechs/[Faith - level 3] House of Healing/Description",
+        "rowContentDigest": "d10f281f6d18dab9a09684fcfb6c8976e19a9a164717490c2508769b2dd56c7b"
+      },
+      "english.lang:15073": {
+        "key": "Generated/SocietyConfig/Sociotechs/[Faith - level 3] House of Healing/Display name",
+        "rowContentDigest": "f539e03ab3895df40410fe54863f3741dee5cbcf32c2760ca298dd10c9d149a5"
+      },
+      "english.lang:15078": {
+        "key": "Generated/SocietyConfig/Sociotechs/[Faith - level 3] House of Healing/Positive effect descriptions/313",
+        "rowContentDigest": "a19792c483c33b60ec12915108b3cdde4e1f77149764e7ef9dfad3140bd9fc5e"
+      },
+      "english.lang:15108": {
+        "key": "Generated/SocietyConfig/Sociotechs/[Order - level 1] Neighborhood watch/Description",
+        "rowContentDigest": "d7c7da3989839dd028f9dda46e483188447283c24d0d48ada036cb1ba9e187e2"
+      },
+      "english.lang:15109": {
+        "key": "Generated/SocietyConfig/Sociotechs/[Order - level 1] Neighborhood watch/Display name",
+        "rowContentDigest": "f008f21153d772c4173e4a895432e5e6085876976a723957865cd21d7e7fbfe2"
+      },
+      "english.lang:15148": {
+        "key": "Generated/SocietyConfig/Sociotechs/[Order - level 3] Prison/Description",
+        "rowContentDigest": "e78fdfcda9d9d3464ec6f41d04faeabec1928295bda30be1b1477a78b7e54aa8"
+      },
+      "english.lang:15149": {
+        "key": "Generated/SocietyConfig/Sociotechs/[Order - level 3] Prison/Display name",
+        "rowContentDigest": "460055fbcc3f92cf74c2f807e1ad83f990d449c2bb05965418191218338a6ac8"
+      },
+      "english.lang:15162": {
+        "key": "Generated/SocietyConfig/Sociotechs/[Order - level 4] Prison beating/Description",
+        "rowContentDigest": "7c1715ce67ced24babcddbcd95b5ebbe8bb9ac3280aa0a15836e0e0dcd24a4eb"
+      },
+      "english.lang:15163": {
+        "key": "Generated/SocietyConfig/Sociotechs/[Order - level 4] Prison beating/Display name",
+        "rowContentDigest": "9ab0559e733a31a5330f271921056bc3b258fab99c491c4beb1a0c18ab41a339"
+      },
+      "english.lang:15166": {
+        "key": "Generated/SocietyConfig/Sociotechs/[Order - level 4] Prison beating/Popup notification text",
+        "rowContentDigest": "a4789d02ada0cd4f007b316adeae49ef156892a370259b26f13607cb3f87d5e8"
+      },
+      "english.lang:15692": {
+        "key": "Generated/Templates/GameEntities/Buildings/Builders/Sociotech/FieldPharmacy/Components/BuildingComponentTemplate963/Description",
+        "rowContentDigest": "c57fcd838805d9704717b25ca79385b76ff9a3cceb3a4efa88a17f49a9a14f1a"
+      },
+      "english.lang:15693": {
+        "key": "Generated/Templates/GameEntities/Buildings/Builders/Sociotech/FieldPharmacy/Components/BuildingComponentTemplate963/Display name",
+        "rowContentDigest": "29d9465af414c49a704a57b47a85c2c564fac1d117771d4846f5a7aeabc8b14f"
+      },
+      "english.lang:15732": {
+        "key": "Generated/Templates/GameEntities/Buildings/Builders/Sociotech/P_SecurityOutpost/Components/BuildingComponentTemplate604/Description",
+        "rowContentDigest": "0f0d6984bbb22b7e3294853c31f0bf3f43c7b88668c751442929a9186ab11308"
+      },
+      "english.lang:15733": {
+        "key": "Generated/Templates/GameEntities/Buildings/Builders/Sociotech/P_SecurityOutpost/Components/BuildingComponentTemplate604/Display name",
+        "rowContentDigest": "2080e3d34ed8b204be48765e8214ca9fc754aed25208ee9140cdf46142a5a824"
+      },
+      "english.lang:15768": {
+        "key": "Generated/Templates/GameEntities/Buildings/Expedition/ArmoredExpeditionCenter/Components/BuildingComponentTemplate127/Description",
+        "rowContentDigest": "a16e5544641f4a09eca49f496e2c8692c70da927dadcb42a70774944a003b394"
+      },
+      "english.lang:15769": {
+        "key": "Generated/Templates/GameEntities/Buildings/Expedition/ArmoredExpeditionCenter/Components/BuildingComponentTemplate127/Display name",
+        "rowContentDigest": "020a25c1fe5ebb855309d569bc4409a4e74d50a4009d5f4b43384825fec5a64c"
+      },
+      "english.lang:19171": {
+        "key": "Messages/Tutorial/22Carehouse",
+        "rowContentDigest": "dffb17c84d8dd7614ad151fcf32d37fc97fb4f4be8b9e219a33b3d276dc8440f"
+      }
+    },
+    "corpusParity": "Exact raw corpus unchanged from baseline.",
+    "navigationIndexChange": "evidence-candidates.json changed after additions/corrections; it remains navigation only. Acceptance uses exact unchanged source rows/corpus, not index-match counts or unchanged navigation identity."
+  },
+  "retention": {
+    "baselineArtifact": "localization/glossary/review/buildings_laws-review.json",
+    "baselineArtifactRawSha256": "7e09e7ed2e18b02804d281a79212c8137c33701c9e54bc978e50939899f47c8f",
+    "baselinePacketRawSha256": "40df5db9b90a9c22d8202cbe2b040ae295ffbe7f04e1c87d55021d2f370ffa83",
+    "previousRawGlossarySha256": "ee60918ea65e3248a9f4dbf6fa35488aa6327449178f673a3dae355c650dbc9a",
+    "selectorRevision": "reviewer semantic closures plus coordinator cross-packet prison and medical-repatriation dependencies; exact strings are not the completeness criterion",
+    "orderedClosureIdsDigest": "07e95bcbc47c012fd5b72e3b631d5b6f77a42c9d5e3d10aa9dd7558a2290eff6",
+    "retainedIds": [
+      "frostpunk-house",
+      "frostpunk-bunkhouse",
+      "frostpunk-tent",
+      "frostpunk-steelworks",
+      "frostpunk-steam-steelworks",
+      "frostpunk-advanced-steelworks",
+      "frostpunk-child-shelter",
+      "frostpunk-agitator",
+      "frostpunk-hothouse",
+      "frostpunk-industrial-hothouse",
+      "frostpunk-factory",
+      "frostpunk-public-house",
+      "frostpunk-execution-platform",
+      "frostpunk-resource-depot",
+      "frostpunk-large-resource-depot",
+      "frostpunk-sawmill",
+      "frostpunk-steam-sawmill",
+      "frostpunk-wall-drill",
+      "frostpunk-steam-wall-drill",
+      "frostpunk-advanced-wall-drill",
+      "frostpunk-steam-hub",
+      "frostpunk-stockpiles",
+      "frostpunk-brazier",
+      "frostpunk-ventilation-plant",
+      "frostpunk-foundry",
+      "frostpunk-machine-shop",
+      "frostpunk-profiles-manufacture",
+      "frostpunk-fishing-harbour",
+      "frostpunk-advanced-fishing-harbour",
+      "frostpunk-docks",
+      "frostpunk-shaft-structure",
+      "frostpunk-pressure-valves",
+      "frostpunk-tower-pumps",
+      "frostpunk-support-frame",
+      "frostpunk-core",
+      "frostpunk-steam-boiler",
+      "frostpunk-thermal-hull",
+      "frostpunk-foragers-quarters",
+      "frostpunk-reloading-station",
+      "frostpunk-steam-reloading-station",
+      "frostpunk-advanced-reloading-station",
+      "frostpunk-bath-house",
+      "frostpunk-council-square",
+      "frostpunk-execution-place",
+      "frostpunk-labour-union",
+      "frostpunk-peoples-militia",
+      "frostpunk-chapel",
+      "frostpunk-morgue",
+      "frostpunk-engineers-lodgings",
+      "frostpunk-factory-inspectorate",
+      "frostpunk-overseers-station",
+      "frostpunk-panopticon",
+      "frostpunk-penal-colony",
+      "frostpunk-telegraph-station",
+      "frostpunk-archives",
+      "frostpunk-evacuation-centre",
+      "frostpunk-administration",
+      "frostpunk-transport-depot",
+      "frostpunk-upgraded-transport-depot",
+      "frostpunk-army-warehouse",
+      "frostpunk-repair-station",
+      "frostpunk-bridge",
+      "frostpunk-snow-pit",
+      "frostpunk-fighting-arena",
+      "frostpunk-field-kitchens",
+      "frostpunk-shrines",
+      "frostpunk-two-shifts",
+      "frostpunk-extended-shift",
+      "frostpunk-short-shift",
+      "frostpunk-safety-procedures",
+      "frostpunk-strike-negotiations",
+      "frostpunk-after-hours-maintenance",
+      "frostpunk-shift-coordination",
+      "frostpunk-extended-compensation",
+      "frostpunk-work-standardisation",
+      "frostpunk-emergency-shift",
+      "frostpunk-emergency-compensation",
+      "frostpunk-collective-bargaining",
+      "frostpunk-workers-council",
+      "frostpunk-official-doctrine",
+      "frostpunk-selfless-sacrifice",
+      "frostpunk-abolition-privileges",
+      "frostpunk-propaganda-law",
+      "frostpunk-show-of-force",
+      "frostpunk-social-parasites",
+      "frostpunk-terror",
+      "frostpunk-hearty-meals",
+      "frostpunk-on-site-burials",
+      "frostpunk-gruel",
+      "frostpunk-repatriation-bodies",
+      "frostpunk-alternative-food",
+      "frostpunk-bare-knuckle",
+      "frostpunk-ceremonial-funerals",
+      "frostpunk-cocaine-pills"
+    ],
+    "retainedCount": 94,
+    "retainedFinalFullEntryDigests": {
+      "frostpunk-house": "152c6a2f3d7d0efb459c1fd50425b70788a898cf9d245544df69a562da3f776b",
+      "frostpunk-bunkhouse": "8fe6825c578615c24db99a3ca69ba93d4da086afad8be289397f0137dc1a2155",
+      "frostpunk-tent": "5d648faf57839fdb4f0c4fcc0f1531220d5cd8e276b5c62a6e0c441974107c19",
+      "frostpunk-steelworks": "29c188f14c022024cdfb5d85ada8e3a365155502716a606053d4e9f54e92365a",
+      "frostpunk-steam-steelworks": "de3126327a0628ceb48a090209dc2c54beea44df18f777e8f886b1df8fe2d10f",
+      "frostpunk-advanced-steelworks": "3743f1ef1090a302d78a14dd6bcb3ab4d955c0d0acafdda7ee5e28221f454a61",
+      "frostpunk-child-shelter": "b6cb132368005133f9b512cba57c160865db63676cf9afde9c14c2a49dc37cbe",
+      "frostpunk-agitator": "167b6c0ba4cc46896278ef15aa660e1c6d3e356cca40c604de62018d5f1edbfe",
+      "frostpunk-hothouse": "742533936b6dad1441a35f2ccc03728cf4601158eaa299c48e1edc89a9a180b2",
+      "frostpunk-industrial-hothouse": "816455a834e14bf0e5b1ac912f2f15cee34121b7ff0aaf2f4eda36cf17926729",
+      "frostpunk-factory": "cca7e5f66e9aa464e8a61013053ba47fe0f2985d8f4500683f152439faa9e773",
+      "frostpunk-public-house": "c80b91ef7a8202fd827ce069d7cd07a0563d03c4e40c779baedc8507f0d3758b",
+      "frostpunk-execution-platform": "77c0d617eb43ab2a917bb5568960a01939d905434c5f43839d989f044dec1759",
+      "frostpunk-resource-depot": "951ca4e5f6da9797367bcabeda8433b0947dfcf17f4d70f50498955029763a62",
+      "frostpunk-large-resource-depot": "4ddc860541c702c277cef8b4a76178f8b84e42ba014f2a180320321e22f37dd5",
+      "frostpunk-sawmill": "6566624c9c6801b09ed5b0e000da3b0eda8213093adacfcd314c144721a428b2",
+      "frostpunk-steam-sawmill": "5f90c65996cf5adc2e5036c5b5356fa0161929254e5a40c647199342041bc308",
+      "frostpunk-wall-drill": "10c64684119010512c898f9a1a5d666a817ebc9b1ae41b9d580957cebdf52736",
+      "frostpunk-steam-wall-drill": "0f77878cf22ffdf24fb69992509cf0cdb56bf6acf683aac71edd8e23b8056304",
+      "frostpunk-advanced-wall-drill": "762ac1914529fa0d47f748b4850febd90cbca0172d54615560982e037a7d99ff",
+      "frostpunk-steam-hub": "d9dcd8acd5c5e4ab5ab5a7458511f82da9eea4a46635ff97207edc535be35dbd",
+      "frostpunk-stockpiles": "ca8dd80720a1505170a1bb93fc60720e4f9860f5b1ec3da4f0bb8579c5319d0f",
+      "frostpunk-brazier": "d61ab9a08c76bc0d19087c133a0f4d292a197e1a88f2823aa4d8421823f8ba0d",
+      "frostpunk-ventilation-plant": "a76d336ec2e22e4a6e05d2d872a3cfc83afab90501ffff26700a87f6c8a1ecf0",
+      "frostpunk-foundry": "15caca900b6a1cb92261dd09fa5a51d3c6bde2030355610cb333811fd84ff84c",
+      "frostpunk-machine-shop": "71e3d26b16c0177f957d544512f2c66b6af419f5003fe15645c28e52785e1895",
+      "frostpunk-profiles-manufacture": "e5e17b494d0b3e17ca31e3aef1b08c1b7771c2208b70046e4deb4e132f3c891b",
+      "frostpunk-fishing-harbour": "027c3fd7489d33555e9847eff00697bff515742e09016da0564ff479fbb686d1",
+      "frostpunk-advanced-fishing-harbour": "dc18f6d36ebf643d3523a4a26e4d954a867c769f6034df8ae1c1f67837ebede2",
+      "frostpunk-docks": "6355d23d58cd574462bd440a90cf08a23311193dae8d4b2b1fcae061125b9621",
+      "frostpunk-shaft-structure": "fcc9bde7ca369f666b206688207400f4b2c4e79f6aa377aba176bc3a8abcdf50",
+      "frostpunk-pressure-valves": "1bb4f843c366710d1d4304dcbe2fa29f06f8c29def5b1235f5944422dfe4eb9a",
+      "frostpunk-tower-pumps": "7e8c1ad3fc17b05b3d4eec3e041d27de32b56e5bd706919775a54259e35d5847",
+      "frostpunk-support-frame": "148ec9044a5dfd795b18802ba4da47f4ef2a07303b5a8e9e6d63e7a6431c5114",
+      "frostpunk-core": "594611fcdeeb04c0e4dd70c0b6addf9be507b3d9f01efcf0c01990c75ea42afb",
+      "frostpunk-steam-boiler": "d2cce009c7a6e6f6b745a8a5ab2fb93802eca6716e6f1cae2d6897673ee39382",
+      "frostpunk-thermal-hull": "8b5ec94e0d3c6dce5859643c2a9bfe12f2a029ec0b0d5f4fdc91ac6c8907ac3d",
+      "frostpunk-foragers-quarters": "c6235d62f63ba9521ded1f6e4dd6aa72fd5b3f10070261cd0fd063f388233157",
+      "frostpunk-reloading-station": "95dc0a217f07fc40fcf121d386c2187665467e3821bdb7b532efbcad225c2c6f",
+      "frostpunk-steam-reloading-station": "dcf71bcf999b55e4a310d8c873bd53436d23ea432058e3525e942a74ab6a5aee",
+      "frostpunk-advanced-reloading-station": "1b04e6387f5d34a1c28d8e9755eb5e26492cad56f6169d1f3c8cacd287b976f0",
+      "frostpunk-bath-house": "fb6d74dc7a839354486efc1776314b3de9e4a3db42dc79658781188da5d7349a",
+      "frostpunk-council-square": "359ac8ae9826b53a5f4dd3366527a8530a8c70d5106371ce811b207274d13b8e",
+      "frostpunk-execution-place": "249f317cea2492983ff6b6d467d8505bc1d456ff2e4749f5d82bf6f1dec48306",
+      "frostpunk-labour-union": "7b8c988c5cc94a3826c2e130245fd044acee037174b675562d777f4aa79bfc6d",
+      "frostpunk-peoples-militia": "4794c301e7f95844303fb3868ccccd947cb540aeb4278b0465496e00e2f0af14",
+      "frostpunk-chapel": "d6c7c4b51b6a5bbc50a523198ae3ed0bb9bcf213dbea0b445ada68164147f924",
+      "frostpunk-morgue": "43680dfea05ae5919f06ddd645b7e82ad6de4dba55c2eadfcbb5e060dfb1b6d6",
+      "frostpunk-engineers-lodgings": "b21f29e12894d81dd31c7342701d4bc4cb79da0117ddd4a21b0b55993641bdb0",
+      "frostpunk-factory-inspectorate": "71e607696848d2fb1825ccc8aac448750bd6c7d3bc1449d3c9f7dc9bbf3f23cf",
+      "frostpunk-overseers-station": "46bbb77004cd2fd6738bb66bcc74ca9fb6cb7ecb4249112a2c7d133ddd4929bc",
+      "frostpunk-panopticon": "b3038b4d121dd68322f94b8201cf1b9acac55d7828736bc723b2f8b559a26233",
+      "frostpunk-penal-colony": "c5a8a3712314b7ee1282495e8b8ed78bf1c54df9ca6b176b3ff2ae4999e29da4",
+      "frostpunk-telegraph-station": "c4607c8727d040c0d931b5c8c3ff96a55e73a559a0b023492b9023fc86ec992b",
+      "frostpunk-archives": "1552ba2d3ee9f94bc09bebcae9906326cc4d4c3c295755da9734547785a02c80",
+      "frostpunk-evacuation-centre": "5b94e134c027caf1a806bafdb1f4d1502e60aa12acb9f5259029b79a7d39a4cb",
+      "frostpunk-administration": "6e85f3a5d4996d22158d3aaae32b5d578ab79d84e869688842b25dd43a40466a",
+      "frostpunk-transport-depot": "6ff570a257aefe96a8b31b6a064506e5edf0c7173389aa3724728fa7ee09dcd0",
+      "frostpunk-upgraded-transport-depot": "0ebeb12e1580e1d7adbdf82d665c4470d27d1976ba17e8db7b6cb8471b439a1f",
+      "frostpunk-army-warehouse": "d6e52c458d4df635282e264e404cc138debe180acd277af0537ad8480f8d630f",
+      "frostpunk-repair-station": "41fe225d435284e9cfefba37183291ef094047243fdde54163b69e54c5298ae5",
+      "frostpunk-bridge": "cb0a2616cb6a1cef1b7a920604603a7865d948b931818883ca8208ae9698e4e9",
+      "frostpunk-snow-pit": "2e06fee808c782f7bfb3788efdad452a9b9f15e165e6aee09670d5e80cccc85d",
+      "frostpunk-fighting-arena": "8ec83619902b1e83ea5621b08b96c7d36ca830926224a94ec913d0f9865199cb",
+      "frostpunk-field-kitchens": "65b62fd2fbfc93d5314303d2ec57f97c5f59f71758bcc4e27e41187d44be1308",
+      "frostpunk-shrines": "df68d6a12f0560f47955ac5c161b6b9d8d3be366e44c96ba54d3ed7cb5132fab",
+      "frostpunk-two-shifts": "210e7ddeb62cd893a69060d9fde81369eb8df0326d14db060d7c163d79892984",
+      "frostpunk-extended-shift": "a9a84e77a834dedf9877d0b934cd8b365431a4fd56010c51686ed473b65a3529",
+      "frostpunk-short-shift": "347fa79a6f9e0070eaa6e72db1d5bc608637fe3c5bb9ede0d2c140a012956d62",
+      "frostpunk-safety-procedures": "fcf609b4918eb17eea4ed10bd9e7797c3b503ff5f656c4bf15f38281b02ef142",
+      "frostpunk-strike-negotiations": "b85657833eaf2ccf97f6ca0dbb6d1322a66748eeb139d255bf64d2cc31a2ad75",
+      "frostpunk-after-hours-maintenance": "d865afa7018f6c79d7d472aac5fe84b5944e4fc6ee7678ab0a830c6a3689e72f",
+      "frostpunk-shift-coordination": "91fe9816db0b318d1a434146f560141984cb4632fa39ef01f046901c330ed26b",
+      "frostpunk-extended-compensation": "736512f9ab57fe8665f7b205e8516b8331e88aee65511992c40de2dfac8ff577",
+      "frostpunk-work-standardisation": "870f1acd9996b7929a5052ee33c31f5440fc5ac8b1760290fd3bcd17303f12d0",
+      "frostpunk-emergency-shift": "7ef6f70ac33fa921987b839d4686d4fde5b15ed866cd0999e7e20e212e626303",
+      "frostpunk-emergency-compensation": "1bdc18475957075a76124afef2ae004c9755dfb2e8812e6f2303283f63722b91",
+      "frostpunk-collective-bargaining": "c93d0450901fb31ccd6000f61aac2aee243419c329eef9335d439eb287e56489",
+      "frostpunk-workers-council": "5186225aadc5d3ad12bb016a589bca8a3fd63ecde31062c30d7a9af0f62f9df0",
+      "frostpunk-official-doctrine": "9dca323484458a81f22c83ec510b0b4752a1ec478d44689f1833d7e987ee1109",
+      "frostpunk-selfless-sacrifice": "7277128711e8b0c39111943ceb35fc7a04eb1acd358c2a202de1b926e544a678",
+      "frostpunk-abolition-privileges": "5f01f1ab99d2cc64cabd9c372aa084d0a08a89050df7e033c8d7cf9931743d20",
+      "frostpunk-propaganda-law": "c856dacb4396e1ec366ab52bf51407d51a7e5e3f718a8b5b07c1043a3c156ee7",
+      "frostpunk-show-of-force": "cb8b19ba0fa080f5708fefd5c4a93ffaa71a92eaf525d40ac5380a4f73d04296",
+      "frostpunk-social-parasites": "b9a886aaa25f037fc7038f79df7c71bfbc8a6af705f8bf7c9cd9409d60adcf3f",
+      "frostpunk-terror": "efd5070426116a10041b47dfc86d51950712d0a89365d0114484e35afc787427",
+      "frostpunk-hearty-meals": "7ae7c46cb3c1a4db33c86b6abdfd65931335f863f3831ac945db45c36cd17dd5",
+      "frostpunk-on-site-burials": "a4aa89d98d5f78cde616e6843a79558abefde2aad890ebb9cc265ea4fe6465da",
+      "frostpunk-gruel": "99bc0313a53fba13723979df064007c3132f766911006c877da95a95b32db7fc",
+      "frostpunk-repatriation-bodies": "699a53e293d436d35c617705071f625a334ab4ce4cdc3400d4bf05969d56cf11",
+      "frostpunk-alternative-food": "7bfc225a7348b6773d85748610a3416ddf4efe31cb2d9d9d81131915da825d47",
+      "frostpunk-bare-knuckle": "c81afef4ccf39ebe10e4f646a0450f5dc498cf549352871b168a57bc71f8f33b",
+      "frostpunk-ceremonial-funerals": "743678d9ded03f338f6bbcdf6ebf4d9322846d64174ab857c41f47c4eca61c99",
+      "frostpunk-cocaine-pills": "f2b85741a099dfa8c662bd854b63bb63d19a0fe2f771a631617504cd020571f5"
+    },
+    "verification": "All 94 complete entries equal their frozen baseline entries. Corpus and mandatory editorial rules unchanged. Outside the coordinator semantic closure, the fixes change no term/referent/rule used by those entries: affiliation corrections are bounded to security institutions; Care House condition to patient-care concepts; new/corrected narrative roles to their source notes; other wording corrections to their named laws. Initial full baseline reading supplied semantic context; retention is not inferred solely from hashes. All 10 in-range closure IDs received actual fresh reads in both dimensions and layers.",
+    "noGlobalClaim": "Cross-packet closure IDs remain with their owning reviewers."
+  },
+  "layers": [
+    {
+      "id": "own-layer-1",
+      "baselineLayer": "own-layer-1",
+      "newlyReadIds": [
+        "frostpunk-house-of-healing",
+        "frostpunk-outpost-depot",
+        "frostpunk-medical-post",
+        "frostpunk-prison",
+        "frostpunk-watchtower",
+        "frostpunk-dispensary",
+        "frostpunk-security-outpost",
+        "frostpunk-guarded-outpost-depot",
+        "frostpunk-sustain-life",
+        "frostpunk-radical-treatment"
+      ],
+      "completeFields": [
+        "term",
+        "meaning"
+      ],
+      "fidelity": "clean: full assigned entry/source-context read on final packet, including dependent core fixes; no open findings",
+      "separateEnglishRead": "clean: every complete assigned term and meaning actually read separately for grammar, idiom, agreement, attachment and conciseness",
+      "retainedIds": [
+        "frostpunk-house",
+        "frostpunk-bunkhouse",
+        "frostpunk-tent",
+        "frostpunk-steelworks",
+        "frostpunk-steam-steelworks",
+        "frostpunk-advanced-steelworks",
+        "frostpunk-child-shelter",
+        "frostpunk-agitator",
+        "frostpunk-hothouse",
+        "frostpunk-industrial-hothouse",
+        "frostpunk-factory",
+        "frostpunk-public-house",
+        "frostpunk-execution-platform",
+        "frostpunk-resource-depot",
+        "frostpunk-large-resource-depot",
+        "frostpunk-sawmill",
+        "frostpunk-steam-sawmill",
+        "frostpunk-wall-drill",
+        "frostpunk-steam-wall-drill",
+        "frostpunk-advanced-wall-drill",
+        "frostpunk-steam-hub",
+        "frostpunk-stockpiles",
+        "frostpunk-brazier",
+        "frostpunk-ventilation-plant",
+        "frostpunk-foundry",
+        "frostpunk-machine-shop",
+        "frostpunk-profiles-manufacture",
+        "frostpunk-fishing-harbour",
+        "frostpunk-advanced-fishing-harbour",
+        "frostpunk-docks",
+        "frostpunk-shaft-structure",
+        "frostpunk-pressure-valves",
+        "frostpunk-tower-pumps",
+        "frostpunk-support-frame",
+        "frostpunk-core",
+        "frostpunk-steam-boiler",
+        "frostpunk-thermal-hull",
+        "frostpunk-foragers-quarters",
+        "frostpunk-reloading-station",
+        "frostpunk-steam-reloading-station",
+        "frostpunk-advanced-reloading-station",
+        "frostpunk-bath-house",
+        "frostpunk-council-square",
+        "frostpunk-execution-place",
+        "frostpunk-labour-union",
+        "frostpunk-peoples-militia",
+        "frostpunk-chapel",
+        "frostpunk-morgue",
+        "frostpunk-engineers-lodgings",
+        "frostpunk-factory-inspectorate",
+        "frostpunk-overseers-station",
+        "frostpunk-panopticon",
+        "frostpunk-penal-colony",
+        "frostpunk-telegraph-station",
+        "frostpunk-archives",
+        "frostpunk-evacuation-centre",
+        "frostpunk-administration",
+        "frostpunk-transport-depot",
+        "frostpunk-upgraded-transport-depot",
+        "frostpunk-army-warehouse",
+        "frostpunk-repair-station",
+        "frostpunk-bridge",
+        "frostpunk-snow-pit",
+        "frostpunk-fighting-arena",
+        "frostpunk-field-kitchens",
+        "frostpunk-shrines",
+        "frostpunk-two-shifts",
+        "frostpunk-extended-shift",
+        "frostpunk-short-shift",
+        "frostpunk-safety-procedures",
+        "frostpunk-strike-negotiations",
+        "frostpunk-after-hours-maintenance",
+        "frostpunk-shift-coordination",
+        "frostpunk-extended-compensation",
+        "frostpunk-work-standardisation",
+        "frostpunk-emergency-shift",
+        "frostpunk-emergency-compensation",
+        "frostpunk-collective-bargaining",
+        "frostpunk-workers-council",
+        "frostpunk-official-doctrine",
+        "frostpunk-selfless-sacrifice",
+        "frostpunk-abolition-privileges",
+        "frostpunk-propaganda-law",
+        "frostpunk-show-of-force",
+        "frostpunk-social-parasites",
+        "frostpunk-terror",
+        "frostpunk-hearty-meals",
+        "frostpunk-on-site-burials",
+        "frostpunk-gruel",
+        "frostpunk-repatriation-bodies",
+        "frostpunk-alternative-food",
+        "frostpunk-bare-knuckle",
+        "frostpunk-ceremonial-funerals",
+        "frostpunk-cocaine-pills"
+      ],
+      "unreadAssignedFields": []
+    },
+    {
+      "id": "own-layer-2",
+      "baselineLayer": "own-layer-2",
+      "newlyReadIds": [
+        "frostpunk-house-of-healing",
+        "frostpunk-outpost-depot",
+        "frostpunk-medical-post",
+        "frostpunk-prison",
+        "frostpunk-watchtower",
+        "frostpunk-dispensary",
+        "frostpunk-security-outpost",
+        "frostpunk-guarded-outpost-depot",
+        "frostpunk-sustain-life",
+        "frostpunk-radical-treatment"
+      ],
+      "completeFields": [
+        "term",
+        "meaning"
+      ],
+      "fidelity": "clean: distinct complete assigned entry/source-context read on final packet; Care House condition, affiliation scopes, and reform-versus-interrogation checked",
+      "separateEnglishRead": "clean: second separate full assigned natural-English read after fidelity; no open findings",
+      "retainedIds": [
+        "frostpunk-house",
+        "frostpunk-bunkhouse",
+        "frostpunk-tent",
+        "frostpunk-steelworks",
+        "frostpunk-steam-steelworks",
+        "frostpunk-advanced-steelworks",
+        "frostpunk-child-shelter",
+        "frostpunk-agitator",
+        "frostpunk-hothouse",
+        "frostpunk-industrial-hothouse",
+        "frostpunk-factory",
+        "frostpunk-public-house",
+        "frostpunk-execution-platform",
+        "frostpunk-resource-depot",
+        "frostpunk-large-resource-depot",
+        "frostpunk-sawmill",
+        "frostpunk-steam-sawmill",
+        "frostpunk-wall-drill",
+        "frostpunk-steam-wall-drill",
+        "frostpunk-advanced-wall-drill",
+        "frostpunk-steam-hub",
+        "frostpunk-stockpiles",
+        "frostpunk-brazier",
+        "frostpunk-ventilation-plant",
+        "frostpunk-foundry",
+        "frostpunk-machine-shop",
+        "frostpunk-profiles-manufacture",
+        "frostpunk-fishing-harbour",
+        "frostpunk-advanced-fishing-harbour",
+        "frostpunk-docks",
+        "frostpunk-shaft-structure",
+        "frostpunk-pressure-valves",
+        "frostpunk-tower-pumps",
+        "frostpunk-support-frame",
+        "frostpunk-core",
+        "frostpunk-steam-boiler",
+        "frostpunk-thermal-hull",
+        "frostpunk-foragers-quarters",
+        "frostpunk-reloading-station",
+        "frostpunk-steam-reloading-station",
+        "frostpunk-advanced-reloading-station",
+        "frostpunk-bath-house",
+        "frostpunk-council-square",
+        "frostpunk-execution-place",
+        "frostpunk-labour-union",
+        "frostpunk-peoples-militia",
+        "frostpunk-chapel",
+        "frostpunk-morgue",
+        "frostpunk-engineers-lodgings",
+        "frostpunk-factory-inspectorate",
+        "frostpunk-overseers-station",
+        "frostpunk-panopticon",
+        "frostpunk-penal-colony",
+        "frostpunk-telegraph-station",
+        "frostpunk-archives",
+        "frostpunk-evacuation-centre",
+        "frostpunk-administration",
+        "frostpunk-transport-depot",
+        "frostpunk-upgraded-transport-depot",
+        "frostpunk-army-warehouse",
+        "frostpunk-repair-station",
+        "frostpunk-bridge",
+        "frostpunk-snow-pit",
+        "frostpunk-fighting-arena",
+        "frostpunk-field-kitchens",
+        "frostpunk-shrines",
+        "frostpunk-two-shifts",
+        "frostpunk-extended-shift",
+        "frostpunk-short-shift",
+        "frostpunk-safety-procedures",
+        "frostpunk-strike-negotiations",
+        "frostpunk-after-hours-maintenance",
+        "frostpunk-shift-coordination",
+        "frostpunk-extended-compensation",
+        "frostpunk-work-standardisation",
+        "frostpunk-emergency-shift",
+        "frostpunk-emergency-compensation",
+        "frostpunk-collective-bargaining",
+        "frostpunk-workers-council",
+        "frostpunk-official-doctrine",
+        "frostpunk-selfless-sacrifice",
+        "frostpunk-abolition-privileges",
+        "frostpunk-propaganda-law",
+        "frostpunk-show-of-force",
+        "frostpunk-social-parasites",
+        "frostpunk-terror",
+        "frostpunk-hearty-meals",
+        "frostpunk-on-site-burials",
+        "frostpunk-gruel",
+        "frostpunk-repatriation-bodies",
+        "frostpunk-alternative-food",
+        "frostpunk-bare-knuckle",
+        "frostpunk-ceremonial-funerals",
+        "frostpunk-cocaine-pills"
+      ],
+      "unreadAssignedFields": []
+    }
+  ],
+  "findings": [],
+  "resolvedBaselineFindings": [
+    {
+      "id": "BL-01",
+      "status": "resolved in final packet",
+      "reason": "Explicit untreated/non-curing state; location-neutral wording allows Care House transfer under Sustain Life.",
+      "sourceRefs": [
+        "english.lang:14753",
+        "english.lang:14758",
+        "english.lang:14936",
+        "english.lang:14942",
+        "english.lang:19171",
+        "english.lang:14801",
+        "english.lang:14984"
+      ]
+    },
+    {
+      "id": "BL-02",
+      "status": "resolved in final packet",
+      "reason": "Correctly identifies Order forces watching city approaches while inheriting the ordinary Outpost Depot role.",
+      "sourceRefs": [
+        "english.lang:15768",
+        "english.lang:15769"
+      ]
+    }
+  ],
+  "adjudications": [
+    "General Guards affiliation is scenario-dependent; Security Outposts use armed Overseers and guards in the construction scenario. Guarded Outpost Depot remains explicitly Order-affiliated as its own source says.",
+    "Prison is still the Order detention/reform facility; correction of Forceful Persuasion removes an unsupported interrogation purpose without changing this definition.",
+    "Faith Keepers can denote personnel, law and building; the House of Healing remains a distinct medical institution.",
+    "Dispensary alleviates grave illness with experimental drugs; it is not presented as a guaranteed cure.",
+    "Medical Post treatment depends on law: Sustain Life preserves life without treatment while Radical Treatment attempts cures and can leave amputees. Care House transfer requires Sustain Life.",
+    "Short building meanings remain sufficient without effects-table expansion."
+  ],
+  "unreadGaps": [],
+  "separateGates": [
+    "Whole-game selection/complete character roster remains outside this bounded acceptance.",
+    "Cross-packet closure coverage must be reconciled by coordinator.",
+    "Game rendering/font/runtime acceptance remains skipped/unverified."
+  ],
+  "acceptance": {
+    "status": "clean for assigned 104-entry baseline universe via 94 retained + 10 freshly rechecked in each own layer",
+    "finalFingerprint": "fd9bf694753fdaad04c4e2722602ed716b487dc9e7921dfd9d6008fcc31b1c4a",
+    "unresolvedFindings": 0,
+    "unreadAssignedFields": 0,
+    "independence": "Both layers remain this same reviewer\u2019s own work; no manufactured independence."
+  },
+  "writeBoundary": "Only buildings_laws-* review artifacts; canonical files, index and commits untouched. The author batch was written sequentially, with verified final parity; no filesystem transaction/rollback claim.",
+  "createdAt": "2026-10-29T05:22:45.171925+00:00",
+  "usage": {
+    "source": "same fresh no-history reviewer session cumulative token_count.info.total_token_usage; count once, do not add this cumulative total to baseline cumulative total",
+    "cumulative": {
+      "input_tokens": 2943621,
+      "cached_input_tokens": 2858240,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 13772,
+      "reasoning_output_tokens": 3681,
+      "total_tokens": 2957393
+    },
+    "cutoff": "2026-10-29T05:21:45.227Z",
+    "previousReportCutoff": "2026-10-29T05:16:02.459Z",
+    "sincePreviousReportCutoff": {
+      "input_tokens": 980952,
+      "cached_input_tokens": 967808,
+      "output_tokens": 3615,
+      "total_tokens": 984567
+    },
+    "deltaAttribution": "Repair work plus prior report tail since its cutoff; no exact repair-start baseline was captured.",
+    "unmeasuredTail": "Current sampling/report-write command and final response; coordinator orchestration separate."
+  }
+}

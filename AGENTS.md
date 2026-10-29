@@ -5,8 +5,10 @@ Source installation: `/Applications/Frostpunk.app`, GOG macOS x86_64, content 1.
 The owner selected standard localization. On 2026-10-29, isolated runtime probes
 were authorized, then the owner explicitly skipped the remaining loader/font stage.
 A baseline title launch passed; target package/font behavior remains unverified.
-Read the recorded risk waiver before continuing. This does not start translation,
-glossary creation, publication or deployment.
+Read the recorded runtime decision before continuing. The owner subsequently
+requested the English source glossary: 316 included entries now have two editorial
+coverage layers. Whole-corpus speaker/selection and source-completeness gates remain
+open. The glossary request does not start locale translation, publication or deployment.
 
 Read `/Users/antonkrutov/.codex/instructions/sitefor-mods.md` before localization work.
 Use the current universal process and audit references recorded in `localization/project.json`.

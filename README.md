@@ -6,6 +6,7 @@ Standard-localization asset research for Frostpunk, GOG macOS x86_64 content ver
 - Current assessment: [ASSESSMENT.md](localization/assessment/2026-10-29/ASSESSMENT.md).
 - Extraction handoff: [ASSET_HANDOFF.md](localization/ASSET_HANDOFF.md).
 - Current status: [CHECKPOINT.json](localization/CHECKPOINT.json).
+- English glossary: [glossary.json](localization/glossary/glossary.json), with [review report](localization/glossary/REPORT.md).
 - Runtime checkpoint: [REPORT.md](localization/probe/runtime-control-20261029/REPORT.md).
 - Hidden VN Revival card: record 22, slug `frostpunk`.
 

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-10-29T04:51:57.600656+00:00",
+  "updatedAt": "2026-10-29T05:29:04.169637+00:00",
   "game": "Frostpunk",
   "contentVersion": "1.6.1",
   "platform": "macOS x86_64 GOG",
   "type": "standard",
-  "currentRequest": "isolated package/font runtime probe; remaining stage skipped by owner",
+  "currentRequest": "Create the English Frostpunk source glossary",
   "researchResult": "baseline isolated game launch confirmed; package/font support unverified, remaining probe waived by owner",
   "archiveExtraction": {
     "status": "passed",
@@ -26,7 +26,7 @@
     "scope": "passed",
     "probe": "needs-review",
     "source": "needs-review",
-    "glossary": "not-run",
+    "glossary": "needs-review",
     "translate-edit": "not-run",
     "resources": "not-run",
     "package": "not-run",
@@ -43,7 +43,8 @@
     "roundtrip": "localization/probe/roundtrip.json",
     "scriptMatrix": "localization/probe/feasibility-matrix.json",
     "specialCases": "localization/source/special-scenes.json",
-    "runtimeControl": "localization/probe/runtime-control-20261029/result.json"
+    "runtimeControl": "localization/probe/runtime-control-20261029/result.json",
+    "sourceGlossary": "localization/glossary/REPORT.md"
   },
   "locales": {
     "es-419": {
@@ -161,7 +162,7 @@
       "status": "not-run"
     }
   },
-  "nextAction": "Resume the next owner-authorized localization stage with this recorded runtime-risk waiver and the existing source completeness gaps.",
+  "nextAction": "Close the whole-corpus speaker/term-selection and existing source-completeness gaps before declaring standard-localization readiness. Preserve the approved neutral address rules and runtime-risk decision.",
   "permissions": {
     "gameLaunchOrModInstall": "Authorized only for isolated test copy; all test-owned game processes now stopped.",
     "publicationOrDeployment": "not authorized by this request"
@@ -176,5 +177,34 @@
     "decision": "skip remaining loader/font verification and accept unverified rendering risk",
     "runtimePassed": false,
     "scope": "current feasibility stage only; no automatic publication, translation or deployment"
+  },
+  "glossary": {
+    "sourceLocale": "en",
+    "standard": "standard localization",
+    "entries": 316,
+    "canonicalPath": "/Users/antonkrutov/Desktop/SiteForMods/data/games/frostpunk/glossary.json",
+    "snapshotPath": "localization/glossary/glossary.json",
+    "rawSha256": "915ca2a35d241cf40b32b11186484f3f958cea58a8f6415239f968954714ba05",
+    "cliParsedSourceFingerprint": "d9711eb4acad4d75fdac1bdfcd32f99a09be0ef04eac945ac1840ecf712fa48a",
+    "includedEntryEditorialStatus": "passed: two complete layers with dependency-aware correction rechecks",
+    "wholeCorpusSelectionAndRoster": "needs-review",
+    "readyForMassTranslation": false,
+    "coverageIndex": "localization/glossary/review/final-coverage.json",
+    "size": {
+      "tokenizer": {
+        "package": "js-tiktoken",
+        "version": "1.0.21",
+        "encoding": "o200k_base"
+      },
+      "referenceTokens": 9398,
+      "referenceSha256": "e06fff1b5295a3d850d10364bd06ac33f4728c2e8e65adef0ff660feec5628ba",
+      "workingFileTokens": 9789,
+      "workingFileSha256": "b5b09558cc7d8bd5e91e3bf66b2a85cee35d1b82d8267b9b14adce6ef770a57c",
+      "previousComparableReferenceTokens": 9023,
+      "deltaReferenceTokens": 375,
+      "noticeLevel": "notice"
+    },
+    "ownerDecisions": "localization/glossary/glossary-sources.md",
+    "publication": "not requested or performed"
   }
 }
