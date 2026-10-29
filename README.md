@@ -321,6 +321,13 @@ references and the Safe-before-staffing condition. QuestsConfig now has 619
 dispositions, including 22 protected empties; 200 remain. Whole-corpus and runtime
 acceptance remain pending.
 
+Batch 059 adds 110 Refugees, Arks and Winterhome quest fields. Complete paired/native
+author reads and 27 closure fields preserve strict population/mood thresholds,
+automaton staffing, three relief phases and mandatory/optional evacuation tasks.
+Five literal count views cover the shared relief template without claiming runtime
+substitution. QuestsConfig now has 729 dispositions; 90 recurring promises remain.
+Whole-corpus and runtime acceptance remain pending.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
