@@ -199,6 +199,12 @@ closure preserve scope, social accusations, injury risk versus definite executio
 daily effects and source law consequences. The unusual Labour Union shift-building
 label remains an explicit source follow-up, not a resolved consumer claim.
 
+Batch 043 adds 126 SocietyConfig medical, housing and engineer-institution fields.
+Complete paired/native author reads and a 33-field correction closure preserve
+partial/no treatment, costs and capacities, victim/spectator roles, fictional
+institutional claims, the wider repatriation effect and nearby-versus-global scope.
+SocietyConfig now has 350 dispositions; complete corpus and runtime remain pending.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
