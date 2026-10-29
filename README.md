@@ -169,6 +169,12 @@ Autumn variants. Complete paired/native bounded author reads preserve temperatur
 and safety labels, medical/food progression, uncertain lore and eight duplicate
 pairs. Five corrected fields have reread closure; full-corpus acceptance is pending.
 
+Batch 037 adds 102 technology fields with complete linked-context paired/native
+author reads. Unlocks and completion summaries retain separate limits, percentages,
+component costs and safety/heat levels. The original time-reduction versus speed
+discrepancy is flagged without numerical normalisation; remaining technologies and
+full-corpus acceptance are pending.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
