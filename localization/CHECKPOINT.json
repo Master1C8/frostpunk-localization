@@ -202,7 +202,7 @@
       "sourceClassificationDelta": "localization/source/classification-delta-20261029.json"
     }
   },
-  "nextAction": "Continue direct Russian game-text drafting from english.lang:722. Credits occurrence 330 and held source-classification records remain pending. Keep batches and partial LANG manifest current; prioritize translation over further census-only preparation. Finish glossary, source/special-case decisions and full editorial audits before acceptance. Never use official Russian wording or launch workers implicitly.",
+  "nextAction": "Continue direct Russian game-text drafting. Authored UI/production batches reach english.lang:1235; credits 330, held classifications and cinematic baskets from 1236 remain pending. Keep batches and partial LANG manifest current. Complete Russian glossary, source/special-case decisions and full editorial audits before acceptance. Never use official Russian wording or launch workers implicitly.",
   "permissions": {
     "gameLaunchOrModInstall": "Authorized only for isolated test copy; all test-owned game processes now stopped.",
     "publicationOrDeployment": "Owner authorized this English source glossary publication; game visibility, application deployment and server lifecycle changes were not authorized or performed."
@@ -373,18 +373,27 @@
     }
   },
   "ruDraft": {
-    "authoredStrings": 605,
-    "changedStrings": 577,
+    "authoredStrings": 1087,
+    "changedStrings": 1059,
     "sourceLangSha256": "de699eadec1bae4a6e538be511cc0569946c6ed29383ddbdcf6115e6095bacd2",
     "sourceInventorySha256": "462108912a07339d271aed04b73c223bc42ece2af4c7163c0987e735639356eb",
     "sourceGlossaryRawSha256": "137dc08638889288c5a0ae22dd557b15034113ea394bf3ddd73dcd68b2541171",
-    "artifact": "localization/locales/ru/build/draft.4932893056059991fe5137c17bbd10d2d85c3b667612f0026eb1ea8dc82c0303.lang",
-    "artifactSha256": "4932893056059991fe5137c17bbd10d2d85c3b667612f0026eb1ea8dc82c0303",
+    "artifact": "localization/locales/ru/build/draft.cbb91166c16eecb3b5191e45e57c8f91b9dabc5b52e71869d2c782d2d3be41a4.lang",
+    "artifactSha256": "cbb91166c16eecb3b5191e45e57c8f91b9dabc5b52e71869d2c782d2d3be41a4",
     "protectionValidation": "passed across every record",
     "binaryReadBack": "passed",
     "editorialAcceptance": "pending full semantic and diff audits",
     "runtime": "not-run",
     "manifest": "localization/locales/ru/build/draft-manifest.json",
-    "executionDecision": "localization/locales/ru/execution-decision.json"
+    "executionDecision": "localization/locales/ru/execution-decision.json",
+    "validationDependencies": {
+      "tools/build_ru_draft.py": "60c48a441b47cd4172dd301d59185436a6f1629fc1dcb503d35d05fb0a23a872",
+      "tools/frostpunk_assets.py": "a5104a5c779b1b1cc15d184d996e52352433ab79f8d7e2062b56d2d505124186",
+      "tools/prepare_source_handoff.py": "9291da4cb15ebb43823e21b445f5fcb69d450300d8d3d543fa86ab8981948061",
+      "tools/frostpunk_credits.py": "5ed64b0e0e8b7e36be922d0492c8b919ee38e9d459734b8048dde2b513f3758b",
+      "tools/validate_source.py": "b7511cf842c26824b0da3ab0f3ae0daada5d67c13da2a5886589faf62a860246",
+      "localization/source/preserve-exactly.json": "8310796c13a588ad85a1cf62b09fd835d3d96e2a6ab6d67d48634a4d77f23d39",
+      "localization/source/credits-contract.json": "1de01b6345f8f1c6533b02e6bbb731d8df49087b0f9441ecfa372636a377ca2f"
+    }
   }
 }

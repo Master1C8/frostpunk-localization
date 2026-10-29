@@ -101,6 +101,11 @@ def main():
         'schemaVersion': 1, 'status': 'partial draft; not release-ready',
         'locale': 'ru', 'sourceLocale': 'en', 'sourceLangSha256': SOURCE_SHA,
         'sourceInventorySha256': sha(inventory_bytes), 'sourceGlossaryRawSha256': glossary_sha,
+        'validationDependencies': {name: sha((ROOT / name).read_bytes()) for name in (
+            'tools/build_ru_draft.py', 'tools/frostpunk_assets.py',
+            'tools/prepare_source_handoff.py', 'tools/frostpunk_credits.py',
+            'tools/validate_source.py', 'localization/source/preserve-exactly.json',
+            'localization/source/credits-contract.json')},
         'authoredStrings': len(authored), 'changedStrings': len(changed),
         'totalRecords': len(source),
         'knownDisplayCandidates': sum(r['role'] in ('display', 'mixed') for r in inventory),
