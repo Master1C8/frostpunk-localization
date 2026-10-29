@@ -429,6 +429,13 @@ versus Rock Ridge state-name inconsistency is preserved and recorded. All 318
 Reconquest site fields now have Russian drafts. The build changes exactly the
 121 owned values; whole-corpus and runtime acceptance remain pending.
 
+Batch 073 adds 108 fields for ten Refugees sites. Complete paired/native author
+reads and 41 closure fields retain three distinct Lords camps, all mine/outpost
+states, and Black Spire's live/dead branches. Three wording corrections were
+applied. A pass description under the dead Black Spire variant remains an open
+source inconsistency. Exactly 108 owned values changed; whole-corpus and runtime
+acceptance remain pending.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
