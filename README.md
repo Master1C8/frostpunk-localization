@@ -993,6 +993,17 @@ refused home return, not the purpose of the refusal. Restore explicit we-built
 agency in 3231. This stops now (3240) orders immediate cessation; it is not only
 a suggestion that the time has come. Keep probable versus direct death causes.
 
+Batch124 adds 40 Short Shift and Cocaine Pills fields (3262-3301). All
+received paired and separate native author reads; no wording correction was
+required in this bounded pass. Three-day cessation is a duration, quest failure
+uses title 14127 only in the quest branch, and presumed versus stated overdose
+causes remain distinct. The draft has 12,546 authored nonempty values and
+12,062 Russian changes; 8,123 Generated Dilemma fields remain unprocessed,
+with visible 2999 untranslated. Exact 40-field delta, protected values and
+binary read-back pass. Evidence:
+`localization/locales/ru/review/builders-short-shift-cocaine-author-edit/`.
+Full semantic/independent and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
