@@ -1409,6 +1409,16 @@ pass. Evidence:
 `localization/locales/ru/review/settlement-discoveries-first-contacts-author-edit/`.
 Full source, semantic/independent, special-text and runtime acceptance remain open.
 
+Batch 156 adds 54 Russian Default fields for execution paths, prisons, arrivals,
+amputation and survival hints. All received paired and separate native reads, with
+no text edits; two complete TLA false/true Steam Core views were read in both forms.
+All-versus-some prisoners, execution orders, feared versus actual freezing deaths,
+optional laws and patient status remain distinct. The draft totals 14,338 authored
+dispositions and 13,813 changed values. Exact ordered 54-field delta, protected
+values and binary read-back pass. Evidence:
+`localization/locales/ru/review/executions-prisons-arrivals-survival-hints-author-edit/`.
+Full source, semantic/independent and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.

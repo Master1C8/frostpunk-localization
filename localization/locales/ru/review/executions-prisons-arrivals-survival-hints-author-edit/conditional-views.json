@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "scope": "Complete Steam Core advisory 5210, coupled repeated TLA flag in false/true literal diagnostic views. No engine/domain acceptance.",
+  "batchSha256": "46d21786bf60a45dd8c7f92587f01d8dcd7588100b0ec1e46971fdf8ae1d1f9a",
+  "sourceInventorySha256": "462108912a07339d271aed04b73c223bc42ece2af4c7163c0987e735639356eb",
+  "tokenizer": {
+    "path": "tools/prepare_source_handoff.py",
+    "sha256": "9291da4cb15ebb43823e21b445f5fcb69d450300d8d3d543fa86ab8981948061"
+  },
+  "rendererSource": "def render_flags(value, flags):\n out=[]; frame=None; seen_else=False; cursor=0\n for match in TOKEN.finditer(value):\n  if frame is not False: out.append(value[cursor:match.start()])\n  token=match.group()\n  if token.startswith(\"|#if \") and token.endswith(\"|\"):\n   if frame is not None: raise ValueError(\"Only flat literal if fixtures supported\")\n   name=token[5:-1]\n   if name not in flags or type(flags[name]) is not bool: raise ValueError(\"Unbound/non-Boolean flag\")\n   frame=flags[name]; seen_else=False\n  elif token==\"|#else|\":\n   if frame is None or seen_else: raise ValueError(\"Unmatched/repeated else\")\n   frame=not frame; seen_else=True\n  elif token==\"|#endif|\":\n   if frame is None: raise ValueError(\"Unmatched endif\")\n   frame=None; seen_else=False\n  else: raise ValueError(\"Unsupported fixture token: \"+token)\n  cursor=match.end()\n if frame is not None: raise ValueError(\"Unclosed if\")\n out.append(value[cursor:])\n result=\"\".join(out)\n if \"|#\" in result: raise ValueError(\"Unprocessed control\")\n return result\n",
+  "rendererSourceSha256": "781f45153d1b64044ad75fac9b9ca83032469c911cc12eb7ad5fe356d79c61f4",
+  "adapterBoundaryChecks": "Unchanged renderer reused from committed batch140 fixture; matching if/else and malformed-input boundary evidence retained there. No engine-parser claim.",
+  "views": [
+    {
+      "id": "english.lang:5210",
+      "flags": {
+        "TLA": false
+      },
+      "source": "We have just used our first Steam Core. Steam Cores are a necessary component in advanced technology. We can't manufacture Steam Cores in the city, so let's hope that our scouts find them during their expeditions.",
+      "target": "Мы только что использовали первое Паровое ядро. Паровые ядра — необходимый компонент передовых технологий. Мы не можем производить Паровые ядра в городе, так что будем надеяться, что наши Разведчики найдут их во время экспедиций."
+    },
+    {
+      "id": "english.lang:5210",
+      "flags": {
+        "TLA": true
+      },
+      "source": "We have just used our first Steam Core. Steam Cores are a necessary component in advanced technology. We can't manufacture Steam Cores on site, so let's hope that our foragers find them during their expeditions.",
+      "target": "Мы только что использовали первое Паровое ядро. Паровые ядра — необходимый компонент передовых технологий. Мы не можем производить Паровые ядра на стройплощадке, так что будем надеяться, что наши Добытчики найдут их во время экспедиций."
+    }
+  ]
+}
