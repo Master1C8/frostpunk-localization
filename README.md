@@ -1376,6 +1376,16 @@ read-back pass. Evidence:
 Hold 4820 is not an approved exclusion. Full source, semantic/independent, special
 text and runtime acceptance remain open.
 
+Batch 153 adds all 36 Russian Cultural Archives/Memento fields. All received paired
+and separate native reads; two edits received eight complete-parent closure reads.
+Signed construction/operating temperature distinctions, Sheffield/short John,
+uncertain royal-regalia history, prototype possibilities and Victoria-type wrecks
+remain source-bound. The draft totals 14,153 authored dispositions and 13,634 changed
+values; Generated/DilemmasConfig has 2,613 of 9,129 dispositions. Exact ordered
+36-field delta, protected values and binary read-back pass. Evidence:
+`localization/locales/ru/review/archives-relics-mementos-author-edit/`.
+Full source, semantic/independent, special-text and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
