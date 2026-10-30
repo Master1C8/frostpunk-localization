@@ -1034,6 +1034,19 @@ idea to start redesigning. Reassurance in 3385 does not specify a promise of
 patronage. In 3390 Aunt Sally is a doll-target game and shot means a thrown
 stick, while the foreman comparison must not become a real-person attack.
 
+Batch127 adds 47 remaining Workers Council fields (3392-3438). All
+received paired and separate native author reads; no wording correction was
+required in this bounded pass. Exact source-prefix reconciliation confirms
+all fourteen Builders Workers Councils events now have 94 draft dispositions
+across 126/127. Day-end closure, Gruel versus standard/Hearty Meals, religious
+services versus personal belief and one-day global efficiency stay distinct.
+The draft has 12,683 authored nonempty values and 12,199 Russian changes;
+7,986 Generated Dilemma fields remain unprocessed, with visible 2999
+untranslated. Exact 47-field delta, protected values and binary read-back pass.
+Evidence:
+`localization/locales/ru/review/builders-workers-council-part2-author-edit/`.
+Full semantic/independent and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
