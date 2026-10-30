@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "scope": "Six complete diagnostic Boolean views: four independent lettersintrodone/propaganda assignments for Raj and two lettersintrodone states for War. Actual flag domains, choice reachability and engine rendering remain unverified.",
+  "batchSha256": "846790ef110b547419c60ee1ed8a62f1752687b45789ceb9c016167f5a621b5e",
+  "sourceInventorySha256": "462108912a07339d271aed04b73c223bc42ece2af4c7163c0987e735639356eb",
+  "tokenizer": {
+    "path": "tools/prepare_source_handoff.py",
+    "sha256": "9291da4cb15ebb43823e21b445f5fcb69d450300d8d3d543fa86ab8981948061"
+  },
+  "rendererSource": "def render_flags(value, flags):\n out=[]; frame=None; seen_else=False; cursor=0\n for match in TOKEN.finditer(value):\n  if frame is not False: out.append(value[cursor:match.start()])\n  token=match.group()\n  if token.startswith(\"|#if \") and token.endswith(\"|\"):\n   if frame is not None: raise ValueError(\"Only flat literal if fixtures supported\")\n   name=token[5:-1]\n   if name not in flags or type(flags[name]) is not bool: raise ValueError(\"Unbound/non-Boolean flag\")\n   frame=flags[name]; seen_else=False\n  elif token==\"|#else|\":\n   if frame is None or seen_else: raise ValueError(\"Unmatched/repeated else\")\n   frame=not frame; seen_else=True\n  elif token==\"|#endif|\":\n   if frame is None: raise ValueError(\"Unmatched endif\")\n   frame=None; seen_else=False\n  else: raise ValueError(\"Unsupported fixture token: \"+token)\n  cursor=match.end()\n if frame is not None: raise ValueError(\"Unclosed if\")\n out.append(value[cursor:])\n result=\"\".join(out)\n if \"|#\" in result: raise ValueError(\"Unprocessed control\")\n return result\n",
+  "rendererSourceSha256": "781f45153d1b64044ad75fac9b9ca83032469c911cc12eb7ad5fe356d79c61f4",
+  "adapterBoundaryChecks": "Unchanged renderer reused from committed batch140 fixture; matching if/else and malformed-input boundary evidence retained there. No engine-parser claim.",
+  "views": [
+    {
+      "id": "english.lang:4411",
+      "flags": {
+        "lettersintrodone": false,
+        "propaganda": false
+      },
+      "source": "Sir, supply ships bring post for the crew from time to time. For security reasons, all letters are opened and read, but we may sometimes ask you for instructions.\n\nIn this case,  an engineer received a letter from relatives in India. They explain that a sudden frost devastated their plantation and they are going back to England, as the colony is descending into chaos and the population is rising up against the British rule.\n\nSurely we cannot let such information impact the morale of our people.",
+      "target": "Сэр, корабли снабжения время от времени привозят почту для наших людей. По соображениям безопасности все письма вскрывают и читают, но порой мы просим у вас указаний.\n\nНа этот раз одному из Инженеров пришло письмо от родственников из Индии. Они сообщают, что внезапный мороз погубил их плантацию. Они возвращаются в Англию: колония погружается в хаос, а население восстаёт против британского владычества.\n\nНельзя же допустить, чтобы такие вести повлияли на настроение наших людей."
+    },
+    {
+      "id": "english.lang:4411",
+      "flags": {
+        "lettersintrodone": false,
+        "propaganda": true
+      },
+      "source": "Sir, supply ships bring post for the crew from time to time. For security reasons, all letters are opened and read, but we may sometimes ask you for instructions.\n\nIn this case,  an engineer received a letter from relatives in India. They explain that a sudden frost devastated their plantation and they are going back to England, as the colony is descending into chaos and the population is rising up against the British rule.\n\nMaybe we can use this information to underline the importance of our work here and galvanize the workers.",
+      "target": "Сэр, корабли снабжения время от времени привозят почту для наших людей. По соображениям безопасности все письма вскрывают и читают, но порой мы просим у вас указаний.\n\nНа этот раз одному из Инженеров пришло письмо от родственников из Индии. Они сообщают, что внезапный мороз погубил их плантацию. Они возвращаются в Англию: колония погружается в хаос, а население восстаёт против британского владычества.\n\nМожет, использовать эти вести, чтобы подчеркнуть важность нашей работы здесь и воодушевить Рабочих?"
+    },
+    {
+      "id": "english.lang:4411",
+      "flags": {
+        "lettersintrodone": true,
+        "propaganda": false
+      },
+      "source": "Sir,  an engineer received a letter from relatives in India. They explain that a sudden frost devastated their plantation and they are going back to England, as the colony is descending into chaos and the population is rising up against the British rule.\n\nSurely we cannot let such information impact the morale of our people.",
+      "target": "Сэр, одному из Инженеров пришло письмо от родственников из Индии. Они сообщают, что внезапный мороз погубил их плантацию. Они возвращаются в Англию: колония погружается в хаос, а население восстаёт против британского владычества.\n\nНельзя же допустить, чтобы такие вести повлияли на настроение наших людей."
+    },
+    {
+      "id": "english.lang:4411",
+      "flags": {
+        "lettersintrodone": true,
+        "propaganda": true
+      },
+      "source": "Sir,  an engineer received a letter from relatives in India. They explain that a sudden frost devastated their plantation and they are going back to England, as the colony is descending into chaos and the population is rising up against the British rule.\n\nMaybe we can use this information to underline the importance of our work here and galvanize the workers.",
+      "target": "Сэр, одному из Инженеров пришло письмо от родственников из Индии. Они сообщают, что внезапный мороз погубил их плантацию. Они возвращаются в Англию: колония погружается в хаос, а население восстаёт против британского владычества.\n\nМожет, использовать эти вести, чтобы подчеркнуть важность нашей работы здесь и воодушевить Рабочих?"
+    },
+    {
+      "id": "english.lang:4449",
+      "flags": {
+        "lettersintrodone": false
+      },
+      "source": "Sir, supply ships bring post for the crew from time to time. For security reasons, all letters are opened and read, but we may sometimes ask you for instructions.\n\nIn this case, a worker's mother writes him that his brother was shot dead during a demonstration against conscription, a highly controversial new measure introduced in the second year of the Balkan War. Young people have been protesting it from the start, but this is the first time the mechanised lancers were sent against them.",
+      "target": "Сэр, корабли снабжения время от времени привозят почту для наших людей. По соображениям безопасности все письма вскрывают и читают, но порой мы просим у вас указаний.\n\nНа этот раз мать одного из Рабочих пишет ему, что его брата застрелили во время демонстрации против призыва в армию — крайне спорной меры, введённой во второй год Балканской войны. Молодёжь протестует с самого начала, но механизированные уланы были направлены против неё впервые."
+    },
+    {
+      "id": "english.lang:4449",
+      "flags": {
+        "lettersintrodone": true
+      },
+      "source": "Sir, a worker's mother writes him that his brother was shot dead during a demonstration against conscription, a highly controversial new measure introduced in the second year of the Balkan War. Young people have been protesting it from the start, but this is the first time the mechanised lancers were sent against them.",
+      "target": "Сэр, мать одного из Рабочих пишет ему, что его брата застрелили во время демонстрации против призыва в армию — крайне спорной меры, введённой во второй год Балканской войны. Молодёжь протестует с самого начала, но механизированные уланы были направлены против неё впервые."
+    }
+  ]
+}

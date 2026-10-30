@@ -1281,6 +1281,21 @@ unprocessed, with visible 2999 untranslated and placeholder 4246 held. The exact
 `localization/locales/ru/review/builders-family-letters-parcel-photograph-author-edit/`.
 Full semantic/independent, shared classification and runtime acceptance remain open.
 
+Batch145 adds the remaining 39 letter fields (4404-4412, 4421-4450), covering
+India, four suspected-Engineer variants and the war report. All received paired
+and separate native author reads; two edits received 13-field parent closure.
+Six complete Boolean views and eight unchanged Spy/Bertha context fields were
+read in both forms. Suspicion, inferred innocence and police interpretation of
+escape remain distinct. One documented same-English capitalization exception
+keeps generic imprisonment separate from the older named Prison building.
+All 92 fields in the exact Builders sB/S Letters prefix now have dispositions.
+The draft has 13,676 authored nonempty values and 13,158 Russian changes;
+6,993 Generated Dilemma fields remain unprocessed, with visible 2999 untranslated
+and placeholder 4246 held. The exact 39-field delta, protected values and binary
+read-back pass. Evidence:
+`localization/locales/ru/review/builders-india-wanted-war-letters-author-edit/`.
+Full semantic/independent, shared classification and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
