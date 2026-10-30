@@ -611,6 +611,16 @@ their exact tokens; actual types, caption assembly and UI layout are unverified.
 The rebuilt draft has 10,523 authored nonempty values and 10,064 Russian changes.
 Whole-corpus semantic and independent audits remain pending.
 
+Batch 094 adds 130 Russian changes for abilities, Builders promise outcomes
+and Generator construction notices. All fields received paired and separate
+native author reads; five corrections and a 33-field closure clarify the
+averted explosion, frame enclosure, plural upgrades and variable accident count.
+Actual source predicates, times, effects and upgrade names remain exact; source
+owner/value discrepancies and literal placeholders remain pending adjudication.
+The rebuilt draft has 10,653 authored nonempty values and 10,194 Russian changes.
+Generated Messages has 130 draft dispositions, with 906 fields still to process.
+Whole-corpus semantic and independent audits and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
