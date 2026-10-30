@@ -1993,6 +1993,22 @@ are exact with no exceptions. Older batch values remain unchanged.
 Evidence: `localization/locales/ru/review/reconquest-camp-endings-independence-edicts-author-edit/`.
 Full source, semantic/special-text/independent and runtime acceptance remain open.
 
+Batch 205 adds twenty-six complete parents: 132 Russian changes and one exact
+protected siteName token, for 133 dispositions. Five final edicts, hints, failure,
+settlement contact and New London supply/rescue messages received complete paired
+and separate Russian reads. Three corrections received fourteen Russian closure
+fields plus one technical check. Thirteen local-case solutions add no global census
+or independent acceptance credit. All 55 stored Scenario edict fields are drafted;
+Snow Pits versus Corpse Disposal wording remains a full terminology follow-up.
+The draft totals 18,126 authored dispositions and 17,457 changed values;
+candidate field coverage is 77.84%, with 4,905 lacking authored dispositions.
+Exact delta, protection and read-back pass; 1,296 prior matching pairs are exact.
+Twenty exact context pairs preserve displayed names versus a held comparison value,
+unsexed Outpost versus supported male replies, and group versus individual status.
+All matching prior replies were enumerated; older batch values remain unchanged.
+Evidence: `localization/locales/ru/review/reconquest-final-edicts-hints-new-london-author-edit/`.
+Full source, semantic/special-text/independent and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.

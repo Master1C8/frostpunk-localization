@@ -85,6 +85,8 @@ Runtime/visual acceptance and mass-translation readiness remain separate gates.
   referent, rather than an ambiguous standalone promise to bind people.
   Can make an exception in `english.lang:8661` remains a possibility, not an
   established statement that opponents are already willing or ready.
+  General facilities in `english.lang:9007` include work sites; nearby healthcare
+  entries do not restrict that generic noun to medical institutions.
 - For disposable task-owned transfer helpers with long non-ASCII literals, verify
   the exact source bytes as UTF-8 and execute an explicitly decoded compile result
   through a short ASCII wrapper. Avoid long physical source lines. Direct Python
@@ -93,6 +95,11 @@ Runtime/visual acceptance and mass-translation readiness remain separate gates.
   before first execution and do not repeat a failed direct load or infer writes
   from it. This is a transfer-tool recipe, not a change to game encoding/parsing.
   Preserve live helper versions and never rerun a mutating finalizer appender.
+- Enumerate all current exact-English matching pairs before declaring the context
+  exception roster. A bounded display of two representative IDs is not exhaustive.
+  Regression: batch 205 I did my best matches seven prior replies, not just two;
+  account for both supported TLA male and base-Captain contexts while preserving
+  the unsexed Outpost reply. Missing/unused pairs must still fail the strict verifier.
 - Preserve conditional predicates, placeholder/icon identities and subtitle indices
   and timings. A byte search identifies candidate references, not a complete typed
   consumer graph or proof of runtime reachability. Random binary marker lookalikes
