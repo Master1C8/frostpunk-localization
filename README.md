@@ -644,6 +644,15 @@ The rebuilt draft has 10,881 authored nonempty values and 10,422 Russian changes
 Generated Messages has 358 dispositions and 678 remaining fields. Whole-corpus
 semantic and independent audits and runtime acceptance remain open.
 
+Batch 097 adds 99 Russian changes for all sixteen CustomScenario fields and
+the first 83 Default notices. Every field received paired and separate native
+author reads; ten corrections and a 47-field closure preserve future relic
+finds, contact causality, organisation wording, narrative chronology and distinct
+Hope effects. Victoria remains a ship-class label without a historical identity.
+The rebuilt draft has 10,980 authored nonempty values and 10,521 Russian changes;
+Generated Messages has 457 dispositions and 579 remaining fields. Whole-corpus
+semantic and independent audits and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
