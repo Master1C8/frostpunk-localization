@@ -949,6 +949,21 @@ punctuation merges replies. In 3103 the woman makes the search complaint and
 the militiaman denies it; close and attribute each utterance separately. Check
 the complete conversation and side-with choices, not merely quote counts.
 
+Batch121 adds 47 Prostheses Shipments, Pub teetotaler and Roundups fields
+(3125-3171). All received paired and separate native author reads; two
+corrections received a nine-field paired/native dependency read. Half pay,
+30% less Pub effect, 24-hour reopening, possible injuries and conditional
+court-release claims remain distinct. The draft has 12,416 authored nonempty
+values and 11,932 Russian changes; 8,253 Generated Dilemma fields remain
+unprocessed, with visible 2999 still untranslated. Exact 47-field delta,
+protected values and binary read-back pass. Evidence:
+`localization/locales/ru/review/builders-prostheses-temperance-roundups-author-edit/`.
+
+Transaction/agency regression: serving alcohol in 3137 does not establish a sale.
+Encouraging a writ request in 3144 does not mean demanding its grant, and the
+conditional London-court assertion remains an in-game claim. Verify source
+actions and conditions before choosing a more specific commercial/legal verb.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
