@@ -79,6 +79,11 @@ Runtime/visual acceptance and mass-translation readiness remain separate gates.
   `english.lang:8613` is not merely confidence choosing a route. The growth/power
   image in `english.lang:8541` must not become only an unsupported pride claim;
   its idiomatic stand-or-fall alternative does not prove that everyone dies.
+  Trouble understanding answers in `english.lang:8702` must not become trouble
+  providing them. A contact promise in `english.lang:8727` needs its communication
+  referent, rather than an ambiguous standalone promise to bind people.
+  Can make an exception in `english.lang:8661` remains a possibility, not an
+  established statement that opponents are already willing or ready.
 - Preserve conditional predicates, placeholder/icon identities and subtitle indices
   and timings. A byte search identifies candidate references, not a complete typed
   consumer graph or proof of runtime reachability. Random binary marker lookalikes

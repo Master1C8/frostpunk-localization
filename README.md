@@ -1959,6 +1959,23 @@ are exact with no exceptions. All older batch values remain unchanged.
 Evidence: `localization/locales/ru/review/reconquest-springs-camp-diplomacy-mine-improvements-author-edit/`.
 Full source, semantic/special-text/independent and runtime acceptance remain open.
 
+Batch 203 adds twenty-two complete settlement-improvement parents: 130 Russian
+fields spanning Mine repopulation/routes, Hot Springs geyser/treatment/conflicts,
+and Camp illness/registry/food/housing/crime. Full paired and separate Russian
+reads are complete. Ten prebuild corrections received 58-field closure. A later
+CAN-versus-READY wording repair received five more full-parent fields, for 63
+unique final closure fields. Both artifact versions passed build/read-back checks;
+immutable intermediate inputs and exact one-value final delta are retained.
+Daily and alternate-day offers, different burn deaths, attributed medical beliefs,
+suspected culprits, institutional/individual voice and conditional help stay distinct.
+Twelve actual local cases add no global census or independent acceptance credit.
+The draft totals 17,860 authored dispositions and 17,194 changed values;
+candidate field coverage is 76.67%, with 5,169 awaiting authored text.
+Exact delta and protection pass; 1,923 previous matching pairs are exact and one
+report-versus-travel Carry on exception is bound. Older batch values unchanged.
+Evidence: `localization/locales/ru/review/reconquest-settlement-repopulation-geyser-camp-author-edit/`.
+Full source, semantic/special-text/independent and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
