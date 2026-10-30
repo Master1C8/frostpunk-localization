@@ -1808,6 +1808,19 @@ repetitions match, with no earlier same-English mappings or exceptions.
 Evidence: `localization/locales/ru/review/reconquest-endless-resource-disputes-author-edit/`.
 Full source, semantic/special-text/independent and runtime acceptance remain open.
 
+The settlement-Loyal repair corrects two existing authored fields without
+increasing draft coverage: state label 19110 now matches approved «Верное», while
+tutorial 19441 uses ordinary lowercase loyalty rather than Faith Devotion.
+Nine whole closure fields were read paired/native. The fourteen-row selector
+separates named state, six future conditions and ordinary people descriptions.
+Regression: the six must-be-Loyal conditions must retain the same state label;
+generic loyalty must not import a separate HUD statistic. LANG repair checks
+validate recomputed byte size and preserve record count, raw keys and unrelated
+records; the first uint32 is a size field, not an opaque version constant.
+The verified LANG differs in exactly two values; source/glossary unchanged.
+Evidence: `localization/locales/ru/review/settlement-loyal-status-author-repair/`.
+Full source, semantic/special-text/independent and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.

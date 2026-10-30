@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "locale": "ru",
+  "provider": "openai",
+  "model": "gpt-6.1-sol",
+  "reasoning": "high",
+  "reviewer": "root coordinator; bounded author repair, not independent or full-corpus acceptance",
+  "scope": "Two existing authored fields: Loyal settlement status 19110 and ordinary relationship-loyalty tutorial 19441. No new draft inventory coverage.",
+  "changedIds": {
+    "path": "localization/locales/ru/review/settlement-loyal-status-author-repair/changed-ids.json",
+    "sha256": "bb5493e1f9719187a669b5cfda758f2127e2f12f16f8626069d34b992162b7d9"
+  },
+  "closureIds": {
+    "path": "localization/locales/ru/review/settlement-loyal-status-author-repair/closure-ids.json",
+    "sha256": "d646d246b7e10a04a9d0100e7886f28e7fa898ce6c272f58a5b3830edcde72b2"
+  },
+  "reviewRows": {
+    "path": "localization/locales/ru/review/settlement-loyal-status-author-repair/review-rows.json",
+    "sha256": "0a4879b352a6f844ed9dc4f3043cb2dc4c3d674a7a2855d0c68a529ac5e93162"
+  },
+  "selector": {
+    "path": "localization/locales/ru/review/settlement-loyal-status-author-repair/selector.json",
+    "sha256": "24eef3c69c8b6ff54a9c891af1ed379495f92690c534ece2a9cf30ca066d741c"
+  },
+  "actualPostCorrectionPairedClosureReads": 9,
+  "actualPostCorrectionSeparateNativeClosureReads": 9,
+  "sourceConceptBound": "Case-insensitive whole-word loyal search returned fourteen source rows, actually read. One named state plus one tutorial corrected; six not-yet-authored must-be-Loyal prerequisites retained as source-only future context; six ordinary people/follower uses excluded with reasons in selector. No generic loyalty adjective globally rewritten.",
+  "edits": [
+    {
+      "id": "english.lang:19110",
+      "before": "Верность",
+      "after": "Верное",
+      "reason": "Exact approved frostpunk-loyalty target term for a named settlement status; source is adjective Loyal, not loyalty metric."
+    },
+    {
+      "id": "english.lang:19441",
+      "reason": "Replace capitalized Преданность with ordinary lowercase верность in full preserved relationship tutorial. This is comparative settlement loyalty, not the separate Faith Devotion HUD statistic."
+    }
+  ],
+  "decisions": [
+    "Current 328-entry source/target glossary meanings and hashes unchanged. Loyal target Верное already approved; repair authored uses rather than changing protected source or target meaning. Other valid relation status labels remain unchanged; no stylistic conversion of whole status cluster.",
+    "Complete tutorial retains every sentence, conditions, world-view contrast, both-choices-valid qualification, newlines and interior line-end space. Named-state label versus ordinary comparative loyalty distinguished; no numeric relationship gain or instant Loyal promotion invented.",
+    "Nine whole closure rows read source/target and separately in Russian after correction, including Relations heading and all seven neighboring state names. No re-credit of entire old batches 034/093 or full semantic/independent gate. Only the two changed units invalidate prior wording evidence; unchanged units retain applicable historical evidence.",
+    "Technical repair verifier first failed with exit 1 because it incorrectly demanded equality of all eight header bytes, including recomputed payload-size field. Inspected actual parser/build grammar, corrected guard to validate size-minus-four and unchanged count, added exact round-trip and unchanged raw-record comparison. Final verifier exit 0; artifact needed no rebuild or wording retry. No failure concealed as game defect."
+  ],
+  "beforeInputs": [
+    {
+      "path": "localization/locales/ru/review/settlement-loyal-status-author-repair/before-034-endless-settlements-trade-and-resource-status.json",
+      "sha256": "a70d99583bc88af81ec1a72faf7cbc441acab4aacf16b52c9aa7adf377089e68"
+    },
+    {
+      "path": "localization/locales/ru/review/settlement-loyal-status-author-repair/before-093-remaining-tutorial-and-worldmap-messages.json",
+      "sha256": "29554293670524a3dcfd05d22dc69cec38ace6095905e308bced9dbaf2792b68"
+    },
+    {
+      "path": "localization/locales/ru/review/settlement-loyal-status-author-repair/before-manifest.json",
+      "sha256": "14e3000da1a3b6ffd93bb1cac1c2983baa4b3e57fce62165b972acdc00e2c735"
+    }
+  ],
+  "authoredInputs": [
+    {
+      "path": "localization/locales/ru/batches/034-endless-settlements-trade-and-resource-status.json",
+      "sha256": "7a20f77bad0c55292546136f33cd23b5d35dfa825367fb35b0130d501b1ef174"
+    },
+    {
+      "path": "localization/locales/ru/batches/093-remaining-tutorial-and-worldmap-messages.json",
+      "sha256": "25bdc6b2bcb4d16777bd7107f1d5616b0875c47c79c19e2a9501228eb5f16a5d"
+    }
+  ],
+  "buildObservation": {
+    "launches": 1,
+    "session": 14443,
+    "sameSessionTerminalExitCode": 0
+  },
+  "verificationAttempts": [
+    {
+      "attempt": 1,
+      "completedInInitialCall": true,
+      "directExitCode": 1,
+      "failureBoundary": "Invalid fixed-eight-byte header assumption; first uint32 is recomputed payload byte size."
+    },
+    {
+      "attempt": 2,
+      "completedInInitialCall": true,
+      "directExitCode": 0,
+      "changedHypothesis": "Preserve record-count field and raw keys/unchanged records; validate recomputed size and whole parse/build round-trip."
+    }
+  ],
+  "mechanicalVerification": {
+    "path": "localization/locales/ru/review/settlement-loyal-status-author-repair/mechanical-verification.json",
+    "sha256": "f1f8c8ba1fde2c7f078c679399462515d8eb06f172d322e75b2be408150de660"
+  },
+  "verifier": {
+    "path": "localization/locales/ru/review/settlement-loyal-status-author-repair/mechanical-verifier.py",
+    "sha256": "7648babd38827342922029276eb04591d02571e82c0af7ea96c7f4c9d94bd57f"
+  },
+  "sourceLangSha256": "de699eadec1bae4a6e538be511cc0569946c6ed29383ddbdcf6115e6095bacd2",
+  "sourceInventorySha256": "462108912a07339d271aed04b73c223bc42ece2af4c7163c0987e735639356eb",
+  "sourceGlossaryRawSha256": "137dc08638889288c5a0ae22dd557b15034113ea394bf3ddd73dcd68b2541171",
+  "targetGlossaryDraftSha256": "d007373471ddefb479a2e9f97fbc179df63c88ec64de49e8a0d8575ee35821f0",
+  "artifactSha256": "6db6d8b382192f8ef03c28f8ff33633900a74620d908f99c9c5fbd8b4cfa3ef1",
+  "editorialAcceptance": "Full source, glossary, semantic, special-text and independent diff gates remain open. Bounded author repair only; no source census increment.",
+  "runtimeVisual": "not-run; state transitions, consumer layout, renderer and actual label/predicate binding unverified"
+}
