@@ -1673,6 +1673,18 @@ and one bound Carry on context exception; existing values and guards unchanged.
 Evidence: `localization/locales/ru/review/frostland-random-site-outcomes-author-edit/`.
 Full source, semantic/independent and runtime acceptance remain open.
 
+Batch 181 adds all 63 Holiday Gimmick fields across eleven stored parents,
+including seven Christmas endings. Nine literary fields were prepared/read in
+both forms first; one preparation repair had a full-field closure. The entire
+batch had paired/native reads, with four final-ending closure fields after one
+synchronized edit. Fifteen full expense 0/1/2/5/21 diagnostics were read in both
+forms; actual amounts, calendar and branches remain unverified. Literary echoes,
+speaker identities, public/home meals, gifts/food and years/forever stay distinct.
+The draft totals 15,863 authored dispositions and 15,249 changed values. Exact delta,
+protection and binary read-back pass with 94 exact prior matching pairs.
+Evidence: `localization/locales/ru/review/holiday-christmas-complete-arc-author-edit/`.
+Full source, semantic/special-text/independent and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
