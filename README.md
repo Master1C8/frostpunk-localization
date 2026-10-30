@@ -835,6 +835,15 @@ adding an unsupported masculine self-reference. Interpret the Captain shorthand
 in earlier operational notes as generic player leader where the actual source
 only says Sir; no historical receipt is rewritten.
 
+Batch 113 adds 78 Russian changes for the complete Core fire and Tower Pumps
+rescue arcs. Every field received paired and separate target reads; four
+corrections received a 23-field closure. Resource costs, worker-loss variants,
+construction setbacks and estimated power loss remain distinct. The visible
+fire-damper wording is retained despite internal bulkheads owner names. The
+draft has 11,982 authored nonempty values and 11,499 Russian changes; 8,687
+Generated Dilemma fields remain without draft dispositions. Full semantic and
+independent audits and runtime remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
