@@ -964,6 +964,20 @@ Encouraging a writ request in 3144 does not mean demanding its grant, and the
 conditional London-court assertion remains an in-game claim. Verify source
 actions and conditions before choosing a more specific commercial/legal verb.
 
+Batch122 adds 51 Security Outpost fields (3172-3222). All received paired
+and separate native author reads; two corrections received a ten-field
+paired/native dependency read. Actual fire casualties, suspect confessions,
+five-death choices and two-day law-plus-building promises remain distinct. The
+draft has 12,467 authored nonempty values and 11,983 Russian changes; 8,202
+Generated Dilemma fields remain unprocessed, with visible 2999 untranslated.
+Exact 51-field delta, protected values and binary read-back pass. Evidence:
+`localization/locales/ru/review/builders-security-outpost-author-edit/`.
+
+Criminalization regression: the anonymous fitter feeling criminal in 3214 is
+not a statement of actual imprisonment or a reason to guess gender. Retain a
+hypothetical feeling of criminal suspicion. Guns in 3207 requires firearms,
+while the source does not specify a gun type or an already executed shooting.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
