@@ -1523,6 +1523,14 @@ ordered delta, protection and binary read-back pass. Evidence:
 `localization/locales/ru/review/faith-coercion-dissident-family-relics-author-edit/`.
 Full source, semantic/independent and runtime acceptance remain open.
 
+Batch 167 adds all 27 Fanatism fields across five complete parents. All received
+paired and separate native reads; one edit received five complete-parent closure
+reads in each form. Five full dead-count diagnostics were read paired/native.
+The draft totals 14,952 authored dispositions and 14,427 changed values. Exact
+ordered delta, protection and binary read-back pass. Evidence:
+`localization/locales/ru/review/faith-breakpoint-denunciation-variants-author-edit/`.
+Full source, semantic/independent and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
