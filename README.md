@@ -592,6 +592,15 @@ paired/native language previews. Ordered markup, predicates, source newline
 counts and trailing whitespace are exact; only 33 owned values change. The
 remaining 258 message fields, full editorial and runtime acceptance are pending.
 
+Batch 092 adds 133 custom tutorial fields: 132 Russian changes and one exact
+hunting-hours interval. Complete paired/native reads and 32 closure fields keep
+resource figures, one-half ration use, strict absence thresholds, Chilly limits
+and time units. Twenty-four exact-English patterns reuse root wording with
+ID/hash bindings; scoped Overlay/steam-level references remain explicit. Two
+corrections distinguish Wood cost from upkeep and improve perimeter access
+wording. Only 132 owned values change; 125 base message fields remain. Widget
+composition and full editorial/runtime acceptance are still pending.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
