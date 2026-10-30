@@ -1596,6 +1596,16 @@ pairs and no context exceptions. Evidence:
 `localization/locales/ru/review/frostland-mountain-plain-resource-sites-author-edit/`.
 Full source, semantic/independent and runtime acceptance remain open.
 
+Batch 174 adds all 65 plain memento-wreck dispositions across four complete
+parents: 53 Russian changes and twelve exact technical values. All had paired
+reads; prose had separate native reads. One edit received sixteen complete-parent
+closure reads in each form, including three technical values. Fixed costs, find
+number, presumed deaths, graded hazards and the Victoria class remain distinct.
+The draft totals 15,497 authored dispositions and 14,923 changed values. Exact
+delta, protection and binary read-back pass with 259 exact prior matching pairs.
+Evidence: `localization/locales/ru/review/frostland-relic-wreck-exploration-variants-author-edit/`.
+Full source, semantic/independent and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
