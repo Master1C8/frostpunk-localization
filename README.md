@@ -1585,6 +1585,17 @@ prior matching pairs and no context exceptions. Evidence:
 `localization/locales/ru/review/frostland-coastal-first-mountain-resource-sites-author-edit/`.
 Full source, semantic/independent and runtime acceptance remain open.
 
+Batch 173 adds 80 shared Frostland resource-site dispositions across sixteen
+complete parents: 64 Russian changes and sixteen exact siteName values. All had
+paired reads; prose had separate native reads. Four edits received twenty complete-
+parent closure reads in each form, including four technical values. Fuel-transfer
+alternatives, fall survival, partial dismantling and source claim levels remain
+distinct. The draft totals 15,432 authored dispositions and 14,870 changed values.
+Exact delta, protection and binary read-back pass with 1,488 exact prior matching
+pairs and no context exceptions. Evidence:
+`localization/locales/ru/review/frostland-mountain-plain-resource-sites-author-edit/`.
+Full source, semantic/independent and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
