@@ -934,6 +934,21 @@ field as well as numeric components. For 3070, use the singular escape event,
 count label and impersonal housing clause while preserving escaped-cohort cause,
 reputation damage and the warning of another escape.
 
+Batch120 adds 46 Peoples Militia and Propaganda fields (3079-3124). All
+received paired and separate native author reads; three corrections received a
+twelve-field paired/native dependency read. Five complete count samples keep
+future Engineer deaths distinct from the already murdered individual and retain
+uncertain runtime domains. The draft has 12,369 authored nonempty values and
+11,885 Russian changes; 8,300 Generated Dilemma fields remain unprocessed,
+with visible 2999 still untranslated. Exact 46-field delta, protected values and
+binary read-back pass. Evidence:
+`localization/locales/ru/review/builders-militia-propaganda-author-edit/`.
+
+Speaker-boundary regression: correct names/gender are insufficient when dialogue
+punctuation merges replies. In 3103 the woman makes the search complaint and
+the militiaman denies it; close and attribute each utterance separately. Check
+the complete conversation and side-with choices, not merely quote counts.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
