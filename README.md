@@ -748,6 +748,14 @@ on from one already running. Regression: 12700 must retain restored operability
 and a separate safe-start instruction. A patch-up in 12686/12717 is a temporary
 repair, not evidence that the Engineers worked carelessly.
 
+Batch 106 adds 53 Russian changes for World Map reports, confirmations and
+gameplay notifications, plus two exact held Weather Damage markers. All 55 fields
+received paired and separate target reads; ten count fixtures received both
+views. All 1,036 Generated Messages occurrences now have draft dispositions.
+The draft has 11,559 authored nonempty values and 11,076 Russian changes. This
+family-level coverage does not close source-wide semantic, independent, held-text
+visibility or runtime gates. Generated Dilemmas is the next major text family.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
