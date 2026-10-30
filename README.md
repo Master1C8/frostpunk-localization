@@ -2026,6 +2026,22 @@ with five bound displayed-name versus held-comparison context pairs.
 Evidence: `localization/locales/ru/review/reconquest-last-messages-refugees-first-lore-author-edit/`.
 Full source, semantic/special-text/independent and runtime acceptance remain open.
 
+Batch 207 adds twenty-three complete parents: 87 Russian changes and 48 complete
+English source holds under the existing whole-value preservation contract, for 135
+dispositions. The source-held records are not accepted exclusions or translated text.
+Outposts, resources, survivor alternatives, Craven's letter and the dying appeal
+received full paired and separate Russian reads. Three edits received 18-field
+closure. Thirty-two literal 1/21 views cover sixteen mixed fields; six singleton
+group cases remain needs-review until their actual domain or wording is resolved.
+Twelve actual local solutions add no global census or independent acceptance credit.
+All 173 stored Refugees Frostland dispositions are now drafted: 172 Russian changes
+and one pure protected effect, not final source/semantic/runtime acceptance.
+The draft totals 18,394 authored dispositions and 17,676 changed values;
+candidate field coverage is 78.82%, with 4,686 lacking authored dispositions.
+Exact delta, protection and read-back pass; 1,365 prior matching pairs are exact,
+with no context exceptions. Full source, special-text and independent gates remain open.
+Evidence: `localization/locales/ru/review/refugees-outposts-survivors-and-held-incidents-author-edit/`.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
