@@ -1188,6 +1188,20 @@ protected values and binary read-back pass. Evidence:
 `localization/locales/ru/review/builders-docks-foragers-shipments-safety-author-edit/`.
 Full semantic/independent, shared classification and runtime acceptance remain open.
 
+Batch138 adds 65 complete round-two/collective negotiation fields
+(3964-4028). All received paired and separate native author reads; forty
+complete literal amount/count views cover signed costs, food, heating and
+housing. No wording correction was needed in this bounded pass. Distinct
+deadlines/durations, treatment admission versus cure, strict above-Dangerous
+comparison, food-law versus meal promises and each risk direction remain.
+Regular-shifts-everywhere body versus no-Extended-Shifts caption remains an
+explicit source-consumer follow-up. The draft has 13,268 authored nonempty
+values and 12,751 Russian changes; 7,401 Generated Dilemma fields remain
+unprocessed, with visible 2999 untranslated. The exact 65-field delta,
+protected values and binary read-back pass. Evidence:
+`localization/locales/ru/review/builders-strike-round2-collective-author-edit/`.
+Full semantic/independent, shared classification and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
