@@ -1860,6 +1860,20 @@ between purpose, consequence and completion.
 Evidence: `localization/locales/ru/review/reconquest-endless-settlement-improvements-author-edit/`.
 Full source, semantic/special-text/independent and runtime acceptance remain open.
 
+Batch 197 adds sixteen Reconquest Frostland exploration parents:
+96 Russian changes and 20 exact technical dispositions, 116 fields total. All
+Russian fields received paired/native reads and technical values separate checks.
+Nine prebuild corrections received full closure: 56 Russian fields paired/native
+and 11 technical fields. Twenty full literal 1/21 views cover ten variable-bearing
+fields; two singleton survivor/group narratives and actual formatter domains remain
+needs-review. Seven actual title/idiom/quote/name solutions add no extra read credit.
+The draft totals 17,035 authored dispositions and 16,401 changed values;
+candidate field coverage is 73.13%, with 5,962 awaiting authored text.
+Exact delta, protection and read-back pass with 2,281 exact prior matching pairs
+and four bound Carry on context exceptions. All previous values remain unchanged.
+Evidence: `localization/locales/ru/review/reconquest-frostland-first-sites-author-edit/`.
+Full source, semantic/special-text/independent and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
