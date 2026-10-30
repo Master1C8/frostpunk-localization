@@ -1756,6 +1756,16 @@ and read-back pass with 51 exact prior matching pairs.
 Evidence: `localization/locales/ru/review/new-home-family-winterhome-refugees-author-edit/`.
 Full source, semantic/special-text/independent and runtime acceptance remain open.
 
+Batch 189 adds nine Order coercion/guard-consequence parents: 65 Russian
+fields, all read paired and separately in Russian. No wording edits or invented
+post-edit closure credit. Device versus human, prison wardens versus guards,
+death/injury/unconsciousness, quoted accusations and linked guard incidents stay
+distinct. Fixed eight-hour repair and all source whitespace are preserved.
+The draft totals 16,327 authored dispositions and 15,713 changed values.
+Exact delta, protection and read-back pass with 346 exact prior matching pairs.
+Evidence: `localization/locales/ru/review/order-coercion-guard-consequences-author-edit/`.
+Full source, semantic/special-text/independent and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
