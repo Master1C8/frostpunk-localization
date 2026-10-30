@@ -50,6 +50,12 @@ Runtime/visual acceptance and mass-translation readiness remain separate gates.
   `1 Древесины`; use a count-neutral resource label or generic unit abbreviation
   without inventing a physical measure. Regression: the wood-riot fields must read
   naturally as `1 ед. Древесины` and `21 ед. Древесины`, with `{wood}` unchanged.
+- Do not add a travel mode or change an action's purpose, consequence or completion
+  when choosing natural Russian verbs. Review the whole related parent after a
+  correction. Regressions: come/came in `english.lang:7638` and `english.lang:7808`
+  does not establish travel by vehicle; distracting children in `english.lang:7603`
+  is the result of playing, not an added intention; decided to burn in
+  `english.lang:7801` is not an explicit statement that burning is complete.
 - Preserve conditional predicates, placeholder/icon identities and subtitle indices
   and timings. A byte search identifies candidate references, not a complete typed
   consumer graph or proof of runtime reachability. Random binary marker lookalikes

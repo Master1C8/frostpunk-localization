@@ -1846,6 +1846,20 @@ observer output; neither was relaunched.
 Evidence: `localization/locales/ru/review/reconquest-endless-workplace-customs-author-edit/`.
 Full source, semantic/special-text/independent and runtime acceptance remain open.
 
+Batch 196 adds eighteen Reconquest Endless settlement-improvement parents:
+121 Russian fields, all read paired and separately in Russian. Six prebuild
+corrections received full forty-field paired/native parent closure. Seven actual
+language/idiom records add no extra read credit. Missing children, temporary
+parental care, reported medical/compost beliefs, uncertain grave identities,
+tool loans and a decision to burn files retain their source scope.
+The draft totals 16,919 authored dispositions and 16,305 changed values;
+candidate field coverage is 72.71%, with 6,058 awaiting authored text.
+Exact delta, protection and read-back pass with 1,184 exact prior matching pairs.
+Canonical authoring regressions now cover unspecified travel and the distinction
+between purpose, consequence and completion.
+Evidence: `localization/locales/ru/review/reconquest-endless-settlement-improvements-author-edit/`.
+Full source, semantic/special-text/independent and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
