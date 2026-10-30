@@ -844,6 +844,15 @@ draft has 11,982 authored nonempty values and 11,499 Russian changes; 8,687
 Generated Dilemma fields remain without draft dispositions. Full semantic and
 independent audits and runtime remain open.
 
+Batch 114 adds 49 Russian changes for Dispensary events, Radical Treatment
+choices and aftermath, and Short Shift manipulation. Every field received
+paired and separate target reads; one orthographic fix received a one-field
+closure. Medical uncertainty, family references, explicit limb variants and
+anonymous role agreement remain bounded to the actual source. The draft has
+12,031 authored nonempty values and 11,548 Russian changes; 8,638 Generated
+Dilemma fields remain without draft dispositions. Full audits and runtime remain
+open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
