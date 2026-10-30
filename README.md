@@ -899,6 +899,23 @@ gameplay-ending announcement. Cross-scene pronouns require an explicit link:
 2933 identifies the earlier repatriation petitioner as a man and uses Boss/his;
 occupation labels alone do not supply that evidence.
 
+Batch118 covers 60 remaining Official Doctrine, On-Site Burials and Overseers
+fields (2955-3014): 59 Russian changes and one visible description held exactly
+in English. All received paired/target reads, including 59 Russian native reads;
+four corrections received seventeen-field paired/native dependency reads. Five
+full-field Ration-count samples are wording checks only. The draft has 12,259
+authored nonempty values and 11,775 Russian changes; 8,410 Generated Dilemma
+fields remain unprocessed, plus visible 2999 pending translation. Protected
+values and exact 59-field read-back delta pass. Full editorial/runtime gates stay
+open. Evidence:
+`localization/locales/ru/review/builders-doctrine-burials-overseers-author-edit/`.
+
+Unknown-gender regression: do not copy female PUNISH THE WORKER from 2860 into
+the unrelated slap scene 3012; the complete scene must retain offender/recipient
+direction. Threatening-note hangman in 2999 remains unresolved, not an invented
+executioner, corpse or drawing. Ordinary frustration is not a Discontent stat
+change, and might in 2990 is not guaranteed later law availability.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
