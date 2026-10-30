@@ -1073,6 +1073,21 @@ Evidence:
 `localization/locales/ru/review/builders-worldmap-hunting-fishing-traces-author-edit/`.
 Full semantic/independent and runtime acceptance remain open.
 
+Batch130 adds 42 stores, books and rail-event fields (3548-3568 and
+3574-3594): 34 Russian changes and eight preserved technical values. The
+previous five-field station scene is retained unchanged. Seven sensitive
+foreign/book/reveal fields received paired and separate target preparation,
+with one uncertainty correction before ordinary drafting. All 42 new fields
+received paired and separate target author reads; one supply-assessment
+correction received fourteen-field parent closure. French clerk quotes and
+sign remain exact, both full book titles are translated directly, and the
+train reveal is not moved earlier. The draft has 12,834 authored nonempty
+values and 12,333 Russian changes; 7,835 Generated Dilemma fields remain
+unprocessed, with visible 2999 untranslated. The exact 34-field delta,
+protected values and binary read-back pass. Evidence:
+`localization/locales/ru/review/builders-worldmap-stores-books-rail-author-edit/`.
+Full semantic/special-text/independent and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
