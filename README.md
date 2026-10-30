@@ -1514,6 +1514,15 @@ Evidence:
 `localization/locales/ru/review/faith-penance-denunciations-temple-author-edit/`.
 Full source, semantic/independent and runtime acceptance remain open.
 
+Batch 166 adds all 70 Faith post-breakpoint fields across twelve complete
+parents. All received paired and separate native reads; five edits received
+26 complete-parent closure reads in each form. Preacher allegations, separate
+death routes, repeated letter, family relic dispute and the red X remain distinct.
+The draft totals 14,925 authored dispositions and 14,400 changed values. Exact
+ordered delta, protection and binary read-back pass. Evidence:
+`localization/locales/ru/review/faith-coercion-dissident-family-relics-author-edit/`.
+Full source, semantic/independent and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
