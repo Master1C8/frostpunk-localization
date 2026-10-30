@@ -882,6 +882,23 @@ In 2884/2905, plausible extra exhortation/disaster warning is unsupported and mu
 not survive rebuilding. Disability classification in 2900 is not interchangeable
 with generic inability to work, amputation or permanent injury.
 
+Batch117 adds 48 Labour Union, Medical Repatriation, Morgue and first
+Official Doctrine festival fields (2907-2954). All received paired and separate
+native author reads; two corrections received a thirteen-field dependency read
+in both forms. Five full-field food-count samples retain the exact placeholder
+and consequence scopes; actual value domains/consumers remain unverified. The
+draft has 12,199 authored nonempty values and 11,716 Russian changes; 8,470
+Generated Dilemma fields remain. Exact 48-field delta, protected values and
+binary read-back pass. Evidence:
+`localization/locales/ru/review/builders-union-repatriation-morgue-doctrine-author-edit/`.
+The locale config now points to CHECKPOINT ruDraft instead of stale draft counts;
+full semantic/independent and runtime acceptance remain open.
+
+Election-title regression: The game is up (2920) means exposed rigging, not a
+gameplay-ending announcement. Cross-scene pronouns require an explicit link:
+2933 identifies the earlier repatriation petitioner as a man and uses Boss/his;
+occupation labels alone do not supply that evidence.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
