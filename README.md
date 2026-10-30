@@ -1131,6 +1131,23 @@ Evidence:
 `localization/locales/ru/review/builders-intro-safety-burials-strike-author-edit/`.
 Full semantic/independent, shared classification and runtime acceptance remain open.
 
+Batch134 adds 68 health, Motivation, strike and Generator-completion
+fields (3740-3807). All received paired and separate native author reads;
+two new-batch edits received thirteen-field parent closure. Two earlier
+housing-count descriptions in batch109 were repaired with an eleven-field
+parent closure, preserving all unrelated values and historical receipts.
+Regression: a plural event object/pronoun followed by a count label is not
+made singular-safe merely by the label; the deadline now uses an impersonal
+housing action and a count-of-people label. Twenty complete old/new literal
+count views and three complete building-name grammar views were read;
+real domains, names/guards, quest semantics and rendering remain unverified.
+The draft has 13,047 authored nonempty values and 12,530 Russian changes;
+7,622 Generated Dilemma fields remain unprocessed, with visible 2999
+untranslated. The exact 70-field delta (68 new, two repaired), protected
+values and binary read-back pass. Evidence:
+`localization/locales/ru/review/builders-health-motivation-strikes-completion-author-edit/`.
+Full semantic/independent, shared classification and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
