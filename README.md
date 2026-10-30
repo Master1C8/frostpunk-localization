@@ -1353,6 +1353,16 @@ Exact ordered 51-field delta, protected values and binary read-back pass. Eviden
 `localization/locales/ru/review/hot-springs-diplomacy-author-edit/`.
 Full source, semantic/independent and runtime acceptance remain open.
 
+Batch 151 adds all 51 Russian Shipwreck Camp diplomacy fields. All received paired
+and separate native reads; one edit received 18 complete-parent closure reads.
+Requested Workers stay distinct from sent Engineers/materials; Favour exhaustion,
+decline and slight decline remain separate. All 153 exact CustomScenario - Diplomacy
+fields now have draft dispositions. The draft totals 14,044 authored fields and
+13,526 changed values; Generated/DilemmasConfig has 2,504 of 9,129 dispositions.
+Exact ordered 51-field delta, protected values and binary read-back pass. Evidence:
+`localization/locales/ru/review/shipwreck-camp-diplomacy-author-edit/`.
+Full source, semantic/independent and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
