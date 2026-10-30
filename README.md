@@ -1563,6 +1563,17 @@ read-back pass, with 126 exact prior matching pairs and no new context exception
 Evidence: `localization/locales/ru/review/frostland-tesla-exiles-bridge-refugee-author-edit/`.
 Full source, semantic/independent and runtime acceptance remain open.
 
+Batch 171 adds the final 98 Frostland Story fields across thirteen complete
+parents. All received paired and separate native reads; twelve edits received
+69 complete-parent closure reads in each form. Twenty-six full survivor-count
+diagnostics retain singleton/domain findings as needs-review. All 325 stored
+Frostland Story fields now have draft dispositions: 319 Russian changes and six
+exact technical values. The draft totals 15,277 authored dispositions and 14,746
+changed values. Exact delta, protection and binary read-back pass; 85 prior pairs
+match exactly and three ID-bound Carry on context pairs preserve older wording.
+Evidence: `localization/locales/ru/review/frostland-grove-final-expedition-camps-author-edit/`.
+Full source, semantic/independent and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
