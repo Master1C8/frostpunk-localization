@@ -1696,6 +1696,16 @@ read-back pass with 92 exact prior matching pairs.
 Evidence: `localization/locales/ru/review/londoners-victories-appearance-final-farewells-author-edit/`.
 Full source, semantic/special-text/independent and runtime acceptance remain open.
 
+Batch 183 adds all three agitator variants: 60 Russian fields, each read
+paired and separately in Russian. No wording edits or post-edit closure credit.
+Different crowd reactions, local male actors, requests/actions and signed faction
+changes stay distinct. Thirty complete 1/21 delta diagnostics were read in both
+forms; actual tiers, formulas and amount domains remain unverified. The draft
+totals 15,980 authored dispositions and 15,366 changed values. Exact delta,
+protection and binary read-back pass with 36 exact prior matching pairs.
+Evidence: `localization/locales/ru/review/londoners-agitator-variants-author-edit/`.
+Full source, semantic/special-text/independent and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
