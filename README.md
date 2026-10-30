@@ -1616,6 +1616,17 @@ read-back pass with 2,175 exact prior matching pairs.
 Evidence: `localization/locales/ru/review/frostland-plain-resources-01-15-author-edit/`.
 Full source, semantic/independent and runtime acceptance remain open.
 
+Batch 176 adds the final seven plain resource-site parents: 35 dispositions,
+28 Russian changes and seven exact technical values. All had paired and separate
+native/technical reads, with no edits or invented closure credit. All 22 plain
+resource parents now total 110 draft dispositions: 88 Russian and 22 technical.
+Landing/departure inferences, explicit versus possible explosions, and unknown
+actors remain distinct. The draft totals 15,607 authored dispositions and 15,011
+changed values. Exact delta, protection and binary read-back pass with 1,330 exact
+prior matching pairs.
+Evidence: `localization/locales/ru/review/frostland-plain-resources-16-22-author-edit/`.
+Full source, semantic/independent and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
