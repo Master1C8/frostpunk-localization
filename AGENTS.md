@@ -39,6 +39,10 @@ Runtime/visual acceptance and mass-translation readiness remain separate gates.
 - Keep ordered occurrence rows; never flatten the source into a tree that can drop
   duplicate keys or a node's own value. UTF-16 lengths count code units, not codepoints.
   Regression: a supplementary-plane sample occupies two UTF-16 units.
+- Derive scene bounds from full-inventory parent membership before selecting a batch
+  or reporting its size. A clipped metadata listing cannot establish a complete parent.
+  Regression: the parent starting at `english.lang:8350` includes `8355` and `8356`;
+  ending at `8354` omits its body/title, while the next parent starts at `8357`.
 - Before building a text batch, compare newline counts and trailing whitespace with
   parsed source values. Inspect `repr` or escaped JSON for endings; `print` adds its
   own newline. Regression: `english.lang:4218` ends in one newline, not two. A builder
@@ -66,6 +70,9 @@ Runtime/visual acceptance and mass-translation readiness remain separate gates.
   sources protect plants in `english.lang:8037`; Winterhome uses the machine in
   the field in `english.lang:8031`, without establishing deployment inside the city.
   Exert ourselves in `english.lang:8130` requires effort, without adding an ALL qualifier.
+  Untyped brought in `english.lang:8231` and `english.lang:8339` keeps delivery
+  mode unspecified. In `english.lang:8305`, an Infirmary OR radical treatment is
+  an alternative; avoid a Russian negative construction that would require BOTH.
 - Preserve conditional predicates, placeholder/icon identities and subtitle indices
   and timings. A byte search identifies candidate references, not a complete typed
   consumer graph or proof of runtime reachability. Random binary marker lookalikes

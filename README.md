@@ -1909,6 +1909,23 @@ and five bound Carry on context exceptions. All previous values remain unchanged
 Evidence: `localization/locales/ru/review/reconquest-safe-routes-aid-hot-springs-consequences-author-edit/`.
 Full source, semantic/special-text/independent and runtime acceptance remain open.
 
+Batch 200 adds twenty-eight Children’s Mine/Shipwreck consequence parents:
+150 Russian fields, all read paired and separately in Russian. Six prebuild
+corrections received 30-field paired/native closure. Ten actual language/agency/
+idiom records add no extra read credit. The last parent continued beyond the
+previous planned cutoff: full-source membership rejected the 148-field range and
+verified the 150-field range through 8356, including its body/title. The canonical
+scope recipe now groups complete parents before selecting a batch.
+Child health/return variants, treatment alternatives, quarantine consequences,
+unproven accusations and reciprocal trade remain distinct. All 216 stored Scenario
+consequence fields now have authored dispositions; full acceptance stays open.
+The draft totals 17,466 authored dispositions and 16,800 changed values;
+candidate field coverage is 74.91%, with 5,563 awaiting authored text.
+Exact delta, protection and read-back pass with 2,623 exact previous matching pairs
+and no context exceptions. All previous values remain unchanged.
+Evidence: `localization/locales/ru/review/reconquest-children-shipwreck-consequences-author-edit/`.
+Full source, semantic/special-text/independent and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
