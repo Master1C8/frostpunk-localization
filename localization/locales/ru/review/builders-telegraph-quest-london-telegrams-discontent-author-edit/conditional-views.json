@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 1,
+  "scope": "Sixteen complete diagnostic Boolean views: all four independent ahead/behind assignments at three milestone hosts and both union states at two hosts. Actual exclusivity, flag domains, choice reachability and engine rendering unverified.",
+  "batchSha256": "237402751d6727519b398d7b5758042490e61e258a5dcbe1fbecd16f45698c4a",
+  "sourceInventorySha256": "462108912a07339d271aed04b73c223bc42ece2af4c7163c0987e735639356eb",
+  "tokenizer": {
+    "path": "tools/prepare_source_handoff.py",
+    "sha256": "9291da4cb15ebb43823e21b445f5fcb69d450300d8d3d543fa86ab8981948061"
+  },
+  "rendererSource": "def render_flags(value, flags):\n out=[]; frame=None; seen_else=False; cursor=0\n for match in TOKEN.finditer(value):\n  if frame is not False: out.append(value[cursor:match.start()])\n  token=match.group()\n  if token.startswith(\"|#if \") and token.endswith(\"|\"):\n   if frame is not None: raise ValueError(\"Only flat literal if fixtures supported\")\n   name=token[5:-1]\n   if name not in flags or type(flags[name]) is not bool: raise ValueError(\"Unbound/non-Boolean flag\")\n   frame=flags[name]; seen_else=False\n  elif token==\"|#else|\":\n   if frame is None or seen_else: raise ValueError(\"Unmatched/repeated else\")\n   frame=not frame; seen_else=True\n  elif token==\"|#endif|\":\n   if frame is None: raise ValueError(\"Unmatched endif\")\n   frame=None; seen_else=False\n  else: raise ValueError(\"Unsupported fixture token: \"+token)\n  cursor=match.end()\n if frame is not None: raise ValueError(\"Unclosed if\")\n out.append(value[cursor:])\n result=\"\".join(out)\n if \"|#\" in result: raise ValueError(\"Unprocessed control\")\n return result\n",
+  "rendererSourceSha256": "781f45153d1b64044ad75fac9b9ca83032469c911cc12eb7ad5fe356d79c61f4",
+  "adapterBoundaryChecks": "Unchanged renderer reused from committed batch140 fixture; matching if/else and malformed-input boundary evidence retained there. No engine-parser claim.",
+  "views": [
+    {
+      "id": "english.lang:4462",
+      "flags": {
+        "003_ahead": false,
+        "003_behind": false
+      },
+      "source": "\n\nMeanwhile, after funding cuts and a catastrophic accident at Site 107 the project was scrapped and remaining workers scheduled for evacuation. If you can spare the men, order foragers to search these coordinates and recover whatever materials you can.\n\nWe will have far from enough generators to evacuate everyone, should the unthinkable happen. Your task is now even more important.",
+      "target": "\n\nТем временем после сокращения финансирования и катастрофической аварии на Участке 107 проект закрыли и запланировали эвакуацию оставшихся работников. Если можете выделить людей, прикажите Добытчикам обследовать место по этим координатам и забрать все материалы, какие сможете.\n\nЕсли случится немыслимое, Генераторов будет далеко не достаточно для эвакуации всех. Ваша задача теперь ещё важнее."
+    },
+    {
+      "id": "english.lang:4462",
+      "flags": {
+        "003_ahead": false,
+        "003_behind": true
+      },
+      "source": "Your first milestone is complete. Try to keep to the schedule.\n\nMeanwhile, after funding cuts and a catastrophic accident at Site 107 the project was scrapped and remaining workers scheduled for evacuation. If you can spare the men, order foragers to search these coordinates and recover whatever materials you can.\n\nWe will have far from enough generators to evacuate everyone, should the unthinkable happen. Your task is now even more important.",
+      "target": "Первый контрольный этап пройден. Постарайтесь соблюдать график. \n\nТем временем после сокращения финансирования и катастрофической аварии на Участке 107 проект закрыли и запланировали эвакуацию оставшихся работников. Если можете выделить людей, прикажите Добытчикам обследовать место по этим координатам и забрать все материалы, какие сможете.\n\nЕсли случится немыслимое, Генераторов будет далеко не достаточно для эвакуации всех. Ваша задача теперь ещё важнее."
+    },
+    {
+      "id": "english.lang:4462",
+      "flags": {
+        "003_ahead": true,
+        "003_behind": false
+      },
+      "source": "Congratulations on completing your first milestone on schedule.\n\nMeanwhile, after funding cuts and a catastrophic accident at Site 107 the project was scrapped and remaining workers scheduled for evacuation. If you can spare the men, order foragers to search these coordinates and recover whatever materials you can.\n\nWe will have far from enough generators to evacuate everyone, should the unthinkable happen. Your task is now even more important.",
+      "target": "Поздравляем с прохождением первого контрольного этапа в срок. \n\nТем временем после сокращения финансирования и катастрофической аварии на Участке 107 проект закрыли и запланировали эвакуацию оставшихся работников. Если можете выделить людей, прикажите Добытчикам обследовать место по этим координатам и забрать все материалы, какие сможете.\n\nЕсли случится немыслимое, Генераторов будет далеко не достаточно для эвакуации всех. Ваша задача теперь ещё важнее."
+    },
+    {
+      "id": "english.lang:4462",
+      "flags": {
+        "003_ahead": true,
+        "003_behind": true
+      },
+      "source": "Congratulations on completing your first milestone on schedule.Your first milestone is complete. Try to keep to the schedule.\n\nMeanwhile, after funding cuts and a catastrophic accident at Site 107 the project was scrapped and remaining workers scheduled for evacuation. If you can spare the men, order foragers to search these coordinates and recover whatever materials you can.\n\nWe will have far from enough generators to evacuate everyone, should the unthinkable happen. Your task is now even more important.",
+      "target": "Поздравляем с прохождением первого контрольного этапа в срок. Первый контрольный этап пройден. Постарайтесь соблюдать график. \n\nТем временем после сокращения финансирования и катастрофической аварии на Участке 107 проект закрыли и запланировали эвакуацию оставшихся работников. Если можете выделить людей, прикажите Добытчикам обследовать место по этим координатам и забрать все материалы, какие сможете.\n\nЕсли случится немыслимое, Генераторов будет далеко не достаточно для эвакуации всех. Ваша задача теперь ещё важнее."
+    },
+    {
+      "id": "english.lang:4466",
+      "flags": {
+        "004_ahead": false,
+        "004_behind": false
+      },
+      "source": "\n\nDown here, bad weather and crop failures prompted an exodus to the colonies. Those who stay place their hopes in the government's newly unveiled evacuation plan. Our company was accused of profiteering by opposition politicians. Pure slander of course.\n\nUnfortunately we lost contact with Site 120. We are attaching its coordinates and would appreciate if you could spare a few men to check up on them.\n",
+      "target": "\n\nНа родине непогода и неурожаи вызвали массовый отъезд в колонии. Оставшиеся возлагают надежды на недавно обнародованный правительством план эвакуации. Политики из оппозиции обвинили нашу Компанию в наживе. Разумеется, это чистая клевета.\n\nК сожалению, мы потеряли связь с Участком 120. Прилагаем его координаты и будем признательны, если вы сможете выделить несколько человек, чтобы проверить обстановку на месте.\n"
+    },
+    {
+      "id": "english.lang:4466",
+      "flags": {
+        "004_ahead": false,
+        "004_behind": true
+      },
+      "source": "We acknowledge the completion of the foundations, but remain concerned about your schedule.\n\nDown here, bad weather and crop failures prompted an exodus to the colonies. Those who stay place their hopes in the government's newly unveiled evacuation plan. Our company was accused of profiteering by opposition politicians. Pure slander of course.\n\nUnfortunately we lost contact with Site 120. We are attaching its coordinates and would appreciate if you could spare a few men to check up on them.\n",
+      "target": "Мы приняли к сведению завершение фундамента, но ваши сроки всё ещё вызывают у нас тревогу. \n\nНа родине непогода и неурожаи вызвали массовый отъезд в колонии. Оставшиеся возлагают надежды на недавно обнародованный правительством план эвакуации. Политики из оппозиции обвинили нашу Компанию в наживе. Разумеется, это чистая клевета.\n\nК сожалению, мы потеряли связь с Участком 120. Прилагаем его координаты и будем признательны, если вы сможете выделить несколько человек, чтобы проверить обстановку на месте.\n"
+    },
+    {
+      "id": "english.lang:4466",
+      "flags": {
+        "004_ahead": true,
+        "004_behind": false
+      },
+      "source": "Great work on laying down the generator's foundations. You're making good time.\n\nDown here, bad weather and crop failures prompted an exodus to the colonies. Those who stay place their hopes in the government's newly unveiled evacuation plan. Our company was accused of profiteering by opposition politicians. Pure slander of course.\n\nUnfortunately we lost contact with Site 120. We are attaching its coordinates and would appreciate if you could spare a few men to check up on them.\n",
+      "target": "Отлично справились с закладкой фундамента Генератора. Вы движетесь в хорошем темпе. \n\nНа родине непогода и неурожаи вызвали массовый отъезд в колонии. Оставшиеся возлагают надежды на недавно обнародованный правительством план эвакуации. Политики из оппозиции обвинили нашу Компанию в наживе. Разумеется, это чистая клевета.\n\nК сожалению, мы потеряли связь с Участком 120. Прилагаем его координаты и будем признательны, если вы сможете выделить несколько человек, чтобы проверить обстановку на месте.\n"
+    },
+    {
+      "id": "english.lang:4466",
+      "flags": {
+        "004_ahead": true,
+        "004_behind": true
+      },
+      "source": "Great work on laying down the generator's foundations. You're making good time.We acknowledge the completion of the foundations, but remain concerned about your schedule.\n\nDown here, bad weather and crop failures prompted an exodus to the colonies. Those who stay place their hopes in the government's newly unveiled evacuation plan. Our company was accused of profiteering by opposition politicians. Pure slander of course.\n\nUnfortunately we lost contact with Site 120. We are attaching its coordinates and would appreciate if you could spare a few men to check up on them.\n",
+      "target": "Отлично справились с закладкой фундамента Генератора. Вы движетесь в хорошем темпе. Мы приняли к сведению завершение фундамента, но ваши сроки всё ещё вызывают у нас тревогу. \n\nНа родине непогода и неурожаи вызвали массовый отъезд в колонии. Оставшиеся возлагают надежды на недавно обнародованный правительством план эвакуации. Политики из оппозиции обвинили нашу Компанию в наживе. Разумеется, это чистая клевета.\n\nК сожалению, мы потеряли связь с Участком 120. Прилагаем его координаты и будем признательны, если вы сможете выделить несколько человек, чтобы проверить обстановку на месте.\n"
+    },
+    {
+      "id": "english.lang:4474",
+      "flags": {
+        "union": false
+      },
+      "source": "Thank you for investigating Site 120. We were sorry to hear of their fate.\n\nIt is most unfortunate that you did not find any survivors. We probably will never know what happened, although we strongly suspect some sort of syndicalist conspiracy.\n\nAccording to reports from all over the globe, the cooling shows no sign of slowing down. With the other generator project scrapped, your site is now Liverpool’s last hope, if the evacuation becomes necessary.",
+      "target": "Благодарим за обследование Участка 120. С сожалением узнали о судьбе работников этого участка.\n\nКрайне прискорбно, что вы не нашли выживших. Мы, вероятно, так и не узнаем, что случилось, хотя всерьёз подозреваем, что дело в каком-то синдикалистском заговоре.\n\nПо сообщениям со всего мира, нет никаких признаков того, что похолодание замедляется. Другой проект строительства Генератора закрыт, и теперь ваша стройплощадка — последняя надежда Ливерпуля, если понадобится эвакуация."
+    },
+    {
+      "id": "english.lang:4474",
+      "flags": {
+        "union": true
+      },
+      "source": "Thank you for investigating Site 120. We were sorry to hear of their fate.\n\nIt is most unfortunate that you did not find any survivors. We probably will never know what happened, although we strongly suspect some sort of syndicalist conspiracy. May it be a warning to you to keep a close eye on that little union that you saw fit to establish.\n\nAccording to reports from all over the globe, the cooling shows no sign of slowing down. With the other generator project scrapped, your site is now Liverpool’s last hope, if the evacuation becomes necessary.",
+      "target": "Благодарим за обследование Участка 120. С сожалением узнали о судьбе работников этого участка.\n\nКрайне прискорбно, что вы не нашли выживших. Мы, вероятно, так и не узнаем, что случилось, хотя всерьёз подозреваем, что дело в каком-то синдикалистском заговоре. Пусть это будет вам предостережением: внимательно следите за тем маленьким Профсоюзом, который вы сочли нужным создать.\n\nПо сообщениям со всего мира, нет никаких признаков того, что похолодание замедляется. Другой проект строительства Генератора закрыт, и теперь ваша стройплощадка — последняя надежда Ливерпуля, если понадобится эвакуация."
+    },
+    {
+      "id": "english.lang:4482",
+      "flags": {
+        "union": false
+      },
+      "source": "Although your search for survivors from Site 120 was unsuccessful, we appreciate the effort.\n\nWe probably will never know what happened, although we strongly suspect some sort of syndicalist conspiracy.\n\nAccording to reports from all over the globe, the cooling shows no sign of slowing down. With the other generator project scrapped, your site is now Liverpool’s last hope, if the evacuation becomes necessary.",
+      "target": "Хотя ваши поиски выживших с Участка 120 не увенчались успехом, мы ценим ваши старания.\n\nМы, вероятно, так и не узнаем, что случилось, хотя всерьёз подозреваем, что дело в каком-то синдикалистском заговоре.\n\nПо сообщениям со всего мира, нет никаких признаков того, что похолодание замедляется. Другой проект строительства Генератора закрыт, и теперь ваша стройплощадка — последняя надежда Ливерпуля, если понадобится эвакуация."
+    },
+    {
+      "id": "english.lang:4482",
+      "flags": {
+        "union": true
+      },
+      "source": "Although your search for survivors from Site 120 was unsuccessful, we appreciate the effort.\n\nWe probably will never know what happened, although we strongly suspect some sort of syndicalist conspiracy. May it be a warning to you to keep a close eye on that little union that you saw fit to establish.\n\nAccording to reports from all over the globe, the cooling shows no sign of slowing down. With the other generator project scrapped, your site is now Liverpool’s last hope, if the evacuation becomes necessary.",
+      "target": "Хотя ваши поиски выживших с Участка 120 не увенчались успехом, мы ценим ваши старания.\n\nМы, вероятно, так и не узнаем, что случилось, хотя всерьёз подозреваем, что дело в каком-то синдикалистском заговоре. Пусть это будет вам предостережением: внимательно следите за тем маленьким Профсоюзом, который вы сочли нужным создать.\n\nПо сообщениям со всего мира, нет никаких признаков того, что похолодание замедляется. Другой проект строительства Генератора закрыт, и теперь ваша стройплощадка — последняя надежда Ливерпуля, если понадобится эвакуация."
+    },
+    {
+      "id": "english.lang:4490",
+      "flags": {
+        "005_ahead": false,
+        "005_behind": false
+      },
+      "source": "\n\nAmidst political turmoil back home word got out of that most generators won’t be operational on time, causing widespread panic. The interim government set up a lottery system, but people claim it's rigged. The situation is volatile and the authorities brace themselves for riots.\n\nThe country is sinking into chaos.",
+      "target": "\n\nНа фоне политических потрясений на родине стало известно, что большинство Генераторов не удастся запустить вовремя. Это вызвало массовую панику. Временное правительство ввело лотерею, но люди утверждают, что в ней жульничают. Обстановка взрывоопасная; власти готовятся к беспорядкам.\n\nСтрана погружается в хаос."
+    },
+    {
+      "id": "english.lang:4490",
+      "flags": {
+        "005_ahead": false,
+        "005_behind": true
+      },
+      "source": "With the heart of the Generator finished, the project is nearing completion, thank God!\n\nAmidst political turmoil back home word got out of that most generators won’t be operational on time, causing widespread panic. The interim government set up a lottery system, but people claim it's rigged. The situation is volatile and the authorities brace themselves for riots.\n\nThe country is sinking into chaos.",
+      "target": "Сердцевина Генератора готова, и проект, слава богу, близится к завершению! \n\nНа фоне политических потрясений на родине стало известно, что большинство Генераторов не удастся запустить вовремя. Это вызвало массовую панику. Временное правительство ввело лотерею, но люди утверждают, что в ней жульничают. Обстановка взрывоопасная; власти готовятся к беспорядкам.\n\nСтрана погружается в хаос."
+    },
+    {
+      "id": "english.lang:4490",
+      "flags": {
+        "005_ahead": true,
+        "005_behind": false
+      },
+      "source": "With the heart of the Generator finished, the project is well on its way to completion. Well done.\n\nAmidst political turmoil back home word got out of that most generators won’t be operational on time, causing widespread panic. The interim government set up a lottery system, but people claim it's rigged. The situation is volatile and the authorities brace themselves for riots.\n\nThe country is sinking into chaos.",
+      "target": "Сердцевина Генератора готова, проект уверенно движется к завершению. Хорошая работа. \n\nНа фоне политических потрясений на родине стало известно, что большинство Генераторов не удастся запустить вовремя. Это вызвало массовую панику. Временное правительство ввело лотерею, но люди утверждают, что в ней жульничают. Обстановка взрывоопасная; власти готовятся к беспорядкам.\n\nСтрана погружается в хаос."
+    },
+    {
+      "id": "english.lang:4490",
+      "flags": {
+        "005_ahead": true,
+        "005_behind": true
+      },
+      "source": "With the heart of the Generator finished, the project is well on its way to completion. Well done.With the heart of the Generator finished, the project is nearing completion, thank God!\n\nAmidst political turmoil back home word got out of that most generators won’t be operational on time, causing widespread panic. The interim government set up a lottery system, but people claim it's rigged. The situation is volatile and the authorities brace themselves for riots.\n\nThe country is sinking into chaos.",
+      "target": "Сердцевина Генератора готова, проект уверенно движется к завершению. Хорошая работа. Сердцевина Генератора готова, и проект, слава богу, близится к завершению! \n\nНа фоне политических потрясений на родине стало известно, что большинство Генераторов не удастся запустить вовремя. Это вызвало массовую панику. Временное правительство ввело лотерею, но люди утверждают, что в ней жульничают. Обстановка взрывоопасная; власти готовятся к беспорядкам.\n\nСтрана погружается в хаос."
+    }
+  ]
+}

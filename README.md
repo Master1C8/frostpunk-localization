@@ -1296,6 +1296,19 @@ read-back pass. Evidence:
 `localization/locales/ru/review/builders-india-wanted-war-letters-author-edit/`.
 Full semantic/independent, shared classification and runtime acceptance remain open.
 
+Batch 146 adds 61 Russian fields for the Telegraph Station quest, London telegrams
+and high-Discontent warning. All received paired and separate native reads; seven
+edits received 28 complete-parent closure reads. Sixteen full Boolean views were
+read in both forms. The draft now has 13,737 authored fields, 13,219 changed values,
+and 2,197 of 9,129 Generated/DilemmasConfig dispositions. All 827 stored fields under
+the exact Builders Scenario prefix have draft dispositions: 826 Russian changes
+and held placeholder 4246. This does not certify all Last Autumn text or editorial
+acceptance. Source uncertainty, company accusations, conditional evacuation,
+lottery allegations and next-assignment wording remain distinct. Exact ordered
+61-field delta, protected values and binary read-back pass. Evidence:
+`localization/locales/ru/review/builders-telegraph-quest-london-telegrams-discontent-author-edit/`.
+Full source, semantic/independent and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
