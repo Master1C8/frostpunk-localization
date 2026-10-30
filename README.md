@@ -916,6 +916,24 @@ direction. Threatening-note hangman in 2999 remains unresolved, not an invented
 executioner, corpse or drawing. Ordinary frustration is not a Discontent stat
 change, and might in 2990 is not guaranteed later law availability.
 
+Batch119 adds all 64 Penal Colony arrival/control fields (3015-3078). All
+received paired and separate native author reads; five corrected fields received
+a twenty-one-field initial closure and a separate five-field numeric repair
+closure. Eleven child-return branches retain exact counts without death/pardon
+claims. Ten current count-paragraph samples include unequal guard/prisoner pairs;
+full parents were separately read and runtime domains remain unverified. Two
+successful builds differ only at the count-agreement correction 3070. The draft
+has 12,323 authored nonempty values and 11,839 Russian changes; 8,346 Generated
+Dilemma fields remain unprocessed, with visible 2999 still untranslated. Exact
+64-field delta, protected values and binary read-back pass. Evidence:
+`localization/locales/ru/review/builders-penal-colony-arrivals-control-author-edit/`.
+
+Count-agreement regression: a plural noun before a colon does not neutralize its
+plural verb or later pronouns when the count is one. Read the complete parent
+field as well as numeric components. For 3070, use the singular escape event,
+count label and impersonal housing clause while preserving escaped-cohort cause,
+reputation damage and the warning of another escape.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
