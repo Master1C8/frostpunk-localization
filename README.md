@@ -1440,6 +1440,17 @@ and binary read-back pass. Evidence:
 `localization/locales/ru/review/automaton-project-research-outcomes-author-edit/`.
 Full source, semantic/independent and runtime acceptance remain open.
 
+Batch 159 adds the final 41 stored Disability and Automatons fields. All
+received paired and separate native reads; three edits received 21 whole-parent
+closure reads in each form. Two full workplace-label diagnostics were read in
+both forms; actual runtime values remain unverified. A late medical-fidelity edit
+retains the broader limb-loss rate and was rebuilt with exactly one further
+ordered change. All 117 family fields now have draft dispositions. The draft totals
+14,484 authored dispositions and 13,959 changed values. Exact ordered delta,
+protection and binary read-back pass. Evidence:
+`localization/locales/ru/review/amputee-aid-stuck-automaton-author-edit/`.
+Full source, semantic/independent and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
