@@ -734,6 +734,20 @@ the citizen the patient in Russian. Regression: 12562/12563 must retain the
 necessary, completed procedure and explicit limb without suggesting that the
 citizen performed the amputation.
 
+Batch 105 adds 76 Russian changes for every Winterhome Scenario message, plus
+sixteen exact held DO NOT TRANSLATE values. All 92 fields received paired and
+separate target reads; six corrections and a 27-field closure preserve temporary
+repairs, accumulating heat losses and distinct evacuation promises. Ten count
+fixtures received paired and separate target reads without claiming engine
+execution. The draft has 11,504 authored nonempty values and 11,023 Russian
+changes; Generated Messages has 981 dispositions and 55 remaining fields.
+Full audits, held-text visibility and runtime remain open.
+
+Operability wording recipe: distinguish a repaired machine that can be switched
+on from one already running. Regression: 12700 must retain restored operability
+and a separate safe-start instruction. A patch-up in 12686/12717 is a temporary
+repair, not evidence that the Engineers worked carelessly.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
