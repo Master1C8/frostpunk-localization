@@ -1419,6 +1419,17 @@ values and binary read-back pass. Evidence:
 `localization/locales/ru/review/executions-prisons-arrivals-survival-hints-author-edit/`.
 Full source, semantic/independent and runtime acceptance remain open.
 
+Batch 157 adds 45 Russian frostbite, overdrive and automaton-safety fields.
+All received paired and separate native reads; two wording edits received nine
+whole-parent closure reads in each form. Probable child death, the alternative
+core cost, explicit 100% warning and distinct refueling/accident effects are
+preserved. All 83 stored Default fields now have draft dispositions; this is
+not full source or editorial acceptance. The draft totals 14,383 authored
+dispositions and 13,858 changed values. Exact ordered delta, protection and binary
+read-back pass. Evidence:
+`localization/locales/ru/review/generator-overdrive-automaton-safety-author-edit/`.
+Full source, semantic/independent and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
