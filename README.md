@@ -1332,6 +1332,17 @@ delta, protected values and binary read-back pass. Evidence:
 `localization/locales/ru/review/care-children-moonshine-amputation-consequences-author-edit/`.
 Full source, semantic/independent and runtime acceptance remain open.
 
+Batch 149 adds 55 Russian fields: corpse-disposal advice and all ten Childrens
+Mine diplomacy parents. All received paired and separate native reads; two edits
+received six complete-parent closure reads. Generic healthcare/housing, colored
+phrases, CITY_NAME, shipment promises and Favour decline versus exhaustion remain
+distinct. All 137 exact Consequences-prefix fields and 51 Childrens Mine diplomacy
+fields now have draft dispositions. The draft totals 13,942 authored fields and
+13,424 changed values; Generated/DilemmasConfig has 2,402 of 9,129 dispositions.
+Exact ordered 55-field delta, protected values and binary read-back pass. Evidence:
+`localization/locales/ru/review/corpse-advice-childrens-mine-diplomacy-author-edit/`.
+Full source, semantic/independent and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
