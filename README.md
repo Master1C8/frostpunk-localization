@@ -721,6 +721,19 @@ Regression: the natural preposition already repaired in
 19444 must also be retained in 12544 when forming a Construction Team. Reusing
 the building term alone does not establish a grammatical surrounding clause.
 
+Batch 104 adds 116 Russian changes for all Temperature and Tutorial messages,
+plus four exact held unused markers. All 120 fields received paired and separate
+target reads; nine corrected fields and a 25-field closure preserve strict
+thresholds, safety grades, refuelling scope and evacuation button distinctions.
+The draft has 11,412 authored nonempty values and 10,947 Russian changes.
+Generated Messages has 889 draft dispositions and 147 remaining fields. Full
+audits, marker visibility and runtime remain open.
+
+Amputation wording recipe: when a citizen had to have a limb amputated, make
+the citizen the patient in Russian. Regression: 12562/12563 must retain the
+necessary, completed procedure and explicit limb without suggesting that the
+citizen performed the amputation.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
