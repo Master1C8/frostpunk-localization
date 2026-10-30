@@ -1685,6 +1685,17 @@ protection and binary read-back pass with 94 exact prior matching pairs.
 Evidence: `localization/locales/ru/review/holiday-christmas-complete-arc-author-edit/`.
 Full source, semantic/special-text/independent and runtime acceptance remain open.
 
+Batch 182 adds eleven Londoners parents: 57 Russian fields covering victories,
+protests and final-farewell alternatives. All had paired/native reads; one spacing
+edit received four complete-parent closure reads in each form. Voluntary versus
+coercive victories, explicit female departure and confirmed force casualties stay
+distinct. Nine full count/food/casualty diagnostics were read paired/native, with
+singleton/group and actual domains still needs-review. The draft totals 15,920
+authored dispositions and 15,306 changed values. Exact delta, protection and binary
+read-back pass with 92 exact prior matching pairs.
+Evidence: `localization/locales/ru/review/londoners-victories-appearance-final-farewells-author-edit/`.
+Full source, semantic/special-text/independent and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
