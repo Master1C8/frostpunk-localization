@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "scope": "Six complete literal nogenerator false/true field views; same flag couples both fragments in 5562. Actual mode/flag domains and engine rendering unverified.",
+  "batchSha256": "b1f8ecfa06b4c784138426504b2fd4c1d4d16eda58e2aab616761b6ce589163d",
+  "sourceInventorySha256": "462108912a07339d271aed04b73c223bc42ece2af4c7163c0987e735639356eb",
+  "tokenizer": {
+    "path": "tools/prepare_source_handoff.py",
+    "sha256": "9291da4cb15ebb43823e21b445f5fcb69d450300d8d3d543fa86ab8981948061"
+  },
+  "rendererSource": "def render_flags(value, flags):\n out=[]; frame=None; seen_else=False; cursor=0\n for match in TOKEN.finditer(value):\n  if frame is not False: out.append(value[cursor:match.start()])\n  token=match.group()\n  if token.startswith(\"|#if \") and token.endswith(\"|\"):\n   if frame is not None: raise ValueError(\"Only flat literal if fixtures supported\")\n   name=token[5:-1]\n   if name not in flags or type(flags[name]) is not bool: raise ValueError(\"Unbound/non-Boolean flag\")\n   frame=flags[name]; seen_else=False\n  elif token==\"|#else|\":\n   if frame is None or seen_else: raise ValueError(\"Unmatched/repeated else\")\n   frame=not frame; seen_else=True\n  elif token==\"|#endif|\":\n   if frame is None: raise ValueError(\"Unmatched endif\")\n   frame=None; seen_else=False\n  else: raise ValueError(\"Unsupported fixture token: \"+token)\n  cursor=match.end()\n if frame is not None: raise ValueError(\"Unclosed if\")\n out.append(value[cursor:])\n result=\"\".join(out)\n if \"|#\" in result: raise ValueError(\"Unprocessed control\")\n return result\n",
+  "rendererSourceSha256": "781f45153d1b64044ad75fac9b9ca83032469c911cc12eb7ad5fe356d79c61f4",
+  "rendererReuse": {
+    "path": "localization/locales/ru/review/executions-prisons-arrivals-survival-hints-author-edit/conditional-views.json",
+    "sha256": "f309085d8d9d4cb856f1199b8efd327b2b684b122de11e1a7e7c6b20567749ce",
+    "adapterBoundaryChecks": "Unchanged renderer reused from committed batch140 fixture; matching if/else and malformed-input boundary evidence retained there. No engine-parser claim.",
+    "limitation": "Unchanged frozen flat if/else adapter and earlier boundary evidence reused; no new engine-parser test."
+  },
+  "views": [
+    {
+      "id": "english.lang:5562",
+      "flags": {
+        "nogenerator": false
+      },
+      "source": "A band of grim men drags you under the Generator. The crowd erupts with angry shouts. \"Hang the bastard!\" \"Throw him into the Generator!\"\n\nYou are summarily judged and spared the death sentence in recognition of your efforts. You are banished from the city instead.",
+      "target": "Группа мрачных мужчин тащит вас под Генератор. Толпа взрывается яростными криками. «Повесить ублюдка!» «Швырнуть его в Генератор!»\n\nНад вами вершат скорый суд. В знак признания ваших усилий вас не приговаривают к смерти — вместо этого изгоняют из города."
+    },
+    {
+      "id": "english.lang:5562",
+      "flags": {
+        "nogenerator": true
+      },
+      "source": "A band of grim men drags you out to the central ring. The crowd erupts with angry shouts. \"Hang the bastard!\" \"Throw him from the edge!\"\n\nYou are summarily judged and spared the death sentence in recognition of your efforts. You are banished from the city instead.",
+      "target": "Группа мрачных мужчин тащит вас наружу, на центральное кольцо. Толпа взрывается яростными криками. «Повесить ублюдка!» «Швырнуть его с края!»\n\nНад вами вершат скорый суд. В знак признания ваших усилий вас не приговаривают к смерти — вместо этого изгоняют из города."
+    },
+    {
+      "id": "english.lang:5588",
+      "flags": {
+        "nogenerator": false
+      },
+      "source": "Snow covers the dead city, no longer protected by the heat of the Generator. Month after month, the snowdrifts rise higher and higher until they fill the entire hole, and no trace of the city remains on the face of the frozen earth.",
+      "target": "Снег покрывает мёртвый город, больше не защищённый теплом Генератора. Месяц за месяцем сугробы растут всё выше, пока не заполняют всю впадину. И на лице промёрзшей земли не остаётся ни следа города."
+    },
+    {
+      "id": "english.lang:5588",
+      "flags": {
+        "nogenerator": true
+      },
+      "source": "Snow covers the dead city. Month after month, the snowdrifts rise higher and higher until they fill the entire hole, and no trace of the city remains on the face of the frozen earth.",
+      "target": "Снег покрывает мёртвый город. Месяц за месяцем сугробы растут всё выше, пока не заполняют всю впадину. И на лице промёрзшей земли не остаётся ни следа города."
+    },
+    {
+      "id": "english.lang:5596",
+      "flags": {
+        "nogenerator": false
+      },
+      "source": "A band of grim men escorts you under the Generator. The waiting crowd is silent. People observe you as you pass, their faces blank, as though they were watching snow fall.\n\nYou are summarily judged and spared the death sentence in recognition of your efforts. You are banished from the city instead.",
+      "target": "Группа мрачных мужчин ведёт вас под Генератор. Ожидающая толпа молчит. Люди провожают вас пустыми взглядами — словно смотрят, как падает снег.\n\nНад вами вершат скорый суд. В знак признания ваших усилий вас не приговаривают к смерти — вместо этого изгоняют из города."
+    },
+    {
+      "id": "english.lang:5596",
+      "flags": {
+        "nogenerator": true
+      },
+      "source": "A band of grim men escorts you to the central ring. The waiting crowd is silent. People observe you as you pass, their faces blank, as though they were watching snow fall.\n\nYou are summarily judged and spared the death sentence in recognition of your efforts. You are banished from the city instead.",
+      "target": "Группа мрачных мужчин ведёт вас на центральное кольцо. Ожидающая толпа молчит. Люди провожают вас пустыми взглядами — словно смотрят, как падает снег.\n\nНад вами вершат скорый суд. В знак признания ваших усилий вас не приговаривают к смерти — вместо этого изгоняют из города."
+    }
+  ]
+}

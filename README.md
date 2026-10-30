@@ -1483,6 +1483,17 @@ protection and binary read-back pass. Evidence:
 `localization/locales/ru/review/endgame-coal-crisis-final-hours-author-edit/`.
 Full source, semantic/independent and runtime acceptance remain open.
 
+Batch 163 adds all 80 stored Fails fields across fifteen complete parents.
+All received paired and separate native reads; three edits received 17 whole-parent
+closure reads in each form. Six complete nogenerator views were read in both forms.
+Execution threats versus banishment, distinct extinction classes and scenario
+failures remain separate. Rough source placeholder 5616 is translated literally,
+with source quality/visibility still unaccepted. The draft totals 14,739 authored
+dispositions and 14,214 changed values. Exact ordered delta, protection and binary
+read-back pass. Evidence:
+`localization/locales/ru/review/failures-ousters-extinction-endings-author-edit/`.
+Full source, semantic/independent and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
