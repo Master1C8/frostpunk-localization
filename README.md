@@ -813,6 +813,14 @@ Heating-label regression: Cold homes and Freezing homes titles 2520/2508 reuse
 the two CitizenNeeds concepts 2102/2104. Check related need labels and severity
 before inventing another name for the same problem.
 
+Batch 111 adds all 66 Builders miniSNOPS policy/shift protest fields. Every
+field received paired and separate target reads; two paragraphs received a
+sixteen-field closure. Ten conditional and five count fixture views received
+both reads. Three-day policy promises, standard Rations and the strict
+safer-than-Deadly requirement remain distinct. The draft has 11,870 authored
+nonempty values and 11,387 Russian changes; 8,799 Generated Dilemma fields
+remain without draft dispositions. Full audits and runtime remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
