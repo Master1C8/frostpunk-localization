@@ -1716,6 +1716,16 @@ binary read-back pass with 77 exact prior matching pairs.
 Evidence: `localization/locales/ru/review/londoners-retaliation-father-first-graffiti-author-edit/`.
 Full source, semantic/special-text/independent and runtime acceptance remain open.
 
+Batch 185 adds four graffiti aftermath/protest parents: 26 Russian fields,
+all read paired/native. No edits or invented post-edit closure credit. Prayers
+for souls, generic hot soup, distinct quoted groups and the beaten male writer
+retain source uncertainty and attribution. Fixed 3-day OR and force/rights choices
+remain distinct without engine acceptance. The draft totals 16,068 authored
+dispositions and 15,454 changed values. Exact delta, protection and binary
+read-back pass with 90 exact prior matching pairs.
+Evidence: `localization/locales/ru/review/londoners-graffiti-support-protest-author-edit/`.
+Full source, semantic/special-text/independent and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
