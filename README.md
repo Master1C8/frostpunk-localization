@@ -1321,6 +1321,17 @@ binary read-back pass. Evidence:
 `localization/locales/ru/review/temporary-builders-child-accidents-emergency-shifts-author-edit/`.
 Full source, semantic/independent and runtime acceptance remain open.
 
+Batch 148 adds 70 Russian fields across eleven Consequences parents: coerced
+House of Pleasure work, Child Shelter and labour, Moonshine, Radical Treatment
+and snow-pit grief. All received paired and separate native reads; four edits
+received 26 complete-parent closure reads. Source speaker claims, probable death,
+limb versus leg, one-child exemptions and the five-day Prosthetics-law deadline
+remain distinct. The draft now has 13,887 authored fields and 13,369 changed values;
+Generated/DilemmasConfig has 2,347 of 9,129 dispositions. Exact ordered 70-field
+delta, protected values and binary read-back pass. Evidence:
+`localization/locales/ru/review/care-children-moonshine-amputation-consequences-author-edit/`.
+Full source, semantic/independent and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
