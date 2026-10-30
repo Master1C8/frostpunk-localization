@@ -1832,6 +1832,20 @@ protection and read-back pass with 322 exact prior matching pairs.
 Evidence: `localization/locales/ru/review/reconquest-endless-settlement-crises-author-edit/`.
 Full source, semantic/special-text/independent and runtime acceptance remain open.
 
+Batch 195 adds fifteen Reconquest Endless workplace/customs parents:
+105 Russian fields, all read paired and separately in Russian. Three corrections
+remove an invented instigator, distinguish consequence from purpose, and leave
+arrival transport unspecified; all 21 affected-parent fields received paired/native
+closure. Five actual address/idiom records add no extra read credit. Settlement
+voices, allegations, supported roles and punishment choices remain distinct.
+The draft totals 16,798 authored dispositions and 16,184 changed values; actual
+candidate field coverage is 72.17%, with 6,179 candidates awaiting authored text.
+Exact delta, protection and read-back pass with 720 exact prior matching pairs.
+Original terminal events confirm the sole build and verifier completed after lost
+observer output; neither was relaunched.
+Evidence: `localization/locales/ru/review/reconquest-endless-workplace-customs-author-edit/`.
+Full source, semantic/special-text/independent and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
