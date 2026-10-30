@@ -1726,6 +1726,15 @@ read-back pass with 90 exact prior matching pairs.
 Evidence: `localization/locales/ru/review/londoners-graffiti-support-protest-author-edit/`.
 Full source, semantic/special-text/independent and runtime acceptance remain open.
 
+Batch 186 adds three food-theft/protest parents: 39 Russian fields,
+all read paired and separately in Russian. First-theft allegation, repeated theft,
+possible partial recovery, crowd attribution and three-day promises stay distinct.
+Four full 1/21 ration views are linguistic diagnostics, not runtime amount proof.
+The draft totals 16,107 authored dispositions and 15,493 changed values.
+Exact delta, protection and binary read-back pass with 129 exact prior pairs.
+Evidence: `localization/locales/ru/review/londoners-food-thefts-protest-author-edit/`.
+Full source, semantic/special-text/independent and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
