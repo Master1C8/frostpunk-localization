@@ -866,6 +866,22 @@ Pronoun regression: in 2861 name the manual in the tampering allegation after
 the facial-expression aside. A bare feminine pronoun is ambiguous with the medic;
 preserve the actual object allegedly altered.
 
+Batch116 adds all 44 Bath House, Factory Inspectorate and House of Pleasure
+fields (2863-2906). All received paired and separate native author reads; three
+corrections received a ten-field dependency read in both forms. Treatment and
+disability classification, forced-examination protests, tobacco reward scope and
+three-day/two-day law promises remain distinct. The rebuilt draft has 12,151
+authored nonempty values and 11,668 Russian changes; 8,518 Generated Dilemma
+fields remain. Protected values and exact 44-field ordered read-back delta pass;
+full semantic/independent audits and runtime remain open. Evidence:
+`localization/locales/ru/review/builders-bath-inspectorate-pleasure-author-edit/`.
+
+Speech-addition regression: every Russian utterance must have a source counterpart;
+read full English and Russian fields, including quote boundaries and endings.
+In 2884/2905, plausible extra exhortation/disaster warning is unsupported and must
+not survive rebuilding. Disability classification in 2900 is not interchangeable
+with generic inability to work, amputation or permanent injury.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
