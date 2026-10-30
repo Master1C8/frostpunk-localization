@@ -1363,6 +1363,19 @@ Exact ordered 51-field delta, protected values and binary read-back pass. Eviden
 `localization/locales/ru/review/shipwreck-camp-diplomacy-author-edit/`.
 Full source, semantic/independent and runtime acceptance remain open.
 
+Batch 152 accounts for 73 CustomScenario fields: 72 Russian translations and one
+unresolved English Intro hold, 4820, with four protected angle-bracket parameters.
+All received paired and separate target reads, including 72 Russian native fields;
+five edits received 20 complete-parent paired/native closure reads. Endless-mode
+voices, horizon forecasts, compromised construction, profanity, generator outcomes
+and safety risks remain distinct. The draft totals 14,117 authored dispositions
+and 13,598 changed values; Generated/DilemmasConfig has 2,577 of 9,129 dispositions.
+Exact ordered 72-field delta, one exact source hold, protected values and binary
+read-back pass. Evidence:
+`localization/locales/ru/review/endless-introductions-horizon-rushed-construction-author-edit/`.
+Hold 4820 is not an approved exclusion. Full source, semantic/independent, special
+text and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
