@@ -1161,6 +1161,21 @@ Evidence:
 `localization/locales/ru/review/builders-accidents-laws-cold-forecast-author-edit/`.
 Full semantic/independent, shared classification and runtime acceptance remain open.
 
+Batch136 adds 68 plea/sedition last-ship fields (3858-3925). All
+received paired and separate native author reads. Sixteen full literal
+conditional views were read; a late collective-agency correction in 3924
+received thirteen-field parent closure and eight changed-view rereads.
+Two successful builds are retained through immutable manifests; their exact
+intermediate-to-final delta is only 3924. The six-event last-delivery prefix
+now has all 75 draft dispositions. Observer none/both flag combinations
+remain source-consumer questions, not demonstrated runtime states.
+The draft has 13,165 authored nonempty values and 12,648 Russian changes;
+7,504 Generated Dilemma fields remain unprocessed, with visible 2999
+untranslated. The exact 68-field delta, protected values and binary read-back pass.
+Evidence:
+`localization/locales/ru/review/builders-last-ships-pleas-sedition-author-edit/`.
+Full semantic/independent, shared classification and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.

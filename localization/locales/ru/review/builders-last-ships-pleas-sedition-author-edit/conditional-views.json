@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "scope": "Sixteen complete diagnostic Boolean text views: both GeneratorFinished values for four simple parents, all eight three-flag assignments for patrol parent. Actual flag domains, mutual exclusion, engine grammar/rendering and action reachability unverified.",
+  "batchSha256": "c0b8fad621eddcf53384e5553a5267428aa35d183a766925a0d4c66aff4a1467",
+  "sourceInventorySha256": "462108912a07339d271aed04b73c223bc42ece2af4c7163c0987e735639356eb",
+  "tokenizer": {
+    "path": "tools/prepare_source_handoff.py",
+    "sha256": "9291da4cb15ebb43823e21b445f5fcb69d450300d8d3d543fa86ab8981948061"
+  },
+  "rendererSource": "def render_flags(value, flags):\n out=[]; frame=None; cursor=0\n for match in TOKEN.finditer(value):\n  if frame is not False: out.append(value[cursor:match.start()])\n  token=match.group()\n  if token.startswith(\"|#if \") and token.endswith(\"|\"):\n   if frame is not None: raise ValueError(\"Only flat literal if fixtures supported\")\n   name=token[5:-1]\n   if name not in flags or type(flags[name]) is not bool: raise ValueError(\"Unbound/non-Boolean flag\")\n   frame=flags[name]\n  elif token==\"|#endif|\":\n   if frame is None: raise ValueError(\"Unmatched endif\")\n   frame=None\n  else: raise ValueError(\"Unsupported fixture token: \"+token)\n  cursor=match.end()\n if frame is not None: raise ValueError(\"Unclosed if\")\n out.append(value[cursor:])\n result=\"\".join(out)\n if \"|#\" in result: raise ValueError(\"Unprocessed control\")\n return result\n",
+  "rendererSourceSha256": "0549c27edea4391fcba7ade83aaa9e534f1f82c0c10ed5fe9c7736c7cf2dad60",
+  "views": [
+    {
+      "id": "english.lang:3872",
+      "flags": {
+        "GeneratorFinished": false
+      },
+      "source": "As the last ships prepare to leave, a crowd of people gathers on the docks, waiting to board them to go back home. This is the last chance to convince some of them to reconsider - or make them all stay. ",
+      "target": "Пока последние корабли готовятся к отплытию, на доках собирается толпа людей в ожидании посадки, чтобы вернуться домой. Это последний шанс убедить некоторых из них передумать — или заставить остаться всех. "
+    },
+    {
+      "id": "english.lang:3872",
+      "flags": {
+        "GeneratorFinished": true
+      },
+      "source": "As the last ships prepare to leave, a crowd of people gathers on the docks, waiting to board them to go back home. This is the last chance to convince some of them to reconsider - or make them all stay.\n\nThis is also the last chance to go home before winter sets in, if you choose to abandon the final challenge. ",
+      "target": "Пока последние корабли готовятся к отплытию, на доках собирается толпа людей в ожидании посадки, чтобы вернуться домой. Это последний шанс убедить некоторых из них передумать — или заставить остаться всех.\n\nЭто также последний шанс вернуться домой до наступления зимы, если вы решите отказаться от последнего испытания. "
+    },
+    {
+      "id": "english.lang:3882",
+      "flags": {
+        "GeneratorFinished": false
+      },
+      "source": "As the last ships prepare to leave, groups of people you failed to convince to stay gather on the docks, waiting to board the outbound ships.  This is the last chance to make them stay. ",
+      "target": "Пока последние корабли готовятся к отплытию, на доках собираются группы людей, которых вам не удалось убедить остаться. Они ждут посадки на отплывающие корабли.  Это последний шанс заставить их остаться. "
+    },
+    {
+      "id": "english.lang:3882",
+      "flags": {
+        "GeneratorFinished": true
+      },
+      "source": "As the last ships prepare to leave, groups of people you failed to convince to stay gather on the docks, waiting to board the outbound ships.  This is the last chance to make them stay.\n\nThis is also the last chance to go home before winter sets in, if you choose to abandon the final challenge. ",
+      "target": "Пока последние корабли готовятся к отплытию, на доках собираются группы людей, которых вам не удалось убедить остаться. Они ждут посадки на отплывающие корабли.  Это последний шанс заставить их остаться.\n\nЭто также последний шанс вернуться домой до наступления зимы, если вы решите отказаться от последнего испытания. "
+    },
+    {
+      "id": "english.lang:3898",
+      "flags": {
+        "GeneratorFinished": false
+      },
+      "source": "As the last ships prepare to leave, a large group of people gathers on the docks, challenging your authority and intending to board the outbound ships. This is the last chance to convince some of them to reconsider - or make them all stay. ",
+      "target": "Пока последние корабли готовятся к отплытию, на доках собирается большая группа людей. Они бросают вызов вашей власти и намерены подняться на отплывающие корабли. Это последний шанс убедить некоторых из них передумать — или заставить остаться всех. "
+    },
+    {
+      "id": "english.lang:3898",
+      "flags": {
+        "GeneratorFinished": true
+      },
+      "source": "As the last ships prepare to leave, a large group of people gathers on the docks, challenging your authority and intending to board the outbound ships. This is the last chance to convince some of them to reconsider - or make them all stay.\n\nThis is also the last chance to go home before winter sets in, if you choose to abandon the final challenge. ",
+      "target": "Пока последние корабли готовятся к отплытию, на доках собирается большая группа людей. Они бросают вызов вашей власти и намерены подняться на отплывающие корабли. Это последний шанс убедить некоторых из них передумать — или заставить остаться всех.\n\nЭто также последний шанс вернуться домой до наступления зимы, если вы решите отказаться от последнего испытания. "
+    },
+    {
+      "id": "english.lang:3911",
+      "flags": {
+        "GeneratorFinished": false
+      },
+      "source": "As the last ships prepare to leave, a crowd of angry people gathers on the docks, intent on forcing their way aboard the outbound ships. This is the last chance to make them stay. ",
+      "target": "Пока последние корабли готовятся к отплытию, на доках собирается разгневанная толпа. Люди намерены силой прорваться на отплывающие корабли. Это последний шанс заставить их остаться. "
+    },
+    {
+      "id": "english.lang:3911",
+      "flags": {
+        "GeneratorFinished": true
+      },
+      "source": "As the last ships prepare to leave, a crowd of angry people gathers on the docks, intent on forcing their way aboard the outbound ships. This is the last chance to make them stay.\n\nThis is also the last chance to go home before winter sets in, if you choose to abandon the final challenge. ",
+      "target": "Пока последние корабли готовятся к отплытию, на доках собирается разгневанная толпа. Люди намерены силой прорваться на отплывающие корабли. Это последний шанс заставить их остаться.\n\nЭто также последний шанс вернуться домой до наступления зимы, если вы решите отказаться от последнего испытания. "
+    },
+    {
+      "id": "english.lang:3924",
+      "flags": {
+        "militia": false,
+        "overseers": false,
+        "GeneratorFinished": false
+      },
+      "source": "As the last ships prepare to leave under the watchful eye of the, a group of desperate people charges the docks, intent on forcing their way aboard the ships. They won't stop unless we use force. ",
+      "target": "Последние корабли готовятся к отплытию под бдительным надзором. Группа отчаявшихся людей бросается к докам, намереваясь силой прорваться на корабли. Они не остановятся, если мы не применим силу. "
+    },
+    {
+      "id": "english.lang:3924",
+      "flags": {
+        "militia": false,
+        "overseers": false,
+        "GeneratorFinished": true
+      },
+      "source": "As the last ships prepare to leave under the watchful eye of the, a group of desperate people charges the docks, intent on forcing their way aboard the ships. They won't stop unless we use force.\n\nOr we could all follow them and be home before winter sets in, if you choose to abandon the final challenge. ",
+      "target": "Последние корабли готовятся к отплытию под бдительным надзором. Группа отчаявшихся людей бросается к докам, намереваясь силой прорваться на корабли. Они не остановятся, если мы не применим силу.\n\nИли мы могли бы все последовать за ними и вернуться домой до наступления зимы, если вы решите отказаться от последнего испытания. "
+    },
+    {
+      "id": "english.lang:3924",
+      "flags": {
+        "militia": false,
+        "overseers": true,
+        "GeneratorFinished": false
+      },
+      "source": "As the last ships prepare to leave under the watchful eye of the armed overseers, a group of desperate people charges the docks, intent on forcing their way aboard the ships. They won't stop unless we use force. ",
+      "target": "Последние корабли готовятся к отплытию под бдительным надзором. За ними следят вооружённые Надзиратели. Группа отчаявшихся людей бросается к докам, намереваясь силой прорваться на корабли. Они не остановятся, если мы не применим силу. "
+    },
+    {
+      "id": "english.lang:3924",
+      "flags": {
+        "militia": false,
+        "overseers": true,
+        "GeneratorFinished": true
+      },
+      "source": "As the last ships prepare to leave under the watchful eye of the armed overseers, a group of desperate people charges the docks, intent on forcing their way aboard the ships. They won't stop unless we use force.\n\nOr we could all follow them and be home before winter sets in, if you choose to abandon the final challenge. ",
+      "target": "Последние корабли готовятся к отплытию под бдительным надзором. За ними следят вооружённые Надзиратели. Группа отчаявшихся людей бросается к докам, намереваясь силой прорваться на корабли. Они не остановятся, если мы не применим силу.\n\nИли мы могли бы все последовать за ними и вернуться домой до наступления зимы, если вы решите отказаться от последнего испытания. "
+    },
+    {
+      "id": "english.lang:3924",
+      "flags": {
+        "militia": true,
+        "overseers": false,
+        "GeneratorFinished": false
+      },
+      "source": "As the last ships prepare to leave under the watchful eye of the militia, a group of desperate people charges the docks, intent on forcing their way aboard the ships. They won't stop unless we use force. ",
+      "target": "Последние корабли готовятся к отплытию под бдительным надзором. За ними следит ополчение. Группа отчаявшихся людей бросается к докам, намереваясь силой прорваться на корабли. Они не остановятся, если мы не применим силу. "
+    },
+    {
+      "id": "english.lang:3924",
+      "flags": {
+        "militia": true,
+        "overseers": false,
+        "GeneratorFinished": true
+      },
+      "source": "As the last ships prepare to leave under the watchful eye of the militia, a group of desperate people charges the docks, intent on forcing their way aboard the ships. They won't stop unless we use force.\n\nOr we could all follow them and be home before winter sets in, if you choose to abandon the final challenge. ",
+      "target": "Последние корабли готовятся к отплытию под бдительным надзором. За ними следит ополчение. Группа отчаявшихся людей бросается к докам, намереваясь силой прорваться на корабли. Они не остановятся, если мы не применим силу.\n\nИли мы могли бы все последовать за ними и вернуться домой до наступления зимы, если вы решите отказаться от последнего испытания. "
+    },
+    {
+      "id": "english.lang:3924",
+      "flags": {
+        "militia": true,
+        "overseers": true,
+        "GeneratorFinished": false
+      },
+      "source": "As the last ships prepare to leave under the watchful eye of the militia armed overseers, a group of desperate people charges the docks, intent on forcing their way aboard the ships. They won't stop unless we use force. ",
+      "target": "Последние корабли готовятся к отплытию под бдительным надзором. За ними следит ополчение. За ними следят вооружённые Надзиратели. Группа отчаявшихся людей бросается к докам, намереваясь силой прорваться на корабли. Они не остановятся, если мы не применим силу. "
+    },
+    {
+      "id": "english.lang:3924",
+      "flags": {
+        "militia": true,
+        "overseers": true,
+        "GeneratorFinished": true
+      },
+      "source": "As the last ships prepare to leave under the watchful eye of the militia armed overseers, a group of desperate people charges the docks, intent on forcing their way aboard the ships. They won't stop unless we use force.\n\nOr we could all follow them and be home before winter sets in, if you choose to abandon the final challenge. ",
+      "target": "Последние корабли готовятся к отплытию под бдительным надзором. За ними следит ополчение. За ними следят вооружённые Надзиратели. Группа отчаявшихся людей бросается к докам, намереваясь силой прорваться на корабли. Они не остановятся, если мы не применим силу.\n\nИли мы могли бы все последовать за ними и вернуться домой до наступления зимы, если вы решите отказаться от последнего испытания. "
+    }
+  ]
+}
