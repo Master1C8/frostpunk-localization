@@ -2058,6 +2058,21 @@ with fourteen exact reply-context pairs and no prior value changes.
 Evidence: `localization/locales/ru/review/refugees-rescue-beacon-and-first-arrivals-author-edit/`.
 Full source, glossary, semantic/special-text/independent and runtime gates remain open.
 
+Batch 209 adds twenty-eight complete parents, 140 Russian changes. Remaining
+arrival variants, stranger rumours, hungry lords, health warnings, Old Habits and
+first ration demands received full paired and separate Russian reads.
+Three prebuild repairs received twelve-field closure; ten literal 1/2/5/21 counter
+views and sixteen actual local solutions add no global census or independent credit.
+Reported Craven orders, uncertain intent/disease, explicit versus unknown voices,
+two-day housing/feeding needs, the building alternatives with three in total and ration recipients remain
+distinct. A rejected pre-authoring final-space mismatch was corrected before project
+outputs; successful build and verifier each ran once. All earlier holds remain open.
+The draft totals 18,671 authored dispositions and 17,903 changed values;
+candidate field coverage is 79.83%, with 4,459 lacking authored dispositions.
+Exact delta, protection and read-back pass; 3,022 prior matching pairs are exact,
+with no context exceptions. Full source/editorial/independent/runtime gates remain open.
+Evidence: `localization/locales/ru/review/refugees-strangers-hungry-lords-and-old-habits-author-edit/`.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
