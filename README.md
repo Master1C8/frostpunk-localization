@@ -1766,6 +1766,16 @@ Exact delta, protection and read-back pass with 346 exact prior matching pairs.
 Evidence: `localization/locales/ru/review/order-coercion-guard-consequences-author-edit/`.
 Full source, semantic/special-text/independent and runtime acceptance remain open.
 
+Batch 190 adds fourteen Watch/Patrol/informer/prison/propaganda parents:
+93 Russian fields, all read paired and separately in Russian. Two corrections
+received sixteen whole-parent closure fields in each form. Five bounded actual
+case solutions retain child-address uncertainty, historical references, Dickens
+and the cold-revenge idiom. Alternative injuries/death and fabricated cover stories
+stay distinct. The draft totals 16,420 authored dispositions and 15,806 changed
+values. Exact delta, protection and read-back pass with 440 exact prior pairs.
+Evidence: `localization/locales/ru/review/order-patrol-informers-prison-propaganda-author-edit/`.
+Full source, semantic/special-text/independent and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
