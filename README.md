@@ -1451,6 +1451,17 @@ protection and binary read-back pass. Evidence:
 `localization/locales/ru/review/amputee-aid-stuck-automaton-author-edit/`.
 Full source, semantic/independent and runtime acceptance remain open.
 
+Batch 160 adds 48 Endgame riot, food-theft and storm-warning fields. All
+received paired and separate native reads; seven edit operations across six fields
+received 55 closure reads per form, covering 39 unique whole-parent fields. Thirty
+final full-field numeric diagnostics have paired/native coverage; singular resource
+units and kin references were corrected before the sole build. The project recipe
+now includes this regression. Literal counts do not establish runtime domains.
+The draft totals 14,532 authored dispositions and 14,007 changed values. Exact
+ordered delta, protection and binary read-back pass. Evidence:
+`localization/locales/ru/review/endgame-riots-food-theft-storm-warnings-author-edit/`.
+Full source, semantic/independent and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.

@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "scope": "48 initial paired/native reads; seven prebuild edit operations across six fields; 55 whole-parent closure reads in each form covering 39 unique fields. Count-view accounting is separate.",
+  "edits": [
+    {
+      "id": "english.lang:5397",
+      "before": "Сэр, к вам пришла женщина с мольбой о помощи. Ей нужно больше Пайков, но повара говорят, что свою долю она уже получила.\n\n«Умоляю вас, Капитан, — говорит женщина дрожащим голосом, — ваши люди хотят как лучше, но, должно быть, ошиблись. Мне нужны два пайка: один мне, другой — моему больному ребёнку! Прошу вас!»",
+      "after": "Сэр, к вам пришла женщина с мольбой о помощи. Она просит больше Пайков, но повара говорят, что свою долю она уже получила.\n\n«Умоляю вас, Капитан, — говорит женщина дрожащим голосом, — ваши люди хотят как лучше, но, должно быть, ошиблись. Мне нужны два пайка: один мне, другой — моему больному ребёнку! Прошу вас!»",
+      "phase": "initial-paired-and-native-read",
+      "reason": "Kept the woman request distinct from an objective narrator assertion of need and the cooks claim of prior allowance."
+    },
+    {
+      "id": "english.lang:5413",
+      "before": "Сэр, мы проверили несоответствие между расходом Сырых продуктов и выпуском продукции на Кухнях. Оказалось, что повара воруют еду! Люди в ярости.\n\nЧисло пойманных воров: {workersCaught}. По полученным объяснениям, целью было обеспечить семьи до того, как буря прервёт снабжение продовольствием.",
+      "after": "Сэр, мы проверили несоответствие между расходом Сырых продуктов и выпуском продукции на Кухнях. Оказалось, что повара воруют еду! Люди в ярости.\n\nЧисло пойманных воров: {workersCaught}. По полученным объяснениям, целью было обеспечить собственные семьи до того, как буря прервёт снабжение продовольствием.",
+      "phase": "initial-paired-and-native-read",
+      "reason": "Made clear the explanation concerns the thieves own families, not an unqualified charitable supply."
+    },
+    {
+      "id": "english.lang:5421",
+      "before": "Сэр, один из наших инженеров врывается в дверь. На лице ни кровинки, требует встречи с вами.\n\n«У меня готовы расчёты по новым данным. Буря пройдёт через пару дней. Но... прямо перед её концом температура резко упадёт!»\nОт такого холода ничто не сможет нас защитить. Паника начинает распространяться, люди теряют всякую надежду.",
+      "after": "Сэр, один из наших инженеров врывается в дверь, требуя встречи с вами. На лице ни кровинки.\n\n«У меня готовы расчёты по новым данным. Буря пройдёт через пару дней. Но... прямо перед её концом температура резко упадёт!»\nОт такого холода ничто не сможет нас защитить. Паника начинает распространяться, люди теряют всякую надежду.",
+      "phase": "initial-paired-and-native-read",
+      "reason": "Made the breathless arrival natural Russian without assigning biological sex to an unestablished engineer."
+    },
+    {
+      "id": "english.lang:5381",
+      "before": "Раздать {wood} Древесины",
+      "after": "Раздать {wood} ед. Древесины",
+      "phase": "wood-count-view-review",
+      "reason": "Full singular diagnostic exposed bare numeral plus mass-noun genitive; generic unit abbreviation preserves the abstract resource quantity without a physical measure."
+    },
+    {
+      "id": "english.lang:5387",
+      "before": "У вас будет 24 часа, чтобы выдать {wood} Древесины.",
+      "after": "У вас будет 24 часа, чтобы выдать {wood} ед. Древесины.",
+      "phase": "wood-count-view-review",
+      "reason": "Full singular diagnostic exposed bare numeral plus mass-noun genitive; generic unit abbreviation preserves the abstract resource quantity without a physical measure."
+    },
+    {
+      "id": "english.lang:5389",
+      "before": "Сэр, толпа перепуганных людей ворвалась на склады и начала растаскивать наши запасы! Нам удалось отбиться, но люди требуют Древесину для отопления и укрепления домов.\nЧтобы снабдить всех, нужно {wood} Древесины.",
+      "after": "Сэр, толпа перепуганных людей ворвалась на склады и начала растаскивать наши запасы! Нам удалось отбиться, но люди требуют Древесину для отопления и укрепления домов.\nЧтобы снабдить всех, нужно {wood} ед. Древесины.",
+      "phase": "wood-count-view-review",
+      "reason": "Full singular diagnostic exposed bare numeral plus mass-noun genitive; generic unit abbreviation preserves the abstract resource quantity without a physical measure."
+    },
+    {
+      "id": "english.lang:5413",
+      "before": "Сэр, мы проверили несоответствие между расходом Сырых продуктов и выпуском продукции на Кухнях. Оказалось, что повара воруют еду! Люди в ярости.\n\nЧисло пойманных воров: {workersCaught}. По полученным объяснениям, целью было обеспечить собственные семьи до того, как буря прервёт снабжение продовольствием.",
+      "after": "Сэр, мы проверили несоответствие между расходом Сырых продуктов и выпуском продукции на Кухнях. Оказалось, что повара воруют еду! Люди в ярости.\n\nЧисло пойманных воров: {workersCaught}. По полученным объяснениям, целью было обеспечить родных до того, как буря прервёт снабжение продовольствием.",
+      "phase": "people-count-view-review",
+      "reason": "Kin wording keeps the family justification while avoiding number-sensitive family prose after a singular captured-person count."
+    }
+  ]
+}

@@ -43,6 +43,13 @@ Runtime/visual acceptance and mass-translation readiness remain separate gates.
   parsed source values. Inspect `repr` or escaped JSON for endings; `print` adds its
   own newline. Regression: `english.lang:4218` ends in one newline, not two. A builder
   preservation pass alone does not check this editorial whitespace requirement.
+- For variable Russian quantities, read full fields at 1 and 21 as well as plural
+  forms, including references to those people and their family. A neutral count
+  label alone does not fix number-sensitive prose. Avoid a bare numeral before a
+  mass-noun genitive such as
+  `1 Древесины`; use a count-neutral resource label or generic unit abbreviation
+  without inventing a physical measure. Regression: the wood-riot fields must read
+  naturally as `1 ед. Древесины` and `21 ед. Древесины`, with `{wood}` unchanged.
 - Preserve conditional predicates, placeholder/icon identities and subtitle indices
   and timings. A byte search identifies candidate references, not a complete typed
   consumer graph or proof of runtime reachability. Random binary marker lookalikes
