@@ -653,6 +653,20 @@ The rebuilt draft has 10,980 authored nonempty values and 10,521 Russian changes
 Generated Messages has 457 dispositions and 579 remaining fields. Whole-corpus
 semantic and independent audits and runtime acceptance remain open.
 
+Batch 098 adds 105 Russian changes for the remaining Default outcomes and
+Londoner trends. Every field received paired and separate native author reads;
+five corrections and a 45-field closure retain actual law-adoption states,
+religious devotion and follower loss. All 184 Default and four Londoners fields
+now have draft dispositions. The rebuilt draft has 11,085 authored nonempty
+values and 10,626 Russian changes; Generated Messages has 562 dispositions and
+474 remaining fields. Full semantic/independent audits and runtime remain open.
+
+Near-duplicate recipe: check the scenario and every actual effect line before
+reusing prose. Regression: 12266 describes generic encouragement and Hope in
+the baseline scenario; copying the named TLA Motivation wording from 12073
+would invent a different mechanic. Reuse exact-English patterns separately from
+contextual counterparts and retain scenario-specific effect terms.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
