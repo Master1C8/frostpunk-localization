@@ -787,6 +787,19 @@ Food-supply recipe: do not turn a generic increase in available food into a
 required shipment. Regression: 2413 must remain compatible with the new Raw Food
 source in 2412; it is distinct from the stockpile promises in 2410/2422.
 
+Batch 109 adds 52 Russian changes for every Builders shelter and safety demand.
+All fields received paired and separate target reads; one correction received
+a sixteen-field closure. Thirty count and eight conditional fixtures received
+both reads, preserving one/two-day shelter promises and the safety improvement
+within twenty-four hours followed by one day of maintenance. The draft has
+11,724 authored nonempty values and 11,241 Russian changes; 8,945 Generated
+Dilemma occurrences remain without a draft disposition. Full semantic/independent
+audits and runtime remain open.
+
+Shelter-quantity regression: some shelter in 2460 does not prove that only a
+strict subset of residents will be housed. Keep the generic choice separate from
+the exact count effect in 2459 and the explicit everyone promise in 2462.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
