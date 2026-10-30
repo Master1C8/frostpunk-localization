@@ -584,6 +584,14 @@ predicates are avoided. Two source/state mismatches remain explicit follow-ups.
 The rebuilt LANG changes exactly 153 owned values; full editorial, consumer and
 runtime acceptance remains pending.
 
+Batch 091 adds the first 62 base Messages fields: 33 core tutorial paragraphs
+and 29 exact unused markers. Complete paired/native reads, six corrections and
+fourteen closure paragraphs preserve quantities, time limits, medical-law
+exceptions and control instructions. Both street-connection branches received
+paired/native language previews. Ordered markup, predicates, source newline
+counts and trailing whitespace are exact; only 33 owned values change. The
+remaining 258 message fields, full editorial and runtime acceptance are pending.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
