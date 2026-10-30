@@ -1749,6 +1749,14 @@ The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
 
+For draft coverage, compare every candidate occurrence with the parsed current
+LANG artifact and reconcile authored IDs with all batch adapters. Direct
+`translations` maps alone omit the credits record and four subtitle tracks
+assembled from authored spans/cues. Regression: these five derived records must
+count as authored and changed when their rebuilt values differ from English;
+they must not be reported as missing drafts. The current candidate roles are
+`display` and `mixed`; their denominator remains provisional source classification.
+
 The complete 328-entry Russian glossary draft is in
 `localization/glossary/locales/ru/draft.json`, assembled from directly authored
 batches by `python3 -B tools/build_ru_glossary_draft.py`. IDs/order and source
