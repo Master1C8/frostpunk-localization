@@ -1202,6 +1202,20 @@ protected values and binary read-back pass. Evidence:
 `localization/locales/ru/review/builders-strike-round2-collective-author-edit/`.
 Full semantic/independent, shared classification and runtime acceptance remain open.
 
+Batch139 adds 73 complete first-round negotiation, transport-arrival and
+logistics-reminder fields (4029-4101). All received paired and separate native
+author reads; thirty-five complete literal count/cost views cover seven hosts.
+No wording correction was needed in this bounded pass. First-round rest,
+medical, food and shelter promises retain their differences from round two.
+All three negotiation parents now have draft dispositions across 123 fields.
+Arrival text adds five Steam Cores while the earlier request specifies two;
+both source quantities remain, with actual event linkage unverified. The draft
+has 13,341 authored nonempty values and 12,824 Russian changes; 7,328 Generated
+Dilemma fields remain unprocessed, with visible 2999 untranslated. The exact
+73-field delta, protected values and binary read-back pass. Evidence:
+`localization/locales/ru/review/builders-first-negotiations-arrivals-author-edit/`.
+Full semantic/independent, shared classification and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
