@@ -1494,6 +1494,16 @@ read-back pass. Evidence:
 `localization/locales/ru/review/failures-ousters-extinction-endings-author-edit/`.
 Full source, semantic/independent and runtime acceptance remain open.
 
+Batch 164 adds 61 Faith community, Keepers and truth-debate fields across ten
+complete parents. All received paired and separate native reads; two edits received
+eight whole-parent closure reads in each form. Attribution of coercion, uncertain
+suicide motives and unestablished worker sex remain explicit. The chalk-insult
+adaptation has bounded English lexical/source notes, not identity or full special
+acceptance. The draft totals 14,800 authored dispositions and 14,275 changed values.
+Exact ordered delta, protection and binary read-back pass. Evidence:
+`localization/locales/ru/review/faith-community-keepers-truth-debates-author-edit/`.
+Full source, semantic/independent and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
