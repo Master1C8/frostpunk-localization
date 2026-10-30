@@ -1662,6 +1662,17 @@ protection and binary read-back pass with 322 exact prior matching pairs.
 Evidence: `localization/locales/ru/review/frostland-final-plain-survivors-town-author-edit/`.
 Full source, semantic/independent and runtime acceptance remain open.
 
+Batch 180 adds all four Generic Frostland random-site parents: 25 dispositions,
+21 Russian changes and four exact technical values. All had paired and separate
+native/technical reads, no wording edits or post-edit closure credit. Navigation
+name grammar, acquired resources, directions and future freezing remain distinct.
+Two 1/21 field diagnostics were read paired/native; singleton domain stays open.
+The draft totals 15,800 authored dispositions and 15,186 changed values. Exact
+delta, protection and binary read-back pass with 563 exact prior matching pairs
+and one bound Carry on context exception; existing values and guards unchanged.
+Evidence: `localization/locales/ru/review/frostland-random-site-outcomes-author-edit/`.
+Full source, semantic/independent and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
