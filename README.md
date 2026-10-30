@@ -1943,6 +1943,22 @@ pairs are exact. All older batch values remain unchanged.
 Evidence: `localization/locales/ru/review/reconquest-diplomacy-mine-new-london-author-edit/`.
 Full source, semantic/special-text/independent and runtime acceptance remain open.
 
+Batch 202 adds twenty-eight complete Scenario diplomacy/improvement parents:
+131 Russian fields covering Hot Springs, Shipwreck Camp and Mine child events.
+All fields were read paired and separately in Russian. Six prebuild corrections
+received 26-field paired/native closure. Two literal city-name examples and ten
+actual local cases add no global census or independent acceptance credit.
+Conditional aid, community beliefs, debt despite hostile advice, requested versus
+sent resources, work/food accusations and different child rescue outcomes remain
+distinct. All 224 stored Scenario diplomacy fields now have authored dispositions;
+full source, semantic and runtime acceptance remain open.
+The draft totals 17,730 authored dispositions and 17,064 changed values;
+candidate field coverage is 76.09%, with 5,299 awaiting authored text.
+Exact delta, protection and binary read-back pass; 1,773 previous matching pairs
+are exact with no exceptions. All older batch values remain unchanged.
+Evidence: `localization/locales/ru/review/reconquest-springs-camp-diplomacy-mine-improvements-author-edit/`.
+Full source, semantic/special-text/independent and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.

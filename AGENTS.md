@@ -73,6 +73,12 @@ Runtime/visual acceptance and mass-translation readiness remain separate gates.
   Untyped brought in `english.lang:8231` and `english.lang:8339` keeps delivery
   mode unspecified. In `english.lang:8305`, an Infirmary OR radical treatment is
   an alternative; avoid a Russian negative construction that would require BOTH.
+  Keep the axis of comparisons and the object of knowledge explicit. Regressions:
+  youngest in `english.lang:8585` means age; bigger boys in `english.lang:8619`
+  does not by itself establish older age. Confidence about where to search in
+  `english.lang:8613` is not merely confidence choosing a route. The growth/power
+  image in `english.lang:8541` must not become only an unsupported pride claim;
+  its idiomatic stand-or-fall alternative does not prove that everyone dies.
 - Preserve conditional predicates, placeholder/icon identities and subtitle indices
   and timings. A byte search identifies candidate references, not a complete typed
   consumer graph or proof of runtime reachability. Random binary marker lookalikes
