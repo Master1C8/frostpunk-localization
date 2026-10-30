@@ -1606,6 +1606,16 @@ delta, protection and binary read-back pass with 259 exact prior matching pairs.
 Evidence: `localization/locales/ru/review/frostland-relic-wreck-exploration-variants-author-edit/`.
 Full source, semantic/independent and runtime acceptance remain open.
 
+Batch 175 adds 75 dispositions across fifteen plain resource-site parents:
+60 Russian changes and fifteen exact siteName values. All had paired reads and
+separate native/technical reads; two edits received ten whole-parent closure
+reads in each form. Unknown actors, report certainty, sled/load references and
+the tentative suicide caption remain distinct. The draft totals 15,572 authored
+dispositions and 14,983 changed values. Exact delta, protection and binary
+read-back pass with 2,175 exact prior matching pairs.
+Evidence: `localization/locales/ru/review/frostland-plain-resources-01-15-author-edit/`.
+Full source, semantic/independent and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
