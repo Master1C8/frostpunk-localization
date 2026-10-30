@@ -1243,6 +1243,19 @@ Dilemma fields remain unprocessed, with visible 2999 untranslated. The exact
 `localization/locales/ru/review/builders-winter-authority-hunger-isolation-author-edit/`.
 Full semantic/independent, shared classification and runtime acceptance remain open.
 
+Batch142 adds 74 complete Act II/Act I camp-event dispositions (4224-4297):
+73 Russian changes and held literal placeholder 4246. All received paired and
+separate native author reads; four edits received 24-field parent closure.
+Owl variants, four-hour pause, stronger daily Motivation loss, Company digging
+agency, class complaints and fistfight outcomes remain distinct. All 24 Act II
+and 50 Act I fields in the exact Builders sB/S prefixes now have dispositions;
+the placeholder remains unresolved, not an accepted exclusion. The draft has
+13,531 authored nonempty values and 13,013 Russian changes; 7,138 Generated
+Dilemma fields remain unprocessed, with visible 2999 untranslated. The exact
+73-field delta, protected values and binary read-back pass. Evidence:
+`localization/locales/ru/review/builders-omens-early-camp-life-author-edit/`.
+Full semantic/independent, shared classification and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
