@@ -1821,6 +1821,17 @@ The verified LANG differs in exactly two values; source/glossary unchanged.
 Evidence: `localization/locales/ru/review/settlement-loyal-status-author-repair/`.
 Full source, semantic/special-text/independent and runtime acceptance remain open.
 
+Batch 194 adds twelve Reconquest Endless crisis/aftermath parents:
+72 Russian fields, all read paired and separately in Russian. Six ally-aid
+directions, three-day/until-SENT timing, different registers and helped versus
+self-repaired outcomes remain distinct. All six Loyal prerequisites now use the
+repaired approved state label «Верное». Two bounded idiom/register records carry
+no extra read credit. No wording edits or post-edit closure credit. The draft
+totals 16,693 authored dispositions and 16,079 changed values. Exact delta,
+protection and read-back pass with 322 exact prior matching pairs.
+Evidence: `localization/locales/ru/review/reconquest-endless-settlement-crises-author-edit/`.
+Full source, semantic/special-text/independent and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
