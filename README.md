@@ -821,6 +821,20 @@ safer-than-Deadly requirement remain distinct. The draft has 11,870 authored
 nonempty values and 11,387 Russian changes; 8,799 Generated Dilemma fields
 remain without draft dispositions. Full audits and runtime remain open.
 
+Batch 112 adds 34 Russian changes for the six Builders accidents and the
+toxic-gas completion scene. Every field received paired and separate target
+reads; one reply received an eleven-field closure. Deaths, serious injuries,
+explicit no-fatality outcomes and Deadly versus Dangerous warnings remain
+distinct. The draft has 11,904 authored nonempty values and 11,421 Russian
+changes; 8,765 Generated Dilemma fields remain without draft dispositions.
+Full semantic/independent audits and runtime remain open.
+
+Scenario-role regression: base Captain pronoun evidence does not identify every
+scenario leader. The gender-neutral reply at 2657 preserves pleasure without
+adding an unsupported masculine self-reference. Interpret the Captain shorthand
+in earlier operational notes as generic player leader where the actual source
+only says Sir; no historical receipt is rewritten.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
