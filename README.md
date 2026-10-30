@@ -1797,6 +1797,17 @@ Exact delta, protection and read-back pass with 257 ordinary exact prior pairs.
 Evidence: `localization/locales/ru/review/new-order-declaration-informer-assaults-author-edit/`.
 Full source, semantic/special-text/independent and runtime acceptance remain open.
 
+Batch 193 adds nine complete Reconquest Endless resource-dispute parents:
+80 Russian fields, all read paired and separately in Russian. One antecedent fix
+received eight whole-parent closure fields in each form. Disputed ownership,
+separate Favour exhaustion, resource gains versus a 150-Coal shipment and fixed
+200/100/1 gains remain distinct. Two bounded title solutions retain food-struggle
+and core-discord meanings. The draft totals 16,621 authored dispositions and
+16,007 changed values. Exact delta, protection and read-back pass; within-batch
+repetitions match, with no earlier same-English mappings or exceptions.
+Evidence: `localization/locales/ru/review/reconquest-endless-resource-disputes-author-edit/`.
+Full source, semantic/special-text/independent and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
