@@ -1787,6 +1787,16 @@ pass with 253 exact prior matching pairs.
 Evidence: `localization/locales/ru/review/new-order-dissident-book-purges-author-edit/`.
 Full source, semantic/special-text/independent and runtime acceptance remain open.
 
+Batch 192 adds seven remaining Order parents: 40 Russian fields,
+all read paired and separately in Russian. Two full death-counter 1/21 views
+remain linguistic diagnostics. Approximate quarter, mirrored assault roles and
+suspect versus proven guilt stay distinct. Two exact contextual pairs retain
+the named Prison building versus generic TLA imprisonment; old values unchanged.
+The draft totals 16,541 authored dispositions and 15,927 changed values.
+Exact delta, protection and read-back pass with 257 ordinary exact prior pairs.
+Evidence: `localization/locales/ru/review/new-order-declaration-informer-assaults-author-edit/`.
+Full source, semantic/special-text/independent and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
