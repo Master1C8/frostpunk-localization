@@ -1462,6 +1462,16 @@ ordered delta, protection and binary read-back pass. Evidence:
 `localization/locales/ru/review/endgame-riots-food-theft-storm-warnings-author-edit/`.
 Full source, semantic/independent and runtime acceptance remain open.
 
+Batch 161 adds 67 Endgame father/daughter, prayer, cold-death and Emergency
+Shift fields. All received paired and separate native reads; five edits received
+32 whole-parent closure reads per form. Two complete workplace-label views were
+read in both forms. Distinct ration amounts/routes, attributed beliefs, family
+details and this-shift absolute 50% remain separate. The draft totals 14,599
+authored dispositions and 14,074 changed values. Exact ordered delta, protection
+and binary read-back pass. Evidence:
+`localization/locales/ru/review/endgame-father-cold-deaths-emergency-shifts-author-edit/`.
+Full source, semantic/independent and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
