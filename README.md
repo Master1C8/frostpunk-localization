@@ -1047,6 +1047,19 @@ Evidence:
 `localization/locales/ru/review/builders-workers-council-part2-author-edit/`.
 Full semantic/independent and runtime acceptance remain open.
 
+Batch128 adds 55 evacuation and failure fields (3439-3493). All received
+paired and separate native author reads. Two corrections remove an unsupported
+prior missed milestone and an over-specific claim about the Company hierarchy;
+ten complete parent-event fields received paired/native closure. The exact
+Builders Endings and Builders FAILS prefixes now have 33 and 22 draft
+dispositions respectively, with no remaining fields in those prefixes.
+The draft has 12,738 authored nonempty values and 12,254 Russian changes;
+7,931 Generated Dilemma fields remain unprocessed, with visible 2999
+untranslated. The exact 55-field delta, protected values and binary read-back pass.
+Evidence:
+`localization/locales/ru/review/builders-evacuation-failures-author-edit/`.
+Full semantic/independent and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
