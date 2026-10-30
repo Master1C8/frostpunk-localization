@@ -695,6 +695,19 @@ dispositions. The draft has 11,197 authored nonempty values and 10,738 Russian
 changes; Generated Messages has 674 dispositions and 362 remaining fields.
 Whole-corpus semantic and independent audits and runtime remain open.
 
+Batch 102 adds 46 Russian changes for the base story and Great Storm endgame,
+plus two exact held Polish prototype fields. All 48 fields received paired and
+separate target reads; four corrections and a 25-field closure preserve rescue
+scope, readiness variants, essential food reserves and the prayer for those left
+behind. All fourteen base Main Narrative and thirty-four Endgame occurrences
+have draft dispositions. The draft has 11,245 authored nonempty values and
+10,784 Russian changes; Generated Messages has 722 dispositions and 314 remaining
+fields. Full audits, prototype visibility and runtime remain open.
+
+Prayer idiom regression: God help the rest in 12485 pleads for help for the
+unrescued; rendering it as a Godspeed greeting changes the tone and situation.
+Resolve the actual speech act before reusing a familiar religious idiom.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
