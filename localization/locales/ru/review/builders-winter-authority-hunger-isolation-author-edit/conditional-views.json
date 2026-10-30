@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "scope": "Eight complete diagnostic Boolean views: four militia/overseers assignments and both heater and sawmill states. Actual flag domains and engine rendering remain unverified.",
+  "batchSha256": "ed9564dc412966eac17026daaa25d63274e9c5e33121fe339efc39eb620e9b63",
+  "sourceInventorySha256": "462108912a07339d271aed04b73c223bc42ece2af4c7163c0987e735639356eb",
+  "tokenizer": {
+    "path": "tools/prepare_source_handoff.py",
+    "sha256": "9291da4cb15ebb43823e21b445f5fcb69d450300d8d3d543fa86ab8981948061"
+  },
+  "rendererSource": "def render_flags(value, flags):\n out=[]; frame=None; seen_else=False; cursor=0\n for match in TOKEN.finditer(value):\n  if frame is not False: out.append(value[cursor:match.start()])\n  token=match.group()\n  if token.startswith(\"|#if \") and token.endswith(\"|\"):\n   if frame is not None: raise ValueError(\"Only flat literal if fixtures supported\")\n   name=token[5:-1]\n   if name not in flags or type(flags[name]) is not bool: raise ValueError(\"Unbound/non-Boolean flag\")\n   frame=flags[name]; seen_else=False\n  elif token==\"|#else|\":\n   if frame is None or seen_else: raise ValueError(\"Unmatched/repeated else\")\n   frame=not frame; seen_else=True\n  elif token==\"|#endif|\":\n   if frame is None: raise ValueError(\"Unmatched endif\")\n   frame=None; seen_else=False\n  else: raise ValueError(\"Unsupported fixture token: \"+token)\n  cursor=match.end()\n if frame is not None: raise ValueError(\"Unclosed if\")\n out.append(value[cursor:])\n result=\"\".join(out)\n if \"|#\" in result: raise ValueError(\"Unprocessed control\")\n return result\n",
+  "rendererSourceSha256": "781f45153d1b64044ad75fac9b9ca83032469c911cc12eb7ad5fe356d79c61f4",
+  "adapterBoundaryChecks": "Unchanged exact renderer reused from committed batch140 fixture; matching if/else controls and malformed-input boundaries were checked there. No new engine-parser claim.",
+  "views": [
+    {
+      "id": "english.lang:4170",
+      "flags": {
+        "militia": false,
+        "overseers": false
+      },
+      "source": "Sir, with the cold upon us, people are getting worried about food shortage. There are complaints that  are abusing their authority to control the food rations distribution, putting themselves ahead of everyone else.",
+      "target": "Сэр, с наступлением холодов люди тревожатся из-за возможной нехватки еды. Поступают жалобы на злоупотребление властью: распределением Пайков управляют так, чтобы прежде всего обеспечивать себя. "
+    },
+    {
+      "id": "english.lang:4170",
+      "flags": {
+        "militia": false,
+        "overseers": true
+      },
+      "source": "Sir, with the cold upon us, people are getting worried about food shortage. There are complaints that the overseers are abusing their authority to control the food rations distribution, putting themselves ahead of everyone else.",
+      "target": "Сэр, с наступлением холодов люди тревожатся из-за возможной нехватки еды. Поступают жалобы на злоупотребление властью: распределением Пайков управляют так, чтобы прежде всего обеспечивать себя. В жалобах упоминают надзирателей. "
+    },
+    {
+      "id": "english.lang:4170",
+      "flags": {
+        "militia": true,
+        "overseers": false
+      },
+      "source": "Sir, with the cold upon us, people are getting worried about food shortage. There are complaints that the militia are abusing their authority to control the food rations distribution, putting themselves ahead of everyone else.",
+      "target": "Сэр, с наступлением холодов люди тревожатся из-за возможной нехватки еды. Поступают жалобы на злоупотребление властью: распределением Пайков управляют так, чтобы прежде всего обеспечивать себя. В жалобах упоминают ополченцев. "
+    },
+    {
+      "id": "english.lang:4170",
+      "flags": {
+        "militia": true,
+        "overseers": true
+      },
+      "source": "Sir, with the cold upon us, people are getting worried about food shortage. There are complaints that the militiathe overseers are abusing their authority to control the food rations distribution, putting themselves ahead of everyone else.",
+      "target": "Сэр, с наступлением холодов люди тревожатся из-за возможной нехватки еды. Поступают жалобы на злоупотребление властью: распределением Пайков управляют так, чтобы прежде всего обеспечивать себя. В жалобах упоминают ополченцев. В жалобах упоминают надзирателей. "
+    },
+    {
+      "id": "english.lang:4210",
+      "flags": {
+        "heater": false
+      },
+      "source": "Sir, people working on the construction site are complaining about the unbearable cold. They’re kindly asking if you could set up and turn on heaters near their workplaces.",
+      "target": "Сэр, люди на стройплощадке жалуются на невыносимый холод. Они вежливо просят установить и включить обогреватели возле рабочих мест."
+    },
+    {
+      "id": "english.lang:4210",
+      "flags": {
+        "heater": true
+      },
+      "source": "Sir, people working on the construction site are complaining about the unbearable cold. They’re kindly asking if you could turn on heaters near their workplaces.",
+      "target": "Сэр, люди на стройплощадке жалуются на невыносимый холод. Они вежливо просят включить обогреватели возле рабочих мест."
+    },
+    {
+      "id": "english.lang:4222",
+      "flags": {
+        "sawmill": false
+      },
+      "source": "Sir, our store of Wood is low. We ned to step up logging.\n\nThankfully, the area around the camp abounds in trees. We can research and build sawmills and cut them all down.",
+      "target": "Сэр, запас Древесины на исходе. Нужно заготавливать её активнее.\n\nК счастью, вокруг лагеря много деревьев. Мы можем исследовать и построить Лесопилки и срубить их все."
+    },
+    {
+      "id": "english.lang:4222",
+      "flags": {
+        "sawmill": true
+      },
+      "source": "Sir, our store of Wood is low. We ned to step up logging.\n\nThankfully, the area around the camp abounds in trees. We can build more sawmills and cut them all down.",
+      "target": "Сэр, запас Древесины на исходе. Нужно заготавливать её активнее.\n\nК счастью, вокруг лагеря много деревьев. Мы можем построить больше Лесопилок и срубить их все."
+    }
+  ]
+}

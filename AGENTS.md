@@ -39,6 +39,10 @@ Runtime/visual acceptance and mass-translation readiness remain separate gates.
 - Keep ordered occurrence rows; never flatten the source into a tree that can drop
   duplicate keys or a node's own value. UTF-16 lengths count code units, not codepoints.
   Regression: a supplementary-plane sample occupies two UTF-16 units.
+- Before building a text batch, compare newline counts and trailing whitespace with
+  parsed source values. Inspect `repr` or escaped JSON for endings; `print` adds its
+  own newline. Regression: `english.lang:4218` ends in one newline, not two. A builder
+  preservation pass alone does not check this editorial whitespace requirement.
 - Preserve conditional predicates, placeholder/icon identities and subtitle indices
   and timings. A byte search identifies candidate references, not a complete typed
   consumer graph or proof of runtime reachability. Random binary marker lookalikes

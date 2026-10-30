@@ -1229,6 +1229,20 @@ Dilemma fields remain unprocessed, with visible 2999 untranslated. The exact
 `localization/locales/ru/review/builders-winter-warmth-amputations-lookout-author-edit/`.
 Full semantic/independent, shared classification and runtime acceptance remain open.
 
+Batch141 adds 59 complete winter authority, hunger, heating and isolation
+fields (4159-4171, 4178-4223). All received paired and separate native author
+reads, alongside six unchanged literary-group context fields and eight complete
+Boolean views. One trailing-newline correction received four-field parent
+closure; immutable initial build and fixture evidence remain. The source export
+matches all 23,475 parsed values; the extra newline was a target-authoring error.
+All 122 fields in the exact Builders sB/S Act III event prefix now have draft
+dispositions, including the six existing placeholder-verse fields. The draft has
+13,457 authored nonempty values and 12,940 Russian changes; 7,212 Generated
+Dilemma fields remain unprocessed, with visible 2999 untranslated. The exact
+59-field delta, protected values and binary read-back pass. Evidence:
+`localization/locales/ru/review/builders-winter-authority-hunger-isolation-author-edit/`.
+Full semantic/independent, shared classification and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
