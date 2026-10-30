@@ -1472,6 +1472,17 @@ and binary read-back pass. Evidence:
 `localization/locales/ru/review/endgame-father-cold-deaths-emergency-shifts-author-edit/`.
 Full source, semantic/independent and runtime acceptance remain open.
 
+Batch 162 adds the final 60 Endgame coal-crisis and last-hours fields. All
+received paired and separate native reads with no text edits; 20 complete count
+and four workplace-label views were read in both forms. Per-mine volunteer counts,
+by-percent reductions, cumulative casualties and staff-versus-group scope remain
+distinct. Literal low counts are not certified as plot-valid runtime inputs.
+All 175 stored Endgame fields now have Russian draft dispositions. The draft totals
+14,659 authored dispositions and 14,134 changed values. Exact ordered delta,
+protection and binary read-back pass. Evidence:
+`localization/locales/ru/review/endgame-coal-crisis-final-hours-author-edit/`.
+Full source, semantic/independent and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
