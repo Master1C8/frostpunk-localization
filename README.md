@@ -601,6 +601,16 @@ corrections distinguish Wood cost from upkeep and improve perimeter access
 wording. Only 132 owned values change; 125 base message fields remain. Widget
 composition and full editorial/runtime acceptance are still pending.
 
+Batch 093 completes draft dispositions for all 320 base Messages occurrences.
+It adds 119 Russian changes for the remaining tutorials and world-map messages
+and retains six unused markers exactly, pending visibility adjudication. All
+125 fields received paired and separate native author reads; eight corrections
+and a 30-field closure preserve medical distinctions, research bounds, resource
+capacities and settlement-choice consequences. Quoted replacement names retain
+their exact tokens; actual types, caption assembly and UI layout are unverified.
+The rebuilt draft has 10,523 authored nonempty values and 10,064 Russian changes.
+Whole-corpus semantic and independent audits remain pending.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
