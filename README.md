@@ -1176,6 +1176,18 @@ Evidence:
 `localization/locales/ru/review/builders-last-ships-pleas-sedition-author-edit/`.
 Full semantic/independent, shared classification and runtime acceptance remain open.
 
+Batch137 adds 38 docks, foragers, first-strike, shipment and safety-
+promise fields (3926-3963). All received paired and separate native author
+reads; two edits received eighteen-field parent closure. Fixed incoming
+quantities and two days from request placement remain distinct. Carry on
+uses work/dialogue continuation here, with an explicit exception for the
+older expedition-travel context. The draft has 13,203 authored nonempty
+values and 12,686 Russian changes; 7,466 Generated Dilemma fields remain
+unprocessed, with visible 2999 untranslated. The exact 38-field delta,
+protected values and binary read-back pass. Evidence:
+`localization/locales/ru/review/builders-docks-foragers-shipments-safety-author-edit/`.
+Full semantic/independent, shared classification and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
