@@ -1650,6 +1650,18 @@ read-back pass with 990 exact prior matching pairs.
 Evidence: `localization/locales/ru/review/frostland-plain-survivors-07-12-author-edit/`.
 Full source, semantic/independent and runtime acceptance remain open.
 
+Batch 179 adds the final plain survivor and town parents: 24 dispositions,
+22 Russian changes and two exact technical values. All had paired and separate
+native/technical reads; no wording edit or post-edit closure credit. Ship-captain
+sex/cause remain unspecified; town stay retains preparation and later invitation.
+Ten full 1/21 field diagnostics were read paired/native, with singleton/group
+domains still needs-review. All thirteen plain survivor parents now total 156
+draft dispositions (143 Russian, thirteen technical), plus the twelve-field town.
+The draft totals 15,775 authored dispositions and 15,165 changed values. Exact delta,
+protection and binary read-back pass with 322 exact prior matching pairs.
+Evidence: `localization/locales/ru/review/frostland-final-plain-survivors-town-author-edit/`.
+Full source, semantic/independent and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
