@@ -70,8 +70,9 @@ Runtime/visual acceptance and mass-translation readiness remain separate gates.
   sources protect plants in `english.lang:8037`; Winterhome uses the machine in
   the field in `english.lang:8031`, without establishing deployment inside the city.
   Exert ourselves in `english.lang:8130` requires effort, without adding an ALL qualifier.
-  Untyped brought in `english.lang:8231` and `english.lang:8339` keeps delivery
-  mode unspecified. In `english.lang:8305`, an Infirmary OR radical treatment is
+  Untyped brought in `english.lang:8231` and `english.lang:8339`, and accompanied
+  arrival in `english.lang:8798`, keep delivery mode unspecified. In
+  `english.lang:8305`, an Infirmary OR radical treatment is
   an alternative; avoid a Russian negative construction that would require BOTH.
   Keep the axis of comparisons and the object of knowledge explicit. Regressions:
   youngest in `english.lang:8585` means age; bigger boys in `english.lang:8619`
@@ -84,6 +85,14 @@ Runtime/visual acceptance and mass-translation readiness remain separate gates.
   referent, rather than an ambiguous standalone promise to bind people.
   Can make an exception in `english.lang:8661` remains a possibility, not an
   established statement that opponents are already willing or ready.
+- For disposable task-owned transfer helpers with long non-ASCII literals, verify
+  the exact source bytes as UTF-8 and execute an explicitly decoded compile result
+  through a short ASCII wrapper. Avoid long physical source lines. Direct Python
+  script/stdin loads reported encoding errors for otherwise valid, compilable
+  helpers in batches 201/204; the cause is not established. Check output absence
+  before first execution and do not repeat a failed direct load or infer writes
+  from it. This is a transfer-tool recipe, not a change to game encoding/parsing.
+  Preserve live helper versions and never rerun a mutating finalizer appender.
 - Preserve conditional predicates, placeholder/icon identities and subtitle indices
   and timings. A byte search identifies candidate references, not a complete typed
   consumer graph or proof of runtime reachability. Random binary marker lookalikes

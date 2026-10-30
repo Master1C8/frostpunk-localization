@@ -1976,6 +1976,23 @@ report-versus-travel Carry on exception is bound. Older batch values unchanged.
 Evidence: `localization/locales/ru/review/reconquest-settlement-repopulation-geyser-camp-author-edit/`.
 Full source, semantic/special-text/independent and runtime acceptance remain open.
 
+Batch 204 adds thirty complete parents: 131 Russian changes plus two exact
+unresolved naming markers, for 133 dispositions. Camp completion/routes, scenario
+intro/independence/refugees, four endings and six edicts retain separate voices,
+conditions and outcomes. All Russian fields received paired and separate native
+reads; nine corrections received 40-field closure. Fourteen local-case solutions
+add no global census or independent acceptance credit. All 203 stored Scenario
+improvement fields now have changed draft text; full acceptance remains open.
+Naming markers 8815/8816 stay English pending source/visibility adjudication;
+neither is an accepted technical exclusion or Russian completion.
+The draft totals 17,993 authored dispositions and 17,325 changed values;
+candidate field coverage is 77.25%, with 5,037 lacking authored dispositions.
+The 64 unchanged authored candidates include the new placeholder-title hold.
+Exact delta, protection and binary read-back pass; 981 previous matching pairs
+are exact with no exceptions. Older batch values remain unchanged.
+Evidence: `localization/locales/ru/review/reconquest-camp-endings-independence-edicts-author-edit/`.
+Full source, semantic/special-text/independent and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
