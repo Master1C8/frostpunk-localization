@@ -2042,6 +2042,22 @@ Exact delta, protection and read-back pass; 1,365 prior matching pairs are exact
 with no context exceptions. Full source, special-text and independent gates remain open.
 Evidence: `localization/locales/ru/review/refugees-outposts-survivors-and-held-incidents-author-edit/`.
 
+Batch 208 adds twenty-nine complete parents: 87 Russian changes and 50 complete
+English source holds, for 137 dispositions. Collective introduction, rescue results,
+Beacon petition, population milestones, suicide note, memorial and reunited couple,
+and first arrival variants received full paired and separate Russian reads.
+Five prebuild edits received 17-field closure; thirteen actual local solutions and
+ten complete character cases add no global census or independent acceptance credit.
+Fixed counts and colour-only map markup retain source values; no synthetic quantity
+views or actual engine/trigger proof are claimed. All 98 stored Refugees unused-family
+records now have exact-English held dispositions, not final technical exclusions.
+The draft totals 18,531 authored dispositions and 17,763 changed values;
+candidate field coverage is 79.21%, with 4,599 lacking authored dispositions.
+Exact delta, protection and read-back pass; 1,964 prior matching pairs are exact,
+with fourteen exact reply-context pairs and no prior value changes.
+Evidence: `localization/locales/ru/review/refugees-rescue-beacon-and-first-arrivals-author-edit/`.
+Full source, glossary, semantic/special-text/independent and runtime gates remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
