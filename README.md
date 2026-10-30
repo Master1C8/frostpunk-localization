@@ -708,6 +708,19 @@ Prayer idiom regression: God help the rest in 12485 pleads for help for the
 unrescued; rendering it as a Godspeed greeting changes the tone and situation.
 Resolve the actual speech act before reusing a familiar religious idiom.
 
+Batch 103 adds 47 Russian changes for all Reconquest/On the Edge messages.
+Every field received paired and separate native reads; four corrections and a
+28-field closure retain arrival-versus-dispatch, resource demands, group sizes,
+approximations and the exact Cold threshold for twenty Bunkhouses. Prototype
+visibility and Target substitution types remain unresolved. The draft has 11,292
+authored nonempty values and 10,831 Russian changes; Generated Messages has
+769 dispositions and 267 remaining fields. Full audits and runtime remain open.
+
+Transport Depot usage recipe: use «на Транспортной базе» in location clauses.
+Regression: the natural preposition already repaired in
+19444 must also be retained in 12544 when forming a Construction Team. Reusing
+the building term alone does not establish a grammatical surrounding clause.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
