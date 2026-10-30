@@ -1269,6 +1269,18 @@ read-back pass. Evidence:
 `localization/locales/ru/review/builders-crisis-shipping-cutoff-final-warning-author-edit/`.
 Full semantic/independent, shared classification and runtime acceptance remain open.
 
+Batch144 adds 45 complete family-letter, parcel and photograph fields
+(4359-4403). All received paired and separate native author reads; three edits
+received 19-field parent closure. Four complete conditional mail-introduction
+views were read in both forms. Father departure, child death versus reported
+survival prognosis, treatment affordability, parcel quantity and uncertain
+photograph ownership remain distinct. The draft has 13,637 authored nonempty
+values and 13,119 Russian changes; 7,032 Generated Dilemma fields remain
+unprocessed, with visible 2999 untranslated and placeholder 4246 held. The exact
+45-field delta, protected values and binary read-back pass. Evidence:
+`localization/locales/ru/review/builders-family-letters-parcel-photograph-author-edit/`.
+Full semantic/independent, shared classification and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.

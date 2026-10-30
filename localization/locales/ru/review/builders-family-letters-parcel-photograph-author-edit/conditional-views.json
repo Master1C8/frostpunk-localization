@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "scope": "Four complete diagnostic lettersintrodone views, both Boolean states for father and photograph letter introductions. Actual flag transitions and engine rendering remain unverified.",
+  "batchSha256": "adf406884aafc8e29a3cfb317b0ac15e29a4837e3b9909dd264e227464cf8f04",
+  "sourceInventorySha256": "462108912a07339d271aed04b73c223bc42ece2af4c7163c0987e735639356eb",
+  "tokenizer": {
+    "path": "tools/prepare_source_handoff.py",
+    "sha256": "9291da4cb15ebb43823e21b445f5fcb69d450300d8d3d543fa86ab8981948061"
+  },
+  "rendererSource": "def render_flags(value, flags):\n out=[]; frame=None; seen_else=False; cursor=0\n for match in TOKEN.finditer(value):\n  if frame is not False: out.append(value[cursor:match.start()])\n  token=match.group()\n  if token.startswith(\"|#if \") and token.endswith(\"|\"):\n   if frame is not None: raise ValueError(\"Only flat literal if fixtures supported\")\n   name=token[5:-1]\n   if name not in flags or type(flags[name]) is not bool: raise ValueError(\"Unbound/non-Boolean flag\")\n   frame=flags[name]; seen_else=False\n  elif token==\"|#else|\":\n   if frame is None or seen_else: raise ValueError(\"Unmatched/repeated else\")\n   frame=not frame; seen_else=True\n  elif token==\"|#endif|\":\n   if frame is None: raise ValueError(\"Unmatched endif\")\n   frame=None; seen_else=False\n  else: raise ValueError(\"Unsupported fixture token: \"+token)\n  cursor=match.end()\n if frame is not None: raise ValueError(\"Unclosed if\")\n out.append(value[cursor:])\n result=\"\".join(out)\n if \"|#\" in result: raise ValueError(\"Unprocessed control\")\n return result\n",
+  "rendererSourceSha256": "781f45153d1b64044ad75fac9b9ca83032469c911cc12eb7ad5fe356d79c61f4",
+  "adapterBoundaryChecks": "Unchanged renderer reused from committed batch140 fixture; matching if/else and malformed-input boundary evidence retained there. No new engine-parser claim.",
+  "views": [
+    {
+      "id": "english.lang:4364",
+      "flags": {
+        "lettersintrodone": false
+      },
+      "source": "Sir, supply ships occasionally carry sacks of post destined to the crew. For security reasons, every inbound and outbound mail is opened and read but we may sometimes require instructions from you regarding our censorship policy.\n\nIn this case, a worker received a letter from his wife informing him that one of his daughters is gravely ill. Dire news such as this may impact the morale of the crew. Should we redact the part about the sick daughter?",
+      "target": "Сэр, корабли снабжения иногда привозят мешки с почтой для наших людей. По соображениям безопасности все входящие и исходящие письма вскрывают и читают, но порой нам требуются ваши указания по поводу цензуры.\n\nНа этот раз Рабочий получил письмо от жены: одна из его дочерей тяжело больна. Такие вести могут повлиять на настроение наших людей. Вычеркнуть часть о больной дочери?"
+    },
+    {
+      "id": "english.lang:4364",
+      "flags": {
+        "lettersintrodone": true
+      },
+      "source": "Sir, a worker received a letter from his wife informing him that one of his daughters is gravely ill. Dire news such as this may impact the morale of the crew. Should we redact the part about the sick daughter?",
+      "target": "Сэр, Рабочий получил письмо от жены: одна из его дочерей тяжело больна. Такие вести могут повлиять на настроение наших людей. Вычеркнуть часть о больной дочери?"
+    },
+    {
+      "id": "english.lang:4393",
+      "flags": {
+        "lettersintrodone": false
+      },
+      "source": "Sir, supply ships bring post for the crew from time to time. For security reasons, all letters are opened and read, but we may sometimes ask you for instructions.\n\nIn this case, one of our people received a passionate letter from a lady friend, together with a… highly suggestive photograph. Are we to allow this shameless debauchery?",
+      "target": "Сэр, корабли снабжения время от времени привозят почту для наших людей. По соображениям безопасности все письма вскрывают и читают, но порой мы просим у вас указаний.\n\nНа этот раз одному из наших людей пришло страстное письмо от подруги, а вместе с ним — весьма… откровенная фотография. Неужели мы допустим этот бесстыдный разврат?"
+    },
+    {
+      "id": "english.lang:4393",
+      "flags": {
+        "lettersintrodone": true
+      },
+      "source": "Sir, one of our people received a passionate letter from a lady friend, together with a… highly suggestive photograph. Are we to allow this shameless debauchery?",
+      "target": "Сэр, одному из наших людей пришло страстное письмо от подруги, а вместе с ним — весьма… откровенная фотография. Неужели мы допустим этот бесстыдный разврат?"
+    }
+  ]
+}
