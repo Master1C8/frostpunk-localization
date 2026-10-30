@@ -1397,6 +1397,18 @@ Exact ordered 88-field delta, protected values and binary read-back pass. Eviden
 Actual modifier formulas, stacking, timers, full source/editorial/independent and
 runtime acceptance remain open.
 
+Batch 155 adds 37 Russian settlement-discovery/contact fields and preserves six
+token-only hosts across seven complete parents. All 43 received paired/separate
+target reads, including 37 Russian native fields; one spelling edit received six
+complete-parent closure fields (four Russian, two technical). All 240 CustomScenario
+records have dispositions: 233 Russian changes, six protected hosts and unresolved
+English Intro 4820. Existing locked Debug 5059-5174 values were separately verified
+exact without translation credit. The draft totals 14,284 authored dispositions
+and 13,759 changed values. Exact ordered delta, protected values and binary read-back
+pass. Evidence:
+`localization/locales/ru/review/settlement-discoveries-first-contacts-author-edit/`.
+Full source, semantic/independent, special-text and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
