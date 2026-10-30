@@ -78,10 +78,15 @@ the draft is not a complete localization, a runtime pass or a release.
 Credits wording lives in `localization/locales/ru/special-cases/credits-headings.json`.
 The credits batch invokes the existing span adapter at build time; edit the authored
 map, not a generated full-field copy. All 201 captions are covered; names, brands,
-legal strings, line count, markup and padding are protected. If the compiler yields
-an execution handle, wait for that same process to finish before reading its manifest.
+legal strings, line count, markup and padding are protected. Retain the complete
+execution result, including a yielded session handle, and wait for that same process
+before reading its manifest. Do not discard the handle by emitting only output text.
 An existing manifest can describe the previous build: require its authored-input
-hashes to match current files before crediting a changed caption.
+hashes to match current files before crediting a changed caption. If observation
+is lost, reconcile the exact job, complete output report and current artifact hashes
+before retrying; do not infer failure or a terminal exit code. Regression: batch 108
+lost its observer handle but had a complete matching report and no surviving exact
+builder process, so it was verified without launching a duplicate build.
 
 All 59 cues in the four intro tracks are authored in
 `localization/locales/ru/special-cases/intro-subtitles.json`. The compiler derives
@@ -768,6 +773,19 @@ the authoritative checkpoint instead of retaining an obsolete numeric summary.
 Cannibalism arc regression: cutting up an already dead body in 2328 is not a
 murder; cooking the stolen body in 2339 must not acquire an invented cooking
 method. Keep the final departing group distinct from the earlier cannibal families.
+
+Batch 108 adds 67 Russian changes for every Builders health and food demand.
+All fields received paired and separate target reads; one correction received
+a 21-field closure. Ten count and ten conditional fixture views received both
+reads, preserving medical admission versus cure, two/three/four-day deadlines,
+local versus all-workplace strike risk and the two different food promises.
+The draft has 11,672 authored nonempty values and 11,189 Russian changes;
+8,997 Generated Dilemma occurrences remain without a draft disposition.
+Full semantic/independent audits and runtime remain open.
+
+Food-supply recipe: do not turn a generic increase in available food into a
+required shipment. Regression: 2413 must remain compatible with the new Raw Food
+source in 2412; it is distinct from the stockpile promises in 2410/2422.
 
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
