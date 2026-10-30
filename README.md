@@ -1309,6 +1309,18 @@ lottery allegations and next-assignment wording remain distinct. Exact ordered
 `localization/locales/ru/review/builders-telegraph-quest-london-telegrams-discontent-author-edit/`.
 Full source, semantic/independent and runtime acceptance remain open.
 
+Batch 147 adds 80 Russian fields across four Builders TEMP and ten Consequences
+parents: child accidents, Care House, Cemetery and Emergency Shifts. All received
+paired and separate native reads; six edits received 33 complete-parent closure
+reads. TEMP/TO DO and unfinished messages receive literal drafts, without being
+declared unused or replaced by invented events. Death versus recovery uncertainty,
+suspected heart attack, resource costs and timers remain distinct. The draft now
+has 13,817 authored fields and 13,299 changed values; Generated/DilemmasConfig has
+2,277 of 9,129 dispositions. Exact ordered 80-field delta, protected values and
+binary read-back pass. Evidence:
+`localization/locales/ru/review/temporary-builders-child-accidents-emergency-shifts-author-edit/`.
+Full source, semantic/independent and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
