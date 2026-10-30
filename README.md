@@ -1430,6 +1430,16 @@ read-back pass. Evidence:
 `localization/locales/ru/review/generator-overdrive-automaton-safety-author-edit/`.
 Full source, semantic/independent and runtime acceptance remain open.
 
+Batch 158 adds all 60 stored Automaton Project fields across nine complete
+parents. All received paired and separate native reads; three wording edits
+received 19 whole-parent closure reads in each form. Engineer versus machine
+downtime, deferral versus closure, distinct medical rewards and uncertain fatigue
+causation remain separate; no bonus stacking is inferred. The draft totals 14,443
+authored dispositions and 13,918 changed values. Exact ordered delta, protection
+and binary read-back pass. Evidence:
+`localization/locales/ru/review/automaton-project-research-outcomes-author-edit/`.
+Full source, semantic/independent and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
