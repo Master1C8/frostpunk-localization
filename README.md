@@ -1574,6 +1574,17 @@ match exactly and three ID-bound Carry on context pairs preserve older wording.
 Evidence: `localization/locales/ru/review/frostland-grove-final-expedition-camps-author-edit/`.
 Full source, semantic/independent and runtime acceptance remain open.
 
+Batch 172 adds 75 shared Frostland resource-site dispositions across fifteen
+complete parents: 60 Russian changes and fifteen exact siteName values. All had
+paired reads; prose had separate native reads. Three edits received fifteen
+complete-parent closure reads in each form, including three technical values.
+Report certainty, future crate recovery and organization/period wording remain
+source-bound. The draft totals 15,352 authored dispositions and 14,806 changed
+values. Exact ordered delta, protection and binary read-back pass, with 721 exact
+prior matching pairs and no context exceptions. Evidence:
+`localization/locales/ru/review/frostland-coastal-first-mountain-resource-sites-author-edit/`.
+Full source, semantic/independent and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
