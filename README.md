@@ -1531,6 +1531,15 @@ ordered delta, protection and binary read-back pass. Evidence:
 `localization/locales/ru/review/faith-breakpoint-denunciation-variants-author-edit/`.
 Full source, semantic/independent and runtime acceptance remain open.
 
+Batch 168 adds the first 76 Frostland Story fields across ten complete parents.
+All received paired and separate native reads; four edits received 35 complete-
+parent closure reads in each form. Eighteen full survivor-count diagnostics were
+read paired/native; singleton group narratives remain needs-review pending actual
+per-event domains. The draft totals 15,028 authored dispositions and 14,503 changed
+values. Exact ordered delta, protection and binary read-back pass. Evidence:
+`localization/locales/ru/review/frostland-expedition-winterhome-children-author-edit/`.
+Full source, semantic/independent and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
