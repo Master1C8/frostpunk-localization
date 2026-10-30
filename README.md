@@ -1256,6 +1256,19 @@ Dilemma fields remain unprocessed, with visible 2999 untranslated. The exact
 `localization/locales/ru/review/builders-omens-early-camp-life-author-edit/`.
 Full semantic/independent, shared classification and runtime acceptance remain open.
 
+Batch143 adds 61 complete crisis, shipping-cutoff and final-warning fields
+(4298-4358). All received paired and separate native author reads; no wording
+correction was needed in this bounded pass. Toxicity warning lead time,
+one-level safety loss, three rescue-dependent strike accounts, security-building
+deadlines, departure timing and employment termination remain distinct. Exact
+Builders sB/S Crisis/Cut-off/Deadline prefixes have 24/34/3 draft dispositions.
+The draft has 13,592 authored nonempty values and 13,074 Russian changes;
+7,077 Generated Dilemma fields remain unprocessed, with visible 2999 untranslated
+and placeholder 4246 held. The exact 61-field delta, protected values and binary
+read-back pass. Evidence:
+`localization/locales/ru/review/builders-crisis-shipping-cutoff-final-warning-author-edit/`.
+Full semantic/independent, shared classification and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
