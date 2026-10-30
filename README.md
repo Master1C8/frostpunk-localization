@@ -1874,6 +1874,24 @@ and four bound Carry on context exceptions. All previous values remain unchanged
 Evidence: `localization/locales/ru/review/reconquest-frostland-first-sites-author-edit/`.
 Full source, semantic/special-text/independent and runtime acceptance remain open.
 
+Batch 198 adds nineteen Reconquest Frostland exploration parents:
+114 Russian changes and 23 exact technical dispositions, 137 fields total. All
+Russian fields received paired/native reads and technical values separate checks.
+Four prebuild wording corrections received full closure: 36 Russian fields
+paired/native and six technical fields. Twenty-eight initial literal 1/21 views
+cover fourteen fields; four Steel-branch views were corrected from generic Wood
+to source-supported Steel and reread paired/native. Final unique coverage remains
+28 views; singleton group narratives and actual formatter domains remain needs-review.
+Nine local title/idiom/quote records add no extra read credit; the English possessive
+echo in Children of Mine remains a full-special-text audit item.
+The draft totals 17,172 authored dispositions and 16,515 changed values;
+candidate field coverage is 73.64%, with 5,848 awaiting authored text.
+Exact delta, protection and read-back pass with 3,540 exact prior matching pairs
+and five bound Carry on context exceptions. Reconquest Frostland has 253 of 313
+stored dispositions, with 60 remaining. Full editorial acceptance remains open.
+Evidence: `localization/locales/ru/review/reconquest-frostland-ruins-bridge-convoys-author-edit/`.
+Full source, semantic/special-text/independent and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.

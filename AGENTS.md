@@ -50,6 +50,9 @@ Runtime/visual acceptance and mass-translation readiness remain separate gates.
   `1 Древесины`; use a count-neutral resource label or generic unit abbreviation
   without inventing a physical measure. Regression: the wood-riot fields must read
   naturally as `1 ед. Древесины` and `21 ед. Древесины`, with `{wood}` unchanged.
+  Hypothetical probes must respect source-stated resource types: use Steel for
+  `english.lang:7984` and `english.lang:8028`. A grammar sample does not verify the
+  actual reward pool or formatter; retain and recheck corrected diagnostic inputs.
 - Preserve source uncertainty, viewpoint and action boundaries when choosing natural
   Russian verbs. Do not add a travel mode or change purpose, consequence or completion.
   Review the whole related parent after a
@@ -59,6 +62,9 @@ Runtime/visual acceptance and mass-translation readiness remain separate gates.
   `english.lang:7801` is not an explicit statement that burning is complete.
   Looks dangerous in `english.lang:7888` remains an impression, and We are afraid
   in `english.lang:7905` retains the collective viewpoint.
+  Keep passive agents and institutional ownership distinct from object/location:
+  sources protect plants in `english.lang:8037`; Winterhome uses the machine in
+  the field in `english.lang:8031`, without establishing deployment inside the city.
 - Preserve conditional predicates, placeholder/icon identities and subtitle indices
   and timings. A byte search identifies candidate references, not a complete typed
   consumer graph or proof of runtime reachability. Random binary marker lookalikes
