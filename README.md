@@ -1706,6 +1706,16 @@ protection and binary read-back pass with 36 exact prior matching pairs.
 Evidence: `localization/locales/ru/review/londoners-agitator-variants-author-edit/`.
 Full source, semantic/special-text/independent and runtime acceptance remain open.
 
+Batch 184 adds seven retaliation/father/first-graffiti parents: 62 Russian
+fields, all read paired/native. Three edits received 39 whole-parent closure reads
+in each form. Killed versus assaulted people, unknown note authors, father/daughter
+uncertainty and Watch/guard/cleric roles remain distinct. Five fixed 3-day previews
+retain their source wording without timer or branch acceptance. The draft totals
+16,042 authored dispositions and 15,428 changed values. Exact delta, protection and
+binary read-back pass with 77 exact prior matching pairs.
+Evidence: `localization/locales/ru/review/londoners-retaliation-father-first-graffiti-author-edit/`.
+Full source, semantic/special-text/independent and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
