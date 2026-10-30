@@ -2009,6 +2009,23 @@ All matching prior replies were enumerated; older batch values remain unchanged.
 Evidence: `localization/locales/ru/review/reconquest-final-edicts-hints-new-london-author-edit/`.
 Full source, semantic/special-text/independent and runtime acceptance remain open.
 
+Batch 206 adds twenty-one complete parents: 132 Russian changes and one exact
+protected effect, for 133 dispositions. Final New London messages and first Refugees
+Frostland camps/mine/lords/lore received full paired and separate Russian reads.
+Five corrections received 33-field closure. Twenty-two literal 1/21 views cover
+eleven mixed fields; three singleton group stories remain needs-review until their
+actual domain/minimum or wording is resolved. Fifteen local solutions add no global
+census or independent acceptance credit. Diary/letter identities and the unknown
+engineer gift remain unexpanded; historical London differs from New London.
+All 280 stored core Reconquest dispositions are prepared: 277 changed Russian
+values, two unresolved naming markers and one protected token, not full acceptance.
+The draft totals 18,259 authored dispositions and 17,589 changed values;
+candidate field coverage is 78.43%, with 4,773 lacking authored dispositions.
+Exact delta, protection and read-back pass; 1,489 prior matching pairs are exact,
+with five bound displayed-name versus held-comparison context pairs.
+Evidence: `localization/locales/ru/review/reconquest-last-messages-refugees-first-lore-author-edit/`.
+Full source, semantic/special-text/independent and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.

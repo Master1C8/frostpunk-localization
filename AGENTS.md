@@ -87,6 +87,8 @@ Runtime/visual acceptance and mass-translation readiness remain separate gates.
   established statement that opponents are already willing or ready.
   General facilities in `english.lang:9007` include work sites; nearby healthcare
   entries do not restrict that generic noun to medical institutions.
+  A scheduled shipment still not dispatched in `english.lang:9037` is not merely
+  a shipment sent late. Keep its unsent state separate from the schedule qualifier.
 - For disposable task-owned transfer helpers with long non-ASCII literals, verify
   the exact source bytes as UTF-8 and execute an explicitly decoded compile result
   through a short ASCII wrapper. Avoid long physical source lines. Direct Python
