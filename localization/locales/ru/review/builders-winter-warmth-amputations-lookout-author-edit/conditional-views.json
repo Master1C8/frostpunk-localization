@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "scope": "Ten complete diagnostic flat Boolean text views: four assignments for each militia/overseers host and both kiln states. Actual flag domains, mutual exclusion, consumers and engine rendering remain unverified.",
+  "batchSha256": "8878b2683c45e98ba955ca0a6568da7730849c12bef199ff5c47f03d7ea06aff",
+  "sourceInventorySha256": "462108912a07339d271aed04b73c223bc42ece2af4c7163c0987e735639356eb",
+  "tokenizer": {
+    "path": "tools/prepare_source_handoff.py",
+    "sha256": "9291da4cb15ebb43823e21b445f5fcb69d450300d8d3d543fa86ab8981948061"
+  },
+  "rendererSource": "def render_flags(value, flags):\n out=[]; frame=None; seen_else=False; cursor=0\n for match in TOKEN.finditer(value):\n  if frame is not False: out.append(value[cursor:match.start()])\n  token=match.group()\n  if token.startswith(\"|#if \") and token.endswith(\"|\"):\n   if frame is not None: raise ValueError(\"Only flat literal if fixtures supported\")\n   name=token[5:-1]\n   if name not in flags or type(flags[name]) is not bool: raise ValueError(\"Unbound/non-Boolean flag\")\n   frame=flags[name]; seen_else=False\n  elif token==\"|#else|\":\n   if frame is None or seen_else: raise ValueError(\"Unmatched/repeated else\")\n   frame=not frame; seen_else=True\n  elif token==\"|#endif|\":\n   if frame is None: raise ValueError(\"Unmatched endif\")\n   frame=None; seen_else=False\n  else: raise ValueError(\"Unsupported fixture token: \"+token)\n  cursor=match.end()\n if frame is not None: raise ValueError(\"Unclosed if\")\n out.append(value[cursor:])\n result=\"\".join(out)\n if \"|#\" in result: raise ValueError(\"Unprocessed control\")\n return result\n",
+  "rendererSourceSha256": "781f45153d1b64044ad75fac9b9ca83032469c911cc12eb7ad5fe356d79c61f4",
+  "adapterBoundaryChecks": "Matching true/false if-else controls pass; unbound flag, repeated else and nested conditional rejected. Tests concern only this fixture adapter.",
+  "views": [
+    {
+      "id": "english.lang:4112",
+      "flags": {
+        "militia": false,
+        "overseers": false
+      },
+      "source": "Sir, the woman who was allegedly molested by  confronted him in the street and stabbed him with a knife. He died of his wounds shortly after. It appears he didn’t have any friends, not even amongst his coworkers.",
+      "target": "Сэр, женщина подошла на улице к человеку, который, как утверждалось, к ней приставал, и ударила его ножом. Вскоре он умер от ран. Похоже, друзей у него не было даже среди сослуживцев."
+    },
+    {
+      "id": "english.lang:4112",
+      "flags": {
+        "militia": false,
+        "overseers": true
+      },
+      "source": "Sir, the woman who was allegedly molested by an overseer confronted him in the street and stabbed him with a knife. He died of his wounds shortly after. It appears he didn’t have any friends, not even amongst his coworkers.",
+      "target": "Сэр, женщина подошла на улице к человеку, который, как утверждалось, к ней приставал, и ударила его ножом. Он был надзирателем. Вскоре он умер от ран. Похоже, друзей у него не было даже среди сослуживцев."
+    },
+    {
+      "id": "english.lang:4112",
+      "flags": {
+        "militia": true,
+        "overseers": false
+      },
+      "source": "Sir, the woman who was allegedly molested by a militiaman confronted him in the street and stabbed him with a knife. He died of his wounds shortly after. It appears he didn’t have any friends, not even amongst his coworkers.",
+      "target": "Сэр, женщина подошла на улице к человеку, который, как утверждалось, к ней приставал, и ударила его ножом. Он был ополченцем. Вскоре он умер от ран. Похоже, друзей у него не было даже среди сослуживцев."
+    },
+    {
+      "id": "english.lang:4112",
+      "flags": {
+        "militia": true,
+        "overseers": true
+      },
+      "source": "Sir, the woman who was allegedly molested by a militiamanan overseer confronted him in the street and stabbed him with a knife. He died of his wounds shortly after. It appears he didn’t have any friends, not even amongst his coworkers.",
+      "target": "Сэр, женщина подошла на улице к человеку, который, как утверждалось, к ней приставал, и ударила его ножом. Он был ополченцем. Он был надзирателем. Вскоре он умер от ран. Похоже, друзей у него не было даже среди сослуживцев."
+    },
+    {
+      "id": "english.lang:4116",
+      "flags": {
+        "kiln": false
+      },
+      "source": "Sir, Coal reserves are low. We might consider its alternate sources. \n\nApart from gathering if from the piles, we can get Coal from Wood if we research and build Charcoal Kilns.",
+      "target": "Сэр, запасы Угля на исходе. Стоит подумать о других источниках. \n\nУголь можно не только собирать из куч, но и получать из Древесины, если исследовать и построить Углежоговые печи."
+    },
+    {
+      "id": "english.lang:4116",
+      "flags": {
+        "kiln": true
+      },
+      "source": "Sir, Coal reserves are low. We might consider its alternate sources. \n\nApart from gathering if from the piles, we can get Coal from Wood if we build Charcoal Kilns.",
+      "target": "Сэр, запасы Угля на исходе. Стоит подумать о других источниках. \n\nУголь можно не только собирать из куч, но и получать из Древесины, если построить Углежоговые печи."
+    },
+    {
+      "id": "english.lang:4157",
+      "flags": {
+        "militia": false,
+        "overseers": false
+      },
+      "source": "Sir, the woman who has been allegedly molested by  hung herself. She left no note. This is of course unfortunate, but of course there's no way you could have known who was telling the truth - or that she would resort to this!",
+      "target": "Сэр, женщина, которая, как утверждалось, подверглась домогательствам, повесилась. Она не оставила записки. Это, конечно, прискорбно, но ведь вы никак не могли знать, кто говорил правду, — или что она решится на такое!"
+    },
+    {
+      "id": "english.lang:4157",
+      "flags": {
+        "militia": false,
+        "overseers": true
+      },
+      "source": "Sir, the woman who has been allegedly molested by an overseer hung herself. She left no note. This is of course unfortunate, but of course there's no way you could have known who was telling the truth - or that she would resort to this!",
+      "target": "Сэр, женщина, которая, как утверждалось, подверглась домогательствам, повесилась. Её предполагаемый обидчик — надзиратель. Она не оставила записки. Это, конечно, прискорбно, но ведь вы никак не могли знать, кто говорил правду, — или что она решится на такое!"
+    },
+    {
+      "id": "english.lang:4157",
+      "flags": {
+        "militia": true,
+        "overseers": false
+      },
+      "source": "Sir, the woman who has been allegedly molested by a militiaman hung herself. She left no note. This is of course unfortunate, but of course there's no way you could have known who was telling the truth - or that she would resort to this!",
+      "target": "Сэр, женщина, которая, как утверждалось, подверглась домогательствам, повесилась. Её предполагаемый обидчик — ополченец. Она не оставила записки. Это, конечно, прискорбно, но ведь вы никак не могли знать, кто говорил правду, — или что она решится на такое!"
+    },
+    {
+      "id": "english.lang:4157",
+      "flags": {
+        "militia": true,
+        "overseers": true
+      },
+      "source": "Sir, the woman who has been allegedly molested by a militiamanan overseer hung herself. She left no note. This is of course unfortunate, but of course there's no way you could have known who was telling the truth - or that she would resort to this!",
+      "target": "Сэр, женщина, которая, как утверждалось, подверглась домогательствам, повесилась. Её предполагаемый обидчик — ополченец. Её предполагаемый обидчик — надзиратель. Она не оставила записки. Это, конечно, прискорбно, но ведь вы никак не могли знать, кто говорил правду, — или что она решится на такое!"
+    }
+  ]
+}

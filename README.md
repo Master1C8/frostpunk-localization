@@ -1216,6 +1216,19 @@ Dilemma fields remain unprocessed, with visible 2999 untranslated. The exact
 `localization/locales/ru/review/builders-first-negotiations-arrivals-author-edit/`.
 Full semantic/independent, shared classification and runtime acceptance remain open.
 
+Batch140 adds 57 complete winter-event fields (4102-4158), covering ten
+Builders Act III parents. All received paired and separate native author
+reads; four edits received 22-field parent closure. Ten complete count views
+and ten conditional views were read in both forms. Allegations, fatal versus
+nonfatal outcomes, heating-break effects, conditional kiln research and the
+lookout's uncertain fate remain distinct. None/both role flags and zero casualty
+counts are diagnostic views, not accepted reachable game states. The draft has
+13,398 authored nonempty values and 12,881 Russian changes; 7,271 Generated
+Dilemma fields remain unprocessed, with visible 2999 untranslated. The exact
+57-field delta, protected values and binary read-back pass. Evidence:
+`localization/locales/ru/review/builders-winter-warmth-amputations-lookout-author-edit/`.
+Full semantic/independent, shared classification and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
