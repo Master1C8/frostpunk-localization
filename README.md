@@ -1776,6 +1776,17 @@ values. Exact delta, protection and read-back pass with 440 exact prior pairs.
 Evidence: `localization/locales/ru/review/order-patrol-informers-prison-propaganda-author-edit/`.
 Full source, semantic/special-text/independent and runtime acceptance remain open.
 
+Batch 191 adds thirteen New Order/Dissident/book-purge parents: 81
+Russian fields, all read paired and separately in Russian. Two possession
+clarifications received fifteen whole-parent closure fields in each form.
+Four bounded actual case solutions retain relayed voices, grey-haired speaker
+uncertainty and metaphor callbacks. Separate engineer fates, book retention and
+50%/25% reductions for 24 hours remain distinct. The draft totals 16,501 authored
+dispositions and 15,887 changed values. Exact delta, protection and read-back
+pass with 253 exact prior matching pairs.
+Evidence: `localization/locales/ru/review/new-order-dissident-book-purges-author-edit/`.
+Full source, semantic/special-text/independent and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
