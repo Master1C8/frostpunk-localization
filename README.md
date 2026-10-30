@@ -1552,6 +1552,17 @@ the one Carry on difference preserves existing travel/event wording. Evidence:
 `localization/locales/ru/review/frostland-ice-cave-observatory-coal-tesla-author-edit/`.
 Full source, semantic/independent and runtime acceptance remain open.
 
+Batch 170 adds 75 Frostland Story dispositions across seven complete parents:
+72 Russian changes and three preserved technical values. All fields had paired
+reads; prose had separate native reads. Five edits received 64 complete-parent
+closure reads in each form, including two technical values. Six full survivor-
+count diagnostics retain singleton/domain findings as needs-review. Local named
+mentions and diary roles remain distinct. The draft totals 15,179 authored
+dispositions and 14,648 changed values. Exact ordered delta, protection and binary
+read-back pass, with 126 exact prior matching pairs and no new context exception.
+Evidence: `localization/locales/ru/review/frostland-tesla-exiles-bridge-refugee-author-edit/`.
+Full source, semantic/independent and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
