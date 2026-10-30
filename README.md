@@ -667,6 +667,15 @@ the baseline scenario; copying the named TLA Motivation wording from 12073
 would invent a different mechanic. Reuse exact-English patterns separately from
 contextual counterparts and retain scenario-specific effect terms.
 
+Batch 099 adds 42 Russian changes for the Londoner crisis and complete initial
+Refugees rescue, defence, food and medical outcome groups. All fields received
+paired and separate native author reads; two corrections and a 21-description
+closure retain severe hunger, treatment/recovery distinctions, rescue scope,
+supplies for less than two weeks and actual effect magnitudes. Six quest-title
+patterns reuse authored names with exact bindings. The draft has 11,127 authored
+nonempty values and 10,668 Russian changes; Generated Messages has 604 draft
+dispositions and 432 remaining fields. Full audits and runtime remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
