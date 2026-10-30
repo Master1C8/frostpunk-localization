@@ -1088,6 +1088,21 @@ protected values and binary read-back pass. Evidence:
 `localization/locales/ru/review/builders-worldmap-stores-books-rail-author-edit/`.
 Full semantic/special-text/independent and runtime acceptance remain open.
 
+Batch131 adds 64 winter/rescue/convoy fields (3595-3658): 55 Russian
+changes and nine preserved technical values. All received paired and separate
+target author reads. One slave-owner-status overstatement was replaced with
+the source harsh-boss metaphor, followed by eleven-field parent closure.
+Five complete literal count views of the worker-rescue outcome were read
+with 0/1/2/5/21; actual engine domains and rendering remain unverified.
+Both signed resource-return control streams remain exact. The Builders
+Frostland prefix has 165 of 191 draft dispositions, with 26 remaining.
+The draft has 12,898 authored nonempty values and 12,388 Russian changes;
+7,771 Generated Dilemma fields remain unprocessed, with visible 2999
+untranslated. The exact 55-field delta, protected values and binary read-back pass.
+Evidence:
+`localization/locales/ru/review/builders-worldmap-winter-rescue-convoy-author-edit/`.
+Full semantic/independent and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
