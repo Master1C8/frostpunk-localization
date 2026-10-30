@@ -756,6 +756,19 @@ The draft has 11,559 authored nonempty values and 11,076 Russian changes. This
 family-level coverage does not close source-wide semantic, independent, held-text
 visibility or runtime gates. Generated Dilemmas is the next major text family.
 
+Batch 107 adds 46 Russian changes for the Dilemma categories and the complete
+four-part Alternative Food Source arc. Every field received paired and separate
+target reads; two corrected descriptions received an eleven-field closure.
+Twenty-five count fixtures received both reads. The draft has 11,605 authored
+nonempty values and 11,122 Russian changes; 9,064 Generated Dilemma occurrences
+remain without a draft disposition. Full source, semantic, independent and runtime
+acceptance remain open. The project entry point now directs changing counts to
+the authoritative checkpoint instead of retaining an obsolete numeric summary.
+
+Cannibalism arc regression: cutting up an already dead body in 2328 is not a
+murder; cooking the stolen body in 2339 must not acquire an invented cooking
+method. Keep the final departing group distinct from the earlier cannibal families.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
