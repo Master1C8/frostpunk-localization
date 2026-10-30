@@ -1627,6 +1627,18 @@ prior matching pairs.
 Evidence: `localization/locales/ru/review/frostland-plain-resources-16-22-author-edit/`.
 Full source, semantic/independent and runtime acceptance remain open.
 
+Batch 177 adds six complete plain survivor-site parents: 72 dispositions,
+66 Russian changes and six exact technical values. All had paired and separate
+native/technical reads; no wording edits or post-edit closure credit. Escort,
+independent-risk and definite abandonment-death alternatives remain distinct.
+Thirty-six full 1/21 field diagnostics were read paired/native with the complete
+static contexts reviewed initially; singleton/group cases remain needs-review
+pending actual domains. The draft totals 15,679 authored dispositions and 15,077
+changed values. Exact delta, protection and binary read-back pass with 630 exact
+prior matching pairs.
+Evidence: `localization/locales/ru/review/frostland-plain-survivors-01-06-author-edit/`.
+Full source, semantic/independent and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
