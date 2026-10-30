@@ -1504,6 +1504,16 @@ Exact ordered delta, protection and binary read-back pass. Evidence:
 `localization/locales/ru/review/faith-community-keepers-truth-debates-author-edit/`.
 Full source, semantic/independent and runtime acceptance remain open.
 
+Batch 165 adds the final 55 Faith consequence fields across nine complete
+parents. All received paired and separate native reads with no text edits. List
+variants, unverified accusations, female child/mother roles and Pub opening/effect
+changes remain distinct. All 116 stored Faith - consequences fields now have
+Russian draft dispositions. The draft totals 14,855 authored dispositions and
+14,330 changed values. Exact ordered delta, protection and binary read-back pass.
+Evidence:
+`localization/locales/ru/review/faith-penance-denunciations-temple-author-edit/`.
+Full source, semantic/independent and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
