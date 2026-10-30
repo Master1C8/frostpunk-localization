@@ -1386,6 +1386,17 @@ values; Generated/DilemmasConfig has 2,613 of 9,129 dispositions. Exact ordered
 `localization/locales/ru/review/archives-relics-mementos-author-edit/`.
 Full source, semantic/independent, special-text and runtime acceptance remain open.
 
+Batch 154 adds 88 Russian fields across both Malfunction and all twenty Modifier
+parents. All received paired and separate native reads; three edits received 12
+complete-parent closure reads. Base stress, rise/fall rates, by/at percentages,
+medical/storage capacity, resource output, fuel use, heat-zone size, law waiting
+and travel speed remain distinct. The draft totals 14,241 authored dispositions
+and 13,722 changed values; Generated/DilemmasConfig has 2,701 of 9,129 dispositions.
+Exact ordered 88-field delta, protected values and binary read-back pass. Evidence:
+`localization/locales/ru/review/generator-malfunctions-temporary-hazards-author-edit/`.
+Actual modifier formulas, stacking, timers, full source/editorial/independent and
+runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
