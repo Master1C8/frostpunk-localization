@@ -800,6 +800,19 @@ Shelter-quantity regression: some shelter in 2460 does not prove that only a
 strict subset of residents will be housed. Keep the generic choice separate from
 the exact count effect in 2459 and the explicit everyone promise in 2462.
 
+Batch 110 adds 80 Russian changes for every Builders home/workplace heating
+demand. All fields received paired and separate target reads; two need labels
+were reconciled with 2102/2104 and received a six-field closure. Twelve conditional
+and ten representative count fixtures received both reads; actual count domains
+remain unverified. All 199 basic-demand fields 2361-2559 have draft dispositions.
+The draft has 11,804 authored nonempty values and 11,321 Russian changes;
+8,865 Generated Dilemma occurrences remain without a draft disposition.
+Full semantic/independent audits and runtime remain open.
+
+Heating-label regression: Cold homes and Freezing homes titles 2520/2508 reuse
+the two CitizenNeeds concepts 2102/2104. Check related need labels and severity
+before inventing another name for the same problem.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
