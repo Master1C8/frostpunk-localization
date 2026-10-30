@@ -1926,6 +1926,23 @@ and no context exceptions. All previous values remain unchanged.
 Evidence: `localization/locales/ru/review/reconquest-children-shipwreck-consequences-author-edit/`.
 Full source, semantic/special-text/independent and runtime acceptance remain open.
 
+Batch 201 adds twenty-four complete Scenario diplomacy parents: 133 Russian
+fields covering Children’s Mine, New London and initial Hot Springs contact.
+All fields were read paired and separately in Russian; four net edited fields
+received twelve unique final closure fields. Three earlier task-parent reads in
+each mode were superseded before build. Twelve literal conditional/name views
+and six actual local solutions do not establish runtime or independent acceptance.
+Resource requests, shipment promises, dispatch-before-food policy, conditional
+Steam Cores, autonomous settlement voices and the final refugee appeal stay distinct.
+Eleven displayed New London labels have exact context exceptions against the old
+held English rename-comparison value; that unresolved hold remains unchanged.
+The draft totals 17,599 authored dispositions and 16,933 changed values;
+candidate field coverage is 75.51%, with 5,430 awaiting authored text.
+Exact delta, protection and binary read-back pass; 928 other previous matching
+pairs are exact. All older batch values remain unchanged.
+Evidence: `localization/locales/ru/review/reconquest-diplomacy-mine-new-london-author-edit/`.
+Full source, semantic/special-text/independent and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.

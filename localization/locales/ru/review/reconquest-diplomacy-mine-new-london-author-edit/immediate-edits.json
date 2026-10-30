@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "edits": [
+    {
+      "id": "english.lang:8368",
+      "before": "Нас огорчают вести о бедственном положении Нового Лондона. Это напоминает нам о трагической судьбе Винтерхоума. Нужно попытаться им помочь: у кого-то из наших детей там могут быть родственники! Если бросить их на произвол судьбы, многие погибнут, а этот мир уже видел слишком много смертей.\n\nРешать вам, но независимо от того, решите ли вы спасти Новый Лондон, мы поможем вам чем сможем. Нужно держаться вместе, иначе мы все замёрзнем в одиночестве.",
+      "after": "Нас огорчают вести о бедственном положении Нового Лондона. Это напоминает нам о трагической судьбе Винтерхоума. Нужно попытаться им помочь: у кого-то из наших детей там могут быть родственники! Если бросить их на произвол судьбы, многие погибнут, а этот мир уже видел слишком много смертей.\n\nРешать вам, но независимо от того, решите ли вы спасти Новый Лондон, мы поможем вам, чем сможем. Нужно держаться вместе, иначе мы все замёрзнем в одиночестве.",
+      "reason": "Supply the required comma before the subordinate means clause."
+    },
+    {
+      "id": "english.lang:8371",
+      "before": "Нам остро не хватает самого необходимого. Мы были бы очень благодарны, если бы вы помогли нам наладить |#color=FFCD00|основную медицинскую помощь|#defaultcolor| и |#color=FFCD00|залатать наши временные укрытия|#defaultcolor|. Ещё нам нужны |#color=FFCD00|пайки|#defaultcolor| — без них мы долго не протянем.",
+      "after": "Нам очень не хватает самых необходимых построек. Мы были бы очень благодарны, если бы вы помогли нам наладить |#color=FFCD00|базовую медицинскую помощь|#defaultcolor| и |#color=FFCD00|залатать наши временные укрытия|#defaultcolor|. Ещё нам нужны |#color=FFCD00|пайки|#defaultcolor| — без них мы долго не протянем.",
+      "reason": "Preserve the missing facilities rather than generic necessities; use natural basic-healthcare wording."
+    },
+    {
+      "id": "english.lang:8380",
+      "before": "Мы очень благодарны за всё, что вы для нас сделали! Последнее, с чем вы можете помочь, — это |#color=FFCD00|улучшение медицинской помощи|#defaultcolor|. Всё остальное необходимое у нас почти есть. Только, пожалуйста, оставайтесь на связи и помогайте нам справляться с непредвиденными трудностями.",
+      "after": "Мы очень благодарны за всё, что вы для нас сделали! Последнее, с чем вы можете помочь, — это |#color=FFCD00|улучшение медицинской помощи|#defaultcolor|. В остальном почти всё необходимое у нас есть. Только, пожалуйста, оставайтесь на связи и помогайте нам справляться с непредвиденными трудностями.",
+      "reason": "Preserve having MOST necessities in natural Russian, rather than nearly possessing everything."
+    },
+    {
+      "id": "english.lang:8417",
+      "before": "Ваша задача — обследовать Склад и добыть Сталь |#if SteamCoresFound|и Паровые ядра |#endif|в как можно большем количестве. Мы ждём хотя бы одну поставку каждые несколько дней. |#if ShipmentForShipment|Мы будем отправлять вам еду, только когда вы отправите припасы нам.|#else|Мы будем отправлять вам еду каждый день.|#endif|",
+      "after": "Ваша задача — обследовать Склад и добыть Сталь |#if SteamCoresFound|и Паровые ядра |#endif|в как можно большем количестве. Мы ждём хотя бы одну поставку каждые несколько дней. |#if ShipmentForShipment|Мы будем отправлять вам еду только после того, как вы отправите нам припасы.|#else|Мы будем отправлять вам еду каждый день.|#endif|",
+      "reason": "Make food dispatch follow our dispatch explicitly: only AFTER, not a simultaneous event or arrival condition."
+    }
+  ],
+  "timing": "Four net edited fields, five prebuild value replacements. Twelve unique final whole-parent paired/native closure fields; the task parent also had three superseded closure reads in each mode.",
+  "intermediatePunctuationRepair": {
+    "id": "english.lang:8417",
+    "intermediate": "Ваша задача — обследовать Склад и добыть Сталь |#if SteamCoresFound|и Паровые ядра |#endif|в как можно большем количестве. Мы ждём хотя бы одну поставку каждые несколько дней. |#if ShipmentForShipment|Мы будем отправлять вам еду, только после того, как вы отправите нам припасы.|#else|Мы будем отправлять вам еду каждый день.|#endif|",
+    "after": "Ваша задача — обследовать Склад и добыть Сталь |#if SteamCoresFound|и Паровые ядра |#endif|в как можно большем количестве. Мы ждём хотя бы одну поставку каждые несколько дней. |#if ShipmentForShipment|Мы будем отправлять вам еду только после того, как вы отправите нам припасы.|#else|Мы будем отправлять вам еду каждый день.|#endif|",
+    "reason": "Remove the obsolete comma before the restrictive only-after phrase; retain the clause comma before как.",
+    "closure": "The three-field task parent is re-read paired/native. Its first closure version is superseded, not extra final coverage."
+  }
+}
