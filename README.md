@@ -633,6 +633,17 @@ The draft has 10,773 authored nonempty values and 10,314 Russian changes;
 Generated Messages has 250 draft dispositions and 786 remaining fields.
 Whole-corpus semantic and independent audits and runtime acceptance remain open.
 
+Batch 096 adds 108 Russian changes for social-building outcomes and general
+consequences. All fields received paired and separate native author reads; seven
+corrections and a forty-field closure preserve indifference, medical outcomes,
+completed strikes and an unidentified injured person without added gender.
+Ten paired/native synthetic quantity views exercise ration and death labels;
+actual numeric domains and runtime composition remain unverified. All 292
+Builders Scenario and six Consequences fields now have draft dispositions.
+The rebuilt draft has 10,881 authored nonempty values and 10,422 Russian changes;
+Generated Messages has 358 dispositions and 678 remaining fields. Whole-corpus
+semantic and independent audits and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
