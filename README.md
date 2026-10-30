@@ -1019,6 +1019,21 @@ unidentified narrator through we/us. Keep manipulative persuasion in 3335
 distinct from direct compulsion. A near fire in 3339 is not an actual blaze,
 and cartoon possession in 3343 does not prove authorship or distribution.
 
+Batch126 adds 47 Workers Council fields (3345-3391). All received paired
+and separate native author reads; two corrections received a fourteen-field
+paired/native dependency read. Tea benefit scope, existing joint redesign,
+three-day law-plus-building versus law-only promises and Aunt Sally game remain
+distinct. The draft has 12,636 authored nonempty values and 12,152 Russian
+changes; 8,033 Generated Dilemma fields remain unprocessed, with visible 2999
+untranslated. Exact 47-field delta, protected values and binary read-back pass.
+Evidence:
+`localization/locales/ru/review/builders-workers-council-part1-author-edit/`.
+
+Proposal-content regression: redesign 3357 already exists; it is not merely an
+idea to start redesigning. Reassurance in 3385 does not specify a promise of
+patronage. In 3390 Aunt Sally is a doll-target game and shot means a thrown
+stick, while the foreman comparison must not become a real-person attack.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
