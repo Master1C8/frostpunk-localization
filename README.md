@@ -1103,6 +1103,20 @@ Evidence:
 `localization/locales/ru/review/builders-worldmap-winter-rescue-convoy-author-edit/`.
 Full semantic/independent and runtime acceptance remain open.
 
+Batch132 adds 26 final Frostland dispositions (3659-3684): 19 Russian
+changes, four technical identities and three fields held with their complete
+deletion-marked dummy parent. All received paired and separate target author
+reads. One fire/explosion timing clarification received ten-field parent
+closure. Five literal survivor-count views of the engineer-rescue outcome
+were read; their resource value is diagnostic, not a verified engine payload.
+All 191 Builders Frostland fields now have draft dispositions, including
+the three unaccepted dummy-source holds. The draft has 12,924 authored
+nonempty values and 12,407 Russian changes; 7,745 Generated Dilemma fields
+remain unprocessed, with visible 2999 untranslated. The exact 19-field delta,
+protected values and binary read-back pass. Evidence:
+`localization/locales/ru/review/builders-worldmap-effie-bears-stub-author-edit/`.
+Full semantic/independent, shared classification and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
