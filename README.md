@@ -676,6 +676,16 @@ patterns reuse authored names with exact bindings. The draft has 11,127 authored
 nonempty values and 10,668 Russian changes; Generated Messages has 604 draft
 dispositions and 432 remaining fields. Full audits and runtime remain open.
 
+Batch 100 adds thirty Russian changes for the remaining Refugees conflict
+and casualty notices. All fields received paired and separate native author
+reads; four corrections, thirty-field closure and two supplemental reads
+preserve eased unrest, health-state severity and agent-free amputation wording.
+Five paired/native count views exercise 0/1/2/5/21 without accepting runtime
+domains. All seventy Refugees Main Narrative fields have draft dispositions.
+The draft has 11,157 authored nonempty values and 10,698 Russian changes;
+Generated Messages has 634 dispositions and 402 remaining fields. Full semantic
+and independent audits and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
