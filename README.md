@@ -686,6 +686,15 @@ The draft has 11,157 authored nonempty values and 10,698 Russian changes;
 Generated Messages has 634 dispositions and 402 remaining fields. Full semantic
 and independent audits and runtime acceptance remain open.
 
+Batch 101 adds forty Russian changes for all Arks automation and New
+Manchester aid messages. All fields received paired and separate native author
+reads; five corrections and bounded closure retain the total-three Automaton
+target, distinct aid-abandonment decisions, estimated Coal need and uncertain
+post-aid fate. All 112 scenario-specific Main Narrative fields now have draft
+dispositions. The draft has 11,197 authored nonempty values and 10,738 Russian
+changes; Generated Messages has 674 dispositions and 362 remaining fields.
+Whole-corpus semantic and independent audits and runtime remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
