@@ -1060,6 +1060,19 @@ Evidence:
 `localization/locales/ru/review/builders-evacuation-failures-author-edit/`.
 Full semantic/independent and runtime acceptance remain open.
 
+Batch129 adds 54 world-map event fields (3494-3547): 45 Russian changes
+and nine preserved dynamic site-name identities. All received paired and
+separate target author reads; one unsupported facial detail was removed from
+the tavern description, followed by six complete parent-field paired/target
+closure reads. Hunting/fishing outcomes, winter conditions, inferred engineer
+victims at Site 120 and the different certainty of fugitive predictions remain
+distinct. The draft has 12,792 authored nonempty values and 12,299 Russian
+changes; 7,877 Generated Dilemma fields remain unprocessed, with visible 2999
+untranslated. The exact 45-field delta, protected values and binary read-back pass.
+Evidence:
+`localization/locales/ru/review/builders-worldmap-hunting-fishing-traces-author-edit/`.
+Full semantic/independent and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
