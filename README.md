@@ -1540,6 +1540,18 @@ values. Exact ordered delta, protection and binary read-back pass. Evidence:
 `localization/locales/ru/review/frostland-expedition-winterhome-children-author-edit/`.
 Full source, semantic/independent and runtime acceptance remain open.
 
+Batch 169 adds 76 Frostland Story dispositions across six complete parents:
+73 Russian changes and three preserved technical effect values. All fields had
+paired reads; prose had separate native reads. Four edits received 40 complete-
+parent closure reads in each form, including one technical value. Sixteen full
+survivor-count diagnostics retain singleton/domain findings as needs-review.
+The draft totals 15,104 authored dispositions and 14,576 changed values. Exact
+ordered delta, protection and binary read-back pass. The durable verifier permits
+only explicitly bound context variants, rejecting missing or unused exceptions;
+the one Carry on difference preserves existing travel/event wording. Evidence:
+`localization/locales/ru/review/frostland-ice-cave-observatory-coal-tesla-author-edit/`.
+Full source, semantic/independent and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.

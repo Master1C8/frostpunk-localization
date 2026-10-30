@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "verifierSha256": "0bd5dbe02606480005074f41b6b33f2726286afb34d77d61e86a1b485844543e",
+  "baseVerifierSha256": "e25d854ec7356c63d5d4418d5f4347173f583a4ee6d3717d227f7ee4b77b8a25",
+  "positiveControl": "Actual exact new/prior IDs, literal strings and existing owner binding accepted by matches_exception.",
+  "negativeControls": [
+    "newId",
+    "priorId",
+    "source",
+    "newTarget",
+    "priorTarget",
+    "priorBatch",
+    "priorBatchSha256"
+  ],
+  "result": "passed; changing any one bound field rejects the exception",
+  "boundary": "Pure exception match predicate only. Real full verifier run will also bind batch/source/keys, require the exact observed exception set and validate the whole ordered LANG delta; these small controls do not replace it.",
+  "fullVerifierControls": {
+    "positive": "Actual full verification with the one declared context exception completed with exit 0, session 55175.",
+    "missingDeclaration": {
+      "exitCode": null,
+      "observedReason": "same-English conflict at 5922 versus 587",
+      "outputWritten": false,
+      "exitClass": "Nonzero return code asserted in the actual run; exact numeric code was not retained after the completed-process variable was reused. No rerun for accounting."
+    },
+    "unusedExtraDeclaration": {
+      "exitCode": 1,
+      "observedReason": "Unused context exception",
+      "outputWritten": false,
+      "input": {
+        "schemaVersion": 1,
+        "batch": "localization/locales/ru/batches/169-frostland-ice-cave-observatory-coal-and-tesla.json",
+        "batchSha256": "28898a63ae298ffb3d977275f2a3081fb9204b91197f6e5c2399be5c6127f69b",
+        "sourceInventorySha256": "462108912a07339d271aed04b73c223bc42ece2af4c7163c0987e735639356eb",
+        "cases": [
+          {
+            "newId": "english.lang:5922",
+            "priorId": "english.lang:587",
+            "source": "Carry on",
+            "newTarget": "Продолжить",
+            "priorTarget": "Продолжить путь",
+            "priorBatch": "localization/locales/ru/batches/007-expeditions-and-general-ui.json",
+            "priorBatchSha256": "00a60a3305d324515e1511230dbde62d9efeb35fb222f5d241df842b2ffcc438",
+            "newSourceKey": "Generated/DilemmasConfig/Dilemmas/Frostland Story/Entries/[Frostland] 011 Ice Corridor/Choices/Nothing to do here/Text",
+            "priorSourceKey": "Expeditions/LandmarkCarryOn",
+            "reason": "Generic continuation action in a complete dilemma versus LandmarkCarryOn travel label. Reuses existing event mapping at 3941/3961, without rewriting the existing travel label. One exact ID/wording pair only."
+          },
+          {
+            "newId": "english.lang:5922",
+            "priorId": "english.lang:3941",
+            "source": "Carry on",
+            "newTarget": "Продолжить",
+            "priorTarget": "Продолжить",
+            "priorBatch": "localization/locales/ru/batches/137-builders-docks-foragers-shipments-and-safety-promise.json",
+            "priorBatchSha256": "276a0f5729a98f2efa1a69a21f95ac5a876b276cc01568407144b0c6e4fb1eba",
+            "newSourceKey": "Generated/DilemmasConfig/Dilemmas/Frostland Story/Entries/[Frostland] 011 Ice Corridor/Choices/Nothing to do here/Text",
+            "priorSourceKey": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: First strike/Choices/ok/Text",
+            "reason": "Negative control: redundant exception for already identical actual values must be rejected as unused."
+          }
+        ]
+      },
+      "inputSha256": "e4efff8654d4e6e20d478bf94fa92e766f0b2cec6969b1a8754ad1be0fc29f55"
+    },
+    "scope": "Same real batch, source, current/previous LANG and dependencies in all controls; no model, engine, resource or semantic boundary replaced."
+  }
+}
