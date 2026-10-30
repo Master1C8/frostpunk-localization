@@ -1004,6 +1004,21 @@ binary read-back pass. Evidence:
 `localization/locales/ru/review/builders-short-shift-cocaine-author-edit/`.
 Full semantic/independent and runtime acceptance remain open.
 
+Batch125 adds 43 Strike Busting and Terror fields (3302-3344). All received
+paired and separate native author reads; two corrections received an eleven-field
+paired/native dependency read. Search uncertainty, private confession, permanent
+risk change, ideological execution reports and distinct father fates remain
+separate. The draft has 12,589 authored nonempty values and 12,105 Russian
+changes; 8,080 Generated Dilemma fields remain unprocessed, with visible 2999
+untranslated. Exact 43-field delta, protected values and binary read-back pass.
+Evidence:
+`localization/locales/ru/review/builders-strike-busting-terror-author-edit/`.
+
+Narrator-position regression: second-person privacy in 3316 must not insert an
+unidentified narrator through we/us. Keep manipulative persuasion in 3335
+distinct from direct compulsion. A near fire in 3339 is not an actual blaze,
+and cartoon possession in 3343 does not prove authorship or distribution.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
