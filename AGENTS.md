@@ -53,7 +53,7 @@ Runtime/visual acceptance and mass-translation readiness remain separate gates.
   Hypothetical probes must respect source-stated resource types: use Steel for
   `english.lang:7984` and `english.lang:8028`. A grammar sample does not verify the
   actual reward pool or formatter; retain and recheck corrected diagnostic inputs.
-- Preserve source uncertainty, viewpoint and action boundaries when choosing natural
+- Preserve source uncertainty, quantifiers, viewpoint and action boundaries when choosing natural
   Russian verbs. Do not add a travel mode or change purpose, consequence or completion.
   Review the whole related parent after a
   correction. Regressions: come/came in `english.lang:7638` and `english.lang:7808`
@@ -65,6 +65,7 @@ Runtime/visual acceptance and mass-translation readiness remain separate gates.
   Keep passive agents and institutional ownership distinct from object/location:
   sources protect plants in `english.lang:8037`; Winterhome uses the machine in
   the field in `english.lang:8031`, without establishing deployment inside the city.
+  Exert ourselves in `english.lang:8130` requires effort, without adding an ALL qualifier.
 - Preserve conditional predicates, placeholder/icon identities and subtitle indices
   and timings. A byte search identifies candidate references, not a complete typed
   consumer graph or proof of runtime reachability. Random binary marker lookalikes

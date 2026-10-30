@@ -1892,6 +1892,23 @@ stored dispositions, with 60 remaining. Full editorial acceptance remains open.
 Evidence: `localization/locales/ru/review/reconquest-frostland-ruins-bridge-convoys-author-edit/`.
 Full source, semantic/special-text/independent and runtime acceptance remain open.
 
+Batch 199 adds twenty-five route/aid/Hot Springs consequence parents:
+135 Russian changes and nine exact technical dispositions, 144 fields total.
+All Russian fields received paired/native reads and technical values separate checks.
+Eight prebuild corrections received full closure: 36 Russian fields paired/native
+and six technical fields. Nine actual idiom/register/quote/name records add no extra
+read credit. Fixed costs and casualties were read in full context; no variable
+placeholders or synthetic quantity views in translated values. Different aid
+recipients, Frank versus friend/report voices, medical beliefs and conditional
+saboteur continuity remain distinct. All 313 Reconquest Frostland stored fields
+now have authored dispositions, with full editorial/runtime acceptance still open.
+The draft totals 17,316 authored dispositions and 16,650 changed values;
+candidate field coverage is 74.24%, with 5,713 awaiting authored text.
+Exact delta, protection and read-back pass with 2,214 exact prior matching pairs
+and five bound Carry on context exceptions. All previous values remain unchanged.
+Evidence: `localization/locales/ru/review/reconquest-safe-routes-aid-hot-springs-consequences-author-edit/`.
+Full source, semantic/special-text/independent and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
