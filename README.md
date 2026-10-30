@@ -1745,6 +1745,17 @@ Exact delta, protection and read-back pass with 382 exact prior matching pairs.
 Evidence: `localization/locales/ru/review/londoners-wood-thefts-consequences-author-edit/`.
 Full source, semantic/special-text/independent and runtime acceptance remain open.
 
+Batch 188 adds thirteen opening/family/Winterhome/refugee parents:
+74 Russian fields, all read paired and separately in Russian. Four corrections
+received thirty-one whole-parent closure fields in each form. Fifteen final
+whole count views retain number-neutral labels; source crowd/illness consistency
+and actual counter domains remain needs-review. Three wave previews, absent
+Nansen and attributed last-survivor claims stay distinct. The draft totals
+16,262 authored dispositions and 15,648 changed values. Exact delta, protection
+and read-back pass with 51 exact prior matching pairs.
+Evidence: `localization/locales/ru/review/new-home-family-winterhome-refugees-author-edit/`.
+Full source, semantic/special-text/independent and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
