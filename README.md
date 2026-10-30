@@ -1117,6 +1117,20 @@ protected values and binary read-back pass. Evidence:
 `localization/locales/ru/review/builders-worldmap-effie-bears-stub-author-edit/`.
 Full semantic/independent, shared classification and runtime acceptance remain open.
 
+Batch133 adds 55 intro, safety, storage, body-repatriation and strike
+fields (3685-3739). All received paired and separate native author reads;
+three corrections received complete 25-field parent closure. Twelve full
+literal body-count/resource-cost views cover singular, zero and unequal
+values; runtime domains and price/guard consumers remain unverified.
+Hope in the Builders body-return descriptions and Wood in a Steel-branch
+disabled message are preserved as source anomalies, not silently corrected.
+The draft has 12,979 authored nonempty values and 12,462 Russian changes;
+7,690 Generated Dilemma fields remain unprocessed, with visible 2999
+untranslated. The exact 55-field delta, protected values and binary read-back pass.
+Evidence:
+`localization/locales/ru/review/builders-intro-safety-burials-strike-author-edit/`.
+Full semantic/independent, shared classification and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
