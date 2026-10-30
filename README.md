@@ -1735,6 +1735,16 @@ Exact delta, protection and binary read-back pass with 129 exact prior pairs.
 Evidence: `localization/locales/ru/review/londoners-food-thefts-protest-author-edit/`.
 Full source, semantic/special-text/independent and runtime acceptance remain open.
 
+Batch 187 adds ten Londoners theft/capture/cessation parents: 81 Russian
+fields, all read paired and separately in Russian. One grammar correction received
+twelve-field paired/native closure. Murder victims remain distinct from the caught
+non-murderer; prison, penance and two release endings retain their different facts.
+Four full Wood 1/21 views are linguistic diagnostics; fixed 53/47 rewards stay exact.
+The draft totals 16,188 authored dispositions and 15,574 changed values.
+Exact delta, protection and read-back pass with 382 exact prior matching pairs.
+Evidence: `localization/locales/ru/review/londoners-wood-thefts-consequences-author-edit/`.
+Full source, semantic/special-text/independent and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
