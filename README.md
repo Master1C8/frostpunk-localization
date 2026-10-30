@@ -1343,6 +1343,16 @@ Exact ordered 55-field delta, protected values and binary read-back pass. Eviden
 `localization/locales/ru/review/corpse-advice-childrens-mine-diplomacy-author-edit/`.
 Full source, semantic/independent and runtime acceptance remain open.
 
+Batch 150 adds all 51 Russian Hot Springs diplomacy fields. All received paired
+and separate native reads; one edit received three complete-parent closure reads.
+Technical Seedling Farm keys stay unchanged while displayed names use approved
+Hot Springs wording. Housing stages, pump repairs versus new pumps, Infirmary,
+Raw Food and Favour states stay distinct. The draft totals 13,993 authored fields
+and 13,475 changed values; Generated/DilemmasConfig has 2,453 of 9,129 dispositions.
+Exact ordered 51-field delta, protected values and binary read-back pass. Evidence:
+`localization/locales/ru/review/hot-springs-diplomacy-author-edit/`.
+Full source, semantic/independent and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
