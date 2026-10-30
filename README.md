@@ -1148,6 +1148,19 @@ values and binary read-back pass. Evidence:
 `localization/locales/ru/review/builders-health-motivation-strikes-completion-author-edit/`.
 Full semantic/independent, shared classification and runtime acceptance remain open.
 
+Batch135 adds 50 accident, new-law, cold-forecast and finished-Generator
+departure fields (3808-3857). All received paired and separate native author
+reads; two corrections received twelve-field parent closure. Safe/unsafe
+rescue training and the alternate 40% construction setback stay distinct.
+Relative telegram intervals (12/10/18 days) remain separate from absolute
+shipment/completion days 37/45; runtime triggers are unverified. The draft
+has 13,097 authored nonempty values and 12,580 Russian changes; 7,572
+Generated Dilemma fields remain unprocessed, with visible 2999 untranslated.
+The exact 50-field delta, protected values and binary read-back pass.
+Evidence:
+`localization/locales/ru/review/builders-accidents-laws-cold-forecast-author-edit/`.
+Full semantic/independent, shared classification and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
