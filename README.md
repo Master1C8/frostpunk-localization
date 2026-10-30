@@ -575,6 +575,15 @@ remain distinct; placeholder counters are exact. Actual replacement contracts,
 fraction/list formatting, UI widths and full editorial/runtime acceptance remain
 pending. The English source and unrelated values are unchanged.
 
+Batch 090 adds all 232 base Population fields: 153 Russian changes, 78 exact
+unused values and one exact convict-number format. Complete paired/native reads
+and 67 closure fields retain health/hunger severity, treatment distinctions,
+activities and classes. One correction improves the cannibalism description.
+Individual status and aggregate Dead labels deliberately differ; gendered status
+predicates are avoided. Two source/state mismatches remain explicit follow-ups.
+The rebuilt LANG changes exactly 153 owned values; full editorial, consumer and
+runtime acceptance remains pending.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
