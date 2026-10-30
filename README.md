@@ -853,6 +853,19 @@ anonymous role agreement remain bounded to the actual source. The draft has
 Dilemma fields remain without draft dispositions. Full audits and runtime remain
 open.
 
+Batch 115 adds 76 Russian changes for Penal Colony riots, the militia coup and
+all Abolition of Privileges conflicts. Every field received paired and separate
+target reads; five corrections received a 25-field closure. Twenty casualty-count
+component fixtures received both reads, including unequal role counts. The
+female medic, unproved allegations, safety variants and separate victim groups
+remain explicit. The draft has 12,107 authored nonempty values and 11,624 Russian
+changes; 8,562 Generated Dilemma fields remain without draft dispositions.
+Full semantic/independent audits and runtime remain open.
+
+Pronoun regression: in 2861 name the manual in the tampering allegation after
+the facial-expression aside. A bare feminine pronoun is ambiguous with the medic;
+preserve the actual object allegedly altered.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
