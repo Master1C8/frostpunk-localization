@@ -621,6 +621,18 @@ The rebuilt draft has 10,653 authored nonempty values and 10,194 Russian changes
 Generated Messages has 130 draft dispositions, with 906 fields still to process.
 Whole-corpus semantic and independent audits and runtime acceptance remain open.
 
+Batch 095 adds 120 Russian changes for Builders law promises, safety, injuries
+and toxic-gas notices. All fields received paired and separate native author
+reads; three corrections and a 47-field closure retain law/building distinctions,
+source deadlines, exact effect figures and present-versus-tomorrow gas states.
+Ten paired/native synthetic health-count views exercise 0/1/2/5/21; actual
+numeric domains and runtime composition remain unverified. Two malformed source
+building/law phrases receive a recorded local Russian grammatical repair, while
+the English source and the paired enactment-plus-building title are preserved.
+The draft has 10,773 authored nonempty values and 10,314 Russian changes;
+Generated Messages has 250 draft dispositions and 786 remaining fields.
+Whole-corpus semantic and independent audits and runtime acceptance remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
