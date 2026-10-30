@@ -978,6 +978,21 @@ not a statement of actual imprisonment or a reason to guess gender. Retain a
 hypothetical feeling of criminal suspicion. Guns in 3207 requires firearms,
 while the source does not specify a gun type or an already executed shooting.
 
+Batch123 adds 39 Servitude fields (3223-3261). All received paired and
+separate native author reads. Three corrected fields received a six-field
+urgency closure and a separate ten-field actor/purpose closure. Whole cryptic
+quote/title wording is retained as a bounded literary group without assigning
+a named identity. Two successful builds differ only in 3231/3260. The draft has
+12,506 authored nonempty values and 12,022 Russian changes; 8,163 Generated
+Dilemma fields remain unprocessed, with visible 2999 untranslated. Exact
+39-field delta, protected values and binary read-back pass. Evidence:
+`localization/locales/ru/review/builders-servitude-deaths-penance-author-edit/`.
+
+Purpose/urgency regression: in 3260 care of the daughter is the purpose of the
+refused home return, not the purpose of the refusal. Restore explicit we-built
+agency in 3231. This stops now (3240) orders immediate cessation; it is not only
+a suggestion that the time has come. Keep probable versus direct death causes.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
