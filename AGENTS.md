@@ -67,8 +67,12 @@ Runtime/visual acceptance and mass-translation readiness remain separate gates.
   Never correct a review count through an unscoped numeric replacement across
   a script: `64` to `67` also changes representative IDs 19642/19647/19764.
   Change the named count fields only, and verify every representative ID belongs
-  to its complete group before the first output write. Preflight all outputs;
-  separate file writes are not a transaction. Reconcile any partial write before
+  to its complete group before the first output write. Preflight all outputs
+  and dependent inputs. Resolve the current build manifest from CHECKPOINT.json,
+  not a guessed filename; verify its HEAD bytes before writing any batch.
+  Regression: a missing guessed build/manifest.json must fail before targets or
+  snapshots are written; the canonical file is currently draft-manifest.json.
+  Separate file writes are not a transaction. Reconcile any partial write before
   resuming only missing outputs, without rerunning an applied target mutation.
 - Before building a text batch, compare newline counts and trailing whitespace with
   parsed source values. Inspect `repr` or escaped JSON for endings; `print` adds its

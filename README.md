@@ -2511,6 +2511,31 @@ first 168 cinematic fields; their originals have been read, while complete order
 assemblies, wording, dynamic-name/count views and semantic decisions remain pending.
 Evidence: `localization/source/cinematic-structure-validation.json`.
 
+Batch 232 adds the first two complete cinematic-text baskets: Builders-neutral63
+and DLC3(105), with 156 Russian changes and 12 exact year locks. All 156 initial
+pairs and native fields were read; after 17 refinements, all 52 configured parts
+covering 168 fields were reread paired and separately native, including the full
+77-field/five-entry repair closure. Fifty-two literal count/name diagnostics also
+received paired/native reads. Unknown narrator sex uses neutral wording; source
+personal versus collective agency, exploitation causing revolt, pleading for rescue,
+OUR power, CITY versus REFUGEES and purpose versus result remain distinct.
+One build/verifier passed on original sessions: exact whole-LANG ordered delta,
+protected values, source/dependency hashes, numbers/tokens/whitespace/read-back,
+11 exact prior pairs, zero exceptions or earlier target edits. The draft totals
+22,729 dispositions/21,695 changed values (96.74% of candidates), with 659 candidates
+lacking dispositions: 656 cinematic fields and three street labels. Seventy-two
+authored candidates remain unchanged. Cinematic dispositions are168 of840;672 stored
+fields remain, including16 protected records. Configured parts are not proof of
+reachable complete endings, selector/float-field meanings or runtime playback.
+Evidence: `localization/locales/ru/review/cinematics-builders-neutral-and-on-the-edge-author-edit/`.
+A partial preparation failed on a guessed manifest filename after two writes;
+actual outputs were reconciled, only the missing snapshot completed, and the
+existing verifier snapshot filename restored without rerunning target authoring.
+The canonical preflight recipe now verifies dependent inputs before first writes.
+Next metadata selection is180 fields1404-1583 in Faith/FaithGeneral/FaithMixed/
+General/Neutral; full originals and assemblies remain unread. All prior source,
+glossary, special, full-semantic, clean-independent and skipped runtime gates stay open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
