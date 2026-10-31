@@ -67,6 +67,9 @@ Runtime/visual acceptance and mass-translation readiness remain separate gates.
   does not establish travel by vehicle; distracting children in `english.lang:7603`
   is the result of playing, not an added intention; decided to burn in
   `english.lang:7801` is not an explicit statement that burning is complete.
+  Volunteering to stay in `english.lang:11383` is a present offer, not an
+  already completed stay. Stormed in `english.lang:11394` retains violent entry
+  without inventing complete capture or control of the Evacuation Centre.
   Looks dangerous in `english.lang:7888` remains an impression, and We are afraid
   in `english.lang:7905` retains the collective viewpoint.
   Keep passive agents and institutional ownership distinct from object/location:

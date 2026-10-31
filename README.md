@@ -2298,6 +2298,24 @@ selected by actual ID difference, without future source reads or accepted exclus
 Evidence: `localization/locales/ru/review/winterhome-dreadnought-advice-families-and-london-lie-author-edit/`.
 Full source/editorial/special-text/independent/runtime gates and earlier holds remain open.
 
+Batch 222 adds 118 Russian changes and 116 protected Debug source holds across
+28 complete parents in disjoint runs 5059-5174 and 11326-11443. The Russian fields
+cover final Winterhome events and mini-demands. All 118 received paired/native
+reads; six refinements received 51-field complete-parent closure, and twenty full
+quantity views were read paired/native. The 116 originals were inspected and kept
+exactly; they are not translations or accepted technical exclusions. One build and
+one final verifier exited zero on their original sessions. All keys, ordered changes,
+protected values and read-back pass; 1,537 prior pairs match with zero exceptions.
+All 9,129 stored Generated/DilemmasConfig fields now have draft dispositions:
+8,596 changed values and 533 unchanged values. This does not close source holds,
+player visibility, whole-family editorial or runtime acceptance. The complete draft
+has 20,669 dispositions/19,654 changed values (87.64% of candidate fields), with
+2,707 candidates lacking dispositions and 65 authored unchanged candidates.
+Evidence: `localization/locales/ru/review/winterhome-last-events-mini-demands-and-held-debug-author-edit/`.
+Next metadata selection covers five complete Oneliners groups, fields19460-19621
+(162 fields), whose full source values have not yet been read. All earlier full
+source/glossary/special-text/independent/runtime gates and held cases remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
