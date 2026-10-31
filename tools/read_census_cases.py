@@ -5,6 +5,8 @@ Only technical key paths with an accompanying exact occurrence ID are omitted.
 Contiguous occurrence-ID arrays are rendered as exact inclusive ordinal ranges.
 All reviewer-authored conclusions, source quotations and variants remain intact.
 Output/counts establish a representation, never a semantic reading or acceptance.
+Kinds select historical field names only: some findings contain concrete voice
+cases. The495/154 partition is neither a cast count nor a semantic classification.
 """
 import argparse
 import hashlib
@@ -47,6 +49,8 @@ def main():
     parser.add_argument('--after', type=int, default=-1, help='exclusive catalog index')
     parser.add_argument('--limit', type=int, default=12)
     parser.add_argument('--max-chars', type=int, default=12000)
+    parser.add_argument('--kind', choices=('cases', 'conclusions'), default='cases',
+                        help='Read case mappings or all non-case findings/questions')
     parser.add_argument('--self-test', action='store_true')
     args = parser.parse_args()
     if args.limit < 1 or args.max_chars < 1:
@@ -67,12 +71,23 @@ def main():
                         'english.lang:3']) == {
                             'exactEnglishOrdinalRanges': [[1, 2], [4, 4], [3, 3]],
                             'count': 4}
-        print('PASS: actual case-level key retained; occurrence technical path omitted; ID order preserved')
+        cases = {i for i, row in enumerate(rows)
+                 if row['field'] in ('cases', 'speakerCases')}
+        conclusions = set(range(len(rows))) - cases
+        assert len(cases) == 495 and len(conclusions) == 154
+        assert not cases & conclusions and cases | conclusions == set(range(649))
+        assert rows[13]['reviewerAuthoredEvidence']['findingId'] == 'outro-narrator-policy-scope'
+        assert compact(rows[13]['reviewerAuthoredEvidence'])['proposedAction'] == rows[13]['reviewerAuthoredEvidence']['proposedAction']
+        assert rows[452]['field'] == 'findings' and 452 in conclusions
+        assert rows[452]['reviewerAuthoredEvidence']['speaker'] == 'Unnamed scouting party'
+        print('PASS: actual case-level key retained; occurrence technical path omitted; ID order preserved;495 cases/154 full findings/questions partition the pinned catalog')
         return
     printed = []
     size = 0
     for index, row in enumerate(rows):
-        if index <= args.after or row['field'] not in ('cases', 'speakerCases'):
+        is_case = row['field'] in ('cases', 'speakerCases')
+        wanted = is_case if args.kind == 'cases' else not is_case
+        if index <= args.after or not wanted:
             continue
         text = json.dumps({'index': index, 'assignment': row['assignment'],
                            'field': row['field'],

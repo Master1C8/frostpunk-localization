@@ -33,6 +33,18 @@ a missing entry, reconcile its identity against the current canonical stable IDs
 Regression: census case331 maps to existing `frostpunk-dissident-engineer` in the
 328-entry source; it must not generate a duplicate character addition.
 
+Census field names are historical containers, not semantic voice classes.
+Regression: catalog452 is a concrete scouting voice under `findings`; process
+all649 items, including154 non-case records, before claiming complete reconciliation.
+The495/154 field partition is not a cast count.
+
+The source roster retains separate event/occurrence voice facts even when they
+share `frostpunk-anonymous-speakers` as an agreement strategy. Never merge actors
+by that policy ID or a settlement label. Regression: General Secretary4494 is
+not every IEC telegram sender; adult and child-inclusive Mine voices stay distinct.
+Use the versioned source-selection decision and full case evidence, not a bare
+generic-policy link, when checking current roster coverage.
+
 ## Parser and validation invariants
 
 - Preserve original archive version, hash/name identity, record order, compression
