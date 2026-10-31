@@ -113,6 +113,9 @@ Runtime/visual acceptance and mass-translation readiness remain separate gates.
   Stated better feeding in `english.lang:21042` remains actual/current,
   not an added IF/future condition. In `english.lang:20996`, keep the mechanism
   controlling people distinct from people controlling themselves.
+  Let off lightly in `english.lang:21266` is lenient treatment, not sending
+  people out of the city. Stated nowhere-to-go in `english.lang:21349` does not
+  become an added IF condition.
   An impersonal Russian past construction can preserve an unmarked first-person
   necessity statement without guessing gender. Regression: `english.lang:4657`
   and `english.lang:11313` use `МНЕ ПРИШЛОСЬ ТАК ПОСТУПИТЬ`, preserving both the

@@ -2465,6 +2465,28 @@ complete groups: temperature16, Winterhome mornings36, Winterhome scenario137
 and free prisoners3; full source bodies not yet read. All earlier holds and
 source/glossary/special/semantic/clean-independent/runtime gates remain open.
 
+Batch 231 adds the final 192 unprocessed stored Oneliners: temperature16,
+Winterhome mornings36, Winterhome scenario137 and free prisoners3. All are
+independent Russian display changes; no new source holds. All 192 received
+paired/native reads; 12 refinements received 64-field/nine-context full closure.
+One build and verifier exited zero on original sessions. Memberships, ordered
+keys, protected values, hashes, whitespace and read-back pass; one exact prior
+pair matches, zero exceptions or earlier target changes. Complete shattering,
+personal/collective voice, leniency versus city departure and actual/conditional
+states preserved. Father being sent, permitted to leave, refused or stopped
+remains distinct, with a vehicle ride only where explicitly stated.
+All 1,897 stored Oneliners now have dispositions: 1,890 Russian/seven unresolved
+source `x` holds, not accepted exclusions or complete editorial approval.
+The draft totals 22,561 dispositions/21,539 changed values (96.04% of candidates),
+with 815 candidates lacking dispositions: 812 cinematic-text fields and three
+street labels. 72 authored candidates remain unchanged and require disposition.
+Evidence: `localization/locales/ru/review/oneliners-temperature-and-winterhome-final-author-edit/`.
+Next metadata selection covers 168 cinematic LANG/config fields1236-1403 in two
+whole baskets: Builders-neutral63/DLC3(105), with143 display/13 mixed/12 exact-
+protected roles. Full originals/conditional alternatives not yet read. This is
+text-only work; no video assets. All earlier holds and source/glossary/special/
+semantic/clean-independent/runtime gates remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
