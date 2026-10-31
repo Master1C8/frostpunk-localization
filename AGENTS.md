@@ -17,12 +17,15 @@ Static source/glossary/special prerequisites for the declared23475 LANG disposit
 and four confirmed native player-display units are closed in the pre-semantic readiness
 record. Classified original defects and developer/data/ordinal/renderer questions remain
 explicit; this is not an entire-engine visibility or runtime acceptance claim.
-Full semantic/independent editorial acceptance remains open. No publication or deployment
-is authorized. The owner approved exactly three sequential read-only
-reviewers on openai/gpt-6.1-sol/high, without inherited history: source readiness,
-the full semantic pass, then a distinct independent diff review after corrections.
-The coordinator retains all Russian authoring and Git integration; no other workers
-or descendants are authorized.
+Russian local text delivery is complete: the full23479-unit semantic audit,
+independent6081-unit closure and clean27-unit correction delta cover the final6104
+closure units and4284 mandatory regressions. The verified ZIP/checksum and accepted
+resource hashes are in CHECKPOINT ruDraft.finalTextPackage. All three approved
+read-only reviewers on openai/gpt-6.1-sol/high completed without inherited history,
+descendants or target authoring. Runtime/font/visual behavior remains owner-skipped
+and unverified; the original application is currently absent. No publication,
+deployment, installation, launch or additional worker is authorized by completion.
+The coordinator retains Russian authoring and Git integration ownership.
 
 The owner separately approved native text-data adaptation with a local ad-hoc mod
 signature. Preserve original executable bytes; only declared target text slots and

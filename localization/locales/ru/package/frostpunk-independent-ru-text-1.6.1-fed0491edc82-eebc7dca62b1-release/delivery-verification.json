@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "package": "dist/releases/frostpunk-independent-ru-text-1.6.1-fed0491edc82-eebc7dca62b1-release.zip",
+  "sha256": "1778c5df35e7a702957052aefd79eab8cdcac85d5031144432eb2f63c786290e",
+  "bytes": 21600408,
+  "members": 7,
+  "checksumExact": true,
+  "zipReconstructionByteExact": true,
+  "shippedCheckerFixtures": [
+    {
+      "case": "exact original four files",
+      "status": "supported-original",
+      "reason": null,
+      "exitCode": 0,
+      "exactFourFileHashesUnchanged": true
+    },
+    {
+      "case": "exact installed four files",
+      "status": "already-installed",
+      "reason": null,
+      "exitCode": 0,
+      "exactFourFileHashesUnchanged": true
+    },
+    {
+      "case": "mixed original native and localized resources",
+      "status": "unsupported",
+      "reason": "archive hashes differ; preserve this installation and other mods",
+      "exitCode": 2,
+      "exactFourFileHashesUnchanged": true
+    },
+    {
+      "case": "missing native file",
+      "status": "unsupported",
+      "reason": "missing or redirected archive",
+      "exitCode": 2,
+      "exactFourFileHashesUnchanged": true
+    },
+    {
+      "case": "nonempty custom localization conflict",
+      "status": "needs-review",
+      "reason": "existing custom localization archive may override the package",
+      "exitCode": 2,
+      "exactFourFileHashesUnchanged": true
+    },
+    {
+      "case": "matching bytes without execute permission",
+      "status": "needs-review",
+      "reason": "native file has no executable permission",
+      "exitCode": 2,
+      "exactFourFileHashesUnchanged": true
+    }
+  ],
+  "deliveredNativeStrictCodesignExit": 0,
+  "nativeMode": "0755",
+  "boundary": "Real delivered checker subprocesses and resource bytes in disposable fixtures; no game loader or original installation is executed.",
+  "runtimeVerified": false,
+  "installed": false,
+  "sourceOrSavesModified": false,
+  "verifierSha256": "543800db0d293892851b59a01ae5559f7c6b55eae9a9150c1b521cd99f01d28f"
+}

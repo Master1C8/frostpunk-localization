@@ -1,7 +1,7 @@
 # Frostpunk localization project
 
-Standard-localization asset research for Frostpunk, GOG macOS x86_64 content version
-1.6.1 (the app bundle separately reports 1.1.1 / 20201216.0).
+Independent Russian text localization and extraction tooling for Frostpunk, GOG
+macOS x86_64 content1.6.1 (the source app reports1.1.1 /20201216.0).
 
 - Current assessment: [ASSESSMENT.md](localization/assessment/2026-10-29/ASSESSMENT.md).
 - Extraction handoff: [ASSET_HANDOFF.md](localization/ASSET_HANDOFF.md).
@@ -69,51 +69,70 @@ are recorded in `localization/locales/ru/config.json`; current progress remains 
 the shared checkpoint. Standalone subtitle text inside LANG is included; no video
 bytes will be edited. Official Russian wording is not a translation source.
 
-Russian game-text drafting is active. Authored batches are in
-`localization/locales/ru/batches/`; the tracked manifest gives current
-counts for buildings, resources, production, heat, expeditions and related UI.
-Run `python3 -B tools/build_ru_draft.py` to validate every protected record and
-compile an isolated, hash-named LANG. The tracked draft manifest records the exact
-source/batch/artifact hashes. All23,475 stored records now have authored or protected
-dispositions; complete source readiness and final editorial acceptance remain open.
-Coverage of stored records is not runtime acceptance or release readiness.
+The Russian text package is complete as a local delivery for GOG macOS x86_64
+content1.6.1. The final archive and its SHA-256 sidecar are in
+`dist/releases/frostpunk-independent-ru-text-1.6.1-fed0491edc82-eebc7dca62b1-release.zip`.
+The archive includes the manual and a read-only compatibility checker. It replaces
+three localization archive files and the native executable with its owner-approved
+local ad-hoc signature. Video, textures, fonts, voices, source assets and saves are
+unchanged by this work. It has not been installed or launched.
 
-The initial text-only package candidate is recorded in
-`localization/locales/ru/package/frostpunk-independent-ru-text-1.6.1-7718a8f0d9fe/build.json`.
-Its local ZIP is in `dist/candidates/`. Reproduction uses
-`python3 -B tools/build_ru_text_candidate.py --locale ru` on the exact pinned inputs;
-existing outputs require hash reconciliation rather than overwriting or replay.
-The archive writer appends the new Russian LANG to the original DAT, retains every
-original byte, preserves19 unrelated active records and all STR bytes, and changes
-only the Russian record's sizes/offset in IDX. The shipped compatibility check is
-read-only and supports only the pinned GOG macOS x86_64 content1.6.1 archive hashes.
-The candidate is not an accepted final release and has not been installed or run.
-Its original and installed states, a custom-mod conflict and partial replacement
-were checked through the actual script shipped in the ZIP using disposable fixtures.
+The final resources contain all23,475 stored LANG dispositions (22,613 changed
+values,58 intentional source-equal display values and804 protected values) plus
+four compiled display/fallback strings. The complete semantic audit covered all
+23,479 units. The independent review covered a6,081-unit closure, followed by the
+exact27-unit correction delta. Its final6,104-unit closure and4,284 mandatory
+regressions are clean on unchanged resource hashes; zero objective findings remain.
+See `localization/locales/ru/review/final-deterministic-gate-20261101/release-acceptance.json`
+and the final package build/delivery receipts under
+`localization/locales/ru/package/frostpunk-independent-ru-text-1.6.1-fed0491edc82-eebc7dca62b1-release/`.
+Current state is authoritative in `localization/CHECKPOINT.json`; earlier progress
+sections below are historical, version-bound evidence.
 
-The complete source/target review snapshot and236 author-batch ownership packets
-are bound in `localization/locales/ru/audit/release-readiness-20261101/manifest.json`.
-The packets do not establish scene boundaries or semantic coverage. The owner's
-later authorization permits exactly three read-only reviewers on
-`openai/gpt-6.1-sol/high`, without inherited history: source readiness, the complete
-semantic pass, then a distinct independent diff review after corrections. Root
-retains all Russian authoring, Git integration and dependency closure ownership.
-Runtime/font checks retain the owner's explicit skip decision and remain unverified.
+Reproduction uses the authored files, never an official Russian translation:
 
-The current LANG adds24 date-form corrections after that initial candidate; the
-calendar decision and48 literal language examples are recorded in
-`localization/locales/ru/review/calendar-contract-20261101/`. The examples are
-declared composition, not engine output. Three previously unrecorded special
-families now have static contracts; all11 RU cases retain separate editorial and
-runtime statuses. The canonical328-entry RU glossary is integrated locally in
-SiteForMods main at `7ddc6c3ffdb9db1bdbdcf94c90abb63915cd2037`, without publication.
+```sh
+python3 -B tools/validate_source.py --preservation-only
+python3 -B tools/build_ru_draft.py
+python3 -B tools/build_ru_text_package.py --acceptance localization/locales/ru/review/final-deterministic-gate-20261101/release-acceptance.json
+```
 
-The owner separately approved native text-data edits with local ad-hoc signing.
-The initial two-field proof and its signature/byte controls are in
-`localization/locales/ru/native-text/`; it was never installed or launched. Native
-consumer review has found further display fallbacks, so the final native set and
-package must be refrozen after that review. Preserve all earlier candidates as
-historical evidence; they are not the current final release.
+An existing package/cycle output must be reconciled by exact hashes before any
+replay; builders refuse to overwrite it. Do not rerun applied cycle mutators.
+The final LANG was reproduced with an identical manifest. A separate temporary
+native patch/sign rebuild was byte-identical, and the delivered ZIP reconstructs
+byte-for-byte. The actual shipped checker passed six original/installed/error
+fixtures using real delivered bytes; strict native signature verification passed.
+Those fixtures exercise compatibility and preservation, not a game loader.
+The original `/Applications/Frostpunk.app` is currently absent, so the full original
+installation validator was unavailable. The scoped preservation command above
+passed the extracted16-LANG byte/round-trip and protection
+regressions; the original archive triplet and native file are separately hash-bound.
+Remaining loader/font/layout/visual checks were explicitly skipped by the owner
+and remain unverified. Known source/default/consumer questions are retained in the
+acceptance record without invented text or reachability claims.
+
+The archive writer preserves the full original DAT prefix, all STR bytes and19
+unrelated active language entries, changing only the Russian IDX size/offset fields
+and appending our compiled LANG. Native instructions and other data remain exact
+outside four declared text slots and required signing metadata. The original and
+prior candidates remain historical evidence, outside the final release path.
+The canonical328-entry Russian glossary is integrated locally into SiteForMods
+main at7ddc6c3ffdb9db1bdbdcf94c90abb63915cd2037, preserving the other19 layers and
+unrelated owner files. No glossary/game publication or deployment occurred.
+
+Exactly three owner-authorized read-only reviewers used `openai/gpt-6.1-sol/high`
+with no inherited history or descendants. The coordinator authored every Russian
+replacement. Immutable source, semantic, closure/delta reports and measured token
+cutoffs remain in the locale audit/review folders. No further worker is active.
+
+The retained regression recipe now binds Ice Crevasse objectives to their actual
+accepted map label, distinguishes the approved Watchtower building from generic
+scouting structures, and translates stored values despite misleading legacy keys
+such as plural13513 and easy23289. Both Tech Tree and Technology Tree variants
+are included. Current source-bound selectors are in
+`localization/locales/ru/review/editorial-cycle-2-20261101/closure-plan.json` and
+`localization/locales/ru/audit/regressions-20261101-v3/spec.json`.
 
 Credits wording lives in `localization/locales/ru/special-cases/credits-headings.json`.
 The credits batch invokes the existing span adapter at build time; edit the authored
