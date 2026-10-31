@@ -106,6 +106,12 @@ Runtime/visual acceptance and mass-translation readiness remain separate gates.
   Guilt for surviving at others' expense does not by itself assert their completed
   deaths. Regression: `english.lang:10460` leaves people waiting for the end;
   retain that state, while keeping explicit explosion deaths in `english.lang:10444`.
+  Staffing describes personnel, not equipment. Regression: `english.lang:10630`
+  has a full staff; `english.lang:10635`, `english.lang:10640` and
+  `english.lang:10645` retain adequate, inadequate and absent staff respectively,
+  with different repair timing and uncertainty. Unknown fish species do not
+  establish several different species: `english.lang:10559` keeps that count
+  unresolved with collective Russian wording.
 - For disposable task-owned transfer helpers with long non-ASCII literals, verify
   the exact source bytes as UTF-8 and execute an explicitly decoded compile result
   through a short ASCII wrapper. Avoid long physical source lines. Direct Python

@@ -2190,6 +2190,26 @@ or old-value changes. Build and verifier original sessions terminated with zero.
 Evidence: `localization/locales/ru/review/new-manchester-last-appeals-winterhome-endings-first-lore-author-edit/`.
 Full source/editorial/special-text/independent/runtime gates and earlier holds remain open.
 
+Batch 217 adds twenty complete parents, 113 Russian changes and nineteen exact
+technical dispositions. Winterhome Frostland, pressure-release and first malfunction
+branches received full paired/native reads plus technical inspection. Six prebuild
+repairs received 39-field Russian closure/six technical rechecks; a late fish-species
+number correction received four-field Russian closure/one technical recheck. First
+build inputs/artifact are frozen, its process was terminal before editing, and the
+final rebuild differs by exactly one fish value with all other record bytes unchanged.
+Thirty full quantity views were read; 10582 composite/singleton compatibility remains
+needs-review, with all earlier actual-domain questions retained. Three new character
+findings, twenty local solutions and nine older paired labels add no global/independent
+credit. All 136 stored Winterhome Frostland fields have dispositions (106 Russian,
+30 exact technical), without whole-game source/runtime/editorial acceptance.
+The draft totals 19,761 authored dispositions and 18,951 changed values;
+candidate field coverage is 84.50%, with 3,411 lacking authored dispositions.
+Final delta, protection and read-back pass; 2,957 prior pairs exact, with three precise
+path/acknowledgement exceptions and no old-value changes. Both builds and the one
+final-version verifier terminated with zero on their original observed sessions.
+Evidence: `localization/locales/ru/review/winterhome-frostland-lore-generator-stress-first-repairs-author-edit/`.
+Full source/editorial/special-text/independent/runtime gates and earlier holds remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
