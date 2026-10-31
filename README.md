@@ -2619,6 +2619,16 @@ All495 source-census case mappings now have coordinator reconciliation; the last
 
 The remaining154 historical findings/questions now have explicit dispositions:151 closed within their item scope and three linked to placeholder/held classification or cinematic assembly. Coordinator source selection retains the current328 entries, with separate per-occurrence speaker facts and explicit institution/strategy bindings; the partial four-ID correspondence proposal is retired without applying it. All649 report items have been reconciled; the495/154 field partition is not a character count, since some findings contain actual voice cases. The reader supports `--kind conclusions` without changing the default case representation. Two self-test revisions passed, including actual finding452. Thirty-five complete originals and four existing target pairs were inspected; no source glossary, Russian wording or LANG changed. French/German control-format metadata supports localized LIE labels; no foreign wording was adopted and no Russian official pack opened. See `localization/glossary/readiness/2026-10-29/source-selection-review-20261031.json`.
 
+The October 31 unchanged-display reconciliation translated six literal source
+placeholders/stub labels and recorded 51 intentional unchanged visible values
+(keycaps, endonyms, symbols, names and the convict number format). The rebuilt
+draft now changes 22,360 of 23,475 stored records. Fifteen unchanged display/mixed
+values and 485 held-display classifications still need source/consumer decisions.
+The complete four-parent correction closure has paired/native coordinator reads;
+all unrelated LANG records and protected data remain byte exact. This is not
+final visibility, semantic, independent or runtime acceptance. See the current
+[decision](localization/locales/ru/review/unchanged-display-dispositions-20261031/current-decision.json).
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.

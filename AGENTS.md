@@ -267,6 +267,16 @@ generic-policy link, when checking current roster coverage.
   Regression: the two Chinese Photo Mode greetings are display text; numeric/icon-only
   values remain protected. Intentional native-language autonyms need locale-level
   unchanged-text reasons rather than accidental script-based parser locks.
+- Literal display placeholders and deletion/stub labels are source content. Translate
+  their existing words when the typed display field and protection contract permit;
+  do not invent the missing narrative, execute a deletion directive or claim the
+  event is unreachable. Keep explicit DO NOT TRANSLATE and whole-value locks exact.
+  Regression: translating 4246 `[placeholder]` preserves its brackets and complete
+  parent; translating 8816 never changes the separately locked 8815 removal marker.
+  Physical keycap labels, endonyms and unit symbols need explicit unchanged-visible
+  reasons; a source-equal value is not automatically an untranslated defect or an
+  excluded technical record. Current bounded decisions: unchangedDisplayDecision
+  in `localization/CHECKPOINT.json`.
 - The reviewed 201-span credits contract permits headings and role descriptions while
   preserving names, legal text, styles and padding. Source-bound span extraction must
   never be called on edited target credits; use the dedicated target validator.
