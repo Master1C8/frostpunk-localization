@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "status": "source dependency mechanism repaired; linguistic/consumer acceptance pending",
+  "provider": "openai",
+  "model": "gpt-6.1-sol",
+  "reasoning": "high",
+  "rootCause": "The source selector examined only placeholder/icon-bearing values, omitting24 plain month labels implied by the two protected date placeholders. A full regeneration also correctly refused to wipe existing locale decisions; the new scoped path preserves all unrelated reviewed cases.",
+  "owningRecipe": {
+    "path": "tools/register_special_cases.py",
+    "sha256": "4b0f2f04d0b3ea2633bc3890073943f53c04851a850276013a46720ce074b139"
+  },
+  "selectorAndRefresh": {
+    "path": "tools/localization_special_registry.py",
+    "sha256": "f237ce7141edb01fb70eab13718301a0c4a161ca2d9a68ac98b154a561c34df8"
+  },
+  "controls": {
+    "testCode": {
+      "path": "tools/test_localization_special_registry.py",
+      "sha256": "746d2115cddca77dc3e3e43e5148b47ef1a406a1e093229d8e2215132e4f4171"
+    },
+    "result": {
+      "path": "localization/source/review/date-month-dependencies/registry-controls.txt",
+      "sha256": "882fc954ae37cf48a489087f653feeb06e0370dbf00de0e85942cb63dc76ee5b"
+    },
+    "exitCode": 0,
+    "tests": 6,
+    "workload": "Actual23475-record inventory:26 calendar IDs/1308 dynamic IDs; missing and duplicate month rejection; exact unrelated case preservation; reviewed selected-case and source-binding rejection with matching positive controls. Helpers replace no engine mechanism."
+  },
+  "normalGeneration": {
+    "command": "python3 -B tools/register_special_cases.py --refresh-case FP-DYNAMIC",
+    "exitCode": 0,
+    "checkCommand": "python3 -B tools/register_special_cases.py --refresh-case FP-DYNAMIC --check",
+    "checkExitCode": 0,
+    "checkWrites": false,
+    "successfulWrites": 2,
+    "successfulReadOnlyChecks": 2,
+    "serializationReconciliation": "First generated output escaped the unchanged Crève-neige title. A second generation after correcting scoped serialization preserves readable Unicode and escapes only surrogateescaped bytes. Parsed unrelated case objects remained exact across both outputs; no target/LANG change."
+  },
+  "dependencyDelta": {
+    "path": "localization/source/review/date-month-dependencies/dependency-delta.json",
+    "sha256": "68cce02a765a00ef92a733fb9d11f0e3ab9e3fe62c09374bebdd3efa19d75154"
+  },
+  "staticConsumerEvidence": {
+    "path": "localization/source/review/date-month-dependencies/static-consumer-probes.json",
+    "sha256": "75c0d41169a7288b1f5f8a71e2c5fb2cc7dcca303308d30c9fe2efa48e2c0f8a"
+  },
+  "previousGrammarFinding": {
+    "path": "localization/locales/ru/review/street-actions-and-remaining-source-dispositions-author-edit/date-grammar-follow-up.json",
+    "sha256": "f66244ee945b372c6cf526481680a0300948b6aefb57d8b85decf6e63c91cda7"
+  },
+  "previousFindingBinding": "Its old registry SHA is retained exactly in before-special-scenes.json; the historical finding is not silently rebound to the new registry.",
+  "unchangedArtifact": {
+    "path": "localization/locales/ru/build/draft.9ddd68ccac5b5702dbe0720753db714d77db1078a409839818f05b5b2efa6c38.lang",
+    "sha256": "9ddd68ccac5b5702dbe0720753db714d77db1078a409839818f05b5b2efa6c38"
+  },
+  "unchangedInventory": {
+    "path": "localization/source/english-occurrences.jsonl",
+    "sha256": "462108912a07339d271aed04b73c223bc42ece2af4c7163c0987e735639356eb"
+  },
+  "actualRussianChanges": 0,
+  "editorialCredit": 0,
+  "sourceAcceptance": "needs-review; dependency completeness for this declared family is repaired, actual typed consumer use remains open. No full source, glossary, semantic, independent, special-scene adaptation or runtime acceptance.",
+  "nextAction": "Resolve actual date/month formatter and standalone-header consumers for the26-field source dependency group; keep all month targets unchanged until that contract is known. Continue remaining source census/held-value and visibility adjudication, then full semantic and clean independent diff audit and final text-only delivery. All earlier source/roster/glossary/special/runtime holds remain; no workers or publication."
+}

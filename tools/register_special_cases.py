@@ -1,12 +1,21 @@
 #!/usr/bin/env python3
 """Bind discovered source risks to exact IDs and extracted dependencies."""
 from pathlib import Path
+import argparse
 import json
 from frostpunk_assets import file_digest, write_json
 from validate_source import conditional_signature
+from localization_special_registry import (date_month_dependencies,
+    is_dynamic_source, refresh_unreviewed_case)
+parser=argparse.ArgumentParser(description=__doc__)
+parser.add_argument('--refresh-case', choices=['FP-DYNAMIC'],
+                    help='Refresh one unreviewed case and preserve all other decisions')
+parser.add_argument('--check', action='store_true', help='Compare only; never write')
+args=parser.parse_args()
 ROOT=Path(__file__).resolve().parents[1]
 SOURCE=ROOT/'localization/source/english-occurrences.jsonl'
 rows=[json.loads(l) for l in SOURCE.open()]
+calendar_ids=date_month_dependencies(rows)
 receipts=[]
 for name in ['extraction-localizations.json','extraction-templates-archives-scenes-sequences.json',
              'extraction-common-textures-s3-animations-sounds-videos-custom_localizations-voices.json']:
@@ -32,13 +41,14 @@ cases=[
        'Renaming a predicate must fail protected-token validation before packaging.'],
       [dep('common','configs/frostpunkgameconfig.bin','scenario state and registered game flags'),dep('common','configs/frostpunkdilemmasconfig.bin','dilemma consumer graph')],
       ['All matching source IDs collected; complete game-side flag reachability and branch evaluation not decoded.']),
- case('FP-DYNAMIC','Dynamic values, icons and assembled grammar','dynamic text',lambda r:'{' in r['value'] or any(t in r['value'] for t in ['|Point|','|Danger|','|_4|','|_|']),
+ case('FP-DYNAMIC','Dynamic values, icons and assembled grammar','dynamic text',is_dynamic_source,
       'Resource names, counts, lists, citizens and time values are injected into complete phrases. Inline pipe tokens include icons and spacing.',
       'Preserve data and icon identities; target agreement must work for zero, one, many and long substituted values.',
       'Per-locale phrase/group adaptation with immutable placeholders and renderer checks.',
       ['Feed count 0/1/2 and long names into each affected surface.','Unknown icon or changed placeholder must reject before delivery.'],
       [dep('common','project.configbin','TextureAtlasTile definitions, dynamic formatter data'),dep('common','configs/frostpunkpopulationconfig.bin','population-dependent text')],
-      ['Source selector is exact, but complete formatter semantics and argument bounds need consumer review.']),
+      ['Declared source dependencies include both protected date formats and all24 plain month labels; actual lookup, inflection and standalone-header reuse remain unverified.',
+       'Complete formatter semantics and argument bounds need consumer review.']),
  case('FP-CINEMATIC','Conditioned ending and cinematic fragments','assembled literary text',lambda r:r['family']=='Generated/CinematicsConfig',
       '840 source fragments include rhetorical endings, dates and injected scenario statistics.',
       'Preserve the chronology, selected ending and combined meaning; table order is not playback order.',
@@ -112,6 +122,11 @@ cases=[
       ['Both complete fields read; actual Photo Mode display bindings and layout remain unverified.']),
 ]
 conditional_case=next(c for c in cases if c['id']=='FP-COND')
+dynamic_case=next(c for c in cases if c['id']=='FP-DYNAMIC')
+dynamic_case['dateMonthDependencyGroup']={
+ 'sourceIds':calendar_ids,
+ 'binding':'Both declared date placeholders and the complete long/short month key families; candidate source dependencies, not a decoded engine lookup.',
+ 'acceptance':'Review all26 fields together; test date inflection and standalone month headers before selecting target forms. Runtime not-run.'}
 conditional_case['sourceAnomalies']=[{'id':r['id'],'issues':conditional_signature(r['value'])[2],
  'disposition':'Preserve the exact original control skeleton; renderer interpretation remains needs-review.'}
  for r in rows if conditional_signature(r['value'])[2]]
@@ -128,7 +143,22 @@ report={'schemaVersion':1,'game':'Frostpunk','contentVersion':'1.6.1','sourceInv
 target=ROOT/'localization/source/special-scenes.json'
 if target.exists():
  previous=json.loads(target.read_text())
- if any(c.get('localeDecisions') for c in previous['cases']):
+ if args.refresh_case:
+  report=refresh_unreviewed_case(previous, report, args.refresh_case)
+ elif any(c.get('localeDecisions') for c in previous['cases']):
   raise ValueError('Reconcile and preserve accepted locale decisions before regenerating the registry')
-write_json(ROOT/'localization/source/special-scenes.json',report)
+elif args.refresh_case:
+ raise ValueError('Scoped refresh requires the existing canonical registry')
+if args.check:
+ if not target.exists() or json.loads(target.read_text())!=report:
+  raise SystemExit('Generated registry differs; no files written')
+ print('Generated registry matches; no files written')
+ raise SystemExit(0)
+if args.refresh_case:
+ # Keep readable Unicode from the existing reviewed cases; only legacy
+ # surrogateescaped bytes need JSON escapes. Encode before opening the output.
+ encoded=(json.dumps(report,ensure_ascii=False,indent=2)+'\n').encode('utf-8','backslashreplace')
+ target.write_bytes(encoded)
+else:
+ write_json(target,report)
 print([(x['id'],len(x['sourceIds'])) for x in cases])

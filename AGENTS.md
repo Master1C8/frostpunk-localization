@@ -235,6 +235,13 @@ Runtime/visual acceptance and mass-translation readiness remain separate gates.
   Regression: batch 205 I did my best matches seven prior replies, not just two;
   account for both supported TLA male and base-Captain contexts while preserving
   the unsexed Outpost reply. Missing/unused pairs must still fail the strict verifier.
+- Dynamic-text dependencies include plain labels injected into a template, not only
+  rows containing braces. The two date formats and all24 month-name values form
+  one26-field candidate group. Keep actual formatter/header reuse unverified until
+  traced. Refresh only an unreviewed registry case; preserve other case decisions.
+  Regression: omitting October must fail, and an FP-DYNAMIC refresh must retain
+  every unrelated reviewed case. Run `python3 -B -m unittest discover -s tools
+  -p 'test_localization_special_registry.py' -v` after selector/refresh changes.
 - Preserve conditional predicates, placeholder/icon identities and subtitle indices
   and timings. A byte search identifies candidate references, not a complete typed
   consumer graph or proof of runtime reachability. Random binary marker lookalikes

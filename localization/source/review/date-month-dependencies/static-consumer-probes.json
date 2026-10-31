@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "status": "bounded static inspection; consumer mapping unresolved",
+  "executable": {
+    "path": "localization/runtime/2026-10-29/FrostpunkProbe.app/Contents/MacOS/Frostpunk",
+    "sha256": "0d8855638bc3faff4a2cf57dffe326b58418cf7185e348623a4d8115c23a78ca"
+  },
+  "originalProvenance": {
+    "path": "localization/probe/runtime-control-20261029/clone-preflight.json",
+    "sha256": "5ca776413f0ce6c7570d68abfc220a6ec2b7da79b270c426d9631c56f9179fbf"
+  },
+  "sourceLedger": {
+    "path": "localization/source/consumer-references.jsonl",
+    "sha256": "7a1b3b0654f08e50089fbe77763c1b5a64f1af5fd34d36e42f64565553425814"
+  },
+  "observations": [
+    "Zero existing byte-marker ledger references for all26 date/month source IDs. Absence is not proof of invisibility.",
+    "Read-only byte probes found none of LongMonthName,ShortMonthName,LongDate,ShortDate,MonthNames in executable ASCII/UTF-16LE/UTF-16BE forms; January and other General/ strings are present. Native SetMonth/GetMonth symbols exist, but formatter/lookup caller is not decoded.",
+    "Existing project.configbin has none of the tested date/month labels in ASCII/UTF-16LE/UTF-16BE. This is a bounded name search, not a typed consumer graph.",
+    "All23475 source keys are unique in the actual English inventory. Legacy single-ID key map therefore loses no current duplicates; duplicate-capable future inputs still need a guard."
+  ],
+  "limits": "No proof of actual date substitution, case conversion, standalone-header reuse, reachability or rendered output. No game launch, binary modification or official Russian wording used."
+}
