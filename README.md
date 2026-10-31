@@ -2560,6 +2560,30 @@ Next metadata scope is234 fields1584-1817 in six neutral/order baskets; full ori
 and assemblies remain unread. All prior source/glossary/special/full-semantic/
 clean-independent gates and owner-skipped runtime status remain open.
 
+Batch 234 adds six complete neutral/order cinematic baskets:234 dispositions,
+226 Russian changes and eight exact values (three1887,one1894,four temperature
+formatter strings). All226 pairs and native fields were read across45 configured
+parts;42 raw conditions, four two-line same-expression subsets and eight complete
+count diagnostics were inspected. No target corrections or repair-closure credit.
+Fixed157/532 people remain fixed; source1894 is not harmonized to1887. Contemptuous
+rabble, weather hardship, spying, brainwashing propaganda, forceful interrogations
+and oppressive versus watchful guards retain their source distinctions. Personal
+fear/thought/question versus collective WE and Order despotism/abuse/strength stay
+separate; no named historic reference or torture method is invented.
+One build/verifier passed on original sessions, with226 exact ordered changes,
+full protection/hash/token/number/whitespace/read-back checks,660 prior pairs and
+three exact display-name versus unresolved comparison-candidate exceptions.
+No earlier target changed. The draft totals23,143 dispositions/22,095 changed
+values (98.52% of candidates), with259 candidates lacking dispositions:256 cinematic
+fields and three street labels.72 authored candidates remain unchanged. Cinematic
+dispositions are582 of840;258 stored fields remain, including two exact records.
+Configured parts/subsets are not complete reachable-ending or runtime evidence.
+Evidence: `localization/locales/ru/review/cinematics-neutral-variants-and-order-author-edit/`.
+Next metadata scope is all258 remaining cinematic fields1818-2075 across Refugees,
+TechHaven,TinyCommunityNeutral and Winterhome. Full originals/assemblies remain
+unread. All previous source/glossary/special/full-semantic/clean-independent gates
+and the owner-skipped runtime status remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
