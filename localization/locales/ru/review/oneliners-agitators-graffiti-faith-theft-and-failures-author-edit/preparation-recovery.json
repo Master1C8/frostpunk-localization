@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "failedRecipeSha256": "7d8d45eebc8db80fe0e9d9acfe5bec49a01ff4a8a1ca26ffe7c32f0a32976993",
+  "correctedRecipeSha256": "7c541edaf127ef4c9dfc925ae3a312c25d36b54955ec557afc74bdf17a4479b6",
+  "attempts": [
+    {
+      "attempt": 1,
+      "result": "Complete-context count assertion expected64, actual source membership67. Before first write; initial batch unchanged."
+    },
+    {
+      "attempt": 2,
+      "result": "Disposable replacement-count assertion incorrectly expected5 occurrences; actual8. Before any recipe change or project write."
+    },
+    {
+      "attempt": 3,
+      "result": "Overbroad64→67 helper replacement corrupted three representative metadata IDs19642→19672,19647→19677,19764→19767. Recipe then wrote the intended15-value target edit batch and exact immediate-edit journal, before failing on representative19677. No local-case file/AGENTS/build/manifest write."
+    },
+    {
+      "attempt": 4,
+      "result": "Read-only reconciliation proved exact intended15 target deltas and unchanged other fields/metadata, correct67-field closure, and only three incorrect representative literals in disposable recipe. Narrow literal corrections; moved future recipe output writes after all representative/group preflight. Resumed only missing local-case/AGENTS outputs, without rerunning target edits."
+    }
+  ],
+  "targetInputCorrectionRequired": false,
+  "actualTargetDeltaIds": [
+    "english.lang:19651",
+    "english.lang:19652",
+    "english.lang:19686",
+    "english.lang:19687",
+    "english.lang:19701",
+    "english.lang:19718",
+    "english.lang:19736",
+    "english.lang:19738",
+    "english.lang:19741",
+    "english.lang:19759",
+    "english.lang:19763",
+    "english.lang:19771",
+    "english.lang:19773",
+    "english.lang:19803",
+    "english.lang:19806"
+  ],
+  "representativeMetadataRepairs": [
+    {
+      "group": "Oneliners/Extra/Agitator-disperse",
+      "wrong": "english.lang:19672",
+      "correct": "english.lang:19642"
+    },
+    {
+      "group": "Oneliners/Extra/Agitator",
+      "wrong": "english.lang:19677",
+      "correct": "english.lang:19647"
+    },
+    {
+      "group": "Oneliners/Extra/Stealing-killed",
+      "wrong": "english.lang:19767",
+      "correct": "english.lang:19764"
+    }
+  ],
+  "buildStartedDuringRecovery": false,
+  "closureReadsStillPending": 67
+}

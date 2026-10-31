@@ -53,6 +53,12 @@ Runtime/visual acceptance and mass-translation readiness remain separate gates.
   contain exactly 162 records, 19460-19621; omitting 19502 must fail completeness.
   Run `python3 -B -m unittest discover -s tools -p 'test_localization_review_scope.py' -v`
   when changing group resolution. Historical verifier inputs remain version-bound.
+  Never correct a review count through an unscoped numeric replacement across
+  a script: `64` to `67` also changes representative IDs 19642/19647/19764.
+  Change the named count fields only, and verify every representative ID belongs
+  to its complete group before the first output write. Preflight all outputs;
+  separate file writes are not a transaction. Reconcile any partial write before
+  resuming only missing outputs, without rerunning an applied target mutation.
 - Before building a text batch, compare newline counts and trailing whitespace with
   parsed source values. Inspect `repr` or escaped JSON for endings; `print` adds its
   own newline. Regression: `english.lang:4218` ends in one newline, not two. A builder
@@ -79,6 +85,12 @@ Runtime/visual acceptance and mass-translation readiness remain separate gates.
   without inventing complete capture or control of the Evacuation Centre.
   Looks dangerous in `english.lang:7888` remains an impression, and We are afraid
   in `english.lang:7905` retains the collective viewpoint.
+  Only order CAN give stability in `english.lang:19738` and `english.lang:19741`
+  must not become guaranteed future success. Likewise CAN in `english.lang:19771`
+  and `english.lang:19773` remains capability, not a definite success prediction.
+  This will show them in
+  `english.lang:19687` retains an anticipated lesson/deterrent effect, not only
+  a judgement that they deserve punishment.
   Keep passive agents and institutional ownership distinct from object/location:
   sources protect plants in `english.lang:8037`; Winterhome uses the machine in
   the field in `english.lang:8031`, without establishing deployment inside the city.

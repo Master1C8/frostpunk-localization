@@ -2333,6 +2333,22 @@ The next186 fields are disjoint:19622-19674 and19680-19812, with earlier five
 DLC3_johnny/Elysium fields preserved. All global source/glossary/special-text,
 semantic/clean-independent/runtime gates and earlier holds remain open.
 
+Batch 224 adds 186 independent Russian display fields in25 complete groups,
+covering agitators, graffiti, faith/order, theft, chants and eleven failure contexts.
+All186 received paired/native reads;15 refinements received67-field complete-context
+closure. A late CAN correction received four further paired/native context reads.
+Preparation recovered from three wrong representative metadata IDs; exact intended
+target edits were verified, and missing outputs resumed without repeating mutation.
+The first successful build inputs/artifact were preserved before the late correction.
+Both builds and both verifiers exited zero on their original sessions; final keys,
+ordered changes, protection and read-back pass. Only19773 differs between artifacts.
+The draft totals21,017 dispositions/20,002 changed values (89.19% candidate fields),
+with2,359 candidates lacking dispositions and65 authored unchanged candidates.
+353 of1,897 stored Oneliners fields have dispositions;1,544 remain. Chant provenance
+and all full source/glossary/special-text/semantic/independent/runtime gates stay open.
+Evidence: `localization/locales/ru/review/oneliners-agitators-graffiti-faith-theft-and-failures-author-edit/`.
+Next selection:172 fields19813-19984 in ten complete groups, metadata only so far.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
