@@ -2210,6 +2210,23 @@ final-version verifier terminated with zero on their original observed sessions.
 Evidence: `localization/locales/ru/review/winterhome-frostland-lore-generator-stress-first-repairs-author-edit/`.
 Full source/editorial/special-text/independent/runtime gates and earlier holds remain open.
 
+Batch 218 adds 133 independent Russian display-field drafts across 24 complete
+Winterhome parents 10652-10784: later Generator repairs/failures, the final warning,
+an amputee evacuation plea, worried crowds, missing children and the Snow Pit
+alternative. Every field was read paired and separately in Russian. Four prebuild
+edits received twenty-field complete-parent paired/native closure. Staffing/time
+branches, further 10% range/1 heat-level losses, unknown amputee sex, distinct
+missing-child/search groups and uncertain fate remain source-faithful. 24 local
+solutions and six new bounded character findings add no global/independent credit.
+No variable views were needed; fixed quantities were read in their actual fields.
+The draft totals 19,894 authored dispositions and 19,084 changed values; candidate
+field coverage is 85.10%, with 3,278 still lacking authored dispositions. Build and
+one final-version verifier exited zero on their original observed sessions. Keys,
+protection, ordered delta and read-back pass; 934 prior pairs exact, two precise
+journey/acknowledgement exceptions, no old-value changes.
+Evidence: `localization/locales/ru/review/winterhome-late-generator-stages-worries-and-missing-children-author-edit/`.
+Full source/editorial/special-text/independent/runtime gates and earlier holds remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
