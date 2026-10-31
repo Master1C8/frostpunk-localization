@@ -101,6 +101,10 @@ Runtime/visual acceptance and mass-translation readiness remain separate gates.
   Keep passive agents and institutional ownership distinct from object/location:
   sources protect plants in `english.lang:8037`; Winterhome uses the machine in
   the field in `english.lang:8031`, without establishing deployment inside the city.
+  First-person necessity in `english.lang:20364` uses `мне нужно`, not a
+  gendered `я должен` when the anonymous speaker has no established sex.
+  Being left in `english.lang:20297` retains imposed leaving, not a voluntary stay;
+  broad logistics in `english.lang:20381` is not transport alone.
   An impersonal Russian past construction can preserve an unmarked first-person
   necessity statement without guessing gender. Regression: `english.lang:4657`
   and `english.lang:11313` use `МНЕ ПРИШЛОСЬ ТАК ПОСТУПИТЬ`, preserving both the

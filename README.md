@@ -2383,6 +2383,26 @@ Next metadata selection covers 220 fields20231-20450 in five complete groups,
 including the first Builders groups; full source bodies not yet read. All full
 source/glossary/special-text/semantic/independent/runtime gates and earlier holds remain open.
 
+Batch 227 adds 220 dispositions in five complete Oneliners groups:
+215 independent Russian changes and five unresolved exact-source `x` holds.
+The source holds are not translations, accepted exclusions or proved unreachable.
+All 215 targets received paired/native reads; fifteen refinements received
+63-field/14-context complete paired/native closure. One build and one verifier
+exited zero on their original sessions. Ordered keys, protected values, hashes,
+whitespace and binary read-back pass; zero prior exact-English pairs/exceptions.
+Forty Builders law-response contexts retain anonymous voices, class conflict,
+agency, medical hearsay and funeral distinctions. Two primary textual references
+support local verse/slogan decisions without proving authorial intent or completing
+the shared special-text gate. No official Russian game wording was used.
+The draft totals 21,655 dispositions/20,635 changed values (92.01% of candidates),
+with 1,721 candidates lacking dispositions and 70 authored unchanged candidates.
+991 of 1,897 Oneliners fields have dispositions; 906 remain. Builders has
+205 dispositions (200 Russian/five held), with 294 fields remaining.
+Evidence: `localization/locales/ru/review/oneliners-refugees-builders-crises-and-laws-author-edit/`.
+Next metadata selection covers 214 fields20451-20664 in seven complete Builders
+groups; full source bodies have not yet been read. All earlier holds and full
+source/glossary/special-text/semantic/independent/runtime gates remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
