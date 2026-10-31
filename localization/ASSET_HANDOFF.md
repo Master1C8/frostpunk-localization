@@ -56,7 +56,8 @@ Current October 31 classification supersedes those historical role totals:
 **20,955 display**, **1,716 mixed**, and **804 preserve-exactly** records.
 All 485 previously held values were read: 240 status/layout placeholders stay
 exact; 245 prose values are editable with 239 exact status prefixes. These
-245 values still await Russian wording. No original source content changed,
+245 values now have Russian drafts under `legacyProseDecision` in the checkpoint.
+No original source content changed,
 and no runtime visibility or whole-source acceptance follows. Credits use
 their existing 201-span names/legal preservation contract. Reproduce with
 `python3 -B tools/prepare_source_handoff.py --source-only`; current evidence is

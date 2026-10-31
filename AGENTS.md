@@ -280,6 +280,12 @@ generic-policy link, when checking current roster coverage.
   historical fingerprints. Multi-file binding writes are not transactional;
   use the owning recovery plan and exact per-file hashes after a failure,
   never replay a partial write blindly.
+- In legacy prose, translate the actual stored value rather than correcting it
+  from its key or modern gameplay. Regression: Rested/PanelText21493 retains
+  exhaustion, and Optimistic/Name21570 retains NEUTRAL. The old Steam Cores
+  manufacturing description stays a manufacturing description. Preserve the
+  quoted prototype Base label in the two Polish source notes. A placeholder
+  warning is not a reason to invent an English original or a completed story.
 - Literal display placeholders and deletion/stub labels are source content. Translate
   their existing words when the typed display field and protection contract permit;
   do not invent the missing narrative, execute a deletion directive or claim the

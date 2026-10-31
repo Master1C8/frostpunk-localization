@@ -2639,6 +2639,16 @@ translation or source acceptance. The 15 earlier unresolved cases and all
 final editorial/runtime limits remain open. See the
 [classification decision](localization/source/review/held-display-classification-20261031/current-decision.json).
 
+All 245 newly editable legacy prose values now have Russian drafts, including
+the two explicitly flagged Polish notes in the original English table. The
+271-field complete context received paired/native coordinator reads, with one
+27-field prebuild repair and an 87-field affected closure. All 239 status
+prefixes and 804 whole locks remain exact; 218 equal-source pairs agree and
+35 offline count views were read. The draft changes 22,605 stored values;
+66 candidates remain unchanged (51 intentional values and 15 unresolved cases).
+This is bounded author editing, not full semantic, independent or runtime
+acceptance. See the [current decision](localization/locales/ru/review/legacy-prose-author-edit-20261031/current-decision.json).
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
