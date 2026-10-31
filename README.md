@@ -2609,6 +2609,8 @@ originals/consumers and relevant complete parents must be inspected before wordi
 or holding. All prior source/glossary/special/full-semantic/clean-independent and
 owner-skipped runtime gates remain open.
 
+The last74 unowned stored occurrences now have explicit dispositions:three independently authored street/pipe action captions and71 exact canonical source locks (35 held-display,28 empty cells,three do-not-translate markers,five formatting literals). The single build and final verifier pass, with exactly three ordered target changes and no unrelated changes. All23475 stored IDs now have an authored disposition;22354 are changed. This does not close source visibility/exclusion, glossary, semantic, independent or runtime acceptance. A26-field date/month dependency finding records literal offline grammar diagnostics; no month target or protected template was changed. See `localization/locales/ru/review/street-actions-and-remaining-source-dispositions-author-edit/current-decision.json`.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.

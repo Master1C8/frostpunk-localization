@@ -36,6 +36,9 @@ Runtime/visual acceptance and mass-translation readiness remain separate gates.
   with UTF-8 surrogateescape in memory and escaped JSON. Regression: the source
   Numpad key contains 0x96, and some choice keys contain 0x92; decoding as strict
   UTF-8 or replacing these bytes must never pass a round trip.
+  Diagnostic context JSON must escape surrogateescaped keys before UTF-8 encoding.
+  Regression: a context group containing Numpad0x96 must serialize and read back
+  without a UnicodeEncodeError, replacement glyph or a zero-byte output.
 - Keep ordered occurrence rows; never flatten the source into a tree that can drop
   duplicate keys or a node's own value. UTF-16 lengths count code units, not codepoints.
   Regression: a supplementary-plane sample occupies two UTF-16 units.
@@ -71,6 +74,9 @@ Runtime/visual acceptance and mass-translation readiness remain separate gates.
   and every distinct occurrence, and reject unknown/overlapping groups, missing
   members and uncovered authored IDs. Regression: the first five Oneliners groups
   contain exactly 162 records, 19460-19621; omitting 19502 must fail completeness.
+  A family name does not identify its text kind: Streets21702-21704 are
+  construction/dismantling action captions, not street names. Read the actual
+  values before describing an unread family or choosing its translation context.
   Run `python3 -B -m unittest discover -s tools -p 'test_localization_review_scope.py' -v`
   when changing group resolution. Historical verifier inputs remain version-bound.
   Never correct a review count through an unscoped numeric replacement across

@@ -1,0 +1,245 @@
+{
+  "schemaVersion": 1,
+  "status": "needs-review; no target edit applied",
+  "case": "FP-DYNAMIC",
+  "sourceRegistry": {
+    "path": "localization/source/special-scenes.json",
+    "sha256": "15e759bf63abcd2bf4099300645d960e66755c7a88bb092f5eabfa04c372d94e"
+  },
+  "sourceInventory": {
+    "path": "localization/source/english-occurrences.jsonl",
+    "sha256": "462108912a07339d271aed04b73c223bc42ece2af4c7163c0987e735639356eb"
+  },
+  "beforeManifest": {
+    "path": "localization/locales/ru/review/street-actions-and-remaining-source-dispositions-author-edit/before-manifest.json",
+    "sha256": "e8b95ca40ea9e9ac0a3b455d613a366f8e9762151ca01558ca361b8bcf713cb4"
+  },
+  "completeCandidateClosureIds": [
+    "english.lang:688",
+    "english.lang:705",
+    "english.lang:689",
+    "english.lang:690",
+    "english.lang:691",
+    "english.lang:692",
+    "english.lang:693",
+    "english.lang:694",
+    "english.lang:695",
+    "english.lang:696",
+    "english.lang:697",
+    "english.lang:698",
+    "english.lang:699",
+    "english.lang:700",
+    "english.lang:706",
+    "english.lang:707",
+    "english.lang:708",
+    "english.lang:709",
+    "english.lang:710",
+    "english.lang:711",
+    "english.lang:712",
+    "english.lang:713",
+    "english.lang:714",
+    "english.lang:715",
+    "english.lang:716",
+    "english.lang:717"
+  ],
+  "sourceFormats": [
+    {
+      "id": "english.lang:688",
+      "key": "General/LongDate",
+      "value": "{Day} {LongMonthName} {Year}"
+    },
+    {
+      "id": "english.lang:705",
+      "key": "General/ShortDate",
+      "value": "{Day} {ShortMonthName} {Year}"
+    }
+  ],
+  "observedBoundary": "Literal offline substitution of current nominative month labels into the protected source date template produces non-native Russian date grammar. This diagnoses a possible lookup/formatter interaction, not observed runtime output. Example31 plus Октябрь gives31 Октябрь1887.",
+  "assumptions": "Actual formatter lookup and any case conversion are not decoded. Shared standalone month headers may require nominative. Do not globally flip12 month labels before mapping all consumers. Short month May also requires review.",
+  "diagnostics": [
+    {
+      "monthId": "english.lang:689",
+      "monthSource": "April",
+      "currentAuthoredMonth": "Апрель",
+      "dayDiagnostic": "1",
+      "yearDiagnostic": "1887",
+      "literalCurrentDate": "1 Апрель 1887",
+      "proposedDateSpecificForm": "апреля",
+      "proposedFullDate": "1 апреля 1887"
+    },
+    {
+      "monthId": "english.lang:690",
+      "monthSource": "August",
+      "currentAuthoredMonth": "Август",
+      "dayDiagnostic": "1",
+      "yearDiagnostic": "1887",
+      "literalCurrentDate": "1 Август 1887",
+      "proposedDateSpecificForm": "августа",
+      "proposedFullDate": "1 августа 1887"
+    },
+    {
+      "monthId": "english.lang:691",
+      "monthSource": "December",
+      "currentAuthoredMonth": "Декабрь",
+      "dayDiagnostic": "1",
+      "yearDiagnostic": "1887",
+      "literalCurrentDate": "1 Декабрь 1887",
+      "proposedDateSpecificForm": "декабря",
+      "proposedFullDate": "1 декабря 1887"
+    },
+    {
+      "monthId": "english.lang:692",
+      "monthSource": "February",
+      "currentAuthoredMonth": "Февраль",
+      "dayDiagnostic": "1",
+      "yearDiagnostic": "1887",
+      "literalCurrentDate": "1 Февраль 1887",
+      "proposedDateSpecificForm": "февраля",
+      "proposedFullDate": "1 февраля 1887"
+    },
+    {
+      "monthId": "english.lang:693",
+      "monthSource": "January",
+      "currentAuthoredMonth": "Январь",
+      "dayDiagnostic": "1",
+      "yearDiagnostic": "1887",
+      "literalCurrentDate": "1 Январь 1887",
+      "proposedDateSpecificForm": "января",
+      "proposedFullDate": "1 января 1887"
+    },
+    {
+      "monthId": "english.lang:694",
+      "monthSource": "July",
+      "currentAuthoredMonth": "Июль",
+      "dayDiagnostic": "1",
+      "yearDiagnostic": "1887",
+      "literalCurrentDate": "1 Июль 1887",
+      "proposedDateSpecificForm": "июля",
+      "proposedFullDate": "1 июля 1887"
+    },
+    {
+      "monthId": "english.lang:695",
+      "monthSource": "June",
+      "currentAuthoredMonth": "Июнь",
+      "dayDiagnostic": "1",
+      "yearDiagnostic": "1887",
+      "literalCurrentDate": "1 Июнь 1887",
+      "proposedDateSpecificForm": "июня",
+      "proposedFullDate": "1 июня 1887"
+    },
+    {
+      "monthId": "english.lang:696",
+      "monthSource": "March",
+      "currentAuthoredMonth": "Март",
+      "dayDiagnostic": "1",
+      "yearDiagnostic": "1887",
+      "literalCurrentDate": "1 Март 1887",
+      "proposedDateSpecificForm": "марта",
+      "proposedFullDate": "1 марта 1887"
+    },
+    {
+      "monthId": "english.lang:697",
+      "monthSource": "May",
+      "currentAuthoredMonth": "Май",
+      "dayDiagnostic": "1",
+      "yearDiagnostic": "1887",
+      "literalCurrentDate": "1 Май 1887",
+      "proposedDateSpecificForm": "мая",
+      "proposedFullDate": "1 мая 1887"
+    },
+    {
+      "monthId": "english.lang:698",
+      "monthSource": "November",
+      "currentAuthoredMonth": "Ноябрь",
+      "dayDiagnostic": "1",
+      "yearDiagnostic": "1887",
+      "literalCurrentDate": "1 Ноябрь 1887",
+      "proposedDateSpecificForm": "ноября",
+      "proposedFullDate": "1 ноября 1887"
+    },
+    {
+      "monthId": "english.lang:699",
+      "monthSource": "October",
+      "currentAuthoredMonth": "Октябрь",
+      "dayDiagnostic": "1",
+      "yearDiagnostic": "1887",
+      "literalCurrentDate": "1 Октябрь 1887",
+      "proposedDateSpecificForm": "октября",
+      "proposedFullDate": "1 октября 1887"
+    },
+    {
+      "monthId": "english.lang:700",
+      "monthSource": "September",
+      "currentAuthoredMonth": "Сентябрь",
+      "dayDiagnostic": "1",
+      "yearDiagnostic": "1887",
+      "literalCurrentDate": "1 Сентябрь 1887",
+      "proposedDateSpecificForm": "сентября",
+      "proposedFullDate": "1 сентября 1887"
+    }
+  ],
+  "shortMonthInputs": [
+    {
+      "id": "english.lang:706",
+      "source": "Apr",
+      "currentAuthored": "Апр"
+    },
+    {
+      "id": "english.lang:707",
+      "source": "Aug",
+      "currentAuthored": "Авг"
+    },
+    {
+      "id": "english.lang:708",
+      "source": "Dec",
+      "currentAuthored": "Дек"
+    },
+    {
+      "id": "english.lang:709",
+      "source": "Feb",
+      "currentAuthored": "Фев"
+    },
+    {
+      "id": "english.lang:710",
+      "source": "Jan",
+      "currentAuthored": "Янв"
+    },
+    {
+      "id": "english.lang:711",
+      "source": "Jul",
+      "currentAuthored": "Июл"
+    },
+    {
+      "id": "english.lang:712",
+      "source": "Jun",
+      "currentAuthored": "Июн"
+    },
+    {
+      "id": "english.lang:713",
+      "source": "Mar",
+      "currentAuthored": "Мар"
+    },
+    {
+      "id": "english.lang:714",
+      "source": "May",
+      "currentAuthored": "Май"
+    },
+    {
+      "id": "english.lang:715",
+      "source": "Nov",
+      "currentAuthored": "Ноя"
+    },
+    {
+      "id": "english.lang:716",
+      "source": "Oct",
+      "currentAuthored": "Окт"
+    },
+    {
+      "id": "english.lang:717",
+      "source": "Sep",
+      "currentAuthored": "Сен"
+    }
+  ],
+  "sourceRegistryLimit": "Existing FP-DYNAMIC source list includes688/705 but not all24 plain month-name dependencies. This finding proposes26-field closure; it does not certify registry completeness or implementation.",
+  "nextAction": "Trace actual month/date consumers and shared header use; reconcile the owning registry generator and dependency evidence before selecting/applying inflections. Preserve protected formats, all source IDs and independent audit boundaries."
+}
