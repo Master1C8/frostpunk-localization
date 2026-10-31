@@ -94,6 +94,9 @@ Runtime/visual acceptance and mass-translation readiness remain separate gates.
   Unknown elapsed time does not establish a duration unit or minimum. Regression:
   abandoned who knows how long ago in `english.lang:9879` stays unknown when;
   do not add years, while retaining the separate explicit hours of digging.
+  Freezing cold at work does not establish an outdoor location. Regression:
+  `english.lang:10102` and `english.lang:10114` retain extreme workplace cold
+  without adding work outside; Londoner and ordinary variants stay separate.
 - For disposable task-owned transfer helpers with long non-ASCII literals, verify
   the exact source bytes as UTF-8 and execute an explicitly decoded compile result
   through a short ASCII wrapper. Avoid long physical source lines. Direct Python

@@ -2118,6 +2118,20 @@ output/manifest and actual artifact were independently verified without rebuildi
 Evidence: `localization/locales/ru/review/refugees-endings-past-discoveries-health-food-demands-author-edit/`.
 Full source/editorial/special-text/independent/runtime gates and earlier holds remain open.
 
+Batch 213 adds thirteen complete parents, 140 Russian changes. Shelter and
+home/work heating demands plus advice received full paired and separate Russian reads.
+Three prebuild corrections received 33-field closure; 48 full literal variable views
+check count-neutral grammar without proving actual domains or engine quest execution.
+Thirteen local solutions, two complete character cases and two older paired work-cold
+fields add no global census or independent acceptance credit. Housing quality/counts,
+sequential heating start and holding periods, differing branches and unknown workplace
+location remain distinct. The draft totals 19,226 authored dispositions and 18,458
+changed values; candidate field coverage is 82.31%, with 3,904 lacking dispositions.
+Exact delta, protection and read-back pass; 1,451 earlier pairs are exact, no exceptions
+or old-value changes. Build and verifier original sessions both terminated with zero.
+Evidence: `localization/locales/ru/review/simple-shelter-and-home-work-heating-demands-author-edit/`.
+Full source/editorial/special-text/independent/runtime gates and earlier holds remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
