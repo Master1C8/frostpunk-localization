@@ -2132,6 +2132,21 @@ or old-value changes. Build and verifier original sessions both terminated with 
 Evidence: `localization/locales/ru/review/simple-shelter-and-home-work-heating-demands-author-edit/`.
 Full source/editorial/special-text/independent/runtime gates and earlier holds remain open.
 
+Batch 214 adds 26 complete parents, 128 Russian changes and five exact technical
+dispositions. Sociotech advice and Arks introduction, loss/danger and expedition
+records received 128 full paired/native reads plus five technical inspections.
+Five corrections received 28-field closure; six generic-resource views check grammar
+without proving reward pools or runtime domains. Law alternatives, medical risk,
+Ark states, Chilly threshold, unknown distance and expedition outcomes stay distinct.
+The draft totals 19,359 authored dispositions and 18,586 changed values;
+candidate field coverage is 82.88%, with 3,776 lacking authored dispositions.
+Exact delta, protection and read-back pass; 2,394 earlier pairs exact, no exceptions
+or old-value changes. Build and verifier original sessions terminated with zero.
+A bounded distance follow-up found 5814 closeness wording requiring full-parent
+review/repair before the next ordinary batch; no clean global distance claim.
+Evidence: `localization/locales/ru/review/sociotech-hints-and-arks-first-expeditions-author-edit/`.
+Full source/editorial/special-text/independent/runtime gates and earlier holds remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.

@@ -94,6 +94,8 @@ Runtime/visual acceptance and mass-translation readiness remain separate gates.
   Unknown elapsed time does not establish a duration unit or minimum. Regression:
   abandoned who knows how long ago in `english.lang:9879` stays unknown when;
   do not add years, while retaining the separate explicit hours of digging.
+  Some distance in `english.lang:10225` does not establish quite far; its heating
+  infrastructure must be set up before the storm, rather than merely considered.
   Freezing cold at work does not establish an outdoor location. Regression:
   `english.lang:10102` and `english.lang:10114` retain extreme workplace cold
   without adding work outside; Londoner and ordinary variants stay separate.
