@@ -86,7 +86,7 @@ def main():
     intent = {'schemaVersion': 1, 'approvalSha256': sha(approval_raw),
               'authoredSha256': sha(authored_raw), 'sourceSha256': sha(original),
               'unsignedSha256': sha(unsigned), 'target': str(target.relative_to(ROOT)),
-              'scope': 'two text slots and derived signing metadata only; no install/launch',
+              'scope': 'declared text slots and derived signing metadata only; no install/launch',
               'completion': str(completed.relative_to(ROOT))}
     save(intent_path, intent)
     entitlements_path.write_bytes(plistlib.dumps({}))

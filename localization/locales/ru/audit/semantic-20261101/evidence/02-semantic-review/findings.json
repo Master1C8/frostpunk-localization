@@ -1,0 +1,1608 @@
+{
+  "schemaVersion": 1,
+  "kind": "One consolidated complete source-to-Russian semantic review",
+  "reviewerSessionId": "01a1935f-9e67-7992-86c7-4dc9163b7d29",
+  "provider": "openai",
+  "model": "gpt-6.1-sol",
+  "reasoning": "high",
+  "frozenCommit": "a9ee3e72e561fdbd39eb1779c3c86973cd3ffef7",
+  "targetAuthoring": false,
+  "findings": [
+    {
+      "id": "SEM-01",
+      "status": "correction required",
+      "priority": "high",
+      "category": "source fidelity",
+      "title": "The document safe is changed into an intact document",
+      "sourceIds": [
+        "english.lang:10242"
+      ],
+      "observation": "The search discovers the document safe and retrieves Factory plans from it. The target instead says a document was found intact, changing the discovered object and inventing its intact condition.",
+      "correctionRequirement": "Preserve the safe/container as the object found and the Factory plans as what is retrieved. Keep the approximately one-hour search, crevasse danger, urgency and subsequent city/Ark objective.",
+      "contextReviewed": "Complete FindFactoryPlan03 - LostTransport parent10238-10243; related Factory-plan search and expedition-site descriptions.",
+      "evidence": [
+        {
+          "id": "english.lang:10242",
+          "ordinal": 10242,
+          "key": "Generated/DilemmasConfig/Dilemmas/TechHaven Scenario/Entries/[Frostland] FindFactoryPlan03 - LostTransport/Description",
+          "role": "display",
+          "source": "We rappelled down into the crevasse, listening to the ominous sounds of the ice cracking under the weight of the steel behemoth. After an hour or so of searching, we find the document safe and retrieve the Factory plans.\n\nWe must get them to the city as fast as possible. The weather is getting worse by the minute and we need automatons to secure the city and the Seedling Arks before the storm hits.",
+          "target": "Мы спустились на верёвках в расселину, прислушиваясь к зловещему треску льда под тяжестью стального исполина. Примерно через час поисков мы находим документ целым и забираем чертежи Фабрики.\n\nНужно как можно скорее доставить их в город. Погода ухудшается с каждой минутой, а нам нужны Автоматоны, чтобы обезопасить город и Ковчеги саженцев до прихода бури.",
+          "sourceUtf16Sha256": "ac1afe9b3246d385db329fd9ba1a0fd1ae79a6d0be6eebfd19258e6557462906",
+          "targetUtf16Sha256": "8f2192f1769c860508b6dbd2ec39fac5c5e27990ad592b4b6927f06a496f9d5d",
+          "owner": "localization/locales/ru/batches/214-sociotech-hints-and-arks-first-expeditions.json"
+        }
+      ]
+    },
+    {
+      "id": "SEM-02",
+      "status": "correction required",
+      "priority": "medium",
+      "category": "terminology",
+      "title": "The approved Boss title has nine inconsistent replacements",
+      "sourceIds": [
+        "english.lang:2785",
+        "english.lang:2813",
+        "english.lang:2821",
+        "english.lang:2835",
+        "english.lang:2877",
+        "english.lang:3214",
+        "english.lang:3404",
+        "english.lang:4316",
+        "english.lang:4861"
+      ],
+      "observation": "These nine occurrences identify or address the player construction-site Boss but use a different Russian title from the approved frostpunk-boss entry. Other Boss occurrences use the approved term. These are not references to the separately appointed Foreman.",
+      "correctionRequirement": "Use the approved Boss designation with natural inflection throughout this exact class. Preserve the individual speakers, register and distinct Foreman role.",
+      "contextReviewed": "All complete event parents, every choice and outcome; exact full-corpus Boss/target-title enumeration. Approved328-entry glossary, frostpunk-boss.",
+      "evidence": [
+        {
+          "id": "english.lang:2785",
+          "ordinal": 2785,
+          "key": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/S: Work rigors exploitation/Description",
+          "role": "display",
+          "source": "Sir, a foreman is here to complain about your change of working hours at the end of Short Shift, which workers see as cheating.\n\"Boss, first we are told we can work a bit shorter. Then it turns out our shift is extended. Next day, same thing happens. Coincidence? I think not. Look, my people are not afraid of hard work, but if they feel they're being played, they will be much more pissed than if you asked them straight up, and frankly, I can't blame them.\"",
+          "target": "Сэр, здесь бригадир с жалобой на то, что вы меняете рабочие часы под конец Короткой смены. Работники считают это обманом.\n«Шеф, сначала нам говорят, что можно поработать поменьше. А потом оказывается, что смену продлили. На следующий день — то же самое. Совпадение? Не думаю. Послушайте, мои люди тяжёлой работы не боятся, но если почувствуют, что их водят за нос, то разозлятся куда сильнее, чем если бы вы попросили их напрямую. И, честно говоря, я не могу их за это винить».",
+          "sourceUtf16Sha256": "2d048743202e1bc81441164996f44a5e0cdf8be497555cde6c8b98e514c6bf16",
+          "targetUtf16Sha256": "d82bad6ee636725e8152957e93765ef828926a947d6388690956f7c3140bfed5",
+          "owner": "localization/locales/ru/batches/114-builders-dispensary-amputation-and-shift-exploitation.json"
+        },
+        {
+          "id": "english.lang:2813",
+          "ordinal": 2813,
+          "key": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Abolition of Privileges - Hellfire (safe)/Description",
+          "role": "display",
+          "source": "Another fire swept through the construction site, but this time the arsonist struck in the middle of the work shift. Thanks to safety drills, everybody evacuated in time, but 10 of our people got burnt badly. Workers are angry: “Boss has to do something about arson! We need a militia!”\n\nConstruction progress was set back considerably and the site is cluttered with fire debris. What is your priority?",
+          "target": "По стройплощадке прокатился ещё один пожар, но на этот раз поджог произошёл в середине рабочей смены. Благодаря учениям по технике безопасности все успели эвакуироваться, но 10 наших людей получили тяжёлые ожоги. Рабочие возмущены: «Шеф должен что-то сделать с поджогами! Нам нужно ополчение!»\n\nПрогресс строительства значительно уменьшился, а стройплощадка завалена обломками после пожара. Что для вас важнее?",
+          "sourceUtf16Sha256": "ff958f5b5b02823ae179187be343db0bb28b89e1d370ec02dd59fe403f090365",
+          "targetUtf16Sha256": "96f5b7bc55c35d1479116eb8e91c4e990593cadf665418802c2d47f586026914",
+          "owner": "localization/locales/ru/batches/115-builders-riots-coup-and-privilege-conflicts.json"
+        },
+        {
+          "id": "english.lang:2821",
+          "ordinal": 2821,
+          "key": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Abolition of Privileges - Hellfire/Description",
+          "role": "display",
+          "source": "The arsonist struck again at the construction site, this time during working hours. People ran blindly from the flames and 10 of them died in the inferno. Workers are furious: “Boss has their blood on his hands! We need militia to guard against arson and better safety to prevent casualties!”\n\nConstruction progress was set back considerably and the site is cluttered with fire debris. What is your priority?",
+          "target": "На стройплощадке вновь произошёл поджог, на этот раз в рабочее время. Люди вслепую бежали от пламени, и 10 из них погибли в огненном аду. Рабочие в ярости: «На руках шефа — их кровь! Нам нужно ополчение для защиты от поджогов и лучшая безопасность, чтобы не было жертв!»\n\nПрогресс строительства значительно уменьшился, а стройплощадка завалена обломками после пожара. Что для вас важнее?",
+          "sourceUtf16Sha256": "734e4ea8a266bfb41d0595d44caea7f0c2565cc72817c33303363d18648c575a",
+          "targetUtf16Sha256": "af50b43b1454732b3294a0f8bc0196904d97b229c1523d1040164e181276120c",
+          "owner": "localization/locales/ru/batches/115-builders-riots-coup-and-privilege-conflicts.json"
+        },
+        {
+          "id": "english.lang:2835",
+          "ordinal": 2835,
+          "key": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Abolition of Privileges - Saboteur/Description",
+          "role": "display",
+          "source": "Sir, a group of workers claims that they got the man they saw loitering around the construction site before the fire\n\nThe engineer explains in a trembling voice that he was waiting for a date, but nobody comes forward to confirm his story. A foreman scowls at him. “Face the truth, boss: engineers hate the changes, they sabotage the construction to have you sacked. Let's teach them a lesson!”",
+          "target": "Сэр, группа Рабочих утверждает, что поймала мужчину, которого они видели слоняющимся возле стройплощадки перед пожаром\n\nИнженер дрожащим голосом объясняет, что ждал свидания, но никто не вызывается подтвердить его рассказ. Бригадир хмуро смотрит на него. «Посмотрите правде в глаза, шеф: Инженеры ненавидят перемены. Они саботируют строительство, чтобы вас уволили. Давайте их проучим!»",
+          "sourceUtf16Sha256": "05c11e487a4efc81b0316d7912da1df5c7ac3c0d3b1854df792fccc00146d0b1",
+          "targetUtf16Sha256": "79aa86c90cdc63a62337c75ecc04723049c2e9d8e877731059c6bac8e1d52176",
+          "owner": "localization/locales/ru/batches/115-builders-riots-coup-and-privilege-conflicts.json"
+        },
+        {
+          "id": "english.lang:2877",
+          "ordinal": 2877,
+          "key": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Factory Inspectorate - Bonus/Description",
+          "role": "display",
+          "source": "An engineer from the Factory Inspectorate comes to talk to you.\n\n\"I have great news, boss! To celebrate the opening of our Inspectorate, the company sent us a shipment of fine tobacco. It's a rare delight in these times. Wouldn't it be nice to share it with workers?\"\n",
+          "target": "К вам обращается инженер из Фабричной инспекции.\n\n«У меня отличные новости, шеф! В честь открытия нашей Инспекции компания прислала нам партию прекрасного табака. В наше время это редкое удовольствие. Может, поделимся с рабочими?»\n",
+          "sourceUtf16Sha256": "40c0761bbcd81fd6be6f863891982ebb9dd85cf1eca8c8b42691c21aa471a3e3",
+          "targetUtf16Sha256": "fe89eccfce26ccb05eb3a4ab3202e1e0b3454de08a19889d07c26bd6f1b30109",
+          "owner": "localization/locales/ru/batches/116-builders-bath-inspectorate-and-house-of-pleasure.json"
+        },
+        {
+          "id": "english.lang:3214",
+          "ordinal": 3214,
+          "key": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Security Outpost - Surveillance society/Description",
+          "role": "display",
+          "source": "A group of workers comes to complain about the constant surveillance.\n\n\"I'm doing my best, boss, believe me!\" says an experienced fitter. \"But I feel like a criminal with all these overseers watching over my shoulder. Show us you trust us. Get rid of at least one security outpost.\"",
+          "target": "Группа рабочих приходит пожаловаться на постоянную слежку.\n\n«Я делаю всё, что могу, шеф, поверьте! — говорит слесарь с большим опытом. — Но от всех этих надзирателей, заглядывающих мне через плечо, у меня чувство, будто меня подозревают в преступлении. Покажите, что доверяете нам. Уберите хотя бы один Пост охраны».",
+          "sourceUtf16Sha256": "9cc7d32b8e21b1933b6aa2d202c4a4abfa41a94a67ebd8f3826344e0dc0cc20f",
+          "targetUtf16Sha256": "1a054a86ccd26a4d25f4b7199dab9399fc0cf948f2f4a0634f6047c6b2e15460",
+          "owner": "localization/locales/ru/batches/122-builders-security-outpost-conflicts.json"
+        },
+        {
+          "id": "english.lang:3404",
+          "ordinal": 3404,
+          "key": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Workers Councils - Never forget/Description",
+          "role": "display",
+          "source": "Boss, Workers’ Council wants to celebrate the anniversary of Edinburgh Bread Riots by giving everyone the rest of the day off in honour of the fallen comrades killed by the army.\n\nBut the engineers disagree: \"The bullets might have killed them, but it was the global cooling that caused the crop failure, famine and riots. The best way to honour its victims would be to keep working and finish the Generator on time!\"",
+          "target": "Шеф, Совет рабочих хочет отметить годовщину хлебных бунтов в Эдинбурге: освободить всех от работы до конца дня в память о погибших товарищах, убитых армией.\n\nНо инженеры не согласны: «Пули, может, их и убили, но именно глобальное похолодание вызвало неурожай, голод и бунты. Лучший способ почтить жертв похолодания — продолжать работать и вовремя закончить Генератор!»",
+          "sourceUtf16Sha256": "baa9ae61cd5516203c02b6478d8cc11c935f0dec71358581339e495099e91c3d",
+          "targetUtf16Sha256": "f87c7fa584ff5c7761c0e53969a7145eee4ec802213cd65bdc353c8fdddd22b8",
+          "owner": "localization/locales/ru/batches/127-builders-workers-council-proposals-part2.json"
+        },
+        {
+          "id": "english.lang:4316",
+          "ordinal": 4316,
+          "key": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Crisis] 4c - Strike (No rescue)/Description",
+          "role": "display",
+          "source": "Sir, people at the construction site stopped work!\n\nA worker climbs an overturned wheelbarrow and shouts to his fellows: \"Our friends were buried alive and suffered for hours, waiting for help that never came - because the boss man told us to carry on! Who of us will be sacrificed next to meet the deadline?!\"",
+          "target": "Сэр, люди на стройплощадке прекратили работу!\n\nРабочий забирается на перевёрнутую тачку и кричит товарищам: «Наши друзья были погребены заживо и часами мучились, ожидая помощи, которая так и не пришла, — потому что шеф велел нам работать дальше! Кого из нас следующим принесут в жертву, чтобы уложиться в срок?!»",
+          "sourceUtf16Sha256": "c84af41cef493936a87ce5bcac2ee1084668809b2e110844a07472735cdf0c74",
+          "targetUtf16Sha256": "47c8bac41355475417780ec79eda9eaa7709c5449dca783b49f3ad7f8c8813bf",
+          "owner": "localization/locales/ru/batches/143-builders-crisis-shipping-cutoff-and-final-warning.json"
+        },
+        {
+          "id": "english.lang:4861",
+          "ordinal": 4861,
+          "key": "Generated/DilemmasConfig/Dilemmas/CustomScenario/Entries/[Builders] Emergency Finish Consequence_loosenuts/Description",
+          "role": "display",
+          "source": "After the rush to finish the last stage is over, a stumpy worker takes you aside. \"Boss, I thought you should know. I was to tighten the nuts in section 4C. Just as our team started, we were told to get the fuck out because the fitters are rushing in. This is crazy. I mean, the generator probably won't blow up because of some loose nuts, but we should expect problems.\"",
+          "target": "Когда спешка с завершением последнего этапа утихла, коренастый работник отводит вас в сторону. «Шеф, вам лучше об этом знать. Мне поручили затянуть гайки в секции 4C. Едва наша бригада взялась за дело, нам велели съебаться: монтажники уже бегут сюда. Это же безумие. То есть Генератор, наверное, не взлетит на воздух из-за незатянутых гаек, но проблем стоит ждать».",
+          "sourceUtf16Sha256": "793e7b4c2e4f77dd637ef0cf5722c2f8e6dcaadd86ae22eb0e63b7e2b1d0fcb8",
+          "targetUtf16Sha256": "79d8445a41bf62408841ae69c38c172d60f3b9510771dc3be8cd28304a43a8c2",
+          "owner": "localization/locales/ru/batches/152-endless-introductions-horizon-and-rushed-construction.json"
+        }
+      ]
+    },
+    {
+      "id": "SEM-03",
+      "status": "correction required",
+      "priority": "medium",
+      "category": "terminology",
+      "title": "A Guard Station requirement names the Security Outpost instead",
+      "sourceIds": [
+        "english.lang:9274"
+      ],
+      "observation": "The source requires Guard Station or Faith Keepers. The target uses the approved Russian name of the distinct TLA Security Outpost rather than the Order Guard Station.",
+      "correctionRequirement": "Restore the approved Guard Station identity, retaining the OR alternative and exact protected status prefix. The unused-family name does not exclude the prose from review.",
+      "contextReviewed": "Complete Kidnapping parent9270-9277; glossary frostpunk-guard-station and distinct Security Outpost.",
+      "evidence": [
+        {
+          "id": "english.lang:9274",
+          "ordinal": 9274,
+          "key": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario - unused/Entries/[Lords] E: Kidnapping/Choices/[Disperse] Send guards/Disabled text",
+          "role": "mixed",
+          "source": "[NOT USED] Requires an active Guard Station or Faith Keepers",
+          "target": "[NOT USED] Нужен действующий Пост охраны или Хранители веры",
+          "sourceUtf16Sha256": "d47b894794790a6caad3d71e0a0deabc4f39a7bf919850bb92e342ebe59542f3",
+          "targetUtf16Sha256": "8d39658b6be98550cd82d69f43d77b7df036786c9da8fdddf938bc19ffc3842c",
+          "owner": "localization/locales/ru/batches/207-refugees-outposts-survivors-and-held-incidents.json"
+        }
+      ]
+    },
+    {
+      "id": "SEM-04",
+      "status": "correction required",
+      "priority": "medium",
+      "category": "terminology",
+      "title": "Two tutorials use a different name for the Technology Tree",
+      "sourceIds": [
+        "english.lang:19366",
+        "english.lang:19401"
+      ],
+      "observation": "The tutorial labels use a different Tree noun from the established interface name used by11773,22631 and23373.",
+      "correctionRequirement": "Use the same interface name, inflected where required. Preserve category-label punctuation and complete tutorial relationships.",
+      "contextReviewed": "Complete Research and TechTree tutorial groups; controls11773,22631,23373 and all target Tree-name occurrences.",
+      "evidence": [
+        {
+          "id": "english.lang:19366",
+          "ordinal": 19366,
+          "key": "Messages/Tutorial/TutorialCustom/Research/08Research6",
+          "role": "display",
+          "source": "Tech Tree",
+          "target": "Древо технологий",
+          "sourceUtf16Sha256": "b5371ebd5c19600880cbe8cebcad8c2b8b40f18d131af82b5e98354f23ea88ce",
+          "targetUtf16Sha256": "381cebebb24801998c7908d9eb3e89ec2f5427b27869f7df7e89c337c559b136",
+          "owner": "localization/locales/ru/batches/093-remaining-tutorial-and-worldmap-messages.json"
+        },
+        {
+          "id": "english.lang:19401",
+          "ordinal": 19401,
+          "key": "Messages/Tutorial/TutorialCustom/TechTree/03Techtree1",
+          "role": "display",
+          "source": "- Tech Tree categories -",
+          "target": "- категории Древа технологий -",
+          "sourceUtf16Sha256": "c11e92814009085f37fe23ba1713c8e5689a34f72153c7425ebd0c397a03adda",
+          "targetUtf16Sha256": "cd2d65a5adfeb840b99bd02aa5b7323c1bc74d7e976f06aa45ff02afaf36478c",
+          "owner": "localization/locales/ru/batches/093-remaining-tutorial-and-worldmap-messages.json"
+        }
+      ]
+    },
+    {
+      "id": "SEM-05",
+      "status": "correction required",
+      "priority": "medium",
+      "category": "cross-surface identity",
+      "title": "The Ice Crevasse quest uses a different location name",
+      "sourceIds": [
+        "english.lang:13766",
+        "english.lang:13767"
+      ],
+      "observation": "The rescue quest calls the location by one Russian name while its event and all three world-map names use another. The English name is Ice Crevasse throughout.",
+      "correctionRequirement": "Unify the quest reference with the displayed name of the same location, preserving the rescue objective. Either wording is semantically possible in isolation; the defect is the inconsistent player-facing name.",
+      "contextReviewed": "Complete rescue quest and event6075 onward; site049 full component. Exact six-name/reference class6075,13766,13767,17163,17165,17168.",
+      "evidence": [
+        {
+          "id": "english.lang:13766",
+          "ordinal": 13766,
+          "key": "Generated/QuestsConfig/Quests/Default/Entries/[ENDGAME] 002b_Prepare for the storm SURVIVORS/Objectives/RescueSurvivorsQuestObjective706/Description",
+          "role": "display",
+          "source": "Rescue the survivors from the Ice Crevasse",
+          "target": "Спасти выживших из Ледяной расщелины",
+          "sourceUtf16Sha256": "3858081e622923a88fe0af58fe005955dc0027a2fbbef370f42351813c3764dd",
+          "targetUtf16Sha256": "03eab90dc5099bc622945420c99475f3146875c425d46c739f31cfff0e452672",
+          "owner": "localization/locales/ru/batches/056-quests-main-survival-laws-and-promises.json"
+        },
+        {
+          "id": "english.lang:13767",
+          "ordinal": 13767,
+          "key": "Generated/QuestsConfig/Quests/Default/Entries/[ENDGAME] 002b_Prepare for the storm SURVIVORS/Objectives/RescueSurvivorsQuestObjective706/Text",
+          "role": "display",
+          "source": "Rescue the survivors from the Ice Crevasse",
+          "target": "Спасти выживших из Ледяной расщелины",
+          "sourceUtf16Sha256": "3858081e622923a88fe0af58fe005955dc0027a2fbbef370f42351813c3764dd",
+          "targetUtf16Sha256": "03eab90dc5099bc622945420c99475f3146875c425d46c739f31cfff0e452672",
+          "owner": "localization/locales/ru/batches/056-quests-main-survival-laws-and-promises.json"
+        }
+      ]
+    },
+    {
+      "id": "SEM-06",
+      "status": "correction required",
+      "priority": "medium",
+      "category": "Russian grammar / explicit editorial contract",
+      "title": "Thirty-five resource quantities violate the mass-noun quantity rule",
+      "sourceIds": [
+        "english.lang:3691",
+        "english.lang:4699",
+        "english.lang:4702",
+        "english.lang:4706",
+        "english.lang:4709",
+        "english.lang:4757",
+        "english.lang:4760",
+        "english.lang:4805",
+        "english.lang:4808",
+        "english.lang:5367",
+        "english.lang:8385",
+        "english.lang:8387",
+        "english.lang:8390",
+        "english.lang:8392",
+        "english.lang:8516",
+        "english.lang:8518",
+        "english.lang:8547",
+        "english.lang:8639",
+        "english.lang:8651",
+        "english.lang:8780",
+        "english.lang:19210",
+        "english.lang:19231",
+        "english.lang:19232",
+        "english.lang:19233",
+        "english.lang:19241",
+        "english.lang:19253",
+        "english.lang:19254",
+        "english.lang:19255",
+        "english.lang:19336",
+        "english.lang:19337",
+        "english.lang:19386",
+        "english.lang:19389",
+        "english.lang:22866",
+        "english.lang:22868",
+        "english.lang:22871"
+      ],
+      "observation": "These targets put a bare numeral immediately before a mass-resource genitive. They include full prose, choice effects, tutorial captions and legacy Fuel UI. The owner explicitly requires a count-neutral resource construction or generic unit rather than this construction. Numerals, signs, rates and resource types themselves are retained.",
+      "correctionRequirement": "Repair all35 constructions using the existing count-neutral resource policy, without adding a physical unit. Preserve every quantity, sign, workday/hour interval, condition, icon and neighboring effect. Countable Raw Food products were separately considered and are not included in this mass-noun class.",
+      "contextReviewed": "All complete parents read; exhaustive target scan followed by semantic adjudication. Variable wood-riot and reward-pool regressions were read separately at their actual source resource types.",
+      "evidence": [
+        {
+          "id": "english.lang:3691",
+          "ordinal": 3691,
+          "key": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/S: Generator construction safety problems/Choices/Replace/Description",
+          "role": "display",
+          "source": "-10 Steel, construction will stop for 4 hours",
+          "target": "-10 Стали, строительство остановится на 4 часа",
+          "sourceUtf16Sha256": "7bac63403c5abb88c55abc41dd181cc9db1e85cc127cc22d98318cf215b70ddb",
+          "targetUtf16Sha256": "5e37d0a19827bbea0e46d91a58539db8056f459b483703a194b5a1cf234680bf",
+          "owner": "localization/locales/ru/batches/133-builders-intro-safety-burials-and-general-strike.json"
+        },
+        {
+          "id": "english.lang:4699",
+          "ordinal": 4699,
+          "key": "Generated/DilemmasConfig/Dilemmas/CustomScenario - Diplomacy/Entries/[Diplomacy] Children's Mine - Resources/Choices/Coal/Description",
+          "role": "display",
+          "source": "200 Coal will be sent\nChildren's Mine's favour will be exhausted",
+          "target": "Будет отправлено 200 Угля\nБлагосклонность Детской шахты будет исчерпана",
+          "sourceUtf16Sha256": "3c4547a6f877bb661db97476129cb565269249aa8fd57e4249ca19169f657af8",
+          "targetUtf16Sha256": "9ec8702d6f40947a109b95437f1eb2d1ddc3fa3c70386496218441299a0b40c2",
+          "owner": "localization/locales/ru/batches/149-corpse-advice-and-childrens-mine-diplomacy.json"
+        },
+        {
+          "id": "english.lang:4702",
+          "ordinal": 4702,
+          "key": "Generated/DilemmasConfig/Dilemmas/CustomScenario - Diplomacy/Entries/[Diplomacy] Children's Mine - Resources/Choices/Coal2/Description",
+          "role": "display",
+          "source": "100 Coal will be sent\nChildren's Mine's favour will fall",
+          "target": "Будет отправлено 100 Угля\nБлагосклонность Детской шахты снизится",
+          "sourceUtf16Sha256": "f6738c6dd184cf12bcfa1aa0978058ed1ee17d22312a14fb1db6838c2918ee0c",
+          "targetUtf16Sha256": "64ffddb1eba09bc9323b11dd3b01128fe58a456513998ba138b35d8eb5fc90a0",
+          "owner": "localization/locales/ru/batches/149-corpse-advice-and-childrens-mine-diplomacy.json"
+        },
+        {
+          "id": "english.lang:4706",
+          "ordinal": 4706,
+          "key": "Generated/DilemmasConfig/Dilemmas/CustomScenario - Diplomacy/Entries/[Diplomacy] Children's Mine - Resources/Choices/Steel/Description",
+          "role": "display",
+          "source": "50 Steel will be sent\nChildren's Mine's favour will fall",
+          "target": "Будет отправлено 50 Стали\nБлагосклонность Детской шахты снизится",
+          "sourceUtf16Sha256": "d5cdc33fe7d34174df65472110ad802b8485b13b4a4c8c8472b0e60b5fc3a78c",
+          "targetUtf16Sha256": "9610b01d78b39f1932845b207020d50c03a85ad2dcc1ca9d1e3422c6af569177",
+          "owner": "localization/locales/ru/batches/149-corpse-advice-and-childrens-mine-diplomacy.json"
+        },
+        {
+          "id": "english.lang:4709",
+          "ordinal": 4709,
+          "key": "Generated/DilemmasConfig/Dilemmas/CustomScenario - Diplomacy/Entries/[Diplomacy] Children's Mine - Resources/Choices/Wood/Description",
+          "role": "display",
+          "source": "50 Wood will be sent\nChildren's Mine's favour will fall",
+          "target": "Будет отправлено 50 Древесины\nБлагосклонность Детской шахты снизится",
+          "sourceUtf16Sha256": "5b299a4a150506b02b31fb926f9e7686e853a260ebb312e19efb99328d420f6b",
+          "targetUtf16Sha256": "c1a882b1b99b1216f31a4a19ebfa1a39edcbf74c23abf18055d7afbfcdaa041f",
+          "owner": "localization/locales/ru/batches/149-corpse-advice-and-childrens-mine-diplomacy.json"
+        },
+        {
+          "id": "english.lang:4757",
+          "ordinal": 4757,
+          "key": "Generated/DilemmasConfig/Dilemmas/CustomScenario - Diplomacy/Entries/[Diplomacy] Seedling Farm - Resources/Choices/Steel/Description",
+          "role": "display",
+          "source": "50 Steel will be sent\nHot Springs' favour will fall",
+          "target": "Будет отправлено 50 Стали\nБлагосклонность Горячих источников снизится",
+          "sourceUtf16Sha256": "00ac090828cdc1c52721ace6d540c28d64759927907a75cb91c712ec00834558",
+          "targetUtf16Sha256": "84a9b51f3f9846e958f1efa24e18fd01492c51d65a75ff63c8086408f0af6f24",
+          "owner": "localization/locales/ru/batches/150-hot-springs-diplomacy.json"
+        },
+        {
+          "id": "english.lang:4760",
+          "ordinal": 4760,
+          "key": "Generated/DilemmasConfig/Dilemmas/CustomScenario - Diplomacy/Entries/[Diplomacy] Seedling Farm - Resources/Choices/Wood/Description",
+          "role": "display",
+          "source": "50 Wood will be sent\nHot Springs' favour will fall",
+          "target": "Будет отправлено 50 Древесины\nБлагосклонность Горячих источников снизится",
+          "sourceUtf16Sha256": "72e623b630c5b6dd968654fe946520c757c935ce2839210dcf9f79cd7bba96bb",
+          "targetUtf16Sha256": "5da0f40fb66831b050e8fa374953711a56c69acd6747d0270ff645de7b0663be",
+          "owner": "localization/locales/ru/batches/150-hot-springs-diplomacy.json"
+        },
+        {
+          "id": "english.lang:4805",
+          "ordinal": 4805,
+          "key": "Generated/DilemmasConfig/Dilemmas/CustomScenario - Diplomacy/Entries/[Diplomacy] Shipwreck Camp - Resources/Choices/Steel/Description",
+          "role": "display",
+          "source": "40 Steel will be sent\nShipwreck Camp's favour will fall",
+          "target": "Будет отправлено 40 Стали\nБлагосклонность Лагеря у разбитого корабля снизится",
+          "sourceUtf16Sha256": "06d1ad034a03a0eba5e300d9484b10dcc11c619e51ba73a89da8cecd51291e9d",
+          "targetUtf16Sha256": "ae030f450c5bd363fce2ab8d1d2de1d85dc14331e55432cbc00667fb1295b0ba",
+          "owner": "localization/locales/ru/batches/151-shipwreck-camp-diplomacy.json"
+        },
+        {
+          "id": "english.lang:4808",
+          "ordinal": 4808,
+          "key": "Generated/DilemmasConfig/Dilemmas/CustomScenario - Diplomacy/Entries/[Diplomacy] Shipwreck Camp - Resources/Choices/Wood/Description",
+          "role": "display",
+          "source": "80 Wood will be sent\nShipwreck Camp's favour will fall",
+          "target": "Будет отправлено 80 Древесины\nБлагосклонность Лагеря у разбитого корабля снизится",
+          "sourceUtf16Sha256": "c26565e595f47ef236c8800d95acc0cadbd141687cc3d224a15c97667fbbfcec",
+          "targetUtf16Sha256": "c0044272681633cab25ad9c89502b785f09bbaf99a7fed58bec694acefef5eae",
+          "owner": "localization/locales/ru/batches/151-shipwreck-camp-diplomacy.json"
+        },
+        {
+          "id": "english.lang:5367",
+          "ordinal": 5367,
+          "key": "Generated/DilemmasConfig/Dilemmas/Disability and Automatons/Entries/[Disability]S: Still able/Choices/Ok/Description",
+          "role": "display",
+          "source": "We will spend 100 Wood\nCookhouse efficiency will rise by 40%",
+          "target": "Мы израсходуем 100 Древесины\nЭффективность Кухни вырастет на 40%",
+          "sourceUtf16Sha256": "d97b27ac4e86e765dc0337a5b308b01a327cfcc36a12854ede45335842ea21c2",
+          "targetUtf16Sha256": "e2429ac9b38d719c303c46161cb8131f1f334c0fdb8e99b0812c62d0e17e3aa9",
+          "owner": "localization/locales/ru/batches/159-amputee-aid-and-stuck-automaton.json"
+        },
+        {
+          "id": "english.lang:8385",
+          "ordinal": 8385,
+          "key": "Generated/DilemmasConfig/Dilemmas/Reconquest Scenario - Diplomacy/Entries/[Diplomacy] Children's Mine 01b -Resources/Choices/Coal/Description",
+          "role": "display",
+          "source": "200 Coal will be sent\nChildren's Mine's favour will be exhausted",
+          "target": "Будет отправлено 200 Угля\nБлагосклонность Детской шахты будет исчерпана",
+          "sourceUtf16Sha256": "3c4547a6f877bb661db97476129cb565269249aa8fd57e4249ca19169f657af8",
+          "targetUtf16Sha256": "9ec8702d6f40947a109b95437f1eb2d1ddc3fa3c70386496218441299a0b40c2",
+          "owner": "localization/locales/ru/batches/201-reconquest-diplomacy-mine-new-london-and-hot-springs-contact.json"
+        },
+        {
+          "id": "english.lang:8387",
+          "ordinal": 8387,
+          "key": "Generated/DilemmasConfig/Dilemmas/Reconquest Scenario - Diplomacy/Entries/[Diplomacy] Children's Mine 01b -Resources/Choices/Coal2/Description",
+          "role": "display",
+          "source": "100 Coal will be sent\nChildren's Mine's favour will fall",
+          "target": "Будет отправлено 100 Угля\nБлагосклонность Детской шахты снизится",
+          "sourceUtf16Sha256": "f6738c6dd184cf12bcfa1aa0978058ed1ee17d22312a14fb1db6838c2918ee0c",
+          "targetUtf16Sha256": "64ffddb1eba09bc9323b11dd3b01128fe58a456513998ba138b35d8eb5fc90a0",
+          "owner": "localization/locales/ru/batches/201-reconquest-diplomacy-mine-new-london-and-hot-springs-contact.json"
+        },
+        {
+          "id": "english.lang:8390",
+          "ordinal": 8390,
+          "key": "Generated/DilemmasConfig/Dilemmas/Reconquest Scenario - Diplomacy/Entries/[Diplomacy] Children's Mine 01b -Resources/Choices/Steel/Description",
+          "role": "display",
+          "source": "50 Steel will be sent\nChildren's Mine's favour will fall",
+          "target": "Будет отправлено 50 Стали\nБлагосклонность Детской шахты снизится",
+          "sourceUtf16Sha256": "d5cdc33fe7d34174df65472110ad802b8485b13b4a4c8c8472b0e60b5fc3a78c",
+          "targetUtf16Sha256": "9610b01d78b39f1932845b207020d50c03a85ad2dcc1ca9d1e3422c6af569177",
+          "owner": "localization/locales/ru/batches/201-reconquest-diplomacy-mine-new-london-and-hot-springs-contact.json"
+        },
+        {
+          "id": "english.lang:8392",
+          "ordinal": 8392,
+          "key": "Generated/DilemmasConfig/Dilemmas/Reconquest Scenario - Diplomacy/Entries/[Diplomacy] Children's Mine 01b -Resources/Choices/Wood/Description",
+          "role": "display",
+          "source": "50 Wood will be sent\nChildren's Mine's favour will fall",
+          "target": "Будет отправлено 50 Древесины\nБлагосклонность Детской шахты снизится",
+          "sourceUtf16Sha256": "5b299a4a150506b02b31fb926f9e7686e853a260ebb312e19efb99328d420f6b",
+          "targetUtf16Sha256": "c1a882b1b99b1216f31a4a19ebfa1a39edcbf74c23abf18055d7afbfcdaa041f",
+          "owner": "localization/locales/ru/batches/201-reconquest-diplomacy-mine-new-london-and-hot-springs-contact.json"
+        },
+        {
+          "id": "english.lang:8516",
+          "ordinal": 8516,
+          "key": "Generated/DilemmasConfig/Dilemmas/Reconquest Scenario - Diplomacy/Entries/[Diplomacy] Seedling Farm 01b -Resources/Choices/Steel/Description",
+          "role": "display",
+          "source": "50 Steel will be sent\nHot Springs' favour will fall",
+          "target": "Будет отправлено 50 Стали\nБлагосклонность Горячих источников снизится",
+          "sourceUtf16Sha256": "00ac090828cdc1c52721ace6d540c28d64759927907a75cb91c712ec00834558",
+          "targetUtf16Sha256": "84a9b51f3f9846e958f1efa24e18fd01492c51d65a75ff63c8086408f0af6f24",
+          "owner": "localization/locales/ru/batches/202-reconquest-springs-camp-diplomacy-and-mine-improvements.json"
+        },
+        {
+          "id": "english.lang:8518",
+          "ordinal": 8518,
+          "key": "Generated/DilemmasConfig/Dilemmas/Reconquest Scenario - Diplomacy/Entries/[Diplomacy] Seedling Farm 01b -Resources/Choices/Wood/Description",
+          "role": "display",
+          "source": "50 Wood will be sent\nHot Springs' favour will fall",
+          "target": "Будет отправлено 50 Древесины\nБлагосклонность Горячих источников снизится",
+          "sourceUtf16Sha256": "72e623b630c5b6dd968654fe946520c757c935ce2839210dcf9f79cd7bba96bb",
+          "targetUtf16Sha256": "5da0f40fb66831b050e8fa374953711a56c69acd6747d0270ff645de7b0663be",
+          "owner": "localization/locales/ru/batches/202-reconquest-springs-camp-diplomacy-and-mine-improvements.json"
+        },
+        {
+          "id": "english.lang:8547",
+          "ordinal": 8547,
+          "key": "Generated/DilemmasConfig/Dilemmas/Reconquest Scenario - Diplomacy/Entries/[Diplomacy] Shipwreck Camp 01c -Resources/Choices/Wood/Description",
+          "role": "display",
+          "source": "50 Wood will be sent\nShipwreck Camp's favour will fall slightly",
+          "target": "Будет отправлено 50 Древесины\nБлагосклонность Лагеря у разбитого корабля немного снизится",
+          "sourceUtf16Sha256": "ef19c989ab8aa910603d2d5fc2551bdb335b45bbb26f14780962ffe08b2e90a3",
+          "targetUtf16Sha256": "b2c467a263c4dc8498c96823e415dacdf45623788f1a61c5c7ad8e31a47e5fc0",
+          "owner": "localization/locales/ru/batches/202-reconquest-springs-camp-diplomacy-and-mine-improvements.json"
+        },
+        {
+          "id": "english.lang:8639",
+          "ordinal": 8639,
+          "key": "Generated/DilemmasConfig/Dilemmas/Reconquest Scenario - Diplomacy/Entries/[Improvements] Children's Mine TR - Trade Route built/Choices/OK/Description",
+          "role": "display",
+          "source": "Children's Mine will send us 100 Coal every other day. Locals will be pleased. Hope will rise slightly.",
+          "target": "Детская шахта будет отправлять нам 100 Угля через день. Местные жители будут довольны. Надежда немного вырастет.",
+          "sourceUtf16Sha256": "7a2d78f31db9d2515e1ee0988caacdc9a00e6f6062047601e48137509af90745",
+          "targetUtf16Sha256": "960694f60d5f16fca08c0c491a7deb3fbbaff61e4016ac059194f73e52dd8de0",
+          "owner": "localization/locales/ru/batches/203-reconquest-settlement-repopulation-geyser-and-camp-conflicts.json"
+        },
+        {
+          "id": "english.lang:8651",
+          "ordinal": 8651,
+          "key": "Generated/DilemmasConfig/Dilemmas/Reconquest Scenario - Diplomacy/Entries/[Improvements] Hot Springs 2 - Geyser Eruption/Choices/Control/Description",
+          "role": "display",
+          "source": "We'll send 30 Wood, 20 Steel and 1 Steam Core\nHot Springs will be displeased",
+          "target": "Мы отправим 30 Древесины, 20 Стали и 1 Паровое ядро\nЖители Горячих источников будут недовольны",
+          "sourceUtf16Sha256": "4e67ebf6dc2b7215ddda49324a7a1f0daf213924e333c53b5fd57f97ecd5e974",
+          "targetUtf16Sha256": "c8caa6e313b2537ac93318bd9ec326f9604e9a6775111a013f843cb17b0f65ae",
+          "owner": "localization/locales/ru/batches/203-reconquest-settlement-repopulation-geyser-and-camp-conflicts.json"
+        },
+        {
+          "id": "english.lang:8780",
+          "ordinal": 8780,
+          "key": "Generated/DilemmasConfig/Dilemmas/Reconquest Scenario - Diplomacy/Entries/[Improvements] Shipwreck Camp TR - Trade Route built/Choices/OK/Description",
+          "role": "display",
+          "source": "Shipwreck Camp will send us 100 Wood every other day. Locals will be pleased. Hope will rise slightly.",
+          "target": "Лагерь у разбитого корабля будет отправлять нам 100 Древесины через день. Местные жители будут довольны. Надежда немного вырастет.",
+          "sourceUtf16Sha256": "fdc757cb35a2d1580dcf42a962c73f0b03af982381bf8e5d126c5243785af401",
+          "targetUtf16Sha256": "785f93bcbe03ce26065637ae3aa6fc54ce90bbb3f5e1244cc92cf0e8ef149982",
+          "owner": "localization/locales/ru/batches/204-reconquest-camp-endings-independence-and-first-edicts.json"
+        },
+        {
+          "id": "english.lang:19210",
+          "ordinal": 19210,
+          "key": "Messages/Tutorial/TutorialCustom/23Thumper/23Thumper2",
+          "role": "display",
+          "source": "40 Coal \nper hour",
+          "target": "40 Угля \nв час",
+          "sourceUtf16Sha256": "5b915a1348888cd06dc521615631fbe02434d9c680f59af9fe737d9c02593d75",
+          "targetUtf16Sha256": "9babb1c61d4b5f533140b5f5bf9537129ced06cb1e92c43eafafda3b2188a64c",
+          "owner": "localization/locales/ru/batches/092-custom-tutorial-labels-and-resource-figures.json"
+        },
+        {
+          "id": "english.lang:19231",
+          "ordinal": 19231,
+          "key": "Messages/Tutorial/TutorialCustom/ArkScouts/32ArkScouts10",
+          "role": "display",
+          "source": "60 Wood",
+          "target": "60 Древесины",
+          "sourceUtf16Sha256": "4eeb38d94e911907d924df9ff116de65d0d20e9507337c999f7c81bfbf9e58df",
+          "targetUtf16Sha256": "16a998801ee18ac1d94fd928789f973f4305a283eb64601a590388192791405c",
+          "owner": "localization/locales/ru/batches/092-custom-tutorial-labels-and-resource-figures.json"
+        },
+        {
+          "id": "english.lang:19232",
+          "ordinal": 19232,
+          "key": "Messages/Tutorial/TutorialCustom/ArkScouts/32ArkScouts11",
+          "role": "display",
+          "source": "200 Coal",
+          "target": "200 Угля",
+          "sourceUtf16Sha256": "352ca25895cfa9381e69b26d6b22e094120eb7d4068001d739a0fc287136c4aa",
+          "targetUtf16Sha256": "f6ade686bc512c5e7011a6b2d596c83a8529ceedb6a6c3c0b648e879681b3722",
+          "owner": "localization/locales/ru/batches/092-custom-tutorial-labels-and-resource-figures.json"
+        },
+        {
+          "id": "english.lang:19233",
+          "ordinal": 19233,
+          "key": "Messages/Tutorial/TutorialCustom/ArkScouts/32ArkScouts12",
+          "role": "display",
+          "source": "60 Steel",
+          "target": "60 Стали",
+          "sourceUtf16Sha256": "431a2bd1ed2ab3035b97b5b2d68fec453e3f69f1516b80f46c396c443274ce86",
+          "targetUtf16Sha256": "869ba84f920fd6fbc55790eafe0dc3807cfd9938270b7e96b0fbf3c769754c10",
+          "owner": "localization/locales/ru/batches/092-custom-tutorial-labels-and-resource-figures.json"
+        },
+        {
+          "id": "english.lang:19241",
+          "ordinal": 19241,
+          "key": "Messages/Tutorial/TutorialCustom/ArkScouts/32ArkScouts8",
+          "role": "display",
+          "source": "40 Wood",
+          "target": "40 Древесины",
+          "sourceUtf16Sha256": "b8e0ecefd01c3395702b0df282c11a83dbf617c14abdaa000247c37ea6cb4069",
+          "targetUtf16Sha256": "dd8e19a81a6adcfcc4eb70662e7617c96ce1bb3f5b8e3b3719ab05d82fb829f7",
+          "owner": "localization/locales/ru/batches/092-custom-tutorial-labels-and-resource-figures.json"
+        },
+        {
+          "id": "english.lang:19253",
+          "ordinal": 19253,
+          "key": "Messages/Tutorial/TutorialCustom/Automatons/27Automatons5",
+          "role": "display",
+          "source": "100 Steel",
+          "target": "100 Стали",
+          "sourceUtf16Sha256": "94e108d9d59bd67f8ccbd1cf7ad53920ad9f21f5aa7865157fa8ce64790b6b31",
+          "targetUtf16Sha256": "0d6bc91a899ea1783f99aa527e4149b4b2f01272d8cfebed4c2494134ca7fff2",
+          "owner": "localization/locales/ru/batches/092-custom-tutorial-labels-and-resource-figures.json"
+        },
+        {
+          "id": "english.lang:19254",
+          "ordinal": 19254,
+          "key": "Messages/Tutorial/TutorialCustom/Automatons/27Automatons6",
+          "role": "display",
+          "source": "100 Wood",
+          "target": "100 Древесины",
+          "sourceUtf16Sha256": "0fa31c705c9ec24b71af7d5e57984fcd8f11eb33a296075bd325d4adb1e5c00b",
+          "targetUtf16Sha256": "cd7d2fbbf037a4e00f6b65f36a64c867e028ab5d5b8a0024196f9c73e49d830a",
+          "owner": "localization/locales/ru/batches/092-custom-tutorial-labels-and-resource-figures.json"
+        },
+        {
+          "id": "english.lang:19255",
+          "ordinal": 19255,
+          "key": "Messages/Tutorial/TutorialCustom/Automatons/27Automatons7",
+          "role": "display",
+          "source": "50 Coal",
+          "target": "50 Угля",
+          "sourceUtf16Sha256": "5b873181e3d6f6578043d443d85124c38ae552b8395ba82b51d33f63b72f9c05",
+          "targetUtf16Sha256": "5e485c268cec88958a56cd526d29bec2e3f2d862b7b6d80f636a69c4a7b78780",
+          "owner": "localization/locales/ru/batches/092-custom-tutorial-labels-and-resource-figures.json"
+        },
+        {
+          "id": "english.lang:19336",
+          "ordinal": 19336,
+          "key": "Messages/Tutorial/TutorialCustom/Manchester/33Manchester10",
+          "role": "display",
+          "source": "600 Steel",
+          "target": "600 Стали",
+          "sourceUtf16Sha256": "48805f042b15064d88e0c91e09fec3d77e2096979a09c9a9aa5f6864da0a93b8",
+          "targetUtf16Sha256": "8840866a5e7b5424baddb7ce0d42b561fa78a6765263b138550ab75f38e609e6",
+          "owner": "localization/locales/ru/batches/093-remaining-tutorial-and-worldmap-messages.json"
+        },
+        {
+          "id": "english.lang:19337",
+          "ordinal": 19337,
+          "key": "Messages/Tutorial/TutorialCustom/Manchester/33Manchester11",
+          "role": "display",
+          "source": "600 Wood",
+          "target": "600 Древесины",
+          "sourceUtf16Sha256": "f1a7598ffa461ee048186d1d2e4a3744ffec2fe5532dd544c3be2569e851f0d7",
+          "targetUtf16Sha256": "7600dec294b93ed883d34c8daab9d2d524063886ffd0f44ee5c6934c5bf724df",
+          "owner": "localization/locales/ru/batches/093-remaining-tutorial-and-worldmap-messages.json"
+        },
+        {
+          "id": "english.lang:19386",
+          "ordinal": 19386,
+          "key": "Messages/Tutorial/TutorialCustom/Storage/19Storage4",
+          "role": "display",
+          "source": "900 Coal",
+          "target": "900 Угля",
+          "sourceUtf16Sha256": "4d11d63f6a6f42e0cf55bdb4385b4d4e44b598c079be61c1c873edacc4d8c155",
+          "targetUtf16Sha256": "a51d5be348157021848917a704c56410d5f597c6d1364aed945158deafd62015",
+          "owner": "localization/locales/ru/batches/093-remaining-tutorial-and-worldmap-messages.json"
+        },
+        {
+          "id": "english.lang:19389",
+          "ordinal": 19389,
+          "key": "Messages/Tutorial/TutorialCustom/Storage/19Storage7",
+          "role": "display",
+          "source": "900 Coal",
+          "target": "900 Угля",
+          "sourceUtf16Sha256": "4d11d63f6a6f42e0cf55bdb4385b4d4e44b598c079be61c1c873edacc4d8c155",
+          "targetUtf16Sha256": "a51d5be348157021848917a704c56410d5f597c6d1364aed945158deafd62015",
+          "owner": "localization/locales/ru/batches/093-remaining-tutorial-and-worldmap-messages.json"
+        },
+        {
+          "id": "english.lang:22866",
+          "ordinal": 22866,
+          "key": "UI/SelectionPanel/Controls/GeneratorMain/Distribution/Heat/Upkeep",
+          "role": "display",
+          "source": "-3 Fuel / hour",
+          "target": "-3 Топлива / час",
+          "sourceUtf16Sha256": "1dd9c431b2a4d1e1ecb5594981bc3a47a8128ca31984d70bd597826931f41400",
+          "targetUtf16Sha256": "83f40a3c46a0c85b322803a617d4ddd1f677cdc2ac23c196d61b4be31dd773bb",
+          "owner": "localization/locales/ru/batches/023-selection-expeditions-food-and-generator-ui.json"
+        },
+        {
+          "id": "english.lang:22868",
+          "ordinal": 22868,
+          "key": "UI/SelectionPanel/Controls/GeneratorMain/Distribution/Steam/Upkeep",
+          "role": "display",
+          "source": "-3 Fuel / hour",
+          "target": "-3 Топлива / час",
+          "sourceUtf16Sha256": "1dd9c431b2a4d1e1ecb5594981bc3a47a8128ca31984d70bd597826931f41400",
+          "targetUtf16Sha256": "83f40a3c46a0c85b322803a617d4ddd1f677cdc2ac23c196d61b4be31dd773bb",
+          "owner": "localization/locales/ru/batches/023-selection-expeditions-food-and-generator-ui.json"
+        },
+        {
+          "id": "english.lang:22871",
+          "ordinal": 22871,
+          "key": "UI/SelectionPanel/Controls/GeneratorMain/Inactive/RequiredResources",
+          "role": "display",
+          "source": "You need 20 Fuel to turn the Generator on",
+          "target": "Для включения Генератора нужно 20 Топлива",
+          "sourceUtf16Sha256": "671871a4b9d2677567c7b14465dc243ac1d20cc8939763adfee6a4e7f92d2c88",
+          "targetUtf16Sha256": "d0df81010f6855a587b01051a230f1e31813ba92586fa1dffffee780ceba66e6",
+          "owner": "localization/locales/ru/batches/023-selection-expeditions-food-and-generator-ui.json"
+        }
+      ]
+    },
+    {
+      "id": "SEM-07",
+      "status": "correction required",
+      "priority": "medium",
+      "category": "unsupported specificity",
+      "title": "Eleven untyped movements add vehicular transport",
+      "sourceIds": [
+        "english.lang:4914",
+        "english.lang:4926",
+        "english.lang:5917",
+        "english.lang:6186",
+        "english.lang:7492",
+        "english.lang:7888",
+        "english.lang:12147",
+        "english.lang:12153",
+        "english.lang:17104",
+        "english.lang:17576",
+        "english.lang:19438"
+      ],
+      "observation": "The selected Russian movement verbs assert conveyance by vehicle where the stored source only says bring, take away, retrieve or evacuate. An abandoned hauler in7492 is the object of the find and does not establish how its goods would be retrieved. Machinery and scouts likewise do not establish the means of transport.",
+      "correctionRequirement": "Preserve movement, recovery or evacuation without adding its means. Keep completed versus prospective actions and each speaker intact. Do not propagate this edit to explicit ship, wheelbarrow, crawler or other established vehicle contexts.",
+      "contextReviewed": "All complete event, notification, site and tutorial parents. Entire target transport-verb candidate class reviewed; explicit-vehicle controls3006,4364,4393,4411,4449,9235,11165,15729,18269 excluded. Related owner regressions7638,7808,8231,8339,8798 read.",
+      "evidence": [
+        {
+          "id": "english.lang:4914",
+          "ordinal": 4914,
+          "key": "Generated/DilemmasConfig/Dilemmas/CustomScenario/Entries/[Cultural]MementoInTheCityBuildMonument/Description",
+          "role": "display",
+          "source": "The scouts who explored the Victoria-class dreadnought are back with their finds. A curious crowd gathers around them, eager to see what memories of the past they have brought with them.\n\nWe should build the Archives to store such heirlooms safely and to allow everybody to see them.",
+          "target": "Разведчики, исследовавшие Дредноут типа «Виктория», вернулись с находками. Вокруг них собирается любопытная толпа: всем не терпится увидеть, какие воспоминания о прошлом они привезли.\n\nНам стоит построить Архив, чтобы надёжно хранить такие памятные вещи и дать всем возможность их увидеть.",
+          "sourceUtf16Sha256": "6fbd7919f1f078104b1287614fe8e7b84aa06df0536362429ee40fd95d9b6c7b",
+          "targetUtf16Sha256": "8f3ff6113a67c7025767df991de33d10b99a7447ec7223d9007d402626f2af58",
+          "owner": "localization/locales/ru/batches/153-archives-relics-and-mementos.json"
+        },
+        {
+          "id": "english.lang:4926",
+          "ordinal": 4926,
+          "key": "Generated/DilemmasConfig/Dilemmas/CustomScenario/Entries/[Cultural]MonumentCompleted/Description",
+          "role": "display",
+          "source": "The Archives stand tall, clearly visible from every part of the city. People talk about them excitedly, eager to see the first relics of our heritage and recall their past lives.\n\nWhenever we recover something worth preserving we can bring it to the city and add to the collection. It will connect us with the world we left behind ... and let those who come after us know that we were here.",
+          "target": "Архив высится над городом; его хорошо видно из любой части города. Люди оживлённо обсуждают его: всем не терпится увидеть первые Реликвии нашего наследия и вспомнить прежнюю жизнь.\n\nВсякий раз, когда мы найдём что-то достойное сохранения, можно привезти это в город и пополнить коллекцию. Она свяжет нас с миром, который мы оставили позади... и позволит тем, кто придёт после нас, узнать, что мы здесь были.",
+          "sourceUtf16Sha256": "a24af16af4a2c266219e6bf3ff871a28fb5af1409eebccce22844d0c8bf4018a",
+          "targetUtf16Sha256": "a094f8ce0a86e8785d8ccbd24ff4d5d94ddfde259d5635f7539fb6ae602b82b1",
+          "owner": "localization/locales/ru/batches/153-archives-relics-and-mementos.json"
+        },
+        {
+          "id": "english.lang:5917",
+          "ordinal": 5917,
+          "key": "Generated/DilemmasConfig/Dilemmas/Frostland Story/Entries/[Frostland] 010 Children Hideout/Description",
+          "role": "display",
+          "source": "We talked to the children in the hideout. They said that one night their teachers and some hunters took them out from Winterhome on a \"secret adventure\". Teachers told them they're going to stay here for a while. When the food ran low, their guardians went back to get more and didn't return.\n\nIt seems these kids were evacuated in time, before things in their city got really ugly.",
+          "target": "Мы поговорили с детьми в укрытии. Они рассказали, что однажды ночью учителя и несколько охотников увели их из Винтерхоума — навстречу «тайному приключению». Учителя сказали, что они поживут здесь какое-то время. Когда еда стала заканчиваться, те, кто за ними присматривал, отправились обратно за едой и не вернулись.\n\nПохоже, этих детей успели вывезти до того, как дела в городе пошли совсем плохо.",
+          "sourceUtf16Sha256": "4c00b09f8427350acf2248e7eae50f4c1a66a682c0ad34676292532dcf702b04",
+          "targetUtf16Sha256": "66d5c75c5b5e254d46949c9b692b60c49269ec89d835a566143b8d56563da067",
+          "owner": "localization/locales/ru/batches/168-frostland-expedition-winterhome-and-children.json"
+        },
+        {
+          "id": "english.lang:6186",
+          "ordinal": 6186,
+          "key": "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-coast]resources04/Description",
+          "role": "display",
+          "source": "The food is of high quality, and the sturdy crates will provide some wood and steel once we bring them back. We found nothing to tell us who left this cache here.",
+          "target": "Еда высокого качества. Когда мы привезём крепкие ящики обратно, из них получим древесину и сталь. Мы не нашли никаких указаний на то, кто оставил здесь этот тайник.",
+          "sourceUtf16Sha256": "eb1b76a6dd69d275c94fe3bfe775b1eda01746ac565276e7099d38f8d5ee4b88",
+          "targetUtf16Sha256": "9f711d43c65b07e46773908ef34e1ec58e3b5776f54c290fc88701b023834e59",
+          "owner": "localization/locales/ru/batches/172-frostland-coastal-and-first-mountain-resource-sites.json"
+        },
+        {
+          "id": "english.lang:7492",
+          "ordinal": 7492,
+          "key": "Generated/DilemmasConfig/Dilemmas/Reconquest Endless/Entries/[Conflicts] SteamCores CMvsSC/Description",
+          "role": "display",
+          "source": "Sir, we've been asked to mediate a dispute between two settlements. Scouts from Children's Mine found an abandoned hauler with an intact Steam Core inside. The people from Shipwreck Camp claim that it belongs to them because they found it shortly before the last storm, and couldn't retrieve the goods in time. How do you want to settle this?",
+          "target": "Сэр, нас попросили рассудить спор между двумя поселениями. Разведчики из Детской шахты нашли брошенную грузовую машину с целым Паровым ядром внутри. Жители Лагеря у разбитого корабля утверждают, что находка принадлежит им: они обнаружили её незадолго до последней бури, но не успели вывезти груз. Как вы хотите разрешить этот спор?",
+          "sourceUtf16Sha256": "ce63961eb75656ee159c2c89a3a601a4c6e68673410cfa2c3b0b63ca14c0ed3d",
+          "targetUtf16Sha256": "14f8c0428cd0e510dc470ba53c3471354bcd2e426bacf6a8b7881a6361eb6461",
+          "owner": "localization/locales/ru/batches/193-reconquest-endless-resource-disputes.json"
+        },
+        {
+          "id": "english.lang:7888",
+          "ordinal": 7888,
+          "key": "Generated/DilemmasConfig/Dilemmas/Reconquest Frostland/Entries/12. City of Rats/Description",
+          "role": "display",
+          "source": "The city founded by a genius inventor, once protected by some kind of electric dome, fell into complete ruin. The most valuable resources were taken out before the Great Storm and now only packs of hungry rats roam the streets.\n\nIt may be worth searching this place again, but we must watch out not just for rats but for anything, really. The place looks dangerous.",
+          "target": "Город, основанный гениальным изобретателем и некогда защищённый каким-то электрическим куполом, превратился в сплошные руины. Самые ценные ресурсы вывезли ещё до Великой бури, и теперь по улицам бродят лишь стаи голодных крыс.\n\nВозможно, стоит ещё раз обыскать это место, но нужно остерегаться не только крыс — вообще чего угодно. Это место выглядит опасным.",
+          "sourceUtf16Sha256": "91fa775115b0686606b7626b7750b4f689237ed0b59b37920e06b9d9a3c596eb",
+          "targetUtf16Sha256": "9b5e5dfc510f7f8df27f65f7f5490d56d2ffa485a4db088ead17fd9547c7f437",
+          "owner": "localization/locales/ru/batches/197-reconquest-frostland-first-sites.json"
+        },
+        {
+          "id": "english.lang:12147",
+          "ordinal": 12147,
+          "key": "Generated/MessagesConfig/Messages/CustomScenario/Entries/FirstMementoInTheCity/Description",
+          "role": "display",
+          "source": "The scouts who explored the Victoria class dreadnought are back with their find. A curious crowd gathers around them, eager to see what memories of the past they brought with them.\n\nWe should build the Archives to store such heirlooms safely and to allow everybody to see them.\n",
+          "target": "Разведчики, исследовавшие Дредноут типа «Виктория», вернулись с находкой. Вокруг них собирается любопытная толпа: всем не терпится увидеть, какие воспоминания о прошлом они привезли.\n\nНам стоит построить Архив, чтобы надёжно хранить такие памятные вещи и дать всем возможность их увидеть.\n",
+          "sourceUtf16Sha256": "aebae0f0b9bb744d8063bc53b9a5a2cc792013f056e0e280af8fa7e723cccddc",
+          "targetUtf16Sha256": "b36e59dd34cbee7fdb0d69aa5af5081c0212cca40259eb2ba2876e31aabad039",
+          "owner": "localization/locales/ru/batches/097-endless-narratives-and-main-scenario-notices.json"
+        },
+        {
+          "id": "english.lang:12153",
+          "ordinal": 12153,
+          "key": "Generated/MessagesConfig/Messages/CustomScenario/Entries/MementoInTheCityNewsflash/Description",
+          "role": "display",
+          "source": "Our scouts have brought a new relic to the city!",
+          "target": "Наши Разведчики привезли в город новую Реликвию!",
+          "sourceUtf16Sha256": "79cacfc1dbbb71b0ca1ad660ae34fd348f9f3a70fe6f900e54760b02abffb226",
+          "targetUtf16Sha256": "852c8fe7dbb58c3b3dd68b1d51943591745c0fc5c9688150f9be48d30e0ed7d9",
+          "owner": "localization/locales/ru/batches/097-endless-narratives-and-main-scenario-notices.json"
+        },
+        {
+          "id": "english.lang:17104",
+          "ordinal": 17104,
+          "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Story/Site_019_Icebound_Dreadnought/Components/ExpeditionSiteComponentTemplate495/Description",
+          "role": "display",
+          "source": "Most of the machinery aboard the USS Prometheus has been dismantled and taken away. The massive steam hammer used to split the thickest ice lies broken by the ship's bow.",
+          "target": "Большую часть механизмов на борту USS «Прометей» разобрали и увезли. Массивный паровой молот, раскалывавший самый толстый лёд, лежит сломанным у носа корабля.",
+          "sourceUtf16Sha256": "d28340977550b66a0c56f70e1bf41a23c1dc21a1e167e5a34a74d6b16a68fe77",
+          "targetUtf16Sha256": "0caad827410284c5a2461913bad146b05ed94682b3a9691aa9c686ad78d8238c",
+          "owner": "localization/locales/ru/batches/076-story-tesla-city-and-american-outposts.json"
+        },
+        {
+          "id": "english.lang:17576",
+          "ordinal": 17576,
+          "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-coast][outpost]Icebound_Dreadnought/Components/ExpeditionSiteComponentTemplate848/Description",
+          "role": "display",
+          "source": "Most of the machinery aboard the USS Prometheus has been dismantled and taken away. The massive steam hammer used to split the thickest ice lies broken by the ship's bow.",
+          "target": "Большую часть механизмов на борту USS «Прометей» разобрали и увезли. Массивный паровой молот, раскалывавший самый толстый лёд, лежит сломанным у носа корабля.",
+          "sourceUtf16Sha256": "d28340977550b66a0c56f70e1bf41a23c1dc21a1e167e5a34a74d6b16a68fe77",
+          "targetUtf16Sha256": "0caad827410284c5a2461913bad146b05ed94682b3a9691aa9c686ad78d8238c",
+          "owner": "localization/locales/ru/batches/080-shared-settlements-and-coastal-exploration.json"
+        },
+        {
+          "id": "english.lang:19438",
+          "ordinal": 19438,
+          "key": "Messages/Tutorial/[Builders] Foragers1",
+          "role": "display",
+          "source": "Foragers can explore the land and bring any supplies they find to the construction site, just like Scouts.",
+          "target": "Добытчики могут исследовать местность и привозить найденные припасы на стройплощадку, как и Разведчики.",
+          "sourceUtf16Sha256": "6126cecd8bd7e485a8dba98de2ff2e1b630e1e25c7ee6328acca59e2b588a9ab",
+          "targetUtf16Sha256": "d88ef510936bf250b8296cd92c03b457df079e1746290ede798a27b84a2e90f2",
+          "owner": "localization/locales/ru/batches/093-remaining-tutorial-and-worldmap-messages.json"
+        }
+      ]
+    },
+    {
+      "id": "SEM-08",
+      "status": "correction required",
+      "priority": "medium",
+      "category": "source fidelity",
+      "title": "Normally changes scope in the Repair Station tutorial",
+      "sourceIds": [
+        "english.lang:12611"
+      ],
+      "observation": "In the source, leaving staff assigned while the Generator operates is normally unnecessary. In the target, normally qualifies how the Generator operates, and unnecessary is unqualified. This also collapses the distinction from the adjacent original variant12612, where operating normally is actually stated.",
+      "correctionRequirement": "Retain the usual-necessity qualifier in12611 at its actual predicate. Preserve the separate operating-normally wording of12612 and the mitigation/capability statements.",
+      "contextReviewed": "Complete tutorial parent12611-12613, both descriptions; full Winterhome Generator usability and Repair Station regression group.",
+      "evidence": [
+        {
+          "id": "english.lang:12611",
+          "ordinal": 12611,
+          "key": "Generated/MessagesConfig/Messages/Tutorial/Entries/36. [Winterhome] Generator Malfunctions and Repair Station/Description fields/TutorialMessageTextDescriptionField517/Description",
+          "role": "mixed",
+          "source": "The |#color=FFD000|Repair Station|#defaultcolor| is a facility needed to inspect the malfunctioning Generator and repair it. It must be placed on a spot by the Generator. The Repair Station employs |#color=FFD000|engineers|#defaultcolor| only.\n\nThe engineers employed in the Repair Station will start repairs immediately after a malfunction. The more engineers that are employed, the sooner the repairs will be completed. Leaving them employed in the Repair Station when the Generator is operating is normally not necessary, but can limit the severity of malfunctions, making them easier and faster to fix.",
+          "target": "|#color=FFD000|Ремонтная станция|#defaultcolor| нужна для осмотра неисправного Генератора и его ремонта. Её необходимо разместить на участке рядом с Генератором. На Ремонтной станции работают только |#color=FFD000|Инженеры|#defaultcolor|.\n\nИнженеры, назначенные на Ремонтную станцию, начнут ремонт сразу после поломки. Чем их больше, тем быстрее ремонт завершится. Держать их там при нормально работающем Генераторе необязательно, но это может уменьшить тяжесть поломок, упростив и ускорив ремонт.",
+          "sourceUtf16Sha256": "a112eb31e9d0d4b10ab291deb056842690118294e7737540ec70860c28375d70",
+          "targetUtf16Sha256": "a2a4ca9d99bf1e569dcc08b47d674e47fee08804cb687790ad32033790cfebd4",
+          "owner": "localization/locales/ru/batches/104-temperature-and-complete-tutorial-messages.json"
+        }
+      ]
+    },
+    {
+      "id": "SEM-09",
+      "status": "correction required",
+      "priority": "medium",
+      "category": "source fidelity",
+      "title": "An explicit hypothetical is converted into a future condition",
+      "sourceIds": [
+        "english.lang:19890"
+      ],
+      "observation": "The source says would gladly go if I could. The target instead uses future go if I can. The distinct actual-future source19992 receives the same target, erasing the stated modal difference.",
+      "correctionRequirement": "Preserve the hypothetical willingness and hypothetical ability in19890, keeping the other variant19992 faithful to its actual source. Retain the violent wish, profanity, Captain referent and ordering of the imagined acts.",
+      "contextReviewed": "Complete FaithLight/HighDiscontentLowHope and LightFaith/HighDiscontentLowHope parents; paired source comparison19890/19992.",
+      "evidence": [
+        {
+          "id": "english.lang:19890",
+          "ordinal": 19890,
+          "key": "Oneliners/MorningOneliners/FaithLight/HighDiscontentLowHope/Workers/2",
+          "role": "display",
+          "source": "I'd gladly go to hell if I could send this bastard Captain there first.",
+          "target": "С радостью пойду в ад, если смогу сперва отправить туда этого Капитана-ублюдка.",
+          "sourceUtf16Sha256": "6ab528192b2b48c7b48e3d8ed5d94b37ae561c0b48d153d188939e7eb1635cb4",
+          "targetUtf16Sha256": "116708ecbdb369eae2f35520683871ed863333fb77007a094effe31813d27e9b",
+          "owner": "localization/locales/ru/batches/225-oneliners-automaton-londoners-care-and-faith-mornings.json"
+        }
+      ]
+    },
+    {
+      "id": "SEM-10",
+      "status": "correction required",
+      "priority": "medium",
+      "category": "source fidelity",
+      "title": "The known neighbour becomes an unspecified nearby person",
+      "sourceIds": [
+        "english.lang:21095"
+      ],
+      "observation": "The speaker knows that my neighbour is watching my back. The target replaces this particular neighbour with someone nearby, losing the relationship and actor specificity.",
+      "correctionRequirement": "Preserve the speaker's neighbour as the person providing protection and the speaker's knowledge of it, without inventing identity or gender beyond the source.",
+      "contextReviewed": "Complete NeighborhoodWatch reaction parent21093-21096, distinct anonymous voices retained.",
+      "evidence": [
+        {
+          "id": "english.lang:21095",
+          "ordinal": 21095,
+          "key": "Oneliners/SociotechReactions/NeighborhoodWatch/Workers/1",
+          "role": "display",
+          "source": "I feel safer knowing my neighbour is watching my back.",
+          "target": "Я чувствую себя в большей безопасности, зная, что по соседству кто-то прикрывает мне спину.",
+          "sourceUtf16Sha256": "2a4f66dcebeeba36d3e4dced19aea1bbd762b5b411b5643914ab687e9e36c761",
+          "targetUtf16Sha256": "3549d7725cf66bddd5995c141f44b33331d5dc978c48c8ec493328efc27455ef",
+          "owner": "localization/locales/ru/batches/230-oneliners-arks-sequences-and-sociotech.json"
+        }
+      ]
+    },
+    {
+      "id": "SEM-11",
+      "status": "correction required",
+      "priority": "medium",
+      "category": "source fidelity",
+      "title": "A prior welcome becomes a current greeting in both neutral endings",
+      "sourceIds": [
+        "english.lang:3441",
+        "english.lang:3460"
+      ],
+      "observation": "The officer who previously welcomed the player aboard now tells them about the raffle. Both targets make the officer greet the player and announce the raffle in the current narrative moment.",
+      "correctionRequirement": "Preserve the prior welcome as identifying background and the current announcement as the officer's present action. Keep both complete ending variants and their exact final whitespace distinct.",
+      "contextReviewed": "All Builders ending entries and full neutral/servitude/terror/unfinished variants3439-3471 and related ending parents.",
+      "evidence": [
+        {
+          "id": "english.lang:3441",
+          "ordinal": 3441,
+          "key": "Generated/DilemmasConfig/Dilemmas/Builders Endings/Entries/[sB]M: [Act III] Evacuation (neutral)/Description",
+          "role": "display",
+          "source": "The huge generator disappears from view, dwarfed by the mountains towering over it, which soon too sink beyond the horizon. You have won against all odds, yet the future is dim.\n\nThe Empire is in chaos, people fight over work, food, heat. Company officer who welcomed you aboard says there will be a raffle for the crew to win a place at the generator, should the worst happen.\n\nA raffle. You look over the tired yet proud faces of your people. As the seas swell in the cold wind, you wonder if all this effort was for someone else’s benefit entirely. ",
+          "target": "Огромный Генератор исчезает из виду на фоне возвышающихся над ним гор, рядом с которыми он кажется крошечным. Вскоре и горы скрываются за горизонтом. Вы победили вопреки всему, но будущее туманно.\n\nИмперия погрузилась в хаос, люди борются за работу, еду, тепло. Представитель Компании приветствует вас на борту и сообщает: для членов команды проведут жеребьёвку, на которой можно будет выиграть место у Генератора на случай, если случится худшее.\n\nЖеребьёвку. Вы смотрите на усталые, но гордые лица своих людей. Холодный ветер вздымает волны, а вы задаётесь вопросом: неужели все эти усилия были лишь ради чужого блага? ",
+          "sourceUtf16Sha256": "c438d275a9eaa3c5c5fe2aebb14a92d667d7afdec34894fcc42ab1d8b6294ee3",
+          "targetUtf16Sha256": "7166f794bcdca5222f9fa7b334b42ec770693938ca40f116b3c81aa7e74c1b76",
+          "owner": "localization/locales/ru/batches/128-builders-evacuation-and-failures.json"
+        },
+        {
+          "id": "english.lang:3460",
+          "ordinal": 3460,
+          "key": "Generated/DilemmasConfig/Dilemmas/Builders Endings/Entries/[sB]M: [Act II] Evacuation (neutral)/Description",
+          "role": "display",
+          "source": "The huge generator disappears from view, dwarfed by the mountains towering over it, which soon too sink beyond the horizon. You have won against all odds, yet the future is dim.\n\nThe Empire is in chaos, people fight over work, food, heat. Company officer who welcomed you aboard says there will be a raffle for the crew to win a place at the generator, should the worst happen.\n\nA raffle. You look over the tired yet proud faces of your people. As the seas swell in the cold wind, you wonder if all this effort was for someone else’s benefit entirely.",
+          "target": "Огромный Генератор исчезает из виду на фоне возвышающихся над ним гор, рядом с которыми он кажется крошечным. Вскоре и горы скрываются за горизонтом. Вы победили вопреки всему, но будущее туманно.\n\nИмперия погрузилась в хаос, люди борются за работу, еду, тепло. Представитель Компании приветствует вас на борту и сообщает: для членов команды проведут жеребьёвку, на которой можно будет выиграть место у Генератора на случай, если случится худшее.\n\nЖеребьёвку. Вы смотрите на усталые, но гордые лица своих людей. Холодный ветер вздымает волны, а вы задаётесь вопросом: неужели все эти усилия были лишь ради чужого блага?",
+          "sourceUtf16Sha256": "cf8f431305d3d541b4610d7d51de3df4855879234fe8d5a976882585af60c4a5",
+          "targetUtf16Sha256": "9cb4d16c7bee58b3d4ceb4ca13cabfee84c8f7972ca14f708c3ff832a6244a0e",
+          "owner": "localization/locales/ru/batches/128-builders-evacuation-and-failures.json"
+        }
+      ]
+    },
+    {
+      "id": "SEM-12",
+      "status": "correction required",
+      "priority": "medium",
+      "category": "source fidelity",
+      "title": "The representatives' persuading role is no longer explicit",
+      "sourceIds": [
+        "english.lang:4027"
+      ],
+      "observation": "The player is asked what to promise the representatives in return for their convincing the workers to resume work. The target makes convincing the workers the purpose of the player's promise and leaves the representatives' intervening action unstated.",
+      "correctionRequirement": "Keep the representatives as the people who are to persuade the workers, the player as the person making the promise, and immediate resumption as the objective.",
+      "contextReviewed": "Complete Collective Bargaining parent4020-4028, food and postpone choice consequences.",
+      "evidence": [
+        {
+          "id": "english.lang:4027",
+          "ordinal": 4027,
+          "key": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: Strike negotiations -Collective bargaining/Description",
+          "role": "display",
+          "source": "Workers' representatives are ready to negotiate. What will you promise them for convincing the workers to get back to work immediately?",
+          "target": "Представители рабочих готовы к переговорам. Что вы им пообещаете, чтобы убедить рабочих немедленно вернуться к работе?",
+          "sourceUtf16Sha256": "6cfc3dc53fd0c3d467ce86c62d050af436b9b7bbf30b6795439fd7c5fc19a2ca",
+          "targetUtf16Sha256": "6801bddb6bc2c8ba889f4666c4297103144cdd147b3ac62e44b6830ee217be94",
+          "owner": "localization/locales/ru/batches/138-builders-strike-round2-and-collective-bargaining.json"
+        }
+      ]
+    },
+    {
+      "id": "SEM-13",
+      "status": "correction required",
+      "priority": "medium",
+      "category": "source fidelity",
+      "title": "Conditional abuse allegations are weakened into mere mentions",
+      "sourceIds": [
+        "english.lang:4170"
+      ],
+      "observation": "The source complaints allege that the selected militia/overseers abuse their authority, control ration distribution and place themselves first. The target describes unspecified abuse and only says the selected group is mentioned in the complaints.",
+      "correctionRequirement": "Keep each selected group explicitly bound to the alleged abuse, distribution control and self-preference. Preserve attribution as complaints and the original branch predicates/control bytes; do not assert proven guilt or reinterpret branch reachability.",
+      "contextReviewed": "Complete Power hungry parent4159-4171 and both militia/overseer choices; actual conditional alternatives read.",
+      "evidence": [
+        {
+          "id": "english.lang:4170",
+          "ordinal": 4170,
+          "key": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Act III] Power hungry/Description",
+          "role": "mixed",
+          "source": "Sir, with the cold upon us, people are getting worried about food shortage. There are complaints that |#if militia|the militia|#endif||#if overseers|the overseers|#endif| are abusing their authority to control the food rations distribution, putting themselves ahead of everyone else.",
+          "target": "Сэр, с наступлением холодов люди тревожатся из-за возможной нехватки еды. Поступают жалобы на злоупотребление властью: распределением Пайков управляют так, чтобы прежде всего обеспечивать себя. |#if militia|В жалобах упоминают ополченцев. |#endif||#if overseers|В жалобах упоминают надзирателей. |#endif|",
+          "sourceUtf16Sha256": "c795dc23bc009070e35ade494e24ae962b88bba93addf7ec9faddb624226748f",
+          "targetUtf16Sha256": "cc55fc3ca49ae1d5d7179ca341e5c0172e464e4c9e7ff0d6d98c08cb437d7641",
+          "owner": "localization/locales/ru/batches/141-builders-winter-authority-hunger-and-isolation.json"
+        }
+      ]
+    },
+    {
+      "id": "SEM-14",
+      "status": "correction required",
+      "priority": "medium",
+      "category": "source fidelity",
+      "title": "Settlement capability becomes definite future assistance",
+      "sourceIds": [
+        "english.lang:14372"
+      ],
+      "observation": "The source promises discovery of settlements which can help with random hazards. The target says they will help, removing the capability condition.",
+      "correctionRequirement": "Preserve capability to help rather than guaranteeing assistance; retain the certain discovery and random-hazard purpose.",
+      "contextReviewed": "Complete Reconquest/Settlements custom-scenario parameter and neighboring hazard option14370-14373; settlement aid and improvement families.",
+      "evidence": [
+        {
+          "id": "english.lang:14372",
+          "ordinal": 14372,
+          "key": "Generated/ScenariosConfig/Custom scenario parameters/Reconquest/Values/Settlements/Description",
+          "role": "display",
+          "source": "You'll find other settlements in Frostland which can help you deal with random hazards.",
+          "target": "В Мёрзлых землях вы найдёте другие поселения, которые помогут вам справиться со случайными бедствиями.",
+          "sourceUtf16Sha256": "a364c8850fc5a320f1a548c522436db897131db50ad644cf690a304d57b01b29",
+          "targetUtf16Sha256": "1c5fd5cd743ac45cfcc79a7ad4c552b0b72cd42fee2ff5a062ca76ee40ee22df",
+          "owner": "localization/locales/ru/batches/061-scenarios-config.json"
+        }
+      ]
+    },
+    {
+      "id": "SEM-15",
+      "status": "correction required",
+      "priority": "medium",
+      "category": "source fidelity",
+      "title": "A specified extraction rate becomes an upper limit",
+      "sourceIds": [
+        "english.lang:13"
+      ],
+      "observation": "The source boosts the extraction rate to the specified Coal amount per standard workday. The target says up to that amount, introducing an unstated range/ceiling qualifier.",
+      "correctionRequirement": "Retain the specified extraction rate and standard-workday basis without adding an up-to qualifier. Preserve the Count placeholder and resource identity.",
+      "contextReviewed": "Complete AdvancedCoalMine parent13-15 and related mine/building descriptions.",
+      "evidence": [
+        {
+          "id": "english.lang:13",
+          "ordinal": 13,
+          "key": "Buildings/AdvancedCoalMine/Description",
+          "role": "mixed",
+          "source": "With the help of advanced steam technology, the extraction rate of this mine is boosted to {Count} Coal per standard workday.",
+          "target": "Передовые паровые технологии позволяют этой шахте добывать до {Count} ед. угля за стандартный рабочий день.",
+          "sourceUtf16Sha256": "d48b858a0884b60192fc3342ce5d9cf01ed1b5650aaa69799dab2345b8c95a0f",
+          "targetUtf16Sha256": "027eaa2b3714a44545d6161b76fffb13c1f4d676cc1b7d701bd9b2cf404db76d",
+          "owner": "localization/locales/ru/batches/001-buildings.json"
+        }
+      ]
+    },
+    {
+      "id": "SEM-16",
+      "status": "correction required",
+      "priority": "medium",
+      "category": "source fidelity",
+      "title": "A legacy plural value is silently normalized to the key's singular implication",
+      "sourceIds": [
+        "english.lang:13513"
+      ],
+      "observation": "The stored source says Administration clerks, plural, although the legacy key is Singular name. The target changes it to one clerk. Other stored source/key mismatches are correctly preserved elsewhere.",
+      "correctionRequirement": "Follow the actual stored plural source value under the existing legacy-value rule. Do not silently repair the original from its key or claim a runtime consumer result.",
+      "contextReviewed": "Complete Administrators employment/social-class group13509-13513 and original stored-value/key policy.",
+      "evidence": [
+        {
+          "id": "english.lang:13513",
+          "ordinal": 13513,
+          "key": "Generated/PopulationConfig/Social classes/[Reconquest] Administrators/Singular name",
+          "role": "display",
+          "source": "Administration clerks",
+          "target": "Служащий Администрации",
+          "sourceUtf16Sha256": "04af1fa93f45ead95a916b8312fd8638d82cd7891e5d8d7f1e914e15c802b453",
+          "targetUtf16Sha256": "92a7b8b4383fdb1d69e409f0b304e76e3cb297481a173b03268b7e176c2cb83f",
+          "owner": "localization/locales/ru/batches/054-activities-work-safety-and-population-losses.json"
+        }
+      ]
+    },
+    {
+      "id": "SEM-17",
+      "status": "correction required",
+      "priority": "low",
+      "category": "explicit preservation contract",
+      "title": "Source trailing whitespace is removed in forty values",
+      "sourceIds": [
+        "english.lang:839",
+        "english.lang:13910",
+        "english.lang:13985",
+        "english.lang:13986",
+        "english.lang:14187",
+        "english.lang:14189",
+        "english.lang:14191",
+        "english.lang:14237",
+        "english.lang:14240",
+        "english.lang:15642",
+        "english.lang:15669",
+        "english.lang:15671",
+        "english.lang:15724",
+        "english.lang:15725",
+        "english.lang:15775",
+        "english.lang:15778",
+        "english.lang:15875",
+        "english.lang:15877",
+        "english.lang:15879",
+        "english.lang:15881",
+        "english.lang:16050",
+        "english.lang:16075",
+        "english.lang:16100",
+        "english.lang:16130",
+        "english.lang:16132",
+        "english.lang:16134",
+        "english.lang:16138",
+        "english.lang:16139",
+        "english.lang:16218",
+        "english.lang:16220",
+        "english.lang:16222",
+        "english.lang:16281",
+        "english.lang:16299",
+        "english.lang:22074",
+        "english.lang:22161",
+        "english.lang:22171",
+        "english.lang:22757",
+        "english.lang:22833",
+        "english.lang:23384",
+        "english.lang:23386"
+      ],
+      "observation": "Forty values lose source trailing spaces at a value end or before a retained newline. All source/target newline counts match, but the separate editorial trailing-whitespace rule is not satisfied. Thirty-five are whole-value ending differences; five further values differ only before internal newlines.",
+      "correctionRequirement": "Restore source trailing whitespace at the recorded line boundaries. Keep every approved wording change, protected token and newline count. Do not describe a parser/builder preservation pass as this editorial check.",
+      "contextReviewed": "Full corpus exact comparison after actual reading. whitespace-deltas.json records every affected source ID and one-based line, including both affected lines of22161.",
+      "evidence": [
+        {
+          "id": "english.lang:839",
+          "ordinal": 839,
+          "key": "Generated/AbilitiesConfig/Abilities/[Builders] Overseers inspection/Description",
+          "role": "mixed",
+          "source": "Overseers will be sent to workplaces to motivate (and also annoy) workers \n|#color=4ac5e8|\n+1 strike risk for 24h\n+20% motivation for 24h",
+          "target": "Надзирателей отправят на рабочие места, чтобы подстегнуть рабочих (а заодно и позлить их).\n|#color=4ac5e8|\n+1 к риску забастовки на 24 ч\n+20% к мотивации на 24 ч",
+          "sourceUtf16Sha256": "1200c6563b7c3abf1f331a66181dd2f0b237aa86b849e0ebdbfd8832d03ca0d9",
+          "targetUtf16Sha256": "1e39f93f0f7a4019b5dfd74c18b85a8614e4b897a5547b95ba71dcd9f161564c",
+          "owner": "localization/locales/ru/batches/008-abilities-and-construction.json"
+        },
+        {
+          "id": "english.lang:13910",
+          "ordinal": 13910,
+          "key": "Generated/QuestsConfig/Quests/Reconquest/Entries/[3] Food settlement/Objectives/BuildSettlementQuestObjective708/Text",
+          "role": "display",
+          "source": "Establish a Trading Depot in Hot Springs ",
+          "target": "Создать торговый склад в Горячих источниках",
+          "sourceUtf16Sha256": "dc4cc4c6d46604cb25a3f6df05c1b383ecde257a422511a6be4de598fffb953c",
+          "targetUtf16Sha256": "5835f2a3f440be3d0ea4e1856c9efe749af9068e9d8af5921eac41a08fd27862",
+          "owner": "localization/locales/ru/batches/057-quests-on-the-edge.json"
+        },
+        {
+          "id": "english.lang:13985",
+          "ordinal": 13985,
+          "key": "Generated/QuestsConfig/Quests/Reconquest/Entries/[TradeRoutes] Ark Springs/Objectives/ImproveSettlementQuestObjective021/Description",
+          "role": "display",
+          "source": "Build Safe Route: Depot Upgrade in Hot Springs ",
+          "target": "Построить «Безопасный маршрут: улучшение базы» в Горячих источниках",
+          "sourceUtf16Sha256": "da5a6b9b4259206609fd154b7aef6be00bfc8864f2acd87e185d2a9224c261f9",
+          "targetUtf16Sha256": "15a3e62d0f4b23bd6b4b999681349921bdbbb612b017dcc68b2c3a5f0bba7307",
+          "owner": "localization/locales/ru/batches/057-quests-on-the-edge.json"
+        },
+        {
+          "id": "english.lang:13986",
+          "ordinal": 13986,
+          "key": "Generated/QuestsConfig/Quests/Reconquest/Entries/[TradeRoutes] Ark Springs/Objectives/ImproveSettlementQuestObjective021/Text",
+          "role": "display",
+          "source": "Build Safe Route: Depot Upgrade in Hot Springs ",
+          "target": "Построить «Безопасный маршрут: улучшение базы» в Горячих источниках",
+          "sourceUtf16Sha256": "da5a6b9b4259206609fd154b7aef6be00bfc8864f2acd87e185d2a9224c261f9",
+          "targetUtf16Sha256": "15a3e62d0f4b23bd6b4b999681349921bdbbb612b017dcc68b2c3a5f0bba7307",
+          "owner": "localization/locales/ru/batches/057-quests-on-the-edge.json"
+        },
+        {
+          "id": "english.lang:14187",
+          "ordinal": 14187,
+          "key": "Generated/QuestsConfig/Quests/Scenarios/Entries/[TechHeaven] 006 NEW MANCHESTER - SHELTER/Objectives/FormExpeditionQuestObjective106/Text",
+          "role": "mixed",
+          "source": "Gather {ExpeditionCost}, {RequiredAgentCount} automatons and send the relief expedition ",
+          "target": "Собрать {ExpeditionCost}, выделить Автоматонов (количество: {RequiredAgentCount}) и отправить экспедицию на помощь",
+          "sourceUtf16Sha256": "9b2ecce5df0bb82f2cdbc403d6c5598082c2498b39134440b995f3cd0c12e33d",
+          "targetUtf16Sha256": "9490b3097895b9e891a88e62abb1069c8b99504301ae8b62f64e6c109931cfb5",
+          "owner": "localization/locales/ru/batches/059-quests-refugees-arks-winterhome.json"
+        },
+        {
+          "id": "english.lang:14189",
+          "ordinal": 14189,
+          "key": "Generated/QuestsConfig/Quests/Scenarios/Entries/[TechHeaven] 007 NEW MANCHESTER - FOOD/Objectives/FormExpeditionQuestObjective899/Text",
+          "role": "mixed",
+          "source": "Gather {ExpeditionCost}, {RequiredAgentCount} automatons and send the relief expedition ",
+          "target": "Собрать {ExpeditionCost}, выделить Автоматонов (количество: {RequiredAgentCount}) и отправить экспедицию на помощь",
+          "sourceUtf16Sha256": "9b2ecce5df0bb82f2cdbc403d6c5598082c2498b39134440b995f3cd0c12e33d",
+          "targetUtf16Sha256": "9490b3097895b9e891a88e62abb1069c8b99504301ae8b62f64e6c109931cfb5",
+          "owner": "localization/locales/ru/batches/059-quests-refugees-arks-winterhome.json"
+        },
+        {
+          "id": "english.lang:14191",
+          "ordinal": 14191,
+          "key": "Generated/QuestsConfig/Quests/Scenarios/Entries/[TechHeaven] 008 NEW MANCHESTER - COAL/Objectives/FormExpeditionQuestObjective665/Text",
+          "role": "mixed",
+          "source": "Gather {ExpeditionCost}, {RequiredAgentCount} automatons and send the relief expedition ",
+          "target": "Собрать {ExpeditionCost}, выделить Автоматонов (количество: {RequiredAgentCount}) и отправить экспедицию на помощь",
+          "sourceUtf16Sha256": "9b2ecce5df0bb82f2cdbc403d6c5598082c2498b39134440b995f3cd0c12e33d",
+          "targetUtf16Sha256": "9490b3097895b9e891a88e62abb1069c8b99504301ae8b62f64e6c109931cfb5",
+          "owner": "localization/locales/ru/batches/059-quests-refugees-arks-winterhome.json"
+        },
+        {
+          "id": "english.lang:14237",
+          "ordinal": 14237,
+          "key": "Generated/QuestsConfig/Quests/Scenarios/Entries/[Winterhome] Lonely Father/Objectives/UnloadAgentsQuestObjective348/Text",
+          "role": "display",
+          "source": "Send at least 1 worker to the Dreadnought on the next transport ",
+          "target": "Отправить хотя бы 1 Рабочего на Дредноут ближайшим транспортом",
+          "sourceUtf16Sha256": "4c0d4a7273a303ff81d0ccc9d44c4848137026634066cb5e92cf3dee62b98916",
+          "targetUtf16Sha256": "6ed174e693e74d4171340ca445c40758cc824451a5ac220a76fb356bda82eaff",
+          "owner": "localization/locales/ru/batches/059-quests-refugees-arks-winterhome.json"
+        },
+        {
+          "id": "english.lang:14240",
+          "ordinal": 14240,
+          "key": "Generated/QuestsConfig/Quests/Scenarios/Entries/[Winterhome] Price of Lies/Objectives/UnloadAgentsQuestObjective300/Text",
+          "role": "display",
+          "source": "Send at least 2 children to the Dreadnought on the next transport ",
+          "target": "Отправить хотя бы 2 детей на Дредноут ближайшим транспортом",
+          "sourceUtf16Sha256": "29d00a5a3fa6d83ed5b63dcd5fb0c18de96d5434d6c4d322d9e3f02dddcf8b5f",
+          "targetUtf16Sha256": "023206233b7377e3ed1d1da26830232f37eb447bbf24100c3352387b0457d123",
+          "owner": "localization/locales/ru/batches/059-quests-refugees-arks-winterhome.json"
+        },
+        {
+          "id": "english.lang:15642",
+          "ordinal": 15642,
+          "key": "Generated/Templates/GameEntities/Buildings/Builders/Housing/[Builders] Bunkhouse/Components/BuildingComponentTemplate566/Display name",
+          "role": "display",
+          "source": "Bunkhouse ",
+          "target": "Барак",
+          "sourceUtf16Sha256": "2681629fa0f095131ad154e32aa4d968bc26e515909ee82e1bbd2c11be0e87c6",
+          "targetUtf16Sha256": "627f14b6e89a37a683d6321e74ce092ba4b75dcb8b2e65fcbb90712ee37d7e8e",
+          "owner": "localization/locales/ru/batches/063-builders-generator-and-civic-templates.json"
+        },
+        {
+          "id": "english.lang:15669",
+          "ordinal": 15669,
+          "key": "Generated/Templates/GameEntities/Buildings/Builders/Sociotech/C_CouncilSquare/Components/BuildingComponentTemplate962/Description",
+          "role": "display",
+          "source": "Workers' Council meets here, giving an outlet for workers' pleas and ideas and lowering the strike risk in nearby workplaces. It will also propose changes from time to time. ",
+          "target": "Здесь заседает Совет рабочих. Он даёт рабочим возможность высказать просьбы и идеи и снижает риск забастовок на ближайших рабочих местах. Время от времени Совет также предлагает изменения.",
+          "sourceUtf16Sha256": "a218fcdf4e12056c37a63114daeb979ab88c78552fd9f6baf618f8f8f5f03734",
+          "targetUtf16Sha256": "6be35cfa8ba4c2b9f6c8acf560fa71586830d3e9fc4ae68d97e36a78918f33a3",
+          "owner": "localization/locales/ru/batches/063-builders-generator-and-civic-templates.json"
+        },
+        {
+          "id": "english.lang:15671",
+          "ordinal": 15671,
+          "key": "Generated/Templates/GameEntities/Buildings/Builders/Sociotech/C_CouncilSquare/Components/BuildingComponentTemplate962/Selection panel description",
+          "role": "display",
+          "source": "Workers' Council meets here, giving an outlet for workers' pleas and ideas and lowering the strike risk in nearby workplaces. It will also propose changes from time to time. ",
+          "target": "Здесь заседает Совет рабочих. Он даёт рабочим возможность высказать просьбы и идеи и снижает риск забастовок на ближайших рабочих местах. Время от времени Совет также предлагает изменения.",
+          "sourceUtf16Sha256": "a218fcdf4e12056c37a63114daeb979ab88c78552fd9f6baf618f8f8f5f03734",
+          "targetUtf16Sha256": "6be35cfa8ba4c2b9f6c8acf560fa71586830d3e9fc4ae68d97e36a78918f33a3",
+          "owner": "localization/locales/ru/batches/063-builders-generator-and-civic-templates.json"
+        },
+        {
+          "id": "english.lang:15724",
+          "ordinal": 15724,
+          "key": "Generated/Templates/GameEntities/Buildings/Builders/Sociotech/P_OverseersStation/Components/PassiveEffectsComponentTemplate821/Area effects/AreaPassiveEffect485/Text",
+          "role": "display",
+          "source": "The constant supervision of Overseers raises the efficiency of nearby workers, but also their discontent ",
+          "target": "Постоянный надзор Надзирателей повышает эффективность работников поблизости, но и их Недовольство",
+          "sourceUtf16Sha256": "093a6c5e7a14f210691dfbe20e9dc38d2dca509f7cdbe63d0f2eecb0acdb6f47",
+          "targetUtf16Sha256": "5cd9ad6d402362d21896454f601c84bbcde4993740c89e646fb152d9fea6b6bf",
+          "owner": "localization/locales/ru/batches/063-builders-generator-and-civic-templates.json"
+        },
+        {
+          "id": "english.lang:15725",
+          "ordinal": 15725,
+          "key": "Generated/Templates/GameEntities/Buildings/Builders/Sociotech/P_Panopticon/Components/BuildingComponentTemplate074/Description",
+          "role": "display",
+          "source": "The future of the city which will bloom here is at stake. We will use all means to ensure that every single soul works with all their strength for the completion of the Generator. ",
+          "target": "На кону будущее города, который здесь расцветёт. Мы пустим в ход любые средства, чтобы каждый до единого трудился изо всех сил ради завершения строительства Генератора.",
+          "sourceUtf16Sha256": "0cbb9ee7aece7ebb6016e585f3054289e05596c0f945cfc5bab422a0f787054c",
+          "targetUtf16Sha256": "17520ebd59ebf7a41509eb34d311ed00eefbbb2894ae60c5a4ece3d46edf3bc1",
+          "owner": "localization/locales/ru/batches/063-builders-generator-and-civic-templates.json"
+        },
+        {
+          "id": "english.lang:15775",
+          "ordinal": 15775,
+          "key": "Generated/Templates/GameEntities/Buildings/Expedition/EvacuationCenter/Components/BuildingComponentTemplate311/Description",
+          "role": "display",
+          "source": "Allows us to send people and resources to the Dreadnought ",
+          "target": "Позволяет отправлять людей и ресурсы на Дредноут",
+          "sourceUtf16Sha256": "7d74a726f30494882da5d2a78db81ebaaebf3b2076a348dd63af78d6e1fd64c6",
+          "targetUtf16Sha256": "e43da621d271d8432eebc0d5764ca2c7d0bcf0accf5246b383e2dded1536d944",
+          "owner": "localization/locales/ru/batches/064-other-building-templates.json"
+        },
+        {
+          "id": "english.lang:15778",
+          "ordinal": 15778,
+          "key": "Generated/Templates/GameEntities/Buildings/Expedition/EvacuationCenter/Components/BuildingComponentTemplate311/Tech tree description",
+          "role": "display",
+          "source": "Allows us to send people and resources to the Dreadnought ",
+          "target": "Позволяет отправлять людей и ресурсы на Дредноут",
+          "sourceUtf16Sha256": "7d74a726f30494882da5d2a78db81ebaaebf3b2076a348dd63af78d6e1fd64c6",
+          "targetUtf16Sha256": "e43da621d271d8432eebc0d5764ca2c7d0bcf0accf5246b383e2dded1536d944",
+          "owner": "localization/locales/ru/batches/064-other-building-templates.json"
+        },
+        {
+          "id": "english.lang:15875",
+          "ordinal": 15875,
+          "key": "Generated/Templates/GameEntities/Resources/Builders/RES_Pickable_Steel_01/Components/ResourceSourceComponentTemplate651/Description",
+          "role": "display",
+          "source": "Neatly stacked steel components left behind by the Imperial Exploration Company. ",
+          "target": "Аккуратно сложенные стальные детали, оставленные Имперской экспедиционной компанией.",
+          "sourceUtf16Sha256": "6cee49ac4cbf8e0627c5bb40f01c40482f48613bc470e273336988bf16ef142d",
+          "targetUtf16Sha256": "e1b63b87357f00040a0b720077b751e1798119a5f2ec6e696130195c348c3684",
+          "owner": "localization/locales/ru/batches/065-resource-and-ruin-templates.json"
+        },
+        {
+          "id": "english.lang:15877",
+          "ordinal": 15877,
+          "key": "Generated/Templates/GameEntities/Resources/Builders/RES_Pickable_Steel_Docks/Components/ResourceSourceComponentTemplate250/Description",
+          "role": "display",
+          "source": "Neatly stacked steel components shipped from local mills. ",
+          "target": "Аккуратно сложенные стальные детали, доставленные с местных заводов.",
+          "sourceUtf16Sha256": "c812009448eda366364987510da5e2399272ef6c4b761dd390f922f136442907",
+          "targetUtf16Sha256": "a5ed18f12907e1288b6bf7bbbc507694afd85de8e2d69c1cf6f95235f3dfa4c5",
+          "owner": "localization/locales/ru/batches/065-resource-and-ruin-templates.json"
+        },
+        {
+          "id": "english.lang:15879",
+          "ordinal": 15879,
+          "key": "Generated/Templates/GameEntities/Resources/Builders/RES_Pickable_Steel_Docks_medium/Components/ResourceSourceComponentTemplate848/Description",
+          "role": "display",
+          "source": "Neatly stacked steel components shipped from local mills. ",
+          "target": "Аккуратно сложенные стальные детали, доставленные с местных заводов.",
+          "sourceUtf16Sha256": "c812009448eda366364987510da5e2399272ef6c4b761dd390f922f136442907",
+          "targetUtf16Sha256": "a5ed18f12907e1288b6bf7bbbc507694afd85de8e2d69c1cf6f95235f3dfa4c5",
+          "owner": "localization/locales/ru/batches/065-resource-and-ruin-templates.json"
+        },
+        {
+          "id": "english.lang:15881",
+          "ordinal": 15881,
+          "key": "Generated/Templates/GameEntities/Resources/Builders/RES_Pickable_Steel_Docks_small/Components/ResourceSourceComponentTemplate272/Description",
+          "role": "display",
+          "source": "Neatly stacked steel components shipped from local mills. ",
+          "target": "Аккуратно сложенные стальные детали, доставленные с местных заводов.",
+          "sourceUtf16Sha256": "c812009448eda366364987510da5e2399272ef6c4b761dd390f922f136442907",
+          "targetUtf16Sha256": "a5ed18f12907e1288b6bf7bbbc507694afd85de8e2d69c1cf6f95235f3dfa4c5",
+          "owner": "localization/locales/ru/batches/065-resource-and-ruin-templates.json"
+        },
+        {
+          "id": "english.lang:16050",
+          "ordinal": 16050,
+          "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Builders/02. Killed Moose/Components/ExpeditionSiteComponentTemplate018/Arc subtitle",
+          "role": "display",
+          "source": "Wildlife Signs ",
+          "target": "Следы диких животных",
+          "sourceUtf16Sha256": "7cf1333eb2ff05f46188f3528d13284740cac7269f82151e960ad018e62f0338",
+          "targetUtf16Sha256": "5dbaec12201d76234109d79e7beac81e252a8a55387831e45e46f26694284243",
+          "owner": "localization/locales/ru/batches/067-builders-wildlife-and-site120-exploration.json"
+        },
+        {
+          "id": "english.lang:16075",
+          "ordinal": 16075,
+          "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Builders/09. Fish Skin and Bladders/Components/ExpeditionSiteComponentTemplate351/Arc subtitle",
+          "role": "display",
+          "source": "Wildlife Signs ",
+          "target": "Следы диких животных",
+          "sourceUtf16Sha256": "7cf1333eb2ff05f46188f3528d13284740cac7269f82151e960ad018e62f0338",
+          "targetUtf16Sha256": "5dbaec12201d76234109d79e7beac81e252a8a55387831e45e46f26694284243",
+          "owner": "localization/locales/ru/batches/067-builders-wildlife-and-site120-exploration.json"
+        },
+        {
+          "id": "english.lang:16100",
+          "ordinal": 16100,
+          "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Builders/13. Lower Stream Course/Components/ExpeditionSiteComponentTemplate402/Arc subtitle",
+          "role": "display",
+          "source": "Wildlife Signs ",
+          "target": "Следы диких животных",
+          "sourceUtf16Sha256": "7cf1333eb2ff05f46188f3528d13284740cac7269f82151e960ad018e62f0338",
+          "targetUtf16Sha256": "5dbaec12201d76234109d79e7beac81e252a8a55387831e45e46f26694284243",
+          "owner": "localization/locales/ru/batches/067-builders-wildlife-and-site120-exploration.json"
+        },
+        {
+          "id": "english.lang:16130",
+          "ordinal": 16130,
+          "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Builders/21. Avalanche of Stones/Components/ExpeditionSiteComponentTemplate149/Arc subtitle",
+          "role": "display",
+          "source": "Wildlife Signs ",
+          "target": "Следы диких животных",
+          "sourceUtf16Sha256": "7cf1333eb2ff05f46188f3528d13284740cac7269f82151e960ad018e62f0338",
+          "targetUtf16Sha256": "5dbaec12201d76234109d79e7beac81e252a8a55387831e45e46f26694284243",
+          "owner": "localization/locales/ru/batches/067-builders-wildlife-and-site120-exploration.json"
+        },
+        {
+          "id": "english.lang:16132",
+          "ordinal": 16132,
+          "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Builders/21. Avalanche of Stones/Components/ExpeditionSiteComponentTemplate149/Depleted name",
+          "role": "display",
+          "source": "Avalanche Field ",
+          "target": "Лавинный завал",
+          "sourceUtf16Sha256": "69a1ff7041f4edaec999219c99b07bcb91d685116cbe2f514b23e95953da9fee",
+          "targetUtf16Sha256": "b93edc145cada6e6602113daf886854e8c7c0a990ce0bcafed3ee675d4c72ad1",
+          "owner": "localization/locales/ru/batches/067-builders-wildlife-and-site120-exploration.json"
+        },
+        {
+          "id": "english.lang:16134",
+          "ordinal": 16134,
+          "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Builders/21. Avalanche of Stones/Components/ExpeditionSiteComponentTemplate149/Display name",
+          "role": "display",
+          "source": "Avalanche Field ",
+          "target": "Лавинный завал",
+          "sourceUtf16Sha256": "69a1ff7041f4edaec999219c99b07bcb91d685116cbe2f514b23e95953da9fee",
+          "targetUtf16Sha256": "b93edc145cada6e6602113daf886854e8c7c0a990ce0bcafed3ee675d4c72ad1",
+          "owner": "localization/locales/ru/batches/067-builders-wildlife-and-site120-exploration.json"
+        },
+        {
+          "id": "english.lang:16138",
+          "ordinal": 16138,
+          "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Builders/21. Avalanche of Stones/Components/ExpeditionSiteComponentTemplate149/Unvisited name",
+          "role": "display",
+          "source": "Avalanche Field ",
+          "target": "Лавинный завал",
+          "sourceUtf16Sha256": "69a1ff7041f4edaec999219c99b07bcb91d685116cbe2f514b23e95953da9fee",
+          "targetUtf16Sha256": "b93edc145cada6e6602113daf886854e8c7c0a990ce0bcafed3ee675d4c72ad1",
+          "owner": "localization/locales/ru/batches/067-builders-wildlife-and-site120-exploration.json"
+        },
+        {
+          "id": "english.lang:16139",
+          "ordinal": 16139,
+          "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Builders/23. Avalanche Origin/Components/ExpeditionSiteComponentTemplate777/Arc subtitle",
+          "role": "display",
+          "source": "Wildlife Signs ",
+          "target": "Следы диких животных",
+          "sourceUtf16Sha256": "7cf1333eb2ff05f46188f3528d13284740cac7269f82151e960ad018e62f0338",
+          "targetUtf16Sha256": "5dbaec12201d76234109d79e7beac81e252a8a55387831e45e46f26694284243",
+          "owner": "localization/locales/ru/batches/067-builders-wildlife-and-site120-exploration.json"
+        },
+        {
+          "id": "english.lang:16218",
+          "ordinal": 16218,
+          "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Builders/46. EIC Steam Cores Store/Components/ExpeditionSiteComponentTemplate493/Depleted name",
+          "role": "display",
+          "source": "Storehouse ",
+          "target": "Склад",
+          "sourceUtf16Sha256": "236756d96ffbf4e7d5a62ab0a866519f3b26eb8a353f3873ab3b312d08226c60",
+          "targetUtf16Sha256": "cf6fc9bcd012517d487714951d9c0c0b782455d05ac7dc757491ccd7c54ac946",
+          "owner": "localization/locales/ru/batches/068-builders-landmarks-and-french-railway.json"
+        },
+        {
+          "id": "english.lang:16220",
+          "ordinal": 16220,
+          "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Builders/46. EIC Steam Cores Store/Components/ExpeditionSiteComponentTemplate493/Display name",
+          "role": "display",
+          "source": "Storehouse ",
+          "target": "Склад",
+          "sourceUtf16Sha256": "236756d96ffbf4e7d5a62ab0a866519f3b26eb8a353f3873ab3b312d08226c60",
+          "targetUtf16Sha256": "cf6fc9bcd012517d487714951d9c0c0b782455d05ac7dc757491ccd7c54ac946",
+          "owner": "localization/locales/ru/batches/068-builders-landmarks-and-french-railway.json"
+        },
+        {
+          "id": "english.lang:16222",
+          "ordinal": 16222,
+          "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Builders/46. EIC Steam Cores Store/Components/ExpeditionSiteComponentTemplate493/Unvisited name",
+          "role": "display",
+          "source": "Storehouse ",
+          "target": "Склад",
+          "sourceUtf16Sha256": "236756d96ffbf4e7d5a62ab0a866519f3b26eb8a353f3873ab3b312d08226c60",
+          "targetUtf16Sha256": "cf6fc9bcd012517d487714951d9c0c0b782455d05ac7dc757491ccd7c54ac946",
+          "owner": "localization/locales/ru/batches/068-builders-landmarks-and-french-railway.json"
+        },
+        {
+          "id": "english.lang:16281",
+          "ordinal": 16281,
+          "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Builders/59. Cove by the Stream/Components/ExpeditionSiteComponentTemplate590/Arc subtitle",
+          "role": "display",
+          "source": "Wildlife Signs ",
+          "target": "Следы диких животных",
+          "sourceUtf16Sha256": "7cf1333eb2ff05f46188f3528d13284740cac7269f82151e960ad018e62f0338",
+          "targetUtf16Sha256": "5dbaec12201d76234109d79e7beac81e252a8a55387831e45e46f26694284243",
+          "owner": "localization/locales/ru/batches/068-builders-landmarks-and-french-railway.json"
+        },
+        {
+          "id": "english.lang:16299",
+          "ordinal": 16299,
+          "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Builders/60. [food] Cut-off Herd of Caribous/Components/ExpeditionSiteComponentTemplate011/Explored name",
+          "role": "display",
+          "source": "Herd of Reindeer ",
+          "target": "Стадо северных оленей",
+          "sourceUtf16Sha256": "d5dfa96cdde4f68813d5c0e88036ef2dfd7b90f035f1612ab80dea4fd2a8319a",
+          "targetUtf16Sha256": "d33afa755c2bd27490dab4a014e57e25db765689d56bccfefdfc37877f02094a",
+          "owner": "localization/locales/ru/batches/069-builders-last-exploration-sites.json"
+        },
+        {
+          "id": "english.lang:22074",
+          "ordinal": 22074,
+          "key": "UI/Menu/Christmas_splash_description",
+          "role": "display",
+          "source": "Save Christmas! Start a new game in Endless Mode to experience a short story which captures the spirit of the Victorian Christmas. ",
+          "target": "Спасите Рождество! Начните новую игру в Бесконечном режиме, чтобы пережить небольшую историю, проникнутую духом викторианского Рождества.",
+          "sourceUtf16Sha256": "34688f95151ea9de37a783d10e3a3ab478cb1e0f744dae17bdd1e6d93f4c36d2",
+          "targetUtf16Sha256": "63a3c231c65a558cf19b6b5430968b4f834de5aa8c143c6adaa45e98324ae630",
+          "owner": "localization/locales/ru/batches/016-menu-and-expansion-ui.json"
+        },
+        {
+          "id": "english.lang:22161",
+          "ordinal": 22161,
+          "key": "UI/Menu/Patch_1_4_0_free_content",
+          "role": "mixed",
+          "source": "FREE MAP PACK \n|Point| New Endless Mode maps: Frozen Grove, Snowdrifts and Hanging Rock based on The Arks, Refugees and Fall of Winterhome scenario maps\nCHANGES AND FIXES\n|Point| Fixed a bug with save files not being created in Spanish and Italian language versions \n|Point| Fixed a bug which caused save files to disappear\n|Point| Disabled backward compatibility for save files before patch 1.3.3\n|Point| Many minor fixes",
+          "target": "БЕСПЛАТНЫЙ НАБОР КАРТ\n|Point| Новые карты Бесконечного режима: «Замёрзшая роща», «Сугробы» и «Нависающая скала», основанные на картах сценариев «Ковчеги», «Беженцы» и «Падение Винтерхоума»\nИЗМЕНЕНИЯ И ИСПРАВЛЕНИЯ\n|Point| Исправлена ошибка, из-за которой в испанской и итальянской версиях не создавались файлы сохранений\n|Point| Исправлена ошибка, из-за которой исчезали файлы сохранений\n|Point| Отключена обратная совместимость с сохранениями, созданными до обновления 1.3.3\n|Point| Множество мелких исправлений",
+          "sourceUtf16Sha256": "cfc9389b87649757fb3f19a853b6b23f0b1932860e7fe65bc68727f9649f2607",
+          "targetUtf16Sha256": "41dbb809528855318609b561fecc09a0a6ae64df6ccd3cd36ba3df04b07b7b6d",
+          "owner": "localization/locales/ru/batches/018-patch-history-saves-and-difficulty.json"
+        },
+        {
+          "id": "english.lang:22171",
+          "ordinal": 22171,
+          "key": "UI/Menu/Patch_1_5_notes_8_Builders",
+          "role": "mixed",
+          "source": "|Point| GENERATOR CONSTRUCTION: erect a new Generator receiving no support from the homeland\n|Point| RUSHED CONSTRUCTION: when storm threatens the Generator, dodge the attack by finishing the construction stage before it hits\n|Point| GENERATOR FLAWS: once you turn the Generator on, all the faults caused by rushed construction will come to the surface ",
+          "target": "|Point| СТРОИТЕЛЬСТВО ГЕНЕРАТОРА: возведите новый Генератор без всякой поддержки с родины\n|Point| СПЕШНОЕ СТРОИТЕЛЬСТВО: когда Генератору угрожает буря, завершите этап строительства до её прихода, чтобы избежать удара\n|Point| ДЕФЕКТЫ ГЕНЕРАТОРА: после запуска Генератора проявятся все неисправности, вызванные спешным строительством",
+          "sourceUtf16Sha256": "43e2b488a63f3fcefa54a17414ea0e3a9c180e0f1f4cd0326fc6f0fd5987e628",
+          "targetUtf16Sha256": "c8c798648281dea0fd12b4e1176fb932decd926f3f794ca487e3d3012fc8d40f",
+          "owner": "localization/locales/ru/batches/018-patch-history-saves-and-difficulty.json"
+        },
+        {
+          "id": "english.lang:22757",
+          "ordinal": 22757,
+          "key": "UI/SelectionPanel/Controls/Docks/AfterChoiceMessage",
+          "role": "display",
+          "source": "Switching to a new resource ",
+          "target": "Переход на новый ресурс",
+          "sourceUtf16Sha256": "066ba29545991f52a6a6877844d88cbc80c370b263c1b756fbdb75abf8a24bce",
+          "targetUtf16Sha256": "aa686d2ce20d5c2f77bb7f96bc9a22800089a5b5cebf498de9e877337d30e4a0",
+          "owner": "localization/locales/ru/batches/022-selection-safety-citizens-and-evacuation-ui.json"
+        },
+        {
+          "id": "english.lang:22833",
+          "ordinal": 22833,
+          "key": "UI/SelectionPanel/Controls/ExpeditionBuildingOld/OnExpeditionHunters",
+          "role": "mixed",
+          "source": "Hunts usually take 12 hours. \nThe hunters have been away for {ExpeditionDuration}.",
+          "target": "Охота обычно длится 12 часов.\nОхотники отсутствуют уже {ExpeditionDuration}.",
+          "sourceUtf16Sha256": "7d66312c9a32cf9cfe815b15fc4e144d745d03c9df9572379f6248da4f820a21",
+          "targetUtf16Sha256": "18e01d09913f1c2b2ac760d7101bba5d5b2ce72f1ecf5c80fde8b724856e435c",
+          "owner": "localization/locales/ru/batches/023-selection-expeditions-food-and-generator-ui.json"
+        },
+        {
+          "id": "english.lang:23384",
+          "ordinal": 23384,
+          "key": "UI/Tooltips/Population/WorkRigor/WorkRigor16h",
+          "role": "display",
+          "source": "16 HOUR WORKDAY \nFROM 6 AM TO 10 PM",
+          "target": "16-ЧАСОВОЙ РАБОЧИЙ ДЕНЬ\nС 6 УТРА ДО 10 ВЕЧЕРА",
+          "sourceUtf16Sha256": "358a6c66a2c59b7e948bdfcb3cd91c7e3e99240fc5472dd092bf91e4ee89cc83",
+          "targetUtf16Sha256": "2cfeed87b3a034d1ddc30d3f3a460bdffeed9b3465a291f99a759110328ac9a8",
+          "owner": "localization/locales/ru/batches/029-ui-health-time-temperature-and-worldmap.json"
+        },
+        {
+          "id": "english.lang:23386",
+          "ordinal": 23386,
+          "key": "UI/Tooltips/Population/WorkRigor/WorkRigorHard",
+          "role": "display",
+          "source": "14 HOUR WORKDAY \nFROM 6 AM TO 8 PM",
+          "target": "14-ЧАСОВОЙ РАБОЧИЙ ДЕНЬ\nС 6 УТРА ДО 8 ВЕЧЕРА",
+          "sourceUtf16Sha256": "1a9fda9349c7725218a08d40cd2c2acc1fc4429d3d6e2b6e832e5897b24c8050",
+          "targetUtf16Sha256": "5eb358bfd611232df0a9cdd381bc897b2d8c65ecc73ea119127c38d59d140ce1",
+          "owner": "localization/locales/ru/batches/029-ui-health-time-temperature-and-worldmap.json"
+        }
+      ]
+    },
+    {
+      "id": "SEM-18",
+      "status": "correction required",
+      "priority": "medium",
+      "category": "native semantic role",
+      "title": "The native feedback fallback uses an evaluative-review sense",
+      "sourceIds": [
+        "native.__ustring:20365028"
+      ],
+      "observation": "The native literal is a fallback for system feedback text sent to a normal text child, including a gameplay feedback caller. Its target denotes an evaluative review/opinion. That sense does not describe the generic response/status message supplied by these consumers.",
+      "correctionRequirement": "Use a generic feedback/response sense appropriate to this message surface, within the approved physical text slot. Preserve both distinct caller predicates: null-or-empty versus null-only, the uppercase fallback role, NUL/padding boundary and supplied-message override. Do not turn it into a request for a player review.",
+      "contextReviewed": "Full authored-v2 contract; source SR-02 contract; complete feedback1/feedback2, feedback-caller, feedback-consumer1/consumer2 and feedback-predicate disassembly. TEXT child binding and source template default/override limits retained.",
+      "evidence": [
+        {
+          "id": "native.__ustring:20365028",
+          "ordinal": null,
+          "key": null,
+          "role": "display",
+          "source": "FEEDBACK",
+          "target": "ОТЗЫВ",
+          "sourceUtf16Sha256": "cd3b18dbacee70391a74daf172773d18c10777493342a9199924ebdd1e9136cb",
+          "targetUtf16Sha256": "2c8be8cbf611520a4e24c8089be4ecc984645f4f8c0306572e1907d9b171e50b",
+          "owner": "localization/locales/ru/native-text/authored-v2.json"
+        }
+      ]
+    }
+  ]
+}
