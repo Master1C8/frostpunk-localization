@@ -59,6 +59,26 @@ generic-policy link, when checking current roster coverage.
 - Keep ordered occurrence rows; never flatten the source into a tree that can drop
   duplicate keys or a node's own value. UTF-16 lengths count code units, not codepoints.
   Regression: a supplementary-plane sample occupies two UTF-16 units.
+- Native text sources have a separate, shared physical-pool inventory in
+  `localization/source/native-text-inventory.json`; LANG coverage alone does not
+  close newly discovered native display candidates. Keep source executable bytes
+  exact. Use `tools/inspect_native_text_sources.py` and the companion
+  `tools/inspect_native_string_views.py`; both refuse existing outcomes and use
+  the shared recovery-plan writer. Source data and reference candidates are not
+  editorial or visibility acceptance.
+  Regression: Saved game %3d occupies14 UTF-16 units at file offset20364992;
+  supplementary characters count as two units, and a missing terminator fails.
+  Native function bounds come from LC_FUNCTION_STARTS, not the nearest retained
+  symbol: stripped functions can be incorrectly labelled as distant RTTI helpers.
+  A zero-terminated byte substring is not necessarily a distinct literal: TEST
+  also occurs inside GAMERTAG_TEST. Preserve shared-byte views as separate hashed
+  context, not invented translation IDs. The GetScale pool segment has a Scale
+  view; matching a raw substring without a reference must not create that view.
+  Direct RIP-relative LEA byte candidates do not cover indirect/data pointers or
+  prove instruction alignment, reachability or a complete consumer graph. Resolve
+  every relevant shared-byte consumer before proposing executable text patches.
+  Run `python3 -B -m unittest discover -s tools -p 'test_frostpunk_native_strings.py' -v`
+  and the corresponding `test_native_string_views.py` suite after changing them.
 - Catalog metadata is indexed by numeric catalog identity, not name-table ordinal.
   Use `tools/frostpunk_catalog_metadata.py`; preserve both opaque fixed blocks,
   all three string slots and optional date-shaped fields. These metadata dates

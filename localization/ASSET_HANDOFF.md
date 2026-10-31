@@ -80,6 +80,22 @@ resolve the gameplay calendar formatter. No source IDs, roles, original values
 or source inventory fingerprint changed. See
 `localization/source/review/catalog-metadata-20261031/current-decision.json`.
 
+The native source companion is now recorded in
+`localization/source/native-text-inventory.json`, bound to the original executable
+fingerprint retained in clone-preflight. It enumerates 26,968 nonempty UTF-8
+physical pool segments and 131 UTF-16 segments; these counts include identifiers,
+paths, formatting and diagnostics and are not translation-unit counts. The saved
+name format `Saved game %3d`, `FEEDBACK`, ordinal suffixes and other native values
+need consumer/role adjudication before whole-text acceptance. Nine shared suffix
+views with 27 direct LEA byte candidates are separate context components. Indirect
+pointers and complete runtime visibility remain unverified. All 2,640 selected
+catalog-only references were checked against 198 resource hashes and byte spans:
+353 keys have current-resource matches, five historical-only matches, and 188 no
+such match. Their absent English values are not invented or taken from another
+locale. The existing 23,475 LANG records and source fingerprint are unchanged.
+No executable text patch has been produced. See
+`localization/source/review/native-source-inventory-20261101/current-decision.json`.
+
 ## Handoff entry gates
 
 | Gate | Status | Meaning |

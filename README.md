@@ -2683,6 +2683,16 @@ semantic/independent audits remain pending. See the
 [metadata inspection](localization/source/review/catalog-metadata-20261031/current-decision.json)
 and [usability repair](localization/locales/ru/review/generator-usability-author-repair-20261031/current-decision.json).
 
+The resumed source check now includes the pinned native executable's physical
+string pools and shared-suffix contexts. Reproduce the first extraction with
+`python3 -B tools/inspect_native_text_sources.py`, then the context component with
+`python3 -B tools/inspect_native_string_views.py`; existing outcomes deliberately
+refuse replay and must be reconciled by their manifests/plans. The native data
+includes a saved-name format and ordinal suffixes, so complete LANG coverage
+alone does not settle whole-text scope. No native text has been patched and the
+Russian LANG stays byte-identical. See the
+[native source decision](localization/source/review/native-source-inventory-20261101/current-decision.json).
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
