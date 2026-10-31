@@ -105,6 +105,9 @@ Runtime/visual acceptance and mass-translation readiness remain separate gates.
   gendered `я должен` when the anonymous speaker has no established sex.
   Being left in `english.lang:20297` retains imposed leaving, not a voluntary stay;
   broad logistics in `english.lang:20381` is not transport alone.
+  An untyped gun in `english.lang:20637` does not establish a rifle subtype,
+  and murder in `english.lang:20465` does not establish a knife. Preserve the
+  firearm/violence meaning without inventing its means or attributing actual acts.
   An impersonal Russian past construction can preserve an unmarked first-person
   necessity statement without guessing gender. Regression: `english.lang:4657`
   and `english.lang:11313` use `МНЕ ПРИШЛОСЬ ТАК ПОСТУПИТЬ`, preserving both the

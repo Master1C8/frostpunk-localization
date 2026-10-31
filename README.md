@@ -2403,6 +2403,27 @@ Next metadata selection covers 214 fields20451-20664 in seven complete Builders
 groups; full source bodies have not yet been read. All earlier holds and full
 source/glossary/special-text/semantic/independent/runtime gates remain open.
 
+Batch 228 adds 214 dispositions in seven complete Builders Oneliners groups:
+212 independent Russian changes and two unresolved exact-source `x` holds.
+All 212 targets received paired/native reads; 28 refinements received full closure
+through 98 members of 20 contexts: 97 Russian paired/native fields and one held
+source inspection. One build and verifier exited zero on their original sessions.
+Seven full memberships, ordered keys, protected values, dependency hashes,
+whitespace and binary read-back pass. All ten prior exact-English pairs concern
+the two `x` holds matching five prior held values; zero exceptions or Russian reuse.
+Gun type, killing means, rescue transport, anonymous versus locally explicit male
+speaker, third-person gun possessor, work, past support and WHEN disaster retained.
+Medicine, political accusations, threats and safety claims remain dialogue; distinct
+save-both/generator/workers and before/after-Act3 variants are not merged.
+The draft totals 21,869 dispositions/20,847 changed values (92.96% of candidates),
+with 1,507 candidates lacking dispositions and 72 authored unchanged candidates.
+1,205 of 1,897 Oneliners fields have dispositions; 692 remain. Builders has
+419 dispositions (412 Russian/seven held), with 80 fields remaining.
+Evidence: `localization/locales/ru/review/oneliners-builders-consequences-convicts-and-endings-author-edit/`.
+Next metadata selection covers 214 fields20665-20878: remaining Builders80,
+Reconquest25 and Refugees109; full source bodies have not yet been read. All earlier
+holds and source/glossary/special/semantic/clean-independent/runtime gates remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
