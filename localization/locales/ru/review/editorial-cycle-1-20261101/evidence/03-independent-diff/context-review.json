@@ -1,0 +1,181 @@
+{
+  "nativeFeedback": {
+    "acceptedStatic": true,
+    "firstCaller": "0x100487192: owner+0x168 panel required;0x101101eaa with null comparator rejects null/empty strings; fallback0x1004871e0 is constructed by0x101101438; supplied nonempty text wins.",
+    "secondCaller": "0x100487276: owner byte+0x844 and panel required;0x1004872a5 tests raw supplied pointer; non-null even empty wins through cmovne; null selects fallback.",
+    "consumers": "0x1009285cb and0x10092874c send text to panel child through0x100e76fc0. No player-review request is established.",
+    "constructor": "0x101101453:0x10110145a scans16-bit units until NUL; copies computed byte length and appends NUL, so original8-unit length is not a forced copy size.",
+    "slot": "20365028:20365044; six target units, four zero padding bytes, original two-byte terminator at20365044 unchanged.",
+    "evidence": [
+      {
+        "path": "localization/locales/ru/audit/release-readiness-20261101/evidence/01-source-review/feedback1.asm.txt",
+        "sha256": "9785933a155e824c53889052ac20592f92d951222a99998a55353698aa7a7103",
+        "actualRead": true
+      },
+      {
+        "path": "localization/locales/ru/audit/release-readiness-20261101/evidence/01-source-review/feedback2.asm.txt",
+        "sha256": "7202dc211700e764e3ecafb9b4f1b6aef2c2ab148e3f1b737e31249a8031a6b0",
+        "actualRead": true
+      },
+      {
+        "path": "localization/locales/ru/audit/release-readiness-20261101/evidence/01-source-review/feedback-predicate.asm.txt",
+        "sha256": "2a99cd1d3047dc152aa130496bea70384e23204137e71105b5fd5f55e6575d81",
+        "actualRead": true
+      },
+      {
+        "path": "localization/locales/ru/audit/release-readiness-20261101/evidence/01-source-review/feedback-consumer1.asm.txt",
+        "sha256": "4db7f7e5ea57fe7c3e282ec087c32e42489fdaffedaa8b4d0602d12873892b08",
+        "actualRead": true
+      },
+      {
+        "path": "localization/locales/ru/audit/release-readiness-20261101/evidence/01-source-review/feedback-consumer2.asm.txt",
+        "sha256": "8710464108152bc0d3b1893e547223e4d219257317569349eed5efd95045ddef",
+        "actualRead": true
+      },
+      {
+        "path": "localization/locales/ru/native-text/revision-2/0x101101438.asm.txt",
+        "sha256": "baf73dc28c4e324f80510824ffe48889509f59425169352cbb5c274a4dbfa5ba",
+        "actualRead": true
+      }
+    ],
+    "limits": "Bounded static source consumers only; not entire-engine alias/reachability or actual rendering proof."
+  },
+  "cinematic": {
+    "orderedPartsActuallyRead": 212,
+    "orderedLineOccurrencesActuallyRead": 840,
+    "method": "After the full source-target row read, every part was also read as a complete ordered source-target line sequence in parts0:70,70:142,142:212. Raw conditions stay uninterpreted; no branch reachability claim.",
+    "DLC3Basket7StoredOrder": [
+      "english.lang:1379",
+      "english.lang:1378",
+      "english.lang:1377"
+    ],
+    "finite1924Continuation": "Full TechHaven Basket4-part3 plus all Basket5 WE/ARKS alternatives and Basket6/7 continuations read; target uses finite WE statement, so no unproved next-part subject dependency.",
+    "missingSlides": "Three original source-slide references remain source questions; no missing narrative invented.",
+    "runtime": "not-run"
+  },
+  "quantityExamples": {
+    "actuallyReadAt1And21": [
+      "english.lang:13",
+      "english.lang:5381",
+      "english.lang:5387",
+      "english.lang:5389",
+      "english.lang:7007",
+      "english.lang:7051",
+      "english.lang:10955",
+      "english.lang:10966",
+      "english.lang:11283",
+      "english.lang:11294",
+      "english.lang:11340",
+      "english.lang:11378",
+      "english.lang:11394",
+      "english.lang:11405"
+    ],
+    "scope": "Complete literal fields with only the source Count/wood diagnostic input substituted; other resource placeholders stay exact. Language evidence only, not actual pool/formatter behavior.",
+    "verdict": "count-neutral resource constructions preserve source types and act naturally at1 and21; all35 corrected fixed-quantity fields retain exact quantities/rates. No physical measurement invented."
+  },
+  "adjudicationVerification": [
+    {
+      "id": "SEM-01",
+      "verdict": "requirement satisfied in reviewed current replacements and dependencies"
+    },
+    {
+      "id": "SEM-02",
+      "verdict": "requirement satisfied in reviewed current replacements and dependencies"
+    },
+    {
+      "id": "SEM-03",
+      "verdict": "requirement satisfied in reviewed current replacements and dependencies"
+    },
+    {
+      "id": "SEM-04",
+      "verdict": "requirement satisfied in reviewed current replacements and dependencies"
+    },
+    {
+      "id": "SEM-05",
+      "verdict": "unmet; IND-01"
+    },
+    {
+      "id": "SEM-06",
+      "verdict": "requirement satisfied in reviewed current replacements and dependencies"
+    },
+    {
+      "id": "SEM-07",
+      "verdict": "requirement satisfied in reviewed current replacements and dependencies"
+    },
+    {
+      "id": "SEM-08",
+      "verdict": "requirement satisfied in reviewed current replacements and dependencies"
+    },
+    {
+      "id": "SEM-09",
+      "verdict": "requirement satisfied in reviewed current replacements and dependencies"
+    },
+    {
+      "id": "SEM-10",
+      "verdict": "requirement satisfied in reviewed current replacements and dependencies"
+    },
+    {
+      "id": "SEM-11",
+      "verdict": "requirement satisfied in reviewed current replacements and dependencies"
+    },
+    {
+      "id": "SEM-12",
+      "verdict": "requirement satisfied in reviewed current replacements and dependencies"
+    },
+    {
+      "id": "SEM-13",
+      "verdict": "requirement satisfied in reviewed current replacements and dependencies"
+    },
+    {
+      "id": "SEM-14",
+      "verdict": "requirement satisfied in reviewed current replacements and dependencies"
+    },
+    {
+      "id": "SEM-15",
+      "verdict": "requirement satisfied in reviewed current replacements and dependencies"
+    },
+    {
+      "id": "SEM-16",
+      "verdict": "requirement satisfied in reviewed current replacements and dependencies"
+    },
+    {
+      "id": "SEM-17",
+      "verdict": "requirement satisfied in reviewed current replacements and dependencies"
+    },
+    {
+      "id": "SEM-18",
+      "verdict": "requirement satisfied in reviewed current replacements and dependencies"
+    }
+  ],
+  "unresolvedClassifications": [
+    {
+      "class": "objective-localization",
+      "count": 3,
+      "ids": [
+        "IND-01",
+        "IND-02",
+        "IND-03"
+      ]
+    },
+    {
+      "class": "original-source-data-anomalies",
+      "status": "preserved; not repaired or treated as translation exclusions",
+      "examples": [
+        "22371 nested/unclosed conditional",
+        "three missing source cinematic slides",
+        "legacy source/key mismatches including23289"
+      ]
+    },
+    {
+      "class": "renderer-dynamic-consumer-runtime",
+      "status": "owner-skipped or source-bounded unknown; no static acceptance claim",
+      "examples": [
+        "archive loading",
+        "font/glyph identity and fallback",
+        "shaping and wrapping",
+        "calendar case/formatter selection and player-name substitutions",
+        "predicate reachability and timing"
+      ]
+    }
+  ]
+}

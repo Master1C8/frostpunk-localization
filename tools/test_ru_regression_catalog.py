@@ -47,6 +47,14 @@ class RegressionSelectors(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'source-bound consumer context'):
             resolve(self.rows+[native], self.special, self.spec(completeParentsOf=[native['id']]))
 
+    def test_null_native_key_matches_absent_key_and_rejects_fake_parent(self):
+        native = {'id': 'native.__ustring:123', 'key': None, 'value': 'Label'}
+        out = resolve(self.rows+[native], self.special,
+                      self.spec(sourceIds=[native['id']], completeParentsOf=['1'], prefixes=['UI/Menu']))
+        self.assertEqual(out['sourceIds'], ['0', '1', '2', '6', native['id']])
+        with self.assertRaisesRegex(ValueError, 'source-bound consumer context'):
+            resolve(self.rows+[native], self.special, self.spec(completeParentsOf=[native['id']]))
+
 
 if __name__ == '__main__':
     unittest.main()

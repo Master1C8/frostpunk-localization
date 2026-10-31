@@ -33,12 +33,12 @@ def resolve(rows, special, spec):
         if not (selected | set(parents)) <= by_id.keys():
             raise ValueError('unknown explicit regression source ID')
         for identity in parents:
-            if 'key' not in by_id[identity]:
+            if not isinstance(by_id[identity].get('key'), str):
                 raise ValueError('native parent requires source-bound consumer context')
             prefix = parent_key(by_id[identity]['key'])
-            selected.update(r['id'] for r in rows if r.get('key') == prefix or r.get('key', '').startswith(prefix+'/'))
+            selected.update(r['id'] for r in rows if r.get('key') == prefix or (r.get('key') or '').startswith(prefix+'/'))
         for prefix in item.get('prefixes', []):
-            matches = [r['id'] for r in rows if r.get('key') == prefix or r.get('key', '').startswith(prefix+'/')]
+            matches = [r['id'] for r in rows if r.get('key') == prefix or (r.get('key') or '').startswith(prefix+'/')]
             if not matches:
                 raise ValueError('unknown regression prefix: '+prefix)
             selected.update(matches)

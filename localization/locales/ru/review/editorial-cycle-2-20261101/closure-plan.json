@@ -1,0 +1,358 @@
+{
+  "schemaVersion": 1,
+  "cycle": 2,
+  "completeGroups": [
+    "Buildings/AdvancedCoalMine",
+    "Generated/AbilitiesConfig/Abilities/[Builders] Overseers inspection",
+    "Generated/MessagesConfig/Messages/Default/Entries/[Quest] Neighbourhood Watch FAIL",
+    "Generated/MessagesConfig/Messages/Default/Entries/[Quest] Neighbourhood Watch SUCCESS",
+    "Generated/PopulationConfig/Social classes/[Reconquest] Administrators",
+    "Generated/QuestsConfig/Quests/Default/Entries/[ENDGAME] 002b_Prepare for the storm SURVIVORS",
+    "Generated/ScenariosConfig/Custom scenario parameters/Reconquest/Values/Settlements",
+    "Generated/Templates/GameEntities/Buildings/Builders/Housing/[Builders] Bunkhouse/Components/BuildingComponentTemplate566",
+    "Generated/Templates/GameEntities/Buildings/Builders/Sociotech/C_CouncilSquare/Components/BuildingComponentTemplate962",
+    "Generated/Templates/GameEntities/Buildings/Builders/Sociotech/P_OverseersStation/Components/PassiveEffectsComponentTemplate821/Area effects/AreaPassiveEffect485",
+    "Generated/Templates/GameEntities/Buildings/Builders/Sociotech/P_Panopticon/Components/BuildingComponentTemplate074",
+    "Generated/Templates/GameEntities/Buildings/Expedition/EvacuationCenter/Components/BuildingComponentTemplate311",
+    "Generated/Templates/GameEntities/Resources/Builders/RES_Pickable_Steel_01/Components/ResourceSourceComponentTemplate651",
+    "Generated/Templates/GameEntities/Resources/Builders/RES_Pickable_Steel_Docks/Components/ResourceSourceComponentTemplate250",
+    "Generated/Templates/GameEntities/Resources/Builders/RES_Pickable_Steel_Docks_medium/Components/ResourceSourceComponentTemplate848",
+    "Generated/Templates/GameEntities/Resources/Builders/RES_Pickable_Steel_Docks_small/Components/ResourceSourceComponentTemplate272",
+    "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Builders/02. Killed Moose/Components/ExpeditionSiteComponentTemplate018",
+    "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Builders/09. Fish Skin and Bladders/Components/ExpeditionSiteComponentTemplate351",
+    "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Builders/13. Lower Stream Course/Components/ExpeditionSiteComponentTemplate402",
+    "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Builders/21. Avalanche of Stones/Components/ExpeditionSiteComponentTemplate149",
+    "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Builders/23. Avalanche Origin/Components/ExpeditionSiteComponentTemplate777",
+    "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Builders/46. EIC Steam Cores Store/Components/ExpeditionSiteComponentTemplate493",
+    "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Builders/59. Cove by the Stream/Components/ExpeditionSiteComponentTemplate590",
+    "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Builders/60. [food] Cut-off Herd of Caribous/Components/ExpeditionSiteComponentTemplate011",
+    "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Story/Site_019_Icebound_Dreadnought/Components/ExpeditionSiteComponentTemplate495",
+    "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-coast][outpost]Icebound_Dreadnought/Components/ExpeditionSiteComponentTemplate848",
+    "Messages/Tutorial",
+    "Oneliners/MorningOneliners/FaithLight/HighDiscontentLowHope/Workers",
+    "Oneliners/SociotechReactions/NeighborhoodWatch/Workers",
+    "UI/Menu",
+    "UI/SelectionPanel/Controls/Docks",
+    "UI/SelectionPanel/Controls/ExpeditionBuildingOld",
+    "UI/SelectionPanel/Controls/GeneratorMain/Distribution/Heat",
+    "UI/SelectionPanel/Controls/GeneratorMain/Distribution/Steam",
+    "UI/SelectionPanel/Controls/GeneratorMain/Inactive",
+    "UI/Tooltips/Difficulty",
+    "UI/Tooltips/Population/WorkRigor"
+  ],
+  "selectors": [
+    {
+      "id": "boss-foreman-address",
+      "reason": "Approved Boss title and distinct Foreman/overseer concepts; address and inflections across all stored variants.",
+      "sourceRegex": [
+        "\\bBoss\\b",
+        "\\bForem[ae]n\\b"
+      ],
+      "targetRegex": [
+        "\\b(?:\u0428\u0435\u0444|\u0411\u043e\u0441\u0441)\\w*"
+      ]
+    },
+    {
+      "id": "guard-security-post-distinction",
+      "reason": "Guard Station must not collapse into Security Outpost; include names, inflections and joined key variants.",
+      "sourceRegex": [
+        "\\bGuard(?:[\\s_-]*(?:Station|Post|Tower|s))?\\b",
+        "\\bSecurity[\\s_-]*Outpost\\b"
+      ],
+      "targetRegex": [
+        "\u041f\u043e\u0441\u0442(?:\u0430|\u0443|\u043e\u043c|\u0435|\u044b|\u043e\u0432|\u0430\u043c|\u0430\u043c\u0438|\u0430\u0445)?\\s+(?:\u0441\u0442\u0440\u0430\u0436\u0438|\u043e\u0445\u0440\u0430\u043d\u044b)"
+      ]
+    },
+    {
+      "id": "technology-tree-variants",
+      "reason": "Tech Tree and Technology Tree source variants share the approved interface name.",
+      "sourceRegex": [
+        "\\bTech(?:nology)?[\\s_-]*Tree\\b"
+      ],
+      "targetRegex": [
+        "\u0414\u0440\u0435\u0432[\u043e\u0430-\u044f]*\\s+\u0442\u0435\u0445\u043d\u043e\u043b\u043e\u0433"
+      ]
+    },
+    {
+      "id": "ice-crevasse-toponym",
+      "reason": "Rescue objective and full place/expedition/event context must use the same Ice Crevasse identity.",
+      "sourceRegex": [
+        "Ice[\\s_-]*Crevasse"
+      ],
+      "targetRegex": [
+        "\u041b\u0435\u0434\u044f\u043d\\w*\\s+(?:\u0440\u0430\u0441\u0449\u0435\u043b\u0438\u043d|\u0440\u0430\u0441\u0441\u0435\u043b\u0438\u043d)"
+      ]
+    },
+    {
+      "id": "resource-quantity-class",
+      "reason": "Bound every numeric/resource construction, including variable counts and explicit source units; preserve resource kinds and count-neutral Russian measures.",
+      "sourceRegex": [
+        "(?:\\d|\\{[^}]+\\})[\\s\\S]{0,90}\\b(?:Wood|Steel|Coal|Fuel)\\b",
+        "\\b(?:Wood|Steel|Coal|Fuel)\\b[\\s\\S]{0,90}(?:\\d|\\{[^}]+\\})"
+      ],
+      "targetRegex": [
+        "(?:\\d|\\{[^}]+\\})\\s+(?:\u0414\u0440\u0435\u0432\u0435\u0441\u0438\u043d|\u0421\u0442\u0430\u043b[\u044c\u0438]|\u0423\u0433\u043b[\u044f\u044c]|\u0422\u043e\u043f\u043b\u0438\u0432)"
+      ],
+      "sourceIds": [
+        "english.lang:7984",
+        "english.lang:8028"
+      ]
+    },
+    {
+      "id": "untyped-transport-class",
+      "reason": "Review every target vehicle-transport root against source; explicit vehicle controls must retain supported means.",
+      "targetRegex": [
+        "\\b[\u0410-\u042f\u0430-\u044f\u0401\u0451]*(?:\u0432\u0435\u0437|\u0432\u0451\u0437|\u0432\u0435\u0437\u043b|\u0432\u043e\u0437|\u0435\u0445\u0430|\u0435\u0437\u0434)[\u0410-\u042f\u0430-\u044f\u0401\u0451]*\\b"
+      ],
+      "sourceIds": [
+        "english.lang:3006",
+        "english.lang:4364",
+        "english.lang:4393",
+        "english.lang:4411",
+        "english.lang:4449",
+        "english.lang:9235",
+        "english.lang:11165",
+        "english.lang:15729",
+        "english.lang:18269",
+        "english.lang:7638",
+        "english.lang:7808",
+        "english.lang:8231",
+        "english.lang:8339",
+        "english.lang:8798"
+      ]
+    },
+    {
+      "id": "capability-modality-risk",
+      "reason": "Preserve actual quantity rate versus upper bound, conditional desire, potential settlement help and generator normal-necessity scope.",
+      "sourceIds": [
+        "english.lang:13",
+        "english.lang:12611",
+        "english.lang:12612",
+        "english.lang:14372",
+        "english.lang:19890",
+        "english.lang:19992",
+        "english.lang:19738",
+        "english.lang:19741",
+        "english.lang:19771",
+        "english.lang:19773"
+      ],
+      "sourceRegex": [
+        "\\bboosted to\\b",
+        "\\bgladly go to hell\\b"
+      ]
+    },
+    {
+      "id": "neighbour-identity",
+      "reason": "Neighbour relationship must remain explicit without inventing identity/gender; include both spelling variants and nearby labels.",
+      "sourceRegex": [
+        "\\bneighbou?r(?:s|hood)?\\b"
+      ]
+    },
+    {
+      "id": "welcome-chronology",
+      "reason": "Prior shipboard welcome is completed; Company liaison referent and original final whitespace remain exact.",
+      "sourceRegex": [
+        "\\bwelcomed you aboard\\b"
+      ]
+    },
+    {
+      "id": "strike-persuasive-agency",
+      "reason": "Representatives convince workers; inspect all repeated negotiation/persuasion formulations.",
+      "sourceRegex": [
+        "\\bconvince (?:them|the workers|workers)\\b",
+        "\\bworkers.{0,8}representatives\\b"
+      ]
+    },
+    {
+      "id": "conditional-ration-allegations",
+      "reason": "Alleged conditional actors must remain accusation subjects without converting complaints into proven facts.",
+      "sourceIds": [
+        "english.lang:4170"
+      ],
+      "sourceRegex": [
+        "\\b(?:militia|overseers)\\b[\\s\\S]{0,140}\\b(?:rations|abuse)\\b"
+      ]
+    },
+    {
+      "id": "administration-count-identity",
+      "reason": "Actual stored plural controls displayed wording even under Singular name key.",
+      "sourceRegex": [
+        "\\bAdministration clerks?\\b"
+      ],
+      "sourceIds": [
+        "english.lang:13510",
+        "english.lang:13511",
+        "english.lang:13512",
+        "english.lang:13513",
+        "english.lang:13514",
+        "english.lang:13515",
+        "english.lang:13516",
+        "english.lang:13517"
+      ]
+    },
+    {
+      "id": "watchtower-approved-building-and-generic-controls",
+      "reason": "Enumerate singular/plural, joined/hyphenated/spaced source spellings and actual key owners. City-law building uses approved glossary term; generic military/Mountain Watchtower remains a separate descriptive referent.",
+      "sourceRegex": [
+        "\\bwatch[\\s_-]*towers?\\b"
+      ],
+      "targetRegex": [
+        "\u0421\u0442\u043e\u0440\u043e\u0436\u0435\u0432\\w*\\s+(?:\u0431\u0430\u0448\u043d\\w*|\u0432\u044b\u0448\u043a\\w*)"
+      ],
+      "sourceIds": [
+        "english.lang:322",
+        "english.lang:323",
+        "english.lang:1007",
+        "english.lang:7820",
+        "english.lang:8683",
+        "english.lang:12270",
+        "english.lang:12271",
+        "english.lang:12272",
+        "english.lang:12273",
+        "english.lang:12886",
+        "english.lang:12887",
+        "english.lang:12888",
+        "english.lang:12889",
+        "english.lang:12890",
+        "english.lang:12891",
+        "english.lang:13839",
+        "english.lang:13840",
+        "english.lang:13916",
+        "english.lang:15110",
+        "english.lang:15111",
+        "english.lang:15112",
+        "english.lang:15113",
+        "english.lang:16383",
+        "english.lang:17722",
+        "english.lang:17723",
+        "english.lang:17724",
+        "english.lang:17725",
+        "english.lang:17726",
+        "english.lang:18854",
+        "english.lang:18855"
+      ]
+    },
+    {
+      "id": "actual-source-difficulty-legacy-controls",
+      "reason": "Stored values, not Easy/Medium/Hard key names, determine wording; preserve the intentional easy value under Hard.",
+      "sourceIds": [
+        "english.lang:23276",
+        "english.lang:23277",
+        "english.lang:23278",
+        "english.lang:23279",
+        "english.lang:23280",
+        "english.lang:23281",
+        "english.lang:23282",
+        "english.lang:23283",
+        "english.lang:23284",
+        "english.lang:23285",
+        "english.lang:23286",
+        "english.lang:23287",
+        "english.lang:23288",
+        "english.lang:23289",
+        "english.lang:23290",
+        "english.lang:23291",
+        "english.lang:23292",
+        "english.lang:23293",
+        "english.lang:23294",
+        "english.lang:23295",
+        "english.lang:23296",
+        "english.lang:23297",
+        "english.lang:23298",
+        "english.lang:23299"
+      ]
+    }
+  ],
+  "contextIds": [
+    "english.lang:12612",
+    "english.lang:19992"
+  ],
+  "runtimeIds": [
+    "english.lang:13416",
+    "english.lang:23176",
+    "english.lang:23179",
+    "english.lang:21603",
+    "english.lang:21631",
+    "english.lang:21642",
+    "english.lang:21646",
+    "english.lang:21648"
+  ],
+  "nativeContext": {
+    "native.__ustring:20365028": {
+      "unitIds": [
+        "native.__ustring:20364802",
+        "native.__ustring:20365028",
+        "native.__ustring:20365152",
+        "native.__ustring:20365682"
+      ],
+      "files": [
+        "localization/locales/ru/native-text/authored-v2.json",
+        "localization/locales/ru/native-text/owner-signature-approval.json",
+        "localization/locales/ru/native-text/revision-2/Frostpunk.signed-candidate.macho",
+        "localization/locales/ru/native-text/revision-2/consumer-verification.json",
+        "localization/locales/ru/native-text/revision-2/signed-candidate.json",
+        "localization/source/native-string-occurrences.jsonl",
+        "localization/source/native-text-inventory.json",
+        "localization/source/review/native-source-dispositions-20261101/current-decision.json",
+        "localization/source/review/native-source-dispositions-20261101/role-ledger.json"
+      ]
+    }
+  },
+  "contextFiles": [
+    {
+      "path": "localization/locales/ru/native-text/authored-v2.json",
+      "sha256": "0a554b70e49ae5e01376953580893172e996d2373b024faef7e7bb6563272f60",
+      "reason": "Source-bound native role/consumer evidence; context only, not additional translation units."
+    },
+    {
+      "path": "localization/locales/ru/native-text/owner-signature-approval.json",
+      "sha256": "e486a6e403737a9b28e73d7201fc1938f21597b0b3b2d867492da36387b219f2",
+      "reason": "Source-bound native role/consumer evidence; context only, not additional translation units."
+    },
+    {
+      "path": "localization/locales/ru/native-text/revision-2/Frostpunk.signed-candidate.macho",
+      "sha256": "56a5dd51c9df607147015d7fe63396d8c0163200ce774638af4454f698400e7f",
+      "reason": "Source-bound native role/consumer evidence; context only, not additional translation units."
+    },
+    {
+      "path": "localization/locales/ru/native-text/revision-2/consumer-verification.json",
+      "sha256": "cfd33dac50d5e283eb46007a3710150e9d5a40d9f1b3fea65d5c68798078e6e6",
+      "reason": "Source-bound native role/consumer evidence; context only, not additional translation units."
+    },
+    {
+      "path": "localization/locales/ru/native-text/revision-2/signed-candidate.json",
+      "sha256": "76a2573935870cddf7287ed606d8c82e5b660c15ad84b1292aa94e2dcd26bca8",
+      "reason": "Source-bound native role/consumer evidence; context only, not additional translation units."
+    },
+    {
+      "path": "localization/source/native-string-occurrences.jsonl",
+      "sha256": "3df8ab659dd519d1569eb730dc64d669073683ce3d3c30b338454a8c9872c8b1",
+      "reason": "Source-bound native role/consumer evidence; context only, not additional translation units."
+    },
+    {
+      "path": "localization/source/native-text-inventory.json",
+      "sha256": "635d57fbf1a7425df2f80513da84c7b9286428eb0874ca234bcc67df72317e25",
+      "reason": "Source-bound native role/consumer evidence; context only, not additional translation units."
+    },
+    {
+      "path": "localization/source/review/native-source-dispositions-20261101/current-decision.json",
+      "sha256": "b4bd8fa686d6116ce245170a22390fc47646552e4d2bd4881b6d68507598ad30",
+      "reason": "Source-bound native role/consumer evidence; context only, not additional translation units."
+    },
+    {
+      "path": "localization/source/review/native-source-dispositions-20261101/role-ledger.json",
+      "sha256": "575d2adc55c662cd685384da8ec6c54cfc4ac12259d8f04ca54423e9e15dbd55",
+      "reason": "Source-bound native role/consumer evidence; context only, not additional translation units."
+    }
+  ],
+  "cycleCorrectedIds": [
+    "english.lang:12270",
+    "english.lang:12271",
+    "english.lang:12272",
+    "english.lang:12273",
+    "english.lang:13766",
+    "english.lang:13767",
+    "english.lang:23289"
+  ],
+  "invalidatedIds": []
+}

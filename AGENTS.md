@@ -225,7 +225,9 @@ generic-policy link, when checking current roster coverage.
   and `english.lang:11313` use `МНЕ ПРИШЛОСЬ ТАК ПОСТУПИТЬ`, preserving both the
   speaker's agency and completed action. Keep interface names consistent across
   labels: `english.lang:11773`, `english.lang:22631` and `english.lang:23373`
-  all use `Дерево технологий`; do not invent an alias from an unverified width need.
+  all use `Дерево технологий`; include short `Tech Tree` variants19366/19401
+  as well as `Technology Tree` in normal concept selectors. Do not invent an
+  alias from an unverified width need.
   Exert ourselves in `english.lang:8130` requires effort, without adding an ALL qualifier.
   Bleeding in `english.lang:19614` does not establish exsanguination, and get
   him to the medic does not establish walking. A drubbing in `english.lang:19617`
@@ -349,10 +351,20 @@ generic-policy link, when checking current roster coverage.
   never replay a partial write blindly.
 - In legacy prose, translate the actual stored value rather than correcting it
   from its key or modern gameplay. Regression: Rested/PanelText21493 retains
-  exhaustion, and Optimistic/Name21570 retains NEUTRAL. The old Steam Cores
+  exhaustion, Optimistic/Name21570 retains NEUTRAL, Administration clerks13513
+  remains plural under its Singular name key, and Society23289 remains easy
+  under its Hard key. The old Steam Cores
   manufacturing description stays a manufacturing description. Preserve the
   quoted prototype Base label in the two Polish source notes. A placeholder
   warning is not a reason to invent an English original or a completed story.
+- Bind place references to actual accepted display names even when no glossary
+  entry exists. Regression: Ice Crevasse objectives13766/13767 use the identity
+  `Расщелина во льду` from6075/17163/17165/17168; do not introduce a second name.
+  Review every actual label and objective, not a glossary assumption.
+  Bound approved-building terminology by source variants and actual owners:
+  Watchtower FAIL/SUCCESS fields12270–12273 use `Сторожевая башня`, while the
+  generic Mountain Watchtower scouting site17722–17726 retains its distinct
+  descriptive wording. Repair the normal selector, not only the reported row.
 - Literal display placeholders and deletion/stub labels are source content. Translate
   their existing words when the typed display field and protection contract permit;
   do not invent the missing narrative, execute a deletion directive or claim the
