@@ -103,6 +103,9 @@ Runtime/visual acceptance and mass-translation readiness remain separate gates.
   Keep conjunctions and counterfactual states distinct from added chronology or
   decisions: AND in `english.lang:10286` does not prove THEN; IF IN the city in
   `english.lang:10341` and `english.lang:10346` does not add a decision to stay.
+  Guilt for surviving at others' expense does not by itself assert their completed
+  deaths. Regression: `english.lang:10460` leaves people waiting for the end;
+  retain that state, while keeping explicit explosion deaths in `english.lang:10444`.
 - For disposable task-owned transfer helpers with long non-ASCII literals, verify
   the exact source bytes as UTF-8 and execute an explicitly decoded compile result
   through a short ASCII wrapper. Avoid long physical source lines. Direct Python

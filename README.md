@@ -2172,6 +2172,24 @@ or old-value changes. Build and verifier original sessions terminated with zero.
 Evidence: `localization/locales/ru/review/arks-expeditions-new-manchester-messenger-and-aid-author-edit/`.
 Full source/editorial/special-text/independent/runtime gates and earlier holds remain open.
 
+Batch 216 adds 23 complete parents, 125 Russian changes and eleven protected
+technical dispositions. Final New Manchester appeals, seven Winterhome endings and
+first Winterhome lore received full paired/native reads plus technical inspection.
+Twelve repairs received 57-field Russian closure and six technical rechecks;
+22 full literal quantity views check grammar without actual formatter-domain proof.
+Distinct letter and narrative voices, guilt versus completed deaths, evacuation tiers, vehicle
+states and escort/shipments remain distinct. Six new character cases, 23 local
+solutions and 22 older paired label fields add no global census or independent credit.
+All 248 stored TechHaven/Arks fields have dispositions (236 Russian, twelve exact
+technical); all 28 stored Winterhome ending fields are Russian drafts. Other text
+families, source completeness, runtime branches and final acceptance remain open.
+The draft totals 19,629 authored dispositions and 18,838 changed values;
+candidate field coverage is 84.00%, with 3,524 lacking authored dispositions.
+Exact delta, protection and read-back pass; 2,387 earlier pairs exact, no exceptions
+or old-value changes. Build and verifier original sessions terminated with zero.
+Evidence: `localization/locales/ru/review/new-manchester-last-appeals-winterhome-endings-first-lore-author-edit/`.
+Full source/editorial/special-text/independent/runtime gates and earlier holds remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
