@@ -1,0 +1,4031 @@
+{
+  "schemaVersion": 1,
+  "sourceGraph": {
+    "path": "localization/source/cinematic-structure.json",
+    "sha256": "ec5f8980678666f92e089d04803a870e9af94ab1bce50299d89d6c7db5d4c02b"
+  },
+  "batch": {
+    "path": "localization/locales/ru/batches/233-cinematics-faith-shared-and-neutral.json",
+    "sha256": "d90f3f00543fa95bfe337975c6d734224d301bda261632ea81e8f2a5f7e10e83"
+  },
+  "scope": "All38 configured parts/180 unique fields in stored order. Conditional composite lines remain individually labelled; the listing does not assert they display together, nor prove reachable complete endings or playback.",
+  "items": [
+    {
+      "basket": "Faith",
+      "entry": "Basket 1 - faith",
+      "partIndex": 0,
+      "conditions": [],
+      "sequenceHeader": {
+        "sourceStart": 462,
+        "field0": 0,
+        "flag": 1,
+        "option": -1,
+        "pairs": [],
+        "rangeFields": [
+          -1.0,
+          -1.0
+        ],
+        "sourceEnd": 483,
+        "rawHex": "0000000001ffffffff00000000000080bf000080bf"
+      },
+      "lines": [
+        {
+          "id": "english.lang:1404",
+          "source": "We started as a band of heathens",
+          "target": "Вначале мы были горсткой язычников",
+          "conditions": [],
+          "floatFields": [
+            0.0,
+            5.699999809265137
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1405",
+          "source": "Cast out of haven",
+          "target": "изгнанных из прибежища",
+          "conditions": [],
+          "floatFields": [
+            0.20000000298023224,
+            5.400000095367432
+          ],
+          "presetGuid": "f813ee3e880a389e6c42b4c0051868f1"
+        }
+      ]
+    },
+    {
+      "basket": "Faith",
+      "entry": "Basket 2 - faith",
+      "partIndex": 0,
+      "conditions": [],
+      "sequenceHeader": {
+        "sourceStart": 952,
+        "field0": 0,
+        "flag": 1,
+        "option": -1,
+        "pairs": [],
+        "rangeFields": [
+          -1.0,
+          -1.0
+        ],
+        "sourceEnd": 973,
+        "rawHex": "0000000001ffffffff00000000000080bf000080bf"
+      },
+      "lines": [
+        {
+          "id": "english.lang:1407",
+          "source": "80 souls",
+          "target": "80 душ",
+          "conditions": [],
+          "floatFields": [
+            0.0,
+            5.400000095367432
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1406",
+          "source": "Lacking guidance",
+          "target": "без наставлений",
+          "conditions": [],
+          "floatFields": [
+            0.20000000298023224,
+            5.099999904632568
+          ],
+          "presetGuid": "f813ee3e880a389e6c42b4c0051868f1"
+        }
+      ]
+    },
+    {
+      "basket": "Faith",
+      "entry": "Basket 5 - faith",
+      "partIndex": 0,
+      "conditions": [],
+      "sequenceHeader": {
+        "sourceStart": 1442,
+        "field0": 0,
+        "flag": 1,
+        "option": 4,
+        "pairs": [],
+        "rangeFields": [
+          1.809999942779541,
+          2.4000000953674316
+        ],
+        "sourceEnd": 1463,
+        "rawHex": "0000000001040000000000000014aee73f9a991940"
+      },
+      "lines": [
+        {
+          "id": "english.lang:1416",
+          "source": "Executions of heretics",
+          "target": "Казни еретиков",
+          "conditions": [
+            {
+              "type": "BooleanOperationExpression",
+              "sourceStart": 1471,
+              "operation": 1,
+              "children": [
+                {
+                  "type": "IntegerComparisonExpression",
+                  "sourceStart": 1507,
+                  "left": {
+                    "type": "FrostpunkAbilityUseCountExpression",
+                    "sourceStart": 1536,
+                    "referenceGuid": "b40bc4dc8a404585134a7ad9c18a396e",
+                    "flag": 1,
+                    "sourceEnd": 1588
+                  },
+                  "operation": 5,
+                  "right": {
+                    "type": "ConstantIntegerExpression",
+                    "sourceStart": 1592,
+                    "value": 0,
+                    "sourceEnd": 1622
+                  },
+                  "sourceEnd": 1622
+                },
+                {
+                  "type": "IntegerComparisonExpression",
+                  "sourceStart": 1622,
+                  "left": {
+                    "type": "FrostpunkAbilityUseCountExpression",
+                    "sourceStart": 1651,
+                    "referenceGuid": "17feb9fb97576ea4964718c570f6441f",
+                    "flag": 1,
+                    "sourceEnd": 1703
+                  },
+                  "operation": 5,
+                  "right": {
+                    "type": "ConstantIntegerExpression",
+                    "sourceStart": 1707,
+                    "value": 0,
+                    "sourceEnd": 1737
+                  },
+                  "sourceEnd": 1737
+                }
+              ],
+              "sourceEnd": 1737
+            }
+          ],
+          "floatFields": [
+            0.0,
+            7.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1436",
+          "source": "Violent Public Penance",
+          "target": "Публичное покаяние с применением насилия",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 1948,
+              "referenceGuid": "be104475dafa5c957d409f6095f3796c",
+              "flag": 0,
+              "sourceEnd": 2003
+            }
+          ],
+          "floatFields": [
+            0.0,
+            7.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1411",
+          "source": "Denouncing infidels",
+          "target": "Обличение неверных",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 2214,
+              "referenceGuid": "3a30eb4a0e3a40929e4be697f8bea90c",
+              "flag": 0,
+              "sourceEnd": 2269
+            }
+          ],
+          "floatFields": [
+            0.0,
+            7.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1433",
+          "source": "Vigilant Faith Keepers",
+          "target": "Бдительные Хранители веры",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 2480,
+              "referenceGuid": "703930d53b05ecb2984f24919e7cd696",
+              "flag": 0,
+              "sourceEnd": 2535
+            }
+          ],
+          "floatFields": [
+            0.0,
+            7.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1431",
+          "source": "Outbreaks of protests",
+          "target": "Вспышки протестов",
+          "conditions": [
+            {
+              "type": "FloatComparisonExpression",
+              "sourceStart": 2746,
+              "left": {
+                "type": "FrostpunkGameplayStatisticValueExpression",
+                "sourceStart": 2773,
+                "referenceGuid": "9b9467c937458cb17344218f4f468aa1",
+                "sourceEnd": 2831
+              },
+              "operation": 4,
+              "right": {
+                "type": "ConstantFloatExpression",
+                "sourceStart": 2835,
+                "value": 12.0,
+                "sourceEnd": 2863
+              },
+              "sourceEnd": 2863
+            }
+          ],
+          "floatFields": [
+            0.0,
+            7.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1429",
+          "source": "Masses of sick",
+          "target": "Множество больных",
+          "conditions": [
+            {
+              "type": "FloatComparisonExpression",
+              "sourceStart": 3074,
+              "left": {
+                "type": "FrostpunkGameplayStatisticValueExpression",
+                "sourceStart": 3101,
+                "referenceGuid": "171f93dd6cd9d89b1142d1339ec3a452",
+                "sourceEnd": 3159
+              },
+              "operation": 4,
+              "right": {
+                "type": "ConstantFloatExpression",
+                "sourceStart": 3163,
+                "value": 300.0,
+                "sourceEnd": 3191
+              },
+              "sourceEnd": 3191
+            }
+          ],
+          "floatFields": [
+            0.0,
+            7.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1430",
+          "source": "Countless deaths",
+          "target": "Бесчисленные смерти",
+          "conditions": [
+            {
+              "type": "IntegerComparisonExpression",
+              "sourceStart": 3402,
+              "left": {
+                "type": "CountExpression",
+                "sourceStart": 3431,
+                "selector": {
+                  "type": "FrostpunkAllAgentsSelector",
+                  "sourceStart": 3447,
+                  "options": [
+                    -1,
+                    1,
+                    0
+                  ],
+                  "conditions": [],
+                  "sourceEnd": 3490
+                },
+                "sourceEnd": 3490
+              },
+              "operation": 4,
+              "right": {
+                "type": "ConstantIntegerExpression",
+                "sourceStart": 3494,
+                "value": 400,
+                "sourceEnd": 3524
+              },
+              "sourceEnd": 3524
+            }
+          ],
+          "floatFields": [
+            0.0,
+            3.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1417",
+          "source": "Turning away refugees",
+          "target": "Отказ принимать беженцев",
+          "conditions": [
+            {
+              "type": "BooleanOperationExpression",
+              "sourceStart": 3735,
+              "operation": 1,
+              "children": [
+                {
+                  "type": "IntegerComparisonExpression",
+                  "sourceStart": 3771,
+                  "left": {
+                    "type": "ConstantIntegerExpression",
+                    "sourceStart": 3800,
+                    "value": 0,
+                    "sourceEnd": 3830
+                  },
+                  "operation": 1,
+                  "right": {
+                    "type": "FrostpunkDilemmaChoiceSelectionCountExpression",
+                    "sourceStart": 3834,
+                    "referenceGuid": "1b1fe4ff982820b1494c4174c04f570f",
+                    "sourceEnd": 3897
+                  },
+                  "sourceEnd": 3897
+                },
+                {
+                  "type": "IntegerComparisonExpression",
+                  "sourceStart": 3897,
+                  "left": {
+                    "type": "ConstantIntegerExpression",
+                    "sourceStart": 3926,
+                    "value": 0,
+                    "sourceEnd": 3956
+                  },
+                  "operation": 1,
+                  "right": {
+                    "type": "FrostpunkDilemmaChoiceSelectionCountExpression",
+                    "sourceStart": 3960,
+                    "referenceGuid": "0f06ab69b8333ca85a41770ae02f38bd",
+                    "sourceEnd": 4023
+                  },
+                  "sourceEnd": 4023
+                }
+              ],
+              "sourceEnd": 4023
+            }
+          ],
+          "floatFields": [
+            0.0,
+            3.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1423",
+          "source": "Houses of Healing",
+          "target": "Дома исцеления",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 4234,
+              "referenceGuid": "9ff664b02d9247bbd3456695aa50fe2b",
+              "flag": 0,
+              "sourceEnd": 4289
+            }
+          ],
+          "floatFields": [
+            0.0,
+            3.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1422",
+          "source": "Evening Prayers",
+          "target": "Вечерние молитвы",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 4500,
+              "referenceGuid": "94b989e8c0aacaa57f4e3aa6c37667af",
+              "flag": 0,
+              "sourceEnd": 4555
+            }
+          ],
+          "floatFields": [
+            0.0,
+            3.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1419",
+          "source": "Emergency Shifts",
+          "target": "Чрезвычайные смены",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 4766,
+              "referenceGuid": "9494565d9de2fb8a434b346f9b915dec",
+              "flag": 0,
+              "sourceEnd": 4821
+            }
+          ],
+          "floatFields": [
+            0.0,
+            3.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1432",
+          "source": "14 hour workdays",
+          "target": "14-часовые рабочие дни",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 5032,
+              "referenceGuid": "aa456b3c85a0bda23647b40991719c90",
+              "flag": 0,
+              "sourceEnd": 5087
+            }
+          ],
+          "floatFields": [
+            0.0,
+            3.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1408",
+          "source": "Cannibalism",
+          "target": "Каннибализм",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 5298,
+              "referenceGuid": "07c81ebd78a963b7e04b37c3c22bbb25",
+              "flag": 0,
+              "sourceEnd": 5353
+            }
+          ],
+          "floatFields": [
+            0.0,
+            3.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1437",
+          "source": "Children in mines",
+          "target": "Дети в шахтах",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 5564,
+              "referenceGuid": "f42cbd540928cabdaf4cc2c99f810094",
+              "flag": 0,
+              "sourceEnd": 5619
+            }
+          ],
+          "floatFields": [
+            0.0,
+            3.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1421",
+          "source": "Bodies used as fertiliser",
+          "target": "Тела использовали как удобрение",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 5830,
+              "referenceGuid": "9625126f5009c4a469437ed5c1a62508",
+              "flag": 0,
+              "sourceEnd": 5885
+            }
+          ],
+          "floatFields": [
+            0.0,
+            3.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1426",
+          "source": "Corpses in Snow Pits",
+          "target": "Тела в Снежных ямах",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 6096,
+              "referenceGuid": "a8314802465689904f47bcb47457299b",
+              "flag": 0,
+              "sourceEnd": 6151
+            }
+          ],
+          "floatFields": [
+            0.0,
+            3.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1414",
+          "source": "Child workers",
+          "target": "Работающие дети",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 6362,
+              "referenceGuid": "abaf998ee54ab0923d497cfec7938c16",
+              "flag": 0,
+              "sourceEnd": 6417
+            }
+          ],
+          "floatFields": [
+            0.0,
+            3.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1415",
+          "source": "Many died during Triage",
+          "target": "Многие умерли при Медицинской сортировке",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 6628,
+              "referenceGuid": "1aa982c4cf6e4d971a441a61fc37352e",
+              "flag": 0,
+              "sourceEnd": 6683
+            }
+          ],
+          "floatFields": [
+            0.0,
+            3.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1434",
+          "source": "Amputations",
+          "target": "Ампутации",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 6894,
+              "referenceGuid": "bc488c39c99517b38f4755d3645b289f",
+              "flag": 0,
+              "sourceEnd": 6949
+            }
+          ],
+          "floatFields": [
+            0.0,
+            3.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1420",
+          "source": "Legalised prostitution",
+          "target": "Узаконенная проституция",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 7160,
+              "referenceGuid": "ebc31896e3594383e04eabbbcefb368d",
+              "flag": 0,
+              "sourceEnd": 7215
+            }
+          ],
+          "floatFields": [
+            0.0,
+            4.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1409",
+          "source": "Alcohol soothed the soul",
+          "target": "Алкоголь утешал душу",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 7426,
+              "referenceGuid": "2ea687695b0eb5a3374e04f816aa760f",
+              "flag": 0,
+              "sourceEnd": 7481
+            }
+          ],
+          "floatFields": [
+            0.0,
+            3.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1428",
+          "source": "Sawdust in food",
+          "target": "Опилки в еде",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 7692,
+              "referenceGuid": "758db53712f2f586774fa5dfa0ec4fb4",
+              "flag": 0,
+              "sourceEnd": 7747
+            }
+          ],
+          "floatFields": [
+            0.0,
+            3.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1427",
+          "source": "Quarrels resolved in duels",
+          "target": "Споры решали на дуэлях",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 7958,
+              "referenceGuid": "d1916e0aebb8df8b74450309e27a27e5",
+              "flag": 0,
+              "sourceEnd": 8013
+            }
+          ],
+          "floatFields": [
+            0.0,
+            3.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1413",
+          "source": "Transplants",
+          "target": "Трансплантации",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 8224,
+              "referenceGuid": "f9ceacb4a609babbb340c92b68c1a487",
+              "flag": 0,
+              "sourceEnd": 8279
+            }
+          ],
+          "floatFields": [
+            0.0,
+            3.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1435",
+          "source": "Thin soup",
+          "target": "Жидкий суп",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 8490,
+              "referenceGuid": "a8f0a068cfd0afa65342787d4f0c4074",
+              "flag": 0,
+              "sourceEnd": 8545
+            }
+          ],
+          "floatFields": [
+            0.0,
+            3.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1424",
+          "source": "Respite in Fighting Arenas",
+          "target": "Отдых на Бойцовских аренах",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 8756,
+              "referenceGuid": "2fea488b8398d39da241eb286217c2ac",
+              "flag": 0,
+              "sourceEnd": 8811
+            }
+          ],
+          "floatFields": [
+            0.0,
+            3.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1410",
+          "source": "Work in the freezing cold",
+          "target": "Работа на лютом морозе",
+          "conditions": [],
+          "floatFields": [
+            0.0,
+            3.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1412",
+          "source": "Searching for survivors",
+          "target": "Поиски выживших",
+          "conditions": [],
+          "floatFields": [
+            0.0,
+            3.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1425",
+          "source": "Treatment in flimsy tents",
+          "target": "Лечение в хлипких палатках",
+          "conditions": [],
+          "floatFields": [
+            0.0,
+            3.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1418",
+          "source": "Fighting hunger",
+          "target": "Борьба с голодом",
+          "conditions": [],
+          "floatFields": [
+            0.0,
+            3.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        }
+      ]
+    },
+    {
+      "basket": "Faith",
+      "entry": "Basket 6A - faith",
+      "partIndex": 0,
+      "conditions": [],
+      "sequenceHeader": {
+        "sourceStart": 9906,
+        "field0": 0,
+        "flag": 1,
+        "option": -1,
+        "pairs": [],
+        "rangeFields": [
+          -1.0,
+          -1.0
+        ],
+        "sourceEnd": 9927,
+        "rawHex": "0000000001ffffffff00000000000080bf000080bf"
+      },
+      "lines": [
+        {
+          "id": "english.lang:1440",
+          "source": "And in the fight for survival",
+          "target": "И в борьбе за выживание",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 9935,
+              "referenceGuid": "9beda4193901a4a0d2403346c4b80258",
+              "flag": 0,
+              "sourceEnd": 9990
+            }
+          ],
+          "floatFields": [
+            0.0,
+            8.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1439",
+          "source": "Yet... I fear",
+          "target": "И всё же... боюсь",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 10202,
+              "referenceGuid": "9beda4193901a4a0d2403346c4b80258",
+              "flag": 1,
+              "sourceEnd": 10257
+            }
+          ],
+          "floatFields": [
+            0.0,
+            8.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1438",
+          "source": "We crossed the line",
+          "target": "мы переступили черту",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 10469,
+              "referenceGuid": "9beda4193901a4a0d2403346c4b80258",
+              "flag": 0,
+              "sourceEnd": 10524
+            }
+          ],
+          "floatFields": [
+            4.0,
+            3.9000000953674316
+          ],
+          "presetGuid": "f813ee3e880a389e6c42b4c0051868f1"
+        },
+        {
+          "id": "english.lang:1441",
+          "source": "We have gone too far",
+          "target": "мы зашли слишком далеко",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 10736,
+              "referenceGuid": "9beda4193901a4a0d2403346c4b80258",
+              "flag": 1,
+              "sourceEnd": 10791
+            }
+          ],
+          "floatFields": [
+            4.0,
+            3.9000000953674316
+          ],
+          "presetGuid": "f813ee3e880a389e6c42b4c0051868f1"
+        }
+      ]
+    },
+    {
+      "basket": "Faith",
+      "entry": "Basket 6B - faith",
+      "partIndex": 0,
+      "conditions": [],
+      "sequenceHeader": {
+        "sourceStart": 11043,
+        "field0": 0,
+        "flag": 1,
+        "option": -1,
+        "pairs": [],
+        "rangeFields": [
+          -1.0,
+          -1.0
+        ],
+        "sourceEnd": 11064,
+        "rawHex": "0000000001ffffffff00000000000080bf000080bf"
+      },
+      "lines": [
+        {
+          "id": "english.lang:1442",
+          "source": "Faith became fanaticism",
+          "target": "Вера стала фанатизмом",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 11072,
+              "referenceGuid": "9beda4193901a4a0d2403346c4b80258",
+              "flag": 0,
+              "sourceEnd": 11127
+            }
+          ],
+          "floatFields": [
+            0.0,
+            5.5
+          ],
+          "presetGuid": "f813ee3e880a389e6c42b4c0051868f1"
+        },
+        {
+          "id": "english.lang:1443",
+          "source": "Faith was abused",
+          "target": "Верой злоупотребляли",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 11339,
+              "referenceGuid": "9beda4193901a4a0d2403346c4b80258",
+              "flag": 1,
+              "sourceEnd": 11394
+            }
+          ],
+          "floatFields": [
+            0.0,
+            5.5
+          ],
+          "presetGuid": "f813ee3e880a389e6c42b4c0051868f1"
+        }
+      ]
+    },
+    {
+      "basket": "Faith",
+      "entry": "Basket 7 - faith",
+      "partIndex": 0,
+      "conditions": [],
+      "sequenceHeader": {
+        "sourceStart": 11645,
+        "field0": 0,
+        "flag": 1,
+        "option": -1,
+        "pairs": [],
+        "rangeFields": [
+          -1.0,
+          -1.0
+        ],
+        "sourceEnd": 11666,
+        "rawHex": "0000000001ffffffff00000000000080bf000080bf"
+      },
+      "lines": [
+        {
+          "id": "english.lang:1444",
+          "source": "The city survived",
+          "target": "Город выжил",
+          "conditions": [],
+          "floatFields": [
+            0.0,
+            6.599999904632568
+          ],
+          "presetGuid": "045647646899f4b95e4dbef6a28707b0"
+        },
+        {
+          "id": "english.lang:1445",
+          "source": "But was it worth it?",
+          "target": "Но стоило ли это того?",
+          "conditions": [],
+          "floatFields": [
+            2.0,
+            4.5
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        }
+      ]
+    },
+    {
+      "basket": "Faith",
+      "entry": "Basket 8 - faith",
+      "partIndex": 0,
+      "conditions": [],
+      "sequenceHeader": {
+        "sourceStart": 12135,
+        "field0": 0,
+        "flag": 1,
+        "option": -1,
+        "pairs": [],
+        "rangeFields": [
+          -1.0,
+          -1.0
+        ],
+        "sourceEnd": 12156,
+        "rawHex": "0000000001ffffffff00000000000080bf000080bf"
+      },
+      "lines": [
+        {
+          "id": "english.lang:1447",
+          "source": "1887",
+          "target": "1887",
+          "conditions": [],
+          "floatFields": [
+            0.0,
+            12.0
+          ],
+          "presetGuid": "3df79d41266a6fa1644910aa9748bc33"
+        },
+        {
+          "id": "english.lang:1450",
+          "source": "The Blessed City of New London",
+          "target": "Благословенный город Новый Лондон",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 12375,
+              "referenceGuid": "9beda4193901a4a0d2403346c4b80258",
+              "flag": 0,
+              "sourceEnd": 12430
+            }
+          ],
+          "floatFields": [
+            0.0,
+            12.0
+          ],
+          "presetGuid": "3df79d41266a6fa1644910aa9748bc33"
+        },
+        {
+          "id": "english.lang:1446",
+          "source": "NEW LONDON",
+          "target": "НОВЫЙ ЛОНДОН",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 12641,
+              "referenceGuid": "9beda4193901a4a0d2403346c4b80258",
+              "flag": 1,
+              "sourceEnd": 12696
+            }
+          ],
+          "floatFields": [
+            0.0,
+            12.0
+          ],
+          "presetGuid": "3df79d41266a6fa1644910aa9748bc33"
+        },
+        {
+          "id": "english.lang:1449",
+          "source": "{population} souls",
+          "target": "Число душ: {population}",
+          "conditions": [],
+          "floatFields": [
+            0.0,
+            12.0
+          ],
+          "presetGuid": "abc47d20ca874a9cbd4ee4e835b20364"
+        },
+        {
+          "id": "english.lang:1448",
+          "source": "{endlogtemperature}",
+          "target": "{endlogtemperature}",
+          "conditions": [],
+          "floatFields": [
+            0.0,
+            12.0
+          ],
+          "presetGuid": "088cbd6da40c778dbe49f86b1b651d6a"
+        }
+      ]
+    },
+    {
+      "basket": "General",
+      "entry": "Basket 3",
+      "partIndex": 0,
+      "conditions": [
+        {
+          "type": "FrostpunkSociotechIsActiveExpression",
+          "sourceStart": 13390,
+          "referenceGuid": "abaf998ee54ab0923d497cfec7938c16",
+          "flag": 0,
+          "sourceEnd": 13445
+        }
+      ],
+      "sequenceHeader": {
+        "sourceStart": 13445,
+        "field0": 0,
+        "flag": 0,
+        "option": -1,
+        "pairs": [],
+        "rangeFields": [
+          -1.0,
+          -1.0
+        ],
+        "sourceEnd": 13466,
+        "rawHex": "0000000000ffffffff00000000000080bf000080bf"
+      },
+      "lines": [
+        {
+          "id": "english.lang:1520",
+          "source": "First we put our children to work",
+          "target": "Сначала мы привлекли своих детей к труду",
+          "conditions": [],
+          "floatFields": [
+            0.0,
+            4.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1519",
+          "source": "Parents lost their children",
+          "target": "Родители потеряли своих детей",
+          "conditions": [],
+          "floatFields": [
+            4.0,
+            4.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        }
+      ]
+    },
+    {
+      "basket": "General",
+      "entry": "Basket 3",
+      "partIndex": 1,
+      "conditions": [
+        {
+          "type": "FrostpunkSociotechIsActiveExpression",
+          "sourceStart": 13884,
+          "referenceGuid": "758db53712f2f586774fa5dfa0ec4fb4",
+          "flag": 0,
+          "sourceEnd": 13939
+        }
+      ],
+      "sequenceHeader": {
+        "sourceStart": 13939,
+        "field0": 0,
+        "flag": 0,
+        "option": -1,
+        "pairs": [],
+        "rangeFields": [
+          -1.0,
+          -1.0
+        ],
+        "sourceEnd": 13960,
+        "rawHex": "0000000000ffffffff00000000000080bf000080bf"
+      },
+      "lines": [
+        {
+          "id": "english.lang:1524",
+          "source": "First we had to tighten our belts",
+          "target": "Сначала нам пришлось затянуть пояса",
+          "conditions": [],
+          "floatFields": [
+            0.0,
+            4.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1523",
+          "source": "Sawdust became our main meal",
+          "target": "Опилки стали нашей основной едой",
+          "conditions": [],
+          "floatFields": [
+            4.0,
+            4.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        }
+      ]
+    },
+    {
+      "basket": "General",
+      "entry": "Basket 3",
+      "partIndex": 2,
+      "conditions": [
+        {
+          "type": "FrostpunkSociotechIsActiveExpression",
+          "sourceStart": 14378,
+          "referenceGuid": "a8f0a068cfd0afa65342787d4f0c4074",
+          "flag": 0,
+          "sourceEnd": 14433
+        }
+      ],
+      "sequenceHeader": {
+        "sourceStart": 14433,
+        "field0": 0,
+        "flag": 0,
+        "option": -1,
+        "pairs": [],
+        "rangeFields": [
+          -1.0,
+          -1.0
+        ],
+        "sourceEnd": 14454,
+        "rawHex": "0000000000ffffffff00000000000080bf000080bf"
+      },
+      "lines": [
+        {
+          "id": "english.lang:1527",
+          "source": "First we decided to tighten our belts",
+          "target": "Сначала мы решили затянуть пояса",
+          "conditions": [],
+          "floatFields": [
+            0.0,
+            4.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1528",
+          "source": "Thin soup became our main meal",
+          "target": "Жидкий суп стал нашей основной едой",
+          "conditions": [],
+          "floatFields": [
+            4.0,
+            4.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        }
+      ]
+    },
+    {
+      "basket": "General",
+      "entry": "Basket 3",
+      "partIndex": 3,
+      "conditions": [
+        {
+          "type": "FrostpunkSociotechIsActiveExpression",
+          "sourceStart": 14872,
+          "referenceGuid": "bc488c39c99517b38f4755d3645b289f",
+          "flag": 0,
+          "sourceEnd": 14927
+        }
+      ],
+      "sequenceHeader": {
+        "sourceStart": 14927,
+        "field0": 0,
+        "flag": 0,
+        "option": -1,
+        "pairs": [],
+        "rangeFields": [
+          -1.0,
+          -1.0
+        ],
+        "sourceEnd": 14948,
+        "rawHex": "0000000000ffffffff00000000000080bf000080bf"
+      },
+      "lines": [
+        {
+          "id": "english.lang:1531",
+          "source": "When sickness hit us",
+          "target": "Когда нас настигли болезни",
+          "conditions": [],
+          "floatFields": [
+            0.0,
+            4.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1532",
+          "source": "Amputations were better than death",
+          "target": "Ампутации были лучше смерти",
+          "conditions": [],
+          "floatFields": [
+            4.0,
+            4.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        }
+      ]
+    },
+    {
+      "basket": "General",
+      "entry": "Basket 3",
+      "partIndex": 4,
+      "conditions": [
+        {
+          "type": "FrostpunkSociotechIsActiveExpression",
+          "sourceStart": 15366,
+          "referenceGuid": "832c3d5eb42f65af3f4fea6985e07544",
+          "flag": 0,
+          "sourceEnd": 15421
+        }
+      ],
+      "sequenceHeader": {
+        "sourceStart": 15421,
+        "field0": 0,
+        "flag": 0,
+        "option": -1,
+        "pairs": [],
+        "rangeFields": [
+          -1.0,
+          -1.0
+        ],
+        "sourceEnd": 15442,
+        "rawHex": "0000000000ffffffff00000000000080bf000080bf"
+      },
+      "lines": [
+        {
+          "id": "english.lang:1530",
+          "source": "When sickness hit us",
+          "target": "Когда нас настигли болезни",
+          "conditions": [],
+          "floatFields": [
+            0.0,
+            4.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1529",
+          "source": "We refused to give up on anyone",
+          "target": "Мы отказались ставить крест на ком-либо",
+          "conditions": [],
+          "floatFields": [
+            4.0,
+            4.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        }
+      ]
+    },
+    {
+      "basket": "General",
+      "entry": "Basket 3",
+      "partIndex": 5,
+      "conditions": [
+        {
+          "type": "FrostpunkSociotechIsActiveExpression",
+          "sourceStart": 15860,
+          "referenceGuid": "5bacaaf0447b6e8904418c80f56c9715",
+          "flag": 0,
+          "sourceEnd": 15915
+        }
+      ],
+      "sequenceHeader": {
+        "sourceStart": 15915,
+        "field0": 0,
+        "flag": 0,
+        "option": -1,
+        "pairs": [],
+        "rangeFields": [
+          -1.0,
+          -1.0
+        ],
+        "sourceEnd": 15936,
+        "rawHex": "0000000000ffffffff00000000000080bf000080bf"
+      },
+      "lines": [
+        {
+          "id": "english.lang:1526",
+          "source": "Death soon found us",
+          "target": "Вскоре смерть нашла нас",
+          "conditions": [],
+          "floatFields": [
+            0.0,
+            4.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1525",
+          "source": "But we buried our dead with dignity",
+          "target": "Но мы с достоинством похоронили своих умерших",
+          "conditions": [],
+          "floatFields": [
+            4.0,
+            4.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        }
+      ]
+    },
+    {
+      "basket": "General",
+      "entry": "Basket 3",
+      "partIndex": 6,
+      "conditions": [
+        {
+          "type": "FrostpunkSociotechIsActiveExpression",
+          "sourceStart": 16354,
+          "referenceGuid": "a8314802465689904f47bcb47457299b",
+          "flag": 0,
+          "sourceEnd": 16409
+        }
+      ],
+      "sequenceHeader": {
+        "sourceStart": 16409,
+        "field0": 0,
+        "flag": 0,
+        "option": -1,
+        "pairs": [],
+        "rangeFields": [
+          -1.0,
+          -1.0
+        ],
+        "sourceEnd": 16430,
+        "rawHex": "0000000000ffffffff00000000000080bf000080bf"
+      },
+      "lines": [
+        {
+          "id": "english.lang:1518",
+          "source": "Death soon found us",
+          "target": "Вскоре смерть нашла нас",
+          "conditions": [],
+          "floatFields": [
+            0.0,
+            4.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1517",
+          "source": "We left the bodies in the snow and moved on",
+          "target": "Мы оставили тела в снегу и пошли дальше",
+          "conditions": [],
+          "floatFields": [
+            4.0,
+            4.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        }
+      ]
+    },
+    {
+      "basket": "General",
+      "entry": "Basket 3",
+      "partIndex": 7,
+      "conditions": [],
+      "sequenceHeader": {
+        "sourceStart": 16848,
+        "field0": 0,
+        "flag": 0,
+        "option": -1,
+        "pairs": [],
+        "rangeFields": [
+          -1.0,
+          -1.0
+        ],
+        "sourceEnd": 16869,
+        "rawHex": "0000000000ffffffff00000000000080bf000080bf"
+      },
+      "lines": [
+        {
+          "id": "english.lang:1522",
+          "source": "We clenched our teeth",
+          "target": "Мы стиснули зубы",
+          "conditions": [],
+          "floatFields": [
+            0.0,
+            4.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1521",
+          "source": "And worked till our hands bled",
+          "target": "и работали до крови на руках",
+          "conditions": [],
+          "floatFields": [
+            4.0,
+            4.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        }
+      ]
+    },
+    {
+      "basket": "General",
+      "entry": "Basket 4",
+      "partIndex": 0,
+      "conditions": [],
+      "sequenceHeader": {
+        "sourceStart": 17318,
+        "field0": 0,
+        "flag": 1,
+        "option": -1,
+        "pairs": [],
+        "rangeFields": [
+          -1.0,
+          -1.0
+        ],
+        "sourceEnd": 17339,
+        "rawHex": "0000000001ffffffff00000000000080bf000080bf"
+      },
+      "lines": [
+        {
+          "id": "english.lang:1534",
+          "source": "And each day was a struggle",
+          "target": "И каждый день был борьбой",
+          "conditions": [],
+          "floatFields": [
+            0.0,
+            6.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1533",
+          "source": "So we adapted",
+          "target": "поэтому мы приспособились",
+          "conditions": [],
+          "floatFields": [
+            2.0,
+            4.0
+          ],
+          "presetGuid": "f813ee3e880a389e6c42b4c0051868f1"
+        }
+      ]
+    },
+    {
+      "basket": "FaithGeneral",
+      "entry": "Basket 3",
+      "partIndex": 0,
+      "conditions": [
+        {
+          "type": "FrostpunkSociotechIsActiveExpression",
+          "sourceStart": 17823,
+          "referenceGuid": "abaf998ee54ab0923d497cfec7938c16",
+          "flag": 0,
+          "sourceEnd": 17878
+        }
+      ],
+      "sequenceHeader": {
+        "sourceStart": 17878,
+        "field0": 0,
+        "flag": 0,
+        "option": -1,
+        "pairs": [],
+        "rangeFields": [
+          -1.0,
+          -1.0
+        ],
+        "sourceEnd": 17899,
+        "rawHex": "0000000000ffffffff00000000000080bf000080bf"
+      },
+      "lines": [
+        {
+          "id": "english.lang:1458",
+          "source": "First we put our children to work",
+          "target": "Сначала мы привлекли своих детей к труду",
+          "conditions": [],
+          "floatFields": [
+            0.0,
+            5.5
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1457",
+          "source": "Parents lost their children",
+          "target": "Родители потеряли своих детей",
+          "conditions": [],
+          "floatFields": [
+            7.800000190734863,
+            5.900000095367432
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        }
+      ]
+    },
+    {
+      "basket": "FaithGeneral",
+      "entry": "Basket 3",
+      "partIndex": 1,
+      "conditions": [
+        {
+          "type": "FrostpunkSociotechIsActiveExpression",
+          "sourceStart": 18327,
+          "referenceGuid": "758db53712f2f586774fa5dfa0ec4fb4",
+          "flag": 0,
+          "sourceEnd": 18382
+        }
+      ],
+      "sequenceHeader": {
+        "sourceStart": 18382,
+        "field0": 0,
+        "flag": 0,
+        "option": -1,
+        "pairs": [],
+        "rangeFields": [
+          -1.0,
+          -1.0
+        ],
+        "sourceEnd": 18403,
+        "rawHex": "0000000000ffffffff00000000000080bf000080bf"
+      },
+      "lines": [
+        {
+          "id": "english.lang:1463",
+          "source": "First we had to tighten our belts",
+          "target": "Сначала нам пришлось затянуть пояса",
+          "conditions": [],
+          "floatFields": [
+            0.0,
+            5.5
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1464",
+          "source": "Sawdust became our main meal",
+          "target": "Опилки стали нашей основной едой",
+          "conditions": [],
+          "floatFields": [
+            7.800000190734863,
+            5.900000095367432
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        }
+      ]
+    },
+    {
+      "basket": "FaithGeneral",
+      "entry": "Basket 3",
+      "partIndex": 2,
+      "conditions": [
+        {
+          "type": "FrostpunkSociotechIsActiveExpression",
+          "sourceStart": 18831,
+          "referenceGuid": "a8f0a068cfd0afa65342787d4f0c4074",
+          "flag": 0,
+          "sourceEnd": 18886
+        }
+      ],
+      "sequenceHeader": {
+        "sourceStart": 18886,
+        "field0": 0,
+        "flag": 0,
+        "option": -1,
+        "pairs": [],
+        "rangeFields": [
+          -1.0,
+          -1.0
+        ],
+        "sourceEnd": 18907,
+        "rawHex": "0000000000ffffffff00000000000080bf000080bf"
+      },
+      "lines": [
+        {
+          "id": "english.lang:1466",
+          "source": "First we decided to tighten our belts",
+          "target": "Сначала мы решили затянуть пояса",
+          "conditions": [],
+          "floatFields": [
+            0.0,
+            5.5
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1465",
+          "source": "Thin soup became our main meal",
+          "target": "Жидкий суп стал нашей основной едой",
+          "conditions": [],
+          "floatFields": [
+            7.800000190734863,
+            5.900000095367432
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        }
+      ]
+    },
+    {
+      "basket": "FaithGeneral",
+      "entry": "Basket 3",
+      "partIndex": 3,
+      "conditions": [
+        {
+          "type": "FrostpunkSociotechIsActiveExpression",
+          "sourceStart": 19335,
+          "referenceGuid": "bc488c39c99517b38f4755d3645b289f",
+          "flag": 0,
+          "sourceEnd": 19390
+        }
+      ],
+      "sequenceHeader": {
+        "sourceStart": 19390,
+        "field0": 0,
+        "flag": 0,
+        "option": -1,
+        "pairs": [],
+        "rangeFields": [
+          -1.0,
+          -1.0
+        ],
+        "sourceEnd": 19411,
+        "rawHex": "0000000000ffffffff00000000000080bf000080bf"
+      },
+      "lines": [
+        {
+          "id": "english.lang:1454",
+          "source": "When sickness hit us",
+          "target": "Когда нас настигли болезни",
+          "conditions": [],
+          "floatFields": [
+            1.0,
+            3.4000000953674316
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1453",
+          "source": "Amputations were better than death",
+          "target": "Ампутации были лучше смерти",
+          "conditions": [],
+          "floatFields": [
+            4.199999809265137,
+            4.5
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        }
+      ]
+    },
+    {
+      "basket": "FaithGeneral",
+      "entry": "Basket 3",
+      "partIndex": 4,
+      "conditions": [
+        {
+          "type": "FrostpunkSociotechIsActiveExpression",
+          "sourceStart": 19839,
+          "referenceGuid": "832c3d5eb42f65af3f4fea6985e07544",
+          "flag": 0,
+          "sourceEnd": 19894
+        }
+      ],
+      "sequenceHeader": {
+        "sourceStart": 19894,
+        "field0": 0,
+        "flag": 0,
+        "option": -1,
+        "pairs": [],
+        "rangeFields": [
+          -1.0,
+          -1.0
+        ],
+        "sourceEnd": 19915,
+        "rawHex": "0000000000ffffffff00000000000080bf000080bf"
+      },
+      "lines": [
+        {
+          "id": "english.lang:1462",
+          "source": "When sickness hit us",
+          "target": "Когда нас настигли болезни",
+          "conditions": [],
+          "floatFields": [
+            0.0,
+            5.5
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1461",
+          "source": "We refused to give up on anyone",
+          "target": "Мы отказались ставить крест на ком-либо",
+          "conditions": [],
+          "floatFields": [
+            7.800000190734863,
+            5.900000095367432
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        }
+      ]
+    },
+    {
+      "basket": "FaithGeneral",
+      "entry": "Basket 3",
+      "partIndex": 5,
+      "conditions": [
+        {
+          "type": "FrostpunkSociotechIsActiveExpression",
+          "sourceStart": 20343,
+          "referenceGuid": "5bacaaf0447b6e8904418c80f56c9715",
+          "flag": 0,
+          "sourceEnd": 20398
+        }
+      ],
+      "sequenceHeader": {
+        "sourceStart": 20398,
+        "field0": 0,
+        "flag": 0,
+        "option": -1,
+        "pairs": [],
+        "rangeFields": [
+          -1.0,
+          -1.0
+        ],
+        "sourceEnd": 20419,
+        "rawHex": "0000000000ffffffff00000000000080bf000080bf"
+      },
+      "lines": [
+        {
+          "id": "english.lang:1460",
+          "source": "Death soon found us",
+          "target": "Вскоре смерть нашла нас",
+          "conditions": [],
+          "floatFields": [
+            0.0,
+            5.5
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1459",
+          "source": "But we buried our dead with dignity",
+          "target": "Но мы с достоинством похоронили своих умерших",
+          "conditions": [],
+          "floatFields": [
+            7.800000190734863,
+            5.900000095367432
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        }
+      ]
+    },
+    {
+      "basket": "FaithGeneral",
+      "entry": "Basket 3",
+      "partIndex": 6,
+      "conditions": [
+        {
+          "type": "FrostpunkSociotechIsActiveExpression",
+          "sourceStart": 20847,
+          "referenceGuid": "a8314802465689904f47bcb47457299b",
+          "flag": 0,
+          "sourceEnd": 20902
+        }
+      ],
+      "sequenceHeader": {
+        "sourceStart": 20902,
+        "field0": 0,
+        "flag": 0,
+        "option": -1,
+        "pairs": [],
+        "rangeFields": [
+          -1.0,
+          -1.0
+        ],
+        "sourceEnd": 20923,
+        "rawHex": "0000000000ffffffff00000000000080bf000080bf"
+      },
+      "lines": [
+        {
+          "id": "english.lang:1451",
+          "source": "Death soon found us",
+          "target": "Вскоре смерть нашла нас",
+          "conditions": [],
+          "floatFields": [
+            0.0,
+            5.5
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1452",
+          "source": "We left the bodies in the snow and moved on",
+          "target": "Мы оставили тела в снегу и пошли дальше",
+          "conditions": [],
+          "floatFields": [
+            7.800000190734863,
+            5.900000095367432
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        }
+      ]
+    },
+    {
+      "basket": "FaithGeneral",
+      "entry": "Basket 3",
+      "partIndex": 7,
+      "conditions": [],
+      "sequenceHeader": {
+        "sourceStart": 21351,
+        "field0": 0,
+        "flag": 0,
+        "option": -1,
+        "pairs": [],
+        "rangeFields": [
+          -1.0,
+          -1.0
+        ],
+        "sourceEnd": 21372,
+        "rawHex": "0000000000ffffffff00000000000080bf000080bf"
+      },
+      "lines": [
+        {
+          "id": "english.lang:1456",
+          "source": "We clenched our teeth",
+          "target": "Мы стиснули зубы",
+          "conditions": [],
+          "floatFields": [
+            0.0,
+            5.5
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1455",
+          "source": "And worked till our hands bled",
+          "target": "и работали до крови на руках",
+          "conditions": [],
+          "floatFields": [
+            7.800000190734863,
+            5.900000095367432
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        }
+      ]
+    },
+    {
+      "basket": "FaithGeneral",
+      "entry": "Basket 4",
+      "partIndex": 0,
+      "conditions": [],
+      "sequenceHeader": {
+        "sourceStart": 21831,
+        "field0": 0,
+        "flag": 1,
+        "option": -1,
+        "pairs": [],
+        "rangeFields": [
+          -1.0,
+          -1.0
+        ],
+        "sourceEnd": 21852,
+        "rawHex": "0000000001ffffffff00000000000080bf000080bf"
+      },
+      "lines": [
+        {
+          "id": "english.lang:1468",
+          "source": "And every day was a struggle",
+          "target": "И каждый день был борьбой",
+          "conditions": [],
+          "floatFields": [
+            0.0,
+            12.899999618530273
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1467",
+          "source": "So we adapted",
+          "target": "поэтому мы приспособились",
+          "conditions": [],
+          "floatFields": [
+            7.800000190734863,
+            5.0
+          ],
+          "presetGuid": "f813ee3e880a389e6c42b4c0051868f1"
+        }
+      ]
+    },
+    {
+      "basket": "Neutral",
+      "entry": "Basket 1 - neutral",
+      "partIndex": 0,
+      "conditions": [],
+      "sequenceHeader": {
+        "sourceStart": 45620,
+        "field0": 0,
+        "flag": 1,
+        "option": -1,
+        "pairs": [],
+        "rangeFields": [
+          -1.0,
+          -1.0
+        ],
+        "sourceEnd": 45641,
+        "rawHex": "0000000001ffffffff00000000000080bf000080bf"
+      },
+      "lines": [
+        {
+          "id": "english.lang:1536",
+          "source": "We started as a small society",
+          "target": "Мы начинали как небольшое сообщество —",
+          "conditions": [],
+          "floatFields": [
+            0.0,
+            8.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1535",
+          "source": "Some refugees",
+          "target": "группа беженцев",
+          "conditions": [],
+          "floatFields": [
+            3.0,
+            5.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        }
+      ]
+    },
+    {
+      "basket": "Neutral",
+      "entry": "Basket 2 - neutral",
+      "partIndex": 0,
+      "conditions": [],
+      "sequenceHeader": {
+        "sourceStart": 46120,
+        "field0": 0,
+        "flag": 1,
+        "option": -1,
+        "pairs": [],
+        "rangeFields": [
+          -1.0,
+          -1.0
+        ],
+        "sourceEnd": 46141,
+        "rawHex": "0000000001ffffffff00000000000080bf000080bf"
+      },
+      "lines": [
+        {
+          "id": "english.lang:1538",
+          "source": "80 people",
+          "target": "80 человек",
+          "conditions": [],
+          "floatFields": [
+            0.0,
+            10.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1537",
+          "source": "No food",
+          "target": "Без еды",
+          "conditions": [],
+          "floatFields": [
+            3.0,
+            7.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1539",
+          "source": "Old habits",
+          "target": "Старые привычки",
+          "conditions": [],
+          "floatFields": [
+            6.0,
+            4.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        }
+      ]
+    },
+    {
+      "basket": "Neutral",
+      "entry": "Basket 5 - neutral",
+      "partIndex": 0,
+      "conditions": [],
+      "sequenceHeader": {
+        "sourceStart": 46835,
+        "field0": 0,
+        "flag": 1,
+        "option": 4,
+        "pairs": [],
+        "rangeFields": [
+          1.0,
+          3.0
+        ],
+        "sourceEnd": 46856,
+        "rawHex": "000000000104000000000000000000803f00004040"
+      },
+      "lines": [
+        {
+          "id": "english.lang:1542",
+          "source": "Prisons",
+          "target": "Тюрьмы",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 46864,
+              "referenceGuid": "3c7142dc995a6eb0d241ef120534b4ec",
+              "flag": 0,
+              "sourceEnd": 46919
+            }
+          ],
+          "floatFields": [
+            0.0,
+            3.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1560",
+          "source": "Watchful guards",
+          "target": "Бдительная стража",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 47134,
+              "referenceGuid": "a1a98964f72433aa984e1f820f1e459c",
+              "flag": 0,
+              "sourceEnd": 47189
+            }
+          ],
+          "floatFields": [
+            0.0,
+            3.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1564",
+          "source": "Work oversight",
+          "target": "Надзор за работой",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 47404,
+              "referenceGuid": "1ab81f39629cf6870b48a30633f593b8",
+              "flag": 0,
+              "sourceEnd": 47459
+            }
+          ],
+          "floatFields": [
+            0.0,
+            5.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1559",
+          "source": "Houses of Healing",
+          "target": "Дома исцеления",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 47674,
+              "referenceGuid": "9ff664b02d9247bbd3456695aa50fe2b",
+              "flag": 0,
+              "sourceEnd": 47729
+            }
+          ],
+          "floatFields": [
+            0.0,
+            3.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1566",
+          "source": "Evening Prayers",
+          "target": "Вечерние молитвы",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 47944,
+              "referenceGuid": "94b989e8c0aacaa57f4e3aa6c37667af",
+              "flag": 0,
+              "sourceEnd": 47999
+            }
+          ],
+          "floatFields": [
+            0.0,
+            3.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1576",
+          "source": "Morning gatherings",
+          "target": "Утренние собрания",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 48214,
+              "referenceGuid": "6de61b8920b75886ca495ad785227034",
+              "flag": 0,
+              "sourceEnd": 48269
+            }
+          ],
+          "floatFields": [
+            0.0,
+            5.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1543",
+          "source": "Outbreaks of protests",
+          "target": "Вспышки протестов",
+          "conditions": [
+            {
+              "type": "FloatComparisonExpression",
+              "sourceStart": 48484,
+              "left": {
+                "type": "FrostpunkGameplayStatisticValueExpression",
+                "sourceStart": 48511,
+                "referenceGuid": "9b9467c937458cb17344218f4f468aa1",
+                "sourceEnd": 48569
+              },
+              "operation": 4,
+              "right": {
+                "type": "ConstantFloatExpression",
+                "sourceStart": 48573,
+                "value": 12.0,
+                "sourceEnd": 48601
+              },
+              "sourceEnd": 48601
+            }
+          ],
+          "floatFields": [
+            0.0,
+            7.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1551",
+          "source": "Masses of sick",
+          "target": "Множество больных",
+          "conditions": [
+            {
+              "type": "FloatComparisonExpression",
+              "sourceStart": 48816,
+              "left": {
+                "type": "FrostpunkGameplayStatisticValueExpression",
+                "sourceStart": 48843,
+                "referenceGuid": "171f93dd6cd9d89b1142d1339ec3a452",
+                "sourceEnd": 48901
+              },
+              "operation": 4,
+              "right": {
+                "type": "ConstantFloatExpression",
+                "sourceStart": 48905,
+                "value": 300.0,
+                "sourceEnd": 48933
+              },
+              "sourceEnd": 48933
+            }
+          ],
+          "floatFields": [
+            0.0,
+            7.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1556",
+          "source": "Countless deaths",
+          "target": "Бесчисленные смерти",
+          "conditions": [
+            {
+              "type": "IntegerComparisonExpression",
+              "sourceStart": 49148,
+              "left": {
+                "type": "CountExpression",
+                "sourceStart": 49177,
+                "selector": {
+                  "type": "FrostpunkAllAgentsSelector",
+                  "sourceStart": 49193,
+                  "options": [
+                    -1,
+                    1,
+                    0
+                  ],
+                  "conditions": [],
+                  "sourceEnd": 49236
+                },
+                "sourceEnd": 49236
+              },
+              "operation": 4,
+              "right": {
+                "type": "ConstantIntegerExpression",
+                "sourceStart": 49240,
+                "value": 400,
+                "sourceEnd": 49270
+              },
+              "sourceEnd": 49270
+            }
+          ],
+          "floatFields": [
+            0.0,
+            3.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1562",
+          "source": "Turning away refugees",
+          "target": "Отказ принимать беженцев",
+          "conditions": [
+            {
+              "type": "BooleanOperationExpression",
+              "sourceStart": 49485,
+              "operation": 1,
+              "children": [
+                {
+                  "type": "IntegerComparisonExpression",
+                  "sourceStart": 49521,
+                  "left": {
+                    "type": "ConstantIntegerExpression",
+                    "sourceStart": 49550,
+                    "value": 0,
+                    "sourceEnd": 49580
+                  },
+                  "operation": 1,
+                  "right": {
+                    "type": "FrostpunkDilemmaChoiceSelectionCountExpression",
+                    "sourceStart": 49584,
+                    "referenceGuid": "1b1fe4ff982820b1494c4174c04f570f",
+                    "sourceEnd": 49647
+                  },
+                  "sourceEnd": 49647
+                },
+                {
+                  "type": "IntegerComparisonExpression",
+                  "sourceStart": 49647,
+                  "left": {
+                    "type": "ConstantIntegerExpression",
+                    "sourceStart": 49676,
+                    "value": 0,
+                    "sourceEnd": 49706
+                  },
+                  "operation": 1,
+                  "right": {
+                    "type": "FrostpunkDilemmaChoiceSelectionCountExpression",
+                    "sourceStart": 49710,
+                    "referenceGuid": "0f06ab69b8333ca85a41770ae02f38bd",
+                    "sourceEnd": 49773
+                  },
+                  "sourceEnd": 49773
+                }
+              ],
+              "sourceEnd": 49773
+            }
+          ],
+          "floatFields": [
+            0.0,
+            3.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1573",
+          "source": "Emergency Shifts",
+          "target": "Чрезвычайные смены",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 49988,
+              "referenceGuid": "9494565d9de2fb8a434b346f9b915dec",
+              "flag": 0,
+              "sourceEnd": 50043
+            }
+          ],
+          "floatFields": [
+            0.0,
+            3.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1550",
+          "source": "14 hour workdays",
+          "target": "14-часовые рабочие дни",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 50258,
+              "referenceGuid": "aa456b3c85a0bda23647b40991719c90",
+              "flag": 0,
+              "sourceEnd": 50313
+            }
+          ],
+          "floatFields": [
+            0.0,
+            3.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1548",
+          "source": "Cannibalism",
+          "target": "Каннибализм",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 50528,
+              "referenceGuid": "07c81ebd78a963b7e04b37c3c22bbb25",
+              "flag": 0,
+              "sourceEnd": 50583
+            }
+          ],
+          "floatFields": [
+            0.0,
+            3.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1541",
+          "source": "Children in mines",
+          "target": "Дети в шахтах",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 50798,
+              "referenceGuid": "f42cbd540928cabdaf4cc2c99f810094",
+              "flag": 0,
+              "sourceEnd": 50853
+            }
+          ],
+          "floatFields": [
+            0.0,
+            3.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1554",
+          "source": "Bodies used as fertiliser",
+          "target": "Тела использовали как удобрение",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 51068,
+              "referenceGuid": "9625126f5009c4a469437ed5c1a62508",
+              "flag": 0,
+              "sourceEnd": 51123
+            }
+          ],
+          "floatFields": [
+            0.0,
+            3.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1571",
+          "source": "Corpses in Snow Pits",
+          "target": "Тела в Снежных ямах",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 51338,
+              "referenceGuid": "a8314802465689904f47bcb47457299b",
+              "flag": 0,
+              "sourceEnd": 51393
+            }
+          ],
+          "floatFields": [
+            0.0,
+            3.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1545",
+          "source": "Child workers",
+          "target": "Работающие дети",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 51608,
+              "referenceGuid": "abaf998ee54ab0923d497cfec7938c16",
+              "flag": 0,
+              "sourceEnd": 51663
+            }
+          ],
+          "floatFields": [
+            0.0,
+            3.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1552",
+          "source": "Many died during Triage",
+          "target": "Многие умерли при Медицинской сортировке",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 51878,
+              "referenceGuid": "1aa982c4cf6e4d971a441a61fc37352e",
+              "flag": 0,
+              "sourceEnd": 51933
+            }
+          ],
+          "floatFields": [
+            0.0,
+            3.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1572",
+          "source": "Amputations",
+          "target": "Ампутации",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 52148,
+              "referenceGuid": "bc488c39c99517b38f4755d3645b289f",
+              "flag": 0,
+              "sourceEnd": 52203
+            }
+          ],
+          "floatFields": [
+            0.0,
+            3.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1553",
+          "source": "Legalised prostitution",
+          "target": "Узаконенная проституция",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 52418,
+              "referenceGuid": "ebc31896e3594383e04eabbbcefb368d",
+              "flag": 0,
+              "sourceEnd": 52473
+            }
+          ],
+          "floatFields": [
+            0.0,
+            3.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1544",
+          "source": "Alcohol soothed the soul",
+          "target": "Алкоголь утешал душу",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 52688,
+              "referenceGuid": "2ea687695b0eb5a3374e04f816aa760f",
+              "flag": 0,
+              "sourceEnd": 52743
+            }
+          ],
+          "floatFields": [
+            0.0,
+            3.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1555",
+          "source": "Sawdust in food",
+          "target": "Опилки в еде",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 52958,
+              "referenceGuid": "758db53712f2f586774fa5dfa0ec4fb4",
+              "flag": 0,
+              "sourceEnd": 53013
+            }
+          ],
+          "floatFields": [
+            0.0,
+            3.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1557",
+          "source": "Quarrels resolved in duels",
+          "target": "Споры решали на дуэлях",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 53228,
+              "referenceGuid": "d1916e0aebb8df8b74450309e27a27e5",
+              "flag": 0,
+              "sourceEnd": 53283
+            }
+          ],
+          "floatFields": [
+            0.0,
+            3.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1568",
+          "source": "Transplants",
+          "target": "Трансплантации",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 53498,
+              "referenceGuid": "f9ceacb4a609babbb340c92b68c1a487",
+              "flag": 0,
+              "sourceEnd": 53553
+            }
+          ],
+          "floatFields": [
+            0.0,
+            3.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1540",
+          "source": "Thin soup",
+          "target": "Жидкий суп",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 53768,
+              "referenceGuid": "a8f0a068cfd0afa65342787d4f0c4074",
+              "flag": 0,
+              "sourceEnd": 53823
+            }
+          ],
+          "floatFields": [
+            0.0,
+            3.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1558",
+          "source": "Children helping with the sick",
+          "target": "Дети помогают больным",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 54038,
+              "referenceGuid": "f536359a54ef518e1c44b9773a50276d",
+              "flag": 0,
+              "sourceEnd": 54093
+            }
+          ],
+          "floatFields": [
+            0.0,
+            3.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1549",
+          "source": "Children helping with research",
+          "target": "Дети помогают в исследованиях",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 54308,
+              "referenceGuid": "93e7514e9e9da5bdaf44ecf99432c6b9",
+              "flag": 0,
+              "sourceEnd": 54363
+            }
+          ],
+          "floatFields": [
+            0.0,
+            3.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1570",
+          "source": "Shelter for kids",
+          "target": "Детское убежище",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 54578,
+              "referenceGuid": "99ad203a1fdfe6aab148828ede1dd9a4",
+              "flag": 0,
+              "sourceEnd": 54633
+            }
+          ],
+          "floatFields": [
+            0.0,
+            3.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1563",
+          "source": "Prostheses for amputees",
+          "target": "Протезы для перенёсших ампутацию",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 54848,
+              "referenceGuid": "2d1d65e7b56050bdd1419723bc9503f3",
+              "flag": 0,
+              "sourceEnd": 54903
+            }
+          ],
+          "floatFields": [
+            0.0,
+            3.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1574",
+          "source": "Care Houses",
+          "target": "Дома попечения",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 55118,
+              "referenceGuid": "08ec49eadb3d6296644cf3ac45550626",
+              "flag": 0,
+              "sourceEnd": 55173
+            }
+          ],
+          "floatFields": [
+            0.0,
+            3.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1561",
+          "source": "Sustaining Life",
+          "target": "Поддержание жизни",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 55388,
+              "referenceGuid": "832c3d5eb42f65af3f4fea6985e07544",
+              "flag": 0,
+              "sourceEnd": 55443
+            }
+          ],
+          "floatFields": [
+            0.0,
+            3.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1565",
+          "source": "Ceremonial Funerals",
+          "target": "Торжественные похороны",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 55658,
+              "referenceGuid": "989ad1e8d069808d164ded44e8349a7c",
+              "flag": 0,
+              "sourceEnd": 55713
+            }
+          ],
+          "floatFields": [
+            0.0,
+            3.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1575",
+          "source": "Respite in Fighting Arenas",
+          "target": "Отдых на Бойцовских аренах",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 55928,
+              "referenceGuid": "2fea488b8398d39da241eb286217c2ac",
+              "flag": 0,
+              "sourceEnd": 55983
+            }
+          ],
+          "floatFields": [
+            0.0,
+            3.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1546",
+          "source": "Work in the freezing cold",
+          "target": "Работа на лютом морозе",
+          "conditions": [],
+          "floatFields": [
+            0.0,
+            3.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1547",
+          "source": "Searching for survivors",
+          "target": "Поиски выживших",
+          "conditions": [],
+          "floatFields": [
+            0.0,
+            3.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1567",
+          "source": "Treatment in flimsy tents",
+          "target": "Лечение в хлипких палатках",
+          "conditions": [],
+          "floatFields": [
+            0.0,
+            3.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1569",
+          "source": "Fighting hunger",
+          "target": "Борьба с голодом",
+          "conditions": [],
+          "floatFields": [
+            0.0,
+            3.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        }
+      ]
+    },
+    {
+      "basket": "Neutral",
+      "entry": "Basket 6A - neutral",
+      "partIndex": 0,
+      "conditions": [],
+      "sequenceHeader": {
+        "sourceStart": 57100,
+        "field0": 0,
+        "flag": 1,
+        "option": -1,
+        "pairs": [],
+        "rangeFields": [
+          -1.0,
+          -1.0
+        ],
+        "sourceEnd": 57121,
+        "rawHex": "0000000001ffffffff00000000000080bf000080bf"
+      },
+      "lines": [
+        {
+          "id": "english.lang:1578",
+          "source": "Yet... I think",
+          "target": "И всё же... я думаю",
+          "conditions": [],
+          "floatFields": [
+            0.0,
+            8.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1577",
+          "source": "We haven't crossed the line",
+          "target": "мы не переступили черту",
+          "conditions": [],
+          "floatFields": [
+            4.0,
+            8.0
+          ],
+          "presetGuid": "f813ee3e880a389e6c42b4c0051868f1"
+        }
+      ]
+    },
+    {
+      "basket": "Neutral",
+      "entry": "Basket 6B - neutral",
+      "partIndex": 0,
+      "conditions": [],
+      "sequenceHeader": {
+        "sourceStart": 57603,
+        "field0": 0,
+        "flag": 1,
+        "option": -1,
+        "pairs": [],
+        "rangeFields": [
+          -1.0,
+          -1.0
+        ],
+        "sourceEnd": 57624,
+        "rawHex": "0000000001ffffffff00000000000080bf000080bf"
+      },
+      "lines": [
+        {
+          "id": "english.lang:1579",
+          "source": "And still we survived",
+          "target": "И всё-таки мы выжили",
+          "conditions": [],
+          "floatFields": [
+            0.0,
+            4.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        }
+      ]
+    },
+    {
+      "basket": "Neutral",
+      "entry": "Basket 8 - neutral",
+      "partIndex": 0,
+      "conditions": [],
+      "sequenceHeader": {
+        "sourceStart": 57889,
+        "field0": 0,
+        "flag": 1,
+        "option": -1,
+        "pairs": [],
+        "rangeFields": [
+          -1.0,
+          -1.0
+        ],
+        "sourceEnd": 57910,
+        "rawHex": "0000000001ffffffff00000000000080bf000080bf"
+      },
+      "lines": [
+        {
+          "id": "english.lang:1583",
+          "source": "1887",
+          "target": "1887",
+          "conditions": [],
+          "floatFields": [
+            0.0,
+            20.0
+          ],
+          "presetGuid": "3df79d41266a6fa1644910aa9748bc33"
+        },
+        {
+          "id": "english.lang:1582",
+          "source": "New London",
+          "target": "Новый Лондон",
+          "conditions": [],
+          "floatFields": [
+            0.0,
+            20.0
+          ],
+          "presetGuid": "3df79d41266a6fa1644910aa9748bc33"
+        },
+        {
+          "id": "english.lang:1580",
+          "source": "{population} people",
+          "target": "Число людей: {population}",
+          "conditions": [],
+          "floatFields": [
+            0.0,
+            20.0
+          ],
+          "presetGuid": "abc47d20ca874a9cbd4ee4e835b20364"
+        },
+        {
+          "id": "english.lang:1581",
+          "source": "{endlogtemperature}",
+          "target": "{endlogtemperature}",
+          "conditions": [],
+          "floatFields": [
+            0.0,
+            20.0
+          ],
+          "presetGuid": "088cbd6da40c778dbe49f86b1b651d6a"
+        }
+      ]
+    },
+    {
+      "basket": "FaithMixed",
+      "entry": "Basket 5 - faith mixed",
+      "partIndex": 0,
+      "conditions": [],
+      "sequenceHeader": {
+        "sourceStart": 73170,
+        "field0": 0,
+        "flag": 1,
+        "option": 4,
+        "pairs": [],
+        "rangeFields": [
+          1.600000023841858,
+          3.1500000953674316
+        ],
+        "sourceEnd": 73191,
+        "rawHex": "00000000010400000000000000cdcccc3f9a994940"
+      },
+      "lines": [
+        {
+          "id": "english.lang:1501",
+          "source": "Houses of Healing",
+          "target": "Дома исцеления",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 73199,
+              "referenceGuid": "9ff664b02d9247bbd3456695aa50fe2b",
+              "flag": 0,
+              "sourceEnd": 73254
+            }
+          ],
+          "floatFields": [
+            0.0,
+            4.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1473",
+          "source": "Evening Prayers",
+          "target": "Вечерние молитвы",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 73476,
+              "referenceGuid": "94b989e8c0aacaa57f4e3aa6c37667af",
+              "flag": 0,
+              "sourceEnd": 73531
+            }
+          ],
+          "floatFields": [
+            0.0,
+            4.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1477",
+          "source": "Faith Keepers maintained unity",
+          "target": "Хранители веры поддерживали единство",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 73753,
+              "referenceGuid": "703930d53b05ecb2984f24919e7cd696",
+              "flag": 0,
+              "sourceEnd": 73808
+            }
+          ],
+          "floatFields": [
+            0.0,
+            4.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1498",
+          "source": "Outbreaks of protests",
+          "target": "Вспышки протестов",
+          "conditions": [
+            {
+              "type": "FloatComparisonExpression",
+              "sourceStart": 74030,
+              "left": {
+                "type": "FrostpunkGameplayStatisticValueExpression",
+                "sourceStart": 74057,
+                "referenceGuid": "9b9467c937458cb17344218f4f468aa1",
+                "sourceEnd": 74115
+              },
+              "operation": 4,
+              "right": {
+                "type": "ConstantFloatExpression",
+                "sourceStart": 74119,
+                "value": 12.0,
+                "sourceEnd": 74147
+              },
+              "sourceEnd": 74147
+            }
+          ],
+          "floatFields": [
+            0.0,
+            4.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1480",
+          "source": "Masses of sick",
+          "target": "Множество больных",
+          "conditions": [
+            {
+              "type": "FloatComparisonExpression",
+              "sourceStart": 74369,
+              "left": {
+                "type": "FrostpunkGameplayStatisticValueExpression",
+                "sourceStart": 74396,
+                "referenceGuid": "171f93dd6cd9d89b1142d1339ec3a452",
+                "sourceEnd": 74454
+              },
+              "operation": 4,
+              "right": {
+                "type": "ConstantFloatExpression",
+                "sourceStart": 74458,
+                "value": 300.0,
+                "sourceEnd": 74486
+              },
+              "sourceEnd": 74486
+            }
+          ],
+          "floatFields": [
+            0.0,
+            4.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1491",
+          "source": "Countless deaths",
+          "target": "Бесчисленные смерти",
+          "conditions": [
+            {
+              "type": "IntegerComparisonExpression",
+              "sourceStart": 74708,
+              "left": {
+                "type": "CountExpression",
+                "sourceStart": 74737,
+                "selector": {
+                  "type": "FrostpunkAllAgentsSelector",
+                  "sourceStart": 74753,
+                  "options": [
+                    -1,
+                    1,
+                    0
+                  ],
+                  "conditions": [],
+                  "sourceEnd": 74796
+                },
+                "sourceEnd": 74796
+              },
+              "operation": 4,
+              "right": {
+                "type": "ConstantIntegerExpression",
+                "sourceStart": 74800,
+                "value": 400,
+                "sourceEnd": 74830
+              },
+              "sourceEnd": 74830
+            }
+          ],
+          "floatFields": [
+            0.0,
+            4.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1486",
+          "source": "Turning away refugees",
+          "target": "Отказ принимать беженцев",
+          "conditions": [
+            {
+              "type": "BooleanOperationExpression",
+              "sourceStart": 75052,
+              "operation": 1,
+              "children": [
+                {
+                  "type": "IntegerComparisonExpression",
+                  "sourceStart": 75088,
+                  "left": {
+                    "type": "ConstantIntegerExpression",
+                    "sourceStart": 75117,
+                    "value": 0,
+                    "sourceEnd": 75147
+                  },
+                  "operation": 1,
+                  "right": {
+                    "type": "FrostpunkDilemmaChoiceSelectionCountExpression",
+                    "sourceStart": 75151,
+                    "referenceGuid": "1b1fe4ff982820b1494c4174c04f570f",
+                    "sourceEnd": 75214
+                  },
+                  "sourceEnd": 75214
+                },
+                {
+                  "type": "IntegerComparisonExpression",
+                  "sourceStart": 75214,
+                  "left": {
+                    "type": "ConstantIntegerExpression",
+                    "sourceStart": 75243,
+                    "value": 0,
+                    "sourceEnd": 75273
+                  },
+                  "operation": 1,
+                  "right": {
+                    "type": "FrostpunkDilemmaChoiceSelectionCountExpression",
+                    "sourceStart": 75277,
+                    "referenceGuid": "0f06ab69b8333ca85a41770ae02f38bd",
+                    "sourceEnd": 75340
+                  },
+                  "sourceEnd": 75340
+                }
+              ],
+              "sourceEnd": 75340
+            }
+          ],
+          "floatFields": [
+            0.0,
+            4.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1479",
+          "source": "Emergency Shifts",
+          "target": "Чрезвычайные смены",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 75562,
+              "referenceGuid": "9494565d9de2fb8a434b346f9b915dec",
+              "flag": 0,
+              "sourceEnd": 75617
+            }
+          ],
+          "floatFields": [
+            0.0,
+            4.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1490",
+          "source": "14 hour workdays",
+          "target": "14-часовые рабочие дни",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 75839,
+              "referenceGuid": "aa456b3c85a0bda23647b40991719c90",
+              "flag": 0,
+              "sourceEnd": 75894
+            }
+          ],
+          "floatFields": [
+            0.0,
+            4.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1488",
+          "source": "Cannibalism",
+          "target": "Каннибализм",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 76116,
+              "referenceGuid": "07c81ebd78a963b7e04b37c3c22bbb25",
+              "flag": 0,
+              "sourceEnd": 76171
+            }
+          ],
+          "floatFields": [
+            0.0,
+            4.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1483",
+          "source": "Children in mines",
+          "target": "Дети в шахтах",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 76393,
+              "referenceGuid": "f42cbd540928cabdaf4cc2c99f810094",
+              "flag": 0,
+              "sourceEnd": 76448
+            }
+          ],
+          "floatFields": [
+            0.0,
+            4.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1495",
+          "source": "Bodies used as fertiliser",
+          "target": "Тела использовали как удобрение",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 76670,
+              "referenceGuid": "9625126f5009c4a469437ed5c1a62508",
+              "flag": 0,
+              "sourceEnd": 76725
+            }
+          ],
+          "floatFields": [
+            0.0,
+            4.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1470",
+          "source": "Corpses in Snow Pits",
+          "target": "Тела в Снежных ямах",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 76947,
+              "referenceGuid": "a8314802465689904f47bcb47457299b",
+              "flag": 0,
+              "sourceEnd": 77002
+            }
+          ],
+          "floatFields": [
+            0.0,
+            4.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1484",
+          "source": "Child workers",
+          "target": "Работающие дети",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 77224,
+              "referenceGuid": "abaf998ee54ab0923d497cfec7938c16",
+              "flag": 0,
+              "sourceEnd": 77279
+            }
+          ],
+          "floatFields": [
+            0.0,
+            4.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1471",
+          "source": "Many died during Triage",
+          "target": "Многие умерли при Медицинской сортировке",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 77501,
+              "referenceGuid": "1aa982c4cf6e4d971a441a61fc37352e",
+              "flag": 0,
+              "sourceEnd": 77556
+            }
+          ],
+          "floatFields": [
+            0.0,
+            4.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1478",
+          "source": "Amputations",
+          "target": "Ампутации",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 77778,
+              "referenceGuid": "bc488c39c99517b38f4755d3645b289f",
+              "flag": 0,
+              "sourceEnd": 77833
+            }
+          ],
+          "floatFields": [
+            0.0,
+            4.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1502",
+          "source": "Legalised prostitution",
+          "target": "Узаконенная проституция",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 78055,
+              "referenceGuid": "ebc31896e3594383e04eabbbcefb368d",
+              "flag": 0,
+              "sourceEnd": 78110
+            }
+          ],
+          "floatFields": [
+            0.0,
+            4.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1487",
+          "source": "Alcohol soothed the soul",
+          "target": "Алкоголь утешал душу",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 78332,
+              "referenceGuid": "2ea687695b0eb5a3374e04f816aa760f",
+              "flag": 0,
+              "sourceEnd": 78387
+            }
+          ],
+          "floatFields": [
+            0.0,
+            4.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1496",
+          "source": "Sawdust in food",
+          "target": "Опилки в еде",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 78609,
+              "referenceGuid": "758db53712f2f586774fa5dfa0ec4fb4",
+              "flag": 0,
+              "sourceEnd": 78664
+            }
+          ],
+          "floatFields": [
+            0.0,
+            4.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1489",
+          "source": "Quarrels resolved in duels",
+          "target": "Споры решали на дуэлях",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 78886,
+              "referenceGuid": "d1916e0aebb8df8b74450309e27a27e5",
+              "flag": 0,
+              "sourceEnd": 78941
+            }
+          ],
+          "floatFields": [
+            0.0,
+            4.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1497",
+          "source": "Transplants",
+          "target": "Трансплантации",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 79163,
+              "referenceGuid": "f9ceacb4a609babbb340c92b68c1a487",
+              "flag": 0,
+              "sourceEnd": 79218
+            }
+          ],
+          "floatFields": [
+            0.0,
+            4.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1475",
+          "source": "Thin soup",
+          "target": "Жидкий суп",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 79440,
+              "referenceGuid": "a8f0a068cfd0afa65342787d4f0c4074",
+              "flag": 0,
+              "sourceEnd": 79495
+            }
+          ],
+          "floatFields": [
+            0.0,
+            4.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1481",
+          "source": "Children helping with the sick",
+          "target": "Дети помогают больным",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 79717,
+              "referenceGuid": "f536359a54ef518e1c44b9773a50276d",
+              "flag": 0,
+              "sourceEnd": 79772
+            }
+          ],
+          "floatFields": [
+            0.0,
+            4.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1499",
+          "source": "Children helping with research",
+          "target": "Дети помогают в исследованиях",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 79994,
+              "referenceGuid": "93e7514e9e9da5bdaf44ecf99432c6b9",
+              "flag": 0,
+              "sourceEnd": 80049
+            }
+          ],
+          "floatFields": [
+            0.0,
+            4.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1474",
+          "source": "Shelter for kids",
+          "target": "Детское убежище",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 80271,
+              "referenceGuid": "99ad203a1fdfe6aab148828ede1dd9a4",
+              "flag": 0,
+              "sourceEnd": 80326
+            }
+          ],
+          "floatFields": [
+            0.0,
+            4.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1469",
+          "source": "Prostheses for amputees",
+          "target": "Протезы для перенёсших ампутацию",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 80548,
+              "referenceGuid": "2d1d65e7b56050bdd1419723bc9503f3",
+              "flag": 0,
+              "sourceEnd": 80603
+            }
+          ],
+          "floatFields": [
+            0.0,
+            4.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1500",
+          "source": "Care Houses",
+          "target": "Дома попечения",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 80825,
+              "referenceGuid": "08ec49eadb3d6296644cf3ac45550626",
+              "flag": 0,
+              "sourceEnd": 80880
+            }
+          ],
+          "floatFields": [
+            0.0,
+            4.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1493",
+          "source": "Sustaining Life",
+          "target": "Поддержание жизни",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 81102,
+              "referenceGuid": "832c3d5eb42f65af3f4fea6985e07544",
+              "flag": 0,
+              "sourceEnd": 81157
+            }
+          ],
+          "floatFields": [
+            0.0,
+            4.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1492",
+          "source": "Ceremonial Funerals",
+          "target": "Торжественные похороны",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 81379,
+              "referenceGuid": "989ad1e8d069808d164ded44e8349a7c",
+              "flag": 0,
+              "sourceEnd": 81434
+            }
+          ],
+          "floatFields": [
+            0.0,
+            4.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1476",
+          "source": "Respite in Fighting Arenas",
+          "target": "Отдых на Бойцовских аренах",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 81656,
+              "referenceGuid": "2fea488b8398d39da241eb286217c2ac",
+              "flag": 0,
+              "sourceEnd": 81711
+            }
+          ],
+          "floatFields": [
+            0.0,
+            4.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1482",
+          "source": "Work in the freezing cold",
+          "target": "Работа на лютом морозе",
+          "conditions": [],
+          "floatFields": [
+            0.0,
+            4.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1485",
+          "source": "Searching for survivors",
+          "target": "Поиски выживших",
+          "conditions": [],
+          "floatFields": [
+            0.0,
+            4.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1472",
+          "source": "Treatment in flimsy tents",
+          "target": "Лечение в хлипких палатках",
+          "conditions": [],
+          "floatFields": [
+            0.0,
+            4.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1494",
+          "source": "Fighting hunger",
+          "target": "Борьба с голодом",
+          "conditions": [],
+          "floatFields": [
+            0.0,
+            4.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        }
+      ]
+    },
+    {
+      "basket": "FaithMixed",
+      "entry": "Basket 6A - faith mixed",
+      "partIndex": 0,
+      "conditions": [
+        {
+          "type": "FrostpunkSociotechIsActiveExpression",
+          "sourceStart": 82867,
+          "referenceGuid": "07c81ebd78a963b7e04b37c3c22bbb25",
+          "flag": 0,
+          "sourceEnd": 82922
+        }
+      ],
+      "sequenceHeader": {
+        "sourceStart": 82922,
+        "field0": 0,
+        "flag": 1,
+        "option": -1,
+        "pairs": [],
+        "rangeFields": [
+          -1.0,
+          -1.0
+        ],
+        "sourceEnd": 82943,
+        "rawHex": "0000000001ffffffff00000000000080bf000080bf"
+      },
+      "lines": [
+        {
+          "id": "english.lang:1504",
+          "source": "And in the fight for survival",
+          "target": "И в борьбе за выживание",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 82951,
+              "referenceGuid": "07c81ebd78a963b7e04b37c3c22bbb25",
+              "flag": 0,
+              "sourceEnd": 83006
+            }
+          ],
+          "floatFields": [
+            0.0,
+            8.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1503",
+          "source": "We crossed the line",
+          "target": "мы переступили черту",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 83229,
+              "referenceGuid": "07c81ebd78a963b7e04b37c3c22bbb25",
+              "flag": 0,
+              "sourceEnd": 83284
+            }
+          ],
+          "floatFields": [
+            3.0999999046325684,
+            4.800000190734863
+          ],
+          "presetGuid": "f813ee3e880a389e6c42b4c0051868f1"
+        }
+      ]
+    },
+    {
+      "basket": "FaithMixed",
+      "entry": "Basket 6A - faith mixed",
+      "partIndex": 1,
+      "conditions": [],
+      "sequenceHeader": {
+        "sourceStart": 83507,
+        "field0": 0,
+        "flag": 1,
+        "option": -1,
+        "pairs": [],
+        "rangeFields": [
+          -1.0,
+          -1.0
+        ],
+        "sourceEnd": 83528,
+        "rawHex": "0000000001ffffffff00000000000080bf000080bf"
+      },
+      "lines": [
+        {
+          "id": "english.lang:1506",
+          "source": "Yet... I think",
+          "target": "И всё же... я думаю",
+          "conditions": [],
+          "floatFields": [
+            0.0,
+            8.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1505",
+          "source": "We haven't crossed the line",
+          "target": "мы не переступили черту",
+          "conditions": [],
+          "floatFields": [
+            3.0999999046325684,
+            4.800000190734863
+          ],
+          "presetGuid": "f813ee3e880a389e6c42b4c0051868f1"
+        }
+      ]
+    },
+    {
+      "basket": "FaithMixed",
+      "entry": "Basket 6B - faith mixed",
+      "partIndex": 0,
+      "conditions": [
+        {
+          "type": "FrostpunkSociotechIsActiveExpression",
+          "sourceStart": 84028,
+          "referenceGuid": "07c81ebd78a963b7e04b37c3c22bbb25",
+          "flag": 0,
+          "sourceEnd": 84083
+        }
+      ],
+      "sequenceHeader": {
+        "sourceStart": 84083,
+        "field0": 0,
+        "flag": 1,
+        "option": -1,
+        "pairs": [],
+        "rangeFields": [
+          -1.0,
+          -1.0
+        ],
+        "sourceEnd": 84104,
+        "rawHex": "0000000001ffffffff00000000000080bf000080bf"
+      },
+      "lines": [
+        {
+          "id": "english.lang:1508",
+          "source": "Was this city worth it?",
+          "target": "Стоил ли этот город такой цены?",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 84112,
+              "referenceGuid": "07c81ebd78a963b7e04b37c3c22bbb25",
+              "flag": 0,
+              "sourceEnd": 84167
+            }
+          ],
+          "floatFields": [
+            0.0,
+            6.199999809265137
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        }
+      ]
+    },
+    {
+      "basket": "FaithMixed",
+      "entry": "Basket 6B - faith mixed",
+      "partIndex": 1,
+      "conditions": [],
+      "sequenceHeader": {
+        "sourceStart": 84390,
+        "field0": 0,
+        "flag": 1,
+        "option": -1,
+        "pairs": [],
+        "rangeFields": [
+          -1.0,
+          -1.0
+        ],
+        "sourceEnd": 84411,
+        "rawHex": "0000000001ffffffff00000000000080bf000080bf"
+      },
+      "lines": [
+        {
+          "id": "english.lang:1507",
+          "source": "And still we survived",
+          "target": "И всё-таки мы выжили",
+          "conditions": [],
+          "floatFields": [
+            0.0,
+            6.199999809265137
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        }
+      ]
+    },
+    {
+      "basket": "FaithMixed",
+      "entry": "Basket 8 - faith mixed",
+      "partIndex": 0,
+      "conditions": [],
+      "sequenceHeader": {
+        "sourceStart": 84687,
+        "field0": 0,
+        "flag": 1,
+        "option": -1,
+        "pairs": [],
+        "rangeFields": [
+          -1.0,
+          -1.0
+        ],
+        "sourceEnd": 84708,
+        "rawHex": "0000000001ffffffff00000000000080bf000080bf"
+      },
+      "lines": [
+        {
+          "id": "english.lang:1513",
+          "source": "1887",
+          "target": "1887",
+          "conditions": [],
+          "floatFields": [
+            0.0,
+            12.0
+          ],
+          "presetGuid": "3df79d41266a6fa1644910aa9748bc33"
+        },
+        {
+          "id": "english.lang:1515",
+          "source": "New London",
+          "target": "Новый Лондон",
+          "conditions": [],
+          "floatFields": [
+            0.0,
+            12.0
+          ],
+          "presetGuid": "3df79d41266a6fa1644910aa9748bc33"
+        },
+        {
+          "id": "english.lang:1514",
+          "source": "{population} people",
+          "target": "Число людей: {population}",
+          "conditions": [],
+          "floatFields": [
+            0.0,
+            12.0
+          ],
+          "presetGuid": "abc47d20ca874a9cbd4ee4e835b20364"
+        },
+        {
+          "id": "english.lang:1516",
+          "source": "{endlogtemperature}",
+          "target": "{endlogtemperature}",
+          "conditions": [],
+          "floatFields": [
+            0.0,
+            12.0
+          ],
+          "presetGuid": "088cbd6da40c778dbe49f86b1b651d6a"
+        }
+      ]
+    },
+    {
+      "basket": "FaithMixed",
+      "entry": "Basket 7 - faith mixed",
+      "partIndex": 0,
+      "conditions": [],
+      "sequenceHeader": {
+        "sourceStart": 85649,
+        "field0": 0,
+        "flag": 1,
+        "option": -1,
+        "pairs": [],
+        "rangeFields": [
+          -1.0,
+          -1.0
+        ],
+        "sourceEnd": 85670,
+        "rawHex": "0000000001ffffffff00000000000080bf000080bf"
+      },
+      "lines": [
+        {
+          "id": "english.lang:1512",
+          "source": "I wonder...",
+          "target": "Я задаюсь вопросом...",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 85678,
+              "referenceGuid": "07c81ebd78a963b7e04b37c3c22bbb25",
+              "flag": 0,
+              "sourceEnd": 85733
+            }
+          ],
+          "floatFields": [
+            0.0,
+            6.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1509",
+          "source": "Was this city worth it?",
+          "target": "Стоил ли этот город такой цены?",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 85955,
+              "referenceGuid": "07c81ebd78a963b7e04b37c3c22bbb25",
+              "flag": 0,
+              "sourceEnd": 86010
+            }
+          ],
+          "floatFields": [
+            0.0,
+            6.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1511",
+          "source": "Faith gave us strength",
+          "target": "Вера дала нам силы",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 86232,
+              "referenceGuid": "07c81ebd78a963b7e04b37c3c22bbb25",
+              "flag": 1,
+              "sourceEnd": 86287
+            }
+          ],
+          "floatFields": [
+            0.0,
+            6.0
+          ],
+          "presetGuid": "5a47ddfc75139a90a24880db7cbbcbcd"
+        },
+        {
+          "id": "english.lang:1510",
+          "source": "We survived",
+          "target": "Мы выжили",
+          "conditions": [
+            {
+              "type": "FrostpunkSociotechIsActiveExpression",
+              "sourceStart": 86509,
+              "referenceGuid": "07c81ebd78a963b7e04b37c3c22bbb25",
+              "flag": 1,
+              "sourceEnd": 86564
+            }
+          ],
+          "floatFields": [
+            1.7000000476837158,
+            5.0
+          ],
+          "presetGuid": "f813ee3e880a389e6c42b4c0051868f1"
+        }
+      ]
+    }
+  ]
+}

@@ -50,6 +50,11 @@ Runtime/visual acceptance and mass-translation readiness remain separate gates.
   codes remain exact; structural decoding does not prove reachability, predicate
   meaning, timing semantics or runtime rendering. Missing slide references require
   source review, not invented text or an invisibility assumption.
+  Describe protected cinematic records from their actual values: years and
+  whole `{endlogtemperature}` formatter tokens are different lock types.
+  Regression: the six protected fields1404-1583 are three years/three formatter
+  tokens, not six years. Source1405 says `haven`, not `heaven`; preserve the
+  actual word unless independent source evidence supports a correction.
 - Derive scene bounds from full-inventory parent membership before selecting a batch
   or reporting its size. A clipped metadata listing cannot establish a complete parent.
   Regression: the parent starting at `english.lang:8350` includes `8355` and `8356`;

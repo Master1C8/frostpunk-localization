@@ -2536,6 +2536,30 @@ Next metadata selection is180 fields1404-1583 in Faith/FaithGeneral/FaithMixed/
 General/Neutral; full originals and assemblies remain unread. All prior source,
 glossary, special, full-semantic, clean-independent and skipped runtime gates stay open.
 
+Batch 233 adds five complete cinematic-text baskets: Faith47, FaithGeneral18,
+FaithMixed48, General18 and Neutral49. All174 Russian fields received full paired
+and separate native reads; six exact values are three years and three temperature
+formatter strings. One refinement received full30-field/one-entry paired/native
+closure. Thirty-eight configured parts and42 raw conditions were inspected;
+four two-line same-expression views and12 full count diagnostics also received
+paired/native reads. Literal haven remains a refuge, not an invented Heaven.
+Soul/person language, personal fear/thought/question versus collective WE,
+faith becoming fanaticism versus abuse and purpose/necessity/decision distinctions
+remain separate. Violence is explicit without an invented punishment method.
+One build and verifier passed on original sessions, with174 exact ordered changes,
+full protection/hash/token/number/whitespace/read-back checks,110 prior pairs and
+two version-bound display-name versus unresolved comparison-candidate exceptions.
+No earlier target changed. The draft totals22,909 dispositions/21,869 changed
+values (97.52% of candidates), with485 candidates lacking dispositions:482 cinematic
+fields and three street labels.72 authored candidates remain unchanged.
+Cinematic dispositions are348 of840;492 stored fields remain, including10 exact
+protected records. Configured parts/cohorts do not prove reachable complete endings,
+selector/float-field meaning, actual formatter units or runtime playback.
+Evidence: `localization/locales/ru/review/cinematics-faith-shared-and-neutral-author-edit/`.
+Next metadata scope is234 fields1584-1817 in six neutral/order baskets; full originals
+and assemblies remain unread. All prior source/glossary/special/full-semantic/
+clean-independent gates and owner-skipped runtime status remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
