@@ -2349,6 +2349,23 @@ and all full source/glossary/special-text/semantic/independent/runtime gates sta
 Evidence: `localization/locales/ru/review/oneliners-agitators-graffiti-faith-theft-and-failures-author-edit/`.
 Next selection:172 fields19813-19984 in ten complete groups, metadata only so far.
 
+Batch 225 adds 172 independent Russian display fields19813-19984 in ten complete
+groups: Automaton reactions, Londoners leaving/staying, low Hope, care bribes,
+FaithLight and high-Discontent morning variants. All172 received paired/native
+reads; twelve refinements received78-field/nine-context full paired/native closure.
+One build and one verifier exited zero on their original sessions. Keys, ordered
+changes, protection and read-back pass; one prior exact pair, zero exceptions.
+Unknown speakers retain neutral past/dream/readiness phrasing, hypothetical leader
+comparisons stay conditional and happier stays a mood comparison. Bribe branches,
+profanity and religious imagery remain distinct; no earlier targets changed.
+The draft totals21,189 dispositions/20,174 changed values (89.96% candidate fields),
+with2,187 candidates lacking dispositions and65 authored unchanged candidates.
+525 of1,897 stored Oneliners fields have dispositions;1,372 remain.
+Evidence: `localization/locales/ru/review/oneliners-automaton-londoners-care-and-faith-mornings-author-edit/`.
+Next selection covers all246 remaining MorningOneliners,19985-20230 in twelve
+complete groups. Full source bodies not yet read; LightFaith differs from FaithLight.
+All full source/glossary/special-text/semantic/independent/runtime gates stay open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.

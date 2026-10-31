@@ -85,6 +85,9 @@ Runtime/visual acceptance and mass-translation readiness remain separate gates.
   without inventing complete capture or control of the Evacuation Centre.
   Looks dangerous in `english.lang:7888` remains an impression, and We are afraid
   in `english.lang:7905` retains the collective viewpoint.
+  A hypothetical better-leader comparison in `english.lang:19886` and
+  `english.lang:19967` remains conditional. In `english.lang:19965`, the
+  comparison is happier, not unqualified better living conditions.
   Only order CAN give stability in `english.lang:19738` and `english.lang:19741`
   must not become guaranteed future success. Likewise CAN in `english.lang:19771`
   and `english.lang:19773` remains capability, not a definite success prediction.
