@@ -2615,6 +2615,8 @@ The dynamic special-case selector now includes the24 plain long/short month labe
 
 Source-case reconciliation now covers366 of495 mappings, with129 remaining. The latest90 include55 previously read but unadjudicated records and21 additional complete original English fields. Current328-entry mapping corrects an obsolete claim that the Dissident engineer is absent; a missing-children pronoun hypothesis is no longer treated as established singular-they grammar. Four institutional correspondence-role candidates are prepared but not applied or approved. Source/glossary readiness, final visible inventory, full target semantic/independent audits and runtime remain open. No Russian wording or LANG artifact changed. See `localization/glossary/readiness/2026-10-29/reconciliation/ru-cases-312-411.json`.
 
+All495 source-census case mappings now have coordinator reconciliation; the last129 were read in six complete bounded outputs, with19 full original fields for concrete referent/quote questions. Ten late mappings are reconciled to the current328-entry glossary, and all eight IDs in the old316-era candidate proposal are already included. This completes case reconciliation only: final roster/source-entry selection,154 conclusion dispositions, source/consumer/visibility gaps, calendar semantics and full Russian semantic/independent acceptance remain open. No source glossary, target wording, game assets or LANG artifact changed. See `localization/glossary/readiness/2026-10-29/source-selection-docket.json`.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
