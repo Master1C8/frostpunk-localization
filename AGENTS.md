@@ -39,6 +39,17 @@ Runtime/visual acceptance and mass-translation readiness remain separate gates.
 - Keep ordered occurrence rows; never flatten the source into a tree that can drop
   duplicate keys or a node's own value. UTF-16 lengths count code units, not codepoints.
   Regression: a supplementary-plane sample occupies two UTF-16 units.
+- Cinematic language-table order is not serialized sequence order. Use
+  `tools/frostpunk_cinematics.py` to decode the extracted cinematic configuration,
+  bind actual typed catalog leaves and basket-slot GUIDs, and verify a byte-exact
+  in-memory round trip before preparing assembled wording. Regression: DLC3 Basket7
+  stores IDs1379/1378/1377, the reverse of their table order. Preserve variable-size
+  sequence headers, nullable video subtitle keys and all three AgentIsLost flags.
+  Run `python3 -B -m unittest discover -s tools -p 'test_frostpunk_cinematics.py' -v`
+  when changing this codec. Opaque appearance bytes and uninterpreted operation
+  codes remain exact; structural decoding does not prove reachability, predicate
+  meaning, timing semantics or runtime rendering. Missing slide references require
+  source review, not invented text or an invisibility assumption.
 - Derive scene bounds from full-inventory parent membership before selecting a batch
   or reporting its size. A clipped metadata listing cannot establish a complete parent.
   Regression: the parent starting at `english.lang:8350` includes `8355` and `8356`;

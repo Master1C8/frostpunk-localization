@@ -1,0 +1,1080 @@
+{
+  "schemaVersion": 1,
+  "recordedAt": "2026-10-31T07:50:45.073657+00:00",
+  "scope": "Offline cinematic structure and source-preservation preparation; no Russian target edits.",
+  "model": {
+    "provider": "openai",
+    "model": "gpt-6.1-sol",
+    "reasoning": "high",
+    "verifiedFrom": "Current session turn_context and session_meta; no worker or other model requests."
+  },
+  "sourceConfig": {
+    "path": "localization/assets/common/configs/frostpunkcinematicsconfig.bin",
+    "sha256": "d823f326e91148ea66cd7389f1cbd5ad78ac77032fd4b9dfc4ccc05bafb4b935"
+  },
+  "sourceInventory": {
+    "path": "localization/source/english-occurrences.jsonl",
+    "sha256": "462108912a07339d271aed04b73c223bc42ece2af4c7163c0987e735639356eb"
+  },
+  "codec": {
+    "path": "tools/frostpunk_cinematics.py",
+    "sha256": "c9474e4b30a4e96db31f71683453adddeb9789d071c72f18764e18cecfae627b"
+  },
+  "tests": {
+    "path": "tools/test_frostpunk_cinematics.py",
+    "sha256": "b9d1f61faece83fa55b265ff03b52ec655fc4e8ade7cafff94b3f6ad5b6432f4"
+  },
+  "graph": {
+    "path": "localization/source/cinematic-structure.json",
+    "sha256": "ec5f8980678666f92e089d04803a870e9af94ab1bce50299d89d6c7db5d4c02b"
+  },
+  "producer": {
+    "command": "python3 -B tools/frostpunk_cinematics.py --output localization/source/cinematic-structure.json",
+    "exitCode": 0,
+    "currentReproduction": "build_report serialized in memory matches the complete current graph file byte for byte; source reconstructed exactly in memory; no binary written."
+  },
+  "validation": {
+    "command": "python3 -B -m unittest discover -s tools -p 'test_frostpunk_cinematics.py' -v",
+    "exitCode": 0,
+    "completedTests": 11,
+    "stdoutSha256": "6f27a691ffffbd8fcb81edd9f224d0ddf25e507ac342133a421eaf69dc6674eb",
+    "stdout": "test_duplicate_same_entry_reference_fails_complete_membership (test_frostpunk_cinematics.CinematicStructureTests) ... ok\ntest_marker_inside_opaque_appearance_is_not_a_catalog_leaf (test_frostpunk_cinematics.CinematicStructureTests) ... ok\ntest_nondefault_curve_null_subtitles_and_three_lost_flags (test_frostpunk_cinematics.CinematicStructureTests) ... ok\ntest_real_complete_workload_and_exact_binary_round_trip (test_frostpunk_cinematics.CinematicStructureTests) ... ok\ntest_serialized_order_differs_from_language_table_order (test_frostpunk_cinematics.CinematicStructureTests) ... ok\ntest_trailing_bytes_and_truncated_final_field_are_rejected (test_frostpunk_cinematics.CinematicStructureTests) ... ok\ntest_unknown_boolean_type_is_rejected_at_type_boundary (test_frostpunk_cinematics.CinematicStructureTests) ... ok\ntest_unknown_catalog_key_passes_structure_then_fails_binding (test_frostpunk_cinematics.CinematicStructureTests) ... ok\ntest_unknown_dynamic_parameter_fails_parameter_binding (test_frostpunk_cinematics.CinematicStructureTests) ... ok\ntest_unknown_preset_fails_before_accepting_line (test_frostpunk_cinematics.CinematicStructureTests) ... ok\ntest_unknown_slot_passes_catalog_binding_then_fails_target_binding (test_frostpunk_cinematics.CinematicStructureTests) ... ok\n\n----------------------------------------------------------------------\nRan 11 tests in 0.882s\n\nOK\n",
+    "reuse": "Original completed terminal result retained; codec and tests unchanged since that run."
+  },
+  "verification": {
+    "exactEof": true,
+    "binaryRoundTrip": "byte-exact",
+    "baskets": 19,
+    "basketEntries": 95,
+    "parts": 212,
+    "catalogOccurrences": 840,
+    "cinematicGroups": 10,
+    "cinematicEntries": 69,
+    "basketSlotReferences": 219,
+    "textParameters": 9
+  },
+  "boundaries": {
+    "basketsEnd": 243075,
+    "cinematicsEnd": 287260,
+    "fileBytes": 288889
+  },
+  "serializedOrderRegression": {
+    "basket": "DLC3",
+    "entry": "Basket 7 - DLC3",
+    "sourceIds": [
+      "english.lang:1379",
+      "english.lang:1378",
+      "english.lang:1377"
+    ],
+    "floatFields": [
+      [
+        0.0,
+        10.0
+      ],
+      [
+        3.0,
+        8.0
+      ],
+      [
+        6.0,
+        6.0
+      ]
+    ],
+    "meaning": "Language-table order reverses this stored assembly. This is not observed runtime playback or validation of float-field semantics."
+  },
+  "nextScopeSlotPlans": {
+    "(obsolete)Endlog - Builders - [Act III] Evacuation (unfinished)": [
+      {
+        "cinematicGroup": "Builders",
+        "cinematicEntry": "(obsolete)Endlog - Builders - [Act III] Evacuation (unfinished)",
+        "elementIndex": 9,
+        "floatField0": 7.699999809265137,
+        "target": {
+          "basket": "Builders - neutral",
+          "entry": "Builders - B1"
+        },
+        "sourceStart": 275875
+      },
+      {
+        "cinematicGroup": "Builders",
+        "cinematicEntry": "(obsolete)Endlog - Builders - [Act III] Evacuation (unfinished)",
+        "elementIndex": 10,
+        "floatField0": 20.0,
+        "target": {
+          "basket": "Builders - neutral",
+          "entry": "Builders - B2"
+        },
+        "sourceStart": 275932
+      },
+      {
+        "cinematicGroup": "Builders",
+        "cinematicEntry": "(obsolete)Endlog - Builders - [Act III] Evacuation (unfinished)",
+        "elementIndex": 11,
+        "floatField0": 33.0,
+        "target": {
+          "basket": "Builders - neutral",
+          "entry": "Builders - B3 - composite"
+        },
+        "sourceStart": 275989
+      },
+      {
+        "cinematicGroup": "Builders",
+        "cinematicEntry": "(obsolete)Endlog - Builders - [Act III] Evacuation (unfinished)",
+        "elementIndex": 12,
+        "floatField0": 45.5,
+        "target": {
+          "basket": "Builders - neutral",
+          "entry": "Builders - B4"
+        },
+        "sourceStart": 276046
+      },
+      {
+        "cinematicGroup": "Builders",
+        "cinematicEntry": "(obsolete)Endlog - Builders - [Act III] Evacuation (unfinished)",
+        "elementIndex": 13,
+        "floatField0": 58.0,
+        "target": {
+          "basket": "Builders - neutral",
+          "entry": "Builders - B5"
+        },
+        "sourceStart": 276103
+      },
+      {
+        "cinematicGroup": "Builders",
+        "cinematicEntry": "(obsolete)Endlog - Builders - [Act III] Evacuation (unfinished)",
+        "elementIndex": 14,
+        "floatField0": 64.5,
+        "target": {
+          "basket": "Builders - neutral",
+          "entry": "Builders - B6 - composite"
+        },
+        "sourceStart": 276160
+      },
+      {
+        "cinematicGroup": "Builders",
+        "cinematicEntry": "(obsolete)Endlog - Builders - [Act III] Evacuation (unfinished)",
+        "elementIndex": 15,
+        "floatField0": 74.0,
+        "target": {
+          "basket": "Builders - neutral",
+          "entry": "Builders - B7"
+        },
+        "sourceStart": 276217
+      },
+      {
+        "cinematicGroup": "Builders",
+        "cinematicEntry": "(obsolete)Endlog - Builders - [Act III] Evacuation (unfinished)",
+        "elementIndex": 17,
+        "floatField0": 84.0,
+        "target": {
+          "basket": "Builders - neutral",
+          "entry": "Builders - B8"
+        },
+        "sourceStart": 276332
+      }
+    ],
+    "Endlog - Builders - [Act III] Evacuation (neutral)": [
+      {
+        "cinematicGroup": "Builders",
+        "cinematicEntry": "Endlog - Builders - [Act III] Evacuation (neutral)",
+        "elementIndex": 9,
+        "floatField0": 7.699999809265137,
+        "target": {
+          "basket": "Builders - neutral",
+          "entry": "Builders - B1"
+        },
+        "sourceStart": 277138
+      },
+      {
+        "cinematicGroup": "Builders",
+        "cinematicEntry": "Endlog - Builders - [Act III] Evacuation (neutral)",
+        "elementIndex": 10,
+        "floatField0": 20.0,
+        "target": {
+          "basket": "Builders - neutral",
+          "entry": "Builders - B2"
+        },
+        "sourceStart": 277195
+      },
+      {
+        "cinematicGroup": "Builders",
+        "cinematicEntry": "Endlog - Builders - [Act III] Evacuation (neutral)",
+        "elementIndex": 11,
+        "floatField0": 33.0,
+        "target": {
+          "basket": "Builders - neutral",
+          "entry": "Builders - B3 - composite"
+        },
+        "sourceStart": 277252
+      },
+      {
+        "cinematicGroup": "Builders",
+        "cinematicEntry": "Endlog - Builders - [Act III] Evacuation (neutral)",
+        "elementIndex": 12,
+        "floatField0": 45.5,
+        "target": {
+          "basket": "Builders - neutral",
+          "entry": "Builders - B4"
+        },
+        "sourceStart": 277309
+      },
+      {
+        "cinematicGroup": "Builders",
+        "cinematicEntry": "Endlog - Builders - [Act III] Evacuation (neutral)",
+        "elementIndex": 13,
+        "floatField0": 58.0,
+        "target": {
+          "basket": "Builders - neutral",
+          "entry": "Builders - B5"
+        },
+        "sourceStart": 277366
+      },
+      {
+        "cinematicGroup": "Builders",
+        "cinematicEntry": "Endlog - Builders - [Act III] Evacuation (neutral)",
+        "elementIndex": 14,
+        "floatField0": 64.5,
+        "target": {
+          "basket": "Builders - neutral",
+          "entry": "Builders - B6 - composite"
+        },
+        "sourceStart": 277423
+      },
+      {
+        "cinematicGroup": "Builders",
+        "cinematicEntry": "Endlog - Builders - [Act III] Evacuation (neutral)",
+        "elementIndex": 15,
+        "floatField0": 74.0,
+        "target": {
+          "basket": "Builders - neutral",
+          "entry": "Builders - B7"
+        },
+        "sourceStart": 277480
+      },
+      {
+        "cinematicGroup": "Builders",
+        "cinematicEntry": "Endlog - Builders - [Act III] Evacuation (neutral)",
+        "elementIndex": 17,
+        "floatField0": 84.0,
+        "target": {
+          "basket": "Builders - neutral",
+          "entry": "Builders - B8"
+        },
+        "sourceStart": 277595
+      }
+    ],
+    "Endlog - Builders - [Act II] Evacuation (neutral)": [
+      {
+        "cinematicGroup": "Builders",
+        "cinematicEntry": "Endlog - Builders - [Act II] Evacuation (neutral)",
+        "elementIndex": 9,
+        "floatField0": 7.699999809265137,
+        "target": {
+          "basket": "Builders - neutral",
+          "entry": "Builders - B1"
+        },
+        "sourceStart": 278400
+      },
+      {
+        "cinematicGroup": "Builders",
+        "cinematicEntry": "Endlog - Builders - [Act II] Evacuation (neutral)",
+        "elementIndex": 10,
+        "floatField0": 20.0,
+        "target": {
+          "basket": "Builders - neutral",
+          "entry": "Builders - B2"
+        },
+        "sourceStart": 278457
+      },
+      {
+        "cinematicGroup": "Builders",
+        "cinematicEntry": "Endlog - Builders - [Act II] Evacuation (neutral)",
+        "elementIndex": 11,
+        "floatField0": 33.0,
+        "target": {
+          "basket": "Builders - neutral",
+          "entry": "Builders - B3 - composite"
+        },
+        "sourceStart": 278514
+      },
+      {
+        "cinematicGroup": "Builders",
+        "cinematicEntry": "Endlog - Builders - [Act II] Evacuation (neutral)",
+        "elementIndex": 12,
+        "floatField0": 45.5,
+        "target": {
+          "basket": "Builders - neutral",
+          "entry": "Builders - B4"
+        },
+        "sourceStart": 278571
+      },
+      {
+        "cinematicGroup": "Builders",
+        "cinematicEntry": "Endlog - Builders - [Act II] Evacuation (neutral)",
+        "elementIndex": 13,
+        "floatField0": 58.0,
+        "target": {
+          "basket": "Builders - neutral",
+          "entry": "Builders - B5"
+        },
+        "sourceStart": 278628
+      },
+      {
+        "cinematicGroup": "Builders",
+        "cinematicEntry": "Endlog - Builders - [Act II] Evacuation (neutral)",
+        "elementIndex": 14,
+        "floatField0": 64.5,
+        "target": {
+          "basket": "Builders - neutral",
+          "entry": "Builders - B6 - composite"
+        },
+        "sourceStart": 278685
+      },
+      {
+        "cinematicGroup": "Builders",
+        "cinematicEntry": "Endlog - Builders - [Act II] Evacuation (neutral)",
+        "elementIndex": 15,
+        "floatField0": 74.0,
+        "target": {
+          "basket": "Builders - neutral",
+          "entry": "Builders - B7"
+        },
+        "sourceStart": 278742
+      },
+      {
+        "cinematicGroup": "Builders",
+        "cinematicEntry": "Endlog - Builders - [Act II] Evacuation (neutral)",
+        "elementIndex": 17,
+        "floatField0": 84.0,
+        "target": {
+          "basket": "Builders - neutral",
+          "entry": "Builders - B8"
+        },
+        "sourceStart": 278857
+      }
+    ],
+    "Endlog - Builders - [Act III] Evacuation (servitude)": [
+      {
+        "cinematicGroup": "Builders",
+        "cinematicEntry": "Endlog - Builders - [Act III] Evacuation (servitude)",
+        "elementIndex": 9,
+        "floatField0": 7.699999809265137,
+        "target": {
+          "basket": "Builders - neutral",
+          "entry": "Builders - B1"
+        },
+        "sourceStart": 279665
+      },
+      {
+        "cinematicGroup": "Builders",
+        "cinematicEntry": "Endlog - Builders - [Act III] Evacuation (servitude)",
+        "elementIndex": 10,
+        "floatField0": 20.0,
+        "target": {
+          "basket": "Builders - neutral",
+          "entry": "Builders - B2"
+        },
+        "sourceStart": 279722
+      },
+      {
+        "cinematicGroup": "Builders",
+        "cinematicEntry": "Endlog - Builders - [Act III] Evacuation (servitude)",
+        "elementIndex": 11,
+        "floatField0": 33.0,
+        "target": {
+          "basket": "Builders - neutral",
+          "entry": "Builders - B3 - composite"
+        },
+        "sourceStart": 279779
+      },
+      {
+        "cinematicGroup": "Builders",
+        "cinematicEntry": "Endlog - Builders - [Act III] Evacuation (servitude)",
+        "elementIndex": 12,
+        "floatField0": 45.5,
+        "target": {
+          "basket": "Builders - neutral",
+          "entry": "Builders - B4"
+        },
+        "sourceStart": 279836
+      },
+      {
+        "cinematicGroup": "Builders",
+        "cinematicEntry": "Endlog - Builders - [Act III] Evacuation (servitude)",
+        "elementIndex": 13,
+        "floatField0": 58.0,
+        "target": {
+          "basket": "Builders - neutral",
+          "entry": "Builders - B5"
+        },
+        "sourceStart": 279893
+      },
+      {
+        "cinematicGroup": "Builders",
+        "cinematicEntry": "Endlog - Builders - [Act III] Evacuation (servitude)",
+        "elementIndex": 14,
+        "floatField0": 64.5,
+        "target": {
+          "basket": "Builders - neutral",
+          "entry": "Builders - B6 - composite"
+        },
+        "sourceStart": 279950
+      },
+      {
+        "cinematicGroup": "Builders",
+        "cinematicEntry": "Endlog - Builders - [Act III] Evacuation (servitude)",
+        "elementIndex": 15,
+        "floatField0": 74.0,
+        "target": {
+          "basket": "Builders - neutral",
+          "entry": "Builders - B7"
+        },
+        "sourceStart": 280007
+      },
+      {
+        "cinematicGroup": "Builders",
+        "cinematicEntry": "Endlog - Builders - [Act III] Evacuation (servitude)",
+        "elementIndex": 17,
+        "floatField0": 84.0,
+        "target": {
+          "basket": "Builders - neutral",
+          "entry": "Builders - B8"
+        },
+        "sourceStart": 280122
+      }
+    ],
+    "Endlog - Builders - [Act II] Evacuation (servitude)": [
+      {
+        "cinematicGroup": "Builders",
+        "cinematicEntry": "Endlog - Builders - [Act II] Evacuation (servitude)",
+        "elementIndex": 9,
+        "floatField0": 7.699999809265137,
+        "target": {
+          "basket": "Builders - neutral",
+          "entry": "Builders - B1"
+        },
+        "sourceStart": 280929
+      },
+      {
+        "cinematicGroup": "Builders",
+        "cinematicEntry": "Endlog - Builders - [Act II] Evacuation (servitude)",
+        "elementIndex": 10,
+        "floatField0": 20.0,
+        "target": {
+          "basket": "Builders - neutral",
+          "entry": "Builders - B2"
+        },
+        "sourceStart": 280986
+      },
+      {
+        "cinematicGroup": "Builders",
+        "cinematicEntry": "Endlog - Builders - [Act II] Evacuation (servitude)",
+        "elementIndex": 11,
+        "floatField0": 33.0,
+        "target": {
+          "basket": "Builders - neutral",
+          "entry": "Builders - B3 - composite"
+        },
+        "sourceStart": 281043
+      },
+      {
+        "cinematicGroup": "Builders",
+        "cinematicEntry": "Endlog - Builders - [Act II] Evacuation (servitude)",
+        "elementIndex": 12,
+        "floatField0": 45.5,
+        "target": {
+          "basket": "Builders - neutral",
+          "entry": "Builders - B4"
+        },
+        "sourceStart": 281100
+      },
+      {
+        "cinematicGroup": "Builders",
+        "cinematicEntry": "Endlog - Builders - [Act II] Evacuation (servitude)",
+        "elementIndex": 13,
+        "floatField0": 58.0,
+        "target": {
+          "basket": "Builders - neutral",
+          "entry": "Builders - B5"
+        },
+        "sourceStart": 281157
+      },
+      {
+        "cinematicGroup": "Builders",
+        "cinematicEntry": "Endlog - Builders - [Act II] Evacuation (servitude)",
+        "elementIndex": 14,
+        "floatField0": 64.5,
+        "target": {
+          "basket": "Builders - neutral",
+          "entry": "Builders - B6 - composite"
+        },
+        "sourceStart": 281214
+      },
+      {
+        "cinematicGroup": "Builders",
+        "cinematicEntry": "Endlog - Builders - [Act II] Evacuation (servitude)",
+        "elementIndex": 15,
+        "floatField0": 74.0,
+        "target": {
+          "basket": "Builders - neutral",
+          "entry": "Builders - B7"
+        },
+        "sourceStart": 281271
+      },
+      {
+        "cinematicGroup": "Builders",
+        "cinematicEntry": "Endlog - Builders - [Act II] Evacuation (servitude)",
+        "elementIndex": 17,
+        "floatField0": 84.0,
+        "target": {
+          "basket": "Builders - neutral",
+          "entry": "Builders - B8"
+        },
+        "sourceStart": 281386
+      }
+    ],
+    "Endlog - Builders - [Act III] Evacuation (terror)": [
+      {
+        "cinematicGroup": "Builders",
+        "cinematicEntry": "Endlog - Builders - [Act III] Evacuation (terror)",
+        "elementIndex": 9,
+        "floatField0": 7.699999809265137,
+        "target": {
+          "basket": "Builders - neutral",
+          "entry": "Builders - B1"
+        },
+        "sourceStart": 282191
+      },
+      {
+        "cinematicGroup": "Builders",
+        "cinematicEntry": "Endlog - Builders - [Act III] Evacuation (terror)",
+        "elementIndex": 10,
+        "floatField0": 20.0,
+        "target": {
+          "basket": "Builders - neutral",
+          "entry": "Builders - B2"
+        },
+        "sourceStart": 282248
+      },
+      {
+        "cinematicGroup": "Builders",
+        "cinematicEntry": "Endlog - Builders - [Act III] Evacuation (terror)",
+        "elementIndex": 11,
+        "floatField0": 33.0,
+        "target": {
+          "basket": "Builders - neutral",
+          "entry": "Builders - B3 - composite"
+        },
+        "sourceStart": 282305
+      },
+      {
+        "cinematicGroup": "Builders",
+        "cinematicEntry": "Endlog - Builders - [Act III] Evacuation (terror)",
+        "elementIndex": 12,
+        "floatField0": 45.5,
+        "target": {
+          "basket": "Builders - neutral",
+          "entry": "Builders - B4"
+        },
+        "sourceStart": 282362
+      },
+      {
+        "cinematicGroup": "Builders",
+        "cinematicEntry": "Endlog - Builders - [Act III] Evacuation (terror)",
+        "elementIndex": 13,
+        "floatField0": 58.0,
+        "target": {
+          "basket": "Builders - neutral",
+          "entry": "Builders - B5"
+        },
+        "sourceStart": 282419
+      },
+      {
+        "cinematicGroup": "Builders",
+        "cinematicEntry": "Endlog - Builders - [Act III] Evacuation (terror)",
+        "elementIndex": 14,
+        "floatField0": 64.5,
+        "target": {
+          "basket": "Builders - neutral",
+          "entry": "Builders - B6 - composite"
+        },
+        "sourceStart": 282476
+      },
+      {
+        "cinematicGroup": "Builders",
+        "cinematicEntry": "Endlog - Builders - [Act III] Evacuation (terror)",
+        "elementIndex": 15,
+        "floatField0": 74.0,
+        "target": {
+          "basket": "Builders - neutral",
+          "entry": "Builders - B7"
+        },
+        "sourceStart": 282533
+      },
+      {
+        "cinematicGroup": "Builders",
+        "cinematicEntry": "Endlog - Builders - [Act III] Evacuation (terror)",
+        "elementIndex": 17,
+        "floatField0": 84.0,
+        "target": {
+          "basket": "Builders - neutral",
+          "entry": "Builders - B8"
+        },
+        "sourceStart": 282648
+      }
+    ],
+    "Endlog - Builders - [Act II] Evacuation (terror)": [
+      {
+        "cinematicGroup": "Builders",
+        "cinematicEntry": "Endlog - Builders - [Act II] Evacuation (terror)",
+        "elementIndex": 9,
+        "floatField0": 7.699999809265137,
+        "target": {
+          "basket": "Builders - neutral",
+          "entry": "Builders - B1"
+        },
+        "sourceStart": 283452
+      },
+      {
+        "cinematicGroup": "Builders",
+        "cinematicEntry": "Endlog - Builders - [Act II] Evacuation (terror)",
+        "elementIndex": 10,
+        "floatField0": 20.0,
+        "target": {
+          "basket": "Builders - neutral",
+          "entry": "Builders - B2"
+        },
+        "sourceStart": 283509
+      },
+      {
+        "cinematicGroup": "Builders",
+        "cinematicEntry": "Endlog - Builders - [Act II] Evacuation (terror)",
+        "elementIndex": 11,
+        "floatField0": 33.0,
+        "target": {
+          "basket": "Builders - neutral",
+          "entry": "Builders - B3 - composite"
+        },
+        "sourceStart": 283566
+      },
+      {
+        "cinematicGroup": "Builders",
+        "cinematicEntry": "Endlog - Builders - [Act II] Evacuation (terror)",
+        "elementIndex": 12,
+        "floatField0": 45.5,
+        "target": {
+          "basket": "Builders - neutral",
+          "entry": "Builders - B4"
+        },
+        "sourceStart": 283623
+      },
+      {
+        "cinematicGroup": "Builders",
+        "cinematicEntry": "Endlog - Builders - [Act II] Evacuation (terror)",
+        "elementIndex": 13,
+        "floatField0": 58.0,
+        "target": {
+          "basket": "Builders - neutral",
+          "entry": "Builders - B5"
+        },
+        "sourceStart": 283680
+      },
+      {
+        "cinematicGroup": "Builders",
+        "cinematicEntry": "Endlog - Builders - [Act II] Evacuation (terror)",
+        "elementIndex": 14,
+        "floatField0": 64.5,
+        "target": {
+          "basket": "Builders - neutral",
+          "entry": "Builders - B6 - composite"
+        },
+        "sourceStart": 283737
+      },
+      {
+        "cinematicGroup": "Builders",
+        "cinematicEntry": "Endlog - Builders - [Act II] Evacuation (terror)",
+        "elementIndex": 15,
+        "floatField0": 74.0,
+        "target": {
+          "basket": "Builders - neutral",
+          "entry": "Builders - B7"
+        },
+        "sourceStart": 283794
+      },
+      {
+        "cinematicGroup": "Builders",
+        "cinematicEntry": "Endlog - Builders - [Act II] Evacuation (terror)",
+        "elementIndex": 17,
+        "floatField0": 84.0,
+        "target": {
+          "basket": "Builders - neutral",
+          "entry": "Builders - B8"
+        },
+        "sourceStart": 283909
+      }
+    ],
+    "Endlog - Builders - [Act III] Evacuation (unfinished)": [
+      {
+        "cinematicGroup": "Builders",
+        "cinematicEntry": "Endlog - Builders - [Act III] Evacuation (unfinished)",
+        "elementIndex": 9,
+        "floatField0": 7.699999809265137,
+        "target": {
+          "basket": "Builders - neutral",
+          "entry": "Builders - B1"
+        },
+        "sourceStart": 284718
+      },
+      {
+        "cinematicGroup": "Builders",
+        "cinematicEntry": "Endlog - Builders - [Act III] Evacuation (unfinished)",
+        "elementIndex": 10,
+        "floatField0": 20.0,
+        "target": {
+          "basket": "Builders - neutral",
+          "entry": "Builders - B2"
+        },
+        "sourceStart": 284775
+      },
+      {
+        "cinematicGroup": "Builders",
+        "cinematicEntry": "Endlog - Builders - [Act III] Evacuation (unfinished)",
+        "elementIndex": 11,
+        "floatField0": 33.0,
+        "target": {
+          "basket": "Builders - neutral",
+          "entry": "Builders - B3 - composite"
+        },
+        "sourceStart": 284832
+      },
+      {
+        "cinematicGroup": "Builders",
+        "cinematicEntry": "Endlog - Builders - [Act III] Evacuation (unfinished)",
+        "elementIndex": 12,
+        "floatField0": 45.5,
+        "target": {
+          "basket": "Builders - neutral",
+          "entry": "Builders - B4"
+        },
+        "sourceStart": 284889
+      },
+      {
+        "cinematicGroup": "Builders",
+        "cinematicEntry": "Endlog - Builders - [Act III] Evacuation (unfinished)",
+        "elementIndex": 13,
+        "floatField0": 58.0,
+        "target": {
+          "basket": "Builders - neutral",
+          "entry": "Builders - B5"
+        },
+        "sourceStart": 284946
+      },
+      {
+        "cinematicGroup": "Builders",
+        "cinematicEntry": "Endlog - Builders - [Act III] Evacuation (unfinished)",
+        "elementIndex": 14,
+        "floatField0": 64.5,
+        "target": {
+          "basket": "Builders - neutral",
+          "entry": "Builders - B6 - composite"
+        },
+        "sourceStart": 285003
+      },
+      {
+        "cinematicGroup": "Builders",
+        "cinematicEntry": "Endlog - Builders - [Act III] Evacuation (unfinished)",
+        "elementIndex": 15,
+        "floatField0": 74.0,
+        "target": {
+          "basket": "Builders - neutral",
+          "entry": "Builders - B7"
+        },
+        "sourceStart": 285060
+      },
+      {
+        "cinematicGroup": "Builders",
+        "cinematicEntry": "Endlog - Builders - [Act III] Evacuation (unfinished)",
+        "elementIndex": 17,
+        "floatField0": 84.0,
+        "target": {
+          "basket": "Builders - neutral",
+          "entry": "Builders - B8"
+        },
+        "sourceStart": 285175
+      }
+    ],
+    "Endlog - DLC3": [
+      {
+        "cinematicGroup": "DLC3",
+        "cinematicEntry": "Endlog - DLC3",
+        "elementIndex": 7,
+        "floatField0": 6.0,
+        "target": {
+          "basket": "DLC3",
+          "entry": "Basket 1 - DLC3"
+        },
+        "sourceStart": 286083
+      },
+      {
+        "cinematicGroup": "DLC3",
+        "cinematicEntry": "Endlog - DLC3",
+        "elementIndex": 8,
+        "floatField0": 16.0,
+        "target": {
+          "basket": "DLC3",
+          "entry": "Basket 2 - DLC3"
+        },
+        "sourceStart": 286140
+      },
+      {
+        "cinematicGroup": "DLC3",
+        "cinematicEntry": "Endlog - DLC3",
+        "elementIndex": 9,
+        "floatField0": 31.0,
+        "target": {
+          "basket": "DLC3",
+          "entry": "Basket 3 - DLC3"
+        },
+        "sourceStart": 286197
+      },
+      {
+        "cinematicGroup": "DLC3",
+        "cinematicEntry": "Endlog - DLC3",
+        "elementIndex": 10,
+        "floatField0": 41.0,
+        "target": {
+          "basket": "DLC3",
+          "entry": "Basket 4 - DLC3"
+        },
+        "sourceStart": 286254
+      },
+      {
+        "cinematicGroup": "DLC3",
+        "cinematicEntry": "Endlog - DLC3",
+        "elementIndex": 11,
+        "floatField0": 51.0,
+        "target": {
+          "basket": "DLC3",
+          "entry": "Basket 5 - DLC3"
+        },
+        "sourceStart": 286311
+      },
+      {
+        "cinematicGroup": "DLC3",
+        "cinematicEntry": "Endlog - DLC3",
+        "elementIndex": 12,
+        "floatField0": 66.0,
+        "target": {
+          "basket": "DLC3",
+          "entry": "Basket 6 - DLC3"
+        },
+        "sourceStart": 286368
+      },
+      {
+        "cinematicGroup": "DLC3",
+        "cinematicEntry": "Endlog - DLC3",
+        "elementIndex": 13,
+        "floatField0": 76.0,
+        "target": {
+          "basket": "DLC3",
+          "entry": "Basket 7 - DLC3"
+        },
+        "sourceStart": 286425
+      },
+      {
+        "cinematicGroup": "DLC3",
+        "cinematicEntry": "Endlog - DLC3",
+        "elementIndex": 15,
+        "floatField0": 89.0,
+        "target": {
+          "basket": "DLC3",
+          "entry": "Basket 8 - DLC3"
+        },
+        "sourceStart": 286540
+      }
+    ]
+  },
+  "missingSlideSourceFollowUp": {
+    "findings": [
+      {
+        "key": "Generated/CinematicsConfig/Cinematics/MainScenario/Entries/Intro/Elements/CinematicSlideElement436/Text",
+        "sourceStart": 243258,
+        "cinematicGroup": "MainScenario",
+        "cinematicEntry": "Intro"
+      },
+      {
+        "key": "Generated/CinematicsConfig/Cinematics/MainScenario/Entries/Intro/Elements/CinematicSlideElement808/Text",
+        "sourceStart": 243585,
+        "cinematicGroup": "MainScenario",
+        "cinematicEntry": "Intro"
+      },
+      {
+        "key": "Generated/CinematicsConfig/Cinematics/MainScenario/Entries/Intro/Elements/CinematicSlideElement917/Text",
+        "sourceStart": 243912,
+        "cinematicGroup": "MainScenario",
+        "cinematicEntry": "Intro"
+      }
+    ],
+    "previousConsumerLedger": {
+      "path": "localization/source/consumer-references.jsonl",
+      "sha256": "7a1b3b0654f08e50089fbe77763c1b5a64f1af5fd34d36e42f64565553425814"
+    },
+    "previousReferences": [
+      {
+        "resource": "localization/assets/common/configs/frostpunkcinematicsconfig.bin",
+        "resourceSha256": "d823f326e91148ea66cd7389f1cbd5ad78ac77032fd4b9dfc4ccc05bafb4b935",
+        "sourceSpan": [
+          243363,
+          243469
+        ],
+        "key": "Generated/CinematicsConfig/Cinematics/MainScenario/Entries/Intro/Elements/CinematicSlideElement436/Text",
+        "catalogId": null,
+        "role": "preserve-exactly",
+        "evidence": "marker 01 + @key + NUL byte match; typed consumer semantics not fully decoded"
+      },
+      {
+        "resource": "localization/assets/common/configs/frostpunkcinematicsconfig.bin",
+        "resourceSha256": "d823f326e91148ea66cd7389f1cbd5ad78ac77032fd4b9dfc4ccc05bafb4b935",
+        "sourceSpan": [
+          243690,
+          243796
+        ],
+        "key": "Generated/CinematicsConfig/Cinematics/MainScenario/Entries/Intro/Elements/CinematicSlideElement808/Text",
+        "catalogId": null,
+        "role": "preserve-exactly",
+        "evidence": "marker 01 + @key + NUL byte match; typed consumer semantics not fully decoded"
+      },
+      {
+        "resource": "localization/assets/common/configs/frostpunkcinematicsconfig.bin",
+        "resourceSha256": "d823f326e91148ea66cd7389f1cbd5ad78ac77032fd4b9dfc4ccc05bafb4b935",
+        "sourceSpan": [
+          244017,
+          244123
+        ],
+        "key": "Generated/CinematicsConfig/Cinematics/MainScenario/Entries/Intro/Elements/CinematicSlideElement917/Text",
+        "catalogId": null,
+        "role": "preserve-exactly",
+        "evidence": "marker 01 + @key + NUL byte match; typed consumer semantics not fully decoded"
+      },
+      {
+        "resource": "localization/assets/archives/1.3.3/common/configs/frostpunkcinematicsconfig.bin",
+        "resourceSha256": "59892dfe2f18aeec9b4a6e60870df65b5b508205ed41b74e6cd62ec4540b2458",
+        "sourceSpan": [
+          191617,
+          191723
+        ],
+        "key": "Generated/CinematicsConfig/Cinematics/MainScenario/Entries/Intro/Elements/CinematicSlideElement436/Text",
+        "catalogId": null,
+        "role": "preserve-exactly",
+        "evidence": "marker 01 + @key + NUL byte match; typed consumer semantics not fully decoded"
+      },
+      {
+        "resource": "localization/assets/archives/1.3.3/common/configs/frostpunkcinematicsconfig.bin",
+        "resourceSha256": "59892dfe2f18aeec9b4a6e60870df65b5b508205ed41b74e6cd62ec4540b2458",
+        "sourceSpan": [
+          191944,
+          192050
+        ],
+        "key": "Generated/CinematicsConfig/Cinematics/MainScenario/Entries/Intro/Elements/CinematicSlideElement808/Text",
+        "catalogId": null,
+        "role": "preserve-exactly",
+        "evidence": "marker 01 + @key + NUL byte match; typed consumer semantics not fully decoded"
+      },
+      {
+        "resource": "localization/assets/archives/1.3.3/common/configs/frostpunkcinematicsconfig.bin",
+        "resourceSha256": "59892dfe2f18aeec9b4a6e60870df65b5b508205ed41b74e6cd62ec4540b2458",
+        "sourceSpan": [
+          192271,
+          192377
+        ],
+        "key": "Generated/CinematicsConfig/Cinematics/MainScenario/Entries/Intro/Elements/CinematicSlideElement917/Text",
+        "catalogId": null,
+        "role": "preserve-exactly",
+        "evidence": "marker 01 + @key + NUL byte match; typed consumer semantics not fully decoded"
+      },
+      {
+        "resource": "localization/assets/archives/1.5.1/common/configs/frostpunkcinematicsconfig.bin",
+        "resourceSha256": "5143f581a7c2f25de3ca5f21d6682822db79498e0758b154a18090557a35c00e",
+        "sourceSpan": [
+          213451,
+          213557
+        ],
+        "key": "Generated/CinematicsConfig/Cinematics/MainScenario/Entries/Intro/Elements/CinematicSlideElement436/Text",
+        "catalogId": null,
+        "role": "preserve-exactly",
+        "evidence": "marker 01 + @key + NUL byte match; typed consumer semantics not fully decoded"
+      },
+      {
+        "resource": "localization/assets/archives/1.5.1/common/configs/frostpunkcinematicsconfig.bin",
+        "resourceSha256": "5143f581a7c2f25de3ca5f21d6682822db79498e0758b154a18090557a35c00e",
+        "sourceSpan": [
+          213778,
+          213884
+        ],
+        "key": "Generated/CinematicsConfig/Cinematics/MainScenario/Entries/Intro/Elements/CinematicSlideElement808/Text",
+        "catalogId": null,
+        "role": "preserve-exactly",
+        "evidence": "marker 01 + @key + NUL byte match; typed consumer semantics not fully decoded"
+      },
+      {
+        "resource": "localization/assets/archives/1.5.1/common/configs/frostpunkcinematicsconfig.bin",
+        "resourceSha256": "5143f581a7c2f25de3ca5f21d6682822db79498e0758b154a18090557a35c00e",
+        "sourceSpan": [
+          214105,
+          214211
+        ],
+        "key": "Generated/CinematicsConfig/Cinematics/MainScenario/Entries/Intro/Elements/CinematicSlideElement917/Text",
+        "catalogId": null,
+        "role": "preserve-exactly",
+        "evidence": "marker 01 + @key + NUL byte match; typed consumer semantics not fully decoded"
+      }
+    ],
+    "conclusion": "All three absent stored-English keys already occur with null catalogId in the prior ledger for current, 1.3.3 and 1.5.1 resources. Typed decoding strengthens their consumer evidence; it discovers no new source asset and does not change the shared inventory. Text, reachability and visibility remain unresolved."
+  },
+  "exploratoryAttempts": [
+    {
+      "exitCode": 1,
+      "firstDivergence": "Assumed fixed 21-byte sequence header produced line count 129564.",
+      "changedHypothesis": "Read actual variable curve pair count; real four-pair headers occupy 53 bytes."
+    },
+    {
+      "exitCode": 1,
+      "firstDivergence": "Extra assumed predefined-boolean flag misaligned position 213374.",
+      "changedHypothesis": "Predefined boolean leaf stores a GUID without that flag."
+    },
+    {
+      "exitCode": 1,
+      "firstDivergence": "Required video subtitle key rejected flag zero at 265919.",
+      "changedHypothesis": "Video subtitle key is nullable; preserve None separately."
+    },
+    {
+      "exitCode": 1,
+      "firstDivergence": "Single lost-agent flag left an invalid parameter class at 287728.",
+      "changedHypothesis": "Preserve three lost-agent flags; all three real instances contain [0,1,1]."
+    }
+  ],
+  "humanCoverage": {
+    "rawEnglishSourceValuesPreviouslyRead": 168,
+    "nextSourceIds": "english.lang:1236-1403",
+    "wholeBaskets": [
+      "Builders - neutral",
+      "DLC3"
+    ],
+    "currentCodeAndTests": "Full codec and all test bodies read; complete test output inspected. Current graph reproduced exactly; next-scope slot plans inspected in grouped output.",
+    "noCredit": "No new Russian translation, complete ordered-assembly semantic audit, independent audit, full speaker census, source-completeness acceptance, selector/opcode semantics, timing validation, reachability or runtime/visual pass."
+  },
+  "limitations": [
+    "Offline structural decoding and exact source preservation only; not runtime/visual or editorial acceptance.",
+    "Keep serialized list order. Float fields are retained without claiming validated start/duration semantics or observed playback.",
+    "Expression operation codes, flags, selector options and external leaf GUID meanings remain uninterpreted; no reachable-state evaluator or cross-basket feasibility proof.",
+    "Fixed-size opaque appearance payloads are preserved, not decoded semantically. Unsupported types/layouts reject.",
+    "Configured slide references absent from the stored English inventory are listed separately; do not invent text or infer invisibility. Existing full-source completeness gate remains open."
+  ],
+  "effects": {
+    "gameAssetsAndSaves": "unchanged",
+    "russianTargetsAndBuild": "unchanged",
+    "runtimeVisual": "not-run",
+    "agents": "none",
+    "publicationDeploymentServerLifecycle": "none"
+  }
+}

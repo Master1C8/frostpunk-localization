@@ -2487,6 +2487,30 @@ protected roles. Full originals/conditional alternatives not yet read. This is
 text-only work; no video assets. All earlier holds and source/glossary/special/
 semantic/clean-independent/runtime gates remain open.
 
+Offline cinematic structure decoding now accounts for the complete 288,889-byte
+configuration: 19 baskets, 95 entries, 212 parts, all 840 stored text occurrences,
+10 cinematic groups/69 entries, 219 bound basket-slot references and nine text
+parameters. A separate serializer reconstructs the original bytes exactly.
+The serialized DLC3 lesson uses IDs1379/1378/1377, not language-table order.
+Eleven real-input positive/negative controls cover reference binding, opaque marker
+lookalikes, variable-size headers, nullable strings, three lost-agent flags,
+unknown types/targets/parameters/presets, duplicate membership and exact EOF.
+
+```sh
+python3 -B tools/frostpunk_cinematics.py --output localization/source/cinematic-structure.json
+python3 -B -m unittest discover -s tools -p 'test_frostpunk_cinematics.py' -v
+```
+
+The compact JSON report preserves raw opcodes, GUIDs, float fields and opaque
+appearance bytes. It is a structural map, without a reachable-state evaluator,
+validated time-field meanings or runtime/visual acceptance. Three configured Intro
+slide references lack stored English occurrences and remain source findings;
+they are not filled, excluded or declared unreachable. This preparatory repair
+changes no Russian target or build artifact. The next text scope remains the
+first 168 cinematic fields; their originals have been read, while complete ordered
+assemblies, wording, dynamic-name/count views and semantic decisions remain pending.
+Evidence: `localization/source/cinematic-structure-validation.json`.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
