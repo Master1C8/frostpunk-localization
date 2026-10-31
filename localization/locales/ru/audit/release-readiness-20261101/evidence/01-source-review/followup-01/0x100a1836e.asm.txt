@@ -1,0 +1,287 @@
+
+localization/runtime/2026-10-29/FrostpunkProbe.app/Contents/MacOS/Frostpunk:	file format mach-o 64-bit x86-64
+
+Disassembly of section __TEXT,__text:
+
+0000000100a1715e <__ZN32FrostpunkFuelingStationComponent12CreationFuncEi>:
+100a1836e:     	pushq	%rbp
+100a1836f:     	movq	%rsp, %rbp
+100a18372:     	pushq	%r15
+100a18374:     	pushq	%r14
+100a18376:     	pushq	%r13
+100a18378:     	pushq	%r12
+100a1837a:     	pushq	%rbx
+100a1837b:     	subq	$0x888, %rsp            ## imm = 0x888
+100a18382:     	movq	%rdi, %r12
+100a18385:     	movq	0x9f3fcc(%rip), %rax    ## 0x10140c358 <dyld_stub_binder+0x10140c358>
+100a1838c:     	movq	(%rax), %rax
+100a1838f:     	movq	%rax, -0x30(%rbp)
+100a18393:     	leaq	0xf0(%rdi), %rdi
+100a1839a:     	leaq	0xd8(%r12), %rbx
+100a183a2:     	movq	%rdi, -0x898(%rbp)
+100a183a9:     	movq	%rbx, %rsi
+100a183ac:     	callq	0x100a18bb0 <__ZN32FrostpunkFuelingStationComponent12CreationFuncEi+0x1a52>
+100a183b1:     	movq	%rbx, -0x8a8(%rbp)
+100a183b8:     	movq	%rbx, %rdi
+100a183bb:     	movl	$0x1, %esi
+100a183c0:     	callq	0x10055f0c0 <__ZN34FrostpunkFrostlandShelterComponent12CreationFuncEi+0xf5e>
+100a183c5:     	movl	$0xffffffff, 0xd0(%r12) ## imm = 0xFFFFFFFF
+100a183d1:     	cmpl	$0x0, 0xf8(%r12)
+100a183da:     	jle	0x100a18452 <__ZN32FrostpunkFuelingStationComponent12CreationFuncEi+0x12f4>
+100a183dc:     	xorl	%ebx, %ebx
+100a183de:     	movq	0xf0(%r12), %rax
+100a183e6:     	movq	0x138(%r12), %rcx
+100a183ee:     	movq	(%rcx), %rdi
+100a183f1:     	movq	(%rax,%rbx,8), %rax
+100a183f5:     	testq	%rax, %rax
+100a183f8:     	je	0x100a183ff <__ZN32FrostpunkFuelingStationComponent12CreationFuncEi+0x12a1>
+100a183fa:     	movq	(%rax), %rsi
+100a183fd:     	jmp	0x100a18401 <__ZN32FrostpunkFuelingStationComponent12CreationFuncEi+0x12a3>
+100a183ff:     	xorl	%esi, %esi
+100a18401:     	callq	0x100c71b20 <__ZN10RTTIHelper7DestroyI29TerrainStageUpgradeDescriptorEEvPvb+0x4220>
+100a18406:     	movq	0xf0(%r12), %rax
+100a1840e:     	movq	(%rax,%rbx,8), %rax
+100a18412:     	movq	(%rax), %rdi
+100a18415:     	xorl	%esi, %esi
+100a18417:     	movl	$0x1, %edx
+100a1841c:     	movl	$0x1, %ecx
+100a18421:     	callq	0x100aaf020 <__ZN10RTTIHelper7DestroyI9SFXEntityEEvPvb+0x4a60>
+100a18426:     	movq	0xf0(%r12), %rax
+100a1842e:     	movq	(%rax,%rbx,8), %rax
+100a18432:     	movq	(%rax), %rdi
+100a18435:     	movq	%r12, %rsi
+100a18438:     	movl	$0x5, %edx
+100a1843d:     	callq	0x100aaecd0 <__ZN10RTTIHelper7DestroyI9SFXEntityEEvPvb+0x4710>
+100a18442:     	incq	%rbx
+100a18445:     	movslq	0xf8(%r12), %rax
+100a1844d:     	cmpq	%rax, %rbx
+100a18450:     	jl	0x100a183de <__ZN32FrostpunkFuelingStationComponent12CreationFuncEi+0x1280>
+100a18452:     	movq	0x138(%r12), %rax
+100a1845a:     	testq	%rax, %rax
+100a1845d:     	je	0x100a187c9 <__ZN32FrostpunkFuelingStationComponent12CreationFuncEi+0x166b>
+100a18463:     	movq	(%rax), %rdi
+100a18466:     	testq	%rdi, %rdi
+100a18469:     	je	0x100a187c9 <__ZN32FrostpunkFuelingStationComponent12CreationFuncEi+0x166b>
+100a1846f:     	cmpl	$0x0, 0x128(%r12)
+100a18478:     	jle	0x100a187c4 <__ZN32FrostpunkFuelingStationComponent12CreationFuncEi+0x1666>
+100a1847e:     	leaq	0x108(%r12), %rax
+100a18486:     	movq	%rax, -0x8a0(%rbp)
+100a1848d:     	xorl	%r13d, %r13d
+100a18490:     	movq	-0x898(%rbp), %r15
+100a18497:     	movq	0x120(%r12), %rax
+100a1849f:     	movq	(%rax,%r13,8), %rbx
+100a184a3:     	movq	(%rbx), %rax
+100a184a6:     	leaq	0x2239aab(%rip), %rcx   ## 0x102c51f58 <dyld_stub_binder+0x102c51f58>
+100a184ad:     	cmpq	(%rcx), %rax
+100a184b0:     	je	0x100a187a5 <__ZN32FrostpunkFuelingStationComponent12CreationFuncEi+0x1647>
+100a184b6:     	cmpl	$0x0, 0xf8(%r12)
+100a184bf:     	jle	0x100a184d1 <__ZN32FrostpunkFuelingStationComponent12CreationFuncEi+0x1373>
+100a184c1:     	movq	(%r15), %rax
+100a184c4:     	movq	(%rax), %rax
+100a184c7:     	testq	%rax, %rax
+100a184ca:     	je	0x100a18544 <__ZN32FrostpunkFuelingStationComponent12CreationFuncEi+0x13e6>
+100a184cc:     	movq	(%rax), %r14
+100a184cf:     	jmp	0x100a18547 <__ZN32FrostpunkFuelingStationComponent12CreationFuncEi+0x13e9>
+100a184d1:     	movq	0x138(%r12), %rax
+100a184d9:     	movq	(%rax), %r14
+100a184dc:     	movq	$0x0, -0x880(%rbp)
+100a184e7:     	leaq	-0x880(%rbp), %r15
+100a184ee:     	movq	%r15, %rdi
+100a184f1:     	leaq	0x90454b(%rip), %rsi    ## 0x10131ca43 <dyld_stub_binder+0x10131ca43>
+100a184f8:     	callq	0x1010d1e64 <__ZN10RTTIHelper6CreateIN4Attr29BuildPropertyDictionariesFuncEEEPvS3_+0xc74>
+100a184fd:     	movq	%r14, %rdi
+100a18500:     	movq	%r15, %rsi
+100a18503:     	callq	0x100c712e0 <__ZN10RTTIHelper7DestroyI29TerrainStageUpgradeDescriptorEEvPvb+0x39e0>
+100a18508:     	movq	%rax, %r14
+100a1850b:     	movq	%r15, %rdi
+100a1850e:     	callq	0x1010d1950 <__ZN10RTTIHelper6CreateIN4Attr29BuildPropertyDictionariesFuncEEEPvS3_+0x760>
+100a18513:     	testq	%r14, %r14
+100a18516:     	movq	-0x898(%rbp), %r15
+100a1851d:     	je	0x100a187a5 <__ZN32FrostpunkFuelingStationComponent12CreationFuncEi+0x1647>
+100a18523:     	movq	(%r14), %rax
+100a18526:     	movq	%r14, %rdi
+100a18529:     	callq	*0x130(%rax)
+100a1852f:     	testb	%al, %al
+100a18531:     	jne	0x100a18554 <__ZN32FrostpunkFuelingStationComponent12CreationFuncEi+0x13f6>
+100a18533:     	movq	(%r14), %rax
+100a18536:     	movq	%r14, %rdi
+100a18539:     	callq	*0xe8(%rax)
+100a1853f:     	jmp	0x100a187a5 <__ZN32FrostpunkFuelingStationComponent12CreationFuncEi+0x1647>
+100a18544:     	xorl	%r14d, %r14d
+100a18547:     	movq	%r15, %rdi
+100a1854a:     	movl	$0x1, %esi
+100a1854f:     	callq	0x100a18c36 <__ZN32FrostpunkFuelingStationComponent12CreationFuncEi+0x1ad8>
+100a18554:     	testq	%r14, %r14
+100a18557:     	je	0x100a187a5 <__ZN32FrostpunkFuelingStationComponent12CreationFuncEi+0x1647>
+100a1855d:     	movq	0x138(%r12), %rax
+100a18565:     	movq	(%rax), %rdi
+100a18568:     	movq	%r14, %rsi
+100a1856b:     	callq	0x100c70d00 <__ZN10RTTIHelper7DestroyI29TerrainStageUpgradeDescriptorEEvPvb+0x3400>
+100a18570:     	leaq	0x1d8(%r14), %rdi
+100a18577:     	movq	%rbx, -0x890(%rbp)
+100a1857e:     	movq	%rbx, %rsi
+100a18581:     	callq	0x1010d1f5c <__ZN10RTTIHelper6CreateIN4Attr29BuildPropertyDictionariesFuncEEEPvS3_+0xd6c>
+100a18586:     	movq	%r14, %rdi
+100a18589:     	movl	$0x1, %esi
+100a1858e:     	movl	$0x1, %edx
+100a18593:     	movl	$0x1, %ecx
+100a18598:     	callq	0x100aaf020 <__ZN10RTTIHelper7DestroyI9SFXEntityEEvPvb+0x4a60>
+100a1859d:     	movq	%r14, %rdi
+100a185a0:     	callq	0x1010e197c <__ZN10RTTIHelper7DestroyI14ReusableIdPoolEEvPvb+0x88e>
+100a185a5:     	movq	%rax, -0x880(%rbp)
+100a185ac:     	movq	%rax, %rdi
+100a185af:     	callq	0x1010e1a10 <__ZN10RTTIHelper7DestroyI14ReusableIdPoolEEvPvb+0x922>
+100a185b4:     	movq	-0x8a8(%rbp), %rdi
+100a185bb:     	leaq	-0x880(%rbp), %rbx
+100a185c2:     	movq	%rbx, %rsi
+100a185c5:     	callq	0x100277d64 <__ZN12EventHandlerIM30FrostpunkUISocialCommentsPanelFvbEXadL_ZNS0_21OnClearSocialCommentsEbEEE6InvokeIJEEEvP13EventReceiverbDpT_+0x8a6>
+100a185ca:     	movq	%rbx, %rdi
+100a185cd:     	callq	0x100755f20 <__ZN28FrostpunkUIProductionControl12CreationFuncEi+0xbe>
+100a185d2:     	movq	$0x0, -0x880(%rbp)
+100a185dd:     	movq	%rbx, %rdi
+100a185e0:     	leaq	0x8e24f2(%rip), %rsi    ## 0x1012faad9 <dyld_stub_binder+0x1012faad9>
+100a185e7:     	callq	0x1010d1e64 <__ZN10RTTIHelper6CreateIN4Attr29BuildPropertyDictionariesFuncEEEPvS3_+0xc74>
+100a185ec:     	movq	%r14, %rdi
+100a185ef:     	movq	%rbx, %rsi
+100a185f2:     	callq	0x1002780d7 <__ZN12EventHandlerIM30FrostpunkUISocialCommentsPanelFvbEXadL_ZNS0_21OnClearSocialCommentsEbEEE6InvokeIJEEEvP13EventReceiverbDpT_+0xc19>
+100a185f7:     	movq	%rax, %r15
+100a185fa:     	movq	%rbx, %rdi
+100a185fd:     	callq	0x1010d1950 <__ZN10RTTIHelper6CreateIN4Attr29BuildPropertyDictionariesFuncEEEPvS3_+0x760>
+100a18602:     	testq	%r15, %r15
+100a18605:     	je	0x100a1875f <__ZN32FrostpunkFuelingStationComponent12CreationFuncEi+0x1601>
+100a1860b:     	movq	%rbx, %rdi
+100a1860e:     	callq	0x100dc6f60 <__ZN10RTTIHelper7DestroyI20FXAARenderNodeConfigEEvPvb+0x6570>
+100a18613:     	movq	-0x8a0(%rbp), %rdi
+100a1861a:     	movq	-0x890(%rbp), %rsi
+100a18621:     	callq	0x1004387f0 <__ZN10RTTIHelper7DestroyI23FrostpunkScenarioSystemEEvPvb+0x123a>
+100a18626:     	testb	%al, %al
+100a18628:     	leaq	-0x888(%rbp), %rbx
+100a1862f:     	je	0x100a18650 <__ZN32FrostpunkFuelingStationComponent12CreationFuncEi+0x14f2>
+100a18631:     	leaq	0x953ba8(%rip), %rax    ## 0x10136c1e0 <dyld_stub_binder+0x10136c1e0>
+100a18638:     	movq	%rax, -0x888(%rbp)
+100a1863f:     	leaq	-0x880(%rbp), %rdi
+100a18646:     	movq	%rbx, %rsi
+100a18649:     	callq	0x1008b3be0 <__ZN10RTTIHelper7DestroyI25FrostpunkCitizenNeedEntryEEvPvb+0x2438>
+100a1864e:     	jmp	0x100a1866d <__ZN32FrostpunkFuelingStationComponent12CreationFuncEi+0x150f>
+100a18650:     	leaq	0x953b93(%rip), %rax    ## 0x10136c1ea <dyld_stub_binder+0x10136c1ea>
+100a18657:     	movq	%rax, -0x888(%rbp)
+100a1865e:     	leaq	-0x880(%rbp), %rdi
+100a18665:     	movq	%rbx, %rsi
+100a18668:     	callq	0x1008b3be0 <__ZN10RTTIHelper7DestroyI25FrostpunkCitizenNeedEntryEEvPvb+0x2438>
+100a1866d:     	movq	-0x890(%rbp), %rax
+100a18674:     	movq	(%rax), %rsi
+100a18677:     	movq	%rbx, %rdi
+100a1867a:     	callq	0x101101598 <__ZZN3Any16LargeTypeManagerI8DynarrayI10SimpleGUIDEEC1EvENUlRmE0_8__invokeES5_+0x2ab8>
+100a1867f:     	leaq	-0x880(%rbp), %rdi
+100a18686:     	movq	%rbx, %rsi
+100a18689:     	callq	0x100507620 <__ZZN3Any16SmallTypeManagerI11eTagMeaningEC1EvENUlRmPKvE_8__invokeES3_S5_+0x830>
+100a1868e:     	movq	%rbx, %rdi
+100a18691:     	callq	0x10000a0b2 <__text+0x5a42>
+100a18696:     	movl	-0x878(%rbp), %eax
+100a1869c:     	movl	-0x70(%rbp), %ecx
+100a1869f:     	orl	%eax, %ecx
+100a186a1:     	jne	0x100a18711 <__ZN32FrostpunkFuelingStationComponent12CreationFuncEi+0x15b3>
+100a186a3:     	movq	-0x890(%rbp), %rcx
+100a186aa:     	cmpl	$0x0, 0x18(%rcx)
+100a186ae:     	jle	0x100a18711 <__ZN32FrostpunkFuelingStationComponent12CreationFuncEi+0x15b3>
+100a186b0:     	movq	-0x890(%rbp), %rax
+100a186b7:     	movq	0x10(%rax), %rcx
+100a186bb:     	cmpb	$0x0, 0x8(%rcx)
+100a186bf:     	je	0x100a186e9 <__ZN32FrostpunkFuelingStationComponent12CreationFuncEi+0x158b>
+100a186c1:     	leaq	0x953b2c(%rip), %rax    ## 0x10136c1f4 <dyld_stub_binder+0x10136c1f4>
+100a186c8:     	movq	%rax, -0x888(%rbp)
+100a186cf:     	leaq	-0x880(%rbp), %rdi
+100a186d6:     	movq	%rbx, %rsi
+100a186d9:     	callq	0x1008b3be0 <__ZN10RTTIHelper7DestroyI25FrostpunkCitizenNeedEntryEEvPvb+0x2438>
+100a186de:     	movq	-0x890(%rbp), %rax
+100a186e5:     	movq	0x10(%rax), %rcx
+100a186e9:     	movq	(%rcx), %rsi
+100a186ec:     	movq	%rbx, %rdi
+100a186ef:     	callq	0x101101598 <__ZZN3Any16LargeTypeManagerI8DynarrayI10SimpleGUIDEEC1EvENUlRmE0_8__invokeES5_+0x2ab8>
+100a186f4:     	leaq	-0x880(%rbp), %rdi
+100a186fb:     	movq	%rbx, %rsi
+100a186fe:     	callq	0x100507620 <__ZZN3Any16SmallTypeManagerI11eTagMeaningEC1EvENUlRmPKvE_8__invokeES3_S5_+0x830>
+100a18703:     	movq	%rbx, %rdi
+100a18706:     	callq	0x10000a0b2 <__text+0x5a42>
+100a1870b:     	movl	-0x878(%rbp), %eax
+100a18711:     	movq	-0x880(%rbp), %rsi
+100a18718:     	movslq	%eax, %rdx
+100a1871b:     	movq	%rbx, %rdi
+100a1871e:     	callq	0x1011014a8 <__ZZN3Any16LargeTypeManagerI8DynarrayI10SimpleGUIDEEC1EvENUlRmE0_8__invokeES5_+0x29c8>
+100a18723:     	movq	-0x888(%rbp), %rsi
+100a1872a:     	movq	%r15, %rdi
+100a1872d:     	leaq	0x85de6c(%rip), %rdx    ## 0x1012765a0 <__ZTS28RTTIDirectAccessEnumPropertyI19eSceneSpatialStructE+0x54>
+100a18734:     	callq	0x100e76fc0 <__ZN10RTTIHelper7DestroyI22StringHistoryContainerEEvPvb+0xe8c0>
+100a18739:     	movq	%rbx, %rdi
+100a1873c:     	callq	0x10000a0b2 <__text+0x5a42>
+100a18741:     	leaq	-0x48(%rbp), %rdi
+100a18745:     	callq	0x10000a0b2 <__text+0x5a42>
+100a1874a:     	leaq	-0x50(%rbp), %rdi
+100a1874e:     	callq	0x10000a0b2 <__text+0x5a42>
+100a18753:     	leaq	-0x880(%rbp), %rdi
+100a1875a:     	callq	0x1011105d0 <__ZZN3Any16SmallTypeManagerI13eProfilerModeEC1EvENUlRmE0_8__invokeES3_+0xcb70>
+100a1875f:     	movq	-0x890(%rbp), %rax
+100a18766:     	movq	(%rax), %rax
+100a18769:     	cmpq	0x223f5e8(%rip), %rax   ## 0x102c57d58 <dyld_stub_binder+0x102c57d58>
+100a18770:     	jne	0x100a1877a <__ZN32FrostpunkFuelingStationComponent12CreationFuncEi+0x161c>
+100a18772:     	movl	%r13d, 0xd0(%r12)
+100a1877a:     	movl	$0x1, (%rsp)
+100a18781:     	movq	%r14, %rdi
+100a18784:     	movq	%r12, %rsi
+100a18787:     	leaq	-0x672(%rip), %rdx      ## 0x100a1811c <__ZN32FrostpunkFuelingStationComponent12CreationFuncEi+0xfbe>
+100a1878e:     	xorl	%ecx, %ecx
+100a18790:     	movl	$0x5, %r8d
+100a18796:     	movq	%r13, %r9
+100a18799:     	callq	0x100aaea20 <__ZN10RTTIHelper7DestroyI9SFXEntityEEvPvb+0x4460>
+100a1879e:     	movq	-0x898(%rbp), %r15
+100a187a5:     	incq	%r13
+100a187a8:     	movslq	0x128(%r12), %rax
+100a187b0:     	cmpq	%rax, %r13
+100a187b3:     	jl	0x100a18497 <__ZN32FrostpunkFuelingStationComponent12CreationFuncEi+0x1339>
+100a187b9:     	movq	0x138(%r12), %rax
+100a187c1:     	movq	(%rax), %rdi
+100a187c4:     	callq	0x100f91cf0 <__ZN12EventHandlerIM11LightSystemFvvEXadL_ZNS0_20OnRenderConfigUpdateEvEEE6InvokeIJRK20RenderPipelineConfigEEEvP13EventReceiverDpT_+0x5db0>
+100a187c9:     	movq	0x9f3b88(%rip), %rax    ## 0x10140c358 <dyld_stub_binder+0x10140c358>
+100a187d0:     	movq	(%rax), %rax
+100a187d3:     	cmpq	-0x30(%rbp), %rax
+100a187d7:     	jne	0x100a187eb <__ZN32FrostpunkFuelingStationComponent12CreationFuncEi+0x168d>
+100a187d9:     	addq	$0x888, %rsp            ## imm = 0x888
+100a187e0:     	popq	%rbx
+100a187e1:     	popq	%r12
+100a187e3:     	popq	%r13
+100a187e5:     	popq	%r14
+100a187e7:     	popq	%r15
+100a187e9:     	popq	%rbp
+100a187ea:     	retq
+100a187eb:     	callq	0x101138b42 <dyld_stub_binder+0x101138b42>
+100a187f0:     	jmp	0x100a18811 <__ZN32FrostpunkFuelingStationComponent12CreationFuncEi+0x16b3>
+100a187f2:     	jmp	0x100a187fe <__ZN32FrostpunkFuelingStationComponent12CreationFuncEi+0x16a0>
+100a187f4:     	jmp	0x100a18811 <__ZN32FrostpunkFuelingStationComponent12CreationFuncEi+0x16b3>
+100a187f6:     	jmp	0x100a18811 <__ZN32FrostpunkFuelingStationComponent12CreationFuncEi+0x16b3>
+100a187f8:     	jmp	0x100a18811 <__ZN32FrostpunkFuelingStationComponent12CreationFuncEi+0x16b3>
+100a187fa:     	jmp	0x100a187fe <__ZN32FrostpunkFuelingStationComponent12CreationFuncEi+0x16a0>
+100a187fc:     	jmp	0x100a18811 <__ZN32FrostpunkFuelingStationComponent12CreationFuncEi+0x16b3>
+100a187fe:     	movq	%rax, %rbx
+100a18801:     	leaq	-0x888(%rbp), %rdi
+100a18808:     	callq	0x10000a0b2 <__text+0x5a42>
+100a1880d:     	jmp	0x100a18814 <__ZN32FrostpunkFuelingStationComponent12CreationFuncEi+0x16b6>
+100a1880f:     	jmp	0x100a18811 <__ZN32FrostpunkFuelingStationComponent12CreationFuncEi+0x16b3>
+100a18811:     	movq	%rax, %rbx
+100a18814:     	leaq	-0x48(%rbp), %rdi
+100a18818:     	callq	0x10000a0b2 <__text+0x5a42>
+100a1881d:     	leaq	-0x50(%rbp), %rdi
+100a18821:     	callq	0x10000a0b2 <__text+0x5a42>
+100a18826:     	leaq	-0x880(%rbp), %rdi
+100a1882d:     	callq	0x1011105d0 <__ZZN3Any16SmallTypeManagerI13eProfilerModeEC1EvENUlRmE0_8__invokeES3_+0xcb70>
+100a18832:     	jmp	0x100a18856 <__ZN32FrostpunkFuelingStationComponent12CreationFuncEi+0x16f8>
+100a18834:     	jmp	0x100a18836 <__ZN32FrostpunkFuelingStationComponent12CreationFuncEi+0x16d8>
+100a18836:     	movq	%rax, %rbx
+100a18839:     	leaq	-0x880(%rbp), %rdi
+100a18840:     	callq	0x1010d1950 <__ZN10RTTIHelper6CreateIN4Attr29BuildPropertyDictionariesFuncEEEPvS3_+0x760>
+100a18845:     	jmp	0x100a18856 <__ZN32FrostpunkFuelingStationComponent12CreationFuncEi+0x16f8>
+100a18847:     	movq	%rax, %rbx
+100a1884a:     	leaq	-0x880(%rbp), %rdi
+100a18851:     	callq	0x100755f20 <__ZN28FrostpunkUIProductionControl12CreationFuncEi+0xbe>
+100a18856:     	movq	%rbx, %rdi
+100a18859:     	callq	0x1011386f8 <dyld_stub_binder+0x1011386f8>
+100a1885e:     	ud2

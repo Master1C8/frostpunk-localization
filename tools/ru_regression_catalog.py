@@ -33,10 +33,12 @@ def resolve(rows, special, spec):
         if not (selected | set(parents)) <= by_id.keys():
             raise ValueError('unknown explicit regression source ID')
         for identity in parents:
+            if 'key' not in by_id[identity]:
+                raise ValueError('native parent requires source-bound consumer context')
             prefix = parent_key(by_id[identity]['key'])
-            selected.update(r['id'] for r in rows if r['key'] == prefix or r['key'].startswith(prefix+'/'))
+            selected.update(r['id'] for r in rows if r.get('key') == prefix or r.get('key', '').startswith(prefix+'/'))
         for prefix in item.get('prefixes', []):
-            matches = [r['id'] for r in rows if r['key'] == prefix or r['key'].startswith(prefix+'/')]
+            matches = [r['id'] for r in rows if r.get('key') == prefix or r.get('key', '').startswith(prefix+'/')]
             if not matches:
                 raise ValueError('unknown regression prefix: '+prefix)
             selected.update(matches)
@@ -67,14 +69,23 @@ if __name__ == '__main__':
     root = Path(__file__).resolve().parents[1]
     spec = json.loads(args.spec.read_bytes())
     inputs = {}
-    for key in ('inventory', 'specialScenes'):
+    keys = ['inventory', 'specialScenes']
+    if 'nativeInventory' in spec:
+        keys.append('nativeInventory')
+    for key in keys:
         binding = spec[key]
         raw = (root/binding['path']).read_bytes()
         if hashlib.sha256(raw).hexdigest() != binding['sha256']:
             raise ValueError('regression input fingerprint differs: '+key)
         inputs[key] = raw
     rows = [json.loads(line) for line in inputs['inventory'].splitlines()]
+    if 'nativeInventory' in inputs:
+        native = [json.loads(line) for line in inputs['nativeInventory'].splitlines()]
+        identities = spec['nativeSourceIds']
+        if len(identities) != len(set(identities)) or not set(identities) <= {r['id'] for r in native}:
+            raise ValueError('duplicate or unknown native regression IDs')
+        rows.extend(r for r in native if r['id'] in identities)
     result = resolve(rows, json.loads(inputs['specialScenes']), spec)
-    result['inputs'] = {key: spec[key] for key in ('inventory', 'specialScenes')}
+    result['inputs'] = {key: spec[key] for key in keys}
     result['specSha256'] = hashlib.sha256(args.spec.read_bytes()).hexdigest()
     print(json.dumps(result, ensure_ascii=True, indent=2))

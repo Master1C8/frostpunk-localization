@@ -59,13 +59,17 @@ def verify_signer_changes(unsigned, signed):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--approval', required=True, type=Path)
+    parser.add_argument('--authored', type=Path, default=ROOT/'localization/locales/ru/native-text/authored.json')
+    parser.add_argument('--output-directory', type=Path, default=ROOT/'localization/locales/ru/native-text')
     args = parser.parse_args()
     approval_raw = args.approval.read_bytes()
     approval = json.loads(approval_raw)
     if approval.get('ownerApprovedLocalSignature') is not True or approval.get('removeVendorTeamClaims') is not True:
         raise ValueError('explicit local-signature approval required')
-    folder = ROOT/'localization/locales/ru/native-text'
-    authored_path = folder/'authored.json'
+    folder = args.output_directory.resolve()
+    authored_path = args.authored.resolve()
+    if not folder.is_relative_to(ROOT) or not authored_path.is_relative_to(ROOT):
+        raise ValueError('native inputs/outputs must remain in the canonical project')
     authored_raw = authored_path.read_bytes()
     original_path = ROOT/'localization/runtime/2026-10-29/FrostpunkProbe.app/Contents/MacOS/Frostpunk'
     original = original_path.read_bytes()
@@ -76,6 +80,7 @@ def main():
     entitlements_path = folder/'mod-entitlements.plist'
     if any(p.exists() for p in (target, intent_path, completed, entitlements_path)):
         raise ValueError('existing signing outcome requires reconciliation')
+    folder.mkdir(parents=True, exist_ok=True)
     sha = lambda raw: hashlib.sha256(raw).hexdigest()
     save = lambda p, x: p.write_text(json.dumps(x, indent=2)+'\n')
     intent = {'schemaVersion': 1, 'approvalSha256': sha(approval_raw),

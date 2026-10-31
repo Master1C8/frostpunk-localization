@@ -39,6 +39,14 @@ class RegressionSelectors(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'duplicate source occurrence'):
             resolve(self.rows+[self.rows[0]], self.special, self.spec(sourceIds=['0']))
 
+    def test_native_units_keep_physical_ids_without_fabricated_lang_keys(self):
+        native = {'id': 'native.__ustring:123', 'value': 'Label', 'sourceSpan': [123, 133]}
+        out = resolve(self.rows+[native], self.special,
+                      self.spec(sourceIds=[native['id']], prefixes=['UI/Menu']))
+        self.assertEqual(out['sourceIds'], ['6', native['id']])
+        with self.assertRaisesRegex(ValueError, 'source-bound consumer context'):
+            resolve(self.rows+[native], self.special, self.spec(completeParentsOf=[native['id']]))
+
 
 if __name__ == '__main__':
     unittest.main()

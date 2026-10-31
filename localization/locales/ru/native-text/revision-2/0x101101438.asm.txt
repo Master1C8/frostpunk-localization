@@ -1,0 +1,43 @@
+
+/Users/antonkrutov/Desktop/frostpunk/localization/runtime/2026-10-29/FrostpunkProbe.app/Contents/MacOS/Frostpunk:	file format mach-o 64-bit x86-64
+
+Disassembly of section __TEXT,__text:
+
+00000001010feae0 <__ZZN3Any16LargeTypeManagerI8DynarrayI10SimpleGUIDEEC1EvENUlRmE0_8__invokeES5_>:
+101101438:     	pushq	%rbp
+101101439:     	movq	%rsp, %rbp
+10110143c:     	pushq	%r15
+10110143e:     	pushq	%r14
+101101440:     	pushq	%r12
+101101442:     	pushq	%rbx
+101101443:     	movq	%rdi, %r14
+101101446:     	testq	%rsi, %rsi
+101101449:     	je	0x101101498 <__ZZN3Any16LargeTypeManagerI8DynarrayI10SimpleGUIDEEC1EvENUlRmE0_8__invokeES5_+0x29b8>
+10110144b:     	movq	%rsi, %rbx
+10110144e:     	movl	$0xffffffff, %eax       ## imm = 0xFFFFFFFF
+101101453:     	incl	%eax
+101101455:     	cmpw	$0x0, (%rbx,%rax,2)
+10110145a:     	jne	0x101101453 <__ZZN3Any16LargeTypeManagerI8DynarrayI10SimpleGUIDEEC1EvENUlRmE0_8__invokeES5_+0x2973>
+10110145c:     	testl	%eax, %eax
+10110145e:     	je	0x101101498 <__ZZN3Any16LargeTypeManagerI8DynarrayI10SimpleGUIDEEC1EvENUlRmE0_8__invokeES5_+0x29b8>
+101101460:     	movl	%eax, %r12d
+101101463:     	leaq	(%r12,%r12), %r15
+101101467:     	leaq	0x6(%r12,%r12), %rdi
+10110146c:     	callq	0x1010e2678 <__ZN10RTTIHelper7DestroyI14ReusableIdPoolEEvPvb+0x158a>
+101101471:     	movl	$0x1, (%rax)
+101101477:     	addq	$0x4, %rax
+10110147b:     	movq	%rax, (%r14)
+10110147e:     	movq	%rax, %rdi
+101101481:     	movq	%rbx, %rsi
+101101484:     	movq	%r15, %rdx
+101101487:     	callq	0x101138d8e <dyld_stub_binder+0x101138d8e>
+10110148c:     	movq	(%r14), %rax
+10110148f:     	movw	$0x0, (%rax,%r12,2)
+101101496:     	jmp	0x10110149f <__ZZN3Any16LargeTypeManagerI8DynarrayI10SimpleGUIDEEC1EvENUlRmE0_8__invokeES5_+0x29bf>
+101101498:     	movq	$0x0, (%r14)
+10110149f:     	popq	%rbx
+1011014a0:     	popq	%r12
+1011014a2:     	popq	%r14
+1011014a4:     	popq	%r15
+1011014a6:     	popq	%rbp
+1011014a7:     	retq

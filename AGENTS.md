@@ -13,12 +13,22 @@ The owner has requested an independent Russian text localization despite the off
 Russian localization; video and texture editing are excluded. The approved twelve-ID
 extensions are now integrated into all nineteen existing glossary layers, preserving
 their previous 316 entries; the global CLI check passes. No new publication occurred.
-Whole-corpus speaker/selection and source-completeness gates remain open. No publication
-or deployment is authorized. The owner approved exactly three sequential read-only
+Static source/glossary/special prerequisites for the declared23475 LANG dispositions
+and four confirmed native player-display units are closed in the pre-semantic readiness
+record. Classified original defects and developer/data/ordinal/renderer questions remain
+explicit; this is not an entire-engine visibility or runtime acceptance claim.
+Full semantic/independent editorial acceptance remains open. No publication or deployment
+is authorized. The owner approved exactly three sequential read-only
 reviewers on openai/gpt-6.1-sol/high, without inherited history: source readiness,
 the full semantic pass, then a distinct independent diff review after corrections.
 The coordinator retains all Russian authoring and Git integration; no other workers
 or descendants are authorized.
+
+The owner separately approved native text-data adaptation with a local ad-hoc mod
+signature. Preserve original executable bytes; only declared target text slots and
+required derived signing metadata may change. Vendor team/application entitlement
+claims are removed, not represented as mod authority. No installation or launch is
+authorized by that decision. The current native revision and scope are in CHECKPOINT.
 
 Read `/Users/antonkrutov/.codex/instructions/sitefor-mods.md` before localization work.
 Use the current universal process and audit references recorded in `localization/project.json`.

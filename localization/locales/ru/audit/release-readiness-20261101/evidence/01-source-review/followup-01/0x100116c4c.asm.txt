@@ -1,0 +1,542 @@
+
+localization/runtime/2026-10-29/FrostpunkProbe.app/Contents/MacOS/Frostpunk:	file format mach-o 64-bit x86-64
+
+Disassembly of section __TEXT,__text:
+
+000000010011186c <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb>:
+100116c4c:     	pushq	%rbp
+100116c4d:     	movq	%rsp, %rbp
+100116c50:     	pushq	%r15
+100116c52:     	pushq	%r14
+100116c54:     	pushq	%r13
+100116c56:     	pushq	%r12
+100116c58:     	pushq	%rbx
+100116c59:     	subq	$0x1148, %rsp           ## imm = 0x1148
+100116c60:     	movq	0x12f56f1(%rip), %rax   ## 0x10140c358 <dyld_stub_binder+0x10140c358>
+100116c67:     	movq	(%rax), %rax
+100116c6a:     	movq	%rax, -0x30(%rbp)
+100116c6e:     	movq	%rdi, -0x10d8(%rbp)
+100116c75:     	movq	0x268(%rdi), %rax
+100116c7c:     	testq	%rax, %rax
+100116c7f:     	je	0x1001173db <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x5b6f>
+100116c85:     	movq	(%rax), %rdi
+100116c88:     	testq	%rdi, %rdi
+100116c8b:     	je	0x1001173db <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x5b6f>
+100116c91:     	movl	$0x1, %esi
+100116c96:     	movl	$0x1, %edx
+100116c9b:     	xorl	%ecx, %ecx
+100116c9d:     	callq	0x100aaf020 <__ZN10RTTIHelper7DestroyI9SFXEntityEEvPvb+0x4a60>
+100116ca2:     	movq	-0x10d8(%rbp), %rax
+100116ca9:     	movq	0x260(%rax), %rbx
+100116cb0:     	testq	%rbx, %rbx
+100116cb3:     	je	0x1001173db <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x5b6f>
+100116cb9:     	movq	0x12c2008(%rip), %rax   ## 0x1013d8cc8 <dyld_stub_binder+0x1013d8cc8>
+100116cc0:     	movb	(%rax), %al
+100116cc2:     	testb	%al, %al
+100116cc4:     	je	0x100117402 <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x5b96>
+100116cca:     	movq	0x12ec5d7(%rip), %rax   ## 0x1014032a8 <dyld_stub_binder+0x1014032a8>
+100116cd1:     	movslq	(%rax), %rax
+100116cd4:     	movq	0x2a0(%rbx,%rax,8), %r13
+100116cdc:     	testq	%r13, %r13
+100116cdf:     	je	0x1001173db <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x5b6f>
+100116ce5:     	xorps	%xmm0, %xmm0
+100116ce8:     	movaps	%xmm0, -0x1150(%rbp)
+100116cef:     	movq	$0x0, -0x1140(%rbp)
+100116cfa:     	movslq	0x160(%r13), %r15
+100116d01:     	testq	%r15, %r15
+100116d04:     	je	0x100116d34 <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x54c8>
+100116d06:     	movq	0x158(%r13), %rbx
+100116d0d:     	shlq	$0x4, %r15
+100116d11:     	leaq	-0x1150(%rbp), %r14
+100116d18:     	movl	0x8(%rbx), %r12d
+100116d1c:     	movq	%r14, %rdi
+100116d1f:     	movq	%rbx, %rsi
+100116d22:     	callq	0x1002b0b9e <__ZN10RTTIHelper6CreateI12KeyValuePairI17FrostpunkGameTimeiEEEPvS4_+0x1cd6>
+100116d27:     	addl	%r12d, (%rax)
+100116d2a:     	addq	$0x10, %rbx
+100116d2e:     	addq	$-0x10, %r15
+100116d32:     	jne	0x100116d18 <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x54ac>
+100116d34:     	movslq	0x1c0(%r13), %r15
+100116d3b:     	testq	%r15, %r15
+100116d3e:     	je	0x100116d6e <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x5502>
+100116d40:     	movq	0x1b8(%r13), %rbx
+100116d47:     	shlq	$0x4, %r15
+100116d4b:     	leaq	-0x1150(%rbp), %r14
+100116d52:     	movl	0x8(%rbx), %r12d
+100116d56:     	movq	%r14, %rdi
+100116d59:     	movq	%rbx, %rsi
+100116d5c:     	callq	0x1002b0b9e <__ZN10RTTIHelper6CreateI12KeyValuePairI17FrostpunkGameTimeiEEEPvS4_+0x1cd6>
+100116d61:     	subl	%r12d, (%rax)
+100116d64:     	addq	$0x10, %rbx
+100116d68:     	addq	$-0x10, %r15
+100116d6c:     	jne	0x100116d52 <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x54e6>
+100116d6e:     	movq	%r13, -0x10e0(%rbp)
+100116d75:     	leaq	-0x880(%rbp), %rdi
+100116d7c:     	callq	0x100dc6f60 <__ZN10RTTIHelper7DestroyI20FXAARenderNodeConfigEEvPvb+0x6570>
+100116d81:     	movslq	-0x1148(%rbp), %rax
+100116d88:     	movq	%rax, -0x10e8(%rbp)
+100116d8f:     	testq	%rax, %rax
+100116d92:     	je	0x100116e6c <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x5600>
+100116d98:     	movq	-0x1150(%rbp), %rdx
+100116d9f:     	leaq	0x1366ea2(%rip), %rax   ## 0x10147dc48 <__ZTI15EntryCollectionI22FrostpunkResourceEntryE+0xa38>
+100116da6:     	movq	0xf8(%rax), %rcx
+100116dad:     	movq	%rcx, -0x1160(%rbp)
+100116db4:     	shlq	$0x4, -0x10e8(%rbp)
+100116dbc:     	xorl	%r15d, %r15d
+100116dbf:     	leaq	-0x10d0(%rbp), %rbx
+100116dc6:     	addq	$0x10, %rax
+100116dca:     	movq	%rax, -0x1110(%rbp)
+100116dd1:     	leaq	-0x880(%rbp), %r12
+100116dd8:     	movq	%rdx, -0x1158(%rbp)
+100116ddf:     	movl	0x8(%rdx,%r15), %r13d
+100116de4:     	testl	%r13d, %r13d
+100116de7:     	jle	0x100116e5b <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x55ef>
+100116de9:     	movq	(%rdx,%r15), %r14
+100116ded:     	movl	$0xffffffff, %esi       ## imm = 0xFFFFFFFF
+100116df2:     	movq	%rbx, %rdi
+100116df5:     	xorl	%edx, %edx
+100116df7:     	xorl	%ecx, %ecx
+100116df9:     	callq	0x1010e175c <__ZN10RTTIHelper7DestroyI14ReusableIdPoolEEvPvb+0x66e>
+100116dfe:     	movq	-0x1110(%rbp), %rax
+100116e05:     	movq	%rax, -0x10d0(%rbp)
+100116e0c:     	movq	%r14, -0x10b8(%rbp)
+100116e13:     	movl	%r13d, -0x10b0(%rbp)
+100116e1a:     	movw	$0x0, -0x10ac(%rbp)
+100116e23:     	leaq	0x1254fd0(%rip), %rax   ## 0x10136bdfa <dyld_stub_binder+0x10136bdfa>
+100116e2a:     	movq	%rax, -0x1108(%rbp)
+100116e31:     	movq	%rbx, %rdi
+100116e34:     	movq	%r12, %rsi
+100116e37:     	callq	*-0x1160(%rbp)
+100116e3d:     	movq	%r12, %rdi
+100116e40:     	leaq	-0x1108(%rbp), %rsi
+100116e47:     	callq	0x1008b3be0 <__ZN10RTTIHelper7DestroyI25FrostpunkCitizenNeedEntryEEvPvb+0x2438>
+100116e4c:     	movq	%rbx, %rdi
+100116e4f:     	callq	0x1010e179c <__ZN10RTTIHelper7DestroyI14ReusableIdPoolEEvPvb+0x6ae>
+100116e54:     	movq	-0x1158(%rbp), %rdx
+100116e5b:     	addq	$0x10, %r15
+100116e5f:     	cmpq	%r15, -0x10e8(%rbp)
+100116e66:     	jne	0x100116ddf <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x5573>
+100116e6c:     	movq	-0x10d8(%rbp), %rax
+100116e73:     	movq	0x268(%rax), %rax
+100116e7a:     	movq	(%rax), %rbx
+100116e7d:     	leaq	-0x10d0(%rbp), %rdi
+100116e84:     	movq	$0x0, (%rdi)
+100116e8b:     	leaq	0x117ec50(%rip), %rsi   ## 0x101295ae2 <dyld_stub_binder+0x101295ae2>
+100116e92:     	callq	0x1010d1e64 <__ZN10RTTIHelper6CreateIN4Attr29BuildPropertyDictionariesFuncEEEPvS3_+0xc74>
+100116e97:     	leaq	-0x10d0(%rbp), %rsi
+100116e9e:     	movq	%rbx, %rdi
+100116ea1:     	callq	0x100c727f0 <__ZN10RTTIHelper7DestroyI29TerrainStageUpgradeDescriptorEEvPvb+0x4ef0>
+100116ea6:     	movq	-0x10e0(%rbp), %r12
+100116ead:     	movq	%rax, %r15
+100116eb0:     	testq	%rax, %rax
+100116eb3:     	je	0x100116ede <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x5672>
+100116eb5:     	leaq	0x2b34c1c(%rip), %rax   ## 0x102c4bad8 <dyld_stub_binder+0x102c4bad8>
+100116ebc:     	movq	(%rax), %rbx
+100116ebf:     	movq	(%r15), %rax
+100116ec2:     	movq	%r15, %rdi
+100116ec5:     	callq	*0x20(%rax)
+100116ec8:     	xorl	%r14d, %r14d
+100116ecb:     	cmpq	%rbx, %rax
+100116ece:     	je	0x100116ee3 <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x5677>
+100116ed0:     	movq	0x98(%rax), %rax
+100116ed7:     	testq	%rax, %rax
+100116eda:     	jne	0x100116ecb <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x565f>
+100116edc:     	jmp	0x100116ee6 <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x567a>
+100116ede:     	xorl	%r14d, %r14d
+100116ee1:     	jmp	0x100116ee6 <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x567a>
+100116ee3:     	movq	%r15, %r14
+100116ee6:     	leaq	-0x10d0(%rbp), %rdi
+100116eed:     	callq	0x1010d1950 <__ZN10RTTIHelper6CreateIN4Attr29BuildPropertyDictionariesFuncEEEPvS3_+0x760>
+100116ef2:     	testq	%r14, %r14
+100116ef5:     	je	0x100116f4f <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x56e3>
+100116ef7:     	xorl	%esi, %esi
+100116ef9:     	cmpl	$0x0, -0x1148(%rbp)
+100116f00:     	setg	%sil
+100116f04:     	movq	%r14, %rdi
+100116f07:     	movl	$0x1, %edx
+100116f0c:     	xorl	%ecx, %ecx
+100116f0e:     	callq	0x100aaf020 <__ZN10RTTIHelper7DestroyI9SFXEntityEEvPvb+0x4a60>
+100116f13:     	movq	-0x880(%rbp), %rsi
+100116f1a:     	movslq	-0x878(%rbp), %rdx
+100116f21:     	leaq	-0x10d0(%rbp), %rdi
+100116f28:     	callq	0x1011014a8 <__ZZN3Any16LargeTypeManagerI8DynarrayI10SimpleGUIDEEC1EvENUlRmE0_8__invokeES5_+0x29c8>
+100116f2d:     	movq	-0x10d0(%rbp), %rsi
+100116f34:     	leaq	0x115f665(%rip), %rdx   ## 0x1012765a0 <__ZTS28RTTIDirectAccessEnumPropertyI19eSceneSpatialStructE+0x54>
+100116f3b:     	movq	%r14, %rdi
+100116f3e:     	callq	0x100e76fc0 <__ZN10RTTIHelper7DestroyI22StringHistoryContainerEEvPvb+0xe8c0>
+100116f43:     	leaq	-0x10d0(%rbp), %rdi
+100116f4a:     	callq	0x10000a0b2 <__text+0x5a42>
+100116f4f:     	xorps	%xmm0, %xmm0
+100116f52:     	movaps	%xmm0, -0x1130(%rbp)
+100116f59:     	movq	$0x0, -0x1120(%rbp)
+100116f64:     	movslq	0x1a8(%r12), %rax
+100116f6c:     	testq	%rax, %rax
+100116f6f:     	je	0x1001170dd <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x5871>
+100116f75:     	movq	0x1a0(%r12), %rcx
+100116f7d:     	leaq	(%rcx,%rax,8), %rax
+100116f81:     	movq	%rax, -0x1110(%rbp)
+100116f88:     	movq	(%rcx), %rax
+100116f8b:     	testq	%rax, %rax
+100116f8e:     	movq	%rcx, -0x10e8(%rbp)
+100116f95:     	je	0x100116f9c <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x5730>
+100116f97:     	movq	(%rax), %rbx
+100116f9a:     	jmp	0x100116f9e <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x5732>
+100116f9c:     	xorl	%ebx, %ebx
+100116f9e:     	movl	0x1d8(%r12), %eax
+100116fa6:     	testl	%eax, %eax
+100116fa8:     	jle	0x100116fe2 <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x5776>
+100116faa:     	movq	-0x10e0(%rbp), %rcx
+100116fb1:     	movq	0x1d0(%rcx), %rdx
+100116fb8:     	xorl	%ecx, %ecx
+100116fba:     	movq	(%rdx,%rcx,8), %rsi
+100116fbe:     	testq	%rsi, %rsi
+100116fc1:     	je	0x100116fc8 <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x575c>
+100116fc3:     	movq	(%rsi), %rsi
+100116fc6:     	jmp	0x100116fca <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x575e>
+100116fc8:     	xorl	%esi, %esi
+100116fca:     	cmpq	%rbx, %rsi
+100116fcd:     	je	0x100116fd9 <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x576d>
+100116fcf:     	incq	%rcx
+100116fd2:     	cmpq	%rcx, %rax
+100116fd5:     	jne	0x100116fba <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x574e>
+100116fd7:     	jmp	0x100116fe2 <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x5776>
+100116fd9:     	cmpl	$-0x1, %ecx
+100116fdc:     	jne	0x10011707a <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x580e>
+100116fe2:     	movq	0x12c1e0f(%rip), %rax   ## 0x1013d8df8 <dyld_stub_binder+0x1013d8df8>
+100116fe9:     	movb	(%rax), %al
+100116feb:     	testb	%al, %al
+100116fed:     	je	0x10011709b <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x582f>
+100116ff3:     	movq	0x12ec3de(%rip), %rax   ## 0x1014033d8 <dyld_stub_binder+0x1014033d8>
+100116ffa:     	movslq	(%rax), %rax
+100116ffd:     	movq	0x2a0(%rbx,%rax,8), %rax
+100117005:     	movslq	0x50(%rax), %rcx
+100117009:     	testq	%rcx, %rcx
+10011700c:     	je	0x10011707a <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x580e>
+10011700e:     	movq	0x48(%rax), %r15
+100117012:     	leaq	(%rcx,%rcx,8), %rax
+100117016:     	leaq	(%r15,%rax,4), %r13
+10011701a:     	movslq	-0x1128(%rbp), %rax
+100117021:     	testq	%rax, %rax
+100117024:     	je	0x10011705a <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x57ee>
+100117026:     	movl	$0x4, %ecx
+10011702b:     	leaq	(%r15,%rcx), %r12
+10011702f:     	movq	-0x1130(%rbp), %rbx
+100117036:     	addq	%rcx, %rbx
+100117039:     	shlq	$0x2, %rax
+10011703d:     	leaq	(%rax,%rax,8), %r14
+100117041:     	movq	%rbx, %rdi
+100117044:     	movq	%r12, %rsi
+100117047:     	callq	0x1010eeb94 <__ZN10RTTIHelper7DestroyI13ClassMetaDataEEvPvb+0x5f44>
+10011704c:     	testl	%eax, %eax
+10011704e:     	je	0x10011706b <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x57ff>
+100117050:     	addq	$0x24, %rbx
+100117054:     	addq	$-0x24, %r14
+100117058:     	jne	0x100117041 <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x57d5>
+10011705a:     	leaq	-0x1130(%rbp), %rdi
+100117061:     	movq	%r15, %rsi
+100117064:     	callq	0x1006c02f0 <__ZN10RTTIHelper7DestroyI31FrostpunkCitizenNutritionSystemEEvPvb+0x2c56>
+100117069:     	jmp	0x100117071 <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x5805>
+10011706b:     	movl	(%r15), %eax
+10011706e:     	addl	%eax, -0x4(%rbx)
+100117071:     	addq	$0x24, %r15
+100117075:     	cmpq	%r13, %r15
+100117078:     	jne	0x10011701a <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x57ae>
+10011707a:     	movq	-0x10e8(%rbp), %rcx
+100117081:     	addq	$0x8, %rcx
+100117085:     	cmpq	-0x1110(%rbp), %rcx
+10011708c:     	movq	-0x10e0(%rbp), %r12
+100117093:     	jne	0x100116f88 <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x571c>
+100117099:     	jmp	0x1001170dd <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x5871>
+10011709b:     	movq	0x12c1d56(%rip), %rdi   ## 0x1013d8df8 <dyld_stub_binder+0x1013d8df8>
+1001170a2:     	callq	0x101138afa <dyld_stub_binder+0x101138afa>
+1001170a7:     	testl	%eax, %eax
+1001170a9:     	je	0x100116ff3 <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x5787>
+1001170af:     	callq	0x1000a1fa8 <__ZN12EventHandlerIM22FrostpunkOverlaySystemFv17eEnteredLeftEventEXadL_ZNS0_21OnWorldMapEnteredLeftES1_EEE6InvokeIJEEEvP13EventReceiverS1_DpT_+0x10bc>
+1001170b4:     	leaq	0x1523d3d(%rip), %rdi   ## 0x10163adf8 <__ZGVZN22AnySerializationHelperI20eDeferredContextTypevE11GetPropertyEvE4prop+0x8>
+1001170bb:     	movq	%rax, %rsi
+1001170be:     	callq	0x100c7deb0 <__ZN20AmbientSoundTemplate12CreationFuncEi+0x1960>
+1001170c3:     	movq	0x12ec30e(%rip), %rcx   ## 0x1014033d8 <dyld_stub_binder+0x1014033d8>
+1001170ca:     	movl	%eax, (%rcx)
+1001170cc:     	movq	0x12c1d25(%rip), %rdi   ## 0x1013d8df8 <dyld_stub_binder+0x1013d8df8>
+1001170d3:     	callq	0x101138b00 <dyld_stub_binder+0x101138b00>
+1001170d8:     	jmp	0x100116ff3 <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x5787>
+1001170dd:     	leaq	-0x10d0(%rbp), %r15
+1001170e4:     	movq	%r15, %rdi
+1001170e7:     	callq	0x100dc6f60 <__ZN10RTTIHelper7DestroyI20FXAARenderNodeConfigEEvPvb+0x6570>
+1001170ec:     	movslq	-0x1128(%rbp), %rax
+1001170f3:     	testq	%rax, %rax
+1001170f6:     	je	0x100117145 <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x58d9>
+1001170f8:     	movq	-0x1130(%rbp), %rbx
+1001170ff:     	shlq	$0x2, %rax
+100117103:     	leaq	(%rax,%rax,8), %r12
+100117107:     	leaq	0x298320a(%rip), %r13   ## 0x102a9a318 <dyld_stub_binder+0x102a9a318>
+10011710e:     	leaq	-0x10d0(%rbp), %r14
+100117115:     	cmpl	$0x0, (%rbx)
+100117118:     	jle	0x10011713b <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x58cf>
+10011711a:     	leaq	0x4(%rbx), %rdi
+10011711e:     	callq	0x10095fef0 <__ZN32FrostpunkExpeditionSiteComponent12CreationFuncEi+0x50aa>
+100117123:     	addq	$0x18, %rax
+100117127:     	movq	%r14, %rdi
+10011712a:     	movq	%rax, %rsi
+10011712d:     	movq	%r13, %rdx
+100117130:     	movq	%rbx, %rcx
+100117133:     	movq	%r13, %r8
+100117136:     	callq	0x100117584 <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x5d18>
+10011713b:     	addq	$0x24, %rbx
+10011713f:     	addq	$-0x24, %r12
+100117143:     	jne	0x100117115 <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x58a9>
+100117145:     	movq	-0x10d8(%rbp), %rax
+10011714c:     	movq	0x268(%rax), %rax
+100117153:     	movq	(%rax), %rbx
+100117156:     	leaq	-0x1108(%rbp), %rdi
+10011715d:     	movq	$0x0, (%rdi)
+100117164:     	leaq	0x117e986(%rip), %rsi   ## 0x101295af1 <dyld_stub_binder+0x101295af1>
+10011716b:     	callq	0x1010d1e64 <__ZN10RTTIHelper6CreateIN4Attr29BuildPropertyDictionariesFuncEEEPvS3_+0xc74>
+100117170:     	leaq	-0x1108(%rbp), %rsi
+100117177:     	movq	%rbx, %rdi
+10011717a:     	callq	0x100c727f0 <__ZN10RTTIHelper7DestroyI29TerrainStageUpgradeDescriptorEEvPvb+0x4ef0>
+10011717f:     	movq	%rax, %r12
+100117182:     	testq	%rax, %rax
+100117185:     	je	0x1001171b8 <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x594c>
+100117187:     	leaq	0x2b3494a(%rip), %rax   ## 0x102c4bad8 <dyld_stub_binder+0x102c4bad8>
+10011718e:     	movq	(%rax), %rbx
+100117191:     	movq	(%r12), %rax
+100117195:     	movq	%r12, %rdi
+100117198:     	callq	*0x20(%rax)
+10011719b:     	xorl	%r14d, %r14d
+10011719e:     	movq	-0x10e0(%rbp), %r13
+1001171a5:     	cmpq	%rbx, %rax
+1001171a8:     	je	0x1001171c4 <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x5958>
+1001171aa:     	movq	0x98(%rax), %rax
+1001171b1:     	testq	%rax, %rax
+1001171b4:     	jne	0x1001171a5 <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x5939>
+1001171b6:     	jmp	0x1001171c7 <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x595b>
+1001171b8:     	xorl	%r14d, %r14d
+1001171bb:     	movq	-0x10e0(%rbp), %r13
+1001171c2:     	jmp	0x1001171c7 <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x595b>
+1001171c4:     	movq	%r12, %r14
+1001171c7:     	leaq	-0x1108(%rbp), %rdi
+1001171ce:     	callq	0x1010d1950 <__ZN10RTTIHelper6CreateIN4Attr29BuildPropertyDictionariesFuncEEEPvS3_+0x760>
+1001171d3:     	testq	%r14, %r14
+1001171d6:     	je	0x100117230 <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x59c4>
+1001171d8:     	xorl	%esi, %esi
+1001171da:     	cmpl	$0x0, -0x1128(%rbp)
+1001171e1:     	setg	%sil
+1001171e5:     	movq	%r14, %rdi
+1001171e8:     	movl	$0x1, %edx
+1001171ed:     	xorl	%ecx, %ecx
+1001171ef:     	callq	0x100aaf020 <__ZN10RTTIHelper7DestroyI9SFXEntityEEvPvb+0x4a60>
+1001171f4:     	movq	-0x10d0(%rbp), %rsi
+1001171fb:     	movslq	-0x10c8(%rbp), %rdx
+100117202:     	leaq	-0x1108(%rbp), %rdi
+100117209:     	callq	0x1011014a8 <__ZZN3Any16LargeTypeManagerI8DynarrayI10SimpleGUIDEEC1EvENUlRmE0_8__invokeES5_+0x29c8>
+10011720e:     	movq	-0x1108(%rbp), %rsi
+100117215:     	leaq	0x115f384(%rip), %rdx   ## 0x1012765a0 <__ZTS28RTTIDirectAccessEnumPropertyI19eSceneSpatialStructE+0x54>
+10011721c:     	movq	%r14, %rdi
+10011721f:     	callq	0x100e76fc0 <__ZN10RTTIHelper7DestroyI22StringHistoryContainerEEvPvb+0xe8c0>
+100117224:     	leaq	-0x1108(%rbp), %rdi
+10011722b:     	callq	0x10000a0b2 <__text+0x5a42>
+100117230:     	movq	-0x10d8(%rbp), %rax
+100117237:     	movq	0x268(%rax), %rax
+10011723e:     	movq	(%rax), %rbx
+100117241:     	leaq	-0x1108(%rbp), %rdi
+100117248:     	movq	$0x0, (%rdi)
+10011724f:     	leaq	0x117e8aa(%rip), %rsi   ## 0x101295b00 <dyld_stub_binder+0x101295b00>
+100117256:     	callq	0x1010d1e64 <__ZN10RTTIHelper6CreateIN4Attr29BuildPropertyDictionariesFuncEEEPvS3_+0xc74>
+10011725b:     	leaq	-0x1108(%rbp), %rsi
+100117262:     	movq	%rbx, %rdi
+100117265:     	callq	0x100c727f0 <__ZN10RTTIHelper7DestroyI29TerrainStageUpgradeDescriptorEEvPvb+0x4ef0>
+10011726a:     	movq	%rax, %r12
+10011726d:     	testq	%rax, %rax
+100117270:     	je	0x10011729c <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x5a30>
+100117272:     	leaq	0x2b3485f(%rip), %rax   ## 0x102c4bad8 <dyld_stub_binder+0x102c4bad8>
+100117279:     	movq	(%rax), %rbx
+10011727c:     	movq	(%r12), %rax
+100117280:     	movq	%r12, %rdi
+100117283:     	callq	*0x20(%rax)
+100117286:     	xorl	%r14d, %r14d
+100117289:     	cmpq	%rbx, %rax
+10011728c:     	je	0x1001172a1 <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x5a35>
+10011728e:     	movq	0x98(%rax), %rax
+100117295:     	testq	%rax, %rax
+100117298:     	jne	0x100117289 <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x5a1d>
+10011729a:     	jmp	0x1001172a4 <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x5a38>
+10011729c:     	xorl	%r14d, %r14d
+10011729f:     	jmp	0x1001172a4 <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x5a38>
+1001172a1:     	movq	%r12, %r14
+1001172a4:     	leaq	-0x1108(%rbp), %rdi
+1001172ab:     	callq	0x1010d1950 <__ZN10RTTIHelper6CreateIN4Attr29BuildPropertyDictionariesFuncEEEPvS3_+0x760>
+1001172b0:     	testq	%r14, %r14
+1001172b3:     	je	0x100117363 <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x5af7>
+1001172b9:     	xorl	%esi, %esi
+1001172bb:     	cmpl	$0x0, 0x1e8(%r13)
+1001172c3:     	setg	%sil
+1001172c7:     	movq	%r14, %rdi
+1001172ca:     	movl	$0x1, %edx
+1001172cf:     	xorl	%ecx, %ecx
+1001172d1:     	callq	0x100aaf020 <__ZN10RTTIHelper7DestroyI9SFXEntityEEvPvb+0x4a60>
+1001172d6:     	leaq	0x1254b25(%rip), %rax   ## 0x10136be02 <dyld_stub_binder+0x10136be02>
+1001172dd:     	movq	%rax, -0x1168(%rbp)
+1001172e4:     	movl	0x1e8(%r13), %ebx
+1001172eb:     	leaq	-0x1108(%rbp), %rdi
+1001172f2:     	movl	$0xffffffff, %esi       ## imm = 0xFFFFFFFF
+1001172f7:     	xorl	%edx, %edx
+1001172f9:     	xorl	%ecx, %ecx
+1001172fb:     	callq	0x1010e175c <__ZN10RTTIHelper7DestroyI14ReusableIdPoolEEvPvb+0x66e>
+100117300:     	leaq	0x14ade11(%rip), %rax   ## 0x1015c5118 <__ZTI15ComponentSystemI23EntityArrangerComponentE+0xe68>
+100117307:     	addq	$0x10, %rax
+10011730b:     	leaq	-0x1108(%rbp), %rdx
+100117312:     	movq	%rax, (%rdx)
+100117315:     	movl	%ebx, 0x14(%rdx)
+100117318:     	movb	$0x0, 0x18(%rdx)
+10011731c:     	movw	$0x1, 0x1a(%rdx)
+100117322:     	leaq	-0x1118(%rbp), %rdi
+100117329:     	leaq	-0x1168(%rbp), %rsi
+100117330:     	callq	0x100117690 <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x5e24>
+100117335:     	movq	-0x1118(%rbp), %rsi
+10011733c:     	leaq	0x115f25d(%rip), %rdx   ## 0x1012765a0 <__ZTS28RTTIDirectAccessEnumPropertyI19eSceneSpatialStructE+0x54>
+100117343:     	movq	%r14, %rdi
+100117346:     	callq	0x100e76fc0 <__ZN10RTTIHelper7DestroyI22StringHistoryContainerEEvPvb+0xe8c0>
+10011734b:     	leaq	-0x1118(%rbp), %rdi
+100117352:     	callq	0x10000a0b2 <__text+0x5a42>
+100117357:     	leaq	-0x1108(%rbp), %rdi
+10011735e:     	callq	0x1010e179c <__ZN10RTTIHelper7DestroyI14ReusableIdPoolEEvPvb+0x6ae>
+100117363:     	movq	-0x10d8(%rbp), %rax
+10011736a:     	movq	0x268(%rax), %rax
+100117371:     	movq	(%rax), %rdi
+100117374:     	callq	0x100f91cf0 <__ZN12EventHandlerIM11LightSystemFvvEXadL_ZNS0_20OnRenderConfigUpdateEvEEE6InvokeIJRK20RenderPipelineConfigEEEvP13EventReceiverDpT_+0x5db0>
+100117379:     	movl	$0x838, %ebx            ## imm = 0x838
+10011737e:     	leaq	(%r15,%rbx), %rdi
+100117382:     	callq	0x10000a0b2 <__text+0x5a42>
+100117387:     	movl	$0x830, %r14d           ## imm = 0x830
+10011738d:     	leaq	(%r15,%r14), %rdi
+100117391:     	callq	0x10000a0b2 <__text+0x5a42>
+100117396:     	movq	%r15, %rdi
+100117399:     	callq	0x1011105d0 <__ZZN3Any16SmallTypeManagerI13eProfilerModeEC1EvENUlRmE0_8__invokeES3_+0xcb70>
+10011739e:     	leaq	-0x1130(%rbp), %rdi
+1001173a5:     	callq	0x100651ea0 <__ZN28FrostpunkSendTransportEffect12CreationFuncEi+0x29c>
+1001173aa:     	leaq	-0x880(%rbp), %r15
+1001173b1:     	addq	%r15, %rbx
+1001173b4:     	movq	%rbx, %rdi
+1001173b7:     	callq	0x10000a0b2 <__text+0x5a42>
+1001173bc:     	addq	%r15, %r14
+1001173bf:     	movq	%r14, %rdi
+1001173c2:     	callq	0x10000a0b2 <__text+0x5a42>
+1001173c7:     	movq	%r15, %rdi
+1001173ca:     	callq	0x1011105d0 <__ZZN3Any16SmallTypeManagerI13eProfilerModeEC1EvENUlRmE0_8__invokeES3_+0xcb70>
+1001173cf:     	leaq	-0x1150(%rbp), %rdi
+1001173d6:     	callq	0x100083880 <__ZN19UniStringExpression12CreationFuncEi+0x180>
+1001173db:     	movq	0x12f4f76(%rip), %rax   ## 0x10140c358 <dyld_stub_binder+0x10140c358>
+1001173e2:     	movq	(%rax), %rax
+1001173e5:     	cmpq	-0x30(%rbp), %rax
+1001173e9:     	jne	0x1001173fd <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x5b91>
+1001173eb:     	addq	$0x1148, %rsp           ## imm = 0x1148
+1001173f2:     	popq	%rbx
+1001173f3:     	popq	%r12
+1001173f5:     	popq	%r13
+1001173f7:     	popq	%r14
+1001173f9:     	popq	%r15
+1001173fb:     	popq	%rbp
+1001173fc:     	retq
+1001173fd:     	callq	0x101138b42 <dyld_stub_binder+0x101138b42>
+100117402:     	movq	0x12c18bf(%rip), %rdi   ## 0x1013d8cc8 <dyld_stub_binder+0x1013d8cc8>
+100117409:     	callq	0x101138afa <dyld_stub_binder+0x101138afa>
+10011740e:     	testl	%eax, %eax
+100117410:     	je	0x100116cca <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x545e>
+100117416:     	callq	0x100908a38 <__ZN42FrostpunkBTTaskEventWorkPossibilityChanged12CreationFuncEi+0x9dc>
+10011741b:     	leaq	0x15239d6(%rip), %rdi   ## 0x10163adf8 <__ZGVZN22AnySerializationHelperI20eDeferredContextTypevE11GetPropertyEvE4prop+0x8>
+100117422:     	movq	%rax, %rsi
+100117425:     	callq	0x100c7deb0 <__ZN20AmbientSoundTemplate12CreationFuncEi+0x1960>
+10011742a:     	movq	0x12ebe77(%rip), %rcx   ## 0x1014032a8 <dyld_stub_binder+0x1014032a8>
+100117431:     	movl	%eax, (%rcx)
+100117433:     	movq	0x12c188e(%rip), %rdi   ## 0x1013d8cc8 <dyld_stub_binder+0x1013d8cc8>
+10011743a:     	callq	0x101138b00 <dyld_stub_binder+0x101138b00>
+10011743f:     	jmp	0x100116cca <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x545e>
+100117444:     	movq	%rax, %rbx
+100117447:     	movq	0x12c187a(%rip), %rdi   ## 0x1013d8cc8 <dyld_stub_binder+0x1013d8cc8>
+10011744e:     	callq	0x101138af4 <dyld_stub_binder+0x101138af4>
+100117453:     	jmp	0x10011756e <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x5d02>
+100117458:     	movq	%rax, %rbx
+10011745b:     	movq	0x12c1996(%rip), %rdi   ## 0x1013d8df8 <dyld_stub_binder+0x1013d8df8>
+100117462:     	callq	0x101138af4 <dyld_stub_binder+0x101138af4>
+100117467:     	jmp	0x100117538 <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x5ccc>
+10011746c:     	movq	%rax, %rbx
+10011746f:     	leaq	-0x1118(%rbp), %rdi
+100117476:     	callq	0x10000a0b2 <__text+0x5a42>
+10011747b:     	jmp	0x100117480 <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x5c14>
+10011747d:     	movq	%rax, %rbx
+100117480:     	leaq	-0x1108(%rbp), %rdi
+100117487:     	callq	0x1010e179c <__ZN10RTTIHelper7DestroyI14ReusableIdPoolEEvPvb+0x6ae>
+10011748c:     	jmp	0x1001174fc <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x5c90>
+10011748e:     	jmp	0x1001174f9 <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x5c8d>
+100117490:     	movq	%rax, %rbx
+100117493:     	leaq	-0x1108(%rbp), %rdi
+10011749a:     	callq	0x10000a0b2 <__text+0x5a42>
+10011749f:     	jmp	0x1001174fc <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x5c90>
+1001174a1:     	jmp	0x1001174f9 <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x5c8d>
+1001174a3:     	jmp	0x1001174f9 <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x5c8d>
+1001174a5:     	movq	%rax, %rbx
+1001174a8:     	leaq	-0x10d0(%rbp), %rdi
+1001174af:     	callq	0x10000a0b2 <__text+0x5a42>
+1001174b4:     	jmp	0x100117544 <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x5cd8>
+1001174b9:     	jmp	0x1001174ed <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x5c81>
+1001174bb:     	jmp	0x1001174ed <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x5c81>
+1001174bd:     	jmp	0x1001174f9 <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x5c8d>
+1001174bf:     	jmp	0x1001174f9 <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x5c8d>
+1001174c1:     	jmp	0x100117535 <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x5cc9>
+1001174c3:     	jmp	0x1001174ed <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x5c81>
+1001174c5:     	jmp	0x1001174f4 <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x5c88>
+1001174c7:     	jmp	0x1001174f9 <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x5c8d>
+1001174c9:     	jmp	0x1001174cb <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x5c5f>
+1001174cb:     	movq	%rax, %rbx
+1001174ce:     	leaq	-0x1108(%rbp), %rdi
+1001174d5:     	callq	0x1010d1950 <__ZN10RTTIHelper6CreateIN4Attr29BuildPropertyDictionariesFuncEEEPvS3_+0x760>
+1001174da:     	jmp	0x1001174fc <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x5c90>
+1001174dc:     	movq	%rax, %rbx
+1001174df:     	leaq	-0x10d0(%rbp), %rdi
+1001174e6:     	callq	0x1010d1950 <__ZN10RTTIHelper6CreateIN4Attr29BuildPropertyDictionariesFuncEEEPvS3_+0x760>
+1001174eb:     	jmp	0x100117544 <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x5cd8>
+1001174ed:     	movq	%rax, %rbx
+1001174f0:     	jmp	0x100117544 <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x5cd8>
+1001174f2:     	jmp	0x1001174f4 <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x5c88>
+1001174f4:     	movq	%rax, %rbx
+1001174f7:     	jmp	0x100117562 <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x5cf6>
+1001174f9:     	movq	%rax, %rbx
+1001174fc:     	leaq	-0x898(%rbp), %rdi
+100117503:     	callq	0x10000a0b2 <__text+0x5a42>
+100117508:     	leaq	-0x8a0(%rbp), %rdi
+10011750f:     	callq	0x10000a0b2 <__text+0x5a42>
+100117514:     	leaq	-0x10d0(%rbp), %rdi
+10011751b:     	callq	0x1011105d0 <__ZZN3Any16SmallTypeManagerI13eProfilerModeEC1EvENUlRmE0_8__invokeES3_+0xcb70>
+100117520:     	jmp	0x100117538 <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x5ccc>
+100117522:     	movq	%rax, %rbx
+100117525:     	leaq	-0x10d0(%rbp), %rdi
+10011752c:     	callq	0x1010e179c <__ZN10RTTIHelper7DestroyI14ReusableIdPoolEEvPvb+0x6ae>
+100117531:     	jmp	0x100117544 <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x5cd8>
+100117533:     	jmp	0x100117535 <__ZN10RTTIHelper7DestroyIN31FrostpunkAbilityCasterComponent12AbilityStateEEEvPvb+0x5cc9>
+100117535:     	movq	%rax, %rbx
+100117538:     	leaq	-0x1130(%rbp), %rdi
+10011753f:     	callq	0x100651ea0 <__ZN28FrostpunkSendTransportEffect12CreationFuncEi+0x29c>
+100117544:     	leaq	-0x48(%rbp), %rdi
+100117548:     	callq	0x10000a0b2 <__text+0x5a42>
+10011754d:     	leaq	-0x50(%rbp), %rdi
+100117551:     	callq	0x10000a0b2 <__text+0x5a42>
+100117556:     	leaq	-0x880(%rbp), %rdi
+10011755d:     	callq	0x1011105d0 <__ZZN3Any16SmallTypeManagerI13eProfilerModeEC1EvENUlRmE0_8__invokeES3_+0xcb70>
+100117562:     	leaq	-0x1150(%rbp), %rdi
+100117569:     	callq	0x100083880 <__ZN19UniStringExpression12CreationFuncEi+0x180>
+10011756e:     	movq	%rbx, %rdi
+100117571:     	callq	0x1011386f8 <dyld_stub_binder+0x1011386f8>
+100117576:     	ud2
+100117578:     	nop
+100117579:     	nop
+10011757a:     	nop
+10011757b:     	nop
+10011757c:     	nop
+10011757d:     	nop
+10011757e:     	nop
+10011757f:     	nop
+100117580:     	nop
+100117581:     	nop
+100117582:     	nop
+100117583:     	nop

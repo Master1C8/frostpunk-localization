@@ -1,0 +1,105 @@
+
+localization/runtime/2026-10-29/FrostpunkProbe.app/Contents/MacOS/Frostpunk:	file format mach-o 64-bit x86-64
+
+Disassembly of section __TEXT,__text:
+
+00000001006cbcfc <__ZN33FrostpunkUIEntityTrackerComponent12CreationFuncEi>:
+1006cec74:     	pushq	%rbp
+1006cec75:     	movq	%rsp, %rbp
+1006cec78:     	pushq	%r14
+1006cec7a:     	pushq	%rbx
+1006cec7b:     	movq	%rdi, %rbx
+1006cec7e:     	callq	0x1006ce8b4 <__ZN33FrostpunkUIEntityTrackerComponent12CreationFuncEi+0x2bb8>
+1006cec83:     	movq	0x320(%rbx), %rax
+1006cec8a:     	testq	%rax, %rax
+1006cec8d:     	je	0x1006ced62 <__ZN33FrostpunkUIEntityTrackerComponent12CreationFuncEi+0x3066>
+1006cec93:     	cmpq	$0x0, (%rax)
+1006cec97:     	je	0x1006ced62 <__ZN33FrostpunkUIEntityTrackerComponent12CreationFuncEi+0x3066>
+1006cec9d:     	movq	0x318(%rbx), %rax
+1006ceca4:     	testq	%rax, %rax
+1006ceca7:     	je	0x1006ced62 <__ZN33FrostpunkUIEntityTrackerComponent12CreationFuncEi+0x3066>
+1006cecad:     	cmpq	$0x0, (%rax)
+1006cecb1:     	je	0x1006ced62 <__ZN33FrostpunkUIEntityTrackerComponent12CreationFuncEi+0x3066>
+1006cecb7:     	movq	0x2d8(%rbx), %rax
+1006cecbe:     	movq	(%rax), %r14
+1006cecc1:     	movq	0xd09fe8(%rip), %rax    ## 0x1013d8cb0 <dyld_stub_binder+0x1013d8cb0>
+1006cecc8:     	movb	(%rax), %al
+1006cecca:     	testb	%al, %al
+1006ceccc:     	je	0x1006ced9d <__ZN33FrostpunkUIEntityTrackerComponent12CreationFuncEi+0x30a1>
+1006cecd2:     	movq	0xd345b7(%rip), %rax    ## 0x101403290 <dyld_stub_binder+0x101403290>
+1006cecd9:     	movslq	(%rax), %rax
+1006cecdc:     	movq	0x2a0(%r14,%rax,8), %rax
+1006cece4:     	testq	%rax, %rax
+1006cece7:     	je	0x1006ced62 <__ZN33FrostpunkUIEntityTrackerComponent12CreationFuncEi+0x3066>
+1006cece9:     	cmpl	$0x0, 0x118(%rax)
+1006cecf0:     	je	0x1006cecf7 <__ZN33FrostpunkUIEntityTrackerComponent12CreationFuncEi+0x2ffb>
+1006cecf2:     	xorl	%r14d, %r14d
+1006cecf5:     	jmp	0x1006ced20 <__ZN33FrostpunkUIEntityTrackerComponent12CreationFuncEi+0x3024>
+1006cecf7:     	leaq	0x23b1ee2(%rip), %rax   ## 0x102a80be0 <dyld_stub_binder+0x102a80be0>
+1006cecfe:     	movq	(%rax), %rdi
+1006ced01:     	movq	0x2d8(%rbx), %rax
+1006ced08:     	testq	%rax, %rax
+1006ced0b:     	je	0x1006ced12 <__ZN33FrostpunkUIEntityTrackerComponent12CreationFuncEi+0x3016>
+1006ced0d:     	movq	(%rax), %rsi
+1006ced10:     	jmp	0x1006ced14 <__ZN33FrostpunkUIEntityTrackerComponent12CreationFuncEi+0x3018>
+1006ced12:     	xorl	%esi, %esi
+1006ced14:     	callq	0x10078ea1a <__ZN12EventHandlerIM26FrostpunkStreetDecorSystemFvbEXadL_ZNS0_15OnGameplayEnterEbEEE6InvokeIJEEEvP13EventReceiverbDpT_+0x6242>
+1006ced19:     	cmpl	$0x1, %eax
+1006ced1c:     	sete	%r14b
+1006ced20:     	movq	0x320(%rbx), %rax
+1006ced27:     	movq	(%rax), %rdi
+1006ced2a:     	movl	%r14d, %eax
+1006ced2d:     	xorb	$0x1, %al
+1006ced2f:     	movzbl	%al, %esi
+1006ced32:     	xorl	%edx, %edx
+1006ced34:     	xorl	%ecx, %ecx
+1006ced36:     	callq	0x100aaf020 <__ZN10RTTIHelper7DestroyI9SFXEntityEEvPvb+0x4a60>
+1006ced3b:     	testb	%r14b, %r14b
+1006ced3e:     	jne	0x1006ced62 <__ZN33FrostpunkUIEntityTrackerComponent12CreationFuncEi+0x3066>
+1006ced40:     	movq	0x2d8(%rbx), %rax
+1006ced47:     	movq	0x318(%rbx), %rcx
+1006ced4e:     	movq	(%rcx), %rdi
+1006ced51:     	testq	%rax, %rax
+1006ced54:     	je	0x1006ced5b <__ZN33FrostpunkUIEntityTrackerComponent12CreationFuncEi+0x305f>
+1006ced56:     	movq	(%rax), %rsi
+1006ced59:     	jmp	0x1006ced5d <__ZN33FrostpunkUIEntityTrackerComponent12CreationFuncEi+0x3061>
+1006ced5b:     	xorl	%esi, %esi
+1006ced5d:     	callq	0x100759762 <__ZN12EventHandlerIM29FrostpunkWorldMapMarkerSystemFv17eEnteredLeftEventEXadL_ZNS0_21OnWorldMapEnteredLeftES1_EEE6InvokeIJEEEvP13EventReceiverS1_DpT_+0x904>
+1006ced62:     	movq	%rbx, %rdi
+1006ced65:     	callq	0x100279117 <__ZN12EventHandlerIM30FrostpunkUISocialCommentsPanelFvbEXadL_ZNS0_21OnClearSocialCommentsEbEEE6InvokeIJEEEvP13EventReceiverbDpT_+0x1c59>
+1006ced6a:     	movq	0x368(%rbx), %rax
+1006ced71:     	testq	%rax, %rax
+1006ced74:     	je	0x1006ced98 <__ZN33FrostpunkUIEntityTrackerComponent12CreationFuncEi+0x309c>
+1006ced76:     	cmpq	$0x0, (%rax)
+1006ced7a:     	je	0x1006ced98 <__ZN33FrostpunkUIEntityTrackerComponent12CreationFuncEi+0x309c>
+1006ced7c:     	leaq	0x23b6a5d(%rip), %rax   ## 0x102a857e0 <dyld_stub_binder+0x102a857e0>
+1006ced83:     	cmpb	$0x0, 0xbb(%rax)
+1006ced8a:     	je	0x1006ced98 <__ZN33FrostpunkUIEntityTrackerComponent12CreationFuncEi+0x309c>
+1006ced8c:     	movq	%rbx, %rdi
+1006ced8f:     	popq	%rbx
+1006ced90:     	popq	%r14
+1006ced92:     	popq	%rbp
+1006ced93:     	jmp	0x1006cedf8 <__ZN33FrostpunkUIEntityTrackerComponent12CreationFuncEi+0x30fc>
+1006ced98:     	popq	%rbx
+1006ced99:     	popq	%r14
+1006ced9b:     	popq	%rbp
+1006ced9c:     	retq
+1006ced9d:     	movq	0xd09f0c(%rip), %rdi    ## 0x1013d8cb0 <dyld_stub_binder+0x1013d8cb0>
+1006ceda4:     	callq	0x101138afa <dyld_stub_binder+0x101138afa>
+1006ceda9:     	testl	%eax, %eax
+1006cedab:     	je	0x1006cecd2 <__ZN33FrostpunkUIEntityTrackerComponent12CreationFuncEi+0x2fd6>
+1006cedb1:     	callq	0x100380e4a <__ZN39FrostpunkConstrainedAppearanceComponent12CreationFuncEi+0xa80>
+1006cedb6:     	leaq	0xf6c03b(%rip), %rdi    ## 0x10163adf8 <__ZGVZN22AnySerializationHelperI20eDeferredContextTypevE11GetPropertyEvE4prop+0x8>
+1006cedbd:     	movq	%rax, %rsi
+1006cedc0:     	callq	0x100c7deb0 <__ZN20AmbientSoundTemplate12CreationFuncEi+0x1960>
+1006cedc5:     	movq	0xd344c4(%rip), %rcx    ## 0x101403290 <dyld_stub_binder+0x101403290>
+1006cedcc:     	movl	%eax, (%rcx)
+1006cedce:     	movq	0xd09edb(%rip), %rdi    ## 0x1013d8cb0 <dyld_stub_binder+0x1013d8cb0>
+1006cedd5:     	callq	0x101138b00 <dyld_stub_binder+0x101138b00>
+1006cedda:     	jmp	0x1006cecd2 <__ZN33FrostpunkUIEntityTrackerComponent12CreationFuncEi+0x2fd6>
+1006ceddf:     	movq	%rax, %rbx
+1006cede2:     	movq	0xd09ec7(%rip), %rdi    ## 0x1013d8cb0 <dyld_stub_binder+0x1013d8cb0>
+1006cede9:     	callq	0x101138af4 <dyld_stub_binder+0x101138af4>
+1006cedee:     	movq	%rbx, %rdi
+1006cedf1:     	callq	0x1011386f8 <dyld_stub_binder+0x1011386f8>
+1006cedf6:     	ud2
