@@ -112,6 +112,14 @@ Runtime/visual acceptance and mass-translation readiness remain separate gates.
   with different repair timing and uncertainty. Unknown fish species do not
   establish several different species: `english.lang:10559` keeps that count
   unresolved with collective Russian wording.
+  Timely treatment is not necessarily a completed cure. Regression:
+  `english.lang:10811` failed to treat burns in time; keep failed timely care,
+  rather than asserting that a cure was not completed. Explicit full recovery in
+  `english.lang:10346` supports cured wording in that separate outcome.
+  Preserve lexical violence without inventing acts: thugs in
+  `english.lang:10820`, `english.lang:10831` and `english.lang:10832` retain a
+  violent-criminal label, rather than only follower status; this does not establish
+  particular murders, personal genders or identities.
 - For disposable task-owned transfer helpers with long non-ASCII literals, verify
   the exact source bytes as UTF-8 and execute an explicitly decoded compile result
   through a short ASCII wrapper. Avoid long physical source lines. Direct Python

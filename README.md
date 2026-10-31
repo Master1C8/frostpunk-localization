@@ -2227,6 +2227,25 @@ journey/acknowledgement exceptions, no old-value changes.
 Evidence: `localization/locales/ru/review/winterhome-late-generator-stages-worries-and-missing-children-author-edit/`.
 Full source/editorial/special-text/independent/runtime gates and earlier holds remain open.
 
+Batch 219 adds 78 independent Russian display-field drafts and 52 exact held-source
+dispositions across 28 complete parents 10785-10914. Rescue outcomes retain separate
+early death, recovery, above-elbow amputation and later death; timely treatment is
+distinct from completed cure. Violent thug register, food-risk uncertainty and the
+legacy hunting-death introduction remain source-faithful. All 78 Russian values
+received full paired/native reads; four prebuild repairs received 17-field whole-parent
+paired/native closure. 52 DO NOT TRANSLATE English/Polish values were inspected and
+preserved exactly; these are pending source holds, not Russian translations or
+accepted technical exclusions. 16 Russian-containing local parent solutions, 12 held-only
+decisions, four new character findings and three older medical pairs add no global
+or independent credit. No synthetic variable views were needed.
+The draft totals 20,024 authored dispositions and 19,162 changed values; candidate
+field coverage is 85.45%, with 3,200 lacking authored dispositions. The one build and
+one final-version verifier exited zero on their original sessions. Ordered delta,
+keys, protection and read-back pass; 961 prior pairs exact, two precise journey/report
+exceptions, no old-value changes.
+Evidence: `localization/locales/ru/review/winterhome-rescue-food-warning-and-held-backup-author-edit/`.
+Full source/editorial/special-text/independent/runtime gates and all earlier holds remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
