@@ -2087,6 +2087,20 @@ Exact delta, protection and read-back pass; 3,064 prior matching pairs are exact
 with no context exceptions. Full source/editorial/independent/runtime gates remain open.
 Evidence: `localization/locales/ru/review/refugees-ration-aftermath-sick-lords-and-craven-author-edit/`.
 
+Batch 211 adds fifteen complete parents, 142 Russian changes. Class-conflict
+offences, punishment alternatives, excluded-camp aid/theft and weapon demands
+received full paired and separate Russian reads. Three prebuild repairs received
+34-field closure; fifteen actual local solutions add no global census or independent
+acceptance credit. Victim/offender roles, unknown speaker gender, attributed claims,
+fixed resources/deadlines and proverb solutions remain distinct. Four older promise
+fields provide paired terminology context, without new target or full-parent credit.
+The draft totals 18,951 authored dispositions and 18,183 changed values;
+candidate field coverage is 81.08%, with 4,179 lacking authored dispositions.
+Exact delta, protection and read-back pass; 1,294 prior matching pairs are exact,
+with one bound named-Prison/generic-imprisonment pair and no old-value changes.
+Evidence: `localization/locales/ru/review/refugees-class-conflict-and-camp-retaliation-author-edit/`.
+Full source/editorial/special-text/independent/runtime gates and earlier holds remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
