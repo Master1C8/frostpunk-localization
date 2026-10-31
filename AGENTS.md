@@ -254,11 +254,21 @@ generic-policy link, when checking current roster coverage.
   the unsexed Outpost reply. Missing/unused pairs must still fail the strict verifier.
 - Dynamic-text dependencies include plain labels injected into a template, not only
   rows containing braces. The two date formats and all24 month-name values form
-  one26-field candidate group. Keep actual formatter/header reuse unverified until
-  traced. Refresh only an unreviewed registry case; preserve other case decisions.
-  Regression: omitting October must fail, and an FP-DYNAMIC refresh must retain
-  every unrelated reviewed case. Run `python3 -B -m unittest discover -s tools
+  one26-field candidate group. Bind the locale-dependent expected city name13516
+  with all39 other bare New London labels; keep the complete three-field prototype
+  intro and its four source angle annotations together. Keep actual formatter,
+  input normalization, achievement and annotation substitution behavior unverified
+  until traced. Refresh only an unreviewed registry case; preserve other decisions.
+  Regression: missing October, a missing city label or changed prototype annotation
+  must fail, and an FP-DYNAMIC refresh must retain every unrelated reviewed case.
+  Run `python3 -B -m unittest discover -s tools
   -p 'test_localization_special_registry.py' -v` after selector/refresh changes.
+- Unlock display references are separate from serialized internal symbols/GUIDs.
+  Use `tools/frostpunk_unlocks.py` for the complete ordered233-record catalog;
+  never translate the binary identities merely because the displayed value resembles
+  the symbol. Regression: all nine references must bind uniquely to the source
+  inventory, while a wrong symbol owner or duplicate GUID fails. Run
+  `python3 -B -m unittest discover -s tools -p 'test_frostpunk_unlocks.py' -v`.
 - Preserve conditional predicates, placeholder/icon identities and subtitle indices
   and timings. A byte search identifies candidate references, not a complete typed
   consumer graph or proof of runtime reachability. Random binary marker lookalikes
@@ -294,8 +304,11 @@ generic-policy link, when checking current roster coverage.
   parent; translating 8816 never changes the separately locked 8815 removal marker.
   Physical keycap labels, endonyms and unit symbols need explicit unchanged-visible
   reasons; a source-equal value is not automatically an untranslated defect or an
-  excluded technical record. Current bounded decisions: unchangedDisplayDecision
-  in `localization/CHECKPOINT.json`.
+  excluded technical record. Retain literal ASCII x U+0078 source placeholders
+  without inventing missing dialogue or substituting Cyrillic х; review their
+  complete parent and preserve separately authored neighboring voices. Current
+  bounded decisions: unchangedDisplayDecision and finalUnchangedCandidateDecision
+  in `localization/CHECKPOINT.json` ruDraft.
 - The reviewed 201-span credits contract permits headings and role descriptions while
   preserving names, legal text, styles and padding. Source-bound span extraction must
   never be called on edited target credits; use the dedicated target validator.

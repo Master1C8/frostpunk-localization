@@ -1,17 +1,50 @@
 """Source dependencies and narrow updates that preserve reviewed case evidence."""
 import copy
+import re
 from collections import Counter
 
 MONTHS = ('January', 'February', 'March', 'April', 'May', 'June', 'July',
           'August', 'September', 'October', 'November', 'December')
 MONTH_PREFIXES = ('General/LongMonthNames/', 'General/ShortMonthNames/')
+RENAME_KEY = ('Generated/QuestsConfig/Quests/Achievements/Entries/'
+              'Reconquest: You Had To Do It/Objectives/RenameCityQuestObjective854/Expected name')
+PROTOTYPE_INTRO = 'Generated/DilemmasConfig/Dilemmas/CustomScenario/Entries/Intro'
 
 
 def is_dynamic_source(row):
     value = row['value']
     return ('{' in value or any(token in value for token in
             ('|Point|', '|Danger|', '|_4|', '|_|'))
-            or row['key'].startswith(MONTH_PREFIXES))
+            or row['key'].startswith(MONTH_PREFIXES)
+            or value == 'New London'
+            or row['key'].startswith(PROTOTYPE_INTRO + '/'))
+
+
+def city_rename_dependencies(rows):
+    """Bind the locale-dependent expected name and every exact source name label."""
+    operands = [r for r in rows if r['key'].endswith('/Expected name')]
+    if (len(operands) != 1 or operands[0]['key'] != RENAME_KEY
+            or operands[0]['id'] != 'english.lang:13516' or operands[0]['value'] != 'New London'):
+        raise ValueError('Unsupported city-rename source operand')
+    selected = [r for r in rows if r['value'] == operands[0]['value']]
+    if (len(selected) != 40 or len({r['id'] for r in selected}) != 40
+            or len({r['key'] for r in selected}) != 40):
+        raise ValueError('Incomplete or ambiguous city-name dependency family')
+    return [r['id'] for r in selected]
+
+
+def prototype_intro_dependencies(rows):
+    """Keep the complete unfinished intro and its four exact source annotations."""
+    expected = {PROTOTYPE_INTRO + suffix for suffix in (
+        '/Choices/And so it begins/Text', '/Description', '/Displayed name')}
+    selected = [r for r in rows if r['key'].startswith(PROTOTYPE_INTRO + '/')]
+    if Counter(r['key'] for r in selected) != Counter(expected):
+        raise ValueError('Incomplete or ambiguous prototype-intro family')
+    description = next(r for r in selected if r['key'] == PROTOTYPE_INTRO + '/Description')
+    if re.findall(r'<[^<>\n]+>', description['value']) != [
+            '<starting population>', '<landing site>', '<goal>', '<region>']:
+        raise ValueError('Prototype-intro annotation contract differs')
+    return [r['id'] for r in selected]
 
 
 def date_month_dependencies(rows):

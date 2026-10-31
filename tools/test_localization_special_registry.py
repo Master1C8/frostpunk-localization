@@ -5,6 +5,7 @@ from pathlib import Path
 import unittest
 
 from localization_special_registry import (date_month_dependencies,
+    city_rename_dependencies, prototype_intro_dependencies,
     is_dynamic_source, refresh_unreviewed_case)
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -22,7 +23,7 @@ class RegistryTests(unittest.TestCase):
         expected = [f'english.lang:{n}' for n in [688, *range(689, 701), 705, *range(706, 718)]]
         self.assertEqual(ids, expected)
         dynamic = [row['id'] for row in self.rows if is_dynamic_source(row)]
-        self.assertEqual(len(dynamic), 1308)
+        self.assertEqual(len(dynamic), 1351)
         self.assertTrue(set(ids).issubset(dynamic))
 
     def test_missing_october_is_rejected(self):
@@ -62,6 +63,33 @@ class RegistryTests(unittest.TestCase):
         changed['sourceInventorySha256'] = '0'*64
         with self.assertRaisesRegex(ValueError, 'Source binding changed'):
             refresh_unreviewed_case(self.registry, changed, 'FP-DYNAMIC')
+
+    def test_real_rename_and_complete_prototype_dependencies(self):
+        rename = city_rename_dependencies(self.rows)
+        self.assertEqual(len(rename),40)
+        self.assertIn('english.lang:13516',rename)
+        self.assertEqual(prototype_intro_dependencies(self.rows),
+                         ['english.lang:4819','english.lang:4820','english.lang:4821'])
+        dynamic = {r['id'] for r in self.rows if is_dynamic_source(r)}
+        self.assertTrue(set(rename).issubset(dynamic))
+        self.assertTrue(set(prototype_intro_dependencies(self.rows)).issubset(dynamic))
+
+    def test_wrong_rename_operand_or_missing_label_is_rejected(self):
+        changed = copy.deepcopy(self.rows)
+        next(r for r in changed if r['id']=='english.lang:13516')['value']='Changed name'
+        with self.assertRaisesRegex(ValueError,'Unsupported city-rename source operand'):
+            city_rename_dependencies(changed)
+        with self.assertRaisesRegex(ValueError,'Incomplete or ambiguous city-name dependency family'):
+            city_rename_dependencies([r for r in self.rows if r['id']!='english.lang:1515'])
+
+    def test_missing_prototype_neighbor_or_changed_annotation_is_rejected(self):
+        with self.assertRaisesRegex(ValueError,'Incomplete or ambiguous prototype-intro family'):
+            prototype_intro_dependencies([r for r in self.rows if r['id']!='english.lang:4821'])
+        changed=copy.deepcopy(self.rows)
+        row=next(r for r in changed if r['id']=='english.lang:4820')
+        row['value']=row['value'].replace('<goal>','<different>')
+        with self.assertRaisesRegex(ValueError,'Prototype-intro annotation contract differs'):
+            prototype_intro_dependencies(changed)
 
 
 if __name__ == '__main__':

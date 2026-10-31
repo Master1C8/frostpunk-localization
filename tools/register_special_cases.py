@@ -6,6 +6,7 @@ import json
 from frostpunk_assets import file_digest, write_json
 from validate_source import conditional_signature
 from localization_special_registry import (date_month_dependencies,
+    city_rename_dependencies, prototype_intro_dependencies,
     is_dynamic_source, refresh_unreviewed_case)
 parser=argparse.ArgumentParser(description=__doc__)
 parser.add_argument('--refresh-case', choices=['FP-DYNAMIC'],
@@ -16,6 +17,8 @@ ROOT=Path(__file__).resolve().parents[1]
 SOURCE=ROOT/'localization/source/english-occurrences.jsonl'
 rows=[json.loads(l) for l in SOURCE.open()]
 calendar_ids=date_month_dependencies(rows)
+rename_ids=city_rename_dependencies(rows)
+prototype_ids=prototype_intro_dependencies(rows)
 receipts=[]
 for name in ['extraction-localizations.json','extraction-templates-archives-scenes-sequences.json',
              'extraction-common-textures-s3-animations-sounds-videos-custom_localizations-voices.json']:
@@ -127,6 +130,16 @@ dynamic_case['dateMonthDependencyGroup']={
  'sourceIds':calendar_ids,
  'binding':'Both declared date placeholders and the complete long/short month key families; candidate source dependencies, not a decoded engine lookup.',
  'acceptance':'Review all26 fields together; test date inflection and standalone month headers before selecting target forms. Runtime not-run.'}
+dynamic_case['cityRenameDependencyGroup']={
+ 'sourceIds':rename_ids,
+ 'binding':'Locale-bound expected name13516 and all39 other exact New London labels. Internal objective keys, state and binary identities remain exact.',
+ 'acceptance':'Expected target name equals the approved locale city term and every bound target label; verify raw quest resources unchanged. An offline string-equality check does not establish an actual achievement trigger.'}
+dynamic_case['prototypeIntroDependencyGroup']={
+ 'sourceIds':prototype_ids,
+ 'binding':'Complete three-field CustomScenario Intro; the source has four angle annotations. Their runtime substitution types are unverified, and existing non-Russian tables do not preserve every annotation identity universally.',
+ 'acceptance':'Translate the original prose without inventing source population/location types; preserve all four source annotations conservatively. Actual substitutions, inflection and consumer reachability remain needs-review.'}
+dynamic_case['nonTextDependencies'].append(dep('common','configs/frostpunkquestsconfig.bin',
+ 'RenameCityQuestObjective854 expected-name catalog consumer; comparison and user-input normalization remain runtime-unverified'))
 conditional_case['sourceAnomalies']=[{'id':r['id'],'issues':conditional_signature(r['value'])[2],
  'disposition':'Preserve the exact original control skeleton; renderer interpretation remains needs-review.'}
  for r in rows if conditional_signature(r['value'])[2]]

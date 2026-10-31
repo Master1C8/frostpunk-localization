@@ -2644,10 +2644,29 @@ the two explicitly flagged Polish notes in the original English table. The
 271-field complete context received paired/native coordinator reads, with one
 27-field prebuild repair and an 87-field affected closure. All 239 status
 prefixes and 804 whole locks remain exact; 218 equal-source pairs agree and
-35 offline count views were read. The draft changes 22,605 stored values;
-66 candidates remain unchanged (51 intentional values and 15 unresolved cases).
+35 offline count views were read. At that checkpoint the draft changed 22,605
+stored values; 66 candidates remained unchanged (51 intentional values and
+15 unresolved cases).
 This is bounded author editing, not full semantic, independent or runtime
 acceptance. See the [current decision](localization/locales/ru/review/legacy-prose-author-edit-20261031/current-decision.json).
+
+The last 15 unchanged-field holds now have explicit content dispositions:
+eight directly authored Russian values and seven exact ASCII `x` source
+placeholders. The current draft changes **22,613** values; all **58** remaining
+source-equal display/mixed candidates have explicit intentional reasons.
+All 55 fields in 11 complete stored groups received bounded paired/native
+coordinator reading. A strict 233-entry unlock parser separates internal
+symbols/GUIDs from nine localized display references; the five missing labels
+are now translated. The locale-dependent expected city name now agrees with
+all 39 other bare New London labels. Four prototype-intro annotations remain
+exact, with their actual substitutions and inflection unverified. The threat
+note's drawing interpretation is an explicit contextual inference, not a
+confirmed game-image fact. All 804 whole locks, 239 prefixes and 23,475 raw
+keys/order remain exact; only eight LANG values changed. Ten unrelated special
+cases and eight locale-decision objects are preserved. The full semantic pass,
+source/special-text acceptance, independent review, packaging and skipped
+runtime checks remain open. See the
+[candidate decision](localization/locales/ru/review/final-unchanged-candidates-20261031/current-decision.json).
 
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
