@@ -59,6 +59,24 @@ generic-policy link, when checking current roster coverage.
 - Keep ordered occurrence rows; never flatten the source into a tree that can drop
   duplicate keys or a node's own value. UTF-16 lengths count code units, not codepoints.
   Regression: a supplementary-plane sample occupies two UTF-16 units.
+- Catalog metadata is indexed by numeric catalog identity, not name-table ordinal.
+  Use `tools/frostpunk_catalog_metadata.py`; preserve both opaque fixed blocks,
+  all three string slots and optional date-shaped fields. These metadata dates
+  do not identify the gameplay date formatter. Regression: numeric2084 binds
+  DaysShort,1436 binds safety descriptions, and18691 binds Generator usability;
+  ordinal pairing would attach these notes to unrelated text. Full reconstruction
+  must match all4647239 source bytes, including legacy string bytes and opaque flags.
+  Run `python3 -B -m unittest discover -s tools -p 'test_frostpunk_catalog_metadata.py' -v`.
+  Inspect through `tools/inspect_catalog_metadata.py --output` with a new canonical
+  source-review folder. Its independent files have no rollback; scan.json is last,
+  and partial output requires hash reconciliation. Writer controls are in
+  `test_catalog_metadata_inspection_writer.py`.
+- The original Generator-usability annotation distinguishes usable from running
+  and fully serviceable, including when switched off. In Winterhome retain that
+  capability in all exact captions, related repair descriptions and the tutorial.
+  Regression: do not select12710 merely because it mentions Generator and operational;
+  its actual operational subject is the Repair Station. Match the real predicate,
+  review complete parents and leave unrelated operational subjects unchanged.
 - Cinematic language-table order is not serialized sequence order. Use
   `tools/frostpunk_cinematics.py` to decode the extracted cinematic configuration,
   bind actual typed catalog leaves and basket-slot GUIDs, and verify a byte-exact

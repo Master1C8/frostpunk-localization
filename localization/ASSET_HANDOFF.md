@@ -68,6 +68,18 @@ references. Known keys bind to 19,339 English IDs. This is supporting consumer e
 not a complete grammar parser. Unmatched IDs are not declared unused. Marker-like
 binary noise is excluded from candidate missing keys by the owning scanner recipe.
 
+The catalog metadata addendum now decodes all 23,820 records through EOF and
+reconstructs the complete 4,647,239-byte `l10n.bin` exactly. Metadata binds by
+numeric identity; name-table ordinal pairing is incorrect. All 46 custom
+annotations and their corresponding English/Russian fields were read. They
+supply contextual notes, tags and unit hints; the 546 catalog-only identities
+still have no stored English LANG value, and none has a custom annotation.
+The two fixed metadata blocks remain uninterpreted and exact. Their sole
+nonzero byte is enumerated in the scan. Optional date-shaped metadata does not
+resolve the gameplay calendar formatter. No source IDs, roles, original values
+or source inventory fingerprint changed. See
+`localization/source/review/catalog-metadata-20261031/current-decision.json`.
+
 ## Handoff entry gates
 
 | Gate | Status | Meaning |
@@ -76,7 +88,7 @@ binary noise is excluded from candidate missing keys by the owning scanner recip
 | Complete stored LANG-table conversion | passed | Counts, spans, keys and original byte identity verified |
 | Scoped table-volume assessment | passed | Counts refer only to the declared stored/candidate scopes |
 | Whole-game source/consumer completeness | needs-review | Reachability, hardcoded text, embedded image/video text and full consumer semantics remain open |
-| Special-scene discovery | partial | Seven risk groups registered; no exhaustive absence claim |
+| Special-scene discovery | partial | Eleven risk groups registered; no exhaustive absence claim |
 | Rebuilt archive game-loader acceptance | not-run | Local read-back is not the real game loader |
 | Script/font/layout runtime feasibility | not-run | Static coverage is not shaping or visual acceptance |
 | Ready for source glossary or mass translation | no | Resolve the applicable source and renderer gates first |

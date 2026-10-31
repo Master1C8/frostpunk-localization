@@ -2668,6 +2668,21 @@ source/special-text acceptance, independent review, packaging and skipped
 runtime checks remain open. See the
 [candidate decision](localization/locales/ru/review/final-unchanged-candidates-20261031/current-decision.json).
 
+The full catalog metadata addendum now reconstructs all 23,820 records and
+every source byte. Its 46 custom annotations bind by numeric ID, with a
+regression against incorrect name-table-ordinal pairing. One annotation
+explicitly distinguishes Winterhome Generator usability from active running
+or complete serviceability. A consolidated 16-value Russian repair applies
+that distinction across matching captions, repair descriptions and the tutorial;
+37 complete context fields were read paired/native, including the unchanged
+Repair Station negative control. Exactly 16 LANG values changed, with 45 strict
+equal-source pairs, all protected data and all unrelated records preserved.
+Counts remain 22,613 changed values and 58 intentional source-equal candidates.
+This resolves a bounded modality defect; final source readiness and the full
+semantic/independent audits remain pending. See the
+[metadata inspection](localization/source/review/catalog-metadata-20261031/current-decision.json)
+and [usability repair](localization/locales/ru/review/generator-usability-author-repair-20261031/current-decision.json).
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
