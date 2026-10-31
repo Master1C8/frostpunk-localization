@@ -28,6 +28,11 @@ task-owned clone, which is now stopped. A local rebuild/read-back
 pass does not establish that Frostpunk loads it or renders any target script.
 Runtime/visual acceptance and mass-translation readiness remain separate gates.
 
+Historical census mappings predate later approved glossary additions. Before proposing
+a missing entry, reconcile its identity against the current canonical stable IDs.
+Regression: census case331 maps to existing `frostpunk-dissident-engineer` in the
+328-entry source; it must not generate a duplicate character addition.
+
 ## Parser and validation invariants
 
 - Preserve original archive version, hash/name identity, record order, compression
