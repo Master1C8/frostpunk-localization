@@ -2101,6 +2101,23 @@ with one bound named-Prison/generic-imprisonment pair and no old-value changes.
 Evidence: `localization/locales/ru/review/refugees-class-conflict-and-camp-retaliation-author-edit/`.
 Full source/editorial/special-text/independent/runtime gates and earlier holds remain open.
 
+Batch 212 adds nineteen complete parents, 135 Russian changes. Five distinct
+Refugees endings, past discoveries and health/food demands received full paired and
+separate Russian reads. Four prebuild corrections received 23-field closure; twelve
+literal variable views check count-neutral Ration wording without engine-domain proof.
+Nineteen actual local decisions, three complete character cases and two older paired
+duration fields add no global census or independent acceptance credit. Unknown time,
+attributed claims, admission versus cure, Triage deaths and differing deadlines remain
+explicit. All 531 stored main Refugees fields now have Russian drafts; the separate
+98-field unused namespace retains English locks and unresolved reachability/exclusion.
+The draft totals 19,086 authored dispositions and 18,318 changed values;
+candidate field coverage is 81.68%, with 4,044 lacking authored dispositions.
+Exact delta, protection and read-back pass; 1,812 prior pairs are exact, no exceptions
+or old-value changes. Original build terminal metadata was not observed; complete
+output/manifest and actual artifact were independently verified without rebuilding.
+Evidence: `localization/locales/ru/review/refugees-endings-past-discoveries-health-food-demands-author-edit/`.
+Full source/editorial/special-text/independent/runtime gates and earlier holds remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.

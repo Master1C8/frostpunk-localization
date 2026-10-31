@@ -91,6 +91,9 @@ Runtime/visual acceptance and mass-translation readiness remain separate gates.
   a shipment sent late. Keep its unsent state separate from the schedule qualifier.
   Wild illness stories in `english.lang:9636` remain attributed rumours: do not
   certify either contagion or the rumours' falsity without further source evidence.
+  Unknown elapsed time does not establish a duration unit or minimum. Regression:
+  abandoned who knows how long ago in `english.lang:9879` stays unknown when;
+  do not add years, while retaining the separate explicit hours of digging.
 - For disposable task-owned transfer helpers with long non-ASCII literals, verify
   the exact source bytes as UTF-8 and execute an explicitly decoded compile result
   through a short ASCII wrapper. Avoid long physical source lines. Direct Python
