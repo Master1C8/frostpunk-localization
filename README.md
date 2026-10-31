@@ -2366,6 +2366,23 @@ Next selection covers all246 remaining MorningOneliners,19985-20230 in twelve
 complete groups. Full source bodies not yet read; LightFaith differs from FaithLight.
 All full source/glossary/special-text/semantic/independent/runtime gates stay open.
 
+Batch 226 adds 246 independent Russian display fields in twelve complete groups:
+remaining LightFaith/mood/OrderLight mornings, post-breakpoint rhetoric and storm
+reactions. All 246 received paired/native reads; twelve refinements received
+66-field/eight-context full paired/native closure. One build and one verifier
+exited zero on their original sessions. Keys, ordered changes, protected values,
+hashes and read-back pass; 61 exact prior pairs/55 fields match, zero exceptions.
+All 354 stored MorningOneliners fields now have changed Russian draft dispositions.
+Memory, invocation, conditional/actual states and individual/collective pronouns
+remain distinct; no actual guilt, death, miracle or weather metric is inferred.
+The complete draft totals 21,435 dispositions/20,420 changed values (91.06% of
+candidate fields), with 1,941 candidates lacking dispositions and 65 authored
+unchanged candidates. 771 of 1,897 Oneliners fields have dispositions; 1,126 remain.
+Evidence: `localization/locales/ru/review/oneliners-remaining-mornings-order-and-storm-author-edit/`.
+Next metadata selection covers 220 fields20231-20450 in five complete groups,
+including the first Builders groups; full source bodies not yet read. All full
+source/glossary/special-text/semantic/independent/runtime gates and earlier holds remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.

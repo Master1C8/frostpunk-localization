@@ -85,6 +85,10 @@ Runtime/visual acceptance and mass-translation readiness remain separate gates.
   without inventing complete capture or control of the Evacuation Centre.
   Looks dangerous in `english.lang:7888` remains an impression, and We are afraid
   in `english.lang:7905` retains the collective viewpoint.
+  Memory in `english.lang:20091` and `english.lang:20172` remains remembering,
+  not a substituted seeing act. A blessing invocation in `english.lang:20185`
+  is distinct from an asserted blessing. Completed world deterioration in
+  `english.lang:20214` remains distinct from the ongoing image in `english.lang:20116`.
   A hypothetical better-leader comparison in `english.lang:19886` and
   `english.lang:19967` remains conditional. In `english.lang:19965`, the
   comparison is happier, not unqualified better living conditions.
