@@ -1,0 +1,46 @@
+
+localization/runtime/2026-10-29/FrostpunkProbe.app/Contents/MacOS/Frostpunk:	file format mach-o 64-bit x86-64
+
+Disassembly of section __TEXT,__text:
+
+00000001010feae0 <__ZZN3Any16LargeTypeManagerI8DynarrayI10SimpleGUIDEEC1EvENUlRmE0_8__invokeES5_>:
+101101eaa:     	pushq	%rbp
+101101eab:     	movq	%rsp, %rbp
+101101eae:     	movq	(%rdi), %r9
+101101eb1:     	testq	%r9, %r9
+101101eb4:     	je	0x101101eec <__ZZN3Any16LargeTypeManagerI8DynarrayI10SimpleGUIDEEC1EvENUlRmE0_8__invokeES5_+0x340c>
+101101eb6:     	movzwl	(%r9), %edx
+101101eba:     	testq	%rsi, %rsi
+101101ebd:     	je	0x101101efb <__ZZN3Any16LargeTypeManagerI8DynarrayI10SimpleGUIDEEC1EvENUlRmE0_8__invokeES5_+0x341b>
+101101ebf:     	movzwl	(%rsi), %ecx
+101101ec2:     	xorl	%r8d, %r8d
+101101ec5:     	movl	%ecx, %eax
+101101ec7:     	orw	%dx, %ax
+101101eca:     	je	0x101101f12 <__ZZN3Any16LargeTypeManagerI8DynarrayI10SimpleGUIDEEC1EvENUlRmE0_8__invokeES5_+0x3432>
+101101ecc:     	movl	$0x2, %eax
+101101ed1:     	cmpw	%cx, %dx
+101101ed4:     	jne	0x101101f0c <__ZZN3Any16LargeTypeManagerI8DynarrayI10SimpleGUIDEEC1EvENUlRmE0_8__invokeES5_+0x342c>
+101101ed6:     	movzwl	(%r9,%rax), %edx
+101101edb:     	movzwl	(%rsi,%rax), %ecx
+101101edf:     	addq	$0x2, %rax
+101101ee3:     	movl	%ecx, %edi
+101101ee5:     	orw	%dx, %di
+101101ee8:     	jne	0x101101ed1 <__ZZN3Any16LargeTypeManagerI8DynarrayI10SimpleGUIDEEC1EvENUlRmE0_8__invokeES5_+0x33f1>
+101101eea:     	jmp	0x101101f12 <__ZZN3Any16LargeTypeManagerI8DynarrayI10SimpleGUIDEEC1EvENUlRmE0_8__invokeES5_+0x3432>
+101101eec:     	testq	%rsi, %rsi
+101101eef:     	je	0x101101f07 <__ZZN3Any16LargeTypeManagerI8DynarrayI10SimpleGUIDEEC1EvENUlRmE0_8__invokeES5_+0x3427>
+101101ef1:     	xorl	%eax, %eax
+101101ef3:     	cmpw	(%rsi), %ax
+101101ef6:     	sbbl	%r8d, %r8d
+101101ef9:     	jmp	0x101101f12 <__ZZN3Any16LargeTypeManagerI8DynarrayI10SimpleGUIDEEC1EvENUlRmE0_8__invokeES5_+0x3432>
+101101efb:     	xorl	%r8d, %r8d
+101101efe:     	testw	%dx, %dx
+101101f01:     	setne	%r8b
+101101f05:     	jmp	0x101101f12 <__ZZN3Any16LargeTypeManagerI8DynarrayI10SimpleGUIDEEC1EvENUlRmE0_8__invokeES5_+0x3432>
+101101f07:     	xorl	%r8d, %r8d
+101101f0a:     	jmp	0x101101f12 <__ZZN3Any16LargeTypeManagerI8DynarrayI10SimpleGUIDEEC1EvENUlRmE0_8__invokeES5_+0x3432>
+101101f0c:     	movl	$0x1, %r8d
+101101f12:     	testl	%r8d, %r8d
+101101f15:     	setne	%al
+101101f18:     	popq	%rbp
+101101f19:     	retq

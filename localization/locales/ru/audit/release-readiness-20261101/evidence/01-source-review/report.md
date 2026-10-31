@@ -1,0 +1,22 @@
+# Independent source-readiness review
+
+The bounded read-only review is complete. The current Russian candidate is **not yet ready for the formal full semantic freeze**: six objective source, glossary and special-case findings remain for coordinator disposition. This is not a target semantic audit or a runtime test.
+
+- `SR-01`: native full-day work-rigor text bypasses the localized range template. Its source/locale contract must include the native literal and LANG13416/23176/23179.
+- `SR-02`: native FEEDBACK is a UI fallback for null/empty inputs, with distinct predicates in its two callers. It needs an explicit fallback-display adaptation/disposition.
+- `SR-03`: FP-COND, FP-DYNAMIC and FP-CINEMATIC have no Russian locale decisions. Reconcile their actual complete groups, including the26-field calendar contract and stored cinematic order, before freezing the semantic audit.
+- `SR-04`: the495-case roster receipt union contains494 explicit decisions. Case208 is missing. This reviewer read its132 source fields across31 complete parents and supplies a supported anonymous-voice disposition; the coordinator can add a new receipt without rewriting history or adding a glossary ID.
+- `SR-05`: the local reviewed328-entry Russian glossary is absent from the master canonical locale layer. Integrate the exact candidate, preserve other locales and run the canonical structural check. No third full glossary reread or publication is required by this gap.
+- `SR-06`: plausible native/inline UI defaults still need a bounded source-role ledger. Do not claim complete text coverage from LANG alone or demand speculative proof of every engine path.
+
+`findings.json` is the complete objective finding list, including evidence, exact selectors, required dispositions and limits. `dispositions.json` records supported handling of generated save filenames, ordinal formatting,546 catalog-only absent values, original placeholders/conditional defect, three absent cinematic slides, current stable roster IDs and runtime scope.
+
+The generated save literal now traces into `name.save` under `saves`. Preserve it as generated file data, with possible visible-data caveat; do not rename existing saves. This is distinct from the confirmed display/fallback roles of24h andFEEDBACK. Their same-span source allocations and all recorded direct references are in `native-contract.json`. Zero rawLE64 hits and no recorded direct interior aliases do not prove a complete indirect consumer closure. Any changed signed literal invalidates the original developer signature; a derived signature and static byte checks cannot prove OS/game loading or rendering.
+
+All297 frozen/input bindings checked in `mechanical-evidence.json` match. The source comparison confirms all23475 stored identities, values, key/value/source spans and order are exact against the historical source. Current roles are20955 display,1716 mixed and804 preserve-exactly. This preserves prior applicable evidence; it does not add editorial acceptance. The catalog anomaly categories remain353 current-reference,5 historical-only and188 without recorded reference.
+
+Actual reading is210 original LANG values, including132 fields in the case208 closure; all36 current character/narrative glossary entries;20 focused census items; all131 UTF16 literal values; the11 special-case contracts; and the bounded native consumers listed in `read-scope.json`. The remaining corpus, all649 census evidence and26968 UTF8 spans were not newly semantically reread. Hashes/count checks receive no semantic coverage credit. No official Russian LANG wording, replacement Russian phrases, helpers, source inventories, checkpoints, translations or Git state were changed.
+
+Coordinator next steps are concrete: adopt the208 receipt; settle native display adaptation and its signature/delivery boundary; reconcile the three missing locale-special decisions and calendar assumptions; integrate/pin the Russian glossary; then refreeze the changed source/context inputs for the complete semantic reviewer. Runtime stays owner-skipped/unverified. Preserve bounded source defects instead of inventing originals or repeating unchanged searches.
+
+Measured reviewer usage and its cutoff are in `usage.json`; the reporting tail after that cutoff is unmeasured. Parent orchestration usage belongs to the coordinator's separate accounting. No descendants or other model calls were made.

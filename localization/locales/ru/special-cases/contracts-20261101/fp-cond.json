@@ -1,0 +1,633 @@
+{
+  "locale": "ru",
+  "sourceLocale": "en",
+  "sourceInventorySha256": "ab78e54cb50b095c8ef45cfe2e3cb4200dba2c00dc53bb8778b1e9aac9103230",
+  "sourceLangSha256": "de699eadec1bae4a6e538be511cc0569946c6ed29383ddbdcf6115e6095bacd2",
+  "targetLangSha256": "f96f550f9fe9e963787ce78f6ae90a81df25a3d8f20dbcb26ffab03ac56caea5",
+  "sourceGlossaryRawSha256": "137dc08638889288c5a0ae22dd557b15034113ea394bf3ddd73dcd68b2541171",
+  "localRuGlossarySha256": "d007373471ddefb479a2e9f97fbc179df63c88ec64de49e8a0d8575ee35821f0",
+  "canonicalRuLayerSha256": "3bc297ab87f54ab1ba16f2be95c0892d1e3ede4f710454b2bd0d67fbdb21af15",
+  "sourceRegistryBeforeSha256": "631564e5f4225807e3ca4e1a491b7c19da277781ed634d158853b4e15c04d1ff",
+  "policySha256": "bbd2e79512f47ce1f1e10b506b1214416afc701568ef7b167567fc4d51ec9397",
+  "runtime": "owner-skipped; unverified",
+  "editorial": "full semantic and independent diff not-run",
+  "caseId": "FP-COND",
+  "staticContract": {
+    "wordingRoute": "Use the current authored Russian values in every registered field, with complete source parents and exact conditional branch order. No logic/control-byte changes.",
+    "grammar": "Read each source and target branch in its containing exchange. Preserve branch-specific subject, agency, number, modality, chronology and source-supported speaker strategy. A global token multiset is insufficient.",
+    "adapter": "The LANG compiler preserves source syntax and branch-scoped controls; no new renderer or conditional evaluator.",
+    "sourceDefect": "Keep the original nested/unclosed conditional in english.lang:22371 exact. Do not repair control bytes or certify its renderer behavior.",
+    "acceptanceScenarios": [
+      "All99 source-bound fields and their actual parents are available to the complete semantic reviewer.",
+      "All literal if/else/endif structure and branch-local formatter/icon identities remain exact.",
+      "Review alternatives conservatively; no unsupported reachability or predicate interpretation."
+    ],
+    "runtime": "Owner-skipped; original condition evaluation and rendered layout remain unverified."
+  },
+  "bindings": [
+    {
+      "id": "english.lang:26",
+      "sourceUtf16Sha256": "ba89669a500460b16752c9d397755f8053ff6ad827deed842cc90e1e1a061a70",
+      "targetUtf16Sha256": "69b16707a7dd3d081442fbc538b84cd24c8be5917f2973aa30873c4aecc385a9",
+      "owner": "localization/locales/ru/batches/001-buildings.json"
+    },
+    {
+      "id": "english.lang:248",
+      "sourceUtf16Sha256": "aed2a4aed319d1e99b9def3020275680eae53e2fc212b42d6fed001e513a8737",
+      "targetUtf16Sha256": "046a6365ddc67f90e6e8ae8b5dd2fcb47439bbca23b2bd7febf4c52f756f9607",
+      "owner": "localization/locales/ru/batches/004-services-and-industry.json"
+    },
+    {
+      "id": "english.lang:431",
+      "sourceUtf16Sha256": "95c0b013905c7316b5c4b369ecd929f3b06ea3c033dba68cf9f0cd0c0c1e0bb8",
+      "targetUtf16Sha256": "14815c04f128872f0d7e7307c9584bf889124b37b82676f9d07e5c37fc02df11",
+      "owner": "localization/locales/ru/batches/006-weather-and-action-errors.json"
+    },
+    {
+      "id": "english.lang:486",
+      "sourceUtf16Sha256": "e641625d2ad6a28cbebee150d93c130b3666e35bd445541bdc07dda2bf4ab28a",
+      "targetUtf16Sha256": "560290b88b88ed36c133ca864aa070eed41d8b522a85486219c70ce67740afd6",
+      "owner": "localization/locales/ru/batches/006-weather-and-action-errors.json"
+    },
+    {
+      "id": "english.lang:2371",
+      "sourceUtf16Sha256": "f447ca106d81320cd787ca6532993ac9e67fc58ee39a61dce9ad5cd30896c7fd",
+      "targetUtf16Sha256": "ef09cad18d707305c048320a1e5f923da400d79db5815857277c2755b35f0d47",
+      "owner": "localization/locales/ru/batches/108-builders-health-and-food-demands.json"
+    },
+    {
+      "id": "english.lang:2386",
+      "sourceUtf16Sha256": "22d5ab37710af3f67f1773a613ac5b4f54ce3e1778809423a3476afbf92181e3",
+      "targetUtf16Sha256": "091e212bea7d512bbcc0ac9c4f0751e34181344fe95aa4fae4ea9c3ddfcb121b",
+      "owner": "localization/locales/ru/batches/108-builders-health-and-food-demands.json"
+    },
+    {
+      "id": "english.lang:2400",
+      "sourceUtf16Sha256": "bbf4c912b9f7467c2994b2034e7fd017d63c64863db125f2ab3f613e8476866c",
+      "targetUtf16Sha256": "4460af2fd298c5d1301519ffdfdf0623c65865354f65a0353f70ac02fac72d9f",
+      "owner": "localization/locales/ru/batches/108-builders-health-and-food-demands.json"
+    },
+    {
+      "id": "english.lang:2414",
+      "sourceUtf16Sha256": "67ff4af70ea7df24be41b9a155ff87be612e500bc241c0b5199d01b4e6cf8767",
+      "targetUtf16Sha256": "0a0617f90bd0e88c839569f0e96f77dec36243a9f475bf508e03c7746e8707b9",
+      "owner": "localization/locales/ru/batches/108-builders-health-and-food-demands.json"
+    },
+    {
+      "id": "english.lang:2426",
+      "sourceUtf16Sha256": "051017d96176dfad190eb8d7fcaa7f337258906e542d222b9e6e86dd658609ef",
+      "targetUtf16Sha256": "a48b912ba969fa0292af3ba24f6f9dfae1bb642542b6b5af34baaea80660ba72",
+      "owner": "localization/locales/ru/batches/108-builders-health-and-food-demands.json"
+    },
+    {
+      "id": "english.lang:2438",
+      "sourceUtf16Sha256": "87a6c68b514d4aa461d1ff2ed12f04711e4f5f3df62df61bb62d7abd327b3a65",
+      "targetUtf16Sha256": "c1159ecd16084d3bc5b969b38295192f97e3aaac67964e5cd3783af80c8ea7e6",
+      "owner": "localization/locales/ru/batches/109-builders-shelter-and-safety-demands.json"
+    },
+    {
+      "id": "english.lang:2451",
+      "sourceUtf16Sha256": "1fec4d1fe7b2ee36b0e0d9723cacf039cab700b897b1f63c4bda56f1c3437573",
+      "targetUtf16Sha256": "825f0b005f0b72ea62e065d0fdfc21d58e77e52028264916a420953f94809714",
+      "owner": "localization/locales/ru/batches/109-builders-shelter-and-safety-demands.json"
+    },
+    {
+      "id": "english.lang:2463",
+      "sourceUtf16Sha256": "e546a6067926d2189f864d7e5f0f9069bb89dc3bf6db7aa18aee18e7861d3fa7",
+      "targetUtf16Sha256": "7e286fb5f42f64d3c65fa028c5bae5f962fda7e37e868cfab31931d9111f80f9",
+      "owner": "localization/locales/ru/batches/109-builders-shelter-and-safety-demands.json"
+    },
+    {
+      "id": "english.lang:2478",
+      "sourceUtf16Sha256": "330dc3a334278dae26a1df9e62fa599bdf7b3b72ff2684bf7146e339719c7b8e",
+      "targetUtf16Sha256": "b7ffe6c3fb20bdaf06b97b611fbf59e7498220cc8643281314256825cf6f298c",
+      "owner": "localization/locales/ru/batches/109-builders-shelter-and-safety-demands.json"
+    },
+    {
+      "id": "english.lang:2492",
+      "sourceUtf16Sha256": "78a6d1758cd4b7c51ffb18fbaa54447ca74ebf4897b3a4003a93e7b6df296633",
+      "targetUtf16Sha256": "2563bfcf83d18a390eda4ca58f4f589a8215e2242f59b2e0092a01f75a0ebf90",
+      "owner": "localization/locales/ru/batches/110-builders-home-and-workplace-heating-demands.json"
+    },
+    {
+      "id": "english.lang:2507",
+      "sourceUtf16Sha256": "63de778c5c719b1bb7a1ed81d5b54be1bca3872207f6d1ecd967446973146728",
+      "targetUtf16Sha256": "f636fb1afab391e86ae30553d3956dade8bb7929e2c6e607695243fa476790dc",
+      "owner": "localization/locales/ru/batches/110-builders-home-and-workplace-heating-demands.json"
+    },
+    {
+      "id": "english.lang:2519",
+      "sourceUtf16Sha256": "04d2d9ae6947400639616588aef9a716311b15e02bb86bbce559a5a219a4a90e",
+      "targetUtf16Sha256": "526093ad36795fa113fbfcdde9b68b04816bf7c91695720206fa399d39d54f61",
+      "owner": "localization/locales/ru/batches/110-builders-home-and-workplace-heating-demands.json"
+    },
+    {
+      "id": "english.lang:2532",
+      "sourceUtf16Sha256": "776715fe68c536a6680a5e2d9a4c96f68b5d545e0748d2f06de39974979913bd",
+      "targetUtf16Sha256": "bfdcc2b327feed0278d824abd98d095e0a07ea40fe9fbf5e55e9aafac605b207",
+      "owner": "localization/locales/ru/batches/110-builders-home-and-workplace-heating-demands.json"
+    },
+    {
+      "id": "english.lang:2546",
+      "sourceUtf16Sha256": "27982f68431cfe08f820271c2cc29f64f6e815f77c1659799f8c5124469faeae",
+      "targetUtf16Sha256": "745a2eb0890c235ee6953fcdd1780f8c8938376c21a85da7b3344b00e54bed97",
+      "owner": "localization/locales/ru/batches/110-builders-home-and-workplace-heating-demands.json"
+    },
+    {
+      "id": "english.lang:2558",
+      "sourceUtf16Sha256": "a2e55dc87f104ed51862b5f20d8417dbac553e049fbf34e08909d5c62434f6cd",
+      "targetUtf16Sha256": "03def3fffe8709c1b1c902aef9858cde2d4ef94f940ad0ac3d1cecdf14faf709",
+      "owner": "localization/locales/ru/batches/110-builders-home-and-workplace-heating-demands.json"
+    },
+    {
+      "id": "english.lang:2567",
+      "sourceUtf16Sha256": "6217e8eb2fd01bfe0a4cb6255f33a8d12566ff9c6d893a348f00a8015ee92547",
+      "targetUtf16Sha256": "c574794505e4ec1d8b346eb7043ea54386abd7895b3255af7b97e6aac8192584",
+      "owner": "localization/locales/ru/batches/111-builders-policy-and-shift-protests.json"
+    },
+    {
+      "id": "english.lang:2588",
+      "sourceUtf16Sha256": "f39a4fb611c03ff766aa0fd312a6332aff3b46b28841acc7cce45f2973010429",
+      "targetUtf16Sha256": "bf29f458d6af0547b9105372893cfc877c31113b09f4f62810950c614e22c045",
+      "owner": "localization/locales/ru/batches/111-builders-policy-and-shift-protests.json"
+    },
+    {
+      "id": "english.lang:2600",
+      "sourceUtf16Sha256": "7259a90c714a99fe3edcefade8a55c6047238c3ceca564125dabd9a8e97e54d9",
+      "targetUtf16Sha256": "78de81b30b26a69de4c1145ae639a400914b14aa91b6b367213efa410008c871",
+      "owner": "localization/locales/ru/batches/111-builders-policy-and-shift-protests.json"
+    },
+    {
+      "id": "english.lang:2612",
+      "sourceUtf16Sha256": "5bdc28219f50df3784047ae8ad921523e3c82e94fc3b5e8faa2a9544b2186012",
+      "targetUtf16Sha256": "17a679a3444ab29862453308b2ba0d058b92468bf4ccb582626e12bf3047f3c6",
+      "owner": "localization/locales/ru/batches/111-builders-policy-and-shift-protests.json"
+    },
+    {
+      "id": "english.lang:2624",
+      "sourceUtf16Sha256": "30f173d1ae1401583073b383b939b1892780572024e1d003bc40464e737126c7",
+      "targetUtf16Sha256": "268ab38f67c6026a9e26b2431e69fc5789e6cd22f269829cf42a301c214aa17a",
+      "owner": "localization/locales/ru/batches/111-builders-policy-and-shift-protests.json"
+    },
+    {
+      "id": "english.lang:3872",
+      "sourceUtf16Sha256": "ea8c137aae4e746988c1f36c3611b786183a6aae67788c73bd1bd9d8971dc3d5",
+      "targetUtf16Sha256": "0d11fe57fcbd2c5935e0acc7aa75e0ad12573a164c50b00c1c80668018e76cc3",
+      "owner": "localization/locales/ru/batches/136-builders-last-ships-pleas-and-sedition.json"
+    },
+    {
+      "id": "english.lang:3882",
+      "sourceUtf16Sha256": "263a4f288f145cdedd2a21a5becec9b79ff977e9faf7444b6829c1082ec0f91e",
+      "targetUtf16Sha256": "8e4f1334648ed8ea50beec14183b32e5854f15070a7798f8ae50b1caa4f4dabc",
+      "owner": "localization/locales/ru/batches/136-builders-last-ships-pleas-and-sedition.json"
+    },
+    {
+      "id": "english.lang:3898",
+      "sourceUtf16Sha256": "468efe20aa083dfc2c2b9e33c110c95b7d9f4c54e6513a242917e43c87ec231b",
+      "targetUtf16Sha256": "10ada265eaee28fbe3085d0743bd5ac86bad2bcba5f0aaf73c87bf86aa0b3136",
+      "owner": "localization/locales/ru/batches/136-builders-last-ships-pleas-and-sedition.json"
+    },
+    {
+      "id": "english.lang:3911",
+      "sourceUtf16Sha256": "5ca3b9b86508e7155485221b15b350b4d8eba2336f733b3b56e28981835c6ac0",
+      "targetUtf16Sha256": "87485655064f1148abe74aab77fb89fb32484f9611ce271a599d3b60201f8dc0",
+      "owner": "localization/locales/ru/batches/136-builders-last-ships-pleas-and-sedition.json"
+    },
+    {
+      "id": "english.lang:3924",
+      "sourceUtf16Sha256": "26b3c83f3c304e73fb46a259526b16f850035f984eff6c8231337dddf8ca87b9",
+      "targetUtf16Sha256": "da68a6beb5bcd21088c9dafd63b9b7c64c3787e571104d92863cd658ec9a526b",
+      "owner": "localization/locales/ru/batches/136-builders-last-ships-pleas-and-sedition.json"
+    },
+    {
+      "id": "english.lang:4112",
+      "sourceUtf16Sha256": "83b5922e312d0a964f52951a1b2f2b129274152113697df6eb4f4b944a27deea",
+      "targetUtf16Sha256": "5a323706a594d956285038a01be3f272189b9bf0ca85967214d05a4b1755d9d5",
+      "owner": "localization/locales/ru/batches/140-builders-winter-warmth-amputations-and-lookout.json"
+    },
+    {
+      "id": "english.lang:4116",
+      "sourceUtf16Sha256": "04b8ef2ba139dca980a58ca0f0bad430c494c94dd7d6e6c46e388cb20ee45a88",
+      "targetUtf16Sha256": "32a6677732e334ef101ca71568eaccfbfdbd52001d347bfde7d0a6c567472d4b",
+      "owner": "localization/locales/ru/batches/140-builders-winter-warmth-amputations-and-lookout.json"
+    },
+    {
+      "id": "english.lang:4157",
+      "sourceUtf16Sha256": "27c2f542de7e98f89942b182845c3e5c89d31ffd446255a1225c232270786047",
+      "targetUtf16Sha256": "8553dda024bca58864737addff4ab30ea01ebaea20dc5cc81e8af6aac16217c1",
+      "owner": "localization/locales/ru/batches/140-builders-winter-warmth-amputations-and-lookout.json"
+    },
+    {
+      "id": "english.lang:4170",
+      "sourceUtf16Sha256": "c795dc23bc009070e35ade494e24ae962b88bba93addf7ec9faddb624226748f",
+      "targetUtf16Sha256": "cc55fc3ca49ae1d5d7179ca341e5c0172e464e4c9e7ff0d6d98c08cb437d7641",
+      "owner": "localization/locales/ru/batches/141-builders-winter-authority-hunger-and-isolation.json"
+    },
+    {
+      "id": "english.lang:4210",
+      "sourceUtf16Sha256": "ef229dd20d1194dd360088a2c06a919a6aa10af773ebc3daae2ea57d7bbef94f",
+      "targetUtf16Sha256": "cc9f69448a0052745746f8223ca77b6e23497043cd417122be4474cbed8f821f",
+      "owner": "localization/locales/ru/batches/141-builders-winter-authority-hunger-and-isolation.json"
+    },
+    {
+      "id": "english.lang:4222",
+      "sourceUtf16Sha256": "157695d8798cc77b9cd84d689a2c054f1c1cec1b374bd079d1c8f4360e01db99",
+      "targetUtf16Sha256": "0069a85f32ad079dd6b9f9e82e628bb88d5504dda38d07f55299d54c2ec8605f",
+      "owner": "localization/locales/ru/batches/141-builders-winter-authority-hunger-and-isolation.json"
+    },
+    {
+      "id": "english.lang:4364",
+      "sourceUtf16Sha256": "2b27b7d8534d940dfc8eac88ba862af17da42beec2abd9fa11dfc5cd84f991f4",
+      "targetUtf16Sha256": "d7b2c46fbed7572a178e8971926d7feee0b99c222001494270c9ea7747de0dd2",
+      "owner": "localization/locales/ru/batches/144-builders-family-letters-parcel-and-photograph.json"
+    },
+    {
+      "id": "english.lang:4393",
+      "sourceUtf16Sha256": "d6f4eca29257359eba400c06af352b55321c631e9fd7b6981606ef216845dfd5",
+      "targetUtf16Sha256": "71a6055ee2129bf031dc2d57766201453a7c9127afa373146691bc2c8333e039",
+      "owner": "localization/locales/ru/batches/144-builders-family-letters-parcel-and-photograph.json"
+    },
+    {
+      "id": "english.lang:4411",
+      "sourceUtf16Sha256": "2b58eccebab4b4bac98d86886e0b2a98332215f79479a271c3bd90c012877f06",
+      "targetUtf16Sha256": "202843a45eac4e05548b2d64376d591ce822d5bbcec565d8c697367958f1b462",
+      "owner": "localization/locales/ru/batches/145-builders-india-wanted-and-war-letters.json"
+    },
+    {
+      "id": "english.lang:4449",
+      "sourceUtf16Sha256": "e87126a542a63113af576734737e4ed4023dddd3f24247c68a80e77d0bf23dfb",
+      "targetUtf16Sha256": "0b48556e4c9a50584055b24b90062cc4338fbec3fd55aff41b8951b5e447de29",
+      "owner": "localization/locales/ru/batches/145-builders-india-wanted-and-war-letters.json"
+    },
+    {
+      "id": "english.lang:4462",
+      "sourceUtf16Sha256": "755d295c1e1d3cbb8edf1c4203504dc6b76d80f16ce06f376fa2f4e211330929",
+      "targetUtf16Sha256": "4d0ace4d192b0d0b2623f6fd27d74068c584538a5c145069cfa3cae1ae285c04",
+      "owner": "localization/locales/ru/batches/146-builders-telegraph-quest-london-telegrams-and-discontent.json"
+    },
+    {
+      "id": "english.lang:4466",
+      "sourceUtf16Sha256": "f14ddfd0f0816dab14be359a67981b5fbdcf125f0b1dbc1a367957093c2772c9",
+      "targetUtf16Sha256": "f5ca34bbad605ee0960044804bbd44921b03cd7cff93d448179bc56de8a0c5fa",
+      "owner": "localization/locales/ru/batches/146-builders-telegraph-quest-london-telegrams-and-discontent.json"
+    },
+    {
+      "id": "english.lang:4474",
+      "sourceUtf16Sha256": "e15878733aa6bc4978fa46d919af39dfca20348e5c824483b6aaf0c152e2ee36",
+      "targetUtf16Sha256": "e623ccefb934606155a8b06718c4b68ad0cf8928ae9c5f831f4a0cb99a4923ba",
+      "owner": "localization/locales/ru/batches/146-builders-telegraph-quest-london-telegrams-and-discontent.json"
+    },
+    {
+      "id": "english.lang:4482",
+      "sourceUtf16Sha256": "34ee2ee221fdb9645aaeb14ea90cf96b621a3113cba6a83bec9595c46fb82ff4",
+      "targetUtf16Sha256": "cd5f661b0f91572d6a734552ac3496c6cec9ededb8f9ead14c9dcbaa5f0c15fe",
+      "owner": "localization/locales/ru/batches/146-builders-telegraph-quest-london-telegrams-and-discontent.json"
+    },
+    {
+      "id": "english.lang:4490",
+      "sourceUtf16Sha256": "9a13883c5775e06d4a20772ed789513ef9e5c8b77663e52421a3193edf36a8b8",
+      "targetUtf16Sha256": "50ff726043da7be2f59a46c959f4d452c9284d2f238bf1f30d7e6b66bfd0da7a",
+      "owner": "localization/locales/ru/batches/146-builders-telegraph-quest-london-telegrams-and-discontent.json"
+    },
+    {
+      "id": "english.lang:5210",
+      "sourceUtf16Sha256": "a291e9d06021d340472e6514b2600fec0384f8c5009ef9f41705b477158e799b",
+      "targetUtf16Sha256": "369564ef9720b4e472dd74a8c2efaa0898201a359ff77e18675af27ae04bba24",
+      "owner": "localization/locales/ru/batches/156-executions-prisons-arrivals-and-survival-hints.json"
+    },
+    {
+      "id": "english.lang:5562",
+      "sourceUtf16Sha256": "49ed18cfe6dde7a29b900e5b8da2b28ae4d484dac30121f5fbd17a69eb7e4341",
+      "targetUtf16Sha256": "dfa93070402cd70fc4209062d054fc11044036bc088ee9eef6054712f052bc3c",
+      "owner": "localization/locales/ru/batches/163-failures-ousters-and-extinction-endings.json"
+    },
+    {
+      "id": "english.lang:5588",
+      "sourceUtf16Sha256": "893aba831a90e3e3d18ef2cb55cfa331bf5dc3c0c37202dfd4ef419f6b7f0c10",
+      "targetUtf16Sha256": "1be3707fbe67f94eb591b1bc837db7f44085aa5f0d79bfb7dc0aed1e4eeeda01",
+      "owner": "localization/locales/ru/batches/163-failures-ousters-and-extinction-endings.json"
+    },
+    {
+      "id": "english.lang:5596",
+      "sourceUtf16Sha256": "481af79f3186592d0f8f5bfdeb2bcc5c59f25857db323f1a0aa6f7fd45d2b75b",
+      "targetUtf16Sha256": "e0eb1952b79d350464b128f29ce85cb0b95714fa79d4252b11bed3084d434845",
+      "owner": "localization/locales/ru/batches/163-failures-ousters-and-extinction-endings.json"
+    },
+    {
+      "id": "english.lang:8414",
+      "sourceUtf16Sha256": "661725b8fcfd7386742d8b240a6d83559fc06b7351940387126dee2f9a4a09c5",
+      "targetUtf16Sha256": "40f26a0eb8225072dc88edef0c6ab9fe4d305cddf20c949b07b36cf14c87404a",
+      "owner": "localization/locales/ru/batches/201-reconquest-diplomacy-mine-new-london-and-hot-springs-contact.json"
+    },
+    {
+      "id": "english.lang:8417",
+      "sourceUtf16Sha256": "7a230c9de83f76d452d868e1dd682fada07e45fe112c6e42b68508d6cc82edf8",
+      "targetUtf16Sha256": "604c48036d18f08a0e33e321c82f5c8e94933c0ad8cdd5b775b140fc1b185419",
+      "owner": "localization/locales/ru/batches/201-reconquest-diplomacy-mine-new-london-and-hot-springs-contact.json"
+    },
+    {
+      "id": "english.lang:8473",
+      "sourceUtf16Sha256": "d2d2bdedabb1599bfeb4303f3352813a6bd4488007e693b808a20524840d67b8",
+      "targetUtf16Sha256": "49c4ea5f763f173e9e772aaf1d6535edb7eab69565f71bd6d2c06c94fe4395aa",
+      "owner": "localization/locales/ru/batches/201-reconquest-diplomacy-mine-new-london-and-hot-springs-contact.json"
+    },
+    {
+      "id": "english.lang:11658",
+      "sourceUtf16Sha256": "420700825c09b01f99e84e34fd736b27b22fd3ecabc46d231757c0b89189dc1d",
+      "targetUtf16Sha256": "313298ecece18b9d4a0b4bdfbadd78fb8bd6af3111ccf7bcdaaf13bf1313ad73",
+      "owner": "localization/locales/ru/batches/048-generated-status-errors-controls-and-settings.json"
+    },
+    {
+      "id": "english.lang:11803",
+      "sourceUtf16Sha256": "cf1ebec5872258ee2d8aa71c3b90647343f1b313748b767e48af42259afdbea8",
+      "targetUtf16Sha256": "32794b82ae1d97fdf3e1ec251c87a94fdb394f44513661e885e41c5de466f29d",
+      "owner": "localization/locales/ru/batches/094-abilities-and-builders-message-outcomes.json"
+    },
+    {
+      "id": "english.lang:11807",
+      "sourceUtf16Sha256": "1c1b7cd41e60c312e90240019efa003e310666aecb7efe25060a3086bc072de1",
+      "targetUtf16Sha256": "68d135a88eea0624a3c842f0bcb8bf82c8894d0a59e261a543a83ab089b723b1",
+      "owner": "localization/locales/ru/batches/094-abilities-and-builders-message-outcomes.json"
+    },
+    {
+      "id": "english.lang:11811",
+      "sourceUtf16Sha256": "ff61ad3fcdd439249d23e366ff08203e7b1affa861b23d6bafb22993031ff608",
+      "targetUtf16Sha256": "92cb280ed5e73ee9122890e5754b95d184ac1860468f72a3b3a1a2923c639d15",
+      "owner": "localization/locales/ru/batches/094-abilities-and-builders-message-outcomes.json"
+    },
+    {
+      "id": "english.lang:11815",
+      "sourceUtf16Sha256": "86f3fe8f22518e71312a0985c8771e0c74efa30cb6f03d46d52362ee39674d9a",
+      "targetUtf16Sha256": "d3a0f1c5c76ebff2e922dda27a6b1bfdad58479958d965e6a74c70c3d99ad31a",
+      "owner": "localization/locales/ru/batches/094-abilities-and-builders-message-outcomes.json"
+    },
+    {
+      "id": "english.lang:11819",
+      "sourceUtf16Sha256": "9ccb6883f84f3ff43a60a3905fedef83dcc42fd07892468332a83d19416e95f9",
+      "targetUtf16Sha256": "ea81b1301207707d6cca4d88fecdfe4a7b2f485338aa1385ee4425a99282f221",
+      "owner": "localization/locales/ru/batches/094-abilities-and-builders-message-outcomes.json"
+    },
+    {
+      "id": "english.lang:11823",
+      "sourceUtf16Sha256": "c64d40f6b2ea1a665f163c79fb964648e1cb011764c104f5d35c57609476f385",
+      "targetUtf16Sha256": "dc0ef749f7af37a2fb1e4eb5830031b121b358c0c53bed21b1e537b28d7cf24d",
+      "owner": "localization/locales/ru/batches/094-abilities-and-builders-message-outcomes.json"
+    },
+    {
+      "id": "english.lang:11827",
+      "sourceUtf16Sha256": "e22e6b71ab87ca4fbad6b704375c13a967c021430bb06649d5ddf6c11d236dd8",
+      "targetUtf16Sha256": "96eb90d59e85b2234044c68bb37dd7a7059767293a1b26b79c2426dfddfa423e",
+      "owner": "localization/locales/ru/batches/094-abilities-and-builders-message-outcomes.json"
+    },
+    {
+      "id": "english.lang:11831",
+      "sourceUtf16Sha256": "26786474d91e99d3dcc9c570fa20b8582ef8953deb9a80c4f41307d0e4c84937",
+      "targetUtf16Sha256": "3e83b756ad1d06e43efd0175204e6db432362a31e6c093e742d656361e9008a5",
+      "owner": "localization/locales/ru/batches/094-abilities-and-builders-message-outcomes.json"
+    },
+    {
+      "id": "english.lang:11835",
+      "sourceUtf16Sha256": "b17ea630dd91f182c98931d0485400770b5330de85c264b10306444c64427f07",
+      "targetUtf16Sha256": "38a5fe6480f4b62e256339e51fb1fbd4f02ed7b60a001714d3dc58ccf4709810",
+      "owner": "localization/locales/ru/batches/094-abilities-and-builders-message-outcomes.json"
+    },
+    {
+      "id": "english.lang:11839",
+      "sourceUtf16Sha256": "828e4e5d21a4e35a79f3d424c6629d8a2c25d6ab1f8cb020147cf703563b3806",
+      "targetUtf16Sha256": "89a63de414e02d9103fb9084457d4531a5f249d27468f63ebd9561fc12de2206",
+      "owner": "localization/locales/ru/batches/094-abilities-and-builders-message-outcomes.json"
+    },
+    {
+      "id": "english.lang:11843",
+      "sourceUtf16Sha256": "828e4e5d21a4e35a79f3d424c6629d8a2c25d6ab1f8cb020147cf703563b3806",
+      "targetUtf16Sha256": "89a63de414e02d9103fb9084457d4531a5f249d27468f63ebd9561fc12de2206",
+      "owner": "localization/locales/ru/batches/094-abilities-and-builders-message-outcomes.json"
+    },
+    {
+      "id": "english.lang:11944",
+      "sourceUtf16Sha256": "71e5210f419105482e9a58b9f4da4ace7595700812c1bbfcf2e988d3e3b2e0e1",
+      "targetUtf16Sha256": "4db7a71ea822018be036d2fd9906a323437b5c68136fc878b468949c347a33dd",
+      "owner": "localization/locales/ru/batches/095-builders-law-promises-and-safety-notifications.json"
+    },
+    {
+      "id": "english.lang:11948",
+      "sourceUtf16Sha256": "c8a06307ac16fdbc52360dff6e0565b2a6a8972b7d5e66c077592a188d70670d",
+      "targetUtf16Sha256": "a8451bfb54b46892146524d67d557bfa283cd1b66b3fc843aa36896d62e1aac2",
+      "owner": "localization/locales/ru/batches/095-builders-law-promises-and-safety-notifications.json"
+    },
+    {
+      "id": "english.lang:11952",
+      "sourceUtf16Sha256": "1e4678924c2db7b2904cfc554dfdba02fb2d588b250a9c7f1e9ef3bf99bac5a2",
+      "targetUtf16Sha256": "5ce871ed22150c7bb04040b963527f3c1ed8167746505718be73c318a7965a44",
+      "owner": "localization/locales/ru/batches/095-builders-law-promises-and-safety-notifications.json"
+    },
+    {
+      "id": "english.lang:11960",
+      "sourceUtf16Sha256": "db9012c60fb6e36d4e063bd72d387a321272510a9c7d7266ff989add70825034",
+      "targetUtf16Sha256": "40ab007d1c14f342f5b6f09329bfd82afa941a28e19fabc2a3e64594f8827fdf",
+      "owner": "localization/locales/ru/batches/095-builders-law-promises-and-safety-notifications.json"
+    },
+    {
+      "id": "english.lang:11976",
+      "sourceUtf16Sha256": "33e3bf22e0f7684176c33b1ca0ca8cbb60bcf39b40c81798811c2750e9e22e1b",
+      "targetUtf16Sha256": "ff9091a5f8c8266e8959d982d965b2dfd5f20ebd4f3d94909c99d7f6b828b2c8",
+      "owner": "localization/locales/ru/batches/095-builders-law-promises-and-safety-notifications.json"
+    },
+    {
+      "id": "english.lang:11984",
+      "sourceUtf16Sha256": "2fa21d8f10ffb3d7c966267fecca8f19a8f21061da9bdd09e04bb5bdd6760aa1",
+      "targetUtf16Sha256": "e300669fc18af793fdd64136ea5ef455b01cd0f17425b2e9885d54c59c59e118",
+      "owner": "localization/locales/ru/batches/095-builders-law-promises-and-safety-notifications.json"
+    },
+    {
+      "id": "english.lang:11996",
+      "sourceUtf16Sha256": "d56cd679419f22e036b80c76f622379d3350204d8d173c32b516cbac558f72b4",
+      "targetUtf16Sha256": "f37cd820b4d26019e58b789967dca7da9750d8329bc6beb6794addf7e564c6d8",
+      "owner": "localization/locales/ru/batches/095-builders-law-promises-and-safety-notifications.json"
+    },
+    {
+      "id": "english.lang:15041",
+      "sourceUtf16Sha256": "2ddf5290294207f8dc209b251afe28182ed401bf08f94fabdc481434309d30a5",
+      "targetUtf16Sha256": "70c586d83a301d09d13f73ce3438446c0f41c85d4656ac25234c0fb1e64e6671",
+      "owner": "localization/locales/ru/batches/045-society-faith-and-order-foundations.json"
+    },
+    {
+      "id": "english.lang:15055",
+      "sourceUtf16Sha256": "95ba5f3ccfd71ef61da3f75f7b37bce0555bbd24abae47ece0faf9e1704fdfcb",
+      "targetUtf16Sha256": "adb19b94b60677c86b542de0952ac7f1e40d8450e07a90b1ef42f271e711da08",
+      "owner": "localization/locales/ru/batches/045-society-faith-and-order-foundations.json"
+    },
+    {
+      "id": "english.lang:15089",
+      "sourceUtf16Sha256": "c17c1cdeb27cee21e39721113178c94922d576afc6f6fdfa79bc83116f0414c8",
+      "targetUtf16Sha256": "3e9ee63a739c1288027884ff33ba747d91131e9ff3bab09ed5ddbf1f61516e8d",
+      "owner": "localization/locales/ru/batches/045-society-faith-and-order-foundations.json"
+    },
+    {
+      "id": "english.lang:15090",
+      "sourceUtf16Sha256": "430ef258a089fc7733ddabf4bd513fd218385a92b640bcb62aa87eace47c2403",
+      "targetUtf16Sha256": "7df53be8cd6d47d230e5c9a51c80e098ae17616755ad194e15abd79a56a60101",
+      "owner": "localization/locales/ru/batches/045-society-faith-and-order-foundations.json"
+    },
+    {
+      "id": "english.lang:15096",
+      "sourceUtf16Sha256": "8c6ab0a161a0554e271cc9607fdfdefa5560f042b28f28e058c7d2d04f776eab",
+      "targetUtf16Sha256": "1c90edd720f1b91801d1fcadb64397f666e126642f4838c58129b048518c153f",
+      "owner": "localization/locales/ru/batches/045-society-faith-and-order-foundations.json"
+    },
+    {
+      "id": "english.lang:15103",
+      "sourceUtf16Sha256": "ee00565e0748fa8bad2494b27c5d06aebdd34d515fbc846e47159af384fe4e89",
+      "targetUtf16Sha256": "829e29164ee8cc9d975f319bc405122d00ec5c638285899289960b443034917b",
+      "owner": "localization/locales/ru/batches/045-society-faith-and-order-foundations.json"
+    },
+    {
+      "id": "english.lang:15105",
+      "sourceUtf16Sha256": "60544c7ae8809beeaafad7b37f794d943a49e506aa58ac31ac81183ed02cd6f8",
+      "targetUtf16Sha256": "337a5488b61b7bb993a09657c0a03976539ae1c6e2e2ce0e83fce6af620a9bb0",
+      "owner": "localization/locales/ru/batches/045-society-faith-and-order-foundations.json"
+    },
+    {
+      "id": "english.lang:15177",
+      "sourceUtf16Sha256": "2283406baae527fb9b2d20857cd65d346c0c23cd4243a31cc3957fdef7051462",
+      "targetUtf16Sha256": "5d8018792ca3ed70e58dee7a5426a4c885aafd88f615942754ce4899027db634",
+      "owner": "localization/locales/ru/batches/046-society-order-child-labour-and-work-laws.json"
+    },
+    {
+      "id": "english.lang:15182",
+      "sourceUtf16Sha256": "60544c7ae8809beeaafad7b37f794d943a49e506aa58ac31ac81183ed02cd6f8",
+      "targetUtf16Sha256": "337a5488b61b7bb993a09657c0a03976539ae1c6e2e2ce0e83fce6af620a9bb0",
+      "owner": "localization/locales/ru/batches/046-society-order-child-labour-and-work-laws.json"
+    },
+    {
+      "id": "english.lang:18670",
+      "sourceUtf16Sha256": "cad4802d3244312021913b0d72f64c7b3a2950a6def6e5289329dcfbc4c11f7c",
+      "targetUtf16Sha256": "d6ef9fcca29cac25a5c43a444d334029b883527f7405e49066a8f829ce2298b6",
+      "owner": "localization/locales/ru/batches/035-ui-config-difficulty-food-and-resource-labels.json"
+    },
+    {
+      "id": "english.lang:18794",
+      "sourceUtf16Sha256": "090caae5820fff26ad39c7bc297ee390de3be482a479913ef52064f3a28bf25a",
+      "targetUtf16Sha256": "a75d952897d69ecfbd4bfb68179e3904938ca8183f0a4428b2f2af5eb15e468b",
+      "owner": "localization/locales/ru/batches/032-worldmap-controls-and-settlement-improvements.json"
+    },
+    {
+      "id": "english.lang:19183",
+      "sourceUtf16Sha256": "4c5ad7378ba7c24bb8dd659347692bc50711f287b84d89be35fc8f9011144846",
+      "targetUtf16Sha256": "4df57469c7f1077f7e7b7874e5affc9d5ff8d0fd1a64584916af8cb0c834b4be",
+      "owner": "localization/locales/ru/batches/091-core-tutorial-message-paragraphs.json"
+    },
+    {
+      "id": "english.lang:21786",
+      "sourceUtf16Sha256": "f4786b5cefcf89ea9b9e39c28dbe92af63bd3dfff44e66b09ec9f336d0cd484b",
+      "targetUtf16Sha256": "a2af472e1de2a4e31dee1a231dca83404a15f169e735ac4493bd6b980305fa8f",
+      "owner": "localization/locales/ru/batches/039-technologies-automatons-mining-and-generator.json"
+    },
+    {
+      "id": "english.lang:21788",
+      "sourceUtf16Sha256": "918a7d272d2b760720c6890d5fbbf0ea5a9b6013e1410d20d84542ba02320d82",
+      "targetUtf16Sha256": "56f57370063f91eefa0a2ca9839a298ff1d13d6e0ff506324d740caf00cf5399",
+      "owner": "localization/locales/ru/batches/039-technologies-automatons-mining-and-generator.json"
+    },
+    {
+      "id": "english.lang:21789",
+      "sourceUtf16Sha256": "9de87ed74c851e54d9b032c29804af269289bce2aaeb4193092a1f73f4aef433",
+      "targetUtf16Sha256": "36123c67eafb5c3f3f02104f8e24c57228e0a0f9b2f41698eec434fba4b0b3fe",
+      "owner": "localization/locales/ru/batches/039-technologies-automatons-mining-and-generator.json"
+    },
+    {
+      "id": "english.lang:21791",
+      "sourceUtf16Sha256": "918a7d272d2b760720c6890d5fbbf0ea5a9b6013e1410d20d84542ba02320d82",
+      "targetUtf16Sha256": "56f57370063f91eefa0a2ca9839a298ff1d13d6e0ff506324d740caf00cf5399",
+      "owner": "localization/locales/ru/batches/039-technologies-automatons-mining-and-generator.json"
+    },
+    {
+      "id": "english.lang:21830",
+      "sourceUtf16Sha256": "708b67cf23587063979f3a06941301157a76288c2cb7b31a58e2ec235550838a",
+      "targetUtf16Sha256": "08427e859520a63af4c99b22d35160d172ed9ffc17ba8c69e09c88bdf93e927e",
+      "owner": "localization/locales/ru/batches/040-technologies-healthcare-industry-and-research-tiers.json"
+    },
+    {
+      "id": "english.lang:21833",
+      "sourceUtf16Sha256": "43a330a7ecf310b6b9c9c6ba77deb847c1f2d2cbeb6f87f24c0e1c6934a666ba",
+      "targetUtf16Sha256": "3f5cd6662c0dcec7b1ec0c54212f5ad193c9356b8f79ab6a217228179fe1e2a1",
+      "owner": "localization/locales/ru/batches/040-technologies-healthcare-industry-and-research-tiers.json"
+    },
+    {
+      "id": "english.lang:22371",
+      "sourceUtf16Sha256": "19d5f0ddf00372da8895fc334f612f872bd92e984e4e6e5e2bc9b868ccad83eb",
+      "targetUtf16Sha256": "de96eee99661a373bf26126a874fd85b9c3be1cc21fe86791bec76c3d88325c8",
+      "owner": "localization/locales/ru/batches/019-construction-economy-and-londoners-ui.json"
+    },
+    {
+      "id": "english.lang:22410",
+      "sourceUtf16Sha256": "77eda1a12bd68dc80922117662cb7202ea9a9dc4d93a165f722f70297df877c8",
+      "targetUtf16Sha256": "c88b098d061a588ccdccae8a6b00d1e33ec92c3fa67e428201604a6019b08b9d",
+      "owner": "localization/locales/ru/batches/020-notifications-photomode-and-population-ui.json"
+    },
+    {
+      "id": "english.lang:22681",
+      "sourceUtf16Sha256": "52eba757ffedefd01b4c799c3f12715963a012f6395d82f02906c7e97cdc1275",
+      "targetUtf16Sha256": "53b9c639ab57040656c178895fdd2e7fbf2fd7eac8d70de4eb7e534d89fade69",
+      "owner": "localization/locales/ru/batches/022-selection-safety-citizens-and-evacuation-ui.json"
+    },
+    {
+      "id": "english.lang:22806",
+      "sourceUtf16Sha256": "a2ed417a77390d424b99b40c105bc221fa2978f869b24bca5d0375d1cbeff351",
+      "targetUtf16Sha256": "70a55835a6d4bccc067502c42ca1ae7617114997a8f338292e641e461522562f",
+      "owner": "localization/locales/ru/batches/023-selection-expeditions-food-and-generator-ui.json"
+    },
+    {
+      "id": "english.lang:22807",
+      "sourceUtf16Sha256": "8ac4eb91d4ad3eeabe3a04fa8b46d990d43d5615eb7cda5ca790e6a8b3c7d469",
+      "targetUtf16Sha256": "c9db2025e74ee041d34f2278cd0b691c644b1a93a66e03c48086d23cd3a32302",
+      "owner": "localization/locales/ru/batches/023-selection-expeditions-food-and-generator-ui.json"
+    },
+    {
+      "id": "english.lang:23328",
+      "sourceUtf16Sha256": "ab1f47b9c6a26e76d140d5b9d6c4da1268bca655259e13c3e73911f4f079f324",
+      "targetUtf16Sha256": "c69d9ee5c7fd6c81c9b95b178bb32cc92f59ee9a6147988d26291f1edb006d0b",
+      "owner": "localization/locales/ru/batches/028-ui-tables-construction-difficulty-and-expedition-tooltips.json"
+    },
+    {
+      "id": "english.lang:23421",
+      "sourceUtf16Sha256": "2c8bb54d5023552b27de37f7b7dfe114995fc8d7bfb76f674b26b72f3bb5872e",
+      "targetUtf16Sha256": "f290adff735ffe541cd73ba0a4c7955df635bce7d4cd3a7631e9e6cd97922a83",
+      "owner": "localization/locales/ru/batches/029-ui-health-time-temperature-and-worldmap.json"
+    },
+    {
+      "id": "english.lang:23436",
+      "sourceUtf16Sha256": "e730633d3a1670b8fc157c8ab00fe04a01a3b730ceffd519fdfbf3f6e2da7c30",
+      "targetUtf16Sha256": "7d075a0f086df80ad74845deac1abf31d7beee0e7175a1ad70dd35ce5fb86082",
+      "owner": "localization/locales/ru/batches/029-ui-health-time-temperature-and-worldmap.json"
+    },
+    {
+      "id": "english.lang:23440",
+      "sourceUtf16Sha256": "93d46e539263d61d68755021988d3de1fdf72479b93f4c5e4e86ae591816058d",
+      "targetUtf16Sha256": "6205b4a71a5b2648c6a7394b971effea505125e423a402acaec499ee30e4cd72",
+      "owner": "localization/locales/ru/batches/029-ui-health-time-temperature-and-worldmap.json"
+    },
+    {
+      "id": "english.lang:23443",
+      "sourceUtf16Sha256": "eb181493ec81d6589fad48aa20b4e2539a8a3991f710f8247f54378f95d50aa0",
+      "targetUtf16Sha256": "bc0a87f9a4b128dd032c38792f33dddee598425758b2cd3b8298b50e034670f7",
+      "owner": "localization/locales/ru/batches/029-ui-health-time-temperature-and-worldmap.json"
+    },
+    {
+      "id": "english.lang:23462",
+      "sourceUtf16Sha256": "29cd7a9096c46153d26f4a5bc0739ef991f88c1bb5ed7eba2827f56a36820184",
+      "targetUtf16Sha256": "0353d47f62f7beccbf0f5fc2e304fe7f0d054c2f584994d5041b39d8051b0b94",
+      "owner": "localization/locales/ru/batches/029-ui-health-time-temperature-and-worldmap.json"
+    }
+  ],
+  "pretranslationDecision": {
+    "status": "passed",
+    "scope": "source-bound static wording/adapter decision prepared for editorial review; not editorial or runtime acceptance",
+    "sourceIds": 99,
+    "bindingSha256": "38eb1d6fddd963040da30ce7200d68cd045ffad8bddadd5e64905444e4aab31f",
+    "targetLangSha256": "f96f550f9fe9e963787ce78f6ae90a81df25a3d8f20dbcb26ffab03ac56caea5",
+    "historicalTiming": "These decisions close prerequisites after the existing authored draft. They do not rewrite the historical order of work or claim the gates had passed earlier.",
+    "runtime": "owner-skipped; unverified"
+  },
+  "wording": "Existing authored batch values; calendar map is applied in batch007. No generated translation wording."
+}

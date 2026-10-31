@@ -13,8 +13,12 @@ The owner has requested an independent Russian text localization despite the off
 Russian localization; video and texture editing are excluded. The approved twelve-ID
 extensions are now integrated into all nineteen existing glossary layers, preserving
 their previous 316 entries; the global CLI check passes. No new publication occurred.
-Whole-corpus speaker/selection and source-completeness gates remain open. No publication,
-deployment or additional model workers are authorized by this task.
+Whole-corpus speaker/selection and source-completeness gates remain open. No publication
+or deployment is authorized. The owner approved exactly three sequential read-only
+reviewers on openai/gpt-6.1-sol/high, without inherited history: source readiness,
+the full semantic pass, then a distinct independent diff review after corrections.
+The coordinator retains all Russian authoring and Git integration; no other workers
+or descendants are authorized.
 
 Read `/Users/antonkrutov/.codex/instructions/sitefor-mods.md` before localization work.
 Use the current universal process and audit references recorded in `localization/project.json`.
@@ -37,6 +41,11 @@ Census field names are historical containers, not semantic voice classes.
 Regression: catalog452 is a concrete scouting voice under `findings`; process
 all649 items, including154 non-case records, before claiming complete reconciliation.
 The495/154 field partition is not a cast count.
+Read-index coverage never establishes decision coverage. Verify both exact unions
+against all649 catalog indices, preserving historical receipts and adding explicit
+repair receipts. Regression: case208 was read but absent from every decision;
+`tools/roster_decision_coverage.py` must reject that state and accept its bounded
+132-field/31-parent addendum without adding or merging glossary identities.
 
 The source roster retains separate event/occurrence voice facts even when they
 share `frostpunk-anonymous-speakers` as an agreement strategy. Never merge actors

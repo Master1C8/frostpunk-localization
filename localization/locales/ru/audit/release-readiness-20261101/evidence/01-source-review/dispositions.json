@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "dispositions": [
+    {
+      "id": "D-01",
+      "subject": "Generated save name",
+      "status": "supported generated-file-data disposition",
+      "selector": "native.__ustring:20364992",
+      "evidence": "0x10042d5e0\u20130x10042d9dc copies a supplied name; when the incoming pointer is null it generates a0..999 value, formats Saved game %3d and stores owner+0x478. 0x1000f48d0\u20130x1000f4b00 passes the same name into0x1000f4bb2. That complete function retains incomingrsi inr12; at0x1000f4ebe the name is a%s.%s argument with literal save, and the resulting filename is passed at0x1000f501d with directory saves to0x100c96110.",
+      "disposition": "Preserve generated save-file stems and existing player data. Possible UI display of a filename is visible data, not proof of an omitted LANG label. A policy to localize newly generated file stems is separate; no current evidence requires it. Do not rename existing saves.",
+      "unknown": "Save/load UI rendering and actual file I/O were not executed."
+    },
+    {
+      "id": "D-02",
+      "subject": "Ordinal suffix formatter",
+      "status": "language-specific mechanism identified; final display use unknown",
+      "selector": [
+        "native.__ustring:20364904",
+        "native.__ustring:20364910",
+        "native.__ustring:20364916",
+        "native.__ustring:20364922"
+      ],
+      "evidence": "Full0x1002de1fc\u20130x1002de2ea renders the integer field at+0x14 then chooses st/nd/rd/th from its signed last decimal digit and appends the chosen text. TextIntOrdinal registration names Number at offset+0x14, and a raw64 function-pointer candidate exists at file0x147d9f8. No direct call candidate to the formatter was found, consistent with possible virtual use but not proof of absence.",
+      "disposition": "Retain this as a locale-formatting dependency. Do not translate suffix bytes independently or presume a single Russian suffix works in every gender/case. The observed last-digit-only algorithm has no teen exception; this is a bounded original formatter concern, not a reason to silently change code or invent target content.",
+      "unknown": "Concrete template consumers, virtual dispatch ownership, actual visible use and desired locale number form remain unverified."
+    },
+    {
+      "id": "D-03",
+      "subject": "Catalog-only identities without English values",
+      "status": "bounded original-source defect; not an English reconstruction task",
+      "selector": "catalog-only-dispositions.json, all546 identities",
+      "evidence": "Frozen dossier hash verified; all546 sourceValueAvailable=false.353 have current resource references,5 historical-only,188 none in the recorded ledger. All original identities/references remain exact. TEST and AssignToDismantle literal matches do not prove localization fallback.",
+      "disposition": "Keep all546 identities in the anomaly ledger; preserve keys/references and classify unavailable original values explicitly. Do not invent English prose, copy foreign/official Russian text, fabricate translation IDs or call unreferenced fields invisible. These known absence dispositions need not force repeated unchanged extraction searches."
+    },
+    {
+      "id": "D-04",
+      "subject": "Original placeholders and malformed conditional",
+      "status": "preserve original defects with exact classifications",
+      "selector": [
+        "english.lang:22371",
+        "localization/source/held-display-adjudication.json",
+        "localization/locales/ru/review/final-unchanged-candidates-20261031/current-decision.json"
+      ],
+      "evidence": "Current source22371 has nested TLA/DLC3 conditionals with one unclosed outer conditional. Its full control skeleton is protected. Stored identities/values/spans of all23475 records match the historical inventory exactly; only classification/protection changed. Retained decisions classify485 formerly held values and retire the remaining15 unchanged-field holds; the current candidate has58 intentional unchanged display values.",
+      "disposition": "Keep original control bytes, status prefixes, whole-value locks and exact-source placeholder decisions. Display stubs are source content, not permission to invent absent narrative or drop units. The current dated classification decisions supersede earlier open-hold counts; no blanket restart or duplicate missing glossary entry follows."
+    },
+    {
+      "id": "D-05",
+      "subject": "Cinematic slides absent from English inventory",
+      "status": "three bounded original-source omissions",
+      "selector": [
+        "Generated/CinematicsConfig/Cinematics/MainScenario/Entries/Intro/Elements/CinematicSlideElement436/Text",
+        "Generated/CinematicsConfig/Cinematics/MainScenario/Entries/Intro/Elements/CinematicSlideElement808/Text",
+        "Generated/CinematicsConfig/Cinematics/MainScenario/Entries/Intro/Elements/CinematicSlideElement917/Text"
+      ],
+      "evidence": "All three references occur in the retained structurally decoded cinematic config at243258/243585/243912 and are explicitly listed by its binding report.",
+      "disposition": "Preserve source references and report missing original English values. Do not supply invented slide text or infer invisibility. They are distinct from the840 existing source fields and must not be counted as translated units."
+    },
+    {
+      "id": "D-06",
+      "subject": "Current328 source selection and occurrence distinctions",
+      "status": "retain current stable IDs; independent whole-roster clean status not claimed",
+      "selector": [
+        "case331",
+        "catalog452",
+        "catalog166",
+        "catalog337",
+        "catalog368"
+      ],
+      "evidence": "All36 current character/narrative glossary entries read.331 already maps to frostpunk-dissident-engineer.452 is an actual plural scouting voice despite findings container.4494 explicitly attributes the General Secretary, whereas4466 is institutional company correspondence.7596 has adult-inclusive voice;8599 is child-inclusive.18782 separates journal/Robert/toy voices;18785 separates printed letter/annotation. The focused original values were read.",
+      "disposition": "Do not duplicate approved IDs, turn495/154 into a cast count, merge event actors by anonymous policy or merge institutional telegrams into one Secretary. Existing policy and full occurrence evidence preserve these distinctions. Add only the newly supplied208 receipt; retain unchanged two-layer included-entry glossary evidence."
+    },
+    {
+      "id": "D-07",
+      "subject": "Runtime, textures and videos",
+      "status": "separate unverified/out-of-scope gates",
+      "evidence": "Owner risk decision skips remaining loader/font probes; current scope excludes texture/video editing. Baseline title launch is historical only.",
+      "disposition": "No runtime launch is required or authorized by this read-only review. Keep loader/font/layout/game rendering as unverified, not passed. Source provenance for cloneAssets.car is not established by its image metadata. Do not extend this text-only result into image/video localization or release acceptance."
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "overall": "source/glossary/special prerequisites not yet settled; bounded source review complete",
+  "findings": [
+    {
+      "id": "SR-01",
+      "status": "actionable source/locale prerequisite",
+      "title": "Native work-rigor full-day text bypasses the localized range format",
+      "selectors": [
+        "native.__ustring:20365152",
+        "english.lang:13416",
+        "english.lang:23176",
+        "english.lang:23179"
+      ],
+      "evidence": "0x1005e9bb6 reads packed32-bit start/end values at input+0x18/+0x1c. Equality selects native24h via LEA0x1005e9bf9 and appends it, bypassing the supplied range template. The non-equal path resolves StartHour/StartMinute/EndHour/EndMinute. Caller0x1007df590 resolves BUTTON_RIGOR and TEXT; at0x1007df6bc supplies @UI/SelectionPanel/Controls/WorkRigor/RigorTextSmall, calls the helper and sets the resulting button text at0x1007df6e5. This is a real display binding, not a diagnostic label. Actual runtime exposure is unobserved.",
+      "requiredDisposition": "Add this native display value and its LANG13416/range dependencies to the shared source/locale contract. Reconcile the native full-day label with the approved locale label; preserve the two range templates as exact controls. A same-span static data adaptation is possible only within the native-contract constraints and separately declared signature boundary. Do not credit the current LANG-only package as covering this value.",
+      "limits": "One complete recorded directLEA candidate; no existing interiorLEA view and zero targeted rawLE64 address candidates. Indirect/computed aliases and OS/game loading are not proved."
+    },
+    {
+      "id": "SR-02",
+      "status": "actionable source/locale prerequisite",
+      "title": "FEEDBACK is a visible fallback, with different empty/null conditions",
+      "selectors": [
+        "native.__ustring:20365028",
+        "localization/assets/templates/ui/mainscreen.binarytemplate:28711",
+        "native functions0x100487192,0x100487276,0x1009283f0,0x10092848a,0x10092870a"
+      ],
+      "evidence": "0x100487192 requires non-null owner+0x168 panel, tests the supplied UTF16 string through0x101101eaa and uses supplied text if nonempty; null or empty selects FEEDBACK at0x1004871e0. 0x100487276 additionally requires owner byte+0x844 and uses supplied raw pointer if non-null, even if its buffer is empty; null selects FEEDBACK at0x1004872a8. Panel init0x1009283f0 resolves child TEXT into panel+0xd0. Consumers set that child through0x100e76fc0, including0x1009285cb and0x10092874c. No English LANG key or value contains feedback.",
+      "requiredDisposition": "Register an explicit fallback-display disposition/adaptation, not a universally used message or technical identifier. Caller-supplied localized text normally overrides it, but the fallback branch itself does not perform a LANG lookup before the text setter. A resource default cannot override the inspected setter after fallback selection. Keep exact branch conditions and both direct references in any closure.",
+      "limits": "The FEEDBACK_PANEL template has a TEXT recipe and rawOK at41714, with no catalog marker in the bounded recipe window; a full typed default-field decode was not performed. Runtime frequency/reachability and complete indirect aliases remain unknown. Same-span data changes invalidate the original signature."
+    },
+    {
+      "id": "SR-03",
+      "status": "actionable special-case prerequisite",
+      "title": "Three registered special families have no locale decision and the calendar contract remains unsettled",
+      "selectors": [
+        "FP-COND",
+        "FP-DYNAMIC",
+        "FP-CINEMATIC",
+        "english.lang:688-700",
+        "english.lang:705-717"
+      ],
+      "evidence": "All11 registry cases retain translationEntryGate needs-review. Eight have prepared Russian artifact references; FP-COND,FP-DYNAMIC andFP-CINEMATIC have empty localeDecisions. Their current counts are99,1351 and840 source rows, not necessarily disjoint visible units. The complete calendar group contains two protected formats and24 plain long/short month labels. The retained date dossier diagnoses non-native literal composition, but neither direct lookup/case conversion nor standalone-header reuse is decoded.",
+      "requiredDisposition": "Write source/registry/glossary-bound decisions for the three actual complete groups before formal semantic freeze, reusing existing authored/cinematic evidence. Calendar date composition needs date-appropriate inflection; do not claim a global month-form change is safe for standalone uses without a consumer/disposition contract. A conservative declared date-specific static contract may be selected, with actual case conversion/header reuse explicitly unverified. Preserve original format tokens. For cinematics use actual serialized order/all212 parts and219 slot references; inspect possible grammatical continuations conservatively and preserve conditions. No need to prove every engine-reachable state merely to review all stored wording.",
+      "limits": "The retained graph structurally covers840 leaves in19 baskets and reconstructs the config; this is not an interpreted condition/timing/reachability evaluator. Registry metadata readiness is distinct from later full semantic and runtime/visual acceptance."
+    },
+    {
+      "id": "SR-04",
+      "status": "actionable evidence correction; new bounded disposition supplied",
+      "title": "Catalog case208 is read but missing from the claimed complete roster decision union",
+      "selectors": [
+        "case-catalog index208",
+        "reconciliation/ru-cases-197-266.json",
+        "source-selection-review-20261031.json"
+      ],
+      "evidence": "Frozen case receipts contain495 distinct read indices but494 decision indices. The only missing decision index is208; all154 other-container read/decision indices align, and the649 read union is exact/disjoint/complete. Reviewer read all31 original descriptions and101 companion fields in their31 complete parents (132 exact IDs retained in mechanical-evidence.json).",
+      "requiredDisposition": "Add a new current receipt for208; preserve the historical receipt. Supported decision: these are separate event-local report/advice voices. Captain/Sir are addressees; local we/our does not establish a shared author. No personal gender/name is established. TLA foragers versus other scouts remain branch-specific; parent labels and player replies add no attributed NPC. Existing frostpunk-anonymous-speakers strategy applies, with occurrence distinctions preserved. No new glossary ID is required.",
+      "limits": "This review did not independently semantically reread all649 original census items. It verified their retained coverage/decision structure and inspected the explicitly listed focused cases. The495/154 partition is a container partition, never a cast count."
+    },
+    {
+      "id": "SR-05",
+      "status": "actionable canonical-glossary prerequisite",
+      "title": "The local328-entry Russian glossary candidate is absent from the master canonical locale layer",
+      "selectors": [
+        "localization/glossary/locales/ru/draft.json",
+        "localization/glossary/locales/ru/review/coverage-index.json",
+        "/Users/antonkrutov/Desktop/SiteForMods/data/games/frostpunk/glossary-translations.json"
+      ],
+      "evidence": "Read-only ./vnrevival glossary work frostpunk ru reports328 source entries,0 Russian translation entries and328 missing IDs. The local Russian draft and coverage index match their frozen hashes and retain two included-entry coordinator self-audit layers. The master source raw hash matches the local328-entry source exactly.",
+      "requiredDisposition": "Integrate the exact approved local Russian layer into the master canonical storage through its owning local workflow, preserving all other locales and pinned source/order, then run the global CLI structural check. Reuse applicable two-layer evidence; this finding does not require a third complete glossary reread or publication. Assess only actually invalidated dependencies after a source/policy change.",
+      "limits": "No source or target glossary wording was edited by this reviewer; no publication was performed. Structural CLI completion is not editorial acceptance."
+    },
+    {
+      "id": "SR-06",
+      "status": "bounded unresolved source classification; no blanket engine-proof demand",
+      "title": "Native and inline recipe candidates still lack a final scoped disposition",
+      "selectors": [
+        "localization/source/native-text-inventory.json",
+        "native.__ustring:20364802",
+        "native.__ustring:20365274-20365568",
+        "localization/assets/templates/ui/mainscreen.binarytemplate:41713"
+      ],
+      "evidence": "The companion inventory mechanically enumerates26968 UTF8 and131 UTF16 physical spans;104436 directLEA byte candidates are not decoded or visible-unit counts. The complete131-value compact read includes paths, endonyms, icons/formatting, generated save names, diagnostics-like labels and actual UI candidates. A UITextRecipe/TEXT neighborhood contains a rawOK literal outside LANG; its default-versus-overridden role is not fully decoded.",
+      "requiredDisposition": "Finish a bounded role ledger for plausible display candidates and relevant template defaults: distinguish literal display/fallback, generated data, technical identity and diagnostics. Preserve every uncertain candidate with its exact source locator instead of dropping it as unused. Confirmed native display adaptation requires a source-bound entry and delivery plan; unobserved diagnostic/default exposure can remain an explicit bounded source/runtime question. This does not require a per-string full consumer graph for every reflection/path segment or a speculative proof of the entire engine.",
+      "limits": "This review does not claim full26968-value UTF8 semantic classification, complete UI-template decoding or a final whole-game visible denominator. No executable patch readiness is credited."
+    }
+  ]
+}

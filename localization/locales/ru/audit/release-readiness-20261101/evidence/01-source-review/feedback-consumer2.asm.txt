@@ -1,0 +1,35 @@
+
+localization/runtime/2026-10-29/FrostpunkProbe.app/Contents/MacOS/Frostpunk:	file format mach-o 64-bit x86-64
+
+Disassembly of section __TEXT,__text:
+
+00000001009277c0 <__ZN10RTTIHelper7DestroyI14EntryDirectoryI21FrostpunkMessageEntryEEEvPvb>:
+10092870a:     	pushq	%rbp
+10092870b:     	movq	%rsp, %rbp
+10092870e:     	pushq	%r14
+100928710:     	pushq	%rbx
+100928711:     	movq	%rsi, %r14
+100928714:     	movq	%rdi, %rbx
+100928717:     	addq	$0xd8, %rdi
+10092871e:     	callq	0x101101d22 <__ZZN3Any16LargeTypeManagerI8DynarrayI10SimpleGUIDEEC1EvENUlRmE0_8__invokeES5_+0x3242>
+100928723:     	movq	$0x0, 0xd8(%rbx)
+10092872e:     	movl	$0xffffffff, 0xe0(%rbx) ## imm = 0xFFFFFFFF
+100928738:     	movq	0xd0(%rbx), %rax
+10092873f:     	movq	(%rax), %rdi
+100928742:     	leaq	0x94de57(%rip), %rdx    ## 0x1012765a0 <__ZTS28RTTIDirectAccessEnumPropertyI19eSceneSpatialStructE+0x54>
+100928749:     	movq	%r14, %rsi
+10092874c:     	callq	0x100e76fc0 <__ZN10RTTIHelper7DestroyI22StringHistoryContainerEEvPvb+0xe8c0>
+100928751:     	leaq	0x21516f8(%rip), %rdi   ## 0x102a79e50 <dyld_stub_binder+0x102a79e50>
+100928758:     	callq	0x10042cd38 <__ZN10RTTIHelper7DestroyI12KeyValuePairI8EntryPtrI22FrostpunkModifierEntryE23FrostpunkActiveModifierEEEvPvb+0x3e12>
+10092875d:     	leaq	0x214dacc(%rip), %rcx   ## 0x102a76230 <dyld_stub_binder+0x102a76230>
+100928764:     	leaq	0x23297b5(%rip), %rdx   ## 0x102c51f20 <dyld_stub_binder+0x102c51f20>
+10092876b:     	cvtss2sd	0x158(%rcx), %xmm0
+100928773:     	mulsd	(%rdx), %xmm0
+100928777:     	cvttsd2si	%xmm0, %rcx
+10092877c:     	addq	0xe0(%rax), %rcx
+100928783:     	movq	%rcx, 0xe8(%rbx)
+10092878a:     	popq	%rbx
+10092878b:     	popq	%r14
+10092878d:     	popq	%rbp
+10092878e:     	retq
+10092878f:     	nop

@@ -78,7 +78,7 @@ source/batch/artifact hashes. All23,475 stored records now have authored or prot
 dispositions; complete source readiness and final editorial acceptance remain open.
 Coverage of stored records is not runtime acceptance or release readiness.
 
-The text-only package candidate is recorded in
+The initial text-only package candidate is recorded in
 `localization/locales/ru/package/frostpunk-independent-ru-text-1.6.1-7718a8f0d9fe/build.json`.
 Its local ZIP is in `dist/candidates/`. Reproduction uses
 `python3 -B tools/build_ru_text_candidate.py --locale ru` on the exact pinned inputs;
@@ -99,6 +99,21 @@ later authorization permits exactly three read-only reviewers on
 semantic pass, then a distinct independent diff review after corrections. Root
 retains all Russian authoring, Git integration and dependency closure ownership.
 Runtime/font checks retain the owner's explicit skip decision and remain unverified.
+
+The current LANG adds24 date-form corrections after that initial candidate; the
+calendar decision and48 literal language examples are recorded in
+`localization/locales/ru/review/calendar-contract-20261101/`. The examples are
+declared composition, not engine output. Three previously unrecorded special
+families now have static contracts; all11 RU cases retain separate editorial and
+runtime statuses. The canonical328-entry RU glossary is integrated locally in
+SiteForMods main at `7ddc6c3ffdb9db1bdbdcf94c90abb63915cd2037`, without publication.
+
+The owner separately approved native text-data edits with local ad-hoc signing.
+The initial two-field proof and its signature/byte controls are in
+`localization/locales/ru/native-text/`; it was never installed or launched. Native
+consumer review has found further display fallbacks, so the final native set and
+package must be refrozen after that review. Preserve all earlier candidates as
+historical evidence; they are not the current final release.
 
 Credits wording lives in `localization/locales/ru/special-cases/credits-headings.json`.
 The credits batch invokes the existing span adapter at build time; edit the authored

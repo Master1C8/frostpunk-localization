@@ -1,0 +1,226 @@
+
+localization/runtime/2026-10-29/FrostpunkProbe.app/Contents/MacOS/Frostpunk:	file format mach-o 64-bit x86-64
+
+Disassembly of section __TEXT,__text:
+
+00000001007de290 <__ZZN3Any16SmallTypeManagerIPK21FrostpunkMessageEntryEC1EvENUlRmE0_8__invokeES5_>:
+1007df590:     	pushq	%rbp
+1007df591:     	movq	%rsp, %rbp
+1007df594:     	pushq	%r15
+1007df596:     	pushq	%r14
+1007df598:     	pushq	%r13
+1007df59a:     	pushq	%r12
+1007df59c:     	pushq	%rbx
+1007df59d:     	subq	$0x48, %rsp
+1007df5a1:     	movq	%rdi, -0x38(%rbp)
+1007df5a5:     	movq	0x310(%rdi), %rax
+1007df5ac:     	testq	%rax, %rax
+1007df5af:     	je	0x1007df870 <__ZZN3Any16SmallTypeManagerIPK21FrostpunkMessageEntryEC1EvENUlRmE0_8__invokeES5_+0x15e0>
+1007df5b5:     	movq	(%rax), %rdi
+1007df5b8:     	testq	%rdi, %rdi
+1007df5bb:     	je	0x1007df870 <__ZZN3Any16SmallTypeManagerIPK21FrostpunkMessageEntryEC1EvENUlRmE0_8__invokeES5_+0x15e0>
+1007df5c1:     	callq	0x100c72700 <__ZN10RTTIHelper7DestroyI29TerrainStageUpgradeDescriptorEEvPvb+0x4e00>
+1007df5c6:     	leaq	0x22985e3(%rip), %rax   ## 0x102a77bb0 <dyld_stub_binder+0x102a77bb0>
+1007df5cd:     	movq	(%rax), %rdi
+1007df5d0:     	movq	-0x38(%rbp), %rax
+1007df5d4:     	movq	0x2d8(%rax), %rax
+1007df5db:     	xorl	%ecx, %ecx
+1007df5dd:     	movq	%rcx, -0x48(%rbp)
+1007df5e1:     	testq	%rax, %rax
+1007df5e4:     	je	0x1007df5eb <__ZZN3Any16SmallTypeManagerIPK21FrostpunkMessageEntryEC1EvENUlRmE0_8__invokeES5_+0x135b>
+1007df5e6:     	movq	(%rax), %rsi
+1007df5e9:     	jmp	0x1007df5ed <__ZZN3Any16SmallTypeManagerIPK21FrostpunkMessageEntryEC1EvENUlRmE0_8__invokeES5_+0x135d>
+1007df5eb:     	xorl	%esi, %esi
+1007df5ed:     	callq	0x10020a6b6 <__ZZN3Any16LargeTypeManagerI9EntryLinkI25FrostpunkEnumerationEntryEEC1EvENUlRmE0_8__invokeES5_+0x383a>
+1007df5f2:     	cmpl	$0x0, 0x20(%rax)
+1007df5f6:     	jle	0x1007df7c8 <__ZZN3Any16SmallTypeManagerIPK21FrostpunkMessageEntryEC1EvENUlRmE0_8__invokeES5_+0x1538>
+1007df5fc:     	movq	%rax, %rcx
+1007df5ff:     	xorl	%edx, %edx
+1007df601:     	xorl	%r15d, %r15d
+1007df604:     	xorl	%eax, %eax
+1007df606:     	movq	%rax, -0x48(%rbp)
+1007df60a:     	movq	%rcx, -0x50(%rbp)
+1007df60e:     	movq	0x18(%rcx), %rdi
+1007df612:     	movq	%rdx, -0x58(%rbp)
+1007df616:     	addq	%rdx, %rdi
+1007df619:     	callq	0x1005d0f90 <__ZN12EventHandlerIM25FrostpunkWorkSafetySystemFvP6EntityPK19FrostpunkRigorEntryEXadL_ZNS0_19OnPlaceRigorChangedES2_S5_EEE6InvokeIJEEEvP13EventReceiverS2_S5_DpT_+0x1e>
+1007df61e:     	movq	%rax, %r14
+1007df621:     	movq	-0x38(%rbp), %rax
+1007df625:     	movq	0x310(%rax), %rax
+1007df62c:     	movq	(%rax), %rbx
+1007df62f:     	movq	$0x0, -0x30(%rbp)
+1007df637:     	leaq	-0x30(%rbp), %r12
+1007df63b:     	movq	%r12, %rdi
+1007df63e:     	leaq	0xb1b487(%rip), %rsi    ## 0x1012faacc <dyld_stub_binder+0x1012faacc>
+1007df645:     	callq	0x1010d1e64 <__ZN10RTTIHelper6CreateIN4Attr29BuildPropertyDictionariesFuncEEEPvS3_+0xc74>
+1007df64a:     	movq	%rbx, %rdi
+1007df64d:     	movq	%r12, %rsi
+1007df650:     	callq	0x10082a8a8 <__ZN10RTTIHelper7DestroyI26FrostpunkCameraShakeParamsEEvPvb+0xdb0>
+1007df655:     	movq	%rax, %r13
+1007df658:     	leaq	-0x30(%rbp), %rdi
+1007df65c:     	callq	0x1010d1950 <__ZN10RTTIHelper6CreateIN4Attr29BuildPropertyDictionariesFuncEEEPvS3_+0x760>
+1007df661:     	testq	%r13, %r13
+1007df664:     	leaq	-0x60(%rbp), %rbx
+1007df668:     	je	0x1007df870 <__ZZN3Any16SmallTypeManagerIPK21FrostpunkMessageEntryEC1EvENUlRmE0_8__invokeES5_+0x15e0>
+1007df66e:     	movl	$0x1, (%rsp)
+1007df675:     	movq	%r13, %rdi
+1007df678:     	movq	-0x38(%rbp), %rsi
+1007df67c:     	leaq	0x25b(%rip), %rdx       ## 0x1007df8de <__ZZN3Any16SmallTypeManagerIPK21FrostpunkMessageEntryEC1EvENUlRmE0_8__invokeES5_+0x164e>
+1007df683:     	xorl	%ecx, %ecx
+1007df685:     	xorl	%r8d, %r8d
+1007df688:     	movq	%r15, %r9
+1007df68b:     	callq	0x100aaea20 <__ZN10RTTIHelper7DestroyI9SFXEntityEEvPvb+0x4460>
+1007df690:     	movq	%r15, 0x200(%r13)
+1007df697:     	movq	$0x0, -0x30(%rbp)
+1007df69f:     	leaq	-0x30(%rbp), %rdi
+1007df6a3:     	leaq	0xb1b42f(%rip), %rsi    ## 0x1012faad9 <dyld_stub_binder+0x1012faad9>
+1007df6aa:     	callq	0x1010d1e64 <__ZN10RTTIHelper6CreateIN4Attr29BuildPropertyDictionariesFuncEEEPvS3_+0xc74>
+1007df6af:     	leaq	0x229e75a(%rip), %rax   ## 0x102a7de10 <dyld_stub_binder+0x102a7de10>
+1007df6b6:     	movq	(%rax), %r12
+1007df6b9:     	movq	%rbx, %rdi
+1007df6bc:     	leaq	0xb1b41b(%rip), %rsi    ## 0x1012faade <dyld_stub_binder+0x1012faade>
+1007df6c3:     	callq	0x1010dfcd8 <__ZN10RTTIHelper7DestroyI20GUIDReplacementTableEEvPvb+0x67e4>
+1007df6c8:     	leaq	-0x40(%rbp), %rdi
+1007df6cc:     	movq	%r12, %rsi
+1007df6cf:     	movq	%r14, %rdx
+1007df6d2:     	movq	%rbx, %rcx
+1007df6d5:     	callq	0x1005e9bb6 <__ZN36FrostpunkPlaceDeteriorationComponent12CreationFuncEi+0x869a>
+1007df6da:     	movq	-0x40(%rbp), %rdx
+1007df6de:     	movq	%r13, %rdi
+1007df6e1:     	leaq	-0x30(%rbp), %rsi
+1007df6e5:     	callq	0x100278399 <__ZN12EventHandlerIM30FrostpunkUISocialCommentsPanelFvbEXadL_ZNS0_21OnClearSocialCommentsEbEEE6InvokeIJEEEvP13EventReceiverbDpT_+0xedb>
+1007df6ea:     	leaq	-0x40(%rbp), %rdi
+1007df6ee:     	callq	0x10000a0b2 <__text+0x5a42>
+1007df6f3:     	movq	%rbx, %rdi
+1007df6f6:     	callq	0x1000098de <__text+0x526e>
+1007df6fb:     	leaq	-0x30(%rbp), %r12
+1007df6ff:     	movq	%r12, %rdi
+1007df702:     	callq	0x1010d1950 <__ZN10RTTIHelper6CreateIN4Attr29BuildPropertyDictionariesFuncEEEPvS3_+0x760>
+1007df707:     	leaq	0x229cb8a(%rip), %rax   ## 0x102a7c298 <dyld_stub_binder+0x102a7c298>
+1007df70e:     	movq	(%rax), %rax
+1007df711:     	movq	(%rax), %rbx
+1007df714:     	movq	%r14, %rsi
+1007df717:     	subq	$-0x80, %rsi
+1007df71b:     	movq	%r12, %rdi
+1007df71e:     	callq	0x100dc84f0 <__ZN10RTTIHelper7DestroyI20FXAARenderNodeConfigEEvPvb+0x7b00>
+1007df723:     	movq	%rbx, %rdi
+1007df726:     	movq	%r13, %rsi
+1007df729:     	movq	%r12, %rdx
+1007df72c:     	callq	0x1000d169e <__ZN20FrostpunkAIComponent12CreationFuncEi+0x2830>
+1007df731:     	leaq	-0x30(%rbp), %rdi
+1007df735:     	callq	0x10000a0b2 <__text+0x5a42>
+1007df73a:     	leaq	0x229846f(%rip), %rax   ## 0x102a77bb0 <dyld_stub_binder+0x102a77bb0>
+1007df741:     	movq	(%rax), %rdi
+1007df744:     	movq	-0x38(%rbp), %rax
+1007df748:     	movq	0x2d8(%rax), %rax
+1007df74f:     	testq	%rax, %rax
+1007df752:     	je	0x1007df759 <__ZZN3Any16SmallTypeManagerIPK21FrostpunkMessageEntryEC1EvENUlRmE0_8__invokeES5_+0x14c9>
+1007df754:     	movq	(%rax), %rsi
+1007df757:     	jmp	0x1007df75b <__ZZN3Any16SmallTypeManagerIPK21FrostpunkMessageEntryEC1EvENUlRmE0_8__invokeES5_+0x14cb>
+1007df759:     	xorl	%esi, %esi
+1007df75b:     	movq	%r14, %rdx
+1007df75e:     	xorl	%ecx, %ecx
+1007df760:     	callq	0x10020a36e <__ZZN3Any16LargeTypeManagerI9EntryLinkI25FrostpunkEnumerationEntryEEC1EvENUlRmE0_8__invokeES5_+0x34f2>
+1007df765:     	testb	%al, %al
+1007df767:     	je	0x1007df79f <__ZZN3Any16SmallTypeManagerIPK21FrostpunkMessageEntryEC1EvENUlRmE0_8__invokeES5_+0x150f>
+1007df769:     	movq	%r13, %rdi
+1007df76c:     	movl	$0x1, %esi
+1007df771:     	movl	$0x1, %edx
+1007df776:     	xorl	%ecx, %ecx
+1007df778:     	callq	0x100aaf020 <__ZN10RTTIHelper7DestroyI9SFXEntityEEvPvb+0x4a60>
+1007df77d:     	movq	-0x48(%rbp), %rax
+1007df781:     	incl	%eax
+1007df783:     	movq	%rax, -0x48(%rbp)
+1007df787:     	movq	-0x38(%rbp), %rax
+1007df78b:     	movq	0x310(%rax), %rax
+1007df792:     	movq	(%rax), %rdi
+1007df795:     	movq	%r13, %rsi
+1007df798:     	callq	0x100c70d00 <__ZN10RTTIHelper7DestroyI29TerrainStageUpgradeDescriptorEEvPvb+0x3400>
+1007df79d:     	jmp	0x1007df7ac <__ZZN3Any16SmallTypeManagerIPK21FrostpunkMessageEntryEC1EvENUlRmE0_8__invokeES5_+0x151c>
+1007df79f:     	movq	(%r13), %rax
+1007df7a3:     	movq	%r13, %rdi
+1007df7a6:     	callq	*0xe8(%rax)
+1007df7ac:     	movq	-0x50(%rbp), %rcx
+1007df7b0:     	movq	-0x58(%rbp), %rdx
+1007df7b4:     	incq	%r15
+1007df7b7:     	movslq	0x20(%rcx), %rax
+1007df7bb:     	addq	$0x30, %rdx
+1007df7bf:     	cmpq	%rax, %r15
+1007df7c2:     	jl	0x1007df60e <__ZZN3Any16SmallTypeManagerIPK21FrostpunkMessageEntryEC1EvENUlRmE0_8__invokeES5_+0x137e>
+1007df7c8:     	movq	-0x38(%rbp), %rbx
+1007df7cc:     	movq	0x310(%rbx), %rax
+1007df7d3:     	movq	(%rax), %rdi
+1007df7d6:     	callq	0x100f91cf0 <__ZN12EventHandlerIM11LightSystemFvvEXadL_ZNS0_20OnRenderConfigUpdateEvEEE6InvokeIJRK20RenderPipelineConfigEEEvP13EventReceiverDpT_+0x5db0>
+1007df7db:     	movq	0x308(%rbx), %rax
+1007df7e2:     	testq	%rax, %rax
+1007df7e5:     	je	0x1007df805 <__ZZN3Any16SmallTypeManagerIPK21FrostpunkMessageEntryEC1EvENUlRmE0_8__invokeES5_+0x1575>
+1007df7e7:     	movq	(%rax), %rdi
+1007df7ea:     	testq	%rdi, %rdi
+1007df7ed:     	je	0x1007df805 <__ZZN3Any16SmallTypeManagerIPK21FrostpunkMessageEntryEC1EvENUlRmE0_8__invokeES5_+0x1575>
+1007df7ef:     	xorl	%esi, %esi
+1007df7f1:     	cmpl	$0x1, -0x48(%rbp)
+1007df7f5:     	setg	%sil
+1007df7f9:     	movl	$0x1, %edx
+1007df7fe:     	xorl	%ecx, %ecx
+1007df800:     	callq	0x100aaf020 <__ZN10RTTIHelper7DestroyI9SFXEntityEEvPvb+0x4a60>
+1007df805:     	movq	-0x38(%rbp), %rax
+1007df809:     	movq	0x328(%rax), %rax
+1007df810:     	testq	%rax, %rax
+1007df813:     	je	0x1007df870 <__ZZN3Any16SmallTypeManagerIPK21FrostpunkMessageEntryEC1EvENUlRmE0_8__invokeES5_+0x15e0>
+1007df815:     	movq	(%rax), %rbx
+1007df818:     	testq	%rbx, %rbx
+1007df81b:     	je	0x1007df870 <__ZZN3Any16SmallTypeManagerIPK21FrostpunkMessageEntryEC1EvENUlRmE0_8__invokeES5_+0x15e0>
+1007df81d:     	cmpl	$0x1, -0x48(%rbp)
+1007df821:     	leaq	0xb1b2eb(%rip), %rax    ## 0x1012fab13 <dyld_stub_binder+0x1012fab13>
+1007df828:     	leaq	0xb1b31b(%rip), %rsi    ## 0x1012fab4a <dyld_stub_binder+0x1012fab4a>
+1007df82f:     	cmovgq	%rax, %rsi
+1007df833:     	leaq	-0x40(%rbp), %r14
+1007df837:     	movq	%r14, %rdi
+1007df83a:     	callq	0x1010dfcd8 <__ZN10RTTIHelper7DestroyI20GUIDReplacementTableEEvPvb+0x67e4>
+1007df83f:     	leaq	-0x30(%rbp), %rdi
+1007df843:     	movq	%r14, %rsi
+1007df846:     	callq	0x100dc84f0 <__ZN10RTTIHelper7DestroyI20FXAARenderNodeConfigEEvPvb+0x7b00>
+1007df84b:     	movq	-0x30(%rbp), %rsi
+1007df84f:     	leaq	0xa96d4a(%rip), %rdx    ## 0x1012765a0 <__ZTS28RTTIDirectAccessEnumPropertyI19eSceneSpatialStructE+0x54>
+1007df856:     	movq	%rbx, %rdi
+1007df859:     	callq	0x100e76fc0 <__ZN10RTTIHelper7DestroyI22StringHistoryContainerEEvPvb+0xe8c0>
+1007df85e:     	leaq	-0x30(%rbp), %rdi
+1007df862:     	callq	0x10000a0b2 <__text+0x5a42>
+1007df867:     	leaq	-0x40(%rbp), %rdi
+1007df86b:     	callq	0x1000098de <__text+0x526e>
+1007df870:     	addq	$0x48, %rsp
+1007df874:     	popq	%rbx
+1007df875:     	popq	%r12
+1007df877:     	popq	%r13
+1007df879:     	popq	%r14
+1007df87b:     	popq	%r15
+1007df87d:     	popq	%rbp
+1007df87e:     	retq
+1007df87f:     	movq	%rax, %rbx
+1007df882:     	leaq	-0x30(%rbp), %rdi
+1007df886:     	callq	0x10000a0b2 <__text+0x5a42>
+1007df88b:     	jmp	0x1007df890 <__ZZN3Any16SmallTypeManagerIPK21FrostpunkMessageEntryEC1EvENUlRmE0_8__invokeES5_+0x1600>
+1007df88d:     	movq	%rax, %rbx
+1007df890:     	leaq	-0x40(%rbp), %rdi
+1007df894:     	callq	0x1000098de <__text+0x526e>
+1007df899:     	jmp	0x1007df8d3 <__ZZN3Any16SmallTypeManagerIPK21FrostpunkMessageEntryEC1EvENUlRmE0_8__invokeES5_+0x1643>
+1007df89b:     	movq	%rax, %rbx
+1007df89e:     	leaq	-0x30(%rbp), %rdi
+1007df8a2:     	callq	0x10000a0b2 <__text+0x5a42>
+1007df8a7:     	jmp	0x1007df8d3 <__ZZN3Any16SmallTypeManagerIPK21FrostpunkMessageEntryEC1EvENUlRmE0_8__invokeES5_+0x1643>
+1007df8a9:     	movq	%rax, %rbx
+1007df8ac:     	leaq	-0x40(%rbp), %rdi
+1007df8b0:     	callq	0x10000a0b2 <__text+0x5a42>
+1007df8b5:     	jmp	0x1007df8ba <__ZZN3Any16SmallTypeManagerIPK21FrostpunkMessageEntryEC1EvENUlRmE0_8__invokeES5_+0x162a>
+1007df8b7:     	movq	%rax, %rbx
+1007df8ba:     	leaq	-0x60(%rbp), %rdi
+1007df8be:     	callq	0x1000098de <__text+0x526e>
+1007df8c3:     	jmp	0x1007df8ca <__ZZN3Any16SmallTypeManagerIPK21FrostpunkMessageEntryEC1EvENUlRmE0_8__invokeES5_+0x163a>
+1007df8c5:     	jmp	0x1007df8c7 <__ZZN3Any16SmallTypeManagerIPK21FrostpunkMessageEntryEC1EvENUlRmE0_8__invokeES5_+0x1637>
+1007df8c7:     	movq	%rax, %rbx
+1007df8ca:     	leaq	-0x30(%rbp), %rdi
+1007df8ce:     	callq	0x1010d1950 <__ZN10RTTIHelper6CreateIN4Attr29BuildPropertyDictionariesFuncEEEPvS3_+0x760>
+1007df8d3:     	movq	%rbx, %rdi
+1007df8d6:     	callq	0x1011386f8 <dyld_stub_binder+0x1011386f8>
+1007df8db:     	ud2
+1007df8dd:     	nop

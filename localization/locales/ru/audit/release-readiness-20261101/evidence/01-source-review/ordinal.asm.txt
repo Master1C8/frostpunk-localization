@@ -1,0 +1,85 @@
+
+localization/runtime/2026-10-29/FrostpunkProbe.app/Contents/MacOS/Frostpunk:	file format mach-o 64-bit x86-64
+
+Disassembly of section __TEXT,__text:
+
+00000001002db890 <__ZZN3Any16LargeTypeManagerI9EntryLinkI22FrostpunkResourceEntryEEC1EvENUlRmE0_8__invokeES5_>:
+1002de1fc:     	pushq	%rbp
+1002de1fd:     	movq	%rsp, %rbp
+1002de200:     	pushq	%r15
+1002de202:     	pushq	%r14
+1002de204:     	pushq	%r12
+1002de206:     	pushq	%rbx
+1002de207:     	subq	$0x20, %rsp
+1002de20b:     	movq	%rsi, %r14
+1002de20e:     	movq	%rdi, %r15
+1002de211:     	movl	0x14(%rdi), %r12d
+1002de215:     	leaq	-0x40(%rbp), %rbx
+1002de219:     	movl	$0xffffffff, %esi       ## imm = 0xFFFFFFFF
+1002de21e:     	movq	%rbx, %rdi
+1002de221:     	xorl	%edx, %edx
+1002de223:     	xorl	%ecx, %ecx
+1002de225:     	callq	0x1010e175c <__ZN10RTTIHelper7DestroyI14ReusableIdPoolEEvPvb+0x66e>
+1002de22a:     	leaq	0x12e6ee7(%rip), %rax   ## 0x1015c5118 <__ZTI15ComponentSystemI23EntityArrangerComponentE+0xe68>
+1002de231:     	leaq	0x10(%rax), %rcx
+1002de235:     	movq	%rcx, (%rbx)
+1002de238:     	movl	%r12d, 0x14(%rbx)
+1002de23c:     	movb	$0x0, 0x18(%rbx)
+1002de240:     	movw	$0x1, 0x1a(%rbx)
+1002de246:     	movq	%rbx, %rdi
+1002de249:     	movq	%r14, %rsi
+1002de24c:     	callq	*0xf8(%rax)
+1002de252:     	leaq	-0x40(%rbp), %rdi
+1002de256:     	callq	0x1010e179c <__ZN10RTTIHelper7DestroyI14ReusableIdPoolEEvPvb+0x6ae>
+1002de25b:     	movslq	0x14(%r15), %rax
+1002de25f:     	imulq	$0x66666667, %rax, %rcx ## imm = 0x66666667
+1002de266:     	movq	%rcx, %rdx
+1002de269:     	shrq	$0x3f, %rdx
+1002de26d:     	sarq	$0x22, %rcx
+1002de271:     	addl	%edx, %ecx
+1002de273:     	addl	%ecx, %ecx
+1002de275:     	leal	(%rcx,%rcx,4), %ecx
+1002de278:     	subl	%ecx, %eax
+1002de27a:     	cmpl	$0x3, %eax
+1002de27d:     	je	0x1002de292 <__ZZN3Any16LargeTypeManagerI9EntryLinkI22FrostpunkResourceEntryEEC1EvENUlRmE0_8__invokeES5_+0x2a02>
+1002de27f:     	cmpl	$0x2, %eax
+1002de282:     	je	0x1002de29b <__ZZN3Any16LargeTypeManagerI9EntryLinkI22FrostpunkResourceEntryEEC1EvENUlRmE0_8__invokeES5_+0x2a0b>
+1002de284:     	cmpl	$0x1, %eax
+1002de287:     	jne	0x1002de2a4 <__ZZN3Any16LargeTypeManagerI9EntryLinkI22FrostpunkResourceEntryEEC1EvENUlRmE0_8__invokeES5_+0x2a14>
+1002de289:     	leaq	0x108dbd8(%rip), %rax   ## 0x10136be68 <dyld_stub_binder+0x10136be68>
+1002de290:     	jmp	0x1002de2ab <__ZZN3Any16LargeTypeManagerI9EntryLinkI22FrostpunkResourceEntryEEC1EvENUlRmE0_8__invokeES5_+0x2a1b>
+1002de292:     	leaq	0x108dbdb(%rip), %rax   ## 0x10136be74 <dyld_stub_binder+0x10136be74>
+1002de299:     	jmp	0x1002de2ab <__ZZN3Any16LargeTypeManagerI9EntryLinkI22FrostpunkResourceEntryEEC1EvENUlRmE0_8__invokeES5_+0x2a1b>
+1002de29b:     	leaq	0x108dbcc(%rip), %rax   ## 0x10136be6e <dyld_stub_binder+0x10136be6e>
+1002de2a2:     	jmp	0x1002de2ab <__ZZN3Any16LargeTypeManagerI9EntryLinkI22FrostpunkResourceEntryEEC1EvENUlRmE0_8__invokeES5_+0x2a1b>
+1002de2a4:     	leaq	0x108dbcf(%rip), %rax   ## 0x10136be7a <dyld_stub_binder+0x10136be7a>
+1002de2ab:     	leaq	-0x40(%rbp), %rsi
+1002de2af:     	movq	%rax, (%rsi)
+1002de2b2:     	movq	%r14, %rdi
+1002de2b5:     	callq	0x1008b3be0 <__ZN10RTTIHelper7DestroyI25FrostpunkCitizenNeedEntryEEvPvb+0x2438>
+1002de2ba:     	addq	$0x20, %rsp
+1002de2be:     	popq	%rbx
+1002de2bf:     	popq	%r12
+1002de2c1:     	popq	%r14
+1002de2c3:     	popq	%r15
+1002de2c5:     	popq	%rbp
+1002de2c6:     	retq
+1002de2c7:     	movq	%rax, %rbx
+1002de2ca:     	leaq	-0x40(%rbp), %rdi
+1002de2ce:     	callq	0x1010e179c <__ZN10RTTIHelper7DestroyI14ReusableIdPoolEEvPvb+0x6ae>
+1002de2d3:     	movq	%rbx, %rdi
+1002de2d6:     	callq	0x1011386f8 <dyld_stub_binder+0x1011386f8>
+1002de2db:     	ud2
+1002de2dd:     	nop
+1002de2de:     	nop
+1002de2df:     	nop
+1002de2e0:     	nop
+1002de2e1:     	nop
+1002de2e2:     	nop
+1002de2e3:     	nop
+1002de2e4:     	nop
+1002de2e5:     	nop
+1002de2e6:     	nop
+1002de2e7:     	nop
+1002de2e8:     	nop
+1002de2e9:     	nop
