@@ -89,6 +89,8 @@ Runtime/visual acceptance and mass-translation readiness remain separate gates.
   entries do not restrict that generic noun to medical institutions.
   A scheduled shipment still not dispatched in `english.lang:9037` is not merely
   a shipment sent late. Keep its unsent state separate from the schedule qualifier.
+  Wild illness stories in `english.lang:9636` remain attributed rumours: do not
+  certify either contagion or the rumours' falsity without further source evidence.
 - For disposable task-owned transfer helpers with long non-ASCII literals, verify
   the exact source bytes as UTF-8 and execute an explicitly decoded compile result
   through a short ASCII wrapper. Avoid long physical source lines. Direct Python

@@ -2073,6 +2073,20 @@ Exact delta, protection and read-back pass; 3,022 prior matching pairs are exact
 with no context exceptions. Full source/editorial/independent/runtime gates remain open.
 Evidence: `localization/locales/ru/review/refugees-strangers-hungry-lords-and-old-habits-author-edit/`.
 
+Batch 210 adds twenty-five complete parents, 138 Russian changes. Ration/theft
+consequences, sick-lord care alternatives, Craven's distinct death/survival voices,
+child arrivals and first class conflicts received full paired and separate Russian reads.
+Five prebuild edits received 25-field closure; four full count diagnostics and
+seventeen actual local solutions add no global census or independent acceptance credit.
+Two prior quest fields corroborate treatment facilities, not beds; existing values
+remain unchanged. Hands-cutting versus death, cure versus facility opening, uncertain
+disease stories and Craven's great/bad reversal remain distinct. Earlier holds persist.
+The draft totals 18,809 authored dispositions and 18,041 changed values;
+candidate field coverage is 80.45%, with 4,321 lacking authored dispositions.
+Exact delta, protection and read-back pass; 3,064 prior matching pairs are exact,
+with no context exceptions. Full source/editorial/independent/runtime gates remain open.
+Evidence: `localization/locales/ru/review/refugees-ration-aftermath-sick-lords-and-craven-author-edit/`.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
