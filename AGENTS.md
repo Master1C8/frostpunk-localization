@@ -108,6 +108,8 @@ Runtime/visual acceptance and mass-translation readiness remain separate gates.
   An untyped gun in `english.lang:20637` does not establish a rifle subtype,
   and murder in `english.lang:20465` does not establish a knife. Preserve the
   firearm/violence meaning without inventing its means or attributing actual acts.
+  Better safety regulations in `english.lang:20707` require improvement;
+  they do not by themselves establish that stricter rules are the remedy.
   An impersonal Russian past construction can preserve an unmarked first-person
   necessity statement without guessing gender. Regression: `english.lang:4657`
   and `english.lang:11313` use `МНЕ ПРИШЛОСЬ ТАК ПОСТУПИТЬ`, preserving both the

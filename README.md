@@ -2424,6 +2424,27 @@ Next metadata selection covers 214 fields20665-20878: remaining Builders80,
 Reconquest25 and Refugees109; full source bodies have not yet been read. All earlier
 holds and source/glossary/special/semantic/clean-independent/runtime gates remain open.
 
+Batch 229 adds 214 independent Russian display fields in eleven complete groups:
+remaining Builders80, Reconquest25 and Refugees109. No new source holds.
+All 214 received paired/native reads; 13 refinements received 43-field/nine-context
+complete paired/native closure. One build and verifier exited zero on their
+original sessions. Eleven full memberships, ordered keys, protected values,
+dependency hashes, whitespace and read-back pass; six prior exact pairs match,
+zero exceptions or earlier target changes. Two full earlier source/target fields
+2727/2728 resolve source20718 as the underground heat source, without extra native,
+full-parent or global editorial credit. Inclusive action/ownership, improved versus
+stricter rules, distinct Beacon/camp/welcome variants and unnamed HE retained.
+All 499 stored Builders Oneliners now have dispositions: 492 Russian and seven
+unresolved exact-source `x` holds, not accepted exclusions or final editorial approval.
+The draft totals 22,083 dispositions/21,061 changed values (93.91% of candidates),
+with 1,293 candidates lacking dispositions and 72 authored unchanged candidates.
+1,419 of 1,897 Oneliners fields have dispositions; 478 remain.
+Evidence: `localization/locales/ru/review/oneliners-builders-final-reconquest-and-refugees-author-edit/`.
+Next metadata selection covers 286 fields20879-21164 in three complete groups:
+Arks44, Sequences_new44 and SociotechReactions198; full source bodies not yet read.
+All earlier holds and source/glossary/special/semantic/clean-independent/runtime
+gates remain open. No official Russian game wording was used.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
