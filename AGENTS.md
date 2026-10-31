@@ -120,6 +120,17 @@ Runtime/visual acceptance and mass-translation readiness remain separate gates.
   `english.lang:10820`, `english.lang:10831` and `english.lang:10832` retain a
   violent-criminal label, rather than only follower status; this does not establish
   particular murders, personal genders or identities.
+  Lethal-force choices in `english.lang:10962` and `english.lang:11032` retain
+  institutional wording and the objective of stopping the group, without adding
+  a firearm type or a legal verdict of murder. Injury/death forecasts remain
+  distinct from completed casualties.
+  Exact empty-source dispositions need an existing whole-value empty lock and a
+  nonblank `intentionalUnchanged` reason. Preserve `english.lang:11042` and
+  `english.lang:11047` as empty; do not insert spaces or drop parent rows to pass
+  the builder. Regression: an empty target for nonempty `english.lang:11043`
+  remains invalid even with a claimed unchanged reason or forged lock.
+  Run `python3 -B -m unittest discover -s tools -p 'test_build_ru_draft.py' -v`
+  when changing that guard, then verify the full built LANG and ordered delta.
 - For disposable task-owned transfer helpers with long non-ASCII literals, verify
   the exact source bytes as UTF-8 and execute an explicitly decoded compile result
   through a short ASCII wrapper. Avoid long physical source lines. Direct Python

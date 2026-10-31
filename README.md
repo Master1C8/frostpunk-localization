@@ -2246,6 +2246,26 @@ exceptions, no old-value changes.
 Evidence: `localization/locales/ru/review/winterhome-rescue-food-warning-and-held-backup-author-edit/`.
 Full source/editorial/special-text/independent/runtime gates and all earlier holds remain open.
 
+Batch 220 adds 166 independent Russian drafts across 36 full parents 10915-11117,
+plus 34 protected legacy source holds, one unfinished displayed-source hold 11044,
+and two exact empty values. Evacuation priorities/capacity, final events, distinct
+arrival voices and child-care outcomes retain their branch states and quantities.
+166 full paired/native reads, nine prebuild edits with 74-field whole-parent closure,
+and eight full quantity views were completed. 27 Russian-parent decisions, nine
+held-only decisions and nine new character findings add no global/independent credit.
+The first build rejected a legitimate protected empty source before output. The
+shared guard now permits only explicit exact protected empty holds; seven guard
+tests include all 30 original empty records and negative deletion/whitespace/reason
+cases. The successful retry preserves both current empty records byte-for-byte.
+The final build and one verifier exited zero on their original observed sessions.
+The draft totals 20,227 authored dispositions and 19,328 changed values; candidate
+field coverage is 86.19%, with 3,033 lacking authored dispositions and 65 authored
+unchanged candidates. Ordered delta, keys, protection and read-back pass; 1,532 prior
+pairs exact, zero exceptions, no prior target changes. 11044 and earlier holds remain
+pending source adjudication; quantity probes do not prove actual engine domains.
+Evidence: `localization/locales/ru/review/winterhome-evacuation-priorities-final-story-and-child-care-author-edit/`.
+Full source/editorial/special-text/independent/runtime gates remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.

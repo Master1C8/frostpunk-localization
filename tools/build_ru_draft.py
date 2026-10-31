@@ -39,6 +39,18 @@ def unique_object(pairs):
     return result
 
 
+def validate_authored_value(identity, value, original, unchanged, empty_locks):
+    """Reject blank targets except explicit, protected, exact empty-source holds."""
+    if isinstance(value, str):
+        if value.strip():
+            return
+        reason = unchanged.get(identity) if isinstance(unchanged, dict) else None
+        if (value == original == '' and identity in empty_locks
+                and isinstance(reason, str) and reason.strip()):
+            return
+    raise ValueError('Empty/non-text translation: ' + identity)
+
+
 def main():
     source_bytes = (ROOT / 'localization/assets/localizations/english.lang').read_bytes()
     if sha(source_bytes) != SOURCE_SHA:
@@ -47,6 +59,11 @@ def main():
     inventory = [json.loads(line) for line in inventory_bytes.splitlines()]
     glossary_sha = sha((ROOT / 'localization/glossary/glossary.json').read_bytes())
     source = parse_lang(source_bytes)
+    preservation = json.loads(
+        (ROOT / 'localization/source/preserve-exactly.json').read_bytes(),
+        object_pairs_hook=unique_object)
+    empty_locks = {item['id'] for item in preservation['wholeValueLocks']
+                   if item['value'] == ''}
     target = copy.deepcopy(source)
     authored = {}
     batches = []
@@ -121,8 +138,8 @@ def main():
             ordinal = int(identity.split(':')[1])
             if ordinal >= len(source) or source[ordinal]['ordinal'] != ordinal:
                 raise ValueError('Unknown occurrence: ' + identity)
-            if not isinstance(value, str) or not value.strip():
-                raise ValueError('Empty/non-text translation: ' + identity)
+            validate_authored_value(identity, value, source[ordinal]['value'],
+                                    batch.get('intentionalUnchanged'), empty_locks)
             # Deliberately narrow: digit runs are a structural safeguard, not a
             # numerical/semantic audit. Protected markup is compared separately.
             digits = lambda text: collections.Counter(re.findall(r'\d+', TOKEN.sub('', text)))

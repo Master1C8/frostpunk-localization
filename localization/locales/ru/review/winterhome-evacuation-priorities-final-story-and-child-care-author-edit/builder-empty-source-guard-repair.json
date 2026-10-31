@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "problem": "First production attempt rejected a legitimate exact protected empty source disposition before artifact/manifest writing. Structural blank-target guard did not distinguish preservation of an already-empty source from deletion of nonempty text.",
+  "observedFailure": {
+    "session": 29585,
+    "sameSessionTerminalExitCode": 1,
+    "error": "ValueError: Empty/non-text translation: english.lang:11042",
+    "originalBuilderSha256": "6359fdd83017182ef96b6a4b5a5622ce708878624e6d776399b9143d3909d36b",
+    "failedStdoutBytes": 0,
+    "priorManifestUnchangedVerifiedBeforeRepairAndBeforeRetry": true,
+    "evidence": "Original traceback reached old build_ru_draft.py line125; artifact/manifest writer occurs later. Frozen before-manifest equals HEAD219. No successful first artifact or verifier claimed."
+  },
+  "repair": "Shared guard accepts an exact empty value only when original is exactly empty, ID has a whole-value empty lock, and current batch carries a nonblank string intentionalUnchanged reason. Nonempty source deletion, missing/blank reasons, whitespace-only and nontext values remain rejected. No filler spaces, removed parent fields or source-contract changes.",
+  "builder": {
+    "path": "tools/build_ru_draft.py",
+    "sha256": "6d73982c95c4de5e2d8774e0a8ed35422c3c5b87397aaef429c9bf92bd6bde88"
+  },
+  "regressionSuite": {
+    "path": "tools/test_build_ru_draft.py",
+    "sha256": "0e7b1de4f165fb396f14159a8a46fd4c75100ccbad1adbf483372c2be9373e6c"
+  },
+  "unitObservation": {
+    "command": "python3 -B -m unittest discover -s tools -p 'test_build_ru_draft.py' -v",
+    "launches": 1,
+    "initialCallTerminalExitCode": 0,
+    "tests": 7,
+    "output": "test_all_thirty_protected_empty_sources_allow_explicit_exact_holds (test_build_ru_draft.AuthoredValueGuardTests) ... ok\ntest_empty_hold_requires_a_nonblank_string_reason (test_build_ru_draft.AuthoredValueGuardTests) ... ok\ntest_empty_source_requires_a_matching_protected_lock (test_build_ru_draft.AuthoredValueGuardTests) ... ok\ntest_nonempty_source_cannot_be_deleted_even_with_a_forged_lock_and_reason (test_build_ru_draft.AuthoredValueGuardTests) ... ok\ntest_nonempty_text_still_passes_without_unchanged_metadata (test_build_ru_draft.AuthoredValueGuardTests) ... ok\ntest_nontext_targets_remain_rejected (test_build_ru_draft.AuthoredValueGuardTests) ... ok\ntest_whitespace_is_not_an_empty_source_hold (test_build_ru_draft.AuthoredValueGuardTests) ... ok\n\n----------------------------------------------------------------------\nRan 7 tests in 0.076s\n\nOK\n",
+    "scope": "Direct structural-guard boundary tests. Actual thirty English empty occurrences match protected locks; all pass explicit holds. Matching positive controls and intended ValueError checks cover deletion, absent locks/reasons, whitespace and nontext. These unit calls do not replace full loader/target preservation/codec/runtime tests."
+  },
+  "successfulProductionRetry": {
+    "session": 39451,
+    "sameSessionTerminalExitCode": 0,
+    "batchSha256": "e889f315fae98591e1aa4e50d322011fe307a4a647fa466524342526a632fb31",
+    "wordingChangedAfterFailedAttempt": false,
+    "mechanicalVerifierSession": 54167,
+    "sameSessionVerifierTerminalExitCode": 0
+  },
+  "actualEmptyRecordPostconditions": [
+    {
+      "id": "english.lang:11042",
+      "sourceAndTargetValues": "exact empty",
+      "completeRecordBytesUnchanged": true
+    },
+    {
+      "id": "english.lang:11047",
+      "sourceAndTargetValues": "exact empty",
+      "completeRecordBytesUnchanged": true
+    }
+  ],
+  "scope": "Code/input change before one retry; original failing job terminal and no surviving builder before editing. Current final build/verification exercises full production corpus. Other twenty-eight empty source records were guard fixtures only, not new full-parent/translation/runtime acceptance."
+}
