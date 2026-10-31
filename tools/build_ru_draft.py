@@ -180,6 +180,8 @@ def main():
         'validationDependencies': {name: sha((ROOT / name).read_bytes()) for name in (
             'tools/build_ru_draft.py', 'tools/frostpunk_assets.py',
             'tools/prepare_source_handoff.py', 'tools/frostpunk_credits.py',
+            'tools/frostpunk_source_adjudication.py',
+            'localization/source/held-display-adjudication.json',
             'tools/frostpunk_subtitles.py',
             'tools/validate_source.py', 'localization/source/preserve-exactly.json',
             'localization/source/credits-contract.json')},

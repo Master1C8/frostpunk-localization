@@ -2,11 +2,13 @@
 """Derive a bounded, classified source-table handoff without generating wording."""
 from pathlib import Path
 import collections
+import argparse
 import json
 import re
 import unicodedata
 from frostpunk_assets import file_digest, write_json
 from frostpunk_credits import DEFAULT_CONTRACT, contract_lines, protected_spans
+from frostpunk_source_adjudication import DECISIONS, source_decision
 
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'localization/source';OUT.mkdir(exist_ok=True)
@@ -22,6 +24,10 @@ def spans(row):
  text=row['value']; found=[]
  if row['key']=='CREDITS':
   return protected_spans(text,json.loads(DEFAULT_CONTRACT.read_text()))
+ decision=source_decision(row)
+ if decision and decision[0]['protectedPrefix']:
+  prefix=decision[0]['protectedPrefix']
+  found.append({'start':0,'end':len(prefix),'value':prefix,'kind':'source-deprecation-prefix'})
  for m in TOKEN.finditer(text):
   found.append({'start':m.start(),'end':m.end(),'value':m.group(),'kind':'format-control-or-placeholder'})
  if row['key'].startswith('UI/IntroSubtitles/'):
@@ -34,6 +40,8 @@ def spans(row):
 
 def classify(row):
  v=row['value'];key=row['key']
+ decision=source_decision(row)
+ if decision:return decision[0]['role'],decision[1]
  if not v:return 'preserve-exactly','empty source cell'
  if '[DO NOT TRANSLATE]' in v:return 'preserve-exactly','explicit source do-not-translate marker'
  if re.search(r'\[NOT USED(?:[^\]]*)\]|\[TO BE REMOVED\]',v,re.I):return 'held-display','source deprecated marker; reachability unverified'
@@ -46,6 +54,9 @@ def classify(row):
  return ('mixed' if spans(row) else 'display'),'typed localization-table value; key and markup remain technical'
 
 def main():
+ parser=argparse.ArgumentParser(description=__doc__)
+ parser.add_argument('--source-only',action='store_true',help='Rebuild English handoff only; do not read or regenerate installed-locale comparisons')
+ args=parser.parse_args()
  rows=[json.loads(l) for l in SOURCE.open()]
  assert len(rows)==23475 and len({r['key'] for r in rows})==len(rows)
  ledger=[];families=collections.defaultdict(list)
@@ -65,6 +76,7 @@ def main():
         'creditsContract':{'path':'localization/source/credits-contract.json','sha256':file_digest(DEFAULT_CONTRACT),
           'validator':'tools/frostpunk_credits.py:validate_credits; source offsets identify immutable context, target offsets may shift with translated headings'},
         'opaqueResources':'Every non-LANG resource is preserve-exactly during text-only edits; its complete SHA-256 is in the extraction manifest.'}
+ exact['sourceAdjudication']={'path':str(DECISIONS.relative_to(ROOT)),'sha256':file_digest(DECISIONS)}
  write_json(OUT/'preserve-exactly.json',exact)
  sample=set()
  # Family endpoints plus a long value per family: a reproducible preliminary sample.
@@ -101,6 +113,9 @@ def main():
    'sampleIds':[r['id'] for r in selected], 'nonUtf8KeyCount':sum(any(0xdc80<=ord(c)<=0xdcff for c in r['key']) for r in ledger),
    'occurrencesSha256':file_digest(OUT/'english-occurrences.jsonl'), 'sampleSha256':file_digest(OUT/'literary-sample.jsonl')}
  write_json(OUT/'statistics.json',stats)
+ if args.source_only:
+  print(json.dumps({k:stats[k] for k in ['roles','allStored','displayCandidates','held','protectedSpanCount','sample','nonUtf8KeyCount']},indent=2))
+  return
  # Compare installed tables to the exact English key set. No target wording is reused.
  keys={r['key'] for r in rows}; comparisons=[]
  for p in sorted((ROOT/'localization/assets/localizations').glob('*.rows.jsonl')):

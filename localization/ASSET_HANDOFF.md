@@ -46,11 +46,21 @@ whole-value locks and formatting spans. Keys are immutable, including legacy 0x9
 and 0x96 bytes. Every non-LANG binary is currently opaque/preserve-exactly for
 text-only editing; translating strings discovered inside a binary is prohibited.
 
-Roles: 20,942 display candidates; 1,476 mixed display/control candidates;
+Historical roles at the initial extraction handoff: 20,942 display candidates; 1,476 mixed display/control candidates;
 571 preserve-exactly records; 485 held legacy/demo/display records; one held credits
 block. "Display candidate" describes a typed localization value, not demonstrated
 runtime reachability or final editorial acceptance. Deprecated markers do not prove
 an entry is unreachable. Credits need a dedicated fine-grained names/legal parser.
+
+Current October 31 classification supersedes those historical role totals:
+**20,955 display**, **1,716 mixed**, and **804 preserve-exactly** records.
+All 485 previously held values were read: 240 status/layout placeholders stay
+exact; 245 prose values are editable with 239 exact status prefixes. These
+245 values still await Russian wording. No original source content changed,
+and no runtime visibility or whole-source acceptance follows. Credits use
+their existing 201-span names/legal preservation contract. Reproduce with
+`python3 -B tools/prepare_source_handoff.py --source-only`; current evidence is
+`localization/source/classification-delta-20261031.json`.
 
 `consumer-references.jsonl` records exact byte matches of serialized `01 @key NUL`
 references. Known keys bind to 19,339 English IDs. This is supporting consumer evidence,

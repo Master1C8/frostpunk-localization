@@ -2629,6 +2629,16 @@ all unrelated LANG records and protected data remain byte exact. This is not
 final visibility, semantic, independent or runtime acceptance. See the current
 [decision](localization/locales/ru/review/unchanged-display-dispositions-20261031/current-decision.json).
 
+The complete 485-value legacy classification read now separates 240 exact
+status/layout placeholders from 245 editable prose values. It preserves 239
+status prefixes and all original English content. Current inputs have 22,671
+display/mixed candidates and 804 whole-value locks. All 236 Russian translation
+dictionaries, every special-case decision and the LANG bytes remain unchanged.
+The 245 prose values still need Russian wording; zero held roles is not
+translation or source acceptance. The 15 earlier unresolved cases and all
+final editorial/runtime limits remain open. See the
+[classification decision](localization/source/review/held-display-classification-20261031/current-decision.json).
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.

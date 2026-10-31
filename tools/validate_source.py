@@ -12,6 +12,7 @@ import sys
 from frostpunk_assets import DEFAULT_INSTALL, archive_records, build_lang, file_digest, parse_lang, write_json
 from prepare_source_handoff import TOKEN, classify, spans
 from frostpunk_credits import DEFAULT_CONTRACT, apply_authored_headings, validate_credits
+from frostpunk_source_adjudication import DECISIONS, validate_source_prefix
 ROOT=Path(__file__).resolve().parents[1]
 RECEIPTS=['extraction-localizations.json','extraction-templates-archives-scenes-sequences.json',
           'extraction-common-textures-s3-animations-sounds-videos-custom_localizations-voices.json']
@@ -50,6 +51,7 @@ def validate_target(source,target):
   role,_=classify(a)
   if a['key']=='CREDITS':validate_credits(a['value'],b['value'],json.loads(DEFAULT_CONTRACT.read_text()))
   if role not in ['display','mixed'] and a['value']!=b['value']:raise ValueError('locked source value changed')
+  validate_source_prefix(a,b)
   ca=collections.Counter(TOKEN.findall(a['value']));cb=collections.Counter(TOKEN.findall(b['value']))
   if ca!=cb:raise ValueError('protected token changed')
   # Retain numbered percent markers independently of brace/icon parsing. The
@@ -170,8 +172,9 @@ def main():
  report['inputs']={'englishLangSha256':hashlib.sha256(raw).hexdigest(),
   'sourceInventorySha256':file_digest(ROOT/'localization/source/english-occurrences.jsonl'),
   'preserveExactlySha256':file_digest(ROOT/'localization/source/preserve-exactly.json'),
+  'sourceAdjudicationSha256':file_digest(DECISIONS),
   'creditsContractSha256':file_digest(DEFAULT_CONTRACT),
-  'codeSha256':{name:file_digest(ROOT/'tools'/name) for name in ['frostpunk_assets.py','prepare_source_handoff.py','frostpunk_credits.py','validate_source.py']}}
+  'codeSha256':{name:file_digest(ROOT/'tools'/name) for name in ['frostpunk_assets.py','prepare_source_handoff.py','frostpunk_source_adjudication.py','frostpunk_credits.py','validate_source.py']}}
  write_json(ROOT/'localization/source'/('preservation-validation.json' if args.preservation_only else 'validation.json'),report)
  print(json.dumps(report,indent=2))
 if __name__=='__main__':main()

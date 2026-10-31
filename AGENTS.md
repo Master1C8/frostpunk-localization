@@ -267,6 +267,19 @@ generic-policy link, when checking current roster coverage.
   Regression: the two Chinese Photo Mode greetings are display text; numeric/icon-only
   values remain protected. Intentional native-language autonyms need locale-level
   unchanged-text reasons rather than accidental script-based parser locks.
+- A deprecated marker or DEMO family does not make neighboring display prose a
+  technical identity. Use the exact source-bound decisions in
+  `localization/source/held-display-adjudication.json`; preserve status prefixes,
+  marker-only cells and TEST_LONG filler. Unreviewed new inputs stay locked.
+  Regression: source 0 permits a prose edit but rejects a changed marker;
+  source 382 stays wholly exact; a DEMO message permits translation while an
+  unknown DEMO field and explicit DO NOT TRANSLATE remain held. Run
+  `python3 -B -m unittest discover -s tools -p test_source_adjudication.py -v`.
+  Rebuild the English handoff with `--source-only`, then rebind current inputs
+  only after proving all stored identities/values/spans unchanged. Preserve
+  historical fingerprints. Multi-file binding writes are not transactional;
+  use the owning recovery plan and exact per-file hashes after a failure,
+  never replay a partial write blindly.
 - Literal display placeholders and deletion/stub labels are source content. Translate
   their existing words when the typed display field and protection contract permit;
   do not invent the missing narrative, execute a deletion directive or claim the
