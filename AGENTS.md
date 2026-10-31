@@ -100,6 +100,9 @@ Runtime/visual acceptance and mass-translation readiness remain separate gates.
   Freezing cold at work does not establish an outdoor location. Regression:
   `english.lang:10102` and `english.lang:10114` retain extreme workplace cold
   without adding work outside; Londoner and ordinary variants stay separate.
+  Keep conjunctions and counterfactual states distinct from added chronology or
+  decisions: AND in `english.lang:10286` does not prove THEN; IF IN the city in
+  `english.lang:10341` and `english.lang:10346` does not add a decision to stay.
 - For disposable task-owned transfer helpers with long non-ASCII literals, verify
   the exact source bytes as UTF-8 and execute an explicitly decoded compile result
   through a short ASCII wrapper. Avoid long physical source lines. Direct Python

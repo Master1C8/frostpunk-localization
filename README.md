@@ -2157,6 +2157,21 @@ remain bound to their original versions; the repair snapshot preserves the old b
 Evidence: `localization/locales/ru/review/faith-relic-burning-distance-author-repair/`.
 All whole-game source/editorial/special-text/independent/runtime gates remain open.
 
+Batch 215 adds 22 complete parents, 127 Russian changes and seven protected
+site-name dispositions. Arks expeditions and New Manchester messenger/aid branches
+received full paired/native reads plus technical inspection. Four repairs received
+18-field Russian closure and two technical rechecks; twelve generic-resource views
+check grammar without engine-domain proof. Recurring male messenger, distinct woman
+caregiver, medical alternatives, aid states, inferred past transport and chronology
+remain separate. Eleven older paired vehicle-term fields, 22 local decisions and
+three new complete character cases add no global census or independent credit.
+The draft totals 19,493 authored dispositions and 18,713 changed values;
+candidate field coverage is 83.44%, with 3,649 lacking authored dispositions.
+Exact delta, protection and read-back pass; 2,483 earlier pairs exact, no exceptions
+or old-value changes. Build and verifier original sessions terminated with zero.
+Evidence: `localization/locales/ru/review/arks-expeditions-new-manchester-messenger-and-aid-author-edit/`.
+Full source/editorial/special-text/independent/runtime gates and earlier holds remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
