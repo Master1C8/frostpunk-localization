@@ -2445,6 +2445,26 @@ Arks44, Sequences_new44 and SociotechReactions198; full source bodies not yet re
 All earlier holds and source/glossary/special/semantic/clean-independent/runtime
 gates remain open. No official Russian game wording was used.
 
+Batch 230 adds 286 independent Russian display fields: Arks44, new sequences44
+and sociotech reactions198 in 50 complete subgroups. No new source holds.
+All 286 received paired/native reads; 16 refinements received 55-field/13-context
+complete paired/native closure. Five actual special-text solutions retain the
+sin-price maxim, three-part burial cadence, fertilizer reprise, daily-drink saying
+and proposed pub name «Труба и дыра», without claiming external authorial intent,
+an actual pub identity or complete shared-special acceptance. One build/verifier
+exited zero on original sessions; memberships, ordered keys, protected values,
+hashes, whitespace and read-back pass. All 16 prior pairs/15 fields match;
+zero exceptions or earlier target changes. Actual feeding, necessity, control
+agency, personal safety feeling and anonymous versus mentioned roles preserved.
+The draft totals 22,369 dispositions/21,347 changed values (95.19% of candidates),
+with 1,007 candidates lacking dispositions and 72 authored unchanged candidates.
+1,705 of 1,897 Oneliners fields have dispositions; 192 remain.
+Evidence: `localization/locales/ru/review/oneliners-arks-sequences-and-sociotech-author-edit/`.
+Next metadata selection covers all 192 remaining Oneliners21165-21356 in four
+complete groups: temperature16, Winterhome mornings36, Winterhome scenario137
+and free prisoners3; full source bodies not yet read. All earlier holds and
+source/glossary/special/semantic/clean-independent/runtime gates remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.

@@ -110,6 +110,9 @@ Runtime/visual acceptance and mass-translation readiness remain separate gates.
   firearm/violence meaning without inventing its means or attributing actual acts.
   Better safety regulations in `english.lang:20707` require improvement;
   they do not by themselves establish that stricter rules are the remedy.
+  Stated better feeding in `english.lang:21042` remains actual/current,
+  not an added IF/future condition. In `english.lang:20996`, keep the mechanism
+  controlling people distinct from people controlling themselves.
   An impersonal Russian past construction can preserve an unmarked first-person
   necessity statement without guessing gender. Regression: `english.lang:4657`
   and `english.lang:11313` use `МНЕ ПРИШЛОСЬ ТАК ПОСТУПИТЬ`, preserving both the
