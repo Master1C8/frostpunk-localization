@@ -2147,6 +2147,16 @@ review/repair before the next ordinary batch; no clean global distance claim.
 Evidence: `localization/locales/ru/review/sociotech-hints-and-arks-first-expeditions-author-edit/`.
 Full source/editorial/special-text/independent/runtime gates and earlier holds remain open.
 
+The 5814 distance repair removes the unsupported closeness qualifier from the
+older faith-relic burning report. Its complete seven-field parent received paired
+and separate Russian reads before and after correction. Exactly one ordered value
+changed; all other record bytes, keys, source/dependency hashes and coverage counts
+remain unchanged. The rebuilt artifact passes preservation and exact round-trip checks.
+This closes the specific finding recorded with batch 214. Historical input receipts
+remain bound to their original versions; the repair snapshot preserves the old batch.
+Evidence: `localization/locales/ru/review/faith-relic-burning-distance-author-repair/`.
+All whole-game source/editorial/special-text/independent/runtime gates remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
