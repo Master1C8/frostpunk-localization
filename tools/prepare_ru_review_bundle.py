@@ -1,0 +1,133 @@
+#!/usr/bin/env python3
+"""Freeze complete source/target review inputs; never launch reviewers or edit text."""
+import collections
+import hashlib
+import json
+from pathlib import Path
+import re
+import subprocess
+
+from frostpunk_assets import parse_lang, build_lang
+from validate_source import validate_target
+from rebind_source_classification import write_rebind_outputs
+
+ROOT = Path(__file__).resolve().parents[1]
+OUT = ROOT/'localization/locales/ru/audit/release-readiness-20261101'
+sha = lambda data: hashlib.sha256(data).hexdigest()
+encode = lambda obj: (json.dumps(obj, ensure_ascii=True, indent=2)+'\n').encode()
+read = lambda path: json.loads(path.read_bytes())
+ref = lambda path: {'path': str(path.relative_to(ROOT)), 'sha256': sha(path.read_bytes())}
+
+
+def main():
+    if OUT.exists():
+        raise ValueError('Existing review bundle outcome requires reconciliation')
+    manifest_path = ROOT/'localization/locales/ru/build/draft-manifest.json'
+    manifest = read(manifest_path)
+    source_path = ROOT/'localization/assets/localizations/english.lang'
+    inventory_path = ROOT/'localization/source/english-occurrences.jsonl'
+    target_path = ROOT/manifest['artifact']
+    original = source_path.read_bytes()
+    translated = target_path.read_bytes()
+    inventory_raw = inventory_path.read_bytes()
+    assert sha(original) == manifest['sourceLangSha256']
+    assert sha(translated) == manifest['artifactSha256']
+    assert sha(inventory_raw) == manifest['sourceInventorySha256']
+    source, target = parse_lang(original), parse_lang(translated)
+    inventory = [json.loads(line) for line in inventory_raw.splitlines()]
+    assert len(source) == len(target) == len(inventory) == 23475
+    assert build_lang(source) == original and build_lang(target) == translated
+    validate_target(source, target)
+    for path, digest in manifest['validationDependencies'].items():
+        assert sha((ROOT/path).read_bytes()) == digest
+    owners = {}
+    reasons = {}
+    packets = []
+    for record in manifest['batches']:
+        path = ROOT/record['path']
+        raw = path.read_bytes()
+        assert sha(raw) == record['sha256']
+        batch = json.loads(raw)
+        ids = list(batch['translations'])
+        if 'creditsHeadings' in batch:
+            ids.append('english.lang:330')
+        if 'subtitleCues' in batch:
+            ids.extend(read(ROOT/batch['subtitleCues'])['tracks'])
+        assert len(ids) == record['strings']
+        for identity in ids:
+            assert identity not in owners
+            owners[identity] = record['path']
+        reasons.update(batch.get('intentionalUnchanged', {}))
+        packets.append({'id': path.stem, 'authoringPath': record['path'],
+                        'ids': sorted(ids, key=lambda value: int(value.split(':')[1])),
+                        'context': 'Owning author batch, not proof of a complete consumer scene. Consult the full inventory and frozen scene/consumer evidence for required neighbors.'})
+    assert len(owners) == 23475 and len(packets) == 236
+    paired = []
+    for row, a, b in zip(inventory, source, target):
+        identity = f"english.lang:{a['ordinal']}"
+        assert identity == row['id'] and a['key'] == b['key'] == row['key']
+        assert a['value'] == row['value']
+        paired.append({'id': identity, 'ordinal': a['ordinal'], 'key': a['key'],
+                       'role': row['role'], 'source': a['value'], 'target': b['value'],
+                       'sourceUtf16Sha256': sha(a['value'].encode('utf-16le', 'surrogatepass')),
+                       'targetUtf16Sha256': sha(b['value'].encode('utf-16le', 'surrogatepass')),
+                       'owner': owners[identity], 'intentionalUnchanged': reasons.get(identity)})
+    assert sum(r['source'] != r['target'] for r in paired) == 22613
+    candidate_unchanged = [r for r in paired if r['role'] in ('display', 'mixed') and r['source'] == r['target']]
+    assert len(candidate_unchanged) == 58 and all(r['intentionalUnchanged'] for r in candidate_unchanged)
+    corpus = b''.join((json.dumps(row, ensure_ascii=True, separators=(',', ':'))+'\n').encode() for row in paired)
+    briefs = {}
+    common = '''Work only in /Users/antonkrutov/Desktop/frostpunk. Read applicable AGENTS.md, the mandatory site/localization references and this bundle manifest. The owner must separately authorize this assignment before launch. Model: openai/gpt-6.1-sol/high, explicitly pinned; no Astra, no inherited history, no descendants or other model calls. Read-only source/target/glossary/code; write only your own evidence directory. Never stage, commit, change a helper, launch a game/installer, install a mod, publish, deploy or alter a server. Do not read official Russian wording. All Russian replacement wording remains the coordinator's responsibility; return findings and correction requirements in English, not newly translated phrases. Bind coverage/findings to exact input hashes. No sampling, estimated read counts or inferred clean status. Report actual token telemetry if available; otherwise unknown.\n\n'''
+    briefs['01-source-review.txt'] = (common+'''Role: independent source-readiness review before the complete semantic audit.
+Inspect the current source handoff, original-source anomalies, the frozen native source inventory, actual relevant native consumers and source/glossary roster evidence. Resolve display text versus technical identities, generated save data, diagnostics, unused/unknown scope and locale formatting from evidence. Focus native save-name/feedback/ordinal/24h surfaces and relevant aliases; do not demand a speculative proof of all engine behavior or quietly exclude a plausible visible field. Classify remaining original source defects and runtime uncertainty separately from missing extraction. No invented English originals or foreign pivots. Do not rerun unchanged byte searches. Use LC_FUNCTION_STARTS rather than distant retained RTTI symbols for native function bounds. Explain which source/glossary/special-case prerequisites can actually pass and the exact remaining work, with reproducible selectors/IDs. No ordinary target review or native patch until prerequisites are settled.
+Output only evidence/01-source-review/: one complete objective finding list, supported dispositions, exact read scope/hashes and a concise final report. Do not declare unknowns passed.
+''').encode()
+    briefs['02-semantic-review.txt'] = (common+'''Role: one complete source-to-Russian semantic audit under the universal editorial protocol.
+Entry guard: the coordinator must first settle source/glossary/special-case prerequisites and refreeze the actual final pre-audit wording; this candidate bundle is not permission to bypass that guard. Reconcile every hash before reading. Read every final in-scope unit once with complete scene/branch/consumer context, including titles, choices, voices, UI, credits and subtitle/cinematic assembly. Owning batches are a queue, not complete-scene proof. Read the complete compact working glossary once, then only concrete evidence as needed. Check fidelity, omission/addition, person/agency/tense/modality, quantities/domains, unknown/hidden gender, approved terminology, grammar, humor and information state. Preserve classified source defects rather than inventing repairs. Return one exhaustive objective finding list after complete coverage; no taste rewrites or serial first-error cycles. Describe correction requirements in English without authoring replacement Russian. Do not count a loop, validator, sample or truncated output as reading. Reconcile all23475 stored dispositions and any additional accepted native text scope.
+Output only evidence/02-semantic-review/: immutable source/target/glossary hashes, exact fully read IDs/subunits, unresolved units and one consolidated findings list. Large credits/subtitles may be read in complete tracked subunits; credit the parent only when all required subunits are read. No independent-diff acceptance claimed from this role.
+''').encode()
+    briefs['03-independent-diff.txt'] = (common+'''Role: clean independent dependency-aware diff audit after the complete semantic pass and consolidated coordinator corrections.
+Entry guard: do not launch until the first full pass, adjudicated correction batch and immutable current closure/regression catalog exist. The coordinator will pin the actual final artifact and closure; this candidate bundle alone is insufficient. Review every changed ID and complete current first-cycle closure plus mandatory regressions against source/glossary and actual context. For a later delta use exactly corrected IDs + new closure IDs + explicitly invalidated prior IDs. Preserve justified removed dependencies without rereading unchanged retired rows. Identify actors/possessors and preserve unknown identities/agency; check numerical labels in whole prose and actual declared domains. Return objective findings in English without Russian replacement generation. A clean verdict requires unchanged hashes and complete actual coverage, not only structural success. Be distinct from the author and first semantic reviewer. Do not infer runtime/font/loader success.
+Output only evidence/03-independent-diff/: input/closure/component hashes, exact read set, findings and clean/needs-review verdict. Report actual usage when exposed, never estimated counts.
+''').encode()
+    source_refs = [
+        'localization/project.json', 'localization/locales/ru/config.json', 'localization/ASSET_HANDOFF.md',
+        'localization/source/preserve-exactly.json', 'localization/source/special-scenes.json',
+        'localization/source/credits-contract.json', 'localization/source/cinematic-structure.json',
+        'localization/source/native-text-inventory.json',
+        'localization/source/review/native-source-inventory-20261101/current-decision.json',
+        'localization/source/review/native-source-inventory-20261101/utf16-literals.json',
+        'localization/source/review/native-source-inventory-20261101/interior-view-inspection.json',
+        'localization/glossary/glossary.json', 'localization/glossary/locales/ru/draft.json',
+        'localization/glossary/locales/ru/working-reference.txt', 'localization/glossary/locales/ru/draft-state.json',
+        'localization/glossary/locales/ru/review/coverage-index.json',
+        'localization/glossary/readiness/2026-10-29/source-roster-selection-20261031.json',
+        'localization/glossary/readiness/2026-10-29/source-selection-review-20261031.json',
+        'localization/probe/runtime-control-20261029/result.json',
+    ]
+    pending = {OUT/'paired-corpus.jsonl': corpus, OUT/'packet-index.json': encode(packets)}
+    pending.update({OUT/name: raw for name, raw in briefs.items()})
+    result = {'schemaVersion': 1, 'kind': 'complete candidate review input; not editorial acceptance or a player release',
+              'createdFromHead': subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=ROOT, text=True).strip(),
+              'locale': 'ru', 'sourceLocale': 'en', 'model': {'provider': 'openai', 'model': 'gpt-6.1-sol', 'reasoning': 'high'},
+              'reviewersAuthorized': False, 'authoringDelegated': False, 'workersLaunched': 0,
+              'source': ref(source_path), 'inventory': ref(inventory_path), 'target': ref(target_path),
+              'targetManifest': ref(manifest_path), 'records': len(paired), 'packets': len(packets),
+              'changedLANGValues': 22613, 'intentionalUnchangedLANGCandidates': 58,
+              'preflight': 'All record identities/values align with canonical source, target keys and protected syntax validate; both binaries reconstruct exactly. Every authored/derived record has one owner. No editorial read credit.',
+              'sourcePrerequisites': 'needs-review; source/native/glossary/special-case decisions must be settled before the formal full semantic pass',
+              'reviewSequence': ['source readiness', 'coordinator source/adaptation resolution and refreeze', 'one full semantic audit', 'one consolidated coordinator correction and closure', 'distinct independent diff audit and necessary deltas'],
+              'runtime': 'owner-skipped; unverified, not passed',
+              'frozenContext': [ref(ROOT/path) for path in source_refs],
+              'authorBatches': manifest['batches'],
+              'outputs': {str(path.relative_to(ROOT)): {'sha256': sha(raw), 'bytes': len(raw)} for path, raw in pending.items()},
+              'dependencies': {str(path.relative_to(ROOT)): sha(path.read_bytes()) for path in [Path(__file__).resolve(), ROOT/'tools/frostpunk_assets.py', ROOT/'tools/validate_source.py', ROOT/'tools/rebind_source_classification.py']},
+              'writeBoundary': 'Shared immutable plan first, independent review files, completion manifest last. No rollback; reconcile partial hashes before any recovery.'}
+    frozen = {source_path: original, target_path: translated, inventory_path: inventory_raw, manifest_path: manifest_path.read_bytes()}
+    OUT.mkdir(parents=True)
+    write_rebind_outputs(pending, frozen, OUT/'manifest.json', encode(result))
+    print(json.dumps({'reviewRows': len(paired), 'packets': len(packets), 'corpusSha256': sha(corpus), 'reviewersLaunched': 0}))
+
+
+if __name__ == '__main__':
+    main()

@@ -24,8 +24,10 @@ Three representative DXT5 resources also have DDS/PNG conversions under
 
 Extracted proprietary resources, large byte ledgers and generated probe archives
 remain in the canonical project but are excluded from Git. Committed manifests,
-hashes, tools and reports reproduce them from the owner's installation. No model,
-third-party translation service or downloaded mod was used to generate translations.
+hashes, tools and reports reproduce them from the owner's installation. Extraction
+does not use a translation service. Russian wording is authored independently from
+the original English, using the approved model and glossary; no downloaded mod or
+official Russian wording is used as a translation source.
 
 ## Reproduce the verified extraction
 
@@ -71,9 +73,32 @@ Russian game-text drafting is active. Authored batches are in
 `localization/locales/ru/batches/`; the tracked manifest gives current
 counts for buildings, resources, production, heat, expeditions and related UI.
 Run `python3 -B tools/build_ru_draft.py` to validate every protected record and
-compile an isolated, hash-named partial LANG. The tracked draft manifest records
-the exact source/batch/artifact hashes. Unprocessed records retain English;
-the draft is not a complete localization, a runtime pass or a release.
+compile an isolated, hash-named LANG. The tracked draft manifest records the exact
+source/batch/artifact hashes. All23,475 stored records now have authored or protected
+dispositions; complete source readiness and final editorial acceptance remain open.
+Coverage of stored records is not runtime acceptance or release readiness.
+
+The text-only package candidate is recorded in
+`localization/locales/ru/package/frostpunk-independent-ru-text-1.6.1-7718a8f0d9fe/build.json`.
+Its local ZIP is in `dist/candidates/`. Reproduction uses
+`python3 -B tools/build_ru_text_candidate.py --locale ru` on the exact pinned inputs;
+existing outputs require hash reconciliation rather than overwriting or replay.
+The archive writer appends the new Russian LANG to the original DAT, retains every
+original byte, preserves19 unrelated active records and all STR bytes, and changes
+only the Russian record's sizes/offset in IDX. The shipped compatibility check is
+read-only and supports only the pinned GOG macOS x86_64 content1.6.1 archive hashes.
+The candidate is not an accepted final release and has not been installed or run.
+Its original and installed states, a custom-mod conflict and partial replacement
+were checked through the actual script shipped in the ZIP using disposable fixtures.
+
+The complete source/target review snapshot and236 author-batch ownership packets
+are bound in `localization/locales/ru/audit/release-readiness-20261101/manifest.json`.
+The packets do not establish scene boundaries or semantic coverage. The owner's
+later authorization permits exactly three read-only reviewers on
+`openai/gpt-6.1-sol/high`, without inherited history: source readiness, the complete
+semantic pass, then a distinct independent diff review after corrections. Root
+retains all Russian authoring, Git integration and dependency closure ownership.
+Runtime/font checks retain the owner's explicit skip decision and remain unverified.
 
 Credits wording lives in `localization/locales/ru/special-cases/credits-headings.json`.
 The credits batch invokes the existing span adapter at build time; edit the authored

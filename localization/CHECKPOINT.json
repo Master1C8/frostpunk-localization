@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-10-31T17:22:19.832746+00:00",
+  "updatedAt": "2026-10-31T18:07:21.332742+00:00",
   "game": "Frostpunk",
   "contentVersion": "1.6.1",
   "platform": "macOS x86_64 GOG",
@@ -35,11 +35,12 @@
     "glossary": "needs-review",
     "translate-edit": "needs-review",
     "resources": "not-run",
-    "package": "not-run",
+    "package": "needs-review",
     "runtime": "needs-review",
     "screenshot-upload": "not-run",
     "screenshot-review": "not-run",
-    "delivery": "not-run"
+    "delivery": "not-run",
+    "editorial": "needs-review"
   },
   "stageMeaning": "Universal stages describe the full localization; not-run downstream stages do not invalidate the completed bounded assessment.",
   "evidence": {
@@ -211,10 +212,23 @@
       "finalUnchangedCandidateDecision": "localization/locales/ru/review/final-unchanged-candidates-20261031/current-decision.json"
     }
   },
-  "nextAction": "Classify native physical literals and their actual display/technical consumers, including save-name, feedback, ordinal formatting and any shared-byte aliases. Keep missing catalog values as original-source anomalies, not invented translations. Complete source/roster and special-text contracts before the full Russian semantic and clean independent audits and text-only packaging. No new workers, runtime launch or publication.",
+  "nextAction": "Finish authorized source-readiness review and resolve bounded source/glossary/special prerequisites; refreeze before the full semantic audit. Apply one consolidated correction set and dependency closure, obtain distinct clean independent diff/delta review, then build the accepted text-only package. Candidate ZIP already structurally verified; no installation, game launch or publication.",
   "permissions": {
     "gameLaunchOrModInstall": "Authorized only for isolated test copy; all test-owned game processes now stopped.",
-    "publicationOrDeployment": "Owner authorized this English source glossary publication; game visibility, application deployment and server lifecycle changes were not authorized or performed."
+    "publicationOrDeployment": "Owner authorized this English source glossary publication; game visibility, application deployment and server lifecycle changes were not authorized or performed.",
+    "russianReleaseReviewers": {
+      "authorization": "Owner approved three read-only reviewers in reply to call_1fc62061b61b470bbd3232ed2968dd03.",
+      "model": "openai/gpt-6.1-sol/high",
+      "historyInheritance": false,
+      "translationEditsByReviewers": false,
+      "descendantsOrOtherModels": false,
+      "sequence": [
+        "source readiness",
+        "full semantic audit after prerequisites",
+        "distinct independent diff audit after corrections"
+      ],
+      "evidence": "localization/locales/ru/audit/release-readiness-20261101/reviewer-authorization.json"
+    }
   },
   "git": {
     "canonicalBranch": "main",
@@ -447,7 +461,7 @@
     "literaryGroupsDecision": "localization/locales/ru/special-cases/folio-train-reactions-greetings-review/current-decision.json",
     "menuDecision": "localization/locales/ru/review/menu-author-edit/current-decision.json",
     "menuFamilyAuthored": 226,
-    "nextDraftScope": "Classify native physical literals and their actual display/technical consumers, including save-name, feedback, ordinal formatting and any shared-byte aliases. Keep missing catalog values as original-source anomalies, not invented translations. Complete source/roster and special-text contracts before the full Russian semantic and clean independent audits and text-only packaging. No new workers, runtime launch or publication.",
+    "nextDraftScope": "Finish authorized source-readiness review and resolve bounded source/glossary/special prerequisites; refreeze before the full semantic audit. Apply one consolidated correction set and dependency closure, obtain distinct clean independent diff/delta review, then build the accepted text-only package. Candidate ZIP already structurally verified; no installation, game launch or publication.",
     "otherPanelsDecision": "localization/locales/ru/review/other-panels-author-edit/current-decision.json",
     "otherPanelsFamilyAuthored": 376,
     "selectionPanelDecision": "localization/locales/ru/review/selection-panel-author-edit/current-decision.json",
@@ -1407,7 +1421,29 @@
     "finalUnchangedCandidateFollowUp": "All15 earlier whole-field holds now have wording/content dispositions:8 Russian draft changes and7 exact ASCII x placeholders. Source2999 drawing interpretation remains an explicit contextual inference;4820 annotations and13516 actual rename achievement remain runtime-unverified. Current FP-DYNAMIC includes40 city-name and3 prototype-intro dependencies, preserving all unrelated decisions. Full source/special/semantic/clean-independent/package/runtime acceptance is not claimed.",
     "generatorUsabilityRepairDecision": "localization/locales/ru/review/generator-usability-author-repair-20261031/current-decision.json",
     "generatorUsabilityRepairStatus": "Newly decoded original metadata note18691 corrects16 Winterhome capability predicates;37 complete context fields read paired/native,45 equal-source pairs exact. Counts unchanged; no full semantic, independent or runtime acceptance.",
-    "nativeSourceFollowUp": "localization/source/review/native-source-inventory-20261101/current-decision.json"
+    "nativeSourceFollowUp": "localization/source/review/native-source-inventory-20261101/current-decision.json",
+    "releaseReviewBundle": {
+      "manifest": "localization/locales/ru/audit/release-readiness-20261101/manifest.json",
+      "storedRecords": 23475,
+      "ownershipPackets": 236,
+      "semanticCoverageCredited": 0,
+      "reviewerAuthorization": "localization/locales/ru/audit/release-readiness-20261101/reviewer-authorization.json",
+      "sourceReviewer": "/root/ru_source_readiness",
+      "sourceReviewerSession": "01a19323-858c-7461-b230-e9d22778eba9",
+      "status": "source readiness in progress; semantic and independent diff not started"
+    },
+    "textPackageCandidate": {
+      "receipt": "localization/locales/ru/package/frostpunk-independent-ru-text-1.6.1-7718a8f0d9fe/build.json",
+      "verification": "localization/locales/ru/package/frostpunk-independent-ru-text-1.6.1-7718a8f0d9fe/delivery-verification.json",
+      "path": "dist/candidates/frostpunk-independent-ru-text-1.6.1-7718a8f0d9fe.zip",
+      "sha256": "48908fcb0a80b7b5088f1202ecd755d0b61ccc2a0110c778d653d705830caf69",
+      "bytes": 10456901,
+      "payloadSha256": "7718a8f0d9febaf23554650b558bfe65ff6a3ddcdbcdba2fa270e6511db2cf9f",
+      "status": "candidate only; structural and shipped-checker fixture tests passed; source/editorial pending",
+      "runtime": "owner-skipped; not run",
+      "installationChanged": false,
+      "publicationPerformed": false
+    }
   },
   "activeGoal": {
     "threadId": "01a18737-8338-7581-a587-c8df2bf03576",
