@@ -43,6 +43,9 @@ Runtime/visual acceptance and mass-translation readiness remain separate gates.
   or reporting its size. A clipped metadata listing cannot establish a complete parent.
   Regression: the parent starting at `english.lang:8350` includes `8355` and `8356`;
   ending at `8354` omits its body/title, while the next parent starts at `8357`.
+  A remaining count does not establish a contiguous range. After batch 221, the
+  remaining 234 Dilemmas fields are split between 5059-5174 and 11326-11443; derive
+  that selection from actual unprocessed IDs, not arithmetic on the last ordinal.
 - Before building a text batch, compare newline counts and trailing whitespace with
   parsed source values. Inspect `repr` or escaped JSON for endings; `print` adds its
   own newline. Regression: `english.lang:4218` ends in one newline, not two. A builder
@@ -109,6 +112,10 @@ Runtime/visual acceptance and mass-translation readiness remain separate gates.
   Keep conjunctions and counterfactual states distinct from added chronology or
   decisions: AND in `english.lang:10286` does not prove THEN; IF IN the city in
   `english.lang:10341` and `english.lang:10346` does not add a decision to stay.
+  Before others had a chance in `english.lang:11165` describes their state at the
+  priority decision; it does not establish that they later received that chance.
+  Appreciated clearance efforts in `english.lang:11253` have no stated exclusive
+  player ownership; do not add YOUR while preserving the ongoing work/recognition.
   Guilt for surviving at others' expense does not by itself assert their completed
   deaths. Regression: `english.lang:10460` leaves people waiting for the end;
   retain that state, while keeping explicit explosion deaths in `english.lang:10444`.

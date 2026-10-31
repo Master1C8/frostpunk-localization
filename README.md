@@ -2278,6 +2278,26 @@ are not yet authored Russian. Existing source/special/independent/runtime gates 
 all earlier holds remain open.
 Evidence: `localization/locales/ru/review/neutral-past-and-technology-tree-author-repair/`.
 
+Batch 221 adds 208 independent Russian fields across 33 complete parents 11118-11325:
+Dreadnought advice/capacity, family requests, Generator/clearance reports, engineers,
+two escape directions, the elderly note, teacher, amputees and London-lie blackmail.
+All 208 fields received paired/native reads. Sixteen prebuild refinements received
+79-field complete-parent paired/native closure; twelve full quantity views were read.
+33 local solutions and eleven previously read character cases/one finding add no
+global or independent credit. 21 earlier labels support names; repaired Tree/neutral
+past context was reused. Capacity increases to 200/300/400/500, first-deck costs of 300 Steel plus 1 Steam Core,
+and a minimum of 250 Rations remain distinct; future/actual states, role genders, quoted beliefs,
+two destinations and the joint note retain source scope. One build and one
+final verifier exited zero on their original sessions; keys, ordered delta, protection
+and read-back pass. 3,900 prior pairs exact, zero exceptions, no older-target changes.
+The draft totals 20,435 dispositions/19,536 changed values (87.11% candidate fields),
+with 2,825 lacking authored dispositions and 65 authored unchanged candidates.
+The remaining 234 Dilemmas fields are disjoint: 116 protected Debug fields 5059-5174
+and 118 Winterhome/miniSNOPs candidates 11326-11443, in 28 full parents. They were
+selected by actual ID difference, without future source reads or accepted exclusions.
+Evidence: `localization/locales/ru/review/winterhome-dreadnought-advice-families-and-london-lie-author-edit/`.
+Full source/editorial/special-text/independent/runtime gates and earlier holds remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.
