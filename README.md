@@ -2316,6 +2316,23 @@ Next metadata selection covers five complete Oneliners groups, fields19460-19621
 (162 fields), whose full source values have not yet been read. All earlier full
 source/glossary/special-text/independent/runtime gates and held cases remain open.
 
+Batch 223 adds 162 independent Russian display fields19460-19621 in five complete
+Oneliners groups: storm/faith/order reactions, cannibalism, Winterhome ruins,
+Endless Mode objects and assault onlookers. All162 received paired/native reads;
+nine refinements received45-field complete-context closure. No numeric/placeholder
+substitution views were required. One build and one final verifier exited zero on
+their original sessions; all-record keys, ordered changes, protection and read-back
+pass. Anonymous speakers remain distinct from male referents; transport mode and
+medical severity are not invented. Explicit non-Entries group completeness now has
+seven focused positive/negative tests; the historical verifier is unchanged.
+The draft totals20,831 dispositions/19,816 changed values (88.36% candidate fields),
+with2,545 candidates lacking dispositions and65 authored unchanged candidates.
+167 of1,897 stored Oneliners fields now have Russian dispositions;1,730 remain.
+Evidence: `localization/locales/ru/review/oneliners-storm-cannibalism-ruins-endless-assault-author-edit/`.
+The next186 fields are disjoint:19622-19674 and19680-19812, with earlier five
+DLC3_johnny/Elysium fields preserved. All global source/glossary/special-text,
+semantic/clean-independent/runtime gates and earlier holds remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.

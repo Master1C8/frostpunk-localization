@@ -46,6 +46,13 @@ Runtime/visual acceptance and mass-translation readiness remain separate gates.
   A remaining count does not establish a contiguous range. After batch 221, the
   remaining 234 Dilemmas fields are split between 5059-5174 and 11326-11443; derive
   that selection from actual unprocessed IDs, not arithmetic on the last ordinal.
+  Use `tools/verify_ru_batch.py` for subsequent batch verification. Non-Entries
+  families require explicit `--complete-group` prefixes; include a node's own value
+  and every distinct occurrence, and reject unknown/overlapping groups, missing
+  members and uncovered authored IDs. Regression: the first five Oneliners groups
+  contain exactly 162 records, 19460-19621; omitting 19502 must fail completeness.
+  Run `python3 -B -m unittest discover -s tools -p 'test_localization_review_scope.py' -v`
+  when changing group resolution. Historical verifier inputs remain version-bound.
 - Before building a text batch, compare newline counts and trailing whitespace with
   parsed source values. Inspect `repr` or escaped JSON for endings; `print` adds its
   own newline. Regression: `english.lang:4218` ends in one newline, not two. A builder
@@ -82,6 +89,10 @@ Runtime/visual acceptance and mass-translation readiness remain separate gates.
   labels: `english.lang:11773`, `english.lang:22631` and `english.lang:23373`
   all use `Дерево технологий`; do not invent an alias from an unverified width need.
   Exert ourselves in `english.lang:8130` requires effort, without adding an ALL qualifier.
+  Bleeding in `english.lang:19614` does not establish exsanguination, and get
+  him to the medic does not establish walking. A drubbing in `english.lang:19617`
+  is a severe beating, not necessarily a mass brawl. Brought in
+  `english.lang:19569` and `english.lang:19571` leaves transport mode unspecified.
   Untyped brought in `english.lang:8231` and `english.lang:8339`, and accompanied
   arrival in `english.lang:8798`, keep delivery mode unspecified. In
   `english.lang:8305`, an Infirmary OR radical treatment is
