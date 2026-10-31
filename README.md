@@ -2584,6 +2584,31 @@ TechHaven,TinyCommunityNeutral and Winterhome. Full originals/assemblies remain
 unread. All previous source/glossary/special/full-semantic/clean-independent gates
 and the owner-skipped runtime status remain open.
 
+Batch 235 adds the final four stored cinematic baskets:258 dispositions,
+256 Russian changes and two exact values. All256 pairs and native values were
+read across77 configured parts;82 raw conditions and relevant slot plans inspected.
+A finite-WE repair received11-field/two-entry closure and three conservative joins;
+12 full named-Dreadnought/count diagnostics received paired/native reads. Personal
+and collective voice, sent versus saved children, passive blood/enslavement,
+justice questioned versus revenge, humanity versus the human species, ongoing
+cannibalism/hope and wishes for burial retain their source distinctions.
+One build/verifier passed on original sessions:256 exact ordered changes, complete
+protection/hashes/numbers/tokens/whitespace/read-back,663 prior pairs and two exact
+context exceptions(Frozen city versus old death title; displayed New London versus
+old unresolved comparison candidate). No earlier target changed. All840 stored
+cinematic fields now have dispositions:812 Russian/28 exact protected values.
+That is draft field coverage, not complete reachable endings or editorial/runtime
+acceptance. Source selection/visibility/opcode/formatter and global gates stay open.
+The draft totals23,401 dispositions/22,351 changed values (99.67% of currently
+classified candidates). Three candidates lack dispositions(Streets);72 authored
+candidates remain unchanged. Another71 unowned records are35 held-display and36
+preserve-exactly, not an accepted block of technical exclusions.
+Evidence: `localization/locales/ru/review/cinematics-refugees-arks-tiny-and-winterhome-author-edit/`.
+Next metadata scope is all74 remaining stored occurrences across14 families; full
+originals/consumers and relevant complete parents must be inspected before wording
+or holding. All prior source/glossary/special/full-semantic/clean-independent and
+owner-skipped runtime gates remain open.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.

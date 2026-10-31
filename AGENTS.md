@@ -55,6 +55,10 @@ Runtime/visual acceptance and mass-translation readiness remain separate gates.
   Regression: the six protected fields1404-1583 are three years/three formatter
   tokens, not six years. Source1405 says `haven`, not `heaven`; preserve the
   actual word unless independent source evidence supports a correction.
+  Do not let a cinematic gerund depend on an unproven next-part subject.
+  Regression: source1924 Doing everything we could precedes alternative
+  WE/ARKS subjects; use a finite WE clause and review both complete entries
+  plus every listed grammatical continuation, without claiming reachability.
 - Derive scene bounds from full-inventory parent membership before selecting a batch
   or reporting its size. A clipped metadata listing cannot establish a complete parent.
   Regression: the parent starting at `english.lang:8350` includes `8355` and `8356`;
