@@ -2266,6 +2266,18 @@ pending source adjudication; quantity probes do not prove actual engine domains.
 Evidence: `localization/locales/ru/review/winterhome-evacuation-priorities-final-story-and-child-care-author-edit/`.
 Full source/editorial/special-text/independent/runtime gates remain open.
 
+The neutral-past/Technology Tree repair updates two older values without changing
+coverage. The necessity response 4657 now preserves past firstperson agency without
+choosing personal sex; the hotkey label 11773 matches the two actual interface names.
+Both complete parents (eight fields) received paired/native reads before and after,
+plus two supporting UI label pairs. One build and one repair verifier exited zero;
+exactly two ordered values changed and all unrelated LANG record bytes remain exact.
+The draft stays at 20,227 dispositions/19,328 changed values (86.19% candidate fields).
+The next 208 source fields have been fully read, with speaker evidence prepared, but
+are not yet authored Russian. Existing source/special/independent/runtime gates and
+all earlier holds remain open.
+Evidence: `localization/locales/ru/review/neutral-past-and-technology-tree-author-repair/`.
+
 The owner directed moving from preparatory research to actual Russian text.
 Bounded drafts now take priority. Outstanding glossary, source, special-case and
 editorial acceptance work remains explicit and is not certified by the compiler.

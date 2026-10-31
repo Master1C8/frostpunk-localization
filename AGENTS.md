@@ -69,6 +69,12 @@ Runtime/visual acceptance and mass-translation readiness remain separate gates.
   Keep passive agents and institutional ownership distinct from object/location:
   sources protect plants in `english.lang:8037`; Winterhome uses the machine in
   the field in `english.lang:8031`, without establishing deployment inside the city.
+  An impersonal Russian past construction can preserve an unmarked first-person
+  necessity statement without guessing gender. Regression: `english.lang:4657`
+  and `english.lang:11313` use `МНЕ ПРИШЛОСЬ ТАК ПОСТУПИТЬ`, preserving both the
+  speaker's agency and completed action. Keep interface names consistent across
+  labels: `english.lang:11773`, `english.lang:22631` and `english.lang:23373`
+  all use `Дерево технологий`; do not invent an alias from an unverified width need.
   Exert ourselves in `english.lang:8130` requires effort, without adding an ALL qualifier.
   Untyped brought in `english.lang:8231` and `english.lang:8339`, and accompanied
   arrival in `english.lang:8798`, keep delivery mode unspecified. In
