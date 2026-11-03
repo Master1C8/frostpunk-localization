@@ -3,6 +3,14 @@
 Independent Russian text localization and extraction tooling for Frostpunk, GOG
 macOS x86_64 content1.6.1 (the source app reports1.1.1 /20201216.0).
 
+The owner marked this project completed for source-only archival on 2026-11-03.
+Use [ARCHIVAL.md](ARCHIVAL.md) for canonical restoration and normal rebuild commands.
+The current independent-language v5 package, minimal edit/build inputs and scoped
+historical evidence are retained in private GitHub recovery. The linguistic audit
+is unchanged. v5 has installer rollback/reinstall checks and a subsequent visible
+title observation; full gameplay/visual QA and complete final delivery acceptance
+remain unverified. Historical progress notes below retain their original limits.
+
 - Current assessment: [ASSESSMENT.md](localization/assessment/2026-10-29/ASSESSMENT.md).
 - Extraction handoff: [ASSET_HANDOFF.md](localization/ASSET_HANDOFF.md).
 - Current status: [CHECKPOINT.json](localization/CHECKPOINT.json).
@@ -10,12 +18,14 @@ macOS x86_64 content1.6.1 (the source app reports1.1.1 /20201216.0).
 - Runtime checkpoint: [REPORT.md](localization/probe/runtime-control-20261029/REPORT.md).
 - Hidden VN Revival card: record 22, slug `frostpunk`.
 
-The isolated English title screen was confirmed on 2026-10-29. The owner then
-requested skipping the remaining package-loading and font-rendering checks.
-Those checks remain unverified; the original installation and saves are unchanged.
-The stopped test copy and native evidence remain in ignored `localization/runtime/`.
+The current delivery adds **Русский (VN)** as an independent GUID language.
+Every built-in identity remains available, including official Russian. The normal
+game entry point loads a guarded bridge; the original executable is retained byte
+exact alongside the loader. Only the task-owned game copy is installed for testing;
+the owner's saves are isolated. Historical owner-skipped checks below describe the
+2026-10-29 baseline, not the later scoped runtime checks.
 
-The installation and saves remain unchanged. All 31,354 indexed resources were
+All 31,354 indexed resources were
 exported into `localization/assets/`. Large bitmap fonts and textures use lossless
 `.zst` storage; they can be decoded with `zstd -d --stdout <file.zst> > <new-file>`.
 Original decoded and stored-file hashes are recorded separately in the receipts.
@@ -69,54 +79,53 @@ are recorded in `localization/locales/ru/config.json`; current progress remains 
 the shared checkpoint. Standalone subtitle text inside LANG is included; no video
 bytes will be edited. Official Russian wording is not a translation source.
 
-The Russian text package is complete as a local delivery for GOG macOS x86_64
-content1.6.1. The final archive and its SHA-256 sidecar are in
-`dist/releases/frostpunk-independent-ru-text-1.6.1-fed0491edc82-eebc7dca62b1-release.zip`.
-The archive includes the manual and a read-only compatibility checker. It replaces
-three localization archive files and the native executable with its owner-approved
-local ad-hoc signature. Video, textures, fonts, voices, source assets and saves are
-unchanged by this work. It has not been installed or launched.
-
-The final resources contain all23,475 stored LANG dispositions (22,613 changed
-values,58 intentional source-equal display values and804 protected values) plus
-four compiled display/fallback strings. The complete semantic audit covered all
-23,479 units. The independent review covered a6,081-unit closure, followed by the
-exact27-unit correction delta. Its final6,104-unit closure and4,284 mandatory
-regressions are clean on unchanged resource hashes; zero objective findings remain.
-See `localization/locales/ru/review/final-deterministic-gate-20261101/release-acceptance.json`
-and the final package build/delivery receipts under
-`localization/locales/ru/package/frostpunk-independent-ru-text-1.6.1-fed0491edc82-eebc7dca62b1-release/`.
-Current state is authoritative in `localization/CHECKPOINT.json`; earlier progress
-sections below are historical, version-bound evidence.
-
-Reproduction uses the authored files, never an official Russian translation:
+The next package has not been built or accepted. Candidate v3 is retained only
+as failed runtime evidence; do not install it as a completed delivery. The intended
+installer interface is shown below.
+Unpack it, close the selected Frostpunk app, and run:
 
 ```sh
-python3 -B tools/validate_source.py --preservation-only
-python3 -B tools/build_ru_draft.py
-python3 -B tools/build_ru_text_package.py --acceptance localization/locales/ru/review/final-deterministic-gate-20261101/release-acceptance.json
+python3 install.py "/path/to/Frostpunk.app"           # compatibility check
+python3 install.py --apply "/path/to/Frostpunk.app"   # reversible local install
 ```
 
-An existing package/cycle output must be reconciled by exact hashes before any
-replay; builders refuse to overwrite it. Do not rerun applied cycle mutators.
-The final LANG was reproduced with an identical manifest. A separate temporary
-native patch/sign rebuild was byte-identical, and the delivered ZIP reconstructs
-byte-for-byte. The actual shipped checker passed six original/installed/error
-fixtures using real delivered bytes; strict native signature verification passed.
-Those fixtures exercise compatibility and preservation, not a game loader.
-The original `/Applications/Frostpunk.app` is currently absent, so the full original
-installation validator was unavailable. The scoped preservation command above
-passed the extracted16-LANG byte/round-trip and protection
-regressions; the original archive triplet and native file are separately hash-bound.
-Remaining loader/font/layout/visual checks were explicitly skipped by the owner
-and remain unverified. Known source/default/consumer questions are retained in the
-acceptance record without invented text or reachability claims.
+Open the game normally, choose **Русский (VN)** in Settings, then Apply. The
+installer requires the exact GOG macOS x86_64 content1.6.1 base build and Python3.9+.
+It checks the complete bundle, stages changes, and retains a checksummed backup.
+Read the included README before restoring. The loader and language metadata allow
+additional independent GUID packs; fifteen future locales consume no built-in
+slots. Each still needs its own text, font and runtime validation.
 
-The archive writer preserves the full original DAT prefix, all STR bytes and19
-unrelated active language entries, changing only the Russian IDX size/offset fields
-and appending our compiled LANG. Native instructions and other data remain exact
-outside four declared text slots and required signing metadata. The original and
-prior candidates remain historical evidence, outside the final release path.
+The final LANG retains all23,475 accepted record bodies:22,613 changed values,
+58 intentional source-equal display values and804 protected values. Packaging adds
+one selector autonym. The semantic audit covered23,479 units including four native
+labels. Independent review covered6,081 closure units and the27-unit correction
+delta; the final6,104-unit closure and4,284 mandatory regressions were clean.
+Accepted wording is unchanged. The four native labels now switch in private process
+memory only when the independent VN language is applied. The original executable
+file remains byte exact. Video, textures, font assets, voices and saves are unchanged.
+
+The source-bound linguistic acceptance remains
+`localization/locales/ru/review/final-deterministic-gate-20261101/release-acceptance.json`.
+Current delivery verification is recorded under
+`localization/locales/ru/binding-vn-20261101/` and in `localization/CHECKPOINT.json`.
+The earlier `frostpunk-independent-ru-text-...-release.zip` is a superseded replacement
+delivery and must not be installed for the separate-language request. Its receipts
+remain historical. `tools/build_ru_text_package.py` refuses that retired delivery
+when the current independent binding is selected.
+
+The active data recipe is `tools/frostpunk_custom_locales.py`, the ordered archive
+codec is `tools/frostpunk_language_pack.py`, and native source is in
+`native/locale-bridge/`. `tools/build_ru_vn_package.py` freezes a verified signed
+app into a compact package using append payloads, complete indexes and an exact
+base-build manifest. Existing output paths must be reconciled before reuse.
+The research report documents build commands and the runtime boundaries exercised.
+Main-menu switching and saved selection are the scoped runtime checks; full
+campaign, DLC, layout and visual QA are not claimed. Stock SDL2/hidapi framework
+layout fails modern strict bundle checks unchanged. Primary-code signature and
+complete-file integrity are checked independently; this local ad-hoc mod is not
+notarized and makes no publisher-signature claim.
+
 The canonical328-entry Russian glossary is integrated locally into SiteForMods
 main at7ddc6c3ffdb9db1bdbdcf94c90abb63915cd2037, preserving the other19 layers and
 unrelated owner files. No glossary/game publication or deployment occurred.

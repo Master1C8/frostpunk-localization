@@ -1,10 +1,18 @@
+# Source-only archival state
+
+Owner marked frostpunk completed for archival on 2026-11-03. Follow ARCHIVAL.md
+and /Users/antonkrutov/Desktop/ProjectStorageAudit/policies/SOURCE_ONLY_ARCHIVAL.md.
+Retain all unique authored source/assets; restore only pinned inputs when needed.
+This does not start new localization, runtime, model, publication or server work.
+The previous delivery's incomplete runtime/visual boundaries remain explicit below.
+
 # Frostpunk localization research
 
 Canonical project: `/Users/antonkrutov/Desktop/frostpunk`.
 Source installation: `/Applications/Frostpunk.app`, GOG macOS x86_64, content 1.6.1.
 The owner selected standard localization. On 2026-10-29, isolated runtime probes
 were authorized, then the owner explicitly skipped the remaining loader/font stage.
-A baseline title launch passed; target package/font behavior remains unverified.
+A baseline title launch passed; the later independent RussianVN main-menu checks are recorded in CHECKPOINT.
 Read the recorded runtime decision before continuing. The owner subsequently
 requested the English source glossary. The 316-entry baseline has two editorial
 coverage layers; twelve separately authorized local additions now form a 328-entry
@@ -22,16 +30,18 @@ independent6081-unit closure and clean27-unit correction delta cover the final61
 closure units and4284 mandatory regressions. The verified ZIP/checksum and accepted
 resource hashes are in CHECKPOINT ruDraft.finalTextPackage. All three approved
 read-only reviewers on openai/gpt-6.1-sol/high completed without inherited history,
-descendants or target authoring. Runtime/font/visual behavior remains owner-skipped
-and unverified; the original application is currently absent. No publication,
-deployment, installation, launch or additional worker is authorized by completion.
+descendants or target authoring. The original application is currently absent. The owner subsequently authorized
+installation and launch in the isolated task-owned copy and requires Русский (VN)
+as an additional language. Scoped main-menu switching and persistence have passed;
+full gameplay/visual QA remains unverified. No publication, deployment or additional
+worker is authorized by completion.
 The coordinator retains Russian authoring and Git integration ownership.
 
 The owner separately approved native text-data adaptation with a local ad-hoc mod
 signature. Preserve original executable bytes; only declared target text slots and
 required derived signing metadata may change. Vendor team/application entitlement
-claims are removed, not represented as mod authority. No installation or launch is
-authorized by that decision. The current native revision and scope are in CHECKPOINT.
+claims are removed, not represented as mod authority. That signature decision alone did not authorize launch; the later explicit owner
+launch request does. The current native revision and scope are in CHECKPOINT.
 
 Read `/Users/antonkrutov/.codex/instructions/sitefor-mods.md` before localization work.
 Use the current universal process and audit references recorded in `localization/project.json`.
@@ -66,6 +76,33 @@ by that policy ID or a settlement label. Regression: General Secretary4494 is
 not every IEC telegram sender; adult and child-inclusive Mine voices stay distinct.
 Use the versioned source-selection decision and full case evidence, not a bare
 generic-policy link, when checking current roster coverage.
+
+## Independent language delivery
+
+Never borrow, rename or replace a built-in language slot, including Ancient,
+Portuguese or Farsi. The owner plans at least fifteen further locales. Use new
+names, raw GUID identities, autonyms and explicit per-locale font selection rules.
+Current Russian identity is RussianVN (9ec3af356d50f95ba76987a94fb4b852).
+Registration alone is insufficient: the original UI clamps index16 and crashes.
+The guarded bridge must handle dynamic index selection, name-to-GUID persistence
+and GUID-to-metadata conversion while delegating every built-in identity unchanged.
+Picker preview does not apply the language; verify the Apply action and restart.
+Archive indexes/names must remain sorted by numeric hash. Append the English
+fallback autonym without changing any prior record body; official Russian and all
+other original language payloads remain exact. Native labels switch only in process
+memory for the applied custom locale. Retain original executable bytes as an unexecuted resource. Execute only the pinned
+signing-only derivative in Contents/MacOS alongside the loader, with empty
+entitlements. Fresh copies of the vendor runtime can fail AMFI with No matching
+profile found despite static signature success; a nested original bundle does not
+solve that failure. A runtime under Resources also breaks executable-relative
+library lookup and application activation. Verify fresh post-install execution,
+not a cached pre-install process. The signing-only derivative must pass the shared
+verify_signer_changes guard, preserving every instruction and non-signature datum.
+Stock SDL2/hidapi framework layout fails modern strict checks. Do not repair unrelated
+vendor frameworks: verify primary code plus the complete original/target file tree,
+and state this boundary explicitly. Regression: a registered pack with an unhandled
+index16 must not be credited as selectable, and an off-screen initialized process
+must not be credited as a normal visible launch.
 
 ## Parser and validation invariants
 
@@ -399,3 +436,8 @@ generic-policy link, when checking current roster coverage.
 hashes, source parsing and meaningful positive/negative preservation regressions.
 Do not call this an editorial audit or runtime test. Read the exact current
 assessment and source gaps before starting a later localization stage.
+
+Archival regression: the real FP-DYNAMIC registry now contains locale decisions.
+Refresh tests must construct the selected unreviewed prerequisite only in a deep
+fixture copy. Preserve the live reviewed registry and retain the matching positive
+control plus precise reviewed-case rejection; do not weaken the production guard.

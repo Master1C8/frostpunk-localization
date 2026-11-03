@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "requirement": "Provide our independent translation as a separate selectable Русский (VN) language; preserve the original Russian locale.",
+  "ownerInstruction": "наш перевод должен быть отдельным русским русский (VN) а не заменой оригинального",
+  "supersedesDeliveryMechanism": "The prior ZIP replaced russian.lang and shared native text slots. Preserve it as historical evidence; do not install it to satisfy this requirement.",
+  "unchangedAuthoredText": "The accepted fed0491edc82f2f3a6ab8cf9af17e9d27f83b3302a0962ccbebf7ee9ff83f510 LANG is reused byte exactly.",
+  "requiredChecks": [
+    "Distinct selectable Русский (VN) identity, with every original built-in identity retained",
+    "Preserve original DAT prefixes, unrelated archive payloads, all original LANG record bodies and source executable bytes",
+    "Apply selection and restart through the normal application entry point",
+    "Restore all four original native slots when a built-in language is applied; reapply accepted VN bytes only for RussianVN",
+    "Verify actual delivered package installation, rollback after multiple file writes and idempotence"
+  ],
+  "publication": false,
+  "workersAuthorized": false,
+  "runtimeLaunch": "Owner requested launch on this language; testing remains in the isolated task-owned game/home.",
+  "historicalProposedChecks": [
+    "Distinct selectable Русский (VN) identity alongside the original Russian",
+    "Original localizations archive triplet byte exact",
+    "Correct accepted VN LANG loaded through the separate native package",
+    "Original executable retained, with compiled shared English literals explicitly retained",
+    "Runtime selection and complete static pack read-back; do not infer runtime from a local decoder"
+  ],
+  "additionalOwnerConstraint": "No built-in slot substitution; at least fifteen additional localizations are planned."
+}

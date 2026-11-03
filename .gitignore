@@ -26,7 +26,18 @@ dist/candidates/*.zip
 dist/candidates/*.zip.sha256
 dist/releases/*.zip
 dist/releases/*.zip.sha256
+dist/releases/frostpunk-russian-vn-*/
 localization/locales/ru/native-text/**/*.macho
+
+# Reproducible game-data bindings and bounded native disassembly stay local.
+localization/locales/ru/binding-vn-20261101/**/*.dat
+localization/locales/ru/binding-vn-20261101/**/*.idx
+localization/locales/ru/binding-vn-20261101/**/*.str
+localization/locales/ru/binding-vn-20261101/**/*.lngp
+localization/locales/ru/binding-vn-20261101/**/*.configbin
+localization/locales/ru/binding-vn-20261101/**/*.append
+localization/research/ru-vn-binding-20261101/*.asm.txt
+localization/research/ru-vn-binding-20261101/live-registry-attach.txt
 
 # Local source-read packets and unrelated-work preservation inventory
 localization/glossary/review/*-read-*.json
@@ -41,3 +52,8 @@ localization/glossary/readiness/2026-10-29/reviews/
 # Keep full direct-CLI event streams locally; commit compact execution receipts
 localization/glossary/locales/*/cli-runs/**/events.jsonl
 localization/glossary/locales/*/cli-runs/**/stderr.log
+
+# Source-only archival restores inputs and verification output on demand.
+/.build/
+/dist/
+/PreservedSaves/

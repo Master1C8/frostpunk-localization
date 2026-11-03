@@ -38,12 +38,16 @@ class RegistryTests(unittest.TestCase):
             date_month_dependencies(self.rows + [extra])
 
     def test_unrelated_reviewed_cases_survive_refresh(self):
-        generated = copy.deepcopy(self.registry)
+        previous = copy.deepcopy(self.registry)
+        # The live registry is now reviewed. Model the unreviewed prerequisite
+        # only inside this fixture; never clear real editorial decisions.
+        next(c for c in previous['cases'] if c['id'] == 'FP-DYNAMIC')['localeDecisions'] = {}
+        generated = copy.deepcopy(previous)
         case = next(c for c in generated['cases'] if c['id'] == 'FP-DYNAMIC')
         case['sourceIds'] = [r['id'] for r in self.rows if is_dynamic_source(r)]
         case['dateMonthDependencyGroup'] = {'sourceIds': date_month_dependencies(self.rows)}
         original = copy.deepcopy(self.registry)
-        refreshed = refresh_unreviewed_case(self.registry, generated, 'FP-DYNAMIC')
+        refreshed = refresh_unreviewed_case(previous, generated, 'FP-DYNAMIC')
         self.assertEqual(self.registry, original)
         for old, new in zip(self.registry['cases'], refreshed['cases']):
             if old['id'] != 'FP-DYNAMIC':
@@ -53,6 +57,7 @@ class RegistryTests(unittest.TestCase):
 
     def test_selected_reviewed_case_requires_reconciliation(self):
         previous = copy.deepcopy(self.registry)
+        next(c for c in previous['cases'] if c['id'] == 'FP-DYNAMIC')['localeDecisions'] = {}
         refresh_unreviewed_case(previous, self.registry, 'FP-DYNAMIC')
         next(c for c in previous['cases'] if c['id'] == 'FP-DYNAMIC')['localeDecisions'] = {'ru': {'status': 'reviewed'}}
         with self.assertRaisesRegex(ValueError, 'Selected case has locale decisions'):

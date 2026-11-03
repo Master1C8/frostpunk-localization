@@ -80,6 +80,8 @@ def build(acceptance_path=None):
     if draft['locale'] != 'ru' or draft['sourceLocale'] != 'en':
         raise ValueError('Wrong locale/source binding')
     config = json.loads((ROOT/'localization/locales/ru/config.json').read_bytes())
+    if config['runtimeBinding'].get('deliveryMechanism') == 'independent-guid':
+        raise ValueError('Legacy replacement delivery is retired. Use tools/build_ru_vn_package.py for the independent RussianVN package.')
     if config['runtimeBinding']['existingResource'] != 'russian.lang':
         raise ValueError('Russian runtime resource binding differs')
     source_inventory_path = ROOT/'localization/source/english-occurrences.jsonl'

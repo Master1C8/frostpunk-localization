@@ -29,6 +29,8 @@ def build(locale):
     if locale != 'ru':
         raise ValueError('Explicit supported locale ru required')
     config = json.loads((ROOT/'localization/locales/ru/config.json').read_bytes())
+    if config['runtimeBinding'].get('deliveryMechanism') == 'independent-guid':
+        raise ValueError('Legacy replacement candidate is retired; use tools/build_ru_vn_package.py for RussianVN.')
     if config['siteLocale'] != locale or config['runtimeBinding']['existingResource'] != 'russian.lang':
         raise ValueError('Russian runtime resource binding differs')
     manifest_path = ROOT/'localization/locales/ru/build/draft-manifest.json'

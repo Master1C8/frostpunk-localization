@@ -1,0 +1,102 @@
+# Source-only archival
+
+The owner marked Frostpunk completed for archival on 2026-11-03. Canonical project:
+/Users/antonkrutov/Desktop/frostpunk. Repository: Master1C8/frostpunk-localization,
+private main. Keep editable tooling/native code, all236 authored Russian batches,
+special-case maps, approved glossary layers, source contracts/decisions, compact
+review/acceptance receipts and dependency/recovery pins. Existing Git history stays.
+Generated paired-row/mechanical snapshots remain recoverable from their historical
+Git revisions, rather than duplicated in the current source tree.
+
+## Normal cold rebuild
+
+Requires Python3.9+, macOS Command Line Tools (Apple clang21.0.0), codesign and
+Rosetta for the real x86_64 hook fixture. No third-party Python modules or model
+service is required by this build. Use the canonical Master1C8 gh authentication.
+
+```sh
+python3 -B Scripts/build-package.py --output dist/rebuild-new
+```
+
+The builder restores checksummed minimal inputs and current v5 delivery, compiles
+all23,475 authored LANG records, reproduces the independent GUID archive and shared
+font/language configuration, compiles/tests the native bridge and bootstrap, derives
+the signing-metadata-only runtime, and packages the current installer with complete
+ZIP readback. It uses no installed game, full game copy, old QA output or hidden
+compiler cache. Native production binary hashes and all authored/input pins bind
+this reproduction to v5. The test executable's UUID may vary; its actual real hook
+fixture must pass. It is not shipped. The original executable is never executed.
+
+A changed LANG/native component is compiled but refused as a stale v5 package until
+new source-bound integration/review records are prepared. To compile new wording:
+
+```sh
+python3 -B Scripts/restore_private_sources.py --group build-context
+python3 -B tools/build_ru_draft.py
+python3 -B -m unittest discover -s tools -p 'test_*.py'
+python3 -B native/locale-bridge/build.py --output dist/native-development-new
+```
+
+The full development factory remains tools/build_ru_vn_package.py, accepting a new
+verified signed task app and an exact owned source app. Use the language/archive
+codecs and current independent-guid-v1/v2 build records to prepare new integration
+inputs. No built-in language may be replaced. Changes still require their normal
+source-bound technical/editorial/runtime gates; archival does not authorize game
+launch, external models, agents, publication or deployment.
+
+## Asset preservation and recovery
+
+archival-sources.json pins Frostpunk-Editing-Inputs-20261103.zip. Its14 build-context
+files include the exact English LANG, source/protection inventories, prior inventory
+used by regression tests, native original executable, original localization archive
+triplet and the small source config/catalog/cinematic/unlock inputs. Four complete
+extraction receipts are also retained in the asset-provenance group. Restore them:
+
+```sh
+python3 -B Scripts/restore_private_sources.py --group asset-provenance
+```
+
+Before cleanup, every one of31,353 physical extracted asset files matched its
+original-derived stored hash. All16 additional LANG row ledgers exactly reproduced
+the original parser. No unique edited texture, font, video, audio or other asset
+was found. The shared extraction inventory contains31,354 resource occurrences;
+physical output names can coincide. No authored asset is discarded.
+
+Large unedited base-game textures/fonts/audio/video are reproducible licensed game
+data, not Git source. Reinstall the exact owned GOG macOS content1.6.1 build
+(app1.1.1/20201216.0); its archive hashes are in localization/discovery/installation.json.
+Use tools/frostpunk_assets.py extract --install /path/to/Frostpunk.app/Contents/Resources
+with the original README extraction arguments and a new project-local output.
+Verify decoded/stored SHA-256 against the restored extraction receipts; compact
+fonts/textures use lossless zstd1.5.7. This recovers the original game assets; they
+do not automatically appear from git pull. The minimal build inputs above restore
+from private GitHub and suffice for the normal rebuild without that full game.
+Never run historical mutation/QA launch commands simply to restore an asset.
+
+archival-inputs.json pins the current separate-language v5 ZIP. ARCHIVAL-EVIDENCE.json
+pins only available representative source-original selector/built-in-switch and v5
+title/menu evidence with original metadata. All raw images remain byte exact; no
+new visual review is claimed. The existing unpublished recovery draft retains these
+three archives; do not publish it or change visibility. Superseded built-in-slot
+replacement packages and whole-working-folder snapshots retire only after current
+source is pushed, cold recovery and the normal build pass.
+
+## Acceptance and protected owner data
+
+Accepted Russian wording remains fed0491edc82f2f3a6ab8cf9af17e9d27f83b3302a0962ccbebf7ee9ff83f510:
+23,475 authored dispositions,22,613 changed values and four separate native labels.
+The current independent v5 ZIP passed historical installer exception rollback after
+ten writes, first installation and unchanged repeat. Its later process reached a
+visible localized title and exited normally; the cause was not established. Earlier
+selector/official-Russian/English switching/persistence evidence is scoped to its
+actual earlier artifact. Do not transfer those judgments into full v5 gameplay,
+DLC, native-slot restoration or visual acceptance. Existing limits remain explicit.
+The local ad hoc mod is not notarized; stock framework layout is preserved exactly.
+
+Historical isolated homes, profiles and the autosave are preserved in the verified
+local-only PreservedSaves/historical-runtime-profiles-20261103.zip. Never upload it
+or restore it over an owner's live profile. Actual owner saves outside this project
+are untouched. After successful restoration/build, remove recovered inputs, partial
+original fixture tree, all task game copies/backups, dist output, caches and retired
+helper/queue/model-stream intermediates. Leave only source, normal .git and protected
+owner data. Final verification is recorded separately after those gates pass.
