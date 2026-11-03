@@ -78,8 +78,8 @@ pins only available representative source-original selector/built-in-switch and 
 title/menu evidence with original metadata. All raw images remain byte exact; no
 new visual review is claimed. The existing unpublished recovery draft retains these
 three archives; do not publish it or change visibility. Superseded built-in-slot
-replacement packages and whole-working-folder snapshots retire only after current
-source is pushed, cold recovery and the normal build pass.
+replacement packages and whole-working-folder snapshots were retired after current
+source was pushed, cold recovery and the normal build passed.
 
 ## Acceptance and protected owner data
 
@@ -100,3 +100,28 @@ are untouched. After successful restoration/build, remove recovered inputs, part
 original fixture tree, all task game copies/backups, dist output, caches and retired
 helper/queue/model-stream intermediates. Leave only source, normal .git and protected
 owner data. Final verification is recorded separately after those gates pass.
+
+
+## Final verification, 2026-11-03
+
+Source-only finalization passed. After full game copies, extracted assets and caches
+were removed, the normal builder cold-restored its14 inputs and current v5 package,
+compiled all authored text/native components, verified the signing-only derivative,
+and reproduced exact v5 ZIP SHA-25690c950610449015af0f7ece990503e4cf5214d2204bfab3869ec1bf815683f1f
+in23.01s. All124 tests passed from restored minimal inputs (13.11s). The independent
+x86_64 hook fixture also passed. No game/installer was launched.
+
+Two obsolete test assumptions were repaired: reviewed FP-DYNAMIC data now uses an
+explicit unreviewed copy only for the matching fixture, and the signing fixture
+reconstructs its exact historical unsigned bytes from original+authored source,
+checks the recorded intent hash and invokes codesign on a disposable temporary
+copy. Production guards and all accepted wording are unchanged. The complete
+original/rooted application is not needed for these tests.
+
+All recovered inputs, compiler/native output and ZIPs were removed again after
+verification. The only local non-source exception is the protected7,063,702-byte
+PreservedSaves ZIP. GitHub retains three pinned archives totaling75,394,905bytes
+plus331bytes of checksums, in the existing private unpublished recovery draft.
+Current source is on canonical main; Git history and visibility are unchanged.
+See archival-verification.json and the workstation ProjectStorageAudit frostpunk run
+for exact receipts, including the earlier test failures and their bounded repairs.

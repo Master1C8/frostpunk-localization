@@ -441,3 +441,9 @@ Archival regression: the real FP-DYNAMIC registry now contains locale decisions.
 Refresh tests must construct the selected unreviewed prerequisite only in a deep
 fixture copy. Preserve the live reviewed registry and retain the matching positive
 control plus precise reviewed-case rejection; do not weaken the production guard.
+
+Source-only signing regression: no test may require retired generated unsigned/
+signed Mach-O files. Reconstruct the historical unsigned fixture from the pinned
+original plus authored map, assert its intent hash, sign a disposable temporary
+copy and exercise the actual codesigner boundary. Preserve the matching positive
+control, instruction mutation and moved-signature rejection. Never launch the game.
