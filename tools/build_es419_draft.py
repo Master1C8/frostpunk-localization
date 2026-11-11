@@ -38,10 +38,24 @@ def ordinal(identity):
     return int(identity.split(':')[1])
 
 
-def batch_scope(batch, cases, cinematic_graph):
-    fields = {'caseId', 'caseIds', 'caseGroups', 'cinematicBaskets'} & batch.keys()
+def batch_scope(batch, cases, cinematic_graph, source):
+    fields = {'caseId', 'caseIds', 'caseGroups', 'cinematicBaskets', 'dynamicPrefixes'} & batch.keys()
     if len(fields) != 1:
         raise ValueError('A batch must declare one registered case scope')
+    if 'dynamicPrefixes' in batch:
+        prefixes = batch['dynamicPrefixes']
+        registered = cases['FP-DYNAMIC']['sourceIds']
+        expected = set()
+        for prefix in prefixes:
+            if not prefix or not prefix.endswith('/'):
+                raise ValueError('Dynamic group requires a complete key prefix')
+            ids = {identity for identity in registered if source[ordinal(identity)]['key'].startswith(prefix)}
+            if not ids or ids & expected:
+                raise ValueError('Empty or overlapping dynamic group: ' + prefix)
+            expected.update(ids)
+        if not expected:
+            raise ValueError('Empty dynamic scope')
+        return {'FP-DYNAMIC': prefixes}, expected
     if 'cinematicBaskets' in batch:
         names = batch['cinematicBaskets']
         selected = [basket for basket in cinematic_graph['baskets'] if basket['name'] in names]
@@ -201,7 +215,7 @@ def main():
                 raise ValueError('Cinematic source configuration differs')
             cinematic_graph = build_report(binary, [load(line) for line in inventory.splitlines()],
                                            fingerprints['sourceInventorySha256'])
-        scope, expected = batch_scope(batch, cases, cinematic_graph)
+        scope, expected = batch_scope(batch, cases, cinematic_graph, source)
         values = dict(batch['translations'])
         derived = {}
         if 'cinematicBaskets' in batch:
