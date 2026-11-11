@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "siteLocale": "es-419",
+  "sourceLocale": "en",
+  "localizationType": "standard",
+  "gameContentVersion": "1.6.1",
+  "platform": "GOG macOS x86_64",
+  "model": {
+    "name": "gpt-6.1-sol",
+    "provider": "openai",
+    "reasoning": "high"
+  },
+  "glossary": {
+    "sourceSha256": "137dc08638889288c5a0ae22dd557b15034113ea394bf3ddd73dcd68b2541171",
+    "layerSha256": "009837905425428e9eeafeaea7488400063e784fb7fd713881d11ce83dba0cda",
+    "layerEncoding": "Ordered es-419 object, UTF-8 JSON, two-space indent, non-ASCII preserved, final LF",
+    "entries": 328,
+    "baselineReview": "localization/glossary/locales/es-419/review-status.json",
+    "extensionReview": "localization/glossary/readiness/2026-10-29/ru-source-proposal/locale-extensions/reviews/es-419.json"
+  },
+  "selectorProbe": {
+    "date": "2026-11-11",
+    "status": "passed for picker, apply, restart and built-in Spanish control",
+    "scope": "A single synthetic main-menu marker on original English text in a task-owned app and profile.",
+    "binding": {
+      "locale": {
+        "name": "LatinAmericanSpanishVN",
+        "nativeName": "Español latinoamericano (VN)",
+        "guidHex": "e493d57fd6cd065e93c8d38b8ea635d8",
+        "referenceLanguage": "Spanish",
+        "isoCode": "es-419",
+        "fontReferenceLanguage": "Spanish",
+        "filename": "latin-american-spanish-vn.lngp"
+      },
+      "sourceSha256": "de699eadec1bae4a6e538be511cc0569946c6ed29383ddbdcf6115e6095bacd2",
+      "sampleKey": "UI/Menu/MainPanel/Credits",
+      "sample": "CRÉDITOS (VN)",
+      "languagePackSha256": "fc14ef2cfede53d8f43174a6c1aff756e6133fadaf370f84238a154370f19d3f",
+      "resourceSha256": {
+        "localizations.dat": "85fed82a260e8ff3b5725902542e40d5ea8428410255b2320546d0e68536ae30",
+        "localizations.idx": "ca879ca74c29d815bd5cd9ef7218de69bbbcc636930063e28391411076cd0d99",
+        "localizations.str": "f96bf71e544a1dca49960ff5a9d83314c578ccb078b771fa5e605138ddf39c02"
+      },
+      "configurationSha256": "1fdc7710eae98ef74cce6d80f80a22ac5867aeede5a831c08e91626cc1376239",
+      "descriptorSha256": "305bda937421a468e4f1ea19a41ef9759df7e1d661e6b066fc324677129f9e51",
+      "originalRecordBodiesPreserved": true,
+      "russianVNPackUnchanged": true
+    },
+    "basePackageSha256": "90c950610449015af0f7ece990503e4cf5214d2204bfab3869ec1bf815683f1f",
+    "sourceExecutableSha256": "0d8855638bc3faff4a2cf57dffe326b58418cf7185e348623a4d8115c23a78ca",
+    "localRuntimeRoot": "localization/runtime/es-419-20261111",
+    "localProbeRecipeSha256": "afdfd58089562ebdaf1ebf6653a5c14f0c8972a9ce1faf1314ef2ecb91d6d785",
+    "isolationProfileSha256": "584be6920c2fe0ac74f69ec05aba7f137ce2410f7a8e654f525fb38c92bd7079",
+    "display": {
+      "windowPoints": [
+        1440,
+        900
+      ],
+      "capturePixels": [
+        2880,
+        1800
+      ]
+    },
+    "runtimeObservations": [
+      "Default menu initially displayed CREDITS.",
+      "The picker displayed RussianVN and then LatinAmericanSpanishVN on adjacent steps. The full Latin American Spanish autonym wraps to two lines at the tested viewport.",
+      "Apply selected independent index 16, stored LatinAmericanSpanishVN and rendered CRÉDITOS (VN).",
+      "A fresh launch in the same isolated home resolved LatinAmericanSpanishVN and again rendered the unique menu marker.",
+      "Official Español remained separately selectable and Apply rendered AJUSTES and CRÉDITOS."
+    ],
+    "captureHashes": {
+      "previous": "aaaf62eb22e69e6bdf9debac8d1e92483619bddc9ee7c1d9c0e895fdb2cee49a",
+      "spanish-vn": "ff87e4d0179c9a2b9e3a372da38f6dee366ad863aef3f7bf8cdd4496279fcf00",
+      "applied": "d860d3c91ebd3ccf35dbae0a296799e212f3ffe8f2491a5b4a9b9e0bc3b32eef",
+      "restarted": "94dddc6b12f5553ad251eb965013900a860cf53aac48326947e569072fc8ccd6",
+      "official-step-8": "976f8d8fc0090ce3b9879c867d240d0385cf5858f5ad38b661742710505acd8c",
+      "official-applied": "d254d62b50ffefdf43d248e48e55c51579b402131ebcc8880076ba34ea2f9589"
+    },
+    "inspectedPreview": {
+      "file": "spanish-vn.webp",
+      "sha256": "9dd02de1d89c989e4cbed3b44388d2f436bb597b55756a89c6c9524336e24177",
+      "dimensions": [
+        1280,
+        800
+      ],
+      "quality": 80
+    },
+    "productionBuildBaseline": "Restored the exact v5 package. The current Apple clang 21.0.0 (clang-2100.4.1.1) build passed the hook fixture but did not reproduce the archived dylib hash from clang-2100.3.34.2.",
+    "codecTests": "9 passed",
+    "nextAction": "Verify representative text outside the menu, including accents, punctuation, dynamic values and constrained layout, before bulk translation.",
+    "authoredGameTextUnits": 0
+  }
+}
