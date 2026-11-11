@@ -1,0 +1,237 @@
+#!/usr/bin/env python3
+"""Compile authored es-419 special-scene batches into a checked partial LANG."""
+import argparse
+from collections import Counter
+import hashlib
+import json
+from pathlib import Path
+import re
+
+from build_ru_draft import unique_object, validate_authored_value
+from frostpunk_assets import build_lang, parse_lang
+from frostpunk_credits import DEFAULT_CONTRACT, apply_authored_headings
+from frostpunk_subtitles import TRACKS, apply_authored_cues
+from prepare_source_handoff import TOKEN, spans
+from validate_source import validate_target
+
+ROOT = Path(__file__).resolve().parents[1]
+LOCALE = ROOT / 'localization/locales/es-419'
+GLOSSARY = ROOT.parent / 'SiteForMods/data/games/frostpunk'
+
+
+def sha(raw):
+    return hashlib.sha256(raw).hexdigest()
+
+
+def load(raw):
+    return json.loads(raw, object_pairs_hook=unique_object)
+
+
+def encode(obj):
+    return (json.dumps(obj, ensure_ascii=False, indent=2) + '\n').encode('utf-8')
+
+
+def ordinal(identity):
+    if not re.fullmatch(r'english\.lang:(0|[1-9][0-9]*)', identity):
+        raise ValueError('Invalid occurrence ID: ' + identity)
+    return int(identity.split(':')[1])
+
+
+def batch_scope(batch, cases):
+    fields = {'caseId', 'caseIds', 'caseGroups'} & batch.keys()
+    if len(fields) != 1:
+        raise ValueError('A batch must declare one registered case scope')
+    if 'caseGroups' in batch:
+        scope = batch['caseGroups']
+    else:
+        ids = [batch['caseId']] if 'caseId' in batch else batch['caseIds']
+        if len(ids) != len(set(ids)):
+            raise ValueError('Duplicate case ID')
+        scope = dict.fromkeys(ids, [])
+    expected = set()
+    for case_id, groups in scope.items():
+        case = cases[case_id]
+        if 'caseGroups' in batch and (not groups or len(groups) != len(set(groups))):
+            raise ValueError('Explicit, distinct dependency groups required: ' + case_id)
+        if groups:
+            group_ids = {identity for name in groups for identity in case[name]['sourceIds']}
+            if not group_ids <= set(case['sourceIds']):
+                raise ValueError('Dependency group extends outside ' + case_id)
+            expected.update(group_ids)
+        else:
+            expected.update(case['sourceIds'])
+    if not expected:
+        raise ValueError('Empty batch scope')
+    return scope, expected
+
+
+def add_subtitles(batch, values, source, fingerprints):
+    path = (ROOT / batch['subtitleCues']).resolve()
+    assert path.is_relative_to(LOCALE)
+    raw = path.read_bytes()
+    sheet = load(raw)
+    assert sheet['locale'] == batch['locale']
+    for key in ('sourceLangSha256', 'sourceInventorySha256', 'targetGlossaryLayerSha256'):
+        assert sheet[key] == fingerprints[key], (path, key)
+    assert set(sheet['tracks']) == {f'english.lang:{i}' for i in TRACKS}
+    for identity, track in sheet['tracks'].items():
+        index = ordinal(identity)
+        key, count = TRACKS[index]
+        assert identity not in values and source[index]['key'] == 'UI/IntroSubtitles/' + key
+        assert len(track['cues']) == count
+        values[identity] = apply_authored_cues(source[index]['value'], track['cues'])
+    return {'cuePath': str(path.relative_to(ROOT)), 'cueSha256': sha(raw),
+            'cues': sum(count for _, count in TRACKS.values())}
+
+
+def add_credits(batch, values, source, fingerprints):
+    path = (ROOT / batch['creditsHeadings']).resolve()
+    assert path.is_relative_to(LOCALE)
+    raw = path.read_bytes()
+    sheet = load(raw)
+    contract_raw = DEFAULT_CONTRACT.read_bytes()
+    contract = load(contract_raw)
+    identity = contract['sourceId']
+    row = source[ordinal(identity)]
+    assert identity == sheet['sourceId'] and identity not in values and row['key'] == 'CREDITS'
+    assert sheet['locale'] == batch['locale']
+    assert sheet['sourceContractSha256'] == sha(contract_raw)
+    assert sheet['sourceValueSha256'] == contract['sourceValueSha256']
+    assert sheet['targetGlossaryLayerSha256'] == fingerprints['targetGlossaryLayerSha256']
+    headings = sheet['headingsBySource']
+    assert set(headings) == {span['source'] for span in contract['editableSpans']}
+    unchanged = sheet['intentionalUnchanged']
+    assert set(unchanged) == {original for original, wording in headings.items() if original == wording}
+    assert all(isinstance(reason, str) and reason.strip() for reason in unchanged.values())
+    authored = {span['id']: headings[span['source']] for span in contract['editableSpans']}
+    values[identity] = apply_authored_headings(row['value'], authored, contract)
+    return {'headingsPath': str(path.relative_to(ROOT)), 'headingsSha256': sha(raw),
+            'contractSha256': sha(contract_raw), 'headings': len(authored)}
+
+
+def apply_values(values, unchanged, source, target, protected_spans, locks):
+    assert set(unchanged) <= values.keys()
+    empty_locks = {identity for identity, value in locks.items() if value == ''}
+    for identity, wording in values.items():
+        index = ordinal(identity)
+        row = source[index]
+        original = row['value']
+        validate_authored_value(identity, wording, original, unchanged, empty_locks)
+        assert (wording == original) == (identity in unchanged), identity
+        if identity in unchanged:
+            assert isinstance(unchanged[identity], str) and unchanged[identity].strip(), identity
+        assert wording.count('\n') == original.count('\n'), identity
+        assert re.search(r'\s*\Z', wording)[0] == re.search(r'\s*\Z', original)[0], identity
+        assert Counter(re.findall(r'\d+', TOKEN.sub('', wording))) == Counter(
+            re.findall(r'\d+', TOKEN.sub('', original))), identity
+        target[index]['value'] = wording
+        # The dedicated credits validator checks the source-bound spans against edited text.
+        if identity in protected_spans and row['key'] != 'CREDITS':
+            source_spans = Counter((s['kind'], s['value']) for s in spans(row))
+            target_spans = Counter((s['kind'], s['value']) for s in spans(target[index]))
+            for span in protected_spans[identity]:
+                key = span['kind'], span['value']
+                assert source_spans[key] > 0 and source_spans[key] == target_spans[key], (identity, key)
+
+
+def main():
+    if not __debug__:
+        raise RuntimeError('Draft compilation requires enabled validation assertions')
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--output', required=True, type=Path)
+    output = parser.parse_args().output.resolve()
+    dist = ROOT / 'dist'
+    if output == dist or not output.is_relative_to(dist) or output.exists():
+        raise ValueError('Use a new output directory under project dist/')
+
+    config = load((LOCALE / 'config.json').read_bytes())
+    glossary_source = (GLOSSARY / 'glossary.json').read_bytes()
+    glossary = load((GLOSSARY / 'glossary-translations.json').read_bytes())['es-419']
+    assert [entry['id'] for entry in load(glossary_source)] == list(glossary)
+    assert len(glossary) == config['glossary']['entries']
+    assert sha(glossary_source) == config['glossary']['sourceSha256']
+    assert sha(encode(glossary)) == config['glossary']['layerSha256']
+
+    source_root = ROOT / 'localization/source'
+    registry_raw = (source_root / 'special-scenes.json').read_bytes()
+    registry = load(registry_raw)
+    cases = {case['id']: case for case in registry['cases']}
+    inventory = (source_root / 'english-occurrences.jsonl').read_bytes()
+    assert sha(inventory) == registry['sourceInventorySha256']
+    protection_raw = (source_root / 'preserve-exactly.json').read_bytes()
+    protection = load(protection_raw)
+    locks = {item['id']: item['value'] for item in protection['wholeValueLocks']}
+    protected_spans = {item['id']: item['spans'] for item in protection['spans']}
+
+    source_raw = (ROOT / 'localization/assets/localizations/english.lang').read_bytes()
+    assert sha(source_raw) == protection['sourceSha256'] == config['selectorProbe']['binding']['sourceSha256']
+    source = parse_lang(source_raw)
+    assert build_lang(source) == source_raw
+    target = [row.copy() for row in source]
+    fingerprints = {
+        'sourceLangSha256': sha(source_raw),
+        'sourceInventorySha256': sha(inventory),
+        'sourceGlossaryRawSha256': sha(glossary_source),
+        'targetGlossaryLayerSha256': sha(encode(glossary)),
+    }
+    authored, receipts = {}, []
+    for path in sorted((LOCALE / 'batches').glob('*.json')):
+        raw = path.read_bytes()
+        batch = load(raw)
+        assert (batch['locale'], batch['sourceLocale']) == ('es-419', 'en')
+        for key in ('sourceInventorySha256', 'sourceGlossaryRawSha256', 'targetGlossaryLayerSha256'):
+            assert batch[key] == fingerprints[key], (path, key)
+        assert set(batch['glossaryIds']) <= glossary.keys()
+        scope, expected = batch_scope(batch, cases)
+        values = dict(batch['translations'])
+        derived = {}
+        if 'subtitleCues' in batch:
+            derived.update(add_subtitles(batch, values, source, fingerprints))
+        if 'creditsHeadings' in batch:
+            derived.update(add_credits(batch, values, source, fingerprints))
+        previous = expected & authored.keys()
+        if values.keys() & authored.keys() or values.keys() | previous != expected or not values:
+            raise ValueError(f'Batch coverage differs: {path.name}')
+        unchanged = batch.get('intentionalUnchanged', {})
+        apply_values(values, unchanged, source, target, protected_spans, locks)
+        authored.update({identity: identity not in unchanged for identity in values})
+        receipts.append({'path': str(path.relative_to(ROOT)), 'sha256': sha(raw),
+                         'caseGroups': scope, 'dispositions': len(values), 'derived': derived})
+
+    validate_target(source, target)
+    compiled = build_lang(target)
+    decoded = parse_lang(compiled)
+    validate_target(source, decoded)
+    assert [(r['key'], r['value']) for r in target] == [(r['key'], r['value']) for r in decoded]
+    changed = {f"english.lang:{a['ordinal']}" for a, b in zip(source, decoded) if a['value'] != b['value']}
+    assert changed == {identity for identity, edited in authored.items() if edited}
+    for identity, value in locks.items():
+        assert source[ordinal(identity)]['value'] == decoded[ordinal(identity)]['value'] == value
+    city_group = set(cases['FP-DYNAMIC']['cityRenameDependencyGroup']['sourceIds'])
+    if city_group & authored.keys():
+        city_name = glossary['frostpunk-new-london']['term']
+        bare_city_ids = {f"english.lang:{row['ordinal']}" for row in source if row['value'] == 'New London'}
+        if (city_group != bare_city_ids or not city_group <= authored.keys()
+                or any(decoded[ordinal(identity)]['value'] != city_name for identity in city_group)):
+            raise ValueError('City-name dependency group differs from the approved term or source')
+    complete_cases = [case_id for case_id, case in cases.items() if set(case['sourceIds']) <= authored.keys()]
+    output.mkdir(parents=True)
+    artifact = output / f'draft-{sha(compiled)[:16]}.lang'
+    artifact.write_bytes(compiled)
+    assert artifact.read_bytes() == compiled
+    receipt = {
+        **fingerprints,
+        'registrySha256': sha(registry_raw), 'protectionSha256': sha(protection_raw),
+        'compiledLangSha256': sha(compiled), 'artifact': str(artifact.relative_to(ROOT)),
+        'totalRecords': len(source), 'authoredDispositions': len(authored), 'changedRecords': len(changed),
+        'unchangedDispositions': [identity for identity, edited in authored.items() if not edited],
+        'wholeValueLocksChecked': len(locks), 'batches': receipts, 'completeDraftCases': complete_cases,
+        'preservationAndReadback': 'passed',
+    }
+    (output / 'verification.json').write_bytes(encode(receipt))
+    print(f'{len(authored)} dispositions, {len(changed)} changed, {len(locks)} locks exact, '
+          f'{len(complete_cases)} complete special-scene drafts.')
+
+
+if __name__ == '__main__':
+    main()

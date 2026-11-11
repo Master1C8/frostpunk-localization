@@ -166,9 +166,9 @@
   },
   "pretranslation": {
     "stageId": "translate-edit",
-    "entryGate": "in progress; four registered groups lack a complete draft and existing drafts still require applicable runtime checks",
-    "authoredGameTextUnits": 32,
-    "authoredDispositions": 33,
+    "entryGate": "in progress; three registered groups lack a complete draft and applicable runtime checks remain pending",
+    "authoredGameTextUnits": 100,
+    "authoredDispositions": 103,
     "timedCuesDrafted": 59,
     "caseNotes": {
       "FP-FOLIO": "Complete three-field source and target read. Preserved 1623, 36 plays, author attribution, the armored gas-filled case, paragraph and verse breaks, the signed letter, and both quotations. Used Primer Folio from the approved glossary. Runtime archive layout for the authored wording remains pending.",
@@ -177,139 +177,120 @@
       "FP-AUNT-BERTHA": "Retained the two technical and two absurd letter readings, the uncertain accusation, and all response identities. Spanish example phrases are visible story text. No input puzzle or solved cipher is asserted.",
       "FP-REACTION-ALLUSIONS": "Retained the automaton beep and the distinct first-person animal metaphor. Johnny remains the person asked about, with no named speaker assigned.",
       "FP-CN-GREETINGS": "Preserved studio attribution, the Earth Pig and Metal Rat references and the original two-line fields. Exact Photo Mode reachability and layout remain pending.",
-      "FP-SUBTITLE": "All 59 cue texts drafted and read against the four originals, including adjacent cues. Preserved 59 original indices, timing pairs and framing with the shared subtitle adapter. Peak measured cue rate is 15.0 characters/s. The 117-character longest cue and all playback layout remain pending in-game checks."
+      "FP-SUBTITLE": "All 59 cue texts drafted and read against the four originals, including adjacent cues. Preserved 59 original indices, timing pairs and framing with the shared subtitle adapter. Peak measured cue rate is 15.0 characters/s. The 117-character longest cue and all playback layout remain pending in-game checks. The previous compiled draft rejected a one-millisecond source timestamp change at the timing-specific guard.",
+      "FP-DYNAMIC": "Partial draft. The two date formats are locked, with 24 lowercase month names and compact abbreviations. All 40 exact city labels, including the quest expected-name value, match Nueva Londres. All three prototype opening fields retain the four angle annotations and original paragraph structure.",
+      "FP-CREDITS": "Read and localized 139 distinct headings and roles across 201 approved spans. VIOLA stays exact as the Spanish instrument name. Kept the approved scenario names, 1,277 original lines, original protected names, legal lines, tags and padding. In-game width and scroll checks remain pending."
     },
     "verification": {
       "sourceLangSha256": "de699eadec1bae4a6e538be511cc0569946c6ed29383ddbdcf6115e6095bacd2",
-      "inventorySha256": "ab78e54cb50b095c8ef45cfe2e3cb4200dba2c00dc53bb8778b1e9aac9103230",
+      "sourceInventorySha256": "ab78e54cb50b095c8ef45cfe2e3cb4200dba2c00dc53bb8778b1e9aac9103230",
+      "sourceGlossaryRawSha256": "137dc08638889288c5a0ae22dd557b15034113ea394bf3ddd73dcd68b2541171",
+      "targetGlossaryLayerSha256": "009837905425428e9eeafeaea7488400063e784fb7fd713881d11ce83dba0cda",
       "registrySha256": "81b1dd09a742ccd249a160cdae8a3a2b0ca982df855add0b5a0d47f5ec6b582b",
       "protectionSha256": "7b84b124eda9fdcd5b89ee7a853425f6864354fa544c5cec3a1476d8ce62fa3e",
-      "compiledLangSha256": "f6585e9395334a6ad97cf6f3cb3f23ab796b875d06ca094d50d0ec858327bc12",
-      "artifact": "localization/runtime/es-419-pretranslation-20261111/subtitles/draft-f6585e9395334a6a.lang",
+      "compiledLangSha256": "bb820899bfcf811784eae85266a377fce2ca1fe19e64efffc80f7c4fec5ba5c9",
+      "artifact": "dist/es-419-credits-and-dynamic-20261111/draft-bb820899bfcf8117.lang",
       "totalRecords": 23475,
-      "authoredDispositions": 33,
-      "changedRecords": 32,
+      "authoredDispositions": 103,
+      "changedRecords": 100,
       "unchangedDispositions": [
-        "english.lang:3569"
+        "english.lang:3569",
+        "english.lang:688",
+        "english.lang:705"
       ],
       "wholeValueLocksChecked": 804,
       "batches": [
         {
           "path": "localization/locales/es-419/batches/001-first-folio.json",
           "sha256": "5fd3ebdff7087f3a6499cff99ffe03ccc1e1d7fc8cb814b796334b741864e724",
-          "caseIds": [
-            "FP-FOLIO"
-          ],
+          "caseGroups": {
+            "FP-FOLIO": []
+          },
           "dispositions": 3,
           "derived": {}
         },
         {
           "path": "localization/locales/es-419/batches/002-special-dialogue-and-greetings.json",
           "sha256": "600fc4e8d9cb09b81149d7baa02c1bf1a361fe2f3e1d22739afc621fd92c39ad",
-          "caseIds": [
-            "FP-TRAIN",
-            "FP-PLACEHOLDER-VERSE",
-            "FP-AUNT-BERTHA",
-            "FP-REACTION-ALLUSIONS",
-            "FP-CN-GREETINGS"
-          ],
+          "caseGroups": {
+            "FP-TRAIN": [],
+            "FP-PLACEHOLDER-VERSE": [],
+            "FP-AUNT-BERTHA": [],
+            "FP-REACTION-ALLUSIONS": [],
+            "FP-CN-GREETINGS": []
+          },
           "dispositions": 26,
           "derived": {}
         },
         {
           "path": "localization/locales/es-419/batches/003-intro-subtitles.json",
           "sha256": "b9b5e2fb87c732ea8f7d9a2d07d040ecfa82b713bcad2bd0d3d61ad05668e95c",
-          "caseIds": [
-            "FP-SUBTITLE"
-          ],
+          "caseGroups": {
+            "FP-SUBTITLE": []
+          },
           "dispositions": 4,
           "derived": {
             "cuePath": "localization/locales/es-419/special-cases/intro-subtitles.json",
             "cueSha256": "acb0c06725af47455084f28c25eb88e4b0e8e2722828e2aee1ab24a0bf6eadc8",
             "cues": 59
           }
+        },
+        {
+          "path": "localization/locales/es-419/batches/004-dates-new-london-and-prototype-intro.json",
+          "sha256": "3b6ae196ae7b42eaca2078978fcb03a25ed2f253c763928ba8940cdf9a9afff0",
+          "caseGroups": {
+            "FP-DYNAMIC": [
+              "dateMonthDependencyGroup",
+              "cityRenameDependencyGroup",
+              "prototypeIntroDependencyGroup"
+            ]
+          },
+          "dispositions": 69,
+          "derived": {}
+        },
+        {
+          "path": "localization/locales/es-419/batches/005-credits-headings.json",
+          "sha256": "6a355a77c8dee174d6659c4fb27e8b236793c206eaa637e143a257dd714b95e2",
+          "caseGroups": {
+            "FP-CREDITS": []
+          },
+          "dispositions": 1,
+          "derived": {
+            "headingsPath": "localization/locales/es-419/special-cases/credits-headings.json",
+            "headingsSha256": "724414704e2ae1545f488c68c00c0885a887211de7a54d6e6db16e6846800a4c",
+            "contractSha256": "1de01b6345f8f1c6533b02e6bbb731d8df49087b0f9441ecfa372636a377ca2f",
+            "headings": 201
+          }
         }
       ],
-      "cases": {
-        "FP-FOLIO": {
-          "sourceIds": [
-            "english.lang:18777",
-            "english.lang:18778",
-            "english.lang:18779"
-          ],
-          "batch": "localization/locales/es-419/batches/001-first-folio.json"
-        },
-        "FP-TRAIN": {
-          "sourceIds": [
-            "english.lang:3569",
-            "english.lang:3570",
-            "english.lang:3571",
-            "english.lang:3572",
-            "english.lang:3573"
-          ],
-          "batch": "localization/locales/es-419/batches/002-special-dialogue-and-greetings.json"
-        },
-        "FP-PLACEHOLDER-VERSE": {
-          "sourceIds": [
-            "english.lang:4172",
-            "english.lang:4173",
-            "english.lang:4174",
-            "english.lang:4175",
-            "english.lang:4176",
-            "english.lang:4177"
-          ],
-          "batch": "localization/locales/es-419/batches/002-special-dialogue-and-greetings.json"
-        },
-        "FP-AUNT-BERTHA": {
-          "sourceIds": [
-            "english.lang:4413",
-            "english.lang:4414",
-            "english.lang:4415",
-            "english.lang:4416",
-            "english.lang:4417",
-            "english.lang:4418",
-            "english.lang:4419",
-            "english.lang:4420"
-          ],
-          "batch": "localization/locales/es-419/batches/002-special-dialogue-and-greetings.json"
-        },
-        "FP-REACTION-ALLUSIONS": {
-          "sourceIds": [
-            "english.lang:19675",
-            "english.lang:19676",
-            "english.lang:19677",
-            "english.lang:19678",
-            "english.lang:19679"
-          ],
-          "batch": "localization/locales/es-419/batches/002-special-dialogue-and-greetings.json"
-        },
-        "FP-CN-GREETINGS": {
-          "sourceIds": [
-            "english.lang:22486",
-            "english.lang:22487"
-          ],
-          "batch": "localization/locales/es-419/batches/002-special-dialogue-and-greetings.json"
-        },
-        "FP-SUBTITLE": {
-          "sourceIds": [
-            "english.lang:22046",
-            "english.lang:22047",
-            "english.lang:22048",
-            "english.lang:22049"
-          ],
-          "batch": "localization/locales/es-419/batches/003-intro-subtitles.json"
-        }
-      },
-      "preservationAndReadback": "passed",
-      "subtitleTimingMutation": "rejected at subtitle cue/timing changed"
+      "completeDraftCases": [
+        "FP-SUBTITLE",
+        "FP-FOLIO",
+        "FP-TRAIN",
+        "FP-CREDITS",
+        "FP-AUNT-BERTHA",
+        "FP-PLACEHOLDER-VERSE",
+        "FP-REACTION-ALLUSIONS",
+        "FP-CN-GREETINGS"
+      ],
+      "preservationAndReadback": "passed"
     },
-    "localVerifierSha256": "bf0d68f2df189a9211e5b54ec9beec10b11e8980d07d7a98001caeb10078f267",
     "remainingGroupsWithoutCompleteDraft": [
       "FP-COND",
       "FP-DYNAMIC",
-      "FP-CINEMATIC",
-      "FP-CREDITS"
+      "FP-CINEMATIC"
     ],
-    "nextAction": "Continue with the complete linked date and city-name groups within FP-DYNAMIC, then cover the other unresolved dynamic, conditional, cinematic and formatted-credit groups."
+    "nextAction": "Translate complete parent groups around the 99 registered scenario-conditional values. Retain predicate and branch-scoped token identities while covering the remaining dynamic and cinematic groups.",
+    "creditHeadingsCovered": 201,
+    "draftBuild": {
+      "command": "python3 -B tools/build_es419_draft.py --output dist/<new-name>",
+      "scriptSha256": "c83f6c6ee6cabde0cc8703bc2757b49472281deba3ed0b16964e2d01d367f2b6",
+      "additionalChecks": [
+        "48 literal calendar expansions at days 1 and 21 across both formats. Actual renderer lookup and layout remain pending.",
+        "Original decoded quests config matches registry SHA-256 2c9bb12e1ccf4f4d97f096e615bbefd19893b84771649155f01c2bdb70a8bbb7. Achievement comparison and normalization remain pending.",
+        "Missing October, missing city label, incorrect expected name and changed prototype annotation all rejected at their intended preflight boundaries.",
+        "Credits codec regressions passed. The compiled credits passed the dedicated validator and rejected a missing heading and changes to both standalone and inline protected names."
+      ]
+    }
   }
 }
