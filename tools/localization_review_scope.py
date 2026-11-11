@@ -19,6 +19,15 @@ def complete_review_scope(rows, authored_ids, explicit_groups=None):
         groups = sorted(groups)
     else:
         groups = list(explicit_groups)
+    covered = resolve_review_groups(rows, groups)
+    if {row['id'] for row in covered} != ids:
+        raise ValueError('Incomplete group or uncovered authored field')
+    # Return occurrences in original order; equal keys remain distinct records.
+    return groups, [row for row in rows if row['id'] in ids]
+
+
+def resolve_review_groups(rows, groups):
+    """Return complete stored membership for explicit, disjoint key prefixes."""
     if not groups or len(set(groups)) != len(groups):
         raise ValueError('Empty or duplicate complete groups')
     for group in groups:
@@ -34,7 +43,4 @@ def complete_review_scope(rows, authored_ids, explicit_groups=None):
         if not members:
             raise ValueError('Unknown complete group: ' + group)
         covered.extend(members)
-    if {row['id'] for row in covered} != ids:
-        raise ValueError('Incomplete group or uncovered authored field')
-    # Return occurrences in original order; equal keys remain distinct records.
-    return groups, [row for row in rows if row['id'] in ids]
+    return covered

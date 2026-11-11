@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Compile authored es-419 special-scene batches into a checked partial LANG."""
+"""Compile authored es-419 batches into a checked partial LANG."""
 import argparse
 from collections import Counter
 import hashlib
@@ -12,6 +12,7 @@ from frostpunk_assets import build_lang, parse_lang
 from frostpunk_cinematics import build_report
 from frostpunk_credits import DEFAULT_CONTRACT, apply_authored_headings
 from frostpunk_subtitles import TRACKS, apply_authored_cues
+from localization_review_scope import resolve_review_groups
 from prepare_source_handoff import TOKEN, spans
 from validate_source import validate_target
 
@@ -39,9 +40,13 @@ def ordinal(identity):
 
 
 def batch_scope(batch, cases, cinematic_graph, source):
-    fields = {'caseId', 'caseIds', 'caseGroups', 'cinematicBaskets', 'dynamicPrefixes'} & batch.keys()
+    fields = {'caseId', 'caseIds', 'caseGroups', 'cinematicBaskets', 'dynamicPrefixes', 'ordinaryGroups'} & batch.keys()
     if len(fields) != 1:
-        raise ValueError('A batch must declare one registered case scope')
+        raise ValueError('A batch must declare one source scope')
+    if 'ordinaryGroups' in batch:
+        groups = batch['ordinaryGroups']
+        members = resolve_review_groups(source, groups)
+        return groups, {f"english.lang:{row['ordinal']}" for row in members}
     if 'dynamicPrefixes' in batch:
         prefixes = batch['dynamicPrefixes']
         context_prefixes = set(batch.get('dynamicContextPrefixes', []))
@@ -163,6 +168,31 @@ def apply_values(values, unchanged, source, target, protected_spans, locks):
             assert spans(row) == protected_spans[identity], identity
 
 
+def case_values_sha256(case, rows):
+    return sha(encode([[identity, rows[ordinal(identity)]['value']] for identity in case['sourceIds']]))
+
+
+def verify_special_decisions(config, cases, target, authored, fingerprints, registry_sha256):
+    binding = config['pretranslation'].get('specialSceneDecisions')
+    if binding is None:
+        raise ValueError('Ordinary translation requires reviewed special-scene decisions')
+    path = (ROOT / binding['path']).resolve()
+    assert path.is_relative_to(LOCALE / 'special-cases')
+    raw = path.read_bytes()
+    assert sha(raw) == binding['sha256']
+    decisions = load(raw)
+    assert (decisions['locale'], decisions['status']) == ('es-419', 'passed for ordinary translation')
+    assert decisions['registrySha256'] == registry_sha256
+    assert all(decisions[key] == value for key, value in fingerprints.items())
+    if decisions['cases'].keys() != cases.keys():
+        raise ValueError('Special-scene decision membership differs')
+    for case_id, case in cases.items():
+        decision = decisions['cases'][case_id]
+        if (not set(case['sourceIds']) <= authored.keys()
+                or decision['targetValuesSha256'] != case_values_sha256(case, target)):
+            raise ValueError('Special-scene decision target differs: ' + case_id)
+
+
 def main():
     if not __debug__:
         raise RuntimeError('Draft compilation requires enabled validation assertions')
@@ -205,6 +235,7 @@ def main():
     }
     authored, receipts = {}, []
     cinematic_graph = None
+    decisions_verified = False
     for path in sorted((LOCALE / 'batches').glob('*.json')):
         raw = path.read_bytes()
         batch = load(raw)
@@ -219,6 +250,10 @@ def main():
                 raise ValueError('Cinematic source configuration differs')
             cinematic_graph = build_report(binary, [load(line) for line in inventory.splitlines()],
                                            fingerprints['sourceInventorySha256'])
+        ordinary = 'ordinaryGroups' in batch
+        if ordinary and not decisions_verified:
+            verify_special_decisions(config, cases, target, authored, fingerprints, sha(registry_raw))
+            decisions_verified = True
         scope, expected = batch_scope(batch, cases, cinematic_graph, source)
         values = dict(batch['translations'])
         derived = {}
@@ -234,8 +269,9 @@ def main():
         unchanged = batch.get('intentionalUnchanged', {})
         apply_values(values, unchanged, source, target, protected_spans, locks)
         authored.update({identity: identity not in unchanged for identity in values})
+        scope_key = 'ordinaryGroups' if ordinary else 'caseGroups'
         receipts.append({'path': str(path.relative_to(ROOT)), 'sha256': sha(raw),
-                         'caseGroups': scope, 'dispositions': len(values), 'derived': derived})
+                         scope_key: scope, 'dispositions': len(values), 'derived': derived})
 
     validate_target(source, target)
     compiled = build_lang(target)

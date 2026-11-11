@@ -166,9 +166,9 @@
   },
   "pretranslation": {
     "stageId": "translate-edit",
-    "entryGate": "All 11 registered case drafts complete. Locale decision readiness reconciliation and applicable runtime checks remain pending.",
-    "authoredGameTextUnits": 4062,
-    "authoredDispositions": 4376,
+    "entryGate": "Passed for ordinary translation. The 11 reviewed locale decisions are bound to the current drafts. Case-specific game acceptance remains pending.",
+    "authoredGameTextUnits": 4125,
+    "authoredDispositions": 4440,
     "timedCuesDrafted": 59,
     "caseNotes": {
       "FP-FOLIO": "Complete three-field source and target read. Preserved 1623, 36 plays, author attribution, the armored gas-filled case, paragraph and verse breaks, the signed letter, and both quotations. Used Primer Folio from the approved glossary. Runtime archive layout for the authored wording remains pending.",
@@ -190,11 +190,11 @@
       "targetGlossaryLayerSha256": "009837905425428e9eeafeaea7488400063e784fb7fd713881d11ce83dba0cda",
       "registrySha256": "81b1dd09a742ccd249a160cdae8a3a2b0ca982df855add0b5a0d47f5ec6b582b",
       "protectionSha256": "7b84b124eda9fdcd5b89ee7a853425f6864354fa544c5cec3a1476d8ce62fa3e",
-      "compiledLangSha256": "6b935a51ce7bfd69b7582fa3a6e6668bb9c998ea0e8ae11b455c7ce1dc019c30",
-      "artifact": "dist/es-419-all-special-scenes-20261111/draft-6b935a51ce7bfd69.lang",
+      "compiledLangSha256": "7a6f2467d1299e2e3f5ab0e2bd5c7baedcd1fb36c1691f1b3428a685a5104a3a",
+      "artifact": "dist/es-419-first-ordinary-verified-20261111/draft-7a6f2467d1299e2e.lang",
       "totalRecords": 23475,
-      "authoredDispositions": 4376,
-      "changedRecords": 4062,
+      "authoredDispositions": 4440,
+      "changedRecords": 4125,
       "unchangedDispositions": [
         "english.lang:3569",
         "english.lang:688",
@@ -509,7 +509,8 @@
         "english.lang:6618",
         "english.lang:6630",
         "english.lang:6642",
-        "english.lang:6654"
+        "english.lang:6654",
+        "english.lang:0"
       ],
       "wholeValueLocksChecked": 804,
       "batches": [
@@ -1260,6 +1261,28 @@
           },
           "dispositions": 318,
           "derived": {}
+        },
+        {
+          "path": "localization/locales/es-419/batches/032-blueprints-and-building-basics.json",
+          "sha256": "a8959dfed94c74b55512c36c282d2fb64391181475cd9c35cb1c677be91d581d",
+          "ordinaryGroups": [
+            "Blueprints",
+            "Buildings/AdvancedCoalMine",
+            "Buildings/AdvancedSteelMine",
+            "Buildings/AdvancedWallDrill",
+            "Buildings/Ambulatorium",
+            "Buildings/Beacon",
+            "Buildings/BoxingClub",
+            "Buildings/BrokenElevator",
+            "Buildings/CareHouse",
+            "Buildings/Cathedral",
+            "Buildings/Cemetery",
+            "Buildings/CensusStation",
+            "Buildings/Chapel",
+            "Buildings/CharcoalKiln"
+          ],
+          "dispositions": 64,
+          "derived": {}
         }
       ],
       "completeDraftCases": [
@@ -1278,17 +1301,18 @@
       "preservationAndReadback": "passed"
     },
     "remainingGroupsWithoutCompleteDraft": [],
-    "nextAction": "Reconcile the 11 locale special-scene decisions against their completed drafts, locked inputs and existing feasibility evidence. Resolve any remaining decision-bound dependencies, then begin the ordinary editable LANG corpus by complete source families. Keep the separately scoped engine and visual acceptance checks open until exercised.",
+    "nextAction": "Continue ordinary es-419 authoring with the next complete Buildings key groups. Use actual stored parents and the approved glossary. Reuse the bound special rows, and carry recorded exact map labels into their linked objectives. Preserve final game acceptance and independent semantic review as separate open work.",
     "creditHeadingsCovered": 201,
     "draftBuild": {
       "command": "python3 -B tools/build_es419_draft.py --output dist/<new-name>",
-      "scriptSha256": "41d71253d58c32d301bf971c65b01dbedd7267e43c9789ae81692842a7c15035",
+      "scriptSha256": "a2e0f61bec98b56965cae4ce1b6b55969c5e9102405457487a3f808ba7885cd0",
       "additionalChecks": [
         "48 literal calendar expansions at days 1 and 21 across both formats. Actual renderer lookup and layout remain pending.",
         "Original decoded quests config matches registry SHA-256 2c9bb12e1ccf4f4d97f096e615bbefd19893b84771649155f01c2bdb70a8bbb7. Achievement comparison and normalization remain pending.",
         "Missing October, missing city label, incorrect expected name and changed prototype annotation all rejected at their intended preflight boundaries.",
         "Credits codec regressions passed. The compiled credits passed the dedicated validator and rejected a missing heading and changes to both standalone and inline protected names."
-      ]
+      ],
+      "reviewScopeScriptSha256": "28a395943c7bd723bce5acfe187fe95a5afdb391b767ffb1a0f34642da26a806"
     },
     "conditionalChecks": {
       "receipt": "dist/es-419-scenario-conditionals-verified-20261111/conditional-checks.json",
@@ -1740,6 +1764,39 @@
       "receipt": "dist/es-419-all-special-scenes-20261111/dilemma-checks.json",
       "receiptSha256": "6a9d64a885543484f541c7606346e25e2c500f714c7efb80781f6c4591881e33",
       "scope": "Authored target or reviewed exact disposition for every registered ID. Runtime and complete locale decision acceptance remain separate."
-    }
+    },
+    "specialSceneDecisions": {
+      "path": "localization/locales/es-419/special-cases/decisions.json",
+      "sha256": "2a1888e4368a237bd7367ad45046b94876c730f4c15b5abd19ed1a5eaa533f28"
+    },
+    "ordinaryBatchChecks": [
+      {
+        "receipt": "dist/es-419-first-ordinary-verified-20261111/ordinary-checks.json",
+        "receiptSha256": "d8709adf0653be308218a4c0275362b28603219e375a261b54b6acd3e81addf9",
+        "compiledLangSha256": "7a6f2467d1299e2e3f5ab0e2bd5c7baedcd1fb36c1691f1b3428a685a5104a3a",
+        "ordinaryGroups": 14,
+        "completeScopeRows": 71,
+        "retainedSpecialRows": 7,
+        "newDispositions": 64,
+        "newChangedRows": 63,
+        "negativeChecks": [
+          {
+            "case": "missing-reviewed-decisions",
+            "rejection": "Ordinary translation requires reviewed special-scene decisions"
+          },
+          {
+            "case": "stale-reviewed-wording",
+            "rejection": "Special-scene decision target differs: FP-FOLIO"
+          },
+          {
+            "case": "missing-beacon-context",
+            "rejection": "Batch coverage differs: 032-blueprints-and-building-basics.json"
+          }
+        ],
+        "sharedReviewScopeTestsPassed": 7,
+        "boundary": "Source membership, bound locale decisions, compiled LANG and literal variants. Actual game display remains pending.",
+        "literalBeaconBranches": 3
+      }
+    ]
   }
 }
