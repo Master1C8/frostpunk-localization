@@ -166,9 +166,9 @@
   },
   "pretranslation": {
     "stageId": "translate-edit",
-    "entryGate": "in progress; three registered groups lack a complete draft and applicable runtime checks remain pending",
-    "authoredGameTextUnits": 100,
-    "authoredDispositions": 103,
+    "entryGate": "in progress; dynamic and cinematic groups lack complete drafts and applicable runtime checks remain pending",
+    "authoredGameTextUnits": 199,
+    "authoredDispositions": 202,
     "timedCuesDrafted": 59,
     "caseNotes": {
       "FP-FOLIO": "Complete three-field source and target read. Preserved 1623, 36 plays, author attribution, the armored gas-filled case, paragraph and verse breaks, the signed letter, and both quotations. Used Primer Folio from the approved glossary. Runtime archive layout for the authored wording remains pending.",
@@ -179,7 +179,8 @@
       "FP-CN-GREETINGS": "Preserved studio attribution, the Earth Pig and Metal Rat references and the original two-line fields. Exact Photo Mode reachability and layout remain pending.",
       "FP-SUBTITLE": "All 59 cue texts drafted and read against the four originals, including adjacent cues. Preserved 59 original indices, timing pairs and framing with the shared subtitle adapter. Peak measured cue rate is 15.0 characters/s. The 117-character longest cue and all playback layout remain pending in-game checks. The previous compiled draft rejected a one-millisecond source timestamp change at the timing-specific guard.",
       "FP-DYNAMIC": "Partial draft. The two date formats are locked, with 24 lowercase month names and compact abbreviations. All 40 exact city labels, including the quest expected-name value, match Nueva Londres. All three prototype opening fields retain the four angle annotations and original paragraph structure.",
-      "FP-CREDITS": "Read and localized 139 distinct headings and roles across 201 approved spans. VIOLA stays exact as the Spanish instrument name. Kept the approved scenario names, 1,277 original lines, original protected names, legal lines, tags and padding. In-game width and scroll checks remain pending."
+      "FP-CREDITS": "Read and localized 139 distinct headings and roles across 201 approved spans. VIOLA stays exact as the Spanish instrument name. Kept the approved scenario names, 1,277 original lines, original protected names, legal lines, tags and padding. In-game width and scroll checks remain pending.",
+      "FP-COND": "Drafted all 99 registered values with scenario, associated choice and label context. Reviewed alternative and empty branches, conditional strike modality, and source branch-scoped tokens. Preserved the original nested/unclosed construct in 22371 and literal else tag in 8473. Literal assembly and preservation passed; game-side evaluation and reachability remain pending."
     },
     "verification": {
       "sourceLangSha256": "de699eadec1bae4a6e538be511cc0569946c6ed29383ddbdcf6115e6095bacd2",
@@ -188,11 +189,11 @@
       "targetGlossaryLayerSha256": "009837905425428e9eeafeaea7488400063e784fb7fd713881d11ce83dba0cda",
       "registrySha256": "81b1dd09a742ccd249a160cdae8a3a2b0ca982df855add0b5a0d47f5ec6b582b",
       "protectionSha256": "7b84b124eda9fdcd5b89ee7a853425f6864354fa544c5cec3a1476d8ce62fa3e",
-      "compiledLangSha256": "bb820899bfcf811784eae85266a377fce2ca1fe19e64efffc80f7c4fec5ba5c9",
-      "artifact": "dist/es-419-credits-and-dynamic-20261111/draft-bb820899bfcf8117.lang",
+      "compiledLangSha256": "2f6048c0a61ac571cf657d33fcce53ebc54faad9e0bd66a8847058244ab42b9f",
+      "artifact": "dist/es-419-scenario-conditionals-verified-20261111/draft-2f6048c0a61ac571.lang",
       "totalRecords": 23475,
-      "authoredDispositions": 103,
-      "changedRecords": 100,
+      "authoredDispositions": 202,
+      "changedRecords": 199,
       "unchangedDispositions": [
         "english.lang:3569",
         "english.lang:688",
@@ -261,9 +262,19 @@
             "contractSha256": "1de01b6345f8f1c6533b02e6bbb731d8df49087b0f9441ecfa372636a377ca2f",
             "headings": 201
           }
+        },
+        {
+          "path": "localization/locales/es-419/batches/006-scenario-conditionals.json",
+          "sha256": "7bc9e150077d499e8d630865507acc9d9ac13c374031b329fff9cd905acee0a2",
+          "caseGroups": {
+            "FP-COND": []
+          },
+          "dispositions": 99,
+          "derived": {}
         }
       ],
       "completeDraftCases": [
+        "FP-COND",
         "FP-SUBTITLE",
         "FP-FOLIO",
         "FP-TRAIN",
@@ -276,11 +287,10 @@
       "preservationAndReadback": "passed"
     },
     "remainingGroupsWithoutCompleteDraft": [
-      "FP-COND",
       "FP-DYNAMIC",
       "FP-CINEMATIC"
     ],
-    "nextAction": "Translate complete parent groups around the 99 registered scenario-conditional values. Retain predicate and branch-scoped token identities while covering the remaining dynamic and cinematic groups.",
+    "nextAction": "Resolve the next complete linked dynamic groups and bind cinematic text to the serialized basket and sequence order before drafting its remaining variants.",
     "creditHeadingsCovered": 201,
     "draftBuild": {
       "command": "python3 -B tools/build_es419_draft.py --output dist/<new-name>",
@@ -291,6 +301,22 @@
         "Missing October, missing city label, incorrect expected name and changed prototype annotation all rejected at their intended preflight boundaries.",
         "Credits codec regressions passed. The compiled credits passed the dedicated validator and rejected a missing heading and changes to both standalone and inline protected names."
       ]
+    },
+    "conditionalChecks": {
+      "receipt": "dist/es-419-scenario-conditionals-verified-20261111/conditional-checks.json",
+      "receiptSha256": "382c85bdbacc76810fdb8c097fd0c619b98ce1b15c3cdac911ae26fd48752988",
+      "conditionalSignaturesChecked": 99,
+      "assembledChecks": "Generator and Brazier, three scout destinations, strike variants, dock patrol and departure, all four shipment combinations, Winterhome gathering and both cargo variants",
+      "mutationChecks": "renamed predicate and cross-branch placeholder move rejected at their specific guards",
+      "sourceConfigHashes": {
+        "configs/frostpunkdilemmasconfig.bin": "a21580d4e750f422b3b684ae0ed2c1e3d01e28d3de222b090557ac7d86ae9e7d",
+        "configs/frostpunkgameconfig.bin": "881c323c1f2a0b897379e7557cde6eab7ac43cda306de8d90929aaea65dbaf9b"
+      },
+      "retainedSourceSyntax": [
+        "english.lang:22371 nested and unclosed condition",
+        "english.lang:8473 literal |else|"
+      ],
+      "boundary": "Literal diagnostic evaluation and binary validation. Engine branch reachability and actual flag combinations were not exercised."
     }
   }
 }
