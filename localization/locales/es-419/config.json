@@ -89,5 +89,102 @@
     "codecTests": "9 passed",
     "nextAction": "Verify representative text outside the menu, including accents, punctuation, dynamic values and constrained layout, before bulk translation.",
     "authoredGameTextUnits": 0
+  },
+  "processBinding": {
+    "/Users/antonkrutov/.codex/instructions/game-localization-prompt.md": "68acfd48b4408a53af62bc0b021f355f25d089d784d417fe24f30fba3be935dd",
+    "/Users/antonkrutov/.codex/instructions/game-localization-audit-workflow.md": "37ff4269163b17cab4030c2d1c78651f7a79b9c8be3d569a2b9ea7f17748a5dc",
+    "/Users/antonkrutov/Desktop/SiteForMods/tools/codex-skills/shared/ROUTING.md": "75fac761503c8cfdeee6281629fa158ce6661f8acaf02e225cee4a66861aa093",
+    "/Users/antonkrutov/Desktop/SiteForMods/tools/codex-skills/shared/CHECKPOINT.md": "de6fcd0119aceda9edeed0850eaa659b10aaf8e7cfc7e7c22ce7c627c9849b25",
+    "/Users/antonkrutov/Desktop/SiteForMods/tools/codex-skills/shared/EARLY-PROBE.md": "834ea4fe965447f00c59680d149fc1445fe08b8f042f30c99a0504354c9bc237",
+    "/Users/antonkrutov/Desktop/SiteForMods/tools/codex-skills/shared/SPECIAL-SCENES.md": "905db2df1eaf945ec3a7c45e45c2478e2496bd98618464f5d9bcb0495861cc60"
+  },
+  "rendererProbe": {
+    "stageId": "probe",
+    "date": "2026-11-11",
+    "status": "passed for the requested representative opening, gameplay HUD and population tooltip checks",
+    "sharedMatrix": "localization/probe/feasibility-matrix.json",
+    "localRuntimeRoot": "localization/runtime/es-419-render-20261111",
+    "syntheticPackSha256": "0298043f10161b0054c1c594733ef7947e0b590f000d6afc8a98a93d8f7cee8d",
+    "syntheticArchiveHashes": {
+      "localizations.dat": "8551727850ecd2e2144c736c21f65052854db1e5bd42e5fe6047f3ad9433898c",
+      "localizations.idx": "3d1a7fedb80872ddd47b14673b2ce5ed3f10e495864111269345f72a8f0fae5d",
+      "localizations.str": "f96bf71e544a1dca49960ff5a9d83314c578ccb078b771fa5e605138ddf39c02"
+    },
+    "bindingReceiptSha256": "5591d82134c8c24169c8feab8693046faea25fa035741235bbee69345f24513d",
+    "isolationProfileSha256": "d6a52916093b580794101b5fdc53b355d111376a590e04b38d85758bc4c605b2",
+    "viewportPoints": [
+      1440,
+      900
+    ],
+    "surfaces": [
+      {
+        "sourceIds": [
+          "english.lang:7080"
+        ],
+        "check": "Scenario opening rendered acute accents on all five vowels, ü/Ü, ñ/Ñ, inverted punctuation and the accented words in a complete sentence.",
+        "evidence": {
+          "originalSha256": "3a235804eb428a63e781fb6789d9d87b9ac4c0dc269a37876cccfeb9c4e81ca8",
+          "preview": "opening-detail.webp",
+          "previewSha256": "29af861cf17a5070b8460b32d488dae833e3f286665b5337b3b1738607ee6c06",
+          "crop": [
+            440,
+            620,
+            840,
+            220
+          ],
+          "encoding": "WebP quality 80, no upscale"
+        }
+      },
+      {
+        "sourceIds": [
+          "english.lang:22539",
+          "english.lang:22546",
+          "english.lang:22639",
+          "english.lang:22640"
+        ],
+        "check": "Real engine substitutions rendered DÍA 1, MANO DE OBRA: 50/50 and INGENIERÍA: 15/15. The clock progressed from 08:01 to 18:38. The compact workforce tooltip contained the full label and both counts.",
+        "evidence": {
+          "originalSha256": "feba974812a7295cbebefd74d2cf0ce87a4024463186790e257916547ee305eb",
+          "preview": "workers-detail.webp",
+          "previewSha256": "4f36c0a16dd20a820b3ffc96a0cf0f99a85b31f711d92b0581538b3d4b886466",
+          "crop": [
+            2310,
+            1290,
+            570,
+            270
+          ],
+          "encoding": "WebP quality 80, no upscale"
+        },
+        "ocrSha256": {
+          "population": "d651d007363d32fde5cb7e2c8a5f8dae8d44dcc5b3201f4770f721e805149261",
+          "engineers": "4615a34fb72da84ce3148168c47e73cfc763acd1886f5167b3ffa62687d3286f",
+          "day-progression": "5d74961752420034c171ccf7bde54f72c911adf2ac4107e7f9dbb81da8c310be"
+        }
+      }
+    ],
+    "limits": "One viewport and A New Home opening. No whole-corpus font coverage, advanced formatter, other scenario, resolution, or final-package acceptance."
+  },
+  "pretranslation": {
+    "stageId": "translate-edit",
+    "entryGate": "in progress; ordinary batches pending the remaining special-scene decisions",
+    "authoredGameTextUnits": 3,
+    "caseId": "FP-FOLIO",
+    "review": "Complete three-field source and target read. Preserved 1623, 36 plays, author attribution, the armored gas-filled case, paragraph and verse breaks, the signed letter, and both quotations. Used Primer Folio from the approved glossary. Runtime archive layout for the authored wording remains pending.",
+    "verification": {
+      "batch": "localization/locales/es-419/batches/001-first-folio.json",
+      "batchSha256": "5fd3ebdff7087f3a6499cff99ffe03ccc1e1d7fc8cb814b796334b741864e724",
+      "sourceLangSha256": "de699eadec1bae4a6e538be511cc0569946c6ed29383ddbdcf6115e6095bacd2",
+      "registrySha256": "81b1dd09a742ccd249a160cdae8a3a2b0ca982df855add0b5a0d47f5ec6b582b",
+      "compiledLangSha256": "5598a749880812b29071cc63bb9faa00f35ae2d00c54e39d18885150b23d47c0",
+      "sourceRecords": 23475,
+      "changedSourceIds": [
+        "english.lang:18777",
+        "english.lang:18778",
+        "english.lang:18779"
+      ],
+      "wholeValueLocksChecked": 804,
+      "preservationAndReadback": "passed"
+    },
+    "nextAction": "Continue source-bound locale decisions for the remaining special scenes before ordinary game-text batches."
   }
 }
