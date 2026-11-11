@@ -9,6 +9,7 @@ import re
 
 from build_ru_draft import unique_object, validate_authored_value
 from frostpunk_assets import build_lang, parse_lang
+from frostpunk_cinematics import build_report
 from frostpunk_credits import DEFAULT_CONTRACT, apply_authored_headings
 from frostpunk_subtitles import TRACKS, apply_authored_cues
 from prepare_source_handoff import TOKEN, spans
@@ -37,10 +38,20 @@ def ordinal(identity):
     return int(identity.split(':')[1])
 
 
-def batch_scope(batch, cases):
-    fields = {'caseId', 'caseIds', 'caseGroups'} & batch.keys()
+def batch_scope(batch, cases, cinematic_graph):
+    fields = {'caseId', 'caseIds', 'caseGroups', 'cinematicBaskets'} & batch.keys()
     if len(fields) != 1:
         raise ValueError('A batch must declare one registered case scope')
+    if 'cinematicBaskets' in batch:
+        names = batch['cinematicBaskets']
+        selected = [basket for basket in cinematic_graph['baskets'] if basket['name'] in names]
+        if not names or len(selected) != len(names) or set(names) != {basket['name'] for basket in selected}:
+            raise ValueError('Unknown, empty or duplicate cinematic basket selection')
+        expected = {line['sourceId'] for basket in selected for entry in basket['entries']
+                    for part in entry['parts'] for line in part['lines']}
+        if not expected or not expected <= set(cases['FP-CINEMATIC']['sourceIds']):
+            raise ValueError('Cinematic basket membership differs from the source registry')
+        return {'FP-CINEMATIC': names}, expected
     if 'caseGroups' in batch:
         scope = batch['caseGroups']
     else:
@@ -175,6 +186,7 @@ def main():
         'targetGlossaryLayerSha256': sha(encode(glossary)),
     }
     authored, receipts = {}, []
+    cinematic_graph = None
     for path in sorted((LOCALE / 'batches').glob('*.json')):
         raw = path.read_bytes()
         batch = load(raw)
@@ -182,9 +194,18 @@ def main():
         for key in ('sourceInventorySha256', 'sourceGlossaryRawSha256', 'targetGlossaryLayerSha256'):
             assert batch[key] == fingerprints[key], (path, key)
         assert set(batch['glossaryIds']) <= glossary.keys()
-        scope, expected = batch_scope(batch, cases)
+        if 'cinematicBaskets' in batch and cinematic_graph is None:
+            dependency, = cases['FP-CINEMATIC']['nonTextDependencies']
+            binary = (ROOT / dependency['resource']).read_bytes()
+            if sha(binary) != dependency['decodedSha256']:
+                raise ValueError('Cinematic source configuration differs')
+            cinematic_graph = build_report(binary, [load(line) for line in inventory.splitlines()],
+                                           fingerprints['sourceInventorySha256'])
+        scope, expected = batch_scope(batch, cases, cinematic_graph)
         values = dict(batch['translations'])
         derived = {}
+        if 'cinematicBaskets' in batch:
+            derived['cinematicConfigSha256'] = cinematic_graph['configSha256']
         if 'subtitleCues' in batch:
             derived.update(add_subtitles(batch, values, source, fingerprints))
         if 'creditsHeadings' in batch:

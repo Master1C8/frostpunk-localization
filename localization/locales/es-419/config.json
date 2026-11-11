@@ -167,8 +167,8 @@
   "pretranslation": {
     "stageId": "translate-edit",
     "entryGate": "in progress; dynamic and cinematic groups lack complete drafts and applicable runtime checks remain pending",
-    "authoredGameTextUnits": 199,
-    "authoredDispositions": 202,
+    "authoredGameTextUnits": 426,
+    "authoredDispositions": 442,
     "timedCuesDrafted": 59,
     "caseNotes": {
       "FP-FOLIO": "Complete three-field source and target read. Preserved 1623, 36 plays, author attribution, the armored gas-filled case, paragraph and verse breaks, the signed letter, and both quotations. Used Primer Folio from the approved glossary. Runtime archive layout for the authored wording remains pending.",
@@ -180,7 +180,8 @@
       "FP-SUBTITLE": "All 59 cue texts drafted and read against the four originals, including adjacent cues. Preserved 59 original indices, timing pairs and framing with the shared subtitle adapter. Peak measured cue rate is 15.0 characters/s. The 117-character longest cue and all playback layout remain pending in-game checks. The previous compiled draft rejected a one-millisecond source timestamp change at the timing-specific guard.",
       "FP-DYNAMIC": "Partial draft. The two date formats are locked, with 24 lowercase month names and compact abbreviations. All 40 exact city labels, including the quest expected-name value, match Nueva Londres. All three prototype opening fields retain the four angle annotations and original paragraph structure.",
       "FP-CREDITS": "Read and localized 139 distinct headings and roles across 201 approved spans. VIOLA stays exact as the Spanish instrument name. Kept the approved scenario names, 1,277 original lines, original protected names, legal lines, tags and padding. In-game width and scroll checks remain pending.",
-      "FP-COND": "Drafted all 99 registered values with scenario, associated choice and label context. Reviewed alternative and empty branches, conditional strike modality, and source branch-scoped tokens. Preserved the original nested/unclosed construct in 22371 and literal else tag in 8473. Literal assembly and preservation passed; game-side evaluation and reachability remain pending."
+      "FP-COND": "Drafted all 99 registered values with scenario, associated choice and label context. Reviewed alternative and empty branches, conditional strike modality, and source branch-scoped tokens. Preserved the original nested/unclosed construct in 22371 and literal else tag in 8473. Literal assembly and preservation passed; game-side evaluation and reachability remain pending.",
+      "FP-CINEMATIC": "Partial draft. Six typed baskets and all 24 included entries were authored and read in stored sequence order. The two DLC endings preserve Liverpool, Nueva Londres, all 12 date values, population tokens and the distinction between rescuing the city and its refugees. The four base-game recap baskets keep matching prose for the matching roles in all their stored parts. Runtime reachability, timing and presentation remain pending."
     },
     "verification": {
       "sourceLangSha256": "de699eadec1bae4a6e538be511cc0569946c6ed29383ddbdcf6115e6095bacd2",
@@ -189,15 +190,28 @@
       "targetGlossaryLayerSha256": "009837905425428e9eeafeaea7488400063e784fb7fd713881d11ce83dba0cda",
       "registrySha256": "81b1dd09a742ccd249a160cdae8a3a2b0ca982df855add0b5a0d47f5ec6b582b",
       "protectionSha256": "7b84b124eda9fdcd5b89ee7a853425f6864354fa544c5cec3a1476d8ce62fa3e",
-      "compiledLangSha256": "2f6048c0a61ac571cf657d33fcce53ebc54faad9e0bd66a8847058244ab42b9f",
-      "artifact": "dist/es-419-scenario-conditionals-verified-20261111/draft-2f6048c0a61ac571.lang",
+      "compiledLangSha256": "3de9f759183c3172beee9c81309776a4b00f40731ef1d7db50a35b42d8914904",
+      "artifact": "dist/es-419-cinematic-first-six-verified-20261111/draft-3de9f759183c3172.lang",
       "totalRecords": 23475,
-      "authoredDispositions": 202,
-      "changedRecords": 199,
+      "authoredDispositions": 442,
+      "changedRecords": 426,
       "unchangedDispositions": [
         "english.lang:3569",
         "english.lang:688",
-        "english.lang:705"
+        "english.lang:705",
+        "english.lang:1249",
+        "english.lang:1380",
+        "english.lang:1382",
+        "english.lang:1384",
+        "english.lang:1386",
+        "english.lang:1388",
+        "english.lang:1390",
+        "english.lang:1394",
+        "english.lang:1395",
+        "english.lang:1398",
+        "english.lang:1399",
+        "english.lang:1400",
+        "english.lang:1403"
       ],
       "wholeValueLocksChecked": 804,
       "batches": [
@@ -271,6 +285,36 @@
           },
           "dispositions": 99,
           "derived": {}
+        },
+        {
+          "path": "localization/locales/es-419/batches/007-cinematic-builders-and-on-the-edge.json",
+          "sha256": "55924a148e7dce3dec358fbaf2c6174c5ce5648fca257778225aa07034698958",
+          "caseGroups": {
+            "FP-CINEMATIC": [
+              "Builders - neutral",
+              "DLC3"
+            ]
+          },
+          "dispositions": 168,
+          "derived": {
+            "cinematicConfigSha256": "d823f326e91148ea66cd7389f1cbd5ad78ac77032fd4b9dfc4ccc05bafb4b935"
+          }
+        },
+        {
+          "path": "localization/locales/es-419/batches/008-cinematic-survival-recaps.json",
+          "sha256": "fa1569cb233165302c7c8202da598092d2d35618953df15f17d566f16d3faac9",
+          "caseGroups": {
+            "FP-CINEMATIC": [
+              "General",
+              "FaithGeneral",
+              "OrderGeneral",
+              "NeutralGeneral"
+            ]
+          },
+          "dispositions": 72,
+          "derived": {
+            "cinematicConfigSha256": "d823f326e91148ea66cd7389f1cbd5ad78ac77032fd4b9dfc4ccc05bafb4b935"
+          }
         }
       ],
       "completeDraftCases": [
@@ -290,11 +334,11 @@
       "FP-DYNAMIC",
       "FP-CINEMATIC"
     ],
-    "nextAction": "Resolve the next complete linked dynamic groups and bind cinematic text to the serialized basket and sequence order before drafting its remaining variants.",
+    "nextAction": "Translate the remaining complete cinematic baskets, starting with the conditioned base-game Faith, Order and Neutral finales, and continue the unresolved dynamic groups.",
     "creditHeadingsCovered": 201,
     "draftBuild": {
       "command": "python3 -B tools/build_es419_draft.py --output dist/<new-name>",
-      "scriptSha256": "c83f6c6ee6cabde0cc8703bc2757b49472281deba3ed0b16964e2d01d367f2b6",
+      "scriptSha256": "9c6452e3bc6de5a3c88533039de4c12c9f2035c5a8fe9073ea7a887f183d480f",
       "additionalChecks": [
         "48 literal calendar expansions at days 1 and 21 across both formats. Actual renderer lookup and layout remain pending.",
         "Original decoded quests config matches registry SHA-256 2c9bb12e1ccf4f4d97f096e615bbefd19893b84771649155f01c2bdb70a8bbb7. Achievement comparison and normalization remain pending.",
@@ -317,6 +361,40 @@
         "english.lang:8473 literal |else|"
       ],
       "boundary": "Literal diagnostic evaluation and binary validation. Engine branch reachability and actual flag combinations were not exercised."
+    },
+    "cinematicChecks": {
+      "receipt": "dist/es-419-cinematic-first-six-verified-20261111/serialized-review.json",
+      "receiptSha256": "41da0c2ff934060a54123afe233093d0150a23cf4995389382003ece38ac2150",
+      "cinematicConfigSha256": "d823f326e91148ea66cd7389f1cbd5ad78ac77032fd4b9dfc4ccc05bafb4b935",
+      "sourceInventorySha256": "ab78e54cb50b095c8ef45cfe2e3cb4200dba2c00dc53bb8778b1e9aac9103230",
+      "baskets": [
+        "Builders - neutral",
+        "DLC3",
+        "FaithGeneral",
+        "General",
+        "NeutralGeneral",
+        "OrderGeneral"
+      ],
+      "entriesChecked": 24,
+      "coveredSourceIds": 240,
+      "registeredSourceIds": 840,
+      "cinematicCodecTestsPassed": 11,
+      "exactYearDispositions": [
+        "english.lang:1380",
+        "english.lang:1382",
+        "english.lang:1384",
+        "english.lang:1386",
+        "english.lang:1388",
+        "english.lang:1390",
+        "english.lang:1394",
+        "english.lang:1395",
+        "english.lang:1398",
+        "english.lang:1399",
+        "english.lang:1400",
+        "english.lang:1403"
+      ],
+      "missingFragmentMutation": "rejected at batch coverage",
+      "boundary": "Catalog leaves and stored sequence order verified. Predicate semantics, reachable combinations, timing and rendering remain unverified."
     }
   }
 }
