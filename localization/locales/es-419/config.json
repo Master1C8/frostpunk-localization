@@ -166,9 +166,9 @@
   },
   "pretranslation": {
     "stageId": "translate-edit",
-    "entryGate": "in progress; dynamic and cinematic groups lack complete drafts and applicable runtime checks remain pending",
-    "authoredGameTextUnits": 426,
-    "authoredDispositions": 442,
+    "entryGate": "in progress; the dynamic group lacks a complete draft and applicable runtime checks remain pending",
+    "authoredGameTextUnits": 1002,
+    "authoredDispositions": 1036,
     "timedCuesDrafted": 59,
     "caseNotes": {
       "FP-FOLIO": "Complete three-field source and target read. Preserved 1623, 36 plays, author attribution, the armored gas-filled case, paragraph and verse breaks, the signed letter, and both quotations. Used Primer Folio from the approved glossary. Runtime archive layout for the authored wording remains pending.",
@@ -181,7 +181,7 @@
       "FP-DYNAMIC": "Partial draft. The two date formats are locked, with 24 lowercase month names and compact abbreviations. All 40 exact city labels, including the quest expected-name value, match Nueva Londres. All three prototype opening fields retain the four angle annotations and original paragraph structure.",
       "FP-CREDITS": "Read and localized 139 distinct headings and roles across 201 approved spans. VIOLA stays exact as the Spanish instrument name. Kept the approved scenario names, 1,277 original lines, original protected names, legal lines, tags and padding. In-game width and scroll checks remain pending.",
       "FP-COND": "Drafted all 99 registered values with scenario, associated choice and label context. Reviewed alternative and empty branches, conditional strike modality, and source branch-scoped tokens. Preserved the original nested/unclosed construct in 22371 and literal else tag in 8473. Literal assembly and preservation passed; game-side evaluation and reachability remain pending.",
-      "FP-CINEMATIC": "Partial draft. Six typed baskets and all 24 included entries were authored and read in stored sequence order. The two DLC endings preserve Liverpool, Nueva Londres, all 12 date values, population tokens and the distinction between rescuing the city and its refugees. The four base-game recap baskets keep matching prose for the matching roles in all their stored parts. Runtime reachability, timing and presentation remain pending."
+      "FP-CINEMATIC": "All 840 registered cinematic fields now have a draft or exact disposition. Reviewed stored order for the Faith, Order and Neutral variants, Refugees, The Arks and Winterhome, alongside the prior DLC and survival recap groups. Kept finite first-person phrasing in 1924, haven as refugio in 1405, 20 years and 8 whole temperature tokens. Retained three absent original Intro slide values as source omissions. Playback, timing and branch reachability remain pending."
     },
     "verification": {
       "sourceLangSha256": "de699eadec1bae4a6e538be511cc0569946c6ed29383ddbdcf6115e6095bacd2",
@@ -190,11 +190,11 @@
       "targetGlossaryLayerSha256": "009837905425428e9eeafeaea7488400063e784fb7fd713881d11ce83dba0cda",
       "registrySha256": "81b1dd09a742ccd249a160cdae8a3a2b0ca982df855add0b5a0d47f5ec6b582b",
       "protectionSha256": "7b84b124eda9fdcd5b89ee7a853425f6864354fa544c5cec3a1476d8ce62fa3e",
-      "compiledLangSha256": "3de9f759183c3172beee9c81309776a4b00f40731ef1d7db50a35b42d8914904",
-      "artifact": "dist/es-419-cinematic-first-six-verified-20261111/draft-3de9f759183c3172.lang",
+      "compiledLangSha256": "4b2f0913a9697dc8320812088eabd54ae9223a15f9900d14eb63c0d856a13f5f",
+      "artifact": "dist/es-419-cinematic-all-baskets-verified-20261111/draft-4b2f0913a9697dc8.lang",
       "totalRecords": 23475,
-      "authoredDispositions": 442,
-      "changedRecords": 426,
+      "authoredDispositions": 1036,
+      "changedRecords": 1002,
       "unchangedDispositions": [
         "english.lang:3569",
         "english.lang:688",
@@ -211,7 +211,25 @@
         "english.lang:1398",
         "english.lang:1399",
         "english.lang:1400",
-        "english.lang:1403"
+        "english.lang:1403",
+        "english.lang:1447",
+        "english.lang:1448",
+        "english.lang:1513",
+        "english.lang:1516",
+        "english.lang:1581",
+        "english.lang:1583",
+        "english.lang:1644",
+        "english.lang:1646",
+        "english.lang:1695",
+        "english.lang:1696",
+        "english.lang:1747",
+        "english.lang:1749",
+        "english.lang:1815",
+        "english.lang:1817",
+        "english.lang:1994",
+        "english.lang:1996",
+        "english.lang:1868",
+        "english.lang:2008"
       ],
       "wholeValueLocksChecked": 804,
       "batches": [
@@ -315,10 +333,46 @@
           "derived": {
             "cinematicConfigSha256": "d823f326e91148ea66cd7389f1cbd5ad78ac77032fd4b9dfc4ccc05bafb4b935"
           }
+        },
+        {
+          "path": "localization/locales/es-419/batches/009-cinematic-faith-order-and-neutral.json",
+          "sha256": "54858298114d3af55d8af8bddc763c41b1b332370507fc575cdab37e7f1a78db",
+          "caseGroups": {
+            "FP-CINEMATIC": [
+              "Faith",
+              "FaithMixed",
+              "Order",
+              "OrderMixed",
+              "Neutral",
+              "NeutralSmallCommunity",
+              "Neutral_PM",
+              "TinyCommunityNeutral"
+            ]
+          },
+          "dispositions": 386,
+          "derived": {
+            "cinematicConfigSha256": "d823f326e91148ea66cd7389f1cbd5ad78ac77032fd4b9dfc4ccc05bafb4b935"
+          }
+        },
+        {
+          "path": "localization/locales/es-419/batches/010-cinematic-refugees-arks-and-winterhome.json",
+          "sha256": "f9b759105169a81e93317750edac822053fa025dfa87ab1f3b18fca01155e7ca",
+          "caseGroups": {
+            "FP-CINEMATIC": [
+              "Refugees",
+              "TechHaven",
+              "Winterhome"
+            ]
+          },
+          "dispositions": 208,
+          "derived": {
+            "cinematicConfigSha256": "d823f326e91148ea66cd7389f1cbd5ad78ac77032fd4b9dfc4ccc05bafb4b935"
+          }
         }
       ],
       "completeDraftCases": [
         "FP-COND",
+        "FP-CINEMATIC",
         "FP-SUBTITLE",
         "FP-FOLIO",
         "FP-TRAIN",
@@ -331,10 +385,9 @@
       "preservationAndReadback": "passed"
     },
     "remainingGroupsWithoutCompleteDraft": [
-      "FP-DYNAMIC",
-      "FP-CINEMATIC"
+      "FP-DYNAMIC"
     ],
-    "nextAction": "Translate the remaining complete cinematic baskets, starting with the conditioned base-game Faith, Order and Neutral finales, and continue the unresolved dynamic groups.",
+    "nextAction": "Continue the remaining dynamic text in complete consumer and scene groups. Start with HUD, resource and population readouts and verify each supported argument type and count context.",
     "creditHeadingsCovered": 201,
     "draftBuild": {
       "command": "python3 -B tools/build_es419_draft.py --output dist/<new-name>",
@@ -363,38 +416,43 @@
       "boundary": "Literal diagnostic evaluation and binary validation. Engine branch reachability and actual flag combinations were not exercised."
     },
     "cinematicChecks": {
-      "receipt": "dist/es-419-cinematic-first-six-verified-20261111/serialized-review.json",
-      "receiptSha256": "41da0c2ff934060a54123afe233093d0150a23cf4995389382003ece38ac2150",
+      "receipt": "dist/es-419-cinematic-all-baskets-verified-20261111/serialized-review.json",
+      "receiptSha256": "df580f7de0c955868d22a7de468890dad5bed3f1afd51d95605de322b0d8c11a",
       "cinematicConfigSha256": "d823f326e91148ea66cd7389f1cbd5ad78ac77032fd4b9dfc4ccc05bafb4b935",
       "sourceInventorySha256": "ab78e54cb50b095c8ef45cfe2e3cb4200dba2c00dc53bb8778b1e9aac9103230",
-      "baskets": [
-        "Builders - neutral",
-        "DLC3",
-        "FaithGeneral",
-        "General",
-        "NeutralGeneral",
-        "OrderGeneral"
+      "catalogIdsChecked": 840,
+      "partsChecked": 212,
+      "basketEntriesChecked": 95,
+      "exactLocks": {
+        "whole temperature formatter": 8,
+        "year": 20
+      },
+      "missingConfiguredSlideReferences": [
+        {
+          "key": "Generated/CinematicsConfig/Cinematics/MainScenario/Entries/Intro/Elements/CinematicSlideElement436/Text",
+          "sourceStart": 243258,
+          "cinematicGroup": "MainScenario",
+          "cinematicEntry": "Intro"
+        },
+        {
+          "key": "Generated/CinematicsConfig/Cinematics/MainScenario/Entries/Intro/Elements/CinematicSlideElement808/Text",
+          "sourceStart": 243585,
+          "cinematicGroup": "MainScenario",
+          "cinematicEntry": "Intro"
+        },
+        {
+          "key": "Generated/CinematicsConfig/Cinematics/MainScenario/Entries/Intro/Elements/CinematicSlideElement917/Text",
+          "sourceStart": 243912,
+          "cinematicGroup": "MainScenario",
+          "cinematicEntry": "Intro"
+        }
       ],
-      "entriesChecked": 24,
-      "coveredSourceIds": 240,
-      "registeredSourceIds": 840,
-      "cinematicCodecTestsPassed": 11,
-      "exactYearDispositions": [
-        "english.lang:1380",
-        "english.lang:1382",
-        "english.lang:1384",
-        "english.lang:1386",
-        "english.lang:1388",
-        "english.lang:1390",
-        "english.lang:1394",
-        "english.lang:1395",
-        "english.lang:1398",
-        "english.lang:1399",
-        "english.lang:1400",
-        "english.lang:1403"
-      ],
-      "missingFragmentMutation": "rejected at batch coverage",
-      "boundary": "Catalog leaves and stored sequence order verified. Predicate semantics, reachable combinations, timing and rendering remain unverified."
-    }
+      "originalSourceOmissionReview": "localization/locales/ru/audit/release-readiness-20261101/evidence/01-source-review/dispositions.json",
+      "originalSourceOmissionReviewSha256": "ed9bf2de22f5aa8952a72ef2683be0b4c0bc2956ae520cebdd5c8659ca15b44c",
+      "priorCodecTestsPassed": 11,
+      "boundary": "All 840 registered catalog lines compiled and matched their serialized parts. Three separate configured intro-slide references have no stored English values. Predicate reachability, timing and visual presentation remain pending."
+    },
+    "dynamicFieldsCovered": 104,
+    "dynamicFieldsTotal": 1351
   }
 }
