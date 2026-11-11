@@ -44,14 +44,21 @@ def batch_scope(batch, cases, cinematic_graph, source):
         raise ValueError('A batch must declare one registered case scope')
     if 'dynamicPrefixes' in batch:
         prefixes = batch['dynamicPrefixes']
+        context_prefixes = set(batch.get('dynamicContextPrefixes', []))
+        if not context_prefixes <= set(prefixes):
+            raise ValueError('Dynamic context must belong to its registered group')
         registered = cases['FP-DYNAMIC']['sourceIds']
         expected = set()
         for prefix in prefixes:
             if not prefix or not prefix.endswith('/'):
                 raise ValueError('Dynamic group requires a complete key prefix')
             ids = {identity for identity in registered if source[ordinal(identity)]['key'].startswith(prefix)}
-            if not ids or ids & expected:
-                raise ValueError('Empty or overlapping dynamic group: ' + prefix)
+            if not ids:
+                raise ValueError('Empty dynamic group: ' + prefix)
+            if prefix in context_prefixes:
+                ids = {f"english.lang:{row['ordinal']}" for row in source if row['key'].startswith(prefix)}
+            if ids & expected:
+                raise ValueError('Overlapping dynamic group: ' + prefix)
             expected.update(ids)
         if not expected:
             raise ValueError('Empty dynamic scope')
