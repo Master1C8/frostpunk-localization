@@ -157,13 +157,10 @@ def apply_values(values, unchanged, source, target, protected_spans, locks):
         assert Counter(re.findall(r'\d+', TOKEN.sub('', wording))) == Counter(
             re.findall(r'\d+', TOKEN.sub('', original))), identity
         target[index]['value'] = wording
-        # The dedicated credits validator checks the source-bound spans against edited text.
+        # Bind the stored spans to the original. validate_target checks the
+        # edited value with the target validators, including the legacy prefix.
         if identity in protected_spans and row['key'] != 'CREDITS':
-            source_spans = Counter((s['kind'], s['value']) for s in spans(row))
-            target_spans = Counter((s['kind'], s['value']) for s in spans(target[index]))
-            for span in protected_spans[identity]:
-                key = span['kind'], span['value']
-                assert source_spans[key] > 0 and source_spans[key] == target_spans[key], (identity, key)
+            assert spans(row) == protected_spans[identity], identity
 
 
 def main():
