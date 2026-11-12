@@ -78,7 +78,7 @@
         "fontReferenceLanguage": "Chinese",
         "filename": "traditional-chinese-taiwan-vn.lngp"
       },
-      "translatedReviewedUnits": 13346,
+      "translatedReviewedUnits": 14136,
       "sourceDenominator": {
         "orderedLangRecords": 23475,
         "confirmedNativeDisplayUnits": 4,
@@ -190,7 +190,7 @@
       "video": "not-applicable: source videos preserved",
       "publication": "not-authorized",
       "independentReview": "pending separate owner authorization at the editorial gate",
-      "nextAction": "Continue at 13514 with Generated/QuestsConfig, starting with Quest schedules and the already authored Achievements fields, then CustomScenarios and the remaining complete quest groups. Retain earlier special-scene values where their source scopes overlap. Apply source-bound tutorialUiBindings as the remaining UI labels are authored. Match the modifier and research labels when their source names refer to the same technology. Review the Builders Show of Force labels at 880/12963 and General Strike labels at 3732/11909/13298 for consistent wording during the full semantic audit. Include four native display units, then complete the full semantic audit and request separate authorization before assigning independent review. Reserve game launches for final localization testing.",
+      "nextAction": "Continue at 14333 with complete Generated/ScenariosConfig, SettingsConfig and SocietyConfig groups, then TechnologiesConfig and Templates. Use the questLabelBindings and tutorialUiBindings when authoring the linked research captions, locations and other UI labels. Retain earlier special-scene dispositions wherever their source scopes overlap. Match the modifier and research labels when their source names refer to the same technology. Review the Builders Show of Force labels at 880/12963 and General Strike labels at 3732/11909/13298 during the full semantic audit. Include four native display units, then complete the full semantic audit and request separate authorization before assigning independent review. Reserve game launches for final localization testing.",
       "measuredUsage": {
         "phase": "static preparation and probe, current High turn",
         "provider": "openai",
@@ -447,22 +447,33 @@
               "reasoning_output_tokens": 2005,
               "total_tokens": 3950279
             }
+          },
+          {
+            "phase": "complete quest schedules and scenario objectives",
+            "throughUtc": "2026-11-12T14:31:15.202Z",
+            "counts": {
+              "input_tokens": 2485996,
+              "cached_input_tokens": 2434816,
+              "output_tokens": 17156,
+              "reasoning_output_tokens": 1928,
+              "total_tokens": 2503152
+            }
           }
         ],
         "laterPhaseBoundary": "Session cumulative deltas by turn. Runtime and authoring in the same later turn are reported as mixed; remaining commit/report tail excluded."
       },
       "draft": {
         "compiledLang": {
-          "path": "dist/zh-TW-060-modifiers-workplaces-population-final-20261112/draft-ba6bd3e842d219fb.lang",
-          "sha256": "ba6bd3e842d219fb82f1b51225490fb29c2944cee9b65f5e185944a73052f528"
+          "path": "dist/zh-TW-061-quests-final-draft-20261112/draft-7fef0fdfc2fd859c.lang",
+          "sha256": "7fef0fdfc2fd859cc996967f7a9153e0bbfd51d767dba678184299c49ac0da05"
         },
         "verification": {
-          "path": "dist/zh-TW-060-modifiers-workplaces-population-final-20261112/verification.json",
-          "sha256": "60f06f185cdf23867526aa6b8b9723057243ad8b2e8ad748c9172076ec973bbc"
+          "path": "dist/zh-TW-061-quests-final-draft-20261112/verification.json",
+          "sha256": "394da782d4839f00bc65f65b5568f4430ec8303ecb749eb25649120539e29901"
         },
-        "authoredLangDispositions": 14014,
-        "changedLangRecords": 13346,
-        "intentionalExactLangDispositions": 668,
+        "authoredLangDispositions": 14826,
+        "changedLangRecords": 14136,
+        "intentionalExactLangDispositions": 690,
         "authoredNativeDisplayUnits": 0,
         "completeAuthorEditedSpecialGroups": [
           "FP-COND",
@@ -487,7 +498,7 @@
         "creditsEditableSpans": 201,
         "dateFormatBoundary": "Original date templates 688 and 705 are whole-value locks. Preserve original order with zh-TW month names; actual date consumption and a locale-specific format remain open.",
         "ordinaryTranslation": "started",
-        "command": "python3 -B tools/build_zh_tw_draft.py --output dist/zh-TW-060-modifiers-workplaces-population-final-20261112",
+        "command": "python3 -B tools/build_zh_tw_draft.py --output dist/zh-TW-061-quests-final-draft-20261112",
         "sharedCompilerRegression": {
           "es419LangSha256": "99a0df682f355b032db1368673349111b4e451582833a1c88e21a07d68a5fa5b",
           "result": "exact accepted final resource reproduced"
@@ -572,15 +583,12 @@
         ],
         "verifiedDelta": {
           "previousCompiledLang": {
-            "path": "dist/zh-TW-059-messages-wrap-verified-20261112/draft-be908b0802a916f0.lang",
-            "sha256": "be908b0802a916f0213b68aca7602a5559174e3d32675e0f32e238728fb54620"
+            "path": "dist/zh-TW-060-modifiers-workplaces-population-final-20261112/draft-ba6bd3e842d219fb.lang",
+            "sha256": "ba6bd3e842d219fb82f1b51225490fb29c2944cee9b65f5e185944a73052f528"
           },
-          "newDispositions": 657,
-          "newChangedRecords": 653,
-          "correctedPreviouslyAuthoredRecords": [
-            "english.lang:15861"
-          ],
-          "newIntentionalExactDispositions": 4
+          "newDispositions": 812,
+          "newChangedRecords": 790,
+          "newIntentionalExactDispositions": 22
         },
         "specialSceneGate": {
           "status": "passed for ordinary translation",
@@ -922,23 +930,31 @@
           "Generated/MessagesConfig/Messages/_GAMEPLAY",
           "Generated/ModifiersConfig/Modifiers",
           "Generated/PlaceActivityConfig",
-          "Generated/PopulationConfig"
+          "Generated/PopulationConfig",
+          "Generated/QuestsConfig/Quest schedules",
+          "Generated/QuestsConfig/Quests/Achievements",
+          "Generated/QuestsConfig/Quests/CustomScenarios",
+          "Generated/QuestsConfig/Quests/Default",
+          "Generated/QuestsConfig/Quests/MiniSnops",
+          "Generated/QuestsConfig/Quests/Reconquest",
+          "Generated/QuestsConfig/Quests/Scenario Builders",
+          "Generated/QuestsConfig/Quests/Scenarios",
+          "Generated/QuestsConfig/Quests/Simple Snops"
         ],
-        "ordinaryLangDispositions": 12673,
+        "ordinaryLangDispositions": 13492,
         "latestAuthoredFontCoverage": {
-          "path": "dist/zh-TW-060-modifiers-workplaces-population-final-20261112/authored-font-coverage.json",
-          "sha256": "12a756c92b9597e5281741b8d881daf2b0f3b990ecbd6ff5cb483159180b2f59",
-          "rowsChecked": 654,
-          "distinctCodepointsPerCandidateRole": 600,
+          "path": "dist/zh-TW-061-quests-final-draft-20261112/authored-font-coverage.json",
+          "sha256": "8c5526d13a47a1c7672df18fa8363999b8903234cbd6557ba64630abc3b3519a",
+          "rowsChecked": 790,
+          "distinctCodepointsPerCandidateRole": 691,
           "candidateRolesWithoutMissingInk": 4,
           "checkedNarrativeRelations": [
-            "Signed modifier values, percentages and explicit efficiency factors",
-            "Building coverage thresholds, scope distinctions and six source-bound Temple fragments",
-            "Editable legacy marker prefixes, three exact marker-only values and the exact time range",
-            "Separate source promises, heat range and level, and frozen versus freezing Seedling Arks",
-            "Generator inspection, repair and final failure states",
-            "Five workplace labels matching their tutorial and preservation of all 34 dynamic notifications",
-            "Single death versus plural departures and the source Administration clerks label"
+            "Separate chance, threshold, duration and temperature objective scopes",
+            "Modifier values, eleven repeated challenge labels and paired construction milestones",
+            "Canonical rescue-site names and future research and settlement caption bindings",
+            "Seven unchanged dynamic dispositions, exact empty descriptions and legacy marker prefixes",
+            "New Manchester cargo stage and Winterhome optional objectives, priority and quantities",
+            "Distinct treatment, recovery and medical-facility objectives"
           ],
           "boundary": "Newly changed LANG values after stripping recognized format tokens and whitespace. Candidate face ink only. Runtime font selection, fallback, glyph shape and layout remain pending."
         },
@@ -1005,7 +1021,211 @@
         },
         "completeModifierDispositions": 543,
         "completeWorkplaceDispositions": 70,
-        "completePopulationDispositions": 78
+        "completePopulationDispositions": 78,
+        "completeQuestDispositions": 819,
+        "questLabelBindings": {
+          "Archives": {
+            "target": "檔案館",
+            "questIds": [
+              "english.lang:13517",
+              "english.lang:13518"
+            ],
+            "previousContextIds": [],
+            "pendingLabelIds": [
+              "english.lang:15766",
+              "english.lang:23185"
+            ]
+          },
+          "Snow Burrows": {
+            "target": "雪洞",
+            "questIds": [
+              "english.lang:13764",
+              "english.lang:13765"
+            ],
+            "previousContextIds": [
+              "english.lang:6108"
+            ],
+            "pendingLabelIds": [
+              "english.lang:17199",
+              "english.lang:17201",
+              "english.lang:17204"
+            ]
+          },
+          "Ice Crevasse": {
+            "target": "冰裂隙",
+            "questIds": [
+              "english.lang:13766",
+              "english.lang:13767"
+            ],
+            "previousContextIds": [
+              "english.lang:6075"
+            ],
+            "pendingLabelIds": [
+              "english.lang:17163",
+              "english.lang:17165",
+              "english.lang:17168"
+            ]
+          },
+          "Deep Hollow": {
+            "target": "深窪地",
+            "questIds": [
+              "english.lang:13768",
+              "english.lang:13769"
+            ],
+            "previousContextIds": [
+              "english.lang:6135"
+            ],
+            "pendingLabelIds": [
+              "english.lang:17235",
+              "english.lang:17237",
+              "english.lang:17240"
+            ]
+          },
+          "Lost Expedition": {
+            "target": "失蹤的遠征隊",
+            "questIds": [
+              "english.lang:13807",
+              "english.lang:13860",
+              "english.lang:13861"
+            ],
+            "previousContextIds": [
+              "english.lang:5843"
+            ],
+            "pendingLabelIds": [
+              "english.lang:16923",
+              "english.lang:16925",
+              "english.lang:16928"
+            ]
+          },
+          "Trail Bend": {
+            "target": "小徑轉彎處",
+            "questIds": [
+              "english.lang:14137"
+            ],
+            "previousContextIds": [
+              "english.lang:9388"
+            ],
+            "pendingLabelIds": [
+              "english.lang:16806",
+              "english.lang:16808",
+              "english.lang:16811",
+              "english.lang:16815",
+              "english.lang:16817",
+              "english.lang:16820"
+            ]
+          },
+          "White Pass": {
+            "target": "白色山口",
+            "questIds": [
+              "english.lang:14138"
+            ],
+            "previousContextIds": [
+              "english.lang:9393"
+            ],
+            "pendingLabelIds": [
+              "english.lang:16824",
+              "english.lang:16826",
+              "english.lang:16829",
+              "english.lang:16833",
+              "english.lang:16835",
+              "english.lang:16838"
+            ]
+          },
+          "Black Spire": {
+            "target": "黑尖峰",
+            "questIds": [
+              "english.lang:14139"
+            ],
+            "previousContextIds": [
+              "english.lang:9383"
+            ],
+            "pendingLabelIds": [
+              "english.lang:16743",
+              "english.lang:16745",
+              "english.lang:16748",
+              "english.lang:16752",
+              "english.lang:16754",
+              "english.lang:16757"
+            ]
+          },
+          "South Pass": {
+            "target": "南方山口",
+            "questIds": [
+              "english.lang:14177",
+              "english.lang:14178"
+            ],
+            "previousContextIds": [],
+            "pendingLabelIds": [
+              "english.lang:17357",
+              "english.lang:17359",
+              "english.lang:17362"
+            ]
+          },
+          "Misty Valley": {
+            "target": "霧谷",
+            "questIds": [
+              "english.lang:14177",
+              "english.lang:14178"
+            ],
+            "previousContextIds": [],
+            "pendingLabelIds": [
+              "english.lang:17348",
+              "english.lang:17350",
+              "english.lang:17351",
+              "english.lang:17354"
+            ]
+          },
+          "Beacon: Stereoscopic Lenses": {
+            "target": "信標：立體鏡頭",
+            "questIds": [
+              "english.lang:13757",
+              "english.lang:13758"
+            ],
+            "previousContextIds": [],
+            "pendingLabelIds": [
+              "english.lang:15262"
+            ]
+          },
+          "Overdrive Couplings": {
+            "target": "超載聯軸器",
+            "questIds": [
+              "english.lang:13774",
+              "english.lang:13775"
+            ],
+            "previousContextIds": [],
+            "pendingLabelIds": [
+              "english.lang:21796"
+            ]
+          },
+          "Generator Power Upgrade III": {
+            "target": "能量塔功率升級 III",
+            "questIds": [
+              "english.lang:13776",
+              "english.lang:13777"
+            ],
+            "previousContextIds": [],
+            "pendingLabelIds": [
+              "english.lang:21810"
+            ]
+          },
+          "Safe Route: Depot Upgrade": {
+            "target": "安全路線：交易站升級",
+            "questIds": [
+              "english.lang:13985",
+              "english.lang:13986",
+              "english.lang:13992",
+              "english.lang:13993",
+              "english.lang:13999",
+              "english.lang:14000"
+            ],
+            "previousContextIds": [],
+            "pendingLabelIds": [
+              "english.lang:18869",
+              "english.lang:18907",
+              "english.lang:18947"
+            ]
+          }
+        }
       }
     },
     "th": {
