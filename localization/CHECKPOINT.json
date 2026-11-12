@@ -204,8 +204,8 @@
       "textures": "not-applicable: text-only scope",
       "video": "not-applicable: source videos preserved",
       "publication": "not-authorized",
-      "independentReview": "pending separate owner authorization at the editorial gate",
-      "nextAction": "Obtain separate owner authorization for the independent read-only review on openai/gpt-6.1-sol high with no inherited chat history. Review the pinned first closure, apply accepted corrections and review exact deltas until clean. Use final package only for in-game testing.",
+      "independentReview": "Owner authorized. The independent reviewer is checking the immutable first closure.",
+      "nextAction": "Complete the authorized independent review of the immutable first closure. Apply the coordinator-adjudicated corrections and verify the exact delta until clean. Verify the final local ZIP statically. Keep Frostpunk closed.",
       "measuredUsage": {
         "phase": "static preparation and probe, current High turn",
         "provider": "openai",
@@ -2707,6 +2707,25 @@
             "path": "localization/CHECKPOINT.json",
             "sha256": "f8e4917e07a413560ce0ce8e81cdab5c646b5f866b1aac7377c9be9038b572ae"
           }
+        },
+        "reviewAuthorization": {
+          "scope": "One independent read-only reviewer and exact correction follow-ups. The coordinator authors corrections. Owner instructed that the game remain closed.",
+          "reviewerSessionId": "01a1d160-497b-7383-8329-6e07aa3ebb57",
+          "reviewerModel": {
+            "provider": "openai",
+            "name": "gpt-6.1-sol",
+            "reasoning": "high",
+            "history": "none",
+            "readOnly": true
+          },
+          "sessionStartedUtc": "2026-11-12T20:08:30.977Z",
+          "initialClosure": {
+            "path": "dist/zh-TW-independent-closure-v2-20261113/manifest.json",
+            "sha256": "aebb416dfee192ae9188ba5c39646df49a35c1e71b634bfdd775d1b5927faab2"
+          },
+          "evidenceDirectory": "dist/zh-TW-independent-review-evidence-20261113",
+          "coordinatorOrchestrationBaselineUtc": "2026-11-12T20:07:57.447Z",
+          "runtimeAuthorization": "withheld by owner for this request"
         }
       },
       "technicalPackageCandidate": {
