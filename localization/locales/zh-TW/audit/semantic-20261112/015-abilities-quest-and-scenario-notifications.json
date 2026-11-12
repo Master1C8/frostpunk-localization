@@ -1,0 +1,462 @@
+{
+  "schemaVersion": 1,
+  "locale": "zh-TW",
+  "reviewer": {
+    "provider": "openai",
+    "name": "gpt-6.1-sol",
+    "reasoning": "high"
+  },
+  "reviewKind": "coordinator paired semantic audit, partial coverage",
+  "manifest": {
+    "path": "dist/zh-TW-semantic-20261112/manifest.json",
+    "sha256": "453a86c64cd482665863281335a0a4c681615a25792f721b1afc4c5ca4ba62eb"
+  },
+  "targetLangSha256": "7cce0c36268e3ccb832c6ad4cce55d98cee909a547f1fd75fa3ab6ee5df4740d",
+  "nativeDraftSha256": "cf19a718466c2c64f8274f091236886bf79083e906441bf6e675e49992429d03",
+  "ranges": [
+    {
+      "first": 11787,
+      "last": 12567
+    }
+  ],
+  "nativeContexts": [],
+  "langReviewed": 781,
+  "nativeReviewed": 0,
+  "regressionsReviewedInScope": 34,
+  "reviewedIdsSha256": "b1d8da8d98868583caff84c5f81f31c15a845d46d41eb0759d584ff4030d5525",
+  "reviewedPairedRowsSha256": "f00046c66105353811a06b981d7a08283d296272799ba922ca5ad711fc30f136",
+  "findings": [
+    {
+      "id": "english.lang:11795",
+      "reason": "The procession has just begun. Keep the location and the distinction from the scheduled notice.",
+      "proposal": "能量塔旁的夜間遊行開始了。",
+      "sourceUtf16Sha256": "29adb71a71a867562d7576ce5a67d879a58aef43f33101a4cd8f0dad575e3865",
+      "reviewedTargetUtf16Sha256": "113e204994f045dce6dbc321270a4764a0926342f24c6dbd28aae4f543670b36"
+    },
+    {
+      "id": "english.lang:11799",
+      "reason": "The ceremony has just begun. Its scheduled time is stated in the other notice.",
+      "proposal": "能量塔旁的公開懺悔開始了。",
+      "sourceUtf16Sha256": "6f66c7079d72a31a732d20f2111c16235d025e3398e92f9ba8e278da036fc3db",
+      "reviewedTargetUtf16Sha256": "ded4e85cf7293135787e57ae8b887266cec202a26fa4d48b84899ff4f4caa7e9"
+    },
+    {
+      "id": "english.lang:11803",
+      "reason": "The reason for worrying about tomorrow is the failure to feed them today, not a failure to make them fully satiated.",
+      "proposal": "大多數人還在挨餓。他們知道您連今天的食物都供應不了，不禁擔心明天該怎麼辦。\n\n|#color=d21820|幹勁下降\n\n不滿上升\n\n|#if strike|罷工風險升高|#endif|",
+      "sourceUtf16Sha256": "cf1ebec5872258ee2d8aa71c3b90647343f1b313748b767e48af42259afdbea8",
+      "reviewedTargetUtf16Sha256": "212ec1dd1b54c49ec8b12ea83fc6f637c58a1462f6f2b45aa76af49c4039e7d0"
+    },
+    {
+      "id": "english.lang:11827",
+      "reason": "Use the corresponding wording from the place-for-the-dead requirements, keeping the two variants’ different stat effects.",
+      "proposal": "您答應準備一處安置死者的地方，卻沒能做到。\n\n|#color=d21820|幹勁下降\n\n不滿上升\n\n|#if strike|罷工風險升高|#endif|",
+      "sourceUtf16Sha256": "e22e6b71ab87ca4fbad6b704375c13a967c021430bb06649d5ddf6c11d236dd8",
+      "reviewedTargetUtf16Sha256": "e4cfe3be162e5b36d00d1e56c560f2e6561253417f0b2908de39da3b18f23e41"
+    },
+    {
+      "id": "english.lang:11831",
+      "reason": "Use natural phrasing for decent food, distinct from the Hearty Meals category.",
+      "proposal": "您沒能供應足夠的像樣的食物，大家很不高興。\n\n|#color=d21820|幹勁下降\n\n不滿上升\n\n|#if strike|罷工風險升高|#endif|",
+      "sourceUtf16Sha256": "26786474d91e99d3dcc9c570fa20b8582ef8953deb9a80c4f41307d0e4c84937",
+      "reviewedTargetUtf16Sha256": "6dd4bfed16f091e300c0df66c95c76ea17a1cdcdc9600fa52c28f49540b04b6f"
+    },
+    {
+      "id": "english.lang:11833",
+      "reason": "Use natural phrasing for decent food, distinct from the Hearty Meals category.",
+      "proposal": "您答應讓大家吃到足夠的像樣的食物，也做到了。\n\n|#color=4ac5e8|幹勁上升",
+      "sourceUtf16Sha256": "19d3c4c63813894a607e5e5261bcf460bbdc39c3cb7f2c6b3ab4618111aab2ad",
+      "reviewedTargetUtf16Sha256": "610332744d19f1e94e01402436b3fb1a93eec28c752464071acab7091b25c518"
+    },
+    {
+      "id": "english.lang:11883",
+      "reason": "Keep the improved capacity as well as the increased severity of cold it can withstand.",
+      "proposal": "長官，所有升級都完成了！\n\n現在，就算寒冷比以前嚴重得多，能量塔也能保護比以前多得多的人。",
+      "sourceUtf16Sha256": "ddb3cbc146c73f0f1cdd7fa13d0be3e8ce6fda0a84a733147d1a223bbb026a2c",
+      "reviewedTargetUtf16Sha256": "5d5804929ed4350e5d37e168e7f6e350b8c5d0a9dfcf0c0731235e41ae278e62"
+    },
+    {
+      "id": "english.lang:11885",
+      "reason": "Better weather is a condition for the ships to arrive. Keep the separate improvement paragraph where it is present.",
+      "proposal": "能量塔準備就緒了。現在只能等天氣好轉到船隻能來接我們回家。我們只要再撐幾天。\n還有時間改良能量塔。",
+      "sourceUtf16Sha256": "741a85b5df8ac8cfa42fc95f6fbcd367acd822ed5f053301eb83babde70c2c0e",
+      "reviewedTargetUtf16Sha256": "5ea1ce316a15555f7fda060fd8ace39102b5f5c21f63d6d4980786c242e33957"
+    },
+    {
+      "id": "english.lang:11887",
+      "reason": "Better weather is a condition for the ships to arrive. Keep the separate improvement paragraph where it is present.",
+      "proposal": "能量塔準備就緒了。現在只能等天氣好轉到船隻能來接我們回家。我們只要再撐幾天。",
+      "sourceUtf16Sha256": "54ea51fbcf0df689e07a5bab3517267aa9573c3bb40471430d0c0a055ac87a54",
+      "reviewedTargetUtf16Sha256": "9ccc55fd59535e68b9be387157c76507b08f0184f64c176ecaff43ec86a64867"
+    },
+    {
+      "id": "english.lang:11922",
+      "reason": "Global refers to the workplaces affected by the risk modifier. Retain each increment.",
+      "proposal": "不滿使所有工作場所的罷工風險增加1",
+      "sourceUtf16Sha256": "6ddc0871944df70090bc277f6f5523e2909db176e75b0c2926d47ebad0f158b4",
+      "reviewedTargetUtf16Sha256": "8cc199d505a7d17ab196d42d81c7c70cf9883f742d4706076316f8a31ff75b01"
+    },
+    {
+      "id": "english.lang:11924",
+      "reason": "Global refers to the workplaces affected by the risk modifier. Retain each increment.",
+      "proposal": "不滿使所有工作場所的罷工風險增加2",
+      "sourceUtf16Sha256": "ecbe19e5b2b2e958fc8d3ce5b863129675d734f295d0fd71701f0ce2753e4219",
+      "reviewedTargetUtf16Sha256": "bfac981888fe68c6119b22b66cd16053dbe97a06da21f79ee03980c374f1046c"
+    },
+    {
+      "id": "english.lang:11926",
+      "reason": "Global refers to the workplaces affected by the risk modifier. Retain each increment.",
+      "proposal": "不滿使所有工作場所的罷工風險增加3",
+      "sourceUtf16Sha256": "857a6fa77bf4013f97c1b100c0a8e1c49800214200965727a958e6b99a2d62de",
+      "reviewedTargetUtf16Sha256": "f85dd26522228ea067770a9f1fe0131e7c7cd9dcd0c8944674dbdfa3f09bf5f9"
+    },
+    {
+      "id": "english.lang:12026",
+      "reason": "Use the same name as the temperature display binding when referring to the map overlay showing temperatures.",
+      "proposal": "天氣會變得非常冷，我們得做好準備。從現在起，我們會監測室內外的溫度，並顯示在溫度圖層上。您可以在研究工坊研究抵禦寒冷的方法。",
+      "sourceUtf16Sha256": "498c61417c56ce038bd8edce20d73510b7d8eb61635d756e88a9e9bb218f7fcc",
+      "reviewedTargetUtf16Sha256": "fe6d4489b22134ee11fece16c622cf60a9b7ec5b4b3b23dc24a3466f081acd72"
+    },
+    {
+      "id": "english.lang:12125",
+      "reason": "Keep the small quantity in the report of amputations.",
+      "proposal": "有幾人因藥療所的治療而接受了截肢手術",
+      "sourceUtf16Sha256": "eeec87f6c3160117084075ffb4524f4be6de7127568d96292e775c16b0602615",
+      "reviewedTargetUtf16Sha256": "b315defac58e6c565476568b1d00f70f21d5f2dd2960f1a974019e247c457938"
+    },
+    {
+      "id": "english.lang:12137",
+      "reason": "The notice describes cancellation of the Short Shift arrangement and separate instability in work schedules.",
+      "proposal": "取消了縮短工時的安排，班表又不穩定，大家越來越生氣 \n\n|#color=d21820|不滿上升 ",
+      "sourceUtf16Sha256": "61227a2d1cde115a3235371c821d678194f44e8b066996d3883bdd9d489d5243",
+      "reviewedTargetUtf16Sha256": "393c6be5d08f614a8ae017ea62feb710b3116e1397244c32aca24622a240571c"
+    },
+    {
+      "id": "english.lang:12145",
+      "reason": "The player saved the celebration from being forgotten. The next sentence independently states the construction category.",
+      "proposal": "您保住了聖誕節，沒讓它被人遺忘！現在可以在建造面板的公共設施類別找到聖誕樹。",
+      "sourceUtf16Sha256": "111effbcf080145215a2f6c9c49b6d90bd4ff95896357514f3a442b1a9a0d777",
+      "reviewedTargetUtf16Sha256": "186c13dbb665297d1f5b802ce0d39b54b706bdf03fab5c69a95ba90e7a3453b0"
+    },
+    {
+      "id": "english.lang:12155",
+      "reason": "Restore the successful reconstruction from fragments found while clearing the ruins.",
+      "proposal": "工程師把我們清理廢墟時找到的殘片拼起來，總算湊出了能量塔的藍圖。現在可以開始建造了。或許我們還有救。 \n\n研究並建造型材製造廠，再生產8個結構型材。這樣就能建造豎井結構。您得快一點，天氣到第50天左右就會變得極端惡劣。",
+      "sourceUtf16Sha256": "b9209ee4b171a278b599f8b394d828e99cbd1adc8c0a795895c7f7c6c0044ebe",
+      "reviewedTargetUtf16Sha256": "6305c333d697357c4631554bd102f59d32ae266945e60511c83755d24af99673"
+    },
+    {
+      "id": "english.lang:12190",
+      "reason": "The notice presents the ration allocation for today, rather than a future promise.",
+      "proposal": "病患今天獲發額外口糧，以加快康復。",
+      "sourceUtf16Sha256": "2cbc16c51dc87c785371efad9a2494d20637c5a4f6a9ae40a088ea332cf4e916",
+      "reviewedTargetUtf16Sha256": "2335afba54a8c8784555de3396651d2758371da00b140b90c8e125d4b10c9df8"
+    },
+    {
+      "id": "english.lang:12196",
+      "reason": "This is the starting notice, distinct from the separate scheduled announcement.",
+      "proposal": "對一名信仰的敵人的處決開始了。",
+      "sourceUtf16Sha256": "02e67dfe116507e9e1b4db278c61cc33274ff0b019164ab400324b3d436f058b",
+      "reviewedTargetUtf16Sha256": "49eba4a5644f60b5734befacf24775e339c6c3beaab1c387485b0a988adabe5c"
+    },
+    {
+      "id": "english.lang:12197",
+      "reason": "Keep the same starting title for the Faith and Order variants.",
+      "proposal": "處決開始",
+      "sourceUtf16Sha256": "4ebc35bfc16b85395e0de28d62a360a1a408d228316eccfaf2432113d9997a09",
+      "reviewedTargetUtf16Sha256": "89f94aa14e42dc9ee2028bc04b76ff11d4cadaff3936b2de2951480d1b76f5a1"
+    },
+    {
+      "id": "english.lang:12200",
+      "reason": "This is the starting notice, distinct from the separate scheduled announcement.",
+      "proposal": "對一名公敵的處決開始了。",
+      "sourceUtf16Sha256": "2171da522e0f99733f02b022bb28cac5a841af1cf6d600afc9cfcc758e7e7d79",
+      "reviewedTargetUtf16Sha256": "545920efef22612f1a36b8191b5bf66deb644717fe8865d735da80201d5eb8e6"
+    },
+    {
+      "id": "english.lang:12201",
+      "reason": "Keep the same starting title for the Faith and Order variants.",
+      "proposal": "處決開始",
+      "sourceUtf16Sha256": "4ebc35bfc16b85395e0de28d62a360a1a408d228316eccfaf2432113d9997a09",
+      "reviewedTargetUtf16Sha256": "89f94aa14e42dc9ee2028bc04b76ff11d4cadaff3936b2de2951480d1b76f5a1"
+    },
+    {
+      "id": "english.lang:12214",
+      "reason": "The report describes the cost of the Triage decision, not an ongoing wait for treatment.",
+      "proposal": "能救的人我們都救了，代價是其餘的人得死。",
+      "sourceUtf16Sha256": "88fb076d3d632c62d7a4bd35a143bb754993def3cc1ed7d9c60ab04f5315acc1",
+      "reviewedTargetUtf16Sha256": "e11b4dd9c1567b48af10384e770a59da49a9600fd8c073ceb75f1af430df7df1"
+    },
+    {
+      "id": "english.lang:12220",
+      "reason": "The rebuilt Cemetery contains new individual graves. Keep them distinct from the Cemetery itself.",
+      "proposal": "墓園已經重建。我們現在可以把死者移葬到新的墓穴。",
+      "sourceUtf16Sha256": "f4e7256d30a88bd81558a9aa3b77d875ff940d77b7218620c5be8dc9e0922dd1",
+      "reviewedTargetUtf16Sha256": "1d704a8f431a200504a2e3732b66a7cd11dd8637c1611dc5bd5659eed92c6163"
+    },
+    {
+      "id": "english.lang:12226",
+      "reason": "Keep the two separate functions of tracking and influencing public attitudes.",
+      "proposal": "宣傳中心現在可以掌握並影響民眾的態度。\n\n|#color=4ac5e8|希望上升",
+      "sourceUtf16Sha256": "0965d4105ec5280fff5464c145031086884e534226693160204f0ea99c803962",
+      "reviewedTargetUtf16Sha256": "5952b040aa97ed0717e65452022896e7d43759dc4e9af5764e71add736ed6e42"
+    },
+    {
+      "id": "english.lang:12294",
+      "reason": "Shrines are meant to encourage prayer.",
+      "proposal": "您答應建造神龕，鼓勵大家祈禱，卻沒能按時完成。大家很灰心。\n\n|#color=d21820|希望下降\n\n不滿上升",
+      "sourceUtf16Sha256": "62ada908549c27f4f583b98fb831776023db971e194dcd20a609b034d75468d1",
+      "reviewedTargetUtf16Sha256": "f3deb79957dd91d1effcf91af1b407b10dafd97d220b8d8b70aca2ff3b964b71"
+    },
+    {
+      "id": "english.lang:12296",
+      "reason": "The successful outcome describes encouragement and more frequent prayer.",
+      "proposal": "神龕已建成。大家受到鼓舞，更願意多祈禱。\n\n|#color=4ac5e8|希望上升",
+      "sourceUtf16Sha256": "6f1e4cdec716cff869b28232f730e081b4f9673d9234b8a71ddb8f0f4ede097f",
+      "reviewedTargetUtf16Sha256": "9dfea509d518af17b59ceece3372017eb4d51ccb2d08b975267540958561267c"
+    },
+    {
+      "id": "english.lang:12312",
+      "reason": "Keep the stated reaction to firm rule in both separate outcomes.",
+      "proposal": "您讓犯錯的人當眾懺悔。您嚴明的治理讓大家感到安心。\n\n|#color=4ac5e8|希望上升",
+      "sourceUtf16Sha256": "fd3d6e2aae40e9dbd9da7b2af4f70c0b60e70426efcd7f6ba92de7bbc1e1c4a5",
+      "reviewedTargetUtf16Sha256": "b32989f12ccda163363074d7fa51e023c0529630841c18721b202d5ee0290671"
+    },
+    {
+      "id": "english.lang:12316",
+      "reason": "Keep the stated reaction to firm rule in both separate outcomes.",
+      "proposal": "違法者已被逮捕，並關進監獄。您嚴明的治理讓大家感到安心。\n\n|#color=4ac5e8|希望上升",
+      "sourceUtf16Sha256": "f1f3c40e436779c08f421a18cd08c51bc3a417e6f5b5f45cbeff99f8a01a3878",
+      "reviewedTargetUtf16Sha256": "a2b9cc513b5bee3eb144ce396fe60907db5587cd1c0a565bd393f05af785d152"
+    },
+    {
+      "id": "english.lang:12324",
+      "reason": "The notice marks the start of the ceremony rather than its already being underway.",
+      "proposal": "墓園的葬禮開始了。",
+      "sourceUtf16Sha256": "be79d9553c24a0fef04baa0478e1124af00af37590560b326dba4c2ecddd245a",
+      "reviewedTargetUtf16Sha256": "eaa9b223ae7bbee81895804fa3a3e1ac5b39db816a7215ea0ebcf6773b245065"
+    },
+    {
+      "id": "english.lang:12325",
+      "reason": "The notice marks the start of the ceremony rather than its already being underway.",
+      "proposal": "墓園的葬禮開始了",
+      "sourceUtf16Sha256": "a4196eefbce63d6885201403a0362ff9374e91b3ea03e7b478ded18e4b3214c1",
+      "reviewedTargetUtf16Sha256": "ced1dae3b7f887160db8506823d91ecb4d401a2efa75c958c4f733f17bc11576"
+    },
+    {
+      "id": "english.lang:12329",
+      "reason": "Use the corresponding wording from the place-for-the-dead requirements, keeping the two variants’ different stat effects.",
+      "proposal": "您答應準備一處安置死者的地方，卻沒能做到。\n\n|#color=d21820|希望下降\n\n不滿上升",
+      "sourceUtf16Sha256": "4b60a9597a6f36a3b90a0277bd46167b2f0cb3afd193070ef75cccaed65bdaeb",
+      "reviewedTargetUtf16Sha256": "952218125288229a721856614c580989875a02dad0b06cb68579cab059d668d5"
+    },
+    {
+      "id": "english.lang:12333",
+      "reason": "Use natural phrasing for decent food, distinct from the Hearty Meals category.",
+      "proposal": "您沒能供應足夠的像樣的食物，大家很不高興。\n\n|#color=d21820|希望下降\n\n不滿上升",
+      "sourceUtf16Sha256": "d7e4ef9b9bedc500f07f5bda8d3b5f55124d8eb2c0cf961da8934516534af16f",
+      "reviewedTargetUtf16Sha256": "950340d2a1becf4f95174c169b2767c0ef37c97a5886489096732e435d7ec2b7"
+    },
+    {
+      "id": "english.lang:12335",
+      "reason": "Use natural phrasing for decent food, distinct from the Hearty Meals category.",
+      "proposal": "您答應讓大家吃到足夠的像樣的食物，也做到了。\n\n|#color=4ac5e8|希望上升",
+      "sourceUtf16Sha256": "558eff9fb8bccd3ab7e65303f5a976e6e39cfdc2f77fd6728aab55a08d0ac7f8",
+      "reviewedTargetUtf16Sha256": "e67d6ff83e1a678c8da407876febaffb81d1ce7de2a2b27d0cbfa5d1c43bc429"
+    },
+    {
+      "id": "english.lang:12349",
+      "reason": "Maintain public peace and manage the Discontent indicator through the crisis.",
+      "proposal": "民眾意見分裂。有些人害怕得打算在15天後離開城市，前往倫敦。他們會利用其他人的不滿，試著說服他們加入。\n\n恐懼可能讓人做出不顧一切的事。維持安定，給大家希望，並控制不滿，才能帶領城市平安度過即將到來的社會危機。",
+      "sourceUtf16Sha256": "ee9c7b1f08c76ce0c113db5439449c53f3e2b5490fe10394163f9bf55814915b",
+      "reviewedTargetUtf16Sha256": "3baac34c56a82dfec3ab76926dc4415ee56e11703736abaf4e7114ce6863bcff"
+    },
+    {
+      "id": "english.lang:12367",
+      "reason": "Both feeding and finding housing are obligations of the city.",
+      "proposal": "這麼多快餓死的人來到城裡，我們必須立刻行動。得盡快供他們吃飯，並替他們找到住處。",
+      "sourceUtf16Sha256": "d58261955ff0566b77ee1202be7121205de094f7d618024cf501b08485c48491",
+      "reviewedTargetUtf16Sha256": "81d5a8a7e06938f9f5d824f6ee43936c583b1f290ea5bd8ecb7a7df8a0e2aa8c"
+    },
+    {
+      "id": "english.lang:12369",
+      "reason": "The essentials include housing as well as food. Keep the general scope of the failed objective.",
+      "proposal": "太多人的基本生活需求沒有得到滿足。\n\n|#color=d21820|希望驟降\n不滿急遽上升",
+      "sourceUtf16Sha256": "e1cf29f21dd84a2c32875e92999e9b3629db7d35531028715eb75d05405a5b63",
+      "reviewedTargetUtf16Sha256": "e681c5911c78fa8c474ba11b1079d0b6d083e0aa6ef66ef9e8a2a20479fc61b3"
+    },
+    {
+      "id": "english.lang:12377",
+      "reason": "The upgraded facilities specifically help feed people.",
+      "proposal": "升級後的設施有助於我們為民眾供應食物。\n\n|#color=4ac5e8|希望上升",
+      "sourceUtf16Sha256": "70f274d409035ef1f2d0c2c47ce2478c1056ed5a3297eedb3266e76718ede73e",
+      "reviewedTargetUtf16Sha256": "7fe3801df09adc1bd4398eb5de7f764e78f393d0af6bdc266014fbc573c17244"
+    },
+    {
+      "id": "english.lang:12391",
+      "reason": "Match the earlier containment commitment, distinct from ending enmity in the following outcomes.",
+      "proposal": "民眾和貴族之間的新仇舊怨，讓雙方很難共處。為了城市的未來，您必須在事態惡化之前，迅速控制社會動盪。",
+      "sourceUtf16Sha256": "531a728831e28ad628f01462cc54a2ad6dd20f4b9fbda7dea530d27a7f2214f7",
+      "reviewedTargetUtf16Sha256": "0e862670b86bbff3ab3887f153e774de8bebaad571c49783d17ccc95a763ece0"
+    },
+    {
+      "id": "english.lang:12421",
+      "reason": "Retain the lost transport and its cargo without adding a vehicle or convoy type.",
+      "proposal": "我們已經抵達能量塔的所在地，幼苗也安全地存放在幼苗方舟裡了。\n\n我們原本要部署自動機，確保無論天氣如何，城市都能自行運作。但運送工廠藍圖的隊伍在暴風雪中失蹤了。\n\n我們得建造信標，再派一支隊伍去找。",
+      "sourceUtf16Sha256": "8863e08b75aab236f03ed95741b961738a3afc8e2d8cf006a43411b8c8f32bf3",
+      "reviewedTargetUtf16Sha256": "cb8a424b50cb45945747fd014633b7cf66cacdefdac3a0bb6d52cd8e0f5e3b85"
+    },
+    {
+      "id": "english.lang:12429",
+      "reason": "The automatons are already maintaining the Arks.",
+      "proposal": "做得好！幼苗方舟目前由自動機妥善維護。所有關鍵工作都已有保障，離風暴來臨也還有些時間。\n\n要有機會活下來，我們就得盡可能多收集物資。\n\n|#color=4ac5e8|希望上升",
+      "sourceUtf16Sha256": "2164448778c4cb5b473111349f68686574c9c3ea4659628988d5c1dc0c640d65",
+      "reviewedTargetUtf16Sha256": "5ed24bb6daab737787d76f228613e80000d64536de50664ced054d519e36c06c"
+    },
+    {
+      "id": "english.lang:12435",
+      "reason": "The failure refers to those who opposed the risk already taken.",
+      "proposal": "您承諾讓城裡的關鍵自動化作業維持正常，卻沒能信守承諾。\n\n那些本來就不希望您拿我們的任務冒險的人會很生氣……",
+      "sourceUtf16Sha256": "b582bb7c58a65aed2ff41da70bf10866794fe6e7f4526cf1ec92cb1b95045a7b",
+      "reviewedTargetUtf16Sha256": "9ffe91c13f7dfeb2de49d3d6d49c92f10045d2ee7b35528ea8e923ac6d20ea4f"
+    },
+    {
+      "id": "english.lang:12439",
+      "reason": "The decision abandons the search and leaves the city’s people to their fate.",
+      "proposal": "我們決定專心完成自己的任務，停止尋找新曼徹斯特。我們將任由當地居民自生自滅。",
+      "sourceUtf16Sha256": "855bee984502b357a9249dcbd918fc8dd0b28c919fa69d261e67c52a0e4383af",
+      "reviewedTargetUtf16Sha256": "5293cf63e3e15364bcea3772b69a4f9db8c2f8105d5597cabebb6b6de4dfb59d"
+    },
+    {
+      "id": "english.lang:12453",
+      "reason": "The fate is that of New Manchester’s people.",
+      "proposal": "最後一批物資抵達新曼徹斯特時，當地居民眼中含著感激的淚水。\n\n我們已經盡力了。他們接下來的命運，已經不由我們掌握了。",
+      "sourceUtf16Sha256": "922d814d3f2d1f17f40a9ec5c617fcc3b65f96e16bbf91525991d10b076085d9",
+      "reviewedTargetUtf16Sha256": "de88382f4a01a7c9e15946b8acab85602cbcebceb52aa08c603dbe9919282bd4"
+    },
+    {
+      "id": "english.lang:12475",
+      "reason": "The observation identifies the approaching threat they were fleeing.",
+      "proposal": "長官，我們現在看清難民要躲的是什麼了。\n大冰封就要來了。\n\n我們得做好準備。科學家說，可以根據觀測結果算出風暴有多嚴重。他們只需要一兩天，就能準備好儀器，裝到信標上。",
+      "sourceUtf16Sha256": "69318a8f43435df47d6dae8bc9585fb81d571e005bdf12a4798f5d814c580b69",
+      "reviewedTargetUtf16Sha256": "65ab73da04ce975888328bd1c5a3ae04c24eaee47bad235bcd96c499c2ae2802"
+    },
+    {
+      "id": "english.lang:12483",
+      "reason": "The aside questions whether safety from the cold is possible without positing a particular refuge.",
+      "proposal": "在城外執行任務的人都已平安返回。\n\n前提是，這場即將襲來的酷寒真的躲得過。",
+      "sourceUtf16Sha256": "787ad765db532a7592ed6526ac639f9acaa0be05816b2e3f0cfe0b842d517f9d",
+      "reviewedTargetUtf16Sha256": "a8d17e422e3567645e233a8da38c489a58a2e093565527fa82b55f08ab9e19ea"
+    },
+    {
+      "id": "english.lang:12485",
+      "reason": "The speaker asks for help for the remaining people after reporting whom the rescuers could save.",
+      "proposal": "凡是已知還有倖存者避難的地方，我們都盡量把人救回來了。\n\n願上帝救助其餘的人……",
+      "sourceUtf16Sha256": "1e86634a826ef36b5e0e760d457750272164517886e70aac921f7e08a2949773",
+      "reviewedTargetUtf16Sha256": "20f1fc9b9b19acc50238af0bb2e740344891dc7344fff99dd39a6e466b7914bb"
+    },
+    {
+      "id": "english.lang:12487",
+      "reason": "Keep the potential and the minutes-long timescale of the danger.",
+      "proposal": "我們已經盡力提高能量塔的供熱功率了。\n\n光靠這點恐怕還不夠。我們得讓每個住處和工作場所都盡可能暖和。即將來臨的酷寒，可能短短幾分鐘就奪走性命。",
+      "sourceUtf16Sha256": "1f7127fb7ccbe1e8e3fd77602ee94164252df30bfa0e650cd0c2e39e0d05b5a7",
+      "reviewedTargetUtf16Sha256": "cd80d6d9c452858ac95d09baf7ae684b33602815e2fe03e9b8c43920e4fbc161"
+    },
+    {
+      "id": "english.lang:12515",
+      "reason": "The decision affects both the speakers and every inhabitant of Frostland.",
+      "proposal": "新倫敦正在崩潰，我們沒有多少時間作決定了。在決定之前，可以和其他聚落商量。他們已經承諾，在事情告一段落前不會提出任何要求。我們也該聽聽自己人的意見。我們現在的決定將改變自己的未來，也會改變霜原上所有人的未來。",
+      "sourceUtf16Sha256": "11d1b2e6e7ec1294e9ccc7afbbfec4ce8ddfa514107c7577d0e94c2c1bfb4e48",
+      "reviewedTargetUtf16Sha256": "a2d6afc5328f3afc1193968ce7295e580beefe58ffc1cd7c5e2d3f87a99d39f7"
+    },
+    {
+      "id": "english.lang:12527",
+      "reason": "The report gives recovery as the benefit of the Infirmaries, rather than admission to treatment alone.",
+      "proposal": "新倫敦的經濟已經一團糟，我們得送去大量煤炭，讓他們有暖氣。很多工人因為寒冷而生病，得派我們的人去替補。醫院能治癒重病患者，但要蓋醫院，我們得送去鋼材和蒸汽核心。他們的糧食供應打從一開始就已到了極限，送去一批口糧會很有幫助。",
+      "sourceUtf16Sha256": "a42714d271b72c83f297ba1e5a81d0db9d31cf0e4d024b70492da8c989fb3aec",
+      "reviewedTargetUtf16Sha256": "7a08dcce949708959915b693d0cdade512069da16004dd806b1416ebdf1973d0"
+    },
+    {
+      "id": "english.lang:12537",
+      "reason": "This is a recurring increase in the outgoing Steam Core quota.",
+      "proposal": "我們不得不請新倫敦多供應一些糧食，他們卻拒絕了。看起來，他們似乎因為某種原因，沒有能力再多送了。還不只如此……照他們的說法，既然我們有更多人可以工作，往後每趟運輸都得送給他們更多蒸汽核心。",
+      "sourceUtf16Sha256": "e2e0e73824f2a2f0dc7a16a7fa9016088e100f82ada1766e13f8ca83127d54e4",
+      "reviewedTargetUtf16Sha256": "b5b124e4eb6fb21d6ba7112327d5f8cf29f24d40c3836e7104199edde2d7b89d"
+    },
+    {
+      "id": "english.lang:12539",
+      "reason": "The wood supports continuing the operation and therefore sending the cores that New London needs.",
+      "proposal": "我們不得不請新倫敦多供應一些木材，他們卻拒絕了。他們難道不知道，我們得靠那些木材才能繼續運作，才能把他們需要的蒸汽核心送過去？",
+      "sourceUtf16Sha256": "5b3c95c07afc13b27aefc99d0d4c334797231840e877f53f3bc1612f15963852",
+      "reviewedTargetUtf16Sha256": "f8f26b620e17f5d57584d6fa12bee6001b146d00bb12feea753681ff0e487b68"
+    },
+    {
+      "id": "english.lang:12546",
+      "reason": "The speaker hopes New London keeps to the schedule. The source does not specify arrival timing.",
+      "proposal": "一定是哪裡弄錯了。孩子們原本不該來，至少不該這麼早就來！這只會讓我們更難應付。\n\n現在要把他們送回去也太遲了。至少新倫敦答應也會送食物過來，希望他們會遵守時程。",
+      "sourceUtf16Sha256": "230188852ec4e126725c3913ae197e4abc7af192e8999f6db97364796ce5a84a",
+      "reviewedTargetUtf16Sha256": "145e6224d1bd75d942b91f9e0f2e515d66e4a58ce88c2631bfc78db01961a024"
+    },
+    {
+      "id": "english.lang:12554",
+      "reason": "Keep the schedule hope after the confirmed dispatch and the report of small inbound food shipments.",
+      "proposal": "長官，新倫敦已確認我們送出了那批鋼材和蒸汽核心。他們送來的糧食少得可憐，但總比沒有好。希望他們會遵守時程！",
+      "sourceUtf16Sha256": "5b25fa00ccb59bee2d1bc459a265a4c6a0fbee22fbad93c202a2f27f4e0d9e16",
+      "reviewedTargetUtf16Sha256": "e3155be29dbe4443104f241b5fcb864c5b25639eff16f5a6520e742fa476899f"
+    },
+    {
+      "id": "english.lang:12558",
+      "reason": "The notice describes how often people fall ill as the cold increases.",
+      "proposal": "氣溫已經下降。天氣越冷，民眾生病就越頻繁。請留意工作場所和住處的溫度。",
+      "sourceUtf16Sha256": "f564583ad956aa64fd414add73633b4654a4a88ba77acc374cabba19e7b0af8a",
+      "reviewedTargetUtf16Sha256": "334e9866f04a2491ef015c48b14e07b7da24f2b951ee40a00754a413c876a4c4"
+    },
+    {
+      "id": "english.lang:12565",
+      "reason": "Keep the critical warning distinct from the explicit 90 percent threshold in the body.",
+      "proposal": "能量塔壓力危急！",
+      "sourceUtf16Sha256": "25c10c4c658e653098fff2df7a1216b44f070ca000c18bf2835260606b0fe077",
+      "reviewedTargetUtf16Sha256": "3b67e85afd2316e82cc18badbc46f5c14c0e718c8a2b125e84904a9846a8bb03"
+    },
+    {
+      "id": "english.lang:12567",
+      "reason": "Keep the mild frostbite description and the separate gravely ill status.",
+      "proposal": "有人輕微凍傷，成了重病患者",
+      "sourceUtf16Sha256": "e1f1eef936598cc615a9c8f3f91e326057d1a8826ab5a4419734f5df1f913b3f",
+      "reviewedTargetUtf16Sha256": "fb77218f140000c48d74793b904131823ca95813f9f10451497924af33d3d3ba"
+    }
+  ],
+  "completeMessageParents": 414,
+  "messageParentMembershipSha256": "97a117d2306b7516a7d0caacf5747cc687064bc654de57dd356f0f5a79e6dc68",
+  "contextChecked": [
+    "Read all title and body occurrences in the twelve complete message families from Abilities through Temperature. Check scheduling versus starts, construction readiness versus active operation, promises versus completion and separate Hope and Motivation effects.",
+    "Compose every selected Builders SNOPS strike condition in both states. Retain the unconditional all-workplaces modifier in the Work Safety failure as well as the separate conditional line.",
+    "Compare Watchtower with its source-bound building name and the separate Mountain Watchtower site. Match the Cold tier label and the temperature overlay binding, and retain the two law objects in the source Care House and Public House result bodies despite unusual source verbs.",
+    "Check the English and legacy Polish display dispositions for the demo end, test suffix, status-prefixed prototype notes and four marker-only temperature fields. Preserve the quoted Base name and every recorded marker boundary.",
+    "Compare different refugee and Arks quest results, the storm preparations, and the Reconquest dispatch, receipt, population and shipment sequence. Static token compositions do not establish runtime formatter or rendering results."
+  ],
+  "contextOnlyDependencies": {
+    "english.lang:11827": [
+      "english.lang:10150",
+      "english.lang:11415"
+    ],
+    "english.lang:12026": [
+      "english.lang:11774"
+    ],
+    "english.lang:12214": [
+      "english.lang:9893"
+    ],
+    "english.lang:12270": [
+      "english.lang:323",
+      "english.lang:17722",
+      "english.lang:17724",
+      "english.lang:17726"
+    ],
+    "english.lang:12391": [
+      "english.lang:9650"
+    ],
+    "english.lang:12535": [
+      "english.lang:353"
+    ]
+  }
+}
