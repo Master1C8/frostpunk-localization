@@ -1,0 +1,451 @@
+{
+  "schemaVersion": 1,
+  "locale": "zh-TW",
+  "reviewer": {
+    "provider": "openai",
+    "name": "gpt-6.1-sol",
+    "reasoning": "high"
+  },
+  "reviewKind": "coordinator paired semantic audit, partial coverage",
+  "manifest": {
+    "path": "dist/zh-TW-semantic-20261112/manifest.json",
+    "sha256": "453a86c64cd482665863281335a0a4c681615a25792f721b1afc4c5ca4ba62eb"
+  },
+  "targetLangSha256": "7cce0c36268e3ccb832c6ad4cce55d98cee909a547f1fd75fa3ab6ee5df4740d",
+  "nativeDraftSha256": "cf19a718466c2c64f8274f091236886bf79083e906441bf6e675e49992429d03",
+  "ranges": [
+    {
+      "first": 21589,
+      "last": 22275
+    }
+  ],
+  "nativeContexts": [],
+  "langReviewed": 687,
+  "nativeReviewed": 0,
+  "regressionsReviewedInScope": 393,
+  "reviewedIdsSha256": "d5cc7d0f9febc337567bd2a3d0df0b26482d162ebf5d1c061b93c8d3c8ab6f1d",
+  "reviewedPairedRowsSha256": "eaf844ce6792321e44e0f9a403e011229fb8b6123418d8b99363ceb6bc69e9c4",
+  "findings": [
+    {
+      "id": "english.lang:21598",
+      "reason": "Make the label-specific increase refer to the count of matching agents.",
+      "proposal": "讓帶有「{LabelName}」標記的{AgentTypeName}數量增加{Count}",
+      "sourceUtf16Sha256": "66cbfcd9dad86181a175892bc41e889767be426f2648038a22f218442fc14bd1",
+      "reviewedTargetUtf16Sha256": "0ac2a25ae5721bd611b2b6526fd52585c0092c6d75d2643d34fa8331e540d088"
+    },
+    {
+      "id": "english.lang:21610",
+      "reason": "Use the appropriate removal action for teams and physical Outposts.",
+      "proposal": "解散所有遠征隊，並撤除所有前哨站",
+      "sourceUtf16Sha256": "fb86c3ee8fda6acd8a8c4904fd1b38986633456551cf263b5797f19b543ac7ef",
+      "reviewedTargetUtf16Sha256": "03b418725e49e69c79724ca9b70cee5b37a872665796e40b9a810708432d28ce"
+    },
+    {
+      "id": "english.lang:21612",
+      "reason": "Describe filling the workplace with the specified agent type.",
+      "proposal": "在{WorkplaceNames}指派{AgentType}，直到工作名額全滿",
+      "sourceUtf16Sha256": "274a8296592dd5e77621f16589ccaf50e54a00faa3f1fd3c0b15eec52d27062e",
+      "reviewedTargetUtf16Sha256": "c962898dce29f36acfbb68026640a36c770efbfd0d1c800af3cd408afe042d68"
+    },
+    {
+      "id": "english.lang:21625",
+      "reason": "Use a count that accommodates any named agent type and retain the exact threshold relation.",
+      "proposal": "將{AgentTypeName}數量增加至{Count}",
+      "sourceUtf16Sha256": "71903c4db41a6ae8752ec134ecbdd645ab60bd1725dbf8cd91d16873803547dd",
+      "reviewedTargetUtf16Sha256": "0435a4e73937d3eff256684b5cbe3a7b9f57562872001717613f15ad1848c7d1"
+    },
+    {
+      "id": "english.lang:21626",
+      "reason": "Use a count that accommodates any named agent type and retain the exact threshold relation.",
+      "proposal": "讓{AgentTypeName}數量增加{Count}",
+      "sourceUtf16Sha256": "5f371b6a2287c86b8f02c7f7c3da5c87bbe8dc9ded0730bbc225cda39eaf1cac",
+      "reviewedTargetUtf16Sha256": "8f15ba2798e8e0bb252094a9af7757a2ae8c2cbca884ba826da6c7ca0987afb4"
+    },
+    {
+      "id": "english.lang:21633",
+      "reason": "Refer to the count of agents with the label and retain the exact decrease relation.",
+      "proposal": "讓帶有「{LabelName}」標記的{AgentTypeName}數量減少{Count}",
+      "sourceUtf16Sha256": "30ee6c30eb2389a6136f78d03fade091b177b38447789ab8d6ffef8289328339",
+      "reviewedTargetUtf16Sha256": "0c40f699d2ff3cfb72a81b4c72299d4658004ad76164ca1db9ff04d1298c76bd"
+    },
+    {
+      "id": "english.lang:21634",
+      "reason": "Refer to the count of agents with the label and retain the exact decrease relation.",
+      "proposal": "將帶有「{LabelName}」標記的{AgentTypeName}數量減至{Count}",
+      "sourceUtf16Sha256": "e80ad05fa3936de8bbb748e17c614bad16c11cd6011320767c52c4e6d94493a3",
+      "reviewedTargetUtf16Sha256": "7857d6d6f8560fa7bd4b2078ffeda5c31220662b042445d7875fd1eaf5e84bbb"
+    },
+    {
+      "id": "english.lang:21640",
+      "reason": "Use the established Taiwan UI verb for Search.",
+      "proposal": "搜尋{ExpeditionSiteName}",
+      "sourceUtf16Sha256": "9a55f3838f052099f4e784f90ffb328f302ec53ecd9c26bdcef7f620a0cab426",
+      "reviewedTargetUtf16Sha256": "239825bcb4393e6e2abb46758a9ec0ceae833b21444523498f44d478fac5ae2a"
+    },
+    {
+      "id": "english.lang:21651",
+      "reason": "Keep the requested level as the target of the safety objective.",
+      "proposal": "讓工作場所的安全等級達到{MinimalWorkSafetyLevel}",
+      "sourceUtf16Sha256": "d05675599d0763ebefa6cdf88b5b4d7fd71572d52926812d174c845cdefd0770",
+      "reviewedTargetUtf16Sha256": "45dcda52cde7a169897388a835058d55268504d9184c322006c4bec342ce129c"
+    },
+    {
+      "id": "english.lang:21667",
+      "reason": "Keep the forward-looking adequacy of the deposit without assigning a long duration.",
+      "proposal": "這道無煙煤礦脈的煤炭足以應付我們未來一段時間的需求。只要在這裡規劃並建造一座煤礦場即可。",
+      "sourceUtf16Sha256": "8ef3d1482f59060fa6292f19f64372a787fd178941af33b8fcb4b9bac200647e",
+      "reviewedTargetUtf16Sha256": "51d429f430b12ed808837d1f8430dd01c4ca23edd9fad34384d48b6644c8d3a3"
+    },
+    {
+      "id": "english.lang:21691",
+      "reason": "Identify the wreck of the transport that held the Steam Cores.",
+      "proposal": "蒸汽核心運輸載具殘骸",
+      "sourceUtf16Sha256": "6e5364f599b06dfecf4c28b4900ab6e5288bee95c7a978cecb5d683f897e075f",
+      "reviewedTargetUtf16Sha256": "e73de0527375da0ce2eaf9014c6d1347dd5586af2a2ce47711931f57deec454b"
+    },
+    {
+      "id": "english.lang:21698",
+      "reason": "Use the wording of the 29 source-identical Steelworks extraction prompts.",
+      "proposal": "在附近建造鋼鐵廠，開始開採。",
+      "sourceUtf16Sha256": "637b773a5fe4cf0c2dd6053f2ea353344dd08b7769e1f7a84bf50dbbfb27a6e8",
+      "reviewedTargetUtf16Sha256": "a290384ee4e5bc5c7c9a1f99844c2d0168488a00ebc9cd649e430226e850ef6c"
+    },
+    {
+      "id": "english.lang:21712",
+      "reason": "Use a generic resource unit so that the cost change reads naturally.",
+      "proposal": "製造義肢將少用5單位鋼材。",
+      "sourceUtf16Sha256": "4febabbe9169bf618ed85f73d37c5e274bece9d4b69316bfca42311a671cfc93",
+      "reviewedTargetUtf16Sha256": "ff658ecde9f665db3d589085091a2b68eb7169a521285b0237e7b1b2e5f80d08"
+    },
+    {
+      "id": "english.lang:21714",
+      "reason": "Use the same generic resource unit in the unlocked effect.",
+      "proposal": "現在製造義肢可少用5單位鋼材。",
+      "sourceUtf16Sha256": "a190599cc8d72e2ca5ce415d6570520a35618c7d88e7ad292d6a95741c8844cc",
+      "reviewedTargetUtf16Sha256": "1cbf6531a78afeb21a5fafb1218f4ee609b9f68b24ea18602fa1aa7b46d40068"
+    },
+    {
+      "id": "english.lang:21718",
+      "reason": "State each separate resource cost reduction with a generic resource unit.",
+      "proposal": "製造自動機時，將少用20單位木材與20單位鋼材。",
+      "sourceUtf16Sha256": "92c3cd4060759cf5fe167354aed5504eb48adc7d0b70f38356786629e940894d",
+      "reviewedTargetUtf16Sha256": "e1cb37fd686abbd097332a11ffc5ad7ea28f1af254283f0a5fe74360746fa2e2"
+    },
+    {
+      "id": "english.lang:21720",
+      "reason": "State each separate resource cost reduction with a generic resource unit.",
+      "proposal": "製造自動機時，現在會少用20單位木材與20單位鋼材。",
+      "sourceUtf16Sha256": "a81456fbba52e37f77dc43b8d96e4a782ba4e613c0d47d6cbfe88e5059abb590",
+      "reviewedTargetUtf16Sha256": "6326592cdb2ede638c84c3b95b972a17bd338edd3733f91b7fd994d4dd556939"
+    },
+    {
+      "id": "english.lang:21721",
+      "reason": "Express the absolute gain from the stated 60% base and align the three integration tiers.",
+      "proposal": "改善自動機在工作場所的整合，使其效率提高10個百分點，達到70%。",
+      "sourceUtf16Sha256": "c483cb5c6b2d94ecf76cd70171551a47fc4a8603cadd4cfd584ca98e35b57f4a",
+      "reviewedTargetUtf16Sha256": "b26c8dfa62ca9e0c9c2c84118ca1b25e076b0de986d63c87ef8578584bc3cef0"
+    },
+    {
+      "id": "english.lang:21724",
+      "reason": "State each separate resource cost reduction with a generic resource unit.",
+      "proposal": "製造自動機時，將再少用30單位木材與30單位鋼材。",
+      "sourceUtf16Sha256": "27185d211188101bd321dcbde026500590d7592e250093c17f5a018626c110d7",
+      "reviewedTargetUtf16Sha256": "dbea154fcc7fc6ca1ec012405a091bd44e65becd5e121b39c9a0926e135398ef"
+    },
+    {
+      "id": "english.lang:21726",
+      "reason": "State each separate resource cost reduction with a generic resource unit.",
+      "proposal": "製造自動機時，現在會再少用30單位木材與30單位鋼材。",
+      "sourceUtf16Sha256": "9e537f489bd6d395cf1a95eaa2c7b6320b98386270ce9ed280f699a895bdab76",
+      "reviewedTargetUtf16Sha256": "f4daf9190dcfc26678304608b87f91eee754b50b54facbe0a0f22316eb459f1f"
+    },
+    {
+      "id": "english.lang:21776",
+      "reason": "Keep the speed improvement for both the teams and the resource transports.",
+      "proposal": "前哨隊的行進速度及資源運送速度將提高50%。\n\n",
+      "sourceUtf16Sha256": "c5003d2cbb99307f8cc1fefdd24f9a8153e703fb0f210facd6ae17f0d573845a",
+      "reviewedTargetUtf16Sha256": "85d20da7d4868291fc78668ba033341ed91c9da318807bbfd8f93cb49870ba65"
+    },
+    {
+      "id": "english.lang:21778",
+      "reason": "Keep the speed improvement for both the teams and the resource transports.",
+      "proposal": "前哨隊的行進速度及資源運送速度將提高50%。\n",
+      "sourceUtf16Sha256": "7aa0722c9f1ff0c599a959f51c98c6d546105e9a0abb218e9fa7ff7fef1f64af",
+      "reviewedTargetUtf16Sha256": "33becbecb601439d0aecc6980ed8b67ce21d068b89d5b35eaa3e41a2a2803b8f"
+    },
+    {
+      "id": "english.lang:21789",
+      "reason": "Render the improvement to workplace organisation idiomatically.",
+      "proposal": "透過更完善的工作安排，從|#if Winterhome|廢墟及煤堆|#else|煤堆、木箱及鋼製殘骸|#endif|採集資源的速度將提高15%。",
+      "sourceUtf16Sha256": "9de87ed74c851e54d9b032c29804af269289bce2aaeb4193092a1f73f4aef433",
+      "reviewedTargetUtf16Sha256": "820fa099417a867136b39dec1a9528cfb6c0481a1bf7f1874889886b8c9eae7c"
+    },
+    {
+      "id": "english.lang:21838",
+      "reason": "State each separate resource cost reduction with a generic resource unit.",
+      "proposal": "建造住宅時，將少用10單位木材與10單位鋼材。",
+      "sourceUtf16Sha256": "65e845e85c6e9dd52e75daef7837e99425b746946b9ea4257d0f49674eec66eb",
+      "reviewedTargetUtf16Sha256": "bb821a94603859dac1f295af61afd32b2ff65c014013fd81c6d1a207d36cc669"
+    },
+    {
+      "id": "english.lang:21840",
+      "reason": "State each separate resource cost reduction with a generic resource unit.",
+      "proposal": "建造住宅時，現在會少用10單位木材與10單位鋼材。",
+      "sourceUtf16Sha256": "c63af2dba65da246fd37f80cef479ad1cf8a1110f3ec7ffdc9ca057b6fd1eddb",
+      "reviewedTargetUtf16Sha256": "024b316adf81f162cff0720ed67f818d775a7ca35b59d383c9d837dcac3b3cc9"
+    },
+    {
+      "id": "english.lang:21935",
+      "reason": "Retain the protective purpose stated in the technology description.",
+      "proposal": "可建造風暴庇護所，在風暴期間保護居民。",
+      "sourceUtf16Sha256": "a355bd0099cf063892243d91ef90645e82dfd29e08dd6d27e72283781cb6ad62",
+      "reviewedTargetUtf16Sha256": "ffb0e5da97d38b4fed9de9bf95476a5efb324632c858556634c5ce08eb8dee47"
+    },
+    {
+      "id": "english.lang:22046",
+      "reason": "Retain the diarist’s collective departure and the stated elapsed time.",
+      "proposal": "1\n00:00:03,000 --> 00:00:10,000 \n帝國探勘公司助理工程師優菲米亞・麥克拉克蘭的私人日誌\n\n2\n00:00:12,500 --> 00:00:17,500\n我們告別伯明罕熟悉的牆垣，已經5週了。\n\n3\n00:00:20,000 --> 00:00:22,000\n這幾週充滿了未知。\n\n4\n00:00:22,000 --> 00:00:24,000\n有掙扎。\n\n5\n00:00:24,000 --> 00:00:25,500\n也有希望。\n\n6\n00:00:27,500 --> 00:00:29,500\n終於……\n\n7\n00:00:33,000 --> 00:00:36,000\n我們抵達了岸邊……\n\n8\n00:00:38,000 --> 00:00:41,000\n到目前為止，已有三人喪命。\n\n9\n00:00:42,000 --> 00:00:47,500\n照IEC的說法，這是「進步的一點小代價」。\n\n10\n00:00:49,000 --> 00:00:53,000\n我只能盼自己別落得和那三人一樣的下場。\n\n11\n00:00:53,000 --> 00:00:59,500\n他們說沒什麼好怕的，說我們這整趟旅程……\n\n12\n00:00:59,500 --> 00:01:02,500\n……只是以防萬一。\n\n13\n00:01:04,000 --> 00:01:07,000\n可是現在……\n\n14\n00:01:07,000 --> 00:01:12,500\n天氣似乎正在變化。\n\n15\n00:01:12,500 --> 00:01:15,000\n而冬天……\n\n16\n00:01:15,000 --> 00:01:17,000\n冬天……\n\n17\n00:01:17,000 --> 00:01:20,000\n……似乎已無可避免。",
+      "sourceUtf16Sha256": "bde08fa0a7e8dca1dc628615766fa8cde7ea294316dfdc94e22aeb2028ff07ab",
+      "reviewedTargetUtf16Sha256": "c186d392d93caaab649163eb0b4f4434971e0382066229b4acb37a02654140a8"
+    },
+    {
+      "id": "english.lang:22047",
+      "reason": "Keep the tendency of deals to change, echoing the instability of snow.",
+      "proposal": "1\n00:00:04,500 --> 00:00:07,000 \n有人說，雪是死的。\n\n2\n00:00:08,000 --> 00:00:10,500\n但我們體會到的恰好相反。\n\n3\n00:00:11,500 --> 00:00:15,500\n雪總在變…… \n\n4\n00:00:16,000 --> 00:00:18,500\n從不穩定…… \n\n5\n00:00:19,000 --> 00:00:23,000\n一刻也不安分。\n\n6\n00:00:23,500 --> 00:00:27,500\n我們從大風暴中活了下來。\n\n7\n00:00:29,500 --> 00:00:34,000\n那場風暴奪走了我們許多東西。\n\n8\n00:00:37,000 --> 00:00:41,000\n卻也給了我們一些回報。\n\n9\n00:00:45,000 --> 00:00:49,500\n狂風讓過去的遺物重見天日。\n\n10\n00:00:50,000 --> 00:00:53,000\n有些遺物能為未來帶來希望。\n\n11\n00:00:53,500 --> 00:01:02,500\n我們的任務很簡單：抵達指定地點，建起可靠的營地，再建立穩定的補給線。\n\n12\n00:01:03,000 --> 00:01:07,000\n作為回報，我們會得到食物和必需品。\n\n13\n00:01:09,000 --> 00:01:12,000\n很公平的交易。\n\n14\n00:01:13,000 --> 00:01:18,000\n可是……交易有個古怪的地方。\n\n15\n00:01:19,000 --> 00:01:26,000\n就像雪一樣，往往會變。\n\n",
+      "sourceUtf16Sha256": "36a04f543d17a6c051c3fc8cfa7d95609ebac5c3807db5850a499fa64e33c6bb",
+      "reviewedTargetUtf16Sha256": "984aff4ce3d1c1e388268d3cda38a1dd0047594af5f33c2f918f20c922e78ec1"
+    },
+    {
+      "id": "english.lang:22048",
+      "reason": "Keep wealth and social class as the two explicit axes.",
+      "proposal": "1\n00:00:03,000 --> 00:00:09,000\n我們在沉寂冰冷的世界裡徘徊，望不見地平線。\n\n2\n00:00:11,000 --> 00:00:17,000\n昔日的統治者，如今已失去自豪與榮光。\n\n3\n00:00:20,000 --> 00:00:24,000\n我們推動進步的巨輪，彷彿還是昨天的事。\n\n4\n00:00:26,000 --> 00:00:29,000\n直到冰霜……讓一切戛然而止。\n\n5\n00:00:30,000 --> 00:00:33,000\n來得突然，毫無預警。\n\n6\n00:00:36,000 --> 00:00:41,000\n時勢一變……我們誰都躲不過……\n\n7\n00:00:41,000 --> 00:00:44,000\n……無論貧富，也無論身處哪個階級。\n\n8\n00:00:45,000 --> 00:00:53,000\n大雪奪走了我們的世界，也一併奪走了我們最後一絲……\n\n9\n00:00:54,000 --> 00:00:56,000\n……人性。\n\n10\n00:01:10,000 --> 00:01:18,000\n我們告別了富足的日子。活下來的人，得學著適應了。\n\n11\n00:01:19,000 --> 00:01:23,000\n我們決定離開家園，往北走。\n\n12\n00:01:26,000 --> 00:01:30,000\n我們走了好幾週……也許好幾個月……\n\n13\n00:01:31,000 --> 00:01:36,000\n拋下了曾以為成就了我們的一切。\n\n14\n00:01:38,000 --> 00:01:40,000\n是希望……\n\n15\n00:01:40,000 --> 00:01:42,000\n……推著我們前進。\n\n16\n00:01:44,000 --> 00:01:49,000\n慢慢地，一步一步。\n\n17\n00:01:51,000 --> 00:01:54,000\n我們知道這趟旅程要付出什麼代價。\n\n18\n00:01:55,000 --> 00:01:58,000\n而那代價，我們已經付了。\n\n19\n00:01:58,000 --> 00:02:00,000\n付了一百次。\n\n20\n00:02:02,000 --> 00:02:06,000\n終於……時候到了。\n\n21\n00:02:07,000 --> 00:02:12,000\n該在這世上建起最後一座城市了。",
+      "sourceUtf16Sha256": "4267259ef676eb82f9099e61d54a4de1b6f86c84508a27099b2724c8839609da",
+      "reviewedTargetUtf16Sha256": "b2eeaab12addc2ee047cd3de86e6e4ced7149ab61ab1c33a275eace55f027806"
+    },
+    {
+      "id": "english.lang:22049",
+      "reason": "Keep the message addressed to any possible recipient beyond the speaker.",
+      "proposal": "1\n00:00:07,400 --> 00:00:13,000\n給外面的人。如果還有人在……\n\n2\n00:00:15,000 --> 00:00:21,300\n請記得，我們曾在這裡，也已竭盡所能。\n\n3\n00:00:23,500 --> 00:00:30,500\n我們這些倖存者，因自己的錯誤而走上絕路，\n\n4\n00:00:32,000 --> 00:00:36,500\n明知其中的風險，也明白得付出什麼代價……\n\n5\n00:00:39,000 --> 00:00:42,000\n還是放手一搏，抓住最後一次機會。\n\n6\n00:00:48,000 --> 00:00:51,000\n而我們失敗了。",
+      "sourceUtf16Sha256": "1c2f6614157b380c456d69d862505a1f85280ff180c06d55477ebda4cc50147e",
+      "reviewedTargetUtf16Sha256": "7cf5e48b7fc562deea34b60fc2e2bb943ade78700c75dc7e5318b3dda35086db"
+    },
+    {
+      "id": "english.lang:22156",
+      "reason": "Keep the patch note’s stated expectation about the time to reach the Infirmary.",
+      "proposal": "新功能\n|Point| 新增無盡模式\n\n修正\n|Point| 當所有看守都忙於其他工作（例如施工）時，人員將無法被逮捕\n|Point| 重病者現在應會更及時前往醫院\n|Point| 斥候隊裡有人挨餓或患病時，不會再導致某些任務無法完成\n|Point| 冰牆鑽機系列現在會隨升級正確提高供暖等級\n|Point| 以滑鼠右鍵移動鏡頭時，建造面板不再關閉\n|Point| 使用 Alt+Tab 後，影片應不再消失\n|Point| 修正自動機斥候有時不會揭露新地點的錯誤\n|Point| 經濟面板現在會顯示照護所的正確空位數\n|Point| 修正存檔清單有時會從存檔選單消失的錯誤\n|Point| 派到木炭窯的自動機現在會計入《方舟》的任務目標\n|Point| 修正《冬日之家的殞落》中可藉重建前哨站取得額外煤炭的漏洞\n|Point| 最佳化陰影渲染系統並提升品質\n|Point| 其他小幅修正，恕不一一列舉",
+      "sourceUtf16Sha256": "ba3f3d22f9f6b9a992f0bc452bbb167952a1c949050d81bb99ac0632e7d7dcfb",
+      "reviewedTargetUtf16Sha256": "ec04ef6c1244366a4b09b0b9d8961ddd59d7d2be2709dbbc0ee73c98720cf2e8"
+    },
+    {
+      "id": "english.lang:22163",
+      "reason": "Keep the conditional need for a new playthrough.",
+      "proposal": "|Point| 修正裂谷地圖上的自動機尋路問題。現在自動機應會走橋梁，避免逕直走向目的地\n|Point| 自動機現在可以建造橋梁\n|Point| 改善市民尋路\n|Point| 無盡模式的積雪地和冰封林地新增地圖變體\n|Point| 多項縮時攝影修正\n|Point| 在其中一個裂谷地圖變體上，現在更容易放置能涵蓋更多資源堆的採集站\n|Point| 在其中一個峭壁地圖變體上，煤堆不再妨礙冰牆鑽機的放置\n|Point| 無盡模式中的冰牆鑽機現在會顯示正確的可用木材量\n|Point| 現在可以解鎖「科學方法，第2卷」成就\n|Point| 其他小幅錯誤修正\n\n有些修正可能要重新開一局遊戲才會生效。舊存檔仍可能遇到自動機尋路和資源放置方面的問題。",
+      "sourceUtf16Sha256": "8986418a7c344c554f08cf6a07eca04ada8e05f0bf18af66649829111aacc04f",
+      "reviewedTargetUtf16Sha256": "25f19c5181f738990c4cc07f1104c2c9627a1e7c0fe5a0d5484b9e336661363b"
+    },
+    {
+      "id": "english.lang:22169",
+      "reason": "Keep the foraging purpose and describe diminishing sources idiomatically.",
+      "proposal": "|Point| 建造能量塔：從零開始，一步步建起能量塔\n|Point| 工作場所安全：安全過低會導致工地上的工人患病或受傷，甚至在重大事故中喪命\n|Point| 罷工：惡劣的工作或生活條件會引發罷工，讓工程停擺，迫使你作出艱難的抉擇\n|Point| 有毒氣體：從能量塔豎井逸出，影響整個建造工地\n|Point| 碼頭：卸下船隻運來的大量資源\n|Point| 電報站：維繫你與故鄉的聯繫，也是請求增援的唯一途徑\n|Point| 囚犯：廉價而服從的勞動人力，需要持續監視\n|Point| 採食隊：派他們出去繪製地圖，尋找迅速枯竭的食物來源",
+      "sourceUtf16Sha256": "d52934a96a125a059184189606a0ba8c59b4f0ed12214795c6059219d6fdf1bd",
+      "reviewedTargetUtf16Sha256": "a85928385e3064d8893badfddfbd318c698aef29317f0a9592b5a454b33867e5"
+    }
+  ],
+  "completeFamilies": {
+    "Quests": 78,
+    "Resources": 35,
+    "Streets": 3,
+    "TEST_LONG": 1,
+    "Technologies": 231,
+    "Tutorial": 23,
+    "UI/Buttons": 33,
+    "UI/DemolishPainter": 2,
+    "UI/EndMessages": 18,
+    "UI/Expedition": 12,
+    "UI/Format": 21,
+    "UI/IntroSubtitles": 4,
+    "UI/Menu": 226
+  },
+  "familyMembershipSha256": "65f5f76eef2897e5acb5c8d0ad80d2838b38a985049d87eed365523eb0d175ad",
+  "keyGroupCount": 133,
+  "keyGroupMembershipSha256": "8c04d935273eac4ca7af21a0d572835e77770979f69afb38f0bf3f440c8df73d",
+  "unchangedDisplayVerified": [
+    "english.lang:22032",
+    "english.lang:22033",
+    "english.lang:22036",
+    "english.lang:22037",
+    "english.lang:22225",
+    "english.lang:22228",
+    "english.lang:22229",
+    "english.lang:22230",
+    "english.lang:22232",
+    "english.lang:22233",
+    "english.lang:22234",
+    "english.lang:22235",
+    "english.lang:22236",
+    "english.lang:22237",
+    "english.lang:22238",
+    "english.lang:22239",
+    "english.lang:22240",
+    "english.lang:22241",
+    "english.lang:22242",
+    "english.lang:22243"
+  ],
+  "wholeValueLocksVerified": [
+    "english.lang:21656",
+    "english.lang:21657",
+    "english.lang:21658",
+    "english.lang:21659",
+    "english.lang:21660",
+    "english.lang:21661",
+    "english.lang:21662",
+    "english.lang:21663",
+    "english.lang:21664",
+    "english.lang:21665",
+    "english.lang:21666",
+    "english.lang:21669",
+    "english.lang:21682",
+    "english.lang:21705",
+    "english.lang:22018",
+    "english.lang:22258"
+  ],
+  "protectedStatusPrefixesVerified": 3,
+  "introSubtitleCuesVerified": {
+    "english.lang:22046": 17,
+    "english.lang:22047": 15,
+    "english.lang:22048": 21,
+    "english.lang:22049": 6
+  },
+  "contextChecked": [
+    "Read all 687 paired fields in the complete listed families and verify all 133 key groups against the ordered corpus.",
+    "Review absolute objectives, incremental objectives, the resource list and all technology descriptions, names and short descriptions. Statically substitute representative numbers and agents and expand both gathering and healthcare branches.",
+    "Compare Winterhome generator capability wording and all 17 source-identical generator repair captions. Compare all 30 source-identical Steelworks extraction captions.",
+    "Review all four assembled opening subtitle tracks and compare all 59 cue indices, timing lines and line endings.",
+    "Read all menu and settings copy, including the full patch notes, the stored built-in autonyms and the lock on the shared volume template."
+  ],
+  "contextOnlyDependencies": {
+    "english.lang:21640": [
+      "english.lang:18801",
+      "english.lang:21964",
+      "english.lang:16770"
+    ],
+    "english.lang:21698": [
+      "english.lang:15899",
+      "english.lang:15902",
+      "english.lang:15907",
+      "english.lang:15912",
+      "english.lang:15917",
+      "english.lang:15936",
+      "english.lang:15939",
+      "english.lang:15943",
+      "english.lang:15946",
+      "english.lang:15949",
+      "english.lang:15952",
+      "english.lang:15955",
+      "english.lang:15958",
+      "english.lang:15961",
+      "english.lang:15964",
+      "english.lang:15967",
+      "english.lang:15970",
+      "english.lang:15973",
+      "english.lang:15976",
+      "english.lang:15979",
+      "english.lang:15982",
+      "english.lang:15985",
+      "english.lang:15988",
+      "english.lang:15991",
+      "english.lang:15994",
+      "english.lang:15997",
+      "english.lang:16001",
+      "english.lang:16038",
+      "english.lang:16041"
+    ],
+    "english.lang:21721": [
+      "english.lang:12587",
+      "english.lang:15252",
+      "english.lang:15258"
+    ],
+    "english.lang:21949": [
+      "english.lang:12635",
+      "english.lang:18639",
+      "english.lang:18640",
+      "english.lang:18641",
+      "english.lang:18642",
+      "english.lang:23107"
+    ],
+    "english.lang:21953": [
+      "english.lang:15461",
+      "english.lang:21954",
+      "english.lang:21956",
+      "english.lang:21957"
+    ],
+    "english.lang:21955": [
+      "english.lang:13381",
+      "english.lang:13383",
+      "english.lang:13385",
+      "english.lang:13387",
+      "english.lang:13389",
+      "english.lang:13391",
+      "english.lang:13393",
+      "english.lang:13395",
+      "english.lang:13397",
+      "english.lang:13399",
+      "english.lang:13401",
+      "english.lang:13403",
+      "english.lang:13405",
+      "english.lang:13407",
+      "english.lang:13409",
+      "english.lang:13411"
+    ],
+    "english.lang:21969": [
+      "english.lang:22745",
+      "english.lang:22961",
+      "english.lang:23062"
+    ],
+    "english.lang:22076": [
+      "english.lang:16770",
+      "english.lang:16772",
+      "english.lang:16775"
+    ],
+    "english.lang:22104": [
+      "english.lang:11605",
+      "english.lang:22162",
+      "english.lang:22163"
+    ],
+    "english.lang:22128": [
+      "english.lang:22129",
+      "english.lang:22130",
+      "english.lang:22131",
+      "english.lang:22187"
+    ],
+    "english.lang:22257": [
+      "english.lang:22258",
+      "english.lang:22259",
+      "english.lang:22260",
+      "english.lang:22261",
+      "english.lang:22262",
+      "english.lang:22263",
+      "english.lang:22264",
+      "english.lang:22265",
+      "english.lang:22266",
+      "english.lang:22267"
+    ]
+  },
+  "pendingCrossScopeChecks": [
+    {
+      "id": "english.lang:23107",
+      "dependency": "english.lang:21949",
+      "check": "Align the live shipment-limit label with the tutorial and the four scenario difficulty descriptions if the SelectionPanel owner confirms this is the same concept."
+    }
+  ],
+  "sourceDiscrepancies": [
+    {
+      "ids": [
+        "english.lang:22128",
+        "english.lang:22130",
+        "english.lang:22131"
+      ],
+      "observation": "The short Survivor Mode description says progress is saved on exit only. The splash mentions automatic saving and saving on exit, while the save/load tooltip separately restricts manual actions. Preserve each stored claim. Save trigger behavior is unverified."
+    }
+  ]
+}

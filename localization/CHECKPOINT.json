@@ -205,7 +205,7 @@
       "video": "not-applicable: source videos preserved",
       "publication": "not-authorized",
       "independentReview": "pending separate owner authorization at the editorial gate",
-      "nextAction": "Continue the same pinned semantic audit at LANG 21589 with the complete remaining Quests and Resources families, followed by Streets and Technologies. Retain exact coverage and hold the frozen target through the full pass. Adjudicate proposals and build the dependency closure after full coverage. Request separate authorization before independent review. Reserve game launches for final localization testing.",
+      "nextAction": "Continue the same pinned semantic audit at LANG 22276 with the complete UI OtherPanels family, followed by the remaining UI families and Upgrades. Retain exact coverage and hold the frozen target through the full pass. Adjudicate proposals and build the dependency closure after full coverage. Request separate authorization before independent review. Reserve game launches for final localization testing.",
       "measuredUsage": {
         "phase": "static preparation and probe, current High turn",
         "provider": "openai",
@@ -879,6 +879,17 @@
               "output_tokens": 13435,
               "reasoning_output_tokens": 5215,
               "total_tokens": 6341813
+            }
+          },
+          {
+            "phase": "semantic review of objectives, technologies, opening subtitles and menu fields",
+            "throughUtc": "2026-11-12T19:09:56.236Z",
+            "counts": {
+              "input_tokens": 2057393,
+              "cached_input_tokens": 1999616,
+              "output_tokens": 9511,
+              "reasoning_output_tokens": 2349,
+              "total_tokens": 2066904
             }
           }
         ],
@@ -2021,7 +2032,7 @@
         "boundary": "In-memory fixed-slot read-back. Locale bridge, visible output and independent semantic acceptance are pending."
       },
       "editorial": {
-        "semanticCoverageCredited": 21593,
+        "semanticCoverageCredited": 22280,
         "totalRequiredUnits": 23479,
         "knownTermConsistencyCandidates": [
           {
@@ -2069,11 +2080,11 @@
           "path": "dist/zh-TW-semantic-20261112/manifest.json",
           "sha256": "453a86c64cd482665863281335a0a4c681615a25792f721b1afc4c5ca4ba62eb"
         },
-        "langReviewed": 21589,
+        "langReviewed": 22276,
         "nativeReviewed": 4,
         "mandatoryRegressionUnits": 4151,
-        "mandatoryRegressionUnitsReviewed": 2567,
-        "findingsPendingAdjudication": 1496,
+        "mandatoryRegressionUnitsReviewed": 2960,
+        "findingsPendingAdjudication": 1528,
         "semanticReceipts": [
           {
             "path": "localization/locales/zh-TW/audit/semantic-20261112/001-buildings-events-expeditions-native.json",
@@ -2178,6 +2189,10 @@
           {
             "path": "localization/locales/zh-TW/audit/semantic-20261112/026-scenario-reactions-and-population.json",
             "sha256": "1b5b9fe2f8a8a7d79b17640611d38eb4808c4356c72ebcd6b1287b99b5fbd66b"
+          },
+          {
+            "path": "localization/locales/zh-TW/audit/semantic-20261112/027-objectives-technologies-and-menu.json",
+            "sha256": "bd7edb496d597c273b38306a1d6a25cbdd70939ea0aa08f49b9342b8062628a3"
           }
         ],
         "creditSpansReviewed": 201,
@@ -2337,6 +2352,14 @@
               "english.lang:21570"
             ],
             "observation": "The legacy Angry, Neutral and Optimistic keys contain DISSAPOINTED, WORRIED and NEUTRAL, respectively. Retain the displayed mood meanings and status prefix."
+          },
+          {
+            "ids": [
+              "english.lang:22128",
+              "english.lang:22130",
+              "english.lang:22131"
+            ],
+            "observation": "The short Survivor Mode description says progress is saved on exit only. The splash mentions automatic saving and saving on exit, while the save/load tooltip separately restricts manual actions. Preserve each stored claim. Save trigger behavior is unverified."
           }
         ],
         "completeExpeditionSiteParentsReviewed": 293
