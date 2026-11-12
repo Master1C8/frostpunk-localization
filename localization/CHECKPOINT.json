@@ -205,7 +205,7 @@
       "video": "not-applicable: source videos preserved",
       "publication": "not-authorized",
       "independentReview": "pending separate owner authorization at the editorial gate",
-      "nextAction": "Continue the same pinned semantic audit at LANG 22276 with the complete UI OtherPanels family, followed by the remaining UI families and Upgrades. Retain exact coverage and hold the frozen target through the full pass. Adjudicate proposals and build the dependency closure after full coverage. Request separate authorization before independent review. Reserve game launches for final localization testing.",
+      "nextAction": "Continue the same pinned semantic audit at LANG 22674 with the complete UI SelectionPanel family, followed by Tables, Tooltips, Trackers, WorldMapSelectionPanel and Upgrades. Retain exact coverage and hold the frozen target through the full pass. Adjudicate proposals and build the dependency closure after full coverage. Request separate authorization before independent review. Reserve game launches for final localization testing.",
       "measuredUsage": {
         "phase": "static preparation and probe, current High turn",
         "provider": "openai",
@@ -890,6 +890,17 @@
               "output_tokens": 9511,
               "reasoning_output_tokens": 2349,
               "total_tokens": 2066904
+            }
+          },
+          {
+            "phase": "semantic review of economy, notifications and quest interface",
+            "throughUtc": "2026-11-12T19:13:04.896Z",
+            "counts": {
+              "input_tokens": 1150567,
+              "cached_input_tokens": 1123840,
+              "output_tokens": 6745,
+              "reasoning_output_tokens": 1467,
+              "total_tokens": 1157312
             }
           }
         ],
@@ -2032,7 +2043,7 @@
         "boundary": "In-memory fixed-slot read-back. Locale bridge, visible output and independent semantic acceptance are pending."
       },
       "editorial": {
-        "semanticCoverageCredited": 22280,
+        "semanticCoverageCredited": 22678,
         "totalRequiredUnits": 23479,
         "knownTermConsistencyCandidates": [
           {
@@ -2080,11 +2091,11 @@
           "path": "dist/zh-TW-semantic-20261112/manifest.json",
           "sha256": "453a86c64cd482665863281335a0a4c681615a25792f721b1afc4c5ca4ba62eb"
         },
-        "langReviewed": 22276,
+        "langReviewed": 22674,
         "nativeReviewed": 4,
         "mandatoryRegressionUnits": 4151,
-        "mandatoryRegressionUnitsReviewed": 2960,
-        "findingsPendingAdjudication": 1528,
+        "mandatoryRegressionUnitsReviewed": 3358,
+        "findingsPendingAdjudication": 1549,
         "semanticReceipts": [
           {
             "path": "localization/locales/zh-TW/audit/semantic-20261112/001-buildings-events-expeditions-native.json",
@@ -2193,6 +2204,10 @@
           {
             "path": "localization/locales/zh-TW/audit/semantic-20261112/027-objectives-technologies-and-menu.json",
             "sha256": "bd7edb496d597c273b38306a1d6a25cbdd70939ea0aa08f49b9342b8062628a3"
+          },
+          {
+            "path": "localization/locales/zh-TW/audit/semantic-20261112/028-economy-notifications-and-quest-interface.json",
+            "sha256": "8c6becacfdfdd4668c1d42e2691d1e90bb265fc52db938795053d6496f211430"
           }
         ],
         "creditSpansReviewed": 201,
@@ -2360,6 +2375,12 @@
               "english.lang:22131"
             ],
             "observation": "The short Survivor Mode description says progress is saved on exit only. The splash mentions automatic saving and saving on exit, while the save/load tooltip separately restricts manual actions. Preserve each stored claim. Save trigger behavior is unverified."
+          },
+          {
+            "ids": [
+              "english.lang:22371"
+            ],
+            "observation": "The Steam Hub count has two nested if markers and a single endif in the stored source. The target preserves the complete control sequence. Runtime branch handling is unverified."
           }
         ],
         "completeExpeditionSiteParentsReviewed": 293
