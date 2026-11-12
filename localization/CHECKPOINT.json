@@ -205,7 +205,7 @@
       "video": "not-applicable: source videos preserved",
       "publication": "not-authorized",
       "independentReview": "pending separate owner authorization at the editorial gate",
-      "nextAction": "Continue the same pinned semantic audit at LANG 22674 with the complete UI SelectionPanel family, followed by Tables, Tooltips, Trackers, WorldMapSelectionPanel and Upgrades. Retain exact coverage and hold the frozen target through the full pass. Adjudicate proposals and build the dependency closure after full coverage. Request separate authorization before independent review. Reserve game launches for final localization testing.",
+      "nextAction": "Adjudicate all semantic proposals against their bound source and context. Apply accepted changes to authored inputs, rebuild and verify the corrected draft and prepare immutable first independent dependency closure. Request separate authorization before independent review. Reserve game launches for final localization testing.",
       "measuredUsage": {
         "phase": "static preparation and probe, current High turn",
         "provider": "openai",
@@ -901,6 +901,17 @@
               "output_tokens": 6745,
               "reasoning_output_tokens": 1467,
               "total_tokens": 1157312
+            }
+          },
+          {
+            "phase": "complete semantic coverage of selection, tooltips and world map interface",
+            "throughUtc": "2026-11-12T19:16:44.821Z",
+            "counts": {
+              "input_tokens": 1395925,
+              "cached_input_tokens": 1355648,
+              "output_tokens": 6667,
+              "reasoning_output_tokens": 1254,
+              "total_tokens": 1402592
             }
           }
         ],
@@ -2043,7 +2054,7 @@
         "boundary": "In-memory fixed-slot read-back. Locale bridge, visible output and independent semantic acceptance are pending."
       },
       "editorial": {
-        "semanticCoverageCredited": 22678,
+        "semanticCoverageCredited": 23479,
         "totalRequiredUnits": 23479,
         "knownTermConsistencyCandidates": [
           {
@@ -2091,11 +2102,11 @@
           "path": "dist/zh-TW-semantic-20261112/manifest.json",
           "sha256": "453a86c64cd482665863281335a0a4c681615a25792f721b1afc4c5ca4ba62eb"
         },
-        "langReviewed": 22674,
+        "langReviewed": 23475,
         "nativeReviewed": 4,
         "mandatoryRegressionUnits": 4151,
-        "mandatoryRegressionUnitsReviewed": 3358,
-        "findingsPendingAdjudication": 1549,
+        "mandatoryRegressionUnitsReviewed": 4151,
+        "findingsPendingAdjudication": 1574,
         "semanticReceipts": [
           {
             "path": "localization/locales/zh-TW/audit/semantic-20261112/001-buildings-events-expeditions-native.json",
@@ -2208,6 +2219,10 @@
           {
             "path": "localization/locales/zh-TW/audit/semantic-20261112/028-economy-notifications-and-quest-interface.json",
             "sha256": "8c6becacfdfdd4668c1d42e2691d1e90bb265fc52db938795053d6496f211430"
+          },
+          {
+            "path": "localization/locales/zh-TW/audit/semantic-20261112/029-selection-tooltips-and-world-map-interface.json",
+            "sha256": "4eebce1e9e6dbb223f38098a89a613385cd666c473358106a61a4436cba5bb3d"
           }
         ],
         "creditSpansReviewed": 201,
@@ -2381,9 +2396,25 @@
               "english.lang:22371"
             ],
             "observation": "The Steam Hub count has two nested if markers and a single endif in the stored source. The target preserves the complete control sequence. Runtime branch handling is unverified."
+          },
+          {
+            "ids": [
+              "english.lang:23281",
+              "english.lang:23288",
+              "english.lang:23289"
+            ],
+            "observation": "The Hard Society group has a difficulty placeholder for Hard and a displayed name identical to Easy. Preserve the original displayed Easy wording and the separate Hard placeholder."
+          },
+          {
+            "ids": [
+              "english.lang:23469",
+              "english.lang:23470"
+            ],
+            "observation": "The unused upgrade describes manufacturing Steam Cores and its source name says Stem Cores. Its own description establishes the intended referent. Preserve the legacy manufacturing claim and both status prefixes."
           }
         ],
-        "completeExpeditionSiteParentsReviewed": 293
+        "completeExpeditionSiteParentsReviewed": 293,
+        "semanticPassStatus": "Complete coordinator source-to-target audit on pinned preflight artifacts. Corrections and independent review pending."
       }
     },
     "th": {

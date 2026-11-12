@@ -1,0 +1,384 @@
+{
+  "schemaVersion": 1,
+  "locale": "zh-TW",
+  "reviewer": {
+    "provider": "openai",
+    "name": "gpt-6.1-sol",
+    "reasoning": "high"
+  },
+  "reviewKind": "coordinator paired semantic audit, final range",
+  "manifest": {
+    "path": "dist/zh-TW-semantic-20261112/manifest.json",
+    "sha256": "453a86c64cd482665863281335a0a4c681615a25792f721b1afc4c5ca4ba62eb"
+  },
+  "targetLangSha256": "7cce0c36268e3ccb832c6ad4cce55d98cee909a547f1fd75fa3ab6ee5df4740d",
+  "nativeDraftSha256": "cf19a718466c2c64f8274f091236886bf79083e906441bf6e675e49992429d03",
+  "ranges": [
+    {
+      "first": 22674,
+      "last": 23474
+    }
+  ],
+  "nativeContexts": [],
+  "langReviewed": 801,
+  "nativeReviewed": 0,
+  "regressionsReviewedInScope": 793,
+  "reviewedIdsSha256": "cbfa94e708939b0f5366a982d55f66a6aaee8bbd1fd0f1f73a5381f3c81b4049",
+  "reviewedPairedRowsSha256": "ac09d3a6f69555806c93d660cca15ba1a232af541f4a1bd6bd081fc6c51aba5d",
+  "findings": [
+    {
+      "id": "english.lang:22674",
+      "reason": "Identify the before and after values as the same workplace safety level used in the objective.",
+      "proposal": "{BuildingName}將安全等級從{SafetyLevelBefore}提升至{SafetyLevelAfter}。",
+      "sourceUtf16Sha256": "0f9f220fe2a5bbd3ca2974e613d8938fb9b0006f3db889685dad69ce7ea2b95a",
+      "reviewedTargetUtf16Sha256": "9126a46ed6384d7c291ccb90425ee07d292166c7f5376db0465940fdd4859552"
+    },
+    {
+      "id": "english.lang:22688",
+      "reason": "Use the transport action wording in the body preparation controls.",
+      "proposal": "[NOT USED] 距離下次可運送還有：",
+      "sourceUtf16Sha256": "58cb608f4b68009ef42c68072f5c80c62db219d9b76695498dfa6bd44e16542c",
+      "reviewedTargetUtf16Sha256": "ca63769767d705c1ae9897635eb0942df7bca7deee6d6a67b2c47eaa915bda02"
+    },
+    {
+      "id": "english.lang:22757",
+      "reason": "Keep the change to a different unloading resource.",
+      "proposal": "正在切換至另一種資源 ",
+      "sourceUtf16Sha256": "066ba29545991f52a6a6877844d88cbc80c370b263c1b756fbdb75abf8a24bce",
+      "reviewedTargetUtf16Sha256": "44aa15019d641bda35345bf95d6a463970a6a48becb14c99f7840a169de1e048"
+    },
+    {
+      "id": "english.lang:22771",
+      "reason": "Refer to the departure action named by Launch and its ready-to-depart label.",
+      "proposal": "無畏艦啟程所需的煤炭：",
+      "sourceUtf16Sha256": "f6c3e6ae802f341f4c6e6f474e5e360de664af36ff81124baecfdb369ae81a28",
+      "reviewedTargetUtf16Sha256": "6b809c0de4d3718793ce1918fe982e22b5ff5b63893b978b32d695a4395f86a8"
+    },
+    {
+      "id": "english.lang:22792",
+      "reason": "Refer to the departure action named by Launch and its ready-to-depart label.",
+      "proposal": "無畏艦啟程需要的煤炭量：",
+      "sourceUtf16Sha256": "5f2671d26d988fda36aadbcc366a0b21f88494d7b7ef085f94abbfc30e4fabbc",
+      "reviewedTargetUtf16Sha256": "acb1a071a97e2cb4a7312e482727d0cef17d61a1e1ef858214a46a53a7dc86ab"
+    },
+    {
+      "id": "english.lang:22833",
+      "reason": "Keep the duration of the team’s absence since it set out.",
+      "proposal": "打獵通常需要12小時。 \n獵人已外出{ExpeditionDuration}。",
+      "sourceUtf16Sha256": "7d66312c9a32cf9cfe815b15fc4e144d745d03c9df9572379f6248da4f820a21",
+      "reviewedTargetUtf16Sha256": "efdcaebd01310ebec60ea3ab44181a3a2305c0b85f5981dc707362fa9eca6a05"
+    },
+    {
+      "id": "english.lang:22834",
+      "reason": "Keep the duration of the team’s absence since it set out.",
+      "proposal": "遠征通常需要約一天。\n斥候已外出{ExpeditionDuration}。",
+      "sourceUtf16Sha256": "b8b27fb2791daa5254a772253dd2055474151df10466a378461ad3c1ab4df0ca",
+      "reviewedTargetUtf16Sha256": "d3cc4d0d9592cc09a39a1a633363dccee4d485165bc635d90c4c083bfa7357cf"
+    },
+    {
+      "id": "english.lang:22838",
+      "reason": "Retain the surveying status as ongoing during the stated duration.",
+      "proposal": "勘查遠征目的地已持續{ScoutingTime}……",
+      "sourceUtf16Sha256": "8e2e9464ef0339d2755f2c4b8ce0aaa0a57b67ca127f12f09e3ec6d8a8461eee",
+      "reviewedTargetUtf16Sha256": "68091661d1439b4108eaa03c3c8af298021b8de5a09819be91d340d6d7063f77"
+    },
+    {
+      "id": "english.lang:22867",
+      "reason": "Make the two inputs belong to the Generator and retain its production of steam.",
+      "proposal": "能量塔以煤炭和冰產生蒸汽，供應每座建築。",
+      "sourceUtf16Sha256": "fc20c556e8171bb5d7aa510c9b2e381332e962f4a46d45ac8d179fb0c09c18bc",
+      "reviewedTargetUtf16Sha256": "31be9d8f887adf8892961aba18be8cf8e84b5e7bc637ad7618670d7b45e78656"
+    },
+    {
+      "id": "english.lang:23006",
+      "reason": "Match the concise headcount label used in the research staffing HUD.",
+      "proposal": "人力：{CitizensCount}",
+      "sourceUtf16Sha256": "37185bf3d5809be32c9cd7b94c019e00afb4215636f32fdeffa5a93612b3bf59",
+      "reviewedTargetUtf16Sha256": "40679a3a0f5888f783d338c17da53870eb2ddf1badb57418adb7ccd91e486f6b"
+    },
+    {
+      "id": "english.lang:23078",
+      "reason": "Keep low supply distinct from imminent exhaustion and align the resource warning.",
+      "proposal": "我們的{Resource}庫存偏低！",
+      "sourceUtf16Sha256": "ebeae962c0b8397736135e2cbadef3ab4adab29fbcb49ab41d30cc53a5e303a6",
+      "reviewedTargetUtf16Sha256": "019f7576a644dce76362b1c292515684c5a8efe487ef328f0462934006826328"
+    },
+    {
+      "id": "english.lang:23107",
+      "reason": "Match the same Last Autumn logistical limit in the tutorial and difficulty descriptions.",
+      "proposal": "後勤上限：|#color=FFCD14|{ShipmentLimit}|#defaultcolor|",
+      "sourceUtf16Sha256": "11e0c29dac82a0a6b959ab10cfb407cd64eb35a87e1feb1823e768985c7cd2a0",
+      "reviewedTargetUtf16Sha256": "f42a5bf7d303b38edc89cdf6b8ad9264c92923e23113854a0a1a840a452e2d6b"
+    },
+    {
+      "id": "english.lang:23110",
+      "reason": "Name the action that orders the selected resources to be shipped.",
+      "proposal": "訂購物資",
+      "sourceUtf16Sha256": "edf06368aa6025d6899ef05c4224fe04ef23e5bd0802aee3862e276d3b77e6da",
+      "reviewedTargetUtf16Sha256": "f35caf388d776e3a7ca54834be717578c869e7b775b262593405f8975532251a"
+    },
+    {
+      "id": "english.lang:23149",
+      "reason": "Distinguish the actual research rate from the attainable rate shown during construction.",
+      "proposal": "研究速率：{ResearchRate}（可達速率：{PotentialResearchRate}）",
+      "sourceUtf16Sha256": "0eb0c1a0305738e8d05cd1337da17f7fbb31be38eb79094545e06d45599f772c",
+      "reviewedTargetUtf16Sha256": "a49e23877fbf23e9c628ce721c109431ee7fe26c3ef08356e4408f1e70d2a747"
+    },
+    {
+      "id": "english.lang:23192",
+      "reason": "Align the active shipment tab with the settlement shipment-in-transit label.",
+      "proposal": "貨物運送中",
+      "sourceUtf16Sha256": "11def23daf777d4934db928311f1dbc1d55e3d933ef7139a8439ba6965ef6d5d",
+      "reviewedTargetUtf16Sha256": "efabc387e1c46d95b52c9c3f1d0a2b36fb592dad77879289adcb937a2ae6dca7"
+    },
+    {
+      "id": "english.lang:23316",
+      "reason": "Keep this prohibition scoped to the class’s workplace assignment.",
+      "proposal": "此處不得指派{ClassName}。",
+      "sourceUtf16Sha256": "88d68c3128ef8e45d4f2ccf3fae84bee27aae9f96c81b4e4edc0102488d16503",
+      "reviewedTargetUtf16Sha256": "e5e201d8af30c435281b5b99078955bef09833409f0e8aeadc8dd16a5c254d90"
+    },
+    {
+      "id": "english.lang:23317",
+      "reason": "Describe the availability of workers for assignment.",
+      "proposal": "沒有可指派的人員",
+      "sourceUtf16Sha256": "4a7a71bf9fac4cffd795e39f5d9579a958a01c76c61d2222344278c20db363a2",
+      "reviewedTargetUtf16Sha256": "1af7c5d0c00af4a91151b420a3477e8408b816b6531afe81be71b2391ccdc810"
+    },
+    {
+      "id": "english.lang:23318",
+      "reason": "Describe removal of a workplace assignment.",
+      "proposal": "沒有可解除指派的人員",
+      "sourceUtf16Sha256": "09c8e7c8e18b734854ecca7f42ac81597106542fb59d9837d155b20f99e83180",
+      "reviewedTargetUtf16Sha256": "f451864734e30fba12c79e6f6f542851aeeec7b9c98ef0944b6e36fbc664d55e"
+    },
+    {
+      "id": "english.lang:23332",
+      "reason": "Keep the Telegraph Station action of ordering a new shipment of supplies.",
+      "proposal": "直接前往電報站下新訂單，安排運送物資",
+      "sourceUtf16Sha256": "ff9527256fed46672d419c01e0849437dcffb81ca11896e7abf28a32749e8a75",
+      "reviewedTargetUtf16Sha256": "6e17709b014172470992779cfba9bde730824ec94afb89bd0b90faa774d264e5"
+    },
+    {
+      "id": "english.lang:23338",
+      "reason": "Use the number of deployable scout teams stated by the related Beacon technologies.",
+      "proposal": "已達斥候隊數量上限",
+      "sourceUtf16Sha256": "de73c717196aa5b94502d2f29a966088abc2800261783778c515c04eed84b912",
+      "reviewedTargetUtf16Sha256": "82ee237e9d63c5e29984deb5138d545c6c000a93e9177653c331e45bce38e268"
+    },
+    {
+      "id": "english.lang:23361",
+      "reason": "Use the physical-resource gain label used by the adjacent Economy indicators.",
+      "proposal": "依取得量排序",
+      "sourceUtf16Sha256": "f039298f4509b9338fc570dcc18fb61c210421717f2da99d005e382f04074d41",
+      "reviewedTargetUtf16Sha256": "023f26f6fa3bbf06c8f9ee39c8b9aeea5860d612a61fee582e3dee5f4cbbe0ab"
+    },
+    {
+      "id": "english.lang:23375",
+      "reason": "Preserve the hunger threshold and the distinct starvation outcome.",
+      "proposal": "挨餓或情況更嚴重的人，工作效率會較低。瀕臨餓死的人終究會死亡。",
+      "sourceUtf16Sha256": "d305b6b621ca783d920119cdd666e49e1a5411a55a8066ca50cec22efdfe9ad0",
+      "reviewedTargetUtf16Sha256": "328ceab5f37f27b678635a8a98b5887fb9e3d31225709f8460c621e57c3537eb"
+    },
+    {
+      "id": "english.lang:23380",
+      "reason": "Preserve the cold threshold and the separate risk for people already freezing.",
+      "proposal": "感到寒冷或情況更嚴重的人，工作效率會較低。受凍的人可能凍死。",
+      "sourceUtf16Sha256": "11771b7b84abd3d1e5e42fd8840028844c2f19947b0d375256c8456cee58696f",
+      "reviewedTargetUtf16Sha256": "92634a1ff3e5ac1bcec834e527cc76dcbeebc95c920ce3807000a9371996d104"
+    },
+    {
+      "id": "english.lang:23397",
+      "reason": "Keep the current toxicity level label distinct from the concentration forecast.",
+      "proposal": "目前毒性等級：",
+      "sourceUtf16Sha256": "44fcf14ed3ca78b2a3d26c6bc4c3825c06f4398037c9e28d9e874e9148ae9376",
+      "reviewedTargetUtf16Sha256": "2b7b5534aae73c9e3a3cd5de2421441c82048fa91b13f002148ccdd07d407e54"
+    },
+    {
+      "id": "english.lang:23427",
+      "reason": "Preserve the source stub and distinguish depletable resources from an already depleted site.",
+      "proposal": "[NOT USED] 資源可能耗盡的前哨站說明文字",
+      "sourceUtf16Sha256": "a6944e74b8396b19cea511c8d936de88d9c8c1c8b91f993fd132a51dad5a4559",
+      "reviewedTargetUtf16Sha256": "24d4ded2142453e3b21bc34481a3581ea9c39da5eefdec79180fbe46b4bc6527"
+    }
+  ],
+  "completeFamilies": {
+    "UI/SelectionPanel": 547,
+    "UI/Tables": 33,
+    "UI/Tooltips": 153,
+    "UI/Trackers": 8,
+    "UI/WorldMapSelectionPanel": 52,
+    "Upgrades": 8
+  },
+  "familyMembershipSha256": "332dcf69523cc7dc75397850e9ae063afaffd3a49f08a4c86f575fb6e7660642",
+  "keyGroupCount": 154,
+  "keyGroupMembershipSha256": "86fe9b11dd0d9c0189ba82ad33eab493f0c5a2ab980b659d528dbd5b95cc3801",
+  "wholeValueLocksVerified": [
+    "english.lang:22686",
+    "english.lang:22737",
+    "english.lang:22802",
+    "english.lang:22928",
+    "english.lang:22941",
+    "english.lang:22962",
+    "english.lang:22980",
+    "english.lang:22985",
+    "english.lang:22990",
+    "english.lang:22998",
+    "english.lang:23004",
+    "english.lang:23005",
+    "english.lang:23007",
+    "english.lang:23008",
+    "english.lang:23009",
+    "english.lang:23025",
+    "english.lang:23033",
+    "english.lang:23082",
+    "english.lang:23093",
+    "english.lang:23176",
+    "english.lang:23179",
+    "english.lang:23183",
+    "english.lang:23377",
+    "english.lang:23378",
+    "english.lang:23447"
+  ],
+  "protectedStatusPrefixesVerified": 11,
+  "contextChecked": [
+    "Read all 801 paired fields of the six listed families and verify all 154 key groups.",
+    "Check the Dreadnought departure and supply requirements, Generator failures, staffing levels, resource gains and both ways to send groups to the city.",
+    "Compare the TLA shipment and research limits against the actual UI owners and the previously audited dependencies.",
+    "Check all 25 whole-value locks, 11 mixed status prefixes, the numbered percent pair, time schedules and representative branch expansions. These are static checks."
+  ],
+  "contextOnlyDependencies": {
+    "english.lang:22674": [
+      "english.lang:21651",
+      "english.lang:22311",
+      "english.lang:22691",
+      "english.lang:23273"
+    ],
+    "english.lang:22771": [
+      "english.lang:22767",
+      "english.lang:22776",
+      "english.lang:22777",
+      "english.lang:22778",
+      "english.lang:22779",
+      "english.lang:22780",
+      "english.lang:22781",
+      "english.lang:22791",
+      "english.lang:22792",
+      "english.lang:22798",
+      "english.lang:23322",
+      "english.lang:23463"
+    ],
+    "english.lang:23006": [
+      "english.lang:22613",
+      "english.lang:22766",
+      "english.lang:23004",
+      "english.lang:23007",
+      "english.lang:23010"
+    ],
+    "english.lang:23078": [
+      "english.lang:12813",
+      "english.lang:12814",
+      "english.lang:22465",
+      "english.lang:22468",
+      "english.lang:23074",
+      "english.lang:23076"
+    ],
+    "english.lang:23107": [
+      "english.lang:12635",
+      "english.lang:18639",
+      "english.lang:18640",
+      "english.lang:18641",
+      "english.lang:18642",
+      "english.lang:21949",
+      "english.lang:23106",
+      "english.lang:23108",
+      "english.lang:23109",
+      "english.lang:23110",
+      "english.lang:23111",
+      "english.lang:23112",
+      "english.lang:23203",
+      "english.lang:23332"
+    ],
+    "english.lang:23149": [
+      "english.lang:22286",
+      "english.lang:22630",
+      "english.lang:23059",
+      "english.lang:23148",
+      "english.lang:23150"
+    ],
+    "english.lang:23192": [
+      "english.lang:22587",
+      "english.lang:23123",
+      "english.lang:23124",
+      "english.lang:23125"
+    ],
+    "english.lang:23318": [
+      "english.lang:22745",
+      "english.lang:22961",
+      "english.lang:23062",
+      "english.lang:23316",
+      "english.lang:23317"
+    ],
+    "english.lang:23338": [
+      "english.lang:21879",
+      "english.lang:21881",
+      "english.lang:21882",
+      "english.lang:21884",
+      "english.lang:23336",
+      "english.lang:23337"
+    ],
+    "english.lang:23361": [
+      "english.lang:22324",
+      "english.lang:22330",
+      "english.lang:22353",
+      "english.lang:22364",
+      "english.lang:22365",
+      "english.lang:22367",
+      "english.lang:22372",
+      "english.lang:22383",
+      "english.lang:22862"
+    ],
+    "english.lang:23408": [
+      "english.lang:16049"
+    ],
+    "english.lang:23427": [
+      "english.lang:23428",
+      "english.lang:23443",
+      "english.lang:23462"
+    ]
+  },
+  "crossScopeChecksResolved": [
+    {
+      "id": "english.lang:23107",
+      "dependency": "english.lang:21949",
+      "decision": "Align both Last Autumn shipment limit labels."
+    },
+    {
+      "id": "english.lang:23361",
+      "dependency": "english.lang:22353",
+      "decision": "Use the Economy resource acquisition term in the gain sort action."
+    },
+    {
+      "id": "english.lang:23408",
+      "dependency": "english.lang:16049",
+      "decision": "Both exact source occurrences already share the same city label."
+    }
+  ],
+  "sourceDiscrepancies": [
+    {
+      "ids": [
+        "english.lang:23281",
+        "english.lang:23288",
+        "english.lang:23289"
+      ],
+      "observation": "The Hard Society group has a difficulty placeholder for Hard and a displayed name identical to Easy. Preserve the original displayed Easy wording and the separate Hard placeholder."
+    },
+    {
+      "ids": [
+        "english.lang:23469",
+        "english.lang:23470"
+      ],
+      "observation": "The unused upgrade describes manufacturing Steam Cores and its source name says Stem Cores. Its own description establishes the intended referent. Preserve the legacy manufacturing claim and both status prefixes."
+    }
+  ]
+}
