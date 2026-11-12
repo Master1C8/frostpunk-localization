@@ -124,8 +124,12 @@ def main():
     checkpoint = load(pin(CHECKPOINT))['locales']['zh-TW']
     spec = load(pin(args.corrections))
     assert spec['locale'] == 'zh-TW'
+    if not args.preflight_only:
+        assert spec['partialPreflightOnly'] is False
     pinned(spec['reviewReceipt'])
     manifest = load(pinned(spec['previousReviewManifest']))
+    if not args.preflight_only:
+        assert spec['reviewedUnitsAtFreeze'] == manifest.get('reviewUnits', manifest.get('closureUnits'))
     corpus = load(pinned(manifest['corrected'] if manifest['cycle'] == 1 else manifest['currentCorpus']))
     assert (spec['beforeLang'], spec['beforeNative']) == (corpus['target'], corpus['native']['authored'])
     assert spec['beforeLang'] == checkpoint['draft']['compiledLang']
