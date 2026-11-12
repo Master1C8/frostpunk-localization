@@ -1,0 +1,310 @@
+{
+  "schemaVersion": 1,
+  "locale": "es-419",
+  "reviewer": {
+    "provider": "openai",
+    "name": "gpt-6.1-sol",
+    "reasoning": "high"
+  },
+  "coordinatorTurnId": "01a1cd52-ae3e-77a3-b28a-449db8c9ace1",
+  "reviewKind": "coordinator paired semantic audit, partial coverage",
+  "manifest": {
+    "path": "dist/es-419-semantic-20261112/manifest.json",
+    "sha256": "a45b70370b926809b6102d9f5449e3a2ca82bc7877b288945854613deba26fb3"
+  },
+  "targetLangSha256": "a62234aa203158b2af067b261ed1e2feac873f0fd207c33977aa11312065d609",
+  "nativeDraftSha256": "b9c9978e7e4f5a0592da2643b500c4c4fe704d01e0b23580e900b823cec83aa6",
+  "ranges": [
+    {
+      "first": 12161,
+      "last": 12822
+    }
+  ],
+  "langReviewed": 662,
+  "nativeReviewed": 0,
+  "reviewedIdsSha256": "97a8e09e1601d34607f8757add54e8cd11f4d1d3cb7e35d19f3c43ba313e238e",
+  "reviewedPairedRowsSha256": "c0c7234cabb6be1e9c7f329d7e131d6f0949f93cad4f8d929f754f31357f66c5",
+  "completeStoredGroups": 357,
+  "completeStoredGroupNamesSha256": "1190c8c82a888ba1b2e4c9b7ac920f1b0bae42ea4a8f2e22c3f6fd9ac9d9f7e7",
+  "completeStoredGroupNamesEncoding": "JSON ASCII, two-space indent and trailing LF",
+  "uniqueSourceTargetPairs": 611,
+  "exactWholeValueDispositions": 22,
+  "messageFamilies": {
+    "Default": 184,
+    "Londoners": 4,
+    "Main Narrative Line - Scenarios": 112,
+    "Main Narrative Line": 14,
+    "Main Scenario Endgame": 34,
+    "Reconquest": 47,
+    "Temperature": 12,
+    "Tutorial": 108,
+    "Winterhome Scenario": 92,
+    "World Map": 4,
+    "_CONFIRMATION": 32,
+    "_GAMEPLAY": 19
+  },
+  "registeredSpecialFields": {
+    "FP-DYNAMIC": 19
+  },
+  "literalPlaceholderExamples": 40,
+  "placeholderExamplesSha256": "1b3267e525069083f07eee54b7d70404a4dc27797b06bd69c3cab1d59be2c8a6",
+  "closedExactRepeatLinks": [
+    "english.lang:12806"
+  ],
+  "openExactRepeatLinks": [
+    {
+      "sourceId": "english.lang:12813",
+      "laterId": "english.lang:22465",
+      "expectedWording": "¡Reservas bajas: {ResourceName}!",
+      "reason": "Use the same resource warning when reviewing the complete Notifications group."
+    },
+    {
+      "sourceId": "english.lang:12814",
+      "laterId": "english.lang:22468",
+      "expectedWording": "¡Reservas casi agotadas: {ResourceName}!",
+      "reason": "Use the same resource warning when reviewing the complete Notifications group."
+    }
+  ],
+  "linkedLaterTerminology": [
+    {
+      "id": "english.lang:15627",
+      "reason": "The Core stage named in the toxic-gas tutorial."
+    },
+    {
+      "id": "english.lang:22584",
+      "reason": "The exact Communicate action referenced by the settlement tutorial."
+    },
+    {
+      "id": "english.lang:22791",
+      "reason": "The exact launch button caption in the Dreadnought tutorial."
+    },
+    {
+      "id": "english.lang:21953",
+      "reason": "Separate Generator usability wording from the tutorials that explicitly mention active operation."
+    }
+  ],
+  "findings": [
+    {
+      "id": "english.lang:12174",
+      "reason": "Identify exposure to heat as the condition of the Snow Pit, consistent with the linked heating-zone event.",
+      "proposal": "Algunas personas se enfermaron al entrar en contacto con cadáveres en descomposición en una Fosa de nieve expuesta al calor.",
+      "sourceUtf16Sha256": "c5e3edb157077b428d64a2ae008978372430c03dd1ed48350b6634b01964e17f",
+      "reviewedTargetUtf16Sha256": "5a15dfdf7f60045eefbd4b42f2404c23368b2be9388318aa2713b63171c9ae87"
+    },
+    {
+      "id": "english.lang:12175",
+      "reason": "Keep the same Snow Pit condition in the notification title.",
+      "proposal": "Algunas personas se enfermaron al entrar en contacto con cadáveres en descomposición en una Fosa de nieve expuesta al calor",
+      "sourceUtf16Sha256": "ff8fca2fa0a37c93807ecd0825ac3a2d2cffaeb51cd6f000f9802cbd3d130afe",
+      "reviewedTargetUtf16Sha256": "da337ae60a030e974f3d68e0a148fb946c4d8c8df71c4b21af9d423f9d7c152a"
+    },
+    {
+      "id": "english.lang:12190",
+      "reason": "The notice describes rations being given today. Keep that tense and the purpose of faster recovery.",
+      "proposal": "Hoy se les dan raciones extra a los enfermos para que se recuperen más rápido.",
+      "sourceUtf16Sha256": "2cbc16c51dc87c785371efad9a2494d20637c5a4f6a9ae40a088ea332cf4e916",
+      "reviewedTargetUtf16Sha256": "5f70be84efaddd6c577d81ba85413ebeab5960b157343fd89352c68adc8ae821"
+    },
+    {
+      "id": "english.lang:12268",
+      "reason": "Match the operational wording of the Builders notice and retain the Default scenario’s Hope effect.",
+      "proposal": "¡Los primeros Agitadores ya están operativos! Tus palabras de aliento pueden llegar a más gente.\n\n|#color=4ac5e8|Sube la Esperanza",
+      "sourceUtf16Sha256": "bf2a31059f3897200d9f0657aa92ef12390ea531716c93790d5750326b4d11cf",
+      "reviewedTargetUtf16Sha256": "18ec1fb8ba9b9b8b23dd2071e942f97e5504628e47052d38ef73b8a23f0fe3be"
+    },
+    {
+      "id": "english.lang:12345",
+      "reason": "High Hope is the cause of fewer prospective departures. Use natural wording for a level that is already high.",
+      "proposal": "Como la Esperanza es alta, hay menos personas que quieren ir a Londres",
+      "sourceUtf16Sha256": "d8649a6ce1148e3b573c2b7873457968da747038de287cef3d7e7ad2beae55aa",
+      "reviewedTargetUtf16Sha256": "3468b4a96725bd90bec495b7909c495c3c87434589fe479d66cb1b5b30430e9c"
+    },
+    {
+      "id": "english.lang:12347",
+      "reason": "Mirror the high-Hope notice with the opposite condition and result.",
+      "proposal": "Como la Esperanza es baja, hay más personas que quieren ir a Londres",
+      "sourceUtf16Sha256": "c53872d935207792d626e8faaa78ce7b5d8783577748d0ff74cc857da7ae4336",
+      "reviewedTargetUtf16Sha256": "35933b5653d1e9024936eb88a872ec05f89818dab0bc38b22702553cef4c4655"
+    },
+    {
+      "id": "english.lang:12381",
+      "reason": "Make clear that too many people still need to recover after incomplete treatment.",
+      "proposal": "No lograste atenderlos a todos. Todavía hay demasiadas personas que no se han recuperado.\n\n|#color=d21820|Baja drásticamente la Esperanza\nAumenta drásticamente el Descontento",
+      "sourceUtf16Sha256": "96d9a0386383a51b7dbf98f235b476803067373bd3db689fb035f53b37e93067",
+      "reviewedTargetUtf16Sha256": "6b0c8845f7ea1b856ae0ca974fa2fdaef43964f2a6698de7593bf66d1bfe1448"
+    },
+    {
+      "id": "english.lang:12425",
+      "reason": "Refer to maintaining the Arks during the storm, in the context of automation and heating.",
+      "proposal": "Los Autómatas funcionan de maravilla. Ahora tenemos que fabricar suficientes para automatizar todas las operaciones esenciales de la ciudad antes de que llegue la tormenta.\n\nEs la única forma de asegurar el mantenimiento de las Arcas de plántulas durante la tormenta.\n\n|#color=4ac5e8|Sube la Esperanza",
+      "sourceUtf16Sha256": "61ef1553064e8663a65603740400ce58b995c5dd4a5316f22ab23909713fa568",
+      "reviewedTargetUtf16Sha256": "f11093ab02ee44174bfe0d3de625ecb7191e6aa8de270597725a7464fa3e6149"
+    },
+    {
+      "id": "english.lang:12439",
+      "reason": "Preserve the deliberate abandonment after the search is called off.",
+      "proposal": "Decidimos concentrarnos en nuestra misión y abandonar la búsqueda de Nuevo Manchester. Sus habitantes quedarán abandonados a su suerte.",
+      "sourceUtf16Sha256": "855bee984502b357a9249dcbd918fc8dd0b28c919fa69d261e67c52a0e4383af",
+      "reviewedTargetUtf16Sha256": "95dedd3ca4a762cc7cc87cfff88b781b0c3ce0ba47cf6e8c00684b9f3923ebe2"
+    },
+    {
+      "id": "english.lang:12443",
+      "reason": "Keep the expedition members as the people who nearly perished, in the messenger’s reported account.",
+      "proposal": "Primero debemos encontrar el camino a Nuevo Manchester. Su mensajero no logra ubicar la ciudad en el mapa.\n\nDice que su equipo cruzó un glaciar azotado por el viento y que sus integrantes estuvieron a punto de morir en el trayecto. ",
+      "sourceUtf16Sha256": "a5b849599fc41a617def6087f48788b389efb0f926ac10420a275e6f49537040",
+      "reviewedTargetUtf16Sha256": "32de55bca105a4c514b360e6fa98d1b8bea982a23beca0c35637475efb31d4ad"
+    },
+    {
+      "id": "english.lang:12455",
+      "reason": "Use a natural construction for the howling winds descending on the city.",
+      "proposal": "Los vientos se abaten sobre la ciudad entre aullidos y apagan toda esperanza. No estamos preparados.",
+      "sourceUtf16Sha256": "6b923a5c8da53604818dca929416194c27b00ea907ac26f745258fe013d41f7b",
+      "reviewedTargetUtf16Sha256": "c17029187c285c10e1a5005751d1e53b4e53e506a149e2434eb0e316794f7bc7"
+    },
+    {
+      "id": "english.lang:12542",
+      "reason": "Keep the prospect of repayment and the settlers’ choice of terms.",
+      "proposal": "Señor, nuestra gente celebra la noticia del acuerdo de alimentos con Aguas Termales. Tal vez tengamos que devolverles el favor de algún modo, pero será en las condiciones que nosotros decidamos.",
+      "sourceUtf16Sha256": "2942815acf9916e8fe5b0287d0c72b384ecb03a54314a08417fa77ec88272912",
+      "reviewedTargetUtf16Sha256": "e7e0b323136369671a273efb9c1d4f8e5e68455918c79b5dbaa0f29445cb8bb3"
+    },
+    {
+      "id": "english.lang:12558",
+      "reason": "The cold increases the frequency of illness. Express frequency explicitly.",
+      "proposal": "La temperatura ha bajado. Cuanto más frío hace, con más frecuencia se enferma la gente. Vigila la temperatura en los lugares de trabajo y en las viviendas.",
+      "sourceUtf16Sha256": "f564583ad956aa64fd414add73633b4654a4a88ba77acc374cabba19e7b0af8a",
+      "reviewedTargetUtf16Sha256": "2cae6f454e0b0b3495b206703283d148e73a3abdfb8154641e31b5578509d8f6"
+    },
+    {
+      "id": "english.lang:12565",
+      "reason": "Retain the approved Generator Stress label and the emphatic critical warning.",
+      "proposal": "¡Tensión del Generador en nivel CRÍTICO!",
+      "sourceUtf16Sha256": "25c10c4c658e653098fff2df7a1216b44f070ca000c18bf2835260606b0fe077",
+      "reviewedTargetUtf16Sha256": "1d1fb52d78134d1cb18670600aab0ea1871be548658ee91358faff9b6fb6e6a2"
+    },
+    {
+      "id": "english.lang:12616",
+      "reason": "Use the stored launch button caption at 22791 and retain the departure action.",
+      "proposal": "Cuando el Dreadnought esté listo, puedes hacerlo partir haciendo clic en el botón |#color=FFD000|Zarpar|#defaultcolor| de su panel. Para abrir ese panel, haz clic en el botón del Dreadnought en la esquina superior derecha de la pantalla o en su ubicación en el mapa de las Tierras Heladas.",
+      "sourceUtf16Sha256": "81038bf7e0a589ec5f24b0aed3051b515864461f6f50e9faed3ee2ae84a7357f",
+      "reviewedTargetUtf16Sha256": "b53e2538f8ee930820e3c39b9577d2409d084d5efc365ee25a7999e17fee321c"
+    },
+    {
+      "id": "english.lang:12646",
+      "reason": "Bind the gas cutoff to the named Generator stage, matching the construction prompts and building labels.",
+      "proposal": "|#color=FFD000||#defaultcolor|\n\nEl efecto de los gases tóxicos depende de su concentración (baja, media o alta), que se muestra debajo del indicador de temperatura.\n\nLos gases dejan de salir al completar «El núcleo» del Generador.",
+      "sourceUtf16Sha256": "8c8bea0293a14a7185e4c76458974eb01a36e795a2bb5f22813333e8b3f8779f",
+      "reviewedTargetUtf16Sha256": "a944471ef1c89f9ad17c02fd0301dd0d7e99aa5f090e6fe6791a27637197a8b1"
+    },
+    {
+      "id": "english.lang:12662",
+      "reason": "Use the proper gameplay term for the player’s Outpost.",
+      "proposal": "Más adelante en la partida, podrás usar un Equipo de construcción para mejorar las conexiones de tu Puesto avanzado con otros asentamientos.",
+      "sourceUtf16Sha256": "a4a6fff1987d0ee3ea184f5c31ed9282c62e63cfafa916aba77c9af9ce8a725e",
+      "reviewedTargetUtf16Sha256": "234f0e1af9bee276b7a7776e04831ff25cd7763de9df1b09126a22a3abb7399f"
+    },
+    {
+      "id": "english.lang:12665",
+      "reason": "Use the three actual category labels and keep housing and healthcare as one category.",
+      "proposal": "Las mejoras se agrupan en niveles. Los asentamientos pedirán primero las mejoras imprescindibles. Cuando se cubran sus necesidades básicas, se habilitarán mejoras más avanzadas.\nHay tres tipos de mejoras: «Comida», «Industria» y «Vivienda y atención médica». Cada asentamiento tiene sus propias necesidades. Enviar mejoras puede desencadenar sucesos en los que tendrás que tomar decisiones.",
+      "sourceUtf16Sha256": "30ca433bd60dc8012ca33096c98912b7ecc3fe5fbf6e91bb94a587283aa216b1",
+      "reviewedTargetUtf16Sha256": "42969cc978120ae089ed610d0964e833ada84060836469bb7d00fb56f800b45c"
+    },
+    {
+      "id": "english.lang:12678",
+      "reason": "Keep the banishment attributed to the people of Winterhome and agree with the collective subject.",
+      "proposal": "La gente de Winterhome ya no cree que puedas demostrar tu capacidad para dirigirla.\n\nIndignada por el tiempo valioso que se perdió bajo tu mando, la gente te destierra de la ciudad.",
+      "sourceUtf16Sha256": "33616c60e7d7a8880093d551ea7c40b7e25d6a44b448b48f3b1be4ab004d1ce0",
+      "reviewedTargetUtf16Sha256": "04d9c58337645d5843eca33c4a0de3c7e21725c809a462e13bc5553c7d7c97c8"
+    },
+    {
+      "id": "english.lang:12686",
+      "reason": "The Repair Station makes temporary repairs possible. Keep the Generator as the object being repaired.",
+      "proposal": "Nuestros Ingenieros terminaron de inspeccionar el Generador. ¡Tiene un defecto catastrófico!\n\nSeguirá averiándose y, cada vez que falle, empezará a aumentar la Tensión del Generador. Podremos hacer reparaciones provisionales con ayuda de la Estación de reparación, pero durarán poco. El Generador acabará averiándose de forma permanente y luego explotará por el aumento de la Tensión.\n\nWinterhome está condenada.",
+      "sourceUtf16Sha256": "0cc3579ec641cf5c3cb771f81504823e0fa478c3a878781eb554c533c898f971",
+      "reviewedTargetUtf16Sha256": "39d2187b264737ecead58f0e632ec20d3b23d68464a422bee8a3d610304a73ad"
+    },
+    {
+      "id": "english.lang:12692",
+      "reason": "The last chance is to make the Dreadnought depart. Distinguish launch from sending supplies.",
+      "proposal": "El Generador se averió de forma permanente. Explotará en unas 48 horas. Es la última oportunidad para hacer partir el Dreadnought.",
+      "sourceUtf16Sha256": "675f6120487f1882c0abb3e72082446b9eebbda6f775e71d15462f03962b288f",
+      "reviewedTargetUtf16Sha256": "9a39b4ef4082cc973cb1471261241de0579a8ef52c824354ee1bec20200b238b"
+    },
+    {
+      "id": "english.lang:12696",
+      "reason": "Use the departure terminology in the terminal failure notice as well.",
+      "proposal": "Fracasaste. El Generador se averió de forma permanente. Ya es demasiado tarde para hacer partir el Dreadnought.",
+      "sourceUtf16Sha256": "14ee4a250640476a846e952dcb70f7d00f0047127234ae045b6c77033a487ce3",
+      "reviewedTargetUtf16Sha256": "94de8cf7ea9cbccbb915aaa434663acdb4cdcf9ca23b05aebfa2f73db0b2077a"
+    },
+    {
+      "id": "english.lang:12702",
+      "reason": "The companion effect and the reviewed dilemma identify the 10% change as heat zone range.",
+      "proposal": "La reparación del Generador ha terminado. Ya puedes encenderlo sin peligro.\n\nPor desgracia, su rendimiento ha disminuido, así que el alcance de todas nuestras Zonas de calor se reducirá un 10%. La próxima avería será más difícil de reparar y tendrá consecuencias más graves.\n\n|#color=d21820|El alcance de las Zonas de calor se redujo un 10%.",
+      "sourceUtf16Sha256": "5767e801e1910893a6c4bf9cd743063a484179b144d55cef8a1c9bbe07caa5c6",
+      "reviewedTargetUtf16Sha256": "4cf1b640b480598cab95acd098821de7c8853a15b4244f290972a631fce3c1d1"
+    },
+    {
+      "id": "english.lang:12704",
+      "reason": "Separate the additional 10% range loss from the temperature level and the −20% cumulative effect.",
+      "proposal": "La reparación del Generador ha terminado. Ya puedes encenderlo sin peligro.\n\nPor desgracia, su rendimiento ha disminuido drásticamente. La temperatura de todas nuestras Zonas de calor bajará 1 nivel y su alcance se reducirá otro 10%. La próxima avería será más difícil de reparar y tendrá consecuencias más graves.\n\n|#color=d21820|La Calefacción bajó 1 nivel.\n|#color=d21820|El alcance de las Zonas de calor se redujo otro 10% (−20% en total).",
+      "sourceUtf16Sha256": "ed5122c2bf1d930efb9b8216f40fb3caa89c99512f4e22ef606ea98272001ae2",
+      "reviewedTargetUtf16Sha256": "59d40a6e381804fcbef7ee7c9700980d3d8005b3cf3f679bb1c2b38cdcf62de3"
+    },
+    {
+      "id": "english.lang:12706",
+      "reason": "Separate the additional 10% range loss from the temperature level and the −30% cumulative effect.",
+      "proposal": "La reparación del Generador ha terminado. Ya puedes encenderlo sin peligro, pero parece que se nos acaba el tiempo. Los daños son tan graves que la próxima avería será imposible de reparar. El Generador se apagará, empezará a acumular Tensión y acabará explotando.\n\nPara empeorar las cosas, su rendimiento ha disminuido de forma catastrófica. La temperatura de todas nuestras Zonas de calor bajará 1 nivel y su alcance se reducirá otro 10%. Tenemos que evacuar.\n\n|#color=d21820|LA PRÓXIMA AVERÍA SERÁ IMPOSIBLE DE REPARAR\n|#color=d21820|La Calefacción se redujo en 1 nivel más (−2 niveles en total).\n|#color=d21820|El alcance de las Zonas de calor se redujo otro 10% (−30% en total).",
+      "sourceUtf16Sha256": "a0a9c9df86d40b570185e0c9a867e08b1c9668b27316a864b82c221883644a7e",
+      "reviewedTargetUtf16Sha256": "f680868c0fa4f37a53f68f2ab1a2cc9c06148b1bf7872edf8439159e10a89249"
+    },
+    {
+      "id": "english.lang:12747",
+      "reason": "Match the explicit departure confirmation in the companion dilemma and retain the extra sentence about Winterhome.",
+      "proposal": "Una vez que parta la expedición, no habrá vuelta atrás. Será el fin de Winterhome. ¿Confirmas que quieres que el Dreadnought parta ahora?",
+      "sourceUtf16Sha256": "c40f40928f6d7e4916cd6182da1812b26ddbbd66e677306826c2d1c20ddc47b5",
+      "reviewedTargetUtf16Sha256": "c4e108707f471b0a6a20011e306f77e4b495bf690c17b35ee7e02623161f28bc"
+    },
+    {
+      "id": "english.lang:12758",
+      "reason": "The lie remains concealed after the engineer and family are sent. Keep the temporary qualifier.",
+      "proposal": "Cumpliste tu promesa y enviaste al Ingeniero y a su familia al Dreadnought. Tu mentira sigue oculta... por ahora.",
+      "sourceUtf16Sha256": "3b4b9e2106dc1d252a6572096f01b9a6f1dbe7f2bec64a933a9ef05fde62b7a5",
+      "reviewedTargetUtf16Sha256": "0da4a0d0aecac0842b3fe64317cc0ba2aeb694b66b230002fcae9ebe143e895b"
+    },
+    {
+      "id": "english.lang:12806",
+      "reason": "Use the exact notification caption at 22414, retaining ownership and a count-neutral title.",
+      "proposal": "¡Autómatas averiados de nuestro grupo: {LossCount}!",
+      "sourceUtf16Sha256": "c2b727dac5183141e59baf000fae114483fe5a979846f25ed64a63d917bddc73",
+      "reviewedTargetUtf16Sha256": "350c375213e90ef0b8555921db65959c6406617c6dcae8c6456299ab5d5d6219"
+    },
+    {
+      "id": "english.lang:12813",
+      "reason": "Use a compact, agreement-neutral warning for low reserves, with a literal resource-name slot.",
+      "proposal": "¡Reservas bajas: {ResourceName}!",
+      "sourceUtf16Sha256": "7d2dc32927012aebe901ab294c62fdcdb04224fdb8d59f8e27b9a92d9546f0e2",
+      "reviewedTargetUtf16Sha256": "ad23c0f1d32e38279624654c02d9f69a477b4cabcca7c44b75efa8002aa3323d"
+    },
+    {
+      "id": "english.lang:12814",
+      "reason": "Use a compact, agreement-neutral warning for near depletion, distinct from low reserves.",
+      "proposal": "¡Reservas casi agotadas: {ResourceName}!",
+      "sourceUtf16Sha256": "5d048688686ca31d246f9e8d66feca988d81a4372d9d1e30faeba61078b55f8b",
+      "reviewedTargetUtf16Sha256": "f377ec7b8370e46b2b24f8935b85ff448dce53d5316a4f485a2d8b8af3c0f06b"
+    },
+    {
+      "id": "english.lang:12817",
+      "reason": "Use the approved scout class name, consistent with the matching arrival notices for Foragers.",
+      "proposal": "Los Exploradores llegaron a {Site}.",
+      "sourceUtf16Sha256": "d4af507b220c9e2edf533e18bad73c076fb0dc1f6705da5bd42fac42f0dff290",
+      "reviewedTargetUtf16Sha256": "bc205b96ca05e342c65c2b4986d7a4910c276c1e8b55c9e13b137d9b018c5f1b"
+    }
+  ],
+  "appliedCorrections": 0,
+  "nextUnreadLangIds": [
+    "english.lang:12823"
+  ],
+  "boundary": "Read every stored parent in the remaining twelve MessagesConfig families. Compared scenario success and failure, supply and casualty notices, tutorial actions against their stored UI labels, and the Winterhome range and temperature penalties against the repaired-Generator dilemma outcomes. Literal samples exercise text assembly only. Actual engine arguments, rendered layout and gameplay remain pending."
+}
