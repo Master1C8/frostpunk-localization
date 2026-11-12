@@ -7,7 +7,7 @@ import shutil
 import zipfile
 
 from build_es419_draft import ROOT, encode, load, sha
-from build_es419_vn_candidate import RU_DELIVERY
+from build_es419_vn_candidate import RU_DELIVERY, pinned
 from ru_vn_installer import sha as file_sha, state, verify_signature
 
 
@@ -35,6 +35,8 @@ def verified_payload(source, target, manifest):
 
 
 def main():
+    if not __debug__:
+        raise RuntimeError('Package assembly requires enabled validation assertions')
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--app', type=Path, required=True)
     parser.add_argument('--source-app', type=Path, required=True)
@@ -67,6 +69,16 @@ def main():
                                    {'runtimeName':locale['name'],'displayName':locale['nativeName'],
                                     'guidHex':locale['guidHex']}],
                     editorialCandidate=binding['draft'], nativeDraft=binding['nativeDraft'])
+    acceptance_ref = binding.get('editorialAcceptance')
+    if acceptance_ref is not None:
+        acceptance = load(pinned(acceptance_ref))
+        assert (acceptance['locale'], acceptance['status']) == ('es-419', 'accepted')
+        assert acceptance['corpus'] == binding['candidate'] and acceptance['target'] == binding['draft']
+        manifest['editorialAcceptance'] = {
+            'sha256':acceptance_ref['sha256'],
+            'reviewerModel':acceptance['reviewerModel'],
+            'targetSha256':acceptance['target']['sha256'],
+        }
     for record in binding['files']:
         rule = manifest['files'][record['path']]
         assert rule['target'] == record['before']
@@ -88,9 +100,13 @@ def main():
     shutil.copy2(installer, output/'install.py')
     manifest_raw = encode(manifest)
     (output/'manifest.json').write_bytes(manifest_raw)
+    editorial_status = ('Independent text review passed. Game checks were performed on the earlier candidate.\n'
+                        'Further game testing stopped at the owner request.'
+                        if acceptance_ref is not None else
+                        'Local candidate pending independent editorial acceptance.')
     (output/'README.txt').write_text(f'''Frostpunk GOG macOS 1.6.1
 Separate languages: {locale['nativeName']} and {accepted['displayName']}
-Local candidate pending independent editorial acceptance.
+{editorial_status}
 
 Close the game. Use an unmodified copy of the exact GOG macOS x86_64 build.
 Check:   python3 install.py "/path/to/Frostpunk.app"
@@ -126,6 +142,9 @@ package manifest. Preserve the backup until the restored build verifies.
         'bindingSha256':file_sha(binding_path),'candidateLang':binding['draft'],
         'builtInSlotsReplaced':0,'status':'ZIP content and exact base and candidate trees verified. Acceptance pending.',
     }
+    if acceptance_ref is not None:
+        receipt['editorialAcceptance'] = acceptance_ref
+        receipt['status'] = 'ZIP content and exact base and installed trees verified. Independent text review accepted.'
     receipt_path.write_bytes(encode(receipt))
     print(archive)
 

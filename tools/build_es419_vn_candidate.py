@@ -125,6 +125,8 @@ def write_atomic(path, raw):
 
 
 def main():
+    if not __debug__:
+        raise RuntimeError('Candidate binding requires enabled validation assertions')
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--app', type=Path, required=True)
     parser.add_argument('--russian-package', type=Path, required=True)
@@ -140,8 +142,17 @@ def main():
     require_closed(app)
 
     state_data = load((ROOT/'localization/CHECKPOINT.json').read_bytes())['es419']
-    candidate = state_data['semanticAudit']['independentReviewInput']['manifest']
+    audit = state_data['semanticAudit']
+    acceptance_ref = audit.get('independentEditorialAcceptance')
+    if acceptance_ref is None:
+        candidate = audit['independentReviewInput']['manifest']
+    else:
+        acceptance = load(pinned(acceptance_ref))
+        assert (acceptance['locale'], acceptance['status']) == ('es-419', 'accepted')
+        candidate = acceptance['corpus']
     review = load(pinned(candidate))
+    if acceptance_ref is not None:
+        assert acceptance['target'] == review['target']
     translated = pinned(review['target'])
     original_english = pinned(review['source'])
     native = load(pinned(review['native']['authored']))
@@ -204,6 +215,8 @@ def main():
         'signedMetadataFiles':list(signed_files),'preservedArchivePayloads':preserved,
         'nativeTextIds':native_check['changedSourceIds'],
     }
+    if acceptance_ref is not None:
+        plan['editorialAcceptance'] = acceptance_ref
     assert all(not path.with_name('.'+path.name+'.es419-stage').exists() for path in pending)
     require_closed(app)
     with plan_path.open('xb') as stream:
@@ -222,8 +235,11 @@ def main():
     assert file_sha(engine) == ru_manifest['runtimeSha256']
     for relative in (RUNTIME_ORIGINAL,'Contents/Frameworks/VNFrostpunkLanguages.dylib'):
         assert file_sha(app/relative) == ru_manifest['files'][relative]['target']
+    status = ('Accepted text bound and verified in an isolated signed app. Further game testing stopped.'
+              if acceptance_ref is not None else
+              'Candidate resources verified in isolated signed app. Gameplay and independent review pending.')
     receipt = dict(plan, signedFileSha256={path:file_sha(app/path) for path in signed_files},
-                   status='Candidate resources verified in isolated signed app. Gameplay and independent review pending.')
+                   status=status)
     with receipt_path.open('xb') as stream:
         stream.write(encode(receipt))
     print(f"{len(preserved)} previous archive payloads exact; {len(native_check['changedSourceIds'])} es-419 native edits.")
