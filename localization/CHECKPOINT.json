@@ -78,14 +78,14 @@
         "fontReferenceLanguage": "Chinese",
         "filename": "traditional-chinese-taiwan-vn.lngp"
       },
-      "translatedReviewedUnits": 0,
+      "translatedReviewedUnits": 100,
       "sourceDenominator": {
         "orderedLangRecords": 23475,
         "confirmedNativeDisplayUnits": 4,
         "totalDispositions": 23479
       },
       "status": "needs-review",
-      "currentStage": "probe",
+      "currentStage": "translate-edit",
       "date": "2026-11-12",
       "configuration": {
         "path": "localization/locales/zh-TW/config.json",
@@ -93,14 +93,14 @@
       },
       "stageStatus": {
         "scope": "passed",
-        "probe": "needs-review",
+        "probe": "passed",
         "source": "passed",
         "glossary": "passed",
-        "translate-edit": "not-run",
+        "translate-edit": "needs-review",
         "editorial": "not-run",
         "resources": "not-run",
         "package": "not-run",
-        "runtime": "not-run",
+        "runtime": "needs-review",
         "screenshot-upload": "not-applicable",
         "screenshot-review": "not-applicable",
         "delivery": "not-run"
@@ -110,7 +110,7 @@
         "rowsWithProtectedSpans": 2002,
         "specialSceneGroups": 11,
         "distinctSpecialSceneLangIds": 2283,
-        "reviewedZhTWSpecialSceneGroups": 0,
+        "reviewedZhTWSpecialSceneGroups": 8,
         "nativeSourceIds": [
           "native.__ustring:20364802",
           "native.__ustring:20365028",
@@ -134,8 +134,8 @@
       },
       "probe": {
         "static": "passed",
-        "runtime": "not-run",
-        "visual": "not-run",
+        "runtime": "passed for observed picker, Apply and same-profile startup resolution; opening and narrow-field coverage deferred",
+        "visual": "picker label inspected; active face, gameplay and compact fields deferred",
         "app": "dist/zh-TW-static-probe-20261112/Frostpunk.app",
         "receipt": {
           "path": "dist/zh-TW-static-probe-20261112/receipt.json",
@@ -179,13 +179,18 @@
           }
         ],
         "fontEvidence": "20 shipped font resources checked against recorded payload hashes. Every candidate mapped face covers 106 synthetic drawable codepoints and a positive space metric. Each lacks U+FF0D and U+FF5C; actual picker font, active face, Taiwan glyph form and layout need runtime checks.",
-        "retry": "The first run rejected U+FF5C in the intended sample before creating an app. The verified retry retained it in the coverage report and used U+FF1A in the sample."
+        "retry": "The first run rejected U+FF5C in the intended sample before creating an app. The verified retry retained it in the coverage report and used U+FF1A in the sample.",
+        "ownerDecision": "Owner accepted the probe for translation and directed that further game testing wait until the localization is ready.",
+        "runtimeReceipt": {
+          "path": "localization/locales/zh-TW/probe/2026-11-12-picker-and-persistence.json",
+          "sha256": "2d315ad921f6abf2d36993ff442dd1cf2563745b80cf6587addf65d2d8fc03a0"
+        }
       },
       "textures": "not-applicable: text-only scope",
       "video": "not-applicable: source videos preserved",
       "publication": "not-authorized",
       "independentReview": "pending separate owner authorization at the editorial gate",
-      "nextAction": "Obtain an owner decision on runtime for the isolated probe or explicit acceptance of static-only risk before mass work. Verify picker preview, Apply, fresh restart, built-in Chinese and both existing VN languages, then check opening, day/clock and compact population tooltips. Resolve all registered zh-TW special cases before ordinary batches.",
+      "nextAction": "Finish scenario conditionals, dynamic groups and cinematic baskets from English, validate actual locale solutions for all eleven special cases, then begin ordinary translation. Reserve further launches for the final build.",
       "measuredUsage": {
         "phase": "static preparation and probe, current High turn",
         "provider": "openai",
@@ -199,7 +204,75 @@
           "reasoning_output_tokens": 2932,
           "total_tokens": 5402565
         },
-        "boundary": "Cumulative session-counter delta from the previous completed turn. Cached input and reasoning are included in input/output respectively. Checkpoint write, commit and final report tail excluded."
+        "boundary": "Cumulative session-counter delta from the previous completed turn. Cached input and reasoning are included in input/output respectively. Checkpoint write, commit and final report tail excluded.",
+        "laterPhases": [
+          {
+            "phase": "isolated runtime probe before owner interrupted",
+            "throughUtc": "2026-11-12T10:17:26.617Z",
+            "counts": {
+              "input_tokens": 10949754,
+              "cached_input_tokens": 10886912,
+              "output_tokens": 11452,
+              "reasoning_output_tokens": 3409,
+              "total_tokens": 10961206
+            }
+          },
+          {
+            "phase": "special-scene authoring and bounded runtime follow-up",
+            "throughUtc": "2026-11-12T10:28:46.823Z",
+            "counts": {
+              "input_tokens": 8267169,
+              "cached_input_tokens": 8203776,
+              "output_tokens": 21256,
+              "reasoning_output_tokens": 5288,
+              "total_tokens": 8288425
+            }
+          }
+        ],
+        "laterPhaseBoundary": "Session cumulative deltas by turn. Runtime and authoring in the same later turn are reported as mixed; remaining commit/report tail excluded."
+      },
+      "draft": {
+        "compiledLang": {
+          "path": "dist/zh-TW-004-credits-verified-20261112/draft-f9056721072a635d.lang",
+          "sha256": "f9056721072a635d438f0472d0b8ec0a3a1f4cde79e440712376910d6b0272c5"
+        },
+        "verification": {
+          "path": "dist/zh-TW-004-credits-verified-20261112/verification.json",
+          "sha256": "aac6618d6f469806bc512172b493ab9fbf1363bc8e06246c2ce1aecf06de0ff6"
+        },
+        "authoredLangDispositions": 103,
+        "changedLangRecords": 100,
+        "intentionalExactLangDispositions": 3,
+        "authoredNativeDisplayUnits": 0,
+        "completeAuthorEditedSpecialGroups": [
+          "FP-SUBTITLE",
+          "FP-FOLIO",
+          "FP-TRAIN",
+          "FP-CREDITS",
+          "FP-AUNT-BERTHA",
+          "FP-PLACEHOLDER-VERSE",
+          "FP-REACTION-ALLUSIONS",
+          "FP-CN-GREETINGS"
+        ],
+        "pendingSpecialGroups": [
+          "FP-COND",
+          "FP-DYNAMIC",
+          "FP-CINEMATIC"
+        ],
+        "partialDynamicGroups": [
+          "dateMonthDependencyGroup",
+          "cityRenameDependencyGroup",
+          "prototypeIntroDependencyGroup"
+        ],
+        "subtitleCues": 59,
+        "creditsEditableSpans": 201,
+        "dateFormatBoundary": "Original date templates 688 and 705 are whole-value locks. Preserve original order with zh-TW month names; actual date consumption and a locale-specific format remain open.",
+        "ordinaryTranslation": "not-run pending reviewed special-case completion",
+        "command": "python3 -B tools/build_zh_tw_draft.py --output dist/zh-TW-004-credits-verified-20261112",
+        "sharedCompilerRegression": {
+          "es419LangSha256": "99a0df682f355b032db1368673349111b4e451582833a1c88e21a07d68a5fa5b",
+          "result": "exact accepted final resource reproduced"
+        }
       }
     },
     "th": {

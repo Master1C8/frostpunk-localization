@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Compile authored es-419 batches into a checked partial LANG."""
+"""Compile authored locale batches into a checked partial LANG."""
 import argparse
 from collections import Counter
 import hashlib
@@ -102,9 +102,9 @@ def batch_scope(batch, cases, cinematic_graph, source):
     return scope, expected
 
 
-def add_subtitles(batch, values, source, fingerprints):
+def add_subtitles(batch, values, source, fingerprints, locale_root):
     path = (ROOT / batch['subtitleCues']).resolve()
-    assert path.is_relative_to(LOCALE)
+    assert path.is_relative_to(locale_root)
     raw = path.read_bytes()
     sheet = load(raw)
     assert sheet['locale'] == batch['locale']
@@ -121,9 +121,9 @@ def add_subtitles(batch, values, source, fingerprints):
             'cues': sum(count for _, count in TRACKS.values())}
 
 
-def add_credits(batch, values, source, fingerprints):
+def add_credits(batch, values, source, fingerprints, locale_root):
     path = (ROOT / batch['creditsHeadings']).resolve()
-    assert path.is_relative_to(LOCALE)
+    assert path.is_relative_to(locale_root)
     raw = path.read_bytes()
     sheet = load(raw)
     contract_raw = DEFAULT_CONTRACT.read_bytes()
@@ -172,16 +172,16 @@ def case_values_sha256(case, rows):
     return sha(encode([[identity, rows[ordinal(identity)]['value']] for identity in case['sourceIds']]))
 
 
-def verify_special_decisions(config, cases, target, authored, fingerprints, registry_sha256):
-    binding = config['pretranslation'].get('specialSceneDecisions')
+def verify_special_decisions(config, cases, target, authored, fingerprints, registry_sha256, locale_root):
+    binding = config.get('pretranslation', {}).get('specialSceneDecisions')
     if binding is None:
         raise ValueError('Ordinary translation requires reviewed special-scene decisions')
     path = (ROOT / binding['path']).resolve()
-    assert path.is_relative_to(LOCALE / 'special-cases')
+    assert path.is_relative_to(locale_root / 'special-cases')
     raw = path.read_bytes()
     assert sha(raw) == binding['sha256']
     decisions = load(raw)
-    assert (decisions['locale'], decisions['status']) == ('es-419', 'passed for ordinary translation')
+    assert (decisions['locale'], decisions['status']) == (config['siteLocale'], 'passed for ordinary translation')
     assert decisions['registrySha256'] == registry_sha256
     assert all(decisions[key] == value for key, value in fingerprints.items())
     if decisions['cases'].keys() != cases.keys():
@@ -193,7 +193,7 @@ def verify_special_decisions(config, cases, target, authored, fingerprints, regi
             raise ValueError('Special-scene decision target differs: ' + case_id)
 
 
-def main():
+def main(locale='es-419'):
     if not __debug__:
         raise RuntimeError('Draft compilation requires enabled validation assertions')
     parser = argparse.ArgumentParser(description=__doc__)
@@ -203,12 +203,20 @@ def main():
     if output == dist or not output.is_relative_to(dist) or output.exists():
         raise ValueError('Use a new output directory under project dist/')
 
-    config = load((LOCALE / 'config.json').read_bytes())
+    if locale not in ('es-419', 'zh-TW'):
+        raise ValueError('Unsupported draft locale: ' + locale)
+    locale_root = LOCALE.parent / locale
+    config = load((locale_root / 'config.json').read_bytes())
+    assert (config['siteLocale'], config['sourceLocale']) == (locale, 'en')
     glossary_source = (GLOSSARY / 'glossary.json').read_bytes()
-    glossary = load((GLOSSARY / 'glossary-translations.json').read_bytes())['es-419']
+    glossary = load((GLOSSARY / 'glossary-translations.json').read_bytes())[locale]
     assert [entry['id'] for entry in load(glossary_source)] == list(glossary)
     assert len(glossary) == config['glossary']['entries']
-    assert sha(glossary_source) == config['glossary']['sourceSha256']
+    glossary_config = config['glossary']
+    if 'source' in glossary_config:
+        assert sha(glossary_source) == glossary_config['source']['sha256']
+    else:
+        assert sha(glossary_source) == glossary_config['sourceSha256']
     assert sha(encode(glossary)) == config['glossary']['layerSha256']
 
     source_root = ROOT / 'localization/source'
@@ -223,7 +231,14 @@ def main():
     protected_spans = {item['id']: item['spans'] for item in protection['spans']}
 
     source_raw = (ROOT / 'localization/assets/localizations/english.lang').read_bytes()
-    assert sha(source_raw) == protection['sourceSha256'] == config['selectorProbe']['binding']['sourceSha256']
+    assert sha(source_raw) == protection['sourceSha256']
+    if 'source' in config:
+        for reference in config['source']['inputs']:
+            path = ROOT / reference['path']
+            if sha(path.read_bytes()) != reference['sha256']:
+                raise ValueError('Pinned source input differs: ' + str(path))
+    else:
+        assert sha(source_raw) == config['selectorProbe']['binding']['sourceSha256']
     source = parse_lang(source_raw)
     assert build_lang(source) == source_raw
     target = [row.copy() for row in source]
@@ -236,10 +251,10 @@ def main():
     authored, receipts = {}, []
     cinematic_graph = None
     decisions_verified = False
-    for path in sorted((LOCALE / 'batches').glob('*.json')):
+    for path in sorted((locale_root / 'batches').glob('*.json')):
         raw = path.read_bytes()
         batch = load(raw)
-        assert (batch['locale'], batch['sourceLocale']) == ('es-419', 'en')
+        assert (batch['locale'], batch['sourceLocale']) == (locale, 'en')
         for key in ('sourceInventorySha256', 'sourceGlossaryRawSha256', 'targetGlossaryLayerSha256'):
             assert batch[key] == fingerprints[key], (path, key)
         assert set(batch['glossaryIds']) <= glossary.keys()
@@ -252,7 +267,7 @@ def main():
                                            fingerprints['sourceInventorySha256'])
         ordinary = 'ordinaryGroups' in batch
         if ordinary and not decisions_verified:
-            verify_special_decisions(config, cases, target, authored, fingerprints, sha(registry_raw))
+            verify_special_decisions(config, cases, target, authored, fingerprints, sha(registry_raw), locale_root)
             decisions_verified = True
         scope, expected = batch_scope(batch, cases, cinematic_graph, source)
         values = dict(batch['translations'])
@@ -260,9 +275,9 @@ def main():
         if 'cinematicBaskets' in batch:
             derived['cinematicConfigSha256'] = cinematic_graph['configSha256']
         if 'subtitleCues' in batch:
-            derived.update(add_subtitles(batch, values, source, fingerprints))
+            derived.update(add_subtitles(batch, values, source, fingerprints, locale_root))
         if 'creditsHeadings' in batch:
-            derived.update(add_credits(batch, values, source, fingerprints))
+            derived.update(add_credits(batch, values, source, fingerprints, locale_root))
         previous = expected & authored.keys()
         if values.keys() & authored.keys() or values.keys() | previous != expected or not values:
             raise ValueError(f'Batch coverage differs: {path.name}')
