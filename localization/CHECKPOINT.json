@@ -97,7 +97,7 @@
         "source": "passed",
         "glossary": "passed",
         "translate-edit": "passed",
-        "editorial": "needs-review",
+        "editorial": "passed",
         "resources": "passed",
         "package": "needs-review",
         "runtime": "needs-review",
@@ -204,8 +204,8 @@
       "textures": "not-applicable: text-only scope",
       "video": "not-applicable: source videos preserved",
       "publication": "not-authorized",
-      "independentReview": "The previous independent review is complete. The coordinator has applied corrections and is preparing the exact delta.",
-      "nextAction": "Freeze and independently review the exact correction delta. Verify the final local ZIP statically. Keep Frostpunk closed.",
+      "independentReview": "Accepted. The final independent correction delta is clean on the recorded target and closure.",
+      "nextAction": "Build and verify the exact accepted local ZIP. Keep Frostpunk closed.",
       "measuredUsage": {
         "phase": "static preparation and probe, current High turn",
         "provider": "openai",
@@ -1067,6 +1067,22 @@
             "reviewerUsage": {
               "path": "dist/zh-TW-independent-review-evidence-20261113/cycle-02/session-usage.json",
               "sha256": "99b4e0119dc798ce44d8cd281479504764e8ffdd21c1c3dc5ca27e51ce481451"
+            }
+          },
+          {
+            "phase": "apply corrections, freeze the exact delta, and coordinate re-review, mixed",
+            "fromUtc": "2026-11-12T20:58:41.182Z",
+            "throughUtc": "2026-11-12T21:12:34.272Z",
+            "counts": {
+              "input_tokens": 11976850,
+              "cached_input_tokens": 11952256,
+              "output_tokens": 14308,
+              "reasoning_output_tokens": 6129,
+              "total_tokens": 11991158
+            },
+            "reviewerUsage": {
+              "path": "dist/zh-TW-independent-review-evidence-20261113/cycle-03/session-usage.json",
+              "sha256": "08bdd1cf33fdb0ea628648361e2dfcadfd5080765214ef5e34fa592d25bf28a7"
             }
           }
         ],
@@ -2835,6 +2851,27 @@
               "sha256": "6d161c375f06e840c17e3b6158aebc503a8c746c0493c1742579586c676f2915"
             }
           }
+        },
+        "independentEditorialAcceptance": {
+          "path": "localization/locales/zh-TW/audit/semantic-20261112/independent-editorial-acceptance.json",
+          "sha256": "2abcb6be5c88bd5c882cf1868f262928dd1184eea0c8f12a5683009b57ce43a8"
+        },
+        "finalDelta": {
+          "manifest": {
+            "path": "dist/zh-TW-independent-delta-03-20261113/manifest.json",
+            "sha256": "95b76e9e506a2dc19245062156a8c1c2cc33235657460c7d6f646a2b24829f8a"
+          },
+          "receipt": {
+            "path": "dist/zh-TW-independent-review-evidence-20261113/cycle-03/receipt.json",
+            "sha256": "6ab2e5287c2f6a047c5f58743aaba0fcd8507f1d9199ffd02ad78b5fecf8443e"
+          },
+          "usage": {
+            "path": "dist/zh-TW-independent-coordinator-20261113/cycle-03-usage.json",
+            "sha256": "665bc7023b0b800f006614e3a735433755c435e4fe5f5a41667db4f9af98abd8"
+          },
+          "reviewedUnits": 1,
+          "mandatoryReviewedUnits": 1,
+          "clean": true
         }
       },
       "technicalPackageCandidate": {
