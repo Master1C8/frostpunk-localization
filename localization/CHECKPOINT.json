@@ -78,7 +78,7 @@
         "fontReferenceLanguage": "Chinese",
         "filename": "traditional-chinese-taiwan-vn.lngp"
       },
-      "translatedReviewedUnits": 16666,
+      "translatedReviewedUnits": 18123,
       "sourceDenominator": {
         "orderedLangRecords": 23475,
         "confirmedNativeDisplayUnits": 4,
@@ -205,7 +205,7 @@
       "video": "not-applicable: source videos preserved",
       "publication": "not-authorized",
       "independentReview": "pending separate owner authorization at the editorial gate",
-      "nextAction": "Continue at 16920 with the Story, TechHaven, Winterhome and _SHARED prefixes of Generated/Templates/GameEntities/WorldMap/ExpeditionSites, then the remaining world map templates. Use questLabelBindings for the pending named locations and keep all existing special-scene dispositions in overlapping source scopes. Include four native display units, then complete the full semantic audit and request separate authorization before assigning independent review. Reserve game launches for final localization testing.",
+      "nextAction": "Continue at 18396 with the remaining WorldMap templates, Graphics templates, and complete UIConfig, UnlocksConfig and WorldMapConfig groups. Use the existing tutorial, quest, building and city bindings for linked captions. Keep the nine unlock display values bound to their source dispositions and preserve every serialized identity. Include four native display units, then complete the full semantic audit and request separate authorization before assigning independent review. Reserve game launches for final localization testing.",
       "measuredUsage": {
         "phase": "static preparation and probe, current High turn",
         "provider": "openai",
@@ -506,22 +506,33 @@
               "reasoning_output_tokens": 2055,
               "total_tokens": 4949618
             }
+          },
+          {
+            "phase": "complete Story, Arks, Winterhome and shared expedition sites",
+            "throughUtc": "2026-11-12T15:20:02.926Z",
+            "counts": {
+              "input_tokens": 5996205,
+              "cached_input_tokens": 5949184,
+              "output_tokens": 24127,
+              "reasoning_output_tokens": 1944,
+              "total_tokens": 6020332
+            }
           }
         ],
         "laterPhaseBoundary": "Session cumulative deltas by turn. Runtime and authoring in the same later turn are reported as mixed; remaining commit/report tail excluded."
       },
       "draft": {
         "compiledLang": {
-          "path": "dist/zh-TW-064-cities-expeditions-verified-20261112/draft-5f79a8c5277b305e.lang",
-          "sha256": "5f79a8c5277b305e5c21bc284107f185672a98da01f01b5dba6190ad82ca7668"
+          "path": "dist/zh-TW-065-complete-expedition-sites-verified-20261112/draft-a4bf5ab5b6a8a335.lang",
+          "sha256": "a4bf5ab5b6a8a3359c2ae71efe3611a0c545355a27e822a8f6c6731812ea304a"
         },
         "verification": {
-          "path": "dist/zh-TW-064-cities-expeditions-verified-20261112/verification.json",
-          "sha256": "fe085f52e426907f494e37e5e76c819f2f391938dde2febabf730da851503958"
+          "path": "dist/zh-TW-065-complete-expedition-sites-verified-20261112/verification.json",
+          "sha256": "0df60550bc1d5d57d408326883d76705adc37c86aa4d9e9d5a8787b665e10e15"
         },
-        "authoredLangDispositions": 17389,
-        "changedLangRecords": 16666,
-        "intentionalExactLangDispositions": 723,
+        "authoredLangDispositions": 18865,
+        "changedLangRecords": 18123,
+        "intentionalExactLangDispositions": 742,
         "authoredNativeDisplayUnits": 0,
         "completeAuthorEditedSpecialGroups": [
           "FP-COND",
@@ -546,7 +557,7 @@
         "creditsEditableSpans": 201,
         "dateFormatBoundary": "Original date templates 688 and 705 are whole-value locks. Preserve original order with zh-TW month names; actual date consumption and a locale-specific format remain open.",
         "ordinaryTranslation": "started",
-        "command": "python3 -B tools/build_zh_tw_draft.py --output dist/zh-TW-064-cities-expeditions-verified-20261112",
+        "command": "python3 -B tools/build_zh_tw_draft.py --output dist/zh-TW-065-complete-expedition-sites-verified-20261112",
         "sharedCompilerRegression": {
           "es419LangSha256": "99a0df682f355b032db1368673349111b4e451582833a1c88e21a07d68a5fa5b",
           "result": "exact accepted final resource reproduced"
@@ -631,12 +642,18 @@
         ],
         "verifiedDelta": {
           "previousCompiledLang": {
-            "path": "dist/zh-TW-063-technology-buildings-resources-verified-20261112/draft-e3e0203421db0bf8.lang",
-            "sha256": "e3e0203421db0bf8f4f189a5962aa33bc40e25886c68b75a5eeb0008138eaed8"
+            "path": "dist/zh-TW-064-cities-expeditions-verified-20261112/draft-5f79a8c5277b305e.lang",
+            "sha256": "5f79a8c5277b305e5c21bc284107f185672a98da01f01b5dba6190ad82ca7668"
           },
-          "newDispositions": 873,
-          "newChangedRecords": 873,
-          "newIntentionalExactDispositions": 0
+          "newDispositions": 1476,
+          "newChangedRecords": 1457,
+          "correctedPreviouslyAuthoredRecords": [
+            "english.lang:12468",
+            "english.lang:7090",
+            "english.lang:7094",
+            "english.lang:7098"
+          ],
+          "newIntentionalExactDispositions": 19
         },
         "specialSceneGate": {
           "status": "passed for ordinary translation",
@@ -1010,21 +1027,25 @@
           "Generated/Templates/GameEntities/WorldMap/City",
           "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Builders",
           "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Reconquest",
-          "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Refugees"
+          "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Refugees",
+          "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Story",
+          "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/TechHaven",
+          "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Winterhome",
+          "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED"
         ],
-        "ordinaryLangDispositions": 16079,
+        "ordinaryLangDispositions": 17555,
         "latestAuthoredFontCoverage": {
-          "path": "dist/zh-TW-064-cities-expeditions-verified-20261112/authored-font-coverage.json",
-          "sha256": "229913b5c964374694507f5f62e79fe18e9572945ee697ff0a03e5b140a28664",
-          "rowsChecked": 873,
-          "distinctCodepointsPerCandidateRole": 1037,
+          "path": "dist/zh-TW-065-complete-expedition-sites-verified-20261112/authored-font-coverage.json",
+          "sha256": "9ec3526d34b5088ffd2f41e20126f4a23c3c6297cf2ced19181f721391915582",
+          "rowsChecked": 1461,
+          "distinctCodepointsPerCandidateRole": 1055,
           "candidateRolesWithoutMissingInk": 4,
           "checkedNarrativeRelations": [
-            "Four city descriptions and the five preserved New London labels",
-            "Joined Builders descriptions, snow and ground variants and source uncertainty",
-            "French sign text, engraved names, Crève-neige and construction-site identifiers",
-            "Reconquest original location names, alternate descriptions and the Safe Route naming difference",
-            "Refugees landmark labels, before and after descriptions, and late versus absent rescue"
+            "Seven convoy captions, American ship names and the dated Winterhome bridge inscription",
+            "Six quest landmark bindings and distinct machinery operation states",
+            "Arks narrative stages and distinct Manchester and New Manchester captions",
+            "Winterhome vehicle damage, transport accessibility and extraction conditions",
+            "Nineteen exact legacy values, source conditions and open and sealed storm shelter variants"
           ],
           "boundary": "Newly changed LANG values after stripping recognized format tokens and whitespace. Candidate face ink only. Runtime font selection, fallback, glyph shape and layout remain pending."
         },
@@ -1117,7 +1138,8 @@
             "previousContextIds": [
               "english.lang:6108"
             ],
-            "pendingLabelIds": [
+            "pendingLabelIds": [],
+            "verifiedLabelIds": [
               "english.lang:17199",
               "english.lang:17201",
               "english.lang:17204"
@@ -1132,7 +1154,8 @@
             "previousContextIds": [
               "english.lang:6075"
             ],
-            "pendingLabelIds": [
+            "pendingLabelIds": [],
+            "verifiedLabelIds": [
               "english.lang:17163",
               "english.lang:17165",
               "english.lang:17168"
@@ -1147,7 +1170,8 @@
             "previousContextIds": [
               "english.lang:6135"
             ],
-            "pendingLabelIds": [
+            "pendingLabelIds": [],
+            "verifiedLabelIds": [
               "english.lang:17235",
               "english.lang:17237",
               "english.lang:17240"
@@ -1163,7 +1187,8 @@
             "previousContextIds": [
               "english.lang:5843"
             ],
-            "pendingLabelIds": [
+            "pendingLabelIds": [],
+            "verifiedLabelIds": [
               "english.lang:16923",
               "english.lang:16925",
               "english.lang:16928"
@@ -1230,7 +1255,8 @@
               "english.lang:14178"
             ],
             "previousContextIds": [],
-            "pendingLabelIds": [
+            "pendingLabelIds": [],
+            "verifiedLabelIds": [
               "english.lang:17357",
               "english.lang:17359",
               "english.lang:17362"
@@ -1243,7 +1269,8 @@
               "english.lang:14178"
             ],
             "previousContextIds": [],
-            "pendingLabelIds": [
+            "pendingLabelIds": [],
+            "verifiedLabelIds": [
               "english.lang:17348",
               "english.lang:17350",
               "english.lang:17351",
@@ -1371,7 +1398,11 @@
         "completeExpeditionSiteDispositionsByScenario": {
           "Builders": 300,
           "Reconquest": 318,
-          "Refugees": 252
+          "Refugees": 252,
+          "Story": 348,
+          "TechHaven": 95,
+          "Winterhome": 155,
+          "_SHARED": 878
         },
         "cityLabelBinding": {
           "target": "我們的城市",
@@ -1380,7 +1411,8 @@
         },
         "expeditionSiteSourceNotes": {
           "english.lang:16643": "The depleted stage caption says Rock Bridge. The display and unvisited captions at 16645 and 16646 say Rock Ridge. Preserve both names under their original occurrences."
-        }
+        },
+        "completeExpeditionSiteDispositions": 2346
       }
     },
     "th": {
