@@ -1,0 +1,461 @@
+{
+  "schemaVersion": 1,
+  "locale": "zh-TW",
+  "reviewer": {
+    "provider": "openai",
+    "name": "gpt-6.1-sol",
+    "reasoning": "high"
+  },
+  "reviewKind": "coordinator paired semantic audit, partial coverage",
+  "manifest": {
+    "path": "dist/zh-TW-semantic-20261112/manifest.json",
+    "sha256": "453a86c64cd482665863281335a0a4c681615a25792f721b1afc4c5ca4ba62eb"
+  },
+  "targetLangSha256": "7cce0c36268e3ccb832c6ad4cce55d98cee909a547f1fd75fa3ab6ee5df4740d",
+  "nativeDraftSha256": "cf19a718466c2c64f8274f091236886bf79083e906441bf6e675e49992429d03",
+  "ranges": [
+    {
+      "first": 5550,
+      "last": 6387
+    }
+  ],
+  "nativeContexts": [],
+  "langReviewed": 838,
+  "nativeReviewed": 0,
+  "regressionsReviewedInScope": 140,
+  "reviewedIdsSha256": "796c0600e14b745da6d72bb9d5febcefc201d167205da618bd8ea5af7eb7b346",
+  "reviewedPairedRowsSha256": "0bd3f57a7efacca19251d84fb36c074454f2c10d867efb62e8b9b7a2f46b3be6",
+  "findings": [
+    {
+      "id": "english.lang:5562",
+      "reason": "Restore the summary judgment in both banishment variants. The reason for sparing the player is stated separately.",
+      "proposal": "一群面色陰沉的男子把你拖到|#if nogenerator|中央環道。|#else|能量塔下方。|#endif|人群爆出一陣憤怒的叫喊。「吊死這個混帳！」「把他|#if nogenerator|從邊緣扔下去！」|#else|扔進能量塔裡！」|#endif|\n\n你被草草審判。念在你曾經盡力，他們饒了你一命，改將你逐出城市。",
+      "sourceUtf16Sha256": "49ed18cfe6dde7a29b900e5b8da2b28ae4d484dac30121f5fbd17a69eb7e4341",
+      "reviewedTargetUtf16Sha256": "4078e0786407b9726184beee637162b22cd9d94668b865e9b6e61246ce85f812"
+    },
+    {
+      "id": "english.lang:5588",
+      "reason": "The city is no longer protected by heat from the Generator. Keep that detail within its original conditional.",
+      "proposal": "大雪覆蓋了死寂的城市|#if nogenerator|。|#else|，能量塔的熱力已無法再保護它。|#endif|一個月又一個月，積雪越堆越高，終至填滿整個凹地。冰封的大地上，再也找不到這座城市的任何痕跡。",
+      "sourceUtf16Sha256": "893aba831a90e3e3d18ef2cb55cfa331bf5dc3c0c37202dfd4ef419f6b7f0c10",
+      "reviewedTargetUtf16Sha256": "704bbe9e807f6365c494b1e0dfd55583604af73f0432a463c0e8ab89dc185d46"
+    },
+    {
+      "id": "english.lang:5596",
+      "reason": "Restore the summary judgment in both banishment variants. The reason for sparing the player is stated separately.",
+      "proposal": "一群面色陰沉的男子把你押到|#if nogenerator|中央環道。|#else|能量塔下方。|#endif|等候的人群一片沉默。你從他們面前經過，他們看著你，面無表情，彷彿只是在看雪落下。\n\n你被草草審判。念在你曾經盡力，他們饒了你一命，改將你逐出城市。",
+      "sourceUtf16Sha256": "481af79f3186592d0f8f5bfdeb2bcc5c59f25857db323f1a0aa6f7fd45d2b75b",
+      "reviewedTargetUtf16Sha256": "47fc06800e0486125691bd12fbc41ebc7bde2b09ddae175884d441e74537ddd7"
+    },
+    {
+      "id": "english.lang:5632",
+      "reason": "The report describes an event already in progress and the speaker’s own memory. Keep the source’s afternoon timing and named prayer event.",
+      "proposal": "長官，今天下午這場晚間祈禱正在舉行，來了很多人。他們在祈禱，也在說話、歡笑。我已經很久沒在城裡看到這麼振奮人心的景象了。\n\n這場祈禱真的讓大家更團結了。",
+      "sourceUtf16Sha256": "ef11c31d1a3e9f0ce2900f1ed57d49f359e64a5ace826abf2bdfb852633c9050",
+      "reviewedTargetUtf16Sha256": "c2a4d1288eca4c65570dd348adf1d9ac14b9ef987e5766ebdf4bd7122b8e4b0d"
+    },
+    {
+      "id": "english.lang:5639",
+      "reason": "The stash is explicitly illegal and substantial. Neither fact depends on which distribution choice the player makes.",
+      "proposal": "長官，信仰守護者發現有人違規私藏了一批食物。數量還不少，他們打算分給有需要的人。您是不是想把它用在別的地方？",
+      "sourceUtf16Sha256": "0c48aa22fac5fc2e3378d6648eb06d1ea9873befb2a72f92bf4606f7a3d7e62d",
+      "reviewedTargetUtf16Sha256": "c06f6e8fc1718939a1e4018b59e6b599b74e2b6b3b1cf6266786150aa8e1a67b"
+    },
+    {
+      "id": "english.lang:5656",
+      "reason": "Use a natural warning for the mounting trouble. The crowd has argued and has yet to come to blows.",
+      "proposal": "隊長，眼看要出事了。街上有人為信仰守護者的職責吵了起來。還沒動手，但氣氛很緊張。\n\n一個人大喊：「他們是來保護我們、讓我們走在正道上的！你要是懷疑這一點，我倒要懷疑你的信仰！」另一個人說：「保護我們，還是保護隊長？他就派他們來驅散我們的抗議。」您要怎麼處理？",
+      "sourceUtf16Sha256": "6d17966ba5652dc34d5fd3275561fb7684fc3ad71860e200f7098e32038b2ff0",
+      "reviewedTargetUtf16Sha256": "49b2676fe8ee37656a0fd7257fc2d93fd3e8f1bffbe24a06990fa51056c12787"
+    },
+    {
+      "id": "english.lang:5682",
+      "reason": "The man threw himself into the Generator. Express that physical action directly and keep its motive contested.",
+      "proposal": "長官，有名男子跳進了能量塔。他的遺孀來了，說她想尋找答案，想弄清楚這件事。\n\n「他一向很安靜，隊長，從來沒說過反對您的話。可現在有人說，他這麼做是為了抗議您的……宗教改革。神父說，他是想表明對您的虔誠。我不知道該信什麼。他為什麼這麼做？您是真理守護者……您應該知道。」",
+      "sourceUtf16Sha256": "5f0b7fd2e6f9c3c9aff3ae6f2bcaf63de5e864f68931bb6d9dacf3efc77a01ea",
+      "reviewedTargetUtf16Sha256": "8cbb3a957b494c0fa96d3eb10feb22fdd69b433d3885b3c1b430006389aa43e9"
+    },
+    {
+      "id": "english.lang:5722",
+      "reason": "The quoted denunciation invokes burning in hell. It does not specify a formal sentence or method of execution.",
+      "proposal": "長官，有個女孩要求和您說話。她一邊哭，一邊反覆說自己媽媽是無辜的。\n\n「我說謊了！我騙了神父。真的很對不起……我跟他說，媽媽罵您是個該死的傻瓜，還說您會在地獄裡受烈火煎熬。可是我只是在生她的氣。這些都是我編的。拜託，別懲罰她！」",
+      "sourceUtf16Sha256": "cebd8f6d5bea989a1c2a4df2cc6b4c663d70e4a0192dd49a42be5c1935d2cd0d",
+      "reviewedTargetUtf16Sha256": "704824de9b44d9dc72b8b48ad9364d345da29019ed277c569051996dcced9f06"
+    },
+    {
+      "id": "english.lang:5729",
+      "reason": "The woman alleges the priest fabricates denunciations to retaliate. The revision keeps the act and motive in her account.",
+      "proposal": "長官，有位女子來見您。她聲稱握有證據，可以指控我們的一名神父。那名神父反過來指控她是異端。\n\n女子喊道：「長官，您是我唯一的希望！我去檢舉這個混帳，他的同僚卻把我趕了出去。他用不實檢舉來報復那些和他作對的人。」\n神父大喊：「她在說謊！她是異端，異端都會說謊！」",
+      "sourceUtf16Sha256": "f70851f54fa2533a18fdf198ff7409694c3a6e3eaee972507372f4ce0a762b50",
+      "reviewedTargetUtf16Sha256": "71bc475046e6fc7e10c2cb0de9a26c1180c57512ce705c306300d539d15047cc"
+    },
+    {
+      "id": "english.lang:5750",
+      "reason": "The preacher’s accusation is about bearing children and seeking pleasure. Do not add the separate act of raising children.",
+      "proposal": "長官，一群對您最虔誠的信徒毆打了一名女子。有位傳道人在講道時譴責她，告訴大家她是個娼婦，不用自己的身體生孩子，反倒用來尋歡作樂。她否認這些指控，但大家不相信她。",
+      "sourceUtf16Sha256": "27d033b12cb82277230f8c05eb17afbb353e887a330a41ea62948114750069a4",
+      "reviewedTargetUtf16Sha256": "b1f3205f005123673eee56ed77a25a3539af4f6d425968b33c602b9831c79144"
+    },
+    {
+      "id": "english.lang:5763",
+      "reason": "Retain the reported criticism in an idiomatic sentence, with the Captain and everyone else explicit.",
+      "proposal": "長官，有傳言說，有個傳道人竟敢公開質疑您的願景。\n\n據線人說，他已經招來好幾名追隨者，有人聽到他們一再說：「我們都是上帝的兒女。隊長不該把自己置於所有人之上。」這類主張威脅我們的團結。",
+      "sourceUtf16Sha256": "85408d4009b4db8fa48457866134f88b053aca4b42683ddce6e03f64ce0ad937",
+      "reviewedTargetUtf16Sha256": "21283942c4b2d88a97459a754d229e83430869e6f69859cfe8a191f6b5933edb"
+    },
+    {
+      "id": "english.lang:5770",
+      "reason": "Retain the prediction that the crowd will take the insult seriously, without claiming a reaction already occurred.",
+      "proposal": "長官，那名惹麻煩的傳道人正在街上演說！憤怒的人群正在聚集，他的追隨者也在場，準備保護他。\n\n他一再宣稱：「所謂『新信仰』，不過是改頭換面的暴政。崇拜隊長的人，就是背棄上帝！」這種侮辱，我們的人不會輕易忍下。",
+      "sourceUtf16Sha256": "9729bf878a3a5cef18c73d50a5d62f448f008b5729515d5d11c4e76dac459ada",
+      "reviewedTargetUtf16Sha256": "f7bcfad6ac0c85494ee3cc3520ec9b4f06414bcbcafd2c40fa502c56e7d14e67"
+    },
+    {
+      "id": "english.lang:5781",
+      "reason": "The crowd attacks the preacher’s side. Name the group whose members are beaten and whose leader is then detained.",
+      "proposal": "隊長，一群信徒和傳道人及其追隨者爆發衝突，傳道人一方有許多人遭到毆打。他們的領袖挨了一記重擊，昏了過去，隨後被交給信仰守護者。\n\n守護者在他身上找到一封寫給您的信：「長官，我相信您在做自己認為必要的事。但別為了救我們的性命，讓我們的靈魂遭受永罰。請做我們的領袖，別做我們的牧者。看見光明，回到上帝身邊吧。」",
+      "sourceUtf16Sha256": "00654713799b42b48d5b364aa4c293e9367e7280377143304690a4fd09edb17e",
+      "reviewedTargetUtf16Sha256": "4fc5a402ffdb1ff28ef36262941d986e43f3589e86aa1a17c5958a0baba60447"
+    },
+    {
+      "id": "english.lang:5785",
+      "reason": "The prayer asks listeners to open their hearts to God. Preserve the direction of the spiritual appeal.",
+      "proposal": "信仰守護者回報，傳道人已在拘押期間死亡。追隨者也認清自己走錯了路，離他而去。\n\n我們給過他回歸真正信仰的機會，他卻毫無悔意。他說：「只要有機會拯救你們所有人，我的死算不了什麼。願我的犧牲讓你們向上帝敞開心扉。」",
+      "sourceUtf16Sha256": "f3841149c1c52e65380e490e2acaf4e6f7e87bb3fe7151f9e766ff8b9713bc04",
+      "reviewedTargetUtf16Sha256": "21a6a3e425f286fd9a24f29086736e92cab20f8bf10bfb131b5b5d29ff863661"
+    },
+    {
+      "id": "english.lang:5807",
+      "reason": "The former friends shun the children specifically, following two separate instances of the adults being excluded.",
+      "proposal": "長官，您下令准許保留遺物的那家人，有位男子來和您談談。他說，起初沒人打擾他們，後來卻有人在他家門上畫了個紅色的 X。\n\n現在他們在街上打招呼沒人理，排隊時也有人插到前面，他們的孩子也被昔日的朋友孤立。他請您想想辦法。",
+      "sourceUtf16Sha256": "5ce8c4f46fb7e32a940ae6fe97cddf9705283ac1f9f6cea6e805114f45098cd8",
+      "reviewedTargetUtf16Sha256": "f0de3453d6d9c577aba6696fb5b21a086376f1e8068fcb03d922d2f4ba7100f3"
+    },
+    {
+      "id": "english.lang:5865",
+      "reason": "The camp was well supplied except with food. The source does not require a claim of zero food.",
+      "proposal": "美國人營地的物資樣樣充足，只有食物短缺。我們搜了帳篷，又發現一些死於飢餓的人。他們大多裝著磨損嚴重但製作精良的義肢，上面有公司的標誌：「特斯拉製造」。我們只能安葬他們，帶走他們的裝備。",
+      "sourceUtf16Sha256": "a3b0e1b16d6f8df1723076c8977dd95e8fd43f83dd595bb72c370366134c35ea",
+      "reviewedTargetUtf16Sha256": "e21462c66f03f58f8f9ed766ab3028f168ac0050a9e361ddf2ac9f5d03b4e297"
+    },
+    {
+      "id": "english.lang:5870",
+      "reason": "The inscription is on a piece of hull plate. Its material is unspecified.",
+      "proposal": "我們發現一塊船殼板，用螺栓鎖在巨石上。上面刻著：「1886年，美國遠征隊乘赫菲斯托斯號在此登陸，尋找一處能躲避全球冰封的避難所。\n\n願上帝守護搭乘姊妹艦普羅米修斯號、在途中喪命的同胞的靈魂。」",
+      "sourceUtf16Sha256": "ad6c0348073f1b29b5816aedb844a7c326f69cc1ed73d8710e9092a46c182d62",
+      "reviewedTargetUtf16Sha256": "5e9a5eb748e64ff03e8d75c0e3865195fae69ad33f87d41a1c03b268b49f6477"
+    },
+    {
+      "id": "english.lang:5882",
+      "reason": "The chronicle culminates in starvation after unrest and dwindling resources. Retain the severity without inventing a death count.",
+      "proposal": "城市化為廢墟，街頭到處是遺體，少說也有幾十具。城市紀事記載了食物短缺、市民日漸絕望，以及隨之而來的爭吵、暴動、秩序瓦解，還有人們為了愈來愈少的資源爭鬥，最終陷入飢荒。最後一則紀錄寫著：「上帝啊，請原諒我們，我們正在吃自己人的遺體。沒有希望了。」",
+      "sourceUtf16Sha256": "e2aaad2bda4c27388c3f584562ad2eea12dff1bc9a7a311de67988bf0492d99b",
+      "reviewedTargetUtf16Sha256": "4e638f01608c8061caef6ab765f216f51e3e75c46b30e3d1933d66ff35418ec3"
+    },
+    {
+      "id": "english.lang:5888",
+      "reason": "The forecast is ominous. The title does not predict overcast weather.",
+      "proposal": "不祥的預報",
+      "sourceUtf16Sha256": "32a2fc04e6b88a83e86987ff64386d0baf668146170dc46265b383820859f3d3",
+      "reviewedTargetUtf16Sha256": "10feea445d252112f2a2d51a64040efac57866722739de44de195c3ec4151f05"
+    },
+    {
+      "id": "english.lang:5903",
+      "reason": "Keep both the required number of places and warmth. 暖床 can be read as the act of warming a bed.",
+      "proposal": "我們讓孩子（{survivors}）排成整齊的一列，出發前往城市。他們安靜而堅定地走著，像一群小大人，年紀最小的孩子緊緊抱著自己的玩具。這將是趟漫長的旅程。請在他們抵達前準備足夠的床位，讓他們有暖和的地方睡。",
+      "sourceUtf16Sha256": "4a1ad4965b13d9e7dfa964890b26b6ab3305b7fd4e0a18f11c3a8f83bb27caf7",
+      "reviewedTargetUtf16Sha256": "1082990992c486ec258e875248ff8e9512d01a1cf0147e9b25b146ff636bdb81"
+    },
+    {
+      "id": "english.lang:5917",
+      "reason": "The scouts infer a timely evacuation arranged for the children, following the account of their teachers and hunters taking them away.",
+      "proposal": "我們和藏身處的孩子談過了。他們說，有天晚上，老師和幾名獵人帶他們離開冬日之家，說要去「祕密探險」。老師告訴他們，要在這裡待一陣子。後來食物快吃完了，照顧他們的人回去找食物，就再也沒回來。\n\n看來這些孩子是被及時撤出來的，趕在城裡的情況變得很糟以前。",
+      "sourceUtf16Sha256": "4c00b09f8427350acf2248e7eae50f4c1a66a682c0ad34676292532dcf702b04",
+      "reviewedTargetUtf16Sha256": "7b487a3207a7f01b77ad85f9b2956ae8b16be469cff6ff9f5b1c12f964bd8044"
+    },
+    {
+      "id": "english.lang:5951",
+      "reason": "The narrator asks why the work mattered so much to them. The next sentence supplies the reason.",
+      "proposal": "來見我們的不是天文學家，而是幾名先前失散的同伴。他們說，原本來這裡求救，卻發現所有人都死了。\n\n天文學家一直觀測到餓死。究竟是什麼對他們如此重要？日誌裡寫了下來：光靠南方火山污染大氣，無法解釋日照為什麼減少。太陽正在變暗！",
+      "sourceUtf16Sha256": "2c64e0ab0ceb13425e95a44173f2e2349b7c4586cc89920451f226d11248c462",
+      "reviewedTargetUtf16Sha256": "1f6dfc2d8f1b5a59fdac9c01371721ac6268ccd298c6c2cb22c1959deabb0b27"
+    },
+    {
+      "id": "english.lang:5963",
+      "reason": "The convoy attempted a search pattern. The source does not give them a previously established route.",
+      "proposal": "車隊裡的工人告訴我們，他們原本要去冬日之家。「我們本該循著信標的訊號走，卻收不到訊號。」他們說。「我們試著有系統地搜索，但燃料用完了。」\n\n",
+      "sourceUtf16Sha256": "87a07c77e48c3f8c88bb2690df850af9fc29302d3c5fd01004309e086f1ac0c4",
+      "reviewedTargetUtf16Sha256": "7d3918267888a26843d54a7c216ee9cc99eb4a1a83e8e10f5497190836c2dd2c"
+    },
+    {
+      "id": "english.lang:5986",
+      "reason": "The scouts will try to stop the electrical discharge from the equipment. The phrasing identifies what they act on.",
+      "proposal": "斥候會試著關掉放電的裝置。",
+      "sourceUtf16Sha256": "0f94ae02e65b4b72d6eeea87dcdcd59ebe48dc36ccaad077fdececa3326cedb5",
+      "reviewedTargetUtf16Sha256": "3095668b64847d5c4bfcdacb0ff06ab53226aad5453e073d1c71dbec37d41923"
+    },
+    {
+      "id": "english.lang:6002",
+      "reason": "Keep the Americans’ ironic claim to be dispensing justice and the explicit observation of Tesla’s battered body.",
+      "proposal": "那些美國人見我們沒有惡意，便說起當初把那位發明家逐出他自己的城市後，是怎麼「主持公道」的。我們把特斯拉傷痕累累的遺體埋在洞裡，正帶著這些可憐蟲（{survivors}）踏上歸途。",
+      "sourceUtf16Sha256": "a323fd19a8558e25cacc87f4dfd2642add8b8a0ddc0cff99f21c247332355328",
+      "reviewedTargetUtf16Sha256": "60c3cc4d010d09db30612b4b5b9d65e6bf33bc1b3063d24d841e71705128161f"
+    },
+    {
+      "id": "english.lang:6016",
+      "reason": "The outcome states that the village was left intact, distinct from dismantling the huts.",
+      "proposal": "我們收集了：{baseResources}。我們沒有破壞村子，日後仍可在此建造前哨站。",
+      "sourceUtf16Sha256": "f9ffeba8fcbb46bc0ae1a29ac80f73a04ee6eb1d6c495d3df8748c0554d03f8d",
+      "reviewedTargetUtf16Sha256": "5b80cf981e8a1880d0a4d1f824dbf58e3f6c70ec50151b62481c8f2e3b47fb76"
+    },
+    {
+      "id": "english.lang:6067",
+      "reason": "The burrow was his shelter. The source does not say he dug it himself.",
+      "proposal": "先前在遠處看到的男子已經不見了。我們搜索他的藏身洞，發現一本從冬日之家逃出的科學家的日記。飢餓的城市陷入混亂後，身為陸軍上尉的領袖自封為獨裁者。他試圖用武力維持秩序。許多心懷不滿的人離開了城市，其餘的人也大多起來反抗他。",
+      "sourceUtf16Sha256": "c4ec36730bebf85f5d95e4c6ed99ec6140ff74b6767d895f792b2e7c547e7e10",
+      "reviewedTargetUtf16Sha256": "b57461d1eee2419bb2eb577eea4d1179b93cae144f763668851121ca55762efd"
+    },
+    {
+      "id": "english.lang:6073",
+      "reason": "The trees bear cross marks. The source does not say the marks were carved.",
+      "proposal": "我們在有十字記號的樹旁搜索，發現每棵樹下都有一座淺墳。遺體上大部分較大的肌肉都不見了，有些骨頭還留著切割工具的痕跡。顯然，遺體上能吃的部分都被割走了。現在我們知道清泉旁的倖存者為什麼沒餓死了。我們不會動這些墳墓，但可以砍樹取木材。",
+      "sourceUtf16Sha256": "8eace596e2f7bf86a8fef4861e9f7127c9eb91fb9006cde045f3e2dc0938c0bb",
+      "reviewedTargetUtf16Sha256": "8902a9dc4d78951c397ce6e7e5360c667dce0e0f185a15ef43adcd47c7227d68"
+    },
+    {
+      "id": "english.lang:6085",
+      "reason": "Both complete parents distinguish directing the scientists from escorting them. Keep the outcome on the same branch.",
+      "proposal": "我們指引科學家（{survivors}）自行前往我們的城市。",
+      "sourceUtf16Sha256": "f608af855998036949f1ae65cb5277727b26ff3752fb7e479558a32e45327e53",
+      "reviewedTargetUtf16Sha256": "0d929cd8264691224d83abaf86df22eb0bf23462573937de70b824dc9b3dd142"
+    },
+    {
+      "id": "english.lang:6106",
+      "reason": "Keep the recorded condition of the jet stream on descent in the forecast rather than an incomplete directional expression.",
+      "proposal": "我們發現了南森和同事留下的字條：「接下來會冷到什麼程度，很難預測。氣溫會遠低於地球上以往任何紀錄。風力10級，因為高空急流下降時似乎會減弱。此後氣候應會逐漸好轉。」\n\n「我們正朝這場末日般的風暴前進，要確認預測。再見，願上帝保佑你們。」",
+      "sourceUtf16Sha256": "964800953d64dc5de54e2feffa800df4b1adc77ffa6bd5d02c098c5050f87604",
+      "reviewedTargetUtf16Sha256": "c18613c9cb29ba5e80aae83594de94338356140b3ded3872bd3a8fb787e4afbd"
+    },
+    {
+      "id": "english.lang:6133",
+      "reason": "The scouts report the observed condition of the camp. The source does not establish an unfinished cleanup.",
+      "proposal": "坑洞才形成不久，邊緣到處是碎冰。我們搜索營地，想找出科學家下落的線索，卻一無所獲。\n\n東西擺得大致整齊，卻也稱不上井然有序。看來他們出門要做點什麼，卻沒有回來。也許他們試著下到坑裡，在迷宮般的碎冰中迷了路，或是碰上暴風雪，也可能兩件事都遇上了。",
+      "sourceUtf16Sha256": "58021a28d2676247289cb5cd142c31e588ef999e4a29f350a01d65ea8636befe",
+      "reviewedTargetUtf16Sha256": "6795138a2d8b85ee006a0512cd29f3cbca8a6d847984b0e0df7bcfcea9ca5b7c"
+    },
+    {
+      "id": "english.lang:6145",
+      "reason": "Both complete parents distinguish directing the scientists from escorting them. Keep the outcome on the same branch.",
+      "proposal": "我們指引科學家（{survivors}）自行前往我們的城市。",
+      "sourceUtf16Sha256": "f608af855998036949f1ae65cb5277727b26ff3752fb7e479558a32e45327e53",
+      "reviewedTargetUtf16Sha256": "0d929cd8264691224d83abaf86df22eb0bf23462573937de70b824dc9b3dd142"
+    },
+    {
+      "id": "english.lang:6176",
+      "reason": "Use natural wording for the age and condition of the physical mast.",
+      "proposal": "這根桅杆已經很老舊了，鏽成這樣還沒倒，真是奇蹟。要拆掉它並不容易，但應該能回收一些可用的鋼材。",
+      "sourceUtf16Sha256": "38a6df3610e247f65e7f47b2eedcb43aaf0a4fa65303796345f6f92aebb431d3",
+      "reviewedTargetUtf16Sha256": "4cfce78944be4c8bfc0e2da00d477c2290d59865772d59d55ab1da00b8fa9890"
+    },
+    {
+      "id": "english.lang:6191",
+      "reason": "The report describes a wrecked sled and an unfortunate driver. The mechanism of damage is unspecified.",
+      "proposal": "從裝備判斷，這輛損壞的雪橇和那個倒楣的駕駛想必都屬於某支斥候隊。我們會埋葬死者，再把物資帶走。",
+      "sourceUtf16Sha256": "1fdd959e6829164ceb37c1645d6f459f11efe76c9f0d682b18b5c28498c882de",
+      "reviewedTargetUtf16Sha256": "fa0b963c803074f03ec09f5558c84f8de77980218ae3aa7e9ccc49eef737a676"
+    },
+    {
+      "id": "english.lang:6226",
+      "reason": "Keep both taking what is possible and leaving before the cave can trap the scouts.",
+      "proposal": "這座洞穴隨時可能坍塌，難怪沒人把它改成長期避難所。我們會帶走能拿的東西，趁被困在這裡之前離開……免得發生更糟的事。",
+      "sourceUtf16Sha256": "d3d22aeead488b1e3e6dfc3dd2ba4863a96bf43c6076c61e237acbd1c46ca854",
+      "reviewedTargetUtf16Sha256": "e44a3298e5985cf500772a2d2fca71267565bee111ec92aa944aca461b1d541b"
+    },
+    {
+      "id": "english.lang:6231",
+      "reason": "Keep the scouts’ tentative explanation rather than implying they classified a particular type of earthquake.",
+      "proposal": "從設備看來，這座礦場似乎在大寒冬之前就建好了，也許是最早到這一帶勘探的人建的。\n\n建築裡一片狼藉，看來人們走得很突然，大概是遇上地震之類的事。他們留下了許多貴重物資。",
+      "sourceUtf16Sha256": "55db91ee94edc226e9435c11a1382256d7b2ea4b79be0848f9620b4bf7be58f4",
+      "reviewedTargetUtf16Sha256": "8dc0f6263de0919beb3cf8eea87bf6ac4107a2e76d2d057e9912f974764fc1ce"
+    },
+    {
+      "id": "english.lang:6281",
+      "reason": "The vehicle was probably part of a prospecting expedition. The earlier verb suggests a military sortie.",
+      "proposal": "這艘陸上無畏艦並非為這種天氣設計的。大寒冬之前，它大概曾跟著某支勘探隊行動。我們在這裡找到了極為珍貴的物資。",
+      "sourceUtf16Sha256": "ba65ec18f0cb56e6c6b3501151e620b05bf6ec66e54bddc54864211d6096e8ac",
+      "reviewedTargetUtf16Sha256": "9df7484fea8d68e687ee9469e86a81e91529e770e9e27a63eae22ef426083f1b"
+    },
+    {
+      "id": "english.lang:6311",
+      "reason": "The scouts managed to open the crate. The source does not specify a lid or an opening mechanism.",
+      "proposal": "這個板條箱造得太結實，拆不開，但我們還是設法把箱子打開了。箱子也許是因為太重才被留下的，可能本來有人打算回來拿。",
+      "sourceUtf16Sha256": "fa72c4806115c669cb4c00bc221873e4af379a3504b0c34e4b83f1c92aef3104",
+      "reviewedTargetUtf16Sha256": "cf241c46a737d0de8d64f81eecc29423ce1cf23d2bb7cada74bca75898f8d5f6"
+    },
+    {
+      "id": "english.lang:6316",
+      "reason": "All other sleds fell into the fissure. The source does not quantify how many were ahead.",
+      "proposal": "這輛雪橇在隊伍的最後面，其餘雪橇全掉進了裂隙。我們爬到底下取回物資，才發現並非所有駕駛都在墜落時喪命。有幾具遺體並排躺在睡袋裡。",
+      "sourceUtf16Sha256": "b677f52cf2013972b9d6c73100fdb9ba5321321206ac406b3f8cc8e14fb888f6",
+      "reviewedTargetUtf16Sha256": "716f92b229e0405e28409fcedbc5bcf597fb044c9bd9b96f412e0526e4562066"
+    },
+    {
+      "id": "english.lang:6327",
+      "reason": "Use the established generic counting unit for these materials in both cost and eligibility lines, preserving their exact amounts.",
+      "proposal": "將消耗100單位木材和50單位鋼材",
+      "sourceUtf16Sha256": "0c74e637f434f45746ef93cd09a8393af38044f3f55f77eb47042163be70ff62",
+      "reviewedTargetUtf16Sha256": "de2c448c806f563fa13c631c1034c5c24b45f3fc5f74027067598390ff91878f"
+    },
+    {
+      "id": "english.lang:6328",
+      "reason": "Use the established generic counting unit for these materials in both cost and eligibility lines, preserving their exact amounts.",
+      "proposal": "需要100單位木材和50單位鋼材",
+      "sourceUtf16Sha256": "f74988c96de4ad900fb67598193835f95c9c2d976fdb07eae89b99528d095c03",
+      "reviewedTargetUtf16Sha256": "16b734b594ef7936868e6209563a9e15959655b0299c67b3439be18e76966d1a"
+    },
+    {
+      "id": "english.lang:6335",
+      "reason": "The scouts searched the wreck and retrieved treasure. The result does not claim they covered the whole wreck.",
+      "proposal": "這是一場賭注，但斥候在事前毫無準備的情況下成功搜查了殘骸，把藏在裡頭的寶貝帶了出來。 ",
+      "sourceUtf16Sha256": "bd67629d41633274622d98df31ce0fe6e1d77dfaecfa3ad28ac884eaec166155",
+      "reviewedTargetUtf16Sha256": "5935e2cbc8c25e2dcf5cf2b624965d58e386221c2bd608b9589ded247201e034"
+    },
+    {
+      "id": "english.lang:6336",
+      "reason": "Retain the explicit life risk in the choice button across all four wreck variants.",
+      "proposal": "冒死探索",
+      "sourceUtf16Sha256": "9c3c26eb251d77e9362df8ed5b9c3b4a04e70298d7dba0d67202317ddd6eb8b0",
+      "reviewedTargetUtf16Sha256": "f15bec68a3e088e8beab85be7bca4b024042e5380d72e4567c5889b225196d52"
+    },
+    {
+      "id": "english.lang:6337",
+      "reason": "Retain low remaining fuel, relative toxicity, and physical access to each deck. The fuel type is unspecified in this variant.",
+      "proposal": "這艘無畏艦幾乎完好無損。看來人們棄艦時，燃料槽裡已經沒剩多少燃料了。有毒物質的危害較小，但還是最好拆掉幾處船殼，才能抵達各層甲板。這並不難。我們也可以不做準備，直接進去探索，不過可能有風險。",
+      "sourceUtf16Sha256": "95fd75884e88e26590609279f93573ae70c560bcd9640a340adcaf25f0ea5eae",
+      "reviewedTargetUtf16Sha256": "cb7a24b755c7b5d5a8dd5a9666ab86dd468e0e9bf15822921ad0faaf7d3c4363"
+    },
+    {
+      "id": "english.lang:6343",
+      "reason": "Use the established generic counting unit for these materials in both cost and eligibility lines, preserving their exact amounts.",
+      "proposal": "將消耗100單位木材和50單位鋼材",
+      "sourceUtf16Sha256": "0c74e637f434f45746ef93cd09a8393af38044f3f55f77eb47042163be70ff62",
+      "reviewedTargetUtf16Sha256": "de2c448c806f563fa13c631c1034c5c24b45f3fc5f74027067598390ff91878f"
+    },
+    {
+      "id": "english.lang:6344",
+      "reason": "Use the established generic counting unit for these materials in both cost and eligibility lines, preserving their exact amounts.",
+      "proposal": "需要100單位木材和50單位鋼材",
+      "sourceUtf16Sha256": "f74988c96de4ad900fb67598193835f95c9c2d976fdb07eae89b99528d095c03",
+      "reviewedTargetUtf16Sha256": "16b734b594ef7936868e6209563a9e15959655b0299c67b3439be18e76966d1a"
+    },
+    {
+      "id": "english.lang:6351",
+      "reason": "The scouts searched the wreck and retrieved treasure. The result does not claim they covered the whole wreck.",
+      "proposal": "這是一場賭注，但斥候在事前毫無準備的情況下成功搜查了殘骸，把藏在裡頭的寶貝帶了出來。 ",
+      "sourceUtf16Sha256": "bd67629d41633274622d98df31ce0fe6e1d77dfaecfa3ad28ac884eaec166155",
+      "reviewedTargetUtf16Sha256": "5935e2cbc8c25e2dcf5cf2b624965d58e386221c2bd608b9589ded247201e034"
+    },
+    {
+      "id": "english.lang:6352",
+      "reason": "Retain the explicit life risk in the choice button across all four wreck variants.",
+      "proposal": "冒死探索",
+      "sourceUtf16Sha256": "9c3c26eb251d77e9362df8ed5b9c3b4a04e70298d7dba0d67202317ddd6eb8b0",
+      "reviewedTargetUtf16Sha256": "f15bec68a3e088e8beab85be7bca4b024042e5380d72e4567c5889b225196d52"
+    },
+    {
+      "id": "english.lang:6353",
+      "reason": "The passages are full of promise and danger. The scouts have yet to discover what is there.",
+      "proposal": "殘骸裡幽暗的通道像座迷宮，讓人期待能有所發現……卻也暗藏致命的危險。 \n\n這艘維多利亞級無畏艦的輔助推進系統使用劇毒燃料，讓這型無畏艦即使被雪崩掩埋，也能繼續行駛一段時間。除非先花一些物資開闢安全的通道、做好通風，否則進去探索會很危險。",
+      "sourceUtf16Sha256": "967f4e242fbbb2a8e4b53b9e04311d107026d9fba9e31d8796e161a4dc462a7f",
+      "reviewedTargetUtf16Sha256": "555cfbf88339c527a9d7ffbbb01a77018af1034da60f0d5bf9d374bd0ca46afe"
+    },
+    {
+      "id": "english.lang:6359",
+      "reason": "Use the established generic counting unit for these materials in both cost and eligibility lines, preserving their exact amounts.",
+      "proposal": "將消耗500單位木材、300單位鋼材和1個蒸汽核心",
+      "sourceUtf16Sha256": "f6eafc8c48cd9e43d0f2de9e4f41d2f9e0358932b67f930ec2ba592223c976e0",
+      "reviewedTargetUtf16Sha256": "b3e6d7e833c2addb57b54dde94f4a5b45d276a44e4e819d1d8522c6c6633efb3"
+    },
+    {
+      "id": "english.lang:6360",
+      "reason": "Use the established generic counting unit for these materials in both cost and eligibility lines, preserving their exact amounts.",
+      "proposal": "需要500單位木材、300單位鋼材和1個蒸汽核心",
+      "sourceUtf16Sha256": "fab49de41c92da444cddbec5c7318a23b7dbe1b5f072be1f5ff48bfbc68857f7",
+      "reviewedTargetUtf16Sha256": "9da7631512c91d03fd8590af2e25a9666290fe94db74c989b5fbe8b4fd493e4c"
+    },
+    {
+      "id": "english.lang:6368",
+      "reason": "The scouts searched the wreck and retrieved treasure. The result does not claim they covered the whole wreck.",
+      "proposal": "這是一場賭注，但斥候成功搜查了殘骸，也把藏在裡頭的寶貝帶了出來。",
+      "sourceUtf16Sha256": "c519dcc628760869dfac6283f24a6d0384511480561c466d1f921fe0801d0c77",
+      "reviewedTargetUtf16Sha256": "c6c4d508798f6ed1a9d9d205d79786f35d3973a1725f6d20ffe8d1dc958ca477"
+    },
+    {
+      "id": "english.lang:6369",
+      "reason": "Retain the explicit life risk in the choice button across all four wreck variants.",
+      "proposal": "冒死探索",
+      "sourceUtf16Sha256": "9c3c26eb251d77e9362df8ed5b9c3b4a04e70298d7dba0d67202317ddd6eb8b0",
+      "reviewedTargetUtf16Sha256": "f15bec68a3e088e8beab85be7bca4b024042e5380d72e4567c5889b225196d52"
+    },
+    {
+      "id": "english.lang:6370",
+      "reason": "The required work provides access to each deck and ventilation, before catwalks and safeguards.",
+      "proposal": "一場大火燒光了這艘無畏艦的內部，只留下一座漆黑的迷宮，充斥著有毒煙霧。我們得拆掉多處船殼，才能抵達各層甲板並做好通風，接著還要架設棧道和安全設施。這得耗掉大量物資。毫無準備就進去探索，風險會極高。",
+      "sourceUtf16Sha256": "a811bf0ac1674bb2e14ab95229546309f00a209b060f32db1d98e957f583a211",
+      "reviewedTargetUtf16Sha256": "f466e17b961b9741e2bdcf24a9d12c36d0a12c798d3aa937d3a5222202086066"
+    },
+    {
+      "id": "english.lang:6376",
+      "reason": "Use the established generic counting unit for these materials in both cost and eligibility lines, preserving their exact amounts.",
+      "proposal": "將消耗250單位木材和100單位鋼材",
+      "sourceUtf16Sha256": "6af2d30f510f89ed591db37fcafb63e4fb4ebf2f06e2ed7610d7de463a783e2c",
+      "reviewedTargetUtf16Sha256": "827af145250ca62482c72f056acc870ceef292692d8482cacd941b20e417489e"
+    },
+    {
+      "id": "english.lang:6377",
+      "reason": "Use the established generic counting unit for these materials in both cost and eligibility lines, preserving their exact amounts.",
+      "proposal": "需要250單位木材和100單位鋼材 ",
+      "sourceUtf16Sha256": "61a4f5a35fcbfba7490c8a04830ed49c84c6d9ac8c3531a3a15ee6661aeec34e",
+      "reviewedTargetUtf16Sha256": "06d5bf63bcf107f1bbf0f808133dda7c89a428dae85fe1668f4c22f08f70408a"
+    },
+    {
+      "id": "english.lang:6384",
+      "reason": "The scouts searched the wreck and retrieved treasure. The result does not claim they covered the whole wreck.",
+      "proposal": "這是一場賭注，但斥候成功搜查了殘骸，也把藏在裡頭的寶貝帶了出來。",
+      "sourceUtf16Sha256": "c519dcc628760869dfac6283f24a6d0384511480561c466d1f921fe0801d0c77",
+      "reviewedTargetUtf16Sha256": "c6c4d508798f6ed1a9d9d205d79786f35d3973a1725f6d20ffe8d1dc958ca477"
+    },
+    {
+      "id": "english.lang:6385",
+      "reason": "Retain the explicit life risk in the choice button across all four wreck variants.",
+      "proposal": "冒死探索",
+      "sourceUtf16Sha256": "9c3c26eb251d77e9362df8ed5b9c3b4a04e70298d7dba0d67202317ddd6eb8b0",
+      "reviewedTargetUtf16Sha256": "f15bec68a3e088e8beab85be7bca4b024042e5380d72e4567c5889b225196d52"
+    },
+    {
+      "id": "english.lang:6386",
+      "reason": "Keep plentiful remaining fuel, high toxicity, access to each deck, and ventilation. The fuel type is unspecified here.",
+      "proposal": "看來這艘無畏艦是因引擎嚴重故障才不能動的。燃料槽裡還有不少燃料，有毒物質的危害很大。我們得拆掉幾處船殼，才能抵達各層甲板並做好通風。這得費一番工夫。毫無準備就進去探索，風險不小。",
+      "sourceUtf16Sha256": "a2eb934daaa79fee1384e8e0b2f4548a787883f030d4246be424816b24458d9a",
+      "reviewedTargetUtf16Sha256": "740883ed74da76b537e9a14ba17f613d1ffae00dca27d969179c142771ce8e58"
+    }
+  ],
+  "completeDilemmaParents": 122,
+  "parentMembershipSha256": "de456556ae241cfc24524e3f68b381a1e42a12403bbbd68b6aab737f0c8bdb5b",
+  "contextChecked": [
+    "Fail outcomes distinguish execution routes, expulsion, all-adult or all-citizen loss, Generator failure and Arks failures. The Generator-present and absent variants were rendered as static text.",
+    "Faith and post-breakpoint scenes distinguish testimony, accusations, actual outcomes, the dissident’s letter and competing religious interpretations. Preserve the separate event totals and quoted beliefs.",
+    "Main Frostland expeditions distinguish escort, self-directed travel, abandonment, forecast uncertainty and resource or technology recovery. Tesla and Nansen evidence stays with the speaker who reports it.",
+    "Shared coast, mountain and Steam Core sites and the four wreck investigations. Check resource-cost alternatives, the hard wreck’s source disabled label, and failure versus successful treasure recovery.",
+    "Static count and protected-effect checks preserve placeholders, duplicate branch outcomes, the discovery separator, and source whitespace. Confirm Ice Crevasse wording against the existing objective and place labels as dependency context only."
+  ],
+  "contextOnlyDependencies": {
+    "english.lang:6075": [
+      "english.lang:13766",
+      "english.lang:13767",
+      "english.lang:17163",
+      "english.lang:17165",
+      "english.lang:17168"
+    ]
+  }
+}
