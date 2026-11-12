@@ -78,7 +78,7 @@
         "fontReferenceLanguage": "Chinese",
         "filename": "traditional-chinese-taiwan-vn.lngp"
       },
-      "translatedReviewedUnits": 12693,
+      "translatedReviewedUnits": 13346,
       "sourceDenominator": {
         "orderedLangRecords": 23475,
         "confirmedNativeDisplayUnits": 4,
@@ -89,7 +89,7 @@
       "date": "2026-11-12",
       "configuration": {
         "path": "localization/locales/zh-TW/config.json",
-        "sha256": "edd868b9ad9d5e5e9797cf8534c4726d668cf4e3c48a33b992f877f05c165fd1"
+        "sha256": "9dc20e5e42e476f59502b81ff88f041c206a571e8d51f77fb6ef4525ddb83f09"
       },
       "stageStatus": {
         "scope": "passed",
@@ -190,7 +190,7 @@
       "video": "not-applicable: source videos preserved",
       "publication": "not-authorized",
       "independentReview": "pending separate owner authorization at the editorial gate",
-      "nextAction": "Continue at 12823 with Generated/ModifiersConfig, PlaceActivityConfig and PopulationConfig. Apply the source-bound tutorialUiBindings as their UI labels are authored and retain the established Technology Tree and landmark aliases. Retain earlier special-scene values where their source scopes overlap. Include four native display units, then complete the full semantic audit and request separate authorization before assigning independent review. Reserve game launches for final localization testing.",
+      "nextAction": "Continue at 13514 with Generated/QuestsConfig, starting with Quest schedules and the already authored Achievements fields, then CustomScenarios and the remaining complete quest groups. Retain earlier special-scene values where their source scopes overlap. Apply source-bound tutorialUiBindings as the remaining UI labels are authored. Match the modifier and research labels when their source names refer to the same technology. Review the Builders Show of Force labels at 880/12963 and General Strike labels at 3732/11909/13298 for consistent wording during the full semantic audit. Include four native display units, then complete the full semantic audit and request separate authorization before assigning independent review. Reserve game launches for final localization testing.",
       "measuredUsage": {
         "phase": "static preparation and probe, current High turn",
         "provider": "openai",
@@ -436,22 +436,33 @@
               "reasoning_output_tokens": 1097,
               "total_tokens": 7577268
             }
+          },
+          {
+            "phase": "complete modifiers, workplaces and population; recompose the Temple coverage template",
+            "throughUtc": "2026-11-12T14:22:08.547Z",
+            "counts": {
+              "input_tokens": 3933623,
+              "cached_input_tokens": 3790208,
+              "output_tokens": 16656,
+              "reasoning_output_tokens": 2005,
+              "total_tokens": 3950279
+            }
           }
         ],
         "laterPhaseBoundary": "Session cumulative deltas by turn. Runtime and authoring in the same later turn are reported as mixed; remaining commit/report tail excluded."
       },
       "draft": {
         "compiledLang": {
-          "path": "dist/zh-TW-059-messages-wrap-verified-20261112/draft-be908b0802a916f0.lang",
-          "sha256": "be908b0802a916f0213b68aca7602a5559174e3d32675e0f32e238728fb54620"
+          "path": "dist/zh-TW-060-modifiers-workplaces-population-final-20261112/draft-ba6bd3e842d219fb.lang",
+          "sha256": "ba6bd3e842d219fb82f1b51225490fb29c2944cee9b65f5e185944a73052f528"
         },
         "verification": {
-          "path": "dist/zh-TW-059-messages-wrap-verified-20261112/verification.json",
-          "sha256": "9bc37da986fcd913596123c2acb6e8f6bc0d5e7664e33574109358b8006e6b8c"
+          "path": "dist/zh-TW-060-modifiers-workplaces-population-final-20261112/verification.json",
+          "sha256": "60f06f185cdf23867526aa6b8b9723057243ad8b2e8ad748c9172076ec973bbc"
         },
-        "authoredLangDispositions": 13357,
-        "changedLangRecords": 12693,
-        "intentionalExactLangDispositions": 664,
+        "authoredLangDispositions": 14014,
+        "changedLangRecords": 13346,
+        "intentionalExactLangDispositions": 668,
         "authoredNativeDisplayUnits": 0,
         "completeAuthorEditedSpecialGroups": [
           "FP-COND",
@@ -476,7 +487,7 @@
         "creditsEditableSpans": 201,
         "dateFormatBoundary": "Original date templates 688 and 705 are whole-value locks. Preserve original order with zh-TW month names; actual date consumption and a locale-specific format remain open.",
         "ordinaryTranslation": "started",
-        "command": "python3 -B tools/build_zh_tw_draft.py --output dist/zh-TW-059-messages-wrap-verified-20261112",
+        "command": "python3 -B tools/build_zh_tw_draft.py --output dist/zh-TW-060-modifiers-workplaces-population-final-20261112",
         "sharedCompilerRegression": {
           "es419LangSha256": "99a0df682f355b032db1368673349111b4e451582833a1c88e21a07d68a5fa5b",
           "result": "exact accepted final resource reproduced"
@@ -561,21 +572,39 @@
         ],
         "verifiedDelta": {
           "previousCompiledLang": {
-            "path": "dist/zh-TW-058-builders-messages-verified-20261112/draft-19c30876870cc5cf.lang",
-            "sha256": "19c30876870cc5cf5d9cb5e5413a7af3f6356ec4f4496f07f741c7efa18f52ac"
+            "path": "dist/zh-TW-059-messages-wrap-verified-20261112/draft-be908b0802a916f0.lang",
+            "sha256": "be908b0802a916f0213b68aca7602a5559174e3d32675e0f32e238728fb54620"
           },
-          "newDispositions": 643,
-          "newChangedRecords": 621,
-          "newIntentionalExactDispositions": 22
+          "newDispositions": 657,
+          "newChangedRecords": 653,
+          "correctedPreviouslyAuthoredRecords": [
+            "english.lang:15861"
+          ],
+          "newIntentionalExactDispositions": 4
         },
         "specialSceneGate": {
           "status": "passed for ordinary translation",
           "decisions": {
             "path": "localization/locales/zh-TW/special-cases/decisions.json",
-            "sha256": "4d88bcf57444d352f238182e4dacaff2dbb21f65a0c299f1a0cb23006d7843a3"
+            "sha256": "6b91ab5cdedee83151f1862606cb164126294c30f6f776ac5c00d9db51b9494c"
           },
           "registeredDistinctDispositions": 2283,
-          "boundBaselineSha256": "218f0f4e39fde68a05ca92f43259bc375dadae395e669f8edfc1890119684767"
+          "boundBaselineSha256": "218f0f4e39fde68a05ca92f43259bc375dadae395e669f8edfc1890119684767",
+          "latestWordingCorrection": {
+            "case": "FP-DYNAMIC",
+            "templateId": "english.lang:15861",
+            "testedQualifierIds": [
+              "english.lang:12910",
+              "english.lang:12911",
+              "english.lang:12912",
+              "english.lang:12913",
+              "english.lang:12914",
+              "english.lang:12915"
+            ],
+            "previousCaseTargetSha256": "d14f98fa7a507b1cdb2408e89c39a5126055e491f3708376636f730d7bf42706",
+            "caseTargetSha256": "2ca4fb2c6f924769de0ad253bf04ab91af574e8fc8fd2bca805178826ad211a2",
+            "boundary": "Manual substitution with source-bound qualifier fields. Live level selection and formatting remain pending."
+          }
         },
         "ordinaryGroupsCompleted": [
           "Blueprints",
@@ -890,23 +919,26 @@
           "Generated/MessagesConfig/Messages/Winterhome Scenario",
           "Generated/MessagesConfig/Messages/World Map",
           "Generated/MessagesConfig/Messages/_CONFIRMATION",
-          "Generated/MessagesConfig/Messages/_GAMEPLAY"
+          "Generated/MessagesConfig/Messages/_GAMEPLAY",
+          "Generated/ModifiersConfig/Modifiers",
+          "Generated/PlaceActivityConfig",
+          "Generated/PopulationConfig"
         ],
-        "ordinaryLangDispositions": 11982,
+        "ordinaryLangDispositions": 12673,
         "latestAuthoredFontCoverage": {
-          "path": "dist/zh-TW-059-messages-wrap-verified-20261112/authored-font-coverage.json",
-          "sha256": "3b43ccb2143cdac14606276d69c297a6b2b95a7235501b0cdc7600205136e0cc",
-          "rowsChecked": 621,
-          "distinctCodepointsPerCandidateRole": 1076,
+          "path": "dist/zh-TW-060-modifiers-workplaces-population-final-20261112/authored-font-coverage.json",
+          "sha256": "12a756c92b9597e5281741b8d881daf2b0f3b990ecbd6ff5cb483159180b2f59",
+          "rowsChecked": 654,
+          "distinctCodepointsPerCandidateRole": 600,
           "candidateRolesWithoutMissingInk": 4,
           "checkedNarrativeRelations": [
-            "Default Hope effects, law signing and ability execution, and exact watchtower naming",
-            "Refugees casualty and readiness counts and separate Ark aid milestones",
-            "Source Polish prototype notes, exact Base label and all 22 whole-value exclusions",
-            "Storm preparation tiers and separate Reconquest refugee departure and arrival dates",
-            "Tutorial controls, strict motivation thresholds and the Repair Station conditions",
-            "Winterhome capability captions, cumulative heat loss and four-person source notification",
-            "Save overwriting and restart prompts"
+            "Signed modifier values, percentages and explicit efficiency factors",
+            "Building coverage thresholds, scope distinctions and six source-bound Temple fragments",
+            "Editable legacy marker prefixes, three exact marker-only values and the exact time range",
+            "Separate source promises, heat range and level, and frozen versus freezing Seedling Arks",
+            "Generator inspection, repair and final failure states",
+            "Five workplace labels matching their tutorial and preservation of all 34 dynamic notifications",
+            "Single death versus plural departures and the source Administration clerks label"
           ],
           "boundary": "Newly changed LANG values after stripping recognized format tokens and whitespace. Candidate face ink only. Runtime font selection, fallback, glyph shape and layout remain pending."
         },
@@ -970,7 +1002,10 @@
               "english.lang:22584"
             ]
           }
-        }
+        },
+        "completeModifierDispositions": 543,
+        "completeWorkplaceDispositions": 70,
+        "completePopulationDispositions": 78
       }
     },
     "th": {
