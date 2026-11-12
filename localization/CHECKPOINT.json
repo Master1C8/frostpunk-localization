@@ -78,7 +78,7 @@
         "fontReferenceLanguage": "Chinese",
         "filename": "traditional-chinese-taiwan-vn.lngp"
       },
-      "translatedReviewedUnits": 14136,
+      "translatedReviewedUnits": 15014,
       "sourceDenominator": {
         "orderedLangRecords": 23475,
         "confirmedNativeDisplayUnits": 4,
@@ -89,7 +89,7 @@
       "date": "2026-11-12",
       "configuration": {
         "path": "localization/locales/zh-TW/config.json",
-        "sha256": "9dc20e5e42e476f59502b81ff88f041c206a571e8d51f77fb6ef4525ddb83f09"
+        "sha256": "92baf23a7eb91c095c46eab7eb4f984351a2d9c0da26356c043ac2643835cc5a"
       },
       "stageStatus": {
         "scope": "passed",
@@ -129,7 +129,22 @@
           "concepts": [
             "frostpunk-child-labour-safe",
             "frostpunk-child-labour-all"
-          ]
+          ],
+          "resolution": {
+            "route": "Use the source en dash with spaces and retain the approved wording around it.",
+            "displayCodepoint": "U+2013",
+            "candidateRolesWithDrawableSeparator": 4,
+            "records": {
+              "english.lang:15197": {
+                "glossary": "童工－安全工作",
+                "display": "童工 – 安全工作"
+              },
+              "english.lang:15222": {
+                "glossary": "童工－所有工作",
+                "display": "童工 – 所有工作"
+              }
+            }
+          }
         }
       },
       "probe": {
@@ -190,7 +205,7 @@
       "video": "not-applicable: source videos preserved",
       "publication": "not-authorized",
       "independentReview": "pending separate owner authorization at the editorial gate",
-      "nextAction": "Continue at 14333 with complete Generated/ScenariosConfig, SettingsConfig and SocietyConfig groups, then TechnologiesConfig and Templates. Use the questLabelBindings and tutorialUiBindings when authoring the linked research captions, locations and other UI labels. Retain earlier special-scene dispositions wherever their source scopes overlap. Match the modifier and research labels when their source names refer to the same technology. Review the Builders Show of Force labels at 880/12963 and General Strike labels at 3732/11909/13298 during the full semantic audit. Include four native display units, then complete the full semantic audit and request separate authorization before assigning independent review. Reserve game launches for final localization testing.",
+      "nextAction": "Continue at 15247 with complete Generated/TechnologiesConfig, then Templates. Use questLabelBindings, settingsLabelBindings and tutorialUiBindings for the linked captions. Retain earlier special-scene dispositions where their source scopes overlap. Match modifier and research names for shared technologies. Include four native display units, then complete the full semantic audit and request separate authorization before assigning independent review. Reserve game launches for final localization testing.",
       "measuredUsage": {
         "phase": "static preparation and probe, current High turn",
         "provider": "openai",
@@ -458,22 +473,33 @@
               "reasoning_output_tokens": 1928,
               "total_tokens": 2503152
             }
+          },
+          {
+            "phase": "complete scenarios, settings, laws and opposition",
+            "throughUtc": "2026-11-12T14:44:16.459Z",
+            "counts": {
+              "input_tokens": 4659212,
+              "cached_input_tokens": 4608000,
+              "output_tokens": 24863,
+              "reasoning_output_tokens": 2275,
+              "total_tokens": 4684075
+            }
           }
         ],
         "laterPhaseBoundary": "Session cumulative deltas by turn. Runtime and authoring in the same later turn are reported as mixed; remaining commit/report tail excluded."
       },
       "draft": {
         "compiledLang": {
-          "path": "dist/zh-TW-061-quests-final-draft-20261112/draft-7fef0fdfc2fd859c.lang",
-          "sha256": "7fef0fdfc2fd859cc996967f7a9153e0bbfd51d767dba678184299c49ac0da05"
+          "path": "dist/zh-TW-062-society-verified-20261112/draft-9cf86456009de3ed.lang",
+          "sha256": "9cf86456009de3ed6202e358287cc61e8be5c63a8e57deeda005e1d9d22877f7"
         },
         "verification": {
-          "path": "dist/zh-TW-061-quests-final-draft-20261112/verification.json",
-          "sha256": "394da782d4839f00bc65f65b5568f4430ec8303ecb749eb25649120539e29901"
+          "path": "dist/zh-TW-062-society-verified-20261112/verification.json",
+          "sha256": "bab69869757750a2af787963b54c30f9c957f103e00d24e8e5028e1d8b2a2dae"
         },
-        "authoredLangDispositions": 14826,
-        "changedLangRecords": 14136,
-        "intentionalExactLangDispositions": 690,
+        "authoredLangDispositions": 15731,
+        "changedLangRecords": 15014,
+        "intentionalExactLangDispositions": 717,
         "authoredNativeDisplayUnits": 0,
         "completeAuthorEditedSpecialGroups": [
           "FP-COND",
@@ -498,7 +524,7 @@
         "creditsEditableSpans": 201,
         "dateFormatBoundary": "Original date templates 688 and 705 are whole-value locks. Preserve original order with zh-TW month names; actual date consumption and a locale-specific format remain open.",
         "ordinaryTranslation": "started",
-        "command": "python3 -B tools/build_zh_tw_draft.py --output dist/zh-TW-061-quests-final-draft-20261112",
+        "command": "python3 -B tools/build_zh_tw_draft.py --output dist/zh-TW-062-society-verified-20261112",
         "sharedCompilerRegression": {
           "es419LangSha256": "99a0df682f355b032db1368673349111b4e451582833a1c88e21a07d68a5fa5b",
           "result": "exact accepted final resource reproduced"
@@ -583,18 +609,24 @@
         ],
         "verifiedDelta": {
           "previousCompiledLang": {
-            "path": "dist/zh-TW-060-modifiers-workplaces-population-final-20261112/draft-ba6bd3e842d219fb.lang",
-            "sha256": "ba6bd3e842d219fb82f1b51225490fb29c2944cee9b65f5e185944a73052f528"
+            "path": "dist/zh-TW-061-quests-final-draft-20261112/draft-7fef0fdfc2fd859c.lang",
+            "sha256": "7fef0fdfc2fd859cc996967f7a9153e0bbfd51d767dba678184299c49ac0da05"
           },
-          "newDispositions": 812,
-          "newChangedRecords": 790,
-          "newIntentionalExactDispositions": 22
+          "newDispositions": 905,
+          "newChangedRecords": 878,
+          "correctedPreviouslyAuthoredRecords": [
+            "english.lang:11909",
+            "english.lang:15089",
+            "english.lang:15103",
+            "english.lang:880"
+          ],
+          "newIntentionalExactDispositions": 27
         },
         "specialSceneGate": {
           "status": "passed for ordinary translation",
           "decisions": {
             "path": "localization/locales/zh-TW/special-cases/decisions.json",
-            "sha256": "6b91ab5cdedee83151f1862606cb164126294c30f6f776ac5c00d9db51b9494c"
+            "sha256": "52bef79036923fcac9fff188ae24bd5fe27f4800797478b7bbe333cd22e73747"
           },
           "registeredDistinctDispositions": 2283,
           "boundBaselineSha256": "218f0f4e39fde68a05ca92f43259bc375dadae395e669f8edfc1890119684767",
@@ -612,6 +644,16 @@
             "previousCaseTargetSha256": "d14f98fa7a507b1cdb2408e89c39a5126055e491f3708376636f730d7bf42706",
             "caseTargetSha256": "2ca4fb2c6f924769de0ad253bf04ab91af574e8fc8fd2bca805178826ad211a2",
             "boundary": "Manual substitution with source-bound qualifier fields. Live level selection and formatting remain pending."
+          },
+          "societyConditionalWordingCorrection": {
+            "changedIds": [
+              "english.lang:15089",
+              "english.lang:15103"
+            ],
+            "previousCaseTargetSha256": "cafd8c393c9d4d9f1f8d2eb5dd2b15e1dc00fff49e37c07d9a65f897f32c9bb1",
+            "boundary": "Clarify plural defection and the heretic referent; preserve every predicate and the sibling branch wording.",
+            "case": "FP-COND",
+            "caseTargetSha256": "37bf9a4c55c7c870fc97bda83c58b25f838875c9d916e1b0195060ea30bb2c32"
           }
         },
         "ordinaryGroupsCompleted": [
@@ -939,22 +981,25 @@
           "Generated/QuestsConfig/Quests/Reconquest",
           "Generated/QuestsConfig/Quests/Scenario Builders",
           "Generated/QuestsConfig/Quests/Scenarios",
-          "Generated/QuestsConfig/Quests/Simple Snops"
+          "Generated/QuestsConfig/Quests/Simple Snops",
+          "Generated/ScenariosConfig",
+          "Generated/SettingsConfig",
+          "Generated/SocietyConfig"
         ],
-        "ordinaryLangDispositions": 13492,
+        "ordinaryLangDispositions": 14406,
         "latestAuthoredFontCoverage": {
-          "path": "dist/zh-TW-061-quests-final-draft-20261112/authored-font-coverage.json",
-          "sha256": "8c5526d13a47a1c7672df18fa8363999b8903234cbd6557ba64630abc3b3519a",
-          "rowsChecked": 790,
-          "distinctCodepointsPerCandidateRole": 691,
+          "path": "dist/zh-TW-062-society-verified-20261112/authored-font-coverage.json",
+          "sha256": "6ce86d1964e4b4e577ad3163b43a328df4a6be3e68528f9160f436222115b163",
+          "rowsChecked": 882,
+          "distinctCodepointsPerCandidateRole": 997,
           "candidateRolesWithoutMissingInk": 4,
           "checkedNarrativeRelations": [
-            "Separate chance, threshold, duration and temperature objective scopes",
-            "Modifier values, eleven repeated challenge labels and paired construction milestones",
-            "Canonical rescue-site names and future research and settlement caption bindings",
-            "Seven unchanged dynamic dispositions, exact empty descriptions and legacy marker prefixes",
-            "New Manchester cargo stage and Winterhome optional objectives, priority and quantities",
-            "Distinct treatment, recovery and medical-facility objectives"
+            "Six campaign names, source starting resources and exact marker and empty records",
+            "Londoner thresholds, distinct Hope and Motivation and directional policy states",
+            "Shift duration and permanence, workplace tradeoffs and law-to-ability terminology",
+            "Facility capacities, distinct mortality and recovery fractions and exact conditional text",
+            "Three Show of Force captions and seven General Strike captions",
+            "Child Labour effects and covered en dash in both glossary-based law titles"
           ],
           "boundary": "Newly changed LANG values after stripping recognized format tokens and whitespace. Candidate face ink only. Runtime font selection, fallback, glyph shape and layout remain pending."
         },
@@ -1224,6 +1269,43 @@
               "english.lang:18907",
               "english.lang:18947"
             ]
+          }
+        },
+        "completeScenarioConfigDispositions": 175,
+        "completeSettingsConfigDispositions": 21,
+        "completeSocietyConfigDispositions": 718,
+        "settingsLabelBindings": {
+          "english.lang:14508": {
+            "target": "音訊",
+            "pendingLabelId": "english.lang:22209"
+          },
+          "english.lang:14509": {
+            "target": "操作",
+            "pendingLabelId": "english.lang:22212"
+          },
+          "english.lang:14510": {
+            "target": "一般",
+            "pendingLabelId": "english.lang:22220"
+          },
+          "english.lang:14511": {
+            "target": "畫面",
+            "pendingLabelId": "english.lang:22224"
+          },
+          "english.lang:14512": {
+            "target": "主音量",
+            "pendingLabelId": "english.lang:22259"
+          },
+          "english.lang:14514": {
+            "target": "全螢幕",
+            "pendingLabelId": "english.lang:22219"
+          },
+          "english.lang:14524": {
+            "target": "語言",
+            "pendingLabelId": "english.lang:22227"
+          },
+          "english.lang:14525": {
+            "target": "解析度",
+            "pendingLabelId": "english.lang:22254"
           }
         }
       }
