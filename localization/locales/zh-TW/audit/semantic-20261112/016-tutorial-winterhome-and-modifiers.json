@@ -1,0 +1,797 @@
+{
+  "schemaVersion": 1,
+  "locale": "zh-TW",
+  "reviewer": {
+    "provider": "openai",
+    "name": "gpt-6.1-sol",
+    "reasoning": "high"
+  },
+  "reviewKind": "coordinator paired semantic audit, partial coverage",
+  "manifest": {
+    "path": "dist/zh-TW-semantic-20261112/manifest.json",
+    "sha256": "453a86c64cd482665863281335a0a4c681615a25792f721b1afc4c5ca4ba62eb"
+  },
+  "targetLangSha256": "7cce0c36268e3ccb832c6ad4cce55d98cee909a547f1fd75fa3ab6ee5df4740d",
+  "nativeDraftSha256": "cf19a718466c2c64f8274f091236886bf79083e906441bf6e675e49992429d03",
+  "ranges": [
+    {
+      "first": 12568,
+      "last": 13513
+    }
+  ],
+  "nativeContexts": [],
+  "langReviewed": 946,
+  "nativeReviewed": 0,
+  "regressionsReviewedInScope": 56,
+  "reviewedIdsSha256": "a94a66764dd01c1be269583e8d57edca5843cd5e9be2a29a72ee3434d999b8b0",
+  "reviewedPairedRowsSha256": "dc081bf96ff26e577f10a2dd5bf412b06bb6bad22032b7cf1c27d87a051ed04e",
+  "findings": [
+    {
+      "id": "english.lang:12605",
+      "reason": "Keep the placement on the surrounding walls of the depression without introducing an unestablished name.",
+      "proposal": "在這個劇本中，可以建造|#color=FFD000|警備前哨調度站|#defaultcolor|，保護城市周邊，防止貴族闖入。\n\n在建造面板的科技分頁中，可以找到警備前哨調度站。就像它所取代的前哨調度站一樣，請建在城市所在的坑壁上。",
+      "sourceUtf16Sha256": "05256933b9a97454218edc82b3c18e46d6d1cf10175697dd6e065a3d74a653d9",
+      "reviewedTargetUtf16Sha256": "e3f383056be2c44622b387f22f75ec6b861217a36039b25f51fe5cd3ad1eeba3"
+    },
+    {
+      "id": "english.lang:12614",
+      "reason": "Match the Provisions tab and bar in the actual Evacuation Centre text. People, Cabins and Send already match.",
+      "proposal": "撤離中心會把|#color=FFD000|人員|#defaultcolor|和建造|#color=FFD000|艙房|#defaultcolor|、準備|#color=FFD000|糧食|#defaultcolor|所需的資源送往無畏艦。點選各分頁，再用按鈕調整這一批要運送的人員和物資。\n\n要送出這一批，請點選|#color=FFD000|派送|#defaultcolor|。",
+      "sourceUtf16Sha256": "ce46fd06e542d7f557f8b366c00bc6fbb91dbf1f690f9a356ddcd843f1da44a9",
+      "reviewedTargetUtf16Sha256": "96ef936c7e55ce2710d8ab6cf5bb97e85529887e94491ce8c71dd2db985f933f"
+    },
+    {
+      "id": "english.lang:12626",
+      "reason": "Keep both research costs in natural wording.",
+      "proposal": "研究項目分成不同|#color=FFD000|層級|#defaultcolor|。要研究某個層級的技術，必須先研究對應的層級升級。研究每個項目都需要耗費資源和時間。",
+      "sourceUtf16Sha256": "43c9aee2d0075f5b36592046eb8146a876d4ae0c17600314eccb4b150cc0ed78",
+      "reviewedTargetUtf16Sha256": "239311b873965e3c6a4d01aa5499d2039cb790576fa1ddcfcacc4e9695ad7531"
+    },
+    {
+      "id": "english.lang:12645",
+      "reason": "Preserve the underground source of the Generator’s energy without repeating two Chinese nouns for source.",
+      "proposal": "|#color=FFD000||#defaultcolor|\n\n有毒氣體從能量塔汲取能源的地底逸出，影響整座工地的工作安全。",
+      "sourceUtf16Sha256": "aa7fbeccfd3f297e5238ca1956341fb33e3e6f196859216d20ee24abdd1a3772",
+      "reviewedTargetUtf16Sha256": "86bb48ea65aa88e4b96e3f27f0cce7629cc1af4bdfdddb82d20b2233e1e4633a"
+    },
+    {
+      "id": "english.lang:12646",
+      "reason": "Keep the three concentration levels and their display location.",
+      "proposal": "|#color=FFD000||#defaultcolor|\n\n有毒氣體的影響取決於濃度。濃度分低、中、高三級，顯示在溫度計下方。\n\n塔心完工後，氣體就不會再逸出了。",
+      "sourceUtf16Sha256": "8c8bea0293a14a7185e4c76458974eb01a36e795a2bb5f22813333e8b3f8779f",
+      "reviewedTargetUtf16Sha256": "2be4e9efecf2b6f8b839d85da1dbba8f0d2df3aa40dbfc1bae7df43cfe8b6004"
+    },
+    {
+      "id": "english.lang:12652",
+      "reason": "The available tools compensate for the daily loss of Motivation.",
+      "proposal": "幹勁每天早上都會下降。您可以使用法典、特定建築與能力，彌補每天流失的幹勁。\n\n請留意幹勁，因為它會影響工人的效率。",
+      "sourceUtf16Sha256": "10b1604cd62692038c7a1ae0a102a8802318b0c9080d315ea8b24fd19ef0150a",
+      "reviewedTargetUtf16Sha256": "6b62ea089ce4e4130b9bd93e4f9bb2fe4411878701770b7f9457c44916459274"
+    },
+    {
+      "id": "english.lang:12656",
+      "reason": "The engineers can devise improvements, with increased output and some cold protection.",
+      "proposal": "工程師可以研發改善軍用倉庫工作環境的方法，提高產量，並提供一定的防寒保護。這在之後會非常重要，因為這座倉庫無法從外部供暖。 ",
+      "sourceUtf16Sha256": "2e395d3707820a97a8e76df390c5d0e4d1599e988427c13a7fa7019391e36632",
+      "reviewedTargetUtf16Sha256": "008782d8d6e884884c97d56fc3120df4cec55cf9ba812e9cd7fb34df586e6f12"
+    },
+    {
+      "id": "english.lang:12658",
+      "reason": "Distinguish the number of requests from the size of each request.",
+      "proposal": "您已與另一個聚落取得聯繫。只要開口，他們也許能提供各種協助。不過，提出的請求太多或規模太大，都會很快耗盡他們幫忙的意願。這以好感度表示。好感度越高，他們就越能答應規模較大或數量較多的要求。每答應一次，聚落的好感度就會下降。好感度低時，您只能等候。新倫敦的好感度會隨時間回升。",
+      "sourceUtf16Sha256": "bb391a3f55fda6fb121d3839c599f9712e9fb636b79e8825957c7cb357b1fded",
+      "reviewedTargetUtf16Sha256": "3b0a5ac674eba96328f8255f39add94710104771e1b8d8bfa9c204fe517c93bc"
+    },
+    {
+      "id": "english.lang:12660",
+      "reason": "Establishing the route entails the depot upgrades and the later field camps.",
+      "proposal": "在您與另一個聚落之間建立安全路線後，對方就能定期送來資源。要開通路線，必須升級您的運輸站，並把資源送往目標聚落，在那裡建造交易站。 \n接著，派施工隊前往霜原，下令在安全路線上所有標記的地點紮營。每座營地都要消耗一些資源。\n完成後，對方聚落就會開始送來資源。",
+      "sourceUtf16Sha256": "243a0d449607f8186fa60ed646c9b95c635b0f351062a18dfd5aad8cd9d09072",
+      "reviewedTargetUtf16Sha256": "9eb6f441d317f0e6a46e308f9312a657f7a8f8f9763deb72080473837585c1ac"
+    },
+    {
+      "id": "english.lang:12690",
+      "reason": "The source predicts a bad outcome without specifically forecasting a tragedy.",
+      "proposal": "我們已經整修無畏艦，備妥基本的住處和補給。現在得送上足夠的煤炭，才能啟動它。屆時只要您一聲令下，就能出發。\n\n不過，城裡還有一些人。要撤離更多人，我們必須替他們準備艙房和補給，否則這趟旅程不會有好結果。撤離要怎麼繼續，由您決定。",
+      "sourceUtf16Sha256": "e326da0100cae3639e663a8f855fc8000561531d1e965a5e83d4d9b5e8944f4a",
+      "reviewedTargetUtf16Sha256": "54b44d1ae9cb597e1f2859c34f5c25ead270fbe33bb736ea14bf6d544e0af088"
+    },
+    {
+      "id": "english.lang:12694",
+      "reason": "The source records the sacrifice as completed and hopes that the efforts were worthwhile. Preserve both repeated outcome fields.",
+      "proposal": "無畏艦終於離開了冬日之家。留守的人犧牲了性命。我們只能希望，他們的努力沒有白費。",
+      "sourceUtf16Sha256": "89cf929e94f3d782b258d2590bb22102303f18976eae25e562b1af140b0b50b0",
+      "reviewedTargetUtf16Sha256": "3ea6604d373f880ae97581decb1e80d2bc80197cff6263558d5fd7c5e9198fe8"
+    },
+    {
+      "id": "english.lang:12698",
+      "reason": "The source records the sacrifice as completed and hopes that the efforts were worthwhile. Preserve both repeated outcome fields.",
+      "proposal": "無畏艦終於離開了冬日之家。留守的人犧牲了性命。我們只能希望，他們的努力沒有白費。",
+      "sourceUtf16Sha256": "89cf929e94f3d782b258d2590bb22102303f18976eae25e562b1af140b0b50b0",
+      "reviewedTargetUtf16Sha256": "3ea6604d373f880ae97581decb1e80d2bc80197cff6263558d5fd7c5e9198fe8"
+    },
+    {
+      "id": "english.lang:12706",
+      "reason": "Keep the stronger reduction described at the fourth repair compared with the third, preserving all cumulative percentages and levels.",
+      "proposal": "能量塔已修理完畢，現在可以安全啟動。但我們似乎已經走到盡頭了。損壞太嚴重，下次故障就無法修復了。能量塔會停擺，壓力開始累積，最後爆炸。\n\n更糟的是，能量塔的效能暴跌。所有供熱區的溫度都會降低1級，範圍再縮小10%。我們必須撤離。\n\n|#color=d21820|下次故障將無法修復\n|#color=d21820|供暖等級再降低1級（合計−2級）。\n|#color=d21820|供熱區範圍再縮小10%（合計−30%）。",
+      "sourceUtf16Sha256": "a0a9c9df86d40b570185e0c9a867e08b1c9668b27316a864b82c221883644a7e",
+      "reviewedTargetUtf16Sha256": "e8df37ab97881454d9e75dd09c3112f82cf3afafcfcfc7f3db9439d649ec3b6a"
+    },
+    {
+      "id": "english.lang:12751",
+      "reason": "The fulfilled promise sends the father to his child. It does not separately confirm their reunion.",
+      "proposal": "您信守了承諾，把那位父親送去和孩子團聚。\n\n|#color=4ac5e8|希望上升。",
+      "sourceUtf16Sha256": "e573e6908c13d21700b3607b6a3da82424562193b000878828c6e12296a4c728",
+      "reviewedTargetUtf16Sha256": "8f034aef71e20cefa9fec0de748ffc82d5f0eb7cfb862cca18746a238a8cbd7a"
+    },
+    {
+      "id": "english.lang:12764",
+      "reason": "The report describes casualties during the intervention without saying the victims were the people intervening.",
+      "proposal": "介入行動中有人被殺",
+      "sourceUtf16Sha256": "cec0e0528596f87aedadc527f794959bd3befb6d57c1a5fabca6a83c55b6cf24",
+      "reviewedTargetUtf16Sha256": "1ac9564202ed72ba0b6de391f9588261ac43bc08a92b77b63e234c3a9c46515e"
+    },
+    {
+      "id": "english.lang:12808",
+      "reason": "People refuse to wait for their meals. The source does not attribute the wait specifically to food preparation.",
+      "proposal": "大家餓得不肯再等伙房的餐點了。",
+      "sourceUtf16Sha256": "01c41304651bfd60b879d9d9e9755f8f588775ab469737ae7ce14b299239225d",
+      "reviewedTargetUtf16Sha256": "dbb0eed755d791b677a9d261ed9a2a7552c4af96627fb9c878200053dc890df5"
+    },
+    {
+      "id": "english.lang:12818",
+      "reason": "Use the explicit locked-state terminology and the established scenario noun. The error occurrence at 11669 is a related closure item.",
+      "proposal": "這項科技在此劇本中未解鎖。",
+      "sourceUtf16Sha256": "fc6c264937abb9af8a0f6c2d73b1ed828cd7633d99270682edce2acc5bdef170",
+      "reviewedTargetUtf16Sha256": "d66916674258ba8743d21747dbc8048462f380a004c673f3f2a55dd9399c6f3f"
+    },
+    {
+      "id": "english.lang:12819",
+      "reason": "Use the explicit locked-state terminology and the established scenario noun. The error occurrence at 11669 is a related closure item.",
+      "proposal": "這項科技在此劇本中未解鎖。",
+      "sourceUtf16Sha256": "fc6c264937abb9af8a0f6c2d73b1ed828cd7633d99270682edce2acc5bdef170",
+      "reviewedTargetUtf16Sha256": "d66916674258ba8743d21747dbc8048462f380a004c673f3f2a55dd9399c6f3f"
+    },
+    {
+      "id": "english.lang:12834",
+      "reason": "Use the established name for the endgame Storm and preserve each subject, effect and display occurrence.",
+      "proposal": "風暴把這座建築的資源凍住了！",
+      "sourceUtf16Sha256": "f25c8ef4e0f4528ffe4bf1cbeaa64a8cda918e881ea03ec24ea486cf6c28ad0f",
+      "reviewedTargetUtf16Sha256": "d5b534cebee51788a6339722ad52836933e9d7f95951781269441f2081aa05a7"
+    },
+    {
+      "id": "english.lang:12835",
+      "reason": "Use the established name for the endgame Storm and preserve each subject, effect and display occurrence.",
+      "proposal": "風暴把這座建築的資源凍住了！",
+      "sourceUtf16Sha256": "f25c8ef4e0f4528ffe4bf1cbeaa64a8cda918e881ea03ec24ea486cf6c28ad0f",
+      "reviewedTargetUtf16Sha256": "d5b534cebee51788a6339722ad52836933e9d7f95951781269441f2081aa05a7"
+    },
+    {
+      "id": "english.lang:12837",
+      "reason": "Use the established name for the endgame Storm and preserve each subject, effect and display occurrence.",
+      "proposal": "工人因風暴而拒絕工作",
+      "sourceUtf16Sha256": "d447966a604061d93a20fccbf830c487e3166967193be970097e4dbdba216b20",
+      "reviewedTargetUtf16Sha256": "66fe011d0d5b3edc3f335d67b5a1708ca691ba2a330555bf4cf2465ab0f01613"
+    },
+    {
+      "id": "english.lang:12838",
+      "reason": "Use the established name for the endgame Storm and preserve each subject, effect and display occurrence.",
+      "proposal": "工人因風暴而拒絕工作",
+      "sourceUtf16Sha256": "d447966a604061d93a20fccbf830c487e3166967193be970097e4dbdba216b20",
+      "reviewedTargetUtf16Sha256": "66fe011d0d5b3edc3f335d67b5a1708ca691ba2a330555bf4cf2465ab0f01613"
+    },
+    {
+      "id": "english.lang:12844",
+      "reason": "Express the two changes to rates separately and keep both percentages.",
+      "proposal": "能量塔壓力的上升速度加快75%，下降速度減慢75%。",
+      "sourceUtf16Sha256": "63a5bf14f471cb9d27de213c61e57220af73835559c09feacea84784acb26438",
+      "reviewedTargetUtf16Sha256": "73e70407ac46a376551d168ed79b293a076d54f18ec11292c1182eef065efcca"
+    },
+    {
+      "id": "english.lang:12849",
+      "reason": "Retain the figurative modifier name in the compact label.",
+      "proposal": "後勤噩夢",
+      "sourceUtf16Sha256": "5fdc1416f1a2975699b2280d0bb801a218bdb76a088e0dd4a68465dd62b97066",
+      "reviewedTargetUtf16Sha256": "5d99475055d8198a5f49bb756827d97d1d560eaaab1df4087238ed6bdef00749"
+    },
+    {
+      "id": "english.lang:12863",
+      "reason": "Use the established name for the endgame Storm and preserve each subject, effect and display occurrence.",
+      "proposal": "風暴把這座建築的資源凍住了！",
+      "sourceUtf16Sha256": "f25c8ef4e0f4528ffe4bf1cbeaa64a8cda918e881ea03ec24ea486cf6c28ad0f",
+      "reviewedTargetUtf16Sha256": "d5b534cebee51788a6339722ad52836933e9d7f95951781269441f2081aa05a7"
+    },
+    {
+      "id": "english.lang:12864",
+      "reason": "Use the established name for the endgame Storm and preserve each subject, effect and display occurrence.",
+      "proposal": "風暴把這座建築的資源凍住了！",
+      "sourceUtf16Sha256": "f25c8ef4e0f4528ffe4bf1cbeaa64a8cda918e881ea03ec24ea486cf6c28ad0f",
+      "reviewedTargetUtf16Sha256": "d5b534cebee51788a6339722ad52836933e9d7f95951781269441f2081aa05a7"
+    },
+    {
+      "id": "english.lang:13004",
+      "reason": "Brittle describes susceptibility to fracture. Match the surrounding reference to reinforcements.",
+      "proposal": "容易脆裂的補強構件",
+      "sourceUtf16Sha256": "130c74f4ce3539c1de8020352d902eb1cfd81f2f87942170bfdc60297bcbbca7",
+      "reviewedTargetUtf16Sha256": "11482e48527fa82e92e6c315d950923760c56c0b00266a3fc2c0ac499bbfdc71"
+    },
+    {
+      "id": "english.lang:13005",
+      "reason": "Match the equipment term in the replacement status. Preserve the complete source status prefix.",
+      "proposal": "---------------[NOT USED]--------- 更換補強構件",
+      "sourceUtf16Sha256": "7ef83037820a68a49cec9b7986b0f80ed20079cfee1dab1d0235c8745055c9fa",
+      "reviewedTargetUtf16Sha256": "bf59e36c6f3e5843d7b8174914ec5fa6e543fbf7987a530a88c9893580fc5a34"
+    },
+    {
+      "id": "english.lang:13006",
+      "reason": "Match the equipment term in the replacement status. Preserve the complete source status prefix.",
+      "proposal": "---------------[NOT USED]--------- 更換補強構件",
+      "sourceUtf16Sha256": "7ef83037820a68a49cec9b7986b0f80ed20079cfee1dab1d0235c8745055c9fa",
+      "reviewedTargetUtf16Sha256": "bf59e36c6f3e5843d7b8174914ec5fa6e543fbf7987a530a88c9893580fc5a34"
+    },
+    {
+      "id": "english.lang:13113",
+      "reason": "Use a natural label for structures provided for safety, keeping it distinct from the named Protective Structure.",
+      "proposal": "安全設施",
+      "sourceUtf16Sha256": "60fdf6a03b52d6d125571db52d9490d785b9ce88594610cf4d834b8e38234935",
+      "reviewedTargetUtf16Sha256": "d53b825b58a468628c3640246c25b0a0e225daf0adf28bbc69677ec972263787"
+    },
+    {
+      "id": "english.lang:13120",
+      "reason": "Match the identical facility status at 11647 and keep the reason for the refusal.",
+      "proposal": "工人因迷信而拒絕工作",
+      "sourceUtf16Sha256": "4ce8b66d4574beedb11d88dd0178160b5c70c463eb3092406a56ce6f22e7462d",
+      "reviewedTargetUtf16Sha256": "26865996851387ea1c8ba029e139e45472aff97dd58cb252d4fcdefb2150894d"
+    },
+    {
+      "id": "english.lang:13140",
+      "reason": "This modifier reports that a search occurred without saying the worker was found.",
+      "proposal": "已搜尋過失蹤工人",
+      "sourceUtf16Sha256": "484ea4878d0dc495df3a53262071bf50217019b0b09157d70d2527faf07e1ce6",
+      "reviewedTargetUtf16Sha256": "ba3a155a6f9f9cb68b71c518cd5da1f6c1fff69d3210ea12e1c6564dad778747"
+    },
+    {
+      "id": "english.lang:13141",
+      "reason": "This modifier reports that a search occurred without saying the worker was found.",
+      "proposal": "已搜尋過失蹤工人",
+      "sourceUtf16Sha256": "484ea4878d0dc495df3a53262071bf50217019b0b09157d70d2527faf07e1ce6",
+      "reviewedTargetUtf16Sha256": "ba3a155a6f9f9cb68b71c518cd5da1f6c1fff69d3210ea12e1c6564dad778747"
+    },
+    {
+      "id": "english.lang:13148",
+      "reason": "Use the established neutral failure wording for these modifier labels. Keep each source topic, even when the name and body differ.",
+      "proposal": "承諾落空",
+      "sourceUtf16Sha256": "83cd36f1887cb53f894fe4f1a737847733b23a434164df92f4240b642db6f070",
+      "reviewedTargetUtf16Sha256": "f8ea4f14311841e2a32815fae1497aab26f701366ac0a3b56ad75d9b5163156c"
+    },
+    {
+      "id": "english.lang:13149",
+      "reason": "Use the established neutral failure wording for these modifier labels. Keep each source topic, even when the name and body differ.",
+      "proposal": "承諾落空",
+      "sourceUtf16Sha256": "83cd36f1887cb53f894fe4f1a737847733b23a434164df92f4240b642db6f070",
+      "reviewedTargetUtf16Sha256": "f8ea4f14311841e2a32815fae1497aab26f701366ac0a3b56ad75d9b5163156c"
+    },
+    {
+      "id": "english.lang:13150",
+      "reason": "Use the established neutral failure wording for these modifier labels. Keep each source topic, even when the name and body differ.",
+      "proposal": "承諾落空",
+      "sourceUtf16Sha256": "83cd36f1887cb53f894fe4f1a737847733b23a434164df92f4240b642db6f070",
+      "reviewedTargetUtf16Sha256": "f8ea4f14311841e2a32815fae1497aab26f701366ac0a3b56ad75d9b5163156c"
+    },
+    {
+      "id": "english.lang:13151",
+      "reason": "Use the established neutral failure wording for these modifier labels. Keep each source topic, even when the name and body differ.",
+      "proposal": "承諾落空",
+      "sourceUtf16Sha256": "83cd36f1887cb53f894fe4f1a737847733b23a434164df92f4240b642db6f070",
+      "reviewedTargetUtf16Sha256": "f8ea4f14311841e2a32815fae1497aab26f701366ac0a3b56ad75d9b5163156c"
+    },
+    {
+      "id": "english.lang:13211",
+      "reason": "Match the source-identical inbound-ship error. The source speaks of inbound traffic, not whether any ship has already docked.",
+      "proposal": "沒有船隻駛來",
+      "sourceUtf16Sha256": "25c61b30e259bc3c50bf94307d66b7fd7e8e0eafac03002852a0a7d594f43f79",
+      "reviewedTargetUtf16Sha256": "7894b5150ab399da4f12570b68f0da788267067fa3e868badd599f216fc63897"
+    },
+    {
+      "id": "english.lang:13212",
+      "reason": "Match the source-identical inbound-ship error. The source speaks of inbound traffic, not whether any ship has already docked.",
+      "proposal": "沒有船隻駛來",
+      "sourceUtf16Sha256": "25c61b30e259bc3c50bf94307d66b7fd7e8e0eafac03002852a0a7d594f43f79",
+      "reviewedTargetUtf16Sha256": "7894b5150ab399da4f12570b68f0da788267067fa3e868badd599f216fc63897"
+    },
+    {
+      "id": "english.lang:13214",
+      "reason": "Match the source-identical inbound-ship error. The source speaks of inbound traffic, not whether any ship has already docked.",
+      "proposal": "沒有船隻駛來",
+      "sourceUtf16Sha256": "25c61b30e259bc3c50bf94307d66b7fd7e8e0eafac03002852a0a7d594f43f79",
+      "reviewedTargetUtf16Sha256": "7894b5150ab399da4f12570b68f0da788267067fa3e868badd599f216fc63897"
+    },
+    {
+      "id": "english.lang:13216",
+      "reason": "Match the source-identical inbound-ship error. The source speaks of inbound traffic, not whether any ship has already docked.",
+      "proposal": "沒有船隻駛來",
+      "sourceUtf16Sha256": "25c61b30e259bc3c50bf94307d66b7fd7e8e0eafac03002852a0a7d594f43f79",
+      "reviewedTargetUtf16Sha256": "7894b5150ab399da4f12570b68f0da788267067fa3e868badd599f216fc63897"
+    },
+    {
+      "id": "english.lang:13238",
+      "reason": "Match the source-identical active maintenance state in the facility error.",
+      "proposal": "設備維護",
+      "sourceUtf16Sha256": "539b8a5f27025659507edc9b10fa66f5277870b60172c858606b3692a5623e1f",
+      "reviewedTargetUtf16Sha256": "3cd1fba0fb031004f28a40262c2a80cc9f21d330de95e85c6e78e119d426d086"
+    },
+    {
+      "id": "english.lang:13239",
+      "reason": "Match the source-identical active maintenance state in the facility error.",
+      "proposal": "設備維護",
+      "sourceUtf16Sha256": "539b8a5f27025659507edc9b10fa66f5277870b60172c858606b3692a5623e1f",
+      "reviewedTargetUtf16Sha256": "3cd1fba0fb031004f28a40262c2a80cc9f21d330de95e85c6e78e119d426d086"
+    },
+    {
+      "id": "english.lang:13240",
+      "reason": "Match the source-identical active maintenance state in the facility error.",
+      "proposal": "設備維護",
+      "sourceUtf16Sha256": "539b8a5f27025659507edc9b10fa66f5277870b60172c858606b3692a5623e1f",
+      "reviewedTargetUtf16Sha256": "3cd1fba0fb031004f28a40262c2a80cc9f21d330de95e85c6e78e119d426d086"
+    },
+    {
+      "id": "english.lang:13241",
+      "reason": "Match the source-identical active maintenance state in the facility error.",
+      "proposal": "設備維護",
+      "sourceUtf16Sha256": "539b8a5f27025659507edc9b10fa66f5277870b60172c858606b3692a5623e1f",
+      "reviewedTargetUtf16Sha256": "3cd1fba0fb031004f28a40262c2a80cc9f21d330de95e85c6e78e119d426d086"
+    },
+    {
+      "id": "english.lang:13250",
+      "reason": "Use the established neutral failure wording for these modifier labels. Keep each source topic, even when the name and body differ.",
+      "proposal": "承諾落空（澡堂）",
+      "sourceUtf16Sha256": "5171306012aba46667fd7def9f8497fd3f9ba68ec8759a701f738fad186ab530",
+      "reviewedTargetUtf16Sha256": "b3d5fe46aeea22e2d2487ded3b40fea83f4b38376acfb2da5d98fb8a2cdcce75"
+    },
+    {
+      "id": "english.lang:13251",
+      "reason": "Use the established neutral failure wording for these modifier labels. Keep each source topic, even when the name and body differ.",
+      "proposal": "承諾落空（澡堂）",
+      "sourceUtf16Sha256": "5171306012aba46667fd7def9f8497fd3f9ba68ec8759a701f738fad186ab530",
+      "reviewedTargetUtf16Sha256": "b3d5fe46aeea22e2d2487ded3b40fea83f4b38376acfb2da5d98fb8a2cdcce75"
+    },
+    {
+      "id": "english.lang:13252",
+      "reason": "Use the established neutral failure wording for these modifier labels. Keep each source topic, even when the name and body differ.",
+      "proposal": "承諾落空（豐盛餐點）",
+      "sourceUtf16Sha256": "2cff7e71776c5d0570f7ddc980bf730f792b05acec474d4fcb44d19304fe158c",
+      "reviewedTargetUtf16Sha256": "f9f2e1a34dc777780a7a0963ffd9273fa29369d5b985fffbb4d16978eb529105"
+    },
+    {
+      "id": "english.lang:13253",
+      "reason": "Use the established neutral failure wording for these modifier labels. Keep each source topic, even when the name and body differ.",
+      "proposal": "承諾落空（豐盛餐點）",
+      "sourceUtf16Sha256": "2cff7e71776c5d0570f7ddc980bf730f792b05acec474d4fcb44d19304fe158c",
+      "reviewedTargetUtf16Sha256": "f9f2e1a34dc777780a7a0963ffd9273fa29369d5b985fffbb4d16978eb529105"
+    },
+    {
+      "id": "english.lang:13254",
+      "reason": "Use the established neutral failure wording for these modifier labels. Keep each source topic, even when the name and body differ.",
+      "proposal": "承諾落空（舒適住所）",
+      "sourceUtf16Sha256": "5fd864ab7886219c251396ae25bfccd7597b690b03c61fdcd6ef7a640a549206",
+      "reviewedTargetUtf16Sha256": "6f328730a903add6a57451761d44be82fc147f605d85a100c195a4436bef5c25"
+    },
+    {
+      "id": "english.lang:13255",
+      "reason": "Use the established neutral failure wording for these modifier labels. Keep each source topic, even when the name and body differ.",
+      "proposal": "承諾落空（舒適住所）",
+      "sourceUtf16Sha256": "5fd864ab7886219c251396ae25bfccd7597b690b03c61fdcd6ef7a640a549206",
+      "reviewedTargetUtf16Sha256": "6f328730a903add6a57451761d44be82fc147f605d85a100c195a4436bef5c25"
+    },
+    {
+      "id": "english.lang:13256",
+      "reason": "Use the established neutral failure wording for these modifier labels. Keep each source topic, even when the name and body differ.",
+      "proposal": "承諾落空（酒館）",
+      "sourceUtf16Sha256": "f53f0122c29ce26a96bf38ccf1f9c6aac55001c2c1ebca46ffd4541f8f98efa4",
+      "reviewedTargetUtf16Sha256": "008432d80541d4934289c4ec20410325b9c3aa24d2f7fbd4f5f77129adcfe6cc"
+    },
+    {
+      "id": "english.lang:13257",
+      "reason": "Use the established neutral failure wording for these modifier labels. Keep each source topic, even when the name and body differ.",
+      "proposal": "承諾落空（酒館）",
+      "sourceUtf16Sha256": "f53f0122c29ce26a96bf38ccf1f9c6aac55001c2c1ebca46ffd4541f8f98efa4",
+      "reviewedTargetUtf16Sha256": "008432d80541d4934289c4ec20410325b9c3aa24d2f7fbd4f5f77129adcfe6cc"
+    },
+    {
+      "id": "english.lang:13258",
+      "reason": "Use the established neutral failure wording for these modifier labels. Keep each source topic, even when the name and body differ.",
+      "proposal": "承諾落空（安全規程）",
+      "sourceUtf16Sha256": "1c0fd41ba410fc557d1f674306cd502337299010ff604c2b8e8a7e24fb891287",
+      "reviewedTargetUtf16Sha256": "cde709df3d0c1f036bddbc648cff245faf4b4a321ebaaaf12fdc4ed23e24e122"
+    },
+    {
+      "id": "english.lang:13259",
+      "reason": "Use the established neutral failure wording for these modifier labels. Keep each source topic, even when the name and body differ.",
+      "proposal": "承諾落空（安全規程）",
+      "sourceUtf16Sha256": "1c0fd41ba410fc557d1f674306cd502337299010ff604c2b8e8a7e24fb891287",
+      "reviewedTargetUtf16Sha256": "cde709df3d0c1f036bddbc648cff245faf4b4a321ebaaaf12fdc4ed23e24e122"
+    },
+    {
+      "id": "english.lang:13260",
+      "reason": "Use the established neutral failure wording for these modifier labels. Keep each source topic, even when the name and body differ.",
+      "proposal": "承諾落空（縮短工時）",
+      "sourceUtf16Sha256": "8127976db6c2e776fd11b4185f3b3af01abbbe5d73572530eaa4faee825e6ca4",
+      "reviewedTargetUtf16Sha256": "1eb96f4397d599103b591fcc8e2ad2cfd83700f330a652d3f42dee60afab311a"
+    },
+    {
+      "id": "english.lang:13261",
+      "reason": "Use the established neutral failure wording for these modifier labels. Keep each source topic, even when the name and body differ.",
+      "proposal": "承諾落空（縮短工時）",
+      "sourceUtf16Sha256": "8127976db6c2e776fd11b4185f3b3af01abbbe5d73572530eaa4faee825e6ca4",
+      "reviewedTargetUtf16Sha256": "1eb96f4397d599103b591fcc8e2ad2cfd83700f330a652d3f42dee60afab311a"
+    },
+    {
+      "id": "english.lang:13262",
+      "reason": "Use the established neutral failure wording for these modifier labels. Keep each source topic, even when the name and body differ.",
+      "proposal": "承諾落空（街上有遺體）",
+      "sourceUtf16Sha256": "7bbbd4752f637860f5b07e65aaf2f483d30cab974f3c3293c47cabd845e0dbd4",
+      "reviewedTargetUtf16Sha256": "e3e3b47a67e3cb418a552194c8c883f9a7c70f90f782a3b111d5431d481e415a"
+    },
+    {
+      "id": "english.lang:13263",
+      "reason": "Use the established neutral failure wording for these modifier labels. Keep each source topic, even when the name and body differ.",
+      "proposal": "承諾落空（日夜工作）",
+      "sourceUtf16Sha256": "5a51f0d52f1fc863cbbf2ec682726dd70b187117ca14a1da741766d327b880df",
+      "reviewedTargetUtf16Sha256": "8783374118aa575d9107c8e1fc53649f42bec11a9d7fac20c6e91b0224e03974"
+    },
+    {
+      "id": "english.lang:13264",
+      "reason": "Use the established neutral failure wording for these modifier labels. Keep each source topic, even when the name and body differ.",
+      "proposal": "承諾落空（街上有遺體）",
+      "sourceUtf16Sha256": "7bbbd4752f637860f5b07e65aaf2f483d30cab974f3c3293c47cabd845e0dbd4",
+      "reviewedTargetUtf16Sha256": "e3e3b47a67e3cb418a552194c8c883f9a7c70f90f782a3b111d5431d481e415a"
+    },
+    {
+      "id": "english.lang:13265",
+      "reason": "Use the established neutral failure wording for these modifier labels. Keep each source topic, even when the name and body differ.",
+      "proposal": "承諾落空（日夜工作）",
+      "sourceUtf16Sha256": "5a51f0d52f1fc863cbbf2ec682726dd70b187117ca14a1da741766d327b880df",
+      "reviewedTargetUtf16Sha256": "8783374118aa575d9107c8e1fc53649f42bec11a9d7fac20c6e91b0224e03974"
+    },
+    {
+      "id": "english.lang:13266",
+      "reason": "Use the established neutral failure wording for these modifier labels. Keep each source topic, even when the name and body differ.",
+      "proposal": "承諾落空（工作時很冷）",
+      "sourceUtf16Sha256": "1f0ca7d96e3b8cc07d5cbc1fc41210657a8c10adb4594e622a2b653028958e2b",
+      "reviewedTargetUtf16Sha256": "098a5bb4495c05ddb9f0974fe31553762330a7bfc3a6e1d66504060171055000"
+    },
+    {
+      "id": "english.lang:13267",
+      "reason": "Use the established neutral failure wording for these modifier labels. Keep each source topic, even when the name and body differ.",
+      "proposal": "承諾落空（工作時很冷）",
+      "sourceUtf16Sha256": "1f0ca7d96e3b8cc07d5cbc1fc41210657a8c10adb4594e622a2b653028958e2b",
+      "reviewedTargetUtf16Sha256": "098a5bb4495c05ddb9f0974fe31553762330a7bfc3a6e1d66504060171055000"
+    },
+    {
+      "id": "english.lang:13268",
+      "reason": "Use the established neutral failure wording for these modifier labels. Keep each source topic, even when the name and body differ.",
+      "proposal": "承諾落空（工作時很冷）",
+      "sourceUtf16Sha256": "1f0ca7d96e3b8cc07d5cbc1fc41210657a8c10adb4594e622a2b653028958e2b",
+      "reviewedTargetUtf16Sha256": "098a5bb4495c05ddb9f0974fe31553762330a7bfc3a6e1d66504060171055000"
+    },
+    {
+      "id": "english.lang:13269",
+      "reason": "Use the established neutral failure wording for these modifier labels. Keep each source topic, even when the name and body differ.",
+      "proposal": "承諾落空（工作時很冷）",
+      "sourceUtf16Sha256": "1f0ca7d96e3b8cc07d5cbc1fc41210657a8c10adb4594e622a2b653028958e2b",
+      "reviewedTargetUtf16Sha256": "098a5bb4495c05ddb9f0974fe31553762330a7bfc3a6e1d66504060171055000"
+    },
+    {
+      "id": "english.lang:13270",
+      "reason": "Use the established neutral failure wording for these modifier labels. Keep each source topic, even when the name and body differ.",
+      "proposal": "承諾落空（住處寒冷）",
+      "sourceUtf16Sha256": "49598c0a4fef1fe59b61361c6e52ceeeec66bbc533c13e29d607fad7c5865f69",
+      "reviewedTargetUtf16Sha256": "e62f60e503be00aabaff90100eb483b0595d071af4d09aa29b55cfeea78a9c3e"
+    },
+    {
+      "id": "english.lang:13271",
+      "reason": "Use the established neutral failure wording for these modifier labels. Keep each source topic, even when the name and body differ.",
+      "proposal": "承諾落空（住處寒冷）",
+      "sourceUtf16Sha256": "49598c0a4fef1fe59b61361c6e52ceeeec66bbc533c13e29d607fad7c5865f69",
+      "reviewedTargetUtf16Sha256": "e62f60e503be00aabaff90100eb483b0595d071af4d09aa29b55cfeea78a9c3e"
+    },
+    {
+      "id": "english.lang:13272",
+      "reason": "Use the established neutral failure wording for these modifier labels. Keep each source topic, even when the name and body differ.",
+      "proposal": "承諾落空（住處寒冷）",
+      "sourceUtf16Sha256": "49598c0a4fef1fe59b61361c6e52ceeeec66bbc533c13e29d607fad7c5865f69",
+      "reviewedTargetUtf16Sha256": "e62f60e503be00aabaff90100eb483b0595d071af4d09aa29b55cfeea78a9c3e"
+    },
+    {
+      "id": "english.lang:13273",
+      "reason": "Use the established neutral failure wording for these modifier labels. Keep each source topic, even when the name and body differ.",
+      "proposal": "承諾落空（住處寒冷）",
+      "sourceUtf16Sha256": "49598c0a4fef1fe59b61361c6e52ceeeec66bbc533c13e29d607fad7c5865f69",
+      "reviewedTargetUtf16Sha256": "e62f60e503be00aabaff90100eb483b0595d071af4d09aa29b55cfeea78a9c3e"
+    },
+    {
+      "id": "english.lang:13274",
+      "reason": "Use the established neutral failure wording for these modifier labels. Keep each source topic, even when the name and body differ.",
+      "proposal": "承諾落空（缺乏食物）",
+      "sourceUtf16Sha256": "c24fe09ef0c24936502cb7e63bdaf9eb0a54a46cd9e36e8d3f08412fa9770f48",
+      "reviewedTargetUtf16Sha256": "6be247b6eb3ed76374a1cec62be7811036734411ca1be1bf871120cb9404b5ce"
+    },
+    {
+      "id": "english.lang:13275",
+      "reason": "Use the established neutral failure wording for these modifier labels. Keep each source topic, even when the name and body differ.",
+      "proposal": "承諾落空（缺乏食物）",
+      "sourceUtf16Sha256": "c24fe09ef0c24936502cb7e63bdaf9eb0a54a46cd9e36e8d3f08412fa9770f48",
+      "reviewedTargetUtf16Sha256": "6be247b6eb3ed76374a1cec62be7811036734411ca1be1bf871120cb9404b5ce"
+    },
+    {
+      "id": "english.lang:13276",
+      "reason": "Use the established neutral failure wording for these modifier labels. Keep each source topic, even when the name and body differ.",
+      "proposal": "承諾落空（缺乏食物）",
+      "sourceUtf16Sha256": "c24fe09ef0c24936502cb7e63bdaf9eb0a54a46cd9e36e8d3f08412fa9770f48",
+      "reviewedTargetUtf16Sha256": "6be247b6eb3ed76374a1cec62be7811036734411ca1be1bf871120cb9404b5ce"
+    },
+    {
+      "id": "english.lang:13277",
+      "reason": "Use the established neutral failure wording for these modifier labels. Keep each source topic, even when the name and body differ.",
+      "proposal": "承諾落空（缺乏食物）",
+      "sourceUtf16Sha256": "c24fe09ef0c24936502cb7e63bdaf9eb0a54a46cd9e36e8d3f08412fa9770f48",
+      "reviewedTargetUtf16Sha256": "6be247b6eb3ed76374a1cec62be7811036734411ca1be1bf871120cb9404b5ce"
+    },
+    {
+      "id": "english.lang:13278",
+      "reason": "Use the established neutral failure wording for these modifier labels. Keep each source topic, even when the name and body differ.",
+      "proposal": "承諾落空（缺乏醫療照護）",
+      "sourceUtf16Sha256": "f7c57c04a1f0b79cdb6f65c1d57028b0a75c18e45ecfb72daf05fe84b8f375fb",
+      "reviewedTargetUtf16Sha256": "435e45379e9882d67f64361963dfa07caf8325840db2e819a31b8b8f77d69a23"
+    },
+    {
+      "id": "english.lang:13279",
+      "reason": "Use the established neutral failure wording for these modifier labels. Keep each source topic, even when the name and body differ.",
+      "proposal": "承諾落空（缺乏醫療照護）",
+      "sourceUtf16Sha256": "f7c57c04a1f0b79cdb6f65c1d57028b0a75c18e45ecfb72daf05fe84b8f375fb",
+      "reviewedTargetUtf16Sha256": "435e45379e9882d67f64361963dfa07caf8325840db2e819a31b8b8f77d69a23"
+    },
+    {
+      "id": "english.lang:13280",
+      "reason": "Use the established neutral failure wording for these modifier labels. Keep each source topic, even when the name and body differ.",
+      "proposal": "承諾落空（缺乏醫療照護）",
+      "sourceUtf16Sha256": "f7c57c04a1f0b79cdb6f65c1d57028b0a75c18e45ecfb72daf05fe84b8f375fb",
+      "reviewedTargetUtf16Sha256": "435e45379e9882d67f64361963dfa07caf8325840db2e819a31b8b8f77d69a23"
+    },
+    {
+      "id": "english.lang:13281",
+      "reason": "Use the established neutral failure wording for these modifier labels. Keep each source topic, even when the name and body differ.",
+      "proposal": "承諾落空（缺乏醫療照護）",
+      "sourceUtf16Sha256": "f7c57c04a1f0b79cdb6f65c1d57028b0a75c18e45ecfb72daf05fe84b8f375fb",
+      "reviewedTargetUtf16Sha256": "435e45379e9882d67f64361963dfa07caf8325840db2e819a31b8b8f77d69a23"
+    },
+    {
+      "id": "english.lang:13282",
+      "reason": "Use the established neutral failure wording for these modifier labels. Keep each source topic, even when the name and body differ.",
+      "proposal": "承諾落空（缺少住處）",
+      "sourceUtf16Sha256": "ffbca7b3b867d6342752a57efe34f4ab0c301c9254c0d6f227bf9cc9aaba816e",
+      "reviewedTargetUtf16Sha256": "c316ddbdf7bc7623bc33ae64c4d075ce01bdecc17c2b21545da7c9631ae3d6e0"
+    },
+    {
+      "id": "english.lang:13283",
+      "reason": "Use the established neutral failure wording for these modifier labels. Keep each source topic, even when the name and body differ.",
+      "proposal": "承諾落空（缺少住處）",
+      "sourceUtf16Sha256": "ffbca7b3b867d6342752a57efe34f4ab0c301c9254c0d6f227bf9cc9aaba816e",
+      "reviewedTargetUtf16Sha256": "c316ddbdf7bc7623bc33ae64c4d075ce01bdecc17c2b21545da7c9631ae3d6e0"
+    },
+    {
+      "id": "english.lang:13284",
+      "reason": "Use the established neutral failure wording for these modifier labels. Keep each source topic, even when the name and body differ.",
+      "proposal": "承諾落空（缺少住處）",
+      "sourceUtf16Sha256": "ffbca7b3b867d6342752a57efe34f4ab0c301c9254c0d6f227bf9cc9aaba816e",
+      "reviewedTargetUtf16Sha256": "c316ddbdf7bc7623bc33ae64c4d075ce01bdecc17c2b21545da7c9631ae3d6e0"
+    },
+    {
+      "id": "english.lang:13285",
+      "reason": "Use the established neutral failure wording for these modifier labels. Keep each source topic, even when the name and body differ.",
+      "proposal": "承諾落空（缺少住處）",
+      "sourceUtf16Sha256": "ffbca7b3b867d6342752a57efe34f4ab0c301c9254c0d6f227bf9cc9aaba816e",
+      "reviewedTargetUtf16Sha256": "c316ddbdf7bc7623bc33ae64c4d075ce01bdecc17c2b21545da7c9631ae3d6e0"
+    },
+    {
+      "id": "english.lang:13286",
+      "reason": "Use the established neutral failure wording for these modifier labels. Keep each source topic, even when the name and body differ.",
+      "proposal": "承諾落空（工時過長）",
+      "sourceUtf16Sha256": "ebf75e2abb588672f1c5c1970b2803829e0fc7ef95902dd6b73f2bb54260d570",
+      "reviewedTargetUtf16Sha256": "44b48fa22eb34f4a298e10cd05eaa4ec24e05ce07dd9a6a97b375750a976551e"
+    },
+    {
+      "id": "english.lang:13287",
+      "reason": "Use the established neutral failure wording for these modifier labels. Keep each source topic, even when the name and body differ.",
+      "proposal": "承諾落空（工時過長）",
+      "sourceUtf16Sha256": "ebf75e2abb588672f1c5c1970b2803829e0fc7ef95902dd6b73f2bb54260d570",
+      "reviewedTargetUtf16Sha256": "44b48fa22eb34f4a298e10cd05eaa4ec24e05ce07dd9a6a97b375750a976551e"
+    },
+    {
+      "id": "english.lang:13288",
+      "reason": "Use the established neutral failure wording for these modifier labels. Keep each source topic, even when the name and body differ.",
+      "proposal": "承諾落空（工時過長）",
+      "sourceUtf16Sha256": "ebf75e2abb588672f1c5c1970b2803829e0fc7ef95902dd6b73f2bb54260d570",
+      "reviewedTargetUtf16Sha256": "44b48fa22eb34f4a298e10cd05eaa4ec24e05ce07dd9a6a97b375750a976551e"
+    },
+    {
+      "id": "english.lang:13289",
+      "reason": "Use the established neutral failure wording for these modifier labels. Keep each source topic, even when the name and body differ.",
+      "proposal": "承諾落空（日夜工作）",
+      "sourceUtf16Sha256": "5a51f0d52f1fc863cbbf2ec682726dd70b187117ca14a1da741766d327b880df",
+      "reviewedTargetUtf16Sha256": "8783374118aa575d9107c8e1fc53649f42bec11a9d7fac20c6e91b0224e03974"
+    },
+    {
+      "id": "english.lang:13290",
+      "reason": "Use the established neutral failure wording for these modifier labels. Keep each source topic, even when the name and body differ.",
+      "proposal": "承諾落空（食物品質差）",
+      "sourceUtf16Sha256": "cdfbcd71a3bcb7f83ad21a15b9409e6fa275e245dbe85061ccf8ea642ea8cfc6",
+      "reviewedTargetUtf16Sha256": "60cc1e116ad1607cd976074919b8f0fa3127999e6d9114a0d36f074d013b4795"
+    },
+    {
+      "id": "english.lang:13291",
+      "reason": "Use the established neutral failure wording for these modifier labels. Keep each source topic, even when the name and body differ.",
+      "proposal": "承諾落空（食物品質差）",
+      "sourceUtf16Sha256": "cdfbcd71a3bcb7f83ad21a15b9409e6fa275e245dbe85061ccf8ea642ea8cfc6",
+      "reviewedTargetUtf16Sha256": "60cc1e116ad1607cd976074919b8f0fa3127999e6d9114a0d36f074d013b4795"
+    },
+    {
+      "id": "english.lang:13292",
+      "reason": "Use the established neutral failure wording for these modifier labels. Keep each source topic, even when the name and body differ.",
+      "proposal": "承諾落空（食物品質差）",
+      "sourceUtf16Sha256": "cdfbcd71a3bcb7f83ad21a15b9409e6fa275e245dbe85061ccf8ea642ea8cfc6",
+      "reviewedTargetUtf16Sha256": "60cc1e116ad1607cd976074919b8f0fa3127999e6d9114a0d36f074d013b4795"
+    },
+    {
+      "id": "english.lang:13293",
+      "reason": "Use the established neutral failure wording for these modifier labels. Keep each source topic, even when the name and body differ.",
+      "proposal": "承諾落空（食物品質差）",
+      "sourceUtf16Sha256": "cdfbcd71a3bcb7f83ad21a15b9409e6fa275e245dbe85061ccf8ea642ea8cfc6",
+      "reviewedTargetUtf16Sha256": "60cc1e116ad1607cd976074919b8f0fa3127999e6d9114a0d36f074d013b4795"
+    },
+    {
+      "id": "english.lang:13294",
+      "reason": "Use the established neutral failure wording for these modifier labels. Keep each source topic, even when the name and body differ.",
+      "proposal": "承諾落空（日夜工作）",
+      "sourceUtf16Sha256": "5a51f0d52f1fc863cbbf2ec682726dd70b187117ca14a1da741766d327b880df",
+      "reviewedTargetUtf16Sha256": "8783374118aa575d9107c8e1fc53649f42bec11a9d7fac20c6e91b0224e03974"
+    },
+    {
+      "id": "english.lang:13295",
+      "reason": "Use the established neutral failure wording for these modifier labels. Keep each source topic, even when the name and body differ.",
+      "proposal": "承諾落空（日夜工作）",
+      "sourceUtf16Sha256": "5a51f0d52f1fc863cbbf2ec682726dd70b187117ca14a1da741766d327b880df",
+      "reviewedTargetUtf16Sha256": "8783374118aa575d9107c8e1fc53649f42bec11a9d7fac20c6e91b0224e03974"
+    },
+    {
+      "id": "english.lang:13296",
+      "reason": "Use the established neutral failure wording for these modifier labels. Keep each source topic, even when the name and body differ.",
+      "proposal": "承諾落空（日夜工作）",
+      "sourceUtf16Sha256": "5a51f0d52f1fc863cbbf2ec682726dd70b187117ca14a1da741766d327b880df",
+      "reviewedTargetUtf16Sha256": "8783374118aa575d9107c8e1fc53649f42bec11a9d7fac20c6e91b0224e03974"
+    },
+    {
+      "id": "english.lang:13297",
+      "reason": "Use the established neutral failure wording for these modifier labels. Keep each source topic, even when the name and body differ.",
+      "proposal": "承諾落空（日夜工作）",
+      "sourceUtf16Sha256": "5a51f0d52f1fc863cbbf2ec682726dd70b187117ca14a1da741766d327b880df",
+      "reviewedTargetUtf16Sha256": "8783374118aa575d9107c8e1fc53649f42bec11a9d7fac20c6e91b0224e03974"
+    },
+    {
+      "id": "english.lang:13438",
+      "reason": "The accusation concerns spreading dissent, distinct from general interpersonal conflict.",
+      "proposal": "煽動反對聲浪",
+      "sourceUtf16Sha256": "d04020948c3cd63ac89db34883a166cceeebf617db91fbb0d1d832186f2f03cb",
+      "reviewedTargetUtf16Sha256": "66ad685de60491eb51ed9a13adefca1434b19b84e4d2bc5aab5015e8e0933c50"
+    },
+    {
+      "id": "english.lang:13441",
+      "reason": "Keep the circulated material broad without implying a particular medium.",
+      "proposal": "散布顛覆性資料",
+      "sourceUtf16Sha256": "36ac8b4f7662ae830fd99ff373e79f966d59cc0b65e4f57c8cbe26fe5e6a4a39",
+      "reviewedTargetUtf16Sha256": "479fa7f303fc1c221582f2f567d4ab4a8d3e21a84d39e2c8c1978c678eb0e0ce"
+    },
+    {
+      "id": "english.lang:13446",
+      "reason": "The accusation concerns spreading dissent, distinct from general interpersonal conflict.",
+      "proposal": "煽動反對聲浪",
+      "sourceUtf16Sha256": "d04020948c3cd63ac89db34883a166cceeebf617db91fbb0d1d832186f2f03cb",
+      "reviewedTargetUtf16Sha256": "66ad685de60491eb51ed9a13adefca1434b19b84e4d2bc5aab5015e8e0933c50"
+    },
+    {
+      "id": "english.lang:13448",
+      "reason": "Keep the circulated material broad without implying a particular medium.",
+      "proposal": "散布顛覆性資料",
+      "sourceUtf16Sha256": "36ac8b4f7662ae830fd99ff373e79f966d59cc0b65e4f57c8cbe26fe5e6a4a39",
+      "reviewedTargetUtf16Sha256": "479fa7f303fc1c221582f2f567d4ab4a8d3e21a84d39e2c8c1978c678eb0e0ce"
+    },
+    {
+      "id": "english.lang:13454",
+      "reason": "Use a natural accusation of depraved conduct.",
+      "proposal": "行為敗壞",
+      "sourceUtf16Sha256": "b2b352be70be8d1aaf272218d3ed6bd52a800a20ae8cb649e5b5a332ebe3fda4",
+      "reviewedTargetUtf16Sha256": "1b42e8c637e677263b644f1314070a822986c9a38e5a29a25ca20044a699755c"
+    },
+    {
+      "id": "english.lang:13457",
+      "reason": "Keep the specifically seditious nature of the accusation.",
+      "proposal": "發表煽動叛亂的言論",
+      "sourceUtf16Sha256": "33688d0f4fd7619209dcf8bdcb74e1dc0ddef8f7fafdd391fd9d68e7f34398ce",
+      "reviewedTargetUtf16Sha256": "5f87c3ba943911f563f8f75b73f5192a4313bc8e55ff36c7858da72e13c09a6e"
+    },
+    {
+      "id": "english.lang:13462",
+      "reason": "Keep the specifically seditious nature of the accusation.",
+      "proposal": "發表煽動叛亂的言論",
+      "sourceUtf16Sha256": "33688d0f4fd7619209dcf8bdcb74e1dc0ddef8f7fafdd391fd9d68e7f34398ce",
+      "reviewedTargetUtf16Sha256": "5f87c3ba943911f563f8f75b73f5192a4313bc8e55ff36c7858da72e13c09a6e"
+    }
+  ],
+  "completeMessageParents": 138,
+  "messageParentMembershipSha256": "3a41f68d873f2b9b3eb956adeed6ded9b7e55ae3f8612978bff4d4f082932c85",
+  "completeConfigFamilies": {
+    "ModifiersConfig": 543,
+    "PlaceActivityConfig": 70,
+    "PopulationConfig": 78
+  },
+  "configMembershipSha256": "2d83e92dbf3f9ebfb05cfb8419b0770056e807b4afb081be6a72336ac9d5f7b0",
+  "contextChecked": [
+    "Read the five remaining complete message families, then every modifier, place activity and population configuration field in order.",
+    "Bind the evacuation tutorial’s highlighted terms to the People, Cabins and Provisions tabs and the Send and Launch buttons. Keep the technical logistics limit candidate tied to the actual Telegraph Station tutorial and displayed formatter.",
+    "Keep the Winterhome operational Generator captions aligned with the usability evidence. The distinct Repair Station subject and the literal operating or operating normally descriptions retain their own predicates.",
+    "Retain the original halved-efficiency text under the 0.75 key and the original mismatched labels beside their modifier descriptions. Preserve the named marker prefixes, whole locks, time range, signed percentage totals and all repeated occurrences.",
+    "Compare nine six-value coverage fragment families and compose them against the source-bound Temple sentence shape. Read the neighboring full-sentence area effects and their whole-placeholder consumers. Actual population computation, reachability and binding of the other fragment families remain unverified.",
+    "Compose the population loss notices with sample counts and names. Keep causes, quoting, evacuation and transfers distinct, and preserve the source Administration clerks wording under both display and singular keys. Compositions exercise static strings only."
+  ],
+  "contextOnlyDependencies": {
+    "english.lang:12614": [
+      "english.lang:22788",
+      "english.lang:22789",
+      "english.lang:22790",
+      "english.lang:22794",
+      "english.lang:22795",
+      "english.lang:22796",
+      "english.lang:22797",
+      "english.lang:22800"
+    ],
+    "english.lang:12616": [
+      "english.lang:22791"
+    ],
+    "english.lang:12635": [
+      "english.lang:18639",
+      "english.lang:18640",
+      "english.lang:18641",
+      "english.lang:18642",
+      "english.lang:21949",
+      "english.lang:23107"
+    ],
+    "english.lang:12701": [
+      "english.lang:1020",
+      "english.lang:10621",
+      "english.lang:10626",
+      "english.lang:10651",
+      "english.lang:10676",
+      "english.lang:10701",
+      "english.lang:21953"
+    ],
+    "english.lang:12818": [
+      "english.lang:11669"
+    ],
+    "english.lang:12910": [
+      "english.lang:15700",
+      "english.lang:15838",
+      "english.lang:15843",
+      "english.lang:15845",
+      "english.lang:15861"
+    ],
+    "english.lang:13120": [
+      "english.lang:11647"
+    ],
+    "english.lang:13211": [
+      "english.lang:11643"
+    ],
+    "english.lang:13238": [
+      "english.lang:11640"
+    ]
+  }
+}
