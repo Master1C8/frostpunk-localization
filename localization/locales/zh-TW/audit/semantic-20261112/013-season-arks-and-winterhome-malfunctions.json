@@ -1,0 +1,468 @@
+{
+  "schemaVersion": 1,
+  "locale": "zh-TW",
+  "reviewer": {
+    "provider": "openai",
+    "name": "gpt-6.1-sol",
+    "reasoning": "high"
+  },
+  "reviewKind": "coordinator paired semantic audit, partial coverage",
+  "manifest": {
+    "path": "dist/zh-TW-semantic-20261112/manifest.json",
+    "sha256": "453a86c64cd482665863281335a0a4c681615a25792f721b1afc4c5ca4ba62eb"
+  },
+  "targetLangSha256": "7cce0c36268e3ccb832c6ad4cce55d98cee909a547f1fd75fa3ab6ee5df4740d",
+  "nativeDraftSha256": "cf19a718466c2c64f8274f091236886bf79083e906441bf6e675e49992429d03",
+  "ranges": [
+    {
+      "first": 9866,
+      "last": 10859
+    }
+  ],
+  "nativeContexts": [],
+  "langReviewed": 994,
+  "nativeReviewed": 0,
+  "regressionsReviewedInScope": 211,
+  "reviewedIdsSha256": "8a0f9a1ad30e57adb1ceef2c0404d671ac9921afc7accf3a1338ac348966a11e",
+  "reviewedPairedRowsSha256": "5852168a19f44d7698f74ddc68a971cf1d82d4bc416f0d36239c051bb9b1edbb",
+  "findings": [
+    {
+      "id": "english.lang:9868",
+      "reason": "The scout infers the purpose and scale from the cells. The text does not confirm a past trip with that many prisoners.",
+      "proposal": "巨大的船骸高高聳立在我們面前，凍住了，悄無聲息。它怎麼會到這裡來？是在狂風中擱淺，還是完成了某種任務之後就被遺棄了？又是什麼任務？\n\n一位老水手說，霜原殖民最盛的時期曾用過這樣的船。但我們下到昏暗的船艙，疑問反倒更多了。鐵欄杆把船艙隔成大小不一的牢房，像是用來一次載運數百名囚犯的。為的是什麼？或許永遠也不會知道。",
+      "sourceUtf16Sha256": "f36729f7f467d2873f6da6846efa2f9f2d835d299e0d64a5765d7e1de0be0167",
+      "reviewedTargetUtf16Sha256": "44d8fa4cb76c62baf9c43ff7ff7ad9ba8c6936fe106fe6add3aec9233d72532d"
+    },
+    {
+      "id": "english.lang:9893",
+      "reason": "The source frames the deaths as a necessary cost of choosing Triage in this dilemma.",
+      "proposal": "隊長，病人和他們的家屬聚在一起，要求我們想辦法救他們，什麼辦法都好。但凍傷的人還在增加，我們可能來不及救治所有病人。 \n\n\n你可以施行檢傷取捨，治好大多數人，但代價是許多人得死。",
+      "sourceUtf16Sha256": "5c3e6c7712b48e18322ba458cdf712a6b6b2c2db136ae39e48258f2e5d134cb4",
+      "reviewedTargetUtf16Sha256": "3f18b6c3b643b8bdc0cbd6d8ab9d8814eb0230bfb3c21d6ea35ce21047ddda02"
+    },
+    {
+      "id": "english.lang:9907",
+      "reason": "Match the reviewed wording for admitting patients in the two identical Builder requirements.",
+      "proposal": "你有3天時間收治三分之一的病患。",
+      "sourceUtf16Sha256": "05dc760a1024f6716070659842d35f67fee85a32ba7f59ebb090d50f60b20d92",
+      "reviewedTargetUtf16Sha256": "f129d0ee79545948bd2adbf454bc577eb68996cd63748cd7f616b59f7e3aae39"
+    },
+    {
+      "id": "english.lang:9921",
+      "reason": "Match the reviewed wording for admitting patients in the two identical Builder requirements.",
+      "proposal": "你有3天時間收治三分之一的病患。",
+      "sourceUtf16Sha256": "05dc760a1024f6716070659842d35f67fee85a32ba7f59ebb090d50f60b20d92",
+      "reviewedTargetUtf16Sha256": "f129d0ee79545948bd2adbf454bc577eb68996cd63748cd7f616b59f7e3aae39"
+    },
+    {
+      "id": "english.lang:9932",
+      "reason": "The crowd reports a prolonged lack of assistance. The source does not introduce an emergency rescue.",
+      "proposal": "隊長，憤怒的民眾聚在一起，抗議我們的醫療狀況太糟。他們要求增設一處醫療設施。\n\n許多人病了很久，還是等不到任何援助。倫敦幫也混在人群裡，大喊我們都會死在這裡。",
+      "sourceUtf16Sha256": "6927d4494452e4cf5d0383ea4985c3462ab55a25bb38c941433440b6008bf02b",
+      "reviewedTargetUtf16Sha256": "a3b3ffd4d0ac124fdfe2e8682dd7a683a96acc31c276aba3de814e81b11493cc"
+    },
+    {
+      "id": "english.lang:9933",
+      "reason": "The protest headline describes people dying in the street, rather than a single completed death.",
+      "proposal": "有人正在街上死去！",
+      "sourceUtf16Sha256": "67700d4207026be48a5ec81187c9bfbb28edb229079d5467ec4bcea778ea57fd",
+      "reviewedTargetUtf16Sha256": "9c7f53e83cff67b916eaf71b9f49e12fc8599fba193f31e738c2094cbb2dbbdf"
+    },
+    {
+      "id": "english.lang:9942",
+      "reason": "The crowd reports a prolonged lack of assistance. The source does not introduce an emergency rescue.",
+      "proposal": "隊長，憤怒的民眾聚在一起，抗議我們的醫療狀況太糟。許多人病了很久，還是等不到任何援助。他們要求增設一處醫療設施。",
+      "sourceUtf16Sha256": "1a2287de74782e7e2172ebad9c2a6d9ef601e72f0b76319ac31c82b14da47a48",
+      "reviewedTargetUtf16Sha256": "fe700e988c1b7e5b6e46e847eb0dd219cea47822bc2b6a8d7d10345c4f932a12"
+    },
+    {
+      "id": "english.lang:9943",
+      "reason": "The protest headline describes people dying in the street, rather than a single completed death.",
+      "proposal": "有人正在街上死去！",
+      "sourceUtf16Sha256": "07898f5297d50043cb8c391b26655d45336a81fc2ced2f40f6511d08f5030f10",
+      "reviewedTargetUtf16Sha256": "9c7f53e83cff67b916eaf71b9f49e12fc8599fba193f31e738c2094cbb2dbbdf"
+    },
+    {
+      "id": "english.lang:9987",
+      "reason": "The households have been sleeping outside. The source does not specify a street.",
+      "proposal": "在外露宿",
+      "sourceUtf16Sha256": "3c1f54a80de9e6e93bf3cfd28b6203161ffaeb5659d35e1d6bf479aa00faea32",
+      "reviewedTargetUtf16Sha256": "32e1857674967077f5b0c6db72fbcdffed71f21d206c7f04abf603e3f7cce401"
+    },
+    {
+      "id": "english.lang:10066",
+      "reason": "Express the longer period of supply without implying that heating is already running.",
+      "proposal": "為部分住處供暖較長時間",
+      "sourceUtf16Sha256": "89e6a9199ec3c815409de0679332deffcf37eea29e62e8100824fdcb51c207a1",
+      "reviewedTargetUtf16Sha256": "0febb87a7a0e155af334b052756032fcd05745ae197fd24f719467b286a00535"
+    },
+    {
+      "id": "english.lang:10078",
+      "reason": "Express the longer period of supply without implying that heating is already running.",
+      "proposal": "為部分工作場所供暖較長時間",
+      "sourceUtf16Sha256": "8ca5fe52692d9f551d4f277d9b53d732953d216b53faf410392171e95834bc69",
+      "reviewedTargetUtf16Sha256": "dbb3a13863b178a9bd20200e6d95fba7513f5b07fe18087bfa448af95ae0681e"
+    },
+    {
+      "id": "english.lang:10081",
+      "reason": "They are falling ill more often because of continuous cold. The source does not say the frequency is still increasing.",
+      "proposal": "隊長，有些人受夠了工作場所的低溫，正在抗議。他們本來想忍，可實在太冷了。長期挨凍，害他們比以前更常生病。",
+      "sourceUtf16Sha256": "8cdc97c56970b87776d101817f5f9cc7b6bbb9b62e77a96bcd414d1fe1f8434c",
+      "reviewedTargetUtf16Sha256": "050f903ea4ff2fdc928c63620c1ba38876f008652d0195a7f26a192a493cce4e"
+    },
+    {
+      "id": "english.lang:10091",
+      "reason": "The cold describes working conditions, rather than the weather on a given day.",
+      "proposal": "隊長，有些人來找您談談。他們早就習慣在寒冷的環境裡工作，但最近工作場所的溫度低得讓人受不了。",
+      "sourceUtf16Sha256": "109ab45a79c6d317e101167a10200b7d09e181f2362ec08fb5a99e49dda45ce4",
+      "reviewedTargetUtf16Sha256": "3bb1a9d030adbe6b481a7e106854b5b54cc8ce3ad0282bb180c4453b625eb05b"
+    },
+    {
+      "id": "english.lang:10102",
+      "reason": "Restore the accusation that the Captain forced people to work in severe cold, without specifying an outdoor location.",
+      "proposal": "隊長，大家聚在一起，抗議您不管供暖問題。倫敦幫也在場，煽動大家反對您。您逼他們在酷寒中工作太久了，大家又氣又無奈。他們要求您現在就採取行動！",
+      "sourceUtf16Sha256": "929703e4b0a459c4e476649513e9d88946a584c32f642e16d392f44d98746fb1",
+      "reviewedTargetUtf16Sha256": "a09c0396b6098c28e430c2b9626ef98bfdbe1c3906df1e487ff0a7096c479538"
+    },
+    {
+      "id": "english.lang:10111",
+      "reason": "Express the longer period of supply without implying that heating is already running.",
+      "proposal": "為部分工作場所供暖較長時間",
+      "sourceUtf16Sha256": "8ca5fe52692d9f551d4f277d9b53d732953d216b53faf410392171e95834bc69",
+      "reviewedTargetUtf16Sha256": "dbb3a13863b178a9bd20200e6d95fba7513f5b07fe18087bfa448af95ae0681e"
+    },
+    {
+      "id": "english.lang:10114",
+      "reason": "Restore the accusation that the Captain forced people to work in severe cold, without specifying an outdoor location.",
+      "proposal": "隊長，大家聚在一起，抗議一直沒有供暖。您逼他們在酷寒中工作太久了，大家又氣又無奈。他們因此不斷病倒，已經受夠了，要求您現在就採取行動！",
+      "sourceUtf16Sha256": "7046b93ad1e0cadeba58e4fd1a83880ab460f9e4b837fb4efcd64a8cde2f8139",
+      "reviewedTargetUtf16Sha256": "436ec0d9d1c8b0dde03d680e8c37c4efc0e2fcb4a9bd9527cc15eac865300248"
+    },
+    {
+      "id": "english.lang:10150",
+      "reason": "Use a single natural clause for providing a place for the dead. Both legal approaches remain available.",
+      "proposal": "你有3天時間準備一處安置死者的地方",
+      "sourceUtf16Sha256": "98d56ba3857d5dd8831a0f425bbd0a70c091d17833b3b3fbdd8b9c99a81092f3",
+      "reviewedTargetUtf16Sha256": "604fb90ac8532e0e26281d15ccc71306672a0a4e0fd8fe3762d2af73aac7d315"
+    },
+    {
+      "id": "english.lang:10174",
+      "reason": "The volunteers offer to help the sick, and the proposed facility would let them provide treatment.",
+      "proposal": "長官，有些工人受到信仰感召，自願幫忙照顧病人，連重病患者也願意照顧。只要您通過必要的法案，我們就能建造療養所，讓他們在那裡為病人治療。",
+      "sourceUtf16Sha256": "2bce4d65aa4f854add884cd5533fdd2fdc562eb7f9ca18ff363da7551acda33a",
+      "reviewedTargetUtf16Sha256": "1bd3de2b18bf25e630b2e29186b1b390f9cdf859287307809e63813143be268c"
+    },
+    {
+      "id": "english.lang:10209",
+      "reason": "The source covers every specimen in the Ark. The scenario separately identifies spores as well as seeds and seedlings.",
+      "proposal": "隊長，有一座幼苗方舟凍住了，裡頭保存的標本全毀了……我們絕不能讓這種事再發生！",
+      "sourceUtf16Sha256": "9261d8a1f4f68a6a5c019c4a9dc187d366bf44c9ce516d223b2f43fecb3a218e",
+      "reviewedTargetUtf16Sha256": "be43a5e64f1379b4953859255bb2bc0047d68479e906cc3816c7aa414a3e82da"
+    },
+    {
+      "id": "english.lang:10213",
+      "reason": "The risk applies to all contents of an Ark. Keep the explicitly listed susceptible plants distinct from the full collection.",
+      "proposal": "隊長，有一座幼苗方舟的溫度降得太低了。再不處理，裡頭珍貴的標本就要保不住了。\n\n絕不能讓這種事發生！",
+      "sourceUtf16Sha256": "7d8b52698b9f029dced6ff7e118d5740ccaa3b7109e1da0c17839c08ee669fde",
+      "reviewedTargetUtf16Sha256": "490d6cbb46b21af3f532c339a5bc7f9841f4dec6f39a22b5eca09e78dc4bf780"
+    },
+    {
+      "id": "english.lang:10221",
+      "reason": "The risk applies to all contents of an Ark. Keep the explicitly listed susceptible plants distinct from the full collection.",
+      "proposal": "我們必須確保幼苗方舟不會凍住。\n\n所有幼苗和許多熱帶植物的種子都很怕冷。如果任何一座幼苗方舟的溫度長時間低於|#color=4ac5e8|微寒|#defaultcolor|，裡頭珍貴的標本就會受到無法挽回的損害。",
+      "sourceUtf16Sha256": "7ebf12871eb6fffe2f662d8f7c616a4b427ba428c42dbc8b6befb5e68f6fcad8",
+      "reviewedTargetUtf16Sha256": "25a6a0925c619a4bca20952a503ba078ccf938dce4dd4621508a8ee62520331b"
+    },
+    {
+      "id": "english.lang:10277",
+      "reason": "Keep survival as the priority of the scouts who decline to promise aid.",
+      "proposal": "我們得先想辦法讓自己活下去",
+      "sourceUtf16Sha256": "4220cec1d162b2589359ae7adfd72ef171861e8f2ac672757a2e3421d7ccee19",
+      "reviewedTargetUtf16Sha256": "b8b0ea01ceb8b3f92d394b00714f30cd9f57442614c2f1882395fa395bef12ec"
+    },
+    {
+      "id": "english.lang:10281",
+      "reason": "Both poor health and undernourishment are observed appearances here.",
+      "proposal": "一座能量塔在棚戶區中央發出微弱的光。這裡的人真多……太多了。他們看起來有病，也像是吃不飽，大多數人連個像樣的住處都沒有。\n\n風暴來臨時，誰也救不了他們。除了我們。",
+      "sourceUtf16Sha256": "ef7330060c0d8fbc8fc4cc65c5f46df207354335d27ac7177ffb58413d013317",
+      "reviewedTargetUtf16Sha256": "68992c6b91b8a93e77cd9ae2bb0fb6f27a555f342fb21a04df12215d34410a81"
+    },
+    {
+      "id": "english.lang:10325",
+      "reason": "The messenger expresses fear about the outcome, rather than refusing to imagine it.",
+      "proposal": "隊長，那位從新曼徹斯特來的人想找您談談，請您幫幫他的城市。\n\n「我的人快餓死了。我知道你們有足夠的口糧可以幫他們。你們要是不幫忙，我真擔心他們會落得什麼下場。求你們把食物送去新曼徹斯特吧。」",
+      "sourceUtf16Sha256": "77943e7cb25140e94fd12842b603354a8dbdf56aecb0bd77916aabc1961d4246",
+      "reviewedTargetUtf16Sha256": "5607d75efd6ebd6b453da1dbd4b023a94535cbcb4f962a6ac650b1560e218497"
+    },
+    {
+      "id": "english.lang:10353",
+      "reason": "This choice causes all of the New Manchester quests to fail.",
+      "proposal": "你的新曼徹斯特任務將全部失敗",
+      "sourceUtf16Sha256": "e0a7dd4dad1bb3efa6baa095810b748c7a6c400450b9bb83733ef722d04c1387",
+      "reviewedTargetUtf16Sha256": "1dde6bc5e90b27fa2ba23c19ce8d57e653d695117c8aa8bb2b004e954262cff0"
+    },
+    {
+      "id": "english.lang:10402",
+      "reason": "The engineers say they came ready to give their lives for the mission.",
+      "proposal": "長官，那些心有疑慮的工程師又來了。他們說，把物資送去新曼徹斯特會危及我們的任務。\n\n「為了讓大地重獲生機，我們早就準備好獻出性命！現在不能把這一切都葬送了！求您讓我們知道，您明白這項任務有多重要。」 ",
+      "sourceUtf16Sha256": "890361b6c90b83a861ed06832a2b907da6b18357462fadce5eaa7e1a0cd85efe",
+      "reviewedTargetUtf16Sha256": "9971b90eb5687f5ee981a4b1ba7326fa3038aefcf0f1c1c466af322f8d2a2097"
+    },
+    {
+      "id": "english.lang:10409",
+      "reason": "The engineers pledge to do whatever is required, beyond a general promise to try hard.",
+      "proposal": "長官，那些反對您援助新曼徹斯特的工程師又來見您了。\n\n「您答應會專心完成我們的任務，也確實遵守了諾言。很抱歉，我們曾懷疑您。現在看來，我們到底還是有機會幫他們。無論要做什麼，我們都願意！」",
+      "sourceUtf16Sha256": "eca81018b173e0b6d179034bf919e379170485d79dc492d5501956722d79c85e",
+      "reviewedTargetUtf16Sha256": "05ca26c84931133346414e9d75bb0b7000fb206bbb283cafdd3ce9217c09e2c7"
+    },
+    {
+      "id": "english.lang:10440",
+      "reason": "Use the same fire-and-smoke image in the explosion openings. Where present, keep guilt for the cost of survival and the fate still awaiting Winterhome.",
+      "proposal": "最先看到的是地平線上升起一柱火焰與濃煙。接著，一陣隆隆的巨響震動腳下的大地。我們知道，能量塔沒了。\n\n想到為了讓我們活下來，已經付出了那麼多犧牲，我們心裡沉甸甸的。載著這個社會僅存的一切，我們乘無畏艦駛入白茫茫的虛無，把家園留在身後。我們沒有回頭。\n\n冬日之家的命運，我們早已知道。",
+      "sourceUtf16Sha256": "85b2c9a95ec61ace2e488d1653f6aad190a0bce1f78e8f324c76a091a3f3cfa9",
+      "reviewedTargetUtf16Sha256": "b085154460dcd1d5e74da8dd5313efb4d312161153a2404c6296d0c5e44613a7"
+    },
+    {
+      "id": "english.lang:10444",
+      "reason": "Use the same fire-and-smoke image in the explosion openings. Where present, keep guilt for the cost of survival and the fate still awaiting Winterhome.",
+      "proposal": "最先看到的是地平線上升起一柱火焰與濃煙。接著，一陣隆隆的巨響震動腳下的大地。我們知道，能量塔沒了，留在冬日之家的每個可憐人也全都沒了。已經來不及救他們了。\n\n想到我們活了下來，卻讓那麼多人付出代價，愧疚壓得我們喘不過氣。載著這個社會僅存的一切，我們乘無畏艦駛入白茫茫的虛無，把家園留在身後。我們沒有回頭。\n\n冬日之家的命運，我們早已知道。 ",
+      "sourceUtf16Sha256": "1531f2b13f9ba65cace9734794a0aa1c8ee3b3b58f185673e7653449fd874d40",
+      "reviewedTargetUtf16Sha256": "66486182b3d83300b64d072a48cfe1276c694fd290e0d24f8d27aeb5ddadb126"
+    },
+    {
+      "id": "english.lang:10448",
+      "reason": "Use the same fire-and-smoke image in the explosion openings. Where present, keep guilt for the cost of survival and the fate still awaiting Winterhome.",
+      "proposal": "最先看到的是地平線上升起一柱火焰與濃煙。接著，一陣隆隆的巨響震動腳下的大地。我們知道，自己沒救了。能量塔沒了，我們取得旅途所需煤炭的最後一線希望也沒了。\n\n我們離開只剩空殼的無畏艦，步入白茫茫的虛無，把珍視的一切留在身後。我們沒有回頭。\n\n冬日之家的命運，我們早已知道。",
+      "sourceUtf16Sha256": "7a5cab0d679bf048816bc27f922966aa08ac5012f0e851f47a45d7de7f189a42",
+      "reviewedTargetUtf16Sha256": "b50a4200857da9715211260f2bf369d6796bfda69bb0638d72c3f22bdeec4771"
+    },
+    {
+      "id": "english.lang:10452",
+      "reason": "Use the same fire-and-smoke image in the explosion openings. Where present, keep guilt for the cost of survival and the fate still awaiting Winterhome.",
+      "proposal": "最先看到的是地平線上升起一柱火焰與濃煙。接著，一陣隆隆的巨響震動腳下的大地。我們知道，自己沒救了。能量塔沒了，留在冬日之家的每個可憐人也全都沒了。已經來不及救他們了，也來不及救自己了。\n\n我們離開只剩空殼的無畏艦，步入白茫茫的虛無，把珍視的一切留在身後。我們沒有回頭。\n\n我們知道冬日之家將迎來什麼命運。",
+      "sourceUtf16Sha256": "0fd6810ec5c1ac1561d28c03a51af0b3251fa04d6d80948921f800bfbc5d473d",
+      "reviewedTargetUtf16Sha256": "d1e0bf7465ef3f06cf7ed61430a7b7a5a885c438d3b0e694cd91200b51182ded"
+    },
+    {
+      "id": "english.lang:10456",
+      "reason": "Keep the anticipated fate in the evacuation endings without converting the people left behind into confirmed deaths.",
+      "proposal": "離開的命令一到，我們便聚在一起。我們是少數幸運的人，用注定的滅亡換來了未知的未來。想到有那麼多人被留下，心裡實在承受不住。這太不公平了。\n\n想到我們活了下來，代價卻是讓那麼多人留在身後，愧疚壓得我們喘不過氣。載著這個社會僅存的一切，我們乘無畏艦駛入白茫茫的虛無，把家園留在身後。我們沒有回頭。\n\n我們知道冬日之家將迎來什麼命運。 ",
+      "sourceUtf16Sha256": "ee9a0ede659e3c3f2825195646d9aae95daebc23c5cc34a6d93003ed41a5d05b",
+      "reviewedTargetUtf16Sha256": "c276e5583c7bd50536dabc8037939986107fcf6ffc3736e14add3b46a1d12c8e"
+    },
+    {
+      "id": "english.lang:10460",
+      "reason": "Keep the anticipated fate in the evacuation endings without converting the people left behind into confirmed deaths.",
+      "proposal": "離開的命令一到，我們便聚在一起。看起來有一半的人沒到。我們想起那些被留在冬日之家等候末日的人。自己似乎既是幸運的，也是受了詛咒的。\n\n想到我們活了下來，代價卻是讓那麼多人留在身後，愧疚壓得我們喘不過氣。載著這個社會僅存的一切，我們乘無畏艦駛入白茫茫的虛無，把家園留在身後。我們沒有回頭。\n\n我們知道冬日之家將迎來什麼命運。",
+      "sourceUtf16Sha256": "d5631fb49331cc2e494a67fc0c10b203d45aefa29f02c048d3315149c0bcec75",
+      "reviewedTargetUtf16Sha256": "8aadac718c110c459fcbd12c77b9bc86e19a6a11326829b4d138971729bfd4da"
+    },
+    {
+      "id": "english.lang:10464",
+      "reason": "Keep the anticipated fate in the evacuation endings without converting the people left behind into confirmed deaths.",
+      "proposal": "離開的命令一到，我們便聚在一起。冬日之家的人看來幾乎全在這裡了。我們悲痛而感激地想起那些沒到的人。救出了這麼多人，卻要把僅剩的那幾個人留下，心裡反而更難受。\n\n想到我們活了下來，代價卻是讓別人留在身後，愧疚壓得我們喘不過氣。載著這個社會僅存的一切，我們乘無畏艦駛入白茫茫的虛無，把家園留在身後。我們沒有回頭。\n\n我們知道冬日之家將迎來什麼命運。",
+      "sourceUtf16Sha256": "4c7d1d2c26f18e51cf6afc77bc85211fb6519e57ee26907cde11f72b9a759ef6",
+      "reviewedTargetUtf16Sha256": "cbdef2e7a8959bebd8694183faf52e266acc791486e25a0666ad58f2822f2216"
+    },
+    {
+      "id": "english.lang:10465",
+      "reason": "This ending names the collective departure under evacuation orders, rather than individual flight.",
+      "proposal": "大撤離",
+      "sourceUtf16Sha256": "8e0d26285eac41ad0590a58958f55eab331f48aa8871e0bdabea5735a4215543",
+      "reviewedTargetUtf16Sha256": "62c95ed8a798e9d04c1fd2f529bc1353d5e2be5d933e6b3263761195087d2c5e"
+    },
+    {
+      "id": "english.lang:10486",
+      "reason": "The deferred decision is whether to retain the staff at their posts or bring them back, as shown by the available choices.",
+      "proposal": "我們稍後再決定工程師的去留。",
+      "sourceUtf16Sha256": "0fc3ce3e4536e53743e5a846e517c161561a84e72da5576b415ce342edd20699",
+      "reviewedTargetUtf16Sha256": "78500628f81c6ff221901a726bc2da24ce1c7eba469f9b62f6f08607e8b64400"
+    },
+    {
+      "id": "english.lang:10496",
+      "reason": "The scouts describe assistance with the Generator. The report does not narrow their possible duties to physical repairs.",
+      "proposal": "氣象站有幾名工程師值勤。他們使用各種儀器，監測氣溫、風力、風向與氣壓變化，並根據這些資料製作氣象預報。\n\n我們可以讓這些工程師進城協助處理能量塔的問題，但關了氣象站，就沒有預報了。首席氣象員說：「嗯，至少有件事我能肯定：天氣會越來越冷。」",
+      "sourceUtf16Sha256": "480ae561ae0210f21ddfdab31c65e29ffdd0fb467c7520939f22112845d79fca",
+      "reviewedTargetUtf16Sha256": "97da2e17f8c65ae33b76168b5b316a2ad0fff2e5e3a1f214eaaef08c507be6a1"
+    },
+    {
+      "id": "english.lang:10499",
+      "reason": "The deferred decision is whether to retain the staff at their posts or bring them back, as shown by the available choices.",
+      "proposal": "我們稍後再決定礦場人員的去留。",
+      "sourceUtf16Sha256": "03ce8b43880975a5ade2b01ffd731f236fb055ae48c7f78a3a04583c01cc1804",
+      "reviewedTargetUtf16Sha256": "2dc2439845a6f89037000d7ab97f96b03d70459bca3ba0b94a13f28127e513f4"
+    },
+    {
+      "id": "english.lang:10518",
+      "reason": "The bridge stays passable for resource transports. The source does not specify vehicles.",
+      "proposal": "自動機不知疲倦地清除橋上的積雪，讓物資運得過去。如果把它送回城市，這條路上更遠的前哨站就會失去運輸通道。不過，斥候仍能過橋。",
+      "sourceUtf16Sha256": "40fab9e6cd52974664fdd835b9889faec859ef9dde31276c62b25fb3fff7d53f",
+      "reviewedTargetUtf16Sha256": "237687808c087c44774b2c17b3ef065ba269670227776d419130b119625ba788"
+    },
+    {
+      "id": "english.lang:10521",
+      "reason": "The deferred decision is whether to retain the staff at their posts or bring them back, as shown by the available choices.",
+      "proposal": "我們稍後再決定科學家的去留。",
+      "sourceUtf16Sha256": "8f690a32078fb9ed662bdbaa201def17b7c01b4c01db5e4faa4f07aafca78d96",
+      "reviewedTargetUtf16Sha256": "333dafd316738b8f12d3f90351bcd21049e5ac9d3424fe9d67e88c6fc8bb0cc9"
+    },
+    {
+      "id": "english.lang:10531",
+      "reason": "Keep the team leader’s acceptance of a lower priority in natural speech.",
+      "proposal": "隊長說：「我們找到了一些很有希望的線索。不過，以我們現在的處境，如果得先把探索霜原的事往後排，我能理解。」要不要叫他們放下工作，搬到城裡？",
+      "sourceUtf16Sha256": "3e25885b7911b2b6aac99cc675703b157cebbdc68ea987545db84d3494e941f7",
+      "reviewedTargetUtf16Sha256": "a105783f013dc0b0462dc7ec2d0ea3302f11009d4381b828f2a01bb3b72e038a"
+    },
+    {
+      "id": "english.lang:10570",
+      "reason": "The title refers to the rest of the scouts’ people from the third Dreadnought expedition.",
+      "proposal": "其餘的同伴",
+      "sourceUtf16Sha256": "07663a1d4fee3e45d39dcbd45284daae0bf3aa17a529f363c0a35ff135fa0c23",
+      "reviewedTargetUtf16Sha256": "b61bfb54ac1c90a576619d795347864e8ef5e0a8db6113e646e41bdf2be713e7"
+    },
+    {
+      "id": "english.lang:10574",
+      "reason": "Restore the strength of the emotional report and keep the inferred death toll.",
+      "proposal": "我們挖開這座合葬墓，清點遺體。這工作既難熬又可怕，許多遺體已被爆炸撕碎。消息令人心碎：把這裡和最後的營地找到的遺體加起來，乘第三艘無畏艦的人似乎全都死了。\n這裡留著幾個蒸汽核心當墓碑。我們決定把它們留給更需要的活人。",
+      "sourceUtf16Sha256": "632db3e9f79d256ebd88e8492cb5566ceec35f2b5c90b6a6dfbbccae76049608",
+      "reviewedTargetUtf16Sha256": "57d5aa0c3b1eb0ccf6c3e4aaeeb5c23f630286c0f42f645727801c142d2ffdb3"
+    },
+    {
+      "id": "english.lang:10586",
+      "reason": "The range of goods describes the class of trailers rather than a manifest for this single abandoned trailer.",
+      "proposal": "這是設計給無畏艦拖行的巨型貨運拖車之一。這些拖車曾載過各種物資，從建材、煤炭和口糧，到斥候的雪橇和蒸汽核心。\n\n拖車勉強停在深谷邊緣，隨時可能掉下去。當初冰橋被它壓裂，人們就把它丟下了。我們可以只搬走能安全拿到的補給，也可以冒險進車裡搬更多東西。",
+      "sourceUtf16Sha256": "7108597bc32c7a2e69e195fee93c3e3e7ed90a2971e51dae686014498e5a21a1",
+      "reviewedTargetUtf16Sha256": "7445afc53083fb7c309a931b84982a87dd483f1613aa1293bcb966078ed9806b"
+    },
+    {
+      "id": "english.lang:10593",
+      "reason": "The bridge stays passable for resource transports. The source does not specify vehicles.",
+      "proposal": "這處鐵礦床蘊藏豐富，也很容易抵達。當初要是把自動機留在橋上，讓物資運得過去，我們本來就能開採這處礦床。",
+      "sourceUtf16Sha256": "4d6accf2626258e14c40455dab0ad70368d5f59b7a7113d356ace36cb0c6cb7a",
+      "reviewedTargetUtf16Sha256": "814ef88df7d2abc6232dfd4943868ae6f767fb0d9ba82b9d5248b22258bf7611"
+    },
+    {
+      "id": "english.lang:10635",
+      "reason": "The report predicts a reasonably quick repair with adequate staffing, without adding a hedge.",
+      "proposal": "長官，能量塔剛才突然停了！更糟的是，壓力正在升高，主回流閥一定是壞了。大家都怕能量塔會爆炸！\n\n工程師已經在進行臨時修理。維修站當時有足夠人手，用不了太久就能修好。",
+      "sourceUtf16Sha256": "eede10fd59ff128a96769ed7c5a7f97faba5c90dec1af33224e842c99ef38ed9",
+      "reviewedTargetUtf16Sha256": "124a838b36c93f5b1b5edf983c8572f0ddd18cc9f0fca9f72348ab172972ad34"
+    },
+    {
+      "id": "english.lang:10655",
+      "reason": "Fully staffed repairs are predicted to finish fairly soon despite greater damage.",
+      "proposal": "長官，能量塔又故障了，壓力還在升高！大家都很害怕，最可怕的噩夢似乎就要成真。\n\n這次損壞比上次嚴重，要花更多時間修理。工程師正在進行臨時修理。維修站當時人員全數到位，不用等太久就會修好。",
+      "sourceUtf16Sha256": "5775e095bc3f9f2c4f4f9270291e89c66f4e9c38f20cf69d99a2e2b8a8eae2de",
+      "reviewedTargetUtf16Sha256": "9be546ae002ba4d0de6f7aeb023e82d47ddf665f19f73dade62d27a0d4c75b8b"
+    },
+    {
+      "id": "english.lang:10705",
+      "reason": "State the actual staffing at the station and the repair time that remains necessary.",
+      "proposal": "長官，壓力再次升高，我們只好關閉能量塔。這次差一點就出大事了，塔心似乎嚴重受損。消息讓大家陷入恐慌，但我們總算恢復了秩序，至少目前如此。\n\n工程師會想辦法暫時修好塔心，但維修站當時人員全數到位，修理仍得花些時間。",
+      "sourceUtf16Sha256": "ddd750f9b9d12d31e72bbfd67de99ea5d2cc6303f9b2130090e103579a851ca4",
+      "reviewedTargetUtf16Sha256": "fae306b5b0267d96f79e20a30ce41a501414b2ca5e287a45f0f7341bb7ddf3d2"
+    },
+    {
+      "id": "english.lang:10710",
+      "reason": "State the actual staffing at the station and the repair time that remains necessary.",
+      "proposal": "長官，壓力再次升高，我們只好關閉能量塔。這次差一點就出大事了，塔心似乎嚴重受損。消息讓大家陷入恐慌，但我們總算恢復了秩序，至少目前如此。\n\n工程師會想辦法暫時修好塔心，但維修站當時有足夠人手，修理仍得花些時間。",
+      "sourceUtf16Sha256": "d557938fc3b72d0f51a4a6921f18ea692402c9343f82603569d9c43f4bbe27fb",
+      "reviewedTargetUtf16Sha256": "d3f1b64da66230119238b53919045efe6f9d6277a294eb378e5000da77b9f43d"
+    },
+    {
+      "id": "english.lang:10725",
+      "reason": "The final failure has already happened and is permanent. The explosion is still a forecast.",
+      "proposal": "長官，我們得走了。能量塔已經徹底故障，再也修不好了。幾小時內，壓力就會升到臨界值，能量塔就會爆炸。如果有什麼東西或什麼人要送上無畏艦，現在就得送。\n\n冬日之家走到盡頭了。大家聚在街上，想最後看一眼這座城市的心臟。能量塔原本該拯救我們，最後卻讓我們走向滅亡。",
+      "sourceUtf16Sha256": "e64da376fdbaf8679facf841deedf06c06ab808568bc962bd0c72fc5f244ec3f",
+      "reviewedTargetUtf16Sha256": "076a5c2f17932dc8e55f8c4740fbdad3fa923bdf231df3fe9b84055b001b102d"
+    },
+    {
+      "id": "english.lang:10747",
+      "reason": "Use a concise ongoing response in both protests.",
+      "proposal": "我在盡我所能",
+      "sourceUtf16Sha256": "df7a87568653d3357c106e1980e87c2829c691a3db907ee89c33e09f78bfc555",
+      "reviewedTargetUtf16Sha256": "444476e5abb3bf0a5a9b4c59c80ecab9bfaaea1b281f89c7c39d24b8e58de55f"
+    },
+    {
+      "id": "english.lang:10755",
+      "reason": "Use a concise ongoing response in both protests.",
+      "proposal": "我在盡我所能",
+      "sourceUtf16Sha256": "df7a87568653d3357c106e1980e87c2829c691a3db907ee89c33e09f78bfc555",
+      "reviewedTargetUtf16Sha256": "444476e5abb3bf0a5a9b4c59c80ecab9bfaaea1b281f89c7c39d24b8e58de55f"
+    },
+    {
+      "id": "english.lang:10764",
+      "reason": "The mission was to bring the children back. The next sentence separately reports that the search failed.",
+      "proposal": "長官，去接孩子回來的人回來了。他們沒找到孩子。剛下的雪把腳印都蓋住了，我們不知道孩子去了哪裡。 ",
+      "sourceUtf16Sha256": "420fbea672df042b5ab0514fe1fde80fb614fd97da882b52d79b7b7ea0834e23",
+      "reviewedTargetUtf16Sha256": "0fd4bf47e1e9b06bc6a7ad3d7d350a7ac3b5b05a6cc92f4d1958d106adf6a863"
+    },
+    {
+      "id": "english.lang:10783",
+      "reason": "The report separates victims from perpetrators, including the previous leader and his men.",
+      "proposal": "長官，我們發現雪坑裡的遺體被分成了兩堆。一堆是火災的罹難者，以及殘暴鎮壓暴動時死去的人，其中很多人身上有槍傷。另一堆是那些加害者燒焦的遺體，也就是前任領袖和他的手下。有人提議把他們扔出城去，離「正派人」越遠越好。 ",
+      "sourceUtf16Sha256": "cd41d9287b3a7308909d98915de5ff13dffbef231a01b5016d1748dfd710caa5",
+      "reviewedTargetUtf16Sha256": "eb9e97f170d2abcccb5de7b522b2d731857f1a95a75a79189a5ce6d0be953319"
+    },
+    {
+      "id": "english.lang:10792",
+      "reason": "The rescuers find both bodies and the child in the father’s arms. The source does not say how either died.",
+      "proposal": "長官，我們的人搬開了瓦礫，但已經太遲了。他們找到一名嚴重燒傷的孩子，還有抱著他的父親。兩人都已經死了。",
+      "sourceUtf16Sha256": "a01ac16ad795389d11d3f63e704421be213786db06edb44adcacbfec7d8a58aa",
+      "reviewedTargetUtf16Sha256": "235e261eee726dd656afb88aa20897bc12ccbaa509a471d16eecdcbf28381ca4"
+    },
+    {
+      "id": "english.lang:10835",
+      "reason": "The searchers are actively listening for voices. Keep the separate report about having done everything possible in the positive branch.",
+      "proposal": "長官，我們一直側耳聽著，但廢墟死寂無聲。我們得接受一個事實，再也找不到其他倖存者了。",
+      "sourceUtf16Sha256": "8f818f06ca9268ba5679959e06937e363aafe6c656ddb2535060bca04e224a57",
+      "reviewedTargetUtf16Sha256": "fde3f0cf805938a67d1a44febf77ba335f4d824c3da49894d7e3c4df1bf11ada"
+    },
+    {
+      "id": "english.lang:10839",
+      "reason": "The searchers are actively listening for voices. Keep the separate report about having done everything possible in the positive branch.",
+      "proposal": "長官，我們一直側耳聽著，但廢墟死寂無聲。我們已經盡力了，但也得接受一個事實，再也找不到其他倖存者了。",
+      "sourceUtf16Sha256": "931d8f5937881117b6ded533596f7c7a466fe7276065946c5f00f4b60cd1aef4",
+      "reviewedTargetUtf16Sha256": "1d599f824a0917222391f38c1b6929a6daec27e45644823e81ccdc61672642c0"
+    }
+  ],
+  "completeDilemmaParents": 155,
+  "parentMembershipSha256": "84f9a1f1e6eef68d447fc0679562df444d368a89d1b71ee45ea445c5a9f6ed42",
+  "contextChecked": [
+    "Read the complete SeasonPass, Simple Version Snops, Sociotech Hints, Arks, Winterhome endings, Winterhome Frostland and Winterhome Malfunctions families.",
+    "Keep the abandoned settlement’s unknown elapsed time apart from hours spent digging. Compare public requests and Londoner variants with their ordinary counterparts and retain distinct treatment, shelter, feeding and heating options.",
+    "Compose every home and workplace heating requirement with 1 and 21. Compare its start deadline, selected group and hold duration, keeping admission to care distinct from a completed recovery.",
+    "Bind the highlighted Arks temperature threshold to the canonical tier label and compare all New Manchester messenger outcomes. Keep the Arks contents collective where the source does.",
+    "Compare all seven Winterhome ending parents and each salvage, scouting and transport decision. Distinguish confirmed deaths, people waiting for the end, reported possibilities and choices still open.",
+    "Read source metadata note 18691 and compare Generator usability in each repair report, notification title and tutorial with the distinct Repair Station predicate. Compare the full four-by-four staffing and malfunction context, as well as all trapped-child outcomes. Checks are static."
+  ],
+  "contextOnlyDependencies": {
+    "english.lang:9907": [
+      "english.lang:2384",
+      "english.lang:3994"
+    ],
+    "english.lang:9921": [
+      "english.lang:2384",
+      "english.lang:3994"
+    ],
+    "english.lang:10221": [
+      "english.lang:350"
+    ],
+    "english.lang:10621": [
+      "english.lang:1020",
+      "english.lang:12700",
+      "english.lang:12701",
+      "english.lang:12703",
+      "english.lang:12705",
+      "english.lang:12707",
+      "english.lang:12710",
+      "english.lang:21953"
+    ]
+  },
+  "sourceAnnotation": {
+    "path": "localization/source/review/catalog-metadata-20261031/annotations.json",
+    "sha256": "43ed2d55aff65b4c79d761afba1cd3177a32093bcbc9592ae1aab02b8f6077f0",
+    "numericId": 18691,
+    "langId": "english.lang:1020"
+  }
+}
