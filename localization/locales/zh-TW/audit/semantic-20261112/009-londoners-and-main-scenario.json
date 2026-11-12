@@ -1,0 +1,531 @@
+{
+  "schemaVersion": 1,
+  "locale": "zh-TW",
+  "reviewer": {
+    "provider": "openai",
+    "name": "gpt-6.1-sol",
+    "reasoning": "high"
+  },
+  "reviewKind": "coordinator paired semantic audit, partial coverage",
+  "manifest": {
+    "path": "dist/zh-TW-semantic-20261112/manifest.json",
+    "sha256": "453a86c64cd482665863281335a0a4c681615a25792f721b1afc4c5ca4ba62eb"
+  },
+  "targetLangSha256": "7cce0c36268e3ccb832c6ad4cce55d98cee909a547f1fd75fa3ab6ee5df4740d",
+  "nativeDraftSha256": "cf19a718466c2c64f8274f091236886bf79083e906441bf6e675e49992429d03",
+  "ranges": [
+    {
+      "first": 6388,
+      "last": 7310
+    }
+  ],
+  "nativeContexts": [],
+  "langReviewed": 923,
+  "nativeReviewed": 0,
+  "regressionsReviewedInScope": 138,
+  "reviewedIdsSha256": "4a4a76811195ea5d6269087323d98f683b8c9bdabea3fd3a091248a72d278ed7",
+  "reviewedPairedRowsSha256": "7519011cae60bcadf93ede3cc04f737515921be023830c3cd4e89279d6ff242c",
+  "findings": [
+    {
+      "id": "english.lang:6436",
+      "reason": "The scouts observe bodies that are still locked together. Keep that present observation distinct from the violence that killed them.",
+      "proposal": "大多數人死於暴力，有些死者至今還扭在一起，彷彿仍在殊死搏鬥。物資完好無損，燈也有風力發電機供電。這些人顯然準備得很充分。真是怪事。",
+      "sourceUtf16Sha256": "02cf9aad9784d36fdf9f88b0ce482dcf83fd8ddecb9f305917942e1732184cf2",
+      "reviewedTargetUtf16Sha256": "9aed263587af75bceb3635861ffe06b3eb78de40f6d45033a2123d5ece0c2d3d"
+    },
+    {
+      "id": "english.lang:6442",
+      "reason": "The salvage was unfinished. The source does not estimate how much work was completed.",
+      "proposal": "未完成的回收工作",
+      "sourceUtf16Sha256": "9bb938c73dc62b1ef192a5be8746c9030c07e6bd66ba6f3be142710c08da4a49",
+      "reviewedTargetUtf16Sha256": "176b131a8f3e9190e8c537fdbb69a2750f2dcd927ecc7cbdbd5060913b08a3de"
+    },
+    {
+      "id": "english.lang:6461",
+      "reason": "Keep the refusal to speculate separate from the two intended actions.",
+      "proposal": "這棵樹四周的雪底下還埋著三具屍體，是一名女子和兩個孩子。我們不願猜測這裡到底發生過什麼。我們會把死者都埋了，再砍掉這棵該死的樹。",
+      "sourceUtf16Sha256": "70f6d9943b131bf8136a7937d6f27327e2e07dde1272440fde106e1d1400afea",
+      "reviewedTargetUtf16Sha256": "a7138ffe67d98e682f7143ff1418913f9959709bc229fbb775a4110bab0ff24c"
+    },
+    {
+      "id": "english.lang:6476",
+      "reason": "The scouts take undamaged items. Items damaged without being destroyed are outside that stated scope.",
+      "proposal": "裡頭亂成一團，幸好沒找到屍體。我們會帶走沒被爆炸損壞的東西。",
+      "sourceUtf16Sha256": "cefdfa8dba15cad08ac0bb34a8bb0e6cee6f581bae82f1d661abb3acd9aa1394",
+      "reviewedTargetUtf16Sha256": "75a322cb401804213ad725156c9d0ec8a8cb68231a032c0f2ec621ed68f9a8d9"
+    },
+    {
+      "id": "english.lang:6491",
+      "reason": "The crawler is empty. The former passengers moved on by an unspecified means.",
+      "proposal": "原本搭乘這輛履帶車的人一定已經繼續趕路了。車內和附近都沒發現屍體。他們留下不少物資。",
+      "sourceUtf16Sha256": "65b420be518578f62e1df049130d7d2410b9f4d7d66a292b953b7ceedc3a1f1e",
+      "reviewedTargetUtf16Sha256": "e6c07f32176c0bb9328372ab58c8134a5c97274dda74c77df46d91bcca8531ec"
+    },
+    {
+      "id": "english.lang:6500",
+      "reason": "Use the reviewed matching English line for the same escort action. All thirteen shared occurrences keep their own IDs and avoid the repeated return wording.",
+      "proposal": "斥候會帶著倖存者出發，迅速將他們平安護送到我們的城市。",
+      "sourceUtf16Sha256": "8544d3071699b808c26d33b02a193e3b669fe7eaf034e3eb370bf63fc628d1da",
+      "reviewedTargetUtf16Sha256": "9dc3a9da95b8388b1ea70082379821cb004e6cdf1ec918fd2b6da346827aabf9"
+    },
+    {
+      "id": "english.lang:6512",
+      "reason": "Use the reviewed matching English line for the same escort action. All thirteen shared occurrences keep their own IDs and avoid the repeated return wording.",
+      "proposal": "斥候會帶著倖存者出發，迅速將他們平安護送到我們的城市。",
+      "sourceUtf16Sha256": "8544d3071699b808c26d33b02a193e3b669fe7eaf034e3eb370bf63fc628d1da",
+      "reviewedTargetUtf16Sha256": "9dc3a9da95b8388b1ea70082379821cb004e6cdf1ec918fd2b6da346827aabf9"
+    },
+    {
+      "id": "english.lang:6520",
+      "reason": "The scientists discovered that the settlement did not exist. The account does not say they reached its putative location.",
+      "proposal": "這些科學家和家人奉命前往北方一處聚落，卻發現根本沒有那座聚落。他們四處尋找能避寒的地方，直到物資用盡。",
+      "sourceUtf16Sha256": "43b5f041ddd3ac2ccede517cde3cd7b274dbf2d1860f2e703cc26a41b8b5797e",
+      "reviewedTargetUtf16Sha256": "51ea2770a7ad2b360431ebd896466b9d2f577f6c7982f0b2e9fb8f0f25348ad2"
+    },
+    {
+      "id": "english.lang:6524",
+      "reason": "Use the reviewed matching English line for the same escort action. All thirteen shared occurrences keep their own IDs and avoid the repeated return wording.",
+      "proposal": "斥候會帶著倖存者出發，迅速將他們平安護送到我們的城市。",
+      "sourceUtf16Sha256": "8544d3071699b808c26d33b02a193e3b669fe7eaf034e3eb370bf63fc628d1da",
+      "reviewedTargetUtf16Sha256": "9dc3a9da95b8388b1ea70082379821cb004e6cdf1ec918fd2b6da346827aabf9"
+    },
+    {
+      "id": "english.lang:6536",
+      "reason": "Use the reviewed matching English line for the same escort action. All thirteen shared occurrences keep their own IDs and avoid the repeated return wording.",
+      "proposal": "斥候會帶著倖存者出發，迅速將他們平安護送到我們的城市。",
+      "sourceUtf16Sha256": "8544d3071699b808c26d33b02a193e3b669fe7eaf034e3eb370bf63fc628d1da",
+      "reviewedTargetUtf16Sha256": "9dc3a9da95b8388b1ea70082379821cb004e6cdf1ec918fd2b6da346827aabf9"
+    },
+    {
+      "id": "english.lang:6548",
+      "reason": "Use the reviewed matching English line for the same escort action. All thirteen shared occurrences keep their own IDs and avoid the repeated return wording.",
+      "proposal": "斥候會帶著倖存者出發，迅速將他們平安護送到我們的城市。",
+      "sourceUtf16Sha256": "8544d3071699b808c26d33b02a193e3b669fe7eaf034e3eb370bf63fc628d1da",
+      "reviewedTargetUtf16Sha256": "9dc3a9da95b8388b1ea70082379821cb004e6cdf1ec918fd2b6da346827aabf9"
+    },
+    {
+      "id": "english.lang:6560",
+      "reason": "Use the reviewed matching English line for the same escort action. All thirteen shared occurrences keep their own IDs and avoid the repeated return wording.",
+      "proposal": "斥候會帶著倖存者出發，迅速將他們平安護送到我們的城市。",
+      "sourceUtf16Sha256": "8544d3071699b808c26d33b02a193e3b669fe7eaf034e3eb370bf63fc628d1da",
+      "reviewedTargetUtf16Sha256": "9dc3a9da95b8388b1ea70082379821cb004e6cdf1ec918fd2b6da346827aabf9"
+    },
+    {
+      "id": "english.lang:6572",
+      "reason": "Use the reviewed matching English line for the same escort action. All thirteen shared occurrences keep their own IDs and avoid the repeated return wording.",
+      "proposal": "斥候會帶著倖存者出發，迅速將他們平安護送到我們的城市。",
+      "sourceUtf16Sha256": "8544d3071699b808c26d33b02a193e3b669fe7eaf034e3eb370bf63fc628d1da",
+      "reviewedTargetUtf16Sha256": "9dc3a9da95b8388b1ea70082379821cb004e6cdf1ec918fd2b6da346827aabf9"
+    },
+    {
+      "id": "english.lang:6584",
+      "reason": "Use the reviewed matching English line for the same escort action. All thirteen shared occurrences keep their own IDs and avoid the repeated return wording.",
+      "proposal": "斥候會帶著倖存者出發，迅速將他們平安護送到我們的城市。",
+      "sourceUtf16Sha256": "8544d3071699b808c26d33b02a193e3b669fe7eaf034e3eb370bf63fc628d1da",
+      "reviewedTargetUtf16Sha256": "9dc3a9da95b8388b1ea70082379821cb004e6cdf1ec918fd2b6da346827aabf9"
+    },
+    {
+      "id": "english.lang:6596",
+      "reason": "Use the reviewed matching English line for the same escort action. All thirteen shared occurrences keep their own IDs and avoid the repeated return wording.",
+      "proposal": "斥候會帶著倖存者出發，迅速將他們平安護送到我們的城市。",
+      "sourceUtf16Sha256": "8544d3071699b808c26d33b02a193e3b669fe7eaf034e3eb370bf63fc628d1da",
+      "reviewedTargetUtf16Sha256": "9dc3a9da95b8388b1ea70082379821cb004e6cdf1ec918fd2b6da346827aabf9"
+    },
+    {
+      "id": "english.lang:6604",
+      "reason": "Whiteout describes loss of visibility, which matters to the group’s navigation.",
+      "proposal": "這群人剛抵達不久，就和遠征隊走散了。他們在白茫茫、幾乎什麼也看不見的風雪裡四處走，直到碰巧遇上這片廢墟。",
+      "sourceUtf16Sha256": "22959cabfdaf5189ef7f276de9234ce642a109fbf5bdb3f180e65ebd7d907d57",
+      "reviewedTargetUtf16Sha256": "4c2fb4c8a969a4e1474ffb382a066e1c51f87d47df223e1b99cd0c91179fdbd3"
+    },
+    {
+      "id": "english.lang:6608",
+      "reason": "Use the reviewed matching English line for the same escort action. All thirteen shared occurrences keep their own IDs and avoid the repeated return wording.",
+      "proposal": "斥候會帶著倖存者出發，迅速將他們平安護送到我們的城市。",
+      "sourceUtf16Sha256": "8544d3071699b808c26d33b02a193e3b669fe7eaf034e3eb370bf63fc628d1da",
+      "reviewedTargetUtf16Sha256": "9dc3a9da95b8388b1ea70082379821cb004e6cdf1ec918fd2b6da346827aabf9"
+    },
+    {
+      "id": "english.lang:6620",
+      "reason": "Use the reviewed matching English line for the same escort action. All thirteen shared occurrences keep their own IDs and avoid the repeated return wording.",
+      "proposal": "斥候會帶著倖存者出發，迅速將他們平安護送到我們的城市。",
+      "sourceUtf16Sha256": "8544d3071699b808c26d33b02a193e3b669fe7eaf034e3eb370bf63fc628d1da",
+      "reviewedTargetUtf16Sha256": "9dc3a9da95b8388b1ea70082379821cb004e6cdf1ec918fd2b6da346827aabf9"
+    },
+    {
+      "id": "english.lang:6628",
+      "reason": "The poisoned people form the village’s workforce. Preserve the affected group and human impact.",
+      "proposal": "這個村子原本過得還不錯，直到一場大規模食物中毒讓村裡許多能工作的人病倒。醫生及時趕到，救了那些病人。後來一場暴風雪把他們困在這裡好幾週，現在大家都巴不得趕快離開。",
+      "sourceUtf16Sha256": "ca31632ef8da9a06deb95dfda49a922ff292d6e8b61edda71d12b2a19e11412a",
+      "reviewedTargetUtf16Sha256": "f85d4312a4cec9e47da3171cea7286c5d19d533992a48f8df021e2a7424ae153"
+    },
+    {
+      "id": "english.lang:6632",
+      "reason": "Use the reviewed matching English line for the same escort action. All thirteen shared occurrences keep their own IDs and avoid the repeated return wording.",
+      "proposal": "斥候會帶著倖存者出發，迅速將他們平安護送到我們的城市。",
+      "sourceUtf16Sha256": "8544d3071699b808c26d33b02a193e3b669fe7eaf034e3eb370bf63fc628d1da",
+      "reviewedTargetUtf16Sha256": "9dc3a9da95b8388b1ea70082379821cb004e6cdf1ec918fd2b6da346827aabf9"
+    },
+    {
+      "id": "english.lang:6644",
+      "reason": "Use the reviewed matching English line for the same escort action. All thirteen shared occurrences keep their own IDs and avoid the repeated return wording.",
+      "proposal": "斥候會帶著倖存者出發，迅速將他們平安護送到我們的城市。",
+      "sourceUtf16Sha256": "8544d3071699b808c26d33b02a193e3b669fe7eaf034e3eb370bf63fc628d1da",
+      "reviewedTargetUtf16Sha256": "9dc3a9da95b8388b1ea70082379821cb004e6cdf1ec918fd2b6da346827aabf9"
+    },
+    {
+      "id": "english.lang:6652",
+      "reason": "The captain returned with a cough. The other adults had left earlier, without a stated long interval.",
+      "proposal": "我們找到一具成人的遺體。孩子們說，那是船長。他打獵回來時咳得厲害，沒過多久就死了。其他大人先前出去找援助了。",
+      "sourceUtf16Sha256": "3d69d0504238e420d6772b3318f9f537ee9173a1c16ce1bcf37a9853f8196f02",
+      "reviewedTargetUtf16Sha256": "20c218e14bfc14ab56ee24bc34bb2ed5ca9a18379a5139d699d8e2c02ba0f0a2"
+    },
+    {
+      "id": "english.lang:6656",
+      "reason": "Follow the neighboring escort pattern while retaining volunteers as the distinct group.",
+      "proposal": "斥候會帶著自願遷居的人出發，迅速將他們平安護送到我們的城市。",
+      "sourceUtf16Sha256": "44500c7dac49acb4e2ac3b7d84e615d6697ddb5d3739884e33ac7d7909aabff8",
+      "reviewedTargetUtf16Sha256": "28f009d4c7284daa5ee5e9e046b74b55dadaf80a8811148d77184ec50a3a4615"
+    },
+    {
+      "id": "english.lang:6664",
+      "reason": "The long duration describes how long the community can withstand the cold.",
+      "proposal": "住在這座風暴避難所的小社群準備得很充分，能在嚴寒中撐很久。不過，他們當中還是有人願意搬到我們的城市。",
+      "sourceUtf16Sha256": "602e65c1aaf4d6751ea4aac118e7799e68cc899ab5883602b8b803300e8895df",
+      "reviewedTargetUtf16Sha256": "90cc1b828e8f4055705337dc105304126ec72315f54a23cef1446e6da937d8b7"
+    },
+    {
+      "id": "english.lang:6684",
+      "reason": "The order is to abandon the survivors. The alternate choice shows them the way and lets them travel independently.",
+      "proposal": "丟下倖存者等死",
+      "sourceUtf16Sha256": "d2e7f1199b7d4102907f0f0ff7d962bbe375717759a492173f6db400763c60b4",
+      "reviewedTargetUtf16Sha256": "7912acf2d231c841efa91e2d610b0bf791a2fe157787043ce1de1f607ef52883"
+    },
+    {
+      "id": "english.lang:6695",
+      "reason": "The follow-up asks whether to celebrate. The proposal is a shared meal and presents, without a stated exchange of gifts.",
+      "proposal": "那位老人又來找你。「長官，您決定要不要過聖誕節了嗎？只剩幾天了！」他說。\n\n「為了把傳統延續下去，我們可以一起吃頓飯，準備禮物來慶祝。但最重要的是讓大家有盼頭，相信今年會不一樣。」",
+      "sourceUtf16Sha256": "c4bb210a4389c727fb066c04d99e75e6bacf949fa34b220bf77e4827964b7cd5",
+      "reviewedTargetUtf16Sha256": "5cd9230cc8bfe58259acffc4e5f4201e0c26c941b03e7b11ee3fc5898b133314"
+    },
+    {
+      "id": "english.lang:6703",
+      "reason": "The proposal is a shared meal and presents, without a stated exchange of gifts.",
+      "proposal": "一位老人來找你。他說：「長官，忙著撤離、應付風暴，您就算忘了也情有可原。但我可沒忘。現在已經是十二月底了，擱在從前，這就表示聖誕節快到了！」\n\n「黑暗歲月太難熬了。對許多年輕人來說，聖誕節已成了古時候的稀奇玩意。為了把傳統延續下去，我們可以一起吃頓飯，準備禮物來慶祝。但最重要的是讓大家有盼頭，相信今年會不一樣。」",
+      "sourceUtf16Sha256": "53dfdbf33926a2178d51c37bb01c32e60fa0ce95d6cf46a3ef2bc83a9402ea83",
+      "reviewedTargetUtf16Sha256": "be884d3a2f2f521cf514619619ec292ea875c1c6a29d15083dbfae199fed3f69"
+    },
+    {
+      "id": "english.lang:6714",
+      "reason": "Use the established generic material count in both gift choices. Preserve the separate cost and hope branches.",
+      "proposal": "希望會略微上升\n聖誕節當天會耗用{Wood_less}單位木材",
+      "sourceUtf16Sha256": "20ce63be6ad3c10a9410ab0293489fdb907bf63e7468ed0bbcd80cbff41228cb",
+      "reviewedTargetUtf16Sha256": "12de16e8b13531e7a5cfeede4b9adb9a29c0c4e767e1c7e17ff5e481909f55a7"
+    },
+    {
+      "id": "english.lang:6716",
+      "reason": "Use the established generic material count in both gift choices. Preserve the separate cost and hope branches.",
+      "proposal": "希望會上升\n聖誕節當天會耗用{Wood}單位木材",
+      "sourceUtf16Sha256": "daf11e4901647d84663e142611a97d974f3bc8ae3fc2ccae17ad07072aef33bb",
+      "reviewedTargetUtf16Sha256": "bae04a66dd42e8a4ea3ec9b1d7eb62e2e251ef48199590cb420e54298160951d"
+    },
+    {
+      "id": "english.lang:6744",
+      "reason": "The title’s wistfulness includes sadness about the lost past, as reflected in both low-hope variants.",
+      "proposal": "帶著惆悵的聖誕節",
+      "sourceUtf16Sha256": "d49144ceea9afaf748bad2349a490863aa4f20b624672e8d05788fff08d4581a",
+      "reviewedTargetUtf16Sha256": "027364879726781a05ac9519c89e0fad297c5eac7da318760174ad0b5186be3e"
+    },
+    {
+      "id": "english.lang:6749",
+      "reason": "The title’s wistfulness includes sadness about the lost past, as reflected in both low-hope variants.",
+      "proposal": "帶著惆悵的聖誕節",
+      "sourceUtf16Sha256": "d49144ceea9afaf748bad2349a490863aa4f20b624672e8d05788fff08d4581a",
+      "reviewedTargetUtf16Sha256": "027364879726781a05ac9519c89e0fad297c5eac7da318760174ad0b5186be3e"
+    },
+    {
+      "id": "english.lang:6797",
+      "reason": "Use the normal short disabled-choice form. Food remains the requirement in this tooltip.",
+      "proposal": "食物不足",
+      "sourceUtf16Sha256": "acb059a4c3b6c1f74b6fd4766e3177c3f7605c259d0127931592106925d9b389",
+      "reviewedTargetUtf16Sha256": "347051f13236eb51dc9fc08604971cd07d5fb498a8d3b7666c82e7d4e33a78ed"
+    },
+    {
+      "id": "english.lang:6829",
+      "reason": "The report describes ongoing recruitment through fear. Match the agency without claiming all listeners have already joined.",
+      "proposal": "一名倫敦幫成員正在煽動一群躁動不安的人。他靠嚇唬大家，拉人一起逃往倫敦！人們對城裡的處境心懷不滿，因此更容易相信他說的那些末日景象。",
+      "sourceUtf16Sha256": "e11810b00d788233549825cec372397cfd14d1a9352140a104f4ddb378378ecb",
+      "reviewedTargetUtf16Sha256": "dcbd0703202fd1261aad917ff1a4ae9d9f8753f6eab4336999b82493512d32bf"
+    },
+    {
+      "id": "english.lang:6873",
+      "reason": "The priest and guard reports specify hanging as the act that killed the victim.",
+      "proposal": "長官！您派去反駁倫敦幫演說者的那位神職人員……死了。他們把他吊死在能量塔上。他的遺體上還釘著一張紙，寫著「騙子」。",
+      "sourceUtf16Sha256": "06e91c2b41e060fe270d05b93b413530638c02b58f6a4dc0b39942a89ef7ef77",
+      "reviewedTargetUtf16Sha256": "f2bd9626aefffe29444c63448560074e5700a4b3d615afa64d42134a1e10ed5c"
+    },
+    {
+      "id": "english.lang:6877",
+      "reason": "The priest and guard reports specify hanging as the act that killed the victim.",
+      "proposal": "長官！您派去趕走倫敦幫演說者的那名警衛……死了。他們把他吊死在能量塔上。他的遺體上還釘著一張紙，寫著「騙子」。",
+      "sourceUtf16Sha256": "d2aede01655cd1c621b0b5d03a0700f10b9197712137a2e81fdadeeda658d4b5",
+      "reviewedTargetUtf16Sha256": "bf02067f304d9da85708280584311254a999cedc4980259491e7b3ad4ca7244d"
+    },
+    {
+      "id": "english.lang:6883",
+      "reason": "Use a shared event heading that identifies trouble involving the Londoners without making it their own difficulty. Preserve each source ending.",
+      "proposal": "倫敦幫風波 ",
+      "sourceUtf16Sha256": "65d059928c7ef9b7fdc2d0239a37f998fe2e586fbfb76fc3124e31f666f218fb",
+      "reviewedTargetUtf16Sha256": "f4d58a22933ed55a20bf86da2038fbb35564c07f7a23d11f7f70b5c5ee44e41d"
+    },
+    {
+      "id": "english.lang:6892",
+      "reason": "The speaker says even the smallest nudge can sway frightened people. The statement does not require deliberate incitement in every case.",
+      "proposal": "隊長，有人在牆上亂寫，說我們的城市就要完了。\n\n這讓人擔心。大家本來就怕我們會步上冬日之家的後塵，人一害怕，一點風吹草動就能讓人動搖。",
+      "sourceUtf16Sha256": "3fcd80f719a74e0670dd9dee8b9b5517d209fe8066aeaeaefbbc31e9694c4925",
+      "reviewedTargetUtf16Sha256": "f55cefad8b726793027d4d528222c8d4b1187cb50d0f078b7fd892723e77abe3"
+    },
+    {
+      "id": "english.lang:6894",
+      "reason": "Use a shared event heading that identifies trouble involving the Londoners without making it their own difficulty. Preserve each source ending.",
+      "proposal": "倫敦幫風波 ",
+      "sourceUtf16Sha256": "65d059928c7ef9b7fdc2d0239a37f998fe2e586fbfb76fc3124e31f666f218fb",
+      "reviewedTargetUtf16Sha256": "f4d58a22933ed55a20bf86da2038fbb35564c07f7a23d11f7f70b5c5ee44e41d"
+    },
+    {
+      "id": "english.lang:6903",
+      "reason": "The accusation concerns acting to save the people. It is broader than making decisions.",
+      "proposal": "倫敦幫又在更多牆上塗鴉，鼓動大家跟他們一起離開城市。有些塗鴉甚至嘲弄你的領導，指你不配當領袖，沒本事做該做的事來救大家。",
+      "sourceUtf16Sha256": "7d86433a4236ec41ce9fecd7ba909eca8f07746feb48b84ec050a968489e507a",
+      "reviewedTargetUtf16Sha256": "a636de296898ea63b06087771930d0600582fc810a16acbe4dac2605e7741eab"
+    },
+    {
+      "id": "english.lang:6905",
+      "reason": "Use a shared event heading that identifies trouble involving the Londoners without making it their own difficulty. Preserve each source ending.",
+      "proposal": "倫敦幫風波 ",
+      "sourceUtf16Sha256": "9f5860679c47ad18f570abe63f05f5e68bcec0b738dba0befb3956f6dda01f94",
+      "reviewedTargetUtf16Sha256": "f4d58a22933ed55a20bf86da2038fbb35564c07f7a23d11f7f70b5c5ee44e41d"
+    },
+    {
+      "id": "english.lang:6918",
+      "reason": "Use a shared event heading that identifies trouble involving the Londoners without making it their own difficulty. Preserve each source ending.",
+      "proposal": "倫敦幫風波 ",
+      "sourceUtf16Sha256": "65d059928c7ef9b7fdc2d0239a37f998fe2e586fbfb76fc3124e31f666f218fb",
+      "reviewedTargetUtf16Sha256": "f4d58a22933ed55a20bf86da2038fbb35564c07f7a23d11f7f70b5c5ee44e41d"
+    },
+    {
+      "id": "english.lang:6933",
+      "reason": "Use a shared event heading that identifies trouble involving the Londoners without making it their own difficulty. Preserve each source ending.",
+      "proposal": "倫敦幫風波",
+      "sourceUtf16Sha256": "174da8863f2f6ecb6dfef5028a3c8b285eb747160243cb74e7915a46d0ebdb52",
+      "reviewedTargetUtf16Sha256": "f1c3a8140db90177c1b5e315467481b3ede3fe91fcc521e4ce95276bf5d74867"
+    },
+    {
+      "id": "english.lang:6937",
+      "reason": "Use a shared event heading that identifies trouble involving the Londoners without making it their own difficulty. Preserve each source ending.",
+      "proposal": "倫敦幫風波 ",
+      "sourceUtf16Sha256": "65d059928c7ef9b7fdc2d0239a37f998fe2e586fbfb76fc3124e31f666f218fb",
+      "reviewedTargetUtf16Sha256": "f4d58a22933ed55a20bf86da2038fbb35564c07f7a23d11f7f70b5c5ee44e41d"
+    },
+    {
+      "id": "english.lang:6941",
+      "reason": "Use a shared event heading that identifies trouble involving the Londoners without making it their own difficulty. Preserve each source ending.",
+      "proposal": "倫敦幫風波",
+      "sourceUtf16Sha256": "d911e2be2f11155a44548349d7e9be98690ba8d09a270bb8a470ab4d5fcf4586",
+      "reviewedTargetUtf16Sha256": "f1c3a8140db90177c1b5e315467481b3ede3fe91fcc521e4ce95276bf5d74867"
+    },
+    {
+      "id": "english.lang:6945",
+      "reason": "Use a shared event heading that identifies trouble involving the Londoners without making it their own difficulty. Preserve each source ending.",
+      "proposal": "倫敦幫風波 ",
+      "sourceUtf16Sha256": "65d059928c7ef9b7fdc2d0239a37f998fe2e586fbfb76fc3124e31f666f218fb",
+      "reviewedTargetUtf16Sha256": "f4d58a22933ed55a20bf86da2038fbb35564c07f7a23d11f7f70b5c5ee44e41d"
+    },
+    {
+      "id": "english.lang:7007",
+      "reason": "Bind the wood count directly to the stolen material. The first report still attributes the accusation to public rumor.",
+      "proposal": "有人從物資儲存處偷走了{wood}單位木材。大家都說，是倫敦幫在為上路囤積補給。\n\n看來，動身去倫敦這個荒唐念頭正得到愈來愈多人的支持……",
+      "sourceUtf16Sha256": "3a6cc5079b20a34af220550d63f8bdebfe4fbfeb29dba54455ba9223faf5a310",
+      "reviewedTargetUtf16Sha256": "4eb5d4f218e7fb5457ece31ca4f0a64fa13567766caf723ce34a5a409340f65d"
+    },
+    {
+      "id": "english.lang:7016",
+      "reason": "The choice rules the caught thief out as the murderer in this case. It does not assert he has never killed anyone.",
+      "proposal": "放了他，他不是兇手",
+      "sourceUtf16Sha256": "23acef22b5d4473118a2ddb5654bf27211c5bc6d5f6167d723dfae81c129c452",
+      "reviewedTargetUtf16Sha256": "05a3a7701b8203a45ba9ab81ee35e067c96d595e1b1099d2302d99b9b0b08a2a"
+    },
+    {
+      "id": "english.lang:7028",
+      "reason": "The recovery and arrest make it possible to stop the thefts. The achieved outcome is reported separately later.",
+      "proposal": "信仰守護者幹得好！他們取回了失物，更重要的是，他們抓到了一個竊賊。現在我們可以制止這些偷竊了。\n他們在問該怎麼處置這個竊賊。",
+      "sourceUtf16Sha256": "ba94fd4d6ac915e09e3282c3b7c7427bc239074d6d3ba4a1a35a730e438f3dbf",
+      "reviewedTargetUtf16Sha256": "6b2bc91858fd0ceb0b123004875cf26fbb54ed1eee1553df377c3d84ceeaff43"
+    },
+    {
+      "id": "english.lang:7040",
+      "reason": "The recovery and arrest make it possible to stop the thefts. The achieved outcome is reported separately later.",
+      "proposal": "我們的警衛幹得好！他們取回了失物，更重要的是，他們抓到了一個竊賊。現在我們可以制止這些偷竊了。\n該怎麼處置這個竊賊？",
+      "sourceUtf16Sha256": "945b6a6ac4dd6ef43d2c71656d8bc45e4b729ba2adfaacfc4ea749c911ccdf07",
+      "reviewedTargetUtf16Sha256": "bcde8d2e679474235155c921a43fbc27418dfacecf7a24fd829707f32b20c234"
+    },
+    {
+      "id": "english.lang:7051",
+      "reason": "Bind the wood count directly to the stolen material. The first report still attributes the accusation to public rumor.",
+      "proposal": "隊長，倫敦幫又偷東西了。他們從物資儲存處偷走了{wood}單位木材。\n\n他們把瘋狂的念頭擺在城市的需求之前，讓大家很生氣。",
+      "sourceUtf16Sha256": "711e9d84b9be55a4ed5b4e47cb259609e01c0b419801e17ef3969bee86ac63cf",
+      "reviewedTargetUtf16Sha256": "1b97747f6c4b540a35fe355530cecca790fe8e674963daadb26101d65ea4b1b7"
+    },
+    {
+      "id": "english.lang:7060",
+      "reason": "The choice rules the caught thief out as the murderer in this case. It does not assert he has never killed anyone.",
+      "proposal": "放了他，他不是兇手",
+      "sourceUtf16Sha256": "23acef22b5d4473118a2ddb5654bf27211c5bc6d5f6167d723dfae81c129c452",
+      "reviewedTargetUtf16Sha256": "05a3a7701b8203a45ba9ab81ee35e067c96d595e1b1099d2302d99b9b0b08a2a"
+    },
+    {
+      "id": "english.lang:7069",
+      "reason": "Keep the religious language of confession and forgiveness. The source does not identify whom he asks.",
+      "proposal": "長官，偷竊的事已經了結了！竊賊在公開懺悔儀式上改過自新，承認自己的罪過，請求寬恕。他也供出了藏匿贓物的地點，讓我們找回了53份口糧和47單位木材。",
+      "sourceUtf16Sha256": "90baef5d09278c7c4c7f463767e74c23da804d5e90320c017de0bc201b9b6565",
+      "reviewedTargetUtf16Sha256": "ae5760b858571590910513876f2f35445bb210e1bb4b3af1d6993180bf6ddab9"
+    },
+    {
+      "id": "english.lang:7077",
+      "reason": "The prediction is that people will prevent another theft. The source does not state what the thief will feel.",
+      "proposal": "長官，您下令釋放的那個竊賊遭到毆打。大家決定自己來主持公道，大概是因為他們覺得，您驅散抗議人群時，對他們比對我們抓到的賊還狠。\n他們會確保他不再偷東西。",
+      "sourceUtf16Sha256": "eded059620aa898bf288637f357ac97c40f3688ab0b2535095b272ae3a6e73ff",
+      "reviewedTargetUtf16Sha256": "64ca3a15c1a604b9be09a110a39b87a6e71539c8057877cdc5c72fde3056e9bc"
+    },
+    {
+      "id": "english.lang:7080",
+      "reason": "Keep the Generator’s physical state and abandonment. The report supplies no elapsed time.",
+      "proposal": "我們逃離倫敦，渡海來到冰封的北方。途中，隊伍遭遇暴風雪，被打散了。\n\n我們只有少數人抵達這座能量塔，卻發現它已經凍得結結實實，被人遺棄了。為什麼這裡一個人也沒有？我們的人還有誰熬過了暴風雪嗎？外頭還有其他人嗎？\n\n我們熟悉的世界已經崩毀。接下來無論做什麼，都得做好最壞的打算。",
+      "sourceUtf16Sha256": "c62a15c0bc20edb13a9d9169d26bbfe1ce92750c4bcb093976ae8734d0153d1e",
+      "reviewedTargetUtf16Sha256": "d12e37779ed0d79a002aaf18d79498ddb1b1855914d741ba422788e6b06bbca2"
+    },
+    {
+      "id": "english.lang:7082",
+      "reason": "Match the same English Law Book notification in the Builders branches.",
+      "proposal": "法典已開放新類別",
+      "sourceUtf16Sha256": "50b82f3d85320518bc75038e0008d05657b06d5307e793255af9088ad2ab1bf9",
+      "reviewedTargetUtf16Sha256": "909c48c613e2c8e613b860cab02cf68a67b171e72e15b277851dbb7b50cf4c65"
+    },
+    {
+      "id": "english.lang:7085",
+      "reason": "Match the same English Law Book notification in the Builders branches.",
+      "proposal": "法典已開放新類別",
+      "sourceUtf16Sha256": "50b82f3d85320518bc75038e0008d05657b06d5307e793255af9088ad2ab1bf9",
+      "reviewedTargetUtf16Sha256": "909c48c613e2c8e613b860cab02cf68a67b171e72e15b277851dbb7b50cf4c65"
+    },
+    {
+      "id": "english.lang:7088",
+      "reason": "A vision for the future is the means of uniting the population. Retain that role in the decision.",
+      "proposal": "民眾驚魂未定，心裡充滿恐懼和疑慮。他們已經不相信我們能活下去了。絕望很快就可能讓他們做出魯莽的事。\n\n你得提出一個能讓大家團結一心的未來願景。現在就決定怎樣讓他們找到目標、重拾希望，否則我們的城市也會陷入吞噬冬日之家的混亂。",
+      "sourceUtf16Sha256": "9f9946000f0a415ab959c92a1a40fa8bc5c589b23959f2ed7ac8b641c0dd3e94",
+      "reviewedTargetUtf16Sha256": "4087323b3e4e22fcfadacbfcca148022848f3371f6cd9af3fd7940181212673b"
+    },
+    {
+      "id": "english.lang:7100",
+      "reason": "The narrator describes reunions across families, without reducing the scene to a single family.",
+      "proposal": "歷經這麼多磨難，終於看到失散的家人團聚，真讓人欣慰。\n不過，附近應該還有其他聚落吧？最早的幾支遠征隊很久以前就離開倫敦了，現在應該早已站穩腳跟。他們一定能幫我們在這裡安頓下來。",
+      "sourceUtf16Sha256": "0431cfba1b15008a61c268b616c1e7a82cf30a4116f067a5ed2d375c590f3d14",
+      "reviewedTargetUtf16Sha256": "08957bf1c85477c320411e65d38611b71780f799d3f7f0e9eaefa279d1a13159"
+    },
+    {
+      "id": "english.lang:7119",
+      "reason": "The refugees mean they would not have survived the weather disaster, not that they were otherwise incapable of surviving.",
+      "proposal": "一大群人來到我們的城市，許多人都病了。他們說，有一種規模驚人的異常天氣正朝我們逼近，如果得不到我們的幫助，他們就會死。\n\n「我們本來絕對熬不過那場災難！幸好極地探險家南森預警了這場災難，叫我們撤離。求求你們，讓我們進去吧！」",
+      "sourceUtf16Sha256": "a1c8385557820e55e0c59f00e8dfa975ecceae501c82ea99f966689ecf6ad6da",
+      "reviewedTargetUtf16Sha256": "0f6a281d3a7ff61d90285ed2ea0e605023a1bdc3409d8176ff396ec57c7a5741"
+    },
+    {
+      "id": "english.lang:7128",
+      "reason": "Restore the stated reason for Nansen’s choice of direction and the impossibility of anticipating what came.",
+      "proposal": "又有一大群難民到了。他們的狀況比上一批更糟，許多人都凍傷了。他們都說南方有一場大風暴正在逼近。\n\n「南森帶我們往北走，因為他在北極探索多年，學會了怎麼靠當地的自然資源活下去。可誰也不可能事先料到會發生什麼。」我們該讓他們進來嗎？",
+      "sourceUtf16Sha256": "c76a89fc2939f5994f4c379e08283673397430d84ee497a9f26259d5d045a7d6",
+      "reviewedTargetUtf16Sha256": "3b970c7581ec373db6948ace6931d9531a18245c28f58e2e81ecb38b137372f4"
+    },
+    {
+      "id": "english.lang:7137",
+      "reason": "Nansen and the others stayed with people unable to travel. The quote does not assign them a particular care role.",
+      "proposal": "第三批難民到了。他們一路奔波，還要照料同行的重病患者和傷者，已經筋疲力盡，幾乎撐不下去了。他們的領隊南森不在其中。\n\n「我們正盡量讓大家撤離，可是有很多人留下來陪那些病重到走不了的人，南森也是。願上帝憐憫我們所有人，大冰封就要來了……」要讓他們進來嗎？",
+      "sourceUtf16Sha256": "0cc784e2b09d116c3e0d38b63f48270be6a19afff02fca1c2198e947cfa3bafc",
+      "reviewedTargetUtf16Sha256": "4286399c90939e0edf296ab302453acdd256eb99d54e4311c1a0b3e5207a4112"
+    },
+    {
+      "id": "english.lang:7166",
+      "reason": "The sign describes the two family roles of the same inmate. Avoid suggesting two separate victims.",
+      "proposal": "長官，民眾正在監獄前抗議。有名囚犯在強制說服期間死亡，大家十分憤怒。來了不少人，有人還舉著牌子，上面寫著「他沒有威脅到任何人」、「你們殺的是一個兒子，也是一位父親」之類的話。",
+      "sourceUtf16Sha256": "ea4be49a69fbb437a46709fd56bcba1fe7dcd1739abe65f3293c2219c7103807",
+      "reviewedTargetUtf16Sha256": "56295c41b280341a0970296e2d274861772de62dbaa2308ab9dbbaf788778ea6"
+    },
+    {
+      "id": "english.lang:7187",
+      "reason": "Keep the guards’ accusation attributed to them. The source does not specify that the alleged loitering occurred nearby.",
+      "proposal": "長官，警衛把我們的一位市民打得奄奄一息。他們聲稱「有人看見他跟一群無賴一起遊蕩」，所以想「給他一點教訓」。但鄰居們的說法無法證實這些指控。",
+      "sourceUtf16Sha256": "4d1dbd0a1465af447f2ede0bc229a11af47e444b47e0ddf144784a532950cc1b",
+      "reviewedTargetUtf16Sha256": "09f1f59a1b5172f7c48e2ab2a29eec235687f223eb473a2e6087c32ac390a9ab"
+    },
+    {
+      "id": "english.lang:7200",
+      "reason": "The guard chases people indiscriminately, swears and strikes them. Preserve the separate acts.",
+      "proposal": "長官，先前把出言辱罵他的人打昏的那名警衛，又在街上鬧事了。他醉得一塌糊塗，胡亂追趕路人，還一邊罵髒話、一邊用警棍打人。",
+      "sourceUtf16Sha256": "c0ef568aeb09d8a76ddd1e265339ab01212a056d27acba3b550bcdacc659be90",
+      "reviewedTargetUtf16Sha256": "035306f2ff7c6e55e3e636e8a42619733fde21e777d1ad3fa18d01c5e0b2e171"
+    },
+    {
+      "id": "english.lang:7229",
+      "reason": "The woman alleges unwanted advances. The current wording can read as ordinary goodwill.",
+      "proposal": "長官，警衛舉報這名女子在他們巡邏時襲擊了他們。被帶來時，她還一邊罵，一邊揮拳打人。\n\n「我自己會來！」那女子說。「這幫豬整天來煩我，我受夠了！他們嘴上說要看看有沒有出事，其實只是找藉口來跟我搭訕！」 ",
+      "sourceUtf16Sha256": "b27ff8d1434fde44375da963336d6a576fa7a60bd1960032ffb8860677ef4076",
+      "reviewedTargetUtf16Sha256": "c7d095f018b21f85025c188d045fa69f37463bd92c867a8446898661dd46da49"
+    },
+    {
+      "id": "english.lang:7263",
+      "reason": "Keep the strength of the engineer’s retort in the dispute.",
+      "proposal": "有幾名工人想見你。他們拖著一名工程師過來，指控他不忠。\n\n「他念這個給我們聽！想讓我們跟您作對！」一名工人把一本破書硬塞進你手裡。「一群該死的蠢貨！」工程師怒聲說。「這是狄更斯。我是想讓你們多長點見識！」 ",
+      "sourceUtf16Sha256": "cd2cfe802adbd9acc3f4c592147a98367b811e533d5e8e04ede24cda48d91113",
+      "reviewedTargetUtf16Sha256": "0c28a5fcbb31c0a4d17ff692fea19a65091d47cb1bba115a3ac3c86718788e0b"
+    },
+    {
+      "id": "english.lang:7277",
+      "reason": "State the lasting loss of an arm in natural speech. The wet blanket and unheated cell remain separate facts.",
+      "proposal": "長官，先前抱怨太冷的囚犯嚴重凍傷，已被送去給醫護人員處理。他得在少了一條手臂的情況下度過餘生。獄卒照您的命令給了他一條毯子，但毯子是濕的，他們還把他移到一間沒有暖氣的牢房。",
+      "sourceUtf16Sha256": "70b02e08c39f7bf500637ab2cb4a6e5d2c332ed79e214cf50a2fabfcac987019",
+      "reviewedTargetUtf16Sha256": "71124deb20c83a5232684fc3923ed5af9b6726671515c829c35552dd4df25124"
+    },
+    {
+      "id": "english.lang:7288",
+      "reason": "The wardens describe a current bad example. Keep the opinion and make the phrase idiomatic.",
+      "proposal": "長官，有個囚犯在抱怨牢房太冷。他聲稱這是酷刑，還煽動其他囚犯抗議。他這麼不尊重獄卒，給其他人做了不好的示範。",
+      "sourceUtf16Sha256": "2cb3813580f578e1355149968c2e6457fb7989f15063210e1a70cc01b1229e73",
+      "reviewedTargetUtf16Sha256": "95ec3bd691a17f276c3b65475095273cae6aa477d94c3de376bccf95d4a6d12f"
+    },
+    {
+      "id": "english.lang:7309",
+      "reason": "The proposed cover story asserts an urgent expedition. The earlier wording only states short notice.",
+      "proposal": "長官，我們有一座工業設施發生了嚴重意外！幾乎整隊工人都喪生了。要不要把這件事瞞下來，告訴大家他們已經出發去執行一項緊急的遠征任務？",
+      "sourceUtf16Sha256": "e24959ff733d8ef517c7ab7aa424d68f8b5fbde43f8d1d768bbb2092a5af07cf",
+      "reviewedTargetUtf16Sha256": "fb4b88eced68add9db57126115917ccf9eb4db3ecbaf157a397b91397d9ec9e7"
+    }
+  ],
+  "completeDilemmaParents": 125,
+  "parentMembershipSha256": "47027f79a00591dc7b7bc16780a69fbb3332f60aa78208710af0fa720a8c007f",
+  "contextChecked": [
+    "Shared and generic Frostland sites distinguish discovery, taking goods, escorting, self-directed travel, and abandonment. Confirm thirteen shared copies against the previously reviewed matching escort field and keep the volunteer variant separate.",
+    "Christmas food and gift decisions, the seven ending combinations, preserved line endings and material counts at 1 and 21.",
+    "Londoners recruitment, departure, graffiti, and theft cases. Keep initial rumors separate from confirmed theft, both security routes, and the non-murderer choice. Confirm member count signs and affected parameters.",
+    "Main scenario opening, the Winterhome choice, search and reunion, and the separate waves of incoming refugees with exact health-count placeholders.",
+    "Order consequences distinguish guard, warden and witness roles, reported misconduct, contested claims, and proposed cover stories. Read full affected parents and preserve the printed source facts."
+  ],
+  "contextOnlyDependencies": {
+    "english.lang:6500": [
+      "english.lang:5955"
+    ],
+    "english.lang:7082": [
+      "english.lang:3832",
+      "english.lang:3835"
+    ]
+  }
+}
