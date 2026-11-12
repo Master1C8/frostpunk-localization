@@ -78,7 +78,7 @@
         "fontReferenceLanguage": "Chinese",
         "filename": "traditional-chinese-taiwan-vn.lngp"
       },
-      "translatedReviewedUnits": 2396,
+      "translatedReviewedUnits": 2959,
       "sourceDenominator": {
         "orderedLangRecords": 23475,
         "confirmedNativeDisplayUnits": 4,
@@ -190,7 +190,7 @@
       "video": "not-applicable: source videos preserved",
       "publication": "not-authorized",
       "independentReview": "pending separate owner authorization at the editorial gate",
-      "nextAction": "Continue complete ordinary families with Dilemmas, Events, Expeditions, GameEndings and General. Retain earlier special-scene values where their source scopes overlap. Include four native display units, then complete the full semantic audit and request separate authorization before assigning independent review. Reserve game launches for final localization testing.",
+      "nextAction": "Continue Generated/CitizenNeedsConfig and Generated/ComponentSets, followed by Generated/DiaryConfig, Generated/EconomyConfig and Generated/EndlessModeConfig. Retain earlier special-scene values where their source scopes overlap. Include four native display units, then complete the full semantic audit and request separate authorization before assigning independent review. Reserve game launches for final localization testing.",
       "measuredUsage": {
         "phase": "static preparation and probe, current High turn",
         "provider": "openai",
@@ -271,22 +271,33 @@
               "reasoning_output_tokens": 721,
               "total_tokens": 2305862
             }
+          },
+          {
+            "phase": "ordinary survivor events, expeditions, general UI, abilities, statistics, activity captions and building configuration authoring and static verification",
+            "throughUtc": "2026-11-12T11:27:24.644Z",
+            "counts": {
+              "input_tokens": 2441975,
+              "cached_input_tokens": 2394624,
+              "output_tokens": 19681,
+              "reasoning_output_tokens": 2568,
+              "total_tokens": 2461656
+            }
           }
         ],
         "laterPhaseBoundary": "Session cumulative deltas by turn. Runtime and authoring in the same later turn are reported as mixed; remaining commit/report tail excluded."
       },
       "draft": {
         "compiledLang": {
-          "path": "dist/zh-TW-025-system-verified-20261112/draft-7ade1dc6dcda23e2.lang",
-          "sha256": "7ade1dc6dcda23e2efae12ec97f0a645435867d5467eb205d3e759c0eb143c93"
+          "path": "dist/zh-TW-028-configs-verified-20261112/draft-7b5c2e9fccd3406a.lang",
+          "sha256": "7b5c2e9fccd3406a9db4e7500239bb1210915bb6b9883f287cd2a391504dec0e"
         },
         "verification": {
-          "path": "dist/zh-TW-025-system-verified-20261112/verification.json",
-          "sha256": "358acd85e836cd3549795c388418ac6cda163a58dfa0da49bc572f8cea291082"
+          "path": "dist/zh-TW-028-configs-verified-20261112/verification.json",
+          "sha256": "33ecaeb2863bd68bd21ed42a0838255f9e9db0c4af94a1d3fca1b717010e3e60"
         },
-        "authoredLangDispositions": 2723,
-        "changedLangRecords": 2396,
-        "intentionalExactLangDispositions": 327,
+        "authoredLangDispositions": 3395,
+        "changedLangRecords": 2959,
+        "intentionalExactLangDispositions": 436,
         "authoredNativeDisplayUnits": 0,
         "completeAuthorEditedSpecialGroups": [
           "FP-COND",
@@ -311,7 +322,7 @@
         "creditsEditableSpans": 201,
         "dateFormatBoundary": "Original date templates 688 and 705 are whole-value locks. Preserve original order with zh-TW month names; actual date consumption and a locale-specific format remain open.",
         "ordinaryTranslation": "started",
-        "command": "python3 -B tools/build_zh_tw_draft.py --output dist/zh-TW-025-system-verified-20261112",
+        "command": "python3 -B tools/build_zh_tw_draft.py --output dist/zh-TW-028-configs-verified-20261112",
         "sharedCompilerRegression": {
           "es419LangSha256": "99a0df682f355b032db1368673349111b4e451582833a1c88e21a07d68a5fa5b",
           "result": "exact accepted final resource reproduced"
@@ -396,12 +407,12 @@
         ],
         "verifiedDelta": {
           "previousCompiledLang": {
-            "path": "dist/zh-TW-023-ordinary-and-special-verified-20261112/draft-f2b00c2ba5536a34.lang",
-            "sha256": "f2b00c2ba5536a34efc5bb595a2b8ad29f0f4942e00e87e168017b37871ab75e"
+            "path": "dist/zh-TW-025-system-verified-20261112/draft-7ade1dc6dcda23e2.lang",
+            "sha256": "7ade1dc6dcda23e2efae12ec97f0a645435867d5467eb205d3e759c0eb143c93"
           },
-          "newDispositions": 427,
-          "newChangedRecords": 405,
-          "newIntentionalExactDispositions": 22
+          "newDispositions": 672,
+          "newChangedRecords": 563,
+          "newIntentionalExactDispositions": 109
         },
         "specialSceneGate": {
           "status": "passed for ordinary translation",
@@ -419,15 +430,29 @@
           "DEMO",
           "DevCommentary",
           "Environment",
-          "Errors"
+          "Errors",
+          "Dilemmas",
+          "Events",
+          "Expeditions",
+          "GameEndings",
+          "General",
+          "Generated/AbilitiesConfig",
+          "Generated/AgentStatisticsConfig",
+          "Generated/AlignmentConfig",
+          "Generated/BehaviourSystemConfig",
+          "Generated/BlueprintsConfig",
+          "Generated/BuildingsConfig"
         ],
-        "ordinaryLangDispositions": 492,
+        "ordinaryLangDispositions": 1235,
         "latestAuthoredFontCoverage": {
-          "path": "dist/zh-TW-025-system-verified-20261112/authored-font-coverage.json",
-          "sha256": "6dc31e229ef7fb1753babb51f5025267d5f5c8127709bea427e8606acba2e4e4",
-          "rowsChecked": 405,
-          "distinctCodepointsPerCandidateRole": 796,
+          "path": "dist/zh-TW-028-configs-verified-20261112/authored-font-coverage.json",
+          "sha256": "79f24cdeb359898cdb9f543806ac841fec4331c5a9639b985ebe7859321e74b6",
+          "rowsChecked": 563,
+          "distinctCodepointsPerCandidateRole": 771,
           "candidateRolesWithoutMissingInk": 4,
+          "abilitySignedFractionOrPercentRows": 24,
+          "statisticPrefixRows": 53,
+          "keypadLegacyKeyAndDashPreserved": true,
           "boundary": "Newly changed LANG values after stripping recognized format tokens and whitespace. Candidate face ink only. Runtime font selection, fallback, glyph shape and layout remain pending."
         }
       }
