@@ -1,0 +1,241 @@
+{
+  "schemaVersion": 1,
+  "locale": "zh-TW",
+  "reviewer": {
+    "provider": "openai",
+    "name": "gpt-6.1-sol",
+    "reasoning": "high"
+  },
+  "reviewKind": "coordinator paired semantic audit, partial coverage",
+  "manifest": {
+    "path": "dist/zh-TW-semantic-20261112/manifest.json",
+    "sha256": "453a86c64cd482665863281335a0a4c681615a25792f721b1afc4c5ca4ba62eb"
+  },
+  "targetLangSha256": "7cce0c36268e3ccb832c6ad4cce55d98cee909a547f1fd75fa3ab6ee5df4740d",
+  "nativeDraftSha256": "cf19a718466c2c64f8274f091236886bf79083e906441bf6e675e49992429d03",
+  "ranges": [
+    {
+      "first": 0,
+      "last": 329
+    },
+    {
+      "first": 331,
+      "last": 623
+    }
+  ],
+  "nativeContexts": [
+    {
+      "id": "native.__ustring:20364802",
+      "context": "Positive revealed-site count follows the prefix. Read the preserved colon and terminal space with 1 and 21, and match the label at 607. This is a static composition."
+    },
+    {
+      "id": "native.__ustring:20365028",
+      "context": "The feedback label is a general fallback. 意見回饋 fits the source null or empty cases without assigning a specific message type."
+    },
+    {
+      "id": "native.__ustring:20365152",
+      "context": "The compact full-day label is exactly 24h in the three-unit slot. The related LANG values 13416 and 23385 use 24小時, which is unambiguous in their longer slots."
+    },
+    {
+      "id": "native.__ustring:20365682",
+      "context": "The generic parenthesized marker composes with the five existing LANG templates for entity, destination, expedition and resource values. The bound source evidence traces nine uses; the two missing template lookups remain source questions."
+    }
+  ],
+  "langReviewed": 623,
+  "nativeReviewed": 4,
+  "regressionsReviewedInScope": 82,
+  "reviewedIdsSha256": "bf38e32122d00eb49d967f736aaee7cc8210d109f8f7482963a7f6ae1c8775e2",
+  "reviewedPairedRowsSha256": "fe1196e0c065cc44124eaaff330af2df90e315e93cec2a63db3517bf3fc5d3dd",
+  "findings": [
+    {
+      "id": "english.lang:26",
+      "reason": "The lookouts will spot approaching groups. The current verb only says they pay attention.",
+      "proposal": "可派出斥候搜尋荒野中的物資與倖存者，並帶回我們的|#if ScenarioReconquest|前哨站|#endif||#if ScenarioBuilders|營地|#endif||#if ScenarioBasic|城市|#endif|。瞭望人員也會發現正在接近的人群。",
+      "sourceUtf16Sha256": "ba89669a500460b16752c9d397755f8053ff6ad827deed842cc90e1e1a061a70",
+      "reviewedTargetUtf16Sha256": "89fd535de6f03013a90cbb8d2c2207123ac727caf32d233e63c33daa4401bbf3"
+    },
+    {
+      "id": "english.lang:28",
+      "reason": "The team lost track of the sighting. Retain loss of its trace instead of implying that the object itself was lost.",
+      "proposal": "信標小隊失去了上次目擊目標的蹤跡，已重新開始搜尋該區域。",
+      "sourceUtf16Sha256": "3d3157a8fb2c059aa9eca34091701fbafe551adf07c0c2786375cdcb4b26203f",
+      "reviewedTargetUtf16Sha256": "953d0f851da2cbf10d8919ea7cbac1b1daeeb1430625a8f84044ed7122f274ae"
+    },
+    {
+      "id": "english.lang:34",
+      "reason": "The expedition would recover useful salvage rather than merely look for useful things.",
+      "proposal": "斥候在地平線上看見了奇怪的輪廓，看起來像是某種殘骸。我們可以派遠征隊到那裡，看看能不能回收些有用的東西。",
+      "sourceUtf16Sha256": "4a4c7f68522da4f19566e15f224093956598705c0b74bdcb439e883dedf7f710",
+      "reviewedTargetUtf16Sha256": "c1f21deb1c7efa08021c6b1ae68737c7200c775e3cda9b81471a9182ffe9991b"
+    },
+    {
+      "id": "english.lang:36",
+      "reason": "The disaster label does not establish death. The adjacent source describes death as probable for some scouts.",
+      "proposal": "遠征遭遇不測",
+      "sourceUtf16Sha256": "1f989121264d16670ed1f0a4ed1e079da90e1ce16f703c0f81cb774c3d81948f",
+      "reviewedTargetUtf16Sha256": "72bbda354e13361dbf1071b7f775d515f31e83c22461ec190f7234109066ad42"
+    },
+    {
+      "id": "english.lang:42",
+      "reason": "This repeated disaster label does not establish death. The adjacent source explicitly leaves what happened unknown.",
+      "proposal": "遠征遭遇不測",
+      "sourceUtf16Sha256": "1f989121264d16670ed1f0a4ed1e079da90e1ce16f703c0f81cb774c3d81948f",
+      "reviewedTargetUtf16Sha256": "72bbda354e13361dbf1071b7f775d515f31e83c22461ec190f7234109066ad42"
+    },
+    {
+      "id": "english.lang:57",
+      "reason": "Mending one’s ways concerns conduct. The current wording merely changes opinions.",
+      "proposal": "聖殿是我們虔誠的象徵，也是主要的禮拜場所。它讓信徒心安，為全城帶來希望，也可能讓一些心存懷疑的人改過。\n|#color=4ac5e8|\n城中只能有一座聖殿",
+      "sourceUtf16Sha256": "5f46317ba116eb8397955097dfa2957692874013d5fdb3efc2f26f528b17e903",
+      "reviewedTargetUtf16Sha256": "5b282d0c7ae1e56073285d57b9fde87c6b7369e288a15e374ad9a53a75c11cb9"
+    },
+    {
+      "id": "english.lang:145",
+      "reason": "Restore the hunters’ need for sleep. The current finally implies an unstated delay.",
+      "proposal": "獵人今晚已歇下，\n他們亟需好好睡一覺。",
+      "sourceUtf16Sha256": "1f309817ab316eb007e612f4b96e8135fe88ff29d6aa7ef78c27e9182332db2d",
+      "reviewedTargetUtf16Sha256": "f5064c77d8402ecdd2f8a06ab9401070fa2d2dc549435da5b39b49ea62858aa7"
+    },
+    {
+      "id": "english.lang:161",
+      "reason": "Restore the scouts’ need for sleep in the parallel tooltip and retain the original line break.",
+      "proposal": "斥候今晚已歇下，\n他們亟需好好睡一覺。",
+      "sourceUtf16Sha256": "dbd02f4d4b5934fc674966a66e7729adb9d23d21e693f9aaa993a00b597bffe1",
+      "reviewedTargetUtf16Sha256": "9742f12827c791c8c97555f4c758aa95897efd784e39a1da7a09d58f5ae454ba"
+    },
+    {
+      "id": "english.lang:185",
+      "reason": "The source explicitly states they hunt nightly. Retain the hunt and the separate aerial tracking action.",
+      "proposal": "駐在這裡的獵人每晚都會出城狩獵，從空中追蹤獵物。每日的生食材供應量最高為{Count}。",
+      "sourceUtf16Sha256": "0510f7d39f8e84d67b75a2730b8f1f1b50370d29139a2f95c978713cc9b3b2f3",
+      "reviewedTargetUtf16Sha256": "d2d1c10c0fb3c0831f8d050705e0e6d91d3ece0930a56245abb42f1228351a27"
+    },
+    {
+      "id": "english.lang:192",
+      "reason": "Bind the material deposit reference to the displayed name at 21695 and the four dynamic gathering descriptions.",
+      "proposal": "在這裡工作的人會從附近的煤堆、木箱和鋼製殘骸採集資源。",
+      "sourceUtf16Sha256": "73258fdc0c397f85db07f0f905a5486dc01698e4779dd40ac781445444c99e96",
+      "reviewedTargetUtf16Sha256": "4808d226c5130b2df3cf08410c55ad41999ed3c0d91410351d687f4b6cd8eccf"
+    },
+    {
+      "id": "english.lang:199",
+      "reason": "The source describes cooling already in progress. The current wording only predicts completed cooling.",
+      "proposal": "能量塔正在降溫，將會完全冷卻！",
+      "sourceUtf16Sha256": "8dbb80bbd672d03c8fa56804cc83c34958957741f3b4ae3438f8b1c370588a1e",
+      "reviewedTargetUtf16Sha256": "051e64171edf59c62c96a56f47e9431976980f0f3b342bc392c33770f8a8c5b4"
+    },
+    {
+      "id": "english.lang:214",
+      "reason": "The comparison is speed of recovery among patients, rather than how quickly staff administer treatment.",
+      "proposal": "由信徒經營的醫療機構。一般病患和重病患者在這裡康復得比在醫院略慢，但不需要工程師。能略微提升病患的希望。",
+      "sourceUtf16Sha256": "7834b2675eb9e615c48bcd33725d203d8f9fac1790b534608fa27353fd015d7c",
+      "reviewedTargetUtf16Sha256": "76865158851cdb74635886c39a22b8252c46ce89d430f8ef6b5bee920771691d"
+    },
+    {
+      "id": "english.lang:217",
+      "reason": "Restore recovery at the patient’s own pace. The current wording specifies a slow pace.",
+      "proposal": "一處讓病患按自己的步調休養、完全康復的醫療機構。",
+      "sourceUtf16Sha256": "ea1c1794a83febc43e556e7e5b42b4bc0d6f357a693fa900eecde90e99976bc3",
+      "reviewedTargetUtf16Sha256": "d82f9fe29797bc611a8f279065600f75d80dd11bea457d4ff591bd33e13d6e03"
+    },
+    {
+      "id": "english.lang:218",
+      "reason": "The description specifies good protection from the weather without restricting it to wind and snow.",
+      "proposal": "可住 10 人的舒適住宅，能有效抵擋惡劣天候。",
+      "sourceUtf16Sha256": "9d2d560cdb16ada3da0c3ecbaadaf0c9b7f75e2cee957e8a2951e13df8a1c258",
+      "reviewedTargetUtf16Sha256": "3194adf7f93ee2aea67492c1390a19c5fec6cb7ee249b0dfa50e3e873872c529"
+    },
+    {
+      "id": "english.lang:221",
+      "reason": "The source states a nightly hunt and tracking on the ground. The current translation states only the tracking.",
+      "proposal": "駐在這裡的獵人每晚都會出城狩獵，在冰封荒原中追蹤獵物。每日的生食材供應量最高為{Count}。",
+      "sourceUtf16Sha256": "d9671add7434b6871695366913b31db31b54a037003df89a9a7c02ac108900a9",
+      "reviewedTargetUtf16Sha256": "16e717116dcab764f5bae11a2f171685455057002f77e24c985737824cdab068"
+    },
+    {
+      "id": "english.lang:241",
+      "reason": "Retain the immediate-vicinity restriction in the efficiency instruction.",
+      "proposal": "建造鼓舞廣播器，提高緊鄰建築的工作場所效率。",
+      "sourceUtf16Sha256": "72de78d361fe2503b87744d27987ca6fae82fb60054ba21f2e991dcad1bd9a7a",
+      "reviewedTargetUtf16Sha256": "c615db9e4b657ec2fe743317447c96c4cf57fa7a1adc5e800db831765c4b4e3d"
+    },
+    {
+      "id": "english.lang:294",
+      "reason": "The bare count directly before raw food is awkward for a mass noun. Use a quantity label that reads at both 1 and 21 without inventing a unit.",
+      "proposal": "以蒸汽供暖的高效率溫室，可栽種多種作物，每日的生食材供應量為{Count}。",
+      "sourceUtf16Sha256": "03520ae3fef309e491d503b4c4d767426c1b68b848a07ff40124200818489cf1",
+      "reviewedTargetUtf16Sha256": "cee45681331d2211b4f1bea25b20c907fe59bb141f9d74b73c73bc26ccd4f4de"
+    },
+    {
+      "id": "english.lang:327",
+      "reason": "The description specifies adequate protection from the weather without restricting it to wind and snow.",
+      "proposal": "可住 10 人的住所，足以抵擋惡劣天候。",
+      "sourceUtf16Sha256": "80a80232e5510f02198c0f5a2dc52ea375e2388e00a6f63c56cb0c814c7ac7d0",
+      "reviewedTargetUtf16Sha256": "d835b0f97f961a261745952c0ad976295909a288e7f3ecff6f16e87b45b9fe63"
+    },
+    {
+      "id": "english.lang:334",
+      "reason": "Restore the ability to reassign people to their workplaces. The current text can be read as simply returning them to work.",
+      "proposal": "風暴已經平息，現在可以安全地將人員重新指派到工作場所。",
+      "sourceUtf16Sha256": "f74b10f7ee8e3f03ed622f4233a3813212455c06d24d1876cd24e28c3aa42a53",
+      "reviewedTargetUtf16Sha256": "102185a363bff920e4016c89ce31eb393fd39a2238ab15c709530134af7e2be1"
+    },
+    {
+      "id": "english.lang:336",
+      "reason": "The population is already leaving. The current wording is prospective.",
+      "proposal": "長官，民眾已經徹底失去了希望。他們對我們不再抱有希望，也不再相信自己能活下去。他們正在離開。我們失敗了。很抱歉。",
+      "sourceUtf16Sha256": "07ec0654ce1c66e8b2dfa96bd7be1ffa1dc8af483a0f547e1011e667a8f50af0",
+      "reviewedTargetUtf16Sha256": "aceb9ca732ac2ba13d7af00f9a12942c7d41047448f1438801392b698a41cc12"
+    },
+    {
+      "id": "english.lang:369",
+      "reason": "The risk is outside both protections. The target disjunction also covers people remaining under one protection.",
+      "proposal": "暴風雪襲擊了我們的聚落！氣溫已降到危險程度。派人到供熱區外、又沒有建築供暖的地方前，務必格外小心，凍死的風險極高！",
+      "sourceUtf16Sha256": "bea290206c1fbac0732819cb9ee24d4741fae3874df12a8c80b46879c23a4dbb",
+      "reviewedTargetUtf16Sha256": "3d76d111d75b80c0ad206a227dda9199ea33d01dff1fc6a7017de8f55295183e"
+    },
+    {
+      "id": "english.lang:392",
+      "reason": "The lock applies to the selected scenario, whose established menu label is 劇本. 劇情 refers to plot.",
+      "proposal": "這棟建築在此劇本中未解鎖。",
+      "sourceUtf16Sha256": "d0fac0ff30890542b83982afd1a1fc4068fc6b2a4107ca318e442a0362b99595",
+      "reviewedTargetUtf16Sha256": "d8fb720d2280f978800faf8c5ba3672a5a49bd8907a22a888e6e58e98d63d890"
+    },
+    {
+      "id": "english.lang:404",
+      "reason": "The restart condition concerns the selected settings, which can differ from the settings in effect before shutdown.",
+      "proposal": "能量塔正在關閉，但仍在消耗煤炭。\n\n重新啟動前，請確認你有足夠資源讓它依照所選設定運轉。",
+      "sourceUtf16Sha256": "806a116ab04193ded07bb3d4d5fa9152ba53dbb5ce7ea74b7c666f2d2f97244a",
+      "reviewedTargetUtf16Sha256": "be5f232120c9521555d6a7382205ce75519d8633db3ab987bee8b0bcdc5f76ab"
+    },
+    {
+      "id": "english.lang:441",
+      "reason": "The parameter is a place entity name. A mandatory building classifier narrows its source scope.",
+      "proposal": "無法指派任何人前往{EntityName}。",
+      "sourceUtf16Sha256": "3459117de531c4f057dfa03e52d29ae306e1c7914871075be8554c29d81b0415",
+      "reviewedTargetUtf16Sha256": "98ec0ea7f10f937cbed64ba8eeb6ce9bc07696ad974c11e4045fff33cea94adf"
+    },
+    {
+      "id": "english.lang:443",
+      "reason": "Keep the place parameter generic as in the paired assignment error, without forcing a building classifier.",
+      "proposal": "無法將人員指派至{EntityName}。",
+      "sourceUtf16Sha256": "5bdd7ea7b7b494ff1fa2b238f3f868d133d08225a819a0d856d8129dcd7c32ab",
+      "reviewedTargetUtf16Sha256": "7bbe4df7fc563e8414e36ead9cd66c2de772e44990d771faeb2ebacf6096ea8a"
+    },
+    {
+      "id": "english.lang:503",
+      "reason": "The source describes starvation and freezing separately. The current idiom weakens both into generic hunger and cold.",
+      "proposal": "[NOT USED] 長官，6 名工人、11 名工程師和 3 名兒童剛抵達我們的城市。他們飢餓難耐、凍得受不了，已筋疲力盡，命在旦夕。我們得儘快派出遠征隊。",
+      "sourceUtf16Sha256": "9ef6df6ffcfcd0820105d8de7fb2976a2df7064f8f4695e32383b04944e3a8b6",
+      "reviewedTargetUtf16Sha256": "6bd0a98a1a101e19f74ee87fe4fe0f266e243f1a7892cb5be535256dbcfbb56d"
+    },
+    {
+      "id": "english.lang:505",
+      "reason": "The source gives tiredness here and exhaustion in 506. The current target intensifies tiredness and weakens that contrast.",
+      "proposal": "長官，有一群倖存者抵達了我們的城市。他們累了，需要地方休息、吃點東西，或許還需要醫療照護。不過，只要能幫上忙，他們都願意出力。",
+      "sourceUtf16Sha256": "651e255e5856be7dab7dee4d993309b7dc8f34dedc1e2005d711dcbf6bc52151",
+      "reviewedTargetUtf16Sha256": "e7c0193e8e262893cf27f2c465bceb2ce46283110fff4a5054a05289beefad49"
+    }
+  ],
+  "readBoundary": "All paired rows in the two exact ranges and four native units. The assembled CREDITS row 330 is reserved for its source-bound heading review. Context-only rows outside the ranges receive no coverage credit."
+}
