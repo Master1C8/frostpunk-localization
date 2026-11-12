@@ -205,7 +205,7 @@
       "video": "not-applicable: source videos preserved",
       "publication": "not-authorized",
       "independentReview": "pending separate owner authorization at the editorial gate",
-      "nextAction": "Continue the same pinned semantic audit at LANG 15247 with the complete TechnologiesConfig records. Retain exact coverage and hold the frozen target through the full pass. Adjudicate proposals and build the dependency closure after full coverage. Request separate authorization before independent review. Reserve game launches for final localization testing.",
+      "nextAction": "Continue the same pinned semantic audit at LANG 16050 with complete WorldMap ExpeditionSites parents beginning with the Builders sites. Retain exact coverage and hold the frozen target through the full pass. Adjudicate proposals and build the dependency closure after full coverage. Request separate authorization before independent review. Reserve game launches for final localization testing.",
       "measuredUsage": {
         "phase": "static preparation and probe, current High turn",
         "provider": "openai",
@@ -791,6 +791,17 @@
               "output_tokens": 10046,
               "reasoning_output_tokens": 3600,
               "total_tokens": 5621577
+            }
+          },
+          {
+            "phase": "semantic review of technology, building, resource and city card fields",
+            "throughUtc": "2026-11-12T18:20:15.325Z",
+            "counts": {
+              "input_tokens": 1698713,
+              "cached_input_tokens": 1637248,
+              "output_tokens": 11590,
+              "reasoning_output_tokens": 2074,
+              "total_tokens": 1710303
             }
           }
         ],
@@ -1933,7 +1944,7 @@
         "boundary": "In-memory fixed-slot read-back. Locale bridge, visible output and independent semantic acceptance are pending."
       },
       "editorial": {
-        "semanticCoverageCredited": 15251,
+        "semanticCoverageCredited": 16054,
         "totalRequiredUnits": 23479,
         "knownTermConsistencyCandidates": [
           {
@@ -1963,11 +1974,11 @@
           "path": "dist/zh-TW-semantic-20261112/manifest.json",
           "sha256": "453a86c64cd482665863281335a0a4c681615a25792f721b1afc4c5ca4ba62eb"
         },
-        "langReviewed": 15247,
+        "langReviewed": 16050,
         "nativeReviewed": 4,
         "mandatoryRegressionUnits": 4151,
-        "mandatoryRegressionUnitsReviewed": 2354,
-        "findingsPendingAdjudication": 1037,
+        "mandatoryRegressionUnitsReviewed": 2364,
+        "findingsPendingAdjudication": 1138,
         "semanticReceipts": [
           {
             "path": "localization/locales/zh-TW/audit/semantic-20261112/001-buildings-events-expeditions-native.json",
@@ -2040,6 +2051,10 @@
           {
             "path": "localization/locales/zh-TW/audit/semantic-20261112/018-scenarios-settings-and-laws.json",
             "sha256": "622cc3e8a31f654656f2f93aef7539fa320b9bc9ea01d395b56cb681307c04fc"
+          },
+          {
+            "path": "localization/locales/zh-TW/audit/semantic-20261112/019-technologies-buildings-and-resources.json",
+            "sha256": "afa2bbca645671fe6f57c4f15ffac0d27f00c4971d9a5cbe9a2046534ea7e555"
           }
         ],
         "creditSpansReviewed": 201,
@@ -2048,7 +2063,28 @@
         "completeDilemmaParentsReviewed": 1426,
         "completeMessageParentsReviewed": 552,
         "completeQuestParentsReviewed": 277,
-        "completeSociotechParentsReviewed": 112
+        "completeSociotechParentsReviewed": 112,
+        "completeTechnologyParentsReviewed": 93,
+        "knownSourceDiscrepancies": [
+          {
+            "ids": [
+              "english.lang:15399",
+              "english.lang:15401"
+            ],
+            "observation": "The Advanced Docks description states three piles. Its short English text says two three heaps, and the draft preserves both numbers there. Carry this discrepancy to adjudication without inferring runtime behaviour."
+          },
+          {
+            "ids": [
+              "english.lang:15334",
+              "english.lang:15336",
+              "english.lang:15343",
+              "english.lang:15345",
+              "english.lang:15355",
+              "english.lang:15357"
+            ],
+            "observation": "The long texts describe halving the time needed for manufacture. The companion texts state 50% faster. The proposals keep the stated measures separate. The actual production calculation is outside this static check."
+          }
+        ]
       }
     },
     "th": {
