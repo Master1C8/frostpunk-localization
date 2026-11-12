@@ -78,7 +78,7 @@
         "fontReferenceLanguage": "Chinese",
         "filename": "traditional-chinese-taiwan-vn.lngp"
       },
-      "translatedReviewedUnits": 15014,
+      "translatedReviewedUnits": 15793,
       "sourceDenominator": {
         "orderedLangRecords": 23475,
         "confirmedNativeDisplayUnits": 4,
@@ -205,7 +205,7 @@
       "video": "not-applicable: source videos preserved",
       "publication": "not-authorized",
       "independentReview": "pending separate owner authorization at the editorial gate",
-      "nextAction": "Continue at 15247 with complete Generated/TechnologiesConfig, then Templates. Use questLabelBindings, settingsLabelBindings and tutorialUiBindings for the linked captions. Retain earlier special-scene dispositions where their source scopes overlap. Match modifier and research names for shared technologies. Include four native display units, then complete the full semantic audit and request separate authorization before assigning independent review. Reserve game launches for final localization testing.",
+      "nextAction": "Continue at 16042 with the four city templates and complete scenario prefixes under Generated/Templates/GameEntities/WorldMap/ExpeditionSites, starting with Builders. Use questLabelBindings for the source-bound landmark names and buildingLabelBindings for linked captions. Keep all existing special-scene dispositions in overlapping source scopes. Include four native display units, then complete the full semantic audit and request separate authorization before assigning independent review. Reserve game launches for final localization testing.",
       "measuredUsage": {
         "phase": "static preparation and probe, current High turn",
         "provider": "openai",
@@ -484,22 +484,33 @@
               "reasoning_output_tokens": 2275,
               "total_tokens": 4684075
             }
+          },
+          {
+            "phase": "complete technology, building and resource records",
+            "throughUtc": "2026-11-12T14:54:42.018Z",
+            "counts": {
+              "input_tokens": 4211163,
+              "cached_input_tokens": 4172160,
+              "output_tokens": 19252,
+              "reasoning_output_tokens": 1958,
+              "total_tokens": 4230415
+            }
           }
         ],
         "laterPhaseBoundary": "Session cumulative deltas by turn. Runtime and authoring in the same later turn are reported as mixed; remaining commit/report tail excluded."
       },
       "draft": {
         "compiledLang": {
-          "path": "dist/zh-TW-062-society-verified-20261112/draft-9cf86456009de3ed.lang",
-          "sha256": "9cf86456009de3ed6202e358287cc61e8be5c63a8e57deeda005e1d9d22877f7"
+          "path": "dist/zh-TW-063-technology-buildings-resources-verified-20261112/draft-e3e0203421db0bf8.lang",
+          "sha256": "e3e0203421db0bf8f4f189a5962aa33bc40e25886c68b75a5eeb0008138eaed8"
         },
         "verification": {
-          "path": "dist/zh-TW-062-society-verified-20261112/verification.json",
-          "sha256": "bab69869757750a2af787963b54c30f9c957f103e00d24e8e5028e1d8b2a2dae"
+          "path": "dist/zh-TW-063-technology-buildings-resources-verified-20261112/verification.json",
+          "sha256": "c9abd7813d2b6e009bea2ccbf8e9255d6a9a60e29fc9c2f7cd81ec1f2e36f3ab"
         },
-        "authoredLangDispositions": 15731,
-        "changedLangRecords": 15014,
-        "intentionalExactLangDispositions": 717,
+        "authoredLangDispositions": 16516,
+        "changedLangRecords": 15793,
+        "intentionalExactLangDispositions": 723,
         "authoredNativeDisplayUnits": 0,
         "completeAuthorEditedSpecialGroups": [
           "FP-COND",
@@ -524,7 +535,7 @@
         "creditsEditableSpans": 201,
         "dateFormatBoundary": "Original date templates 688 and 705 are whole-value locks. Preserve original order with zh-TW month names; actual date consumption and a locale-specific format remain open.",
         "ordinaryTranslation": "started",
-        "command": "python3 -B tools/build_zh_tw_draft.py --output dist/zh-TW-062-society-verified-20261112",
+        "command": "python3 -B tools/build_zh_tw_draft.py --output dist/zh-TW-063-technology-buildings-resources-verified-20261112",
         "sharedCompilerRegression": {
           "es419LangSha256": "99a0df682f355b032db1368673349111b4e451582833a1c88e21a07d68a5fa5b",
           "result": "exact accepted final resource reproduced"
@@ -609,18 +620,16 @@
         ],
         "verifiedDelta": {
           "previousCompiledLang": {
-            "path": "dist/zh-TW-061-quests-final-draft-20261112/draft-7fef0fdfc2fd859c.lang",
-            "sha256": "7fef0fdfc2fd859cc996967f7a9153e0bbfd51d767dba678184299c49ac0da05"
+            "path": "dist/zh-TW-062-society-verified-20261112/draft-9cf86456009de3ed.lang",
+            "sha256": "9cf86456009de3ed6202e358287cc61e8be5c63a8e57deeda005e1d9d22877f7"
           },
-          "newDispositions": 905,
-          "newChangedRecords": 878,
+          "newDispositions": 785,
+          "newChangedRecords": 779,
           "correctedPreviouslyAuthoredRecords": [
-            "english.lang:11909",
-            "english.lang:15089",
-            "english.lang:15103",
-            "english.lang:880"
+            "english.lang:13774",
+            "english.lang:13775"
           ],
-          "newIntentionalExactDispositions": 27
+          "newIntentionalExactDispositions": 6
         },
         "specialSceneGate": {
           "status": "passed for ordinary translation",
@@ -984,22 +993,25 @@
           "Generated/QuestsConfig/Quests/Simple Snops",
           "Generated/ScenariosConfig",
           "Generated/SettingsConfig",
-          "Generated/SocietyConfig"
+          "Generated/SocietyConfig",
+          "Generated/TechnologiesConfig",
+          "Generated/Templates/GameEntities/Buildings",
+          "Generated/Templates/GameEntities/Resources"
         ],
-        "ordinaryLangDispositions": 14406,
+        "ordinaryLangDispositions": 15201,
         "latestAuthoredFontCoverage": {
-          "path": "dist/zh-TW-062-society-verified-20261112/authored-font-coverage.json",
-          "sha256": "6ce86d1964e4b4e577ad3163b43a328df4a6be3e68528f9160f436222115b163",
-          "rowsChecked": 882,
-          "distinctCodepointsPerCandidateRole": 997,
+          "path": "dist/zh-TW-063-technology-buildings-resources-verified-20261112/authored-font-coverage.json",
+          "sha256": "b93786cc5e3bcdcf12b7365481d79bdb1b4ef681a1f563484858182b64fc95ec",
+          "rowsChecked": 781,
+          "distinctCodepointsPerCandidateRole": 831,
           "candidateRolesWithoutMissingInk": 4,
           "checkedNarrativeRelations": [
-            "Six campaign names, source starting resources and exact marker and empty records",
-            "Londoner thresholds, distinct Hope and Motivation and directional policy states",
-            "Shift duration and permanence, workplace tradeoffs and law-to-ability terminology",
-            "Facility capacities, distinct mortality and recovery fractions and exact conditional text",
-            "Three Show of Force captions and seven General Strike captions",
-            "Child Labour effects and covered en dash in both glossary-based law titles"
+            "Automaton efficiency increments and resulting totals, transport classes and heat levels",
+            "Ventilation coal costs, Generator stage progress, construction recipes and safety tradeoffs",
+            "Distinct power and range options and stored contradictory Advanced Docks wording",
+            "Warehouse costs, Repair Station efficiency and Emergency Repair outcomes",
+            "Building title and stored description distinctions, exact dynamic fields, tagged messages and locks",
+            "Resource deposit facility requirements and matched quest, modifier and facility names"
           ],
           "boundary": "Newly changed LANG values after stripping recognized format tokens and whitespace. Candidate face ink only. Runtime font selection, fallback, glyph shape and layout remain pending."
         },
@@ -1232,7 +1244,7 @@
             ]
           },
           "Overdrive Couplings": {
-            "target": "超載聯軸器",
+            "target": "超載運轉聯軸器",
             "questIds": [
               "english.lang:13774",
               "english.lang:13775"
@@ -1307,6 +1319,34 @@
             "target": "解析度",
             "pendingLabelId": "english.lang:22254"
           }
+        },
+        "completeTechnologyConfigDispositions": 248,
+        "completeBuildingTemplateDispositions": 371,
+        "completeResourceTemplateDispositions": 176,
+        "buildingLabelBindings": {
+          "Basic Docks": {
+            "target": "基本碼頭",
+            "buildingId": "english.lang:15542",
+            "pendingLabelIds": [
+              "english.lang:18506",
+              "english.lang:18510",
+              "english.lang:18514",
+              "english.lang:18518",
+              "english.lang:18522"
+            ]
+          },
+          "Perimeter Guard": {
+            "target": "周界警戒",
+            "buildingId": "english.lang:15771",
+            "pendingLabelIds": [
+              "english.lang:19308"
+            ]
+          }
+        },
+        "technologyTemplateSourceNotes": {
+          "english.lang:15401": "Short Advanced Docks caption says two three heaps; retain both source words. Full description 15399 states three heaps.",
+          "english.lang:15583": "Chimney description is stored beside the Thermal Hull display name at 15584. Translate both original values independently.",
+          "english.lang:15464": "Preserve the source [TODO] marker in the translated display name."
         }
       }
     },
