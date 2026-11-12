@@ -145,7 +145,7 @@ def apply(app,package,manifest,replace=os.replace):
 
 
 def main():
-    parser=argparse.ArgumentParser(description='Install the separate Русский (VN) language without replacing existing languages.')
+    parser=argparse.ArgumentParser(description='Install the separate Frostpunk VN languages listed in this package.')
     parser.add_argument('app',type=Path);parser.add_argument('--apply',action='store_true')
     args=parser.parse_args();app=args.app.resolve();package=Path(__file__).resolve().parent
     if app.suffix.lower()!='.app':raise ValueError('Select the Frostpunk .app bundle')

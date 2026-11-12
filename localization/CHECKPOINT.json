@@ -1625,7 +1625,7 @@
     "authoredGameTextUnits": 22562,
     "runtimeName": "LatinAmericanSpanishVN",
     "displayName": "Español latinoamericano (VN)",
-    "nextAction": "Confirm separate independent reviewer authorization for the frozen 9,295-unit closure and mandatory regressions. Continue isolated candidate package and runtime checks while preserving the final editorial acceptance gate.",
+    "nextAction": "Complete isolated runtime checks for the corrected candidate. Record Apply, restart, representative gameplay, glyphs and narrow UI fields. Obtain independent reviewer authorization before dispatching the frozen 9,295-unit closure.",
     "currentStage": "editorial",
     "authoredDispositions": 23475,
     "timedCuesDrafted": 59,
@@ -1814,6 +1814,66 @@
           "semanticReviewStatus": "pending independent reviewer"
         }
       }
+    },
+    "localPackageCandidate": {
+      "artifact": {
+        "path": "dist/frostpunk-es-419-vn-1.6.1-review-candidate.zip",
+        "sha256": "1a5cf3b36f5d48409f5c1c7ff95d5bfdae9231b9bfafbcb53cfd3f4eed6e9afd",
+        "bytes": 14351226
+      },
+      "build": {
+        "path": "dist/frostpunk-es-419-vn-1.6.1-review-candidate-build.json",
+        "sha256": "7f402a61109d3e5dd9559de6efdcf77181c7d9a4bd4e2ba7b808f10f274aacb8"
+      },
+      "appBinding": {
+        "path": "dist/es-419-candidate-runtime-20261112/spanish-binding.json",
+        "sha256": "13ac4516abb31259ed507276485c224353bc9c4c5e18919d24e4bf99f7dd64f8"
+      },
+      "locale": {
+        "name": "LatinAmericanSpanishVN",
+        "nativeName": "Español latinoamericano (VN)",
+        "guidHex": "e493d57fd6cd065e93c8d38b8ea635d8",
+        "referenceLanguage": "Spanish",
+        "isoCode": "es-419",
+        "fontReferenceLanguage": "Spanish",
+        "filename": "latin-american-spanish-vn.lngp"
+      },
+      "preservedArchivePayloads": 20,
+      "preservedOfficialSpanishSha256": "208a7a103b8226fb38df6a3bb865d6375ff3aae2927bba3b0210339900b66b7b",
+      "preservedRussianVNPackSha256": "d56db466a782ec612b01cce9d3db7bebf97813ce79cebd4e48b91af04c80aa74",
+      "verifiedPristineBaseInstallation": {
+        "before": {
+          "path": "dist/es-419-package-install-test-20261112/before.json",
+          "sha256": "694d74ec576d9dc1e9707ea390524a348269adb6d6d33b44290cd19ccd348a0b"
+        },
+        "apply": {
+          "path": "dist/es-419-package-install-test-20261112/apply.json",
+          "sha256": "bbfa5bfd86832edeee1f594611439bd40eb769cbb41a64669737123a4b2478df"
+        },
+        "after": {
+          "path": "dist/es-419-package-install-test-20261112/after.json",
+          "sha256": "536e3d60f514edeb9c8b1b46aeaebef9676f105b75cb1625b3b705f8e414bcc8"
+        },
+        "repeat": {
+          "path": "dist/es-419-package-install-test-20261112/repeat.json",
+          "sha256": "6c7fd2d298b5f85c2f9f09f29b2545f0b3c906858538112b34116b2cba6933ee"
+        }
+      },
+      "scripts": [
+        {
+          "path": "tools/build_es419_vn_candidate.py",
+          "sha256": "670708fd3159b6a1dae924363eaf812b0e893e1729819f05f435ff69300e64a9"
+        },
+        {
+          "path": "tools/build_es419_vn_package.py",
+          "sha256": "957823a413705b290412e5642a4b02913d4ccb773d98107f969ff2190d1ac1bb"
+        },
+        {
+          "path": "tools/ru_vn_installer.py",
+          "sha256": "e114fa45129c64e57d44755024ee2b3956f79779785dda28b41cda2ad0a6c048"
+        }
+      ],
+      "status": "Candidate ZIP installed and reapplied on an isolated pristine copy. Independent semantic review and final runtime acceptance pending."
     }
   },
   "archival": {
