@@ -205,7 +205,7 @@
       "video": "not-applicable: source videos preserved",
       "publication": "not-authorized",
       "independentReview": "pending separate owner authorization at the editorial gate",
-      "nextAction": "Continue the same pinned semantic audit at LANG 19125 with the Interaction and remaining Messages families, including the complete Tutorial group. Retain exact coverage and hold the frozen target through the full pass. Adjudicate proposals and build the dependency closure after full coverage. Request separate authorization before independent review. Reserve game launches for final localization testing.",
+      "nextAction": "Continue the same pinned semantic audit at LANG 19877 with the complete MorningOneliners family and the remaining Oneliners groups. Retain exact coverage and hold the frozen target through the full pass. Adjudicate proposals and build the dependency closure after full coverage. Request separate authorization before independent review. Reserve game launches for final localization testing.",
       "measuredUsage": {
         "phase": "static preparation and probe, current High turn",
         "provider": "openai",
@@ -846,6 +846,17 @@
               "output_tokens": 12772,
               "reasoning_output_tokens": 3788,
               "total_tokens": 5256266
+            }
+          },
+          {
+            "phase": "semantic review of commands, tutorials, notifications and the first Oneliners families",
+            "throughUtc": "2026-11-12T18:50:07.936Z",
+            "counts": {
+              "input_tokens": 4409620,
+              "cached_input_tokens": 4358400,
+              "output_tokens": 13358,
+              "reasoning_output_tokens": 5115,
+              "total_tokens": 4422978
             }
           }
         ],
@@ -1988,7 +1999,7 @@
         "boundary": "In-memory fixed-slot read-back. Locale bridge, visible output and independent semantic acceptance are pending."
       },
       "editorial": {
-        "semanticCoverageCredited": 19129,
+        "semanticCoverageCredited": 19881,
         "totalRequiredUnits": 23479,
         "knownTermConsistencyCandidates": [
           {
@@ -2036,11 +2047,11 @@
           "path": "dist/zh-TW-semantic-20261112/manifest.json",
           "sha256": "453a86c64cd482665863281335a0a4c681615a25792f721b1afc4c5ca4ba62eb"
         },
-        "langReviewed": 19125,
+        "langReviewed": 19877,
         "nativeReviewed": 4,
         "mandatoryRegressionUnits": 4151,
-        "mandatoryRegressionUnitsReviewed": 2378,
-        "findingsPendingAdjudication": 1327,
+        "mandatoryRegressionUnitsReviewed": 2438,
+        "findingsPendingAdjudication": 1382,
         "semanticReceipts": [
           {
             "path": "localization/locales/zh-TW/audit/semantic-20261112/001-buildings-events-expeditions-native.json",
@@ -2133,6 +2144,10 @@
           {
             "path": "localization/locales/zh-TW/audit/semantic-20261112/023-world-map-ui-and-unlocks.json",
             "sha256": "1db1514d680c10e6c15c3a277163dca3417a32b55b135a80eddaff56aa47a6f7"
+          },
+          {
+            "path": "localization/locales/zh-TW/audit/semantic-20261112/024-commands-tutorial-and-oneliners.json",
+            "sha256": "99f5cda547b28268bac3f604cae0d0d88e818fc12fd88d87ad6ad88e366aa1a1"
           }
         ],
         "creditSpansReviewed": 201,
@@ -2261,6 +2276,14 @@
               "english.lang:19055"
             ],
             "observation": "The Shipwreck Camp workforce entry displays Engineers. Its description asks for a few families to move. Preserve both stored fields."
+          },
+          {
+            "ids": [
+              "english.lang:19163",
+              "english.lang:19386",
+              "english.lang:19388"
+            ],
+            "observation": "The prose storage tutorial explicitly says 300 of every other resource alongside 900 Coal. The separate graphic caption says 300 of every resource. Keep the stated quantities and scopes in both. The rendered arrangement is unverified."
           }
         ],
         "completeExpeditionSiteParentsReviewed": 293

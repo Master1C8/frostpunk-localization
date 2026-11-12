@@ -1,0 +1,576 @@
+{
+  "schemaVersion": 1,
+  "locale": "zh-TW",
+  "reviewer": {
+    "provider": "openai",
+    "name": "gpt-6.1-sol",
+    "reasoning": "high"
+  },
+  "reviewKind": "coordinator paired semantic audit, partial coverage",
+  "manifest": {
+    "path": "dist/zh-TW-semantic-20261112/manifest.json",
+    "sha256": "453a86c64cd482665863281335a0a4c681615a25792f721b1afc4c5ca4ba62eb"
+  },
+  "targetLangSha256": "7cce0c36268e3ccb832c6ad4cce55d98cee909a547f1fd75fa3ab6ee5df4740d",
+  "nativeDraftSha256": "cf19a718466c2c64f8274f091236886bf79083e906441bf6e675e49992429d03",
+  "ranges": [
+    {
+      "first": 19125,
+      "last": 19876
+    }
+  ],
+  "nativeContexts": [],
+  "langReviewed": 752,
+  "nativeReviewed": 0,
+  "regressionsReviewedInScope": 60,
+  "reviewedIdsSha256": "4b4606780c7e4d4d7b2c83c1fdcc3610cad2f921606be502d9f27a1886621a64",
+  "reviewedPairedRowsSha256": "973ed9ad9c77a0f6c70594ea1182fde9ed20b705d006474d359d7b35f33bdf08",
+  "findings": [
+    {
+      "id": "english.lang:19126",
+      "reason": "Use the same compact return-to-work wording for the partial, full and failed outcomes.",
+      "proposal": "{CitizensCount}人中有{ReturningCount}人已復工。",
+      "sourceUtf16Sha256": "d1f98fe48c365163a3981d2b729732566e1d698f5ef94981fbaaf2e5d3df79f9",
+      "reviewedTargetUtf16Sha256": "ad90179db0992289db260375d839e91cb3a07dd38e9943c959c7fceab79252f8"
+    },
+    {
+      "id": "english.lang:19127",
+      "reason": "Use the same compact return-to-work wording for the partial, full and failed outcomes.",
+      "proposal": "有{CitizensCount}人已復工。",
+      "sourceUtf16Sha256": "f23782bbf2d3c2546a693581ad51fb71758510760ba309294f401108457acb2d",
+      "reviewedTargetUtf16Sha256": "3efb35a89b506547650f73454e3c430ce7b575cb3b2215f2b060b1769478e481"
+    },
+    {
+      "id": "english.lang:19133",
+      "reason": "The assigned builders still have jobs, which they will return to after construction.",
+      "proposal": "[NOT USED] 已指派{CitizensCount}人前往工地。\n|#color=ffff00|注意：其中有{EmployedCitizensCount}人另有工作，須等建造完畢才會回去上工。|#defaultcolor|",
+      "sourceUtf16Sha256": "ff83c2fd9dfba2d32c0ff95f27bad2fd5b13a7558a7f6f5a3cf4f545dbb286de",
+      "reviewedTargetUtf16Sha256": "4b9841d2d5d2713d04a5576e7a053a81d72e85228a76c5196dd8b3921121cbf6"
+    },
+    {
+      "id": "english.lang:19135",
+      "reason": "Use the same compact return-to-work wording for the partial, full and failed outcomes.",
+      "proposal": "|#color=ffff00|有{CitizensCount}人情況危急，無法復工。|#defaultcolor|",
+      "sourceUtf16Sha256": "e5aafc7c8d12e8557470da5dc9615d0195bf3bbdd72b204ec76436f48d6c3e7f",
+      "reviewedTargetUtf16Sha256": "502eb1c901042ec5e17247060159df94165cdde8960881ae4e03aa26eaf972ac"
+    },
+    {
+      "id": "english.lang:19136",
+      "reason": "The assigned builders still have jobs, which they will return to after construction.",
+      "proposal": "[NOT USED] 有一人另有工作，須等建造完畢才會回去上工。",
+      "sourceUtf16Sha256": "925448a7e415617b9b967b9888c0ea8b05b8ced9e167ca27d1fbee9fe9f4c4ce",
+      "reviewedTargetUtf16Sha256": "43e908c14379e456109e60b402bf1607b770c6c8c5109225636cd2f5d3886fca"
+    },
+    {
+      "id": "english.lang:19137",
+      "reason": "The assigned builders still have jobs, which they will return to after construction.",
+      "proposal": "[NOT USED] 有{EmployedCitizensCount}人另有工作，須等建造完畢才會回去上工。",
+      "sourceUtf16Sha256": "311a2a259eedf5bc0999fc6c3dfc0c4eb9f1dcd10e0445b6663dc87c418e5914",
+      "reviewedTargetUtf16Sha256": "c4c496540a24a4147673e157d862bcbb5e75979b29914dcfd2697fe0cffdee94"
+    },
+    {
+      "id": "english.lang:19160",
+      "reason": "Describe the increased heat actually provided during overdrive.",
+      "proposal": "在極端情況下，可以讓能量塔進入超載運轉。能量塔會因此供應更多熱能，但也會增加|#color=FFD000|壓力|#defaultcolor|。請留意壓力表。壓力達到100%時，能量塔就會爆炸。",
+      "sourceUtf16Sha256": "af4c7182f803595ee5e78adddd24cca2d5e0fdd10f66b18b3f5bc04ce9fa89e0",
+      "reviewedTargetUtf16Sha256": "31a9a076cc62aefa747ecc3817c8ff72c4d6bd3769e818f1efb46f95673ddae9"
+    },
+    {
+      "id": "english.lang:19162",
+      "reason": "Keep the upgrades as help towards a solution.",
+      "proposal": "嚴重凍傷、工作意外、其他事故，或因重病接受激進療法而獲救，都可能使人成為|#color=FFD000|截肢者|#defaultcolor|。截肢者無法工作，但仍需要住處和食物。遊戲後期可以研究升級項目，有助於找出解決辦法。",
+      "sourceUtf16Sha256": "fd107a4190b9287b826e7fe17b338577ad6e763fb1f39eaba5d32799c7118dfe",
+      "reviewedTargetUtf16Sha256": "9cbf0c8e98d171834ba4e36b4504a1502d9da459b414766d7e19c830e45f7e8c"
+    },
+    {
+      "id": "english.lang:19165",
+      "reason": "Keep access to exploration tied to the scouts and the Beacon panel.",
+      "proposal": "有了信標，就能探索城外的世界。您可透過信標面板派出|#color=FFD000|斥候|#defaultcolor|前去勘察。",
+      "sourceUtf16Sha256": "8701cce3e5c7d846d7ee6b0f6403b9380927665fb70d1ca9bea8e733de21b741",
+      "reviewedTargetUtf16Sha256": "080173fde5ccad4ccf4a04eb56f81b3d7cb2ab72c065740968399c0056421c61"
+    },
+    {
+      "id": "english.lang:19166",
+      "reason": "Retain the scouts’ ability to operate far from the city.",
+      "proposal": "斥候能自給自足，到遠離城市的地方探索。他們可能找到珍貴的資源、倖存者，也許還能讓我們更了解這個世界及其遭遇。\n畫面右上角的圖示會顯示斥候的進度。",
+      "sourceUtf16Sha256": "a2baa97b298a6ac4b917ddec1cb6382fca1521b9e06ab537413d1b49578529ed",
+      "reviewedTargetUtf16Sha256": "d87c7302ffe3e9c2ba2b9fd42722928ffad14c3007124362618648edee83cffd"
+    },
+    {
+      "id": "english.lang:19172",
+      "reason": "Use clear wording for many absences due to illness.",
+      "proposal": "接受治療的人在康復前不會上工。這會降低其工作場所的|#color=FFD000|效率|#defaultcolor|。大批人員因病缺勤可能重創經濟。\n若要及早因應，請開設足夠的設施，為所有病患迅速提供妥善治療。",
+      "sourceUtf16Sha256": "663566acc66d49e90df07a0f19e93c52c9e30f23eabb77f5eb99bf0b4757543d",
+      "reviewedTargetUtf16Sha256": "b84d758222256e514eb238f70572601cb28c676348c1f61fea4fd58adf93268b"
+    },
+    {
+      "id": "english.lang:19174",
+      "reason": "Keep the retrieved resources with the scout team.",
+      "proposal": "斥候找到東西後，往往需要您決定如何處理。請注意，斥候會帶著找到的資源。若要使用這些資源，您得召回斥候，等他們回城。",
+      "sourceUtf16Sha256": "9247f494032b954b4376a192f2fd17e3a6870268f8bd59d847efacd818204c9a",
+      "reviewedTargetUtf16Sha256": "a9b29073acfd39e0b8f3ea45e2d93708d762929251c03e6e7210a8b26dbf8fec"
+    },
+    {
+      "id": "english.lang:19189",
+      "reason": "Use the established Storm label in the tutorial, countdown and warning.",
+      "proposal": "末日已拉開序幕。風暴即將來襲。一旦它抵達城市，您就只能等待它過去。\n風暴會朝城市推進，沿途摧毀一切、殺死所有生靈，被困在霜原的前哨隊和斥候也會喪命。它帶來的|#color=FFD000|極端嚴寒|#defaultcolor|會使一些設施無法運作。城市得做好充分準備，才能挺過這場天災。",
+      "sourceUtf16Sha256": "14d49340d59eb779d7ccaa6cf7d68fd3851b2d74ac4edcefa3de50735cce06af",
+      "reviewedTargetUtf16Sha256": "a3853834306fa28640096130dd469b12a02e2646c7b200d0022c1f3592fd7390"
+    },
+    {
+      "id": "english.lang:19245",
+      "reason": "Keep the freezing timer’s threshold strictly below Chilly.",
+      "proposal": "氣溫低於「微寒」時，圖示會顯示幼苗結凍前還剩多少時間",
+      "sourceUtf16Sha256": "8f1bb4886aed8cdd52900f53fc20c067c69858093edbf6f8f1598a9a5daf9b26",
+      "reviewedTargetUtf16Sha256": "ad3bb15e193a85e8b6ddae14e60fcf8b3b37a21feedfa5067d6939b40101070a"
+    },
+    {
+      "id": "english.lang:19256",
+      "reason": "Match the resource counter used in the reviewed cost and inventory text.",
+      "proposal": "1個蒸汽核心",
+      "sourceUtf16Sha256": "64b6309996460bbec7ac621aa404757721495f3753e72ee57a88bee04cf6f802",
+      "reviewedTargetUtf16Sha256": "6ec8b1684b15e9cdc1cbc392b92488c4537c9f29fb75846f215d84415d0a9b48"
+    },
+    {
+      "id": "english.lang:19268",
+      "reason": "State the conditional placement status naturally.",
+      "proposal": "符合條件才可建造",
+      "sourceUtf16Sha256": "b9b59cc7db0dd423aaa50ca2d4145de424c02d840e7f4be99416b92560c4560e",
+      "reviewedTargetUtf16Sha256": "8d14743eb1706cb3bcbe0a5cf06b1bd3635448435994f70277465358da9237e1"
+    },
+    {
+      "id": "english.lang:19372",
+      "reason": "Keep safe recovery as the result of treatment at the Infirmary.",
+      "proposal": "重病患者可安全康復",
+      "sourceUtf16Sha256": "e3be3180ab7c378ee934c844690b639cb4856286606d88cfdeba69291c9dca08",
+      "reviewedTargetUtf16Sha256": "ab32a5c6550d23aaf759a4c591cddb2550e52cd4c458954c215442d9b3b0a2df"
+    },
+    {
+      "id": "english.lang:19395",
+      "reason": "Match the reviewed wording of the same storm objective.",
+      "proposal": "撐過風暴",
+      "sourceUtf16Sha256": "302f6d87a04fa4f21f748d96c973b64688506e8e6f3ed8fa5d2acb5fad2b7176",
+      "reviewedTargetUtf16Sha256": "234c91589aa6bb05d836fc525512a05f91b4c5829be8dfbe185cb6e4e16f13a3"
+    },
+    {
+      "id": "english.lang:19396",
+      "reason": "Use the established Storm label in the tutorial, countdown and warning.",
+      "proposal": "風暴即將來襲。一旦它抵達城市，您就只能等待它過去。",
+      "sourceUtf16Sha256": "02618733aabef10bff0b229507cdbc4db18c6024f5090398d810944408e015bc",
+      "reviewedTargetUtf16Sha256": "70449e0e8702581ad2e24f2bceae7eef83b1d01cfa33862a1e706dd4565f5f35"
+    },
+    {
+      "id": "english.lang:19400",
+      "reason": "Use the established Storm label in the tutorial, countdown and warning.",
+      "proposal": "若已研究「信標：立體鏡頭」，面板會顯示風暴結束前的剩餘時間。",
+      "sourceUtf16Sha256": "fc7decfe80fa334528cb9c018d06c383f4e4011697bfa77b123c27d6181bae18",
+      "reviewedTargetUtf16Sha256": "ef1a368b2120f262035e76e4940d8c242abb69a8e92afc6bc95889c5a92da6ed"
+    },
+    {
+      "id": "english.lang:19439",
+      "reason": "Make the number of days the duration of the camp’s supply.",
+      "proposal": "他們也能建立採食隊營地。這些營地會供應生食材，持續數天，直到當地的食物來源耗盡。",
+      "sourceUtf16Sha256": "4486136c7c2b6ceea151a5b805a6ff20b51a34f7d112e177626dfd68b44e9580",
+      "reviewedTargetUtf16Sha256": "be28926269350f52de6e72c34426d4a95535b35cc743b7354eaf5b654170421c"
+    },
+    {
+      "id": "english.lang:19443",
+      "reason": "Set the expectation that the settlement will pay for the help it receives.",
+      "proposal": "這份援助會得到回報。聚落會送來一批他們採集的資源作為報酬。 ",
+      "sourceUtf16Sha256": "da6a57ac7ceb8270ac6581eeb526f74147dd362d6953d6adec9ba65e3ca42509",
+      "reviewedTargetUtf16Sha256": "e4d043acdb8649a47e1dd00e8c9b16b172e6106d5864dc7c84b3eb9c9427057f"
+    },
+    {
+      "id": "english.lang:19444",
+      "reason": "Use the map entity wording for shipments underway and preserve the scheduled shipment details.",
+      "proposal": "您可在運輸站查看目前所有行經霜原的運輸隊與遠征隊。 \n\n定期運輸會顯示時程和貨物內容。",
+      "sourceUtf16Sha256": "8c2320e0df995847ec427e8b4dc20f116bd5d5a513300f47ea90f69c734b0bc2",
+      "reviewedTargetUtf16Sha256": "eba5246b77cd6dfcc9f66f256b716a5ee3b0aa6049b73757f0aaf5297d2e79fe"
+    },
+    {
+      "id": "english.lang:19457",
+      "reason": "Keep the destination after the notification text and preserve the site slot.",
+      "proposal": "一支遠征隊已開始在目的地工作：{Site}。",
+      "sourceUtf16Sha256": "d077f182416bb000190ed8900e5b490b877c1ad2c523ae025e55ccb69a769b28",
+      "reviewedTargetUtf16Sha256": "bcb5319d08b915a13172be5a9dd992301dfd378ce0e72d03a3714c0743560617"
+    },
+    {
+      "id": "english.lang:19460",
+      "reason": "Use a natural measure word for the voice in this faith branch.",
+      "proposal": "他就是那道聲音！",
+      "sourceUtf16Sha256": "16f44d6e124289a54586e1b3419b8be0190bed7e7e569ab268fa3ff9007e86dd",
+      "reviewedTargetUtf16Sha256": "60f08f2931bad322b32c6ecb30d72ca808e22f5b10e087979d2ed3d54f7ef2fb"
+    },
+    {
+      "id": "english.lang:19463",
+      "reason": "Use the heretic term established in the faith law.",
+      "proposal": "不能讓這些骯髒的異端者離開。不惜任何代價，也要讓他們留下。",
+      "sourceUtf16Sha256": "00d9c40e1956669a555c0559e91d11fbd9eaf089e19d67d77554f11e27cd200c",
+      "reviewedTargetUtf16Sha256": "1ddadc5f71a3d13132971f133c9dacd019922d90386ed440b7bdbbc36e1a8006"
+    },
+    {
+      "id": "english.lang:19486",
+      "reason": "Keep the dark joke and the guess about the state by now.",
+      "proposal": "唉，至少地獄的火到現在大概也熄了吧……",
+      "sourceUtf16Sha256": "42560809a5a8a61665341116e6fe689444da781f7befe714a562559d204eca92",
+      "reviewedTargetUtf16Sha256": "4df8d58349a3b0bd47221dc35e5cb1e6fb12f6493d4d243225b340e624c0cb82"
+    },
+    {
+      "id": "english.lang:19501",
+      "reason": "Keep the accusation that the cannibal has been allowed to stay among the people.",
+      "proposal": "你竟然放任一個吃人的傢伙留在我們當中？！",
+      "sourceUtf16Sha256": "e4030dd7ca8cd4c9567e94945c8b153a6ce3e605b9d354054a6e9e1564bde018",
+      "reviewedTargetUtf16Sha256": "0fced80fdad5d135e52e7dc3b9e6759d86630abc615f7463ddffedbcfab60726"
+    },
+    {
+      "id": "english.lang:19543",
+      "reason": "Keep the unspecified extent of the cost.",
+      "proposal": "建這座檔案館一定花費不少。希望這一切都值得。",
+      "sourceUtf16Sha256": "c0bd946e6babe78a64b47acb14bcf82e75b0f0218a9102d74c529093ad951324",
+      "reviewedTargetUtf16Sha256": "bb0cefa0291973c6fdd6d6c1e766a699e3901df612fb74c25c599f105218a5ad"
+    },
+    {
+      "id": "english.lang:19560",
+      "reason": "The speaker wonders whether ivy will be there.",
+      "proposal": "不知道花園裡會不會有常春藤。我以前的房子爬滿了常春藤。",
+      "sourceUtf16Sha256": "82955aecd739f5b55922559a6772a9ca029f38733318025e771d5ada34f06532",
+      "reviewedTargetUtf16Sha256": "235d38e2451f2a1a4c314822401008c84264f4a0f965daae99c06e20d9a8dbc5"
+    },
+    {
+      "id": "english.lang:19561",
+      "reason": "Keep the stated inability to have a park and leave the reason open.",
+      "proposal": "我們蓋不了公園，不過我覺得，有花園也很不錯了。",
+      "sourceUtf16Sha256": "7e994511cc40fd246847079bfd617cb2acb95c2acf79b29c431a1fc9b962e5f8",
+      "reviewedTargetUtf16Sha256": "c33ae2b09923206f9dc79d6cde104dff9c323bfa1418d57ac5882b79786a477f"
+    },
+    {
+      "id": "english.lang:19588",
+      "reason": "Keep the continuity between civic gathering spaces.",
+      "proposal": "從古希臘的市民廣場到我們城裡的廣場，這傳統一直沒斷過。",
+      "sourceUtf16Sha256": "27a60468f26fea7e6ec4b845c7c6200046e0bfb9a4c12daad446bdf83b57c9ca",
+      "reviewedTargetUtf16Sha256": "aa80ad679bbd0d909e782234e6e1d4706e3998335096f42ae7426ee58a55c21f"
+    },
+    {
+      "id": "english.lang:19617",
+      "reason": "Use an emphatic observation of the beating in the worker’s register.",
+      "proposal": "這可真是被狠狠揍了一頓。",
+      "sourceUtf16Sha256": "e7a40fb3027c78209f6b67356b097220ada3f5d6ad2104b6b49296cea357d874",
+      "reviewedTargetUtf16Sha256": "f5e20f704b05ceebc83f60a7072b3e964f181a0df938e8db016a09606b6f7c13"
+    },
+    {
+      "id": "english.lang:19623",
+      "reason": "Keep the rhetorical spread of the agitator’s madness.",
+      "proposal": "這下他就沒法讓別人也跟他一樣發瘋了。",
+      "sourceUtf16Sha256": "8202bf4a51e375bd936930bff1623e529dfa3d708a2c6707a27e59d43d3dda39",
+      "reviewedTargetUtf16Sha256": "d1d75d88ad6e1f5efa2edab4a3493a75decf5faa8009653ce66c5c1f621668fb"
+    },
+    {
+      "id": "english.lang:19640",
+      "reason": "Preserve the judgement about the crowd’s peaceful behaviour.",
+      "proposal": "你這暴君！那些人明明是和平聚集的！",
+      "sourceUtf16Sha256": "6d41fbf5408c3941fe07fe45cc17a1387c80989636f8ebb3f06403d82704510e",
+      "reviewedTargetUtf16Sha256": "d257585f8b17da67df6d3c7a49f169a0a7f07b074b0bd19eb9978ff2c255d1f3"
+    },
+    {
+      "id": "english.lang:19645",
+      "reason": "Keep the effect of the speaker’s words.",
+      "proposal": "他說得真讓人信服。也許我們該再想一想。",
+      "sourceUtf16Sha256": "eb36489b906af3a78c2a07ea2bcd96057c1e4cc2cf1fb29c9800634b8f890d37",
+      "reviewedTargetUtf16Sha256": "e2e8c801a55005dcf5117f0bd90a03b57202281a129c4fbb278e8058206a37a6"
+    },
+    {
+      "id": "english.lang:19647",
+      "reason": "Use natural spoken uncertainty.",
+      "proposal": "我原本很肯定倫敦幫是錯的，可是現在……我也說不準了。",
+      "sourceUtf16Sha256": "885c75d4c3636464b4b957d7f145e6d01679f38be1eb05e5b9c060ee8e98abfc",
+      "reviewedTargetUtf16Sha256": "f279c635465aba901835a49a04a2569b59f89a9832ffc20157b6535f94bf62fe"
+    },
+    {
+      "id": "english.lang:19651",
+      "reason": "Keep the speaker’s qualified change of mind.",
+      "proposal": "聽他們這麼一說……也許他們還真說對了。",
+      "sourceUtf16Sha256": "1e81d54d7ce552dbe773067012772e1c80f066c182b84d5bfec09be03dd17918",
+      "reviewedTargetUtf16Sha256": "20f72148c320366e992317de459e7ef1228998e28da6f6f194ae1e8a548e7dc1"
+    },
+    {
+      "id": "english.lang:19690",
+      "reason": "Retain the contrast between late action and no action in the idiom.",
+      "proposal": "唉，晚做總比不做好。",
+      "sourceUtf16Sha256": "a1f280b5ff98f8bb39bf61fab9eae2f330c4d2437495ecc2bac79f5fce313b1f",
+      "reviewedTargetUtf16Sha256": "38691e777e7d88a6ff44aa607c1e2d9cd0a03bdb041bd16bd9b57b08a84d1d02"
+    },
+    {
+      "id": "english.lang:19704",
+      "reason": "Keep survival at stake in the speaker’s objection.",
+      "proposal": "他們怎麼能這樣拿走我們的補給？這可關係到我們能不能活下去！",
+      "sourceUtf16Sha256": "00af2370a868dd8c97fb385d9ff630df6bf778610772565fc9c72b630e58da77",
+      "reviewedTargetUtf16Sha256": "63df0b2fc29bd72576278ef3141eca60bc2fc299ff54addd959e58d31de58d88"
+    },
+    {
+      "id": "english.lang:19709",
+      "reason": "Keep the theft from right under the workers’ noses.",
+      "proposal": "我們辛苦了這麼久才有今天，這些混蛋居然就在我們眼皮底下把東西拿走了！",
+      "sourceUtf16Sha256": "d522df394a71225b17853cb72ac2e91ddf2bc6b1df95b9991b0151f91fcf779d",
+      "reviewedTargetUtf16Sha256": "46b3a3f365c0134e28f76e99795c230582104037ce96f66ab438b7bf164cd044"
+    },
+    {
+      "id": "english.lang:19727",
+      "reason": "Keep failure as the predicted result of yielding to fear.",
+      "proposal": "如果讓恐懼壓倒我們，我們就會失敗！",
+      "sourceUtf16Sha256": "8f5f3b57e456e75c5f1dc2bea9e98f5369d63354c5f151fd9e844aa484e72aef",
+      "reviewedTargetUtf16Sha256": "23ebcf4c6a31b7dac2aabff1deddf5cef68662327442bd9ac5de5f1081b40bce"
+    },
+    {
+      "id": "english.lang:19753",
+      "reason": "Use natural wording for the hope of preventing further bloodshed in both reactions.",
+      "proposal": "希望這樣能避免再有人流血。",
+      "sourceUtf16Sha256": "bee5ad46e56557cb4478b2c4a117fa1b0b222c7979331a6374e33e6da1c02730",
+      "reviewedTargetUtf16Sha256": "855447a64786655a842ea23d1a91ead3b1b0a0e6dc858adcdd074a389a260239"
+    },
+    {
+      "id": "english.lang:19757",
+      "reason": "Use natural wording for the hope of preventing further bloodshed in both reactions.",
+      "proposal": "希望這樣就足以避免再有人流血。",
+      "sourceUtf16Sha256": "39ec7cbf64183f0eb9029eb4737269af7008600434bd20830d5b8b26c0e4ffac",
+      "reviewedTargetUtf16Sha256": "a16ea1d589f5c442fe54c0bb4aacd1d4eb4f0cffef31f57eb3abc07b52a13769"
+    },
+    {
+      "id": "english.lang:19768",
+      "reason": "Retain the declaration of survival in the future.",
+      "proposal": "我們做到了！我們撐過最後一擊！我們會活下去！！",
+      "sourceUtf16Sha256": "4b126e157e50eb32987fc854e17848d9fa1be8666b5510a5f402798f044033d9",
+      "reviewedTargetUtf16Sha256": "c759c84b2c06706361d68883945f004340ec78a77f579c329b12d7740551ad09"
+    },
+    {
+      "id": "english.lang:19797",
+      "reason": "Keep the repeated counterfactual regret in both outcomes.",
+      "proposal": "我們本來還能做得更多。多得多……",
+      "sourceUtf16Sha256": "85dbe1b9da22d68b78b42c0e5e9449522da74df7dd36ceaef65660ceeacdd1d6",
+      "reviewedTargetUtf16Sha256": "4a3b25f3db83d20bcb67695a8fa6aa390472b16f74608ce62e42721e41c395c7"
+    },
+    {
+      "id": "english.lang:19802",
+      "reason": "Preserve the living speaker’s outcry about the sacrifice.",
+      "proposal": "我豁出性命，就為了這種結果？！怎麼會讓方舟凍住？",
+      "sourceUtf16Sha256": "8ffaf09b93b17b3b99b7c8dc4890dfda031c4fba87e6d56f0179d9db435ff7a0",
+      "reviewedTargetUtf16Sha256": "dfb5aaf5874aec63c28e1e9e1bf78e475a0387641e04ea68b3be0b6fcab61579"
+    },
+    {
+      "id": "english.lang:19804",
+      "reason": "Keep the repeated counterfactual regret in both outcomes.",
+      "proposal": "我們本來還能做得更多。多得多……",
+      "sourceUtf16Sha256": "85dbe1b9da22d68b78b42c0e5e9449522da74df7dd36ceaef65660ceeacdd1d6",
+      "reviewedTargetUtf16Sha256": "4a3b25f3db83d20bcb67695a8fa6aa390472b16f74608ce62e42721e41c395c7"
+    },
+    {
+      "id": "english.lang:19807",
+      "reason": "Keep the inability to imagine the current situation.",
+      "proposal": "我無法想像新曼徹斯特現在是什麼光景。",
+      "sourceUtf16Sha256": "cba5596d4b58fbd40e4e0c964a836f0e63d4fd27c61395443806e1240b2dea97",
+      "reviewedTargetUtf16Sha256": "77421c568c8bf21275cc77cc33cfe7ded71176a70f2e5423add1183fefd84866"
+    },
+    {
+      "id": "english.lang:19808",
+      "reason": "Keep the stated failure in the completed tense.",
+      "proposal": "我們什麼也沒保住，連自己的命也沒保住。",
+      "sourceUtf16Sha256": "a895104ecf5e1be1dd6752efad6c642e1d245733d782deb68bfc111467dd4b2e",
+      "reviewedTargetUtf16Sha256": "8534248a097cc54c5547230646d113263a0335af2e52be6a6c49ca3f125e234a"
+    },
+    {
+      "id": "english.lang:19824",
+      "reason": "Keep the speaker’s warning about the cost of leaving.",
+      "proposal": "這些人就這樣去送命，太不值得了。我們本該想辦法攔住他們。",
+      "sourceUtf16Sha256": "6b8c6603adf8547a9e1dec86a9df2db95b2f2a57556bb8cb36cc89c4c6028926",
+      "reviewedTargetUtf16Sha256": "7b586fd40e387dba61e984f4062ea71cd7b7b8395478b2597f0abd5829f5da16"
+    },
+    {
+      "id": "english.lang:19834",
+      "reason": "Keep the judgement retrospective in the victory reaction.",
+      "proposal": "不管代價多大，當時都不能放倫敦幫走。我們做對了。",
+      "sourceUtf16Sha256": "83c6405955378b135ee4f2a4b61ebc8f3e49d24fe184dc328ec991c5f02ae0c5",
+      "reviewedTargetUtf16Sha256": "57cf97bded28d1f9188936735fa2bfcf3f02abc6ce5bec68f6a4f2341edc800d"
+    },
+    {
+      "id": "english.lang:19839",
+      "reason": "Keep the regret about coming distinct from the forecast of death.",
+      "proposal": "我們當初真蠢。現在大家都得死在這鬼地方。 ",
+      "sourceUtf16Sha256": "443a6379844cc02779e8ab8af6f1c86a4adfedcfe4099274d1e3526cff0d7f95",
+      "reviewedTargetUtf16Sha256": "04902747810d6eee7edd8f54b0f7fdf0058afcca351bcda3e566439749eda293"
+    },
+    {
+      "id": "english.lang:19846",
+      "reason": "Keep the admission about the aspects left unconsidered in both protest variants.",
+      "proposal": "我承認，我沒把各方面都考慮到。",
+      "sourceUtf16Sha256": "372046d9e51f1eee2bbe48753467361fb3cb0df5cb31a8b8960859cfea888676",
+      "reviewedTargetUtf16Sha256": "db6d1aa1d9ae039e727eebf39a82dba2f1c8115276da024e8a435c9e57df346f"
+    },
+    {
+      "id": "english.lang:19870",
+      "reason": "Keep the admission about the aspects left unconsidered in both protest variants.",
+      "proposal": "我承認，我沒把各方面都考慮到。",
+      "sourceUtf16Sha256": "372046d9e51f1eee2bbe48753467361fb3cb0df5cb31a8b8960859cfea888676",
+      "reviewedTargetUtf16Sha256": "db6d1aa1d9ae039e727eebf39a82dba2f1c8115276da024e8a435c9e57df346f"
+    }
+  ],
+  "completeFamilies": {
+    "Interaction/CommandConfirmations": 10,
+    "Interaction/Warnings": 5,
+    "Messages/BeaconMessages": 4,
+    "Messages/ChildrenMechanicsNotification": 2,
+    "Messages/EventCold_FrostbiteHard": 2,
+    "Messages/EventCold_FrostbiteLight": 2,
+    "Messages/EventCold_WoodTheft": 2,
+    "Messages/Quest_CreatAmbulatoryFail": 2,
+    "Messages/Quest_CreatAmbulatorySuccess": 2,
+    "Messages/Tutorial": 289,
+    "Messages/WeatherChangeToBlizzardStrong": 2,
+    "Messages/WeatherChangeToBlizzardWeak": 2,
+    "Messages/WorldMap": 11,
+    "Oneliners/Act3": 37,
+    "Oneliners/Cannibalism": 31,
+    "Oneliners/CityRuinsFoundSocialComments": 10,
+    "Oneliners/EndlessMode": 72,
+    "Oneliners/Events_Morale_ManAssaulted": 12,
+    "Oneliners/Extra": 147,
+    "Oneliners/Fails": 44,
+    "Oneliners/FirstAutomaton": 8,
+    "Oneliners/LondoneersLeavingSocialComments": 8,
+    "Oneliners/Londoners_win": 6,
+    "Oneliners/LowHopeSocialComments": 10,
+    "Oneliners/Manifestation_MedicalCare_Protest": 16,
+    "Oneliners/Manifestation_MedicalCare_Unrest": 16
+  },
+  "familyMembershipSha256": "57e881b3d4900bc4f7b4c562fa00e4588766b799c66c5dac28284d1bf8b01678",
+  "keyGroupMembershipSha256": "7b78aee4586316fa7fa673f8082c1527084c21348c49a99a5c7f9bb09204b39f",
+  "wholeValueLocksVerified": [
+    "english.lang:19140",
+    "english.lang:19141",
+    "english.lang:19142",
+    "english.lang:19143",
+    "english.lang:19144",
+    "english.lang:19145",
+    "english.lang:19146",
+    "english.lang:19147",
+    "english.lang:19148",
+    "english.lang:19149",
+    "english.lang:19150",
+    "english.lang:19151",
+    "english.lang:19152",
+    "english.lang:19153",
+    "english.lang:19154",
+    "english.lang:19155",
+    "english.lang:19186",
+    "english.lang:19188",
+    "english.lang:19191",
+    "english.lang:19192",
+    "english.lang:19193",
+    "english.lang:19194",
+    "english.lang:19195",
+    "english.lang:19196",
+    "english.lang:19197",
+    "english.lang:19198",
+    "english.lang:19199",
+    "english.lang:19200",
+    "english.lang:19201",
+    "english.lang:19331",
+    "english.lang:19445",
+    "english.lang:19446",
+    "english.lang:19447",
+    "english.lang:19448",
+    "english.lang:19453",
+    "english.lang:19454"
+  ],
+  "contextChecked": [
+    "Read all paired fields for both Interaction families, every remaining Messages family and the first 13 complete Oneliners families.",
+    "Substitute static samples for return to work, housing, the expedition dispatch and world-map arrival and work states. Render the Generator and central ring road branches as text.",
+    "Verify the tutorial thresholds, build modes, treatment choices, costs, schedules, the two depot labels and the shared storm objective. Preserve all 36 whole-value locks.",
+    "Compare the children, workers and specialists in the storm and civic reactions. Keep the political and religious voices, forecasts, observed events and the exact medical-protest duplicate occurrences."
+  ],
+  "contextOnlyDependencies": {
+    "english.lang:19126": [
+      "english.lang:19125",
+      "english.lang:19127",
+      "english.lang:19135"
+    ],
+    "english.lang:19160": [
+      "english.lang:15367",
+      "english.lang:19297"
+    ],
+    "english.lang:19162": [
+      "english.lang:19161",
+      "english.lang:19171",
+      "english.lang:19372",
+      "english.lang:19373",
+      "english.lang:19379",
+      "english.lang:19380",
+      "english.lang:19381"
+    ],
+    "english.lang:19245": [
+      "english.lang:350",
+      "english.lang:15821",
+      "english.lang:19164",
+      "english.lang:19248",
+      "english.lang:19412"
+    ],
+    "english.lang:19256": [
+      "english.lang:5306",
+      "english.lang:19252",
+      "english.lang:19253",
+      "english.lang:19254",
+      "english.lang:19255"
+    ],
+    "english.lang:19395": [
+      "english.lang:13782",
+      "english.lang:13783",
+      "english.lang:18635",
+      "english.lang:19189",
+      "english.lang:19396",
+      "english.lang:19400",
+      "english.lang:15262"
+    ],
+    "english.lang:19443": [
+      "english.lang:12663",
+      "english.lang:15425",
+      "english.lang:18869",
+      "english.lang:19442",
+      "english.lang:19444"
+    ],
+    "english.lang:19457": [
+      "english.lang:19130",
+      "english.lang:19456",
+      "english.lang:19458",
+      "english.lang:19459"
+    ],
+    "english.lang:19617": [
+      "english.lang:19613",
+      "english.lang:19614",
+      "english.lang:19618",
+      "english.lang:19620",
+      "english.lang:19621"
+    ],
+    "english.lang:19802": [
+      "english.lang:19797",
+      "english.lang:19801",
+      "english.lang:19803",
+      "english.lang:19804",
+      "english.lang:19808"
+    ],
+    "english.lang:19824": [
+      "english.lang:19821",
+      "english.lang:19823",
+      "english.lang:19825",
+      "english.lang:19827",
+      "english.lang:19828"
+    ]
+  },
+  "sourceDiscrepancies": [
+    {
+      "ids": [
+        "english.lang:19163",
+        "english.lang:19386",
+        "english.lang:19388"
+      ],
+      "observation": "The prose storage tutorial explicitly says 300 of every other resource alongside 900 Coal. The separate graphic caption says 300 of every resource. Keep the stated quantities and scopes in both. The rendered arrangement is unverified."
+    }
+  ]
+}
