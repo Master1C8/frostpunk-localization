@@ -205,7 +205,7 @@
       "video": "not-applicable: source videos preserved",
       "publication": "not-authorized",
       "independentReview": "pending separate owner authorization at the editorial gate",
-      "nextAction": "Continue proposal adjudication with semantic receipt 005. Apply accepted changes to authored batches, credits and subtitle cue sheets after the exact decision set is closed. Rebuild and prepare the first immutable dependency closure. Request separate authorization before independent review. Launch only for final localization testing.",
+      "nextAction": "Continue proposal adjudication with semantic receipt 010. Apply accepted changes to authored batches, credits and subtitle cue sheets after the exact decision set is closed. Rebuild and prepare the first immutable dependency closure. Request separate authorization before independent review. Launch only for final localization testing.",
       "measuredUsage": {
         "phase": "static preparation and probe, current High turn",
         "provider": "openai",
@@ -923,6 +923,17 @@
               "output_tokens": 9939,
               "reasoning_output_tokens": 2727,
               "total_tokens": 3336577
+            }
+          },
+          {
+            "phase": "adjudicate semantic receipts 005 to 009 and reconcile the recorded progress",
+            "throughUtc": "2026-11-12T19:25:12.472Z",
+            "counts": {
+              "input_tokens": 3073461,
+              "cached_input_tokens": 3014528,
+              "output_tokens": 6247,
+              "reasoning_output_tokens": 1931,
+              "total_tokens": 3079708
             }
           }
         ],
@@ -2117,7 +2128,7 @@
         "nativeReviewed": 4,
         "mandatoryRegressionUnits": 4151,
         "mandatoryRegressionUnitsReviewed": 4151,
-        "findingsPendingAdjudication": 1574,
+        "findingsPendingAdjudication": 1168,
         "semanticReceipts": [
           {
             "path": "localization/locales/zh-TW/audit/semantic-20261112/001-buildings-events-expeditions-native.json",
@@ -2425,7 +2436,29 @@
           }
         ],
         "completeExpeditionSiteParentsReviewed": 293,
-        "semanticPassStatus": "Complete coordinator source-to-target audit on pinned preflight artifacts. Corrections and independent review pending."
+        "semanticPassStatus": "Complete coordinator source-to-target audit on pinned preflight artifacts. Corrections and independent review pending.",
+        "adjudication": {
+          "status": "In progress on pinned semantic baseline",
+          "findingCount": 1574,
+          "decidedLangFindings": 402,
+          "decidedCreditSpanFindings": 4,
+          "decidedCrossScopeUnits": 12,
+          "semanticReceiptsCovered": 9,
+          "receipts": [
+            {
+              "path": "localization/locales/zh-TW/audit/semantic-20261112/adjudication-01.json",
+              "sha256": "e90564e9a4dc564ad9b8a118afcbdad508d86793a5251422f7a9441190803de4"
+            },
+            {
+              "path": "localization/locales/zh-TW/audit/semantic-20261112/adjudication-02.json",
+              "sha256": "11ac6e0f489db7215ebb9f6a42a1b2301b7a893728e029014c7d885fb0dfd53b"
+            },
+            {
+              "path": "localization/locales/zh-TW/audit/semantic-20261112/adjudication-03.json",
+              "sha256": "6c0caf1ffb383085f9b66f31831741fb7eac8b9b495060c128982f62d030282a"
+            }
+          ]
+        }
       }
     },
     "th": {
