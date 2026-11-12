@@ -78,7 +78,7 @@
         "fontReferenceLanguage": "Chinese",
         "filename": "traditional-chinese-taiwan-vn.lngp"
       },
-      "translatedReviewedUnits": 18123,
+      "translatedReviewedUnits": 18805,
       "sourceDenominator": {
         "orderedLangRecords": 23475,
         "confirmedNativeDisplayUnits": 4,
@@ -205,7 +205,7 @@
       "video": "not-applicable: source videos preserved",
       "publication": "not-authorized",
       "independentReview": "pending separate owner authorization at the editorial gate",
-      "nextAction": "Continue at 18396 with the remaining WorldMap templates, Graphics templates, and complete UIConfig, UnlocksConfig and WorldMapConfig groups. Use the existing tutorial, quest, building and city bindings for linked captions. Keep the nine unlock display values bound to their source dispositions and preserve every serialized identity. Include four native display units, then complete the full semantic audit and request separate authorization before assigning independent review. Reserve game launches for final localization testing.",
+      "nextAction": "Continue at 19125 with complete Interaction and Messages families, then complete Oneliners by its actual group membership. Use the previously bound tutorial, settings, quest, city and building labels for remaining linked captions. Retain earlier special-scene dispositions in overlapping source scopes. Include four native display units, then complete the full semantic audit and request separate authorization before assigning independent review. Reserve game launches for final localization testing.",
       "measuredUsage": {
         "phase": "static preparation and probe, current High turn",
         "provider": "openai",
@@ -517,22 +517,33 @@
               "reasoning_output_tokens": 1944,
               "total_tokens": 6020332
             }
+          },
+          {
+            "phase": "complete WorldMap and graphics templates, UI settings, unlocks, artifacts and settlement upgrades",
+            "throughUtc": "2026-11-12T15:30:57.706Z",
+            "counts": {
+              "input_tokens": 5535017,
+              "cached_input_tokens": 5488640,
+              "output_tokens": 23308,
+              "reasoning_output_tokens": 2617,
+              "total_tokens": 5558325
+            }
           }
         ],
         "laterPhaseBoundary": "Session cumulative deltas by turn. Runtime and authoring in the same later turn are reported as mixed; remaining commit/report tail excluded."
       },
       "draft": {
         "compiledLang": {
-          "path": "dist/zh-TW-065-complete-expedition-sites-verified-20261112/draft-a4bf5ab5b6a8a335.lang",
-          "sha256": "a4bf5ab5b6a8a3359c2ae71efe3611a0c545355a27e822a8f6c6731812ea304a"
+          "path": "dist/zh-TW-066-world-config-verified-20261112/draft-bb47e62607ee535e.lang",
+          "sha256": "bb47e62607ee535eb7074e11cc43c5be36c36560537d3148081dafe552f93e28"
         },
         "verification": {
-          "path": "dist/zh-TW-065-complete-expedition-sites-verified-20261112/verification.json",
-          "sha256": "0df60550bc1d5d57d408326883d76705adc37c86aa4d9e9d5a8787b665e10e15"
+          "path": "dist/zh-TW-066-world-config-verified-20261112/verification.json",
+          "sha256": "834cf9dd6bb250b55a7ae55a8c64103c8997b46e2f11f3baf7e272549dc58fc0"
         },
-        "authoredLangDispositions": 18865,
-        "changedLangRecords": 18123,
-        "intentionalExactLangDispositions": 742,
+        "authoredLangDispositions": 19585,
+        "changedLangRecords": 18805,
+        "intentionalExactLangDispositions": 780,
         "authoredNativeDisplayUnits": 0,
         "completeAuthorEditedSpecialGroups": [
           "FP-COND",
@@ -557,7 +568,7 @@
         "creditsEditableSpans": 201,
         "dateFormatBoundary": "Original date templates 688 and 705 are whole-value locks. Preserve original order with zh-TW month names; actual date consumption and a locale-specific format remain open.",
         "ordinaryTranslation": "started",
-        "command": "python3 -B tools/build_zh_tw_draft.py --output dist/zh-TW-065-complete-expedition-sites-verified-20261112",
+        "command": "python3 -B tools/build_zh_tw_draft.py --output dist/zh-TW-066-world-config-verified-20261112",
         "sharedCompilerRegression": {
           "es419LangSha256": "99a0df682f355b032db1368673349111b4e451582833a1c88e21a07d68a5fa5b",
           "result": "exact accepted final resource reproduced"
@@ -642,18 +653,12 @@
         ],
         "verifiedDelta": {
           "previousCompiledLang": {
-            "path": "dist/zh-TW-064-cities-expeditions-verified-20261112/draft-5f79a8c5277b305e.lang",
-            "sha256": "5f79a8c5277b305e5c21bc284107f185672a98da01f01b5dba6190ad82ca7668"
+            "path": "dist/zh-TW-065-complete-expedition-sites-verified-20261112/draft-a4bf5ab5b6a8a335.lang",
+            "sha256": "a4bf5ab5b6a8a3359c2ae71efe3611a0c545355a27e822a8f6c6731812ea304a"
           },
-          "newDispositions": 1476,
-          "newChangedRecords": 1457,
-          "correctedPreviouslyAuthoredRecords": [
-            "english.lang:12468",
-            "english.lang:7090",
-            "english.lang:7094",
-            "english.lang:7098"
-          ],
-          "newIntentionalExactDispositions": 19
+          "newDispositions": 720,
+          "newChangedRecords": 682,
+          "newIntentionalExactDispositions": 38
         },
         "specialSceneGate": {
           "status": "passed for ordinary translation",
@@ -1031,21 +1036,27 @@
           "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Story",
           "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/TechHaven",
           "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Winterhome",
-          "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED"
+          "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED",
+          "Generated/Templates/GameEntities/WorldMap/Expeditions",
+          "Generated/Templates/GameEntities/WorldMap/OutpostTransports",
+          "Generated/Templates/GameEntities/WorldMap/SurvivorGroups",
+          "Generated/Templates/Graphics",
+          "Generated/UIConfig",
+          "Generated/UnlocksConfig",
+          "Generated/WorldMapConfig"
         ],
-        "ordinaryLangDispositions": 17555,
+        "ordinaryLangDispositions": 18284,
         "latestAuthoredFontCoverage": {
-          "path": "dist/zh-TW-065-complete-expedition-sites-verified-20261112/authored-font-coverage.json",
-          "sha256": "9ec3526d34b5088ffd2f41e20126f4a23c3c6297cf2ced19181f721391915582",
-          "rowsChecked": 1461,
-          "distinctCodepointsPerCandidateRole": 1055,
+          "path": "dist/zh-TW-066-world-config-verified-20261112/authored-font-coverage.json",
+          "sha256": "28d67e36183b328987f5140ba45a33e71ea1215232f72ec165c01767a3c1394a",
+          "rowsChecked": 682,
+          "distinctCodepointsPerCandidateRole": 1247,
           "candidateRolesWithoutMissingInk": 4,
           "checkedNarrativeRelations": [
-            "Seven convoy captions, American ship names and the dated Winterhome bridge inscription",
-            "Six quest landmark bindings and distinct machinery operation states",
-            "Arks narrative stages and distinct Manchester and New Manchester captions",
-            "Winterhome vehicle damage, transport accessibility and extraction conditions",
-            "Nineteen exact legacy values, source conditions and open and sealed storm shelter variants"
+            "Relief team labels, graphics tier labels and 38 exact source markers and empty values",
+            "Difficulty axis comparisons, five existing UI formats and seven translated unlock display values",
+            "Seventeen artifact triples, exact First Folio, document paragraph structure and source name tokens",
+            "Settlement shipments, exclusive upgrades, signed amounts, duplicate reward line and legacy task modes"
           ],
           "boundary": "Newly changed LANG values after stripping recognized format tokens and whitespace. Candidate face ink only. Runtime font selection, fallback, glyph shape and layout remain pending."
         },
@@ -1322,7 +1333,8 @@
               "english.lang:14000"
             ],
             "previousContextIds": [],
-            "pendingLabelIds": [
+            "pendingLabelIds": [],
+            "verifiedLabelIds": [
               "english.lang:18869",
               "english.lang:18907",
               "english.lang:18947"
@@ -1373,7 +1385,8 @@
           "Basic Docks": {
             "target": "基本碼頭",
             "buildingId": "english.lang:15542",
-            "pendingLabelIds": [
+            "pendingLabelIds": [],
+            "verifiedLabelIds": [
               "english.lang:18506",
               "english.lang:18510",
               "english.lang:18514",
@@ -1412,7 +1425,104 @@
         "expeditionSiteSourceNotes": {
           "english.lang:16643": "The depleted stage caption says Rock Bridge. The display and unvisited captions at 16645 and 16646 say Rock Ridge. Preserve both names under their original occurrences."
         },
-        "completeExpeditionSiteDispositions": 2346
+        "completeExpeditionSiteDispositions": 2346,
+        "completeTemplateDispositions": 3141,
+        "completeUiConfigDispositions": 91,
+        "completeWorldMapConfigDispositions": 389,
+        "completeUnlockDisplayDispositions": 9,
+        "unlockCatalogVerification": {
+          "path": "localization/assets/common/configs/frostpunkunlocksconfig.bin",
+          "sha256": "c1819f62335e60414916639d2b808000390a2f8e17ba13bfe9a22038f28c1b40",
+          "binaryRecords": 233,
+          "orderedRoundTrip": "exact",
+          "displayBindings": [
+            {
+              "symbol": "SociotechButton",
+              "guid": "0175a1b425655ba9834471bc47f0098e",
+              "sourceId": "english.lang:18729",
+              "key": "Generated/UnlocksConfig/Unlocks/SociotechButton/Display name",
+              "sourceStart": 4,
+              "sourceEnd": 101
+            },
+            {
+              "symbol": "CataclysmPanel",
+              "guid": "e807277d29db0d816b4d64d8553388cc",
+              "sourceId": "english.lang:18727",
+              "key": "Generated/UnlocksConfig/Unlocks/CataclysmPanel/Display name",
+              "sourceStart": 101,
+              "sourceEnd": 196
+            },
+            {
+              "symbol": "TechTreeButton",
+              "guid": "3fccb9262edb51b42b480bf7084f52fa",
+              "sourceId": "english.lang:18730",
+              "key": "Generated/UnlocksConfig/Unlocks/TechTreeButton/Display name",
+              "sourceStart": 196,
+              "sourceEnd": 291
+            },
+            {
+              "symbol": "IdeologyTree",
+              "guid": "5e6405abe7c725bec74e6e6a3efba27a",
+              "sourceId": "english.lang:18728",
+              "key": "Generated/UnlocksConfig/Unlocks/IdeologyTree/Display name",
+              "sourceStart": 291,
+              "sourceEnd": 382
+            },
+            {
+              "symbol": "[Winterhome] DreadnoughtResources",
+              "guid": "1b7824df1e3ef1b6fb42dbc22f951e2b",
+              "sourceId": "english.lang:18732",
+              "key": "Generated/UnlocksConfig/Unlocks/[Winterhome] DreadnoughtResources/Display name",
+              "sourceStart": 590,
+              "sourceEnd": 723
+            },
+            {
+              "symbol": "[Winterhome] Evacuation Center",
+              "guid": "406cfaed00e6619c244c0b2093751b50",
+              "sourceId": "english.lang:18733",
+              "key": "Generated/UnlocksConfig/Unlocks/[Winterhome] Evacuation Center/Display name",
+              "sourceStart": 1001,
+              "sourceEnd": 1128
+            },
+            {
+              "symbol": "[Winterhome] EvacuationCenterResourcesUI",
+              "guid": "a26ba5bd41783cb2e0431084b04a9e1d",
+              "sourceId": "english.lang:18735",
+              "key": "Generated/UnlocksConfig/Unlocks/[Winterhome] EvacuationCenterResourcesUI/Display name",
+              "sourceStart": 2680,
+              "sourceEnd": 2827
+            },
+            {
+              "symbol": "[Winterhome] EvacuationCenterCoalUI",
+              "guid": "07946d34665d42bbbc430f11222ad355",
+              "sourceId": "english.lang:18734",
+              "key": "Generated/UnlocksConfig/Unlocks/[Winterhome] EvacuationCenterCoalUI/Display name",
+              "sourceStart": 2827,
+              "sourceEnd": 2964
+            },
+            {
+              "symbol": "TechnologyPanelOpened",
+              "guid": "1e123c4139e97c8d734d685824de5e63",
+              "sourceId": "english.lang:18731",
+              "key": "Generated/UnlocksConfig/Unlocks/TechnologyPanelOpened/Display name",
+              "sourceStart": 3302,
+              "sourceEnd": 3411
+            }
+          ],
+          "boundary": "Typed catalog-reference binding. Actual reachability and rendering remain pending.",
+          "existingCodecTestsPassed": 5,
+          "changedDisplayValues": 7,
+          "emptyDisplayValues": 2
+        },
+        "verifiedReliefTeamLabelIds": [
+          "english.lang:18418",
+          "english.lang:18419",
+          "english.lang:18420"
+        ],
+        "worldMapSourceNotes": {
+          "english.lang:19014": "The source repeats the 100 Coal reward in two clauses on separate lines. Preserve both.",
+          "english.lang:18906": "The two closing stops are present in the source."
+        }
       }
     },
     "th": {
