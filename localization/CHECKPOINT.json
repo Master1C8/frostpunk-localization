@@ -78,7 +78,7 @@
         "fontReferenceLanguage": "Chinese",
         "filename": "traditional-chinese-taiwan-vn.lngp"
       },
-      "translatedReviewedUnits": 271,
+      "translatedReviewedUnits": 1112,
       "sourceDenominator": {
         "orderedLangRecords": 23475,
         "confirmedNativeDisplayUnits": 4,
@@ -110,7 +110,7 @@
         "rowsWithProtectedSpans": 2002,
         "specialSceneGroups": 11,
         "distinctSpecialSceneLangIds": 2283,
-        "reviewedZhTWSpecialSceneGroups": 9,
+        "reviewedZhTWSpecialSceneGroups": 10,
         "nativeSourceIds": [
           "native.__ustring:20364802",
           "native.__ustring:20365028",
@@ -190,7 +190,7 @@
       "video": "not-applicable: source videos preserved",
       "publication": "not-authorized",
       "independentReview": "pending separate owner authorization at the editorial gate",
-      "nextAction": "Finish the remaining cinematic baskets and dynamic groups directly from English using the pinned locale configuration. Close the full special-case decision gate before ordinary translation. Reserve game launches for final localization testing.",
+      "nextAction": "Complete the remaining registered dynamic groups from the pinned English inventory. Review the full dynamic adaptation contract and close the eleven-case decision gate before ordinary translation. Reserve game launches for final localization testing.",
       "measuredUsage": {
         "phase": "static preparation and probe, current High turn",
         "provider": "openai",
@@ -227,25 +227,37 @@
               "reasoning_output_tokens": 8242,
               "total_tokens": 11747071
             }
+          },
+          {
+            "phase": "cinematic authoring and first dynamic HUD batch",
+            "throughUtc": "2026-11-12T10:44:26.637Z",
+            "counts": {
+              "input_tokens": 5532647,
+              "cached_input_tokens": 5495808,
+              "output_tokens": 17085,
+              "reasoning_output_tokens": 3819,
+              "total_tokens": 5549732
+            }
           }
         ],
         "laterPhaseBoundary": "Session cumulative deltas by turn. Runtime and authoring in the same later turn are reported as mixed; remaining commit/report tail excluded."
       },
       "draft": {
         "compiledLang": {
-          "path": "dist/zh-TW-006-general-cinematics-verified-20261112/draft-6a3611c45e5b692f.lang",
-          "sha256": "6a3611c45e5b692fce269c1e87a97f4818e7190be84e1218fd47a1aa62fc29f0"
+          "path": "dist/zh-TW-010-edited-verified-20261112/draft-56907925ff772b75.lang",
+          "sha256": "56907925ff772b75a116ed71b3be87baac08fc3c68a2c9d26f5de495e79cb360"
         },
         "verification": {
-          "path": "dist/zh-TW-006-general-cinematics-verified-20261112/verification.json",
-          "sha256": "1d1244d997873ba5b4806a5cad386496706cd17f15d249e42ad5e854f05d9295"
+          "path": "dist/zh-TW-010-edited-verified-20261112/verification.json",
+          "sha256": "1bb9655b1858adb21d86fa141d18f55e66e4040791217d70fccd94cfc845aea2"
         },
-        "authoredLangDispositions": 274,
-        "changedLangRecords": 271,
-        "intentionalExactLangDispositions": 3,
+        "authoredLangDispositions": 1156,
+        "changedLangRecords": 1112,
+        "intentionalExactLangDispositions": 44,
         "authoredNativeDisplayUnits": 0,
         "completeAuthorEditedSpecialGroups": [
           "FP-COND",
+          "FP-CINEMATIC",
           "FP-SUBTITLE",
           "FP-FOLIO",
           "FP-TRAIN",
@@ -256,8 +268,7 @@
           "FP-CN-GREETINGS"
         ],
         "pendingSpecialGroups": [
-          "FP-DYNAMIC",
-          "FP-CINEMATIC"
+          "FP-DYNAMIC"
         ],
         "partialDynamicGroups": [
           "dateMonthDependencyGroup",
@@ -268,7 +279,7 @@
         "creditsEditableSpans": 201,
         "dateFormatBoundary": "Original date templates 688 and 705 are whole-value locks. Preserve original order with zh-TW month names; actual date consumption and a locale-specific format remain open.",
         "ordinaryTranslation": "not-run pending reviewed special-case completion",
-        "command": "python3 -B tools/build_zh_tw_draft.py --output dist/zh-TW-006-general-cinematics-verified-20261112",
+        "command": "python3 -B tools/build_zh_tw_draft.py --output dist/zh-TW-010-edited-verified-20261112",
         "sharedCompilerRegression": {
           "es419LangSha256": "99a0df682f355b032db1368673349111b4e451582833a1c88e21a07d68a5fa5b",
           "result": "exact accepted final resource reproduced"
@@ -279,11 +290,11 @@
             "registered": 99
           },
           "FP-DYNAMIC": {
-            "authored": 75,
+            "authored": 224,
             "registered": 1351
           },
           "FP-CINEMATIC": {
-            "authored": 78,
+            "authored": 840,
             "registered": 840
           },
           "FP-SUBTITLE": {
@@ -320,11 +331,55 @@
           }
         },
         "completedCinematicBaskets": [
+          "Faith",
           "General",
           "FaithGeneral",
           "OrderGeneral",
-          "NeutralGeneral"
-        ]
+          "NeutralGeneral",
+          "Order",
+          "Neutral",
+          "Neutral_PM",
+          "FaithMixed",
+          "NeutralSmallCommunity",
+          "OrderMixed",
+          "TinyCommunityNeutral",
+          "Refugees",
+          "TechHaven",
+          "Winterhome",
+          "Builders - neutral",
+          "DLC3"
+        ],
+        "emptyCinematicBaskets": [
+          "Builders - servitude [placeholder]",
+          "Builders - terror [placeholder]"
+        ],
+        "firstDynamicHudPrefixes": [
+          "UI/OtherPanels/Economy/",
+          "UI/OtherPanels/Notifications/",
+          "UI/OtherPanels/Population/",
+          "UI/OtherPanels/Report/",
+          "UI/OtherPanels/TechnologyHUD/",
+          "UI/OtherPanels/Time/",
+          "UI/PersistentNotifications/"
+        ],
+        "verifiedDelta": {
+          "previousCompiledLang": {
+            "path": "dist/zh-TW-006-general-cinematics-verified-20261112/draft-6a3611c45e5b692f.lang",
+            "sha256": "6a3611c45e5b692fce269c1e87a97f4818e7190be84e1218fd47a1aa62fc29f0"
+          },
+          "newDispositions": 882,
+          "newChangedRecords": 841,
+          "lastEditOrdinals": [
+            1243,
+            1916,
+            1926,
+            1927,
+            22429,
+            22548,
+            22558,
+            22562
+          ]
+        }
       }
     },
     "th": {
