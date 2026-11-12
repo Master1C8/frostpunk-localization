@@ -78,14 +78,14 @@
         "fontReferenceLanguage": "Chinese",
         "filename": "traditional-chinese-taiwan-vn.lngp"
       },
-      "translatedReviewedUnits": 22035,
+      "translatedReviewedUnits": 22614,
       "sourceDenominator": {
         "orderedLangRecords": 23475,
         "confirmedNativeDisplayUnits": 4,
         "totalDispositions": 23479
       },
       "status": "needs-review",
-      "currentStage": "translate-edit",
+      "currentStage": "editorial",
       "date": "2026-11-12",
       "configuration": {
         "path": "localization/locales/zh-TW/config.json",
@@ -96,8 +96,8 @@
         "probe": "passed",
         "source": "passed",
         "glossary": "passed",
-        "translate-edit": "needs-review",
-        "editorial": "not-run",
+        "translate-edit": "passed",
+        "editorial": "needs-review",
         "resources": "not-run",
         "package": "not-run",
         "runtime": "needs-review",
@@ -205,7 +205,7 @@
       "video": "not-applicable: source videos preserved",
       "publication": "not-authorized",
       "independentReview": "pending separate owner authorization at the editorial gate",
-      "nextAction": "Complete the remaining 583 UI dispositions in SelectionPanel (419), Tooltips (126) and WorldMapSelectionPanel (38). Use bound captions and keep prior special-scene dispositions wherever the ordinary groups overlap. Include four native display units, then complete the full semantic audit and request separate authorization before assigning independent review. Reserve game launches for final localization testing.",
+      "nextAction": "Rebuild and freeze the complete 23479-unit audit corpus with exact source and target bindings, unchanged reasons, and the mandatory regression catalog. Complete the single full semantic audit, rebuild accepted corrections with exact dependency closure, and request separate authorization before assigning independent review. Reserve game launches for final localization testing.",
       "measuredUsage": {
         "phase": "static preparation and probe, current High turn",
         "provider": "openai",
@@ -583,22 +583,33 @@
               "reasoning_output_tokens": 1419,
               "total_tokens": 3287442
             }
+          },
+          {
+            "phase": "complete LANG and four native display drafts",
+            "throughUtc": "2026-11-12T16:29:14.570Z",
+            "counts": {
+              "input_tokens": 5654553,
+              "cached_input_tokens": 5598080,
+              "output_tokens": 19653,
+              "reasoning_output_tokens": 2213,
+              "total_tokens": 5674206
+            }
           }
         ],
         "laterPhaseBoundary": "Session cumulative deltas by turn. Runtime and authoring in the same later turn are reported as mixed; remaining commit/report tail excluded."
       },
       "draft": {
         "compiledLang": {
-          "path": "dist/zh-TW-071-menu-panels-upgrades-verified-20261112/draft-bcd37a21f250fb48.lang",
-          "sha256": "bcd37a21f250fb484c5ff97639a7b90458938505ca722bffc619ab3d18b16fa4"
+          "path": "dist/zh-TW-072-full-lang-draft-v2-20261112/draft-7cce0c36268e3ccb.lang",
+          "sha256": "7cce0c36268e3ccb832c6ad4cce55d98cee909a547f1fd75fa3ab6ee5df4740d"
         },
         "verification": {
-          "path": "dist/zh-TW-071-menu-panels-upgrades-verified-20261112/verification.json",
-          "sha256": "89aef15520c0d74a531a7051f7a22d1126cc0fbc892edac28a246ae6efb2d653"
+          "path": "dist/zh-TW-072-full-lang-draft-v2-20261112/verification.json",
+          "sha256": "78fc732b50045d90dc39a19a8b529b01d2d4d7181e05b166c64ac9e01678df7e"
         },
-        "authoredLangDispositions": 22892,
-        "changedLangRecords": 22035,
-        "intentionalExactLangDispositions": 857,
+        "authoredLangDispositions": 23475,
+        "changedLangRecords": 22614,
+        "intentionalExactLangDispositions": 861,
         "authoredNativeDisplayUnits": 0,
         "completeAuthorEditedSpecialGroups": [
           "FP-COND",
@@ -623,7 +634,7 @@
         "creditsEditableSpans": 201,
         "dateFormatBoundary": "Original date templates 688 and 705 are whole-value locks. Preserve original order with zh-TW month names; actual date consumption and a locale-specific format remain open.",
         "ordinaryTranslation": "started",
-        "command": "python3 -B tools/build_zh_tw_draft.py --output dist/zh-TW-071-menu-panels-upgrades-verified-20261112",
+        "command": "python3 -B tools/build_zh_tw_draft.py --output dist/zh-TW-072-full-lang-draft-v2-20261112",
         "sharedCompilerRegression": {
           "es419LangSha256": "99a0df682f355b032db1368673349111b4e451582833a1c88e21a07d68a5fa5b",
           "result": "exact accepted final resource reproduced"
@@ -708,12 +719,12 @@
         ],
         "verifiedDelta": {
           "previousCompiledLang": {
-            "path": "dist/zh-TW-070-population-technologies-verified-20261112/draft-20916ea655ad294b.lang",
-            "sha256": "20916ea655ad294b90d15d8be681340c88cca098dce8738978e7adef4c02c3a2"
+            "path": "dist/zh-TW-071-menu-panels-upgrades-verified-20261112/draft-bcd37a21f250fb48.lang",
+            "sha256": "bcd37a21f250fb484c5ff97639a7b90458938505ca722bffc619ab3d18b16fa4"
           },
-          "newDispositions": 577,
-          "newChangedRecords": 557,
-          "newIntentionalExactDispositions": 20
+          "newDispositions": 583,
+          "newChangedRecords": 579,
+          "newIntentionalExactDispositions": 4
         },
         "specialSceneGate": {
           "status": "passed for ordinary translation",
@@ -1146,44 +1157,41 @@
           "UI/Quest",
           "UI/Tables",
           "UI/Trackers",
-          "Upgrades"
+          "Upgrades",
+          "UI/SelectionPanel",
+          "UI/Tooltips",
+          "UI/WorldMapSelectionPanel"
         ],
-        "ordinaryLangDispositions": 21873,
+        "ordinaryLangDispositions": 22625,
         "latestAuthoredFontCoverage": {
-          "path": "dist/zh-TW-071-menu-panels-upgrades-verified-20261112/authored-font-coverage.json",
-          "sha256": "30b60d46a107cf5f0a2631cb138e1fe444cf8fca174ea2cf94b9b069476d28cf",
-          "rowsChecked": 557,
-          "distinctCodepointsPerCandidateRole": 811,
+          "path": "dist/zh-TW-072-full-lang-draft-v2-20261112/authored-font-coverage.json",
+          "sha256": "5727d3b7550efb1833a39c50d612156a4020e5be7a074de61258e7a860be0a19",
+          "rowsByGroup": {
+            "syntheticText": 0,
+            "newChangedRows": 579,
+            "completeAuthoredChangedLang": 22614,
+            "nativeDisplay": 4,
+            "explicitUnchangedDisplayCandidates": 57
+          },
+          "distinctCodepointsPerCandidateRole": {
+            "newChangedRows": 678,
+            "completeAuthoredChangedLang": 2773,
+            "nativeDisplay": 18,
+            "explicitUnchangedDisplayCandidates": 73
+          },
           "candidateRolesWithoutMissingInk": 4,
           "checkedNarrativeRelations": [
-            "Menu, settings, built-in autonyms, keyboard text, temperature unit symbols and compact durations",
-            "Scenario, DLC, patch headings, survivor saving variants and previously authored patch notes",
-            "Construction, economy, notifications, Photo Mode controls, settlements and technology panel bindings",
-            "Equivalent persistent warnings, tables, trackers and legacy upgrade manufacturing text",
-            "Twenty explicit unchanged display labels and previously authored special cases"
+            "Resident, palliative care and working-condition captions and related controls",
+            "Cabins and provisions, escalation of Generator damage, and Repair Station staffing and repair time",
+            "Fixed literals, worker counters, legacy difficulty and shift ranges, and world map alternatives",
+            "Native dilemma prefix and its LANG wording, UTF-16 slots and preserved generated save stem"
           ],
-          "boundary": "Newly changed LANG values after stripping recognized format tokens and whitespace. Candidate face ink only. Runtime font selection, fallback, glyph shape and layout remain pending.",
+          "boundary": "Static candidate face ink after removing recognized control tokens and whitespace. Includes all changed LANG, nonlocked exact dispositions, and all four native display values. Runtime assignment, fallback and layout remain pending.",
           "exactSourceIds": [
-            "english.lang:22032",
-            "english.lang:22033",
-            "english.lang:22036",
-            "english.lang:22037",
-            "english.lang:22225",
-            "english.lang:22228",
-            "english.lang:22229",
-            "english.lang:22230",
-            "english.lang:22232",
-            "english.lang:22233",
-            "english.lang:22234",
-            "english.lang:22235",
-            "english.lang:22236",
-            "english.lang:22237",
-            "english.lang:22238",
-            "english.lang:22239",
-            "english.lang:22240",
-            "english.lang:22241",
-            "english.lang:22242",
-            "english.lang:22243"
+            "english.lang:22686",
+            "english.lang:22928",
+            "english.lang:22985",
+            "english.lang:22990"
           ]
         },
         "completeDilemmaDispositions": 9125,
@@ -1691,9 +1699,7 @@
           "Technologies": 231,
           "Tutorial": 23
         },
-        "remainingLangDispositionsByRoot": {
-          "UI": 583
-        },
+        "remainingLangDispositionsByRoot": {},
         "completedInterfaceAndUpgradeDispositions": {
           "UI/Buttons": 33,
           "UI/DemolishPainter": 2,
@@ -1709,10 +1715,43 @@
           "UI/Trackers": 8,
           "Upgrades": 8
         },
-        "remainingLangDispositionsByGroup": {
-          "UI/SelectionPanel": 419,
-          "UI/Tooltips": 126,
-          "UI/WorldMapSelectionPanel": 38
+        "remainingLangDispositionsByGroup": {},
+        "completedFinalInterfaceDispositions": {
+          "UI/SelectionPanel": 547,
+          "UI/Tooltips": 153,
+          "UI/WorldMapSelectionPanel": 52
+        },
+        "totalAuthoredDispositions": 23479
+      },
+      "nativeDisplayDraft": {
+        "path": "localization/locales/zh-TW/native-text/authored.json",
+        "sha256": "cf19a718466c2c64f8274f091236886bf79083e906441bf6e675e49992429d03",
+        "staticReceipt": "dist/zh-TW-selection-work-20261112/native-static-checks.json",
+        "staticReceiptSha256": "d35792b3dd4ee326f1b302bbd225c618a04d57cdee0c15bc460431297437f3c1",
+        "confirmedDisplayUnits": 4,
+        "changedDisplayUnits": 3,
+        "intentionalUnchangedDisplayUnits": 1,
+        "candidateUnsignedSha256": "464da5ea3952794e24e895a79d2fc150b5b166024aab40c1ca0b94e6c4cef9ef",
+        "boundary": "In-memory fixed-slot read-back. Locale bridge, visible output and independent semantic acceptance are pending."
+      },
+      "editorial": {
+        "semanticCoverageCredited": 0,
+        "totalRequiredUnits": 23479,
+        "knownTermConsistencyCandidates": [
+          {
+            "sourceIds": [
+              "english.lang:21949",
+              "english.lang:23107"
+            ],
+            "description": "Review the differing renderings of Logistical limit with its tutorial, dynamic formatter and message dependencies."
+          }
+        ],
+        "rebuildVerification": {
+          "path": "dist/zh-TW-072-semantic-preflight-rebuild-20261112/verification.json",
+          "sha256": "5d62782010d1320b866c77a2d3613564b26a56fc71433e66011731e536cdc720",
+          "compiledLangSha256": "7cce0c36268e3ccb832c6ad4cce55d98cee909a547f1fd75fa3ab6ee5df4740d",
+          "compiledBytesEqual": true,
+          "receiptFieldsExceptArtifactPathEqual": true
         }
       }
     },
