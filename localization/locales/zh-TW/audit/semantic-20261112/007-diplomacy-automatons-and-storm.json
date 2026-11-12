@@ -1,0 +1,374 @@
+{
+  "schemaVersion": 1,
+  "locale": "zh-TW",
+  "reviewer": {
+    "provider": "openai",
+    "name": "gpt-6.1-sol",
+    "reasoning": "high"
+  },
+  "reviewKind": "coordinator paired semantic audit, partial coverage",
+  "manifest": {
+    "path": "dist/zh-TW-semantic-20261112/manifest.json",
+    "sha256": "453a86c64cd482665863281335a0a4c681615a25792f721b1afc4c5ca4ba62eb"
+  },
+  "targetLangSha256": "7cce0c36268e3ccb832c6ad4cce55d98cee909a547f1fd75fa3ab6ee5df4740d",
+  "nativeDraftSha256": "cf19a718466c2c64f8274f091236886bf79083e906441bf6e675e49992429d03",
+  "ranges": [
+    {
+      "first": 4666,
+      "last": 5549
+    }
+  ],
+  "nativeContexts": [],
+  "langReviewed": 884,
+  "nativeReviewed": 0,
+  "regressionsReviewedInScope": 158,
+  "reviewedIdsSha256": "6ef4c40d73363152a40e82ed433f8a0cd0d6830b7c5747d359ac2140daae0c78",
+  "reviewedPairedRowsSha256": "937fb0666593f28952b46ea4a2052a2e03bbc4f3d187d59159d99ddcd943988d",
+  "findings": [
+    {
+      "id": "english.lang:4679",
+      "reason": "This greeting addresses the other settlement over the communication screen. Use the same collective addressee as the neighboring exchanges.",
+      "proposal": "{CITY_NAME}，很高興聽到你們的聲音。什麼事？",
+      "sourceUtf16Sha256": "b29da2364c2bd5b796050853a281bb335c03e0720b1f0029435d56b537564a28",
+      "reviewedTargetUtf16Sha256": "6b7bea442b3ab1a9aa428e5410b741562d833435c10470691445164bf08f299f"
+    },
+    {
+      "id": "english.lang:4682",
+      "reason": "Retain the request for people to assist with the work and make the clause read naturally with the colored phrase in place.",
+      "proposal": "如果你們能幫忙修補|#color=FFCD00|我們的臨時住處|#defaultcolor|，再|#color=FFCD00|派人來幫忙|#defaultcolor|分擔些工作，我們會很感激。",
+      "sourceUtf16Sha256": "d0d2bebdae0112dee175754ee986a091146fb7ed72c8ba0b496d2e02056fdf7e",
+      "reviewedTargetUtf16Sha256": "7b4f611ab87cc9f3276b24dd3bd022d612030576540bf8693feb894665ae88a7"
+    },
+    {
+      "id": "english.lang:4685",
+      "reason": "The settlement both lacks the facilities and urgently needs them. Restore both facts in natural speech.",
+      "proposal": "有幾項基本設施我們還沒有，眼下又急著用。如果你們能協助建立|#color=FFCD00|基本醫療照護|#defaultcolor|，我們會很感激。接下來就能考慮增加煤炭產量。為此，得重建一座|#color=FFCD00|煤礦場|#defaultcolor|。",
+      "sourceUtf16Sha256": "62f1a0035c03724e0402320880bd1c28f17d858002cc3c2bdb0aeaf356b837ed",
+      "reviewedTargetUtf16Sha256": "bccde414aab53ae63f7d049e9e4cd814b9a7dddc6e815335b5024e58b51aac9a"
+    },
+    {
+      "id": "english.lang:4688",
+      "reason": "Describe the collective risk posed by illness. The previous stage established basic healthcare.",
+      "proposal": "疾病的威脅已經解除，我們該專心改善生活，建一座|#color=FFCD00|伙房|#defaultcolor|。也希望有|#color=FFCD00|更好的住處|#defaultcolor|禦寒，大家都受夠了四處漏風的破屋。",
+      "sourceUtf16Sha256": "b212981abfce387668ed6938d01336e72861bb9ab16e6193d52403beed6200c8",
+      "reviewedTargetUtf16Sha256": "698a462a6ab3b604a5fb33fcbc8ad7ecf884ff0dcf1200b29d275e0dc17070ac"
+    },
+    {
+      "id": "english.lang:4730",
+      "reason": "Address the other settlement collectively, consistent with the first-contact and request variants.",
+      "proposal": "{CITY_NAME}，你們好。想談什麼事？",
+      "sourceUtf16Sha256": "12c022cdbe2298bdb31a51d8ab4773ecf165f66d155976437835cedf8706e23f",
+      "reviewedTargetUtf16Sha256": "5406f50ac9f4091a43d54e2f6ab5f21107c8c825f592720438ab454ddc6b873e"
+    },
+    {
+      "id": "english.lang:4790",
+      "reason": "The proposed sawmill increases production specifically for trade.",
+      "proposal": "要多生產些木材來交易，唯一的辦法就是建一座像樣的|#color=FFCD00|鋸木廠|#defaultcolor|。還得有合適的住處，才能解決|#color=FFCD00|住宿問題|#defaultcolor|。",
+      "sourceUtf16Sha256": "2d8d5113c7403d766c9dc05dace8fa2742dad6eb44c3cb320ffc13f33b87360c",
+      "reviewedTargetUtf16Sha256": "9ee2e408fc4d6f6595fc1ae9c2b70d4dfcd701c5837c1dbe359c5db929dce6c7"
+    },
+    {
+      "id": "english.lang:4834",
+      "reason": "The warning gives a near-term window, not a delay until a set number of days has elapsed.",
+      "proposal": "地平線上出現了一場風暴。它這幾天內就會抵達我們的城市。我們得召回所有斥候，為致命的嚴寒做好準備。",
+      "sourceUtf16Sha256": "817e2e88c697e40999edf8fb45273931f95decae2b56b30a4598c4632ffd62b3",
+      "reviewedTargetUtf16Sha256": "2f4e75636addc776dac3074ee271363085adc3b76024d4e4eb7316f01e2a1f45"
+    },
+    {
+      "id": "english.lang:4849",
+      "reason": "The crew discovers that some large parts are out of specification during the rush. The source leaves how they became that way unstated.",
+      "proposal": "上一階段趕工時，才發現有些大型構件稍微不合規格。要裝進去，只能用錘子敲到定位，有幾個構件也因此彎了。沒有備品，我們還是裝了上去。只希望能量塔的效率不會受太大影響。",
+      "sourceUtf16Sha256": "736deb8723df314b2a23c0e52c09ae459e0d0c840531c82bd7bd414e2637d637",
+      "reviewedTargetUtf16Sha256": "c58e984e728154a402c8aee85ebe32526fa7d4139c05e5643f351a22e439d412"
+    },
+    {
+      "id": "english.lang:4869",
+      "reason": "Keep the worker’s claim about being a snitch and his justification for reporting bad practices.",
+      "proposal": "長官，有名工人來和您談上一階段趕工時出現的問題。我們擔心這些事會影響能量塔的效率。\n\n「我可不是個告密的，不過上頭叫我看到不當做法就要回報，對吧？另一隊那些懶鬼先把木板、木條、填縫麻絲之類的垃圾丟出欄杆，後來連這都嫌麻煩，液壓平衡器連出廠包裝都沒拆就直接裝了上去。」",
+      "sourceUtf16Sha256": "5a2b3149843829e061d6fc40f3d216e16c56cc8de14716fc854c669bdbd2ac88",
+      "reviewedTargetUtf16Sha256": "b19a42cfa1dbc07f2afcdd88132d5bfa044c834c19d48041a0e3a638d4c3dd11"
+    },
+    {
+      "id": "english.lang:4883",
+      "reason": "Keep the necessity of cutting corners. The source does not supply an independent goal of saving labor.",
+      "proposal": "完工了。儘管困難重重，我們還是建成了能量塔。我們不得不省掉一些工序，成品沒能完全符合嚴格的規格，也有些|#color=FFCD00|缺陷|#defaultcolor|會在啟動後顯露出來。但至少它能啟動。\n\n如今面對即將來臨的寒冬浩劫，我們總算有了一線生機。到底能撐多久？",
+      "sourceUtf16Sha256": "93980108ae92b2bfded7b392773e656dedfadd3082223f1b8ebbe27b046b472e",
+      "reviewedTargetUtf16Sha256": "a4a046c2d387703db1125f0ffbfc1cbd4220f19e6f2fb4f226ff97c4660aada4"
+    },
+    {
+      "id": "english.lang:4914",
+      "reason": "The scouts return with physical finds that the crowd can see and the Archives can store.",
+      "proposal": "探索維多利亞級無畏艦的斥候帶著找到的東西回來了。好奇的人群圍了上來，都想看看他們帶回了哪些過往的記憶。\n\n我們應該建造檔案館，把這類傳世之物妥善保管起來，也讓每個人都能看看。",
+      "sourceUtf16Sha256": "6fbd7919f1f078104b1287614fe8e7b84aa06df0536362429ee40fd95d9b6c7b",
+      "reviewedTargetUtf16Sha256": "020e421f1448dfa56dcc13f15088de4e94ee5a4772655ad4cc8d4ac12a63dd08"
+    },
+    {
+      "id": "english.lang:4918",
+      "reason": "The lookouts sight an existing wreck. It does not appear or materialize as a new event.",
+      "proposal": "隊長，信標的瞭望員回報了一項非同尋常的發現！他們在地平線上看見一艘維多利亞級無畏艦的殘骸。這些先進的載具向來用於執行最重要的任務。\n\n這消息勾起了大家的懷舊之情。一名斥候說：「說不定能從這具船殼裡找到一些從前留下的東西……」一名工人接著說：「我們該把它們收集起來，讓孩子記得我們從前是什麼樣的人，也記得我們還可能成為什麼樣的人！」\n\n殘骸的位置已標在地圖上。我們得趕快前往，免得下一場暴風雪把它永遠埋起來。",
+      "sourceUtf16Sha256": "27ba897a505506e4214d94fee688ebabb0faede9b9a06143306caaea3792aa09",
+      "reviewedTargetUtf16Sha256": "885db82a716a517159d563100c7a179c70d63688eae3bdc4f8bd5468aa820782"
+    },
+    {
+      "id": "english.lang:4954",
+      "reason": "State the halved patient capacity in normal Taiwanese wording. The infection is still a risk.",
+      "proposal": "由於有傳染病爆發的風險，所有病患在接受治療時都必須彼此隔離。在危險解除之前，所有醫療設施可收治的病患人數都會減半。",
+      "sourceUtf16Sha256": "ccba7189a31e8f55ab7e06692f4c5a00dbd5c56a5e78ff0d80be8d3a7a442f34",
+      "reviewedTargetUtf16Sha256": "3a87cee041fcca689d73f6655017bd0882476524015fd60108b86b8ca932a89c"
+    },
+    {
+      "id": "english.lang:4962",
+      "reason": "Retain the stated large increase in susceptibility.",
+      "proposal": "長官，據大家回報，他們在低溫環境中只待了一小會兒，就覺得不舒服。小心寒冷！現在大家生病的可能性比平常高得多。",
+      "sourceUtf16Sha256": "5ec8b29f0f5dd840dc3eb5be3e7ffa5fef1fe1c5bf00e41c1a79dd99e64dc311",
+      "reviewedTargetUtf16Sha256": "796d2af382693ccb8e2727b9f5deb1d7c49b30f22368ce0729071d82e1db7209"
+    },
+    {
+      "id": "english.lang:4994",
+      "reason": "Restore the causal connection to the failed environmental controls and express the endpoint of the efficiency penalty.",
+      "proposal": "天氣驟變，溫室的環境控制設備應付不來，植物的根因此爛了。在根重新長出來之前，溫室的效率只有10%。",
+      "sourceUtf16Sha256": "4da6ae9b38e479506ddc33a50b7b55a8b8d850dd0835264bd05459ee8ade6ab9",
+      "reviewedTargetUtf16Sha256": "17da2297fb93228a5080bf7d6c5546553dcbb031d5eec329b9d1fb096b41546f"
+    },
+    {
+      "id": "english.lang:5010",
+      "reason": "Restore the force and personification of the narrator’s claim that the weather is trying to do them in.",
+      "proposal": "這鬼天氣又想要我們的命了。由於大氣壓力梯度很大，預計會有強風。所有斥候隊和運輸隊都只能以一半速度前進。",
+      "sourceUtf16Sha256": "afa5f7258eefeb9eafa7bf74c4e3a4b07ac47f568b000dde769f27a0c87aedba",
+      "reviewedTargetUtf16Sha256": "b9a60be22aa77ecdd1afa0cb8fde4582b0fa87f7ac99ae48513257cf3f59692b"
+    },
+    {
+      "id": "english.lang:5027",
+      "reason": "The passage is deep beneath the permafrost. Keep the stated position and distinct adult and child participants.",
+      "proposal": "我們走進去，才發現那些一路延伸到永凍層底下深處的礦道，庇護著數十名兒童，還有幾個年老體弱的人陪著他們。\n\n採礦機械早就壞了。現在是孩子們在挖煤，他們身形小，能輕鬆穿過礦道。孩子們以能自立為傲，拒絕了我們要他們搬走的建議。\n\n他們送了我們一些煤炭以示善意，也很想再多交易一些，以換取改善生活條件和發展聚落的協助。",
+      "sourceUtf16Sha256": "338472a6d7367e4061dff69611136d7d494c06fb617a4c372e3ecb50a5bf5f39",
+      "reviewedTargetUtf16Sha256": "8bb516e500e5e09dfbdc1fc0917e18823d0e26ee5dd93da1c7e09508a1722e6a"
+    },
+    {
+      "id": "english.lang:5195",
+      "reason": "Use a heading that can identify either the new automaton or the newly arrived survivors.",
+      "proposal": "新來者",
+      "sourceUtf16Sha256": "469ffa5a26dc86466bce2f5d2d06b5124d831e833ab1265cb65cab04baba9094",
+      "reviewedTargetUtf16Sha256": "d5dfd115ac0f57a86a2514e5d81710d24a481afa62de90f6b643b1038554eadb"
+    },
+    {
+      "id": "english.lang:5199",
+      "reason": "Use a heading that can identify either the new automaton or the newly arrived survivors.",
+      "proposal": "新來者",
+      "sourceUtf16Sha256": "469ffa5a26dc86466bce2f5d2d06b5124d831e833ab1265cb65cab04baba9094",
+      "reviewedTargetUtf16Sha256": "d5dfd115ac0f57a86a2514e5d81710d24a481afa62de90f6b643b1038554eadb"
+    },
+    {
+      "id": "english.lang:5201",
+      "reason": "The narration says the survivors are tired, while the separate account of severe exhaustion uses stronger wording.",
+      "proposal": "長官，有一群倖存者抵達我們的城市。他們很累，需要找地方休息、吃點東西，或許還需要醫療照護。不過，只要幫得上忙，他們什麼都願意做。",
+      "sourceUtf16Sha256": "5e1a6e7473dc533056e7c5c8c0f57b44668b1f3cff38be6a59e0a6f09776c91c",
+      "reviewedTargetUtf16Sha256": "d541d6cfdca624db4aa3d72949087e1ec056595c925c9b28b05bf7de3fe65922"
+    },
+    {
+      "id": "english.lang:5233",
+      "reason": "Preserve the severity of the cold and the impersonal necessity of the medical decision.",
+      "proposal": "我們有個人不得不截肢。他在嚴寒中工作，凍傷重到沒有別的辦法。",
+      "sourceUtf16Sha256": "d8e55577315add3f0e9845237b751227be15c0e36e866435ec9aa0e81f7ac2c2",
+      "reviewedTargetUtf16Sha256": "8835e0be4292dd5d111a2f6313c2471b10413602eff95df0d8b347e40039cef4"
+    },
+    {
+      "id": "english.lang:5248",
+      "reason": "The alternative relieves part of the pressure on the damaged assembly. It remains an alternative to sending a child into the machinery.",
+      "proposal": "能量塔受損，快要爆炸了。我們能修，但只有孩子的身形夠小，鑽得進機械結構裡。\n\n另一個辦法是用蒸汽核心為受損組件分擔一部分壓力。",
+      "sourceUtf16Sha256": "ba7f19fdd7f8fe6b12792be4233d0520a6e145e4967406fcd7486889a5dde979",
+      "reviewedTargetUtf16Sha256": "4e58617dad97eb08c5f073111dd9ce2b597261b1376176c4bc33850cf65ec55c"
+    },
+    {
+      "id": "english.lang:5272",
+      "reason": "The engineer characterizes his workers as plain people and comments on their writing. The adjective does not establish honesty as a separate trait.",
+      "proposal": "長官，有位工程師來見您。他帶來團隊寫給您的信。\n\n「我手下的工人託我把信交給您。他們都是樸實的人，寫得像首蹩腳的詩，但大意是想向您道謝。從前他們得在那種非人的寒冷中辛苦受累，如今看見這台自動機不知疲倦地在那裡工作，覺得活著還是值得的。」",
+      "sourceUtf16Sha256": "c21c7372417b1dd74341b839b2708c3da7b38226653d5d5be32f67a9481309a8",
+      "reviewedTargetUtf16Sha256": "c310c7822807da0562b23010dab48cf8b85eefd89fd0677609a727e499a91830"
+    },
+    {
+      "id": "english.lang:5278",
+      "reason": "The request is a day away from regular work for research. The engineer will be studying rather than taking a rest.",
+      "proposal": "長官，有位工程師想請一天假，好仔細研究一台自動機。 \n\n「自動機還能改進！它們或許已經是我們的科技巔峰，但既然學會了怎麼造，就一定能學會怎麼做得更好。任何機器只要讓我仔細看過，都能調整得更好用。自動機又怎麼會例外？」",
+      "sourceUtf16Sha256": "ed88eede8fa6671a94bf5833fd94b231d2206e45ff56e6ca9fa0485ad6eb89e9",
+      "reviewedTargetUtf16Sha256": "d844cf4820ba919957843c943f2c9c997e1d15fc013326a5c40796dbde4b01e0"
+    },
+    {
+      "id": "english.lang:5285",
+      "reason": "The improvements are the aim of the modifications being tested. A test by itself does not yield the improvement.",
+      "proposal": "長官，之前想研究自動機卻被您拒絕的那位工程師又來了。他這次想借一台自動機！\n\n「我在空閒時繼續做自動機計畫，現在快要有突破了！只要借我一台自動機一天，讓我測試幾項能改善效能的改裝。」",
+      "sourceUtf16Sha256": "1a0210fbd6f0e08df51fbbe1a1d89b3abe893ee5ed5330c994ffca0d73a98c48",
+      "reviewedTargetUtf16Sha256": "b5d399b833b732851fd27bdc9c59f16015e41adfa8003b5e7e1e53ee62134301"
+    },
+    {
+      "id": "english.lang:5308",
+      "reason": "The engineer is onto a promising lead. Keep the attributed excitement without turning research into a search or investigation for a suspect.",
+      "proposal": "長官，負責自動機計畫的工程師交來一份報告。他把借去的自動機弄壞了，現在又想要一個蒸汽核心……\n\n機器沒有白壞。我們可以修好它，而且現在也知道怎麼調整自動機，讓它們工作得更快。工程師又忙起來了，不過他說自己有了一個「真讓人振奮」的新頭緒。",
+      "sourceUtf16Sha256": "188b6e89e47a8d1a9f0cf26a4a48dd0d1b75fd8b7557515ed4e41ed724d0638a",
+      "reviewedTargetUtf16Sha256": "ec3a8bfdcc3fe0084dfc8503cf33b278128b32434ca807ea8cebb1fbad27ca9a"
+    },
+    {
+      "id": "english.lang:5323",
+      "reason": "The machine can now perform medical work on the body. Keep this ability separate from the other ending that improves an existing ability.",
+      "proposal": "長官，自動機計畫已經完成。自動機現在可以用較低成本生產，也能在醫療設施使用。\n\n我們學會了為自動機加裝精密配件，讓它們能對我們所知最脆弱的東西進行醫療處置，那就是人體。結果還發現，可以拆掉一些非必要的零件。",
+      "sourceUtf16Sha256": "f259500dc3c9a0c565a54e333e0f5ca9959fef1b5b1b08cb98e3c0c593bb8e22",
+      "reviewedTargetUtf16Sha256": "ebdc5f588130d29dd303257c2c3467a90d255a1f8ab9aa268686a504c5a628fe"
+    },
+    {
+      "id": "english.lang:5332",
+      "reason": "Restore the explosion as the cause of death and keep the suggested fatigue cause explicitly conjectural. The workshop is his.",
+      "proposal": "長官，自動機計畫已經完成。這項計畫大幅改良了自動機，也降低了成本。\n\n遺憾的是，那位開創計畫的工程師因蒸汽核心爆炸而喪命。也許是因為他在自己的工坊裡熬了太多夜，才沒能像平常那麼小心。幸好，我們找回了他的設計圖。",
+      "sourceUtf16Sha256": "644b0e068619a5a62e12e0122d7057a3319c4f34e52771602e63a61f931fc85a",
+      "reviewedTargetUtf16Sha256": "28b4ab5624f485d1559b52a219b99727b533ac61355334e8162b2bd75d2e1bbd"
+    },
+    {
+      "id": "english.lang:5360",
+      "reason": "The aim is fewer amputations during treatment. The claim does not change which cases independently require amputation.",
+      "proposal": "長官，有位醫師想和您談談怎麼改進激進療法。\n\n「我在布爾戰爭中當過戰地外科醫師，也曾和皇家學會合作，降低軍醫院病患失去肢體的比率。我相信能想出一個辦法，減少施行激進療法時的截肢次數。」",
+      "sourceUtf16Sha256": "4ac3f66a1336d4d56decb2c0c0ae218cc19a227d9ac66303234befdefc88cc51",
+      "reviewedTargetUtf16Sha256": "c6e516f2c3ce97fe54fc359d0326f7efaf02e466edd38a84171409fd83458039"
+    },
+    {
+      "id": "english.lang:5373",
+      "reason": "Keep the earlier measure of amputations performed and retain the doctor’s estimate that the number can halve.",
+      "proposal": "長官，那位想改進激進療法的醫師來了。他說研究有了突破！\n\n「這方法確實有違常規。我不得不做的那些實驗，學識淵博的同僚要是知道，肯定會大感駭異……但方法管用。我估計施行激進療法時的截肢次數可以減半。」\n他似乎迫不及待要回到日常工作，試試這個新方法。",
+      "sourceUtf16Sha256": "52b18deaec79e0f22332444dd4f4bd6c6e0362e5b33dea03968c77f6f5e23748",
+      "reviewedTargetUtf16Sha256": "546816eb6e7fb8fae13c042904f7f9651143ac328cf0956188460fae8428e560"
+    },
+    {
+      "id": "english.lang:5377",
+      "reason": "The facility is where the workers work. The source does not claim that they own it.",
+      "proposal": "長官，昨晚有幾個工人吵了起來。其中一些人想分到他們工作場所生產的一部分資源，好為風暴做準備。他們動了手，雖然沒有人受重傷，氣氛還是很緊張。",
+      "sourceUtf16Sha256": "95e2d7739111685475277706e652118acb33ffffaf2d3bcda9671cca66df5fd9",
+      "reviewedTargetUtf16Sha256": "64b72c2e9bfc9c5119d870b5b89c2023dbf0b64fdc873c0a84942e6a3e9049b9"
+    },
+    {
+      "id": "english.lang:5381",
+      "reason": "Use a compact count-neutral resource phrase for the award choice with the same dynamic quantity.",
+      "proposal": "發放{wood}單位木材",
+      "sourceUtf16Sha256": "a5531fb1c1bed01ea656aeed70348ed76b03bdb3ad191807ef340656bfe2b283",
+      "reviewedTargetUtf16Sha256": "bd839b41e6a0a61aaf9f1160d3aa82049744dce0325fbbfc309c5302e58f8813"
+    },
+    {
+      "id": "english.lang:5387",
+      "reason": "Bind the quantity directly to the Wood requirement and retain the 24-hour deadline.",
+      "proposal": "你有24小時時間提供{wood}單位木材。",
+      "sourceUtf16Sha256": "51d38b20341a2c88ee54dd4fdefa2ba67ff7c7557cfe57222c46b33c320201e3",
+      "reviewedTargetUtf16Sha256": "23a50e8b65e4ae215298b61a7d771c0bf3fea4635702f875f9638a103b8603e1"
+    },
+    {
+      "id": "english.lang:5389",
+      "reason": "Tie the proposed total to the wood already discussed and to distribution for everyone.",
+      "proposal": "長官，一群驚恐的人衝進物資儲存處，開始搶掠補給！我們把他們擊退了，但他們要求取得木材，好取暖並加固住處。\n要讓每個人都分到木材，我們需要{wood}單位。",
+      "sourceUtf16Sha256": "c9efbe8f14e34d6e2b2fd274f9d5d2f048feaf24db000728a8394beb09aa1949",
+      "reviewedTargetUtf16Sha256": "c3523181060d7ed30b4527258e5a93f8b949259202094d4d44b8fa576ecbec51"
+    },
+    {
+      "id": "english.lang:5397",
+      "reason": "Keep the mother’s concession that the Captain’s men meant well before she says they made a mistake.",
+      "proposal": "長官，有位女子來求您幫忙。她還想要一些口糧，但廚師說她已經領過自己的份額了。\n\n女子聲音發抖：「隊長，求求您。您手下的人也是一番好意，但肯定弄錯了。我需要兩份口糧，一份給我，一份給我生病的孩子！拜託！」",
+      "sourceUtf16Sha256": "5b34c73a75197589f6a37c28e3d0213aa4c5f251057005a1dfd68b5304bb1b29",
+      "reviewedTargetUtf16Sha256": "e109fa477a0a695bc4c7fc97847ff7dd14419ebc5eb521079da20409d08b3cbe"
+    },
+    {
+      "id": "english.lang:5413",
+      "reason": "The cooks say they wanted to secure their families before the food supply was cut. Keep that motive attributed to them and tied to food.",
+      "proposal": "長官，我們調查了伙房消耗的生食材和產出的口糧為何對不上。原來是廚師在偷食物！大家都氣壞了。\n\n我們抓到了{workersCaught}名小偷。他們說，他們是想趁風暴切斷食物供應前，先確保家裡有吃的。",
+      "sourceUtf16Sha256": "c83cd95442aa792617c3546ad85fc9480ad102e15c81bda31ec87e71808915e9",
+      "reviewedTargetUtf16Sha256": "8195c68feae6be652c928c5ef65f34a46dcc3123acce49bb2682677c0f029346"
+    },
+    {
+      "id": "english.lang:5430",
+      "reason": "Retain the father’s urgency to find his daughter before she is lost for good without the repeated find construction.",
+      "proposal": "長官，有位男子來見您。他說風暴的消息傳開後，他女兒跑了出去。他想借斥候的雪橇去追她。\n\n父親解釋：「她年紀也不小了，但一直很衝動，又很容易受驚。我得找到她，否則可能就永遠失去她了。我只剩她了。」",
+      "sourceUtf16Sha256": "721bb38976f243d5a9ddf4e9a1b8bc9e36ea9c1e51d18fb925117bb467c9fab7",
+      "reviewedTargetUtf16Sha256": "77e2229747bdce2e7c3457551f4b5793992be004ad198a5ee6306088c123f0f0"
+    },
+    {
+      "id": "english.lang:5446",
+      "reason": "She is asking for her father. The source does not report that she has set out to look for him.",
+      "proposal": "長官，那個離家出走的女孩回來了！有人發現她蜷縮在能量塔旁一處溫暖的地方。她餓壞了，筋疲力盡，還受了凍傷。\n\n我們想，她一定是出城不久就掉頭回來了，不過她居然能活下來，還是個奇蹟。她現在正問爸爸在哪裡。總得有人告訴她，他已經死了。",
+      "sourceUtf16Sha256": "7ff3d75fc3918847e38eba76506e3fbd93c46642682ba318b65623767faa5bcb",
+      "reviewedTargetUtf16Sha256": "d9fb4888147cf156489a581c5fda1581c70878ffc71491f1a2f14078e6e0e039"
+    },
+    {
+      "id": "english.lang:5454",
+      "reason": "Use a natural expression for the practical limit on preparations.",
+      "proposal": "長官，在這處{workplace}工作的人今天拒絕上工。他們打算用整個班次祈禱。\n\n「長官，我們已經拚了命地工作，可我們能做的準備總有極限。認清現實吧，世界要完了。無論發生什麼事，我們都能透過祈禱找到獲救的希望。」",
+      "sourceUtf16Sha256": "141a0692ba4eaddf10e6d4bf1b6ef594e80603cc6519070c263a88bbc05afe76",
+      "reviewedTargetUtf16Sha256": "373fce2f6c407a64df88c47c224bd95690e2ed19b1ccdae7d0621f6958235e68"
+    },
+    {
+      "id": "english.lang:5473",
+      "reason": "Retain the cramped locations and the observed state of partial undress. The source does not attribute the act of undressing to the victims.",
+      "proposal": "長官，住在這棟房子裡的一家人……全都死了。被發現時，他們蜷縮在狹小的地方，有的在床底，有的在衣櫃後面，彼此緊挨著，有幾個人身上只剩部分衣物。他們全都凍死了。",
+      "sourceUtf16Sha256": "0b73d74e2bef6f67296380371e53354ef73e8f35e70d310f44e99a59f947ff1a",
+      "reviewedTargetUtf16Sha256": "a316dd152421819d7e8532c54ef57ab16a9afb9a2f5a97e9cfa4f05553994062"
+    },
+    {
+      "id": "english.lang:5485",
+      "reason": "The heading names growing apathy rather than simple discouragement, consistent with the description.",
+      "proposal": "逐漸麻木",
+      "sourceUtf16Sha256": "e6a2cabda956e1114f44712ca8dc89652dfb61f4ff990eb118c654bc02261b42",
+      "reviewedTargetUtf16Sha256": "59b6b9f932680ec9f7d961066ad16478d847edfb485f54fae2f478d2a1aa156f"
+    },
+    {
+      "id": "english.lang:5495",
+      "reason": "The belief at issue is the assurance itself. The sentence should not separately attribute belief that the supplies will last to the people who doubt it.",
+      "proposal": "長官，有人從物資儲存處偷走了|Coal| {amount}。我們保證物資夠用，看來有人還是不信。有時左右人心的是自私，也可能只是恐懼……",
+      "sourceUtf16Sha256": "69eb76eebcb4aaff1456db62701f942d33f0d143fcedcc98be525514d2ec7383",
+      "reviewedTargetUtf16Sha256": "e94891627431af42817e8cb7ad49a4c42a139b79eba09fea97b089878bc80cc2"
+    },
+    {
+      "id": "english.lang:5513",
+      "reason": "The supports are failing now. Tunnel collapse would cut access to the lower levels.",
+      "proposal": "長官，天冷到煤礦場裡支撐坑道頂部的液壓支架正在失效。如果隧道坍塌，通往下層的路就會被切斷。\n\n我們應該放棄下層，或者派志願者去更換支架……但這項工作極其危險。",
+      "sourceUtf16Sha256": "207fb181b17d85a0e0c653c6184fd624c121fe2b0c47fc6f04403ca08bf86a4d",
+      "reviewedTargetUtf16Sha256": "f73efc20eec7da2ee2f249f2d080e94b1f81fffb8451cfa7bffb8dd1c96851f3"
+    },
+    {
+      "id": "english.lang:5528",
+      "reason": "Keep the narrator’s address consistent with 長官. The quoted note retains the speakers’ separate direct address.",
+      "proposal": "長官，有一群人無視您的命令，還是去打通礦坑隧道了。他們沒有一個人活著回來，但成功更換了剩餘的支架。礦場現在安全了。\n\n他們留下字條：「我們的兒女不會白死。我們會讓礦場繼續運作。請你帶領城市撐過風暴。」\n為了讓礦場繼續運作，共有{killedInCoalMinesCrisis}人犧牲性命。",
+      "sourceUtf16Sha256": "ef4adccbff189f3e523c1412ed3536de7d7a3a2f47ee7015d7cbd4dadd9545e8",
+      "reviewedTargetUtf16Sha256": "78eab248d9b39cf779e40591bd2ddf33e949f4cad2a89859d9fbc6e21c65ba0b"
+    },
+    {
+      "id": "english.lang:5532",
+      "reason": "The city waits in suspense for whatever the end brings. The text does not set a literal final instant.",
+      "proposal": "長官，大多數人都丟下工作，留在家裡陪家人。只有醫療設施還在運作。\n\n全城屏住呼吸，靜靜等著，無論最後會是什麼結果。",
+      "sourceUtf16Sha256": "789890ec2dbea12609624ffe852f868b6cfe8b1a608586f485fda893a3f95ef0",
+      "reviewedTargetUtf16Sha256": "f6039e0789de0c7dc2c33397b682eefd1c991e9116865e223974f1dad33bbc31"
+    },
+    {
+      "id": "english.lang:5540",
+      "reason": "The scope is the entire staff of the named workplace. The neighboring event covers only a group of its workers.",
+      "proposal": "長官，又有更多人拋下了工作。他們嚇壞了，許多人都不相信我們撐得過去。這一次，這處{workplace}的全體人員都拒絕上工。 ",
+      "sourceUtf16Sha256": "63085941eefbbe8f7a085f1b5bc640990a46e13d5d227efcac498b6c2b0516f8",
+      "reviewedTargetUtf16Sha256": "ef5de7f44f4a7102f860c9fe2c89e7e86f05f678565684b0e8cd471a7b12be64"
+    }
+  ],
+  "completeDilemmaParents": 163,
+  "parentMembershipSha256": "a163802af5a655ae7cb407fb0a22541cc151fd5347e8d227ff004f7b8d105bf5",
+  "contextChecked": [
+    "The three diplomacy hubs and all requests, disabled states, exhaust-versus-drop conditions, first contacts, and exact delivered quantities. Internal Seedling Farm keys refer to Hot Springs in display text. Children and their adult companions remain distinct.",
+    "Prototype intro with four exact angle annotations, Endless variants, Rushed Construction defects, Archives relic evidence and temporary hazards. The source wording retains possibility, degree, time and the distinction between relative efficiency loss and efficiency remaining.",
+    "All 116 Debug records keep the explicit DO NOT TRANSLATE whole-value lock. Default hints distinguish automaton readiness from active operation and preserve both Steam Core manufacturing variants.",
+    "Automaton Project research and success variants, medical eligibility versus performance, and the prosthetics and Radical Treatment outcomes.",
+    "Storm arc with request and warning conditions, father branches, overlapping death reports, cult and guard responses, and coal-mining volunteers and outcomes. Static samples cover wood at 1 and 21, settlement names, workplace and casualty placeholders. Runtime substitution remains outside the receipt."
+  ],
+  "laterDependenciesToCheck": {
+    "english.lang:4730": [
+      "english.lang:8488"
+    ],
+    "english.lang:4820": [
+      "english.lang:4819",
+      "english.lang:4821"
+    ],
+    "english.lang:5381": [
+      "english.lang:5387",
+      "english.lang:5389"
+    ]
+  }
+}
