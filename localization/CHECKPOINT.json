@@ -1620,12 +1620,12 @@
   },
   "es419": {
     "configuration": "localization/locales/es-419/config.json",
-    "status": "Complete es-419 text draft and coordinator semantic corrections verified through a normal LANG rebuild. Independent dependency-aware review, packaging and runtime acceptance remain open.",
+    "status": "Independent first-pass corrections validated in a complete LANG rebuild. Independent delta review and updated package pending.",
     "glossaryEntries": 328,
     "authoredGameTextUnits": 22562,
     "runtimeName": "LatinAmericanSpanishVN",
     "displayName": "Español latinoamericano (VN)",
-    "nextAction": "Collect the independent review receipts and adjudicate findings against the frozen candidate. Game testing remains stopped at the owner request.",
+    "nextAction": "Build the exact independent delta review set from the new LANG and preserved first-cycle closure.",
     "currentStage": "editorial",
     "authoredDispositions": 23475,
     "timedCuesDrafted": 59,
@@ -1640,7 +1640,7 @@
     "ordinaryEditableLangRowsRemaining": 0,
     "specialSceneDecisions": {
       "path": "localization/locales/es-419/special-cases/decisions.json",
-      "sha256": "b0476d831271c2dc800236daf6a2f4f1e1d431d6f053a7c46bc833c3f6245d61"
+      "sha256": "7664be99aeebad1c30bbf2c97d4a656d92cb7b999a478bd97944d2aef780e7b4"
     },
     "ordinaryCompleteStoredThrough": "english.lang:23474",
     "nativeDisplayDraft": {
@@ -1799,7 +1799,7 @@
         "candidateSourceCommit": "8a7fe0197813b90504a94d119d171a5b85f61eb1",
         "pairedUnits": 23479,
         "mandatoryRegressionUnits": 4176,
-        "status": "Independent reviewer assigned to the frozen corrected candidate.",
+        "status": "First independent pass complete. Corrected wording awaits delta review.",
         "closure": {
           "manifest": {
             "path": "dist/es-419-editorial-closure-verified-20261112/manifest.json",
@@ -1811,10 +1811,10 @@
           "affectedGlossaryConcepts": 7,
           "reproducedOutputs": 5,
           "preparationSourceCommit": "c9bc007e201e32c3a5fcaf435e90dd617ec494b3",
-          "semanticReviewStatus": "Independent review in progress"
+          "semanticReviewStatus": "Reviewed in full. Findings addressed in a new candidate pending independent delta review."
         },
         "independentReviewAssignment": {
-          "status": "in progress",
+          "status": "Initial independent pass complete with findings",
           "reviewer": "/root/es419_independent_review",
           "reviewerSessionId": "01a1cdc2-cc3a-7091-8a36-ffc5d1c4ce2b",
           "firstTurnId": "01a1cdc2-cc44-7712-b847-694b7f881605",
@@ -1835,8 +1835,25 @@
           "expectedClosureUnits": 9295,
           "expectedMandatoryRegressionUnits": 4176,
           "evidenceDirectory": "dist/es-419-independent-review-evidence-20261112",
-          "scope": "Read-only independent text review. Game testing remains stopped at the owner request."
+          "scope": "Read-only independent text review. Game testing remains stopped at the owner request.",
+          "finalVerification": {
+            "path": "dist/es-419-independent-review-evidence-20261112/final-verification.json",
+            "sha256": "45520de92e57e4cc9c31458ad0adf32482720982f8e86aceab88f0e78614df55"
+          },
+          "measuredUsage": {
+            "cutoffUtc": "2026-11-12T04:32:52.131Z",
+            "inputTokens": 74608694,
+            "cachedInputTokens": 73595648,
+            "outputTokens": 151881,
+            "reasoningOutputTokens": 47882,
+            "totalTokens": 74760575,
+            "boundary": "One reviewer session over two turns. Post-cutoff tail and platform overhead unmeasured."
+          }
         }
+      },
+      "independentCycle1Corrections": {
+        "path": "localization/locales/es-419/audit/semantic-20261112/independent-cycle-1-corrections.json",
+        "sha256": "da1c98ce0381ea2895a71889a7b0109b1dd1624e1e3854424516d556ce4122ee"
       }
     },
     "localPackageCandidate": {
