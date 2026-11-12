@@ -36,27 +36,33 @@ def add_autonyms(lang,locales):
     return result
 
 
-def custom_project_config(source,locales):
+def project_font_rules(source):
+    """Decode the pinned vendor font rules, retaining the exact suffix bytes."""
     if len(source)!=10290 or struct.unpack_from('<3I',source)!=(1,6,1):raise ValueError('Unsupported project config')
     expected=struct.pack('<I',12)+b''.join(b'\1'+n.encode()+b'\0' for n in SOURCE_NAMES)
     if source[35:146]!=expected:raise ValueError('Source language list changed')
+    if struct.unpack_from('<I',source,159)[0]!=37:raise ValueError('Source font count changed')
+    pos=163;rules=[]
+    for _ in range(37):
+        values=[];language_end=None
+        for field in range(3):
+            if source[pos]!=1:raise ValueError('Unexpected font NameString encoding')
+            end=source.index(0,pos+1);values.append(source[pos+1:end].decode('ascii'));pos=end+1
+            if field==0:language_end=pos
+        pos+=32
+        rules.append((values,source[language_end:pos]))
+    if pos!=3093:raise ValueError('Font rule boundary changed')
+    return rules
+
+
+def custom_project_config(source,locales):
+    rules=project_font_rules(source)
     names=[]
     for locale in locales:
         check_locale(locale)
         if locale['name'].lower() in {n.lower() for n in names}:raise ValueError('Duplicate custom locale name')
         names.append(locale['name'])
     if len({bytes.fromhex(x['guidHex']) for x in locales})!=len(locales):raise ValueError('Duplicate custom locale GUID')
-    if struct.unpack_from('<I',source,159)[0]!=37:raise ValueError('Source font count changed')
-    pos=163;rules=[]
-    for _ in range(37):
-        start=pos;values=[];language_end=None
-        for field in range(3):
-            if source[pos]!=1:raise ValueError('Unexpected font NameString encoding')
-            end=source.index(0,pos+1);values.append(source[pos+1:end].decode('ascii'));pos=end+1
-            if field==0:language_end=pos
-        pos+=32
-        rules.append((values,source[language_end:pos],source[start:pos]))
-    if pos!=3093:raise ValueError('Font rule boundary changed')
     additions=[]
     for locale in locales:
         base=[r for r in rules if r[0][0]==locale['fontReferenceLanguage']]

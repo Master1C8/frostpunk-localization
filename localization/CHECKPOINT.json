@@ -68,10 +68,139 @@
       "status": "not-run"
     },
     "zh-TW": {
-      "runtimeLanguageId": null,
+      "runtimeLanguageId": "TraditionalChineseTaiwanVN",
+      "runtimeIdentity": {
+        "name": "TraditionalChineseTaiwanVN",
+        "nativeName": "繁體中文 (VN)",
+        "guidHex": "ac5301bf9be12d5791b97a286fbaed2f",
+        "referenceLanguage": "Chinese",
+        "isoCode": "zh-TW",
+        "fontReferenceLanguage": "Chinese",
+        "filename": "traditional-chinese-taiwan-vn.lngp"
+      },
       "translatedReviewedUnits": 0,
-      "sourceDenominator": "pending final source gate",
-      "status": "not-run"
+      "sourceDenominator": {
+        "orderedLangRecords": 23475,
+        "confirmedNativeDisplayUnits": 4,
+        "totalDispositions": 23479
+      },
+      "status": "needs-review",
+      "currentStage": "probe",
+      "date": "2026-11-12",
+      "configuration": {
+        "path": "localization/locales/zh-TW/config.json",
+        "sha256": "4046152d832820e0e1518a1a9cac2fd310bcfc0891ed24ae5c3057f42aefc604"
+      },
+      "stageStatus": {
+        "scope": "passed",
+        "probe": "needs-review",
+        "source": "passed",
+        "glossary": "passed",
+        "translate-edit": "not-run",
+        "editorial": "not-run",
+        "resources": "not-run",
+        "package": "not-run",
+        "runtime": "not-run",
+        "screenshot-upload": "not-applicable",
+        "screenshot-review": "not-applicable",
+        "delivery": "not-run"
+      },
+      "source": {
+        "wholeValueLocks": 804,
+        "rowsWithProtectedSpans": 2002,
+        "specialSceneGroups": 11,
+        "distinctSpecialSceneLangIds": 2283,
+        "reviewedZhTWSpecialSceneGroups": 0,
+        "nativeSourceIds": [
+          "native.__ustring:20364802",
+          "native.__ustring:20365028",
+          "native.__ustring:20365152",
+          "native.__ustring:20365682"
+        ],
+        "boundary": "Full pinned ordered LANG inventory and four confirmed native fields match source bytes. Retained source role/reachability questions remain scoped to the existing shared ledger."
+      },
+      "glossary": {
+        "sourceSha256": "137dc08638889288c5a0ae22dd557b15034113ea394bf3ddd73dcd68b2541171",
+        "cliParsedSourceSha256": "eb81a152e9e07c75a3cd533def8b64025b8e005144b56f8405e7b85196de79aa",
+        "targetLayerSha256": "c7ad24079ec88692061ab78593e6333d5fceca5f2dc9cb3b0b1dde90e09b5663",
+        "verifiedExistingReviewCoverage": "Two layers per approved scope, with 316 exact baseline entries and 12 exact reviewed extension entries.",
+        "fontConstraint": {
+          "codepoint": "U+FF0D",
+          "concepts": [
+            "frostpunk-child-labour-safe",
+            "frostpunk-child-labour-all"
+          ]
+        }
+      },
+      "probe": {
+        "static": "passed",
+        "runtime": "not-run",
+        "visual": "not-run",
+        "app": "dist/zh-TW-static-probe-20261112/Frostpunk.app",
+        "receipt": {
+          "path": "dist/zh-TW-static-probe-20261112/receipt.json",
+          "sha256": "cef2cea9e4a49a3f7e0496174f3d8db473406be2cef5de02cec86186d4b01296"
+        },
+        "languagePackSha256": "d3412421c2685870111b2987b333b94770c24391b93cb0a59996fec879e328f7",
+        "projectConfigSha256": "d4dc3ee883c248161bef741950cffb3b1fe5feab41f5961a73066569f14cb976",
+        "basePackage": {
+          "path": "dist/frostpunk-es-419-vn-1.6.1.zip",
+          "sha256": "3c66ca1ba54b5ff40d155f220089bba34b3a7bdbb2e8447cbd17b96aea8754b5",
+          "bytes": 14351728
+        },
+        "syntheticChangedLangRecords": 6,
+        "preservedExistingArchivePayloads": 21,
+        "scope": "Synthetic opening, picker autonym, menu and settings captions, dynamic day, worker and engineer tooltips, plus unchanged clock and built-in Chinese controls.",
+        "command": "python3 -B tools/build_zh_tw_probe.py --base-app dist/es-419-updated-package-work-20261112/Frostpunk.app --output dist/zh-TW-static-probe-20261112",
+        "focusedTests": {
+          "passed": 15,
+          "tooltipNegativeControl": "Changing {TotalCount} to {Count} was rejected at the protected-token guard."
+        },
+        "fontRoles": [
+          {
+            "role": "playfair.ttf",
+            "face": "NotoSerifSC-Medium.otf",
+            "resourceSha256": "d753a1e4fdf3e649e8ecdaf17a8dabe58dd3f55b902c5e6e009176abcdae1da3"
+          },
+          {
+            "role": "robotoslab-regular.ttf",
+            "face": "NotoSansCJKsc-Medium.otf",
+            "resourceSha256": "bee03913045e8989b1a868826fc2694022cdd98c7f19471e820782e9d8e20746"
+          },
+          {
+            "role": "robotoslab-bold.ttf",
+            "face": "NotoSansSC-Bold.otf",
+            "resourceSha256": "db85f4776c66497615bbe983f176df953029eacf215ac94e655333f41741a42e"
+          },
+          {
+            "role": "josefin.ttf",
+            "face": "NotoSerifSC-Medium.otf",
+            "resourceSha256": "d753a1e4fdf3e649e8ecdaf17a8dabe58dd3f55b902c5e6e009176abcdae1da3"
+          }
+        ],
+        "fontEvidence": "20 shipped font resources checked against recorded payload hashes. Every candidate mapped face covers 106 synthetic drawable codepoints and a positive space metric. Each lacks U+FF0D and U+FF5C; actual picker font, active face, Taiwan glyph form and layout need runtime checks.",
+        "retry": "The first run rejected U+FF5C in the intended sample before creating an app. The verified retry retained it in the coverage report and used U+FF1A in the sample."
+      },
+      "textures": "not-applicable: text-only scope",
+      "video": "not-applicable: source videos preserved",
+      "publication": "not-authorized",
+      "independentReview": "pending separate owner authorization at the editorial gate",
+      "nextAction": "Obtain an owner decision on runtime for the isolated probe or explicit acceptance of static-only risk before mass work. Verify picker preview, Apply, fresh restart, built-in Chinese and both existing VN languages, then check opening, day/clock and compact population tooltips. Resolve all registered zh-TW special cases before ordinary batches.",
+      "measuredUsage": {
+        "phase": "static preparation and probe, current High turn",
+        "provider": "openai",
+        "model": "gpt-6.1-sol",
+        "reasoning": "high",
+        "throughUtc": "2026-11-12T10:05:55.945Z",
+        "counts": {
+          "input_tokens": 5383622,
+          "cached_input_tokens": 5246720,
+          "output_tokens": 18943,
+          "reasoning_output_tokens": 2932,
+          "total_tokens": 5402565
+        },
+        "boundary": "Cumulative session-counter delta from the previous completed turn. Cached input and reasoning are included in input/output respectively. Checkpoint write, commit and final report tail excluded."
+      }
     },
     "th": {
       "runtimeLanguageId": null,
