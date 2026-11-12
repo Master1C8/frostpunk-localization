@@ -78,7 +78,7 @@
         "fontReferenceLanguage": "Chinese",
         "filename": "traditional-chinese-taiwan-vn.lngp"
       },
-      "translatedReviewedUnits": 100,
+      "translatedReviewedUnits": 271,
       "sourceDenominator": {
         "orderedLangRecords": 23475,
         "confirmedNativeDisplayUnits": 4,
@@ -110,7 +110,7 @@
         "rowsWithProtectedSpans": 2002,
         "specialSceneGroups": 11,
         "distinctSpecialSceneLangIds": 2283,
-        "reviewedZhTWSpecialSceneGroups": 8,
+        "reviewedZhTWSpecialSceneGroups": 9,
         "nativeSourceIds": [
           "native.__ustring:20364802",
           "native.__ustring:20365028",
@@ -190,7 +190,7 @@
       "video": "not-applicable: source videos preserved",
       "publication": "not-authorized",
       "independentReview": "pending separate owner authorization at the editorial gate",
-      "nextAction": "Finish scenario conditionals, dynamic groups and cinematic baskets from English, validate actual locale solutions for all eleven special cases, then begin ordinary translation. Reserve further launches for the final build.",
+      "nextAction": "Finish the remaining cinematic baskets and dynamic groups directly from English using the pinned locale configuration. Close the full special-case decision gate before ordinary translation. Reserve game launches for final localization testing.",
       "measuredUsage": {
         "phase": "static preparation and probe, current High turn",
         "provider": "openai",
@@ -219,13 +219,13 @@
           },
           {
             "phase": "special-scene authoring and bounded runtime follow-up",
-            "throughUtc": "2026-11-12T10:28:46.823Z",
+            "throughUtc": "2026-11-12T10:35:28.013Z",
             "counts": {
-              "input_tokens": 8267169,
-              "cached_input_tokens": 8203776,
-              "output_tokens": 21256,
-              "reasoning_output_tokens": 5288,
-              "total_tokens": 8288425
+              "input_tokens": 11711123,
+              "cached_input_tokens": 11614976,
+              "output_tokens": 35948,
+              "reasoning_output_tokens": 8242,
+              "total_tokens": 11747071
             }
           }
         ],
@@ -233,18 +233,19 @@
       },
       "draft": {
         "compiledLang": {
-          "path": "dist/zh-TW-004-credits-verified-20261112/draft-f9056721072a635d.lang",
-          "sha256": "f9056721072a635d438f0472d0b8ec0a3a1f4cde79e440712376910d6b0272c5"
+          "path": "dist/zh-TW-006-general-cinematics-verified-20261112/draft-6a3611c45e5b692f.lang",
+          "sha256": "6a3611c45e5b692fce269c1e87a97f4818e7190be84e1218fd47a1aa62fc29f0"
         },
         "verification": {
-          "path": "dist/zh-TW-004-credits-verified-20261112/verification.json",
-          "sha256": "aac6618d6f469806bc512172b493ab9fbf1363bc8e06246c2ce1aecf06de0ff6"
+          "path": "dist/zh-TW-006-general-cinematics-verified-20261112/verification.json",
+          "sha256": "1d1244d997873ba5b4806a5cad386496706cd17f15d249e42ad5e854f05d9295"
         },
-        "authoredLangDispositions": 103,
-        "changedLangRecords": 100,
+        "authoredLangDispositions": 274,
+        "changedLangRecords": 271,
         "intentionalExactLangDispositions": 3,
         "authoredNativeDisplayUnits": 0,
         "completeAuthorEditedSpecialGroups": [
+          "FP-COND",
           "FP-SUBTITLE",
           "FP-FOLIO",
           "FP-TRAIN",
@@ -255,7 +256,6 @@
           "FP-CN-GREETINGS"
         ],
         "pendingSpecialGroups": [
-          "FP-COND",
           "FP-DYNAMIC",
           "FP-CINEMATIC"
         ],
@@ -268,11 +268,63 @@
         "creditsEditableSpans": 201,
         "dateFormatBoundary": "Original date templates 688 and 705 are whole-value locks. Preserve original order with zh-TW month names; actual date consumption and a locale-specific format remain open.",
         "ordinaryTranslation": "not-run pending reviewed special-case completion",
-        "command": "python3 -B tools/build_zh_tw_draft.py --output dist/zh-TW-004-credits-verified-20261112",
+        "command": "python3 -B tools/build_zh_tw_draft.py --output dist/zh-TW-006-general-cinematics-verified-20261112",
         "sharedCompilerRegression": {
           "es419LangSha256": "99a0df682f355b032db1368673349111b4e451582833a1c88e21a07d68a5fa5b",
           "result": "exact accepted final resource reproduced"
-        }
+        },
+        "registeredSpecialGroupCoverage": {
+          "FP-COND": {
+            "authored": 99,
+            "registered": 99
+          },
+          "FP-DYNAMIC": {
+            "authored": 75,
+            "registered": 1351
+          },
+          "FP-CINEMATIC": {
+            "authored": 78,
+            "registered": 840
+          },
+          "FP-SUBTITLE": {
+            "authored": 4,
+            "registered": 4
+          },
+          "FP-FOLIO": {
+            "authored": 3,
+            "registered": 3
+          },
+          "FP-TRAIN": {
+            "authored": 5,
+            "registered": 5
+          },
+          "FP-CREDITS": {
+            "authored": 1,
+            "registered": 1
+          },
+          "FP-AUNT-BERTHA": {
+            "authored": 8,
+            "registered": 8
+          },
+          "FP-PLACEHOLDER-VERSE": {
+            "authored": 6,
+            "registered": 6
+          },
+          "FP-REACTION-ALLUSIONS": {
+            "authored": 5,
+            "registered": 5
+          },
+          "FP-CN-GREETINGS": {
+            "authored": 2,
+            "registered": 2
+          }
+        },
+        "completedCinematicBaskets": [
+          "General",
+          "FaithGeneral",
+          "OrderGeneral",
+          "NeutralGeneral"
+        ]
       }
     },
     "th": {
