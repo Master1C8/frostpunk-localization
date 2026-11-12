@@ -98,8 +98,8 @@
         "glossary": "passed",
         "translate-edit": "passed",
         "editorial": "needs-review",
-        "resources": "not-run",
-        "package": "not-run",
+        "resources": "passed",
+        "package": "needs-review",
         "runtime": "needs-review",
         "screenshot-upload": "not-applicable",
         "screenshot-review": "not-applicable",
@@ -1011,6 +1011,18 @@
               "output_tokens": 10528,
               "reasoning_output_tokens": 1776,
               "total_tokens": 9644394
+            }
+          },
+          {
+            "phase": "build, verify, install and restore the static zh-TW package candidate",
+            "fromUtc": "2026-11-12T19:46:53.342Z",
+            "throughUtc": "2026-11-12T20:02:30.842Z",
+            "counts": {
+              "input_tokens": 6152154,
+              "cached_input_tokens": 6063616,
+              "output_tokens": 21663,
+              "reasoning_output_tokens": 6903,
+              "total_tokens": 6173817
             }
           }
         ],
@@ -2675,6 +2687,124 @@
             "readOnly": true
           }
         }
+      },
+      "technicalPackageCandidate": {
+        "status": "Static build, installation, repeat apply and backup restoration verified. Independent editorial acceptance pending.",
+        "package": {
+          "path": "dist/zh-TW-package-candidate-20261113/frostpunk-zh-TW-vn-1.6.1-review-candidate.zip",
+          "sha256": "220c02f214c46b920fb6beae0b8a4cbcee089e76c0b3da6d071c8ba1d4e08bb7"
+        },
+        "packageBytes": 15688292,
+        "checksum": {
+          "path": "dist/zh-TW-package-candidate-20261113/frostpunk-zh-TW-vn-1.6.1-review-candidate.zip.sha256",
+          "sha256": "72d2d8117a6a39f85954a8d15426f3a0d9397e25d8d637dbbb0b18ef8638f524"
+        },
+        "buildReceipt": {
+          "path": "dist/zh-TW-package-candidate-20261113/build.json",
+          "sha256": "eeec094ea224d4d4a26a6d82b24651abb2aaa3946b256c5760cecf45c5b8a7de"
+        },
+        "bindingPlan": {
+          "path": "dist/zh-TW-package-candidate-20261113/binding-plan.json",
+          "sha256": "dd3d046bbc9728b8ed547d9089b0343f98ee37ce33be5f945975da1e7303a409"
+        },
+        "installer": {
+          "path": "tools/ru_vn_installer.py",
+          "sha256": "e114fa45129c64e57d44755024ee2b3956f79779785dda28b41cda2ad0a6c048"
+        },
+        "installerVerification": {
+          "path": "dist/zh-TW-package-install-test-20261113/installer-verification.json",
+          "sha256": "7cd332a3d82f97e78dc1fdcbfe7d79bd22725407daa4f67bf3f99ba55c8e1f2f"
+        },
+        "packageManifestSha256": "186bd87a90f8dbf00a17198cce47c51821a828f5077cd9301229f96fd8bc47dd",
+        "basePackage": {
+          "path": "dist/frostpunk-es-419-vn-1.6.1.zip",
+          "sha256": "3c66ca1ba54b5ff40d155f220089bba34b3a7bdbb2e8447cbd17b96aea8754b5",
+          "bytes": 14351728
+        },
+        "compiledLang": {
+          "path": "dist/zh-TW-editorial-corrected-20261113/draft-567b128c93fed03a.lang",
+          "sha256": "567b128c93fed03a4935a8fa855100db9337847b55cfce1b525b69efca1b8cfc"
+        },
+        "nativeDraft": {
+          "path": "localization/locales/zh-TW/native-text/authored.json",
+          "sha256": "cf19a718466c2c64f8274f091236886bf79083e906441bf6e675e49992429d03"
+        },
+        "fontCoverage": {
+          "path": "dist/zh-TW-editorial-corrected-20261113/authored-font-coverage.json",
+          "sha256": "455640cb692ac4244bd2cd907fb28e25cf3812d8d533671c904e6ba21e0e47dc",
+          "rowsByGroup": {
+            "syntheticText": 0,
+            "newChangedRows": 1573,
+            "completeAuthoredChangedLang": 22614,
+            "nativeDisplay": 4,
+            "explicitUnchangedDisplayCandidates": 57
+          },
+          "distinctCodepointsPerCandidateRole": {
+            "syntheticText": 0,
+            "newChangedRows": 2095,
+            "completeAuthoredChangedLang": 2776,
+            "nativeDisplay": 18,
+            "explicitUnchangedDisplayCandidates": 73
+          },
+          "candidateRolesWithoutMissingInk": 4,
+          "boundary": "Static candidate face ink after removing recognized control tokens and whitespace. Includes all changed LANG, nonlocked exact dispositions, and all four native display values. Runtime assignment, fallback and layout remain pending."
+        },
+        "runtimeIdentity": {
+          "name": "TraditionalChineseTaiwanVN",
+          "nativeName": "繁體中文 (VN)",
+          "guidHex": "ac5301bf9be12d5791b97a286fbaed2f",
+          "referenceLanguage": "Chinese",
+          "isoCode": "zh-TW",
+          "fontReferenceLanguage": "Chinese",
+          "filename": "traditional-chinese-taiwan-vn.lngp"
+        },
+        "customLocales": [
+          {
+            "runtimeName": "RussianVN",
+            "displayName": "Русский (VN)",
+            "guidHex": "9ec3af356d50f95ba76987a94fb4b852"
+          },
+          {
+            "runtimeName": "LatinAmericanSpanishVN",
+            "displayName": "Español latinoamericano (VN)",
+            "guidHex": "e493d57fd6cd065e93c8d38b8ea635d8"
+          },
+          {
+            "runtimeName": "TraditionalChineseTaiwanVN",
+            "displayName": "繁體中文 (VN)",
+            "guidHex": "ac5301bf9be12d5791b97a286fbaed2f"
+          }
+        ],
+        "langRecords": 23475,
+        "changedLangRecords": 22614,
+        "nativeChangedIds": [
+          "native.__ustring:20364802",
+          "native.__ustring:20365028",
+          "native.__ustring:20365682"
+        ],
+        "nativeIntentionalUnchangedIds": [
+          "native.__ustring:20365152"
+        ],
+        "langPackSha256": "4ed8697935d5e6f81d5af82a65a02cd298d45bef66a2e8039212395505f9b9f0",
+        "projectConfigSha256": "d4dc3ee883c248161bef741950cffb3b1fe5feab41f5961a73066569f14cb976",
+        "preservedNonEnglishArchivePayloads": 21,
+        "englishAutonymsAdded": 3,
+        "builtInSlotsReplaced": 0,
+        "candidateFontRoles": [
+          "playfair.ttf",
+          "robotoslab-regular.ttf",
+          "robotoslab-bold.ttf",
+          "josefin.ttf"
+        ],
+        "verification": {
+          "focusedUnitTestsPassed": 50,
+          "existingSpanishDescriptorByteIdentical": true,
+          "finalModeRejectedUnacceptedTextBeforeOutput": true,
+          "vendorBundleExactAfterFixtureRestoration": true,
+          "runtime": "not-run"
+        },
+        "boundary": "Built and exercised from a clean copy of the exact GOG bundle. Both existing VN locales and all non-English archive payloads are byte-exact. The English fallback appends only three autonyms and retains all original record bodies. The selected four bitmap font resources, videos and textures are untouched. Earlier synthetic runtime evidence does not validate this candidate.",
+        "command": "python3 -B tools/build_zh_tw_vn_package.py --candidate --source-app /Volumes/KINGSTONMAC/Frostpunk.app --base-app dist/es-419-updated-package-work-20261112/Frostpunk.app --output dist/zh-TW-package-candidate-20261113"
       }
     },
     "th": {

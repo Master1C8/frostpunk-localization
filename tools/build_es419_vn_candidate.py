@@ -90,14 +90,16 @@ def adapt_common(resources, locale):
     return bytes(new_index), tail, target
 
 
-def adapt_descriptor(original, descriptor, native, locale):
-    assert list(descriptor['languages']) == [RU['name']]
-    russian = descriptor['languages'][RU['name']]
+def adapt_descriptor(original, descriptor, native, locale, previous_names=(RU['name'],)):
+    languages = descriptor['languages']
+    assert tuple(languages) == tuple(previous_names) and locale['name'] not in languages
+    existing = dict(languages)
+    russian = existing[RU['name']]
     shared_slots = {edit['id']:edit for edit in russian['nativeText']}
     rows = {row['id']:row for row in extract_strings(original, decode_macho(original))}
     patched, check = patch_literal_data(original, native)
-    spanish = {key:locale[key] for key in ('guidHex', 'referenceLanguage', 'isoCode')}
-    spanish['nativeText'] = []
+    custom = {key:locale[key] for key in ('guidHex', 'referenceLanguage', 'isoCode')}
+    custom['nativeText'] = []
     assert set(shared_slots) == {edit['id'] for edit in native['edits']} | native['intentionalUnchanged'].keys()
     for edit in native['edits']:
         identity = edit['id']
@@ -107,13 +109,13 @@ def adapt_descriptor(original, descriptor, native, locale):
         assert source.decode('utf-16le') == edit['source']
         assert address == shared_slots[identity]['address']
         assert source.hex() == shared_slots[identity]['sourceHex']
-        spanish['nativeText'].append({
+        custom['nativeText'].append({
             'id':identity, 'address':address, 'sourceHex':source.hex(), 'targetHex':patched[start:end].hex(),
         })
     for identity, disposition in native['intentionalUnchanged'].items():
         assert rows[identity]['value'] == disposition['value']
-    descriptor['languages'][locale['name']] = spanish
-    assert descriptor['languages'][RU['name']] == russian
+    languages[locale['name']] = custom
+    assert all(languages[name] == value for name, value in existing.items())
     return encode(descriptor), check
 
 
