@@ -1,0 +1,537 @@
+{
+  "schemaVersion": 1,
+  "locale": "zh-TW",
+  "reviewer": {
+    "provider": "openai",
+    "name": "gpt-6.1-sol",
+    "reasoning": "high"
+  },
+  "reviewKind": "coordinator paired semantic audit, partial coverage",
+  "manifest": {
+    "path": "dist/zh-TW-semantic-20261112/manifest.json",
+    "sha256": "453a86c64cd482665863281335a0a4c681615a25792f721b1afc4c5ca4ba62eb"
+  },
+  "targetLangSha256": "7cce0c36268e3ccb832c6ad4cce55d98cee909a547f1fd75fa3ab6ee5df4740d",
+  "nativeDraftSha256": "cf19a718466c2c64f8274f091236886bf79083e906441bf6e675e49992429d03",
+  "ranges": [
+    {
+      "first": 14333,
+      "last": 15246
+    }
+  ],
+  "nativeContexts": [],
+  "langReviewed": 914,
+  "nativeReviewed": 0,
+  "regressionsReviewedInScope": 9,
+  "reviewedIdsSha256": "ecc5ef4dc7415c2932707689bb24cbfa0ee4414ccf72571dd44621d73320cbbb",
+  "reviewedPairedRowsSha256": "824a6864a1d0653f46ace381b753ed003c69ffac551cf4194dfc03345cd19bbb",
+  "findings": [
+    {
+      "id": "english.lang:14353",
+      "reason": "The ice provides basic shelter from the weather in general, not specifically only wind and snow.",
+      "proposal": "「方舟」地圖\n\n冰層間的裂縫，可稍微抵擋惡劣天候。",
+      "sourceUtf16Sha256": "4414f8ae97b8e78ec6dc49959063207f20a5f591d2726532c186741a962f4401",
+      "reviewedTargetUtf16Sha256": "18182c5bc6c7c3d860f939e4ca926ce8cce7cdc6dac211a9a0443d92efbf3582"
+    },
+    {
+      "id": "english.lang:14363",
+      "reason": "The deadline is the end of the selected weather sequence.",
+      "proposal": "在所選天氣時序結束前將人口增至400人，即可贏得這個劇本。",
+      "sourceUtf16Sha256": "3f0c0b1301d6f3bb8718271bd85aa10dfea8d2caf23505de17eb0f54898d2a1c",
+      "reviewedTargetUtf16Sha256": "c0a6eacc3f1f9c552627952782e485da2148c1855688e731086b4011f4308a7e"
+    },
+    {
+      "id": "english.lang:14365",
+      "reason": "Use the matching weather-sequence term and the established Storm label.",
+      "proposal": "所選天氣時序結束時，風暴將會來襲。撐到最後即可贏得這個劇本。",
+      "sourceUtf16Sha256": "f25464263dd8b8bef61cdc0f3d41112fe703c3956492b53c1b7fbf4102fabd89",
+      "reviewedTargetUtf16Sha256": "e7a6ad8335e2d3e9001d7ffb8b6f79085b33a130febe59eaad56faa8e2a9eb12"
+    },
+    {
+      "id": "english.lang:14366",
+      "reason": "Match the source-identical quest objectives and endgame terminology.",
+      "proposal": "撐過風暴",
+      "sourceUtf16Sha256": "4fc92e7f1495ec4a53c87a69ae0736baabbdc827ea5d8eb8fba6ea7672b2d9f8",
+      "reviewedTargetUtf16Sha256": "8ebed8361366bb6fc5d8db5faefd4fa5308d70fda9238bd61d9eb8d9f27e4312"
+    },
+    {
+      "id": "english.lang:14368",
+      "reason": "The objective is survival for as long as possible, without a comparison to a previous duration.",
+      "proposal": "能活多久就活多久",
+      "sourceUtf16Sha256": "8f5a95446cec9e811fb32bfc17e426333522725c52129308ce4f7abf136db1b3",
+      "reviewedTargetUtf16Sha256": "0561e4a9dcbc3640b38707f369e011d32c7822eb498222b50d2b1fed4530c62b"
+    },
+    {
+      "id": "english.lang:14390",
+      "reason": "Retain the deliberate reservation of safety for the wealthy.",
+      "proposal": "能量塔提供的庇護原本只留給富人。我們奪下它，好建立一座人人平等的城市。可是，每個前來尋求庇護的人，我們都能接納嗎？",
+      "sourceUtf16Sha256": "2e17298ff254a667f6990364629ee713aa59031cbfbc2df8d537a6f698365f4e",
+      "reviewedTargetUtf16Sha256": "8a3850e0a9f26a1ff9eec2bc547ef8980bf3fdb66fb5b68d124283f2c9525f62"
+    },
+    {
+      "id": "english.lang:14412",
+      "reason": "Match the reviewed generic Steam Core counting form. Preserve the four other resources and amounts.",
+      "proposal": "50單位煤炭\n80單位生食材\n30單位木材\n20單位鋼材\n2個蒸汽核心",
+      "sourceUtf16Sha256": "f7cbbf8fbf1a319db76f08dd67e02687148dfd9c5609ad8619473810538b5dcd",
+      "reviewedTargetUtf16Sha256": "c9543c944e99138fe152fe7419f520fd5976c6651b8da629bed156263ef9c40f"
+    },
+    {
+      "id": "english.lang:14414",
+      "reason": "Match the reviewed generic Steam Core counting form. Preserve the four other resources and amounts.",
+      "proposal": "50單位煤炭\n80單位生食材\n30單位木材\n20單位鋼材\n2個蒸汽核心",
+      "sourceUtf16Sha256": "f7cbbf8fbf1a319db76f08dd67e02687148dfd9c5609ad8619473810538b5dcd",
+      "reviewedTargetUtf16Sha256": "c9543c944e99138fe152fe7419f520fd5976c6651b8da629bed156263ef9c40f"
+    },
+    {
+      "id": "english.lang:14416",
+      "reason": "Translate the stored Engineer’s Lab wording without substituting another building name.",
+      "proposal": "標準科技配置\n\n工程師實驗室的標準設備。工程師可以研究所有科技。",
+      "sourceUtf16Sha256": "54ab1f4cf31d0acf82b476078bfdddb78cdc1837a5b9f5c0fddb574322d2ec63",
+      "reviewedTargetUtf16Sha256": "c13c74ce2b4df6f72bee62fd4cdd58759135756f2e2f8a7aeb744fb5dbcf152f"
+    },
+    {
+      "id": "english.lang:14501",
+      "reason": "Keep the deep inland setting and the few mountains without adding an exact count.",
+      "proposal": "「新家」地圖\n\n內陸深處的一片區域，平原廣布、風勢強勁，山也不多。",
+      "sourceUtf16Sha256": "4c1b333b96aec4da797b617ab9c4ec2b886a0c5fbbf0fea55a963094b4dcc3b1",
+      "reviewedTargetUtf16Sha256": "5573fc820a863fcccaf298c0da5950911ae22ae2a9ab7008225c6edff6bf5867"
+    },
+    {
+      "id": "english.lang:14529",
+      "reason": "Keep the small advantage over the enforcing side in each repeated entry.",
+      "proposal": "倫敦幫對我方只有一點優勢。我們很有機會阻止這群瘋子。",
+      "sourceUtf16Sha256": "a9147c31d9817b1d356ee6da3735fed1510b708f170004851e89b935779d9e2c",
+      "reviewedTargetUtf16Sha256": "39f741cc7af482cf7cf3089c181f50de1f5172cbccbb26d58fd582b0634d651f"
+    },
+    {
+      "id": "english.lang:14530",
+      "reason": "Keep the small advantage over the enforcing side in each repeated entry.",
+      "proposal": "倫敦幫對我方只有一點優勢。我們很有機會阻止這群瘋子。",
+      "sourceUtf16Sha256": "a9147c31d9817b1d356ee6da3735fed1510b708f170004851e89b935779d9e2c",
+      "reviewedTargetUtf16Sha256": "39f741cc7af482cf7cf3089c181f50de1f5172cbccbb26d58fd582b0634d651f"
+    },
+    {
+      "id": "english.lang:14532",
+      "reason": "Preserve the separate middle tier and its ability to thwart some actions.",
+      "proposal": "倫敦幫相對我方佔了上風，但我們仍能阻撓他們的部分行動。",
+      "sourceUtf16Sha256": "e9056c126c693b9bef1a7350dfb09c0f15d4e67d4ede61fcb33773812709ee30",
+      "reviewedTargetUtf16Sha256": "d81cc368f7c772a856ade46f3cef5e3ce244f22f5b0e05b1c99a2f3d6b5f565d"
+    },
+    {
+      "id": "english.lang:14533",
+      "reason": "Preserve the separate middle tier and its ability to thwart some actions.",
+      "proposal": "倫敦幫相對我方佔了上風，但我們仍能阻撓他們的部分行動。",
+      "sourceUtf16Sha256": "e9056c126c693b9bef1a7350dfb09c0f15d4e67d4ede61fcb33773812709ee30",
+      "reviewedTargetUtf16Sha256": "d81cc368f7c772a856ade46f3cef5e3ce244f22f5b0e05b1c99a2f3d6b5f565d"
+    },
+    {
+      "id": "english.lang:14536",
+      "reason": "Keep the small advantage over the enforcing side in each repeated entry.",
+      "proposal": "倫敦幫對我方只有一點優勢。我們很有機會阻止這群瘋子。",
+      "sourceUtf16Sha256": "a9147c31d9817b1d356ee6da3735fed1510b708f170004851e89b935779d9e2c",
+      "reviewedTargetUtf16Sha256": "39f741cc7af482cf7cf3089c181f50de1f5172cbccbb26d58fd582b0634d651f"
+    },
+    {
+      "id": "english.lang:14538",
+      "reason": "Preserve the separate middle tier and its ability to thwart some actions.",
+      "proposal": "倫敦幫相對我方佔了上風，但我們仍能阻撓他們的部分行動。",
+      "sourceUtf16Sha256": "e9056c126c693b9bef1a7350dfb09c0f15d4e67d4ede61fcb33773812709ee30",
+      "reviewedTargetUtf16Sha256": "d81cc368f7c772a856ade46f3cef5e3ce244f22f5b0e05b1c99a2f3d6b5f565d"
+    },
+    {
+      "id": "english.lang:14542",
+      "reason": "The consequences will be noticeable. The earlier clause separately describes the growing movement.",
+      "proposal": "有一些人想返回倫敦，開始有更多人支持他們的主張。影響將相當明顯，局面可能變得很糟。 ",
+      "sourceUtf16Sha256": "289ffd3c48e43d12617de00cd4992e0480514ba8ef1f7a10cecc7ca16622342a",
+      "reviewedTargetUtf16Sha256": "f9c320bcceae78400f4ff9f5f4d5c91d1b9a43c9793633451bd1d791f670e61a"
+    },
+    {
+      "id": "english.lang:14561",
+      "reason": "The question asks whether Order will define the new society.",
+      "proposal": "決定我們要怎麼活下去。上帝會為我們指路嗎？秩序會成為這個新社會的核心特徵嗎？或者兩者兼具？無論你怎麼選，人心總是善變。你得想辦法平息不滿，重振希望。",
+      "sourceUtf16Sha256": "77b19de22e45983ed14bb8c48d340521afc722e0476c42d00e7e779d13c7eb41",
+      "reviewedTargetUtf16Sha256": "dd3561dd159cf6eb2a8f20c526c7cefa4481e5a203cddc05f68b3ef80ee7009e"
+    },
+    {
+      "id": "english.lang:14609",
+      "reason": "Permanence applies to the increase, rather than an ongoing climb. Preserve the engineer-specific subject where present.",
+      "proposal": "不滿將上升，效果永久",
+      "sourceUtf16Sha256": "8d41f9d0ef8c379e5c20bc0caab0f105c110404494a1aba6c5531f787f5fa56d",
+      "reviewedTargetUtf16Sha256": "07f19f6fe4bf85f5679d5470fa8f0e859524c0f28157662187063a1d2882db81"
+    },
+    {
+      "id": "english.lang:14618",
+      "reason": "The policy applies to people working the assigned shift, and preserves the food and discontent effects.",
+      "proposal": "在延長工時班次工作的人會獲得食物作為補償。這應能減輕他們的不滿。\n",
+      "sourceUtf16Sha256": "abe139c891e9b22433cae880a44645c07fcf267701d5a076e954601886619389",
+      "reviewedTargetUtf16Sha256": "ad8a8decd98ae9ca58efe0929a4bc27582cf4a6f1bd3a0d43153f701e07cadcc"
+    },
+    {
+      "id": "english.lang:14620",
+      "reason": "The policy applies to people working the assigned shift, and preserves the food and discontent effects.",
+      "proposal": "在延長工時班次工作的人每天多吃半份口糧",
+      "sourceUtf16Sha256": "b814da0a43290fe44ebe58945a6a5012acc22d93001cef63f78588c8b6e6808a",
+      "reviewedTargetUtf16Sha256": "dcd85bcb8bd8516739e3fd3c8cfa494021993f578e9910ea6aa60cf487ab7078"
+    },
+    {
+      "id": "english.lang:14621",
+      "reason": "The policy applies to people working the assigned shift, and preserves the food and discontent effects.",
+      "proposal": "在延長工時班次工作的人會獲得食物作為補償。",
+      "sourceUtf16Sha256": "40679d9d8c950dca661d63c34e9e9605bc4cd35cc4ac7cef5a2ae743365419ba",
+      "reviewedTargetUtf16Sha256": "9581872ee579ad8bc48597362c6ce9d71918c8562cd819b9c3b692cd0e367e3f"
+    },
+    {
+      "id": "english.lang:14634",
+      "reason": "The cost falls on everything else; this Builder description does not state the death consequence found in the other version.",
+      "proposal": "有時候，即使得犧牲其他一切，我們也必須專心處理眼前的工作。",
+      "sourceUtf16Sha256": "e0024e3b984ef8285e70472be87b55c811f9c9f0922abc6565d08030c5bd2923",
+      "reviewedTargetUtf16Sha256": "26c6cbe53647cee7b4b3d73d5be618801ff964fc6522cd31c062242017c49e08"
+    },
+    {
+      "id": "english.lang:14639",
+      "reason": "The ability forces work for the duration, not just some time within the window.",
+      "proposal": "新能力：可強制任何設施的員工在接下來24小時持續工作",
+      "sourceUtf16Sha256": "15173a13274d6660a06be0cecb05448a17242af15f1c3d96f67700bc4526eef5",
+      "reviewedTargetUtf16Sha256": "fe4867f7d28ce45c246fca2f98e94c24ab614766fd4c6e90439c213c7a5d9eec"
+    },
+    {
+      "id": "english.lang:14643",
+      "reason": "Identify the recipients of the additional rations without changing the separate cost.",
+      "proposal": "參與緊急加班的人會獲得額外口糧作為補償",
+      "sourceUtf16Sha256": "c3d055df5b645848168dfed9d487071e885926af90a8362d1ad3013424a07f62",
+      "reviewedTargetUtf16Sha256": "67b6e8ad80c33198c6173baf930736dfdc4e6879dbf54729b1d826ccd5c3eddf"
+    },
+    {
+      "id": "english.lang:14655",
+      "reason": "The full law describes negotiating with workers’ representatives. The effect covers all currently striking workplaces.",
+      "proposal": "新能力：集體協商（和所有罷工場所的工人代表談判，於工會建築使用）",
+      "sourceUtf16Sha256": "0e398b7235d996e5b79607b20877b1cb28d699bec8abcff23c2539d164386ba4",
+      "reviewedTargetUtf16Sha256": "a0aaf1ae1b19084e121231408c519998e84135a8471d345e2e43123539404481"
+    },
+    {
+      "id": "english.lang:14683",
+      "reason": "Permanence applies to the increase, rather than an ongoing climb. Preserve the engineer-specific subject where present.",
+      "proposal": "工程師的不滿將上升，效果永久",
+      "sourceUtf16Sha256": "7f164c8d90f01aeb5e2a19cb0fe6347e620de57ca6bcfb2bd7a594352c8ae6d7",
+      "reviewedTargetUtf16Sha256": "d919af98a96e78c1cb32ef7df0e5653a338eb41df59ddfe071334a391b7e5dc2"
+    },
+    {
+      "id": "english.lang:14690",
+      "reason": "Match the reviewed construction objectives and retain the two distinct counts.",
+      "proposal": "你必須建造2台鼓舞廣播器",
+      "sourceUtf16Sha256": "3ba72102e3f083206697ef0db82ea11eec215245a797c8e9bd6d52247c4b18ec",
+      "reviewedTargetUtf16Sha256": "b5876b5fb77860b351108f06fede86528ca6138e8335f09881b71211e433c0f0"
+    },
+    {
+      "id": "english.lang:14731",
+      "reason": "The source attaches the daily frequency to the effect on Motivation.",
+      "proposal": "食用豐盛餐點會讓幹勁每天上升",
+      "sourceUtf16Sha256": "0e2db4dfe507c1b892a0d4c6134e6621437c167f96207b5a8b1af7d6063ff874",
+      "reviewedTargetUtf16Sha256": "6651d795d71675b8346af6c1d631a3af5d50ab5dea059d27f5c9b00213f73b2d"
+    },
+    {
+      "id": "english.lang:14746",
+      "reason": "The recipe feeds more people with the same Raw Food. The source does not promise full meals or satiety.",
+      "proposal": "我們可以煮稀粥代替正餐，用同樣多的生食材讓更多人有東西吃。",
+      "sourceUtf16Sha256": "be7086cf190d1862638e086437d53c06a9046cf8857232b6814a938527a2bc97",
+      "reviewedTargetUtf16Sha256": "aa3ad9d6105fb82c71193f7dd5549bc5d1fddac91ef551edc2111740316caff9"
+    },
+    {
+      "id": "english.lang:14753",
+      "reason": "Restore the speaker’s limited capacity without asserting that such patients are universally incurable.",
+      "proposal": "我們無法治癒重病患者，但至少能讓他們活下去。我們不會用激進療法冒險截肢。",
+      "sourceUtf16Sha256": "66373f2f1b29efe75b057f5ca4156126c594e0b75e997fba9534b041090d120f",
+      "reviewedTargetUtf16Sha256": "23ab6846b4fe0d9980d3d3fb46e722122324e5c90f8900f42b0b28debbf1febd"
+    },
+    {
+      "id": "english.lang:14763",
+      "reason": "Storage in the Morgue occurs before transport.",
+      "proposal": "將建造停屍間，以便在送回倫敦前保存遺體。",
+      "sourceUtf16Sha256": "b3c64eff53dfe97a6bb83bf5a31e40818a312bf6431faf165bb8d8df3e14413e",
+      "reviewedTargetUtf16Sha256": "9f5d703a534e49033806af7004fd07fd960fbc3fef23107f802ecb07935ef821"
+    },
+    {
+      "id": "english.lang:14795",
+      "reason": "Keep the special accommodation and low cost without repeating the building’s name as a verb.",
+      "proposal": "重病患者與截肢者將在專用住所接受照護，所需費用不高。",
+      "sourceUtf16Sha256": "7e2354729abbe4c3b9e58a6952612cc708072effb82b4be982f935d6be173b76",
+      "reviewedTargetUtf16Sha256": "f4786b13a52a7340e6df6315c973746825d1f878622594e52b2a5b2bb7ce8196"
+    },
+    {
+      "id": "english.lang:14803",
+      "reason": "The source proposes issuing the named item with breakfast.",
+      "proposal": "我們可以隨早餐發給大家古柯鹼藥丸，讓他們工作更賣力。",
+      "sourceUtf16Sha256": "41bcc68c393cc942e5420000faa0b49ebb6acb7b0e65b66e3177ca904b82c6ed",
+      "reviewedTargetUtf16Sha256": "1163ac7de6b673dfe9d6aef312a9af47577baa6c339d2cfbb1e2c2cf82bbcba2"
+    },
+    {
+      "id": "english.lang:14806",
+      "reason": "Preserve the source’s two stated purposes without reframing the second as qualification for a job.",
+      "proposal": "可在早餐時供應古柯鹼藥丸，幫助民眾消化和履行職責。",
+      "sourceUtf16Sha256": "46e82413512fcb511fa8c78abd83ee0eccd6ef2ae396ced113ea3a8c45cb0917",
+      "reviewedTargetUtf16Sha256": "01852938761b2a4e93b076e8d55f4a8140eaf99136ed6339b44492b072183c6f"
+    },
+    {
+      "id": "english.lang:14813",
+      "reason": "Permanence applies to the decrease, rather than an ongoing decline.",
+      "proposal": "不滿將下降，效果永久",
+      "sourceUtf16Sha256": "03a087b6876306dd613edfd620c2fe1b38caf922148830329b97d4c29be6d929",
+      "reviewedTargetUtf16Sha256": "db0fe5d4e513af77a9485e58c47f6c078175b0758334ade9ff732edd21c3e529"
+    },
+    {
+      "id": "english.lang:14816",
+      "reason": "Permanence applies to the increase, rather than an ongoing climb. Preserve the engineer-specific subject where present.",
+      "proposal": "不滿將上升，效果永久",
+      "sourceUtf16Sha256": "8d41f9d0ef8c379e5c20bc0caab0f105c110404494a1aba6c5531f787f5fa56d",
+      "reviewedTargetUtf16Sha256": "07f19f6fe4bf85f5679d5470fa8f0e859524c0f28157662187063a1d2882db81"
+    },
+    {
+      "id": "english.lang:14831",
+      "reason": "The extra capacity includes patients placed on the floor. The effect does not describe additional beds.",
+      "proposal": "超額收治病患會引起不滿",
+      "sourceUtf16Sha256": "1f97af7c794ef9378dfe89eac67594ed485f72c007e5971921d6fedf97078a67",
+      "reviewedTargetUtf16Sha256": "c4d0becb88b36b8388e3a2780cebd96b2a1a1f081f3b8487b17c62f5cb6893ab"
+    },
+    {
+      "id": "english.lang:14841",
+      "reason": "Steel replaces Wood as the cost of preparing bodies for transport.",
+      "proposal": "為運送遺體做準備時，將改為消耗鋼材而非木材",
+      "sourceUtf16Sha256": "a45ac442fad2a5c0a752dcfe0f5b33205ee5761f1d09b3b40908a8f32e5ebcd2",
+      "reviewedTargetUtf16Sha256": "cb156c685b53c43da133aeadee5cdad605aa900745486d7ef779b596bd0729bf"
+    },
+    {
+      "id": "english.lang:14843",
+      "reason": "This is a larger Motivation increase from sending bodies to London.",
+      "proposal": "將遺體送往倫敦會使幹勁的增幅更大",
+      "sourceUtf16Sha256": "a40509d6721cd0ac464b0a12966e427fc0ff3cb855b3e11c1cc2cf83f6176d9c",
+      "reviewedTargetUtf16Sha256": "3752433e6328ea79aee8fe7012a08fcf69c82c9854c169e6f280600299560ad6"
+    },
+    {
+      "id": "english.lang:14858",
+      "reason": "Keep the highest-risk selection and the maximum of three workplaces.",
+      "proposal": "工廠監察署可提高最危險工作場所的安全，最多涵蓋3處",
+      "sourceUtf16Sha256": "e26bea8ef29df7b0ab08a9928a545a702258ddbeeae5363d09f8c06d79b40b41",
+      "reviewedTargetUtf16Sha256": "5cc1667e7c08b39ebd252c70df9e4d3d64d907235c4255859621ade02da18e1b"
+    },
+    {
+      "id": "english.lang:14865",
+      "reason": "Keep motivation and enforcement as separate duties.",
+      "proposal": "監工將巡查工作場所，激勵員工，並要求他們確實遵循正確的程序。",
+      "sourceUtf16Sha256": "98e2409c50cd2e24bc215cdf7f0da8ec8c17ff69d2c71634872797619b3d2fbb",
+      "reviewedTargetUtf16Sha256": "01ba0a3e80464201954d1cdce22ac8bb77306352b409a76657524b14a2b438e0"
+    },
+    {
+      "id": "english.lang:14881",
+      "reason": "Match the reviewed accommodation objective without losing the all-engineers requirement.",
+      "proposal": "你必須建造工程師宿舍，讓每位工程師都有住處",
+      "sourceUtf16Sha256": "740d77867510d03dc5b839c8a227db83c671669f70674a9862536659023081ec",
+      "reviewedTargetUtf16Sha256": "a143d8b33586c1b3832eab8d5501a7e4c0c03224233de16d406666cc5c8bee7a"
+    },
+    {
+      "id": "english.lang:14895",
+      "reason": "The source describes stopping strikes in range. It does not say each strike has a crowd to disperse.",
+      "proposal": "可派警衛終止維安哨站範圍內的任何罷工。",
+      "sourceUtf16Sha256": "ab27d44208e40ae17e888431c87cf9d8defbbbbff5ad264a34ff7e96f51331de",
+      "reviewedTargetUtf16Sha256": "a8053526c3606c3b9b5c3e18e7aaf06157fb9a0f780136c7b78901da170bf153"
+    },
+    {
+      "id": "english.lang:14911",
+      "reason": "Keep the authorities’ identification of both groups and the absence of a trial.",
+      "proposal": "對已知的鬧事者和心懷不滿者，可以不經審判便定罪。這下就不愁沒有強制勞動的人手了！",
+      "sourceUtf16Sha256": "b190ae320cff483a4b94188fc003389bbd79a95c437125f01755104227b2bb1e",
+      "reviewedTargetUtf16Sha256": "13cebbc9ea042205e569c59210df535a2d404fe2111affd74a13d2ec2398d11f"
+    },
+    {
+      "id": "english.lang:14936",
+      "reason": "Restore the speaker’s limited capacity without asserting that such patients are universally incurable.",
+      "proposal": "我們無法治癒重病患者，但至少能讓他們活下去。我們不會用激進療法冒險截肢。",
+      "sourceUtf16Sha256": "66373f2f1b29efe75b057f5ca4156126c594e0b75e997fba9534b041090d120f",
+      "reviewedTargetUtf16Sha256": "23ab6846b4fe0d9980d3d3fb46e722122324e5c90f8900f42b0b28debbf1febd"
+    },
+    {
+      "id": "english.lang:14944",
+      "reason": "The recipe feeds more people with the same Raw Food. The source does not promise full meals or satiety.",
+      "proposal": "我們可以用湯食代替正餐，用同樣多的生食材讓更多人有東西吃。",
+      "sourceUtf16Sha256": "69410ed314051d403e6f9ccbc6abc96038b484f26cf69bdeb41cb084c8b6bb6a",
+      "reviewedTargetUtf16Sha256": "42ad1e48ef84deba802dd7b0cd03fae533dd8722ebc5cd09b2003a3b3db44336"
+    },
+    {
+      "id": "english.lang:14978",
+      "reason": "Keep the special accommodation and low cost without repeating the building’s name as a verb.",
+      "proposal": "重病患者與截肢者將在專用住所接受照護，所需費用不高。",
+      "sourceUtf16Sha256": "7e2354729abbe4c3b9e58a6952612cc708072effb82b4be982f935d6be173b76",
+      "reviewedTargetUtf16Sha256": "f4786b13a52a7340e6df6315c973746825d1f878622594e52b2a5b2bb7ce8196"
+    },
+    {
+      "id": "english.lang:14990",
+      "reason": "Aching bodies and souls are in pain, beyond simple fatigue.",
+      "proposal": "我們可以偶爾給大家喝點烈酒，好舒緩他們身心的苦痛。",
+      "sourceUtf16Sha256": "af3a867289970881405779c4db8366dee147783351a7af706f51e05fa1764d75",
+      "reviewedTargetUtf16Sha256": "157b4c423a319e89739cd94bf13d34aee7f65c06cb7508fac9dadb666058b145"
+    },
+    {
+      "id": "english.lang:14998",
+      "reason": "The extra capacity includes patients placed on the floor. The effect does not describe additional beds.",
+      "proposal": "超額收治病患會引起不滿",
+      "sourceUtf16Sha256": "1f97af7c794ef9378dfe89eac67594ed485f72c007e5971921d6fedf97078a67",
+      "reviewedTargetUtf16Sha256": "c4d0becb88b36b8388e3a2780cebd96b2a1a1f081f3b8487b17c62f5cb6893ab"
+    },
+    {
+      "id": "english.lang:15017",
+      "reason": "Keep the gift metaphor and the passive use of the bodies without ascribing a decision to the deceased.",
+      "proposal": "生命從死亡中萌芽。逝者將留下最後一份禮物：他們的遺體將用來滋養溫室的土壤。",
+      "sourceUtf16Sha256": "dfba0a686304e962911961c0f58000fbff496ef5e6237e735a0436d88e45907b",
+      "reviewedTargetUtf16Sha256": "f10a812246359cc2f9a491008691e82d8ec971af7e5aa4ae5490daf9f0526d07"
+    },
+    {
+      "id": "english.lang:15047",
+      "reason": "Keep the effect on people who work nearby in natural wording.",
+      "proposal": "神龕可提高在附近工作的人的希望",
+      "sourceUtf16Sha256": "5aa64c7e0791e110a755145faa438c16d563056dc8913aa7edc8b8410d4add3c",
+      "reviewedTargetUtf16Sha256": "e231d28a92cb7a3e496d98f9f9e55a85a3c2a419060e3c1eee830eb8b368f928"
+    },
+    {
+      "id": "english.lang:15075",
+      "reason": "The comparison is the rate of recovery rather than the speed of administering care.",
+      "proposal": "病患在療養所康復的速度比在醫院慢",
+      "sourceUtf16Sha256": "b093e5503b8aef9563e35d6f4720fe48804d42d9647fe7cfba8d4b4297a4383b",
+      "reviewedTargetUtf16Sha256": "939fc2d88f177703cfb5407da310fc319b95740179b87f81e9debeb18a512adb"
+    },
+    {
+      "id": "english.lang:15085",
+      "reason": "The first clause exposes wrongdoing, while the second specifically brings the perpetrators to light.",
+      "proposal": "揭發惡行是信眾的責任。揭露作惡的人，才是真正的慈悲。",
+      "sourceUtf16Sha256": "8b926967e7a6818d6f4a25fa87af11685a6e303d1df39ef1ad1e02b97045de5f",
+      "reviewedTargetUtf16Sha256": "b14c320d89ee005878a99446aaea881f76f0f7eeb21e8f25774be20f9258f7d7"
+    },
+    {
+      "id": "english.lang:15091",
+      "reason": "Public penance is intended to deter others.",
+      "proposal": "人難免犯錯，但誤入歧途的人必須公開懺悔，好讓其他人不敢走上邪路。只有這樣，才可獲得原諒。",
+      "sourceUtf16Sha256": "dca984624ce030e807e4ef7e8cc1c12d7ddc7229a68098e30ded8e8c3b2f88e1",
+      "reviewedTargetUtf16Sha256": "aebc9106088c80bdb595cbfa1964c9200c512b48d3cf6fb3c112af64951a956e"
+    },
+    {
+      "id": "english.lang:15100",
+      "reason": "The laws target people who voice doubts, not merely people asking questions.",
+      "proposal": "新信仰建立後，凡是說出自己疑慮的人，都會被視為信仰之敵。每個人都必須全心維護我們的信仰。所有不遵從的人都將被掃除。\n",
+      "sourceUtf16Sha256": "c322b6b088595140335adef3d7399d755d532a6490b96519e882480993d99d7c",
+      "reviewedTargetUtf16Sha256": "c042075334e0c3ad7b232a14f47eca9c57be413856b716a57586a6e005f763fd"
+    },
+    {
+      "id": "english.lang:15103",
+      "reason": "The alternate branch refers to heretics without assigning them an organized faith.",
+      "proposal": "|#if default|部分倫敦幫成員會死亡。|#else|部分異端者會死亡。|#endif|",
+      "sourceUtf16Sha256": "ee00565e0748fa8bad2494b27c5d06aebdd34d515fbc846e47159af384fe4e89",
+      "reviewedTargetUtf16Sha256": "d997de6e94149afdb56cad6b0e0a604daeaaa309fa6c0f05700f7b32e60f0aa4"
+    },
+    {
+      "id": "english.lang:15104",
+      "reason": "Make the city the explicit referent of the survival cause.",
+      "proposal": "隊長的意志不容質疑。我們的城市以信仰立足，而信仰就是全心投入，讓這座城市存續下去。",
+      "sourceUtf16Sha256": "43b6fd3eb047f4fef161d63df2043541e32fe32bfe7f103ac0201bf535dac7de",
+      "reviewedTargetUtf16Sha256": "59b351ee7c1562805af989939f44c46eb31dccebf7d6a1f1e4c90a0f677be4c0"
+    },
+    {
+      "id": "english.lang:15158",
+      "reason": "Match the reviewed construction objectives and retain the two distinct counts.",
+      "proposal": "你必須建造3台鼓舞廣播器",
+      "sourceUtf16Sha256": "adc813760e7ca3a95964c836b2b929d1d5486ebae8465e1f9aabd320ce9ca127",
+      "reviewedTargetUtf16Sha256": "7b6007091963ea5456a0f1a30faa91b7b4a94e5319680ad1fe6eeb2c425033a8"
+    },
+    {
+      "id": "english.lang:15167",
+      "reason": "The effect reduces time in prison without requiring a formal sentence.",
+      "proposal": "縮短在押者的監禁時間",
+      "sourceUtf16Sha256": "7027e25075b011bf5b9bb6eea6915d8a42caa7438880e2fc0bca4ee89e362d7c",
+      "reviewedTargetUtf16Sha256": "fbc5b370abb233fb326b47e0c3c4ddb6769f057098f80bad320bfb5b763da87c"
+    },
+    {
+      "id": "english.lang:15175",
+      "reason": "The laws target people who voice doubts, not merely people asking questions.",
+      "proposal": "新秩序建立後，凡是說出自己疑慮的人，都會被視為叛徒。服從是最高的美德。沒有服從，城市就無法存續。所有不遵從的人都將被掃除。",
+      "sourceUtf16Sha256": "0cf63eed02eeecd549f3ecf7917416fb3eae745c127ba8a11c5f289c10fce37d",
+      "reviewedTargetUtf16Sha256": "7025fcfc9624809db2a12d0c905b1a7a7b177c94e0452d0da296b6fc77ef9fe3"
+    },
+    {
+      "id": "english.lang:15186",
+      "reason": "Use the established name of the shelters to which these law notices refer.",
+      "proposal": "孩子們白天會待在兒童庇護所。",
+      "sourceUtf16Sha256": "93b4c3786bbb8e581821d3ec763369ea7ca0a1bcaefdce5a2f5b7c0b31137c6f",
+      "reviewedTargetUtf16Sha256": "cd8df5e2cbe310b3c3117bec3100b2ffe3a51a0cfbdd5c7140c9901a9064e70d"
+    },
+    {
+      "id": "english.lang:15209",
+      "reason": "Keep the cost of sacrificing other tasks and the explicit survival stakes in this variant.",
+      "proposal": "有時，我們得專心處理眼前的工作，哪怕要犧牲其他一切，否則就只有死路一條。",
+      "sourceUtf16Sha256": "76a73854d84dde42a98cb469d481b947082b4c52e0d8aa1990cf267d839c247d",
+      "reviewedTargetUtf16Sha256": "6c23b2524911c6f24781994374d9eb540563ae1405106561143e4b8342cabfbe"
+    },
+    {
+      "id": "english.lang:15214",
+      "reason": "The ability forces work for the duration, not just some time within the window.",
+      "proposal": "新能力：可強制任何設施的工人在接下來24小時持續工作",
+      "sourceUtf16Sha256": "5cd199e2e293c5fc8492b0981c301ffcad1acac0b1020a65992a818e3da0c86c",
+      "reviewedTargetUtf16Sha256": "3c1fa9707df02a65efb087a85323975e919ab154c5e94748ccf8f96e98cc77db"
+    },
+    {
+      "id": "english.lang:15235",
+      "reason": "Use the established name of the shelters to which these law notices refer.",
+      "proposal": "孩子們會在兒童庇護所學習工程技術，以便協助進行新的設計。",
+      "sourceUtf16Sha256": "385684d49ab785d4a85001b9f718635458acb358c53dc28c1042222a1735ab26",
+      "reviewedTargetUtf16Sha256": "3e0c4161d5e8f1a8eebc722d2361f3270bb5a58e00645965176172f0909643e4"
+    },
+    {
+      "id": "english.lang:15239",
+      "reason": "Use the established name of the shelters to which these law notices refer.",
+      "proposal": "孩子們會在兒童庇護所學習醫學，以便幫忙照顧病患。",
+      "sourceUtf16Sha256": "5bbe3f58b9aa635d4add4805a8763ff7df38ccd99770caba475b2091f75cf95d",
+      "reviewedTargetUtf16Sha256": "ffb5aacf02b890aea757fca4a5a541998b774e4d3eec023b19313e19221f4623"
+    },
+    {
+      "id": "english.lang:15246",
+      "reason": "Permanence applies to the reduction. The separate per-duel effect remains intact.",
+      "proposal": "不滿將降低，效果永久",
+      "sourceUtf16Sha256": "0ae6293fd5cb35cec674822dd01bca48272beedc2ef4ca2636c24460edd9f5af",
+      "reviewedTargetUtf16Sha256": "b1cc4b566487c52fb4392598a4d5de15982aaf8cfb226a6a8894d8aa0b348bd8"
+    }
+  ],
+  "completeConfigFamilies": {
+    "ScenariosConfig": 175,
+    "SettingsConfig": 21,
+    "SocietyConfig": 718
+  },
+  "configMembershipSha256": "0d1c54b62d2a6bbb89e650987c7845670b6513db0a104710af7c80e921192492",
+  "completeSociotechParents": 112,
+  "sociotechParentMembershipSha256": "efad3d86de82ed3b1427e199619c83f9facbd94865a13916f68db6fa7a55f111",
+  "contextChecked": [
+    "Read the complete scenario, settings and society configuration families. Compare the six scenario identities, weather and map variants, starting stocks and the Mac settings labels.",
+    "Keep the source map spelling Frozen Planes bound to the accompanying plains description. Retain the unusual NEW SHIFT BUILDING label, the three displayed shift lengths and the separate food compensation quantities.",
+    "Compare all 112 law parents and their description, name, popup, prerequisite and effect occurrences. Keep permanent stat changes distinct from daily ones, temporary from permanent shifts, medical capacity from beds, and the three kinds of care separate.",
+    "Compose both states of the nine default-conditional law effects. Keep the different populations and outcomes in the New Order and New Faith branches.",
+    "Verify all 27 locked values, including exact blank fields and status strings. Preserve the source en dash selected for font coverage in both Child Labour display names. These checks are static."
+  ],
+  "contextOnlyDependencies": {
+    "english.lang:14366": [
+      "english.lang:13782",
+      "english.lang:13783"
+    ],
+    "english.lang:14389": [
+      "english.lang:22138",
+      "english.lang:22201"
+    ],
+    "english.lang:14412": [
+      "english.lang:13900",
+      "english.lang:14206"
+    ],
+    "english.lang:14690": [
+      "english.lang:14112"
+    ],
+    "english.lang:14881": [
+      "english.lang:14100"
+    ],
+    "english.lang:15158": [
+      "english.lang:13838"
+    ]
+  }
+}
