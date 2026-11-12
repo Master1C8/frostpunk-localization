@@ -1,0 +1,427 @@
+{
+  "schemaVersion": 1,
+  "locale": "es-419",
+  "reviewer": {
+    "provider": "openai",
+    "name": "gpt-6.1-sol",
+    "reasoning": "high"
+  },
+  "coordinatorTurnId": "01a1cd17-8c04-7f31-b530-7dbd49278868",
+  "reviewKind": "coordinator paired semantic audit, partial coverage",
+  "manifest": {
+    "path": "dist/es-419-semantic-20261112/manifest.json",
+    "sha256": "a45b70370b926809b6102d9f5449e3a2ca82bc7877b288945854613deba26fb3"
+  },
+  "targetLangSha256": "a62234aa203158b2af067b261ed1e2feac873f0fd207c33977aa11312065d609",
+  "nativeDraftSha256": "b9c9978e7e4f5a0592da2643b500c4c4fe704d01e0b23580e900b823cec83aa6",
+  "ranges": [
+    {
+      "first": 5375,
+      "last": 6167
+    }
+  ],
+  "langReviewed": 793,
+  "nativeReviewed": 0,
+  "reviewedIdsSha256": "3354e15f4515c25b07656ea3fcaa1bd2bfd0de946fe29d8901a76c8e9546f985",
+  "reviewedPairedRowsSha256": "ec14c37e90ba788b0d18a1bb1887e5fa633d4933720dd2fcff26c0909a471b94",
+  "completeStoredGroups": 114,
+  "completeStoredGroupNamesSha256": "87ebf412b9b4d09a4766f632f89026d7948e71d405064e09a7b808c8f57783dc",
+  "completeStoredGroupNamesEncoding": "JSON ASCII, two-space indent and trailing LF",
+  "literalCountExamples": 32,
+  "literalCountExamplesSha256": "167b4582c4e14afaffb645e429365310821ee5e3ec7dc1410ab32776366f51b3",
+  "literalSubstitutionExamples": 9,
+  "literalSubstitutionExamplesSha256": "f900a862e81ab2b9dd50c78692d6903dc079b476ffb8ccb560d04b108e66bbe2",
+  "specialCaseRecheckOnCorrection": {
+    "FP-COND": [
+      "english.lang:5562",
+      "english.lang:5596"
+    ],
+    "FP-DYNAMIC": [
+      "english.lang:5413",
+      "english.lang:5517",
+      "english.lang:5528",
+      "english.lang:5540",
+      "english.lang:5548",
+      "english.lang:5858",
+      "english.lang:5863",
+      "english.lang:5873",
+      "english.lang:5903",
+      "english.lang:5908",
+      "english.lang:5913",
+      "english.lang:6023",
+      "english.lang:6034",
+      "english.lang:6065"
+    ]
+  },
+  "findings": [
+    {
+      "id": "english.lang:5413",
+      "reason": "Restore the investigation team as the group that caught the thieves. The account of their motive has to read naturally at one and at multiple people without claiming the motive as fact.",
+      "proposal": "Señor, investigamos la diferencia entre los Alimentos crudos que consumen las Cocinas y lo que producen. ¡Resulta que el personal de cocina está robando comida! La gente está furiosa.\n\nPersonas a las que sorprendimos robando: {workersCaught}. Según su versión, la intención era asegurar el sustento familiar antes de que la tormenta corte el suministro de alimentos.",
+      "sourceUtf16Sha256": "c83cd95442aa792617c3546ad85fc9480ad102e15c81bda31ec87e71808915e9",
+      "reviewedTargetUtf16Sha256": "81a05bc6db3fbc31409c3d5a781a7ca068da9fc1b698168aa6b8ef22e9af1248"
+    },
+    {
+      "id": "english.lang:5421",
+      "reason": "Keep the engineer’s abrupt entrance through the door and urgent request. No sex is established for the engineer in this account.",
+      "proposal": "Señor, alguien de nuestro equipo de ingeniería acaba de irrumpir por la puerta, con el rostro pálido, y exige verlo.\n\n«Hice los cálculos con los nuevos datos. La tormenta pasará en un par de días. Pero… ¡justo antes de que termine, la temperatura caerá drásticamente!».\nNada puede protegernos de un frío así. El pánico empieza a extenderse y la gente pierde toda esperanza.",
+      "sourceUtf16Sha256": "3e2e7726b351c05d082de0086225519e5445a5a2ab2a1ef068b5eac9a18b4bb5",
+      "reviewedTargetUtf16Sha256": "66d0ceb221ccde90ff0fd9ac83ec3521035630140e34c182410da7b62e445345"
+    },
+    {
+      "id": "english.lang:5434",
+      "reason": "The father left quietly. The report does not establish that nobody saw him leave. The missing rations and his responsibility remain separate facts and inference.",
+      "proposal": "Señor, el hombre que quería ir tras su hija se marchó discretamente de la ciudad. También desaparecieron 20 Raciones de comida de las reservas. Parece que tomó cartas en el asunto.",
+      "sourceUtf16Sha256": "f1ddd291266d8b5049a8704c716ba4d1cf751c740dd41aa4d60c33f3f72686df",
+      "reviewedTargetUtf16Sha256": "efe4097f70acc1bcd3478363a813800beecab93e8faa0b2bd977388e81759914"
+    },
+    {
+      "id": "english.lang:5446",
+      "reason": "The daughter was found right beside the Generator. Retain the immediate proximity and keep the timing of her return speculative.",
+      "proposal": "¡Señor, la muchacha que se escapó ha vuelto! La encontraron acurrucada en un lugar cálido justo al lado del Generador. Está hambrienta, agotada y tiene lesiones por congelación.\n\nCreemos que debió de dar la vuelta poco después de salir de la ciudad, aunque sigue siendo un milagro que haya sobrevivido. Ahora pregunta por su padre. Alguien tendrá que decirle que murió.",
+      "sourceUtf16Sha256": "7ff3d75fc3918847e38eba76506e3fbd93c46642682ba318b65623767faa5bcb",
+      "reviewedTargetUtf16Sha256": "8ef6c57d545b0a62a8183cb997d3e9e66abb0300b13c0e4d9b0d594705e84056"
+    },
+    {
+      "id": "english.lang:5484",
+      "reason": "Keep plural agreement across the description of the workers, their fatigue and their doubts, with the Captain still responsible for the order.",
+      "proposal": "Señor, quienes tienen que quedarse por orden suya para otro Turno de emergencia están trabajando muy despacio.\n\nTras tantas horas de trabajo, cayeron en la apatía. No ven cómo podríamos sobrevivir a la tormenta, por mucho que nos preparemos.",
+      "sourceUtf16Sha256": "2576a429746969b28b2caaec21de3ad5993f238a40f6c181b72ec3d1053d5ca8",
+      "reviewedTargetUtf16Sha256": "69130dc18d64aef4a341ece803ea55bcc052ea61512cfd2707aaa34a445c35b2"
+    },
+    {
+      "id": "english.lang:5489",
+      "reason": "The headline describes the group’s high morale. It does not describe a rise from a previous state or a change to a meter.",
+      "proposal": "Reina el buen ánimo",
+      "sourceUtf16Sha256": "87e40c311ca3da106c466e01f4aa650f01216b62b9804ad69c79018de7094b98",
+      "reviewedTargetUtf16Sha256": "e9be593164cce55d388d5bf0cfe095ff08507968edefb0b30acce50318ce2a6d"
+    },
+    {
+      "id": "english.lang:5502",
+      "reason": "Keep the inclusive fear that we will freeze. The report does not explicitly forecast death or limit the danger to those expressing the fear.",
+      "proposal": "Señor, la producción de nuestras Minas de carbón cayó tanto que la gente está aterrada. Teme que nos congelemos durante la tormenta.\n\nSerá mejor que hagamos algo.",
+      "sourceUtf16Sha256": "3251d60a2374f90c7fed6b39147c1077204427ac58f6a868be73d114f9fce278",
+      "reviewedTargetUtf16Sha256": "7923005babd492c49d44430fda82049412c54a59832f06651384c6fa44a7af83"
+    },
+    {
+      "id": "english.lang:5505",
+      "reason": "Keep the player reply neutral, matching the nearby request for updates without a gendered participle.",
+      "proposal": "Manténgame al tanto",
+      "sourceUtf16Sha256": "dc57252adfe67c9535c105ade459c03f4835183ad66f05fdda11f752d0da625f",
+      "reviewedTargetUtf16Sha256": "ae95d7cab7e7ae884c9da42f8eddf6cb003f5a878a861ee4c962b48f83bd9a12"
+    },
+    {
+      "id": "english.lang:5513",
+      "reason": "The advisor proposes two courses of action. Keep the recommendation distinct from the conditional tunnel collapse and the warning about the task.",
+      "proposal": "Señor, hace tanto frío que los soportes hidráulicos del techo de nuestras Minas de carbón están fallando. Si los túneles se derrumban, los niveles inferiores quedarán aislados.\n\nDeberíamos abandonarlos o enviar voluntarios a reemplazar los soportes… pero es una tarea extremadamente peligrosa.",
+      "sourceUtf16Sha256": "207fb181b17d85a0e0c653c6184fd624c121fe2b0c47fc6f04403ca08bf86a4d",
+      "reviewedTargetUtf16Sha256": "f6c42edf06899b162ff6326a6f00259189099ee17f97efc6d8e3b64c7f917234"
+    },
+    {
+      "id": "english.lang:5517",
+      "reason": "Keep the price paid to give the city a chance of survival, with a count label that also works when the token expands to one.",
+      "proposal": "Señor, los voluntarios lograron reemplazar los soportes más importantes en los niveles inferiores de nuestras Minas de carbón. El suministro de Carbón está a salvo por ahora.\n\nPero el precio fue alto. Vidas entregadas para darnos una oportunidad de sobrevivir: {killedInCoalMinesCrisis}.",
+      "sourceUtf16Sha256": "848ac8c3d44b97ebac3b86f00579249d6cbd559d0098e4fa88a0749c46bc5439",
+      "reviewedTargetUtf16Sha256": "05f79671b95ba82f7e066bfb3526ac10e8b44e55ce3db2f60ad081053c1b716d"
+    },
+    {
+      "id": "english.lang:5528",
+      "reason": "Keep the volunteers’ commitment and their separate appeal to the Captain to see the city through the storm. Preserve the total casualty token.",
+      "proposal": "Señor, un grupo de nuestra gente desobedeció su orden y fue a abrir los túneles de la mina de todos modos. Nadie volvió con vida, pero lograron reemplazar el resto de los soportes. Las minas están a salvo.\n\nDejaron una nota: «La muerte de nuestros hijos e hijas no será en vano. Nosotros mantendremos las minas en funcionamiento. A usted le toca sacar adelante a la ciudad durante la tormenta».\nVidas entregadas para mantener las minas en funcionamiento: {killedInCoalMinesCrisis} en total.",
+      "sourceUtf16Sha256": "ef4adccbff189f3e523c1412ed3536de7d7a3a2f47ee7015d7cbd4dadd9545e8",
+      "reviewedTargetUtf16Sha256": "f5933b84c5382a067cae9200487b954f05894d838b43e7a3cfa23f466bb4b2aa"
+    },
+    {
+      "id": "english.lang:5540",
+      "reason": "The entire staff refused to report for work. Keep that event distinct from leaving a shift after it has begun and preserve the workplace token.",
+      "proposal": "Señor, todavía más personas han abandonado su lugar de trabajo. El miedo las tiene paralizadas y muchas no creen que vayamos a sobrevivir. Esta vez, todo el personal de {workplace} se negó a presentarse a trabajar. ",
+      "sourceUtf16Sha256": "63085941eefbbe8f7a085f1b5bc640990a46e13d5d227efcac498b6c2b0516f8",
+      "reviewedTargetUtf16Sha256": "cbba83861043a6e19755f864b821592f5c9d71d39fb4a24331722e331216d99f"
+    },
+    {
+      "id": "english.lang:5548",
+      "reason": "The group currently refuses to report to work. Match the action in the entire-staff variant while retaining this group’s narrower scope and present tense.",
+      "proposal": "Señor, un grupo del personal de {workplace} se niega a ir a trabajar hoy. Dicen que quieren pasar sus últimas horas con sus familias. ¿Qué hacemos?",
+      "sourceUtf16Sha256": "c88f19b616705ed6f6fe3cec2729eaa1370070146322efcc50ec9e99859dece5",
+      "reviewedTargetUtf16Sha256": "18ad016360fd158ed888c09383fde7383bf15752adecc10b20c3919e6cfbc6ba"
+    },
+    {
+      "id": "english.lang:5553",
+      "reason": "Keep the despot’s death as the title of both verdict branches without assigning a sex to the player character.",
+      "proposal": "Muere quien gobernó con despotismo",
+      "sourceUtf16Sha256": "334caab7bbb6fcac71b40dcf95535be4ea071b2b56ef3982a6c3eead3140da3a",
+      "reviewedTargetUtf16Sha256": "2fcc0248c1b14ab0fca64fd449b0aceb0f25fbc35559d5bb064817e2a3ac8591"
+    },
+    {
+      "id": "english.lang:5558",
+      "reason": "Keep the despot’s death as the title of both verdict branches without assigning a sex to the player character.",
+      "proposal": "Muere quien gobernó con despotismo",
+      "sourceUtf16Sha256": "334caab7bbb6fcac71b40dcf95535be4ea071b2b56ef3982a6c3eead3140da3a",
+      "reviewedTargetUtf16Sha256": "2fcc0248c1b14ab0fca64fd449b0aceb0f25fbc35559d5bb064817e2a3ac8591"
+    },
+    {
+      "id": "english.lang:5562",
+      "reason": "Both accounts say the judged player was spared the death sentence and was banished instead. Avoid implying a previously issued sentence was commuted.",
+      "proposal": "Un grupo de hombres sombríos te arrastra |#if nogenerator|hasta el anillo central.|#else|al pie del Generador.|#endif| La multitud estalla en gritos de ira. «¡Cuelguen al desgraciado!» «¡Tírenlo |#if nogenerator|por el borde!»|#else|dentro del Generador!»|#endif|\n\nTe juzgan sumariamente. En reconocimiento a tus esfuerzos, te destierran de la ciudad en lugar de condenarte a muerte.",
+      "sourceUtf16Sha256": "49ed18cfe6dde7a29b900e5b8da2b28ae4d484dac30121f5fbd17a69eb7e4341",
+      "reviewedTargetUtf16Sha256": "555f07da1e581df87c9840e65b021588e0d143936b578eacb14b2ac3c3eeb02f"
+    },
+    {
+      "id": "english.lang:5563",
+      "reason": "The player is removed from office, with exile stated separately in the body. The title can express removal without assigning sex.",
+      "proposal": "Te han destituido",
+      "sourceUtf16Sha256": "93f1a8a55f81900b96f6693bdc0b0358e104a81f0835fa4d2ee6708112e55325",
+      "reviewedTargetUtf16Sha256": "8a5d1fc0044fedecb8e479b3796fc824df158f17e854190771762609b4816371"
+    },
+    {
+      "id": "english.lang:5580",
+      "reason": "Able-bodied describes physical capacity in this work context. Keep the adult qualification and the remaining group of amputees.",
+      "proposal": "Murió la última persona adulta de la ciudad que estaba en condiciones físicas de trabajar. Varias personas amputadas te enfrentan. Tienen el semblante severo.\n\n«Ya nos cansamos de ti. Mereces el destierro, pero tal vez todavía sirvas para trabajar en las minas mientras averiguamos cómo dirigir esta ciudad. Seguro lo haremos mejor que tú».",
+      "sourceUtf16Sha256": "fcd3c0fcee9f832ed77ead10163f876b86a958cd2e1902b2d669c7b1cb993ff9",
+      "reviewedTargetUtf16Sha256": "27b38710ed471b02d40bb109f105c8c7ab18d7480587ae8d23d4802a1c429bbd"
+    },
+    {
+      "id": "english.lang:5596",
+      "reason": "Both accounts say the judged player was spared the death sentence and was banished instead. Avoid implying a previously issued sentence was commuted.",
+      "proposal": "Un grupo de hombres sombríos te escolta |#if nogenerator|hasta el anillo central.|#else|al pie del Generador.|#endif| La multitud que te espera guarda silencio. La gente te observa al pasar, con el rostro inexpresivo, como si viera caer la nieve.\n\nTe juzgan sumariamente. En reconocimiento a tus esfuerzos, te destierran de la ciudad en lugar de condenarte a muerte.",
+      "sourceUtf16Sha256": "481af79f3186592d0f8f5bfdeb2bcc5c59f25857db323f1a0aa6f7fd45d2b75b",
+      "reviewedTargetUtf16Sha256": "7978cba6cb70953cef51bab618fd392d37be41673f5ec8ac7dc20473f78614c3"
+    },
+    {
+      "id": "english.lang:5624",
+      "reason": "Keep the blessing and request for forgiveness as wishes directed to the unknown finder of the diary.",
+      "proposal": "Nuestra gente tiembla cuando la tormenta azota la ciudad. A los Autómatas no les afecta, pero no tenemos suministros para aguantar hasta que pase. Todavía estamos vivos. Es cuestión de tiempo.\n\nNo imaginábamos lo duro que sería este infierno de invierno para nosotros… ni para los demás. No enviamos suministros a Nuevo Manchester, y sin ellos jamás resistirán la tormenta. Todos morimos en vano.\n\nYa no importa. Que Dios acompañe a quien encuentre este diario. Y que nos perdone.",
+      "sourceUtf16Sha256": "776c4511bd01e0bb97f102b937287967486fd239c1b609d28bba86816ab21b72",
+      "reviewedTargetUtf16Sha256": "0dfd9616b962414a62b7ff3136fc194d37578ca358e49353ad6bfcf9e738ab9b"
+    },
+    {
+      "id": "english.lang:5639",
+      "reason": "The Faith Keepers found an illegal cache that someone had been keeping. Keep the stated illegality and ownership distinct from their proposed distribution.",
+      "proposal": "Señor, los Guardianes de la Fe encontraron una reserva ilegal de comida que alguien tenía escondida. Es bastante grande, así que piensan repartirla entre quienes la necesitan. ¿O prefiere que le demos otro uso?",
+      "sourceUtf16Sha256": "0c48aa22fac5fc2e3378d6648eb06d1ea9873befb2a72f92bf4606f7a3d7e62d",
+      "reviewedTargetUtf16Sha256": "b635f5f41b8388a01ad30ad1f6ab7bafbf8178d2947312a3e4e3984a9b8d6c91"
+    },
+    {
+      "id": "english.lang:5664",
+      "reason": "The Captain wishes the dying man a peaceful passing. Partir preserves that euphemism without sounding like an order to go away.",
+      "proposal": "QUE PARTA EN PAZ",
+      "sourceUtf16Sha256": "fedbf87fde71181604ae8a66c3f9b0f60ca1f0034b78d1ae1acc04def6be9a27",
+      "reviewedTargetUtf16Sha256": "fbf902b3c4288e47aa63405ef61dfee0e002d5f4017b472c6bb0d8169a700b09"
+    },
+    {
+      "id": "english.lang:5733",
+      "reason": "The objects are votive offerings. Preserve their devotional function and the tentative effect on morale.",
+      "proposal": "Señor, la gente empezó a dejar amuletos personales, cuentas y oraciones escritas en los Santuarios como ofrendas votivas. Parece que eso les ayuda a mantener el ánimo en estos tiempos difíciles.",
+      "sourceUtf16Sha256": "d67820edd2a268393eef06b08f3ed1a995e00f4134b32c208c11d0e7e3ab3e98",
+      "reviewedTargetUtf16Sha256": "9ebce4f99eed0dc144908524f4909270fc4891af80d4c03b7d7c1027b5ad4025"
+    },
+    {
+      "id": "english.lang:5744",
+      "reason": "The man was found crying. The report identifies the group that approached him without separately identifying the finder.",
+      "proposal": "Señor, encontraron a un hombre llorando en silencio en el templo. Nos acercamos a preguntarle si necesitaba ayuda. Nos dijo que quería verlo.\n\n«Creí que mi fe había muerto hacía mucho, señor, junto con mi esposa y mis hijas en Londres. No le veía sentido a nuestra nueva vida ni a esta lucha por sobrevivir. Pero hoy, al entrar en el templo, vi un futuro para nosotros. Ahora estoy listo para afrontarlo».",
+      "sourceUtf16Sha256": "d309f3e5a2c37786e325f1879e55705ccee12533387f65e16b74dba5057aa804",
+      "reviewedTargetUtf16Sha256": "b6d5c355a3bef49628e8086728b5694bb6aaada215b8a40fe68da4055288b31b"
+    },
+    {
+      "id": "english.lang:5763",
+      "reason": "The informant’s sex is unstated. Preserve the attribution, recruitment and the fact that the quoted claim was overheard.",
+      "proposal": "Señor, corre el rumor de que un predicador se atreve a cuestionar abiertamente su visión.\n\nSegún quien nos informó, el predicador ya ha atraído a varios seguidores. Se les ha oído decir juntos, una y otra vez: «Somos hijos de Dios. Nuestro Capitán se equivoca al ponerse por encima de los demás». Ideas así amenazan nuestra unidad.",
+      "sourceUtf16Sha256": "85408d4009b4db8fa48457866134f88b053aca4b42683ddce6e03f64ce0ad937",
+      "reviewedTargetUtf16Sha256": "ecb122e9ebc7be1d6c7a7be1a6f0e6970958f8a562421075893ee041c658b301"
+    },
+    {
+      "id": "english.lang:5785",
+      "reason": "The followers’ supposed recognition of error is part of the Faith Keepers’ account. Retain that attribution and the preacher’s separate words.",
+      "proposal": "Los Guardianes de la Fe informan que el predicador murió bajo su custodia. Según el informe, sus seguidores lo abandonaron después de reconocer su error.\n\nLe dimos una oportunidad de volver a la verdadera Fe, pero no se arrepintió. «Mi muerte es un precio pequeño por la posibilidad de salvarlos a todos», dijo. «Que mi sacrificio les abra el corazón a Dios».",
+      "sourceUtf16Sha256": "f3841149c1c52e65380e490e2acaf4e6f7e87bb3fe7151f9e766ff8b9713bc04",
+      "reviewedTargetUtf16Sha256": "4c3e412010e9d26339adb77c1d064916210beb09a1128edb4d228cff978a5cec"
+    },
+    {
+      "id": "english.lang:5800",
+      "reason": "Keep the young men’s accusation of concealment, as distinct from the family’s explanation about preserving relics.",
+      "proposal": "Señor, un grupo de hombres jóvenes se reunió alrededor de una casa. Aseguran que la familia que vive allí esconde símbolos de la antigua religión. Quieren deshacerse de ellos para purificar la ciudad.\n\nLa familia explica que son reliquias invaluables de antes de la catástrofe. Quieren conservarlas.",
+      "sourceUtf16Sha256": "f2e5e70677765037b9ea3e64af0eeb44c54d73b0ef330d40361ee130a9a6f2ed",
+      "reviewedTargetUtf16Sha256": "49206a65cc133da2f167b7e324adc6c8440f7fbedf852b88928c97bd8a55bd59"
+    },
+    {
+      "id": "english.lang:5814",
+      "reason": "Use fervor for the zeal in this religious scene. Keep the other group standing and crying at an unspecified distance.",
+      "proposal": "Señor, con su bendición, nuestra gente fue de casa en casa recogiendo símbolos de la antigua fe para destruirlos. ¡Es un nuevo comienzo!\n\nEncendieron una hoguera de libros frente al Generador. Al lado, unos hombres pisotean figuras de porcelana con visible fervor. A cierta distancia, unas mujeres lloran de pie.",
+      "sourceUtf16Sha256": "e0312d39a773e6e36460573cfd97de9389c01d2dc647178840e563e913cffbaa",
+      "reviewedTargetUtf16Sha256": "943fc5c3e7a57b6cf1b669d53887a80f246a717e46ecf0bba05709ccb6509342"
+    },
+    {
+      "id": "english.lang:5850",
+      "reason": "The party expected starvation to set in soon. Preserve the forecast of severe hunger without introducing imminent deaths.",
+      "proposal": "Entramos en el campamento, apareciendo de entre la nieve que azota el viento. Nos recibe un coro de voces emocionadas: «¡Gracias a Dios que nos encontraron! Vagamos durante días hasta que ya no pudimos seguir. Pronto empezaríamos a padecer hambre». Niños y adultos nos rodean, con sus cosas empacadas y listos para partir.",
+      "sourceUtf16Sha256": "f77e7887f0363269dddacebbb43763efa0bb057e0bd01d01c1df127e0a161c53",
+      "reviewedTargetUtf16Sha256": "9bf474566e43d6f6b3bcc3bd3b08cdbfc50c8043ec5fe9b9d7463008ef1d1b99"
+    },
+    {
+      "id": "english.lang:5858",
+      "reason": "Secured is the completed acquisition of the resources in all five outcome summaries. Preserve the resource list token and use the same wording for this action.",
+      "proposal": "Conseguimos: {baseResources}",
+      "sourceUtf16Sha256": "4881278c246423b8b430074e3addbe827b5e65cc19f9768a302578dd1c83d6aa",
+      "reviewedTargetUtf16Sha256": "75835f5fff1da47a9ac9f83141d04f5f15ad815df5c30642fd0c698905aea67f"
+    },
+    {
+      "id": "english.lang:5863",
+      "reason": "Secured is the completed acquisition of the resources in all five outcome summaries. Preserve the resource list token and use the same wording for this action.",
+      "proposal": "Conseguimos: {baseResources}",
+      "sourceUtf16Sha256": "4881278c246423b8b430074e3addbe827b5e65cc19f9768a302578dd1c83d6aa",
+      "reviewedTargetUtf16Sha256": "75835f5fff1da47a9ac9f83141d04f5f15ad815df5c30642fd0c698905aea67f"
+    },
+    {
+      "id": "english.lang:5873",
+      "reason": "Secured is the completed acquisition of the resources in all five outcome summaries. Preserve the resource list token and use the same wording for this action.",
+      "proposal": "Conseguimos: {baseResources}",
+      "sourceUtf16Sha256": "8c47d46e133491c742a34577efb728b0ee92c30b4410c2fac1127397c8ee1f65",
+      "reviewedTargetUtf16Sha256": "75835f5fff1da47a9ac9f83141d04f5f15ad815df5c30642fd0c698905aea67f"
+    },
+    {
+      "id": "english.lang:5882",
+      "reason": "The chronicle describes dwindling resources and eventual starvation. Keep the process and the outcome distinct from the initial shortage.",
+      "proposal": "Las calles de la ciudad en ruinas están sembradas de decenas de cadáveres. La crónica de la ciudad describe la escasez de comida y la desesperación creciente de sus habitantes, las disputas y los disturbios que siguieron, la caída en la anarquía, las peleas por unos recursos cada vez más escasos y, al final, la inanición… La última anotación dice: «Que Dios nos perdone. Nos estamos comiendo a nuestros muertos. No hay esperanza».",
+      "sourceUtf16Sha256": "e2aaad2bda4c27388c3f584562ad2eea12dff1bc9a7a311de67988bf0492d99b",
+      "reviewedTargetUtf16Sha256": "a6b8270e15309ee559d34d4292cc434b37ab18f3552de51412b3a6aa9be7cf82"
+    },
+    {
+      "id": "english.lang:5900",
+      "reason": "Preserve the source title’s deliberately condemnatory register. Degradados can be read as demoted or stripped of a rank.",
+      "proposal": "Degenerados, pero vivos",
+      "sourceUtf16Sha256": "4c455e69591a31518fc7da8f3aeb8789f37986671101047dd69961ca107f8447",
+      "reviewedTargetUtf16Sha256": "d14b96bc71ad7b7009c0810242b39f7de522c529c47bef5d22151f078e823269"
+    },
+    {
+      "id": "english.lang:5903",
+      "reason": "Youngest refers to age. Keep that distinction and the gesture of clutching their toys while the group walks to the city.",
+      "proposal": "Organizamos a los niños ({survivors}) en una fila ordenada y partimos hacia la ciudad. Caminan en silencio y con decisión, como adultos en miniatura. Los de menor edad se aferran a sus juguetes. Será un viaje largo. Por favor, ten preparadas suficientes camas calientes para cuando lleguen.",
+      "sourceUtf16Sha256": "4a1ad4965b13d9e7dfa964890b26b6ab3305b7fd4e0a18f11c3a8f83bb27caf7",
+      "reviewedTargetUtf16Sha256": "47e93092d67560895b95cce4c56e735d3343ce3e850aaa54a6bb31930a68de6f"
+    },
+    {
+      "id": "english.lang:5908",
+      "reason": "The children followed the tracks the scouts had left before. Keep the earlier origin of those tracks without changing the abandonment outcome.",
+      "proposal": "Como ordenaste, dejamos a los niños ({survivors}). Los mayores empezaron a buscarnos, alarmados. Luego todos echaron a correr a toda prisa, siguiendo las huellas que habíamos dejado antes y gritando aterrados: «¡Esperen! ¡No nos dejen!». Pasó un buen rato antes de que sus gritos se apagaran a lo lejos.",
+      "sourceUtf16Sha256": "611a3c457ecfc94c3a309b0c6526593f086e67eef74f9e0854afbf24fc846f99",
+      "reviewedTargetUtf16Sha256": "1bf125f1d08b088124f723c3016b11d34bce1e6b28ca1c586f8c2a68dadd935d"
+    },
+    {
+      "id": "english.lang:5913",
+      "reason": "The children who start crying are the youngest by age. Keep the same distinction as in the escort branch.",
+      "proposal": "Como ordenaste, les dimos un mapa a los niños ({survivors}) y les indicamos la dirección correcta. Nos miraron sin poder creerlo y los de menor edad se pusieron a llorar. Sin otra opción, partieron hacia la ciudad en una fila larga y desordenada. Son unas cuantas decenas, pero no creemos que haga falta preparar tantas literas.",
+      "sourceUtf16Sha256": "59f8e36cda40e92fcad9d4e444ec2729cd15e6d2dec4ad33c7d11dc070ea48fc",
+      "reviewedTargetUtf16Sha256": "0185c9eb9333d2e7e25bab4f0c5aa113c7532e2b198f23a13954641a86df9bf4"
+    },
+    {
+      "id": "english.lang:5951",
+      "reason": "The scientific conclusion is a decrease in solar brightness. Apagarse can imply that the sun is going out. Match the terminology of the research diary and headline.",
+      "proposal": "En vez de astrónomos, nos recibe parte de nuestra gente desaparecida. Nos explican que vinieron a buscar ayuda, pero encontraron a todo el mundo muerto.\n\nLos astrónomos siguieron observando hasta morir de hambre. ¿Qué era tan importante para ellos? Lo anotaron en sus diarios: la pérdida de luz solar no se explica solo por la contaminación de la atmósfera a causa de los volcanes del sur. ¡El sol está perdiendo brillo!",
+      "sourceUtf16Sha256": "2c64e0ab0ceb13425e95a44173f2e2349b7c4586cc89920451f226d11248c462",
+      "reviewedTargetUtf16Sha256": "4a9679bc6d63dfd9c5b86772bb04192ca8ec8f707f6637057091d46b895aa296"
+    },
+    {
+      "id": "english.lang:5952",
+      "reason": "Match the conclusion in the Observatory description and distinguish dimming from extinction.",
+      "proposal": "¡El sol está perdiendo brillo!",
+      "sourceUtf16Sha256": "d5c918990c018bbd9bbe2c9e223b2d3ed221919c5f1bf994601274964c99da55",
+      "reviewedTargetUtf16Sha256": "2cc8b0e30af84adfedaaf66d7613870187e4ba42856c6f98e84b11990a753dab"
+    },
+    {
+      "id": "english.lang:6023",
+      "reason": "Secured is the completed acquisition of the resources in all five outcome summaries. Preserve the resource list token and use the same wording for this action.",
+      "proposal": "Conseguimos: {baseResources}",
+      "sourceUtf16Sha256": "4881278c246423b8b430074e3addbe827b5e65cc19f9768a302578dd1c83d6aa",
+      "reviewedTargetUtf16Sha256": "75835f5fff1da47a9ac9f83141d04f5f15ad815df5c30642fd0c698905aea67f"
+    },
+    {
+      "id": "english.lang:6030",
+      "reason": "The recording begins mid-thought. Keep the opening fragment and make the following assertion about volcanic ash a separate sentence, leaving the asteroid as a question.",
+      "proposal": "En la estación saqueada encontramos el diario de audio de Tesla. Se oye una voz: «... todos los cambios observados, como la pérdida de brillo del sol. La ceniza volcánica no pudo causar un enfriamiento así. Pero ¿y si el enorme terremoto de 1887 en la Patagonia se debió al impacto de un asteroide...?». Se oyen gritos, golpes y luego silencio.\n\nMuchas huellas van de la puerta hacia las montañas.",
+      "sourceUtf16Sha256": "2f053b1be60c8add675d40552a0d8cca3c2106b3bdd4a3904fbb24930c9de105",
+      "reviewedTargetUtf16Sha256": "f282575bfccb60c5f6ad68ba9103f4abb536355ee0deaa776132c8163f55c7df"
+    },
+    {
+      "id": "english.lang:6034",
+      "reason": "Some people stir in a slumber that makes them seem dead. The slumber itself is not stated to be lethal. Keep the purpose of the movement in the escort branch.",
+      "proposal": "Sacamos a los exiliados moribundos ({survivors}) de sus casas de nieve y los preparamos para el viaje a nuestra ciudad. Algunos se movieron en su letargo, tan profundo que parecían muertos, para bendecir a sus amigos ausentes por haberles traído ayuda. No pudimos decirles la verdad. Todavía no.",
+      "sourceUtf16Sha256": "54d2f0ec548b72871d20bbcbf749e21689fe6f35a71c19fcf59c0b47869eab11",
+      "reviewedTargetUtf16Sha256": "38e59d5ff43a6ec350c31f5d29754fa11bd411dd9cfba04047c1e1bf2e51ee10"
+    },
+    {
+      "id": "english.lang:6039",
+      "reason": "Match the escort account in describing movement in a slumber that makes them seem dead. Preserve the separate events after they see the scouts.",
+      "proposal": "Cuando estábamos por salir de la casa de nieve, algunos de los exiliados se movieron en su letargo, tan profundo que parecían muertos. Al vernos, empezaron a bendecir a sus amigos ausentes por haberles traído ayuda. Salimos con algún pretexto y después dejamos la colonia sin mirar atrás.",
+      "sourceUtf16Sha256": "e0e2e11fb42448548429348d4516dd6e0f6f5b716a8e8fa8ff67d06d3b273541",
+      "reviewedTargetUtf16Sha256": "a154f1f9669f15fad02f3ae1c5cc15700f76df458f76507a81dae291c4ff72ae"
+    },
+    {
+      "id": "english.lang:6044",
+      "reason": "Match the escort account in describing movement in a slumber that makes them seem dead. Preserve the separate events after they see the scouts.",
+      "proposal": "En cuanto empezamos a empacar el equipo, algunos exiliados se movieron en su letargo, tan profundo que parecían muertos. Al vernos, empezaron a pedir ayuda. Les explicamos que primero debíamos guardar los suministros para el viaje. Parecieron tranquilizarse y ya no intentaron detenernos.",
+      "sourceUtf16Sha256": "fdfbcee349d6daeccb6dd3c114c58cb8c56b8c3af33969b8c702cd6039d9ff78",
+      "reviewedTargetUtf16Sha256": "7e0a8be037424b008a2e35d5a2e53003f22be8597e9effa0b9bf7e18c76178da"
+    },
+    {
+      "id": "english.lang:6049",
+      "reason": "The source uses his for the person holding the diary. Keep that specific pronoun evidence and the scout’s uncertain inference about the buried group.",
+      "proposal": "Algunos de los exiliados siguen vivos, apenas. Podríamos intentar llevarlos a nuestra ciudad, aunque quizá mueran en el camino.\n\nUno de los moribundos apretaba un diario contra el pecho. Leímos la última entrada: «Nos expulsaron de Ciudad Tesla. Se nos agotan la comida y el combustible, así que enviamos a los más fuertes a buscar ayuda. Son nuestra última esperanza». Tememos que se refiera a los pobres yanquis que enterramos.",
+      "sourceUtf16Sha256": "ff38b9bca60710dee98276132293f07bb7005a645f15b3df3868f741064ff6e0",
+      "reviewedTargetUtf16Sha256": "8a99cd0e30bb0f49d9e58f2d416b8f76d3f08a2a8ba8175ea5e0b82cbda1b0e5"
+    },
+    {
+      "id": "english.lang:6063",
+      "reason": "The title singles out a functional machine. Preserve capability without replacing it with a description of its current operating state.",
+      "proposal": "¡Un Autómata que funciona!",
+      "sourceUtf16Sha256": "d88e2d130f3a8ac83a92916349b6c1c31bc68c53b9fb3b06b137e79528860ef7",
+      "reviewedTargetUtf16Sha256": "6252eba03997ba8e8c7cb9a0bf91eb9efc1debb918a781cc2fbd9ea37839af48"
+    },
+    {
+      "id": "english.lang:6065",
+      "reason": "Secured is the completed acquisition of the resources in all five outcome summaries. Preserve the resource list token and use the same wording for this action.",
+      "proposal": "Conseguimos: {baseResources}",
+      "sourceUtf16Sha256": "4881278c246423b8b430074e3addbe827b5e65cc19f9768a302578dd1c83d6aa",
+      "reviewedTargetUtf16Sha256": "75835f5fff1da47a9ac9f83141d04f5f15ad815df5c30642fd0c698905aea67f"
+    },
+    {
+      "id": "english.lang:6106",
+      "reason": "The measurement compared with historical records is temperature. Name it explicitly and keep the separate tentative explanation for the force of the wind.",
+      "proposal": "Encontramos una nota de Nansen y sus colegas: «Es difícil prever el frío que se avecina. La temperatura será mucho más baja que cualquiera registrada hasta ahora en la Tierra. Viento de fuerza 10, pues la corriente en chorro parece perder fuerza al descender. Después, el clima empezará a mejorar lentamente».\n\n«Nos dirigimos hacia esta tormenta apocalíptica para confirmar nuestras predicciones. Adiós, y que Dios los proteja».",
+      "sourceUtf16Sha256": "964800953d64dc5de54e2feffa800df4b1adc77ffa6bd5d02c098c5050f87604",
+      "reviewedTargetUtf16Sha256": "de26a493b88ab00492ed86a9cca36e95cb3d32b13a352b36ccf2e2361da7bcaa"
+    },
+    {
+      "id": "english.lang:6121",
+      "reason": "The explorers infer that a scientific operation took place at the camp. The source does not identify that operation specifically as an expedition.",
+      "proposal": "Registramos los restos del campamento. Aquí debió de llevarse a cabo algún trabajo científico para investigar lo que abrió este agujero en el hielo. Ahora el lugar está desierto y aquí no queda nada de valor.",
+      "sourceUtf16Sha256": "3ac16dfd3735c6f4e9c1c0a8c4cf5c4adad6bd03e24dca1111db4523f0974b8e",
+      "reviewedTargetUtf16Sha256": "1b1729c2ffa859dc1754678a50c33c4b9ff83e2e6e72e47755dc2fe7e8d4a736"
+    },
+    {
+      "id": "english.lang:6133",
+      "reason": "Keep each suggested fate as a conjecture and give the combined possibility an explicit referent.",
+      "proposal": "El cráter es reciente y tiene hielo quebrado en el borde. Registramos el campamento en busca de pistas sobre el destino de los científicos. No encontramos ninguna.\n\nTodo está en orden, aunque no del todo. Parece que salieron a hacer algo y no volvieron. ¿Tal vez intentaron bajar al cráter y se perdieron en el laberinto de hielo quebrado? ¿O los sorprendió una ventisca? ¿O ambas cosas?",
+      "sourceUtf16Sha256": "58021a28d2676247289cb5cd142c31e588ef999e4a29f350a01d65ea8636befe",
+      "reviewedTargetUtf16Sha256": "b5fa092e7d1319d4692ec1f34dfc4c7cd0d7c96bc46dfdceaa071dad8e6428cb"
+    },
+    {
+      "id": "english.lang:6142",
+      "reason": "Keep the rescue conditional on securing the wounded to the sleds and taking them to the city quickly.",
+      "proposal": "Esta gente debió de caer en esta hondonada mientras huía de la tormenta que se acerca. Al menos la mitad no sobrevivió a la caída, pero parece que podríamos rescatar a las personas heridas si las sujetamos a nuestros trineos y las llevamos rápido a nuestra ciudad.",
+      "sourceUtf16Sha256": "17589c5c033ce8ee23ecdb5030d42c761b39115f5486a830cb2a174b2c7755b6",
+      "reviewedTargetUtf16Sha256": "cfaf577696b7f0a02a804558bc078ad3dcca98e6bcef1359b4a3e5c2edc8e938"
+    },
+    {
+      "id": "english.lang:6166",
+      "reason": "The same scientists designed and built the station. Preserve that link and the narrator’s assessment that they clearly underestimated the fauna.",
+      "proposal": "Los científicos que construyeron esta estación la diseñaron para resistir el clima ártico, pero claramente subestimaron la ferocidad de los animales de la región. Fuertes golpes reventaron las puertas y ventanas, dejando entrar el frío y la nieve. Los equipos científicos y de soporte vital se congelaron y reventaron, condenando a la base y a sus habitantes.",
+      "sourceUtf16Sha256": "9e065e920ca4c5f005dcb59aa458edb689aebbc4f1cfab65e0da418db2ed3cc5",
+      "reviewedTargetUtf16Sha256": "0e53f316b65659ce92bd5e26d3b91cc17a1c641f70ec2cfcff9da3fc43be7b3f"
+    }
+  ],
+  "appliedCorrections": 0,
+  "nextUnreadLangIds": [
+    "english.lang:6168"
+  ],
+  "boundary": "Read complete storm, failure, faith, fanaticism and Frostland Story event parents. Compared casualty and work thresholds, recorded and forecast outcomes, attributed claims, and decision branches. Verified the Ice Crevasse objective and caption names as cross-range references. Ran literal sample substitutions and checked conditional token preservation. Game evaluation, rendering and layout remain pending."
+}
