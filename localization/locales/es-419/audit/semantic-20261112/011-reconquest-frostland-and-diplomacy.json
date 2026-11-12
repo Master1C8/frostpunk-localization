@@ -1,0 +1,350 @@
+{
+  "schemaVersion": 1,
+  "locale": "es-419",
+  "reviewer": {
+    "provider": "openai",
+    "name": "gpt-6.1-sol",
+    "reasoning": "high"
+  },
+  "coordinatorTurnId": "01a1cd30-67a4-7d91-99d4-cecfc89ed7e1",
+  "reviewKind": "coordinator paired semantic audit, partial coverage",
+  "manifest": {
+    "path": "dist/es-419-semantic-20261112/manifest.json",
+    "sha256": "a45b70370b926809b6102d9f5449e3a2ca82bc7877b288945854613deba26fb3"
+  },
+  "targetLangSha256": "a62234aa203158b2af067b261ed1e2feac873f0fd207c33977aa11312065d609",
+  "nativeDraftSha256": "b9c9978e7e4f5a0592da2643b500c4c4fe704d01e0b23580e900b823cec83aa6",
+  "ranges": [
+    {
+      "first": 7810,
+      "last": 8783
+    }
+  ],
+  "langReviewed": 974,
+  "nativeReviewed": 0,
+  "reviewedIdsSha256": "38c573d3d594ca8192975da4cb1a833ab59283fdf57d8b030608298993361eac",
+  "reviewedPairedRowsSha256": "eeb8d9ef58a8e317a682bd3f6bba6552d8ca3f9d768cc3cfd290b9c9b38e20b1",
+  "completeStoredGroups": 169,
+  "completeStoredGroupNamesSha256": "69729c10fe055163732e6b0d43411d361b87e103d418b116c0288325bf7e6df7",
+  "completeStoredGroupNamesEncoding": "JSON ASCII, two-space indent and trailing LF",
+  "uniqueSourceTargetPairs": 545,
+  "exactWholeValueDispositions": 52,
+  "literalSubstitutionExamples": 13,
+  "literalSubstitutionExamplesSha256": "b28e4641c18d14fdf8f059676605ecedf27bcfa0abfbfea46bcfcfcd2bf84b36",
+  "specialCaseRecheckOnCorrection": {
+    "FP-COND": [
+      "english.lang:8417"
+    ]
+  },
+  "linkedLaterTerminology": [
+    {
+      "id": "english.lang:12657",
+      "reason": "Army Warehouse title matches the glossary name used at 8417."
+    },
+    {
+      "id": "english.lang:12670",
+      "reason": "Outpost Administration title matches the communication prerequisite at 8471. Check the longer disabled text at runtime."
+    }
+  ],
+  "findings": [
+    {
+      "id": "english.lang:7826",
+      "reason": "The source identifies prey hunted in the area before revealing the bear. Retain the source’s lack of a named hunter in that first account.",
+      "proposal": "Un lugar aterrador y triste. El animal que vivía aquí se alimentó durante mucho tiempo de presas cazadas en la zona.\n\nAl registrar la cueva encontramos a la depredadora: una osa con sus crías. Yacen acurrucadas en el rincón más apartado de la cueva. No sobrevivieron a la Gran Tormenta.",
+      "sourceUtf16Sha256": "a9cb974c1e1e6cac22fa81397ad30451d69d801a03fda7f967fcdbe876020b06",
+      "reviewedTargetUtf16Sha256": "1c2fcc035ae063a9f3f803b3e59b35865cb5f8ac6023cf0c4e37957caddd8c1a"
+    },
+    {
+      "id": "english.lang:7845",
+      "reason": "Nansen rescued the group from a whaling ship trapped in the ice. Name the vessel explicitly.",
+      "proposal": "Adentro encontramos a un grupo de personas acurrucadas junto a una estufa grande. Dicen que Nansen las rescató de un buque ballenero atrapado en el hielo justo antes de la Gran Tormenta.\n\nEl gran explorador las trajo hasta aquí y se aventuró más al norte para estudiar cómo la Gran Tormenta había cambiado el mundo. Sobrevivieron gracias a unas reservas de combustible y raciones que encontraron cerca y que ahora se están agotando.",
+      "sourceUtf16Sha256": "9efa3880edd2219582aa5cf5d91ebd2f881cc1661d944c1442bcbdcf2ff5ecd0",
+      "reviewedTargetUtf16Sha256": "03e9196b59393fac1f6c6b6f4ed034359e4bf2001897ba9893ae487dac7c5b7e"
+    },
+    {
+      "id": "english.lang:7846",
+      "reason": "The title explicitly calls the survivors men. Keep that local detail without changing the general reference to people in the report.",
+      "proposal": "Unos cuantos hombres afortunados",
+      "sourceUtf16Sha256": "ac8cf67f0af48d596942744b7dcf6509ce347e7e8776f24ed02d433fe77ae9ef",
+      "reviewedTargetUtf16Sha256": "875118e62c17fa52dd447550fd4d75d1f80352ad03e1c65ca072aa9278c89d40"
+    },
+    {
+      "id": "english.lang:7857",
+      "reason": "It is the evidence of previous camps that looks old. Keep that limit on the assessment.",
+      "proposal": "Al parecer, otros también encontraron que este paso era una forma conveniente de cruzar las montañas.\n\nLos restos de fogatas y otros indicios muestran que hubo gente acampada aquí. Sin embargo, todos esos rastros parecen antiguos.",
+      "sourceUtf16Sha256": "06fcf0d5e0c7dac1b73d3219253484904163cfce95d6060eaace1eaf65b43d4d",
+      "reviewedTargetUtf16Sha256": "84d40d2742c67d6173c788d82939dcddfa13ff869b5022d332fd08eb1f74e48b"
+    },
+    {
+      "id": "english.lang:7877",
+      "reason": "The resources were not worth exposing the scouts to risk. Preserve the risk assessment without implying a death was certain.",
+      "proposal": "Decidimos que los recursos que pudiéramos encontrar no justificaban arriesgar la vida de nuestros exploradores.",
+      "sourceUtf16Sha256": "e1a5e141dc2109770713a8775ba827dd7f2d5b8d3821ff13230565be1a9c26ee",
+      "reviewedTargetUtf16Sha256": "1d5236d4ec842db226c27505931130bf49ad6773fc52bfdefab25d870cf49394"
+    },
+    {
+      "id": "english.lang:7900",
+      "reason": "The tentative cause is a temperature gradient in the air. Preserve that spatial relationship instead of an unspecified temperature change.",
+      "proposal": "La luz del sol se refleja en la superficie del hielo, probablemente por el gradiente de temperatura en el aire. Aquí no hay nada que ver.",
+      "sourceUtf16Sha256": "5540447a01400b6662d846263b88df9835155e5358d048beee13640700304e1f",
+      "reviewedTargetUtf16Sha256": "dbefc816d86df6e99b7500e29e3852484aabd79012676c02af324f9edf01c87e"
+    },
+    {
+      "id": "english.lang:7924",
+      "reason": "The prison ships moved the convicts between worksites. Most were worked to death. Keep both statements distinct as in the related account at 5057.",
+      "proposal": "En las Tierras Heladas era común usar Presos para construir Generadores. Los engañaban con falsas promesas de amnistía y regreso a casa. Los trasladaban de una obra a otra en barcos prisión. A la mayoría los hicieron trabajar hasta morir.\n\nAlgunos se rebelaron, y a quienes encontramos aquí les salió bien. Mataron a sus guardias, tomaron el control del barco y fundaron su propio asentamiento, lejos del poder de Londres.\n\nEl casco del barco, calentado con calderas de vapor, los protegió de la Gran Tormenta. Al oír que también nos rebelamos contra nuestros amos, parecen empezar a simpatizar con nosotros.",
+      "sourceUtf16Sha256": "caebb5bf4f5d1ad8f701d6544d90ca8efe21f0549a98829b07757428e2ffaf10",
+      "reviewedTargetUtf16Sha256": "9a2bc7c1af64d7de412e8eb379b8524885bbfbffe64988426fbebed05b46c878"
+    },
+    {
+      "id": "english.lang:7930",
+      "reason": "The collapsed dome allowed the Arctic climate to finish the destruction. Keep that extent and the separate statement about the Great Storm.",
+      "proposal": "La cúpula del techo se derrumbó hace mucho, probablemente bajo el peso de la nieve. Eso permitió que el clima ártico rematara la destrucción. La Gran Tormenta se llevó el resto. Aquí no hay nada para nosotros.",
+      "sourceUtf16Sha256": "f392b1812fe398dac6bcdd1d5babe78dc85ce7b658ea84cf5d4a5c946915fe72",
+      "reviewedTargetUtf16Sha256": "cea3a641449b30f04e8fdad74c7f9de1d3edafba33d906d04e72a843a68bb4db"
+    },
+    {
+      "id": "english.lang:7956",
+      "reason": "The title asks to be called hope. Keep that rhetorical gesture distinct from the preceding observation about being the group’s last hope.",
+      "proposal": "Pueden llamarnos esperanza",
+      "sourceUtf16Sha256": "d9c4d2f482bb0301d48ce5bf4d345c4e166d2a4cbcd229f7562b62a352610f5d",
+      "reviewedTargetUtf16Sha256": "d3dbdc920aad9ef44aff16e585b1d2282b30555a84ea9948f63d50724a0cd7f2"
+    },
+    {
+      "id": "english.lang:7965",
+      "reason": "The corridors extend far beneath the permafrost. Match the same wording as the parallel settlement introduction at 5027.",
+      "proposal": "Entramos. Resulta que los corredores de la mina, que se adentran muy por debajo del permafrost, dan refugio a decenas de niños y a unas cuantas personas mayores y frágiles que los acompañan.\n\nLa maquinaria minera se averió hace mucho. Ahora extraen el Carbón los niños, que por su baja estatura recorren los túneles con facilidad. Están orgullosos de valerse por sí mismos y rechazan nuestra propuesta de mudarse.\n\nPodemos ayudar a los niños a mejorar sus condiciones de vida a cambio de Carbón.",
+      "sourceUtf16Sha256": "c8a1ae765c4271b333578b95bbbeccba7f4a91d2d42c0a8224be3795a5fc97e1",
+      "reviewedTargetUtf16Sha256": "469b6a4c37f02618e23164ff6c3dde11346fe887a02df123744b8e42dfba0928"
+    },
+    {
+      "id": "english.lang:7977",
+      "reason": "Nature is finishing the destruction of the city, which has become a monument in a figurative sense. Keep the city as the referent and the white shroud as the original image.",
+      "proposal": "Quienes lograron huir se fueron hace mucho. No sabemos qué les pasó, salvo que algunos de los niños evacuados encontraron refugio en Nueva Londres. Winterhome se ha convertido en un monumento a la ignorancia y la soberbia humanas. La naturaleza está terminando de destruir la ciudad.\n\nLa Gran Tormenta cubrió las ruinas de nieve y hielo. Solo la disposición regular de los montículos y las depresiones nos recuerda que bajo ese sudario blanco está lo que hicieron manos humanas.",
+      "sourceUtf16Sha256": "de560a0366b572300ae5e72a5097be405c964111720af9aa893896ed598c1dbe",
+      "reviewedTargetUtf16Sha256": "50ed0f76d03abdb1534834e96f13a5b049c774d09305cfcdaebeaefe11c0b611"
+    },
+    {
+      "id": "english.lang:8025",
+      "reason": "The prisoners remain in their cells. The remains in the quarters belong to the crew. Make the referent explicit and leave the cause of death unknown.",
+      "proposal": "El barco llevaba cientos de Presos. Sus cuerpos siguen encerrados en las celdas. La tripulación no los abandonó. Encontramos los restos de la tripulación en los camarotes.\n\nTodavía queda mucha comida a bordo. Podríamos llevarnos algo, aunque no sabemos con certeza de qué murieron la tripulación y los Presos…",
+      "sourceUtf16Sha256": "b7d411fc0cff0c1b69a8e6a01fd1fee392c0d65311cf63701ced0a3d7c8d3ba1",
+      "reviewedTargetUtf16Sha256": "172531cc7e2135786dc31e29218d428653747bc342cb943b8c0b50bab9a61112"
+    },
+    {
+      "id": "english.lang:8031",
+      "reason": "The machine suffered irreparable damage. The people inferred to have abandoned it are a separate subject, and Winterhome’s use was in the field.",
+      "proposal": "Exploramos el armazón oxidado del Autómata. Era una máquina de uso general, que Winterhome probablemente usaba sobre el terreno para ayudar en la construcción. Debieron de abandonar la máquina después de que sufriera daños irreparables. Le quitaron el Núcleo de vapor, pero todavía podemos recuperar algo de Acero.",
+      "sourceUtf16Sha256": "22f422a6f7b4f5ece3767dff0b5808947c019967eaa246fc1b62dedbca8fbbdd",
+      "reviewedTargetUtf16Sha256": "c797e7c98d01132c18534f7d986494ca81a368e967a0383f54d4d8c38a36b1f1"
+    },
+    {
+      "id": "english.lang:8044",
+      "reason": "The dead are disturbed again. Keep the repetition in the heading without converting the scouts’ conjecture about the animals into a fact.",
+      "proposal": "Otra vez sin descanso",
+      "sourceUtf16Sha256": "ce3410ff3a34a026090f619f93083243ae72726d95c07f3a3e2f5f6826e68768",
+      "reviewedTargetUtf16Sha256": "501405e14e2d420e51d309cea230e7472dd673628593934fdbb0a41295fff9e5"
+    },
+    {
+      "id": "english.lang:8055",
+      "reason": "The report does not specify the driver’s sex. Preserve the role and the position of the body inside the vehicle.",
+      "proposal": "El cuerpo congelado de quien lo conducía sigue adentro. Estos vehículos se usaban para explorar por delante de las expediciones, pero nunca solos. Es demasiado peligroso viajar por las Tierras Heladas en vehículos tan pequeños. Eso significa que un convoy pasó por aquí hace mucho, probablemente con prisa. De otro modo, se habrían llevado el cuerpo para enterrarlo.",
+      "sourceUtf16Sha256": "0a197f5af7e92f66a327a47f6b23a48d9c02daa50ba4257b2cd430a0ae17ae6b",
+      "reviewedTargetUtf16Sha256": "530152c15750a94426969c22f771be80496b3c0b5a5483058f7d2bedf242c63f"
+    },
+    {
+      "id": "english.lang:8069",
+      "reason": "The scouts found bodies of team members. The source does not establish that they found the entire team. Keep the separate recognition of friends.",
+      "proposal": "Encontramos un campamento y los cuerpos de varios integrantes de un equipo de exploración. Uno de los nuestros reconoció a sus amigos, que desaparecieron durante la Gran Tormenta. Al parecer, tras perder el contacto con Nueva Londres, montaron el campamento para esperar a que pasara lo peor. Quisiéramos darles sepultura como corresponde. Para eso necesitaremos algo de Madera y le pedimos su autorización.",
+      "sourceUtf16Sha256": "bb2b824438b0b15724b031a40039eae6cbb888fa0f600c63076edf243fb226ba",
+      "reviewedTargetUtf16Sha256": "930a6af1f8c50bd64a16bcfb30237d47ed038839af292b94fb23f7cc6a027781"
+    },
+    {
+      "id": "english.lang:8077",
+      "reason": "The person who nearly fell is unnamed and has no stated sex. Preserve that it was a near miss and keep the separate route choices.",
+      "proposal": "Señor, al reconocer el terreno para la Ruta segura al Campamento del Naufragio, alguien de nuestro grupo casi cayó en una grieta oculta. Revisamos los alrededores y, por desgracia, descubrimos que toda la zona está llena de peligros así. Podríamos construir puentes sobre las grietas para asegurar la ruta o limitarnos a marcar este tramo como peligroso y esperar que la gente vea las señales.",
+      "sourceUtf16Sha256": "f23d63cdf2a38a70ec6f899124f7aaea90b464cd7ec6cd7987e2052dd31f2f49",
+      "reviewedTargetUtf16Sha256": "1baf43ce3bd1444e3180dff91490967006a9dec052c217897351728087de2672"
+    },
+    {
+      "id": "english.lang:8133",
+      "reason": "The shipment is to prepare for a wave of survivors. Preserve its scale and keep Hot Springs’ promise separate from its assessment of the decision.",
+      "proposal": "Su decisión de dejar caer al asentamiento más grande y avanzado nos afectará a todos. Solo el tiempo dirá si para bien o para mal.\nPara ayudarle a prepararse para la oleada de sobrevivientes, le enviaremos la comida que necesite para ellos. Así podrá dedicarse a otras tareas.",
+      "sourceUtf16Sha256": "411e4ef41d2d5a50d75cc0a13abc1f5b6b20843530a4504905cce2773e6447dc",
+      "reviewedTargetUtf16Sha256": "9d7403bead5111f24baa1a78e09fb1086c9d8b28da9018fe8137c5423ebe9e5c"
+    },
+    {
+      "id": "english.lang:8139",
+      "reason": "The camp promises Wood to prepare for a wave of survivors. Keep the scale of that movement as in the parallel Hot Springs offer.",
+      "proposal": "Nos enteramos de que decidió dejar caer a Nueva Londres y tomar el control de la ciudad después de ocuparse de los sobrevivientes. ¡Buena decisión! Así solo se quedará con los más fuertes.\nPara cumplir con nuestra obligación, le enviaremos toda la Madera que necesite para prepararse para la oleada de sobrevivientes. Puede mandar a su gente a ocuparse de las demás tareas.",
+      "sourceUtf16Sha256": "f7c4f083850caf3cc96114af806e93a4ddd783c7699cfdeccb3733baa1f50e44",
+      "reviewedTargetUtf16Sha256": "18fa2b0d4746eb1b10c732685fa9125fbf047386605f6010524df8e674212404"
+    },
+    {
+      "id": "english.lang:8147",
+      "reason": "The report concerns the impending burial of the bodies of the workers’ friends. Name the bodies and retain the demand for a House of Prayer.",
+      "proposal": "Señor, a nuestra gente le decepciona que vayan a enterrar los cuerpos de sus amigos en Aguas Termales. Quieren asegurarse de que descansen con dignidad y exigen que construya una Casa de oración en el cementerio de Aguas Termales.",
+      "sourceUtf16Sha256": "8b67ad6aeddf44c8a05992d0204e9fbfc8a23c131fa56264b000d47bc1811581",
+      "reviewedTargetUtf16Sha256": "a1321c770559cc0b00bc1813ac3654e0ccd28ee7ac96b8c72b6ff8a0860fa0ab"
+    },
+    {
+      "id": "english.lang:8205",
+      "reason": "The deaths were caused by the pump explosion. Preserve the causal result without adding an intention to kill himself or others.",
+      "proposal": "Tenemos malas noticias. El anciano al que decidimos dejar ir entre todos volvió a intentar un sabotaje. Lo vigilábamos con discreción, pero lo perdimos de vista unos minutos. Hizo estallar una de las bombas más pequeñas, lo que le costó la vida a él y a tres personas de su asentamiento.\nNo hay palabras para expresar el dolor que nos causa esta pérdida. Esperamos que no culpe a toda nuestra comunidad por lo que hizo un loco por su cuenta.",
+      "sourceUtf16Sha256": "a6e0932873a9596f1dd2e5996b162fa8b6dc3214e29a3ffd0df185be83b93c2e",
+      "reviewedTargetUtf16Sha256": "cfa3f809fe77046bf462c8eea6e310409109ad95138693421d4f0e11feee264e"
+    },
+    {
+      "id": "english.lang:8231",
+      "reason": "Some other children went hungry. The source does not say that every child outside the strongest group went hungry.",
+      "proposal": "Señor, después de que llevamos comida a la Mina de los Niños, se armó un caos. Los niños empezaron a pelearse por las raciones. Los más fuertes se quedaron con demasiado y otros pasaron hambre. Durante la pelea se desperdició parte de la comida.",
+      "sourceUtf16Sha256": "33d2028c8cb4aaad558dc22ea00bbbf4b991589d4df3cc8619e87563ea5ef505",
+      "reviewedTargetUtf16Sha256": "0a14974810aeb8072d44ef166b97e956654be2cc0912b250dd79f6bfb28161bb"
+    },
+    {
+      "id": "english.lang:8238",
+      "reason": "Younger denotes age in both mentions. Preserve the third-person adults here and the distinct first-person adult voice in the Endless variant.",
+      "proposal": "Señor, los niños discutían por dónde iban a dormir y con quién querían vivir. En algunos casos las discusiones se pusieron violentas, pero parece que ya está todo resuelto. Quedan unos cuantos niños de menor edad con quienes otros niños se niegan a compartir cuarto porque todavía lloran demasiado por sus padres. Podemos obligarlos a alojarse con otros niños o dejar que duerman con los adultos. ",
+      "sourceUtf16Sha256": "f0b52fc43423836196775443b529d6707084b518e270126e05f7df9a2ea3bd31",
+      "reviewedTargetUtf16Sha256": "e7284ce294cb6874ffd91ba66f3ee5401e7026e55edb43a93679d9d73a65fe18"
+    },
+    {
+      "id": "english.lang:8281",
+      "reason": "The scouts suspect that the buried people are the crew and that locals likely buried them. Match the parallel report at 7780 while preserving both qualifications.",
+      "proposal": "Señor, nuestra gente hizo un hallazgo inquietante. Mientras preparaban un lugar para un Puesto de recolección, siguieron un sendero marcado en la nieve que los llevó bosque helado adentro. Encontraron un claro con unas veinte tumbas. Sobre una de ellas hay una gorra de capitán. Nuestra gente cree que allí yace la tripulación del barco y que probablemente la sepultó gente del lugar.",
+      "sourceUtf16Sha256": "592cafa43a4c88aa0fc4e5436733c49dfeaa0ea93d352a3b7ce6ce02061e6a81",
+      "reviewedTargetUtf16Sha256": "153e97d8c3ded58cba14503bbe67b2025aae051541c13de9af9e0634044649ff"
+    },
+    {
+      "id": "english.lang:8293",
+      "reason": "Most people are able to understand the decision and are willing to comply. Keep the modal wording and the stated shipment pause.",
+      "proposal": "Poner al Campamento del Naufragio en cuarentena fue una decisión difícil, pero justificada. La mayoría puede entenderlo y está dispuesta a acatarla. Sin embargo, la cuarentena implica que durante varios días no se enviará madera ni se enviará a nadie.",
+      "sourceUtf16Sha256": "4f8887218a42ff9ee32b7a773265737c563a73def2dd98217a983f2be748415f",
+      "reviewedTargetUtf16Sha256": "5ffa9e3d6b82b515d6a485178798d203eb8dea28496665e7a74fe134e7eb957e"
+    },
+    {
+      "id": "english.lang:8310",
+      "reason": "Keep understanding as a possibility alongside stated willingness to comply. Preserve the several-day narrative separately from the exact two days in the option.",
+      "proposal": "Su decisión de poner en cuarentena a nuestro asentamiento fue difícil, pero nuestra gente puede entenderlo y está dispuesta a acatarla. Sin embargo, eso significa que no podremos enviarles a nadie durante varios días. Después habrá gente dispuesta a trabajar para ustedes.",
+      "sourceUtf16Sha256": "0a6f6c5d1d5578403f6536cf7b8b670cd442014cb9be9736be6e5da7759fb60a",
+      "reviewedTargetUtf16Sha256": "89ec7365617a255bfbcc8be29823ead62729ceff66b120ef1755439d236b609a"
+    },
+    {
+      "id": "english.lang:8377",
+      "reason": "The shaft expansion is a hypothetical way to raise extraction. Match the conditional verb and leave the highlighted action’s markup intact.",
+      "proposal": "Necesitamos asegurar un suministro básico de comida. No hay animales cerca, pero con los |#color=FFCD00|Invernaderos|#defaultcolor| debería bastarnos. Podemos producir un pequeño excedente de carbón. Si lo quieren, tendrán que construir el |#color=FFCD00|depósito comercial|#defaultcolor| para conectar nuestros asentamientos. Y podríamos extraer aún más carbón si |#color=FFCD00|ampliáramos los pozos de la mina|#defaultcolor|. ¿Qué les parece?",
+      "sourceUtf16Sha256": "ed67c82ceda9764b817345db465f9c6da5070697ece500a64350f6aa9275817e",
+      "reviewedTargetUtf16Sha256": "994d10af6c9b7fda93c55c2e803d2f05d613ffd3d9a7d4e5c06b5cc6ad40c0d2"
+    },
+    {
+      "id": "english.lang:8417",
+      "reason": "The instructions refer to the Army Warehouse explored by Outpost 11. Use its glossary and title identity and preserve the optional Steam Cores and shipment predicates.",
+      "proposal": "Su tarea es explorar el Almacén militar y recuperar la mayor cantidad posible de Acero|#if SteamCoresFound| y de Núcleos de vapor|#endif|. Esperamos al menos un envío cada pocos días. |#if ShipmentForShipment|Les enviaremos comida solo después de que nos despachen suministros.|#else|Les enviaremos comida todos los días.|#endif|",
+      "sourceUtf16Sha256": "7a230c9de83f76d452d868e1dd682fada07e45fe112c6e42b68508d6cc82edf8",
+      "reviewedTargetUtf16Sha256": "ba9479ab18bdef635d55bfce2373305ed2bb3696ee8f288acf71e6ad7776566f"
+    },
+    {
+      "id": "english.lang:8425",
+      "reason": "The law request explicitly concerns disposal of the bodies. Ocuparnos can refer more generally to care or administration.",
+      "proposal": "Tenemos que deshacernos de los cadáveres",
+      "sourceUtf16Sha256": "55976246b22c8f9a138bf528c84f0a5364508bdc8b03087de0af5cc8bdef895e",
+      "reviewedTargetUtf16Sha256": "4b7ea6ae24852719af2c7d57aba52aa71f29d6082a20eb1257f547297a8ef398"
+    },
+    {
+      "id": "english.lang:8466",
+      "reason": "The New London correspondent says it will be impossible to accommodate every person who flees. Preserve that emphasis and the conditional promise of autonomy.",
+      "proposal": "No aguantaremos mucho más. Les suplicamos que nos escuchen. Los tratamos mal, los engañamos y nos equivocamos. Aunque seguimos creyendo que somos un solo pueblo, respetaremos su autonomía si salvan nuestra ciudad.\n\nSi se niegan, morirán muchos, pero muchos más huirán a su puesto avanzado y a cualquier otro asentamiento al que logren llegar. Les será imposible acogerlos a todos. Hay tantas vidas en juego. Por favor, no los abandonen. ¿Cuál es su respuesta?",
+      "sourceUtf16Sha256": "c92113b35c47cf3c086275c579ed7f2fa23d222659d2a69669c0c23c185738da",
+      "reviewedTargetUtf16Sha256": "6a0f194b83156a79503bb9808c5c215f5a9c4d09a12e991ae9e7fe60ff0b956e"
+    },
+    {
+      "id": "english.lang:8471",
+      "reason": "Use the displayed Outpost Administration name for the communication prerequisite, matching the related New London command. The disabled line needs an in-game width check.",
+      "proposal": "Requiere la Administración del puesto avanzado",
+      "sourceUtf16Sha256": "27e31cbe425660cfc0cbd27c6ea2bc6074ecdc7aa0b2b3bf5cfef18d916e4bd5",
+      "reviewedTargetUtf16Sha256": "6ac1cd2620a0ba5f3ac8fd2381ba5e6b2cd798fb2ed32d813d22448dcac30451"
+    },
+    {
+      "id": "english.lang:8494",
+      "reason": "The displaced population would strengthen the Outpost’s ranks. Preserve that asserted benefit rather than only describing their arrival.",
+      "proposal": "No sabemos mucho de Nueva Londres, pero nos parece que, a diferencia de ustedes, su gente no logró adaptarse a los cambios del mundo. Si dejan caer su ciudad, reforzarán sus filas y aprenderán sus costumbres. Si en cambio los ayudan, quizá su gente acabe asimilada por ellos.\n\nLa naturaleza es nuestra jueza suprema y de nada sirve disputar sus fallos. Pero decidan lo que decidan, si nos piden ayuda, no se la negaremos.",
+      "sourceUtf16Sha256": "7821d8376fbc56b01f6961cecdb1be9a64b62447c65620f829b3eb1025b3e799",
+      "reviewedTargetUtf16Sha256": "b77aff1caedf03580b971bbcb759a1f48910a9a3739145374059acbd28a4eee5"
+    },
+    {
+      "id": "english.lang:8506",
+      "reason": "The additional people are meant to guard against another attempt. Protecting against one does not establish that no attempt can occur.",
+      "proposal": "Sus Ingenieros insisten en |#color=FFCD00| instalar bombas |#defaultcolor| y en |#color=FFCD00|construir más viviendas adecuadas|#defaultcolor|. Pero para cultivar lo suficiente para ambos asentamientos y protegernos de otro intento de sabotaje necesitaremos |#color=FFCD00|aún más gente|#defaultcolor|.",
+      "sourceUtf16Sha256": "c69852edef14434f0aa66eb1f6bd0d17ebd97379a25772e45bcc4f02ac24bd6f",
+      "reviewedTargetUtf16Sha256": "cd117aa00f33f56ae37f260767002fc2eed324d3c1af4de7de68af4124f15a98"
+    },
+    {
+      "id": "english.lang:8541",
+      "reason": "The speaker says New London grew too big and the world will reduce it. Keep that size and power image and the later stand-or-fall alternative.",
+      "proposal": "Todos esos ricachones de Nueva Londres son escoria. Sin ofender, camarada. Contigo es distinto, pero ellos se pueden ir al diablo con sus Generadores y sus casas de lujo. Crecieron demasiado y el mundo los va a hacer más chicos. Si los ayudas, acabarán apuñalándote por la espalda. Acuérdate de lo que te digo.\n\nAl final, cada quien tiene que salir adelante o caer por su cuenta. Nosotros decimos que dejes caer a Nueva Londres. Pero estamos en deuda contigo y te ayudaremos hagas lo que hagas.",
+      "sourceUtf16Sha256": "5a8d02efaddd42aa3153247415b05569b665b998a74cde2c69836f1aaab12dde",
+      "reviewedTargetUtf16Sha256": "7e29ba8dbf3cb45e06689a88ea9835642af9225c9327d30fc371f1cc293483f2"
+    },
+    {
+      "id": "english.lang:8568",
+      "reason": "They would need to burn most of the acquired Wood. Casi toda strengthens the proportion beyond the source.",
+      "proposal": "Ahora que hemos superado la amenaza del hambre y las enfermedades, podemos pensar en producir más Madera. Tenemos que encontrar una |#color=FFCD00|fuente de Carbón|#defaultcolor|. Sin eso tendremos que quemar la mayor parte de la Madera que consigamos. Podríamos intentar abrir la tapa aplastada y congelada de la escotilla que da a la bodega de Carbón del barco. También deberíamos mejorar la |#color=FFCD00|calefacción|#defaultcolor| para protegernos del frío. Ya estamos hartos de vivir en chozas donde se cuela el viento.",
+      "sourceUtf16Sha256": "048ea516933282fd2cc84bbef4c460e32f4beecb65a2f7b7b4e8ba3fbc6b0d2b",
+      "reviewedTargetUtf16Sha256": "b647cf025d8a0b9e6f8c03f2dcf0b52440cc22bbe10f6b6baa494334aa7456db"
+    },
+    {
+      "id": "english.lang:8593",
+      "reason": "The mine was rebuilt without identifying who rebuilt it. Preserve that framing, and retain the reported sentiment without asserting that it dominates the whole settlement.",
+      "proposal": "Desde que se reconstruyó la mina de carbón, extraer carbón requiere mucho menos trabajo. Algunos niños no tienen nada que hacer y se pasan el día vagando sin rumbo o jugando. Los que trabajan les tienen envidia e intentan quitarles la comida porque dicen que no se la merecen. No sabemos qué hacer. Está claro que aquí se cree que «el que no trabaja no come».",
+      "sourceUtf16Sha256": "87fe2758e6db2278442ea561c728d6b6846a30b288aff6366b186076a3db0006",
+      "reviewedTargetUtf16Sha256": "bb6926be24fc3f7552a5ba65637b3a68c4f3fe83299015d7f5398a675f2494e1"
+    },
+    {
+      "id": "english.lang:8610",
+      "reason": "The child became separated from his friends. Preserve that state without suggesting a deliberate choice to leave them.",
+      "proposal": "Señor, nuestro equipo informa que logró salvar a dos de los tres niños perdidos. Tardaron mucho en encontrarlos en ese laberinto y tuvieron que bajar a lo más profundo de la mina. El niño al que no pudieron encontrar quedó separado de sus amigos. Ellos lo buscaron hasta que sus lámparas se apagaron. Los niños llevaban juguetes. ¿Por qué demonios se les ocurrió ir a jugar a la mina?",
+      "sourceUtf16Sha256": "b84521b07965ec4117c00576c73a3dbdf370165300254165bb98ec06cb55584e",
+      "reviewedTargetUtf16Sha256": "2bf4a4a0570a28904fa39aa73519baba302d43e6c8396eb8578af9c142d81ad4"
+    },
+    {
+      "id": "english.lang:8613",
+      "reason": "Younger is an age distinction. Keep the guides’ certainty about where to look and the child’s separate mention of a test.",
+      "proposal": "Señor, nuestro equipo informa que encontró a los niños perdidos casi de inmediato, cerca de un pozo derrumbado. Tenían hambre y sed y estaban asustados, pero por lo demás estaban ilesos. Nuestros jóvenes guías tenían tanta certeza de dónde buscar en ese laberinto que mis hombres empezaron a sospechar. Uno de los niños de menor edad dijo algo de una prueba, pero los demás lo callaron enseguida. ",
+      "sourceUtf16Sha256": "6523629dbadf398dde7bfe50f69f083449efde08e60bad914d25fb66c51de653",
+      "reviewedTargetUtf16Sha256": "d2d91523600a01077b20216958455ea53707885b5c1a225c1c61648cccb83c06"
+    },
+    {
+      "id": "english.lang:8619",
+      "reason": "Bigger refers to physical size, without establishing body build or age. Keep this distinct from the older boys in the Endless scenario.",
+      "proposal": "Hubo cierto alboroto entre los niños y tardamos en aclarar qué pasaba, pero descubrimos que faltan tres. Otros niños dijeron que se fueron a jugar, pero nadie los ha visto desde hace al menos un día. Al final, alguien del grupo de niños admitió que se metieron a escondidas en la mina.\nTenemos que encontrarlos pronto. Su gente formó un grupo de rescate, pero no conoce la mina tan bien como los niños. Unos muchachos de mayor tamaño se ofrecieron a guiarlos.",
+      "sourceUtf16Sha256": "fd401e8852d8ca2da1a4ec7f197440a75ef6e6ab4b8b25957b38c2a866c16645",
+      "reviewedTargetUtf16Sha256": "18abc6be3057348927ffb9f1e0dc6a0211e8ead9239f73d4462bb4e9e1006b74"
+    },
+    {
+      "id": "english.lang:8625",
+      "reason": "The report contrasts older and younger children by age. Preserve that axis and the separate forecast about staffing.",
+      "proposal": "Estos niños de veras quieren ayudar, pero eso no basta. Los de más edad intentan mantener el ritmo, pero no podemos contar con los de menor edad. Holgazanean, vagan sin rumbo y no respetan el horario.\nLa única forma segura de extraer más carbón es reemplazar a los niños por adultos en todos los puestos clave. No les gustará, pero no podemos quedarnos esperando a que se esfuercen más y confiar en que todo salga bien. ",
+      "sourceUtf16Sha256": "36657ec2293a7f1b0152419e548ade970a459543dc20885020f8f1d52bfbbf9b",
+      "reviewedTargetUtf16Sha256": "c6f282ff8929f3292bfbfe8e5c3127334a882588890c359b9601714b0265fdd3"
+    },
+    {
+      "id": "english.lang:8636",
+      "reason": "The route becomes a possibility after reconstruction of the mine. Do not assign the rebuilding to the settlement’s speaking group.",
+      "proposal": "Ahora que se ha reconstruido nuestra mina de carbón, podemos pensar en conectar nuestros asentamientos con una Ruta segura. Así podremos viajar sin temor a quedar varados en la nieve. Si la construyen, les enviaremos un cargamento de Carbón cada dos días.",
+      "sourceUtf16Sha256": "6daedce9a0ace16f7da5bcea859f23502c7537207640cde75be29455bca16bae",
+      "reviewedTargetUtf16Sha256": "aa5fc88f6a2b1468d4a7387884d4201c045bacf63a0dd0b96ee48ad2ae31b796"
+    },
+    {
+      "id": "english.lang:8673",
+      "reason": "In the cave-flooding proposal, stopping eruptions and losing the moss are both predicted effects. Keep the crop increase as the possibility and preserve the separate borehole branch.",
+      "proposal": "Mientras se establece la Ruta segura, tenemos que reducir el riesgo de otra erupción. Sus Ingenieros quieren inundar las cuevas para estabilizar el flujo. Si lo hacemos, se evitarán las erupciones y quizá tengamos cosechas más abundantes, pero también se destruirá el musgo de las cuevas que usamos como sedante suave. Nuestra clara preferencia es perforar un pozo para reducir la presión. Seguirá habiendo erupciones de vez en cuando, pero así es la naturaleza de este lugar.",
+      "sourceUtf16Sha256": "a7b0e9376d754caa7450bc5c447c9bc453625d7ad0bf69e0e0751910047817a1",
+      "reviewedTargetUtf16Sha256": "a796e92d880e924d52121e9c935f40fea6c8f7c24d6c505616eeb7543e7e59b9"
+    }
+  ],
+  "appliedCorrections": 0,
+  "nextUnreadLangIds": [
+    "english.lang:8784"
+  ],
+  "boundary": "Read every field in the Reconquest Frostland and Reconquest Scenario diplomacy parents. Compared expedition outcomes, formal and collective speakers, aid and trade directions, delivery cadences, conditionals and tooltip identities. Confirmed the child-inclusive voice at 8599 independently of the adult group at 7596. Checked structural preservation and literal substitutions. Runtime evaluation, rendering and width remain pending."
+}
