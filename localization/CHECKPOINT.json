@@ -89,7 +89,7 @@
       "date": "2026-11-12",
       "configuration": {
         "path": "localization/locales/zh-TW/config.json",
-        "sha256": "85a09c3fbd446a6559ce1ee1ffd0431af6007dfd1984265c0781e0d02a1d7a91"
+        "sha256": "11b4cbaba1bbc3d79c1c0c25fe425dc1fe054fc9ce324072b1f4531293797a8a"
       },
       "stageStatus": {
         "scope": "passed",
@@ -204,8 +204,8 @@
       "textures": "not-applicable: text-only scope",
       "video": "not-applicable: source videos preserved",
       "publication": "not-authorized",
-      "independentReview": "Owner authorized. The independent reviewer is checking the immutable first closure.",
-      "nextAction": "Complete the authorized independent review of the immutable first closure. Apply the coordinator-adjudicated corrections and verify the exact delta until clean. Verify the final local ZIP statically. Keep Frostpunk closed.",
+      "independentReview": "The previous independent review is complete. The coordinator has applied corrections and is preparing the exact delta.",
+      "nextAction": "Freeze and independently review the exact correction delta. Verify the final local ZIP statically. Keep Frostpunk closed.",
       "measuredUsage": {
         "phase": "static preparation and probe, current High turn",
         "provider": "openai",
@@ -1036,18 +1036,34 @@
               "reasoning_output_tokens": 855,
               "total_tokens": 1121696
             }
+          },
+          {
+            "phase": "first independent review coordination and concurrent direct adjudication, mixed",
+            "fromUtc": "2026-11-12T20:06:58.895Z",
+            "throughUtc": "2026-11-12T20:45:13.379Z",
+            "counts": {
+              "input_tokens": 25663554,
+              "cached_input_tokens": 25494656,
+              "output_tokens": 63299,
+              "reasoning_output_tokens": 20859,
+              "total_tokens": 25726853
+            },
+            "reviewerUsage": {
+              "path": "dist/zh-TW-independent-review-evidence-20261113/session-usage.json",
+              "sha256": "7b19712ed14af3eb4f00d0821316f79d0a65bf88c46d64f83bf9652ece7428da"
+            }
           }
         ],
         "laterPhaseBoundary": "Session cumulative deltas by turn. Runtime and authoring in the same later turn are reported as mixed; remaining commit/report tail excluded."
       },
       "draft": {
         "compiledLang": {
-          "path": "dist/zh-TW-editorial-corrected-20261113/draft-567b128c93fed03a.lang",
-          "sha256": "567b128c93fed03a4935a8fa855100db9337847b55cfce1b525b69efca1b8cfc"
+          "path": "dist/zh-TW-independent-corrections-01-20261113/build/draft-15eb02e306992175.lang",
+          "sha256": "15eb02e3069921752589eaf98705697e949a5b940a14950625ed1a40f616a24f"
         },
         "verification": {
-          "path": "dist/zh-TW-editorial-corrected-20261113/verification.json",
-          "sha256": "18e682aec7d6bc64610b8ba2bc508be5c99718f4b745348262e505bbf65c1753"
+          "path": "dist/zh-TW-independent-corrections-01-20261113/build/verification.json",
+          "sha256": "6c6b7dd2d199fdf4f52f3e4b7ae918ca1e780720dec7610aa9266babbe69cdaa"
         },
         "authoredLangDispositions": 23475,
         "changedLangRecords": 22614,
@@ -1172,7 +1188,7 @@
           "status": "passed for ordinary translation",
           "decisions": {
             "path": "localization/locales/zh-TW/special-cases/decisions.json",
-            "sha256": "3a8d5a4af87d3dfcbeba24c09a8101a4a617004e19763c2ddf07aa4c1fa90e82"
+            "sha256": "ebb4dac145e95ef9586a862a57cda5bfc8278ef39c93899ce20bcbd49853b674"
           },
           "registeredDistinctDispositions": 2283,
           "boundBaselineSha256": "218f0f4e39fde68a05ca92f43259bc375dadae395e669f8edfc1890119684767",
@@ -1606,24 +1622,8 @@
         ],
         "ordinaryLangDispositions": 22625,
         "latestAuthoredFontCoverage": {
-          "path": "dist/zh-TW-editorial-corrected-20261113/authored-font-coverage.json",
-          "sha256": "455640cb692ac4244bd2cd907fb28e25cf3812d8d533671c904e6ba21e0e47dc",
-          "rowsByGroup": {
-            "syntheticText": 0,
-            "newChangedRows": 1573,
-            "completeAuthoredChangedLang": 22614,
-            "nativeDisplay": 4,
-            "explicitUnchangedDisplayCandidates": 57
-          },
-          "distinctCodepointsPerCandidateRole": {
-            "syntheticText": 0,
-            "newChangedRows": 2095,
-            "completeAuthoredChangedLang": 2776,
-            "nativeDisplay": 18,
-            "explicitUnchangedDisplayCandidates": 73
-          },
-          "candidateRolesWithoutMissingInk": 4,
-          "boundary": "Static candidate face ink after removing recognized control tokens and whitespace. Includes all changed LANG, nonlocked exact dispositions, and all four native display values. Runtime assignment, fallback and layout remain pending."
+          "path": "dist/zh-TW-independent-corrections-01-20261113/authored-font-coverage.json",
+          "sha256": "38e6008534184ee2a46ddb024125f18850943b669c0c133ed725d542340c453e"
         },
         "completeDilemmaDispositions": 9125,
         "completeMessageDispositions": 1036,
@@ -2204,9 +2204,9 @@
           }
         ],
         "rebuildVerification": {
-          "path": "dist/zh-TW-editorial-corrected-rebuild-20261113/verification.json",
-          "sha256": "dcc25620c17cd8f86e3e410d86dce970e9a6179cbd991a0d0345b1f6a35f1ce4",
-          "compiledLangSha256": "567b128c93fed03a4935a8fa855100db9337847b55cfce1b525b69efca1b8cfc",
+          "path": "dist/zh-TW-independent-corrections-01-20261113/rebuild/verification.json",
+          "sha256": "e934f700a5c684eb47817cfcb2bc32acac993b8c4ee776ae9ae5c7e95e7c228f",
+          "compiledLangSha256": "15eb02e3069921752589eaf98705697e949a5b940a14950625ed1a40f616a24f",
           "compiledBytesEqual": true,
           "receiptFieldsExceptArtifactPathEqual": true
         },
@@ -2724,8 +2724,56 @@
             "sha256": "aebb416dfee192ae9188ba5c39646df49a35c1e71b634bfdd775d1b5927faab2"
           },
           "evidenceDirectory": "dist/zh-TW-independent-review-evidence-20261113",
-          "coordinatorOrchestrationBaselineUtc": "2026-11-12T20:07:57.447Z",
+          "coordinatorOrchestrationBaselineUtc": "2026-11-12T20:06:58.895Z",
           "runtimeAuthorization": "withheld by owner for this request"
+        },
+        "independentCycles": {
+          "1": {
+            "reviewManifest": {
+              "path": "dist/zh-TW-independent-closure-v2-20261113/manifest.json",
+              "sha256": "aebb416dfee192ae9188ba5c39646df49a35c1e71b634bfdd775d1b5927faab2"
+            },
+            "reviewReceipt": {
+              "path": "dist/zh-TW-independent-review-evidence-20261113/index.json",
+              "sha256": "360edf8dd68dc23c7a64cf9e6b986b837c4a82eedfc936e09f0e0c0ae4c92ad7"
+            },
+            "correctionReport": {
+              "path": "dist/zh-TW-independent-corrections-01-20261113/corrections.json",
+              "sha256": "8a2eb4b0b75e3ca2f6a348bc6e3afe28540e935a770fb6bd075d611ff7a6cc08"
+            },
+            "coordinatorDecisions": {
+              "path": "dist/zh-TW-independent-coordinator-20261113/cycle-01-author-decisions.json",
+              "sha256": "5420d79a584c1149df7556eb10ff4163d53924dc710439dffd5eb52f7226b4b5"
+            },
+            "changedUnits": 104,
+            "changedNativeUnits": 0,
+            "buildVerification": {
+              "path": "dist/zh-TW-independent-corrections-01-20261113/build/verification.json",
+              "sha256": "6c6b7dd2d199fdf4f52f3e4b7ae918ca1e780720dec7610aa9266babbe69cdaa"
+            },
+            "rebuildVerification": {
+              "path": "dist/zh-TW-independent-corrections-01-20261113/rebuild/verification.json",
+              "sha256": "e934f700a5c684eb47817cfcb2bc32acac993b8c4ee776ae9ae5c7e95e7c228f"
+            },
+            "target": {
+              "path": "dist/zh-TW-independent-corrections-01-20261113/build/draft-15eb02e306992175.lang",
+              "sha256": "15eb02e3069921752589eaf98705697e949a5b940a14950625ed1a40f616a24f"
+            },
+            "fontCoverage": {
+              "path": "dist/zh-TW-independent-corrections-01-20261113/authored-font-coverage.json",
+              "sha256": "38e6008534184ee2a46ddb024125f18850943b669c0c133ed725d542340c453e"
+            },
+            "status": "Authored corrections applied and reproduced. Exact review delta pending.",
+            "reviewedUnits": 11046,
+            "mandatoryReviewedUnits": 4151,
+            "independentFindings": 76,
+            "contextOnlyObservations": 3,
+            "sourceRuntimeNotes": 27,
+            "usage": {
+              "path": "dist/zh-TW-independent-coordinator-20261113/cycle-01-usage.json",
+              "sha256": "471cb93427e1e141a834b0eab5e73cdd8e81a62b80b1be6f16317d0ec06e5d47"
+            }
+          }
         }
       },
       "technicalPackageCandidate": {
