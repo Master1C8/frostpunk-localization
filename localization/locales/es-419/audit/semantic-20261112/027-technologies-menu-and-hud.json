@@ -1,0 +1,251 @@
+{
+  "schemaVersion": 1,
+  "locale": "es-419",
+  "reviewer": {
+    "provider": "openai",
+    "name": "gpt-6.1-sol",
+    "reasoning": "high"
+  },
+  "coordinatorTurnId": "01a1cd92-f58c-72b0-adea-f9ed2b1f02f8",
+  "reviewKind": "coordinator paired semantic audit, partial coverage",
+  "manifest": {
+    "path": "dist/es-419-semantic-20261112/manifest.json",
+    "sha256": "a45b70370b926809b6102d9f5449e3a2ca82bc7877b288945854613deba26fb3"
+  },
+  "targetLangSha256": "a62234aa203158b2af067b261ed1e2feac873f0fd207c33977aa11312065d609",
+  "nativeDraftSha256": "b9c9978e7e4f5a0592da2643b500c4c4fe704d01e0b23580e900b823cec83aa6",
+  "ranges": [
+    {
+      "first": 21706,
+      "last": 22673
+    }
+  ],
+  "langReviewed": 968,
+  "nativeReviewed": 0,
+  "reviewedIdsSha256": "c772421b7407db2485046e897e23e5c9f9cde855fc8698aa63777a55de5818d7",
+  "reviewedPairedRowsSha256": "e063aa60c7bbc96e4245759695683dc85f64cffdacce34eb5cd6ef54d601abd2",
+  "completeStoredGroups": 203,
+  "completeStoredGroupNamesSha256": "3bcb6618ad1038d4844b140a28f97d13d80d9a571b296c2bd9b71c3e1ccd2764",
+  "completeStoredGroupNamesEncoding": "JSON ASCII, two-space indent and trailing LF",
+  "uniqueSourceTargetPairs": 917,
+  "exactWholeValueDispositions": 16,
+  "families": {
+    "Technologies": 231,
+    "Tutorial": 23,
+    "UI": 714
+  },
+  "registeredSpecialFields": {
+    "FP-COND": 8,
+    "FP-DYNAMIC": 180,
+    "FP-SUBTITLE": 4,
+    "FP-CN-GREETINGS": 2
+  },
+  "literalBranchExamples": 14,
+  "branchExamplesSha256": "b1ba4d2373ac840a61656c5bf18faf427052ea8066615f7fc3676eabb9df366c",
+  "literalFormatterExamples": 320,
+  "formatterExamplesSha256": "231ec5e47a56ac9708537d5812f4e468759ac6a7ef3817e03f90223719b980aa",
+  "patchNotesIconRows": 19,
+  "introSubtitles": {
+    "Builders": {
+      "id": "english.lang:22046",
+      "cues": 17,
+      "framingSha256": "9d06843a5d464c9d472251a3db31526db8f3b9ffc5cc620a81a244d405fe05c4",
+      "longestCue": 1,
+      "longestCueCharacters": 98
+    },
+    "DCL3": {
+      "id": "english.lang:22047",
+      "cues": 15,
+      "framingSha256": "ed4762624477bd4a3bf5b5996ccc097b9eb75292d6630aab92b81f4b098bb101",
+      "longestCue": 11,
+      "longestCueCharacters": 117
+    },
+    "Main": {
+      "id": "english.lang:22048",
+      "cues": 21,
+      "framingSha256": "d0c3fb4d129f37df67a7658ce6afa0ad27f8eb4c88318f3b90b989f7d0d5f2a3",
+      "longestCue": 10,
+      "longestCueCharacters": 72
+    },
+    "Winterhome": {
+      "id": "english.lang:22049",
+      "cues": 6,
+      "framingSha256": "398a67d846264ce67a2a52b02eabd4bed8ed85d057c3a49d7f5c50c1418e08ff",
+      "longestCue": 3,
+      "longestCueCharacters": 62
+    }
+  },
+  "photoModeGreetings": [
+    "english.lang:22486",
+    "english.lang:22487"
+  ],
+  "linkedSourceContexts": {
+    "Matched resource warnings": [
+      [
+        "english.lang:12813",
+        "english.lang:22465"
+      ],
+      [
+        "english.lang:12814",
+        "english.lang:22468"
+      ],
+      [
+        "english.lang:21701",
+        "english.lang:22658"
+      ]
+    ],
+    "Automaton ownership": [
+      "english.lang:12806",
+      "english.lang:22414",
+      "english.lang:22415"
+    ],
+    "Frozen Grove map and patch notes": [
+      "english.lang:11493",
+      "english.lang:11544",
+      "english.lang:11573",
+      "english.lang:22161",
+      "english.lang:22163"
+    ],
+    "Communication action and tutorial": [
+      "english.lang:12668",
+      "english.lang:22584"
+    ],
+    "Gravely ill subset": [
+      "english.lang:21508",
+      "english.lang:22561"
+    ]
+  },
+  "sourceAnomalies": [
+    {
+      "id": "english.lang:22371",
+      "decision": "Retain the original nested conditional and single endif. Leave branch selection unresolved."
+    },
+    {
+      "ids": [
+        "english.lang:22128",
+        "english.lang:22130"
+      ],
+      "decision": "The menu descriptions differ on automatic saves. Preserve the stored scope of each claim."
+    },
+    {
+      "id": "english.lang:22508",
+      "decision": "Preserve the stored WSAD key order in Photo Mode."
+    }
+  ],
+  "narrowFieldCandidates": [
+    "english.lang:22019",
+    "english.lang:22027",
+    "english.lang:22028",
+    "english.lang:22287",
+    "english.lang:22389",
+    "english.lang:22465",
+    "english.lang:22468",
+    "english.lang:22542",
+    "english.lang:22652"
+  ],
+  "findings": [
+    {
+      "id": "english.lang:21935",
+      "reason": "Remove repetition while keeping the shelter type and its purpose.",
+      "proposal": "Permite construir refugios para tormentas donde la gente pueda resguardarse.",
+      "sourceUtf16Sha256": "a355bd0099cf063892243d91ef90645e82dfd29e08dd6d27e72283781cb6ad62",
+      "reviewedTargetUtf16Sha256": "b4fb1cdf3953026cc5f14542e236981dab3ce3c4c8a28f01553f039a8c2bc7c2"
+    },
+    {
+      "id": "english.lang:22067",
+      "reason": "The caption describes providing technology and leaves how it is provided open.",
+      "proposal": "Aporta tecnología a la ciudad",
+      "sourceUtf16Sha256": "ef77d749760fc872e933ba7c4d8ac67ffe1d936eeb74f13e6ea3a2ea47c3928e",
+      "reviewedTargetUtf16Sha256": "a65509bd8ed42ada1bf2665f6fb090293b2b698bcad435dd97a976ce80929370"
+    },
+    {
+      "id": "english.lang:22111",
+      "reason": "Identify the intended audience of Endurance mode.",
+      "proposal": "Para amantes de la supervivencia",
+      "sourceUtf16Sha256": "25c1edc94ab1e943a10a7e4a2d36d5581f86aa7892ac89473a6cd324abb93ebe",
+      "reviewedTargetUtf16Sha256": "42277f3c7a140f564b2b653ca2b002609f321f5e5872b75eaa3e86de7537e04a"
+    },
+    {
+      "id": "english.lang:22161",
+      "reason": "Use the name shown by the Endless Mode map selector for Frozen Grove.",
+      "proposal": "PAQUETE GRATUITO DE MAPAS \n|Point| Nuevos mapas del Modo infinito: Arboleda congelada, Ventisqueros y Roca colgante, basados en los mapas de Las arcas, Los refugiados y La caída de Winterhome\nCAMBIOS Y CORRECCIONES\n|Point| Se corrigió un error que impedía crear partidas guardadas en las versiones en español e italiano \n|Point| Se corrigió un error que hacía desaparecer las partidas guardadas\n|Point| Se desactivó la compatibilidad con partidas guardadas anteriores al parche 1.3.3\n|Point| Varias correcciones menores",
+      "sourceUtf16Sha256": "cfc9389b87649757fb3f19a853b6b23f0b1932860e7fe65bc68727f9649f2607",
+      "reviewedTargetUtf16Sha256": "3911ae19b2de26e1cd70f1950b03e7f8a28e5cf45f2199a49fd4c3bf3516c785"
+    },
+    {
+      "id": "english.lang:22163",
+      "reason": "Use the name shown by the Endless Mode map selector for Frozen Grove.",
+      "proposal": "|Point| Se corrigieron las rutas de los Autómatas en Las grietas. Ahora deberían usar los puentes en vez de dirigirse en línea recta al destino\n|Point| Ahora los Autómatas pueden construir puentes\n|Point| Se mejoraron las rutas de los ciudadanos\n|Point| Se agregaron variantes de Ventisqueros y Arboleda congelada al Modo infinito\n|Point| Varias correcciones en las secuencias aceleradas\n|Point| En una variante de Las grietas, ahora es más fácil colocar un Puesto de recolección al alcance de más montones de recursos\n|Point| En una variante de Peñascos, un montón de Carbón ya no bloquea la colocación de la Perforadora de muros\n|Point| La Perforadora de muros muestra la cantidad correcta de Madera disponible en el Modo infinito\n|Point| Ya se puede desbloquear el logro «El método científico, vol. 2»\n|Point| Otras correcciones menores\n\nAlgunas correcciones podrían requerir una partida nueva. Las partidas guardadas anteriores todavía pueden tener problemas con las rutas de los Autómatas y la colocación de recursos.",
+      "sourceUtf16Sha256": "8986418a7c344c554f08cf6a07eca04ada8e05f0bf18af66649829111aacc04f",
+      "reviewedTargetUtf16Sha256": "0f71ddf1cf68c0dbcbcb515f64c63a73c41f5f3c7233faee0d8e9f14b08db742"
+    },
+    {
+      "id": "english.lang:22223",
+      "reason": "Identify a quarter of the render scale rather than a fourth item.",
+      "proposal": "Un cuarto",
+      "sourceUtf16Sha256": "27afaeb224cec2cbe57257c536c4c2ced25b2702cf8de08177dc515a48d900f8",
+      "reviewedTargetUtf16Sha256": "95c433c379f885173f0a275e045fed835609ab553602f54fbb9bd98568bcbc1e"
+    },
+    {
+      "id": "english.lang:22271",
+      "reason": "Preserve the emotional and intellectual effects in natural Spanish.",
+      "proposal": "Gracias por jugar Frostpunk y por apoyarnos. Esperamos que esta aventura les haya resultado tan emocionante como a nosotros y que les haya tocado el corazón y dado algo en qué pensar.\nEsperamos volver a verlos en los nuevos proyectos que estamos por emprender.\n \nCon mucho cariño, el equipo de Frostpunk",
+      "sourceUtf16Sha256": "8e0518d5789fa84c221e20f42f6e9d13131250da447bee9b06aa65e8237b5803",
+      "reviewedTargetUtf16Sha256": "399bd168cadededcbb9909546b0f9b3c58748b06ffdb60acb5ec3b759ca48c0e"
+    },
+    {
+      "id": "english.lang:22287",
+      "reason": "Describe the rate of resources consumed to keep the building operating.",
+      "proposal": "Consumo por hora",
+      "sourceUtf16Sha256": "a50b7142df019154ef2b8af4feb4f590e352a4641080f987b27e5378123de1d3",
+      "reviewedTargetUtf16Sha256": "b5d18834559eec53fad5a7751d79f45b55d450b733ab13abcc7ac8bb5e252451"
+    },
+    {
+      "id": "english.lang:22416",
+      "reason": "Keep the seriousness of the approaching weather without increasing the stated blizzard category.",
+      "proposal": "¡Se acerca un temporal!",
+      "sourceUtf16Sha256": "29d270052c2b4178fb556a7ebecba1d020108defc97b09079e9337b77085d792",
+      "reviewedTargetUtf16Sha256": "3ad9b9199443b983139fa0adbe204c1c2c4ae5278f5330c491fd716ce8259137"
+    },
+    {
+      "id": "english.lang:22465",
+      "reason": "Use the same compact, agreement-neutral warning as the reviewed gameplay message.",
+      "proposal": "¡Reservas bajas: {ResourceName}!",
+      "sourceUtf16Sha256": "7d2dc32927012aebe901ab294c62fdcdb04224fdb8d59f8e27b9a92d9546f0e2",
+      "reviewedTargetUtf16Sha256": "44a23807bba47c313d7c9d2565ed1f215e6f680bda425c08ae58fd696009ad68"
+    },
+    {
+      "id": "english.lang:22468",
+      "reason": "Match the reviewed warning for reserves that are close to depletion.",
+      "proposal": "¡Reservas casi agotadas: {ResourceName}!",
+      "sourceUtf16Sha256": "5d048688686ca31d246f9e8d66feca988d81a4372d9d1e30faeba61078b55f8b",
+      "reviewedTargetUtf16Sha256": "f98f19478d80cb24c41edfddf00d5ed3e24939081051f4142e35fdd79d3c9c9e"
+    },
+    {
+      "id": "english.lang:22542",
+      "reason": "Use the established institutional name with its article.",
+      "proposal": "Personal de la Administración: {Count}",
+      "sourceUtf16Sha256": "8f01b9101e0c9e4751feabd0a4ef75e9b91404f545b67f6e6cfc9d653368b981",
+      "reviewedTargetUtf16Sha256": "aff1b88281529991866cac0cc7f0fb1f0dacffd86c0d961ec79dc05bbbda2bd5"
+    },
+    {
+      "id": "english.lang:22561",
+      "reason": "Show the grave cases as a subset, consistent with the population counts.",
+      "proposal": "Personas enfermas: {Count} (en estado grave: {Critical}).",
+      "sourceUtf16Sha256": "f8406fb1ba9dbbf422e2107e4c14fe4f667b56edb648ccb64ff6bf8a7b04ba80",
+      "reviewedTargetUtf16Sha256": "5b8123611fddedf2a6c1203d6e321007ff5d7f00877a4be457c49048e610ba48"
+    },
+    {
+      "id": "english.lang:22658",
+      "reason": "Use the already-reviewed duration wording for the same source and the same two arguments.",
+      "proposal": "Duración de las reservas ({Resource}): {Time}",
+      "sourceUtf16Sha256": "65478975faf4c7a3c5f7969152eabdeaaf56c350d1eb64e1cf6709201194b79d",
+      "reviewedTargetUtf16Sha256": "44e7545c57bfc8b9ad828892a6ff7e9418fe855be2d43e1f2bd29a34070e1622"
+    }
+  ],
+  "appliedCorrections": 0,
+  "nextUnreadLangIds": [
+    "english.lang:22674"
+  ],
+  "boundary": "Reviewed technology descriptions, tutorial and menu panels, all four introductory subtitle tracks and the HUD through quest schedules. Checked subtitle framing, original language endonyms, literal formatter arguments and render-sensitive controls. Engine rendering, playback and actual argument values still require game checks on the final package."
+}
