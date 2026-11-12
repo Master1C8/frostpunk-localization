@@ -205,7 +205,7 @@
       "video": "not-applicable: source videos preserved",
       "publication": "not-authorized",
       "independentReview": "pending separate owner authorization at the editorial gate",
-      "nextAction": "Freeze the corrected paired corpus and prepare the complete first dependency closure, then request owner authorization for independent review. Reserve game launches for final localization testing.",
+      "nextAction": "Obtain separate owner authorization for the independent read-only review on openai/gpt-6.1-sol high with no inherited chat history. Review the pinned first closure, apply accepted corrections and review exact deltas until clean. Use final package only for in-game testing.",
       "measuredUsage": {
         "phase": "static preparation and probe, current High turn",
         "provider": "openai",
@@ -1000,6 +1000,17 @@
               "output_tokens": 7713,
               "reasoning_output_tokens": 844,
               "total_tokens": 6377199
+            }
+          },
+          {
+            "phase": "freeze corrected corpus and reproduce independent dependency closure",
+            "throughUtc": "2026-11-12T19:45:38.681Z",
+            "counts": {
+              "input_tokens": 9633866,
+              "cached_input_tokens": 9610368,
+              "output_tokens": 10528,
+              "reasoning_output_tokens": 1776,
+              "total_tokens": 9644394
             }
           }
         ],
@@ -2585,6 +2596,84 @@
             "boundary": "Static candidate face ink after removing recognized control tokens and whitespace. Includes all changed LANG, nonlocked exact dispositions, and all four native display values. Runtime assignment, fallback and layout remain pending."
           },
           "status": "Coordinator-corrected candidate, verified by normal compiler and static font checks. Independent acceptance and runtime verification pending."
+        },
+        "independentReviewInput": {
+          "correctedPairedCorpus": {
+            "path": "dist/zh-TW-independent-corpus-20261113/manifest.json",
+            "sha256": "f8df8727352a5c317539e2e554d5c3f941d998485a43f0b511d9c9634487e8a8"
+          },
+          "candidateLang": {
+            "path": "dist/zh-TW-editorial-corrected-20261113/draft-567b128c93fed03a.lang",
+            "sha256": "567b128c93fed03a4935a8fa855100db9337847b55cfce1b525b69efca1b8cfc"
+          },
+          "regressionCatalog": {
+            "path": "dist/zh-TW-independent-corpus-20261113/mandatory-regressions.json",
+            "sha256": "d8b5dc63aa0342b174352e3f1b64a92cb57578e142ff8677db78e3803b994f4d"
+          },
+          "closureManifest": {
+            "path": "dist/zh-TW-independent-closure-v2-20261113/manifest.json",
+            "sha256": "aebb416dfee192ae9188ba5c39646df49a35c1e71b634bfdd775d1b5927faab2"
+          },
+          "closureRebuildManifest": {
+            "path": "dist/zh-TW-independent-closure-rebuild-20261113/manifest.json",
+            "sha256": "8b74415fdfedf9b5089f1e9ee2c08b00a7b3cf81fcb18000637483edf4cf13c7"
+          },
+          "closureFiles": {
+            "closure-plan.json": {
+              "path": "dist/zh-TW-independent-closure-v2-20261113/closure-plan.json",
+              "sha256": "c5b947d59032f3bcfc1c69035d2fa8d61bc4d88fb29b2a88a5dd807a4bd4f2d6"
+            },
+            "closure.json": {
+              "path": "dist/zh-TW-independent-closure-v2-20261113/closure.json",
+              "sha256": "4f55286c628b5278346f82110ec6ce96c77aa1c7d6ca10c57d04c2f968c28266"
+            },
+            "review-rows.jsonl": {
+              "path": "dist/zh-TW-independent-closure-v2-20261113/review-rows.jsonl",
+              "sha256": "3200b190d38627405c445c0707914ff8a6bd39a41b24545940318dee53d023d7"
+            },
+            "changed-ids.txt": {
+              "path": "dist/zh-TW-independent-closure-v2-20261113/changed-ids.txt",
+              "sha256": "337c5324c800d4ea9530b79e81f6b139fb4b073c4530da42125ac9251fb842ab"
+            },
+            "closure-ids.txt": {
+              "path": "dist/zh-TW-independent-closure-v2-20261113/closure-ids.txt",
+              "sha256": "753f07e8759fc6d36cdb3136e8a6fd64f1a177b24b67afed381e58533d33c9fa"
+            }
+          },
+          "sourceUnits": 23479,
+          "changedLangUnits": 1573,
+          "closureUnits": 11046,
+          "mandatoryRegressionUnits": 4151,
+          "closureIdsSha256": "753f07e8759fc6d36cdb3136e8a6fd64f1a177b24b67afed381e58533d33c9fa",
+          "componentCounts": {
+            "changed": 1573,
+            "context": 8216,
+            "repetitions": 1687,
+            "concepts-referents-risk": 2067,
+            "runtime-bindings": 3470,
+            "mandatory-regressions": 4151,
+            "current-cycle-corrections": 1573,
+            "explicitly-invalidated": 0
+          },
+          "componentIdsSha256": {
+            "changed": "337c5324c800d4ea9530b79e81f6b139fb4b073c4530da42125ac9251fb842ab",
+            "context": "57d0bb3df0e8d7c501d5452af0c612be95f2766af42045054312329565b0247f",
+            "repetitions": "0cefa7afb49bf266d622bb084faab70f84c9bc190f8c3ff407fd589b7ae568ae",
+            "concepts-referents-risk": "ed0fa396e3686b692cb7926a190a115ad586768c08edaaab904a7dca952162f0",
+            "runtime-bindings": "2f4b260c967785ec9a81c013b80803689eb28c86c6db65194bf77950bc649d4c",
+            "mandatory-regressions": "85102d20bcd7db8676de81a7dc4f773810bd97ea5e340c7404544e502ad80884",
+            "current-cycle-corrections": "337c5324c800d4ea9530b79e81f6b139fb4b073c4530da42125ac9251fb842ab",
+            "explicitly-invalidated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "reproducedOutputs": 5,
+          "status": "Ready for the independent dependency audit. Separate owner authorization pending.",
+          "reviewerRequirements": {
+            "provider": "openai",
+            "name": "gpt-6.1-sol",
+            "reasoning": "high",
+            "history": "none",
+            "readOnly": true
+          }
         }
       }
     },
