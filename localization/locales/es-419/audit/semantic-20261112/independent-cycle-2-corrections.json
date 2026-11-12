@@ -1,0 +1,295 @@
+{
+  "schemaVersion": 1,
+  "locale": "es-419",
+  "baseCommit": "139daccb1e2a1156e3babf519fb96bccaa55cbb8",
+  "reviewCheckpoint": {
+    "path": "dist/es-419-independent-review-evidence-20261112/cycle-002/latest-checkpoint.json",
+    "sha256": "3f425754aec8f2164ab5c5101bf39b3eebe62a8bdd51854978ec59de8515373e"
+  },
+  "reviewModel": {
+    "provider": "openai",
+    "name": "gpt-6.1-sol",
+    "reasoning": "high"
+  },
+  "reviewerSessionId": "01a1cdc2-cc3a-7091-8a36-ffc5d1c4ce2b",
+  "reviewManifest": {
+    "path": "dist/es-419-independent-delta-20261112/manifest.json",
+    "sha256": "96d40f85f2c7c7cfb13b9edc31c895a01f76e7ef8aba3ab770f69ab4977cba6e"
+  },
+  "reviewedIdsSha256": "76e8671b1862824ad0618ccc42697706d0f5f4124b8489720e8aa9652ad5c421",
+  "reviewedUnits": 406,
+  "mandatoryReviewedUnits": 51,
+  "reviewReceipts": [
+    {
+      "path": "dist/es-419-independent-review-evidence-20261112/cycle-002/batch-001.json",
+      "sha256": "ccb27e0fac15ebf0ee6e9ac2c478d8b9d298c9233af2cfde5a1eced2d94df92f"
+    },
+    {
+      "path": "dist/es-419-independent-review-evidence-20261112/cycle-002/batch-002.json",
+      "sha256": "fe04657560201bc775cd85b756039af4c4500a9375c62da0bf3c0b48c45ea8b1"
+    }
+  ],
+  "findings": [
+    {
+      "priority": "P3",
+      "ids": [
+        "english.lang:4536"
+      ],
+      "dependencies": [
+        "english.lang:4540",
+        "english.lang:4541",
+        "english.lang:4552",
+        "english.lang:4553",
+        "frostpunk-children"
+      ],
+      "source": "An improvised shrine has been put up where the child worker was killed.",
+      "target": "Levantaron un altar improvisado donde murió el menor que trabajaba aquí.",
+      "reason": "The newly included follow-up still calls the machine-accident victim el menor, while the same fatal outcome and initial accident now consistently identify a child of unspecified gender. The linked law and the follow-up's own CHILD KILLER inscription establish the child age class. The age/legal wording in the follow-up breaks the continuity of the corrected scene.",
+      "direction": "Keep this victim a child in the same age class as the initial and fatal-result text, preserve the work relationship, and retain the accidental fatal context and inscription."
+    },
+    {
+      "priority": "P3",
+      "ids": [
+        "english.lang:4604",
+        "english.lang:4616",
+        "english.lang:4619",
+        "english.lang:4620",
+        "english.lang:4621"
+      ],
+      "dependencies": [
+        "english.lang:4601",
+        "english.lang:4606",
+        "english.lang:4607",
+        "english.lang:4615",
+        "frostpunk-children",
+        "frostpunk-child-labour-safe"
+      ],
+      "source": "Working children will eat double rations. / This child won't work for 24 hours. / SCOLD THIS KID FOR BEING CARELESS / A child got distracted at work and has been injured. / Child injured at work",
+      "target": "Los menores que trabajan comerán raciones dobles. / El menor no trabajará durante 24 horas. / REPRENDER AL MENOR POR EL DESCUIDO / Un menor se distrajo en el trabajo y sufrió una lesión. / Un menor se lastima en el trabajo",
+      "reason": "These are Child Labour events. The double-ration effect applies to the child workers whom 4606 and 4607 explicitly call niños. The Light Work accident uses child or kid across the body, title and outcomes. Menor denotes the broader legal-age category and breaks consistency with the established child class, even though the work and injury are retained.",
+      "direction": "Use the child age class consistently in the double-ration effect and across the separate Light Work accident branches. Preserve number, the work restriction, injury, choice and duration."
+    },
+    {
+      "priority": "P3",
+      "ids": [
+        "english.lang:8374"
+      ],
+      "dependencies": [
+        "english.lang:8565",
+        "english.lang:8568",
+        "english.lang:8999",
+        "english.lang:9003",
+        "frostpunk-starving",
+        "frostpunk-hungry"
+      ],
+      "source": "With the threat of starvation and sickness averted",
+      "target": "Ahora que hemos superado la amenaza del hambre y las enfermedades",
+      "reason": "The Children's Mine request repeats the opening of the corrected Shipwreck Camp request at 8568. Its target still names ordinary hunger where the source specifies the threat of starvation. Related relief dialogue explicitly distinguishes averting starvation from people remaining hungry.",
+      "direction": "Preserve the threat of severe deprivation alongside disease. Keep the subsequent mine and housing request specific to this parent."
+    },
+    {
+      "priority": "P3",
+      "ids": [
+        "english.lang:8857",
+        "english.lang:8858"
+      ],
+      "dependencies": [
+        "english.lang:8855",
+        "frostpunk-children",
+        "frostpunk-child-labour-safe"
+      ],
+      "source": "an act on the temporary employment of children / Edict on the Employment of Children",
+      "target": "decreta el empleo temporal de menores / Edicto sobre el empleo de menores",
+      "reason": "The text names the law that New London imposes and explicitly limits eligibility in the next sentence to able children. The broad legal category menores in the act and heading disagrees with the same text's niños and the named Child Labour rule.",
+      "direction": "Keep the legal heading and the body on the same child age class as the rule and its eligibility sentence. Preserve temporary employment in the body."
+    },
+    {
+      "priority": "P3",
+      "ids": [
+        "english.lang:15874"
+      ],
+      "dependencies": [
+        "english.lang:4180",
+        "english.lang:4181",
+        "english.lang:15817",
+        "english.lang:15873"
+      ],
+      "source": "Shipwreck",
+      "target": "Naufragio",
+      "reason": "This name labels the physical resource pile that can be selected and harvested. The same-parent 15873 says there is steel in this wreck and that it must be cut into pieces. The linked construction scenario describes reaching the remains on foot and salvaging their steel. The noun Naufragio instead names the wrecking event, unlike the physical-object language in these linked descriptions.",
+      "direction": "Name the physical wreck or remains that provide the steel, keeping this resource distinct from the separate relic-bearing ship hull."
+    },
+    {
+      "priority": "P3",
+      "ids": [
+        "english.lang:21480"
+      ],
+      "dependencies": [
+        "english.lang:14576",
+        "english.lang:21469",
+        "english.lang:21470",
+        "english.lang:21479",
+        "english.lang:22355",
+        "frostpunk-sick",
+        "frostpunk-gravely-ill"
+      ],
+      "source": "Sick",
+      "target": "Persona enferma",
+      "reason": "This is the actual citizen status name for ordinary illness. The revised Dispensary effect now names its resulting status as Enfermo, which is also the exact approved term. The citizen status panel still displays Persona enferma while its paired severe state already matches the approved Gravemente enfermo. The inconsistency affects the recognition of the result of the treatment.",
+      "direction": "Align the ordinary illness status label with the approved UI term and Dispensary result. Keep it distinct from the gravely ill state and preserve natural inflection in descriptive prose."
+    }
+  ],
+  "findingCount": 6,
+  "affectedReviewIds": [
+    "english.lang:15874",
+    "english.lang:21480",
+    "english.lang:4536",
+    "english.lang:4604",
+    "english.lang:4616",
+    "english.lang:4619",
+    "english.lang:4620",
+    "english.lang:4621",
+    "english.lang:8374",
+    "english.lang:8857",
+    "english.lang:8858"
+  ],
+  "linkedCorrectionIds": [],
+  "creditSpansEdited": [],
+  "changedLangUnits": [
+    {
+      "id": "english.lang:4536",
+      "owner": "localization/locales/es-419/batches/069-law-consequences-child-labor-and-emergency-shifts.json",
+      "before": "0d99fb80edf40418530dd5123b5bbebc3452d09f7bddd516103382babd8982f3",
+      "after": "04d9abcfb2996e1fcfaca904d3c590909480c8b75e8f5c03a34dcd0edaf490f5"
+    },
+    {
+      "id": "english.lang:4604",
+      "owner": "localization/locales/es-419/batches/069-law-consequences-child-labor-and-emergency-shifts.json",
+      "before": "56146238528a0548c3aa5fa5b77466b6f491ddef708b6432489eeec52b9751fd",
+      "after": "5f247fb77a8b721ba91b4f7a6e262b5973095e7b464cd43f76e1103a51b4132f"
+    },
+    {
+      "id": "english.lang:4616",
+      "owner": "localization/locales/es-419/batches/069-law-consequences-child-labor-and-emergency-shifts.json",
+      "before": "252d44cf4993ad70ca6894f4f15ee2964b105fdcfd978cf26c3be5ce86c16f1a",
+      "after": "23dda672bfe8cefe5ffa3d87c5c9775017d95ab96cca9a12e0faa5a6039b7504"
+    },
+    {
+      "id": "english.lang:4619",
+      "owner": "localization/locales/es-419/batches/069-law-consequences-child-labor-and-emergency-shifts.json",
+      "before": "b4eb4c72eb4ca40fd8c8b2702de1d55347dc4d61bc5d4b71a1cd7a16f9e405ab",
+      "after": "19726f07cf43e30a4998f18c4eba75b07f13d2fb5bea2b8279ed833b7466a224"
+    },
+    {
+      "id": "english.lang:4620",
+      "owner": "localization/locales/es-419/batches/069-law-consequences-child-labor-and-emergency-shifts.json",
+      "before": "dc2664788976452cc4855fce5044cdae88b890a4f45a9f49e84587131ce141a8",
+      "after": "501a4b9c99b51439d2057a7d6d3b5a32608668e51dc2adba140294f5d0718d14"
+    },
+    {
+      "id": "english.lang:4621",
+      "owner": "localization/locales/es-419/batches/069-law-consequences-child-labor-and-emergency-shifts.json",
+      "before": "ab55a4fc9f438e8c56dbe5d8ff518f47f31e132f06fe8fff6d16b115af06bda7",
+      "after": "1fcf925c095bcab19fad0e710c48a7fb405a0c218391f3c97cce318b71c05dda"
+    },
+    {
+      "id": "english.lang:8374",
+      "owner": "localization/locales/es-419/batches/106-story-childrens-mine-correspondence.json",
+      "before": "9e77c4503aa73eca210b88b713ec7018575701c566bb8244c79dc7cd28f1fc01",
+      "after": "4dbf761a28b1f0f0ea4a80858f0f54a8bd32c7cce537e26b73b83bd2cc7e1a56"
+    },
+    {
+      "id": "english.lang:8857",
+      "owner": "localization/locales/es-419/batches/117-outpost-imposed-edicts.json",
+      "before": "cf0b89ee08d7d12226292c8c42e8ae054317aa6f5d93688d74eac48e2e2dbb47",
+      "after": "a38a98275e59a5aae213bcf6489a6f33936c5c8691e878e97b8ef462143a2b4c"
+    },
+    {
+      "id": "english.lang:8858",
+      "owner": "localization/locales/es-419/batches/117-outpost-imposed-edicts.json",
+      "before": "6452df8d49f457a628b32420e65600df0281bae0c4d2ba2b7df4569e9477ad33",
+      "after": "1900c53cb7b839a50b92e10492adfa93982e4675af642b533c9cbbcc0448e631"
+    },
+    {
+      "id": "english.lang:15874",
+      "owner": "localization/locales/es-419/batches/214-resource-sources.json",
+      "before": "e1efdf252a973e9e93cd51789b41eb04b4e2949af5613f2026d409c5b0737f5e",
+      "after": "a3f960ad34f953ffcae829e438d10b6379e7bb9f8b11ebc64068e74be76c0b3f"
+    },
+    {
+      "id": "english.lang:21480",
+      "owner": "localization/locales/es-419/batches/265-citizen-statuses.json",
+      "before": "cf5fd883a535994bb232278830cc24a19b8243a2b122f5279c0f8fb0d5290c02",
+      "after": "b0af6387bb8834336c0054b36645f34ea6894cbd7d7fac21e4262372b63ef7ce"
+    }
+  ],
+  "sourceLang": {
+    "path": "localization/assets/localizations/english.lang",
+    "sha256": "de699eadec1bae4a6e538be511cc0569946c6ed29383ddbdcf6115e6095bacd2"
+  },
+  "previousLang": {
+    "path": "dist/es-419-independent-corrected-20261112/draft-e85693bb2ca89439.lang",
+    "sha256": "e85693bb2ca89439c78309bad6e3c8ef4712d4fc5069c65ca172f1e9384d7dd5"
+  },
+  "targetLang": {
+    "path": "dist/es-419-independent-corrected-cycle3-20261112/draft-99a0df682f355b03.lang",
+    "sha256": "99a0df682f355b032db1368673349111b4e451582833a1c88e21a07d68a5fa5b"
+  },
+  "buildVerification": {
+    "path": "dist/es-419-independent-corrected-cycle3-20261112/verification.json",
+    "sha256": "918150c57df19c00f3c3a62eaf359fb0a5b3ce0f58fee4de0ad4e8fc83f08ea0"
+  },
+  "sourceResourceChecks": {
+    "archiveRoot": "/Volumes/KINGSTONMAC/Frostpunk.app/Contents/Resources",
+    "decodedSha256": {
+      "localization/assets/common/configs/frostpunkgameconfig.bin": "881c323c1f2a0b897379e7557cde6eab7ac43cda306de8d90929aaea65dbaf9b",
+      "localization/assets/common/configs/frostpunkdilemmasconfig.bin": "a21580d4e750f422b3b684ae0ed2c1e3d01e28d3de222b090557ac7d86ae9e7d",
+      "localization/assets/common/project.configbin": "14e7fb8579347caf9037af9a415c86d773ff6bac1154340b792208e78ed39a62",
+      "localization/assets/common/configs/frostpunkpopulationconfig.bin": "0675ac6e38bdcd25a43c3124add669eb02f883e38ab76d19c58979588cb971cf",
+      "localization/assets/common/configs/frostpunkquestsconfig.bin": "2c9bb12e1ccf4f4d97f096e615bbefd19893b84771649155f01c2bdb70a8bbb7",
+      "localization/assets/common/configs/frostpunkcinematicsconfig.bin": "d823f326e91148ea66cd7389f1cbd5ad78ac77032fd4b9dfc4ccc05bafb4b935",
+      "localization/assets/videos/intro_tla_wide.ogv": "6b417f1ec820e9b298a49312344e49db535b365b8acbf30f34c02c88a41d775f",
+      "localization/assets/videos/intro_ote_wide.ogv": "d30a69fb60912072bbba847aa4c878f45d53c90def615a5e3961493943834278",
+      "localization/assets/videos/intro_wide.ogv": "63117f7dc1ef6dd792d0a43edab1fbb628f806ba1b895afa7e2b211762c203c1",
+      "localization/assets/videos/intro_winterhome_wide.ogv": "bbd75b832efaeb1ebaaf625e92ed4909d26807ae8de654c4b6044f4f3e47f82e",
+      "localization/assets/textures-s3/ui/menu/endless/archives/old_photo_shakespeares.texture.zst": "35aebd77cd96b150ca338459abd4838d4efa44b54f93907a8996eae92dafa12b",
+      "localization/assets/templates/ui/menu/mainmenucredits.binarytemplate": "0d14525009eb6f0cef2fd7cd72895a816f13523cc72f4e54d71db35b9411165b",
+      "localization/assets/templates/ui/menu/ingamemenucredits.binarytemplate": "121631356448b76a9eb4cff59a868972d7777f7cab99203870efae5c2703c0ec",
+      "localization/assets/templates/ui/panels/general/photomodepanel.binarytemplate": "72bffe059b578abfafa632b41a9ba148ab589a1ecd638589ae19379eadb7c436"
+    }
+  },
+  "specialSceneChanges": {},
+  "updatedInputs": [
+    {
+      "path": "localization/locales/es-419/batches/069-law-consequences-child-labor-and-emergency-shifts.json",
+      "before": "56daeab3ff667421e9767181a2b4d08cde638f693b45725741ec69764f4c815b",
+      "after": "28d96a4d66ccb0c1e59f46546f229b0bf4b082480da4d750f7669f538f119ca6"
+    },
+    {
+      "path": "localization/locales/es-419/batches/106-story-childrens-mine-correspondence.json",
+      "before": "f7b18903df731cad1ff713f53e5df25c5c77979e01c8ac2469c924b064d16643",
+      "after": "7907137f0773eaff7fba89ac72b795509127f0c7a540cc35a1db813538da12eb"
+    },
+    {
+      "path": "localization/locales/es-419/batches/117-outpost-imposed-edicts.json",
+      "before": "6950326e77a482188db6784e988f89477b99c1544033bd4a1415b417649f3181",
+      "after": "7d66428e4928da787e03cbcd8fa27cc78d46962bc2dadd2bbb26dee57a18961c"
+    },
+    {
+      "path": "localization/locales/es-419/batches/214-resource-sources.json",
+      "before": "c16ded88aac0e1c396b8fa7a04ef3e2fd138c8d9204c395e5c53e0051c68e54a",
+      "after": "144deeb673231e5042eacc422feb812da251d7bbf71c57094ffad5a1401d6c23"
+    },
+    {
+      "path": "localization/locales/es-419/batches/265-citizen-statuses.json",
+      "before": "7e8408df0804de2a1eaaef65bb085deafe1fb9f422b9d8e503901c2106593eea",
+      "after": "5653aece3a6cd2ea4971a2bc0d9a8d6720727bb7b92e9cf036234c28bb3bd1e1"
+    },
+    {
+      "path": "localization/locales/es-419/config.json",
+      "before": "229d8e41971bdc8e60cddf966312481757aab281fba3320dfa1f81a258ab1474",
+      "after": "34f6cfc52a0d60ee74858d7ce64cfe1899e0d08dcfeb2e87f248f059ea12714c"
+    }
+  ],
+  "boundary": "All six delta findings were addressed across eleven LANG fields. Further independent delta review pending. Game testing remains stopped."
+}
