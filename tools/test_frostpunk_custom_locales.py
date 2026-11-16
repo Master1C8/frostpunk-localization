@@ -43,5 +43,20 @@ class CustomLocales(unittest.TestCase):
         self.assertEqual(struct.unpack_from('<I',target,159+extra)[0],101)
         self.assertEqual(target[163+extra:3093+extra],source[163:3093])
 
+    def test_custom_face_changes_only_the_requested_custom_font_rule(self):
+        p=Path(__file__).resolve().parents[1]/'localization/assets/common/project.configbin'
+        if not p.exists():self.skipTest('Owner source config unavailable')
+        source=p.read_bytes()
+        locale=dict(RU,name='FontProbeVN',guidHex='eb'*16)
+        inherited=custom_project_config(source,[RU,locale])
+        original=b'\1FontProbeVN\0\1playfair.ttf\0\1playfair.ttf\0'
+        replacement=b'\1FontProbeVN\0\1playfair.ttf\0\1ThaiSample.ttf\0'
+        self.assertEqual(inherited.count(original),1)
+        locale['fontFaceOverrides']={'playfair.ttf':'ThaiSample.ttf'}
+        self.assertEqual(custom_project_config(source,[RU,locale]),inherited.replace(original,replacement))
+        locale['fontFaceOverrides']={'playfair-typo.ttf':'ThaiSample.ttf'}
+        with self.assertRaisesRegex(ValueError,'Unknown font role'):
+            custom_project_config(source,[RU,locale])
+
 
 if __name__=='__main__':unittest.main()

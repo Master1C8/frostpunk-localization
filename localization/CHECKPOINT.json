@@ -3113,10 +3113,161 @@
       }
     },
     "th": {
-      "runtimeLanguageId": null,
+      "updatedAt": "2026-11-17",
+      "status": "awaiting owner feasibility decision before mass translation",
+      "currentStage": "probe",
+      "configuration": {
+        "path": "localization/locales/th/config.json",
+        "sha256": "5ad9deff3fb2c5d51edea1353518315c4b0debc0414a21163c5dfb5fbd34e9fa"
+      },
+      "runtimeLanguageId": "ThaiVN",
+      "runtimeIdentity": {
+        "name": "ThaiVN",
+        "nativeName": "ภาษาไทย (VN)",
+        "guidHex": "ddf39f53ecef498087f289c82e9cab16",
+        "referenceLanguage": "English",
+        "isoCode": "th",
+        "filename": "thai-vn.lngp",
+        "fontReferenceLanguage": "Russian",
+        "fontFaceOverrides": {
+          "josefin.ttf": "NotoSansThaiLooped.ttf",
+          "playfair.ttf": "NotoSansThaiLooped.ttf",
+          "robotoslab-regular.ttf": "NotoSansThaiLooped.ttf",
+          "robotoslab-bold.ttf": "NotoSansThaiLooped.ttf"
+        }
+      },
+      "sourceDenominator": {
+        "orderedLangRecords": 23475,
+        "confirmedNativeDisplayUnits": 4,
+        "totalDispositions": 23479
+      },
       "translatedReviewedUnits": 0,
-      "sourceDenominator": "pending final source gate",
-      "status": "not-run"
+      "stages": {
+        "scope": "passed",
+        "probe": "needs-review",
+        "source": "passed",
+        "glossary": "passed",
+        "translate-edit": "not-run",
+        "editorial": "not-run",
+        "resources": "needs-review",
+        "package": "not-run",
+        "runtime": "not-run",
+        "screenshot-upload": "not-applicable",
+        "screenshot-review": "not-applicable",
+        "delivery": "not-run"
+      },
+      "source": {
+        "status": "Reused the ten pinned original English and shared context/resource inputs from zh-TW, with all hashes verified. Existing scoped source dispositions retain their original boundaries.",
+        "inputs": [
+          {
+            "path": "localization/source/english-occurrences.jsonl",
+            "sha256": "ab78e54cb50b095c8ef45cfe2e3cb4200dba2c00dc53bb8778b1e9aac9103230"
+          },
+          {
+            "path": "localization/assets/localizations/english.lang",
+            "sha256": "de699eadec1bae4a6e538be511cc0569946c6ed29383ddbdcf6115e6095bacd2"
+          },
+          {
+            "path": "localization/source/special-scenes.json",
+            "sha256": "81b1dd09a742ccd249a160cdae8a3a2b0ca982df855add0b5a0d47f5ec6b582b"
+          },
+          {
+            "path": "localization/source/preserve-exactly.json",
+            "sha256": "7b84b124eda9fdcd5b89ee7a853425f6864354fa544c5cec3a1476d8ce62fa3e"
+          },
+          {
+            "path": "localization/source/native-text-inventory.json",
+            "sha256": "635d57fbf1a7425df2f80513da84c7b9286428eb0874ca234bcc67df72317e25"
+          },
+          {
+            "path": "localization/source/native-string-occurrences.jsonl",
+            "sha256": "3df8ab659dd519d1569eb730dc64d669073683ce3d3c30b338454a8c9872c8b1"
+          },
+          {
+            "path": "localization/source/review/native-source-dispositions-20261101/current-decision.json",
+            "sha256": "b4bd8fa686d6116ce245170a22390fc47646552e4d2bd4881b6d68507598ad30"
+          },
+          {
+            "path": "localization/source/credits-contract.json",
+            "sha256": "1de01b6345f8f1c6533b02e6bbb731d8df49087b0f9441ecfa372636a377ca2f"
+          },
+          {
+            "path": "localization/source/cinematic-structure.json",
+            "sha256": "ec5f8980678666f92e089d04803a870e9af94ab1bce50299d89d6c7db5d4c02b"
+          },
+          {
+            "path": "localization/assets/common/project.configbin",
+            "sha256": "14e7fb8579347caf9037af9a415c86d773ff6bac1154340b792208e78ed39a62"
+          }
+        ],
+        "specialScenes": "11 shared cases pinned. Thai-specific solutions pending glossary-guided pretranslation work after the feasibility decision."
+      },
+      "glossary": {
+        "entries": 328,
+        "status": "passed via verified retained editorial evidence",
+        "sourceRawSha256": "137dc08638889288c5a0ae22dd557b15034113ea394bf3ddd73dcd68b2541171",
+        "cliParsedSourceFingerprint": "eb81a152e9e07c75a3cd533def8b64025b8e005144b56f8405e7b85196de79aa",
+        "layerSha256": "41314996a77d442d8a1fba84967c3b43030b0d0601896c15caddf3b0345d5e67",
+        "layerEncoding": "Ordered th object encoded as UTF-8 JSON, two-space indent, native characters, final LF",
+        "masterCommit": "3ba4cea786c81c7bae34287dcdf75e7585d8b3eb",
+        "baselineCommit": "cd394709",
+        "baselineEntries": 316,
+        "baselineReview": {
+          "path": "localization/glossary/locales/th/review/final-coverage.json",
+          "sha256": "7468e4dd1ebdb609a9720bc22efd7ced534fbed39225bf9ce09f3c2f70323940"
+        },
+        "baselineReceiptFilesVerified": 24,
+        "extensionEntries": 12,
+        "extensionReview": {
+          "path": "localization/glossary/readiness/2026-10-29/ru-source-proposal/locale-extensions/reviews/th.json",
+          "sha256": "80881fa1112da15e20f6836269c13154ef70b65d46a5a49136629aa4edaef57b"
+        },
+        "cli": "glossary guide, glossary work frostpunk th, and glossary check passed. All IDs, order, term and meaning fields exactly match the reviewed baseline and extension. Both retain two complete applicable review layers."
+      },
+      "probe": {
+        "status": "detached static fixture passed; Thai rendering unverified",
+        "matrixBaseline": {
+          "path": "localization/probe/feasibility-matrix.json",
+          "sha256": "e3c82bd36ed0d7e677765b47ca13ae2769389d603680b35011b54869096b8534"
+        },
+        "receipt": {
+          "path": "localization/locales/th/probe/static-20261117.json",
+          "sha256": "402992ba3200fb51f64479dcb818a465d156087116e602155dc61fb3939302f1"
+        },
+        "command": "python3 -B tools/build_th_probe.py --output dist/th-feasibility-20261117",
+        "basePackage": {
+          "path": "dist/zh-TW-package-final-static-20261113/frostpunk-zh-TW-vn-1.6.1.zip",
+          "sha256": "62a319c2a4c8da8bb3278512c9830a952ceee9e233e90bb34b5208de0e6d793a"
+        },
+        "staticChecks": "Exact 23475-record English LANG round trip; six synthetic fields; unchanged keys, order, placeholders, protected content and other payloads. Twenty-two prior non-English archive records and all three existing VN descriptors preserve exact data. English fallback appends only the Thai autonym. Three headless unit test suites passed.",
+        "fontPath": "Common archive version-9 bitmap font resources map uint16 codepoints to an atlas rectangle, page, channel and per-glyph metrics. The full zh-TW base was checked against its installer manifest and all twenty bitmap faces match the pinned baseline hashes. Zero ink for the 57 Thai matrix codepoints. LiquidEngine exposes TextFormatter and BinFont paths. Static evidence does not resolve formatter-to-layout calls, internal shaping, segmenter, or font fallback.",
+        "candidateChoice": "ThaiVN reuses English metadata defaults and borrows the four role and metrics rules from Russian as a test configuration. The rules name a Thai-only candidate face. The TTF is an external shaping and coverage reference. Its corresponding version-9 binfont asset is absent. Picker display under pre-Apply fonts and unenumerated shared roles still need validation.",
+        "fontUpstream": "https://github.com/google/fonts/tree/8b0a1d0f5983c89bc2b93f1b5fb55f9e252744b5/ofl/notosansthailooped",
+        "hostReference": "Noto Sans Thai Looped (OFL-1.1) covers 82 candidate codepoints. HarfBuzz showed contextual glyph substitution and mark offsets. ICU found 20 internal break opportunities in the unspaced Thai sentence. Substitution examples only verify the probe fixtures.",
+        "unverified": [
+          "loadable bitmap face and active role including picker before Apply",
+          "vowel and tone mark placement including sara am and stacked marks",
+          "word-based line wrapping, mixed script and narrow clipping",
+          "game formatter and dynamic values; picker, Apply and persistence after restart"
+        ],
+        "launches": 0
+      },
+      "modelVerification": {
+        "provider": "openai",
+        "model": "gpt-6.1-sol",
+        "reasoning": "high",
+        "turnId": "01a1e665-c309-7453-b78d-bf2150fbc9ab"
+      },
+      "measuredUsage": {
+        "phase": "Coordinator resumption, goal setup, bounded static feasibility and glossary evidence verification",
+        "source": "Cumulative session token count minus last count from preceding turn, captured immediately before checkpoint write. Subsequent verification, commit and reporting tail excluded.",
+        "input_tokens": 3020577,
+        "cached_input_tokens": 2930560,
+        "output_tokens": 13119,
+        "reasoning_output_tokens": 1954,
+        "total_tokens": 3033696
+      },
+      "nextAction": "Obtain the owner decision before mass translation. The technical path is to produce a loadable version-9 Thai font, then test marks, wrapping, mixed text, dynamic values and narrow fields in an explicitly authorized isolated launch."
     },
     "vi": {
       "runtimeLanguageId": null,

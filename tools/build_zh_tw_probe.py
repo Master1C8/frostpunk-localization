@@ -65,7 +65,7 @@ def adapt_archive(resources, english, compiled, previous, locale):
     files = {f'{ARCHIVE}.{ext}': (resources/f'{ARCHIVE}.{ext}').read_bytes()
              for ext in ('dat','idx','str')}
     before = {row['name']:row for row in records_from_bytes(files, ARCHIVE)}
-    assert len(before) == 22
+    assert len(before) == 20 + len(previous)
     assert {name for name in before if name.endswith('.lngp')} == {x['filename'] for x in previous}
     with io.BytesIO(files['localizations.dat']) as old:
         fallback = read_payload(old, before['english.lang'])

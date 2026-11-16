@@ -67,7 +67,18 @@ def custom_project_config(source,locales):
     for locale in locales:
         base=[r for r in rules if r[0][0]==locale['fontReferenceLanguage']]
         if not base:raise ValueError('Missing explicit font reference')
-        additions.extend(b'\1'+locale['name'].encode()+b'\0'+r[1] for r in base)
+        overrides=locale.get('fontFaceOverrides',{})
+        if not overrides.keys() <= {fields[1] for fields,_ in base}:
+            raise ValueError('Unknown font role in locale override')
+        for (_,role,face),suffix in base:
+            if role in overrides:
+                replacement=overrides[role]
+                if not re.fullmatch(r'[A-Za-z0-9_-]+\.(ttf|otf)',replacement):
+                    raise ValueError('Invalid locale font face')
+                namestring=b'\1'+face.encode()+b'\0'
+                position=len(role)+2
+                suffix=suffix[:position]+b'\1'+replacement.encode()+b'\0'+suffix[position+len(namestring):]
+            additions.append(b'\1'+locale['name'].encode()+b'\0'+suffix)
     return (source[:35]+struct.pack('<I',12+len(names))+source[39:146]+
             b''.join(b'\1'+name.encode()+b'\0' for name in names)+source[146:159]+
             struct.pack('<I',37+len(additions))+source[163:3093]+b''.join(additions)+source[3093:])
