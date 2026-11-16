@@ -1,0 +1,30 @@
+{
+  "status": "bitmap structure and font registry read-back passed",
+  "runtime": "not-run",
+  "baseReceiptSha256": "402992ba3200fb51f64479dcb818a465d156087116e602155dc61fb3939302f1",
+  "atlas": {
+    "width": 4096,
+    "height": 146,
+    "emPixels": 64,
+    "codepoints": 157,
+    "representation": "One-channel signed distance copied equally to RGB; zero alpha"
+  },
+  "dependencies": {
+    "pillow": "11.3.0",
+    "freetype": "2.13.3",
+    "numpy": "2.0.2"
+  },
+  "bitmapResource": "fonts/notosansthailooped.ttf.binfont",
+  "registrySha256": "8cb5b679f7efe295fd7274c382bde461e06b3c414c9ccc865c22c986b307d934",
+  "files": {
+    "localizations.dat": "eb25f029b4e3f2b03e12791c94ebe52895d190b35ab1efff1e11ff7621b53145",
+    "localizations.idx": "f81aae1ce29d57746c6a9e36a5b8ef637113b12e90fd0c93f5cf67361d3b323c",
+    "localizations.str": "d1ae041924358ccb540c490ce684d02fe1db675e98f53c52323a762cf4264a1a",
+    "fonts/notosansthailooped.ttf.binfont": "13a24aab0c220a1aea5e739c5701bd1ff34fa49991af1a8341cb65e444af84b7"
+  },
+  "limitations": [
+    "Version-9 structure and RGB median input are static checks. The new bitmap is detached from common.dat.",
+    "Header and baseline calibration are candidate values. Loader behavior and the runtime shader branch are unverified.",
+    "Font records are indexed by codepoint. Contextual Thai mark placement and word segmentation require a separate capability check."
+  ]
+}

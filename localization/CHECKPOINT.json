@@ -3225,7 +3225,7 @@
         "cli": "glossary guide, glossary work frostpunk th, and glossary check passed. All IDs, order, term and meaning fields exactly match the reviewed baseline and extension. Both retain two complete applicable review layers."
       },
       "probe": {
-        "status": "detached static fixture passed; Thai rendering unverified",
+        "status": "Signed isolated Thai probe bundle passed static read-back. Runtime feasibility remains unverified.",
         "matrixBaseline": {
           "path": "localization/probe/feasibility-matrix.json",
           "sha256": "e3c82bd36ed0d7e677765b47ca13ae2769389d603680b35011b54869096b8534"
@@ -3241,7 +3241,7 @@
         },
         "staticChecks": "Exact 23475-record English LANG round trip; six synthetic fields; unchanged keys, order, placeholders, protected content and other payloads. Twenty-two prior non-English archive records and all three existing VN descriptors preserve exact data. English fallback appends only the Thai autonym. Three headless unit test suites passed.",
         "fontPath": "Common archive version-9 bitmap font resources map uint16 codepoints to an atlas rectangle, page, channel and per-glyph metrics. The full zh-TW base was checked against its installer manifest and all twenty bitmap faces match the pinned baseline hashes. Zero ink for the 57 Thai matrix codepoints. LiquidEngine exposes TextFormatter and BinFont paths. Static evidence does not resolve formatter-to-layout calls, internal shaping, segmenter, or font fallback.",
-        "candidateChoice": "ThaiVN reuses English metadata defaults and borrows the four role and metrics rules from Russian as a test configuration. The rules name a Thai-only candidate face. The TTF is an external shaping and coverage reference. Its corresponding version-9 binfont asset is absent. Picker display under pre-Apply fonts and unenumerated shared roles still need validation.",
+        "candidateChoice": "ThaiVN uses English metadata defaults and four role and metrics rules from Russian as its test configuration. The Thai-only face is mounted in the signed probe. Its baseline, active roles and pre-Apply font fallback remain runtime checks.",
         "fontUpstream": "https://github.com/google/fonts/tree/8b0a1d0f5983c89bc2b93f1b5fb55f9e252744b5/ofl/notosansthailooped",
         "hostReference": "Noto Sans Thai Looped (OFL-1.1) covers 82 candidate codepoints. HarfBuzz showed contextual glyph substitution and mark offsets. ICU found 20 internal break opportunities in the unspaced Thai sentence. Substitution examples only verify the probe fixtures.",
         "unverified": [
@@ -3250,7 +3250,43 @@
           "word-based line wrapping, mixed script and narrow clipping",
           "game formatter and dynamic values; picker, Apply and persistence after restart"
         ],
-        "launches": 0
+        "launches": 0,
+        "bitmapExperiment": {
+          "receipt": {
+            "path": "localization/locales/th/probe/bitmap-20261117.json",
+            "sha256": "af5091041d39a89f1308a0653fca5a70c4f0bd412a018b529a40a53af74136d3"
+          },
+          "signedFixtureReceipt": {
+            "path": "localization/locales/th/probe/signed-fixture-20261117.json",
+            "sha256": "f514fba965bb67b97aeda3b8a93e6d5810f647e45686245ea48fd8cf4c2672e7"
+          },
+          "shader": {
+            "path": "Contents/Resources/MetalCompiled/font/00000000000000000000000000000000.ps_5_0.metallib",
+            "sha256": "3de70b3d2e0fd5d2562bef0c2558b25d692cc9c085fa8787c83b3888c46ade53",
+            "observation": "LLVM AIR bitcode decoded using Apple clang. The distance-field branch selects the RGB median and subtracts 0.5, while the other branch uses sampled alpha. Live shader mode remains unverified."
+          },
+          "buildCommands": [
+            "python3 -B tools/build_th_bitmap_probe.py --fixture dist/th-feasibility-20261117 --output dist/th-bitmap-probe-20261117",
+            "python3 -B tools/install_th_probe_fixture.py --fixture dist/th-feasibility-20261117 --bitmap dist/th-bitmap-probe-20261117 --output dist/th-signed-probe-20261117"
+          ],
+          "verification": "Font registration appends one face to the existing 20-face list. Common adds the Thai bitmap and redirects only project.configbin. All 7148 unrelated common records and every byte of the prior DAT prefix match. Full fixture state and primary signature passed. First verifier run hit an incorrect common.str manifest category after signing, then read-only recovery verified the same copy.",
+          "fontBoundary": "157 codepoints, including the six synthetic field samples, Thai picker and ASCII. Per-codepoint metrics and SDF contour structure pass statically. Contextual shaping, adequate fallback for unrelated inherited English glyphs, word wrapping, and live rendering are unverified.",
+          "modelVerification": {
+            "provider": "openai",
+            "model": "gpt-6.1-sol",
+            "reasoning": "high",
+            "turnId": "01a1e66d-14e9-7682-a07c-743bbb9bb0d4"
+          },
+          "measuredUsage": {
+            "phase": "Bitmap diagnosis, assembly and verification including retry",
+            "cutoff": "Last cumulative session counter before this checkpoint write; commit and reporting tail excluded",
+            "input_tokens": 6468800,
+            "cached_input_tokens": 6421248,
+            "output_tokens": 12555,
+            "reasoning_output_tokens": 3063,
+            "total_tokens": 6481355
+          }
+        }
       },
       "modelVerification": {
         "provider": "openai",
@@ -3267,7 +3303,7 @@
         "reasoning_output_tokens": 1954,
         "total_tokens": 3033696
       },
-      "nextAction": "Obtain the owner decision before mass translation. The technical path is to produce a loadable version-9 Thai font, then test marks, wrapping, mixed text, dynamic values and narrow fields in an explicitly authorized isolated launch."
+      "nextAction": "Await the owner decision authorizing isolated testing of the signed Thai probe, or explicitly accepting the unverified rendering risk before mass translation. With runtime authorization check pre-Apply picker, Apply, fresh restart and six synthetic fields, including marks, mixed text, narrow values and wrap opportunities."
     },
     "vi": {
       "runtimeLanguageId": null,
