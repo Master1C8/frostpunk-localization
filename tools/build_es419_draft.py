@@ -193,7 +193,7 @@ def verify_special_decisions(config, cases, target, authored, fingerprints, regi
             raise ValueError('Special-scene decision target differs: ' + case_id)
 
 
-def main(locale='es-419'):
+def main(locale='es-419', configuration='config.json'):
     if not __debug__:
         raise RuntimeError('Draft compilation requires enabled validation assertions')
     parser = argparse.ArgumentParser(description=__doc__)
@@ -203,10 +203,10 @@ def main(locale='es-419'):
     if output == dist or not output.is_relative_to(dist) or output.exists():
         raise ValueError('Use a new output directory under project dist/')
 
-    if locale not in ('es-419', 'zh-TW'):
+    if locale not in ('es-419', 'zh-TW', 'th'):
         raise ValueError('Unsupported draft locale: ' + locale)
     locale_root = LOCALE.parent / locale
-    config = load((locale_root / 'config.json').read_bytes())
+    config = load((locale_root / configuration).read_bytes())
     assert (config['siteLocale'], config['sourceLocale']) == (locale, 'en')
     glossary_source = (GLOSSARY / 'glossary.json').read_bytes()
     glossary = load((GLOSSARY / 'glossary-translations.json').read_bytes())[locale]

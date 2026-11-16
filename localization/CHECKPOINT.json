@@ -3114,8 +3114,8 @@
     },
     "th": {
       "updatedAt": "2026-11-17",
-      "status": "awaiting owner feasibility decision before mass translation",
-      "currentStage": "probe",
+      "status": "Thai special-scene translation in progress; owner authorized work before rendering verification",
+      "currentStage": "translate-edit",
       "configuration": {
         "path": "localization/locales/th/config.json",
         "sha256": "5ad9deff3fb2c5d51edea1353518315c4b0debc0414a21163c5dfb5fbd34e9fa"
@@ -3147,7 +3147,7 @@
         "probe": "needs-review",
         "source": "passed",
         "glossary": "passed",
-        "translate-edit": "not-run",
+        "translate-edit": "needs-review",
         "editorial": "not-run",
         "resources": "needs-review",
         "package": "not-run",
@@ -3308,7 +3308,131 @@
         "reasoning_output_tokens": 1954,
         "total_tokens": 3033696
       },
-      "nextAction": "Await the owner decision authorizing isolated testing of the signed Thai probe, or explicitly accepting the unverified rendering risk before mass translation. With runtime authorization check pre-Apply picker, Apply, fresh restart and six synthetic fields, including marks, mixed text, narrow values and wrap opportunities."
+      "nextAction": "Continue direct Thai authoring of the complete conditional roster, cinematic baskets and remaining dynamic families. Verify all special decisions before ordinary batches. Runtime remains unverified pending a separately authorized launch.",
+      "ownerRenderingDecision": {
+        "date": "2026-11-17",
+        "scope": "Proceed with Thai text translation while rendering remains unverified. Launch authority and runtime acceptance remain pending."
+      },
+      "translateEdit": {
+        "status": "Preparatory special-scene authoring and immediate paired/native editing in progress. Ordinary batches and universal editorial audit pending.",
+        "configuration": {
+          "path": "localization/locales/th/translation.json",
+          "sha256": "46e3b066cffa7f3d372b10eac9897fb3f8d2d6ac1907e7a22f318914f61a94c5"
+        },
+        "command": "python3 -B tools/build_th_draft.py --output dist/th-draft-004",
+        "verification": {
+          "path": "dist/th-draft-004/verification.json",
+          "sha256": "863e4cca090188e4bffda8fe746e73b6ac9f982927d5f1e31656d6c06a128a56"
+        },
+        "compiledLang": {
+          "path": "dist/th-draft-004/draft-1f3106e8da421ce9.lang",
+          "sha256": "1f3106e8da421ce970fb8d122911a683a63a57360f049f6989f41a5a49940361"
+        },
+        "dispositions": 103,
+        "translatedLangRecords": 100,
+        "intentionalExactValues": [
+          "english.lang:3569",
+          "english.lang:688",
+          "english.lang:705"
+        ],
+        "nativeUnitsAuthored": 0,
+        "subtitleCues": 59,
+        "creditsSpans": 201,
+        "creditsSourceHeadings": 139,
+        "completedSpecialDrafts": [
+          "FP-SUBTITLE",
+          "FP-FOLIO",
+          "FP-TRAIN",
+          "FP-CREDITS",
+          "FP-AUNT-BERTHA",
+          "FP-PLACEHOLDER-VERSE",
+          "FP-REACTION-ALLUSIONS",
+          "FP-CN-GREETINGS"
+        ],
+        "partialSpecialDrafts": {
+          "FP-DYNAMIC": [
+            "dateMonthDependencyGroup",
+            "cityRenameDependencyGroup",
+            "prototypeIntroDependencyGroup"
+          ]
+        },
+        "pendingSpecialDrafts": [
+          "FP-COND",
+          "FP-CINEMATIC",
+          "FP-DYNAMIC remaining dependent groups"
+        ],
+        "batches": [
+          {
+            "path": "localization/locales/th/batches/001-linked-special-scenes.json",
+            "sha256": "cec4501cd7726a46888f0187b7608b624bc8041b12316a0cda6f1841ede57f10",
+            "caseGroups": {
+              "FP-FOLIO": [],
+              "FP-TRAIN": [],
+              "FP-AUNT-BERTHA": [],
+              "FP-PLACEHOLDER-VERSE": [],
+              "FP-REACTION-ALLUSIONS": [],
+              "FP-CN-GREETINGS": []
+            },
+            "dispositions": 29,
+            "derived": {}
+          },
+          {
+            "path": "localization/locales/th/batches/002-dynamic-date-city-prototype.json",
+            "sha256": "48b0e224c6b72cb4a741717b747efc51976dc4c3324bec50ab4d4bb7cc3dfe68",
+            "caseGroups": {
+              "FP-DYNAMIC": [
+                "dateMonthDependencyGroup",
+                "cityRenameDependencyGroup",
+                "prototypeIntroDependencyGroup"
+              ]
+            },
+            "dispositions": 69,
+            "derived": {}
+          },
+          {
+            "path": "localization/locales/th/batches/003-intro-subtitles.json",
+            "sha256": "dd76861929a6285f58e164ffbfa88468f956e19b5b5cbd2de6d1bbd34bf3ae3d",
+            "caseGroups": {
+              "FP-SUBTITLE": []
+            },
+            "dispositions": 4,
+            "derived": {
+              "cuePath": "localization/locales/th/subtitles/intro-cues.json",
+              "cueSha256": "8c50da8a5bfde4079e4f0485455c8d0ea2e2dd884c7c79186c518a581b49d9d2",
+              "cues": 59
+            }
+          },
+          {
+            "path": "localization/locales/th/batches/004-credits.json",
+            "sha256": "f2b7574b8b19d490c206f39f1a4ec528e69abbde99fb99a2f69a9f02e41668f1",
+            "caseGroups": {
+              "FP-CREDITS": []
+            },
+            "dispositions": 1,
+            "derived": {
+              "headingsPath": "localization/locales/th/credits/headings.json",
+              "headingsSha256": "847532efa38581b496a40348895f2e24051c67643d903e4bce041d57b89c7572",
+              "contractSha256": "1de01b6345f8f1c6533b02e6bbb731d8df49087b0f9441ecfa372636a377ca2f",
+              "headings": 201
+            }
+          }
+        ],
+        "modelVerification": {
+          "provider": "openai",
+          "model": "gpt-6.1-sol",
+          "reasoning": "high",
+          "turnId": "01a1e6a5-94d6-7b42-9f52-85b21650c45a"
+        },
+        "measuredUsage": {
+          "phase": "Thai special-scene authoring, editing and static verification including retries",
+          "cutoff": "Last cumulative session counter before checkpoint write. Commit and reporting tail excluded.",
+          "input_tokens": 3861769,
+          "cached_input_tokens": 3826432,
+          "output_tokens": 11525,
+          "reasoning_output_tokens": 1384,
+          "total_tokens": 3873294
+        }
+      }
     },
     "vi": {
       "runtimeLanguageId": null,
