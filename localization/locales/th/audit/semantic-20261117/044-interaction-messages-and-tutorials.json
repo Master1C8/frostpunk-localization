@@ -1,0 +1,929 @@
+{
+  "schemaVersion": 1,
+  "locale": "th",
+  "reviewer": {
+    "provider": "openai",
+    "name": "gpt-6.1-sol",
+    "reasoning": "high"
+  },
+  "reviewKind": "Coordinator paired semantic audit, partial coverage",
+  "modelVerificationTurnId": "01a1e8ef-3084-7421-b35c-50a608cc166c",
+  "manifest": {
+    "path": "dist/th-semantic-preflight-20261117/manifest.json",
+    "sha256": "84db50d4d8a2d8e2382d89c0863443d6113c4316b1d11b7c79c1bdca72f54816"
+  },
+  "targetLangSha256": "db154be3ebec4c69eb8bc678fba6f48f35b227ab7583fbc7460d7e498a72a326",
+  "nativeDraftSha256": "c61951e6bf0392e2d27923e0d9026575692e49919479163a8dd762f8b7f94ba3",
+  "ranges": [
+    {
+      "first": 19125,
+      "last": 19459
+    }
+  ],
+  "nativeContexts": [],
+  "langReviewed": 335,
+  "nativeReviewed": 0,
+  "reviewedIdsSha256": "f25e67d8732fef282370a559cc5ae6b99eda4274c069092a522d7dd3f95b4638",
+  "reviewedPairedRowsSha256": "9bfd50687b0dd9bdc3c382b7fbdad90cd6a7d6e2ef1a93d0d5168d8645cbabc4",
+  "regressionsReviewedInScope": 19,
+  "findings": [
+    {
+      "id": "english.lang:19126",
+      "reason": "Make the completed return explicit and keep the returned count distinct from the total assigned count.",
+      "proposal": "กลับไปทำงานแล้ว {ReturningCount} คน จากทั้งหมด {CitizensCount} คน",
+      "sourceUtf16Sha256": "d1f98fe48c365163a3981d2b729732566e1d698f5ef94981fbaaf2e5d3df79f9",
+      "reviewedTargetUtf16Sha256": "f6426f2f5a9ff2353c49b2984145f37fd013c302e6e1e029a5b96e139078f855"
+    },
+    {
+      "id": "english.lang:19128",
+      "reason": "Keep the result as no assignment possible. The wording is not a restriction on a specific employee.",
+      "proposal": "จัดคนเข้าทำงานไม่ได้เลย",
+      "sourceUtf16Sha256": "0f6fb1545af8c3b440024593173a752d4973d14b52cb45307bf26ffef24eeea7",
+      "reviewedTargetUtf16Sha256": "df5f7c84037103d58cf5183837c8e69c949549baa756fef938f4e481237f6037"
+    },
+    {
+      "id": "english.lang:19135",
+      "reason": "Use critical condition for this rejection message rather than the ordinary gravely ill status label. Keep the exact counted slot and color.",
+      "proposal": "|#color=ffff00|มีคนที่อาการอยู่ในขั้นวิกฤต {CitizensCount} คนที่กลับไปทำงานไม่ได้|#defaultcolor|",
+      "sourceUtf16Sha256": "e5aafc7c8d12e8557470da5dc9615d0195bf3bbdd72b204ec76436f48d6c3e7f",
+      "reviewedTargetUtf16Sha256": "372f26b1615f461208b50933edaa136abac69a250946ac0e261be7528c4f6aa3"
+    },
+    {
+      "id": "english.lang:19161",
+      "reason": "Preserve cold homes and workplaces without raising the condition to the named Very Cold threshold.",
+      "proposal": "ความหนาวในบ้านหรือที่ทำงานทำให้คนเจ็บป่วย หากไม่ได้รับการดูแลอย่างเหมาะสม พวกเขาอาจป่วยหนักจนเสียชีวิตได้ |#color=FFD000|สถานพยาบาล|#defaultcolor| รักษาผู้ป่วยทั่วไปได้ แต่ผู้ป่วยหนักต้องรักษาที่ |#color=FFD000|โรงพยาบาล|#defaultcolor| ระหว่างที่ยังไม่ได้สร้างโรงพยาบาล คุณช่วยชีวิตพวกเขาได้ด้วยการลงนามในกฎหมายอย่างใดอย่างหนึ่งต่อไปนี้\nกฎหมาย |#color=FFD000|การรักษารุนแรง|#defaultcolor| ให้สถานพยาบาลรักษาผู้ป่วยหนักได้ แต่บางคนจะสูญเสียแขนขา\nกฎหมาย |#color=FFD000|ประคองชีวิต|#defaultcolor| ให้สถานพยาบาลหรือสถานดูแลประคองชีวิตผู้ป่วยหนักไว้ได้โดยไม่มีกำหนด (แต่จะไม่ได้รับการรักษา)",
+      "sourceUtf16Sha256": "eaef6ccaa213a5364835a4e2021e2950411ba64cc6824296b5e5dc61a2ea1f73",
+      "reviewedTargetUtf16Sha256": "25e42c83ef89e168a20c874ba53d6a4e04200bac9d78f5c82a49a83759251555"
+    },
+    {
+      "id": "english.lang:19162",
+      "reason": "Use the approved frostbite term and retain the severe degree, other causes of amputation, and subsequent care needs.",
+      "proposal": "การบาดเจ็บจากความเย็นจัดอย่างรุนแรง อุบัติเหตุจากการทำงาน หรือเหตุร้ายอื่น ๆ อาจทำให้คนกลายเป็น |#color=FFD000|ผู้สูญเสียแขนขา|#defaultcolor| เช่นเดียวกับผู้ป่วยหนักที่รอดชีวิตจากการรักษารุนแรง ผู้สูญเสียแขนขาทำงานไม่ได้ แต่ยังต้องมีที่อยู่และอาหาร เมื่อเล่นไปสักพัก คุณจะวิจัยการปรับปรุงที่ช่วยแก้ปัญหานี้ได้",
+      "sourceUtf16Sha256": "fd107a4190b9287b826e7fe17b338577ad6e763fb1f39eaba5d32799c7118dfe",
+      "reviewedTargetUtf16Sha256": "8e0e304c57a5f8d3e9a9e67faf300b428d84288ad064e36a055f7b7c46b519d9"
+    },
+    {
+      "id": "english.lang:19166",
+      "reason": "Self-sufficient scouts can support themselves away from the city. Preserve their extended range independently.",
+      "proposal": "หน่วยสำรวจพึ่งพาตัวเองได้และเดินทางไปได้ไกลจากเมือง พวกเขาอาจพบทรัพยากรมีค่า ผู้รอดชีวิต หรือเบาะแสที่บอกว่าเกิดอะไรขึ้นกับโลก\nติดตามความคืบหน้าของหน่วยสำรวจได้จากไอคอนที่มุมขวาบน",
+      "sourceUtf16Sha256": "a2baa97b298a6ac4b917ddec1cb6382fca1521b9e06ab537413d1b49578529ed",
+      "reviewedTargetUtf16Sha256": "34d6aa84f1dfb593c4428f9d2922230b6be257cca9e5b0c294a3e3bd99055998"
+    },
+    {
+      "id": "english.lang:19167",
+      "reason": "Preserve the critical importance of the two separate gauges to social stability.",
+      "proposal": "ระดับ |#color=FFD000|ความหวัง|#defaultcolor| และ |#color=FFD000|ความไม่พอใจ|#defaultcolor| มีความสำคัญอย่างยิ่งต่อเสถียรภาพของสังคมในเมือง ปัจจัยที่ส่งผลต่อทั้งสองอย่างมีหลายประการ ที่สำคัญที่สุดมีดังนี้:",
+      "sourceUtf16Sha256": "675c9bf22bb5de428156b08b30399c0a9d62915a2c7e486856ce54d459bdc27b",
+      "reviewedTargetUtf16Sha256": "0a99ccc8d42ae3b1fc870011e84b44b70c855ef5a05c16d9a9289b249d003b7e"
+    },
+    {
+      "id": "english.lang:19169",
+      "reason": "Apply the named Worker class in sections that distinguish it from Engineers while preserving its formatting.",
+      "proposal": "อาคารบางแห่ง เช่น สถานพยาบาลและศูนย์วิจัย ต้องใช้ความคิดอย่างหนัก จึงรับเฉพาะ |#color=FFD000|วิศวกร|#defaultcolor| ส่วน |#color=FFD000|กรรมกร|#defaultcolor| ทำได้เฉพาะงานใช้แรง\n\nช่วงแรกยังไม่สามารถให้ |#color=FFD000|เด็ก|#defaultcolor| ทำงานได้\nคลิกไอคอนที่มุมขวาล่างเพื่อดูการจัดสรรแรงงาน",
+      "sourceUtf16Sha256": "2ffcca05499a56e6a17a1bd21118d5b57f959adc8e50d1b2b09f056cccdad451",
+      "reviewedTargetUtf16Sha256": "c920630a1382a8a6abb65b7e9df4b9d7ba9535ea09ae77df99ae390b166370cf"
+    },
+    {
+      "id": "english.lang:19174",
+      "reason": "Use the established recovery sense for the resources held by scouts until they return to the city.",
+      "proposal": "บ่อยครั้งหน่วยสำรวจต้องให้คุณตัดสินใจว่าจะทำอย่างไรกับสิ่งที่พบ โปรดทราบว่าพวกเขาจะนำทรัพยากรที่เก็บกู้ได้ติดตัวไปด้วย หากต้องการใช้ทรัพยากรเหล่านั้น ให้เรียกหน่วยสำรวจกลับเมืองแล้วรอจนกว่าพวกเขาจะมาถึง",
+      "sourceUtf16Sha256": "9247f494032b954b4376a192f2fd17e3a6870268f8bd59d847efacd818204c9a",
+      "reviewedTargetUtf16Sha256": "d1b07a907914309a3f18b69a57d819da5147fc15d5d1e5548ccd3ada109b2bf4"
+    },
+    {
+      "id": "english.lang:19176",
+      "reason": "Apply the named Worker class in sections that distinguish it from Engineers while preserving its formatting.",
+      "proposal": "อาคารส่วนใหญ่ต้องจัดคนเข้าทำงาน อาคารบางแห่งรับเฉพาะ |#color=FFD000|วิศวกร|#defaultcolor| ส่วนบางแห่งรับเฉพาะ |#color=FFD000|กรรมกร|#defaultcolor| คลิกสถานที่ทำงานแล้วใช้แผงจัดสรรแรงงานเพื่อส่งคนเข้าทำงาน",
+      "sourceUtf16Sha256": "112396ea79472be4eacfe297effd2fbe16d678fae96c0d24069edc2cc892692c",
+      "reviewedTargetUtf16Sha256": "4d728331949b080b9bb5a0a6cf123f6272a4d8ae496798874cd6d312e0c1b55e"
+    },
+    {
+      "id": "english.lang:19177",
+      "reason": "Use the approved Steel term. Preserve the color span and its role distinct from Wood.",
+      "proposal": "การบริหารทรัพยากรสำคัญต่อการอยู่รอดของเมือง เครื่องกำเนิดความร้อนต้องใช้ |#color=FFD000|ถ่านหิน|#defaultcolor| งานก่อสร้างและวิจัยต้องใช้ |#color=FFD000|ไม้|#defaultcolor| กับ |#color=FFD000|เหล็กกล้า|#defaultcolor| อาคารขั้นสูงใช้ |#color=FFD000|แกนไอน้ำ|#defaultcolor| เป็นส่วนประกอบสำคัญ โรงครัวใช้ |#color=FFD000|อาหารดิบ|#defaultcolor| เพื่อทำ |#color=FFD000|เสบียงอาหาร|#defaultcolor| เมื่อเล่นไปสักพักอาจมีทรัพยากรชนิดอื่นเพิ่มเข้ามา",
+      "sourceUtf16Sha256": "37f7cf90e67ea4ffc23b9371b4ada9ac1139ae871f8acec5b04edb0b380a1eb4",
+      "reviewedTargetUtf16Sha256": "5bd83e22ac8853357e636ce26c8f68c0a7f6e24090f3087b439e3d9088dc405c"
+    },
+    {
+      "id": "english.lang:19178",
+      "reason": "Use the approved Steel term. Preserve the color span and its role distinct from Wood.",
+      "proposal": "|#color=FFD000|เครื่องกำเนิดความร้อน|#defaultcolor| ต้องใช้ |#color=FFD000|ถ่านหิน|#defaultcolor| งานก่อสร้างและวิจัยต้องใช้ |#color=FFD000|ไม้|#defaultcolor| กับ |#color=FFD000|เหล็กกล้า|#defaultcolor| ใช้ |#color=FFD000|อาหารดิบ|#defaultcolor| ทำ |#color=FFD000|เสบียงอาหาร|#defaultcolor| ซึ่งเป็นอาหารที่ชาวเมืองอยากกินมากที่สุด\n\nเมื่อเล่นไปสักพักอาจมีทรัพยากรชนิดอื่นเพิ่มเข้ามา",
+      "sourceUtf16Sha256": "4cc9255f466133cef31fff552d421103e7177a1e44edcc7fb687adb3ec24d997",
+      "reviewedTargetUtf16Sha256": "f28745feb5e03e2c0052af40e576d62544c4cde5e0199d41e1e243a53b7470c0"
+    },
+    {
+      "id": "english.lang:19182",
+      "reason": "Use the same radial grid wording as the labeled illustration. Keep the separate connectivity requirement.",
+      "proposal": "อาคารในเขตความร้อนจะอุ่นกว่า ทำให้สภาพความเป็นอยู่และการทำงานดีขึ้น อาคารจึงวางตามผังแนวรัศมีเพื่อใช้เขตความร้อนให้คุ้มที่สุด อาคารทุกแห่งต้องมีถนนเชื่อมกับเครื่องกำเนิดความร้อนจึงจะใช้งานได้",
+      "sourceUtf16Sha256": "4d587fe10195553cdcce6675ec4807b189bfa3194d77ca02e3c87fc01e88169c",
+      "reviewedTargetUtf16Sha256": "7cae3ec8d4e28f531797fb9f5db6943782fa74277de0157569a12ef595777551"
+    },
+    {
+      "id": "english.lang:19233",
+      "reason": "Use the approved Steel item name and preserve the exact cost.",
+      "proposal": "เหล็กกล้า 60 หน่วย",
+      "sourceUtf16Sha256": "431a2bd1ed2ab3035b97b5b2d68fec453e3f69f1516b80f46c396c443274ce86",
+      "reviewedTargetUtf16Sha256": "d429bb082ddd512330e6fb1620e828a7d849e91da4093b0b32ce767d45c84104"
+    },
+    {
+      "id": "english.lang:19234",
+      "reason": "Use the same automaton classifier as the related quest and map text. These tooltips specify exactly one machine.",
+      "proposal": "จักรกลอัตโนมัติ 1 เครื่อง",
+      "sourceUtf16Sha256": "a07e61568d9ef55d2b9786c7e2aa4249890692fe32f0ea6ce3b53c07d632f146",
+      "reviewedTargetUtf16Sha256": "411bdb1a6e47fdf1b4cfe44f534fe781b82569d55bc6e3547c5e671587a99cdd"
+    },
+    {
+      "id": "english.lang:19245",
+      "reason": "Use the verified freezing status terminology and retain the countdown to that state below Chilly.",
+      "proposal": "เมื่ออุณหภูมิต่ำกว่าระดับเย็น ไอคอนจะแสดงเวลาที่เหลือก่อนต้นกล้าจะเยือกแข็ง",
+      "sourceUtf16Sha256": "8f1bb4886aed8cdd52900f53fc20c067c69858093edbf6f8f1598a9a5daf9b26",
+      "reviewedTargetUtf16Sha256": "85828f3c7e6685f19baf92892fb7cd4ce478b3a84da153631ad14e1ceb80ea17"
+    },
+    {
+      "id": "english.lang:19252",
+      "reason": "Use the same automaton classifier in the cost heading as in the scout and Manchester illustrations.",
+      "proposal": "ต้นทุนจักรกลอัตโนมัติ 1 เครื่อง",
+      "sourceUtf16Sha256": "f1242b56b3dafc92be14e72ec347459bd79aaa3540b67849631e5495279806c4",
+      "reviewedTargetUtf16Sha256": "d7e3bdfdfd49e22968c88b8622dc454a3149065b25b2f2fb8cad3de9511e86c6"
+    },
+    {
+      "id": "english.lang:19253",
+      "reason": "Use the approved Steel item name and preserve the exact cost.",
+      "proposal": "เหล็กกล้า 100 หน่วย",
+      "sourceUtf16Sha256": "94e108d9d59bd67f8ccbd1cf7ad53920ad9f21f5aa7865157fa8ce64790b6b31",
+      "reviewedTargetUtf16Sha256": "3659a7c3a03f47a670a66cf937c40cde283d0d0885b94dd38a290793e6e35702"
+    },
+    {
+      "id": "english.lang:19272",
+      "reason": "Use the ration portion classifier while retaining the exact fraction and wrapped layout.",
+      "proposal": "เสบียงอาหาร 1/2 ส่วน \nต่อผู้อาศัยหนึ่งคน",
+      "sourceUtf16Sha256": "ed960fdbdb9bb3552a7044ed2cacac9d6f76fedeb975fe4a6e2f400631748e23",
+      "reviewedTargetUtf16Sha256": "f79335fe5f03aa9251e69b6aebbb02938bc195f90dbfcca4f8f16675ca8550c5"
+    },
+    {
+      "id": "english.lang:19293",
+      "reason": "Use the ration portion classifier for the output and keep the independent Raw Food unit as the denominator.",
+      "proposal": "เสบียงอาหาร 2 ส่วน \nต่ออาหารดิบหนึ่งหน่วย",
+      "sourceUtf16Sha256": "f711774e8314b24197036586bb16879653d73509045c7fe961bfb5b9ab04f2ab",
+      "reviewedTargetUtf16Sha256": "a1d900ad07b7f12ac1d4ac4765d2f6bd4549a20f6e509e94abc0cd7c7f7fecff"
+    },
+    {
+      "id": "english.lang:19308",
+      "reason": "Match the actual Perimeter Guard selection panel heading in the tutorial callout.",
+      "proposal": "ยามเฝ้ารอบเมือง",
+      "sourceUtf16Sha256": "3d3a42eec3691995009a9cfea02ff344fb6c16993c364b980fb6c0ff70da8f6c",
+      "reviewedTargetUtf16Sha256": "bf28f2642c8a301449b3c74a2c6893d3f1e0e5a752af98a9320b92d64b315d4d"
+    },
+    {
+      "id": "english.lang:19317",
+      "reason": "Preserve that many abilities can affect the two gauges. The exact effect still depends on the chosen ability.",
+      "proposal": "ความสามารถหลายอย่างในเกมส่งผลต่อความหวังและความไม่พอใจได้",
+      "sourceUtf16Sha256": "26d111418fc135ae365908498fa84527c77956ac5df6229a988aad6f7f858c3f",
+      "reviewedTargetUtf16Sha256": "a1680aee179252688e6f2c0df3feca8438d181ddbdb6459c6d17937d0b28b381"
+    },
+    {
+      "id": "english.lang:19336",
+      "reason": "Use the approved Steel item name and preserve the exact cost.",
+      "proposal": "เหล็กกล้า 600 หน่วย",
+      "sourceUtf16Sha256": "48805f042b15064d88e0c91e09fec3d77e2096979a09c9a9aa5f6864da0a93b8",
+      "reviewedTargetUtf16Sha256": "a57d6b7b57519fdb525d28b6bd4e7750713e154cc3ffc8a5b5b1f0e1581ebf8e"
+    },
+    {
+      "id": "english.lang:19338",
+      "reason": "Use the same automaton classifier as the related quest and map text. These tooltips specify exactly one machine.",
+      "proposal": "จักรกลอัตโนมัติ 1 เครื่อง",
+      "sourceUtf16Sha256": "a07e61568d9ef55d2b9786c7e2aa4249890692fe32f0ea6ce3b53c07d632f146",
+      "reviewedTargetUtf16Sha256": "411bdb1a6e47fdf1b4cfe44f534fe781b82569d55bc6e3547c5e671587a99cdd"
+    },
+    {
+      "id": "english.lang:19428",
+      "reason": "Use the named Worker class under the concrete employment restrictions. Preserve the contrasting Engineers class.",
+      "proposal": "เช่น กระท่อมนักล่ารับเฉพาะกรรมกร",
+      "sourceUtf16Sha256": "42126acbc50a7da0e487184f4786cd4d8f4e8645349a551bfe54a105c49bac05",
+      "reviewedTargetUtf16Sha256": "74426f0461b2cad128caf98cfb43f910c5431495a71cfd681b5fc18cdff96ee7"
+    },
+    {
+      "id": "english.lang:19429",
+      "reason": "Use the named Worker class under the concrete employment restrictions. Preserve the contrasting Engineers class.",
+      "proposal": "เช่น โรงครัวรับทั้งกรรมกรและวิศวกร",
+      "sourceUtf16Sha256": "f4447ac9230a216cdda96634f4c6fc7085871c2267ae06d10cf85b3e7f7d97a8",
+      "reviewedTargetUtf16Sha256": "c48c07e4c1e58f02a709a32e0a07404fdac95d01935a549288cf02f7e64ab675"
+    },
+    {
+      "id": "english.lang:19439",
+      "reason": "Match the Foragers Camp map subtitle. Retain the small indefinite number of days and the exhaustion condition.",
+      "proposal": "หน่วยหาอาหารยังตั้งค่ายหน่วยหาอาหารได้ ค่ายจะส่งอาหารดิบมาให้ได้ไม่กี่วันจนกว่าแหล่งอาหารในบริเวณนั้นจะหมด",
+      "sourceUtf16Sha256": "4486136c7c2b6ceea151a5b805a6ff20b51a34f7d112e177626dfd68b44e9580",
+      "reviewedTargetUtf16Sha256": "bcc7e0dfc839495f64f503db08235bea6c255b35251a4cd71b9ac658fb0008dd"
+    },
+    {
+      "id": "english.lang:19458",
+      "reason": "Describe completion at the current site and retain the exact site placeholder. Keep the separate departure and arrival notifications unchanged.",
+      "proposal": "คณะสำรวจทำงานในพื้นที่เสร็จแล้ว: {Site}",
+      "sourceUtf16Sha256": "dcd67c27e74be93adaa1f67344e7cbe79887fb4ef845fd35b6980c7da1585d83",
+      "reviewedTargetUtf16Sha256": "fae42d438b07333f47d539d181d7384770a2ae16757b10b7f17e2e9b65dad9ea"
+    }
+  ],
+  "completeGroups": [
+    {
+      "prefix": "Interaction/CommandConfirmations",
+      "records": 10,
+      "orderedIdsSha256": "c2af93cd44c67ba6bca9d671faa7c1836cdf92e2ec9734c402e4f980fd366698"
+    },
+    {
+      "prefix": "Interaction/Warnings",
+      "records": 5,
+      "orderedIdsSha256": "dbf124574e4222679c58343a6c7f30f1cfb34e1fbfcc585f897b8807eb1a09aa"
+    },
+    {
+      "prefix": "Messages/BeaconMessages/People",
+      "records": 2,
+      "orderedIdsSha256": "22ef1f29622bd1c06417b29a343d678b4ae629f45d2c2ffaa4b4fdcd1a83027f"
+    },
+    {
+      "prefix": "Messages/BeaconMessages/Weather",
+      "records": 2,
+      "orderedIdsSha256": "d8a7841023d22006d476afdee0d6357f4d589ce406aec0928c6645e23ea19ea9"
+    },
+    {
+      "prefix": "Messages/ChildrenMechanicsNotification",
+      "records": 2,
+      "orderedIdsSha256": "5f0b19f7a1420f782b5168cbfc605db31255ad08caca65f8d135ddc10ef6b932"
+    },
+    {
+      "prefix": "Messages/EventCold_FrostbiteHard",
+      "records": 2,
+      "orderedIdsSha256": "e5e342b3b235cf35e6b8a3c28ac777f6a00c03ad4958ce0a79fe06adf63a0302"
+    },
+    {
+      "prefix": "Messages/EventCold_FrostbiteLight",
+      "records": 2,
+      "orderedIdsSha256": "12d4af21b3cd8bc6bd9f990da4b79bc88d0ed1fa208d0d983ced785534bc2ed5"
+    },
+    {
+      "prefix": "Messages/EventCold_WoodTheft",
+      "records": 2,
+      "orderedIdsSha256": "cb6d5285186295c05c805b6d52acb56f0fdac8d34c9b7176e601a39f91d75836"
+    },
+    {
+      "prefix": "Messages/Quest_CreatAmbulatoryFail",
+      "records": 2,
+      "orderedIdsSha256": "90af9dd0eb25f7941113c04d3dd809733a24e102536e75a695e17f8db6d27c29"
+    },
+    {
+      "prefix": "Messages/Quest_CreatAmbulatorySuccess",
+      "records": 2,
+      "orderedIdsSha256": "e16c1d9b94db30e5a87193c6f61b63d7422a3b18a08cf6c63734587c92278e64"
+    },
+    {
+      "prefix": "Messages/Tutorial/10CoalThumper",
+      "records": 1,
+      "orderedIdsSha256": "e4ca443bed3cc88e61106d797653c08f71c21682ea027eaa9b5d7feb2773b9e2"
+    },
+    {
+      "prefix": "Messages/Tutorial/11Abilities",
+      "records": 1,
+      "orderedIdsSha256": "7ce2c2e504095d05d34473947cbc9d2e3d8bb929035d68f42f0cf42dcdb7287a"
+    },
+    {
+      "prefix": "Messages/Tutorial/12Weather1",
+      "records": 1,
+      "orderedIdsSha256": "fb79d9bf5b0a01997e2193a44c5351595d9860b6d093eeb3955cef788e7674b0"
+    },
+    {
+      "prefix": "Messages/Tutorial/12Weather2",
+      "records": 1,
+      "orderedIdsSha256": "ff80e634b5fbeaf7661c554bd5225cac09a7c7853d9fe3987768ee1b3f1a1792"
+    },
+    {
+      "prefix": "Messages/Tutorial/13Overdrive",
+      "records": 1,
+      "orderedIdsSha256": "dd8faf472746d879dab5eb6d9830c757db3821182bbf3c2927739874c5fbdc34"
+    },
+    {
+      "prefix": "Messages/Tutorial/14FirstSick",
+      "records": 1,
+      "orderedIdsSha256": "b5e055fca8b48f6054c4969186156df53b71f872a6b791cef885101046239f94"
+    },
+    {
+      "prefix": "Messages/Tutorial/15FirstCripple",
+      "records": 1,
+      "orderedIdsSha256": "1411d2b4d04e4fec36bff4632aa40e7c8159913ce58b19088bcfbc48aa69d1a4"
+    },
+    {
+      "prefix": "Messages/Tutorial/16StorageLimit",
+      "records": 1,
+      "orderedIdsSha256": "59d4ce62b9e2bf463249443a0da807d448d3dc3dc2643e942ca30bf1a8471e3c"
+    },
+    {
+      "prefix": "Messages/Tutorial/17HeatzoneRequirement",
+      "records": 1,
+      "orderedIdsSha256": "a5268ca7a0413eedecff58e44eee5e5205977a86ccce6eaf74c0c7262ed1a00f"
+    },
+    {
+      "prefix": "Messages/Tutorial/18Beacon1",
+      "records": 1,
+      "orderedIdsSha256": "3b404c12a58d0336068e128c6d00e8a4744993224475f58e9f471983383c195a"
+    },
+    {
+      "prefix": "Messages/Tutorial/18Beacon2",
+      "records": 1,
+      "orderedIdsSha256": "10fce99d0b7d3606ca9440eb5582ad8529a1e1a998e9a47fb887b9bd38dac86b"
+    },
+    {
+      "prefix": "Messages/Tutorial/19HopeAndDiscontent",
+      "records": 1,
+      "orderedIdsSha256": "7e84b89c4a086b64f2ef02110b668016b1c384574bed285b25eae972080f8cc6"
+    },
+    {
+      "prefix": "Messages/Tutorial/1CameraMovement",
+      "records": 1,
+      "orderedIdsSha256": "1c15a0624439b5b3e317a3d2d3fa80362e412d28c6f481d6126536b8702d0950"
+    },
+    {
+      "prefix": "Messages/Tutorial/20Society",
+      "records": 1,
+      "orderedIdsSha256": "6ded9218f0a8d20f0d5d0399b3753abfbc8d1aa26ef93cd81a15adeb304fc8b2"
+    },
+    {
+      "prefix": "Messages/Tutorial/21DayNightCycle",
+      "records": 1,
+      "orderedIdsSha256": "799fc19c689fe05de038700e1093b267084f6597ec547f8502785ff4b0df9599"
+    },
+    {
+      "prefix": "Messages/Tutorial/22Carehouse",
+      "records": 1,
+      "orderedIdsSha256": "0feed78da498cedc61987b1d3f53d73ac202d99b93ad6409af87d9453bc3a466"
+    },
+    {
+      "prefix": "Messages/Tutorial/23Sickabsences",
+      "records": 1,
+      "orderedIdsSha256": "9a5986edce146a439e075b539392b767a3889ea9a39f01a19fc52d77ac3cdf75"
+    },
+    {
+      "prefix": "Messages/Tutorial/24Exploration1",
+      "records": 1,
+      "orderedIdsSha256": "e202fdebd960c255bb2592c68b14cfb654daadb0068506c8bb5b8aac0714c92a"
+    },
+    {
+      "prefix": "Messages/Tutorial/24Exploration2",
+      "records": 1,
+      "orderedIdsSha256": "5f2f2dd6109006a408289120bdcd10e095f2588fb32a6b20a7578d5f56359eeb"
+    },
+    {
+      "prefix": "Messages/Tutorial/2GameSpeed",
+      "records": 1,
+      "orderedIdsSha256": "1b11e1ebe3c98159bca9bf86a8015060264459858c437d3a85de030950a6c04f"
+    },
+    {
+      "prefix": "Messages/Tutorial/3Assignments",
+      "records": 1,
+      "orderedIdsSha256": "313a09a64a341a2c3ffa110f749d0eb40051f401999ac8b9442b04ed6d07d4e0"
+    },
+    {
+      "prefix": "Messages/Tutorial/3Resources1",
+      "records": 1,
+      "orderedIdsSha256": "f5504eb709de8a449d9871ccb5af2d8eeead8de7c6db403a330580bffdeb75cf"
+    },
+    {
+      "prefix": "Messages/Tutorial/3Resources2",
+      "records": 1,
+      "orderedIdsSha256": "f46020531fc4875e3b9ff77f2aad7b1f13b968a2b87b5fbf2add094276834afd"
+    },
+    {
+      "prefix": "Messages/Tutorial/4GeneratorStart",
+      "records": 1,
+      "orderedIdsSha256": "5b39e02615af0ea40ccecf07f01941e734fd4edc66c668d282147765a5cf9003"
+    },
+    {
+      "prefix": "Messages/Tutorial/4TemperatureOverlay",
+      "records": 1,
+      "orderedIdsSha256": "96517633edfab4f14d2946ec9dfcdd19c052ff41353bce2f34e0ef51c4d7ea83"
+    },
+    {
+      "prefix": "Messages/Tutorial/5Construction",
+      "records": 1,
+      "orderedIdsSha256": "3eb1d9270cec71afbb54beddfc7cfbb3af6e56f559ebb88948d48b307d3ea75d"
+    },
+    {
+      "prefix": "Messages/Tutorial/5Construction2",
+      "records": 1,
+      "orderedIdsSha256": "f28f7a0ce46bc9e6d78ffdaf9a3e1f3a7574d60acb5cc7cc526271de027ecce6"
+    },
+    {
+      "prefix": "Messages/Tutorial/6Roads",
+      "records": 1,
+      "orderedIdsSha256": "085c657493bdaef3511f76cafa2b1b3a7478bc94082ac0914266c99c643cddba"
+    },
+    {
+      "prefix": "Messages/Tutorial/8Research",
+      "records": 1,
+      "orderedIdsSha256": "49251b4fa1f7fd1aa239d4e7e9a529b92505acb56a20bad84ae7597ab0f04211"
+    },
+    {
+      "prefix": "Messages/Tutorial/9Hunters",
+      "records": 1,
+      "orderedIdsSha256": "35d4fe8e8f4d579812de30d28c0a0c0f57ed42b34db55545d4512418e235f289"
+    },
+    {
+      "prefix": "Messages/Tutorial/ArtifactsFoundDesc",
+      "records": 1,
+      "orderedIdsSha256": "dc86cd22effdd227b5693db7362b693c0ce8501ebcbfb6637e8f9e3a5c32f1c8"
+    },
+    {
+      "prefix": "Messages/Tutorial/BeaconBuiltDesc",
+      "records": 1,
+      "orderedIdsSha256": "d2a5af905209d3edb4c811ef5b940087b315a62da51cbbfa5f5e250a3aa38146"
+    },
+    {
+      "prefix": "Messages/Tutorial/ChooseTheRightTeamDesc",
+      "records": 1,
+      "orderedIdsSha256": "e9992823d08a8808fab39f2737ec1c0dab21fe3c69ff94978b3042c94271939c"
+    },
+    {
+      "prefix": "Messages/Tutorial/EndgameIntroduction",
+      "records": 1,
+      "orderedIdsSha256": "5d776ed1dd95a1a654969e677fda2f1f9bfb12696ffaef0fb661738537f2bf2f"
+    },
+    {
+      "prefix": "Messages/Tutorial/ExpeditionBaseBuiltDesc",
+      "records": 1,
+      "orderedIdsSha256": "cbbc80d28728ffbc3da43bfd2ca7144e6c5b799429f1b3a78742bd76559ca5cd"
+    },
+    {
+      "prefix": "Messages/Tutorial/ExpeditionMoveFirstTimeDesc",
+      "records": 1,
+      "orderedIdsSha256": "f288a4ce1f8191b7c4a939e0b07c874e7cf8cf4d34d43fe40026175342844b6b"
+    },
+    {
+      "prefix": "Messages/Tutorial/ExpeditionReadyDesc",
+      "records": 1,
+      "orderedIdsSha256": "ceea4ad64aacbe9db78d8abb1936fcc8723d1934699f4e6ec239c733eea12177"
+    },
+    {
+      "prefix": "Messages/Tutorial/ExpeditionReadyToReturnDesc",
+      "records": 1,
+      "orderedIdsSha256": "2ad69c0079ccc40c20709d8809e9ab521b133e59686ac8c1162528634997de29"
+    },
+    {
+      "prefix": "Messages/Tutorial/ExpeditionReturnedDesc",
+      "records": 1,
+      "orderedIdsSha256": "1713d453db20191762bc9e7cebcd3b26e1e09027c210a49c3c62a1060102bcaa"
+    },
+    {
+      "prefix": "Messages/Tutorial/FirstObservationsDesc",
+      "records": 1,
+      "orderedIdsSha256": "be18927fd427dc7380af7b08717deecf94266da38204addb57bb1267554ad655"
+    },
+    {
+      "prefix": "Messages/Tutorial/NewSiteFoundDesc",
+      "records": 1,
+      "orderedIdsSha256": "7cc3fb064921c6609aed0970f63f8d92b98d3fc5a6b335b0d9f8ae9904810b8f"
+    },
+    {
+      "prefix": "Messages/Tutorial/ScoutsMoveFirstTimeDesc",
+      "records": 1,
+      "orderedIdsSha256": "3d93ac4e757cf730858cecd0ff93a5369e4a4517eacb4a26d0c862329818bc47"
+    },
+    {
+      "prefix": "Messages/Tutorial/ScoutsReachedDestinationFoundDesc",
+      "records": 1,
+      "orderedIdsSha256": "1e1174cf28eebc319313daffdf05d18cf7377ce35cf97b13bdfd482846045b48"
+    },
+    {
+      "prefix": "Messages/Tutorial/ScoutsReadyDesc",
+      "records": 1,
+      "orderedIdsSha256": "a7250026d23c3af659b99443ceecbe01823f099d310b413fb6359bf75a9eeb91"
+    },
+    {
+      "prefix": "Messages/Tutorial/SurvivorsFoundDesc",
+      "records": 1,
+      "orderedIdsSha256": "86ed8fb1fe64b214a8cecfa910d2a8d760750442d451e38d0f6b566cbfa11c56"
+    },
+    {
+      "prefix": "Messages/Tutorial/TechnologyFoundDesc",
+      "records": 1,
+      "orderedIdsSha256": "c0020d7ae2e962b52210249535c1ca046fa419a0571016db43910e490a5e5298"
+    },
+    {
+      "prefix": "Messages/Tutorial/TutorialCustom/00Common1",
+      "records": 1,
+      "orderedIdsSha256": "131b558a923cc4e197c6c9134de57679855bd78559640c6f338071867f1836e3"
+    },
+    {
+      "prefix": "Messages/Tutorial/TutorialCustom/10Streets",
+      "records": 6,
+      "orderedIdsSha256": "b4f7c058c4cfd42a724c7856a4518be43c106d109f8bfd093afc30c60665b342"
+    },
+    {
+      "prefix": "Messages/Tutorial/TutorialCustom/23Thumper",
+      "records": 7,
+      "orderedIdsSha256": "50340ffef75d16e72cb5308dd6d3b8f5974f09d513f8704ce9c1c626d52b02dc"
+    },
+    {
+      "prefix": "Messages/Tutorial/TutorialCustom/Abilities",
+      "records": 5,
+      "orderedIdsSha256": "4f133f125960338ade90fabc2264a9c5d59646b80a4ae7a62512ad7831c57e70"
+    },
+    {
+      "prefix": "Messages/Tutorial/TutorialCustom/Absences",
+      "records": 5,
+      "orderedIdsSha256": "82097944acfb619c6cfd5cae33c2ae31686e1324047041b1a29178aa8c401971"
+    },
+    {
+      "prefix": "Messages/Tutorial/TutorialCustom/AreaEffects",
+      "records": 4,
+      "orderedIdsSha256": "f47dfc5b8f0d556b280972f728b45e03698778f6b1365243ebe062ef2ee9db5c"
+    },
+    {
+      "prefix": "Messages/Tutorial/TutorialCustom/ArkScouts",
+      "records": 13,
+      "orderedIdsSha256": "4bd09fa64de9bca65e41b82da2a1740a6c6565a6f2cc37639fbf8f95466d8def"
+    },
+    {
+      "prefix": "Messages/Tutorial/TutorialCustom/Arks",
+      "records": 6,
+      "orderedIdsSha256": "37a549b438a4e1f0ba3fd66b73c183efea19c05b1596751af7ac7a012ef41ba3"
+    },
+    {
+      "prefix": "Messages/Tutorial/TutorialCustom/Automatons",
+      "records": 8,
+      "orderedIdsSha256": "6980b922fe34dbc24c30d8ec75c6a6f71ec27681ec12c5798d7a71c276e634a7"
+    },
+    {
+      "prefix": "Messages/Tutorial/TutorialCustom/Beacon",
+      "records": 5,
+      "orderedIdsSha256": "03a0c1affe938c7da3aadbac9094fc2f2c4d120abb62d50070f36c5b2098fe11"
+    },
+    {
+      "prefix": "Messages/Tutorial/TutorialCustom/Construction",
+      "records": 9,
+      "orderedIdsSha256": "b4f3765d94c7500a1c715632f273bd4a7572a01a99ede7120bee8ca75d705a23"
+    },
+    {
+      "prefix": "Messages/Tutorial/TutorialCustom/Cripple",
+      "records": 8,
+      "orderedIdsSha256": "71ada8e19dbb65d608f3ff8d0b79dee937b4ffbd7d94777a5e2a00fc0a40ef0d"
+    },
+    {
+      "prefix": "Messages/Tutorial/TutorialCustom/Exploration",
+      "records": 8,
+      "orderedIdsSha256": "64ef09b79718ef95ba38c506a8ad63e4fa1670fdd9e56904afb4345851e4893b"
+    },
+    {
+      "prefix": "Messages/Tutorial/TutorialCustom/Food",
+      "records": 10,
+      "orderedIdsSha256": "786612d4e46d939dd29a67c0593fceaacd1bb2618521c39100a5aa279bb4bf80"
+    },
+    {
+      "prefix": "Messages/Tutorial/TutorialCustom/Generator",
+      "records": 8,
+      "orderedIdsSha256": "da16102ffc68dd46f228a16c9d8df685bd8ac6819f136f69f5d45d28c77750f4"
+    },
+    {
+      "prefix": "Messages/Tutorial/TutorialCustom/GuardOutpost",
+      "records": 5,
+      "orderedIdsSha256": "c3d406e14528212b713bb4b81a97784a021a45be61f0feecad2efaea56613d58"
+    },
+    {
+      "prefix": "Messages/Tutorial/TutorialCustom/Heatzone",
+      "records": 6,
+      "orderedIdsSha256": "14e05be033392de0d4453c5632c79dd0cba9b9ff178f3209deff57b20945117c"
+    },
+    {
+      "prefix": "Messages/Tutorial/TutorialCustom/Hope",
+      "records": 10,
+      "orderedIdsSha256": "056f225496fb6e087c98a20a9d42a44a67f7c23be6ab3c5e82c05dd26b4060ee"
+    },
+    {
+      "prefix": "Messages/Tutorial/TutorialCustom/Hunters",
+      "records": 7,
+      "orderedIdsSha256": "5988785d74daea6dcf6ef4b35fb497e0c8cfab5a793d5256eb594b02685b8aad"
+    },
+    {
+      "prefix": "Messages/Tutorial/TutorialCustom/Londoners",
+      "records": 2,
+      "orderedIdsSha256": "05e548a1008b1107a016b5b64a924076aef2c01f10efe974ce99e2466f02c13e"
+    },
+    {
+      "prefix": "Messages/Tutorial/TutorialCustom/Manchester",
+      "records": 13,
+      "orderedIdsSha256": "9380c98bde84973aa8db3299abeb0b2e8fe2b52297b292a316500c7ca7a99c9e"
+    },
+    {
+      "prefix": "Messages/Tutorial/TutorialCustom/Movement",
+      "records": 3,
+      "orderedIdsSha256": "4ebb86767af05eb3e331c2adf8935d520f2aaa31faf712bb7c3875f52bbe0f8f"
+    },
+    {
+      "prefix": "Messages/Tutorial/TutorialCustom/Outpost",
+      "records": 8,
+      "orderedIdsSha256": "8c5798eeff38693326b0190bf8eea3ac61ca6ce70a177c863313460c85640171"
+    },
+    {
+      "prefix": "Messages/Tutorial/TutorialCustom/Research",
+      "records": 8,
+      "orderedIdsSha256": "11bd8227deb582641c8ef69a277714e5a72c428d68cc43de24ba733097699421"
+    },
+    {
+      "prefix": "Messages/Tutorial/TutorialCustom/Scouts",
+      "records": 4,
+      "orderedIdsSha256": "11577b4b63a731aebb9688d7950aca085b5b739b98b9ff2c4a0e60de817aa1e4"
+    },
+    {
+      "prefix": "Messages/Tutorial/TutorialCustom/Sickness",
+      "records": 11,
+      "orderedIdsSha256": "9372d0da19e899cb00342bcb8c7f5f4b827f7ac73e99073baa1fbda5e2b8d5e3"
+    },
+    {
+      "prefix": "Messages/Tutorial/TutorialCustom/Storage",
+      "records": 10,
+      "orderedIdsSha256": "06ed2d66573c00c27650df98cdb3ac387c63c34b59978bcd69c9a16e93abb3a8"
+    },
+    {
+      "prefix": "Messages/Tutorial/TutorialCustom/Storm",
+      "records": 9,
+      "orderedIdsSha256": "24fa906131b70f318f41febc473adad7f6f724f46a33942b0282775b9612c794"
+    },
+    {
+      "prefix": "Messages/Tutorial/TutorialCustom/TechTree",
+      "records": 9,
+      "orderedIdsSha256": "37aa922142560ec9af114fffa52b02768565b6a84672f46a2a26903f501ce278"
+    },
+    {
+      "prefix": "Messages/Tutorial/TutorialCustom/Temperature",
+      "records": 6,
+      "orderedIdsSha256": "c6e556fd2ea5a9dffd59cf9126f68d16f5c3a29076853ee90099c91759e9564e"
+    },
+    {
+      "prefix": "Messages/Tutorial/TutorialCustom/Time",
+      "records": 1,
+      "orderedIdsSha256": "4f046360cd1d50466496fab482208729453ab6ae86077678de297a92b9c2ed94"
+    },
+    {
+      "prefix": "Messages/Tutorial/TutorialCustom/Timeline",
+      "records": 4,
+      "orderedIdsSha256": "d561f42edfe1902f4b417137e0bffe3879b30c49acd685315b63023260c59413"
+    },
+    {
+      "prefix": "Messages/Tutorial/TutorialCustom/Weather",
+      "records": 1,
+      "orderedIdsSha256": "aaf38cea7614e9c6772622e7d24a3736b0ee5daec0caad639f8eacec06abddcc"
+    },
+    {
+      "prefix": "Messages/Tutorial/TutorialCustom/Work",
+      "records": 4,
+      "orderedIdsSha256": "ca86d588f475ef9a509b3259a41b218f4dd1bddb7accc1c285bf0f07e5fb8581"
+    },
+    {
+      "prefix": "Messages/Tutorial/TutorialCustom/Workforce",
+      "records": 5,
+      "orderedIdsSha256": "9a625659d636cfd4efd3a7c4ff085c109200caf38f9ca39afa52d28b31a7da63"
+    },
+    {
+      "prefix": "Messages/Tutorial/TutorialCustom/Workshift",
+      "records": 5,
+      "orderedIdsSha256": "3ecfdcd6e04bfbd51e0045b5b905ef3253de46730c5882427bbc863490483e8e"
+    },
+    {
+      "prefix": "Messages/Tutorial/[Builders] ConvictsPenalCoplony",
+      "records": 1,
+      "orderedIdsSha256": "46a4258a29d3674a99ad1d01db0ce11180ec10ce90f38276a1a3c6e42db188a3"
+    },
+    {
+      "prefix": "Messages/Tutorial/[Builders] ConvictsPlacesinRange",
+      "records": 1,
+      "orderedIdsSha256": "2f33f680e4b7b023110667616765d3e1283c2c54f6ad134f8c1b329d26410ef4"
+    },
+    {
+      "prefix": "Messages/Tutorial/[Builders] Foragers1",
+      "records": 1,
+      "orderedIdsSha256": "802ac318ca78bd1db5b00bab8404123077e96e57dbcb01632052d67c4885108e"
+    },
+    {
+      "prefix": "Messages/Tutorial/[Builders] Foragers2",
+      "records": 1,
+      "orderedIdsSha256": "8568bc204b3b901907eb7805a073e7a99627fa4f2c20fa886b9a2768f55b7f64"
+    },
+    {
+      "prefix": "Messages/Tutorial/[Builders] Strikes",
+      "records": 1,
+      "orderedIdsSha256": "2558e029fa6bebce255ece7af909e658a1664604d3a1cd3acff2b8a6a393598d"
+    },
+    {
+      "prefix": "Messages/Tutorial/[DLC3] Allegiance",
+      "records": 1,
+      "orderedIdsSha256": "d86a0264633d131f392a74304580515be7c1b1f10a45b7570aa0e8970aeb2a18"
+    },
+    {
+      "prefix": "Messages/Tutorial/[DLC3] Connecting",
+      "records": 1,
+      "orderedIdsSha256": "d1016ad3bb7e38ef02921694e271d94b0ef0b39a102e1f205c8603be598ab4c3"
+    },
+    {
+      "prefix": "Messages/Tutorial/[DLC3] Improvements",
+      "records": 1,
+      "orderedIdsSha256": "9f6f27c91b4c2938f25e726db6b129472b03c82ff4944f17c30e0a16d9b3bd37"
+    },
+    {
+      "prefix": "Messages/Tutorial/[DLC3] Transport Depot",
+      "records": 1,
+      "orderedIdsSha256": "784b36f80c1b1799304955e21654c3cf27330004faebb85ec389c4200ec824bb"
+    },
+    {
+      "prefix": "Messages/WeatherChangeToBlizzardStrong",
+      "records": 2,
+      "orderedIdsSha256": "139efc49b7961d9fcbdca2852618a7af31f9490e64e439f4045f409dd38f5d01"
+    },
+    {
+      "prefix": "Messages/WeatherChangeToBlizzardWeak",
+      "records": 2,
+      "orderedIdsSha256": "3eb7d1eaa6f582e37641c6b84993f8c2e18350be54daf3f0d6a8a22eafd288c0"
+    },
+    {
+      "prefix": "Messages/WorldMap/ExpeditionLost",
+      "records": 1,
+      "orderedIdsSha256": "42581f1edc5da503817ba7258a79d6e413c147b9eb659a3246cf50e6b1ca5594"
+    },
+    {
+      "prefix": "Messages/WorldMap/ExpeditionReturned",
+      "records": 1,
+      "orderedIdsSha256": "a2c3bff0607bdf459b249e3fb2009fb5e2e383a3fdc40612be34a5c838270a06"
+    },
+    {
+      "prefix": "Messages/WorldMap/ExpeditionReturnsWithTreasure",
+      "records": 2,
+      "orderedIdsSha256": "1715d6d88f7af097900158feaeb0b8911e23d82c719cb16b4ff5ca70263a4a69"
+    },
+    {
+      "prefix": "Messages/WorldMap/ScoutsBeganSearch",
+      "records": 1,
+      "orderedIdsSha256": "92194033fc6404b773b4f7557c72cfbfad29b2f33c413477ec530ed24af254ed"
+    },
+    {
+      "prefix": "Messages/WorldMap/ScoutsFinishedSearch",
+      "records": 1,
+      "orderedIdsSha256": "2374529aa84bc25919f9d03cbf252f0c25bd31b58e65a95d163a6b2b4009806d"
+    },
+    {
+      "prefix": "Messages/WorldMap/ScoutsReport",
+      "records": 1,
+      "orderedIdsSha256": "8deed88ed1757290c666086e8294932af81bdfc4c19f7cac7c6c2e562ca96be2"
+    },
+    {
+      "prefix": "Messages/WorldMap/SiteDiscovered",
+      "records": 1,
+      "orderedIdsSha256": "d2751cc4656b09a1159935f82eff73fd6dab25689f896d3bf61844f028f654eb"
+    },
+    {
+      "prefix": "Messages/WorldMap/SiteExploitationBegan",
+      "records": 1,
+      "orderedIdsSha256": "5fb68ea72b3119e23512dd3cd349832fe2f3d1b4291c32c5b84e70ecc9105055"
+    },
+    {
+      "prefix": "Messages/WorldMap/SiteExploitationFinished",
+      "records": 1,
+      "orderedIdsSha256": "04cf11ec411116c3d3ba6a2631bb7c43e583763a05e45f0d52114078c8a11210"
+    },
+    {
+      "prefix": "Messages/WorldMap/SiteExplored",
+      "records": 1,
+      "orderedIdsSha256": "758e1403cb607fc804f873220f695c3d23e24ae1ddda89196195069696cbca61"
+    }
+  ],
+  "dependencyCandidates": [
+    {
+      "sourceIds": [
+        "english.lang:19125",
+        "english.lang:19126",
+        "english.lang:19127",
+        "english.lang:19128",
+        "english.lang:19129",
+        "english.lang:19130",
+        "english.lang:19131",
+        "english.lang:19132",
+        "english.lang:19133",
+        "english.lang:19134",
+        "english.lang:19135",
+        "english.lang:19136",
+        "english.lang:19137",
+        "english.lang:19138",
+        "english.lang:19139"
+      ],
+      "reason": "Keep all assignment and return-to-work confirmations and failure states distinct. Preserve total, returning and employed person counts and the exact color span around critical warnings."
+    },
+    {
+      "sourceIds": [
+        "english.lang:11649",
+        "english.lang:13343",
+        "english.lang:13344",
+        "english.lang:15821",
+        "english.lang:15825",
+        "english.lang:19161",
+        "english.lang:19162",
+        "english.lang:19164",
+        "english.lang:19243",
+        "english.lang:19244",
+        "english.lang:19245",
+        "english.lang:19246",
+        "english.lang:19247",
+        "english.lang:19248",
+        "english.lang:19410",
+        "english.lang:19411",
+        "english.lang:19412",
+        "english.lang:19413",
+        "english.lang:19414",
+        "english.lang:19415"
+      ],
+      "reason": "Keep the six temperature labels, the Chilly threshold and the freezing countdown distinct from injury and sickness terms."
+    },
+    {
+      "sourceIds": [
+        "english.lang:18702",
+        "english.lang:18709",
+        "english.lang:18715",
+        "english.lang:19177",
+        "english.lang:19178",
+        "english.lang:19233",
+        "english.lang:19253",
+        "english.lang:19336"
+      ],
+      "glossaryId": "frostpunk-steel",
+      "reason": "Use the same processed Steel resource label in all tutorial text and ingredient lists. Preserve all exact displayed amounts."
+    },
+    {
+      "sourceIds": [
+        "english.lang:19169",
+        "english.lang:19176",
+        "english.lang:19102",
+        "english.lang:19103",
+        "english.lang:19424",
+        "english.lang:19428",
+        "english.lang:19429",
+        "english.lang:19430"
+      ],
+      "glossaryId": "frostpunk-workers",
+      "reason": "Keep Worker and Engineer employment classes distinct in general tutorials and precise building eligibility examples."
+    },
+    {
+      "sourceIds": [
+        "english.lang:15769",
+        "english.lang:15770",
+        "english.lang:15771",
+        "english.lang:19305",
+        "english.lang:19306",
+        "english.lang:19307",
+        "english.lang:19308",
+        "english.lang:19309"
+      ],
+      "glossaryId": "frostpunk-guarded-outpost-depot",
+      "reason": "Use the actual selection panel heading in the matching tutorial callout. Preserve separate Outpost Depot and perimeter duty identities."
+    },
+    {
+      "sourceIds": [
+        "english.lang:15592",
+        "english.lang:16065",
+        "english.lang:16072",
+        "english.lang:16097",
+        "english.lang:16126",
+        "english.lang:16302",
+        "english.lang:19438",
+        "english.lang:19439"
+      ],
+      "glossaryId": "frostpunk-foragers",
+      "reason": "Keep the Foragers Camp state and subtype name consistent. Match a few days without fixing a duration and distinguish finding supplies from producing Raw Food."
+    },
+    {
+      "sourceIds": [
+        "english.lang:19183",
+        "english.lang:19208"
+      ],
+      "reason": "Preserve the original nogenerator predicate and both central ring and Generator destinations. Confirm the game-side flag separately when authorized."
+    },
+    {
+      "sourceIds": [
+        "english.lang:11773",
+        "english.lang:18730",
+        "english.lang:19366",
+        "english.lang:19401",
+        "english.lang:22631",
+        "english.lang:23373"
+      ],
+      "reason": "The Technology Tree name and short Tech Tree use the same target form. Preserve the generated unlock's distinct internal symbol binding."
+    },
+    {
+      "sourceIds": [
+        "english.lang:19449",
+        "english.lang:19450",
+        "english.lang:19451",
+        "english.lang:19452",
+        "english.lang:19456",
+        "english.lang:19457",
+        "english.lang:19458",
+        "english.lang:19459"
+      ],
+      "reason": "Handle the lost, returned, discovered, exploitation begun and exploitation completed statuses separately, with source-specific exact placeholder names."
+    }
+  ],
+  "boundary": "Reviewed all 335 paired entries in Interaction and Messages. Covered complete confirmations and warnings, regular and custom tutorials, protected legacy values and every World Map notification. Verified one conditional, 18 registered dynamic sources, timing, exact controlled resource and employment terminology, and repeated line layouts. Changes passed preserved-control validation and ordered LANG read-back. Actual game substitutions and tutorial visibility remain unverified."
+}
