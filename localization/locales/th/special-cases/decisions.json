@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "locale": "th",
+  "status": "passed for ordinary translation",
+  "sourceLangSha256": "de699eadec1bae4a6e538be511cc0569946c6ed29383ddbdcf6115e6095bacd2",
+  "sourceInventorySha256": "ab78e54cb50b095c8ef45cfe2e3cb4200dba2c00dc53bb8778b1e9aac9103230",
+  "sourceGlossaryRawSha256": "137dc08638889288c5a0ae22dd557b15034113ea394bf3ddd73dcd68b2541171",
+  "targetGlossaryLayerSha256": "41314996a77d442d8a1fba84967c3b43030b0d0601896c15caddf3b0345d5e67",
+  "registrySha256": "81b1dd09a742ccd249a160cdae8a3a2b0ca982df855add0b5a0d47f5ec6b582b",
+  "baselineCompiledLangSha256": "cccc61aa19dd29589fae6a77977a343af8607253ff2b048c5a86c2a1c7e08047",
+  "basis": "Direct authoring from original English assets and immediate paired/native review. Physics, layout, conditional reachability and formatting are separate runtime checks. The owner authorized Thai text authoring while rendering remains unverified.",
+  "probe": {
+    "path": "localization/locales/th/probe/signed-fixture-20261117.json",
+    "sha256": "f514fba965bb67b97aeda3b8a93e6d5810f647e45686245ea48fd8cf4c2672e7"
+  },
+  "staticComposition": {
+    "buildVerification": "dist/th-draft-022-reviewed/verification.json",
+    "sha256": "3995b0b01a3504cc03545ad8bb06ea067589d574a0e948fcf9dba8abc5583a4f",
+    "sourceBoundary": "Static record and token checking; runtime argument values are diagnostic examples."
+  },
+  "cases": {
+    "FP-COND": {
+      "registeredRows": 99,
+      "targetValuesSha256": "d4f87fe3eb3bd42e11d1f64361a47541322b4574e37aa42be91965e5c863956d",
+      "invariant": "Preserve predicates and branch identity; every branch must remain meaningful in its actual scenario.",
+      "wordingRoute": "Branch-specific Thai prose with exact source controls, including the original malformed nesting in 22371 and legacy else in 8473.",
+      "positiveAcceptance": "Verify normal alternative outcomes with and without strike, and compare static scoped token signatures.",
+      "negativeAcceptance": "Moving a placeholder across an unchanged branch boundary must fail validation.",
+      "gameChecksPending": "Confirm real branch selection and behavior of the two source anomalies."
+    },
+    "FP-DYNAMIC": {
+      "registeredRows": 1351,
+      "targetValuesSha256": "72c57e61cc69d4ddf4cd92c0d21f8ec18f61cedc9be79dbeee1b1c9d62605672",
+      "invariant": "Preserve data and icon identities; target agreement must work for zero, one, many and long substituted values.",
+      "wordingRoute": "Neutral Thai classifiers or labels appropriate to the known value kind. Numeric-only templates and separators stay exact. Use the glossary for every bare New London label. The four prototype annotations remain literal.",
+      "positiveAcceptance": "Compose values with 0, 1 and 21, dates and mixed-script labels; preserve different costs and quantities. Validate all 1,351 case fields and matching New London values.",
+      "negativeAcceptance": "Reject an omitted or renamed month, a changed city comparison literal or a token moved between parts.",
+      "gameChecksPending": "Inspect game formatter, city-name normalization, calendar, legacy annotations, layout and stock/amount cadence."
+    },
+    "FP-CINEMATIC": {
+      "registeredRows": 840,
+      "targetValuesSha256": "85199a2213f6491025ffa397d7c9dcf50014de719215a18d5e085ef7f78b3460",
+      "invariant": "Preserve the chronology, selected ending and combined meaning; table order is not playback order.",
+      "wordingRoute": "Thai phrasing joins in serialized part order. Preserve source years, temperature formatter fields, separate principles and campaign outcomes.",
+      "positiveAcceptance": "Read each complete basket and verify a fixed year/temperature format alongside player-dependent captions.",
+      "negativeAcceptance": "A missing variant, an edited raw predicate, or a moved formatter token must fail the associated binding and codec checks.",
+      "gameChecksPending": "Verify runtime sequencing, reachability, fonts, timing and line fit on real finales."
+    },
+    "FP-SUBTITLE": {
+      "registeredRows": 4,
+      "targetValuesSha256": "31ed29abb32ab889ec60d011ba9e9f878e597a233ba687d3b689249c4c9d3ec7",
+      "invariant": "Keep cue identity/timing and narrative order; fit translated text to reading time and subtitle width.",
+      "wordingRoute": "Thai cue text for each of the four source tracks. Keep title and company name, condition and midpoint joins.",
+      "positiveAcceptance": "Read all 59 cues in their complete runs; round-trip the exact source timing/frame structure.",
+      "negativeAcceptance": "A missing cue, timing change, unsupported newline or control must fail the subtitle adapter.",
+      "gameChecksPending": "Check on-screen expiry, wrap and readability at the original cue durations."
+    },
+    "FP-FOLIO": {
+      "registeredRows": 3,
+      "targetValuesSha256": "307eee90c8edd6f03a4de3aa18d5961ed3f8e1afab587bebc241167051ef66b4",
+      "invariant": "Retain the attribution, quotation/letter distinction, winter/hope contrast and final mortality image.",
+      "wordingRoute": "Keep the Thai glossary title, English author attribution rendered in Thai, both excerpts and the neutral Henry Wetherby sign-off. Preserve hope and the final bride/mortality image.",
+      "positiveAcceptance": "Read the object description, title, note and quotations together in source order.",
+      "negativeAcceptance": "Treating the note as a third quotation or omitting the second excerpt fails the wording contract.",
+      "gameChecksPending": "Inspect document layout and multiline line breaking."
+    },
+    "FP-TRAIN": {
+      "registeredRows": 5,
+      "targetValuesSha256": "890277d18babeddf85dde03f0f56b18ec4172880986987cb6f70dcc751c63a8c",
+      "invariant": "Keep the scouts misunderstanding the term; do not explain the joke before the choice and follow-up.",
+      "wordingRoute": "Keep Crève-neige in French across the misunderstood conversation, choice, outcome and linked Frostland reveal.",
+      "positiveAcceptance": "Read the encounter through its exact choice and then the later reveal at 3575.",
+      "negativeAcceptance": "Explaining the French term in a caption or revealing it before the challenge would fail the joke.",
+      "gameChecksPending": "Check actual choice navigation and reveal order."
+    },
+    "FP-CREDITS": {
+      "registeredRows": 1,
+      "targetValuesSha256": "2f87ff3b9ee8940931c28c627f1bb220aa317ddbba94dc42c6a4b06d290aad19",
+      "invariant": "Keep every personal name, legal notice and attribution; adapt only reviewed headings.",
+      "wordingRoute": "Use the 139 authored heading mappings only in the 201 editable spans. Retain names, brands, legal blocks, styles and padding.",
+      "positiveAcceptance": "Read every heading and role, including numeric distinctions, DLC labels and music credits.",
+      "negativeAcceptance": "A changed protected name, padding, license line or altered count must fail the credits contract.",
+      "gameChecksPending": "Check scrolling readability and localized heading widths."
+    },
+    "FP-AUNT-BERTHA": {
+      "registeredRows": 8,
+      "targetValuesSha256": "50c890e458b9beb020e3c9113ae33acdb6093dec3c517de8196283c3222e0694",
+      "invariant": "Retain the allegation and paranoid false-positive joke, all four example phrases and the three responses. Do not confirm a spy, German nationality, actual kinship or a solved code.",
+      "wordingRoute": "Use ป้าเบอร์ธา as the address in quotes, and preserve the four English-letter outputs with Thai glosses. Preserve the conditional suspicion and three responses.",
+      "positiveAcceptance": "Read the full group and contrast plausible engineering strings with the two absurd results.",
+      "negativeAcceptance": "A new invented cipher, confirmed nationality, actual kinship or identification as a spy fails editorial checks.",
+      "gameChecksPending": "Check quote and mixed-script readability in the full scene."
+    },
+    "FP-PLACEHOLDER-VERSE": {
+      "registeredRows": 6,
+      "targetValuesSha256": "374e3a47d0768efb6bce0d159fb76a187eb831e7674343ff7e75bb7674e6e859",
+      "invariant": "Preserve the fact that prose is missing and the verse is a placeholder; do not invent the absent sickness narrative or attach it to a character.",
+      "wordingRoute": "Two-line Thai rhyme retains the deliberate missing text and its joke. The casualty stat and unlock condition remain separate.",
+      "positiveAcceptance": "Read both lines aloud alongside the choice and loss counter without supplying an absent narrative.",
+      "negativeAcceptance": "An invented illness explanation, dropped placeholder, or lost casualty count fails the case.",
+      "gameChecksPending": "Check wrapping and resource rendering."
+    },
+    "FP-REACTION-ALLUSIONS": {
+      "registeredRows": 5,
+      "targetValuesSha256": "8392fc9a1aa9552ebdb902e7c380bd6ab193e4c221ef20eb898d8cd7e279e755",
+      "invariant": "Preserve anonymous pool attribution, machine sound, local first person, question and tone. Do not import a named external speaker, confirm an allusion, or turn the metaphor into a biological identity.",
+      "wordingRoute": "Keep anonymous voice pools, Johnny as a source name, marked machine sound, first-person animal metaphor and source tone.",
+      "positiveAcceptance": "Compare all five lines together and check voice pools and the two originally separate topics.",
+      "negativeAcceptance": "A confirmed imported identity, biological reading or moved line between pools fails source alignment.",
+      "gameChecksPending": "Check real contextual selection and glyphs."
+    },
+    "FP-CN-GREETINGS": {
+      "registeredRows": 2,
+      "targetValuesSha256": "145fb7e51e76312c47864b410d81e0aa57c3db367f257dcd252056ebcb268083",
+      "invariant": "Treat the displayed prose as original source content, retain studio attribution and distinct historical festive-year references, and do not convert them into current-year messages.",
+      "wordingRoute": "Translate both Chinese strings as stored in the original English LANG. Preserve the studio and distinct Earth Pig and Metal Rat greetings.",
+      "positiveAcceptance": "Read both complete two-line greetings and check studio attribution, year and line break.",
+      "negativeAcceptance": "A current-year replacement, same year in both strings, or omitted second line fails the wording contract.",
+      "gameChecksPending": "Inspect actual Photo Mode line breaks and available area."
+    }
+  }
+}

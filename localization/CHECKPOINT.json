@@ -3114,7 +3114,7 @@
     },
     "th": {
       "updatedAt": "2026-11-17",
-      "status": "Thai special-scene translation in progress; owner authorized work before rendering verification",
+      "status": "Thai ordinary translation in progress; all 11 registered special-scene decisions passed",
       "currentStage": "translate-edit",
       "configuration": {
         "path": "localization/locales/th/config.json",
@@ -3308,28 +3308,28 @@
         "reasoning_output_tokens": 1954,
         "total_tokens": 3033696
       },
-      "nextAction": "Continue direct Thai authoring of the remaining 240 registered dynamic values in complete dependent scene and interface groups. Settle the special-scene gate before ordinary translation.",
+      "nextAction": "Continue direct English-to-Thai authoring through complete ordinary groups, beginning with Buildings. Retain special-scene decisions and protected values. Runtime, corpus-wide audits and packaging remain pending.",
       "ownerRenderingDecision": {
         "date": "2026-11-17",
         "scope": "Proceed with Thai text translation while rendering remains unverified. Launch authority and runtime acceptance remain pending."
       },
       "translateEdit": {
-        "status": "Preparatory special-scene authoring and immediate paired/native editing in progress. Ordinary batches and universal editorial audit pending.",
+        "status": "All eleven special-scene wording contracts verified and the first complete ordinary family compiled. Universal semantic and independent audits remain pending.",
         "configuration": {
           "path": "localization/locales/th/translation.json",
-          "sha256": "46e3b066cffa7f3d372b10eac9897fb3f8d2d6ac1907e7a22f318914f61a94c5"
+          "sha256": "a0e5538e44ed5b4f482a455ff33f3da20bd51e6e17bf3b05734e801cd0980d2d"
         },
-        "command": "python3 -B tools/build_th_draft.py --output dist/th-draft-018-reviewed",
+        "command": "python3 -B tools/build_th_draft.py --output dist/th-draft-023",
         "verification": {
-          "path": "dist/th-draft-018-reviewed/verification.json",
-          "sha256": "b8ed8c1555ce63be008dcc30b7add3de989255bc3b854d80e08883d9b05bd952"
+          "path": "dist/th-draft-023/verification.json",
+          "sha256": "eb2c5cad9c90973c35b2fc873b7fc2f66cd1361a389736ac0cc1452dd6f97ec8"
         },
         "compiledLang": {
-          "path": "dist/th-draft-018-reviewed/draft-a385f0f9a78a8714.lang",
-          "sha256": "a385f0f9a78a8714d3c4ceb8588c04fabad894ba26baa9974dcda87631de90fb"
+          "path": "dist/th-draft-023/draft-31db5eef058724b1.lang",
+          "sha256": "31db5eef058724b1b6e82f23f155339460b67b8473753d35f5740f36f8053cd9"
         },
-        "dispositions": 2043,
-        "translatedLangRecords": 1763,
+        "dispositions": 2296,
+        "translatedLangRecords": 1991,
         "intentionalExactValues": [
           "english.lang:3569",
           "english.lang:688",
@@ -3610,7 +3610,32 @@
           "english.lang:6618",
           "english.lang:6630",
           "english.lang:6642",
-          "english.lang:6654"
+          "english.lang:6654",
+          "english.lang:5023",
+          "english.lang:5025",
+          "english.lang:5036",
+          "english.lang:5038",
+          "english.lang:5053",
+          "english.lang:5055",
+          "english.lang:5933",
+          "english.lang:5970",
+          "english.lang:5987",
+          "english.lang:6013",
+          "english.lang:6047",
+          "english.lang:6069",
+          "english.lang:8921",
+          "english.lang:10227",
+          "english.lang:10232",
+          "english.lang:10238",
+          "english.lang:10240",
+          "english.lang:10244",
+          "english.lang:10250",
+          "english.lang:10256",
+          "english.lang:10262",
+          "english.lang:10268",
+          "english.lang:10274",
+          "english.lang:10283",
+          "english.lang:10288"
         ],
         "nativeUnitsAuthored": 0,
         "subtitleCues": 59,
@@ -3618,6 +3643,7 @@
         "creditsSourceHeadings": 139,
         "completedSpecialDrafts": [
           "FP-COND",
+          "FP-DYNAMIC",
           "FP-CINEMATIC",
           "FP-SUBTITLE",
           "FP-FOLIO",
@@ -3628,28 +3654,12 @@
           "FP-REACTION-ALLUSIONS",
           "FP-CN-GREETINGS"
         ],
-        "partialSpecialDrafts": {
-          "FP-DYNAMIC": [
-            "dateMonthDependencyGroup",
-            "cityRenameDependencyGroup",
-            "prototypeIntroDependencyGroup",
-            "29 previously bound cinematic format values",
-            "Registered HUD and persistent notifications",
-            "Registered SelectionPanel/Controls",
-            "Registered tooltips, expedition and related format families",
-            "Registered objectives, messages, loss notices and errors",
-            "Registered abilities, world map and environment",
-            "Registered buildings, expeditions and resources",
-            "Registered historical patch notes and six Frostland outcome families"
-          ]
-        },
-        "pendingSpecialDrafts": [
-          "FP-DYNAMIC remaining dependent groups"
-        ],
+        "partialSpecialDrafts": {},
+        "pendingSpecialDrafts": [],
         "batches": [
           {
             "path": "localization/locales/th/batches/001-linked-special-scenes.json",
-            "sha256": "cec4501cd7726a46888f0187b7608b624bc8041b12316a0cda6f1841ede57f10",
+            "sha256": "b69993bfaf029f466d457d66403e1877b328832269f6346d2bc8daa3eae7410c",
             "caseGroups": {
               "FP-FOLIO": [],
               "FP-TRAIN": [],
@@ -3703,7 +3713,7 @@
           },
           {
             "path": "localization/locales/th/batches/005-scenario-conditionals.json",
-            "sha256": "231514875137f5c18decd8a5e5c5ddadac0a07148a8c3ff504e05320eff1858f",
+            "sha256": "570e16d0eff8498486e7a887093eb9806e0879dfff7d9093941e8edaccd688ef",
             "caseGroups": {
               "FP-COND": []
             },
@@ -3923,22 +3933,87 @@
             },
             "dispositions": 173,
             "derived": {}
+          },
+          {
+            "path": "localization/locales/th/batches/019-dynamic-frostland-story-and-diplomacy.json",
+            "sha256": "ff3834d0e6b61d8ec9c23fe52c4269259d5c1f06d84727d45ac67b9d82945c47",
+            "caseGroups": {
+              "FP-DYNAMIC": [
+                "Generated/DilemmasConfig/Dilemmas/Alternative food source/",
+                "Generated/DilemmasConfig/Dilemmas/CustomScenario - Diplomacy/",
+                "Generated/DilemmasConfig/Dilemmas/CustomScenario/",
+                "Generated/DilemmasConfig/Dilemmas/Disability and Automatons/",
+                "Generated/DilemmasConfig/Dilemmas/Frostland Story/",
+                "Generated/DilemmasConfig/Dilemmas/Reconquest Scenario - Diplomacy/",
+                "Generated/DilemmasConfig/Dilemmas/Reconquest Scenario/",
+                "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/",
+                "Generated/DilemmasConfig/Dilemmas/TechHaven Scenario/",
+                "Generated/DilemmasConfig/Dilemmas/miniSNOPs/"
+              ]
+            },
+            "dispositions": 99,
+            "derived": {}
+          },
+          {
+            "path": "localization/locales/th/batches/020-dynamic-needs-and-promises.json",
+            "sha256": "1947f0aa648bd1e3ae4798dfacfc90d3d47ba907d1e750ca1f0ad3223eb36d59",
+            "caseGroups": {
+              "FP-DYNAMIC": [
+                "Generated/DilemmasConfig/Dilemmas/Builders - Simple Version Snops/",
+                "Generated/DilemmasConfig/Dilemmas/Simple Version Snops/"
+              ]
+            },
+            "dispositions": 48,
+            "derived": {}
+          },
+          {
+            "path": "localization/locales/th/batches/021-dynamic-builders-accidents-negotiation-and-outcomes.json",
+            "sha256": "61515f89f83fbf5e28cb2bab3fb5e5c140b5362768c1364bbc259cd3def8d8c7",
+            "caseGroups": {
+              "FP-DYNAMIC": [
+                "Generated/DilemmasConfig/Dilemmas/Builders Accidents/",
+                "Generated/DilemmasConfig/Dilemmas/Builders Consequences/",
+                "Generated/DilemmasConfig/Dilemmas/Builders Scenario/"
+              ]
+            },
+            "dispositions": 37,
+            "derived": {}
+          },
+          {
+            "path": "localization/locales/th/batches/022-dynamic-main-story-and-winterhome.json",
+            "sha256": "469d57729b3b28d7b0d0e0ce6bbb2bf196657dba3d8a1bdf02780ff9d49c94c3",
+            "caseGroups": {
+              "FP-DYNAMIC": [
+                "Generated/DilemmasConfig/Dilemmas/"
+              ]
+            },
+            "dispositions": 56,
+            "derived": {}
+          },
+          {
+            "path": "localization/locales/th/batches/023-blueprints.json",
+            "sha256": "e021e0d03b17d5d3a9a3e2a8b94eb9b5855f771e2194dc85dc20ac9121852d59",
+            "ordinaryGroups": [
+              "Blueprints"
+            ],
+            "dispositions": 13,
+            "derived": {}
           }
         ],
         "modelVerification": {
           "provider": "openai",
           "model": "gpt-6.1-sol",
           "reasoning": "high",
-          "turnId": "01a1e6e2-80f8-71d3-91f5-8d8d730f9cdc"
+          "turnId": "01a1e6e7-524e-7011-b1cb-acca50bc8d88"
         },
         "measuredUsage": {
-          "phase": "Historical patch notes and shared and scenario Frostland outcomes with immediate editing and static read-back",
+          "phase": "Final dynamic scene authoring, anonymous-address review, special-scene binding and initial ordinary blueprint group",
           "cutoff": "Last session counter before checkpoint write. Commit and reporting tail excluded.",
-          "input_tokens": 3635127,
-          "cached_input_tokens": 3611136,
-          "output_tokens": 9645,
-          "reasoning_output_tokens": 1435,
-          "total_tokens": 3644772
+          "input_tokens": 7205027,
+          "cached_input_tokens": 7166720,
+          "output_tokens": 18913,
+          "reasoning_output_tokens": 2870,
+          "total_tokens": 7223940
         },
         "earlierMeasuredUsage": [
           {
@@ -3985,6 +4060,15 @@
             "output_tokens": 11213,
             "reasoning_output_tokens": 1003,
             "total_tokens": 4886871
+          },
+          {
+            "phase": "Historical patch notes and shared and scenario Frostland outcomes with immediate editing and static read-back",
+            "cutoff": "Last session counter before checkpoint write. Commit and reporting tail excluded.",
+            "input_tokens": 3635127,
+            "cached_input_tokens": 3611136,
+            "output_tokens": 9645,
+            "reasoning_output_tokens": 1435,
+            "total_tokens": 3644772
           }
         ],
         "specialRegistryAuthoringCoverage": {
@@ -3993,7 +4077,7 @@
             "registered": 99
           },
           "FP-DYNAMIC": {
-            "drafted": 1111,
+            "drafted": 1351,
             "registered": 1351
           },
           "FP-CINEMATIC": {
@@ -4003,7 +4087,7 @@
         },
         "dynamicSubstitutionDiagnostics": {
           "status": "Human read of static examples after substituting diagnostic values into compiled LANG templates. Frostpunk formatting and actual argument domains remain unverified.",
-          "views": 37,
+          "views": 47,
           "sourceIds": [
             "english.lang:22415",
             "english.lang:22447",
@@ -4025,8 +4109,81 @@
             "english.lang:3663",
             "english.lang:7837",
             "english.lang:7841",
-            "english.lang:6502"
+            "english.lang:6502",
+            "english.lang:5389",
+            "english.lang:3965",
+            "english.lang:4033",
+            "english.lang:2789",
+            "english.lang:6796",
+            "english.lang:11394"
           ]
+        },
+        "ordinaryGroupsCompleted": [
+          "Blueprints"
+        ],
+        "specialSceneDecisionGate": {
+          "path": "localization/locales/th/special-cases/decisions.json",
+          "sha256": "c99a6e4f4a0da08de0bbc53d4eb666b718dc2149499d8dade7036f2df5269a86",
+          "status": "passed for ordinary translation under the owner rendering-risk decision",
+          "verifiedCases": 11,
+          "negativeChecks": [
+            "Changed compiled special scene text rejected at its case hash.",
+            "Correct placeholder moved outside its conditional branch rejected by the branch-specific token checker."
+          ],
+          "neutralAddressCorrection": {
+            "001-linked-special-scenes.json": [
+              "english.lang:4419"
+            ],
+            "005-scenario-conditionals.json": [
+              "english.lang:2371",
+              "english.lang:2386",
+              "english.lang:2400",
+              "english.lang:2414",
+              "english.lang:2426",
+              "english.lang:2438",
+              "english.lang:2451",
+              "english.lang:2463",
+              "english.lang:2478",
+              "english.lang:2492",
+              "english.lang:2507",
+              "english.lang:2519",
+              "english.lang:2532",
+              "english.lang:2546",
+              "english.lang:2558",
+              "english.lang:2567",
+              "english.lang:2588",
+              "english.lang:2600",
+              "english.lang:2612",
+              "english.lang:2624",
+              "english.lang:4112",
+              "english.lang:4116",
+              "english.lang:4157",
+              "english.lang:4170",
+              "english.lang:4210",
+              "english.lang:4222",
+              "english.lang:4364",
+              "english.lang:4393",
+              "english.lang:4411",
+              "english.lang:4449"
+            ],
+            "021-dynamic-builders-accidents-negotiation-and-outcomes.json": [
+              "english.lang:2629",
+              "english.lang:2634",
+              "english.lang:2639",
+              "english.lang:2644",
+              "english.lang:2649",
+              "english.lang:2654",
+              "english.lang:2789",
+              "english.lang:2793",
+              "english.lang:2798",
+              "english.lang:2861",
+              "english.lang:3065",
+              "english.lang:3070",
+              "english.lang:3776",
+              "english.lang:4124",
+              "english.lang:4142"
+            ]
+          }
         }
       }
     },
