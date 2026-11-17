@@ -3308,7 +3308,7 @@
         "reasoning_output_tokens": 1954,
         "total_tokens": 3033696
       },
-      "nextAction": "Continue direct English-to-Thai translation of complete ordinary groups, next Generated/BlueprintsConfig and Generated/BuildingsConfig. Preserve the authored ability terms and the source-specific usability distinction. Runtime, corpus-wide reviews and packaging remain pending.",
+      "nextAction": "Continue direct Thai authoring from the complete GameErrorsConfig, HintsConfig and InteractionConfig groups, then proceed through the remaining ordinary scene and interface groups.",
       "ownerRenderingDecision": {
         "date": "2026-11-17",
         "scope": "Proceed with Thai text translation while rendering remains unverified. Launch authority and runtime acceptance remain pending."
@@ -3319,17 +3319,17 @@
           "path": "localization/locales/th/translation.json",
           "sha256": "a0e5538e44ed5b4f482a455ff33f3da20bd51e6e17bf3b05734e801cd0980d2d"
         },
-        "command": "python3 -B tools/build_th_draft.py --output dist/th-draft-027",
+        "command": "python3 -B tools/build_th_draft.py --output dist/th-draft-029",
         "verification": {
-          "path": "dist/th-draft-027/verification.json",
-          "sha256": "51c78ee9afa61dfb158ddad0e4fcdd113560e9497280307e27f8993d54eb055b"
+          "path": "dist/th-draft-029/verification.json",
+          "sha256": "22f9eda90c6962ab7c40ae5ca24a5a835c61c38326ece01a13bc99b8f3fbddf3"
         },
         "compiledLang": {
-          "path": "dist/th-draft-027/draft-056b1fdf3bca4790.lang",
-          "sha256": "056b1fdf3bca4790aebfcd0c8da11fe18fef132836f541bf37c9073ad80ce837"
+          "path": "dist/th-draft-029/draft-b5ca048620d6775c.lang",
+          "sha256": "b5ca048620d6775cad2b340667359bad4403a3a872be64803db6e49e6fc7b4c8"
         },
-        "dispositions": 3275,
-        "translatedLangRecords": 2841,
+        "dispositions": 3782,
+        "translatedLangRecords": 3325,
         "intentionalExactValues": [
           "english.lang:3569",
           "english.lang:688",
@@ -3764,7 +3764,30 @@
           "english.lang:1043",
           "english.lang:1077",
           "english.lang:1080",
-          "english.lang:1081"
+          "english.lang:1081",
+          "english.lang:1214",
+          "english.lang:1215",
+          "english.lang:1216",
+          "english.lang:1217",
+          "english.lang:1218",
+          "english.lang:1219",
+          "english.lang:1220",
+          "english.lang:1221",
+          "english.lang:1222",
+          "english.lang:1223",
+          "english.lang:1224",
+          "english.lang:1225",
+          "english.lang:1226",
+          "english.lang:1227",
+          "english.lang:1228",
+          "english.lang:1229",
+          "english.lang:1230",
+          "english.lang:1231",
+          "english.lang:1232",
+          "english.lang:11502",
+          "english.lang:11532",
+          "english.lang:11564",
+          "english.lang:11604"
         ],
         "nativeUnitsAuthored": 0,
         "subtitleCues": 59,
@@ -4174,22 +4197,47 @@
             ],
             "dispositions": 196,
             "derived": {}
+          },
+          {
+            "path": "localization/locales/th/batches/028-blueprint-and-building-config.json",
+            "sha256": "8dfdd3d3e207bcd4d4b1fec604167063a16b27e68e256b5ad985129e265dae8d",
+            "ordinaryGroups": [
+              "Generated/BlueprintsConfig",
+              "Generated/BuildingsConfig"
+            ],
+            "dispositions": 120,
+            "derived": {}
+          },
+          {
+            "path": "localization/locales/th/batches/029-needs-diaries-and-endless-mode.json",
+            "sha256": "1541f79cff30e95c70fddcd046ff6098bd33af409d731450f1247cc3e7ae5473",
+            "ordinaryGroups": [
+              "Generated/CitizenNeedsConfig",
+              "Generated/ComponentSets",
+              "Generated/DiaryConfig",
+              "Generated/EconomyConfig",
+              "Generated/EndlessModeConfig",
+              "Generated/EnvironmentConfig",
+              "Generated/GameConfig"
+            ],
+            "dispositions": 387,
+            "derived": {}
           }
         ],
         "modelVerification": {
           "provider": "openai",
           "model": "gpt-6.1-sol",
           "reasoning": "high",
-          "turnId": "01a1e6f6-3cf7-7413-bd61-56edf77b674a"
+          "turnId": "01a1e6fc-ebca-7ef3-8446-de555c6e6ac2"
         },
         "measuredUsage": {
-          "phase": "Expeditions, common controls, abilities and activity/statistic text with immediate paired/native review and static read-back",
+          "phase": "Thai production, building, citizen needs, diary, economy and Endless Mode text authoring",
           "cutoff": "Last session counter before checkpoint write. Commit and reporting tail excluded.",
-          "input_tokens": 7146807,
-          "cached_input_tokens": 7113472,
-          "output_tokens": 14839,
-          "reasoning_output_tokens": 2761,
-          "total_tokens": 7161646
+          "input_tokens": 468698,
+          "cached_input_tokens": 409728,
+          "output_tokens": 5527,
+          "reasoning_output_tokens": 145,
+          "total_tokens": 474225
         },
         "earlierMeasuredUsage": [
           {
@@ -4263,6 +4311,15 @@
             "output_tokens": 13938,
             "reasoning_output_tokens": 2034,
             "total_tokens": 5877400
+          },
+          {
+            "phase": "Expeditions, common controls, abilities and activity/statistic text with immediate paired/native review and static read-back",
+            "cutoff": "Last session counter before checkpoint write. Commit and reporting tail excluded.",
+            "input_tokens": 7146807,
+            "cached_input_tokens": 7113472,
+            "output_tokens": 14839,
+            "reasoning_output_tokens": 2761,
+            "total_tokens": 7161646
           }
         ],
         "specialRegistryAuthoringCoverage": {
@@ -4328,7 +4385,16 @@
           "Generated/AbilitiesConfig",
           "Generated/AgentStatisticsConfig",
           "Generated/AlignmentConfig",
-          "Generated/BehaviourSystemConfig"
+          "Generated/BehaviourSystemConfig",
+          "Generated/BlueprintsConfig",
+          "Generated/BuildingsConfig",
+          "Generated/CitizenNeedsConfig",
+          "Generated/ComponentSets",
+          "Generated/DiaryConfig",
+          "Generated/EconomyConfig",
+          "Generated/EndlessModeConfig",
+          "Generated/EnvironmentConfig",
+          "Generated/GameConfig"
         ],
         "specialSceneDecisionGate": {
           "path": "localization/locales/th/special-cases/decisions.json",
