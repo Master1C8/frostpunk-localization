@@ -1,0 +1,1510 @@
+{
+  "schemaVersion": 1,
+  "locale": "th",
+  "reviewer": {
+    "provider": "openai",
+    "name": "gpt-6.1-sol",
+    "reasoning": "high"
+  },
+  "reviewKind": "Coordinator paired semantic audit, partial coverage",
+  "modelVerificationTurnId": "01a1e8c5-48a2-7452-b1bc-14c2c0c2ad7d",
+  "manifest": {
+    "path": "dist/th-semantic-preflight-20261117/manifest.json",
+    "sha256": "84db50d4d8a2d8e2382d89c0863443d6113c4316b1d11b7c79c1bdca72f54816"
+  },
+  "targetLangSha256": "db154be3ebec4c69eb8bc678fba6f48f35b227ab7583fbc7460d7e498a72a326",
+  "nativeDraftSha256": "c61951e6bf0392e2d27923e0d9026575692e49919479163a8dd762f8b7f94ba3",
+  "ranges": [
+    {
+      "first": 14001,
+      "last": 14528
+    }
+  ],
+  "nativeContexts": [],
+  "langReviewed": 528,
+  "nativeReviewed": 0,
+  "reviewedIdsSha256": "a453ecbed5f0499495ec69a9c98e23ba16dba4b8f69a11896d32bb60b43a7fd9",
+  "reviewedPairedRowsSha256": "94eb301af6dd31ef3f6cabe4444512f6c275cc1bcaf607ece57b0a35a84b16b7",
+  "regressionsReviewedInScope": 4,
+  "findings": [
+    {
+      "id": "english.lang:14003",
+      "reason": "Refer to the entire named Basic Facilities quest, which includes providing shelter and researching the foragers building.",
+      "proposal": "ทำภารกิจ “สิ่งก่อสร้างพื้นฐาน” ให้เสร็จ",
+      "sourceUtf16Sha256": "a65ab2da0b82983bacc4a7abd481c55a4cc6deb8b98762732845f73f44316529",
+      "reviewedTargetUtf16Sha256": "9bb520c7f9223f0290ac99b3973d34fa215a7cb3d358cf36416debff71f96866"
+    },
+    {
+      "id": "english.lang:14017",
+      "reason": "Keep the two alternative requests distinct. Supplies are general provisions and materials rather than the named Food Rations resource.",
+      "proposal": "สร้างสถานีโทรเลขแล้วขอกำลังคนหรือสิ่งของเพิ่มเติม",
+      "sourceUtf16Sha256": "6d559de3cad3a573a5070f025a89f10ac48d4117eedd55b8a7992fdda065798f",
+      "reviewedTargetUtf16Sha256": "73ec9f4f295a0b681416c6be7d4e6262922d37891652a18b6fafc27bea01b920"
+    },
+    {
+      "id": "english.lang:14022",
+      "reason": "Keep the two alternative requests distinct. Supplies are general provisions and materials rather than the named Food Rations resource.",
+      "proposal": "สร้างสถานีโทรเลขแล้วขอกำลังคนหรือสิ่งของเพิ่มเติม",
+      "sourceUtf16Sha256": "6d559de3cad3a573a5070f025a89f10ac48d4117eedd55b8a7992fdda065798f",
+      "reviewedTargetUtf16Sha256": "73ec9f4f295a0b681416c6be7d4e6262922d37891652a18b6fafc27bea01b920"
+    },
+    {
+      "id": "english.lang:14039",
+      "reason": "The goal is to wait for the rescue to come. Keep the distinct icebreaker arrival in the display name.",
+      "proposal": "รอให้ความช่วยเหลือมาถึง",
+      "sourceUtf16Sha256": "7c344ec0d9202237b7e6adc32b0def31d0dc61b3bccbbc9b6fe92d884625881a",
+      "reviewedTargetUtf16Sha256": "9ccee08c7a51ef7e5f2f8621e8ae99e60b6af5c8b9829dbbbcbe67e2ccb6fd39"
+    },
+    {
+      "id": "english.lang:14047",
+      "reason": "Use the idiomatic locative with the construction site. Keep turning on the heating distinct from keeping it on in 14002.",
+      "proposal": "เปิดระบบทำความร้อนในพื้นที่ก่อสร้าง",
+      "sourceUtf16Sha256": "334a19f45eebf896de1b908df2702a863738d70f4c0e1307eab14cbfae879d16",
+      "reviewedTargetUtf16Sha256": "db81b2964287b5becfc967f8905938db860a0cbac68e19412e16341450d63649"
+    },
+    {
+      "id": "english.lang:14049",
+      "reason": "Use the idiomatic locative with the construction site. Keep turning on the heating distinct from keeping it on in 14002.",
+      "proposal": "เปิดระบบทำความร้อนในพื้นที่ก่อสร้าง",
+      "sourceUtf16Sha256": "334a19f45eebf896de1b908df2702a863738d70f4c0e1307eab14cbfae879d16",
+      "reviewedTargetUtf16Sha256": "db81b2964287b5becfc967f8905938db860a0cbac68e19412e16341450d63649"
+    },
+    {
+      "id": "english.lang:14051",
+      "reason": "Keep both site labels in the compound. The Workers Camp map label and the description of workers who fled Site 120 identify this location.",
+      "proposal": "กลับไปยังค่ายคนงานจากพื้นที่ก่อสร้าง 120 แล้วตัดสินชะตากรรมของพวกเขา",
+      "sourceUtf16Sha256": "dde9ba721d329f6ccd42def1e9651359bd4512678f6b76932657e42eef0fcf6d",
+      "reviewedTargetUtf16Sha256": "f9e458e461ef469ca893b5979ae4d4ca60b0317041b3d920bcb274ec05d589a9"
+    },
+    {
+      "id": "english.lang:14108",
+      "reason": "The quest objective requires constructing the union building. Use its established structure wording from the law and building description.",
+      "proposal": "สร้างที่ทำการสหภาพแรงงาน",
+      "sourceUtf16Sha256": "15c90e88e637cd996a99bbd2588333088f3f2a24a24d3bbaa414c2cdb717e8fe",
+      "reviewedTargetUtf16Sha256": "fbe902408426655abe18f1d7b312672ddc580296368e824f7438f514de2de29f"
+    },
+    {
+      "id": "english.lang:14110",
+      "reason": "The quest objective requires constructing the union building. Use its established structure wording from the law and building description.",
+      "proposal": "สร้างที่ทำการสหภาพแรงงาน",
+      "sourceUtf16Sha256": "15c90e88e637cd996a99bbd2588333088f3f2a24a24d3bbaa414c2cdb717e8fe",
+      "reviewedTargetUtf16Sha256": "fbe902408426655abe18f1d7b312672ddc580296368e824f7438f514de2de29f"
+    },
+    {
+      "id": "english.lang:14127",
+      "reason": "Make the suspension explicitly about using the pills, as specified in the objective.",
+      "proposal": "งดใช้ยาเม็ดโคเคน",
+      "sourceUtf16Sha256": "d0fe7898d0d939e8905324a092d1f924620e529cac5a83205ffe5881829e7842",
+      "reviewedTargetUtf16Sha256": "9b7482f2f875c2b51d4874ea75e4d95920b74e38cc63f01fc0ca9e3416b86026"
+    },
+    {
+      "id": "english.lang:14133",
+      "reason": "Preserve saving our people, matching the separate survival condition.",
+      "proposal": "ช่วยคนของเราให้รอด",
+      "sourceUtf16Sha256": "eb82425a684944b27358ce33ed89aed239e6d94c1b77f40ad518b7150670d072",
+      "reviewedTargetUtf16Sha256": "365c894d40cf3a6860fb9a4963216e639e4fbf8a22bc22ef64a77bd9b50f0e95"
+    },
+    {
+      "id": "english.lang:14135",
+      "reason": "Retain the multiple incoming refugee groups, without adding a count.",
+      "proposal": "รอกลุ่มผู้ลี้ภัยที่กำลังเดินทางมา",
+      "sourceUtf16Sha256": "7047a3632ed8de34f85901b76a92031ae80a6ac772a3fcf4a321b3cea59f326c",
+      "reviewedTargetUtf16Sha256": "4e081e536c889b579e023f88e29f624d6b3e4bca651e8c295d69bcdc294a9650"
+    },
+    {
+      "id": "english.lang:14145",
+      "reason": "The objective requires feeding everyone who is hungry. Looking for or merely obtaining food is weaker and is separately expressed in the stockpile objectives.",
+      "proposal": "ให้อาหารทุกคนที่กำลังหิว",
+      "sourceUtf16Sha256": "aa662fd4617eae0fdcba11f48afa3ca8eef449c7838fe925ce3052b075e695b9",
+      "reviewedTargetUtf16Sha256": "bb57bd547d8443b358e0518b04bcea328579bc2b79afb519157840303d53c587"
+    },
+    {
+      "id": "english.lang:14159",
+      "reason": "Match the same objective in the Default quests and preserve building the seat and assigning staff.",
+      "proposal": "สร้างที่ทำการของผู้พิทักษ์ศรัทธาและจัดคนเข้าประจำการ",
+      "sourceUtf16Sha256": "e51d9045e8acb0487f9dc4abd682fde37cd7aea72e4ef52d40add961aae741f9",
+      "reviewedTargetUtf16Sha256": "33ce895af9382b336a03e729a3368be40ecb8f4339cb7a347fd541afb4c1287b"
+    },
+    {
+      "id": "english.lang:14205",
+      "reason": "Use a natural phrase for the location. The engineers must be present at the Dreadnought site.",
+      "proposal": "ให้มีวิศวกรอยู่ในบริเวณที่ตั้งเดรดนอต",
+      "sourceUtf16Sha256": "0e54a965acb8111f3d696da551b9f7a5564c84783ddb4d4d16698bf22deafaa8",
+      "reviewedTargetUtf16Sha256": "9ead583241355a1a05e34489400941a552880365763bb1858ab9c79cdcf8c06f"
+    },
+    {
+      "id": "english.lang:14206",
+      "reason": "Preserve one Steam Core with the reviewed classifier and connect the resource to fitting out the ship.",
+      "proposal": "ส่งแกนไอน้ำหนึ่งแกนไปใช้ปรับปรุงเดรดนอต",
+      "sourceUtf16Sha256": "c71e34017137abef225bf3b85afeaa3e84297921904eb4faaad34dcb4e16bb41",
+      "reviewedTargetUtf16Sha256": "f1c2f72188f623691baa1f94b7226d8fe86ca16a81099dcbc743507d12c06957"
+    },
+    {
+      "id": "english.lang:14207",
+      "reason": "The steel is for fitting out the ship. Match the related story text and the adjacent Steam Core objective.",
+      "proposal": "ส่งเหล็กกล้าไปใช้ปรับปรุงเดรดนอต",
+      "sourceUtf16Sha256": "f2f96947c424abb1b66ffff7d76ee2b6b9a0562b5efc3371a0d25ed943cf1c47",
+      "reviewedTargetUtf16Sha256": "e79a35f3d725c39236cecd84d02418abbe3b0bf1ffb691b0299bef32322cd749"
+    },
+    {
+      "id": "english.lang:14211",
+      "reason": "The conversion uses additional ship levels for cabins. Match the Dreadnought descriptions and preserve the optional status.",
+      "proposal": "(เลือกทำได้) ปรับพื้นที่บนชั้นอื่น ๆ ของเดรดนอตให้เป็นห้องพักเพิ่ม",
+      "sourceUtf16Sha256": "473004acc830984a8c4d493d50ff5fcfd168ca5651dca603c9f470a36166d0ff",
+      "reviewedTargetUtf16Sha256": "38a1b7fec8289dc456fb182fac022859a07b989a7cbc557429bd65f8abfb6103"
+    },
+    {
+      "id": "english.lang:14215",
+      "reason": "Preserve the closing span of several hours.",
+      "proposal": "ช่วงชั่วโมงท้าย ๆ",
+      "sourceUtf16Sha256": "05e68f11abd758670ff2a5c29753f89cf8bab28193954e4a43046785a4599523",
+      "reviewedTargetUtf16Sha256": "1f89ffd4556fa34fe831410df91a01214c22b69672f7f03e5aed3dc9b63c6b64"
+    },
+    {
+      "id": "english.lang:14217",
+      "reason": "The conversion uses additional ship levels for cabins. Match the Dreadnought descriptions and preserve the optional status.",
+      "proposal": "(เลือกทำได้) ปรับพื้นที่บนชั้นอื่น ๆ ของเดรดนอตให้เป็นห้องพักเพิ่ม",
+      "sourceUtf16Sha256": "473004acc830984a8c4d493d50ff5fcfd168ca5651dca603c9f470a36166d0ff",
+      "reviewedTargetUtf16Sha256": "38a1b7fec8289dc456fb182fac022859a07b989a7cbc557429bd65f8abfb6103"
+    },
+    {
+      "id": "english.lang:14226",
+      "reason": "Retain saving the children and keep the all and fifty shipment goals distinct.",
+      "proposal": "ช่วยเด็ก ๆ ให้รอด",
+      "sourceUtf16Sha256": "d55a1c32576e3444c5ebb7deb92304e36b1b9f3cf89a898f46bf8ba3164f493d",
+      "reviewedTargetUtf16Sha256": "71cd7dd8a7b32c870801c9571a0c032c22ac9b5f238584076f91bee2cd9cafcc"
+    },
+    {
+      "id": "english.lang:14230",
+      "reason": "Retain saving the children and keep the all and fifty shipment goals distinct.",
+      "proposal": "ช่วยเด็ก ๆ ให้รอด",
+      "sourceUtf16Sha256": "d55a1c32576e3444c5ebb7deb92304e36b1b9f3cf89a898f46bf8ba3164f493d",
+      "reviewedTargetUtf16Sha256": "71cd7dd8a7b32c870801c9571a0c032c22ac9b5f238584076f91bee2cd9cafcc"
+    },
+    {
+      "id": "english.lang:14237",
+      "reason": "The typed worker count refers to the Worker class. Keep the next transport, at least one and the exact trailing space.",
+      "proposal": "ส่งกรรมกรอย่างน้อย 1 คนไปยังเดรดนอตพร้อมขบวนขนส่งเที่ยวถัดไป ",
+      "sourceUtf16Sha256": "4c0d4a7273a303ff81d0ccc9d44c4848137026634066cb5e92cf3dee62b98916",
+      "reviewedTargetUtf16Sha256": "3fd04e4ecbe2374bc3c405246fd8dc3b263a82d08a84686ca93e0970c321586a"
+    },
+    {
+      "id": "english.lang:14241",
+      "reason": "Use wording that explicitly retains saving everyone.",
+      "proposal": "ช่วยทุกคนให้รอด",
+      "sourceUtf16Sha256": "6f96ada13a90146dd87885c84b2ed2df31f468af286825dad2f6a5a06bbae2cb",
+      "reviewedTargetUtf16Sha256": "870983f185ddeb8a9850c1e5e831b4a8ff854d16538c0fe49af30136ff27a900"
+    },
+    {
+      "id": "english.lang:14244",
+      "reason": "The objective requires feeding everyone who is hungry. Looking for or merely obtaining food is weaker and is separately expressed in the stockpile objectives.",
+      "proposal": "ให้อาหารทุกคนที่กำลังหิว",
+      "sourceUtf16Sha256": "edfaf3a49c023a216c97ee455f177b1f10c7bc2e952ef3d34e10355a5087dc96",
+      "reviewedTargetUtf16Sha256": "bb57bd547d8443b358e0518b04bcea328579bc2b79afb519157840303d53c587"
+    },
+    {
+      "id": "english.lang:14247",
+      "reason": "The objective requires feeding everyone who is hungry. Looking for or merely obtaining food is weaker and is separately expressed in the stockpile objectives.",
+      "proposal": "ให้อาหารทุกคนที่กำลังหิว",
+      "sourceUtf16Sha256": "edfaf3a49c023a216c97ee455f177b1f10c7bc2e952ef3d34e10355a5087dc96",
+      "reviewedTargetUtf16Sha256": "bb57bd547d8443b358e0518b04bcea328579bc2b79afb519157840303d53c587"
+    },
+    {
+      "id": "english.lang:14250",
+      "reason": "The objective requires feeding everyone who is hungry. Looking for or merely obtaining food is weaker and is separately expressed in the stockpile objectives.",
+      "proposal": "ให้อาหารทุกคนที่กำลังหิว",
+      "sourceUtf16Sha256": "edfaf3a49c023a216c97ee455f177b1f10c7bc2e952ef3d34e10355a5087dc96",
+      "reviewedTargetUtf16Sha256": "bb57bd547d8443b358e0518b04bcea328579bc2b79afb519157840303d53c587"
+    },
+    {
+      "id": "english.lang:14254",
+      "reason": "The objective requires feeding everyone who is hungry. Looking for or merely obtaining food is weaker and is separately expressed in the stockpile objectives.",
+      "proposal": "ให้อาหารทุกคนที่กำลังหิว",
+      "sourceUtf16Sha256": "edfaf3a49c023a216c97ee455f177b1f10c7bc2e952ef3d34e10355a5087dc96",
+      "reviewedTargetUtf16Sha256": "bb57bd547d8443b358e0518b04bcea328579bc2b79afb519157840303d53c587"
+    },
+    {
+      "id": "english.lang:14258",
+      "reason": "The objective requires feeding everyone who is hungry. Looking for or merely obtaining food is weaker and is separately expressed in the stockpile objectives.",
+      "proposal": "ให้อาหารทุกคนที่กำลังหิว",
+      "sourceUtf16Sha256": "edfaf3a49c023a216c97ee455f177b1f10c7bc2e952ef3d34e10355a5087dc96",
+      "reviewedTargetUtf16Sha256": "bb57bd547d8443b358e0518b04bcea328579bc2b79afb519157840303d53c587"
+    },
+    {
+      "id": "english.lang:14301",
+      "reason": "Make habitability in the title refer to warmth. The adjacent objective specifies the exact Liveable temperature threshold.",
+      "proposal": "ทำให้บ้านอุ่นพออยู่ได้",
+      "sourceUtf16Sha256": "dff6e51f694aafc16b8f90ca657809a76af4c107ec73f89b843b1375dbaadc7a",
+      "reviewedTargetUtf16Sha256": "098be3327c4e963dda9c9e3f1eccf2d27769c3d30d7614ba27e3dbe3e8cbd8a0"
+    },
+    {
+      "id": "english.lang:14303",
+      "reason": "Make habitability in the title refer to warmth. The adjacent objective specifies the exact Liveable temperature threshold.",
+      "proposal": "ทำให้บ้านอุ่นพออยู่ได้",
+      "sourceUtf16Sha256": "dff6e51f694aafc16b8f90ca657809a76af4c107ec73f89b843b1375dbaadc7a",
+      "reviewedTargetUtf16Sha256": "098be3327c4e963dda9c9e3f1eccf2d27769c3d30d7614ba27e3dbe3e8cbd8a0"
+    },
+    {
+      "id": "english.lang:14305",
+      "reason": "Use the natural Thai expression for maintaining home warmth, distinct from first reaching the threshold.",
+      "proposal": "รักษาความอบอุ่นในบ้านไว้",
+      "sourceUtf16Sha256": "eba9140c25dd056aafb54a766d3cf85c91c44facbdfe7b8cc29a9ef05c88b72d",
+      "reviewedTargetUtf16Sha256": "b83f8dbf2310de8a4126d75b4cb8a36abf3da2aa648c61e259fc1c09cef6c27b"
+    },
+    {
+      "id": "english.lang:14307",
+      "reason": "Use the natural Thai expression for maintaining home warmth, distinct from first reaching the threshold.",
+      "proposal": "รักษาความอบอุ่นในบ้านไว้",
+      "sourceUtf16Sha256": "eba9140c25dd056aafb54a766d3cf85c91c44facbdfe7b8cc29a9ef05c88b72d",
+      "reviewedTargetUtf16Sha256": "b83f8dbf2310de8a4126d75b4cb8a36abf3da2aa648c61e259fc1c09cef6c27b"
+    },
+    {
+      "id": "english.lang:14309",
+      "reason": "Make habitability in the title refer to warmth. The adjacent objective specifies the exact Liveable temperature threshold.",
+      "proposal": "ทำให้บ้านอุ่นพออยู่ได้",
+      "sourceUtf16Sha256": "dff6e51f694aafc16b8f90ca657809a76af4c107ec73f89b843b1375dbaadc7a",
+      "reviewedTargetUtf16Sha256": "098be3327c4e963dda9c9e3f1eccf2d27769c3d30d7614ba27e3dbe3e8cbd8a0"
+    },
+    {
+      "id": "english.lang:14311",
+      "reason": "Make habitability in the title refer to warmth. The adjacent objective specifies the exact Liveable temperature threshold.",
+      "proposal": "ทำให้บ้านอุ่นพออยู่ได้",
+      "sourceUtf16Sha256": "dff6e51f694aafc16b8f90ca657809a76af4c107ec73f89b843b1375dbaadc7a",
+      "reviewedTargetUtf16Sha256": "098be3327c4e963dda9c9e3f1eccf2d27769c3d30d7614ba27e3dbe3e8cbd8a0"
+    },
+    {
+      "id": "english.lang:14329",
+      "reason": "The objective requires feeding everyone who is hungry. Looking for or merely obtaining food is weaker and is separately expressed in the stockpile objectives.",
+      "proposal": "ให้อาหารทุกคนที่กำลังหิว",
+      "sourceUtf16Sha256": "edfaf3a49c023a216c97ee455f177b1f10c7bc2e952ef3d34e10355a5087dc96",
+      "reviewedTargetUtf16Sha256": "bb57bd547d8443b358e0518b04bcea328579bc2b79afb519157840303d53c587"
+    },
+    {
+      "id": "english.lang:14332",
+      "reason": "The objective requires feeding everyone who is hungry. Looking for or merely obtaining food is weaker and is separately expressed in the stockpile objectives.",
+      "proposal": "ให้อาหารทุกคนที่กำลังหิว",
+      "sourceUtf16Sha256": "edfaf3a49c023a216c97ee455f177b1f10c7bc2e952ef3d34e10355a5087dc96",
+      "reviewedTargetUtf16Sha256": "bb57bd547d8443b358e0518b04bcea328579bc2b79afb519157840303d53c587"
+    },
+    {
+      "id": "english.lang:14353",
+      "reason": "Use a natural fracture term for the map. Preserve its limited protection from the weather and the exact paragraph break.",
+      "proposal": "แผนที่ฉากโรงเก็บรักษาต้นกล้า\n\nรอยแตกในน้ำแข็งที่ช่วยป้องกันผลกระทบจากสภาพอากาศได้บ้าง",
+      "sourceUtf16Sha256": "4414f8ae97b8e78ec6dc49959063207f20a5f591d2726532c186741a962f4401",
+      "reviewedTargetUtf16Sha256": "620c9f3a3c9955a895b5dacd6660661196280f6b9b848f09edcebaa4cd89cd3c"
+    },
+    {
+      "id": "english.lang:14354",
+      "reason": "Match the displayed Ice Crack map name to the description.",
+      "proposal": "รอยแตกในน้ำแข็ง",
+      "sourceUtf16Sha256": "b40024d0c3e856dea7918c457f7dce4ab1f4fd7b215acecbeeefb1c8b2ee71b4",
+      "reviewedTargetUtf16Sha256": "c0c85504660b841757d0fd7b606ee8e3bd1bbc316a34e220357b768679013596"
+    },
+    {
+      "id": "english.lang:14363",
+      "reason": "Use an idiomatic phrase for the chosen weather period. Preserve the population goal and the storm survival goal separately.",
+      "proposal": "เพิ่มประชากรให้ถึง 400 คนก่อนช่วงสภาพอากาศที่เลือกจะสิ้นสุดเพื่อชนะฉากนี้",
+      "sourceUtf16Sha256": "3f0c0b1301d6f3bb8718271bd85aa10dfea8d2caf23505de17eb0f54898d2a1c",
+      "reviewedTargetUtf16Sha256": "06528ae5669c1c3be1749d537d5121fbe2f5a1fef5d84e90ddbb02f647fbe50f"
+    },
+    {
+      "id": "english.lang:14365",
+      "reason": "Use an idiomatic phrase for the chosen weather period. Preserve the population goal and the storm survival goal separately.",
+      "proposal": "พายุจะมาเมื่อช่วงสภาพอากาศที่เลือกสิ้นสุดลง เอาชีวิตรอดจนจบเพื่อชนะฉากนี้",
+      "sourceUtf16Sha256": "f25464263dd8b8bef61cdc0f3d41112fe703c3956492b53c1b7fbf4102fabd89",
+      "reviewedTargetUtf16Sha256": "180547c0a847a1329a5535f6647efc007963dc716e6ce82beee571f5ece8ec1c"
+    },
+    {
+      "id": "english.lang:14377",
+      "reason": "State explicitly that neither law branch is available in this configuration.",
+      "proposal": "ผู้คนใช้กฎหมายไม่ได้ทั้งฝ่ายศรัทธาและฝ่ายระเบียบ",
+      "sourceUtf16Sha256": "9c547281ff22da8a11814709117816a211123d27e39b7b2cd6a2e37d85569c94",
+      "reviewedTargetUtf16Sha256": "ddd29684c7441c0cd8dbc8b10fd1de6a1a855511d7913ee68863fb9eb1d3d373"
+    },
+    {
+      "id": "english.lang:14390",
+      "reason": "Preserve the deliberate reservation of the Generator's protection and make the Generator the explicit object of the seizure.",
+      "proposal": "ความปลอดภัยจากเครื่องกำเนิดความร้อนถูกสงวนไว้ให้คนมั่งคั่งเท่านั้น เรายึดเครื่องกำเนิดนี้มาเพื่อสร้างเมืองที่ทุกคนเท่าเทียมกัน แต่เราจะรับทุกคนที่มาขอที่พักพิงได้หรือ",
+      "sourceUtf16Sha256": "2e17298ff254a667f6990364629ee713aa59031cbfbc2df8d537a6f698365f4e",
+      "reviewedTargetUtf16Sha256": "41a1399e1e4b2bc8ab51b0db7f18bc5c7e3d6c8f41b23955ba8306fe99304f19"
+    },
+    {
+      "id": "english.lang:14396",
+      "reason": "Preserve building the city as a means of surviving, with the later explicit rescue of the city and our lives kept intact.",
+      "proposal": "เราสร้างเมืองนี้ขึ้นมาเพื่อให้รอดจากฤดูหนาวอันยาวนาน ตอนนี้เราต้องแข่งกับเวลาเพื่อช่วยเมือง – และชีวิตของพวกเรา – ให้พ้นจากหายนะที่กำลังมาถึง",
+      "sourceUtf16Sha256": "0b85c994e3d0f2d406652401e0fa8dcf77d97e519d0cdf074e5492b1890033c1",
+      "reviewedTargetUtf16Sha256": "2718ddb7dae989ad76931eb2e8b99e17c866ec1385a260ba7008d7ca21f0a774"
+    },
+    {
+      "id": "english.lang:14412",
+      "reason": "Match the established Steam Core classifier in both resource lists. Retain the five ordered lines and exact quantities.",
+      "proposal": "ถ่านหิน 50 หน่วย\nอาหารดิบ 80 หน่วย\nไม้ 30 หน่วย\nเหล็กกล้า 20 หน่วย\nแกนไอน้ำ 2 แกน",
+      "sourceUtf16Sha256": "f7cbbf8fbf1a319db76f08dd67e02687148dfd9c5609ad8619473810538b5dcd",
+      "reviewedTargetUtf16Sha256": "12826fe8da4a99cdb735073a87ac97b43ea5426f6a79ff410a8652e6a47b221c"
+    },
+    {
+      "id": "english.lang:14414",
+      "reason": "Match the established Steam Core classifier in both resource lists. Retain the five ordered lines and exact quantities.",
+      "proposal": "ถ่านหิน 50 หน่วย\nอาหารดิบ 80 หน่วย\nไม้ 30 หน่วย\nเหล็กกล้า 20 หน่วย\nแกนไอน้ำ 2 แกน",
+      "sourceUtf16Sha256": "f7cbbf8fbf1a319db76f08dd67e02687148dfd9c5609ad8619473810538b5dcd",
+      "reviewedTargetUtf16Sha256": "12826fe8da4a99cdb735073a87ac97b43ea5426f6a79ff410a8652e6a47b221c"
+    }
+  ],
+  "completeGroups": [
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenario Builders/Entries/CUT [Builders] Heat construction site 2",
+      "records": 2,
+      "orderedIdsSha256": "0cdaf97eebfd8ffa2f1e07c567ebe21d207ee99eae02efe9e524ce3452f3bb97"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenario Builders/Entries/[Builders] 001 BASIC FACILITIES EXTENDED",
+      "records": 5,
+      "orderedIdsSha256": "6684c1748541a79e21271faf7204d847a48ee08f8b3f4013d625cb06684e8476"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenario Builders/Entries/[Builders] 001 BASIC FACILITIES",
+      "records": 5,
+      "orderedIdsSha256": "962e92b87ef1cb93d36f39767c09d648357e59231fb78d18c20769517f22ef15"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenario Builders/Entries/[Builders] 002 DOCK INFRASTRUCTURE EXTENDED",
+      "records": 5,
+      "orderedIdsSha256": "efabd00570325e82d42274c6818535d912b8a339a9edf33194423a5e9fde64a5"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenario Builders/Entries/[Builders] 002 DOCK INFRASTRUCTURE",
+      "records": 5,
+      "orderedIdsSha256": "0275eb41d98ca7c26268c2b16e2a72b98825268a5089b2a9c4e931eabb74a40f"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenario Builders/Entries/[Builders] 003 GENERATOR CONSTRUCTION SITE",
+      "records": 4,
+      "orderedIdsSha256": "974b6ee3fd610cb3126cfc35f4cbeb43109de37a306d0894b5cf72d76d592a0c"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenario Builders/Entries/[Builders] 004 GENERATOR FOUNDATIONS",
+      "records": 4,
+      "orderedIdsSha256": "a0716dfe2a3c55fa57c2a1703468b4ce7f646ae0566c4ed193a72b0ce047cfc8"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenario Builders/Entries/[Builders] 005 GENERATOR HEART",
+      "records": 4,
+      "orderedIdsSha256": "c0e3c44c56ad8d0b39c91d95b86ca95476297d8ebcfdbba9b3e151831dc36b4b"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenario Builders/Entries/[Builders] 006 GENERATOR FINALIZATION",
+      "records": 2,
+      "orderedIdsSha256": "57a7c87912b5f40221678e32a51534505b9e53e4a766151f6cb20747ab876205"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenario Builders/Entries/[Builders] 006a Upgrade the Generator",
+      "records": 1,
+      "orderedIdsSha256": "9e853ef1af29e9a4ecf79aa0b7c292feabeec9dd69a21225dc071447261e52f5"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenario Builders/Entries/[Builders] 007 SURVIVE",
+      "records": 2,
+      "orderedIdsSha256": "c80fcaf7499a9cc7632a2ae48f7918837564d8478a985991d9c4b2bdd4d3766e"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenario Builders/Entries/[Builders] Better food",
+      "records": 3,
+      "orderedIdsSha256": "4f4611bad6947233dc3999ed95090603746fe38405ccb7be24a7c4158393ce53"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenario Builders/Entries/[Builders] Dismantle guard posts",
+      "records": 3,
+      "orderedIdsSha256": "0e59ab97908b4cc36e90feb0c1ef7af37a023f5bcea718044849b3e04660afad"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenario Builders/Entries/[Builders] Heat construction site (no research)",
+      "records": 2,
+      "orderedIdsSha256": "0a84e087be06225c6d06f689e90cd66d5892220f64473ca927e65d7ac0680207"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenario Builders/Entries/[Builders] Heat construction site (research)",
+      "records": 2,
+      "orderedIdsSha256": "771d23f2acf0b604bfaa9b537e659d81cbb31ec78ac48700322783dae50764e9"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenario Builders/Entries/[Builders] New Allerton survivors",
+      "records": 2,
+      "orderedIdsSha256": "718aade050dd67fb34e6ce3e9d57f8ec1a5cba04f14f1c183420bdb71cd0ae52"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenario Builders/Entries/[Builders] New Allerton",
+      "records": 2,
+      "orderedIdsSha256": "cfab51c8451380cc0f8855233add64d046e26ef346caf79561101f9a7bd31efd"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenario Builders/Entries/[Builders] No more soup",
+      "records": 3,
+      "orderedIdsSha256": "3acf730445fcf1c9341e0a006b7e7aff3d85b5e9f4bce7adcf5e460057065b17"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenario Builders/Entries/[Builders] Open Bath House",
+      "records": 2,
+      "orderedIdsSha256": "95a483348fe1dbe5dee507e15ba64e6f70bd68ca45ca547de2994aacfedba7f9"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenario Builders/Entries/[Builders] Open Care House",
+      "records": 2,
+      "orderedIdsSha256": "1c98bc8e481a0d60d2e75998c2c2414a1d3a7a76013664cf1eb9185bcf6bef29"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenario Builders/Entries/[Builders] Open House of Pleasure",
+      "records": 4,
+      "orderedIdsSha256": "46126334d9a75e54c3aaa60bd4332c41e9c1cc1a4b0a84ccd582fed9ff8296c3"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenario Builders/Entries/[Builders] Open Public House",
+      "records": 3,
+      "orderedIdsSha256": "36b8530b0bcfdcc5b2c84b31818bddf23a3552e6add4012223ce8719b70a375b"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenario Builders/Entries/[Builders] Pass Abolition of Privileges",
+      "records": 1,
+      "orderedIdsSha256": "f605dec414f5b76932403b2f2b593eedd423bc91f7bef7eb4483293974de5a0e"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenario Builders/Entries/[Builders] Pass Comfortable Quaters",
+      "records": 1,
+      "orderedIdsSha256": "2a590e8bcc443c35228b3d2a53f10ff68746468331241ce0f88f4d41c8561aef"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenario Builders/Entries/[Builders] Pass First Safety Law",
+      "records": 1,
+      "orderedIdsSha256": "998e2437e324f9993d25c37ccfd30e47391927ed47580580820f8b29c56debde"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenario Builders/Entries/[Builders] Pass Hearty Meals",
+      "records": 1,
+      "orderedIdsSha256": "f6b3eca8432cffd3ca79a47f1724e82ac1c560c901bb9f849e92707b523ededd"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenario Builders/Entries/[Builders] Pass Overseers Station",
+      "records": 1,
+      "orderedIdsSha256": "21790105daed77acc5e80fe7b129b6a128d8f6037770efed839a3e8ec4dfd917"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenario Builders/Entries/[Builders] Pass Penal Colony",
+      "records": 1,
+      "orderedIdsSha256": "25a385826f2560cce3a6aa1affec9a4f020902b23573cd97b195850bf0b30ab0"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenario Builders/Entries/[Builders] Pass Peoples Militia",
+      "records": 1,
+      "orderedIdsSha256": "03e68404c926ebcfeb24db24fed82db7ed44d5bc003c1ba8a0a20b7d8110987b"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenario Builders/Entries/[Builders] Pass Round-Ups",
+      "records": 1,
+      "orderedIdsSha256": "7779e7df4de94dec9e5f49bc2b6de1291607b7e43f0a32971628190ffe89125e"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenario Builders/Entries/[Builders] Pass Safety Procedures",
+      "records": 1,
+      "orderedIdsSha256": "7f66d054a3e31aa09cfa306cbaea6278b99c3ac8537b44092167a10409945647"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenario Builders/Entries/[Builders] Pass Security Outpost",
+      "records": 1,
+      "orderedIdsSha256": "7ee25c99f40aee35ddf8a570d5faf605c058e56134dbc5e3cba688c573257bba"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenario Builders/Entries/[Builders] Pass Servitude",
+      "records": 1,
+      "orderedIdsSha256": "4fb8885da1fc31d8ad55413ffd5d52d684a4f5c970cb2606ddd0efff47b220c7"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenario Builders/Entries/[Builders] Pass Short Shift",
+      "records": 1,
+      "orderedIdsSha256": "22abd070dec614a5c570fbc34e0e3853157b4c413e7e4f41ce3df018ecd12dde"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenario Builders/Entries/[Builders] Pass Strike-busting",
+      "records": 1,
+      "orderedIdsSha256": "133e0f5a60f4e45263866b8c065f848d3a76a10c541b37937f6ef2391568d836"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenario Builders/Entries/[Builders] Pass Terror",
+      "records": 1,
+      "orderedIdsSha256": "e64150039a45d928f60a3ea47896e29641c4ba3d0dbe001666c9174da60818e1"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenario Builders/Entries/[Builders] Pass Workers Councils",
+      "records": 1,
+      "orderedIdsSha256": "17aa7cf89813152ee402210c543355e7e884401eb5403696b5359337636bd098"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenario Builders/Entries/[Builders] Safe Construction Site",
+      "records": 2,
+      "orderedIdsSha256": "142f5340e3d75241a25e8578f59fec420157aa233e8c240f25e0ef67ee4b8497"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenario Builders/Entries/[Builders] [Crisis] Resolve strike",
+      "records": 2,
+      "orderedIdsSha256": "b27b1f7fe2b5c97f9cf086c09af51af86ba917a4b75e051b940256e1af72c417"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenario Builders/Entries/[Builders] [Cut-off] Build Peoples Militia",
+      "records": 2,
+      "orderedIdsSha256": "cc2f40ca9626b9affa857645dd46a392da2d09d24581a0876fd981279a25001c"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenario Builders/Entries/[Builders] [Cut-off] Build Security Outposts",
+      "records": 2,
+      "orderedIdsSha256": "dc9d91c1dd1bae7245f8bb0d3749399e366f35abe98c6cb75a7bb20ea7b119fe"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenario Builders/Entries/[Builders][Discontent] General Strike",
+      "records": 2,
+      "orderedIdsSha256": "eea580652e4a1e412e20deb5fc4dfd2ef6c58e674388a60bc12a80186a1b1457"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenario Builders/Entries/[Sociotech Related] Bathhouse",
+      "records": 2,
+      "orderedIdsSha256": "f66262b91e073954a300c764399894cb4c38bacdd2a1789caea78bdbb5e62fed"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenario Builders/Entries/[Sociotech Related] Care House",
+      "records": 2,
+      "orderedIdsSha256": "72006388db5a48c653d9ea96cc5e164f1610a42c23b72c6bb0d22534d0655aec"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenario Builders/Entries/[Sociotech Related] Chapel",
+      "records": 2,
+      "orderedIdsSha256": "a0ef58fedf72d7e034099cf71fea1f94578ae18427b96ced274fe75f636082c1"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenario Builders/Entries/[Sociotech Related] Engineers' Lodgings",
+      "records": 2,
+      "orderedIdsSha256": "bc5a4fcd1d6b0f39bfef5a4edba36b897882cbe81e85a5ecc5acde1a10b1a625"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenario Builders/Entries/[Sociotech Related] Factory Inspectorate II",
+      "records": 2,
+      "orderedIdsSha256": "3a4cad472df6f08f4c32ff65cdc10910364a257461c9df9036995695a4228df6"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenario Builders/Entries/[Sociotech Related] Factory Inspectorate",
+      "records": 2,
+      "orderedIdsSha256": "caa893ce80684e1cf73729dce8347124e8a2ad20816e8a5726f3f78f6e6dcfe5"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenario Builders/Entries/[Sociotech Related] Field Pharmacy",
+      "records": 2,
+      "orderedIdsSha256": "39316ccbbb42274e0a5e8cac1655f2880a3ee7235d78d8bcf23b93a7965211b8"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenario Builders/Entries/[Sociotech Related] Labour Union II",
+      "records": 2,
+      "orderedIdsSha256": "02591a0eb35a9c4e4b566dd13d86da54ab0a89122ea86912520643eccb646ea4"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenario Builders/Entries/[Sociotech Related] Labour Union",
+      "records": 2,
+      "orderedIdsSha256": "650291989fa404b08e976c6dd28d0d9a1147d46a418c9c3350c6527daf6c7f42"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenario Builders/Entries/[Sociotech Related] Mechanical Agitators",
+      "records": 2,
+      "orderedIdsSha256": "48bf217057db4ba37ecb0eaa65411b37233125a4fd4c68ea05ad27624ee6948f"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenario Builders/Entries/[Sociotech Related] Morgue",
+      "records": 2,
+      "orderedIdsSha256": "264c5cf7e3f135391133480521fb590e62dc2f50d118090c9ff8d62409d88595"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenario Builders/Entries/[Sociotech Related] Overseers Station",
+      "records": 2,
+      "orderedIdsSha256": "2b2f4384493064fbc5df60eb0307519d40f4876a2fd34d31e07c2c21e3a4c7b0"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenario Builders/Entries/[Sociotech Related] PANOPTICON",
+      "records": 2,
+      "orderedIdsSha256": "9c49fe74fe76ce892037c6ea46a079e3d9308038c2aeb65bcf3403dc05718817"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenario Builders/Entries/[Sociotech Related] Penal Colony",
+      "records": 2,
+      "orderedIdsSha256": "40d45d7a9ef33c5b14582886691085c86efaace6ea9fa3ab5c5c2eef367a71db"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenario Builders/Entries/[Sociotech Related] Peoples Militia",
+      "records": 2,
+      "orderedIdsSha256": "9317e17c66aad65389d4dc8cc8654862419db1c3dd635f15c03bc4960ad6189a"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenario Builders/Entries/[Sociotech Related] Public House",
+      "records": 2,
+      "orderedIdsSha256": "09a831c9b19b82faec333a6df1b46a99cbafb44b0f249256e748fd8b3332c060"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenario Builders/Entries/[Sociotech Related] Security Outposts",
+      "records": 2,
+      "orderedIdsSha256": "ab412b165e8bd27203c21c52a9c87fb65cd6438839115785c98bd5a367c73d78"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenario Builders/Entries/[Sociotech Related] Stimulating Supplements suspension",
+      "records": 2,
+      "orderedIdsSha256": "26944d2deac39cee5de0b39bc7fd3b29792adaf5450d5bd3db2e36fd7b598ff2"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenario Builders/Entries/[Sociotech Related] TERROR",
+      "records": 2,
+      "orderedIdsSha256": "a3368347432a508cd51d413ab62e5d0253271f72242e13ff31b3b5131dc40585"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenario Builders/Entries/[Sociotech Related] Workers Council",
+      "records": 2,
+      "orderedIdsSha256": "f470fa645bd1ce601ed01acfb9cfcf8c7eef46341b17fdb630ffb064b5ba8fe7"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenarios/Entries/[Refugees] 001 SAVE YOUR PEOPLE",
+      "records": 7,
+      "orderedIdsSha256": "1cd57705fc777afa53f21e0295b9c38cf3729442c28dd63a6e8515ce0fe07019"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenarios/Entries/[Refugees] 003 FACE THE LORDS",
+      "records": 2,
+      "orderedIdsSha256": "2cce75b02053d907eaae4292f3e11282f29cefa135ce30d2625f286b1ffb6e8d"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenarios/Entries/[Refugees] 003a FEED THE LORDS - all",
+      "records": 4,
+      "orderedIdsSha256": "425cd75814ad2d7eafb3019d29fda70634225d9b7317392d192c119a801b1b07"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenarios/Entries/[Refugees] 003a FEED THE LORDS - infrastructure",
+      "records": 4,
+      "orderedIdsSha256": "ab5cb8cc4e893db6d11c81b7a1f6d12b14f695d313b7d161532936f6d14702cf"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenarios/Entries/[Refugees] 003b HEAL THE LORDS - all",
+      "records": 2,
+      "orderedIdsSha256": "18dbc2ee6a9ffb8d239d425b1e5ba730c9d67eda32c9180b3ab24bdb6e193d23"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenarios/Entries/[Refugees] 003b HEAL THE LORDS - infrastructure",
+      "records": 2,
+      "orderedIdsSha256": "ec79a7830edb5a7dfb34feef1e9576fc2d30828d4938b31f504354c3d7cad2a1"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenarios/Entries/[Refugees] 004a NORMALIZE THE SITUATION",
+      "records": 4,
+      "orderedIdsSha256": "a660185bdf064ac75884814ad16d8bfa064fa6f2fc69a8e0a15c73d6ab0a9d81"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenarios/Entries/[Refugees] 004b BUILD THE WALL",
+      "records": 4,
+      "orderedIdsSha256": "659c17fbcc5caa6ca6d55df6403082ec520e409d0ad5bd50c07a9891fd861083"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenarios/Entries/[TechHeaven] 001 FIND FACTORY PLANS",
+      "records": 3,
+      "orderedIdsSha256": "e50861ae94353da58f828f9cc2117194bb10413d35b6217d64c1749d5c97b1e9"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenarios/Entries/[TechHeaven] 002 FACTORY",
+      "records": 6,
+      "orderedIdsSha256": "95bf72460256447fe9af3888260693db1b7b3801071947b9881252d7abecdb90"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenarios/Entries/[TechHeaven] 003 AUTONOMOUS CITY",
+      "records": 5,
+      "orderedIdsSha256": "de1a5213e619bfe64a301bbf2e384cefb1a13b69c14bda89a572883ce6701143"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenarios/Entries/[TechHeaven] 003 EXPLORE THE FROSTLAND",
+      "records": 3,
+      "orderedIdsSha256": "de57668b84233710d61ab9e116be4a82ff21772de4ca1418e94b9f370d0226a7"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenarios/Entries/[TechHeaven] 003 KEEP OPERATIONS INTACT",
+      "records": 3,
+      "orderedIdsSha256": "cd647f12187af87d1656b739657560c16a888864aac05fe8d5307c58eef7e27e"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenarios/Entries/[TechHeaven] 004 PREPARE FOR THE STORM",
+      "records": 2,
+      "orderedIdsSha256": "62aa75fdfa4aeb068c2a15dedaaee981ec60cc42bc8f683f5742d453eb86ee46"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenarios/Entries/[TechHeaven] 005 NEW MANCHESTER - FINDING THE WAY",
+      "records": 2,
+      "orderedIdsSha256": "f8640c77a079cef358bf0d713dd09ce612ad5c9e96b3fb3b185a7c0eae47f5f8"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenarios/Entries/[TechHeaven] 006 NEW MANCHESTER - SHELTER",
+      "records": 2,
+      "orderedIdsSha256": "4c8cdcf3cc55a8e3b2e1041b357d2eadbe2f9d7523cdb5772c032df1af750149"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenarios/Entries/[TechHeaven] 007 NEW MANCHESTER - FOOD",
+      "records": 2,
+      "orderedIdsSha256": "42630a9c3c004542e7be201a4793518b85792cdb7007968fbadb5ba2e2c7aefe"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenarios/Entries/[TechHeaven] 008 NEW MANCHESTER - COAL",
+      "records": 2,
+      "orderedIdsSha256": "65997c11a60727ca9648727fc135ca3cdcc7a32d60d5a16e04e01f4f99674cfb"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenarios/Entries/[TechHeaven] 009 AUTONOMOUS CITY READY",
+      "records": 1,
+      "orderedIdsSha256": "6cfc8e5c1e4cf2161f77f6f68bc9079aa165221d5ddd1da7b0ca80f95fe2ca7d"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenarios/Entries/[Winterhome] 001 RESTORE HOPE",
+      "records": 5,
+      "orderedIdsSha256": "b2911313047544638e4716d958b66fc2cf90b876a16efcdd7e012bbda7691a64"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenarios/Entries/[Winterhome] 002 BROKEN GENERATOR",
+      "records": 5,
+      "orderedIdsSha256": "6c6229f200207dee2a29edc9cf9617b2d7c7c6b7afd0b87ff635891c2fb6f489"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenarios/Entries/[Winterhome] 003 PREPARE EVACUATION",
+      "records": 6,
+      "orderedIdsSha256": "d70e50f4eac0d1e2202ee931171285b2fe090b8ae8887ea0d504243212be1a51"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenarios/Entries/[Winterhome] 004 SEND THE EXPEDITION",
+      "records": 6,
+      "orderedIdsSha256": "917f018fb6a04fcaa0b84493bce87205a5f880b2b80ce49c0c8801296c45900f"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenarios/Entries/[Winterhome] 004A FINAL HOURS",
+      "records": 6,
+      "orderedIdsSha256": "8ab2bbf216217ecd1eddc41fdb1adc5ccde0f46341616f9fe26de98607ecff3e"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenarios/Entries/[Winterhome] Augmentation",
+      "records": 3,
+      "orderedIdsSha256": "028b71afeff104f74c7d72e01ead9f8370cd8bc544c7c41372cfa6640f86ca39"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenarios/Entries/[Winterhome] CYCLIC Repair the Generator",
+      "records": 2,
+      "orderedIdsSha256": "d6bcf0f87b6d0c33bdc41d8eae0bbfbb4fa151c138c1835676e924607e6b3b56"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenarios/Entries/[Winterhome] Children First - all",
+      "records": 4,
+      "orderedIdsSha256": "caac3d6134928174f0e8423724109f1b287a6fb99c9cc0c7628536fe701c5331"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenarios/Entries/[Winterhome] Children First - only 50",
+      "records": 2,
+      "orderedIdsSha256": "f9318a621642a792767e1d3598c77b98dce05d80a068e4616113eb48ce609e98"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenarios/Entries/[Winterhome] Engineers First - all",
+      "records": 2,
+      "orderedIdsSha256": "896b33d70420d9423d19ee3aa16e103c6bed3c386bc40f06c9b3a6a94231b4f6"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenarios/Entries/[Winterhome] Engineers First - only 25",
+      "records": 2,
+      "orderedIdsSha256": "04a573e0fae9f238f39c1022398c1599d001c93b7f4b8785030c349b5f24358f"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenarios/Entries/[Winterhome] Lonely Father",
+      "records": 2,
+      "orderedIdsSha256": "b6338f08ef9ddbc5ae78ebaa521a85f8e5523c016a96c68d9db98ea0d43dd850"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenarios/Entries/[Winterhome] Price of Lies",
+      "records": 3,
+      "orderedIdsSha256": "0f4511d0d62ff8b887d7c8386dac3df0777fcda12c47e8629ed0aaa7c0ec9b41"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Scenarios/Entries/[Winterhome] Save everyone",
+      "records": 2,
+      "orderedIdsSha256": "b928c1d02eb33653f1d4086b677c9a564200cc249809b32595aada4138002000"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Simple Snops/Entries/Food - Standard - 3 days",
+      "records": 2,
+      "orderedIdsSha256": "446ff23e73ecec2f9533c401daf9461b943254693d5af46a6ee3c0de61730685"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Simple Snops/Entries/Food - Standard HARD - place - 2 days",
+      "records": 3,
+      "orderedIdsSha256": "ddea7ce19474a3d414f4fe4086b2f1361be852a3ccaf9c4233218b203f47764f"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Simple Snops/Entries/Food - Standard HARD - place - 3 days",
+      "records": 3,
+      "orderedIdsSha256": "e1630c0bfe96e063518e09bdd752ffbcdcb9adae62d011c1e1ce7a5c25d431c6"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Simple Snops/Entries/Food - Standard HARD - supplies - 2 days",
+      "records": 4,
+      "orderedIdsSha256": "21b36c5e97e86f864c8b0474b9ecad1631320ffdb709de0ff6ff3697f81cf49b"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Simple Snops/Entries/Food - Standard HARD - supplies - 3 days",
+      "records": 4,
+      "orderedIdsSha256": "a6a4800835be4f57e5a4659b721dc498abac9fa7ca591508175dec6402d2df08"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Simple Snops/Entries/Health - facility - Hospital - 2 days",
+      "records": 2,
+      "orderedIdsSha256": "5eaded9e7c9b036b68c55b1246be24de9e16019a2e75d1b090afb03fd042c300"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Simple Snops/Entries/Health - facility - Hospital - 3 days",
+      "records": 2,
+      "orderedIdsSha256": "aab985e94fdc65f7b6a41e06bcf6f792d2590a16986d7a88a4395c8708e03ead"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Simple Snops/Entries/Health - facility - Infirmamry - 2 days",
+      "records": 2,
+      "orderedIdsSha256": "8c26c2633335d3943d10b5472a864a11197e12cbfb9bdbbfde06950a08eef398"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Simple Snops/Entries/Health - facility - Infirmamry - 4 days",
+      "records": 2,
+      "orderedIdsSha256": "a3a3fa88b71b9fcc84341805a4feb9b3c965718cdadd017732989527b51c076a"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Simple Snops/Entries/Health - facility - MP - 2 days",
+      "records": 2,
+      "orderedIdsSha256": "458655720871c4b82c2ca9354223c1aad2a4cf6ade39141f5a464656bde9aa4f"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Simple Snops/Entries/Health - facility - MP - 3 days",
+      "records": 2,
+      "orderedIdsSha256": "b258283086d57df6d3856c12b48a539daff6d45a01efb4b2358f04b29b4ce7d4"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Simple Snops/Entries/Health - places - easy",
+      "records": 3,
+      "orderedIdsSha256": "c76d6a05edd55ab73a1263e291b7d033b027c1aff164ff9eae684576ab52e3a7"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Simple Snops/Entries/Health - places - hard",
+      "records": 3,
+      "orderedIdsSha256": "ead98ad1e09d5c90c3e8d669c7ac17885e216d88cfe5dffcd185f63c1f2474e3"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Simple Snops/Entries/Health - places - medium",
+      "records": 3,
+      "orderedIdsSha256": "a3857e670093e97b9fedfa58db33815eb33c47813d60e8657661bf4aa69ce50d"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Simple Snops/Entries/Health - triage",
+      "records": 3,
+      "orderedIdsSha256": "d9fe84d2aa34fe6d7e045c5039e46be9ee5603bc8624fe65916bc769ef8776ed"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Simple Snops/Entries/No Shelter - Standard - 1 day",
+      "records": 3,
+      "orderedIdsSha256": "87243a10554d6a493d0c866df8d2008fb974aa041e88c28afdbea98acb4134ab"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Simple Snops/Entries/No Shelter - Standard - 2 day",
+      "records": 3,
+      "orderedIdsSha256": "e9abe0406270a81aeef4b4e1fa1a6779933eb05ef98c73b540aea1d78333f5f3"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Simple Snops/Entries/No Shelter - Standard HARD - 1 days",
+      "records": 3,
+      "orderedIdsSha256": "ec19794e453d9f7deb3c06b249af9cded0b05f1fd09d19da44e71360f644ec39"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Simple Snops/Entries/No Shelter - Standard HARD - 2 days",
+      "records": 3,
+      "orderedIdsSha256": "699dbd5fe3fee7a30e01d80c405dff345c2922c98819e5d4585ae51a404b3805"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Simple Snops/Entries/No Shelter - Ultimatum - 1 day",
+      "records": 3,
+      "orderedIdsSha256": "989d1eaa204c41df9bf37251ada9cde2838e5b13d87c73fe2d3af601e46c9247"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Simple Snops/Entries/No Shelter - Ultimatum HARD - 2 days",
+      "records": 3,
+      "orderedIdsSha256": "fdfe8a8a510a26139793ab0baf7728933494d35c9604ac3e42d9f8b9943666ba"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Simple Snops/Entries/Temperature Home - HARD + - 1 days",
+      "records": 2,
+      "orderedIdsSha256": "e3a95e30eb8cebd7172d2c3460d981ddbeec83681e62abfec17b0b948790aa68"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Simple Snops/Entries/Temperature Home - HARD - 2 days",
+      "records": 2,
+      "orderedIdsSha256": "7733a12a9efe9fc7686738ec3a985adf0234b1f522a332abc2c439619706846c"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Simple Snops/Entries/Temperature Home - Keep the temprature - Long - 3 days",
+      "records": 2,
+      "orderedIdsSha256": "0c6d70a5f7165a2fdd757f4237e7c2d4c54196a5913a4ebc1e032377c8771fcf"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Simple Snops/Entries/Temperature Home - Keep the temprature - Short - 2 days",
+      "records": 2,
+      "orderedIdsSha256": "31911122cfeac82fa20191f3b13d73ce83113e9a227927dc3150507c38348ba1"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Simple Snops/Entries/Temperature Home - Standard + - 1 day",
+      "records": 2,
+      "orderedIdsSha256": "028f83f909441f3f0d63b12fd9e628f802c5d0cdc5912904e57bc3b54ceeb0ff"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Simple Snops/Entries/Temperature Home - Standard - 2 days",
+      "records": 2,
+      "orderedIdsSha256": "c09b04b00974dbd0076685364e78a672e2366694a9cee48fc8727628f8852869"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Simple Snops/Entries/Temperature Work - HARD + - 1 day",
+      "records": 2,
+      "orderedIdsSha256": "f4f77623e389d84c88c37d5f10027868e46688379ce6d7232071e95b8fc5743d"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Simple Snops/Entries/Temperature Work - HARD - 1 day",
+      "records": 2,
+      "orderedIdsSha256": "e1338e65cf9371b43e291e55531f3d4cc5922456cc69b5dc543afa0a28a81b6c"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Simple Snops/Entries/Temperature Work - HARD - 2 days",
+      "records": 2,
+      "orderedIdsSha256": "e355b2092ff50edd722b35bcf47186be0c4d4aa67a8979cc6f75d5b55e93db71"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Simple Snops/Entries/Temperature Work - Keep the temprature - Long - 2 days",
+      "records": 2,
+      "orderedIdsSha256": "9e5c3d58f88e4f164e34fe45bdc5056d56f66129bbf43aaff0deba356ce2f046"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Simple Snops/Entries/Temperature Work - Keep the temprature - Short - 1 day",
+      "records": 2,
+      "orderedIdsSha256": "2decc424e4214960cf2faacdfb9b516022f01e8e46866c93a981a419c2e0b710"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Simple Snops/Entries/Temperature Work - Standard + - 1 day",
+      "records": 2,
+      "orderedIdsSha256": "71be7d49937282dfaa93948eeaebff9bbab719c7b9f5a856ec88e368804561d3"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Simple Snops/Entries/Temperature Work - Standard - 2 days",
+      "records": 2,
+      "orderedIdsSha256": "7bc88f8237c8fcbe6cf3eb7293440a027ac6cf199f756f9c5c2c93ee5ddbdf22"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Simple Snops/Entries/[Builders] Food - Standard HARD - place - 2 days",
+      "records": 3,
+      "orderedIdsSha256": "a8068165e8caca612e7d657c300ca6cd5b8974450e05c45e06f11767db74543b"
+    },
+    {
+      "prefix": "Generated/QuestsConfig/Quests/Simple Snops/Entries/[Builders] Food - Standard HARD - place - 3 days",
+      "records": 3,
+      "orderedIdsSha256": "86f1166c58414c8f70de02e68199ae83633429e4078c30cc40fe44c889e4ae84"
+    },
+    {
+      "prefix": "Generated/ScenariosConfig/City setups/Default",
+      "records": 2,
+      "orderedIdsSha256": "651dfa9ca785a20802289076d1a2733b8f3ba2e33c1c0504329c1c1e7bfe6e83"
+    },
+    {
+      "prefix": "Generated/ScenariosConfig/City setups/Endless_Canyon",
+      "records": 2,
+      "orderedIdsSha256": "b692a54cc82ecddfd6d4761ff22f5237dca1de60371ed0a5e65a56ba664fab61"
+    },
+    {
+      "prefix": "Generated/ScenariosConfig/City setups/Endless_CircleLargest",
+      "records": 2,
+      "orderedIdsSha256": "83fc9dbb1ccaa303b5aa15c51438304d45955c7eed71278a65de8e6026559652"
+    },
+    {
+      "prefix": "Generated/ScenariosConfig/City setups/Endless_CircleLargest_Builders",
+      "records": 2,
+      "orderedIdsSha256": "5c6caa2b1cce0b60b2181147c9b9cc932cc4dc07edd262928b75307b8c942463"
+    },
+    {
+      "prefix": "Generated/ScenariosConfig/City setups/Endless_Crater",
+      "records": 2,
+      "orderedIdsSha256": "1d107a407ce91fc5de7615aeb86b898f85c4cfa338984b83fbb85e73e03b8830"
+    },
+    {
+      "prefix": "Generated/ScenariosConfig/City setups/Endless_Points",
+      "records": 2,
+      "orderedIdsSha256": "0410e7194552845fc5cead67a7a8fb73c966c7fd1e56cdceaf05e6ec35f4cd78"
+    },
+    {
+      "prefix": "Generated/ScenariosConfig/City setups/Endless_Points_Builders",
+      "records": 2,
+      "orderedIdsSha256": "848ea7d24d1cbe4e5a4f925c75cabf66d365404f2da39460dd0f2442a08d872f"
+    },
+    {
+      "prefix": "Generated/ScenariosConfig/City setups/Endless_Points_Builders2",
+      "records": 2,
+      "orderedIdsSha256": "82bfd51722d9f93275036884c4ab17b4312598ef788d499ec4de78b5674b2798"
+    },
+    {
+      "prefix": "Generated/ScenariosConfig/City setups/Refugees",
+      "records": 3,
+      "orderedIdsSha256": "786e4e349722680d7a91d644406758e3957abe96ed5e160abadf46cb953036bb"
+    },
+    {
+      "prefix": "Generated/ScenariosConfig/City setups/TechHaven",
+      "records": 3,
+      "orderedIdsSha256": "eae97c51eb7feef222afe2dbcec1f6cd1c50c3374a016e05547ed1d884143918"
+    },
+    {
+      "prefix": "Generated/ScenariosConfig/Component overrides/Builders",
+      "records": 5,
+      "orderedIdsSha256": "01912eb5f8c1c49b8affd00d0807de285f4f5886feaf154930868ed8143acb8a"
+    },
+    {
+      "prefix": "Generated/ScenariosConfig/Component overrides/TechHaven",
+      "records": 2,
+      "orderedIdsSha256": "2a41fb7b7d3851dd2838ac3508a5c88b628295b206242892b70d4d6ee248bb9d"
+    },
+    {
+      "prefix": "Generated/ScenariosConfig/Custom scenario parameters/Goal",
+      "records": 5,
+      "orderedIdsSha256": "4bfc4bf5f310740876e7ab6f0e6a422b4b91f561401c6402db97a5b1f730af69"
+    },
+    {
+      "prefix": "Generated/ScenariosConfig/Custom scenario parameters/GoalEndless",
+      "records": 3,
+      "orderedIdsSha256": "d32baf4e29c752cb017a3b2b90592c71948a50c2da50f98fa5dc327492043cd0"
+    },
+    {
+      "prefix": "Generated/ScenariosConfig/Custom scenario parameters/Random hazards",
+      "records": 2,
+      "orderedIdsSha256": "3eb72e5ef4d235c8ce19e3a08a4f6197351af10608b1cbe8e7b4ce009d357c5c"
+    },
+    {
+      "prefix": "Generated/ScenariosConfig/Custom scenario parameters/Reconquest",
+      "records": 2,
+      "orderedIdsSha256": "b3dc72ed3da317579087381188075031b497384bdb142fb21fe65e9e7d96aa6d"
+    },
+    {
+      "prefix": "Generated/ScenariosConfig/Custom scenario parameters/Sciotech tree Setup",
+      "records": 9,
+      "orderedIdsSha256": "838f309579e22ff3290a90b4cff5092e57b9771d2c51a2e6f7e3c9c95a1feb22"
+    },
+    {
+      "prefix": "Generated/ScenariosConfig/Custom scenario parameters/Sciotech tree SetupEndless",
+      "records": 3,
+      "orderedIdsSha256": "6d5947bea4fc86f6fedb33e7a3e26e2b501056d0cf2172d513505667db9b2830"
+    },
+    {
+      "prefix": "Generated/ScenariosConfig/Scenarios/BUILDERS",
+      "records": 2,
+      "orderedIdsSha256": "e38158bcac54dfa658032b868597dbed486c035ce1d836e165a9428e6a9f3a1a"
+    },
+    {
+      "prefix": "Generated/ScenariosConfig/Scenarios/DEFAULT",
+      "records": 2,
+      "orderedIdsSha256": "07e838948d7c2598bfd5b031a50d4c283087960343dc6890be216c1b1839124b"
+    },
+    {
+      "prefix": "Generated/ScenariosConfig/Scenarios/REFUGEES",
+      "records": 2,
+      "orderedIdsSha256": "2d8a6c0617441adda9e0ba4fe89f5afd5cd018432773ccf4477a25da05fafb17"
+    },
+    {
+      "prefix": "Generated/ScenariosConfig/Scenarios/Reconquest",
+      "records": 2,
+      "orderedIdsSha256": "fef75b4f7906bb24314e705a509be8a273506960556523f71b8f250094b6e64e"
+    },
+    {
+      "prefix": "Generated/ScenariosConfig/Scenarios/TechHaven",
+      "records": 2,
+      "orderedIdsSha256": "83f70a499c66daf6bcd8b814c45eae166c9c337f7fd159e37bf2261d201877a1"
+    },
+    {
+      "prefix": "Generated/ScenariosConfig/Scenarios/WINTERHOME",
+      "records": 2,
+      "orderedIdsSha256": "2c0d314da028981185a9a416cbd5a43e36b1d387cbf49fc9efecf06c51f1fc4f"
+    },
+    {
+      "prefix": "Generated/ScenariosConfig/Starting populations/Custom_Endless",
+      "records": 2,
+      "orderedIdsSha256": "a4c66b9dc7f10c49d6d7b6e8c1e4f9c6d2342358a4027fd88a718145b05aee93"
+    },
+    {
+      "prefix": "Generated/ScenariosConfig/Starting populations/Custom_Endless_Builders",
+      "records": 2,
+      "orderedIdsSha256": "22bcaf6abb6831293ccf285c5f3e9e178246a6f36c64a360a043348cedb63939"
+    },
+    {
+      "prefix": "Generated/ScenariosConfig/Starting populations/Custom_Endless_Serenity",
+      "records": 2,
+      "orderedIdsSha256": "f6375f6c5cf66c7117924d93b6a126ae49868dea70744d3705c921661df9ec15"
+    },
+    {
+      "prefix": "Generated/ScenariosConfig/Starting populations/Default",
+      "records": 2,
+      "orderedIdsSha256": "db9582bb75064363e077939331150478cb4d3d0fae557be616b4db6d54a60489"
+    },
+    {
+      "prefix": "Generated/ScenariosConfig/Starting populations/Reconquest",
+      "records": 2,
+      "orderedIdsSha256": "65544856c7005b053b0f39ce45b7060d079eb03315b67b52cfc6b7c7a6507d97"
+    },
+    {
+      "prefix": "Generated/ScenariosConfig/Starting populations/Refugees",
+      "records": 2,
+      "orderedIdsSha256": "0ac81aa06ec3bcea87460466be4963f9cee019b218b929e6ee0bb41b7464cec0"
+    },
+    {
+      "prefix": "Generated/ScenariosConfig/Starting populations/TechHaven",
+      "records": 2,
+      "orderedIdsSha256": "6bb0f6d59c9b23452a9e4c9ab537c33d81c2026c3da798441dc3008a76ddb198"
+    },
+    {
+      "prefix": "Generated/ScenariosConfig/Starting resources/Custom_Endless",
+      "records": 2,
+      "orderedIdsSha256": "f7376240d77324efdb32c754b15d383b2f01bb18fee919bd79bea256f32b7a0d"
+    },
+    {
+      "prefix": "Generated/ScenariosConfig/Starting resources/Custom_Endless_Serenity",
+      "records": 2,
+      "orderedIdsSha256": "0075a48113c7931f8f1eebff97c47039f66307b75e53e71c09e2133652309583"
+    },
+    {
+      "prefix": "Generated/ScenariosConfig/Technology setups/Custom_Default",
+      "records": 2,
+      "orderedIdsSha256": "468b160b2ecf5e6bf44f6026db09f327819db5ac776f3daba1cd362f0ef42b44"
+    },
+    {
+      "prefix": "Generated/ScenariosConfig/Weather timelines/Default",
+      "records": 1,
+      "orderedIdsSha256": "9243c123995a489086cf17ed27d7145f4c21964894d0f25f21d59a053084acda"
+    },
+    {
+      "prefix": "Generated/ScenariosConfig/Weather timelines/Default_easy",
+      "records": 1,
+      "orderedIdsSha256": "2e6b63255238d49b4631b0a22ef54051fb278bfd3fd75e201ab546d60630cdf1"
+    },
+    {
+      "prefix": "Generated/ScenariosConfig/Weather timelines/Default_hard",
+      "records": 1,
+      "orderedIdsSha256": "d008e57a7938cab634e5ecdcc6bb6a1c7a6e58996f7426d191c0495c8a520949"
+    },
+    {
+      "prefix": "Generated/ScenariosConfig/Weather timelines/Endless_CompositeBuilders",
+      "records": 2,
+      "orderedIdsSha256": "672de6280972db7cbb72b8a2b6dd0e3c3a28eeb640d856f376f0336966f4d1a1"
+    },
+    {
+      "prefix": "Generated/ScenariosConfig/Weather timelines/Endless_CompositeEasy",
+      "records": 2,
+      "orderedIdsSha256": "c44922a0d96059a7cbc0af1c76d3d0f347e6c02b070b8dfa339dc4f54281c1e1"
+    },
+    {
+      "prefix": "Generated/ScenariosConfig/Weather timelines/Endless_CompositeHard",
+      "records": 2,
+      "orderedIdsSha256": "ec59fc6790e424c2c3dbdaadda1b76711132bf066ff65e6ae515d92eab14fad8"
+    },
+    {
+      "prefix": "Generated/ScenariosConfig/World map setups/Builders",
+      "records": 2,
+      "orderedIdsSha256": "a9a35f1d8d6dc27250f26edae5927fc798c078582cdc59ab79968464d05ad97f"
+    },
+    {
+      "prefix": "Generated/ScenariosConfig/World map setups/EndlessMap1",
+      "records": 8,
+      "orderedIdsSha256": "497f9394974c97d6a818f0c20375e5f8fced8f91394392b8b213f35ca1618978"
+    },
+    {
+      "prefix": "Generated/ScenariosConfig/World map setups/EndlessMap2",
+      "records": 8,
+      "orderedIdsSha256": "3b1c5f339aa00f2a0041b1de83f9f301a4c42ae9c1fb0d8cddaee69865472d79"
+    },
+    {
+      "prefix": "Generated/ScenariosConfig/World map setups/EndlessMap3",
+      "records": 12,
+      "orderedIdsSha256": "6d67bcb2f03e92a11ed8fcc6720ec9ce8f3b9721ef0c978832f1d33402600ad7"
+    },
+    {
+      "prefix": "Generated/ScenariosConfig/World map setups/EndlessMap4",
+      "records": 12,
+      "orderedIdsSha256": "b10d2915fe8f57c7e028f53256378c3d81cd98f1dcf7b958ecf9d92d00fef858"
+    },
+    {
+      "prefix": "Generated/ScenariosConfig/World map setups/EndlessMap5",
+      "records": 8,
+      "orderedIdsSha256": "a48a78e38959ff8ee580045e805e77de8eae77981c8580e22493f0db044b8333"
+    },
+    {
+      "prefix": "Generated/ScenariosConfig/World map setups/EndlessMap6",
+      "records": 8,
+      "orderedIdsSha256": "c69a92a754c2b561f5b9678a7c9c67db1588f16194362c9a6069660a5739624d"
+    },
+    {
+      "prefix": "Generated/ScenariosConfig/World map setups/EndlessMap7",
+      "records": 8,
+      "orderedIdsSha256": "b604ee5087bffa65272ddfe7ba7dd7cb7e57238f6b5b127342a34d76f729b0ed"
+    },
+    {
+      "prefix": "Generated/ScenariosConfig/World map setups/EndlessMap8",
+      "records": 8,
+      "orderedIdsSha256": "e0304e6a3f474625e4905a8c9c8d4a09ff840ee1af6ba8e4a52226532dbb3cad"
+    },
+    {
+      "prefix": "Generated/ScenariosConfig/World map setups/Story Randomized",
+      "records": 4,
+      "orderedIdsSha256": "68b23c52816f1a1a6c02ddf1762334cab00950429492e34efee00160726ed84b"
+    },
+    {
+      "prefix": "Generated/ScenariosConfig/World map setups/TechHaven",
+      "records": 3,
+      "orderedIdsSha256": "0750e0c85e6b8662a8fd4f51f6782dd90438ce1f6a29044608790ac9fba7173c"
+    },
+    {
+      "prefix": "Generated/SettingsConfig/Categories/Audio",
+      "records": 1,
+      "orderedIdsSha256": "373188b931e8050fd3f69486b31188494ecc1c1b9ea45028bf1104cc0f538cca"
+    },
+    {
+      "prefix": "Generated/SettingsConfig/Categories/Controls",
+      "records": 1,
+      "orderedIdsSha256": "08e9be20bae526022aa370b33e4a5254f4e2905fa0409028cd0325d85f07b19b"
+    },
+    {
+      "prefix": "Generated/SettingsConfig/Categories/General",
+      "records": 1,
+      "orderedIdsSha256": "4d7425ef44210e7d997bdbcc4d9a6ac66eaf231dd6d7ad3425da1f05747e3d57"
+    },
+    {
+      "prefix": "Generated/SettingsConfig/Categories/Graphics",
+      "records": 1,
+      "orderedIdsSha256": "388251d90a406b03a86105c365eac3aa49bec413ef3aa25e2c8ddad5dacd00cf"
+    },
+    {
+      "prefix": "Generated/SettingsConfig/Settings/SettingAudio247",
+      "records": 1,
+      "orderedIdsSha256": "7b4eff2f020bfbfd9dd84b2722066d02e8229bb363993a7264f658ec7646aef9"
+    },
+    {
+      "prefix": "Generated/SettingsConfig/Settings/SettingCombo026",
+      "records": 1,
+      "orderedIdsSha256": "b7562a7f4ce051015343f2cb686b04ea10ce6560acc6870e4640a9069f2502e3"
+    },
+    {
+      "prefix": "Generated/SettingsConfig/Settings/SettingCombo431",
+      "records": 1,
+      "orderedIdsSha256": "2ff699dee2a20b0765501753f5949a3a6e6fe02cc32797c7e201abcca0cd6b70"
+    },
+    {
+      "prefix": "Generated/SettingsConfig/Settings/SettingCombo472",
+      "records": 1,
+      "orderedIdsSha256": "7671acfa4204756ec6f78bc88e9876c75cd75dfa09bc0c92e5298ddcbcaa1fe0"
+    },
+    {
+      "prefix": "Generated/SettingsConfig/Settings/SettingCombo511",
+      "records": 1,
+      "orderedIdsSha256": "33ffc54cf674624e4b0d1f73406d2551eac5d70b7d3d5e8864be3454201a2f71"
+    },
+    {
+      "prefix": "Generated/SettingsConfig/Settings/SettingCombo883",
+      "records": 1,
+      "orderedIdsSha256": "ce9f05d8819648849112e5aad2391df43e755e565490f9dd7f1fe252051d8e04"
+    },
+    {
+      "prefix": "Generated/SettingsConfig/Settings/SettingCombo904",
+      "records": 1,
+      "orderedIdsSha256": "4405404b9dd660b0448c69529869b2bdce50d1a64f95db3e2bd3f9d24e37ac9a"
+    },
+    {
+      "prefix": "Generated/SettingsConfig/Settings/SettingComboSkipEqualValues140",
+      "records": 1,
+      "orderedIdsSha256": "62e46e12207165c75ba86aeb5da5df113a04ab67a84101b7b333543a4aa94770"
+    },
+    {
+      "prefix": "Generated/SettingsConfig/Settings/SettingComboSkipEqualValues181",
+      "records": 1,
+      "orderedIdsSha256": "d3b52a0a36891b617c9ff31483a1f2f1d4b03355cadcf9ce4565d88a80813f38"
+    },
+    {
+      "prefix": "Generated/SettingsConfig/Settings/SettingComboSkipEqualValues724",
+      "records": 1,
+      "orderedIdsSha256": "673881b965216ae7e60888cf7b70487c5f1e108518a4c671749c5a812982fee0"
+    },
+    {
+      "prefix": "Generated/SettingsConfig/Settings/SettingComboSkipEqualValues758",
+      "records": 1,
+      "orderedIdsSha256": "34485832d5302747448098c87325f04c05dc195f184c3b2c56623d54572f88ff"
+    },
+    {
+      "prefix": "Generated/SettingsConfig/Settings/SettingComboSkipEqualValues892",
+      "records": 1,
+      "orderedIdsSha256": "2ff83124ecfa5bb5a73d04731a1e71dcc98d0ae09a01a502f03fd8c598f3a267"
+    },
+    {
+      "prefix": "Generated/SettingsConfig/Settings/SettingHardCoded398",
+      "records": 1,
+      "orderedIdsSha256": "2968aa935c8472f5bdd1cc3211fb99e8b0ea84900835dadd5a63fa3383ad85b3"
+    },
+    {
+      "prefix": "Generated/SettingsConfig/Settings/SettingHardCoded958",
+      "records": 1,
+      "orderedIdsSha256": "f018b0646e1b8a713fc1d51e447e93ce17731d8f0b0ff781c957cde657f72b48"
+    },
+    {
+      "prefix": "Generated/SettingsConfig/Settings/SettingYesNo560",
+      "records": 1,
+      "orderedIdsSha256": "8ebe329bc22c952ccc100f36b28b619d2a36266a1c4b3abb47f06d53560569d2"
+    },
+    {
+      "prefix": "Generated/SettingsConfig/Settings/SettingYesNo887",
+      "records": 1,
+      "orderedIdsSha256": "8b83eec6e2aa1ccbb37fc57224257a1168c946c0afb9142cea16541e0d9a8382"
+    },
+    {
+      "prefix": "Generated/SettingsConfig/Settings/SettingYesNo988",
+      "records": 1,
+      "orderedIdsSha256": "fe6971ccb673214e5859577c1aecb5bf129a87df20121429469a75f77e1c2956"
+    }
+  ],
+  "dependencyCandidates": [
+    {
+      "sourceIds": [
+        "english.lang:4467",
+        "english.lang:4483",
+        "english.lang:4487",
+        "english.lang:14050",
+        "english.lang:14051",
+        "english.lang:14052",
+        "english.lang:14053",
+        "english.lang:16150",
+        "english.lang:16152",
+        "english.lang:16154",
+        "english.lang:16306",
+        "english.lang:16307",
+        "english.lang:16309"
+      ],
+      "glossaryId": "frostpunk-site-120",
+      "reason": "The Site 120 quest uses the Workers Camp location associated with the workers who fled the site. Preserve both display identities."
+    },
+    {
+      "sourceIds": [
+        "english.lang:183",
+        "english.lang:184",
+        "english.lang:13827",
+        "english.lang:13828",
+        "english.lang:14159",
+        "english.lang:15059",
+        "english.lang:15060"
+      ],
+      "glossaryId": "frostpunk-faith-keepers",
+      "reason": "Match the identical building-and-staffing objective in both quest families."
+    },
+    {
+      "sourceIds": [
+        "english.lang:3833",
+        "english.lang:14107",
+        "english.lang:14108",
+        "english.lang:14109",
+        "english.lang:14110",
+        "english.lang:14647",
+        "english.lang:14648",
+        "english.lang:15677",
+        "english.lang:15678",
+        "english.lang:15679",
+        "english.lang:15680",
+        "english.lang:15681"
+      ],
+      "glossaryId": "frostpunk-labour-union",
+      "reason": "The ConstructBuilding objectives refer to the union building. Check the law choice, pop-up and building restrictions together to preserve the union organization as a separate sense where applicable."
+    },
+    {
+      "sourceIds": [
+        "english.lang:14137",
+        "english.lang:14138",
+        "english.lang:14139",
+        "english.lang:14177",
+        "english.lang:14178",
+        "english.lang:16743",
+        "english.lang:16745",
+        "english.lang:16748",
+        "english.lang:16752",
+        "english.lang:16754",
+        "english.lang:16757",
+        "english.lang:16806",
+        "english.lang:16808",
+        "english.lang:16811",
+        "english.lang:16815",
+        "english.lang:16817",
+        "english.lang:16820",
+        "english.lang:16824",
+        "english.lang:16826",
+        "english.lang:16829",
+        "english.lang:16833",
+        "english.lang:16835",
+        "english.lang:16838",
+        "english.lang:17348",
+        "english.lang:17350",
+        "english.lang:17351",
+        "english.lang:17354",
+        "english.lang:17357",
+        "english.lang:17359",
+        "english.lang:17362"
+      ],
+      "reason": "Preserve exact Frostland place names in the refugee rescue and Arks expedition objectives and across states of the map entries."
+    },
+    {
+      "sourceIds": [
+        "english.lang:14186",
+        "english.lang:14187",
+        "english.lang:14188",
+        "english.lang:14189",
+        "english.lang:14190",
+        "english.lang:14191"
+      ],
+      "reason": "The three New Manchester phases share an exact cost-and-automaton template and differ in the named relief objective. Verify token substitutions, classifiers and trailing blanks without assuming a shared cost or agent count."
+    },
+    {
+      "sourceIds": [
+        "english.lang:10991",
+        "english.lang:11130",
+        "english.lang:11140",
+        "english.lang:14205",
+        "english.lang:14206",
+        "english.lang:14207",
+        "english.lang:14211",
+        "english.lang:14217"
+      ],
+      "glossaryId": "frostpunk-dreadnought",
+      "reason": "Use the same ship conversion wording across the initial fitting out task, the additional optional cabin goals and the completed conversion account."
+    },
+    {
+      "sourceIds": [
+        "english.lang:13900",
+        "english.lang:13901",
+        "english.lang:13905",
+        "english.lang:13906",
+        "english.lang:13908",
+        "english.lang:14206",
+        "english.lang:14412",
+        "english.lang:14414"
+      ],
+      "glossaryId": "frostpunk-steam-cores",
+      "reason": "Align the classifier in exact-count quest objectives and the five-line starting inventory descriptions without changing displayed resource counts."
+    },
+    {
+      "sourceIds": [
+        "english.lang:14145",
+        "english.lang:14244",
+        "english.lang:14247",
+        "english.lang:14250",
+        "english.lang:14254",
+        "english.lang:14258",
+        "english.lang:14329",
+        "english.lang:14332"
+      ],
+      "reason": "Keep the feeding completion condition identical across covered hunger promises and the refugee objective."
+    }
+  ],
+  "boundary": "Reviewed 528 paired records in the complete remaining three quest families, all scenario configurations and all in-game settings strings. The scope covers active and source-marked legacy goals, exact food, housing and heat thresholds, New Manchester substitutions, six scenario title/description pairs, five-line resource inventories and map variants. Preserved opaque markers, English source distinctions between displayed and internal goal wording, and unchanged VSync. Runtime formatting and settings behavior remain unverified. Proposed text passed preservation and ordered binary read-back."
+}
