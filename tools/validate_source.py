@@ -13,6 +13,7 @@ from frostpunk_assets import DEFAULT_INSTALL, archive_records, build_lang, file_
 from prepare_source_handoff import TOKEN, classify, spans
 from frostpunk_credits import DEFAULT_CONTRACT, apply_authored_headings, validate_credits
 from frostpunk_source_adjudication import DECISIONS, validate_source_prefix
+from frostpunk_locale_formats import format_adaptation_applied
 ROOT=Path(__file__).resolve().parents[1]
 RECEIPTS=['extraction-localizations.json','extraction-templates-archives-scenes-sequences.json',
           'extraction-common-textures-s3-animations-sounds-videos-custom_localizations-voices.json']
@@ -44,13 +45,15 @@ def conditional_signature(value):
  if frames:issues.append(('unclosed if',tuple(f['index'] for f in frames)))
  return controls,dict(scoped),issues
 
-def validate_target(source,target):
+def validate_target(source,target,format_adaptations=None):
  if len(source)!=len(target):raise ValueError('record-count changed')
+ adaptations = format_adaptations or {}
  for a,b in zip(source,target):
   if a['ordinal']!=b['ordinal'] or a['key']!=b['key']:raise ValueError('technical-key/order changed')
   role,_=classify(a)
   if a['key']=='CREDITS':validate_credits(a['value'],b['value'],json.loads(DEFAULT_CONTRACT.read_text()))
-  if role not in ['display','mixed'] and a['value']!=b['value']:raise ValueError('locked source value changed')
+  adapted = format_adaptation_applied(a,b['value'],adaptations)
+  if role not in ['display','mixed'] and a['value']!=b['value'] and not adapted:raise ValueError('locked source value changed')
   validate_source_prefix(a,b)
   ca=collections.Counter(TOKEN.findall(a['value']));cb=collections.Counter(TOKEN.findall(b['value']))
   if ca!=cb:raise ValueError('protected token changed')

@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "scope": "Exact Thai format guard and unchanged legacy compile. Full changed-target pipeline follows separately.",
+  "authorization": {
+    "path": "localization/locales/th/protected-format-adaptation.json",
+    "sha256": "bf4231ff202a4d82d3139b9d463eb99845e195abc717166d5be6f69a4f5184cb"
+  },
+  "sourceProtection": {
+    "path": "localization/source/preserve-exactly.json",
+    "sha256": "7b84b124eda9fdcd5b89ee7a853425f6864354fa544c5cec3a1476d8ce62fa3e"
+  },
+  "legacyBuild": {
+    "path": "dist/th-format-authorization-legacy-20261118/verification.json",
+    "sha256": "1c7eac23cc527b4840a845c87f3d6d3c1a5181677714a329330e75738f6a6a11"
+  },
+  "legacyCompiledLang": {
+    "path": "dist/th-format-authorization-legacy-20261118/draft-e8938fdd9714c3f5.lang",
+    "sha256": "e8938fdd9714c3f526779a8a124e709b4596de0ba8651e72a77b1784f5dd2192"
+  },
+  "legacyBytesEqual": true,
+  "testRuns": [
+    {
+      "command": "python3 -B -m unittest discover -s tools -p 'test_locale_format_adaptations.py' -v",
+      "tests": 10,
+      "status": "passed"
+    },
+    {
+      "command": "python3 -B -m unittest discover -s tools -p 'test_source_adjudication.py' -q",
+      "tests": 9,
+      "status": "passed"
+    },
+    {
+      "command": "python3 -B -m unittest discover -s tools -p 'test_localization_review_scope.py' -q",
+      "tests": 7,
+      "status": "passed"
+    },
+    {
+      "command": "python3 -B -m unittest discover -s tools -p 'test_build_ru_draft.py' -q",
+      "tests": 7,
+      "status": "passed"
+    }
+  ],
+  "tests": 33,
+  "code": [
+    {
+      "path": "tools/frostpunk_locale_formats.py",
+      "sha256": "155fbd282956c985295b869ecfac8e1dfe4b43552e62017626869a93392def7c"
+    },
+    {
+      "path": "tools/validate_source.py",
+      "sha256": "b733a83ad140dcf983315caf7ec82b2ce773b777bc37c7d982b693dd3584d8f0"
+    },
+    {
+      "path": "tools/build_es419_draft.py",
+      "sha256": "d4e80e75cebe5c14c859ee6e3e901f21e0cef9615994b9c4a58ba6ea218cd9b4"
+    },
+    {
+      "path": "tools/apply_th_independent_corrections.py",
+      "sha256": "9c279c162be9bd1d77ef0ad853f864b589f11bd9f2ca5b80511817ec61f95ca4"
+    },
+    {
+      "path": "tools/prepare_th_review_bundle.py",
+      "sha256": "818af1093c61366c8dd7046fed013c38f2c366b6a823586f79c57b9e4b3d8647"
+    },
+    {
+      "path": "tools/build_th_vn_package.py",
+      "sha256": "1001347338bddae38274487decb3fd6661c7ec713f64f70d90a6e488eaf5e5f2"
+    },
+    {
+      "path": "tools/test_locale_format_adaptations.py",
+      "sha256": "ae874564d902092637237f61e2636df03bbde192a51f053c30e9e92e8f06b104"
+    }
+  ],
+  "boundaries": [
+    "The configured exact source value remains valid for old data.",
+    "Without the pinned Thai authorization the swapped template is rejected.",
+    "Foreign locales, changed placeholders, unsupported rules and unrelated locked values are rejected.",
+    "Game runtime is unverified."
+  ]
+}

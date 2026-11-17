@@ -8,6 +8,7 @@ from build_es419_draft import GLOSSARY, ROOT, encode, load, ordinal, sha
 from frostpunk_assets import build_lang, parse_lang
 from frostpunk_native_strings import decode_macho, extract_strings
 from frostpunk_native_text_patch import patch_literal_data
+from frostpunk_locale_formats import format_adaptation_applied, load_format_adaptations
 from prepare_es419_review_bundle import json_lines
 from prepare_zh_tw_review_bundle import authoring_index, paired_row
 from rebind_source_classification import write_rebind_outputs
@@ -20,18 +21,23 @@ ROSTER = 'localization/glossary/readiness/2026-10-29/source-selection-review-202
 MODEL = {'provider': 'openai', 'name': 'gpt-6.1-sol', 'reasoning': 'high'}
 
 
-def compare_lang(inventory, source, target, owners, reasons, locks):
+def compare_lang(inventory, source, target, owners, reasons, locks, format_adaptations=None):
     paired = []
+    adaptations = format_adaptations or {}
     for row, before, after in zip(inventory, source, target):
         identity = row['id']
         assert ordinal(identity) == row['ordinal'] == before['ordinal'] == after['ordinal']
         assert row['key'] == before['key'] == after['key'] and row['value'] == before['value']
         assert (before['value'] == after['value']) == (identity in reasons), identity
+        adapted = format_adaptation_applied(before, after['value'], adaptations)
         if identity in locks:
-            assert before['value'] == after['value'] == locks[identity], identity
+            assert before['value'] == locks[identity], identity
+            assert adapted or after['value'] == locks[identity], identity
         paired.append(paired_row(identity, before['value'], after['value'], ordinal=row['ordinal'],
                                  key=row['key'], role=row['role'], owner=owners[identity],
                                  intentionalUnchanged=reasons.get(identity), wholeValueLock=identity in locks))
+        if adapted:
+            paired[-1]['approvedFormatAdaptation'] = adaptations[identity]
     return paired
 
 
@@ -103,6 +109,9 @@ def main(output, first_receipt, rebuild_receipt):
 
     config = load(pin(LOCALE / 'translation.json'))
     assert config['siteLocale'] == 'th' and config['sourceLocale'] == 'en'
+    if config.get('protectedFormatAdaptation'):
+        pin(**config['protectedFormatAdaptation'])
+    format_adaptations = load_format_adaptations(config)
     assert {key: config['model'][key] for key in MODEL} == MODEL
     for path, digest in config['processBinding'].items():
         pin(path, digest)
@@ -128,7 +137,7 @@ def main(output, first_receipt, rebuild_receipt):
     source, target = parse_lang(original), parse_lang(translated)
     count = config['source']['langRecords']
     assert len(source) == len(target) == len(inventory) == build['totalRecords'] == build['authoredDispositions'] == count
-    assert build['preservationAndReadback'] == 'passed' and validate_target(source, target)
+    assert build['preservationAndReadback'] == 'passed' and validate_target(source, target, format_adaptations)
     assert build_lang(source) == original and build_lang(target) == translated
     protection = load(pin(source_refs['preserve-exactly.json']['path'], build['protectionSha256']))
     locks = {row['id']: row['value'] for row in protection['wholeValueLocks']}
@@ -164,9 +173,12 @@ def main(output, first_receipt, rebuild_receipt):
     pin(**decisions['probe'])
 
     owners, reasons, packets = authoring_index(build, pin)
-    assert owners.keys() == {row['id'] for row in inventory} and locks.keys() <= reasons.keys()
+    adapted_ids = {identity for identity in format_adaptations
+                   if format_adaptation_applied(source[ordinal(identity)], target[ordinal(identity)]['value'],
+                                                format_adaptations)}
+    assert owners.keys() == {row['id'] for row in inventory} and locks.keys() - adapted_ids <= reasons.keys()
     assert set(reasons) == set(build['unchangedDispositions'])
-    paired = compare_lang(inventory, source, target, owners, reasons, locks)
+    paired = compare_lang(inventory, source, target, owners, reasons, locks, format_adaptations)
     assert sum(row['source'] != row['target'] for row in paired) == build['changedRecords']
     exact_display = [row['id'] for row in paired if row['intentionalUnchanged'] and not row['wholeValueLock']
                      and row['role'] in ('display', 'mixed')]
@@ -197,7 +209,8 @@ def main(output, first_receipt, rebuild_receipt):
     for path in (Path(__file__), 'tools/prepare_zh_tw_review_bundle.py', 'tools/prepare_es419_review_bundle.py',
                  'tools/build_es419_draft.py', 'tools/build_th_draft.py', 'tools/frostpunk_assets.py',
                  'tools/frostpunk_native_strings.py', 'tools/frostpunk_native_text_patch.py',
-                 'tools/validate_source.py', 'tools/rebind_source_classification.py', 'localization/project.json'):
+                 'tools/validate_source.py', 'tools/frostpunk_locale_formats.py',
+                 'tools/rebind_source_classification.py', 'localization/project.json'):
         pin(path)
     manifest = {
         'schemaVersion': 1, 'kind': 'complete pinned Thai semantic review input',
@@ -215,6 +228,10 @@ def main(output, first_receipt, rebuild_receipt):
         'frozenInputs': [reference(path) for path in frozen],
         'outputs': {path.name: {'sha256': sha(raw), 'bytes': len(raw)} for path, raw in pending.items()},
     }
+    if format_adaptations:
+        manifest.update(protectedFormatAuthorization=config['protectedFormatAdaptation'],
+                        approvedProtectedFormats=sorted(adapted_ids),
+                        technicalWholeValueLocksExact=len(locks) - len(adapted_ids))
     output.mkdir(parents=True)
     write_rebind_outputs(pending, frozen, output / 'manifest.json', encode(manifest))
     assert all(path.read_bytes() == raw for path, raw in pending.items())

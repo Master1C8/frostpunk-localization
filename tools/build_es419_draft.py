@@ -12,6 +12,7 @@ from frostpunk_assets import build_lang, parse_lang
 from frostpunk_cinematics import build_report
 from frostpunk_credits import DEFAULT_CONTRACT, apply_authored_headings
 from frostpunk_subtitles import TRACKS, apply_authored_cues
+from frostpunk_locale_formats import format_adaptation_applied, load_format_adaptations
 from localization_review_scope import resolve_review_groups
 from prepare_source_handoff import TOKEN, spans
 from validate_source import validate_target
@@ -208,6 +209,7 @@ def main(locale='es-419', configuration='config.json'):
     locale_root = LOCALE.parent / locale
     config = load((locale_root / configuration).read_bytes())
     assert (config['siteLocale'], config['sourceLocale']) == (locale, 'en')
+    format_adaptations = load_format_adaptations(config)
     glossary_source = (GLOSSARY / 'glossary.json').read_bytes()
     glossary = load((GLOSSARY / 'glossary-translations.json').read_bytes())[locale]
     assert [entry['id'] for entry in load(glossary_source)] == list(glossary)
@@ -288,15 +290,21 @@ def main(locale='es-419', configuration='config.json'):
         receipts.append({'path': str(path.relative_to(ROOT)), 'sha256': sha(raw),
                          scope_key: scope, 'dispositions': len(values), 'derived': derived})
 
-    validate_target(source, target)
+    validate_target(source, target, format_adaptations)
     compiled = build_lang(target)
     decoded = parse_lang(compiled)
-    validate_target(source, decoded)
+    validate_target(source, decoded, format_adaptations)
     assert [(r['key'], r['value']) for r in target] == [(r['key'], r['value']) for r in decoded]
     changed = {f"english.lang:{a['ordinal']}" for a, b in zip(source, decoded) if a['value'] != b['value']}
     assert changed == {identity for identity, edited in authored.items() if edited}
+    adapted_ids = []
     for identity, value in locks.items():
-        assert source[ordinal(identity)]['value'] == decoded[ordinal(identity)]['value'] == value
+        original = source[ordinal(identity)]
+        assert original['value'] == value
+        if format_adaptation_applied(original, decoded[ordinal(identity)]['value'], format_adaptations):
+            adapted_ids.append(identity)
+        else:
+            assert decoded[ordinal(identity)]['value'] == value
     city_group = set(cases['FP-DYNAMIC']['cityRenameDependencyGroup']['sourceIds'])
     if city_group & authored.keys():
         city_name = glossary['frostpunk-new-london']['term']
@@ -318,8 +326,15 @@ def main(locale='es-419', configuration='config.json'):
         'wholeValueLocksChecked': len(locks), 'batches': receipts, 'completeDraftCases': complete_cases,
         'preservationAndReadback': 'passed',
     }
+    if format_adaptations:
+        receipt.update(protectedFormatAuthorization=config['protectedFormatAdaptation'],
+                       approvedProtectedFormats=adapted_ids,
+                       wholeValueLocksExact=len(locks) - len(adapted_ids))
     (output / 'verification.json').write_bytes(encode(receipt))
-    print(f'{len(authored)} dispositions, {len(changed)} changed, {len(locks)} locks exact, '
+    adaptation_summary = f'{len(adapted_ids)} approved format adaptations, ' if adapted_ids else ''
+    print(f'{len(authored)} dispositions, {len(changed)} changed, '
+          f'{len(locks) - len(adapted_ids)} locks exact, '
+          f'{adaptation_summary}'
           f'{len(complete_cases)} complete special-scene drafts.')
 
 

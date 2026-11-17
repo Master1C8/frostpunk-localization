@@ -18,6 +18,7 @@ from frostpunk_archive_overlay import records_from_bytes
 from frostpunk_assets import archive_records, names_from_str, parse_lang, read_payload
 from frostpunk_custom_locales import add_autonyms, check_locale, custom_project_config
 from frostpunk_language_pack import parse_pack
+from frostpunk_locale_formats import format_adaptation_applied, load_format_adaptations
 from install_th_probe_fixture import RESOURCES, common_updates
 from ru_vn_installer import require_closed, sha as file_sha, state, verify_signature
 from sign_ru_native_candidate import verify_signer_changes
@@ -147,6 +148,10 @@ def main():
         assert receipt['fontCoverage'] == file_ref(font_path)
     corpus = load(pinned(corpus_ref))
     assert (corpus['locale'], corpus['target'], corpus['records']) == ('th', target_ref, 23479)
+    format_configuration_ref, = [reference for reference in corpus['frozenInputs']
+                                if reference['path'] == 'localization/locales/th/translation.json']
+    format_configuration = load(pinned(format_configuration_ref))
+    format_adaptations = load_format_adaptations(format_configuration)
     native_ref = corpus['native']['authored']
     native = load(pinned(native_ref))
     pinned(corpus['native']['readbackReceipt'])
@@ -193,7 +198,7 @@ def main():
     english, translated = pinned(corpus['source']), pinned(target_ref)
     english_rows, thai_rows = parse_lang(english), parse_lang(translated)
     assert len(english_rows) == len(thai_rows) == 23475
-    validate_target(english_rows, thai_rows)
+    validate_target(english_rows, thai_rows, format_adaptations)
     for constraint in constraints:
         assert constraint['locale'] == 'th' and constraint['knownLimitation'].strip()
         protection = load(pinned(constraint['sourceProtection']))
@@ -234,6 +239,12 @@ def main():
     manifest['customLocales'] = [{'runtimeName': r['name'], 'displayName': r['nativeName'], 'guidHex': r['guidHex']}
                                  for r in locales]
     manifest['textLimitations'] = [constraint['knownLimitation'] for constraint in constraints]
+    if format_adaptations:
+        manifest['protectedFormatAuthorization'] = format_configuration['protectedFormatAdaptation']
+        manifest['approvedProtectedFormats'] = [identity for identity in format_adaptations
+                                              if format_adaptation_applied(english_rows[ordinal(identity)],
+                                                                           thai_rows[ordinal(identity)]['value'],
+                                                                           format_adaptations)]
     assert manifest['customLocales'][:-1] == baseline['customLocales']
     if acceptance_ref is not None:
         manifest['editorialAcceptance'] = {'sha256': acceptance_ref['sha256'], 'reviewerModel': REVIEWER,

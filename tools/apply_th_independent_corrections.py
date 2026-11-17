@@ -13,6 +13,7 @@ from build_es419_draft import ROOT, case_values_sha256, encode, load, ordinal, s
 from frostpunk_assets import build_lang, parse_lang
 from frostpunk_credits import DEFAULT_CONTRACT, apply_authored_headings
 from frostpunk_native_text_patch import patch_literal_data
+from frostpunk_locale_formats import format_adaptation_applied, load_format_adaptations
 from frostpunk_subtitles import TRACKS, apply_authored_cues, cues
 from prepare_zh_tw_review_bundle import authoring_index
 from rebind_source_classification import write_rebind_outputs
@@ -97,6 +98,10 @@ def main():
     owners, _, _ = authoring_index(build, pin)
     protected = load(pin('localization/source/preserve-exactly.json', build['protectionSha256']))
     locks = {row['id'] for row in protected['wholeValueLocks']}
+    format_configuration = load(pin(LOCALE / 'translation.json'))
+    if format_configuration.get('protectedFormatAdaptation'):
+        pin(**format_configuration['protectedFormatAdaptation'])
+    format_adaptations = load_format_adaptations(format_configuration)
     docs = {}
 
     def document(path):
@@ -113,10 +118,11 @@ def main():
     for identity, edit in edits.items():
         if identity.startswith('native.'):
             continue
-        assert identity in owners and identity not in locks and identity != credit_id, identity
+        assert identity in owners and identity != credit_id, identity
         i = ordinal(identity)
         original, previous = source[i]['value'], prior[i]['value']
         value, unchanged = check_edit(edit, original, previous)
+        assert identity not in locks or format_adaptation_applied(source[i], value, format_adaptations), identity
         assert value.count('\n') == original.count('\n'), identity
         assert value[len(value.rstrip()):] == original[len(original.rstrip()):], identity
         target[i]['value'] = value
@@ -162,7 +168,7 @@ def main():
             original, {i: headings[v] for i,v in span_sources.items()}, contract)
         substantive.add(credit_id)
 
-    assert validate_target(source, target)
+    assert validate_target(source, target, format_adaptations)
     assert {f'english.lang:{i}' for i, (old,new) in enumerate(zip(prior,target)) if old['value'] != new['value']} == substantive
     expected = build_lang(target)
     decoded = parse_lang(expected)
