@@ -1,0 +1,919 @@
+{
+  "schemaVersion": 1,
+  "locale": "th",
+  "reviewer": {
+    "provider": "openai",
+    "name": "gpt-6.1-sol",
+    "reasoning": "high"
+  },
+  "reviewKind": "Coordinator paired semantic audit, partial coverage",
+  "modelVerificationTurnId": "01a1e88a-7eac-71b3-a7f9-2d509f9c22bd",
+  "manifest": {
+    "path": "dist/th-semantic-preflight-20261117/manifest.json",
+    "sha256": "84db50d4d8a2d8e2382d89c0863443d6113c4316b1d11b7c79c1bdca72f54816"
+  },
+  "targetLangSha256": "db154be3ebec4c69eb8bc678fba6f48f35b227ab7583fbc7460d7e498a72a326",
+  "nativeDraftSha256": "c61951e6bf0392e2d27923e0d9026575692e49919479163a8dd762f8b7f94ba3",
+  "ranges": [
+    {
+      "first": 4666,
+      "last": 5374
+    }
+  ],
+  "nativeContexts": [],
+  "langReviewed": 709,
+  "nativeReviewed": 0,
+  "reviewedIdsSha256": "95288848a2ef0885090d9baf3216fecb9b7ad174d06fb9918f522998664cb09f",
+  "reviewedPairedRowsSha256": "71e2980477d79133bed20c61d76bbf5a0dd5c54bea794dd3828f676c115e07fd",
+  "regressionsReviewedInScope": 145,
+  "findings": [
+    {
+      "id": "english.lang:4682",
+      "reason": "The mine specifically asks for someone alongside material help. Retain the unspecified individual and the two separate highlights.",
+      "proposal": "เราจะขอบคุณมากถ้าคุณช่วยซ่อมแซม|#color=FFCD00|ที่พักชั่วคราวของเรา|#defaultcolor| และ|#color=FFCD00|ส่งคนสักคนมาช่วย|#defaultcolor|ทำงานด้วย",
+      "sourceUtf16Sha256": "d0d2bebdae0112dee175754ee986a091146fb7ed72c8ba0b496d2e02056fdf7e",
+      "reviewedTargetUtf16Sha256": "f5797710a35b8903693b0f45517ffcef3206648765f16b581cecfe9583c34adc"
+    },
+    {
+      "id": "english.lang:4745",
+      "reason": "The source describes frozen deposits, rather than the Wood itself turning into ice.",
+      "proposal": "คุณช่วยเราได้อีกไม่มากแล้ว นอกจากอาจช่วยให้เราเข้าถึง|#color=FFCD00|แหล่งไม้ที่เยือกแข็ง|#defaultcolor|ซึ่งมีอยู่มากใกล้ชุมชนของเรา แต่ไม่ว่าอย่างไรเราก็เป็นหนี้บุญคุณอยู่ดี",
+      "sourceUtf16Sha256": "8d9f432d560ec261fe608faab114a48a55ab68e072535a93143ac84a7b9ba97d",
+      "reviewedTargetUtf16Sha256": "36d3a3c578f450857c82f22d226b6e479fc45e3957ed30b4794f79920f62b0fb"
+    },
+    {
+      "id": "english.lang:4793",
+      "reason": "The speaker recommends the Steam Sawmill as the next step. Preserve the separate emphatic necessity of better healthcare.",
+      "proposal": "ตอนนี้ทางที่ดีคือใช้|#color=FFCD00|โรงเลื่อยพลังไอน้ำ|#defaultcolor| ถึงจะแปรรูปไม้ได้มากขึ้นเยอะ! |#color=FFCD00|การรักษาพยาบาลที่ดีขึ้น|#defaultcolor|ก็จำเป็นเหมือนกัน ",
+      "sourceUtf16Sha256": "72b58687dd238d322c193efff5b11b2443dc4795b183965b7b1282c5bd198977",
+      "reviewedTargetUtf16Sha256": "066854f301f209ba51142435834b6c0679afdb8668cc861518632406f4de130d"
+    },
+    {
+      "id": "english.lang:4796",
+      "reason": "The settlement asks the player to build the kilns and use surplus Wood to add Coal as a game resource, matching the earlier Builders instruction.",
+      "proposal": "เรามีพอแล้ว ขอบคุณ คุณทำทุกอย่างที่จำเป็นให้เราแล้ว แต่ถ้าคุณยืนยันจะช่วย เราอยากให้คุณสร้าง|#color=FFCD00|เตาเผาถ่าน|#defaultcolor|ให้ จะได้ใช้ไม้ส่วนเกินเพิ่มปริมาณถ่านหินสำรอง",
+      "sourceUtf16Sha256": "6628675df36e4e19972373d9149edc74285a874e066e7692a1e236fca8c94492",
+      "reviewedTargetUtf16Sha256": "6257407ffea171ddbdac29b24bf02e726f06143821a9faf30f1fe1187fc3cd39"
+    },
+    {
+      "id": "english.lang:4820",
+      "reason": "Use natural Thai punctuation in the prototype intro while maintaining all four original placeholders and the line break.",
+      "proposal": "เราหนีจาก <starting population> และข้ามทะเลมาถึงดินแดนหนาวเหน็บทางเหนือ ระหว่างทาง ขบวนของเราเจอพายุหิมะจนพลัดกระจัดกระจาย\n\nพวกเราเพียงหยิบมือเดียวมาถึง <landing site> ได้สำเร็จ \n\nเราควรมุ่งไปที่ <goal> และค้นหาใน <region> เพื่อให้บรรลุเป้าหมายนั้น\n\nไม่ว่าจะทำอย่างไร เราก็ควรเตรียมใจไว้รับสิ่งเลวร้ายที่สุด เมื่อโลกที่เรารู้จักพังทลายลงแล้ว",
+      "sourceUtf16Sha256": "983acb3ed070d6979766b2ebd48e8c0147a9ec37100190ac8f76749bd66d8e3e",
+      "reviewedTargetUtf16Sha256": "ee58b9dd18cb0800b75fbff23f791a6813ae94d48902c7389cb2032cf0720d98"
+    },
+    {
+      "id": "english.lang:4824",
+      "reason": "The winter's end is far off in both openings. Use natural Thai duration wording, while keeping the worsened-versus-possibly-improved weather distinction.",
+      "proposal": "พายุผ่านพ้นไปแล้ว แต่ฤดูหนาวยังอีกนานกว่าจะสิ้นสุด ไม่มีใครรู้ว่ามันจะยืดเยื้อแค่ไหน อากาศยังแปรปรวนรุนแรง พายุหิมะพัดผ่านทุก ๆ ไม่กี่วัน และมีแต่จะเลวร้ายลง\n\nโชคดีที่เราพบเครื่องกำเนิดความร้อน และพร้อมจะสร้างเมืองเพื่อให้พวกเราปลอดภัย\n\nไม่มีทางเลือกอื่น เราต้องยืนหยัด",
+      "sourceUtf16Sha256": "dda400e6343a8b4cc64ea884f8f915283e6acc5dd19b45e4c0f6ee6cab5ea602",
+      "reviewedTargetUtf16Sha256": "732b945d4b0c76a0bf7b22163c8c4a2b7f04d774c45896e5b1da8e5defabb85b"
+    },
+    {
+      "id": "english.lang:4828",
+      "reason": "The winter's end is far off in both openings. Use natural Thai duration wording, while keeping the worsened-versus-possibly-improved weather distinction.",
+      "proposal": "พายุผ่านพ้นไปแล้ว แต่ฤดูหนาวยังอีกนานกว่าจะสิ้นสุด ไม่มีใครรู้ว่ามันจะยืดเยื้อแค่ไหน อากาศยังแปรปรวน พายุหิมะพัดผ่านทุก ๆ ไม่กี่วัน\n\nโชคดีที่ดูเหมือนเราจะผ่านช่วงเลวร้ายที่สุดมาแล้ว เราพบเครื่องกำเนิดความร้อนและมุ่งสร้างเมืองที่จะช่วยให้เราเจริญรุ่งเรืองได้\n\nเมืองนี้จะเป็นประจักษ์พยานถึงความรุ่งโรจน์ในอดีตและความหวังในอนาคตของเรา",
+      "sourceUtf16Sha256": "9fd3941aeb885301d5b259df30db73f22905693b16ed6826493d5730dae34dca",
+      "reviewedTargetUtf16Sha256": "a7552491b97fd93c08b72fe7754da5f2248834ba82fe509bff2999d353278d5a"
+    },
+    {
+      "id": "english.lang:4861",
+      "reason": "The worker addresses the project leader by the approved title and refers to their own assignment. Keep the exact section number and uncertainty about damage.",
+      "proposal": "หลังเร่งก่อสร้างขั้นล่าสุดจนเสร็จ กรรมกรรูปร่างเตี้ยล่ำคนหนึ่งชวนคุณแยกไปคุย “นายใหญ่ เรื่องนี้ท่านควรรู้ งานที่ได้รับมาคือขันน็อตในส่วน 4C ทีมเราเพิ่งเริ่มลงมือก็โดนสั่งให้ไสหัวออกไป เพราะช่างประกอบเครื่องกำลังรีบเข้ามา งานบ้าอะไรกัน เครื่องกำเนิดความร้อนคงไม่ระเบิดเพราะน็อตหลวมไม่กี่ตัวหรอก แต่เตรียมเจอปัญหาไว้ได้เลย”",
+      "sourceUtf16Sha256": "793e7b4c2e4f77dd637ef0cf5722c2f8e6dcaadd86ae22eb0e63b7e2b1d0fcb8",
+      "reviewedTargetUtf16Sha256": "10437ac8beae403d22583c9c8cdb77172b9b4be7334a5254906a170e4c3fac93"
+    },
+    {
+      "id": "english.lang:4865",
+      "reason": "The foreman is deliberately sparing the player unpleasant details of mistakes made in the rush. Avoid introducing a change of mood as the reason.",
+      "proposal": "หัวหน้าคนงานเดินเข้ามาหาคุณด้วยสีหน้าหนักใจ \n\n“ท่าน เราก่อสร้างขั้นนี้เสร็จแล้ว แต่ต้องลัดขั้นตอนไปหลายอย่างเพราะความรีบและก็มีพลาดกันบ้าง จะไม่ขอลงรายละเอียดชวนสยอง แต่ขอเตือนไว้ก่อนว่าเราต้องเตรียมรับปัญหาเมื่อเริ่มใช้เครื่องกำเนิดความร้อน",
+      "sourceUtf16Sha256": "a3f7ebf335befbb1bcd6185490d0389e604142071f5e05ccf5e63c89a3fe5f2d",
+      "reviewedTargetUtf16Sha256": "bc42adb37cda2d4372733a4bf085a52736da487f28d755c2b4c0618d00a95a16"
+    },
+    {
+      "id": "english.lang:4894",
+      "reason": "The relic is an item in the Archives collection. Use its pinned project term without making the comparable future artifact a named item.",
+      "proposal": "วัตถุหลงเหลือที่เพิ่งพบถูกนำไปเก็บอย่างปลอดภัยในที่ว่างสุดท้ายของหอจดหมายเหตุ นี่เป็นโอกาสสำคัญของเมืองเรา เรารักษาส่วนสำคัญของประวัติศาสตร์เราไว้ไม่ให้ถูกทำลายได้สำเร็จ \n\nถ้าวันหนึ่งเราพบวัตถุที่สำคัญพอกันอีก ซึ่งไม่น่าเป็นไปได้ เราก็ต้องหาที่เก็บแห่งใหม่ แต่สำหรับตอนนี้งานของเราเสร็จแล้ว",
+      "sourceUtf16Sha256": "0d0f0e7351cadebc312d9ff413767c68651a106922f6bcb2d28ef85df8386d6a",
+      "reviewedTargetUtf16Sha256": "a813041d374fedbde16bd9b036bd35d9b768d8046abd378f5859a102fec45775"
+    },
+    {
+      "id": "english.lang:4898",
+      "reason": "Use the idiomatic preposition for the temperature threshold and leave both numeric thresholds unchanged.",
+      "proposal": "นี่คือแบบร่างเครื่องกำเนิดความร้อนแบบใหม่ มันสร้างเขตความร้อนได้อย่างน่าทึ่ง ... หากสามารถก่อสร้างที่อุณหภูมิสูงกว่า -30 ได้\n\nสมุดบันทึกที่แนบมากับแบบเล่าถึงความพยายามครั้งหนึ่งที่ล้มเหลว เพราะมีกรรมกรเสียชีวิตจำนวนมากและวัสดุไม่เพียงพอ การก่อสร้างจึงเสร็จลงในช่วงอากาศหนาวจัดที่ -60 ในที่สุดเครื่องกำเนิดความร้อนก็ทำงานได้ แต่หัวหน้าวิศวกรคาดว่ามันจะระเบิดหากต้องทำงานที่อุณหภูมิต่ำเกินไป\n\nใครสักคนที่ไหนสักแห่งคงตกใจแทบแย่ ...",
+      "sourceUtf16Sha256": "b5fb0f0c7c6965f7028fbfa9216e1bf44dbbda9e6511213e5893df7c904b8055",
+      "reviewedTargetUtf16Sha256": "57bc9be91f1735151df6dab7386a607812f624c7eac89297bf89bb973c80b71c"
+    },
+    {
+      "id": "english.lang:4906",
+      "reason": "A Dreadnought is a vehicle in the game. Keep the speculation about its occupants without adding a ship classification.",
+      "proposal": "นี่คือเครื่องราชกกุธภัณฑ์แห่งสหราชอาณาจักร ใครจะรู้ เดรดนอตที่ขนของเหล่านี้มาอาจเป็นยานที่ราชสำนักใช้อพยพจากลอนดอน ... หรืออาจเป็นของพวกปล้นสะดมที่ชิงสมบัติมาระหว่างการจลาจล ตอนนี้เราคงไม่มีวันรู้",
+      "sourceUtf16Sha256": "368e87b64093d7f712beac73d783aa38ee556eae1307ae9c1014b7ec5ec240fa",
+      "reviewedTargetUtf16Sha256": "b1099d0b7c0cf1c517d42d1b68f73f291cc17721c07930e87bd7e59298614f82"
+    },
+    {
+      "id": "english.lang:4922",
+      "reason": "Use the same recoverable Relics term as the World Map for the old-world objects that the scouts could find.",
+      "proposal": "กัปตัน คนเฝ้าระวังรายงานว่าพบซากเดรดนอตชั้นวิกตอเรียอีกแห่ง ฝังลึกอยู่ในน้ำแข็ง หากกัปตันเห็นสมควร เราส่งหน่วยสำรวจไปหาวัตถุหลงเหลือจากโลกเก่าเพิ่มเติมในซากยานได้",
+      "sourceUtf16Sha256": "123e5ed164d4af3870aa81ac2a5b7e2fdae1e93d309c4ed10e1acf33f7263b8a",
+      "reviewedTargetUtf16Sha256": "bad251372dbf9f2036baa854e6129e28661537fb1ae502db8863541ef0cceb14"
+    },
+    {
+      "id": "english.lang:4926",
+      "reason": "These are the first relics in the Archives collection. Keep the named term and the link to the people's past.",
+      "proposal": "หอจดหมายเหตุตั้งตระหง่าน มองเห็นชัดจากทุกมุมเมือง ผู้คนพูดถึงที่นี่ด้วยความตื่นเต้น อยากชมวัตถุหลงเหลือชิ้นแรก ๆ ที่สืบทอดมาถึงเราและหวนระลึกถึงชีวิตในอดีต\n\nเมื่อใดที่เราพบสิ่งควรค่าแก่การเก็บรักษา เราก็นำกลับมาเพิ่มในคลังสะสมของเมืองได้ มันจะเชื่อมเราเข้ากับโลกที่เราทิ้งไว้เบื้องหลัง ... และให้คนรุ่นหลังรู้ว่าพวกเราเคยอยู่ที่นี่",
+      "sourceUtf16Sha256": "a24af16af4a2c266219e6bf3ff871a28fb5af1409eebccce22844d0c8bf4018a",
+      "reviewedTargetUtf16Sha256": "b557496d0161a7427ac9ed8a646d3f01045a0e77a83c1e04dc08da1c17d92319"
+    },
+    {
+      "id": "english.lang:4975",
+      "reason": "The ice covers deposits and obstructs production. The underlying Coal does not itself change state.",
+      "proposal": "แหล่งถ่านหินถูกน้ำแข็งปกคลุม",
+      "sourceUtf16Sha256": "8c414754df1dd6eb1d6fb3fe2e8dac974aed29d9f66d29bef27e7a52730741b9",
+      "reviewedTargetUtf16Sha256": "bc6307ab88a76a73d06c827cf3b9a26947c727df2b36f5a45b62fe0b11839fc6"
+    },
+    {
+      "id": "english.lang:4999",
+      "reason": "The modifier is about ice coating the trees. The existing Thai construction makes ice collection sound like an action of the trees.",
+      "proposal": "ต้นไม้ถูกน้ำแข็งปกคลุม",
+      "sourceUtf16Sha256": "323c59b040304df943c3d11f33e82b8e15164f9aab4ba796a9e01bdae08423d3",
+      "reviewedTargetUtf16Sha256": "17ad61055f3ec9643c871a6e0e950b1817142c255cf13ad4b3e390bd42684890"
+    },
+    {
+      "id": "english.lang:5040",
+      "reason": "The inhabitants who survived with outside help founded this settlement around the springs and relied on them. Keep the distinction between the original town, assisting city, and present settlement.",
+      "proposal": "น่าทึ่งที่มีคนอาศัยอยู่ที่นี่ พวกเขาปลูกอาหารกินเองได้และยังเต็มใจแบ่งให้เรา! หลังมหาพายุ ผู้คนจากเมืองเล็ก ๆ ที่รอดมาได้ด้วยความช่วยเหลือจากอีกเมืองหนึ่งมาสร้างชุมชนเล็ก ๆ ที่อาศัยบ่อน้ำพุร้อนไม่กี่แห่งหล่อเลี้ยงชีวิต พวกเขาตั้งเรือนกระจกและหว่านเมล็ดพันธุ์ที่นี่เพื่อ “ส่งต่อของขวัญแห่งชีวิต” อย่างที่พวกเขาว่า\n\nพวกเขามอบอาหารให้เราจำนวนหนึ่งเพื่อแสดงไมตรี และอยากค้าขายเพิ่มเติมแลกกับความช่วยเหลือในการขยายชุมชน",
+      "sourceUtf16Sha256": "be775f265f8dd7cff9a266837a7b1476a7b33a422bff136f8961c2256bd63348",
+      "reviewedTargetUtf16Sha256": "54f5b4ff286063c007803b3af3962f4abcb2e3b9cb4f173967d9dd96e38c0e69"
+    },
+    {
+      "id": "english.lang:5057",
+      "reason": "The convicts were moved between sites aboard prison ships and most were worked to death. The draft's simultaneity could imply they died from work while aboard.",
+      "proposal": "มีการใช้นักโทษสร้างเครื่องกำเนิดความร้อนกันแพร่หลายในแดนเยือกแข็ง โดยหลอกว่าจะนิรโทษกรรมและส่งพวกเขากลับบ้าน พวกเขาถูกส่งต่อจากพื้นที่ก่อสร้างแห่งหนึ่งไปอีกแห่งบนเรือขนนักโทษ และส่วนใหญ่ก็ถูกใช้งานจนตาย\n\nแต่พวกที่เราพบที่นี่ลุกฮือขึ้น พวกเขาฆ่ายาม ยึดเรือ และตั้งชุมชนของตัวเองให้พ้นอำนาจลอนดอน ตัวเรือที่อุ่นด้วยหม้อไอน้ำช่วยปกป้องพวกเขาจากพายุ\n\nพวกเขามอบไม้และเหล็กกล้าให้เราจำนวนหนึ่งเพื่อแสดงไมตรี และอยากค้าขายเพิ่มเติมแลกกับการปรับปรุงความเป็นอยู่และพัฒนาชุมชนของพวกเขา",
+      "sourceUtf16Sha256": "fae4421f0f0e1228bcc7c0b169c30344aa1210f32cecdd52491ec8d284706bfd",
+      "reviewedTargetUtf16Sha256": "d611ad0cfeb6122d6cbb0afe77b942b179140a2061e6a3006414c3f0fb057cca"
+    },
+    {
+      "id": "english.lang:5210",
+      "reason": "Use the resource's established classifier and the construction-site terminology. Preserve both TLA branches and their distinct scout type and manufacturing location.",
+      "proposal": "เราเพิ่งใช้แกนไอน้ำแกนแรกไป แกนไอน้ำเป็นชิ้นส่วนจำเป็นของเทคโนโลยีขั้นสูง เราผลิตแกนไอน้ำ|#if TLA|ที่พื้นที่ก่อสร้าง|#else|ในเมือง|#endif|ไม่ได้ จึงได้แต่หวังว่า|#if TLA|หน่วยหาอาหาร|#else|หน่วยสำรวจ|#endif|ของเราจะหาเจอระหว่างออกสำรวจ",
+      "sourceUtf16Sha256": "a291e9d06021d340472e6514b2600fec0384f8c5009ef9f41705b477158e799b",
+      "reviewedTargetUtf16Sha256": "0a32cda0026816554b7b16e9ff472d7ce37b380f986de53d27c7a093f24265c7"
+    },
+    {
+      "id": "english.lang:5222",
+      "reason": "The source label describes heating being off. Keep its trailing space and distinguish it from a failure of the Generator.",
+      "proposal": "ระบบทำความร้อนปิดอยู่ ",
+      "sourceUtf16Sha256": "d3f67ca1a079b5d6731d53e017c1b384a83c2c1fd74b1b47c7d55912288d5416",
+      "reviewedTargetUtf16Sha256": "a3ae3c2f19c764c7dbe6791c4f23379a2e4b770eea7dbcefdc9b7994fbeff0e7"
+    },
+    {
+      "id": "english.lang:5308",
+      "reason": "The engineer is pursuing an idea. Avoid promoting it to a predicted discovery and keep the claim attributed to him.",
+      "proposal": "ท่าน วิศวกรผู้ทำโครงการจักรกลอัตโนมัติส่งรายงานมาแล้ว เขาทำจักรกลที่ยืมไปพัง ตอนนี้เขาขอแกนไอน้ำ...\n\nความเสียหายครั้งนี้ไม่สูญเปล่า เราซ่อมจักรกลที่พังได้ และตอนนี้ยังปรับจักรกลอัตโนมัติให้ทำงานเร็วขึ้นได้ด้วย วิศวกรกำลังยุ่งกับงานอีกครั้ง แต่เขาบอกว่ากำลังทำงานกับอะไรบางอย่างที่เขาเรียกว่า “น่าตื่นเต้นมาก”",
+      "sourceUtf16Sha256": "188b6e89e47a8d1a9f0cf26a4a48dd0d1b75fd8b7557515ed4e41ed724d0638a",
+      "reviewedTargetUtf16Sha256": "8d914f94570e9abb53b2608271d1848223146cd0c023663794bc02d6cee50b1d"
+    },
+    {
+      "id": "english.lang:5346",
+      "reason": "Use the approved concrete-device term for the worker's explanation. The later line identifies the missing hand, so its device can be named specifically. Do not reuse the distinct law name.",
+      "proposal": "ท่าน เราจับผู้สูญเสียแขนขาคนหนึ่งได้ขณะขโมยของจากคลัง เขาชี้แจงว่าอยากกลับไปทำงานและอยากทำแขนขาเทียมให้ตัวเองเพื่อจะทำงานได้\n\n“ผมอยู่ในสถานดูแลมาตั้งแต่เกิดอุบัติเหตุ ผมอยากกลับมามีประโยชน์อีกครั้ง ก็เลยทำเจ้านี่ขึ้นมา” เขาอวดมือเทียมแบบหยาบ ๆ ที่สวมแทนมือข้างที่เสียไปด้วยความภาคภูมิใจ “ในที่สุดผมก็กลับไปทำงานได้แล้ว! ผมขอโทษที่เอาวัสดุมา แต่ไม่มีใครฟังตอนที่ผมขอ”",
+      "sourceUtf16Sha256": "7c2530e028f268d7468cde2ca2d4dc85b6b31d7ff28c1840ecf0c4ec2ab651cb",
+      "reviewedTargetUtf16Sha256": "b6ff5840fa0c66ca693b096d5f6d6750cc7a6f7cf8be2e7f1340398439dbe43c"
+    },
+    {
+      "id": "english.lang:5369",
+      "reason": "The group rejects being idle while others support them. Retain the speaker's blunt voice and the limit on hard work.",
+      "proposal": "ท่าน ผู้สูญเสียแขนขากลุ่มหนึ่งมาพบท่าน พวกเขาอยากไปช่วยงานในโรงครัว\n\n“เราไม่อยากนั่งอืดอยู่ทั้งวันแล้วพอใจแค่มีคนเลี้ยงให้รอด เราทำงานหนักไม่ได้แล้ว แต่ถ้าได้ทำแขนขาเทียมง่าย ๆ จากไม้ เราก็ช่วยงานในโรงครัวหาเลี้ยงตัวเองได้”",
+      "sourceUtf16Sha256": "d69f95b5a5ebbbe57d34181d64f0f70c62ff89b9b65ba6ffc311fa83d5bcc154",
+      "reviewedTargetUtf16Sha256": "3a95466bf41021ab9302004f49f5d3fd0ea8cfb96c234c76f8e34136dfe3c713"
+    },
+    {
+      "id": "english.lang:5373",
+      "reason": "The doctor anticipates disapproval of the experiments, rather than mere surprise. The numerical reduction is still an estimate.",
+      "proposal": "ท่าน แพทย์ที่พยายามปรับปรุงการรักษารุนแรงมาพบ เขามารายงานการค้นพบครั้งสำคัญ!\n\n“วิธีนี้แหกขนบอยู่มาก เพื่อนร่วมวิชาชีพผู้ทรงความรู้ของผมคงรับไม่ได้หากรู้ว่าผมต้องทดลองอะไรบ้าง... แต่มันได้ผล ผมคาดว่าจำนวนการตัดแขนขาระหว่างใช้การรักษารุนแรงจะลดลงครึ่งหนึ่ง”\nดูเหมือนเขาอยากกลับไปทำงานประจำแล้วลองใช้วิธีใหม่ของเขา",
+      "sourceUtf16Sha256": "52b18deaec79e0f22332444dd4f4bd6c6e0362e5b33dea03968c77f6f5e23748",
+      "reviewedTargetUtf16Sha256": "7be16ee0fe2831a8254e55bf3a797d13816b02b0c444c33e207738ce77d49564"
+    }
+  ],
+  "completeGroups": [
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario - Diplomacy/Entries/[Diplomacy] Children's Mine - Agrement",
+      "records": 3,
+      "orderedIdsSha256": "13c658ea6fc5532998ac5bb05b47f43527e912cc6f1cc4d25ff52becc8428467"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario - Diplomacy/Entries/[Diplomacy] Children's Mine - Farewell",
+      "records": 3,
+      "orderedIdsSha256": "008c4d42f684e61032d4321709d5f9c69ed7714a5710536bf07fa2f37e59cc3f"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario - Diplomacy/Entries/[Diplomacy] Children's Mine - Hub",
+      "records": 9,
+      "orderedIdsSha256": "348514a80b4af8ccb77ed838e83a0e0d0bde7704daca3e7c638c88ed9065ee99"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario - Diplomacy/Entries/[Diplomacy] Children's Mine - Quest1",
+      "records": 3,
+      "orderedIdsSha256": "fa64e017621bc07ac80de910883d507b0f3342097199ad38ccb04ce2b5756f43"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario - Diplomacy/Entries/[Diplomacy] Children's Mine - Quest2",
+      "records": 3,
+      "orderedIdsSha256": "3a24f4e6789204d618c5f2c3d6771ac9a90cbd7f4f92e619009ce7966b4c0dc9"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario - Diplomacy/Entries/[Diplomacy] Children's Mine - Quest3",
+      "records": 3,
+      "orderedIdsSha256": "9cadf87db75a3ba9b73c3eb2447bb683545a47408f4c3fe04faf7b15c6636d51"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario - Diplomacy/Entries/[Diplomacy] Children's Mine - Quest4",
+      "records": 3,
+      "orderedIdsSha256": "8f7df4bfc75865a274dd858e9966d9f3313b47ae441e754ad2285a16c0812a3e"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario - Diplomacy/Entries/[Diplomacy] Children's Mine - Quest5",
+      "records": 3,
+      "orderedIdsSha256": "a352524f8bc5e456b750661bfa1354706f94086b3fa1fc88dd80cf3464c5f859"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario - Diplomacy/Entries/[Diplomacy] Children's Mine - QuestX",
+      "records": 3,
+      "orderedIdsSha256": "69c415852de99ee760ed2c1af8196315fcf0dd9c8306398e06c98741102fc0fb"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario - Diplomacy/Entries/[Diplomacy] Children's Mine - Resources",
+      "records": 18,
+      "orderedIdsSha256": "61241428326f2799e89edd918ca2c48c2f043dd6eece7d157ba72297133c7d1f"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario - Diplomacy/Entries/[Diplomacy] Seedling Farm - Agrement",
+      "records": 3,
+      "orderedIdsSha256": "fb74b514d9e6be185fe8281f57c6a5c4518ef29c53fe75d755b0c33c953b1c59"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario - Diplomacy/Entries/[Diplomacy] Seedling Farm - Farewell",
+      "records": 3,
+      "orderedIdsSha256": "ab83b21fdccb3f5a878ed9bc900fd973f75878591b3d229e9593ce67a1bc0ea8"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario - Diplomacy/Entries/[Diplomacy] Seedling Farm - Hub",
+      "records": 9,
+      "orderedIdsSha256": "f64a7ea67ce7ed8aceedcfd5dd44cb913631666b6a5283e7e3d2cae21947c8a4"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario - Diplomacy/Entries/[Diplomacy] Seedling Farm - Quest1",
+      "records": 3,
+      "orderedIdsSha256": "fd283df3d4134ad78cbe1d2a19255edcac9439c7f37932761a00aa746f5661ca"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario - Diplomacy/Entries/[Diplomacy] Seedling Farm - Quest2",
+      "records": 3,
+      "orderedIdsSha256": "cec4050c26235e51897c40f20d795a6ed87a48e292691ba32b08df773598e14f"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario - Diplomacy/Entries/[Diplomacy] Seedling Farm - Quest3",
+      "records": 3,
+      "orderedIdsSha256": "c1d1c81387ba23a879a5f9d86bdb32d16ee64f5db8548d477cdbd66668a8a9c8"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario - Diplomacy/Entries/[Diplomacy] Seedling Farm - Quest4",
+      "records": 3,
+      "orderedIdsSha256": "db4032875f52980b870e990d311719ccb1fbd5d0b371c836d7226e7d25e120e0"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario - Diplomacy/Entries/[Diplomacy] Seedling Farm - Quest5",
+      "records": 3,
+      "orderedIdsSha256": "96ec654882681ed2449ba09b2111e4724dd165e50a3f0763920b49f77c058ae8"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario - Diplomacy/Entries/[Diplomacy] Seedling Farm - QuestX",
+      "records": 3,
+      "orderedIdsSha256": "eaa80a945dd8e05d75841c890150b97c70d6251d5300950cc1302ea90247d275"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario - Diplomacy/Entries/[Diplomacy] Seedling Farm - Resources",
+      "records": 18,
+      "orderedIdsSha256": "43076539bbf1cc0dc8fca19019fec249f5fcd02013c60eb0e0afcc301b8a36b2"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario - Diplomacy/Entries/[Diplomacy] Shipwreck Camp - Agrement",
+      "records": 3,
+      "orderedIdsSha256": "6b6f11ae8ca04af9766207d58d19b6a7819fe30221a69aae52baecb613c6bb86"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario - Diplomacy/Entries/[Diplomacy] Shipwreck Camp - Farewell",
+      "records": 3,
+      "orderedIdsSha256": "aad0e334c463f9ad6de43077725eb283517b694ce9f8f65d1857994c719d1e68"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario - Diplomacy/Entries/[Diplomacy] Shipwreck Camp - Hub",
+      "records": 9,
+      "orderedIdsSha256": "7e3956adfca44ef61472d08502460f8f36299828a319715adb1ae4cc8e35a089"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario - Diplomacy/Entries/[Diplomacy] Shipwreck Camp - Quest 1",
+      "records": 3,
+      "orderedIdsSha256": "3fc3326abe2ec610b0afdeda3145f069135ca160885db4bdf9d6a04d6050f949"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario - Diplomacy/Entries/[Diplomacy] Shipwreck Camp - Quest 2",
+      "records": 3,
+      "orderedIdsSha256": "2f9ba7ee8dc65a8b71b84d3991445fae4c25e756585b207258d8d333e76c26e2"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario - Diplomacy/Entries/[Diplomacy] Shipwreck Camp - Quest 3",
+      "records": 3,
+      "orderedIdsSha256": "f2bbb03c07e881364a7ee58344a77900c3fad6d02d94c05002a9763aaf26ccf6"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario - Diplomacy/Entries/[Diplomacy] Shipwreck Camp - Quest 4",
+      "records": 3,
+      "orderedIdsSha256": "6991d91e8a68b374bc77180e06b0fa5eeef93beb1f9d90529259401b2c193796"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario - Diplomacy/Entries/[Diplomacy] Shipwreck Camp - Quest 5",
+      "records": 3,
+      "orderedIdsSha256": "5f67d51691ec2ddc8282e932ea1a5d3ca2269c2bf37daade2d38ba68059375b2"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario - Diplomacy/Entries/[Diplomacy] Shipwreck Camp - Quest X",
+      "records": 3,
+      "orderedIdsSha256": "886c69cc17d485d40ad6485781dad943475be215aab63b3f9c3d182b058f2e96"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario - Diplomacy/Entries/[Diplomacy] Shipwreck Camp - Resources",
+      "records": 18,
+      "orderedIdsSha256": "7e6d5ba4ad4ec3e519300094d09998190a3cb50f3072a942cf68fc52de17095a"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario/Entries/Intro",
+      "records": 3,
+      "orderedIdsSha256": "2137907d2c58c27d3c1bdefd5ee0fffd5e568b510e7208f45bd9417957988e77"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario/Entries/IntroEndless",
+      "records": 4,
+      "orderedIdsSha256": "68f36d392c75f1a96840056ac7973190b5b03b5bd89ab91ebcf9b86be0bacae9"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario/Entries/IntroEndless_Easy",
+      "records": 4,
+      "orderedIdsSha256": "fe0424340c6251d99217e1ebdd660289a71413a4f68c94d247f1ff62e7251586"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario/Entries/SettlementOnTheHorizon",
+      "records": 3,
+      "orderedIdsSha256": "06c343baefeafa3d0b49b7643e833eae4c9cde7a2d7f63c8d36600e001e31f60"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario/Entries/StormOnTheHorizon",
+      "records": 3,
+      "orderedIdsSha256": "3674301c260c2526fc6bc1f126783d4c1feff14fc7604cc6e4a98c5409b85b09"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario/Entries/SurvivorsOnTheHorizon",
+      "records": 3,
+      "orderedIdsSha256": "8e8284e3032e6c98fc0e7806b119bc868fae81adcd7922f8c9dd3e0378b6b7d6"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario/Entries/SurvivorsReachedCityBig",
+      "records": 4,
+      "orderedIdsSha256": "0ed97476528dae63dabdfaa201870200999d5489a36655614a731050639bf17e"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario/Entries/SurvivorsReachedCitySmall",
+      "records": 4,
+      "orderedIdsSha256": "51cb52d4a14d6074883c209a8bb4f5147d773a1d70ad9658117cfaff23beeee6"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario/Entries/[Builders] Emergency Finish Consequence_crushedelements",
+      "records": 4,
+      "orderedIdsSha256": "8d5c6c0af6e8bf1f5695fbf6a08ebfae0834561b13727dc27adaaa09428fdd35"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario/Entries/[Builders] Emergency Finish Consequence_fall",
+      "records": 4,
+      "orderedIdsSha256": "d1ea34022a5e4b830c88fde681794b0681cc283db8ffaa65a832da7a60f61501"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario/Entries/[Builders] Emergency Finish Consequence_lefttools",
+      "records": 4,
+      "orderedIdsSha256": "eef4ae473de85c09532d9c788cb9ddedc01d36711616d43306467c60a1579786"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario/Entries/[Builders] Emergency Finish Consequence_loosenuts",
+      "records": 4,
+      "orderedIdsSha256": "8b2f44f3b67ff5b3318ecd010f17718163b28f247e7814343a1b916c30c457f7"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario/Entries/[Builders] Emergency Finish Consequence_repetable",
+      "records": 4,
+      "orderedIdsSha256": "77911eb7e942143ea4d14c8c6aa10a6e9ffd98376236c9e701ad14b949c2febc"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario/Entries/[Builders] Emergency Finish Consequence_safetypackaging",
+      "records": 4,
+      "orderedIdsSha256": "15f841ed86f90cdc158db950d060f58ed5db8c81d0294cf7b1a1e5f16302d7f2"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario/Entries/[Builders] Emergency Finish Introduction",
+      "records": 4,
+      "orderedIdsSha256": "3859eaeebd5c9f7ab4fcca2852d1d1a8c82218b5b3580b277eccb680b9aa394c"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario/Entries/[Builders] Emergency Finish Suggestion",
+      "records": 4,
+      "orderedIdsSha256": "60bea8090421a67589b2bf41cd2b0b4eca25a2f046e3b1409555694e2e9b3c7d"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario/Entries/[Builders] Endless Intro",
+      "records": 3,
+      "orderedIdsSha256": "a865e8c4ebac1a1d113d1ee1ab128adb16025c535245d64fd3f9d39472b7f361"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario/Entries/[Builders] Endless Outro",
+      "records": 3,
+      "orderedIdsSha256": "f7728c2c57238fdd52b9565b379290dff8bd5de277bcac417d73eb08ef33ac5c"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario/Entries/[Builders] Endless Outro_Perfect",
+      "records": 3,
+      "orderedIdsSha256": "1aff9ef2e9321d6a858a17ac88871ed04f18a6df0123a2f8a755bf36a1b33857"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario/Entries/[Builders] Work safety introduction",
+      "records": 4,
+      "orderedIdsSha256": "ede9938df30fd827c8c15ce2fbeb51710b6d86e7e7118eee57f7f23171035a63"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario/Entries/[Cultural]ArchivesAreFull",
+      "records": 4,
+      "orderedIdsSha256": "f9655713fec8e3f94d9f42bde397af17b43f46e98181248aadd79791c1c02717"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario/Entries/[Cultural]Archives_Memento1",
+      "records": 4,
+      "orderedIdsSha256": "74549fefad23b3acd0803b006354a654c37426ad4e68f6c2bf028b357c967526"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario/Entries/[Cultural]Archives_Memento2",
+      "records": 4,
+      "orderedIdsSha256": "78997b4847c0206510328adbc064821a250d40a4cadacc59b483ff0a59d62e8c"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario/Entries/[Cultural]Archives_Memento3",
+      "records": 4,
+      "orderedIdsSha256": "0243170186329b13a1e31385a6b38b181038ef6ac442c6a9fe1674f6c9244955"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario/Entries/[Cultural]Archives_Memento4",
+      "records": 4,
+      "orderedIdsSha256": "745bead7a01fd92d15cef6b3b0d9589010528766edd4c7b3339842f5644cde64"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario/Entries/[Cultural]MementoInTheCityBuildMonument",
+      "records": 4,
+      "orderedIdsSha256": "5bc6c512ecd0debdff6bfaa3e6761f2b401876b7d5e52f59354677061b78eda3"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario/Entries/[Cultural]MementoOnTheHorizon",
+      "records": 4,
+      "orderedIdsSha256": "6eed3dcfd983041450a7c0699ea32f6beda93cf5e97ca5c79a4921adebb7f26c"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario/Entries/[Cultural]MementoOnTheHorizonSmall",
+      "records": 4,
+      "orderedIdsSha256": "c5b0788067d031801418ae0178c1f5c73e383ddaa0b076256b2e1036b8f9bd2e"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario/Entries/[Cultural]MonumentCompleted",
+      "records": 4,
+      "orderedIdsSha256": "123452d3c8f925caad70a046f62a2b9240f514b3f59075fc0510d6b6fdf4a3de"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario/Entries/[Malfunction] Core",
+      "records": 4,
+      "orderedIdsSha256": "1f44d1afce07bc4167dd46b4a6d4685472aced9a8265dca4d3ed9800506df152"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario/Entries/[Malfunction] Pumping system",
+      "records": 4,
+      "orderedIdsSha256": "ab11b025e92df4ed09f1689e42399647db33888f18e7238362d12a528b923e84"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario/Entries/[Modifier]Frost_SteamCoreBuildings",
+      "records": 4,
+      "orderedIdsSha256": "a38572b2f239bf4e2c2d8682401f17e96cc8a706cb1f6887e4ea5c74e331f239"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario/Entries/[Modifier]FrozenGround_GatheringThumpers",
+      "records": 4,
+      "orderedIdsSha256": "743332a0882ad80994fb7b5c0dbaf8d3fc3f2ee42c14c822a18a4fdde183c8e9"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario/Entries/[Modifier]Generator_IncreasedCoalConsumption",
+      "records": 4,
+      "orderedIdsSha256": "d17293e5015c3cfd4b5b7db1f6bac259c97c0f0e2aaadd1d8f2142c65658b7a9"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario/Entries/[Modifier]Generator_IncreasedStress",
+      "records": 4,
+      "orderedIdsSha256": "27dcf4e9b1890dcdb8cf5f8bfc482e5bf6201685ba93b920f730cabe3c580094"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario/Entries/[Modifier]HealthcareCapacity",
+      "records": 4,
+      "orderedIdsSha256": "777bb6db347526bb5c26e56177a2880ad7a4217c8ee689d36b022c73bf3efc2d"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario/Entries/[Modifier]Hunters",
+      "records": 4,
+      "orderedIdsSha256": "2a6e2c61af3b12037be182640b96015d5309a310d0b7edadbd3d95af36b4acc1"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario/Entries/[Modifier]Illness",
+      "records": 4,
+      "orderedIdsSha256": "7686e9a9409eb62d391b7b84374bdd79969a30bf8a916a294f69679e437cd1a1"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario/Entries/[Modifier]ModifierEnd",
+      "records": 4,
+      "orderedIdsSha256": "355e70df2d1cd23cb011f2553d66a22c18aa3329c978cd5655885258e5ac39ab"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario/Entries/[Modifier]MuddyGround_AdditionalSteel",
+      "records": 4,
+      "orderedIdsSha256": "678e88bb628cd198d8eeebde8a80e866df7341373489b8714b9ec8a0b3994ebe"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario/Entries/[Modifier]Reconquest_Coal_Hazard",
+      "records": 4,
+      "orderedIdsSha256": "4c0790189ef6c96ac02f566bc01f1d7654548bf0d435fa3975c7ac0a6206974b"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario/Entries/[Modifier]Reconquest_Food_Hazard",
+      "records": 4,
+      "orderedIdsSha256": "f486f0d3c59bad26129a2b4d96ec1b231af0e0de91398851678a4d1672a28d35"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario/Entries/[Modifier]Reconquest_Steel_Hazard",
+      "records": 4,
+      "orderedIdsSha256": "bce7967061c8fb869ac14565a3283f2a196e6b4b46f9ff3b0121bfd2da7b9ad8"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario/Entries/[Modifier]Reconquest_Wood_Hazard",
+      "records": 4,
+      "orderedIdsSha256": "c1d022423b51be2d0986f0b563d2fb92e0753519723dcb3c41db45f3da747c74"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario/Entries/[Modifier]ResourceCapacity",
+      "records": 4,
+      "orderedIdsSha256": "bda119f434283b5c1a330ec2a00b2bb07fcb0f2e5ad868e12efd379dd98067fc"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario/Entries/[Modifier]RootRot_Plantations",
+      "records": 4,
+      "orderedIdsSha256": "384df3f5597984a9e294814625c39b69a78c629abfaa0bf7154ff2b5e181f236"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario/Entries/[Modifier]Sawmills",
+      "records": 4,
+      "orderedIdsSha256": "9c79bfefe557c5a145ec767fe970493f7b573fa9a33275b3001577c4afe8fc36"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario/Entries/[Modifier]SmallerHeatzones",
+      "records": 4,
+      "orderedIdsSha256": "15ec92adc23edb3b04ba0c0b5fa5391d5f2e104da467cd87b2a264426622ff71"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario/Entries/[Modifier]SociotechCooldown",
+      "records": 4,
+      "orderedIdsSha256": "d86df32c485ec9e5c1c9246d25eb15cd042203845851d3280cc6c122259bb531"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario/Entries/[Modifier]StrongWinds_Expeditions",
+      "records": 4,
+      "orderedIdsSha256": "15bdc52b2bf3d022fc248efc2532c31acd2c830c3357fc74f589b6fed426b8fe"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario/Entries/[Modifier]Workshops",
+      "records": 4,
+      "orderedIdsSha256": "e50f832628dea84a1cbe2aa7762e48efd63c12b32c56515bc5d69f8804bb25f1"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario/Entries/[Reconquest] Children's Mine first contact",
+      "records": 7,
+      "orderedIdsSha256": "0fb687fe081f043412ce7856367741a2b024942b0bc5b9ea0726093a8bd7add9"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario/Entries/[Reconquest] Children's Mine",
+      "records": 6,
+      "orderedIdsSha256": "c336dc735343690890d664e90dc7de8f5387ac75e8da21671e6335d27dc672a5"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario/Entries/[Reconquest] Seedling Farm first contact",
+      "records": 7,
+      "orderedIdsSha256": "bc1251b0db4ac759d2603794b86c25072d11fa670aa446ae7e4f6714e14e649d"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario/Entries/[Reconquest] Seedling Farm",
+      "records": 6,
+      "orderedIdsSha256": "9621f9d289c122b26ed4775e0814a88994eb17e5c5ebaae667afd2e45faad3aa"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario/Entries/[Reconquest] Settlements introduction",
+      "records": 4,
+      "orderedIdsSha256": "e52b505238d5bfa5fdfd55e1cac97b6b3df3c8abd04d1cf67d103806e011bb13"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario/Entries/[Reconquest] Shipwreck Camp first contact",
+      "records": 7,
+      "orderedIdsSha256": "c2ba9eb9a0e477bacf55c878afac5ee986aecad725902dc596b0812583cebbca"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/CustomScenario/Entries/[Reconquest] Shipwreck Camp",
+      "records": 6,
+      "orderedIdsSha256": "616ce63e80c7dee216575563397dd346f678bcc68b849eeca36cabd6723364a7"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Debug/Entries/Stealling bodys",
+      "records": 3,
+      "orderedIdsSha256": "a60ce08b799f8aec9d420315553524eadaeb913bb381b3ad4461454dd63f7895"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Debug/Entries/[Debug]S*: Suicide",
+      "records": 4,
+      "orderedIdsSha256": "a379bebdc90a7377c02a8990136a01c93fc830d7eb4c713aced05c87b6585729"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Debug/Entries/[Debug]S: Accident - stuck in machine - kid died",
+      "records": 3,
+      "orderedIdsSha256": "6fe06c89fca7cdef719a9b75e54aca1575d090d37a76ef9dbdea163069ff8c10"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Debug/Entries/[Debug]S: Accident - stuck in machine - kid survived",
+      "records": 3,
+      "orderedIdsSha256": "afa1edce93ca318ebb75489b5f9dc1b4465170103ba2694b874e251f149ca1bf"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Debug/Entries/[Testcase] Debug Small dilemma",
+      "records": 8,
+      "orderedIdsSha256": "1446cf60915a90b0fc09e1f1ac4141096e7be2706b949f420b8fd8bfeb6a781a"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Debug/Entries/[Testcase] M: Generic manifestation (CTA)",
+      "records": 10,
+      "orderedIdsSha256": "9c7b4bf988e5f15693262981d887f5d5d853d686356f0b26579a6641ea3345e8"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Debug/Entries/[Testcase] M: Generic manifestation (assembly)",
+      "records": 16,
+      "orderedIdsSha256": "433b919054e5d61c08ee354ce01c71a9a5c97f722745b7994ed1c219db49ba83"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Debug/Entries/[Testcase] M: Generic manifestation (protest)",
+      "records": 16,
+      "orderedIdsSha256": "9b2f61d18c9c5977085a5ff00033ffa1d618fa230d62e8548b6450bcaa147465"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Debug/Entries/[Testcase] M: Generic manifestation (riot)",
+      "records": 16,
+      "orderedIdsSha256": "33161b0f05e607aff6ff7c9bc5dfda617e31954c9eaa42dbf9214f19184769c5"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Debug/Entries/[Testcase] M: Generic manifestation (unrest)",
+      "records": 16,
+      "orderedIdsSha256": "fe93259a894f2b4f87bc4dcd35b740706265e30b73eacf31985293343d9afa15"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Debug/Entries/debug_fight_dilemma",
+      "records": 7,
+      "orderedIdsSha256": "1aed9aa4c234c6f7b45b769e76a8b04667206bf0ed217a8183dcddbec28fff0e"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Debug/Entries/debug_riot_dilemma",
+      "records": 7,
+      "orderedIdsSha256": "0553e3a9a422a960cb127cbadcd94f84936c98fd34b54dde97c5e5fd828b7de5"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Debug/Entries/debug_suicide_dilemma",
+      "records": 7,
+      "orderedIdsSha256": "b13c0fc9ae9e3b1c5237051c4b9f840479244d9b4723b0976c6f3fc03cedf428"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Default/Entries/S: A Place of Execution - faith",
+      "records": 4,
+      "orderedIdsSha256": "4d41525daa545d151b4cd83123f7e1e1721594d2104f52f0b0671f4ab4cf10a4"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Default/Entries/S: A Place of Execution - order",
+      "records": 4,
+      "orderedIdsSha256": "efae11ad43c8924c92472f649a0aab7a452d9c8329496a51641040cd849e0806"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Default/Entries/S: Prisoners running free - inactive",
+      "records": 4,
+      "orderedIdsSha256": "63c2418d50be4a654401b3ab2fe524e9c20f94e8d2a4e1850ac5765f6d862b4f"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Default/Entries/S: Prisoners running free - overcordwing",
+      "records": 4,
+      "orderedIdsSha256": "36fd5262542aceceea6e02f5eb50c64851f19be7e34f39a8f2b18f8be929cb62"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Default/Entries/[Automatons]S: First Automaton",
+      "records": 4,
+      "orderedIdsSha256": "bc9af3426e886bf2bedca2bb6bed83ac15a9ac16d70212da876919502854a514"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Default/Entries/[Beacon]S: Automata group",
+      "records": 4,
+      "orderedIdsSha256": "1628fe67607041026f0f47a603142521bade24c1a44b24c4cf28a63923e4eba1"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Default/Entries/[Beacon]S: Survivors group",
+      "records": 3,
+      "orderedIdsSha256": "d28d22991bd519bf91e91c65f334a089be6f7cc28b32aefdbfb12cfc9276b6c7"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Default/Entries/[Disability related events]S: First disable person",
+      "records": 6,
+      "orderedIdsSha256": "50b540a617b30bfae6dbea362bb0c589e5bc352e834109333113a5993dffd157"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Default/Entries/[Economy Hints]S: First steam core building",
+      "records": 4,
+      "orderedIdsSha256": "8f6251c9aa80d34c2c604a77c167a8ad6663f2ac18f94eaa1b1cd54888bf7eab"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Default/Entries/[Living Conditions]S: Freezing on the ground",
+      "records": 5,
+      "orderedIdsSha256": "085990f172220d50f21ecb6b41e6849c4afdcdb517f047a8369e8d699e8bafe2"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Default/Entries/[Living Conditions]S: Generator is off",
+      "records": 6,
+      "orderedIdsSha256": "60742d126d9b80ada69e6c33bef8b6e397d1c6789bc960ed7353dd558f34b3fd"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Default/Entries/[Temperature]S: Becoming Gravely Ill",
+      "records": 6,
+      "orderedIdsSha256": "94bb066bfff699b13204583cdaa52162a6184513b342a62705f921745ceb381b"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Default/Entries/[Temperature]S: Becoming disable",
+      "records": 6,
+      "orderedIdsSha256": "9629ab6068edd1558e02144997bc262d937318d6341a2539809bca8f6b4a7571"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Default/Entries/[Temperature]U: Generator Overdrive",
+      "records": 4,
+      "orderedIdsSha256": "ce01cd8029a681faa36ce168c4d686a6f1cbbd261f90ff43773ea6c57c6bc234"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Default/Entries/[Temperature]U: Generator Stress 100%",
+      "records": 11,
+      "orderedIdsSha256": "d5097634cae5846ac52c5ce0ffbe88ad9a1ec4f30afb2b771c54ef9cf7750198"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Default/Entries/[Temperature]U: Generator Stress over 75%",
+      "records": 4,
+      "orderedIdsSha256": "0dab7b6bd8952d8afe30aa1fc8a5fa98ebc84354a68dd8fd54383b3f435146c1"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Default/Entries/[Temperature]U: Generator Stress over 95%",
+      "records": 4,
+      "orderedIdsSha256": "6ad839501cd8d887ba85dcf673ffafe2b4377c3611de6dad1f3ccf673af5d832"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Disability and Automatons/Entries/[Automatons]S: Automaton unable to refuel",
+      "records": 4,
+      "orderedIdsSha256": "9ba88ebc861fb3a682e0915faf7e609fe1aac311ec868c98f23f7685d9cb5653"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Disability and Automatons/Entries/[Automatons]S: Crushed leg",
+      "records": 7,
+      "orderedIdsSha256": "8e2d863c99424a10e275ed7f6ef7d990f3c6be0de079057cc69fa39920162455"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Disability and Automatons/Entries/[Automatons]S: Engeneers letter",
+      "records": 5,
+      "orderedIdsSha256": "9d45ce0bf6f5aa29661788367ba8a1f2f880b91140c525ad95320b06d26c165c"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Disability and Automatons/Entries/[Automatons]S: Storyline 1 - the engeneer",
+      "records": 6,
+      "orderedIdsSha256": "870697e78408c5cb9ad6e1b9a54f8e77161a4aa33f004b2a0d6ae54761f51e47"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Disability and Automatons/Entries/[Automatons]S: Storyline 2 - the automaton (tired)",
+      "records": 7,
+      "orderedIdsSha256": "94a72e7f2a2e7cf49ac54ab6e1835f94573e58bd6f01149d6d780f16c5a15064"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Disability and Automatons/Entries/[Automatons]S: Storyline 2 - the automaton",
+      "records": 7,
+      "orderedIdsSha256": "101736025e84541cd3a2e8ef60a565c1dc99badcae21fb5a7e71ec42a692cf86"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Disability and Automatons/Entries/[Automatons]S: Storyline 3 - the steamcore (loop)",
+      "records": 7,
+      "orderedIdsSha256": "fadad098d1016254be70ea58d13b9480c5b4bd5e7c415c13c164ec3003fb8be6"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Disability and Automatons/Entries/[Automatons]S: Storyline 3 - the steamcore",
+      "records": 9,
+      "orderedIdsSha256": "596badfb2dfeeb15e2deb4c05d37031ee717a7073ca9787d685330bf2ed91851"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Disability and Automatons/Entries/[Automatons]S: Storyline 4 - the aftermatch (else)",
+      "records": 5,
+      "orderedIdsSha256": "7c489047695be40587df50ca15a438b53ac92c0b96b40aea16546f9f7551751c"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Disability and Automatons/Entries/[Automatons]S: Storyline 4 - the aftermatch (medical automata)",
+      "records": 5,
+      "orderedIdsSha256": "b8a0944762db1822dcd4f077523275bed1736de9e21ec55a2e7331f4c90cc3b3"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Disability and Automatons/Entries/[Automatons]S: Storyline 4 - the aftermatch (no medical automata)",
+      "records": 5,
+      "orderedIdsSha256": "5b9908f00281282684bc45b7c500060e43af90bca67db5f168ad99e7f97abcbf"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Disability and Automatons/Entries/[Automatons]S: Storyline 4 - the aftermatch (tired)",
+      "records": 9,
+      "orderedIdsSha256": "7faacff439ddc17408cd30ba4e87e1aed2ae825c11c1bbd28802ab1ad5cbd16a"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Disability and Automatons/Entries/[Automatons]S: Stuck automaton",
+      "records": 7,
+      "orderedIdsSha256": "2cf882a263b2844f365448d0bef24ed0c09446294022b9f3a97d1cce1d082c89"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Disability and Automatons/Entries/[Disability] S: Taking matter",
+      "records": 7,
+      "orderedIdsSha256": "6e8bf6a7bd3afde7ad18e0900856e2d36c2e09293c42a6e35a9bfbcbed57a6e0"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Disability and Automatons/Entries/[Disability] S: Taking the Spot",
+      "records": 7,
+      "orderedIdsSha256": "88ad55f2dc93186041fbfc2ea2dca8717944b60f6623f2f17b5862d0eb10e9fe"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Disability and Automatons/Entries/[Disability] S: arc 1",
+      "records": 7,
+      "orderedIdsSha256": "e33519c78ec75a08c9c2c4331a0be633ba0373438da75e41f802d341f2658d00"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Disability and Automatons/Entries/[Disability]S: Still able",
+      "records": 9,
+      "orderedIdsSha256": "19bfe2fa205d41667162aa21f29421276efe72ad52c2a078034fe8c187b2694b"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Disability and Automatons/Entries/[Disability]S: arc 2",
+      "records": 4,
+      "orderedIdsSha256": "512e196f066bed479984e260a83509140e582e7fd7e4448d18d6c309b6ae977b"
+    }
+  ],
+  "dependencyCandidates": [
+    {
+      "glossaryId": "frostpunk-coal",
+      "sourceIds": [
+        "english.lang:4116",
+        "english.lang:4796"
+      ],
+      "reason": "Preserve the named Coal output of Charcoal Kilns and distinguish research and construction options from the settlement build request."
+    },
+    {
+      "glossaryId": "frostpunk-relics",
+      "sourceIds": [
+        "english.lang:451",
+        "english.lang:521",
+        "english.lang:4894",
+        "english.lang:4922",
+        "english.lang:4926",
+        "english.lang:23420"
+      ],
+      "reason": "The same recoverable relic appears in expedition restrictions, movements, archive events and the World Map label. Keep general heirlooms and a future artifact semantically distinct."
+    },
+    {
+      "glossaryId": "frostpunk-prostheses",
+      "sourceIds": [
+        "english.lang:1469",
+        "english.lang:1563",
+        "english.lang:1633",
+        "english.lang:1670",
+        "english.lang:1789",
+        "english.lang:1839",
+        "english.lang:1965",
+        "english.lang:5346",
+        "english.lang:5369"
+      ],
+      "reason": "Use the concrete limb-device term where the context calls for a device. The second mention in the inventor story identifies a hand, and the named Prosthetics law remains separate."
+    }
+  ],
+  "boundary": "Paired all five complete families in source order. Compared each of the three settlement voices and trade routes, the forecast and seasonal opening variants, construction quality and storm modifiers, Archives discovery and storage, base gameplay events and the full Automaton Project with its medical and efficiency alternatives. All 116 Debug fields preserve the explicit whole-value lock. The prototype punctuation proposal keeps the four exact angle annotations and all line breaks, with FP-DYNAMIC rebinding pending adjudication. Proposals passed the in-memory preservation and binary round trip. Runtime formatter semantics remain unverified."
+}
