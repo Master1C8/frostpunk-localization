@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 1,
+  "locale": "th",
+  "reviewer": {
+    "provider": "openai",
+    "name": "gpt-6.1-sol",
+    "reasoning": "high"
+  },
+  "reviewKind": "Coordinator paired semantic audit, partial coverage",
+  "modelVerificationTurnId": "01a1e870-4e7d-7d00-bb5e-22e5550f4f2f",
+  "manifest": {
+    "path": "dist/th-semantic-preflight-20261117/manifest.json",
+    "sha256": "84db50d4d8a2d8e2382d89c0863443d6113c4316b1d11b7c79c1bdca72f54816"
+  },
+  "targetLangSha256": "db154be3ebec4c69eb8bc678fba6f48f35b227ab7583fbc7460d7e498a72a326",
+  "nativeDraftSha256": "c61951e6bf0392e2d27923e0d9026575692e49919479163a8dd762f8b7f94ba3",
+  "ranges": [
+    {
+      "first": 2076,
+      "last": 2314
+    }
+  ],
+  "nativeContexts": [],
+  "langReviewed": 239,
+  "nativeReviewed": 0,
+  "reviewedIdsSha256": "99767b1de398c0a4bef71c5287bc369be3c7d1d5f23254e39132230c3382c6c9",
+  "reviewedPairedRowsSha256": "a08e77c6ccbbd4dbc7a628b8a8bed29677bf598e17e7bdc64104cb785546269e",
+  "regressionsReviewedInScope": 2,
+  "findings": [
+    {
+      "id": "english.lang:2236",
+      "reason": "The diary reports that the Faith Keepers convinced him. Use an idiomatic finite complement and leave the referent of it as broad as in the source.",
+      "proposal": "เราได้รับเบาะแสว่ามีชายคนหนึ่งเตรียมจะไปลอนดอนเพื่อตามหาลูกสาว เราทำให้เขาเชื่อว่าเรื่องนั้นเป็นไปไม่ได้",
+      "sourceUtf16Sha256": "06bbd0c99650ec02977e08fa6690576657ab9ddedad53d3927d7131abc4eb415",
+      "reviewedTargetUtf16Sha256": "a3fe983f280587e819fb1a6826ff7cd62c392973a883d59c6fb43f7ca91b006a"
+    },
+    {
+      "id": "english.lang:2257",
+      "reason": "Care House eligibility covers gravely ill people and disabled people. The first draft can read as requiring both conditions. Use the approved building name and retain the workers' solidarity.",
+      "proposal": "เราควรสร้างสถานดูแลไว้ดูแลเพื่อนของเราที่ป่วยหนักหรือพิการ",
+      "sourceUtf16Sha256": "456b8026bc0c24df070602c6bec99054f5d0f9bfd5eb0ead120b6210837c15b3",
+      "reviewedTargetUtf16Sha256": "f3ce53f91e79d7d10f89c450a66f45748f535b9af23ad561ff5648d37e58c247"
+    },
+    {
+      "id": "english.lang:2259",
+      "reason": "This is the same text under the rejected result. Preserve the split statuses and keep the shared proposal consistent.",
+      "proposal": "เราควรสร้างสถานดูแลไว้ดูแลเพื่อนของเราที่ป่วยหนักหรือพิการ",
+      "sourceUtf16Sha256": "456b8026bc0c24df070602c6bec99054f5d0f9bfd5eb0ead120b6210837c15b3",
+      "reviewedTargetUtf16Sha256": "f3ce53f91e79d7d10f89c450a66f45748f535b9af23ad561ff5648d37e58c247"
+    },
+    {
+      "id": "english.lang:2265",
+      "reason": "Use the approved Aunt Sally game name and mark it as a game. The corresponding proposal event and title use a second unapproved variant.",
+      "proposal": "ให้กรรมกรได้แข่งเกมอันต์แซลลีหลังเลิกงาน",
+      "sourceUtf16Sha256": "a660c46a16b247e99ef543b4287a702b1b30eec19a88524f70f473315885ebe4",
+      "reviewedTargetUtf16Sha256": "f5f466c808f2e99b4915f6e6dc0d0ce565bcf5b794c36159b86a6e200e1f1613"
+    },
+    {
+      "id": "english.lang:2271",
+      "reason": "The anniversary sets the day off. Move the date before the main request so it cannot be read as the date of the killings.",
+      "proposal": "ในวันครบรอบเหตุจลาจลเรื่องขนมปังที่เอดินบะระ ให้ทุกคนหยุดงานหนึ่งวันเพื่อรำลึกถึงกรรมกรที่ถูกฆ่า",
+      "sourceUtf16Sha256": "f9c10f2847a7a828b7bde1b8200a9a5e541e4c91e666054f688d5f6a59d4d426",
+      "reviewedTargetUtf16Sha256": "7c825229ce3cf36d5ede07da4596310af86b588385d5e2fe2f5f742e21a43a02"
+    },
+    {
+      "id": "english.lang:2273",
+      "reason": "The anniversary sets the day off in the rejected copy as well. The distinct status row remains exact.",
+      "proposal": "ในวันครบรอบเหตุจลาจลเรื่องขนมปังที่เอดินบะระ ให้ทุกคนหยุดงานหนึ่งวันเพื่อรำลึกถึงกรรมกรที่ถูกฆ่า",
+      "sourceUtf16Sha256": "f9c10f2847a7a828b7bde1b8200a9a5e541e4c91e666054f688d5f6a59d4d426",
+      "reviewedTargetUtf16Sha256": "7c825229ce3cf36d5ede07da4596310af86b588385d5e2fe2f5f742e21a43a02"
+    },
+    {
+      "id": "english.lang:2275",
+      "reason": "These meals are a return to the ordinary ration regime. The draft phrase can imply a newly mandated quality standard.",
+      "proposal": "เลิกเอาโจ๊กเหลวให้คนกิน แล้วจัดมื้ออาหารตามปกติให้ทุกคนสักระยะเถอะ",
+      "sourceUtf16Sha256": "c0382b484edcda47056e354578f060411e19246e407d870481e481f1c0ed8447",
+      "reviewedTargetUtf16Sha256": "92c167ee33e1aa8a904f114fa5068b6dd513fb1a51b435ac88ba7e676c4010dd"
+    },
+    {
+      "id": "english.lang:2277",
+      "reason": "Use the same ordinary-meal contrast in the rejected copy. Check the linked Workers' Council event and its choice description together.",
+      "proposal": "เลิกเอาโจ๊กเหลวให้คนกิน แล้วจัดมื้ออาหารตามปกติให้ทุกคนสักระยะเถอะ",
+      "sourceUtf16Sha256": "c0382b484edcda47056e354578f060411e19246e407d870481e481f1c0ed8447",
+      "reviewedTargetUtf16Sha256": "92c167ee33e1aa8a904f114fa5068b6dd513fb1a51b435ac88ba7e676c4010dd"
+    },
+    {
+      "id": "english.lang:2279",
+      "reason": "The workers propose a ban because they see religious services as a means of controlling them. The draft purpose clause can attach the intention to the ban itself.",
+      "proposal": "ห้ามจัดพิธีทางศาสนา เพราะเป็นเครื่องมือควบคุมความคิดของกรรมกร",
+      "sourceUtf16Sha256": "40b264f77df630edd5caa0f57200f6e8722194489081f2dc42c8a2d14bea7a7f",
+      "reviewedTargetUtf16Sha256": "3fd322f066a241404958e439e26fc0d6e767753bb60b87a3e60a34215aa7ca78"
+    },
+    {
+      "id": "english.lang:2281",
+      "reason": "The rejected copy still frames social control as the reason for the proposed ban.",
+      "proposal": "ห้ามจัดพิธีทางศาสนา เพราะเป็นเครื่องมือควบคุมความคิดของกรรมกร",
+      "sourceUtf16Sha256": "40b264f77df630edd5caa0f57200f6e8722194489081f2dc42c8a2d14bea7a7f",
+      "reviewedTargetUtf16Sha256": "3fd322f066a241404958e439e26fc0d6e767753bb60b87a3e60a34215aa7ca78"
+    },
+    {
+      "id": "english.lang:2294",
+      "reason": "The random suggestion concerns electing a replacement leader. Use the approved boss name rather than the generic management term.",
+      "proposal": "ฉันว่าถึงเวลาเปลี่ยนแปลงแล้ว มาจัดการเลือกตั้งแล้วเลือกนายใหญ่คนใหม่กันเถอะ",
+      "sourceUtf16Sha256": "71eac124d2669ab7aa65ea23fb7074d3a639fb71099b7f331e649cc7f8da2e52",
+      "reviewedTargetUtf16Sha256": "813388a780b6c3d1674e8fe12a28a2f90c7bd1aab18e69ca55f0c5984d3d0e55"
+    },
+    {
+      "id": "english.lang:2308",
+      "reason": "The worker proposes an eight-hour day in the first-person plural. Use a natural duration construction and maintain the speaking group's perspective.",
+      "proposal": "ลดชั่วโมงงานเพื่อให้เรามีชีวิตยืนยาวขึ้น! กำหนดให้ทำงานวันละแปดชั่วโมงเถอะ!",
+      "sourceUtf16Sha256": "dae11de0ccb56035720a934492fea1fd2c7b363a25c80df6711aaded2099275e",
+      "reviewedTargetUtf16Sha256": "d73b5962d94e239a13593dacbf617b6921d87ecae76dc0a7ab27b9b08b232bcd"
+    },
+    {
+      "id": "english.lang:2310",
+      "reason": "Keep the approved and rejected quotation text identical and retain their separate status.",
+      "proposal": "ลดชั่วโมงงานเพื่อให้เรามีชีวิตยืนยาวขึ้น! กำหนดให้ทำงานวันละแปดชั่วโมงเถอะ!",
+      "sourceUtf16Sha256": "dae11de0ccb56035720a934492fea1fd2c7b363a25c80df6711aaded2099275e",
+      "reviewedTargetUtf16Sha256": "d73b5962d94e239a13593dacbf617b6921d87ecae76dc0a7ab27b9b08b232bcd"
+    }
+  ],
+  "completeGroups": [
+    {
+      "prefix": "Generated/CitizenNeedsConfig/",
+      "records": 132,
+      "orderedIdsSha256": "613b99e99660f4c674480fb5f0b14bbf4d07f11ea683dee64d7308424e72e244"
+    },
+    {
+      "prefix": "Generated/ComponentSets/",
+      "records": 24,
+      "orderedIdsSha256": "02858d3eeba8f9d8200d4504a0fa592e8429ac4e94b30db793ad15356d50fc5d"
+    },
+    {
+      "prefix": "Generated/DiaryConfig/",
+      "records": 83,
+      "orderedIdsSha256": "baaf2106fc4662c9b85b86250e6d32dae7ba962417ffb674a9e57ed878e3f550"
+    }
+  ],
+  "dependencyCandidates": [
+    {
+      "glossaryId": "frostpunk-aunt-sally",
+      "sourceIds": [
+        "english.lang:2265",
+        "english.lang:3390",
+        "english.lang:3391"
+      ],
+      "reason": "The diary and Workers Council event title and description name the same tournament. The two event fields are queued for contextual review in their parent."
+    },
+    {
+      "sourceIds": [
+        "english.lang:2275",
+        "english.lang:2277",
+        "english.lang:3407",
+        "english.lang:3411"
+      ],
+      "reason": "The diary suggestion and its Workers Council event refer to a return to ordinary meals. Recheck the event choice and description together at the source context."
+    },
+    {
+      "sourceIds": [
+        "english.lang:2271",
+        "english.lang:2273",
+        "english.lang:3404"
+      ],
+      "reason": "The diary suggestion and its Workers Council event describe the same Edinburgh Bread Riots anniversary. Carry a consistent event name while preserving the day-off duration specific to each field."
+    }
+  ],
+  "boundary": "Reviewed all citizen need and discontent labels, component overlay text and descriptions, and both complete diary parents. Kept approved, rejected, carried and voted-down states distinct. Proposals passed in-memory round-trip checks and remain unapplied. Dependency candidates outside these groups receive no coverage."
+}
