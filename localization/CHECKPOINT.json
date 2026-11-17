@@ -21445,23 +21445,23 @@
             }
           },
           "progress": {
-            "verifiedSlices": 26,
-            "reviewedUnits": 6768,
-            "mandatoryRegressionsReviewed": 2209,
-            "findings": 235,
+            "verifiedSlices": 35,
+            "reviewedUnits": 8208,
+            "mandatoryRegressionsReviewed": 2367,
+            "findings": 301,
             "throughReceipt": {
-              "path": "dist/th-independent-review-evidence-20261117/receipt-026.json",
-              "sha256": "657e12aff836842843182cfe6761625bb910fa77a8a6d4dd241da291cb89687a"
+              "path": "dist/th-independent-review-evidence-20261117/receipt-035.json",
+              "sha256": "1b23436efd09a747d8051a2857316a50488f2d1f2ebe8d880c731e7bcce683b2"
             },
             "reviewerUsageThroughReceipt": {
-              "input_tokens": 97837236,
-              "cached_input_tokens": 96214400,
+              "input_tokens": 133361441,
+              "cached_input_tokens": 131141376,
               "cache_write_input_tokens": 0,
-              "output_tokens": 281569,
-              "reasoning_output_tokens": 85354,
-              "total_tokens": 98118805
+              "output_tokens": 356643,
+              "reasoning_output_tokens": 106994,
+              "total_tokens": 133718084
             },
-            "reviewerUsageCutoff": "Terminal CLI cumulative session counter through slice 26, including startup and exposed retry telemetry.",
+            "reviewerUsageCutoff": "Terminal CLI cumulative session counter through slice 35, including startup and exposed retry telemetry.",
             "reviewerTransportRecovery": {
               "path": "dist/th-independent-review-evidence-20261117/runner-recovery-01.json",
               "sha256": "004314433994d6254cbce33239c70a4686621dee4b9f2247272f4f49e617462a"
@@ -21481,12 +21481,31 @@
               "sha256": "0ecf51aa5fe180e54e930430e9b23d14c6aa8914485676a831efbd22808b3788"
             },
             "validatedProvisionalCorrections": {
-              "path": "dist/th-independent-coordinator-20261117/slices-001-017-preflight/corrections.json",
-              "sha256": "88eee73289e185ac0affa0f48e10488523f7e5d8ba9b360de11635f1db7ab70c"
+              "path": "dist/th-independent-coordinator-20261117/slices-001-031-preflight/corrections.json",
+              "sha256": "083c5be4738b94c7a93b3b414786238ec43643ff492d584d60e823d5cd4d49e8"
             },
             "knownLimbProposalReconciliation": {
               "path": "dist/th-independent-coordinator-20261117/limb-case-adjudication.json",
               "sha256": "6933d584807f51b03874fc2bbfff479cda9580f9fa552366cd68f5d1b4a1e431"
+            },
+            "contextObservations": 25,
+            "combinedPreflightUnits": 325,
+            "combinedPreflightSourceWrites": 101,
+            "provisionalMerge": {
+              "path": "dist/th-independent-coordinator-20261117/merge_cycle_one.py",
+              "sha256": "1dfb369d81a1791b1771d685dee916d7a594d311095c826c88c4399b1b0796cd"
+            },
+            "preparedExactDeltaRunner": {
+              "path": "dist/th-independent-review-evidence-20261117/run_exact_delta.py",
+              "sha256": "c678686c9579b2afca14702ff6a70a95a94c003b4837fabe70cb02128f4b73e7"
+            },
+            "exactDeltaSimulation": {
+              "changedUnits": 325,
+              "exactDeltaRows": 1540,
+              "newClosureUnits": 14733,
+              "mandatoryInDelta": 75,
+              "retiredDependencies": 0,
+              "boundary": "Read-only combined 31-slice proposal. Does not claim review or application."
             }
           },
           "coordinatorProvisionalUsage": {
@@ -21494,12 +21513,12 @@
             "provider": "openai",
             "model": "gpt-6.1-sol",
             "reasoning": "high",
-            "boundary": "Mixed coordination, editorial decisions and verification through the half-closure checkpoint. Exact attribution to coordination alone is unavailable for mixed requests.",
-            "input_tokens": 100816112,
-            "cached_input_tokens": 99905408,
-            "output_tokens": 161960,
-            "reasoning_output_tokens": 65087,
-            "total_tokens": 100978072
+            "boundary": "Mixed orchestration, editorial decisions and verification through the 35-slice checkpoint. Counters are the nonoverlapping delta from the current owner-request turn baseline. Reporting and commit tail excluded. Exact split of mixed requests is unavailable.",
+            "input_tokens": 113565422,
+            "cached_input_tokens": 112385920,
+            "output_tokens": 193571,
+            "reasoning_output_tokens": 72296,
+            "total_tokens": 113758993
           },
           "earlierProgress": [
             {
@@ -21534,8 +21553,68 @@
               },
               "provisionalDecisionsDirectory": "dist/th-independent-coordinator-20261117",
               "publishedOrLaunchedGame": false
+            },
+            {
+              "verifiedSlices": 26,
+              "reviewedUnits": 6768,
+              "mandatoryRegressionsReviewed": 2209,
+              "findings": 235,
+              "throughReceipt": {
+                "path": "dist/th-independent-review-evidence-20261117/receipt-026.json",
+                "sha256": "657e12aff836842843182cfe6761625bb910fa77a8a6d4dd241da291cb89687a"
+              },
+              "reviewerUsageThroughReceipt": {
+                "input_tokens": 97837236,
+                "cached_input_tokens": 96214400,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 281569,
+                "reasoning_output_tokens": 85354,
+                "total_tokens": 98118805
+              },
+              "reviewerUsageCutoff": "Terminal CLI cumulative session counter through slice 26, including startup and exposed retry telemetry.",
+              "reviewerTransportRecovery": {
+                "path": "dist/th-independent-review-evidence-20261117/runner-recovery-01.json",
+                "sha256": "004314433994d6254cbce33239c70a4686621dee4b9f2247272f4f49e617462a"
+              },
+              "activeRunnerRecipe": {
+                "path": "dist/th-independent-review-evidence-20261117/run_review-recovery-v3.py",
+                "sha256": "92ad1fb0563eeafa5438df13bd499efe378f25450c973f4f85612dd1b3b45b67"
+              },
+              "coordinatorVoiceConcordance": {
+                "path": "dist/th-independent-coordinator-20261117/cycle-01-voice-concordance-provisional.json",
+                "sha256": "ec9610329f2668f1bc3f5dff902b44ead1ca2150115b1437836df9e750406b8a"
+              },
+              "provisionalDecisionsDirectory": "dist/th-independent-coordinator-20261117",
+              "publishedOrLaunchedGame": false,
+              "additionalTransportRecovery": {
+                "path": "dist/th-independent-review-evidence-20261117/runner-recovery-02.json",
+                "sha256": "0ecf51aa5fe180e54e930430e9b23d14c6aa8914485676a831efbd22808b3788"
+              },
+              "validatedProvisionalCorrections": {
+                "path": "dist/th-independent-coordinator-20261117/slices-001-017-preflight/corrections.json",
+                "sha256": "88eee73289e185ac0affa0f48e10488523f7e5d8ba9b360de11635f1db7ab70c"
+              },
+              "knownLimbProposalReconciliation": {
+                "path": "dist/th-independent-coordinator-20261117/limb-case-adjudication.json",
+                "sha256": "6933d584807f51b03874fc2bbfff479cda9580f9fa552366cd68f5d1b4a1e431"
+              }
             }
-          ]
+          ],
+          "earlierCoordinatorUsage": [
+            {
+              "turnId": "01a1e952-551f-7a11-b884-9614d9dd3584",
+              "provider": "openai",
+              "model": "gpt-6.1-sol",
+              "reasoning": "high",
+              "boundary": "Mixed coordination, editorial decisions and verification through the half-closure checkpoint. Exact attribution to coordination alone is unavailable for mixed requests.",
+              "input_tokens": 100816112,
+              "cached_input_tokens": 99905408,
+              "output_tokens": 161960,
+              "reasoning_output_tokens": 65087,
+              "total_tokens": 100978072
+            }
+          ],
+          "usageAccounting": "Progress counters and earlierCoordinatorUsage are overlapping cumulative snapshots retained as evidence. Use the latest reviewer session counter and latest coordinator turn delta only. Cached input and reasoning output are subsets. Do not sum snapshots."
         }
       },
       "staticResources": {
@@ -21584,6 +21663,11 @@
         "runtime": "not-run",
         "gameLaunches": 0,
         "assertions": "ZIP member checksums and full install state passed. A changed common.str payload rejected before backup creation. Reapplication returned already installed. Pristine source supplied from the verified mounted GOG copy."
+      },
+      "archival": {
+        "status": "Pending. Completion protocol is missing at its exact required workstation path.",
+        "requiredProtocol": "/Users/antonkrutov/Desktop/ProjectStorageAudit/policies/SOURCE_ONLY_ARCHIVAL.md",
+        "observed": "The ProjectStorageAudit directory and exact protocol file are absent. No archival cleanup, upload or deletion was performed."
       }
     },
     "vi": {
