@@ -3114,7 +3114,7 @@
     },
     "th": {
       "updatedAt": "2026-11-17",
-      "status": "Coordinator semantic corrections rebuilt and verified. Independent dependency review pending separate owner authorization.",
+      "status": "Coordinator edition, corpus font and static review ZIP verified. Fresh independent dependency review pending separate owner authorization.",
       "currentStage": "editorial",
       "configuration": {
         "path": "localization/locales/th/config.json",
@@ -3308,7 +3308,7 @@
         "reasoning_output_tokens": 1954,
         "total_tokens": 3033696
       },
-      "nextAction": "Run the explicitly authorized fresh independent reviewer on the pinned 13,494-unit closure and all 4,176 mandatory regressions. Adjudicate findings and obtain exact correction review before final package acceptance. Prepare static font coverage in parallel. Game launch and runtime acceptance require separate isolated testing authority.",
+      "nextAction": "Run the authorized fresh independent reviewer on the pinned 13,494-unit closure and 4,176 mandatory regressions. Adjudicate findings, review exact correction deltas and reproduce font and installer checks from the final accepted text. Runtime testing requires separate isolated launch authority.",
       "ownerRenderingDecision": {
         "date": "2026-11-17",
         "scope": "Proceed with Thai text translation while rendering remains unverified. Launch authority and runtime acceptance remain pending."
@@ -21264,17 +21264,17 @@
             "total_tokens": 7900445
           },
           {
-            "phase": "Coordinator adjudication, two source builds and independent closure preparation",
+            "phase": "Coordinator adjudication, independent closure preparation, corpus font and static package and installer readback",
             "turnId": "01a1e92f-7ca9-7c52-b3e5-0d448cd8cd87",
             "provider": "openai",
             "model": "gpt-6.1-sol",
             "reasoning": "high",
-            "cutoff": "Last journal counter before this checkpoint write. Git integration and reporting tail excluded.",
-            "input_tokens": 884152,
-            "cached_input_tokens": 786816,
-            "output_tokens": 3780,
-            "reasoning_output_tokens": 450,
-            "total_tokens": 887932
+            "cutoff": "Last journal counter before the static package checkpoint write. Final Git integration and reporting tail excluded.",
+            "input_tokens": 4362149,
+            "cached_input_tokens": 4186368,
+            "output_tokens": 25479,
+            "reasoning_output_tokens": 5089,
+            "total_tokens": 4387628
           }
         ],
         "mandatoryRegressionsReviewed": 4176,
@@ -21330,7 +21330,11 @@
             "english.lang:11532",
             "english.lang:11502"
           ],
-          "unchangedWholeValueLocks": 804
+          "unchangedWholeValueLocks": 804,
+          "fontCoverage": {
+            "path": "dist/th-corpus-font-20261117/receipt.json",
+            "sha256": "07d0518d3d843252ba5b36352bdc6532cc6e2bb7300a7208d91c19672f40a959"
+          }
         },
         "independentClosure": {
           "status": "Prepared. Separate owner authorization for a fresh read-only reviewer is pending.",
@@ -21350,6 +21354,53 @@
           "appliedChangeUnits": 1584,
           "runtimeStatus": "Unverified. Zero Thai game launches."
         }
+      },
+      "staticResources": {
+        "status": "Corpus atlas reproduced byte-identically. Live shaping and layout pending.",
+        "receipt": {
+          "path": "dist/th-corpus-font-20261117/receipt.json",
+          "sha256": "07d0518d3d843252ba5b36352bdc6532cc6e2bb7300a7208d91c19672f40a959"
+        },
+        "equivalentRebuild": {
+          "path": "dist/th-corpus-font-rebuild-20261117/receipt.json",
+          "sha256": "b2c28e5e50d879e031a2c09e20d39a328ed05296182dfaadb491cc13d629e949"
+        },
+        "codepoints": 226,
+        "supplementaryCodepoints": 24,
+        "roles": 4,
+        "licenses": [
+          "OFL-1.1"
+        ],
+        "atlasSha256": "d7406b6522ebdbc31fe7161f3843ff848ed24698907733f590b4e7e3d4f81285",
+        "boundary": "Static corpus, drawable atlas and font mapping checks. Atlas inclusion does not verify contextual Thai or Arabic shaping, line breaking, defaults before Apply, or live metrics and clipping."
+      },
+      "staticPackageCandidate": {
+        "status": "Verified static installer candidate. Independent dependency review, exact correction review and final package acceptance pending.",
+        "build": {
+          "path": "dist/th-package-review-candidate-20261117/build.json",
+          "sha256": "e84f03e682019c9b3377d7c369639ef579855158cf6ba620fa668ce2d0c4aef0"
+        },
+        "installationReadback": {
+          "path": "dist/th-package-install-test-20261117/receipt.json",
+          "sha256": "0673c117fa52f411d3c4f2bfb3db0d44728a3150d39edb9aba4dac2a9cbbe79b"
+        },
+        "zip": {
+          "path": "dist/th-package-review-candidate-20261117/frostpunk-th-vn-1.6.1-review-candidate.zip",
+          "sha256": "b821726c7fae09e7ffad59d21a465f84ee7e8daf2319efd26591cfcee868ab64"
+        },
+        "checksum": {
+          "path": "dist/th-package-review-candidate-20261117/frostpunk-th-vn-1.6.1-review-candidate.zip.sha256",
+          "sha256": "2f62577b51db862d629695afad9bed74804213326ad81c9f23c43cab5267afaf"
+        },
+        "builtInLanguagePayloadsPreservedByteExact": 15,
+        "englishExistingRecordBodiesPreserved": 23475,
+        "previousVNPackPayloadsPreservedByteExact": 3,
+        "otherArchivePayloadsPreservedByteExact": 3,
+        "unchangedCommonRecords": 7148,
+        "receiptCountNote": "The first build receipt existingLangPayloadsPreserved counts 21 exact prior archive payloads, including three auxiliary records. See installation readback for the language-specific counts.",
+        "runtime": "not-run",
+        "gameLaunches": 0,
+        "assertions": "ZIP member checksums and full install state passed. A changed common.str payload rejected before backup creation. Reapplication returned already installed. Pristine source supplied from the verified mounted GOG copy."
       }
     },
     "vi": {

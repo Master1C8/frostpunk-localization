@@ -37,16 +37,18 @@ def signed_distance(ink):
     return np.uint8(np.clip(128 + distance * (128 / (RANGE - 0.5)), 0, 255))
 
 
-def build_bitmap(font, alphabet):
+def build_bitmap(font, alphabet, supplementary_faces=None):
     ascender, descender = font.getmetrics()
+    supplementary_faces = supplementary_faces or {}
     glyphs = []
     tiles = []
     x, y, row_height = 1, 1, 0
     for char in sorted(alphabet):
-        advance = font.getlength(char)
-        mask, (x_offset, y_offset) = font.getmask2(char, anchor='ls', mode='L')
+        face = supplementary_faces.get(char, font)
+        advance = face.getlength(char)
+        mask, (x_offset, y_offset) = face.getmask2(char, anchor='ls', mode='L')
         pixels = np.asarray(list(mask), dtype=np.uint8).reshape(mask.size[::-1])
-        if char == ' ':
+        if char in (' ', '\N{NO-BREAK SPACE}'):
             assert not pixels.any() and advance > 0
             glyphs.append((0, 0, 0, 0, advance, 0, 0, ord(char), 255, 0))
             continue
@@ -90,7 +92,7 @@ def verify_bitmap(raw, alphabet):
     for left, right, top, bottom, advance, dx, dy, code, page, channel in glyphs:
         assert all(map(isfinite, (advance, dx, dy))) and advance >= 0 and channel == 0
         by_codepoint[chr(code)] = advance
-        if code == 32:
+        if code in (0x20, 0xA0):
             assert page == 255 and advance > 0 and (left, right, top, bottom) == (0, 0, 0, 0)
             continue
         assert page == 0 and 0 <= left < right <= WIDTH and 0 <= top < bottom <= height
