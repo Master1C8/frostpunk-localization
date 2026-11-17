@@ -3308,7 +3308,7 @@
         "reasoning_output_tokens": 1954,
         "total_tokens": 3033696
       },
-      "nextAction": "Continue direct Thai authoring from the complete GameErrorsConfig, HintsConfig and InteractionConfig groups, then proceed through the remaining ordinary scene and interface groups.",
+      "nextAction": "Continue direct Thai authoring of DilemmasConfig categories and the complete alternative food scene groups, then the remaining ordinary scenes and UI groups.",
       "ownerRenderingDecision": {
         "date": "2026-11-17",
         "scope": "Proceed with Thai text translation while rendering remains unverified. Launch authority and runtime acceptance remain pending."
@@ -3319,17 +3319,17 @@
           "path": "localization/locales/th/translation.json",
           "sha256": "a0e5538e44ed5b4f482a455ff33f3da20bd51e6e17bf3b05734e801cd0980d2d"
         },
-        "command": "python3 -B tools/build_th_draft.py --output dist/th-draft-029",
+        "command": "python3 -B tools/build_th_draft.py --output dist/th-draft-030",
         "verification": {
-          "path": "dist/th-draft-029/verification.json",
-          "sha256": "22f9eda90c6962ab7c40ae5ca24a5a835c61c38326ece01a13bc99b8f3fbddf3"
+          "path": "dist/th-draft-030/verification.json",
+          "sha256": "a58c2d4dc0ea4fa2ad82d810e88c05c57fc3d7fa532112286dba72888552eedc"
         },
         "compiledLang": {
-          "path": "dist/th-draft-029/draft-b5ca048620d6775c.lang",
-          "sha256": "b5ca048620d6775cad2b340667359bad4403a3a872be64803db6e49e6fc7b4c8"
+          "path": "dist/th-draft-030/draft-4c6e0ff45ce0cf16.lang",
+          "sha256": "4c6e0ff45ce0cf166f18895376ef58e850f1c54b3663196342b4f1625e05110d"
         },
-        "dispositions": 3782,
-        "translatedLangRecords": 3325,
+        "dispositions": 3950,
+        "translatedLangRecords": 3493,
         "intentionalExactValues": [
           "english.lang:3569",
           "english.lang:688",
@@ -4222,6 +4222,17 @@
             ],
             "dispositions": 387,
             "derived": {}
+          },
+          {
+            "path": "localization/locales/th/batches/030-hints-errors-and-controls.json",
+            "sha256": "3df1a19d71817f8f1cbc9f9720964823708379b0e7dcab701dd6f6f8b7181ed1",
+            "ordinaryGroups": [
+              "Generated/GameErrorsConfig",
+              "Generated/HintsConfig",
+              "Generated/InteractionConfig"
+            ],
+            "dispositions": 168,
+            "derived": {}
           }
         ],
         "modelVerification": {
@@ -4231,13 +4242,13 @@
           "turnId": "01a1e6fc-ebca-7ef3-8446-de555c6e6ac2"
         },
         "measuredUsage": {
-          "phase": "Thai production, building, citizen needs, diary, economy and Endless Mode text authoring",
+          "phase": "Thai production, building, citizen needs, diary, economy, Endless Mode, game error, hint and control authoring",
           "cutoff": "Last session counter before checkpoint write. Commit and reporting tail excluded.",
-          "input_tokens": 468698,
-          "cached_input_tokens": 409728,
-          "output_tokens": 5527,
-          "reasoning_output_tokens": 145,
-          "total_tokens": 474225
+          "input_tokens": 1188059,
+          "cached_input_tokens": 1108864,
+          "output_tokens": 13426,
+          "reasoning_output_tokens": 638,
+          "total_tokens": 1201485
         },
         "earlierMeasuredUsage": [
           {
@@ -4394,7 +4405,10 @@
           "Generated/EconomyConfig",
           "Generated/EndlessModeConfig",
           "Generated/EnvironmentConfig",
-          "Generated/GameConfig"
+          "Generated/GameConfig",
+          "Generated/GameErrorsConfig",
+          "Generated/HintsConfig",
+          "Generated/InteractionConfig"
         ],
         "specialSceneDecisionGate": {
           "path": "localization/locales/th/special-cases/decisions.json",
