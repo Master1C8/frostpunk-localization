@@ -3308,7 +3308,7 @@
         "reasoning_output_tokens": 1954,
         "total_tokens": 3033696
       },
-      "nextAction": "Continue direct Thai authoring of the complete conditional roster, cinematic baskets and remaining dynamic families. Verify all special decisions before ordinary batches. Runtime remains unverified pending a separately authorized launch.",
+      "nextAction": "Continue direct Thai authoring of remaining cinematic baskets in serialized part order and remaining dynamic families. Validate the complete special-scene gate before ordinary batches. Runtime remains unverified pending separate launch authority.",
       "ownerRenderingDecision": {
         "date": "2026-11-17",
         "scope": "Proceed with Thai text translation while rendering remains unverified. Launch authority and runtime acceptance remain pending."
@@ -3319,17 +3319,17 @@
           "path": "localization/locales/th/translation.json",
           "sha256": "46e3b066cffa7f3d372b10eac9897fb3f8d2d6ac1907e7a22f318914f61a94c5"
         },
-        "command": "python3 -B tools/build_th_draft.py --output dist/th-draft-004",
+        "command": "python3 -B tools/build_th_draft.py --output dist/th-draft-006-reviewed",
         "verification": {
-          "path": "dist/th-draft-004/verification.json",
-          "sha256": "863e4cca090188e4bffda8fe746e73b6ac9f982927d5f1e31656d6c06a128a56"
+          "path": "dist/th-draft-006-reviewed/verification.json",
+          "sha256": "7fe92a6c2ae663cdb038fb6dc7215d68d2dbd37ac6a8de6db17b114edbcd6b1d"
         },
         "compiledLang": {
-          "path": "dist/th-draft-004/draft-1f3106e8da421ce9.lang",
-          "sha256": "1f3106e8da421ce970fb8d122911a683a63a57360f049f6989f41a5a49940361"
+          "path": "dist/th-draft-006-reviewed/draft-c1afd2bc3a65eccc.lang",
+          "sha256": "c1afd2bc3a65ecccb05e91c37bb2c894ee4625060201e91f67fcc6528fa50a7e"
         },
-        "dispositions": 103,
-        "translatedLangRecords": 100,
+        "dispositions": 274,
+        "translatedLangRecords": 271,
         "intentionalExactValues": [
           "english.lang:3569",
           "english.lang:688",
@@ -3340,6 +3340,7 @@
         "creditsSpans": 201,
         "creditsSourceHeadings": 139,
         "completedSpecialDrafts": [
+          "FP-COND",
           "FP-SUBTITLE",
           "FP-FOLIO",
           "FP-TRAIN",
@@ -3354,11 +3355,17 @@
             "dateMonthDependencyGroup",
             "cityRenameDependencyGroup",
             "prototypeIntroDependencyGroup"
+          ],
+          "FP-CINEMATIC": [
+            "General",
+            "FaithGeneral",
+            "OrderGeneral",
+            "NeutralGeneral",
+            "Six New London display values bound by the dynamic case"
           ]
         },
         "pendingSpecialDrafts": [
-          "FP-COND",
-          "FP-CINEMATIC",
+          "FP-CINEMATIC remaining baskets",
           "FP-DYNAMIC remaining dependent groups"
         ],
         "batches": [
@@ -3415,22 +3422,72 @@
               "contractSha256": "1de01b6345f8f1c6533b02e6bbb731d8df49087b0f9441ecfa372636a377ca2f",
               "headings": 201
             }
+          },
+          {
+            "path": "localization/locales/th/batches/005-scenario-conditionals.json",
+            "sha256": "231514875137f5c18decd8a5e5c5ddadac0a07148a8c3ff504e05320eff1858f",
+            "caseGroups": {
+              "FP-COND": []
+            },
+            "dispositions": 99,
+            "derived": {}
+          },
+          {
+            "path": "localization/locales/th/batches/006-cinematic-general-recaps.json",
+            "sha256": "3b4f05dc44706bde29a4e4aa9d495efe83fd5cd3843ddcf12d9f353acab64f2b",
+            "caseGroups": {
+              "FP-CINEMATIC": [
+                "General",
+                "FaithGeneral",
+                "OrderGeneral",
+                "NeutralGeneral"
+              ]
+            },
+            "dispositions": 72,
+            "derived": {
+              "cinematicConfigSha256": "d823f326e91148ea66cd7389f1cbd5ad78ac77032fd4b9dfc4ccc05bafb4b935"
+            }
           }
         ],
         "modelVerification": {
           "provider": "openai",
           "model": "gpt-6.1-sol",
           "reasoning": "high",
-          "turnId": "01a1e6a5-94d6-7b42-9f52-85b21650c45a"
+          "turnId": "01a1e6ca-9731-7e31-9991-345891ec05ce"
         },
         "measuredUsage": {
-          "phase": "Thai special-scene authoring, editing and static verification including retries",
-          "cutoff": "Last cumulative session counter before checkpoint write. Commit and reporting tail excluded.",
-          "input_tokens": 3861769,
-          "cached_input_tokens": 3826432,
-          "output_tokens": 11525,
-          "reasoning_output_tokens": 1384,
-          "total_tokens": 3873294
+          "phase": "Conditional and cinematic recap authoring, paired/native editing and static read-back including retries",
+          "cutoff": "Last cumulative session counter before this checkpoint write. Commit and reporting tail excluded.",
+          "input_tokens": 2954480,
+          "cached_input_tokens": 2926848,
+          "output_tokens": 12032,
+          "reasoning_output_tokens": 947,
+          "total_tokens": 2966512
+        },
+        "earlierMeasuredUsage": [
+          {
+            "phase": "Thai special-scene authoring, editing and static verification including retries",
+            "cutoff": "Last cumulative session counter before checkpoint write. Commit and reporting tail excluded.",
+            "input_tokens": 3861769,
+            "cached_input_tokens": 3826432,
+            "output_tokens": 11525,
+            "reasoning_output_tokens": 1384,
+            "total_tokens": 3873294
+          }
+        ],
+        "specialRegistryAuthoringCoverage": {
+          "FP-COND": {
+            "drafted": 99,
+            "registered": 99
+          },
+          "FP-DYNAMIC": {
+            "drafted": 75,
+            "registered": 1351
+          },
+          "FP-CINEMATIC": {
+            "drafted": 78,
+            "registered": 840
+          }
         }
       }
     },
