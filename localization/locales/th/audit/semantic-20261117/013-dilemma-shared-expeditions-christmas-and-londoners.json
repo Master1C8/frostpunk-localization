@@ -1,0 +1,989 @@
+{
+  "schemaVersion": 1,
+  "locale": "th",
+  "reviewer": {
+    "provider": "openai",
+    "name": "gpt-6.1-sol",
+    "reasoning": "high"
+  },
+  "reviewKind": "Coordinator paired semantic audit, partial coverage",
+  "modelVerificationTurnId": "01a1e893-f16c-7ea0-9687-695696334eed",
+  "manifest": {
+    "path": "dist/th-semantic-preflight-20261117/manifest.json",
+    "sha256": "84db50d4d8a2d8e2382d89c0863443d6113c4316b1d11b7c79c1bdca72f54816"
+  },
+  "targetLangSha256": "db154be3ebec4c69eb8bc678fba6f48f35b227ab7583fbc7460d7e498a72a326",
+  "nativeDraftSha256": "c61951e6bf0392e2d27923e0d9026575692e49919479163a8dd762f8b7f94ba3",
+  "ranges": [
+    {
+      "first": 6168,
+      "last": 7078
+    }
+  ],
+  "nativeContexts": [],
+  "langReviewed": 911,
+  "nativeReviewed": 0,
+  "reviewedIdsSha256": "d9606e066e9ce7501bb3084ca83e60dea7a936a3af3a42b6a39d446963039d61",
+  "reviewedPairedRowsSha256": "761aba9952fcc0cedcb08aa17c8928a6777e503cf66fad95e8414d32e8714ed1",
+  "regressionsReviewedInScope": 206,
+  "findings": [
+    {
+      "id": "english.lang:6181",
+      "reason": "The bodies have frozen in the cold. The draft phrase only indicates stiffness.",
+      "proposal": "เราพบศพหลายร่างที่แข็งเป็นน้ำแข็งอยู่ในถุงนอนรอบซากกองไฟ คนเหล่านี้มีเชื้อเพลิงและอาหารเหลือเฟือ แต่สุดท้ายก็ไม่รอดจากความหนาว ",
+      "sourceUtf16Sha256": "8f034837ec834548d8e9916c8e495e403e1d389db6466696042f42cb1c91dee5",
+      "reviewedTargetUtf16Sha256": "048e401ad83500583295c717db15f40043d6d6410f1c92fd8e99eaf1bc06634a"
+    },
+    {
+      "id": "english.lang:6191",
+      "reason": "The sled belonged to the scouting team and its driver was a member. The equipment is the basis of the inference.",
+      "proposal": "ดูจากอุปกรณ์แล้ว เลื่อนที่พังคงเป็นของหน่วยสำรวจ ส่วนคนขับผู้เคราะห์ร้ายคงเป็นหนึ่งในสมาชิก เราจะฝังศพแล้วนำเสบียงติดตัวไป",
+      "sourceUtf16Sha256": "1fdd959e6829164ceb37c1645d6f459f11efe76c9f0d682b18b5c28498c882de",
+      "reviewedTargetUtf16Sha256": "623297e466f4f06dd30ae47195a73d87def23928132266aa755f7499358652f7"
+    },
+    {
+      "id": "english.lang:6196",
+      "reason": "The scouts emphatically justify their decision to take the supplies. Retain the strength of their belief without establishing the owner's real intention.",
+      "proposal": "ที่แท้กองหินนี้เป็นทั้งหลุมศพและที่ซ่อนเสบียง เราเชื่อแน่ว่าเสบียงถูกทิ้งไว้ให้คนที่ตกทุกข์ได้ยาก ไม่ได้เตรียมไว้ให้นักสำรวจใช้เดินทางในปรโลก เราจึงนำเสบียงไปแล้วเรียงหินกลับเข้าที่",
+      "sourceUtf16Sha256": "3aff86455040d9ae46a7f52b2e4c5ad4700f5380b9599e30c926c60fd7218e69",
+      "reviewedTargetUtf16Sha256": "48efd285785e2bb770aaaffd01c4f2b5d64263482649f91aa53643d24bab346e"
+    },
+    {
+      "id": "english.lang:6246",
+      "reason": "Keep both the frozen state and the narrator's conclusion about inadequate preparation rather than only the victims' inability to survive.",
+      "proposal": "เราพบศพหลายร่างที่แข็งเป็นน้ำแข็งในเพิง ไม่ว่าพวกเขาจะเป็นใคร พวกเขาก็ไม่ได้เตรียมตัวรับความหนาว เราจะนำเสบียงไป พวกเขาคงไม่ต้องใช้แล้ว",
+      "sourceUtf16Sha256": "59a0126984e6107af31435c015ab5d7c3495c2fbe88f64ba307996f223140958",
+      "reviewedTargetUtf16Sha256": "b571e1d585b2bd60f70382568522816eb61a09d8395cd2f976aa6a52daf687ab"
+    },
+    {
+      "id": "english.lang:6262",
+      "reason": "The crawlers are empty and out of fuel. Whether their occupants left them intentionally remains the scouts' hypothesis.",
+      "proposal": "ยานพาหนะไร้คน",
+      "sourceUtf16Sha256": "09a0590d197fbebf40e286643fc61871a4a702e5d9fa6edbaffb83095fbac8e4",
+      "reviewedTargetUtf16Sha256": "ad3186d6e06391cafde7b6c6dd60cff238e137bb797769b7985d9f068a777064"
+    },
+    {
+      "id": "english.lang:6337",
+      "reason": "The scouts want access to each internal deck of the Dreadnought. Use the same vehicle-floor sense as in the other wreck variants.",
+      "proposal": "เดรดนอตคันนี้แทบไม่เสียหาย ดูเหมือนตอนถูกทิ้งจะมีเชื้อเพลิงเหลือในถังน้อยมาก อันตรายจากสารพิษจึงค่อนข้างต่ำ ถึงอย่างนั้นเราควรรื้อตัวถังบางจุดเพื่อให้เข้าถึงทุกชั้นภายในยาน เรื่องนี้ทำได้ไม่ยาก หรือจะลองสำรวจข้างในโดยไม่เตรียมอะไรเลยก็ได้ แต่อาจเสี่ยง",
+      "sourceUtf16Sha256": "95fd75884e88e26590609279f93573ae70c560bcd9640a340adcaf25f0ea5eae",
+      "reviewedTargetUtf16Sha256": "7363f2e110ac25c6c4982e1dc52b65b2c096cac7c28465ab82fedad5f4488c73"
+    },
+    {
+      "id": "english.lang:6354",
+      "reason": "This carries the same source label as the related Archive exhibits. Keep a consistent singular title.",
+      "proposal": "เศษเสี้ยวหนึ่งจากอดีต",
+      "sourceUtf16Sha256": "6c3b85ff5cdaf5df00d22c3cb82e7b872b5feeec4bbf5c392d9a746d0b777daa",
+      "reviewedTargetUtf16Sha256": "c43dbb5c89e3c8887aece2df46433a6148cea1b8b12edb323244263a8e4bee13"
+    },
+    {
+      "id": "english.lang:6359",
+      "reason": "Match the normal Steam Core classifier in the hardest safe exploration route. Preserve the exact costs and distinct lines for payment and availability.",
+      "proposal": "จะใช้ไม้ 500 หน่วย เหล็กกล้า 300 หน่วย และแกนไอน้ำ 1 แกน",
+      "sourceUtf16Sha256": "f6eafc8c48cd9e43d0f2de9e4f41d2f9e0358932b67f930ec2ba592223c976e0",
+      "reviewedTargetUtf16Sha256": "1433a8b30f1bbce2b66b12e09a4bd724879a78023e6c499837cd6a76433682bc"
+    },
+    {
+      "id": "english.lang:6360",
+      "reason": "Match the normal Steam Core classifier in the hardest safe exploration route. Preserve the exact costs and distinct lines for payment and availability.",
+      "proposal": "ต้องใช้ไม้ 500 หน่วย เหล็กกล้า 300 หน่วย และแกนไอน้ำ 1 แกน",
+      "sourceUtf16Sha256": "fab49de41c92da444cddbec5c7318a23b7dbe1b5f072be1f5ff48bfbc68857f7",
+      "reviewedTargetUtf16Sha256": "cbfb333bc2d5fbb04bba370c0853856f2fda325613e2dd9f1b4208fb3ab956e0"
+    },
+    {
+      "id": "english.lang:6412",
+      "reason": "The winter conditions and snow have frozen the supplies. The draft can imply deliberate cold storage.",
+      "proposal": "เสบียงเยือกแข็ง",
+      "sourceUtf16Sha256": "c55515d4cdcfabf3deda7cee8511e6b7ffde503e0046b35d0175516ae63c9377",
+      "reviewedTargetUtf16Sha256": "66e06d76ca91e23c6cc979ff6b3572af728709e36831fb08c8365ecabf834b52"
+    },
+    {
+      "id": "english.lang:6422",
+      "reason": "For miles explicitly conveys broad isolation. Keep the distance indefinite without reducing it to the immediate vicinity.",
+      "proposal": "ต้นไม้ต้นเดียวในรัศมีหลายไมล์",
+      "sourceUtf16Sha256": "f503abdf23c55042789a6ee1d2c52258ec97f9dadac8716dff86ed409731d177",
+      "reviewedTargetUtf16Sha256": "4b54a5eb4e6bf848519fb2e9d2e99cb9e36de1abc9f18ebd0c5b737f69a5ccc7"
+    },
+    {
+      "id": "english.lang:6436",
+      "reason": "The victims remain physically locked together. Retain the tableau, the intact supplies and uncertainty about the cause.",
+      "proposal": "เหยื่อส่วนใหญ่เสียชีวิตจากความรุนแรง ร่างของบางคนยังพัวพันกันในท่าต่อสู้เอาเป็นเอาตาย เสบียงยังอยู่ครบ และกังหันลมก็ยังจ่ายไฟให้แสงสว่าง เห็นได้ชัดว่าคนพวกนี้เตรียมตัวมาดี แปลกจริง ๆ",
+      "sourceUtf16Sha256": "02cf9aad9784d36fdf9f88b0ce482dcf83fd8ddecb9f305917942e1732184cf2",
+      "reviewedTargetUtf16Sha256": "8b37f93ebae374d1495fa391d0b450c8bfe23a448b548d1049e9ec4f1c7abcf9"
+    },
+    {
+      "id": "english.lang:6441",
+      "reason": "The narrator infers an attempted relocation. The original does not specify the direction.",
+      "proposal": "เราพบเหล็กกล้ากับถ่านหินมากมายทั้งในซากและรอบ ๆ เหมือนมีคนพยายามขนย้ายเสบียงแต่สุดท้ายก็ถอดใจ",
+      "sourceUtf16Sha256": "53119d905478ad930433d31d09319624ac68e685d802187acb40773b27751039",
+      "reviewedTargetUtf16Sha256": "a21e2fa1ea00be57809457ddd93fea558c4acd0e9a7539ba7cbb5930dc482487"
+    },
+    {
+      "id": "english.lang:6451",
+      "reason": "The source identifies two frozen victims and two distinct crushing positions. Preserve both the condition and count.",
+      "proposal": "เราพบศพสองร่างที่ถูกทับและแข็งเป็นน้ำแข็ง ร่างหนึ่งอยู่ใต้เลื่อน อีกร่างถูกเหล็กกล้าที่บรรทุกมากับเลื่อนทับไว้ ",
+      "sourceUtf16Sha256": "0527ba5e65166d355781aa2954464b110be10ff2d9ba61c55e3687821fe5ea4f",
+      "reviewedTargetUtf16Sha256": "197af2600a86b7e9f94e2fb946ecac7dbc564795e7c277ff31c8e098f82fa733"
+    },
+    {
+      "id": "english.lang:6532",
+      "reason": "Mostly children allows adults to be present. Remove the draft's contradictory combination of only and mostly.",
+      "proposal": "คนที่อยู่ที่นี่ส่วนใหญ่เป็นเด็ก พวกเขาหิวและมีเสื้อผ้าไม่พอจะกันหนาว พวกเขาอยู่ในสภาพแบบนี้ไม่รอดแน่",
+      "sourceUtf16Sha256": "b025f90b6139c73c8f1b803817966e59ab9e8c4edcbd1429fab50c38c9ee4670",
+      "reviewedTargetUtf16Sha256": "d6c447d71956a40cb59ddc849f8ad4caa7efeda1f64759405ac6a9578c8aa71e"
+    },
+    {
+      "id": "english.lang:6628",
+      "reason": "The poisoning was a mass incident that devastated the workforce. Preserve the scale and the doctors' subsequent timely arrival.",
+      "proposal": "หมู่บ้านนี้อยู่กันได้ค่อนข้างดี จนเกิดอาหารเป็นพิษหมู่และคนทำงานล้มป่วยกันหนัก แพทย์ไปถึงทันเวลาพอดีจึงช่วยคนป่วยไว้ได้ จากนั้นพายุหิมะก็ทำให้พวกเขาติดอยู่ที่นี่หลายสัปดาห์ ตอนนี้ทุกคนอยากเดินทางต่อเต็มที",
+      "sourceUtf16Sha256": "ca31632ef8da9a06deb95dfda49a922ff292d6e8b61edda71d12b2a19e11412a",
+      "reviewedTargetUtf16Sha256": "5470d2dff33bd49bdcecdb555c8d48f66c2b86e744fbbc43553a13889160f901"
+    },
+    {
+      "id": "english.lang:6683",
+      "reason": "Freeze to death is the forecast consequence of leaving them. Use the established expression for death from cold.",
+      "proposal": "ถ้าเราไม่ช่วย พวกเขาจะหนาวตาย",
+      "sourceUtf16Sha256": "3bb86ec4846f1bfe06ab22c9d0887c9d3a8210bc2f56e47c5e0efa58ecf31e14",
+      "reviewedTargetUtf16Sha256": "e5815a039d8d367e49bfe09543c0f6aeb2e21068abc8f7a62205cc889f12a422"
+    },
+    {
+      "id": "english.lang:6728",
+      "reason": "Gobble up expresses eager haste. Keep it in both shared-food branches without changing the separate Hope and atmosphere.",
+      "proposal": "ดาวกะพริบระยิบระยับเหนือเครื่องกำเนิดความร้อน ผู้คนออกจากบ้านมาล้อมวงกันรอบเครื่อง แบ่งปันอาหารและความสุข เด็ก ๆ รีบกินของโปรดกันอย่างเอร็ดอร่อย ยังไม่อยากเชื่อว่ามีเหลือพอให้เติมอีก \n\nไม่ว่าจะเกิดอะไรขึ้น ความทรงจำถึงวันแห่งความสุขนี้จะอยู่กับพวกเขา เป็นแสงแห่งความหวังในยามที่มืดมนที่สุด",
+      "sourceUtf16Sha256": "9fa255ce69ae83bb0ecafac99e3f8136c41f556413622813b04d28c0befc5fbc",
+      "reviewedTargetUtf16Sha256": "2253dbb906f91f8d7b20a7f7ea078a555dc5e5f44105adca5d522c79208da381"
+    },
+    {
+      "id": "english.lang:6743",
+      "reason": "Gobble up expresses eager haste. Keep it in both shared-food branches without changing the separate Hope and atmosphere.",
+      "proposal": "ดาวส่องแสงเย็นเยียบเหนือเครื่องกำเนิดความร้อน ผู้คนออกจากบ้านมาล้อมวงกันรอบเครื่อง แบ่งปันอาหารและเล่าความทุกข์ให้กันฟัง เด็ก ๆ รีบกินของโปรดกันอย่างเอร็ดอร่อย ยังไม่อยากเชื่อว่ามีเหลือพอให้เติมอีก\n\nเด็ก ๆ ดูจะไม่ได้หม่นหมองไปด้วย ความทรงจำถึงวันพิเศษนี้จะอยู่กับพวกเขาตลอดไป เป็นภาพแวบหนึ่งของโลกในอดีตที่อ่อนโยนและอบอุ่นกว่านี้",
+      "sourceUtf16Sha256": "42dd6b0007dd6dd3ec6b22de9e6109d51aac9ec340149fbd980a38b23aca10e0",
+      "reviewedTargetUtf16Sha256": "d7c4a19ab02bef42e14692b2b50b038b66772bfaa219b00451ed600e3a0336a2"
+    },
+    {
+      "id": "english.lang:6752",
+      "reason": "The families share their sorrow rather than necessarily relieving it. The children are unusually subdued in the final outcome.",
+      "proposal": "ดาวดวงเดียวส่องแสงริบหรี่เหนือเครื่องกำเนิดความร้อน ผู้คนกลับเข้าบ้านไปกินอาหารที่มีเพียงน้อยนิดและเล่าความเศร้าให้ครอบครัวและเพื่อน ๆ ฟัง เด็ก ๆ นั่งอยู่ที่โต๊ะ ซึมเงียบผิดปกติ \n\nความทรงจำถึงคริสต์มาสครั้งแรกและครั้งสุดท้ายจะอยู่กับพวกเขาไปอีกหลายปี เป็นเพียงเงาของโลกที่อ่อนโยนและอบอุ่นกว่า โลกที่จากไปตลอดกาล",
+      "sourceUtf16Sha256": "293d4e81a1c1853c792f90e01b29d6a24f1b7d7745647ce97bf33b3c00cccdfe",
+      "reviewedTargetUtf16Sha256": "e6257b19ba7478f5e33f24dbd3faec20fd92da03357ac4b0610115bd508035e1"
+    },
+    {
+      "id": "english.lang:6756",
+      "reason": "This outcome describes bringing the Londoners back into the community. Keep that intervention distinct from the other ending's change of mind.",
+      "proposal": "เราพาชาวลอนดอนกลับมาเป็นพวกเดียวกันได้อีกครั้ง ไม่มีใครอยากออกจากเมืองแล้ว เราต่อสู้อย่างหนักจนเอาชนะคนที่พยายามทำให้เราแตกกันได้\n\nโศกนาฏกรรมที่วินเทอร์โฮมทำลายความหวังของเรา ความกลัวผลักให้บางคนคิดทำเรื่องบ้าบิ่น เราปล่อยให้พวกเขาไปตายในแดนรกร้างเยือกแข็งไม่ได้ เราทำสิ่งที่จำเป็นเพื่อให้ทุกคนยังอยู่ด้วยกัน",
+      "sourceUtf16Sha256": "3f0a1e0d28fd6ea03e17ca130156533d9652e316bee7b71814db61347bca9161",
+      "reviewedTargetUtf16Sha256": "a0701022fafea628db9e1ec8371f16ed4ed3c6492e3509bceae23dc58bebeb33"
+    },
+    {
+      "id": "english.lang:6776",
+      "reason": "The rhetorical question concerns the onset of starvation. Death is not a stage that has begun here.",
+      "proposal": "ท่าน คนส่วนใหญ่คล้อยตามท่านแล้ว แต่ความหวังยังต่ำอยู่ คนของเรากลุ่มหนึ่งยังกลัวจนอยากหนีออกจากเมืองไปลอนดอนในอีก 15 วัน พวกเขามาเพื่อพยายามเปลี่ยนใจท่าน\n\n“ท่านว่าศรัทธาจะช่วยเราได้หรือ เหลวไหล! พอเริ่มอดอยาก เราจะสวดขออาหารกันหรือไง?!” คนหนึ่งตะโกน “ถ้าไม่ลองไปให้ถึงลอนดอน เราก็จะจบแบบวินเทอร์โฮม!” ",
+      "sourceUtf16Sha256": "6deaec688aa51b2a6a2ec0b85ac5f178103dbc49c08aa5623651c8e4ae24215a",
+      "reviewedTargetUtf16Sha256": "7ecc30e856ac1614961dcc135dc4faf07249882d8e925b4acefdab53f8fff551"
+    },
+    {
+      "id": "english.lang:6780",
+      "reason": "The rhetorical question concerns the onset of starvation. Death is not a stage that has begun here. Retain the sarcastic way order modifies the decision.",
+      "proposal": "ท่าน คนส่วนใหญ่คล้อยตามท่านแล้ว แต่ความหวังยังต่ำอยู่ คนของเรากลุ่มหนึ่งยังกลัวจนอยากหนีออกจากเมืองไปลอนดอนในอีก 15 วัน พวกเขามาเพื่อพยายามเปลี่ยนใจท่าน\n\n“ท่านว่าระเบียบจะช่วยเราได้หรือ เหลวไหล! พอเริ่มอดอยาก เราจะตัดสินกันอย่างมีระเบียบว่าจะกินใครก่อนหรือไง?! ถ้าไม่ลองไปให้ถึงลอนดอน เราก็จะจบแบบวินเทอร์โฮม!”",
+      "sourceUtf16Sha256": "17e685cf6990c13100e3190c2b39fc0cb6673fe58d2a74e8009c210a7d5f5edd",
+      "reviewedTargetUtf16Sha256": "4ce6083025dc4a5642a3e894d0b95560916bf61a3a271a01bc83bd93bc52b3ff"
+    },
+    {
+      "id": "english.lang:6804",
+      "reason": "This reply justifies a completed action. Preserve the original impersonal phrasing and timing.",
+      "proposal": "ที่ทำไปก็เพราะจำเป็น",
+      "sourceUtf16Sha256": "eb374fef360bd1630b034c993fb2ef75bf11b13a5a7c8d898373c25979422876",
+      "reviewedTargetUtf16Sha256": "a8454f9243803f2b8845e72adc223ce13c5b233d3530955b21733dc2396d7cf6"
+    },
+    {
+      "id": "english.lang:6805",
+      "reason": "The victory cost them dearly. Keep the stated injuries, deaths and matched colored report, with the two enforcement groups separate.",
+      "proposal": "คุณสั่งให้ผู้พิทักษ์ศรัทธาหยุดชาวลอนดอนให้ได้ไม่ว่าจะต้องแลกด้วยอะไร ฝืนความต้องการของพวกเขา เมื่อถูกต้อนจนมุมเหมือนสัตว์ในกรง พวกเขาก็ต่อสู้อย่างสุดกำลังเพื่อสิทธิที่จะกำหนดชะตาของตัวเอง แต่พวกเขาแพ้\n\nชัยชนะครั้งนี้ทำให้เราต้องสูญเสียมาก ชาวลอนดอนบางคนถูกทุบตีอย่างหนัก บางคนเสียชีวิต สิ่งสำคัญคือพวกเขาอยู่ต่อ พวกเขากลับมาเป็นคนของเราอีกครั้ง ทุกคน\n\n|#color=3A9FB1|ชาวลอนดอนได้รับบาดเจ็บ {count_sick} คน ในจำนวนนี้เสียชีวิต {count_died} คน",
+      "sourceUtf16Sha256": "d828bb6f6355e9e2f1024983131ba1fbccd8d1102a1ef2e4acd647cfb9e85024",
+      "reviewedTargetUtf16Sha256": "036ea1e0dbb142132ff6a285a44facfc39fd062709ab6ba177eb27eb5ae80536"
+    },
+    {
+      "id": "english.lang:6808",
+      "reason": "This reply justifies a completed action. Preserve the original impersonal phrasing and timing.",
+      "proposal": "ที่ทำไปก็เพราะจำเป็น",
+      "sourceUtf16Sha256": "eb374fef360bd1630b034c993fb2ef75bf11b13a5a7c8d898373c25979422876",
+      "reviewedTargetUtf16Sha256": "a8454f9243803f2b8845e72adc223ce13c5b233d3530955b21733dc2396d7cf6"
+    },
+    {
+      "id": "english.lang:6809",
+      "reason": "The victory cost them dearly. Keep the stated injuries, deaths and matched colored report, with the two enforcement groups separate.",
+      "proposal": "คุณสั่งให้ยามหยุดชาวลอนดอนให้ได้ไม่ว่าจะต้องแลกด้วยอะไร ฝืนความต้องการของพวกเขา เมื่อถูกต้อนจนมุมเหมือนสัตว์ในกรง พวกเขาก็ต่อสู้อย่างสุดกำลังเพื่อสิทธิที่จะกำหนดชะตาของตัวเอง แต่พวกเขาแพ้\n\nชัยชนะครั้งนี้ทำให้เราต้องสูญเสียมาก ชาวลอนดอนบางคนถูกทุบตีอย่างหนัก บางคนเสียชีวิต สิ่งสำคัญคือพวกเขาอยู่ต่อ พวกเขากลับมาเป็นคนของเราอีกครั้ง ทุกคน\n\n|#color=3A9FB1|ชาวลอนดอนได้รับบาดเจ็บ {count_sick} คน ในจำนวนนี้เสียชีวิต {count_died} คน",
+      "sourceUtf16Sha256": "3550c03fad9ffa70d1dcb979aa0be9fc3537efebf7bea88587e41dd5ad5767d5",
+      "reviewedTargetUtf16Sha256": "709796ea8323718fd68aa0074c1648c8545f00d8400a17354f857839ccb5dd7d"
+    },
+    {
+      "id": "english.lang:6828",
+      "reason": "Use the same action label in all three agitator events. This is an attempt to reason with the speaker.",
+      "proposal": "ส่งคนไปพูดคุยกับเขาด้วยเหตุผล",
+      "sourceUtf16Sha256": "f5760b68322f3b6ccc535843b3ef126e0adc32546700dd0e70a5c5b2c2487409",
+      "reviewedTargetUtf16Sha256": "b2f124edad4255631ce84e1a7d811b9ea991a22c3d2880f14f7fe4bc65f3ee40"
+    },
+    {
+      "id": "english.lang:6829",
+      "reason": "The speaker persuades by predicting disaster. Keep the fear and effect without implying a direct threat by him.",
+      "proposal": "ชาวลอนดอนคนหนึ่งกำลังปลุกปั่นฝูงชนที่กระสับกระส่าย เขาพูดให้ผู้คนกลัวจนยอมอพยพไปลอนดอนด้วย! ยิ่งผู้คนไม่พอใจกับสถานการณ์ในเมืองของเรา คำทำนายหายนะของเขาก็ยิ่งฟังดูน่าเชื่อ",
+      "sourceUtf16Sha256": "e11810b00d788233549825cec372397cfd14d1a9352140a104f4ddb378378ecb",
+      "reviewedTargetUtf16Sha256": "45cec58c9979d7384fda22b31c8fa7fc9dd255332d683b486589533119107a07"
+    },
+    {
+      "id": "english.lang:6848",
+      "reason": "Match the other agitator event. The choice sends someone to reason with one speaker.",
+      "proposal": "ส่งคนไปพูดคุยกับเขาด้วยเหตุผล",
+      "sourceUtf16Sha256": "f5760b68322f3b6ccc535843b3ef126e0adc32546700dd0e70a5c5b2c2487409",
+      "reviewedTargetUtf16Sha256": "a6524597170ba250bf33aec8f05ad8649f4686c1cd0c1275040f3f206ce25a7a"
+    },
+    {
+      "id": "english.lang:6849",
+      "reason": "The speech frightens people with visions of doom. Only the dissatisfied take it to heart in this branch.",
+      "proposal": "ฝูงชนกำลังฟังชาวลอนดอนคนหนึ่งพูดถึงหายนะที่อาจเกิดขึ้นจนคนฟังหวาดกลัว เขาพยายามชวนให้หนีไปลอนดอน ดูเหมือนคนที่ไม่พอใจจะเก็บคำพูดของเขาไปคิด แต่คนอื่นยังไม่คล้อยตาม",
+      "sourceUtf16Sha256": "c313821d2e85ca460a7cccd04b509e69865d65b843acddfab103885dce50b2ca",
+      "reviewedTargetUtf16Sha256": "154bee9a02f122a5433d8e01584ceb69f7a6dc2c0ab552717354509485988f42"
+    },
+    {
+      "id": "english.lang:6868",
+      "reason": "Match the other agitator event. The choice sends someone to reason with one speaker.",
+      "proposal": "ส่งคนไปพูดคุยกับเขาด้วยเหตุผล",
+      "sourceUtf16Sha256": "f5760b68322f3b6ccc535843b3ef126e0adc32546700dd0e70a5c5b2c2487409",
+      "reviewedTargetUtf16Sha256": "a6524597170ba250bf33aec8f05ad8649f4686c1cd0c1275040f3f206ce25a7a"
+    },
+    {
+      "id": "english.lang:6869",
+      "reason": "The speaker intends to frighten as many people as possible into leaving. Unlike the larger crowd variants, this audience finds the predictions unconvincing.",
+      "proposal": "ชาวลอนดอนคนหนึ่งกำลังพูดกับฝูงชน เขาพยายามพูดให้คนกลัวจนยอมอพยพไปลอนดอนให้มากที่สุด แต่คนที่พอใจกับสถานการณ์ในเมืองของเราฟังแล้วไม่เชื่อว่าจะเกิดหายนะอย่างที่เขาว่า",
+      "sourceUtf16Sha256": "f0dcb76937743f0a9aba98efd35426dcf8e23d3234bed84a27438ba07a7ba31e",
+      "reviewedTargetUtf16Sha256": "6efa0591e23a51269a0c2dbfc30859bb1531b82054bea8012c0163440c8b691b"
+    },
+    {
+      "id": "english.lang:6903",
+      "reason": "The graffiti mocks the leader's fitness, not specifically the act of guiding someone.",
+      "proposal": "ชาวลอนดอนขีดเขียนกำแพงเพิ่มอีกหลายแห่ง ชวนให้ทุกคนไปกับพวกเขาและทิ้งเมืองไป บางข้อความถึงขั้นเยาะเย้ยความเป็นผู้นำของคุณ หาว่าคุณเป็นผู้นำที่ไม่ได้เรื่องและทำสิ่งที่จำเป็นเพื่อช่วยคนของเราไม่ได้",
+      "sourceUtf16Sha256": "7d86433a4236ec41ce9fecd7ba909eca8f07746feb48b84ec050a968489e507a",
+      "reviewedTargetUtf16Sha256": "e30e73c3a5ba3e2d7794a294cfbf8a203476da8f49c5d243cc3f096cf20460e5"
+    },
+    {
+      "id": "english.lang:6968",
+      "reason": "These four events name the central Stockpiles. Retain the different resource tokens and the distinction between reported suspicion and completed, attributed theft.",
+      "proposal": "มีคนขโมยเสบียงอาหาร {f_rations} ส่วนจากคลังเสบียงกลาง ผู้คนพูดกันว่าชาวลอนดอนขโมยไปเตรียมเสบียงสำหรับการเดินทาง\n\nดูเหมือนความคิดเหลวไหลที่จะออกเดินทางไปลอนดอนจะเริ่มมีคนเห็นด้วยมากขึ้น...",
+      "sourceUtf16Sha256": "49fc2b0807b6add7c41a226909eb5d49bc485f087ebfa40f05c7924889fe3883",
+      "reviewedTargetUtf16Sha256": "d2dc3ed649a250b2100a527a288537b19f8b49822913e85cece07aba26594514"
+    },
+    {
+      "id": "english.lang:6979",
+      "reason": "These four events name the central Stockpiles. Retain the different resource tokens and the distinction between reported suspicion and completed, attributed theft.",
+      "proposal": "กัปตัน ชาวลอนดอนขโมยของอีกแล้ว พวกเขาเอาเสบียงอาหาร {f_rations} ส่วนไปจากคลังเสบียงกลาง\n\nผู้คนโกรธที่ชาวลอนดอนเห็นความคิดบ้า ๆ ของตัวเองสำคัญกว่าความต้องการของเมือง",
+      "sourceUtf16Sha256": "81e9a2d913ce73a22116b9adb86b065a291d60304b0ff4a2b277b81648e5e1f7",
+      "reviewedTargetUtf16Sha256": "041480bd200175a072241292215ac6ff11cd28096d80a1bdb370ef3389a4c601"
+    },
+    {
+      "id": "english.lang:6996",
+      "reason": "The crowd is complaining about theft already allowed to happen. Keep their accusation and the uncertainty about whether leaving would be safer.",
+      "proposal": "ฝูงชนมารวมตัวกัน เรียกร้องให้คุณเลิกเพิกเฉยต่อการขโมยที่เพิ่งเกิดขึ้น \n\n“ท่าน ท่านต้องทำอะไรสักอย่าง! ท่านปล่อยให้พวกหัวขโมยเอาเสบียงของเราไปแบบนี้ คนก็ยิ่งคิดว่าชาวลอนดอนอาจพูดถูก ไปกับพวกนั้นอาจปลอดภัยกว่า!”",
+      "sourceUtf16Sha256": "f5a38b891f957f4960993f89387d5e05b6a282b8f89aa0739aa82a3bd43d6399",
+      "reviewedTargetUtf16Sha256": "d5bdebaa3a74afc31d96768bebc137cc15ce547922cf8a7655d158830f45b9ca"
+    },
+    {
+      "id": "english.lang:7007",
+      "reason": "These four events name the central Stockpiles. Retain the different resource tokens and the distinction between reported suspicion and completed, attributed theft.",
+      "proposal": "มีคนขโมยไม้ {wood} หน่วยจากคลังเสบียงกลาง ผู้คนพูดกันว่าชาวลอนดอนขโมยไปเตรียมเสบียงสำหรับการเดินทาง\n\nดูเหมือนความคิดเหลวไหลที่จะออกเดินทางไปลอนดอนจะเริ่มมีคนเห็นด้วยมากขึ้น...",
+      "sourceUtf16Sha256": "3a6cc5079b20a34af220550d63f8bdebfe4fbfeb29dba54455ba9223faf5a310",
+      "reviewedTargetUtf16Sha256": "b1907ced5b51e5ca37a2837e563d6014fe8b2131a764bdfe785623736af448b3"
+    },
+    {
+      "id": "english.lang:7051",
+      "reason": "These four events name the central Stockpiles. Retain the different resource tokens and the distinction between reported suspicion and completed, attributed theft.",
+      "proposal": "กัปตัน ชาวลอนดอนขโมยของอีกแล้ว พวกเขาเอาไม้ {wood} หน่วยไปจากคลังเสบียงกลาง\n\nผู้คนโกรธที่ชาวลอนดอนเห็นความคิดบ้า ๆ ของตัวเองสำคัญกว่าความต้องการของเมือง",
+      "sourceUtf16Sha256": "711e9d84b9be55a4ed5b4e47cb259609e01c0b419801e17ef3969bee86ac63cf",
+      "reviewedTargetUtf16Sha256": "f02c2ce557f69dc5d04e89c23e84f5142e1cece285b223fc41a90c46c9ef4532"
+    },
+    {
+      "id": "english.lang:7077",
+      "reason": "The crowd threatens to prevent further theft after taking justice into their own hands. Keep the existing uncertainty about their reason for the beating.",
+      "proposal": "ท่าน หัวขโมยที่ท่านสั่งให้ปล่อยตัวถูกซ้อม ผู้คนตัดสินใจลงโทษเอง คงเพราะคิดว่าตอนท่านสลายการประท้วง ท่านปฏิบัติต่อพวกเขาแย่ยิ่งกว่าที่ปฏิบัติต่อหัวขโมยที่เราจับได้\nพวกเขาจะไม่ยอมให้หัวขโมยคนนี้ขโมยอีก",
+      "sourceUtf16Sha256": "eded059620aa898bf288637f357ac97c40f3688ab0b2535095b272ae3a6e73ff",
+      "reviewedTargetUtf16Sha256": "a41dd16ab7752b4e38463069842ce7384192d55cac4d37dae80d14cff7c438ba"
+    }
+  ],
+  "completeGroups": [
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-coast]resources01",
+      "records": 5,
+      "orderedIdsSha256": "501201e919b7bb8bca6a0821d59014956399ecad55446a9e0602a4b41414b5f7"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-coast]resources02",
+      "records": 5,
+      "orderedIdsSha256": "26ccdb00daa3ff9dec1845b31fe37c89e0ab3581eca30d66ff1ac1e3d61c9698"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-coast]resources03",
+      "records": 5,
+      "orderedIdsSha256": "7b00a828e2377f30e30defa9ea8af0cd75399a329eb5f3e3cf3f7c79d4b58593"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-coast]resources04",
+      "records": 5,
+      "orderedIdsSha256": "d86aac017b8d694646ef7fa651f836d8de50fb5a1046d81202c26c5fcdb8264a"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-coast]resources05",
+      "records": 5,
+      "orderedIdsSha256": "b4c84bb25e15c0e4f93eaecfc90e5a4fcd8bff663aa375df6a5c8211879a228f"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-coast]resources06",
+      "records": 5,
+      "orderedIdsSha256": "be034b40e614fc5027671dfeae7dc86c4c32ff3c19dedd48d10d9da1a982a774"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-coast]resources07",
+      "records": 5,
+      "orderedIdsSha256": "5ce903cd9290895fe8e2159156d3031f5741f000642d345f7829509692b83ee1"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-coast]resources08",
+      "records": 5,
+      "orderedIdsSha256": "5f66ac8b98315d69cacb840165b81a1cf0497a7c4bbd1e7fa309cdcf02764683"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-coast]resources09",
+      "records": 5,
+      "orderedIdsSha256": "7369dd069baf87f1c6b60002ffecf2eb96022cc5a6d818a3df8e8fb0c238bb48"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-coast]resources10",
+      "records": 5,
+      "orderedIdsSha256": "12f823b836f2290e74356310f3b45330ccbbdb241e369c0ebc3915dc198bfb31"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-coast]resources11",
+      "records": 5,
+      "orderedIdsSha256": "151981be5e9384556bd0618dd85a64ac049ad29b9f253bb00e5d544c97f84b76"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-mountains]resources01",
+      "records": 5,
+      "orderedIdsSha256": "5233408e8703fde458cfc064703b855c3ddce656864cfbb00e4576c8db3a96e9"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-mountains]resources02",
+      "records": 5,
+      "orderedIdsSha256": "4d7d609729cdabeb36acdf03bd8822337bb191c67a14088a311d59f22aefafc0"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-mountains]resources03",
+      "records": 5,
+      "orderedIdsSha256": "c9a30fc629e004e4372105889ff43f17a94d718daa064278f65cb41108dd5edc"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-mountains]resources04",
+      "records": 5,
+      "orderedIdsSha256": "bf9c4f14abb9851219da989a9b1451ff5db25d7c1bc5199a355f6c0ef96cda5c"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-mountains]resources05",
+      "records": 5,
+      "orderedIdsSha256": "ed38050e3dc4138c4829849579716b49d48dc0967c6fb08291791f3a154c3753"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-mountains]resources06",
+      "records": 5,
+      "orderedIdsSha256": "4088dc614f7ad07fc618626548a1c815505a3c9524a20779168d2e7eeba3282d"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-mountains]resources07",
+      "records": 5,
+      "orderedIdsSha256": "4aeb01aeb081abd2741cba8eeca8e4df9f333c857a28c0765aa6172ad3970e40"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-mountains]resources08",
+      "records": 5,
+      "orderedIdsSha256": "a035653ee16f05ba256d3839728e3f5215b20a9f6878af4612518388ee22d8ce"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-mountains]resources09",
+      "records": 5,
+      "orderedIdsSha256": "eee9fc9ad3d3c6e65803285478dc5a7ff9c230f5302901d42600a4027489dd9b"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-mountains]resources10",
+      "records": 5,
+      "orderedIdsSha256": "58117e31da3796dd41fc2b27473afc2ebca7417bc1f1c07f9da6858655e85760"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-mountains]resources11",
+      "records": 5,
+      "orderedIdsSha256": "b3d7dd53e7b722d55c7bc254eec829cb298aebaaef0f59868f4eb0e9497bbb09"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-plain][steamcore]site01",
+      "records": 5,
+      "orderedIdsSha256": "0bf1ac5f0613d6d7566b9f66d9d4d7557f9db1007b8c8305d2e193de4ec179a6"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-plain][steamcore]site02",
+      "records": 5,
+      "orderedIdsSha256": "cf0b48a4ce9b0b441e4ff8f090238c1a0e7c322b4ac44285e82e91516d188481"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-plain][steamcore]site03",
+      "records": 5,
+      "orderedIdsSha256": "fe568cb76b1cde31071583362c179f5bac50af9ffafc9891c759cb32a83b9478"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-plain][steamcore]site04",
+      "records": 5,
+      "orderedIdsSha256": "3dfffffd4a9d242c1627fdd81868b5be9889e02d05d7c889c17d47fcbcbf7bb4"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-plain][steamcore]site05",
+      "records": 5,
+      "orderedIdsSha256": "f916f33ecc4127e7d41e61ab3fdfa72711692b256bb5094620a4654a9e2d6f65"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-plain][steamcore]site06",
+      "records": 5,
+      "orderedIdsSha256": "357065800ecf1a8575a6533b1cdb9c4ded92aec92e5ffa99c2837e32414548c5"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-plain][steamcore]site07",
+      "records": 5,
+      "orderedIdsSha256": "fcdb6b7ad0dd399d07859abc1a00c456857df19568cb1802b6dd089ba37f1108"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-plain][steamcore]site08",
+      "records": 5,
+      "orderedIdsSha256": "f2cd7f876e5da3fd4d3a8641a6cb8008a278fe936e8249ce239d34cd34c6b386"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-plain][steamcore]site09",
+      "records": 5,
+      "orderedIdsSha256": "6962c74186413fecd42515c9590d1488c76f93263a62a2551a35a2dbcd56c670"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-plain]memento_easy",
+      "records": 16,
+      "orderedIdsSha256": "363cca28c40598208fcb19b3c73cd37ca46308d89e4c17cbf9dcbdd34e54ac6b"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-plain]memento_first",
+      "records": 16,
+      "orderedIdsSha256": "aa934d4d01d46b173f38965c225525716baa68a07693978f3ed1abcf1b556e62"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-plain]memento_hard",
+      "records": 17,
+      "orderedIdsSha256": "6f45afcd08f004a99f426c93a35cc6f1c2767516393c69d00e6d7b3d5f0b5245"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-plain]memento_medium",
+      "records": 16,
+      "orderedIdsSha256": "295c409b4ab4516772a2dbe847eddacf19938e67e877f6ca7e79af22e821a4e2"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-plain]resources01",
+      "records": 5,
+      "orderedIdsSha256": "38a9c0240defdd65a127b9591e8a91e57a6be209d304b3e18ccc2a9640483248"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-plain]resources02",
+      "records": 5,
+      "orderedIdsSha256": "36bc071e07f114f27178a51712b8248ac57a54948043fc776b24303658c2cdae"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-plain]resources03",
+      "records": 5,
+      "orderedIdsSha256": "4cbe45f5d1dc874d37098e910cc04dcc44b8b680270351275472ef0039404be3"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-plain]resources04",
+      "records": 5,
+      "orderedIdsSha256": "400af0fbb135c4066a22c2c340559f93ad9f2167b328d28e4da50a4978bd4e17"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-plain]resources05",
+      "records": 5,
+      "orderedIdsSha256": "1292406984bbc0768aa4d64f23e948a0200ed1e1e7ff5631bd463146a2b971e7"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-plain]resources06",
+      "records": 5,
+      "orderedIdsSha256": "b9d1acf3da2ca036004c5647bcd851e954c4347e54c999bb54b833a9fcb372d7"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-plain]resources07",
+      "records": 5,
+      "orderedIdsSha256": "514ea92036305a0da36a7226fe7e809b71eb9a898a2f09567a334598c345e171"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-plain]resources08",
+      "records": 5,
+      "orderedIdsSha256": "62a2e9013e641f1d0d0234a80757d35eee83680b1903b888c477c131757cb413"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-plain]resources09",
+      "records": 5,
+      "orderedIdsSha256": "d3c8f6deedb926177ae8c048504ad0059abc7209e3b203d791cb6580ba0ef11e"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-plain]resources10",
+      "records": 5,
+      "orderedIdsSha256": "317c5a892430febdefea8824a4d2f5a23a83927c7c55e6190e0e647fbb4bc06b"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-plain]resources11",
+      "records": 5,
+      "orderedIdsSha256": "53fd69997c3301f05f0f2bbd93d2fe440431aa92f88547109839e8eef23a5748"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-plain]resources12",
+      "records": 5,
+      "orderedIdsSha256": "084d1f42a9a053d764953d9b8f075de201bd522d52d0e24098daa405a7affdf4"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-plain]resources13",
+      "records": 5,
+      "orderedIdsSha256": "5dd9b188899cbe9fef0e41b577f123357a4892a3974977e20725966644fb84b7"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-plain]resources14",
+      "records": 5,
+      "orderedIdsSha256": "f7a565d0dbd68704a12da8b0a78fc518378aacaf56341b73844bb3c9af3afc35"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-plain]resources15",
+      "records": 5,
+      "orderedIdsSha256": "859a261d34acba40ebbde7b6e3c4b7acf793b2c8c202172b7df18fde2bcb96db"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-plain]resources16",
+      "records": 5,
+      "orderedIdsSha256": "2fd666971fbe05e3fcebabe019cb56dd24c3b04397e12ed2af7cc72939f0a55c"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-plain]resources17",
+      "records": 5,
+      "orderedIdsSha256": "90544e23638df65543c50d786b8b4fb1c8fa1d2a02e77dc2a4fdd64fb125354b"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-plain]resources18",
+      "records": 5,
+      "orderedIdsSha256": "e11b157f264148a873c9f8bd16b1252c592683e10899d7ac7a10741edd5aa5fb"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-plain]resources19",
+      "records": 5,
+      "orderedIdsSha256": "01444157c0f01680f81efcd94c88c4d3c8c4cf9df4eb3000471a296f3f557691"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-plain]resources20",
+      "records": 5,
+      "orderedIdsSha256": "39918ff3feccee067ab4332b68dc419adadf28eb77b5d923175b6f89a724c900"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-plain]resources21",
+      "records": 5,
+      "orderedIdsSha256": "cfca8064f04a56d1ea51484790587412e44ace8ec92ff5fab45d733cb94e89eb"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-plain]resources22",
+      "records": 5,
+      "orderedIdsSha256": "e4a5d465596ed4014f332682ee6063507e0d301de557a9045d9c5d3a1d076a70"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-plain]survivors01",
+      "records": 12,
+      "orderedIdsSha256": "251c680c9c52f2c8e52bad7461ae84cbc4c537384a7d863302133f6993570907"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-plain]survivors02",
+      "records": 12,
+      "orderedIdsSha256": "cfdf995405e040d8929b65da49087b877e670b31d6310e4c70afbd391cdb4c2a"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-plain]survivors03",
+      "records": 12,
+      "orderedIdsSha256": "c48ea0b5d073f0b3b103f975bd9d2a6792442c3f638fc1a1c2c5be9f7f9155d3"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-plain]survivors04",
+      "records": 12,
+      "orderedIdsSha256": "aacd06ebe9921ce22045b39151cf64a22baf3b1f65012801792d222500e0c5a2"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-plain]survivors05",
+      "records": 12,
+      "orderedIdsSha256": "fb57b73b7378197f796ddda53e411bc9a517c3473a24e939acbbea304c5ab833"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-plain]survivors06",
+      "records": 12,
+      "orderedIdsSha256": "b69a86745b58548b404326283ca74e0709861b997a2a9283515bbe02fd5a93fb"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-plain]survivors07",
+      "records": 12,
+      "orderedIdsSha256": "74a2ce0e5b30ae85cfcf98521ddd78050c64d59e9d4b030bce2d53505ad26fc6"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-plain]survivors08",
+      "records": 12,
+      "orderedIdsSha256": "3eae15ec8d59cd9cc54368a1453f10cb2852fb94eee4a449961193e591156989"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-plain]survivors09",
+      "records": 12,
+      "orderedIdsSha256": "d96a48708118204d27bcc9a16386797599dc5ebb83a0af15a4bd3238b78510a6"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-plain]survivors10",
+      "records": 12,
+      "orderedIdsSha256": "664b76ec647a58e9ae50352e3f15538df5e850f941c15b7a6e7be2e93e317b6a"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-plain]survivors11",
+      "records": 12,
+      "orderedIdsSha256": "80ff791b866f900a61fb64553e6070ad2115c043260504a9c6ce2c5483bf29ec"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-plain]survivors12",
+      "records": 12,
+      "orderedIdsSha256": "2b236219a5d07d8b2d2f30eed8e6d2e1037bdb3a84d9966425606ad4da17c091"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-plain]survivors13",
+      "records": 12,
+      "orderedIdsSha256": "c622668d3aa944d65ead2331537bd954fc0328d476e3104c2e3353c71e1190f2"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-plain]town1",
+      "records": 12,
+      "orderedIdsSha256": "7bed139133684fe3bf01b4122f34ce7ef11c059b0ea117bf4e9c7dd6c842e83f"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Generic Frostland/Entries/Random Site - nothing has been found",
+      "records": 6,
+      "orderedIdsSha256": "a31d1ad131f5700c4404ea49f38518d70386b234497fae350eb45fb8a5b76cc3"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Generic Frostland/Entries/Random Site - nothing of importance",
+      "records": 4,
+      "orderedIdsSha256": "559a3ce08281e4fb1994622446450bc1d3626c1fd71851359f7653c8f7d456ec"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Generic Frostland/Entries/Random Site - people",
+      "records": 11,
+      "orderedIdsSha256": "f60f8c210cdd4ed449438bbef84463713f50817b2a0eb80a5d3b970d9ef0865e"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Generic Frostland/Entries/Random Site - significant resources",
+      "records": 4,
+      "orderedIdsSha256": "5fe150e30c9fef825da824854e54e3906561da6d6e450917620794364969c0fa"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Holiday Gimmick/Entries/S: Holiday 1 re",
+      "records": 6,
+      "orderedIdsSha256": "9ce48f04f15884db749b4e2e9970df32a8885cff5d5cafe6f033d476c1068397"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Holiday Gimmick/Entries/S: Holiday 1",
+      "records": 8,
+      "orderedIdsSha256": "aaa93e055447c18e4b7a283f77c9c6ee98f6b8ecb8432ba98c757ac5057d8bd9"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Holiday Gimmick/Entries/S: Holiday 2",
+      "records": 7,
+      "orderedIdsSha256": "a0610dad275fffe85fafa2530f0c33a7e773de1502ab8c5e1aedd78b1cd2f2cd"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Holiday Gimmick/Entries/S: Holiday 3",
+      "records": 8,
+      "orderedIdsSha256": "bfae01febb8f168109bc0b5f38e616d6cf84539355e0a6902260974588f66df6"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Holiday Gimmick/Entries/S: Holiday END 1 - hope food gifts",
+      "records": 5,
+      "orderedIdsSha256": "2aa345dfada40e4a008df6a804e34ee281f3a08a10bba75ca38f03cad0e57a26"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Holiday Gimmick/Entries/S: Holiday END 2 - hope food",
+      "records": 5,
+      "orderedIdsSha256": "639bae3d31c1e0caa69a642bad745405fdc1d5dc31ea4ea24e69db179b7f1639"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Holiday Gimmick/Entries/S: Holiday END 3 - hope gifts",
+      "records": 5,
+      "orderedIdsSha256": "e91d18f1476dbcc0b427433fedb245697ae9e21780116d3eafcce5e746707057"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Holiday Gimmick/Entries/S: Holiday END 4 - hope else",
+      "records": 5,
+      "orderedIdsSha256": "1ca76ea2f65b2ecb80dd2884ad7519f647fbab58632e65f2c9332cbcad71f8c3"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Holiday Gimmick/Entries/S: Holiday END 5 - no hope food",
+      "records": 5,
+      "orderedIdsSha256": "278192db144ff9938f54b542239fe0722f9642f11e2fcff6d454914003794396"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Holiday Gimmick/Entries/S: Holiday END 6 - no hope gifts",
+      "records": 5,
+      "orderedIdsSha256": "32753d4bede1c67a6f6e4f06004f6eb373b4ad253bf258efb92ace0760b87654"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Holiday Gimmick/Entries/S: Holiday END 7 - no hope else",
+      "records": 4,
+      "orderedIdsSha256": "6791d87e693a101ce57c660b7d6d21b150c2299c6c2a0da9321e273995c2e5a3"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Londoners/Entries/!![PostFear - LONDON WIN - Bittersweet victory] S: Londoner quest succes",
+      "records": 4,
+      "orderedIdsSha256": "3839d6a4542a3bd6011bd3ec0a2b7a232a62bad1b65b6c0314bf3075408ed097"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Londoners/Entries/!![PostFear - LONDON WIN - Sweet victory] S: Londoner quest succes",
+      "records": 4,
+      "orderedIdsSha256": "b7b7dd3e0eb137822d87864d7b085ac18203e6eeb47046da7dafd53dd24bd434"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Londoners/Entries/![London]S: First degeneration of Londoners",
+      "records": 4,
+      "orderedIdsSha256": "25c824d7998c5efde669d60269e61b5dba99b8c5642b770739998063be7eba8c"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Londoners/Entries/![London]S: First generation of Londoners",
+      "records": 4,
+      "orderedIdsSha256": "836520daa53b6ba6b9d6c7741714495cf326e33055a7b68d96863a6cf99129a3"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Londoners/Entries/![London]S: First stoped generation of Londoners",
+      "records": 4,
+      "orderedIdsSha256": "ef042492ea6081148d0f09935ce13e3a6879cad2e3fc1321ec25ac96d168d7d5"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Londoners/Entries/![London]S: Londoners appear FAITH",
+      "records": 4,
+      "orderedIdsSha256": "b41bf7ae87de83a511b6a8ae5a23f00371ca41b990edbecc0c923180d8352a0e"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Londoners/Entries/![London]S: Londoners appear ORDER",
+      "records": 4,
+      "orderedIdsSha256": "3eb079c14fcba1d60dbc568a86dc7e8e7d70bfe0f363227f320fda7aeb1dce73"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Londoners/Entries/![Londoners] M: Final farewell - end of leaving sequence",
+      "records": 4,
+      "orderedIdsSha256": "d65feab90f53a6524b13e561f43ab50e419b2231bd5f9e485b70e96b4c837b36"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Londoners/Entries/![Londoners] M: Final farewell - end of second act",
+      "records": 17,
+      "orderedIdsSha256": "b9abfce61e5db70708118f7991de51dd9cd48456d7961b890a49d02a7f765265"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Londoners/Entries/![Londoners] M: Final farewell - faith END",
+      "records": 4,
+      "orderedIdsSha256": "bddab8f6750a88b8c5160b0c3485169cf8ccedc223f5674b18141cb239ab0880"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Londoners/Entries/![Londoners] M: Final farewell - order END",
+      "records": 4,
+      "orderedIdsSha256": "cb46170969efab24519c1894e49e148b0feeaecb48ab183ba041dad83dea208e"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Londoners/Entries/M: Agitator - Big",
+      "records": 20,
+      "orderedIdsSha256": "8f760bc3f1207035efe56cb95c2649b56ea23de0fe4acb1abfbd98c7774475f4"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Londoners/Entries/M: Agitator - Medium",
+      "records": 20,
+      "orderedIdsSha256": "c2e45a41987a26da50451f06123c9ec5b8824fddd6946b3b0717cb285fee596c"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Londoners/Entries/M: Agitator - Small",
+      "records": 20,
+      "orderedIdsSha256": "8eedeed8a2c285a7ac6a83aeb5022018d610aaa02664e8db88608280c1b2c92a"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Londoners/Entries/S: Agitator - Cleric killed",
+      "records": 4,
+      "orderedIdsSha256": "f6a7d05590d7b9ee584131e87200fed051e8c8e8d05ddd602cf2f32f9a3509e9"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Londoners/Entries/S: Agitator - guard killed",
+      "records": 4,
+      "orderedIdsSha256": "0d15ba23841a462bdf7895cfa8e70776a58abf1ddeb35080bd02d56953398b4e"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Londoners/Entries/S: Londoners left",
+      "records": 4,
+      "orderedIdsSha256": "46ee4bce943bb79975547d05a21b83ff5e4c998eeb2762d7024f067a5989accf"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Londoners/Entries/[Graffity - G1]S: First graffiti",
+      "records": 11,
+      "orderedIdsSha256": "41dd7bf64d067eb8d7c8b758371c3900b80d50ba19a8cfe5c3e2e776de49013c"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Londoners/Entries/[Graffity - G2]S: Small graffiti",
+      "records": 11,
+      "orderedIdsSha256": "2748c2a0f9f15c6007cb8649cca1fd6f5344ccc3fa1adb45af0d19f440d72767"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Londoners/Entries/[Graffity - G3]S: Small graffiti - beating of the guard",
+      "records": 13,
+      "orderedIdsSha256": "f88c6a046270294ff632851b27f7e385c838d5a2512bdb77368098ec3285187a"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Londoners/Entries/[Graffity - G4]S: Small graffiti - beating of the Cleric",
+      "records": 15,
+      "orderedIdsSha256": "1d50c31e0100416fa172565b0271eb9ddaae04bf7da182cdbd6bb02a00bc9142"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Londoners/Entries/[Graffity - G5a]S: Small graffiti - Candles",
+      "records": 4,
+      "orderedIdsSha256": "c60274f752be20e596b125e02eadcfe8b58d602cf641419889bd7fac624fb298"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Londoners/Entries/[Graffity - G5b]S: Small graffiti - Soups",
+      "records": 4,
+      "orderedIdsSha256": "945dc0ce0e8829605ab08a733d5def585dda3de4147cb39746d33b9cfc57344d"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Londoners/Entries/[Graffity - G5c]S: Small graffiti - Miscreant beaten",
+      "records": 4,
+      "orderedIdsSha256": "f4e8958e3e99b3af679241efde352a9bff98a39d0b7ec113151fa78fa7673158"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Londoners/Entries/[Graffity - G6]M: Small graffiti - Manifestation",
+      "records": 14,
+      "orderedIdsSha256": "45cb423d7f749ac4dfab252f132f98dfd3139fab9837ec31b1a246f4feb11091"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Londoners/Entries/[Stealing - K1]S: First steal (food)",
+      "records": 11,
+      "orderedIdsSha256": "e5d7391284e9da285178fb2becba5c94f9190d41220b2c10c38013a099d3e8f5"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Londoners/Entries/[Stealing - K2]S: Small steal (food)",
+      "records": 11,
+      "orderedIdsSha256": "a5d9ff11c77b39429d77204cfce7a6bec261089c96c17312ad0285930a73d287"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Londoners/Entries/[Stealing - K3]M: Small steal - Manifestation",
+      "records": 17,
+      "orderedIdsSha256": "50e7fa8601ae6edc3a35cefe86cc3b27c27358477459934e7cd4e6d2631da68d"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Londoners/Entries/[Stealing - K4]S: First steal (wood)",
+      "records": 11,
+      "orderedIdsSha256": "75956da6e6fb96f6f549874da24a44030a7af36b2540e53ec2d32defd6268527"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Londoners/Entries/[Stealing - K5]S: Small steal - guard killed",
+      "records": 10,
+      "orderedIdsSha256": "b5d6364268e31d8fc4dd4a3906d1b38aad11332617145e666c928c81b039399a"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Londoners/Entries/[Stealing - K6a]S: Small steal - faith - busted",
+      "records": 11,
+      "orderedIdsSha256": "371737612fd1245d4bef0829b02c503b56da8121f54a84304a8e0cb5a8c00add"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Londoners/Entries/[Stealing - K6b]S: Small steal - order - busted",
+      "records": 12,
+      "orderedIdsSha256": "18d4fc1e8d607bfcea3e7a9f4bfe8130e8488c1372a782dcfca37141d7d3b21b"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Londoners/Entries/[Stealing - K7]S: Small steal (wood)",
+      "records": 11,
+      "orderedIdsSha256": "e174dff4d1b7c72dffcb8f3a1116837bb8b9d6f264bc4685abfa5a9643026ab0"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Londoners/Entries/[Stealing - K8]S: Small steal - Cleric killed",
+      "records": 10,
+      "orderedIdsSha256": "d9a5db4ffeba9c36e6af6c19313322dafbdc1bfcfefd124311e2b2d3392a9ab0"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Londoners/Entries/[Stealing - K8a]S: Small steal - order - The end of thievery",
+      "records": 4,
+      "orderedIdsSha256": "48a5a2cafc7748800d56865a4e881772be1d7c67c734711b1cc06eda1f713ca0"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Londoners/Entries/[Stealing - K8b]S: Small steal - faith - The end of thievery",
+      "records": 4,
+      "orderedIdsSha256": "917804bb1010ae75337cd88dc95e379be219233f4d8d498c2072403954885117"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Londoners/Entries/[Stealing - K8c]S: Small steal - happy - The end of thievery",
+      "records": 4,
+      "orderedIdsSha256": "b5a95e55ae068deed5159de6b46a09f6fc964280bacd6c88e906121ac11ffc2d"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Londoners/Entries/[Stealing - K8c]S: Small steal - sad - The end of thievery",
+      "records": 4,
+      "orderedIdsSha256": "dffeecaa986f1fefca7699f95e20f2bafb6d3575abf52c4cc49ba3f875ce0523"
+    }
+  ],
+  "dependencyCandidates": [
+    {
+      "sourceIds": [
+        "english.lang:4896",
+        "english.lang:4900",
+        "english.lang:4904",
+        "english.lang:4908",
+        "english.lang:6354",
+        "english.lang:13520",
+        "english.lang:13525",
+        "english.lang:13530",
+        "english.lang:13535",
+        "english.lang:13540",
+        "english.lang:13545",
+        "english.lang:13550",
+        "english.lang:13555",
+        "english.lang:13560",
+        "english.lang:13565",
+        "english.lang:13570",
+        "english.lang:13575",
+        "english.lang:13580",
+        "english.lang:13585",
+        "english.lang:13590"
+      ],
+      "reason": "The singular relic title matches the previously reviewed Archives events and the later objectives. Verify the remaining contexts before acceptance."
+    },
+    {
+      "glossaryId": "frostpunk-stockpiles",
+      "sourceIds": [
+        "english.lang:5389",
+        "english.lang:5390",
+        "english.lang:5434",
+        "english.lang:5495",
+        "english.lang:5637",
+        "english.lang:5638",
+        "english.lang:6968",
+        "english.lang:6979",
+        "english.lang:7007",
+        "english.lang:7051"
+      ],
+      "reason": "This is the named central location. Keep the approved term consistent in deposit, withdrawal and theft scenes."
+    },
+    {
+      "glossaryId": "frostpunk-steam-core",
+      "sourceIds": [
+        "english.lang:3951",
+        "english.lang:5245",
+        "english.lang:5297",
+        "english.lang:5306",
+        "english.lang:6359",
+        "english.lang:6360"
+      ],
+      "reason": "Use the same classifier while preserving the one-unit and two-unit quantities and the separate material costs."
+    }
+  ],
+  "boundary": "Paired all four complete families in source order, including every coastal, mountain, plain resource, relic, survivor and reusable generic exploration variant. Reviewed all seven Christmas endings and every Londoners dialogue and outcome, including accepted versus rumored theft, group sizes, the persuasion and coercion alternatives and distinct casualty fields. Preserved four exact relic preparation costs and all verified locks. The supply display dry run uses 1 and 21 without invoking the engine. Proposals passed the in-memory source-preservation and binary read-back checks."
+}
