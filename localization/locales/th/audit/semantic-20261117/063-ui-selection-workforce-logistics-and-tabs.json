@@ -1,0 +1,533 @@
+{
+  "schemaVersion": 1,
+  "locale": "th",
+  "reviewer": {
+    "provider": "openai",
+    "name": "gpt-6.1-sol",
+    "reasoning": "high"
+  },
+  "reviewKind": "Coordinator paired semantic audit, partial coverage",
+  "modelVerificationTurnId": "01a1e924-5e12-7fd3-8c9c-91e6354125d0",
+  "manifest": {
+    "path": "dist/th-semantic-preflight-20261117/manifest.json",
+    "sha256": "84db50d4d8a2d8e2382d89c0863443d6113c4316b1d11b7c79c1bdca72f54816"
+  },
+  "targetLangSha256": "db154be3ebec4c69eb8bc678fba6f48f35b227ab7583fbc7460d7e498a72a326",
+  "nativeDraftSha256": "c61951e6bf0392e2d27923e0d9026575692e49919479163a8dd762f8b7f94ba3",
+  "ranges": [
+    {
+      "first": 22946,
+      "last": 23220
+    }
+  ],
+  "nativeContexts": [],
+  "langReviewed": 275,
+  "nativeReviewed": 0,
+  "reviewedIdsSha256": "d795931c8471509c057e1823c60d38615291a7bfa692997c11fb0a683c674c6a",
+  "reviewedPairedRowsSha256": "cb810a35092ea2c6966368418455fdf3ad2fc52a08bbce7730859956d6147e2b",
+  "regressionsReviewedInScope": 275,
+  "findings": [
+    {
+      "id": "english.lang:22955",
+      "reason": "Keep the application of the passive modifier idiomatic. Preserve the range only in the scoped template.",
+      "proposal": "ให้ผล {Modifier} ภายในระยะ {Range}",
+      "sourceUtf16Sha256": "9565f304189bcf73cadc0a3ccd22b80782e9d378df40e7dd2e3ae69fbd4766a5",
+      "reviewedTargetUtf16Sha256": "40b94d078379952808c58282733d1ad5ec10205824c063ff8d641124d2c8711d"
+    },
+    {
+      "id": "english.lang:22956",
+      "reason": "Keep the application of the passive modifier idiomatic. Preserve the range only in the scoped template.",
+      "proposal": "ให้ผล {Modifier}",
+      "sourceUtf16Sha256": "541e0725e12bb4cd59e40f945e96346fcdb1d6f5702d174a657265266723e3f3",
+      "reviewedTargetUtf16Sha256": "8a7e63ec82224dc330707faf8c58a1da88bd8283943e881c6874b02b3a2d164d"
+    },
+    {
+      "id": "english.lang:23020",
+      "reason": "Make the full workforce composition header idiomatic without changing its capacity meaning.",
+      "proposal": "กำลังคนเต็มอัตราของที่นี่อาจประกอบด้วย:",
+      "sourceUtf16Sha256": "37da625772b708f4e4a55128ca0cd978473b4f458ec91a5df89be8fc936401ff",
+      "reviewedTargetUtf16Sha256": "89e6b69c06dca467e74ee894cdc276a65cf054497a3139e2ae58fda75c8b21bf"
+    },
+    {
+      "id": "english.lang:23029",
+      "reason": "Use generic personnel for the maximum shift headcount, leaving the named Worker class label separate.",
+      "proposal": "กะนี้มีคนงานได้สูงสุด {Count} คน",
+      "sourceUtf16Sha256": "6a33e22130b548d6c2b9cb29a7894cffb953b7b0f7f2e7a6551d945853ebc36e",
+      "reviewedTargetUtf16Sha256": "b67777100d04cca4b09433f8f9822600796c267c96d9b378e522f73422d56019"
+    },
+    {
+      "id": "english.lang:23049",
+      "reason": "Align the minimal staffing condition with the separate full, adequate and absent personnel levels.",
+      "proposal": "บุคลากรน้อย",
+      "sourceUtf16Sha256": "29a439fb7d752aca48e4d857b9b6d1b1197af2e42425881f31ade9b3b52f5704",
+      "reviewedTargetUtf16Sha256": "1beb82418eb1679515462c46d09f44109fda772bc2feb38699bb913c075a990c"
+    },
+    {
+      "id": "english.lang:23051",
+      "reason": "Match the exact repeated Full staff label from the Winterhome tutorial correction.",
+      "proposal": "บุคลากรครบ",
+      "sourceUtf16Sha256": "717b81b0807376aa6f70bdaff519f45679f7c03e31e20d4516a874ebb7e4f475",
+      "reviewedTargetUtf16Sha256": "4b1a549df759ae850da3605eae52af277a8eade4d7fbfa43a160538191953baf"
+    },
+    {
+      "id": "english.lang:23054",
+      "reason": "Use the same staffing noun in the absent personnel condition.",
+      "proposal": "ไม่มีบุคลากร",
+      "sourceUtf16Sha256": "102e42814b02f1ced7a38452ec9a9e4fcd56dffed28680b4ecfef6864ae3b99b",
+      "reviewedTargetUtf16Sha256": "5cac20f7ccf8b0693fb845cd3f3d199b139eaf641ea4e53b09960c12836b0cea"
+    },
+    {
+      "id": "english.lang:23056",
+      "reason": "Use the same staffing noun in the adequate personnel condition.",
+      "proposal": "บุคลากรเพียงพอ",
+      "sourceUtf16Sha256": "b0d61f1bd4510f59c58734cb59a8d0bea15117d2291d0d3e85f0c69309c0e84d",
+      "reviewedTargetUtf16Sha256": "0bee17d9acf1a3ab79974ca415fa67fa7be2c59689c812b2024262e9f246d968"
+    },
+    {
+      "id": "english.lang:23108",
+      "reason": "Keep the current shipment order distinct from a command, without implying a purchase.",
+      "proposal": "รายการสั่งปัจจุบัน: {QuantityCount}/{LimitCount}",
+      "sourceUtf16Sha256": "a6b4ebef43cff1c5d829ca020cc58316045f49279fade9338659216f2ff0a518",
+      "reviewedTargetUtf16Sha256": "11d8484d235a3d5390c38518c8ecfffd5651a3da55797ec24108b8b67a472e9d"
+    },
+    {
+      "id": "english.lang:23110",
+      "reason": "Use the standard action label for starting the shipment order.",
+      "proposal": "สั่งจัดส่ง",
+      "sourceUtf16Sha256": "edf06368aa6025d6899ef05c4224fe04ef23e5bd0802aee3862e276d3b77e6da",
+      "reviewedTargetUtf16Sha256": "ca3797b01eb291ea9bbf31af3ae2b4559f3e1eaddb9a5c5145cfd101d27c2605"
+    },
+    {
+      "id": "english.lang:23145",
+      "reason": "Use a natural spatial phrase for the heat zone around the Steam Hub.",
+      "proposal": "อุปกรณ์พลังไอน้ำที่สร้างเขตความร้อนขนาดเล็กโดยรอบ",
+      "sourceUtf16Sha256": "35a75240cff4ffb3c3572590199f4444581bc99ef26ade3989ab59c5ef080e1f",
+      "reviewedTargetUtf16Sha256": "ef51854b49e8716e3bb0250287fcaffeaba1000a6ae3a0def9a9c0e79f8d3eb9"
+    },
+    {
+      "id": "english.lang:23165",
+      "reason": "Use a natural heading for the summed resource use per hour.",
+      "proposal": "อัตราการใช้รวม: {Upkeep} / ชั่วโมง",
+      "sourceUtf16Sha256": "f5bd5dc8f90e9e2fcbac1f4f4fdaf2112d3d1a10f07983dc656316342cb37166",
+      "reviewedTargetUtf16Sha256": "ddbd8e859db2e6dea1e7ffe30ceaf37ad0ad92afe4f4257d4df894bfaf8ac4cb"
+    },
+    {
+      "id": "english.lang:23190",
+      "reason": "Keep idling as the building's state until the strike is resolved.",
+      "proposal": "คนที่ทำงานที่นี่กำลังนัดหยุดงาน อาคารนี้จะหยุดทำงานจนกว่าจะยุติการนัดหยุดงาน",
+      "sourceUtf16Sha256": "c3401ab28bcfebb65ada7be3db7f620d132da99accf53d2731bbe3ed0242f33e",
+      "reviewedTargetUtf16Sha256": "1d7bb5bbb6432eb2f44432b9ebcd22d70f512f3e850315c332a0efcab2d4f91b"
+    },
+    {
+      "id": "english.lang:23192",
+      "reason": "Keep the shipment specifically already in transit.",
+      "proposal": "อยู่ระหว่างขนส่ง",
+      "sourceUtf16Sha256": "11def23daf777d4934db928311f1dbc1d55e3d933ef7139a8439ba6965ef6d5d",
+      "reviewedTargetUtf16Sha256": "5b31ce0d8826179af49dfabcbddfc75e7ce66604499aee7427002c87cdcb04ac"
+    },
+    {
+      "id": "english.lang:23193",
+      "reason": "Keep units that are currently active distinct from units available to recruit.",
+      "proposal": "ไม่มียูนิตที่กำลังปฏิบัติงาน",
+      "sourceUtf16Sha256": "e5068534d0d73adb8f70c73961d0dddcfdd9e01eda7c054f33410ec3f2661291",
+      "reviewedTargetUtf16Sha256": "4de6586fede9b263415edaf3d3ac63b7838e5a3c0efcd20914d0f2340c7e1dfd"
+    },
+    {
+      "id": "english.lang:23210",
+      "reason": "Use the same Prisoners class as the detention count. Preserve the separate class named Convicts.",
+      "proposal": "ผู้ถูกคุมขัง",
+      "sourceUtf16Sha256": "083360ec8b1d3f0f1ac5838d99c24eb0b05084666123caec4b9946b3f789d07a",
+      "reviewedTargetUtf16Sha256": "4f50217b5396ed77e6d0477928022acdf4b691aeafe89b1fbabad108c89be3af"
+    }
+  ],
+  "completeGroups": [
+    {
+      "prefix": "UI/SelectionPanel/Controls/NoTroublemakers",
+      "records": 1,
+      "orderedIdsSha256": "2895398793f174e257aacef9d2684123fb3de8127ded8c1c539424fcf13ac963"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/Panopticon",
+      "records": 8,
+      "orderedIdsSha256": "6a3b5c372a8cf01acfa833f12faf6768a356820b70d3f93c66c7e5abdc5f301f"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/PassiveEffects",
+      "records": 5,
+      "orderedIdsSha256": "0a0e1636e4f700ff10afd0ed9e2807265d931770437ab6f967d84f7eb1b83f2d"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/Patients",
+      "records": 4,
+      "orderedIdsSha256": "82e1eb1f80eaab75364c1fc8430e19e9d9c395756dd0cb493156107dd46a0b69"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/PenalColony",
+      "records": 1,
+      "orderedIdsSha256": "36421dcb7af6b81b5dc0eda0f7aafcf9f827bb9b910eec271155aeb1431e7e81"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/PeopleWorkingConditions",
+      "records": 1,
+      "orderedIdsSha256": "e56b66c2b1d94db5534684a7010aba9b2295e42cc2d202a1e1ca369c55fc5611"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/PeoplesMilitia",
+      "records": 14,
+      "orderedIdsSha256": "4614fbf99bece6a571c0a1ef40e8c21a6d099394fed05f540063c5057bb9de40"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/PlaceForCitizens",
+      "records": 52,
+      "orderedIdsSha256": "eaa6d8c4c8cd106188c1ab84dc1d3440378e1c0f40867b87a8b3470cb9e20e34"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/PlacesWithPassiveEffects",
+      "records": 2,
+      "orderedIdsSha256": "dec0b9c421b4adc1e5f178f5b106a8f0477c1fd4244a5505716b10a0087a02f6"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/Plaster",
+      "records": 1,
+      "orderedIdsSha256": "33668ffe91ecb7636a56a0dfc08786a2217ba3383b9edbab856755cd7d91733c"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/PointOfInterestDetails",
+      "records": 2,
+      "orderedIdsSha256": "3696824a636aee60a7207ccacd61d11b9e55c29a895a1f262a578ea90f5fd8a6"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/Prisoners",
+      "records": 2,
+      "orderedIdsSha256": "da278cd008c151d0b4470a13084cb5af91245b5bb2998f9c03369d3e417cc8f1"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/Production",
+      "records": 8,
+      "orderedIdsSha256": "a8f952baac08b20828be6395367d731c1ea147cf81b4dad2427cc18ec97c5e56"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/PublicHouseCustomers",
+      "records": 2,
+      "orderedIdsSha256": "9a6c1c716df94967095648da6037183e205e842797d69c8003b7b0f3ba62ea34"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/RepairStation",
+      "records": 10,
+      "orderedIdsSha256": "da22107d6aa238df46d224d53c14bf39f5933b4dce5d71c4d36aa619ef9ef6ac"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/Research",
+      "records": 1,
+      "orderedIdsSha256": "864d4cf9728ab3577ca6531e95c5a2eb14d79c8373676d4e4c8977b9abc5a5a3"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/Residents",
+      "records": 9,
+      "orderedIdsSha256": "c1505fd862a979ccbd5790c444985354b290ac97ed942899df202c95978748a7"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/Resource",
+      "records": 3,
+      "orderedIdsSha256": "96538d58c7fa50b875e19a05b4699e27822ad128484bbecc6468fa6bf25c2ff8"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/ResourceDepot",
+      "records": 8,
+      "orderedIdsSha256": "dc8e3e07c6448514bd3dc57ec447460764fbe45b1f2a3e8c9bcf9832d47507e2"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/ResourceDropOffPoint'",
+      "records": 2,
+      "orderedIdsSha256": "bacafc3195a05fefa1b0949ea20bb7b111fe9a9540c038633d3a0766e5ecfa62"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/ResourceDropOffPoint",
+      "records": 8,
+      "orderedIdsSha256": "5295dbd09ad9db83c68cdda4fb8b8272c4f0ac25ce03a5f7eb4f4c267551e388"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/ResourceExtraction",
+      "records": 11,
+      "orderedIdsSha256": "e0b3cc5c53293efd1ec847caf1e43746eeb75ea7324de75d6565fd2cc7d1d2cc"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/ResourceGathering",
+      "records": 1,
+      "orderedIdsSha256": "8dbe799737d83db55d218c1835cd0899e4c4a7e23b6e3eb85479f59f2085fefb"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/ResourceSource",
+      "records": 4,
+      "orderedIdsSha256": "a7a821ea93c673cfb9d2480a04b820bbd862fdabe9aae83de2305ac024a0fd81"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/ResourcesTransport",
+      "records": 7,
+      "orderedIdsSha256": "ec7792999fa58b556379a29f3f9f8c1d94b8bd1fe6cc70d25f4cbe2271210f3a"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/ResoureDepotList",
+      "records": 3,
+      "orderedIdsSha256": "31d8f345948bc4c9c93cdf694836d35307fb2f0b5ddd2a4a5ec444a889207c87"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/RestoredResources",
+      "records": 5,
+      "orderedIdsSha256": "f0b573ba9775fa151436b9ced0e4270d6f9779a059ca9bfea7a2c928b948f3d7"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/Safe",
+      "records": 1,
+      "orderedIdsSha256": "83d24dde1f4186f3bd4c994ee5c05ac1c51513863e356181888ede487673ff24"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/SelectionSize",
+      "records": 1,
+      "orderedIdsSha256": "85cf386754ac25c9ee14a80003ac14b88dd4f62169b7208ab9e42fad145f0e32"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/SettlementControlBuilding",
+      "records": 3,
+      "orderedIdsSha256": "64b17ce2bc82cdfdea9658a5756dac7674dad3b58f09df5879abf9da1cf51022"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/ShrineDetails",
+      "records": 1,
+      "orderedIdsSha256": "b27e8405a19c9503a56908f5a681a6c528d4498575edd5fb593c6325155dc79f"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/SnowPit",
+      "records": 1,
+      "orderedIdsSha256": "61f14d1a22a211a650bc92f50ae97564221414bc128bd8c7ec7e3250786c7650"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/SocietyInfo",
+      "records": 7,
+      "orderedIdsSha256": "35448a2a86068af539fa66e2b643d80eec86150fe344fbf697a802a62a962eed"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/SoulKitchen",
+      "records": 10,
+      "orderedIdsSha256": "69fd5d00cdae5b28eb764da202ae046e55d832b3db9ad6e3b2c8024bbdb187bc"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/SteamHub",
+      "records": 1,
+      "orderedIdsSha256": "956bc944ca3db02a89b72a29c8f8a40f907a2ee891d7550edcd51209f6a3f88f"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/TechnologyResearch",
+      "records": 6,
+      "orderedIdsSha256": "ef5080ae00e47d8f60517f5c998235df686c518b4b103348faa02a5529d06624"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/TransportTimetable",
+      "records": 4,
+      "orderedIdsSha256": "979162b9fe11bbe3cf38192068d6153ddd50d7eedba604e2c5a47a3d78a74833"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/Troublemakers",
+      "records": 1,
+      "orderedIdsSha256": "6300b324400605ac4fb0b3e19e81b510150b4809355bbd09910285f0ab8637c4"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/Unsafe",
+      "records": 1,
+      "orderedIdsSha256": "b09591f67cf5fb66a99504743b30a9732e1e0bfb0c8a47fb72225b2469aa8d38"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/Upgrade",
+      "records": 4,
+      "orderedIdsSha256": "d9a75360b81f0888da0d3cae00864814fabac5b8064487e2a92c5269e6c19150"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/Upkeep",
+      "records": 5,
+      "orderedIdsSha256": "6817172b8378d0163f29bcb76480caac0cdbfbfde506d8566b82bd72a000037f"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/VentilationPlant",
+      "records": 1,
+      "orderedIdsSha256": "02c27301cabcff339cd11aa119d88e6eddb9030fa29d5e7ee37cd93875bbfce9"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/VentilationPlantAffectedBuildingsPanel",
+      "records": 5,
+      "orderedIdsSha256": "4c9ba2bb43adffa4711b9302a839565cc2a097a725823794d27ca428c323e794"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/VisitorsDetails",
+      "records": 3,
+      "orderedIdsSha256": "ff4836ca3443e59d673ca93c7529dba3f6eb90faa7d255574a239450f9ef635f"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/WorkRigor",
+      "records": 2,
+      "orderedIdsSha256": "59f694c851e7c83323c01b4c4ed7eb419bef48a7a56aedafd51a7a05d69c0175"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/WorkRigorInfo",
+      "records": 5,
+      "orderedIdsSha256": "9599b03a6dcdf07ddf63fb3ce916035a9e4e4d175698946fb796c8e15319ba1a"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/Workers",
+      "records": 1,
+      "orderedIdsSha256": "bde08acb0aa914cef43790cd82843baaa70a15dccd4e12244a78847fb192b08e"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Tabs",
+      "records": 37,
+      "orderedIdsSha256": "9166384d73c44cfca580b8bd5d0f14da32eb7bb84f5b06e9bb683b0538aa87e0"
+    }
+  ],
+  "dependencyCandidates": [
+    {
+      "sourceIds": [
+        "english.lang:21535",
+        "english.lang:21536",
+        "english.lang:21537",
+        "english.lang:22535",
+        "english.lang:22751",
+        "english.lang:22947",
+        "english.lang:22948",
+        "english.lang:22949",
+        "english.lang:22950",
+        "english.lang:22951",
+        "english.lang:22952",
+        "english.lang:22953",
+        "english.lang:22964",
+        "english.lang:23037",
+        "english.lang:23038",
+        "english.lang:23210"
+      ],
+      "reason": "Keep convicted laborers distinct from detained city prisoners, and distinguish guard identity and the possible and guaranteed consequences of ratios."
+    },
+    {
+      "sourceIds": [
+        "english.lang:21542",
+        "english.lang:22546",
+        "english.lang:22692",
+        "english.lang:22981",
+        "english.lang:22998",
+        "english.lang:23000",
+        "english.lang:23003",
+        "english.lang:23004",
+        "english.lang:23005",
+        "english.lang:23007",
+        "english.lang:23020",
+        "english.lang:23025",
+        "english.lang:23029",
+        "english.lang:23031",
+        "english.lang:23176",
+        "english.lang:23178",
+        "english.lang:23179",
+        "english.lang:23219"
+      ],
+      "reason": "Review total headcounts, capacity, exhaustion, role mix and maximum shift staffing with exact placeholders and spacing. Preserve distinctions between named Workers and generic workforce."
+    },
+    {
+      "sourceIds": [
+        "english.lang:10630",
+        "english.lang:10635",
+        "english.lang:10640",
+        "english.lang:10645",
+        "english.lang:21956",
+        "english.lang:23049",
+        "english.lang:23050",
+        "english.lang:23051",
+        "english.lang:23052",
+        "english.lang:23053",
+        "english.lang:23054",
+        "english.lang:23055",
+        "english.lang:23056",
+        "english.lang:23057",
+        "english.lang:23058"
+      ],
+      "glossaryId": "frostpunk-repair-station",
+      "reason": "Keep the exact four staff level states and related repair consequences. Apply the same full-staff wording in the matching tutorial and conditional repair context."
+    },
+    {
+      "sourceIds": [
+        "english.lang:22587",
+        "english.lang:23069",
+        "english.lang:23072",
+        "english.lang:23073",
+        "english.lang:23074",
+        "english.lang:23076",
+        "english.lang:23077",
+        "english.lang:23078",
+        "english.lang:23080",
+        "english.lang:23081",
+        "english.lang:23082",
+        "english.lang:23083",
+        "english.lang:23107",
+        "english.lang:23108",
+        "english.lang:23109",
+        "english.lang:23110",
+        "english.lang:23111",
+        "english.lang:23112",
+        "english.lang:23123",
+        "english.lang:23124",
+        "english.lang:23125",
+        "english.lang:23152",
+        "english.lang:23153",
+        "english.lang:23154",
+        "english.lang:23155",
+        "english.lang:23192",
+        "english.lang:23194",
+        "english.lang:23195"
+      ],
+      "reason": "Keep storage capacity, order quantities, logistics limit, actual transit and dispatched states distinct. Maintain exact endpoints and opposite directions."
+    },
+    {
+      "sourceIds": [
+        "english.lang:22955",
+        "english.lang:22956",
+        "english.lang:22957",
+        "english.lang:22958",
+        "english.lang:23135",
+        "english.lang:23137",
+        "english.lang:23139",
+        "english.lang:23140",
+        "english.lang:23141",
+        "english.lang:23142",
+        "english.lang:23143",
+        "english.lang:23144",
+        "english.lang:23162",
+        "english.lang:23163",
+        "english.lang:23164",
+        "english.lang:23165",
+        "english.lang:23166",
+        "english.lang:23167",
+        "english.lang:23168",
+        "english.lang:23169",
+        "english.lang:23170",
+        "english.lang:23171",
+        "english.lang:23172"
+      ],
+      "reason": "Distinguish general modifier from applied range, local and all-building requirements, rate versus count and every amount unit, condition and color span."
+    },
+    {
+      "sourceIds": [
+        "english.lang:23184",
+        "english.lang:23185",
+        "english.lang:23186",
+        "english.lang:23187",
+        "english.lang:23189",
+        "english.lang:23190",
+        "english.lang:23192",
+        "english.lang:23193",
+        "english.lang:23194",
+        "english.lang:23195",
+        "english.lang:23196",
+        "english.lang:23197",
+        "english.lang:23217",
+        "english.lang:23218"
+      ],
+      "reason": "Match named panels to their actual categories and preserve the difference among cargo in transit, unit availability, strike stoppage and force or negotiation choices."
+    }
+  ],
+  "boundary": "Reviewed all 275 remaining Selection Panel entries, including 238 controls in 47 complete groups and all 37 tabs. Verified all 275 mandatory regressions, 73 dynamic rows, 17 whole-value locks, staffing distinctions, actor/class identity, time and shipment input formats. Count examples are static. Ordered LANG reconstruction passed. Engine formatting, condition behavior and visual rendering remain unverified."
+}
