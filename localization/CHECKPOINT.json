@@ -3308,7 +3308,7 @@
         "reasoning_output_tokens": 1954,
         "total_tokens": 3033696
       },
-      "nextAction": "Continue direct Thai authoring of the complete Builders - Simple Version Snops and Builders Accidents groups, then the remaining ordinary scenes and UI groups.",
+      "nextAction": "Continue direct Thai authoring of the complete Builders Consequences law and policy scenes, then the remaining ordinary scenes and UI groups.",
       "ownerRenderingDecision": {
         "date": "2026-11-17",
         "scope": "Proceed with Thai text translation while rendering remains unverified. Launch authority and runtime acceptance remain pending."
@@ -3319,17 +3319,17 @@
           "path": "localization/locales/th/translation.json",
           "sha256": "a0e5538e44ed5b4f482a455ff33f3da20bd51e6e17bf3b05734e801cd0980d2d"
         },
-        "command": "python3 -B tools/build_th_draft.py --output dist/th-draft-031",
+        "command": "python3 -B tools/build_th_draft.py --output dist/th-draft-032-complete",
         "verification": {
-          "path": "dist/th-draft-031/verification.json",
-          "sha256": "d12d1b978910479af7732c75db576ff863f07d18e0644c21e4eb06926f633fd1"
+          "path": "dist/th-draft-032-complete/verification.json",
+          "sha256": "cb89dd4f82c63544059d3b84c360eaddc48aab83900ab061c95930dbbda1c6b4"
         },
         "compiledLang": {
-          "path": "dist/th-draft-031/draft-649da6c9a2a5c560.lang",
-          "sha256": "649da6c9a2a5c560f7ad09fa2335f6a391d549dcfa496f082d348ef82b3a04e5"
+          "path": "dist/th-draft-032-complete/draft-aadcc85b2ffb7d2b.lang",
+          "sha256": "aadcc85b2ffb7d2b716a2f8428c69c0b48b49b5f1c91fcaac7cf40fa726d9939"
         },
-        "dispositions": 3991,
-        "translatedLangRecords": 3534,
+        "dispositions": 4321,
+        "translatedLangRecords": 3864,
         "intentionalExactValues": [
           "english.lang:3569",
           "english.lang:688",
@@ -4243,22 +4243,32 @@
             ],
             "dispositions": 41,
             "derived": {}
+          },
+          {
+            "path": "localization/locales/th/batches/032-builders-needs-and-accidents.json",
+            "sha256": "0e537209e91d8fd0411a31f39d9f1c1af1a8ba5cbf470809e28da4abbccd3822",
+            "ordinaryGroups": [
+              "Generated/DilemmasConfig/Dilemmas/Builders - Simple Version Snops",
+              "Generated/DilemmasConfig/Dilemmas/Builders Accidents"
+            ],
+            "dispositions": 330,
+            "derived": {}
           }
         ],
         "modelVerification": {
           "provider": "openai",
           "model": "gpt-6.1-sol",
           "reasoning": "high",
-          "turnId": "01a1e6fc-ebca-7ef3-8446-de555c6e6ac2"
+          "turnId": "01a1e708-198f-7071-a62a-5ff985a133da"
         },
         "measuredUsage": {
-          "phase": "Thai authoring of production, buildings, citizen needs, diaries, economy, Endless Mode, errors, hints, controls and alternative food scenes",
+          "phase": "Thai authoring of the full Builders city needs and construction accident groups",
           "cutoff": "Last session counter before checkpoint write. Commit and reporting tail excluded.",
-          "input_tokens": 1748829,
-          "cached_input_tokens": 1635712,
-          "output_tokens": 17100,
-          "reasoning_output_tokens": 1136,
-          "total_tokens": 1765929
+          "input_tokens": 1197955,
+          "cached_input_tokens": 1168768,
+          "output_tokens": 9836,
+          "reasoning_output_tokens": 1157,
+          "total_tokens": 1207791
         },
         "earlierMeasuredUsage": [
           {
@@ -4341,6 +4351,15 @@
             "output_tokens": 14839,
             "reasoning_output_tokens": 2761,
             "total_tokens": 7161646
+          },
+          {
+            "phase": "Thai authoring of production, buildings, citizen needs, diaries, economy, Endless Mode, errors, hints, controls and alternative food scenes",
+            "cutoff": "Last session counter before checkpoint write. Commit and reporting tail excluded.",
+            "input_tokens": 1748829,
+            "cached_input_tokens": 1635712,
+            "output_tokens": 17100,
+            "reasoning_output_tokens": 1136,
+            "total_tokens": 1765929
           }
         ],
         "specialRegistryAuthoringCoverage": {
@@ -4420,7 +4439,9 @@
           "Generated/HintsConfig",
           "Generated/InteractionConfig",
           "Generated/DilemmasConfig/Categories",
-          "Generated/DilemmasConfig/Dilemmas/Alternative food source"
+          "Generated/DilemmasConfig/Dilemmas/Alternative food source",
+          "Generated/DilemmasConfig/Dilemmas/Builders - Simple Version Snops",
+          "Generated/DilemmasConfig/Dilemmas/Builders Accidents"
         ],
         "specialSceneDecisionGate": {
           "path": "localization/locales/th/special-cases/decisions.json",
