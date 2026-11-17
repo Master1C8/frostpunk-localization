@@ -21445,50 +21445,97 @@
             }
           },
           "progress": {
-            "verifiedSlices": 8,
-            "reviewedUnits": 2257,
-            "mandatoryRegressionsReviewed": 1077,
-            "findings": 79,
+            "verifiedSlices": 26,
+            "reviewedUnits": 6768,
+            "mandatoryRegressionsReviewed": 2209,
+            "findings": 235,
             "throughReceipt": {
-              "path": "dist/th-independent-review-evidence-20261117/receipt-008.json",
-              "sha256": "e3652142bcc4e44e3395806749060345d0a5bff1f68b253334f9dd03ca19f4bc"
+              "path": "dist/th-independent-review-evidence-20261117/receipt-026.json",
+              "sha256": "657e12aff836842843182cfe6761625bb910fa77a8a6d4dd241da291cb89687a"
             },
             "reviewerUsageThroughReceipt": {
-              "input_tokens": 31757839,
-              "cached_input_tokens": 31226624,
+              "input_tokens": 97837236,
+              "cached_input_tokens": 96214400,
               "cache_write_input_tokens": 0,
-              "output_tokens": 99123,
-              "reasoning_output_tokens": 31726,
-              "total_tokens": 31856962
+              "output_tokens": 281569,
+              "reasoning_output_tokens": 85354,
+              "total_tokens": 98118805
             },
-            "reviewerUsageCutoff": "Terminal CLI cumulative session counter through the eighth accepted receipt. Includes startup and transport retries where reported.",
+            "reviewerUsageCutoff": "Terminal CLI cumulative session counter through slice 26, including startup and exposed retry telemetry.",
             "reviewerTransportRecovery": {
               "path": "dist/th-independent-review-evidence-20261117/runner-recovery-01.json",
               "sha256": "004314433994d6254cbce33239c70a4686621dee4b9f2247272f4f49e617462a"
             },
             "activeRunnerRecipe": {
-              "path": "dist/th-independent-review-evidence-20261117/run_review-recovery-v2.py",
-              "sha256": "5ca22653bc34a7e2d983a0f6dfac57d102dbad3e57f07ffd77a96eab0146830f"
+              "path": "dist/th-independent-review-evidence-20261117/run_review-recovery-v3.py",
+              "sha256": "92ad1fb0563eeafa5438df13bd499efe378f25450c973f4f85612dd1b3b45b67"
             },
             "coordinatorVoiceConcordance": {
               "path": "dist/th-independent-coordinator-20261117/cycle-01-voice-concordance-provisional.json",
               "sha256": "ec9610329f2668f1bc3f5dff902b44ead1ca2150115b1437836df9e750406b8a"
             },
             "provisionalDecisionsDirectory": "dist/th-independent-coordinator-20261117",
-            "publishedOrLaunchedGame": false
+            "publishedOrLaunchedGame": false,
+            "additionalTransportRecovery": {
+              "path": "dist/th-independent-review-evidence-20261117/runner-recovery-02.json",
+              "sha256": "0ecf51aa5fe180e54e930430e9b23d14c6aa8914485676a831efbd22808b3788"
+            },
+            "validatedProvisionalCorrections": {
+              "path": "dist/th-independent-coordinator-20261117/slices-001-017-preflight/corrections.json",
+              "sha256": "88eee73289e185ac0affa0f48e10488523f7e5d8ba9b360de11635f1db7ab70c"
+            },
+            "knownLimbProposalReconciliation": {
+              "path": "dist/th-independent-coordinator-20261117/limb-case-adjudication.json",
+              "sha256": "6933d584807f51b03874fc2bbfff479cda9580f9fa552366cd68f5d1b4a1e431"
+            }
           },
           "coordinatorProvisionalUsage": {
             "turnId": "01a1e952-551f-7a11-b884-9614d9dd3584",
             "provider": "openai",
             "model": "gpt-6.1-sol",
             "reasoning": "high",
-            "boundary": "Mixed orchestration, coordinator editorial authoring and verification. Session counter through the checkpoint write. Final Git integration and reporting tail excluded.",
-            "input_tokens": 37912380,
-            "cached_input_tokens": 37540864,
-            "output_tokens": 90177,
-            "reasoning_output_tokens": 34624,
-            "total_tokens": 38002557
-          }
+            "boundary": "Mixed coordination, editorial decisions and verification through the half-closure checkpoint. Exact attribution to coordination alone is unavailable for mixed requests.",
+            "input_tokens": 100816112,
+            "cached_input_tokens": 99905408,
+            "output_tokens": 161960,
+            "reasoning_output_tokens": 65087,
+            "total_tokens": 100978072
+          },
+          "earlierProgress": [
+            {
+              "verifiedSlices": 8,
+              "reviewedUnits": 2257,
+              "mandatoryRegressionsReviewed": 1077,
+              "findings": 79,
+              "throughReceipt": {
+                "path": "dist/th-independent-review-evidence-20261117/receipt-008.json",
+                "sha256": "e3652142bcc4e44e3395806749060345d0a5bff1f68b253334f9dd03ca19f4bc"
+              },
+              "reviewerUsageThroughReceipt": {
+                "input_tokens": 31757839,
+                "cached_input_tokens": 31226624,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 99123,
+                "reasoning_output_tokens": 31726,
+                "total_tokens": 31856962
+              },
+              "reviewerUsageCutoff": "Terminal CLI cumulative session counter through the eighth accepted receipt. Includes startup and transport retries where reported.",
+              "reviewerTransportRecovery": {
+                "path": "dist/th-independent-review-evidence-20261117/runner-recovery-01.json",
+                "sha256": "004314433994d6254cbce33239c70a4686621dee4b9f2247272f4f49e617462a"
+              },
+              "activeRunnerRecipe": {
+                "path": "dist/th-independent-review-evidence-20261117/run_review-recovery-v2.py",
+                "sha256": "5ca22653bc34a7e2d983a0f6dfac57d102dbad3e57f07ffd77a96eab0146830f"
+              },
+              "coordinatorVoiceConcordance": {
+                "path": "dist/th-independent-coordinator-20261117/cycle-01-voice-concordance-provisional.json",
+                "sha256": "ec9610329f2668f1bc3f5dff902b44ead1ca2150115b1437836df9e750406b8a"
+              },
+              "provisionalDecisionsDirectory": "dist/th-independent-coordinator-20261117",
+              "publishedOrLaunchedGame": false
+            }
+          ]
         }
       },
       "staticResources": {
