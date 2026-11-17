@@ -1,0 +1,717 @@
+{
+  "schemaVersion": 1,
+  "locale": "th",
+  "reviewer": {
+    "provider": "openai",
+    "name": "gpt-6.1-sol",
+    "reasoning": "high"
+  },
+  "reviewKind": "Coordinator paired semantic audit, partial coverage",
+  "modelVerificationTurnId": "01a1e8b0-759b-73d3-92a7-992255409f82",
+  "manifest": {
+    "path": "dist/th-semantic-preflight-20261117/manifest.json",
+    "sha256": "84db50d4d8a2d8e2382d89c0863443d6113c4316b1d11b7c79c1bdca72f54816"
+  },
+  "targetLangSha256": "db154be3ebec4c69eb8bc678fba6f48f35b227ab7583fbc7460d7e498a72a326",
+  "nativeDraftSha256": "c61951e6bf0392e2d27923e0d9026575692e49919479163a8dd762f8b7f94ba3",
+  "ranges": [
+    {
+      "first": 10860,
+      "last": 11443
+    }
+  ],
+  "nativeContexts": [],
+  "langReviewed": 584,
+  "nativeReviewed": 0,
+  "reviewedIdsSha256": "797d470163f372ee67875afe8d65785e0cb0736261e4862f4e5fd57763ace608",
+  "reviewedPairedRowsSha256": "563483062c8a1d6a9dfff9ec874e259625014de258b47560f5eea14a0b1ae5af",
+  "regressionsReviewedInScope": 68,
+  "findings": [
+    {
+      "id": "english.lang:10867",
+      "reason": "The narrator derides the former leader's incompetence, then warns the successor to watch their fate. Keep the apparent hunting accident distinct from the implication of a future risk.",
+      "proposal": "คุณเข้ามารับหน้าที่ผู้นำวินเทอร์โฮมหลังอดีตผู้นำที่ไร้ความสามารถเอาเสียเลยเสียชีวิตระหว่างออกล่าสัตว์ มันเป็นอุบัติเหตุ… แต่ทางที่ดีคุณต้องแน่ใจว่าคนของคุณได้ทุกสิ่งที่จำเป็น ไม่อย่างนั้นอาจพบชะตากรรมอันโชคร้ายเช่นกัน",
+      "sourceUtf16Sha256": "2e10b9f659be344b5c53e131f1f81ea1a6b5953dfac6894bbabe665addd62ff7",
+      "reviewedTargetUtf16Sha256": "061dd4f4a414b3ee0ad50bfcb20b40da6c3c6ec484773bd24cefe82e51ce0926"
+    },
+    {
+      "id": "english.lang:10955",
+      "reason": "Use the named central Stockpiles. Keep both resource substitutions and the increasing pressure as the Dreadnought fills.",
+      "proposal": "ท่าน คนกลุ่มหนึ่งกำลังเตรียมเดินทางไปยังเดรดนอตด้วยตัวเอง! พวกเขาบุกคลังเสบียงกลางและขโมยเสบียงอาหาร {f_rations} ส่วนกับไม้ {wood} หน่วยไปเตรียมสำหรับการเดินทาง\n\nผู้ที่เหลืออยู่ในวินเทอร์โฮมยิ่งสิ้นหวังขึ้นทุกวัน ขณะที่พื้นที่บนเดรดนอตกำลังเหลือน้อยลงเรื่อย ๆ...",
+      "sourceUtf16Sha256": "31b795e354a307e5cd72090d62bd085e757bd11580e7b5d76e59f5e8910be06b",
+      "reviewedTargetUtf16Sha256": "a92aeedcda61eb986c2fcdd4e111864a8a0156e7c5b982cade981e29bc55bfe3"
+    },
+    {
+      "id": "english.lang:10977",
+      "reason": "The remaining citizens ask to choose how to spend their final days, plural. Preserve the two subsequent decisions about staying or leaving.",
+      "proposal": "ขณะที่เดรดนอตใกล้เต็มไปด้วยผู้อพยพ คนที่ยังอยู่ในเมืองมาคุยกับคุณ\n\n“พวกเราเห็นแล้วว่าเรื่องกำลังลงเอยอย่างไร ไม่มีห้องพักเหลือให้เราแล้ว ตอนนี้คนแทบทั้งหมดขึ้นไปแล้ว ให้พวกเราเลือกเองเถอะว่าจะใช้วันเวลาที่เหลืออยู่อย่างไร”\nบางคนอยากออกจากวินเทอร์โฮมไปเสี่ยงโชคในแดนเยือกแข็ง คนอื่นตั้งใจอยู่ในเมืองและเผชิญจุดจบอย่างมีศักดิ์ศรี",
+      "sourceUtf16Sha256": "8351fcef08315585ca2443176294310cafaa8758fbc1d13ffb2639f8a16d37bc",
+      "reviewedTargetUtf16Sha256": "da74939fe15ffb79bb9f36b2f1f78406145b4f3df568c1c15e7e729af972f55d"
+    },
+    {
+      "id": "english.lang:10996",
+      "reason": "The space limit concerns accommodation aboard the Dreadnought. Name the location explicitly to match the related main scenario.",
+      "proposal": "ท่าน เรามีข่าวร้ายเรื่องเดรดนอต พื้นที่บนเดรดนอตมีจำกัด เราสร้างห้องพักเพิ่มได้และควรทำ แต่จะช่วยทุกคนในวินเทอร์โฮมไว้ไม่ได้\n\nข่าวลือเรื่องพื้นที่จำกัดแพร่ไปทั่วเมืองแล้ว ผู้คนทั้งตึงเครียดและกังวล…",
+      "sourceUtf16Sha256": "a2300fcdfbc76b4ca9aefdba0e0607b25ebf6019ee1968b7529a87e570d19c7a",
+      "reviewedTargetUtf16Sha256": "d63d3a1c434211eeadaf082cd41988e48342f0733c5773b001e690f195b47898"
+    },
+    {
+      "id": "english.lang:11025",
+      "reason": "The evacuees intend to hide in the transports. Preserve concealment and intent without asserting that their journey already began.",
+      "proposal": "ท่าน เราพบคนลักลอบเดินทางอยู่ที่ศูนย์อพยพ! บางคนกลัวจนไม่ยอมรอคิวและอยากไปยังเดรดนอตด้วยตัวเอง โดยขโมยเสบียงหรือซ่อนตัวไปกับขบวนอพยพ\n\nถ้าปล่อยให้เรื่องบานปลาย เราจะไม่สามารถอพยพอย่างเป็นระเบียบได้!",
+      "sourceUtf16Sha256": "6d75e16bad986f5dceee0e3dd1502f0671cda16379c4d017b639e648013475e0",
+      "reviewedTargetUtf16Sha256": "a10969e5e8faca9639b426a5b04632ea68017523329bdbc41d6b2d10f1e6ac1e"
+    },
+    {
+      "id": "english.lang:11064",
+      "reason": "The party itself arrives on the final transport. Keep the arrival distinct from the workers already at the Dreadnought and the coal that did not arrive.",
+      "proposal": "เมื่อเรามาถึงเดรดนอตด้วยขบวนอพยพเที่ยวสุดท้ายจากวินเทอร์โฮม กรรมกรกลุ่มหนึ่งก็ออกมาจากเครื่องจักรยักษ์\n\n“ขนถ่านหินขึ้นไปเถอะ จะได้ออกเดินทาง” หัวหน้าคนงานพูดพลางถูมือ พอเห็นสีหน้าตกใจของเรา เขาก็ชะงัก “พวกคุณเอาถ่านหินมาด้วยใช่ไหม? ถ้าไม่มีถ่านหินก็เดินเครื่องเดรดนอตไม่ได้!”\n\n“พวกเรา… นึกว่าส่งมาแล้ว เราพลาดอย่างมหันต์”",
+      "sourceUtf16Sha256": "edebcc0d441cf2320adecfce943e54022907fb3e0f392936c4db120accb2af48",
+      "reviewedTargetUtf16Sha256": "26d821bd20504ddc71f30c88a743956457f9286f9a8882b109f461292934f44e"
+    },
+    {
+      "id": "english.lang:11076",
+      "reason": "The player claims to know of another city but does not have that knowledge. Preserve the distinction from the truth option and its effect.",
+      "proposal": "คุณไม่รู้ว่ามีเมืองอื่นจริงหรือไม่ แต่ผู้คนจะเชื่อคุณ ความหวังจะเพิ่มขึ้นมาก",
+      "sourceUtf16Sha256": "c9096cb61e02bf71d81c97a60cca6252946bbce8dd0829cd620dc5b4b4d43bd0",
+      "reviewedTargetUtf16Sha256": "40fa07ab01ae9b9be6b9f715343605abc56c3391abcf2c4d8e6643a5c1d94c91"
+    },
+    {
+      "id": "english.lang:11103",
+      "reason": "The rescue renewed everyone's determination to work. The source does not establish that they had previously stopped working.",
+      "proposal": "ท่าน เด็ก ๆ ทุกคนอพยพไปยังเดรดนอตแล้ว ผู้คนโล่งใจที่รู้ว่าเด็ก ๆ ปลอดภัย และทุกคนลงมือทำงานด้วยความมุ่งมั่นยิ่งขึ้น",
+      "sourceUtf16Sha256": "48b62b68b386ac660ff17f661e7261bff9b941c162ca16f7b7df167bc2706210",
+      "reviewedTargetUtf16Sha256": "18dd5bdc8738bbce14c8191fbe3e44664122c5e4a0c2d6a606bdafcb11714103"
+    },
+    {
+      "id": "english.lang:11140",
+      "reason": "Use the established Steam Core classifier while preserving 300 Steel, one core and at least 250 Food Rations.",
+      "proposal": "ท่าน ลูกเรือชุดแรกเพิ่งไปถึงเดรดนอตแล้ว ตอนนี้พวกเขาเริ่มปรับปรุงเดรดนอตได้\n\nคนที่เราอพยพจะต้องมีทั้งห้องพักและเสบียงอาหาร ถ้าเราไม่จัดหาให้พอ พวกเขาจะตายระหว่างทาง\n\nยิ่งส่งคนไปมาก พวกเขาก็ยิ่งต้องการมากขึ้น ท่านต้องจัดให้พอดีกันเพื่อให้การอพยพสำเร็จ การปรับชั้นแรกให้เป็นห้องพักต้องใช้เหล็กกล้า 300 หน่วยกับแกนไอน้ำ 1 แกน ส่วนคนที่อยู่บนเดรดนอตตอนนี้ต้องมีเสบียงอาหารอย่างน้อย 250 ส่วน",
+      "sourceUtf16Sha256": "01b348f1586493ff593039b1510b124ca9fe566bbc5f5c651516559a4ba101c8",
+      "reviewedTargetUtf16Sha256": "d63b1d96e65546695c5e1b7647a50fac99ad6a98211ebba5a6458e4db2abd4ae"
+    },
+    {
+      "id": "english.lang:11152",
+      "reason": "The father asks to ride on the next transport to reunite with his son. The fatal fire consumed their home, and the father fears his son cannot survive alone.",
+      "proposal": "ท่านครับ ลูกชายคนเดียวของผมถูกส่งไปยังเดรดนอตแล้ว ผมขอขึ้นขบวนเที่ยวหน้าไปอยู่กับเขาด้วยได้ไหมครับ? แม่ของเขาเสียชีวิตในเหตุไฟไหม้ครั้งใหญ่ที่เผาบ้านเรา เขาไม่มีใครนอกจากผม ผมกลัวว่าเขาจะอยู่รอดตามลำพังไม่ได้",
+      "sourceUtf16Sha256": "8e16d716ffc262a688074012ddda8a5eac04a49e1736d0005a0029179393dc20",
+      "reviewedTargetUtf16Sha256": "3bb9d7a4999528450b7a572b3098a318ac684e2a10e6a42887f16174bf0acdcb"
+    },
+    {
+      "id": "english.lang:11258",
+      "reason": "The source describes countless hours of removal labor. Preserve that scale and the specific relief from repeated reminders.",
+      "proposal": "ซากโครงบ้านไหม้เกรียมที่ทำให้วินเทอร์โฮมไม่น่ามองหายไปเกือบหมดแล้ว แรงกายที่ทุ่มไปนับชั่วโมงไม่ถ้วนเพื่อเก็บกวาดซากก็ได้ผล ผู้คนไม่ต้องเห็นสิ่งที่คอยเตือนให้นึกถึงคืนแห่งความสยองและความโกลาหลตลอดเวลาอีกแล้ว",
+      "sourceUtf16Sha256": "74486a51ec4153c05458f0c1e9f61b17418fb288f5d0cf10a32156d329d2b4f7",
+      "reviewedTargetUtf16Sha256": "1d4877931418fd7e5720f61efa7e19804f1404108a452e023f8dadeb578ec47c"
+    },
+    {
+      "id": "english.lang:11299",
+      "reason": "Preserve the elderly couple without imposing a formal marital status. The quoted claim is about what the future holds for them.",
+      "proposal": "ท่าน มีคนพบคู่รักสูงวัยเสียชีวิตอยู่บนเตียง ทั้งสองกินยาพิษด้วยกัน เราพบข้อความนี้ข้างร่างของพวกเขา\n\n“เรารู้ว่าอะไรรอเราอยู่ข้างหน้า ไม่ว่าจะอยู่ที่นี่หรือบนเดรดนอต เราไม่ยอมให้ความตายพรากเราจากกัน ตอนนี้เราจึงได้อยู่ด้วยกันในความตาย”",
+      "sourceUtf16Sha256": "7891be8dcc6fb0d68f449e602a98f3f8ea86ad832bfe6311d3569bb25753033b",
+      "reviewedTargetUtf16Sha256": "bcce30f8f88dee83eb858c481d9bd5054af92476f66efb20c0e9104acdf94585"
+    },
+    {
+      "id": "english.lang:11313",
+      "reason": "The speaker justifies a completed action. Match the construction used for the analogous first-person response while preserving agency.",
+      "proposal": "ฉันทำสิ่งที่ต้องทำไปแล้ว",
+      "sourceUtf16Sha256": "ecd2da732300f13af405a520df84ab9cb0283f7eb979e1ce4b79855eb33505a1",
+      "reviewedTargetUtf16Sha256": "b2b29f739bebcefbc6afb2dc3a4dd4a2e76d241ea0ba8c7729462d39de5a0f36"
+    },
+    {
+      "id": "english.lang:11340",
+      "reason": "Name the central Stockpiles as the site of the accusation. Preserve the accuser's viewpoint and the exact two stolen resource substitutions.",
+      "proposal": "“อย่าไปเชื่อคนหลอกลวงนั่น!” ใครคนหนึ่งตะโกนข้างคลังเสบียงกลาง “เรื่องเมืองอีกแห่งเป็นเรื่องโกหก! เราต้องช่วยตัวเอง!”\n\nเมื่อเรื่องที่คุณหลอกลวงถูกเปิดโปง ผู้คนก็ไม่เชื่ออีกแล้วว่าคุณจะพาพวกเขาอพยพ คนกลุ่มใหญ่ขโมยเสบียงอาหาร {f_rations} ส่วนกับไม้ {wood} หน่วยไปเตรียมตัว หากเราไม่หยุดพวกเขา พวกเขาจะออกจากวินเทอร์โฮมและไปเดรดนอตด้วยตัวเอง",
+      "sourceUtf16Sha256": "d26a425bae8778a89d010e528e0e7d10dd80b06358b549e09b2a984073381bff",
+      "reviewedTargetUtf16Sha256": "67adeaf28b6f0eeac9a52aeddbd13f1bb0d09d5acad6efbdc6fe3abf28af07fe"
+    },
+    {
+      "id": "english.lang:11367",
+      "reason": "Clarify that residents stopped some people attempting theft and escape. The fight has begun but injury is still only possible.",
+      "proposal": "ท่าน พลเมืองของเราสกัดคนกลุ่มหนึ่งที่พยายามขโมยทรัพยากรแล้วหนีไปเดรดนอต เกิดการต่อสู้ขึ้น ถ้าเราไม่ทำอะไร อาจมีคนบาดเจ็บ",
+      "sourceUtf16Sha256": "4d658bf295c7379aeca79049da448749a2058899007a8882f8f9994b589ed2b3",
+      "reviewedTargetUtf16Sha256": "41a93897ce3538790897d52aa51e2d56dc0225a133a635b1a239443a1783bc97"
+    },
+    {
+      "id": "english.lang:11378",
+      "reason": "Use the named central Stockpiles in the completed raid. Improve the introduction without changing the crowd's motivation or the two quantities.",
+      "proposal": "ท่าน ขวัญกำลังใจในเมืองตกต่ำจนผู้คนอยากหนีไปเดรดนอตให้ทันก่อนเต็ม บางคนบุกคลังเสบียงกลางและขโมยเสบียงอาหาร {f_rations} ส่วนกับไม้ {wood} หน่วยไปเตรียมสำหรับการเดินทาง เราควรห้ามพวกเขาออกไปไหม?",
+      "sourceUtf16Sha256": "cf553a3b7e5e4f70f18bbd46ac7a859759f7b14b8889d78730423ec0c308d1fe",
+      "reviewedTargetUtf16Sha256": "cfe9436dbfa01e336c1316b57a3cc8c54a6c30943f1fc8bdb9ceff5679fa64a9"
+    },
+    {
+      "id": "english.lang:11433",
+      "reason": "The crowd questions the repeated reliance on exceptional effort without asserting that the effort is beyond anyone's capacity.",
+      "proposal": "ท่าน ผู้คนเริ่มสงสัยว่าจำเป็นต้องมีกะฉุกเฉินมากขนาดนี้ไหม พวกเขาเข้าใจว่าสถานการณ์ของเราทำให้ทุกคนต้องทำงานหนัก แต่เราต้องพึ่งการทุ่มแรงอย่างสุดตัวกันบ่อยขนาดนี้จริงหรือ?\nถ้าได้พักบ้างก็คงดี",
+      "sourceUtf16Sha256": "7aa53dd8c8972170cb8dbeb6269bafc50ed3775c944d776c5a7beec874e8e8ed",
+      "reviewedTargetUtf16Sha256": "10d2c750a3cb8d89c9f00e4b474e7ddcf6722f44be675c825c6259de242ba4f1"
+    },
+    {
+      "id": "english.lang:11442",
+      "reason": "Make the connection between the sustained work, the toll on the workers and their growing restlessness clear.",
+      "proposal": "ท่าน คนของเราหมดแรงแล้ว บางคนทำงานกะยาวต่อเนื่องมาหลายวัน งานหนักเริ่มส่งผลเสียกับพวกเขา และพวกเขาก็เริ่มกระสับกระส่าย พวกเขาสมควรได้พัก",
+      "sourceUtf16Sha256": "5ebe5e53f9e4bcf4534db59bc797f3c885428723eb8df62f8102032cc77aa31f",
+      "reviewedTargetUtf16Sha256": "468c0f519d387f240fb17741c786c8b535b157382ce2b7c2978b96b839f45dce"
+    }
+  ],
+  "completeGroups": [
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario (backup)/Entries/E: Generator is dying",
+      "records": 6,
+      "orderedIdsSha256": "d6a8ef1fd6c14b54984005d55a7a65285f4111542494202b4355674d9a647b8e"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario (backup)/Entries/E: Intro",
+      "records": 3,
+      "orderedIdsSha256": "5c34f89ddf10fed54a10f75228b541ab63de55cc3d8efe8cdeac9927853525ab"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario (backup)/Entries/M: Generator is broken pernament",
+      "records": 3,
+      "orderedIdsSha256": "39125d90e6494623928a07357dfec9ba523d62330e416f865db50746fdd3d0da"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario (backup)/Entries/M:Last Survivors End",
+      "records": 3,
+      "orderedIdsSha256": "f6b4d7ee39b041fec3727a974b3a62ffe86c966b074dd114d31fbd39b8e4fe22"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario (backup)/Entries/S: Generator survey completed",
+      "records": 3,
+      "orderedIdsSha256": "4dc0d3cf81ae67a5d334e1392af1210c9200da7acb59ffbec16150bb27737de1"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario (backup)/Entries/S: People are fighting",
+      "records": 3,
+      "orderedIdsSha256": "1f20120367f60e2701e443ee69de29765b4545f1b0fb2aca7497383546df6219"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario (backup)/Entries/S: People are fighting2",
+      "records": 3,
+      "orderedIdsSha256": "0e4775a3207b9c7bc7d2a82af3e194ebf66b6a677ee384294f8b5b4ff8b644de"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario (backup)/Entries/S: Trouble with the Generator",
+      "records": 3,
+      "orderedIdsSha256": "f6b7b62140cc24795b0bb740db3b461d35db82043f879fff155c240f7ac17f6d"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario (backup)/Entries/S: Trouble with the Generator2",
+      "records": 3,
+      "orderedIdsSha256": "aeac0075ffb99dd05d668adfd4c05e0afb2b3223ad0b4e80536cf41778a8a06b"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario (backup)/Entries/[Frostland-Fall of Winterhome] Research Station Site",
+      "records": 5,
+      "orderedIdsSha256": "51cfb9b60474adba115eb6c4e622da2b1d9eafda81703fdd00be5710597418f2"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario (backup)/Entries/[Generator] 1- Something wrong with the generator",
+      "records": 4,
+      "orderedIdsSha256": "b2463f48c0226c4c9ccbf2cbd3feea4f16b2ea9903c975603bd45c7327046bd6"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario (backup)/Entries/[Generator] 2- Sir we have a problem",
+      "records": 6,
+      "orderedIdsSha256": "64a61851a1d6bc8927c37cc90ce76cd46ac66777d093e6c8cae9f92edcbea8fd"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario (backup)/Entries/[Generator] 3- Critical fault",
+      "records": 4,
+      "orderedIdsSha256": "807159e96ef68bdb7c065826a292b826c814cc9196399661492dc9285e6220cf"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario (backup)/Entries/[Investigation] 1- Rumors about sabouter",
+      "records": 6,
+      "orderedIdsSha256": "e1215e568426824bb6dd9f2ddbe5521caf369cfef49ae7719465b7c7096f181c"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario (backup)/Entries/[Investigation] 1b- Investigation Started",
+      "records": 4,
+      "orderedIdsSha256": "18e6f39f7b0496186a470d6a2d0652b8c7b6f3afece0b546f3ee92a644ac70b1"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario (backup)/Entries/[Investigation] 2- Sabouter part1",
+      "records": 4,
+      "orderedIdsSha256": "afeeba80f4c2f25ded48752c780f87a7078bab4f138f568250d55bfeafa69f39"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario (backup)/Entries/[Investigation] 3- Sabouter part 2",
+      "records": 8,
+      "orderedIdsSha256": "c4689e8e7f10e5e3ddcf2f2a21c7c84264dbcf74e003e7ce9758250ade3a73d1"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario (backup)/Entries/[Investigation] 4- New Home",
+      "records": 3,
+      "orderedIdsSha256": "b96c3df117dd49665ec6d5717b49fc4122d647760731d6901787d6a79440a056"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario (backup)/Entries/[Placeholder] 1- Generator need steam cores 1 day left",
+      "records": 3,
+      "orderedIdsSha256": "3eef0a92f445121573459db6e776912012f45a5fb46e6d160b0dab00319c0ad7"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario (backup)/Entries/[Placeholder] 2- Generator down need steam cores",
+      "records": 3,
+      "orderedIdsSha256": "899f5892a651e2444400377804e68902e4a0f1d5e12d308c47adc1a5c962920e"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario - Frostland/Entries/[Shelter]Bunker",
+      "records": 3,
+      "orderedIdsSha256": "bfd968733cd74547a7e96e40db7fa50c66a7d7c8dc88193c5539040b48167ab0"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario - Frostland/Entries/[Shelter]Cave",
+      "records": 3,
+      "orderedIdsSha256": "c9d5059fe42edcc3e7f90df11e2277b82b9fd73d274261dcb5f00b4142f609b8"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario - Frostland/Entries/[Shelter]Contaminated_zone",
+      "records": 3,
+      "orderedIdsSha256": "862ddb28a6760bf0cc20685679e7511062ea0926c6e10fd4c0cdef92eeee53a1"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario [WIP Kuba]/Entries/S: CYCLIC Desperate escape",
+      "records": 8,
+      "orderedIdsSha256": "db56337b599055209466c4488987ef3838b88c796f4e918e88dfa723148f7711"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario [WIP Kuba]/Entries/S: CYCLIC Desperate riot",
+      "records": 11,
+      "orderedIdsSha256": "880c86ebe2744534b481aedd4ef6bd7422acb11052c819c76c9e690d9e395c02"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario [WIP Kuba]/Entries/S: Drednaught Full - High Hope",
+      "records": 11,
+      "orderedIdsSha256": "b87b9cca6d1df04a564e6c0753ab82e3c3a6837e1ee2da6a0bf3499a6f0fc273"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario [WIP Kuba]/Entries/S: Drednaught Full - Low Hope",
+      "records": 8,
+      "orderedIdsSha256": "73afc0bac03a355e4a3eb998c8c99de1dd09760a7b979ddd37f6958195f1031e"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario [WIP Kuba]/Entries/S: DrednaughtTotal Full",
+      "records": 6,
+      "orderedIdsSha256": "ab61923cd58542e949b5fedfa76be52f9e8d4858d90128b29ed03e28edfd1ef6"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario [WIP Kuba]/Entries/S: Limited Space1 V2",
+      "records": 5,
+      "orderedIdsSha256": "43e098ea6e6c4b88040368e7d84e83655549bdec9588506209c2cb7d4dd0634c"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario [WIP Kuba]/Entries/S: Panicked Escape Game End",
+      "records": 10,
+      "orderedIdsSha256": "a57aca31153cb96a6d65abc919b3254c0a100b70d4ae63f5f1bf8a9dcc2a3b00"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario [WIP Kuba]/Entries/S: Sacrifice Game End",
+      "records": 10,
+      "orderedIdsSha256": "ab5469d6d9015e4ea867ce2755b8b1abbd3b5c9e7783d7db4dfa2c074b316a3a"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario [WIP Kuba]/Entries/S: Stowaways",
+      "records": 9,
+      "orderedIdsSha256": "e0068c1ad04e03f4e3d62cfef3076d8e4e2167a79624f4eb5037d501a71ecc35"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario [WIP Kuba]/Entries/S: Unfair treatment",
+      "records": 8,
+      "orderedIdsSha256": "c674307f817ee6562f3d49762c07c1840ce915c6ea6643f742a06013ddd18ac8"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario/Entries/E: Dreadnought is ready",
+      "records": 6,
+      "orderedIdsSha256": "7c100f7194d377263209144d4da9d4e3deeabd710f5a0c0693809e96049e4473"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario/Entries/E: Ending - Dreadnought has launched",
+      "records": 5,
+      "orderedIdsSha256": "ca4cadf2ce4e2dd5ae3f3e8387af730e61b33cbacc073a708f241d908080ab7b"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario/Entries/E: Fail - Dreadnought is not ready",
+      "records": 5,
+      "orderedIdsSha256": "6ff954c8c1381d76b4fd75f608ef2284adc429de7f888a17165ee1fc76382927"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario/Entries/E: Fail - Examine the Generator",
+      "records": 4,
+      "orderedIdsSha256": "eacf868348ea235398cba7d8d4b48f244140bddacce4edea8b5380cf975439de"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario/Entries/E: Fail - Manulfunction Generator",
+      "records": 4,
+      "orderedIdsSha256": "792845913708656cbb3551cd7734c5bbe88ec3c39d13efe736f2d56de8caa52f"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario/Entries/E: Intro",
+      "records": 3,
+      "orderedIdsSha256": "5fb8596c15b923116bdc7351e05b9409c178c1606011dbb9890aafb91aa1f680"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario/Entries/E: Last people on Dreadnought - not ready",
+      "records": 4,
+      "orderedIdsSha256": "b93fa53d9a5fa575daa1c6f68d7948429ce838606e55e13fdfd6a2ad19886f33"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario/Entries/E: Last people on Dreadnought - ready",
+      "records": 5,
+      "orderedIdsSha256": "b19909aa703290476430ffb0f0f859028eae205fb81e4720bc625f9d1222cfbb"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario/Entries/E: Storyline 2a - Generator is dying",
+      "records": 4,
+      "orderedIdsSha256": "17a8c4b8783ee1c1cf0642a145a6a4885adffc9c8d532c4f2a29aa708bbaf53d"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario/Entries/E: Storyline 2b - Dreadnought our last hope",
+      "records": 7,
+      "orderedIdsSha256": "c765d0fac7e445c25b24bf2d68563c0e0c218e2b5c8079a8c134c766d147fce9"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario/Entries/S: Children First - 50 - fail",
+      "records": 4,
+      "orderedIdsSha256": "47fa53384edd1852ee29c4d81cbe66b367f7f81da6ea8abeae68f14f92165f00"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario/Entries/S: Children First - 50 - success",
+      "records": 4,
+      "orderedIdsSha256": "ea623ec92b82c2a0be776f7886b0ebf82319cd58b70fb5fd07cf5f5465c40cb6"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario/Entries/S: Children First - all - fail",
+      "records": 5,
+      "orderedIdsSha256": "bd8ec8900dc10a25ebfdf6e188a4a83c57760e1dbcd0b98cc016f1cc63cdcbb1"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario/Entries/S: Children First - all - later",
+      "records": 5,
+      "orderedIdsSha256": "0e236da53761d2fe5902a2ef9a903e8908eef6a5bb92c56ebdde3e5cca679cbe"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario/Entries/S: Children First - all - success",
+      "records": 5,
+      "orderedIdsSha256": "2b9b06d8f0289b068aa769be2ec7658c7a04e96147859add7efd53fa2d630d26"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario/Entries/S: Children First - augumentation",
+      "records": 4,
+      "orderedIdsSha256": "2a1203a11f0a27d2c483e7fe5d7f07350df9896a23ba963f6c3ed8d3e684c1ad"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario/Entries/S: Children First - begin",
+      "records": 9,
+      "orderedIdsSha256": "c7014555e86eaf34118a0574804c7a53b7884aaaf795c7816d5965c87ddadb20"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario/Entries/S: Desperate People",
+      "records": 8,
+      "orderedIdsSha256": "0fde5b6633d72e1f8aa14a62a0bc03ebe065b2ec195ab36bfd5f604b6bcc8be4"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario/Entries/S: Dreadnought can be started",
+      "records": 6,
+      "orderedIdsSha256": "56857795648006871d25f19f19c9f6483ad0ad36f65af1232254f373e310d17b"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario/Entries/S: Engineers can be send to Dreadnought",
+      "records": 6,
+      "orderedIdsSha256": "73579818d8a48ee6fe95d82c62489149840fb8f6a6747d5aab763a8605fd260b"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario/Entries/S: First Crew",
+      "records": 4,
+      "orderedIdsSha256": "e2b781bf822019c4a9a4311348f8fc95065035de56816dec4b826a1c5c259261"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario/Entries/S: Limited Space1",
+      "records": 5,
+      "orderedIdsSha256": "586a4c658574d648714eeca9a2afd7bc4033febc9cbc06f224339d71bd7470cc"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario/Entries/S: Lonely Father - begin",
+      "records": 7,
+      "orderedIdsSha256": "8e2c0801c0735aa05cc85e4aba4e4b8799b574794fababe3357560ab4cdf001c"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario/Entries/S: Lonely Father - not sent",
+      "records": 8,
+      "orderedIdsSha256": "60e61fed1d67d4cba93122a77e7b2cc1367d19f93cdab364a296731187c5229a"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario/Entries/S: Lonely Father - sent",
+      "records": 5,
+      "orderedIdsSha256": "dd3a57f1db8a770e4c313947dd7891cd4c64ea6334f4e4483b0c5e2d206e5d15"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario/Entries/S: People are worried about evacuation1",
+      "records": 6,
+      "orderedIdsSha256": "bb53cf67f8ba0882c2064597b870f41bd14eeda64c28a77c57fb347dafc41789"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario/Entries/S: People are worried about evacuation2",
+      "records": 8,
+      "orderedIdsSha256": "1498849d578bc3e43e9e5c8c67df4295216e496850769d836549a17ca0341c79"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario/Entries/S: Quarters 200",
+      "records": 5,
+      "orderedIdsSha256": "6c72e18e386ddd7e399e32873c0fa8d59989c89789575f54db02874e0cfa20f3"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario/Entries/S: Quarters 300",
+      "records": 5,
+      "orderedIdsSha256": "086d907b0c4ec0f62a9bb32abfa2bfd9c36e535f1dcb704327c5070cd8416969"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario/Entries/S: Quarters 400",
+      "records": 5,
+      "orderedIdsSha256": "d28c10528c094716503ace229c0852f96d4f7ced51650e1150129f19a5cf9ae9"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario/Entries/S: Quarters 500",
+      "records": 5,
+      "orderedIdsSha256": "d922e7dcd657e33947400b3600cb6def4c4545f107d710485c6b8939dc282031"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario/Entries/S: Repair Station Upgrades Hint",
+      "records": 7,
+      "orderedIdsSha256": "a164952ad68e3a08f2512e2e523624e7281d62e8ded63e37639f56100997aa11"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario/Entries/S: Research Repair Station",
+      "records": 7,
+      "orderedIdsSha256": "b341caecd64912077e65a10d635f9c86641253a28cc3c0026175c51fb8112f46"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario/Entries/S: Save Everyone - begin",
+      "records": 7,
+      "orderedIdsSha256": "77c6dabf9c8ed39faef48650887a8dbef0e5fd97a020e6d314e78e38a56446e6"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario/Entries/S: Save Everyone - say a truth - consequence",
+      "records": 4,
+      "orderedIdsSha256": "f10d0e7ad08779acf884bb4e1c82aff8fb533722eb526f44f49ccc6eb584d1d3"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario/Entries/S: Something wrong with Generator1",
+      "records": 5,
+      "orderedIdsSha256": "05fcf3eef447e2997c6436a352dde158bf5326535f01fec39e30ac3005815c62"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario/Entries/S: Something wrong with Generator2",
+      "records": 5,
+      "orderedIdsSha256": "c744336091762b82d0b2f2d455d166c94d13c4567c40e7601ee77a8204077872"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario/Entries/S: Something wrong with Generator3",
+      "records": 5,
+      "orderedIdsSha256": "7059441372d57aff94ffb7a7a6d712753bf28613158afc0b53bd7c9c6da9bc4d"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario/Entries/S: The Last Dreadnought",
+      "records": 4,
+      "orderedIdsSha256": "b057152c7d2263c114f4e2c5d97036e39f185d08e75b8333b279b57fe101cd0e"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario/Entries/S: Weather Timeline turn off",
+      "records": 5,
+      "orderedIdsSha256": "c978ad114c284e5465bae75e67e9c8197ecad41c953d284be772dd990e1ff44d"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario/Entries/[1]S: Clearing the ruins",
+      "records": 5,
+      "orderedIdsSha256": "0dc0fa94af6a3ca013bc20a0360fe0c69567a48b16001b1eee4cc7ec05173e5c"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario/Entries/[1]S: Most ruins cleared",
+      "records": 5,
+      "orderedIdsSha256": "15c796dc17aa3bb01c5cf621eea36a2a857b208e02880990f319a1c348bad381"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario/Entries/[EngineersPriority1]S: Pragmatic offer",
+      "records": 9,
+      "orderedIdsSha256": "06dd6240a662f54500ee0e85a6ed6a3c4b4000c52156831077386d10b3ba8519"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario/Entries/[EngineersPriority2]S: Desperate engineers",
+      "records": 8,
+      "orderedIdsSha256": "b1a8cf2bdcd97d11c84becf1d81066597483c33f3eb4cff847f3028d674f7929"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario/Entries/[LastHours1]E: Reckless Escape",
+      "records": 8,
+      "orderedIdsSha256": "aeb130e612b5a5dc9b15fa5278324a45d95afba402574ed51e97aba825a4a568"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario/Entries/[LastHours1]E: Reckless Escape2",
+      "records": 11,
+      "orderedIdsSha256": "f7268810e82066f48de8aa4c68325eadaaa6b5d0b9ee0c5889668e6bdc208764"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario/Entries/[LastHours2]S: Lovers Suicide",
+      "records": 5,
+      "orderedIdsSha256": "4645ca21aebf2b7bfc0f92dfcf7b1abff8fb01ef0448859773eace5a9dd2e7db"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario/Entries/[LastHours2]S: Teacher",
+      "records": 10,
+      "orderedIdsSha256": "06b47513f1910e17cc3ef24d4a06b7fcbb1cae1547c8fd2fbe9c43fd0b9ca616"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario/Entries/[LastHours3]S: Last Disabled",
+      "records": 5,
+      "orderedIdsSha256": "96c9612c2f3b739bd67d30cf610a94240cfb9022602ea55e245ed8c430dbc2a3"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario/Entries/[LondonLie1]S: Blackmail",
+      "records": 10,
+      "orderedIdsSha256": "7dc36b84a874626c5cad93465ea8d1eff65cf4cb2364bccfd3bc42001cebd651"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario/Entries/[LondonLie2]S: Truth comes out",
+      "records": 8,
+      "orderedIdsSha256": "da97fe24dd6b511cae50a3c11ca8948e8b256cfa50f95ba0524d8c1202d72ae8"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario/Entries/[LondonLie3]E: No more lies",
+      "records": 8,
+      "orderedIdsSha256": "3bac2f5f26e4eee14725ced67d49a63a9c5167ca08a16ae2662b655668e4db2c"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario/Entries/[Storyline1]E: The Generator",
+      "records": 4,
+      "orderedIdsSha256": "e59e23b179676a6fe3789f4b8a3411d175a5f4566b06f30ebd11eb09f2d2417a"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario/Entries/[Storyline3] E: Dreadnought rebuilt",
+      "records": 4,
+      "orderedIdsSha256": "7443b0c988ba5a67d5a5a227151f6ddb1435b64616c2e50de0db9291b3df75b2"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario/Entries/[panic1] S: Frightened Family",
+      "records": 11,
+      "orderedIdsSha256": "818896c375447b9e7634ca3452871078936ea2cb38b34f757da2fd5f8373053a"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario/Entries/[panic2][calm] S: People stopped the fleeing",
+      "records": 8,
+      "orderedIdsSha256": "d1c411eb4ae54c6632590270397cee6328a74a9cc213ac713ac537c5a222a580"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario/Entries/[panic2][chaos] S: Desperate escape",
+      "records": 11,
+      "orderedIdsSha256": "fa2456d4e7200cf36ed3aae139dd8ff2f3b18fef0112f0ad26aaf15dc523346a"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario/Entries/[panic3][calm] S: Sacrifice",
+      "records": 5,
+      "orderedIdsSha256": "e27e53ca4378679b8dfb4038d68599af6887b5e262b26e105f4834fb6d4e0206"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario/Entries/[panic3][chaos] S: Desperate riot",
+      "records": 11,
+      "orderedIdsSha256": "c2fcd5008acb34c1a7c5ad4818f23b3460f1593f84e7e65c9be8bf1f8812cc54"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario/Entries/[panic4] E: Panicked workers",
+      "records": 11,
+      "orderedIdsSha256": "87986e1121cc27f1c2f573a159f56739c0f401549cad76f4f49871b18a26f6a8"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario/Entries/[panic4] S: Panicked workers - calm down consequence",
+      "records": 5,
+      "orderedIdsSha256": "d187dddaca54a1bc9fc63b07cad3c3232592e984a9da36e460666ab0cd973589"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/miniSNOPs/Entries/[miniSNOPS] M: Corpse disposal (protest)",
+      "records": 7,
+      "orderedIdsSha256": "23eeef8aeead93aad6fea22a85c905ed3c55c156b341c814f18fe928182c86e1"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/miniSNOPs/Entries/[miniSNOPS] M: Decent food (protest)",
+      "records": 7,
+      "orderedIdsSha256": "e53a3d864c85f9000d535dda808ad2003710343f36aa03909ee3abd484f6c3e0"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/miniSNOPs/Entries/[miniSNOPS] M: Emergency shift (protest)",
+      "records": 9,
+      "orderedIdsSha256": "8ddd7564b9a4c6626b6e94da91a097c180288352fcaa1a8cc60df52fa713c858"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/miniSNOPs/Entries/[miniSNOPS] M: Work rigors (protest)",
+      "records": 9,
+      "orderedIdsSha256": "9e96a95b67ea9262fc00d2ce9322d44a7a44abe21740c4c94a39af3462e182c4"
+    }
+  ],
+  "dependencyCandidates": [
+    {
+      "sourceIds": [
+        "english.lang:10860",
+        "english.lang:10866",
+        "english.lang:10867",
+        "english.lang:10868",
+        "english.lang:10913",
+        "english.lang:10914",
+        "english.lang:10941",
+        "english.lang:10944",
+        "english.lang:10947",
+        "english.lang:11060"
+      ],
+      "reason": "The backup and Frostland records include both locked original fields and separately translatable English. Preserve the Polish and English locks and the two different accounts of the previous leader."
+    },
+    {
+      "sourceIds": [
+        "english.lang:10962",
+        "english.lang:11032",
+        "english.lang:11282",
+        "english.lang:11339",
+        "english.lang:11377",
+        "english.lang:11393",
+        "english.lang:11404",
+        "english.lang:10966",
+        "english.lang:11394"
+      ],
+      "reason": "The lethal-force choices retain their exact common wording. Preserve forecasts, stop objectives and distinct states of the crowd at the Evacuation Centre."
+    },
+    {
+      "sourceIds": [
+        "english.lang:11042",
+        "english.lang:11043",
+        "english.lang:11044",
+        "english.lang:11047",
+        "english.lang:11049"
+      ],
+      "reason": "Keep both intentional empty locks and the editable visible placeholder description. Preserve the two different ending paths and the populated choice caption."
+    },
+    {
+      "glossaryId": "frostpunk-stockpiles",
+      "sourceIds": [
+        "english.lang:10955",
+        "english.lang:11283",
+        "english.lang:11294",
+        "english.lang:11340",
+        "english.lang:11378",
+        "english.lang:11405"
+      ],
+      "reason": "Use the named central Stockpiles when the source names them. Keep generic stores, possible theft, and already completed looting distinct."
+    },
+    {
+      "sourceIds": [
+        "english.lang:10736",
+        "english.lang:10977",
+        "english.lang:11016",
+        "english.lang:11093",
+        "english.lang:11103",
+        "english.lang:11152",
+        "english.lang:11165",
+        "english.lang:11314",
+        "english.lang:11383"
+      ],
+      "reason": "Preserve available evacuation options, exact status of the youngest and all children, timing of preferential boarding, and present volunteers versus previous sacrifice."
+    }
+  ],
+  "boundary": "Reviewed all 584 records of the Winterhome backup, Frostland, work in progress and main campaign families, and the four miniSNOPs parents. Kept 86 status-marked fields and both empty-source locks exact. Verified ten dynamic substitutions, separately ordered evacuation outcomes, distinct choices about time, contact, casualty and assistance, and explicit counts, deadlines and duration. Proposals passed preservation and ordered binary read-back."
+}
