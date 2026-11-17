@@ -1,0 +1,75 @@
+{
+  "status": "in-memory bridge reports original and Vietnamese states in separate processes; visual native-label test pending",
+  "fixture": {
+    "path": "dist/vi-native-label-probe-20261118/receipt.json",
+    "sha256": "81b7e394a14aacaa6aabc76ec32cb128d27e36acf44d5a3449026001b037964e"
+  },
+  "attempts": [
+    {
+      "process": {
+        "pid": 14881,
+        "processGroup": 14881,
+        "supervisorPid": 14874,
+        "executable": "/Users/antonkrutov/Desktop/frostpunk/dist/vi-native-label-probe-20261118/Frostpunk.app/Contents/MacOS/Frostpunk",
+        "command": [
+          "/usr/bin/sandbox-exec",
+          "-f",
+          "/Users/antonkrutov/Desktop/frostpunk/localization/runtime/vi-native-probe-20261118/game.sb",
+          "/Users/antonkrutov/Desktop/frostpunk/dist/vi-native-label-probe-20261118/Frostpunk.app/Contents/MacOS/Frostpunk",
+          "-novideo",
+          "-ultralow"
+        ],
+        "startedAt": 1794956915.6826081,
+        "homeOverride": "/Users/antonkrutov/Desktop/frostpunk/localization/runtime/vi-native-probe-20261118/home",
+        "profileSha256": "f81b618bb4f707293baea913f589882f8eb8943aa38d328d4d82cc706d372914",
+        "launcherSha256": "3bf6eecfaf51f0366edf982152df9bfc97a340f68afce3dcd707489977db95b3",
+        "deadlineSeconds": 240,
+        "exitCode": 0,
+        "endedAt": 1794957156.736608,
+        "cleanup": "task-owned process group exited/stopped"
+      },
+      "log": {
+        "path": "localization/runtime/vi-native-probe-20261118/stdout.log",
+        "sha256": "ac13c147ad3c82cef1ee9c08d05cb043857610babd828733f5770bec7d58872a"
+      }
+    },
+    {
+      "process": {
+        "pid": 19429,
+        "processGroup": 19429,
+        "supervisorPid": 19422,
+        "executable": "/Users/antonkrutov/Desktop/frostpunk/dist/vi-native-label-probe-20261118/Frostpunk.app/Contents/MacOS/Frostpunk",
+        "command": [
+          "/usr/bin/sandbox-exec",
+          "-f",
+          "/Users/antonkrutov/Desktop/frostpunk/localization/runtime/vi-native-retry-20261118/game.sb",
+          "/Users/antonkrutov/Desktop/frostpunk/dist/vi-native-label-probe-20261118/Frostpunk.app/Contents/MacOS/Frostpunk",
+          "-novideo",
+          "-ultralow"
+        ],
+        "startedAt": 1794957182.2510478,
+        "homeOverride": "/Users/antonkrutov/Desktop/frostpunk/localization/runtime/vi-native-retry-20261118/home",
+        "profileSha256": "74c7092efec6a289f5df7278bc84e223a12569e8cb8777c72519ef1e620f0cee",
+        "launcherSha256": "3bf6eecfaf51f0366edf982152df9bfc97a340f68afce3dcd707489977db95b3",
+        "deadlineSeconds": 360,
+        "exitCode": 0,
+        "endedAt": 1794957274.791069,
+        "cleanup": "task-owned process group exited/stopped"
+      },
+      "log": {
+        "path": "localization/runtime/vi-native-retry-20261118/stdout.log",
+        "sha256": "bbeaa9021cc2578e5a525bb8d5aba5a94b356ee12bf8f71c3b0ac5a646a8740d"
+      }
+    }
+  ],
+  "observations": [
+    "The first process switched from Vietnamese to default and logged original native text. Its deadline elapsed before the requested Vietnamese re-Apply.",
+    "A second process used a byte-verified copy of that default-language isolated profile and applied Vietnamese; the bridge logged index 20 and native text active VietnameseVN.",
+    "Neither attempt navigated to a native-label consumer."
+  ],
+  "limits": [
+    "Bridge logs do not prove that native labels render, fit, or use the intended font.",
+    "The two transitions occurred in separate processes; reverse switching in the second process was not tested.",
+    "Synthetic target bytes are diagnostics, not approved translations."
+  ]
+}
