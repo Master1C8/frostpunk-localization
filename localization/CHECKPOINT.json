@@ -3113,8 +3113,8 @@
       }
     },
     "th": {
-      "updatedAt": "2026-11-17",
-      "status": "One authorized and model-verified independent reviewer is working on the pinned Thai closure. Candidate package remains available for static inspection.",
+      "updatedAt": "2026-11-18",
+      "status": "First independent dependency review complete. Corrections compiled and reproduced. Exact correction review, protected-template decision and final packaging remain pending.",
       "currentStage": "editorial",
       "configuration": {
         "path": "localization/locales/th/config.json",
@@ -3308,7 +3308,7 @@
         "reasoning_output_tokens": 1954,
         "total_tokens": 3033696
       },
-      "nextAction": "Reconcile the live read-only reviewer with its pinned session, exact slice receipts and actual usage. After the first closure report, adjudicate findings against the original English, rebuild and obtain exact delta review before final package acceptance. Game launch remains separately scoped.",
+      "nextAction": "Prepare the exact current corpus and correction delta for the existing authorized read-only reviewer. Preserve the locked workforce template while awaiting the owner decision. Keep runtime and archival boundaries explicit.",
       "ownerRenderingDecision": {
         "date": "2026-11-17",
         "scope": "Proceed with Thai text translation while rendering remains unverified. Launch authority and runtime acceptance remain pending."
@@ -3317,16 +3317,16 @@
         "status": "All eleven special-scene wording contracts verified and the first complete ordinary family compiled. Universal semantic and independent audits remain pending.",
         "configuration": {
           "path": "localization/locales/th/translation.json",
-          "sha256": "a0e5538e44ed5b4f482a455ff33f3da20bd51e6e17bf3b05734e801cd0980d2d"
+          "sha256": "c18c6b4fff19160ea2ad4ae5381f4a9295b6277a726086823887d08a3c1eba34"
         },
         "command": "python3 -B tools/build_th_draft.py --output dist/th-draft-119e-corrected",
         "verification": {
-          "path": "dist/th-draft-119e-corrected/verification.json",
-          "sha256": "6e2bf3d5bf06fe4e36d83e47fd6e17dd396f4501463edc9ac9911f9a7f0becf7"
+          "path": "dist/th-independent-corrections-01-20261118/build/verification.json",
+          "sha256": "994420af02e49f56b537264a6861a11076bbcea9c4af29cf247bf42272a98cc4"
         },
         "compiledLang": {
-          "path": "dist/th-draft-119e-corrected/draft-db154be3ebec4c69.lang",
-          "sha256": "db154be3ebec4c69eb8bc678fba6f48f35b227ab7583fbc7460d7e498a72a326"
+          "path": "dist/th-independent-corrections-01-20261118/build/draft-ea32b91c0af80c3f.lang",
+          "sha256": "ea32b91c0af80c3fd199b16e8386be6e87c88f6f656ec326e8a4d7eb89673824"
         },
         "dispositions": 23475,
         "translatedLangRecords": 22589,
@@ -14788,14 +14788,14 @@
         "nativeDisplayDraft": {
           "authored": {
             "path": "localization/locales/th/native-text/authored.json",
-            "sha256": "c61951e6bf0392e2d27923e0d9026575692e49919479163a8dd762f8b7f94ba3"
+            "sha256": "492386f988728c8723949a092eb5863fe9a13f92cb0cd59b956bd79a002a8cde"
           },
           "readbackReceipt": {
-            "path": "dist/th-native-static-readback-20261117.json",
-            "sha256": "3d2ee20b9af3d2c9736fbcf3f17b5e63b9af380b98e268123378ef54c97b9065"
+            "path": "dist/th-independent-corrections-01-20261118/native-readback.json",
+            "sha256": "b7337411352869d704c2d9490ea8336c85aee27b7e27810ed96bf0c786bcfc6c"
           },
           "sourceSha256": "0d8855638bc3faff4a2cf57dffe326b58418cf7185e348623a4d8115c23a78ca",
-          "unsignedReadbackSha256": "83495766e89d1c64d2be6d798b4ac4fe4fcf1cd7c241f45999470a392748bda3",
+          "unsignedReadbackSha256": "e4f1940d086c4d0de69467e981cb189a0b6b072bc53fd7455639b7d5798551fa",
           "changedNativeIds": [
             "native.__ustring:20364802",
             "native.__ustring:20365028",
@@ -21363,7 +21363,7 @@
           }
         },
         "independentClosure": {
-          "status": "Owner authorized one fresh read-only reviewer. Independent review launched and remains pending acceptance.",
+          "status": "First independent closure review complete and mechanically verified. Source-bound corrections compiled and reproduced. Exact correction review and the protected-format owner decision remain pending.",
           "manifest": {
             "path": "dist/th-independent-closure-v2-20261117/manifest.json",
             "sha256": "0437f1b4a0b754f6f9487e35620592fb17414418350b094efe3cbef7fcb9969f"
@@ -21614,7 +21614,98 @@
               "total_tokens": 100978072
             }
           ],
-          "usageAccounting": "Progress counters and earlierCoordinatorUsage are overlapping cumulative snapshots retained as evidence. Use the latest reviewer session counter and latest coordinator turn delta only. Cached input and reasoning output are subsets. Do not sum snapshots."
+          "usageAccounting": "Progress counters and earlierCoordinatorUsage are overlapping cumulative snapshots retained as evidence. Use the latest reviewer session counter and latest coordinator turn delta only. Cached input and reasoning output are subsets. Do not sum snapshots.",
+          "firstReviewResult": {
+            "index": {
+              "path": "dist/th-independent-review-evidence-20261117/index.json",
+              "sha256": "ac9ff6cee439928cbb8211bdcdeb2cde6704d9bf7f194e54d1bd215802a4717d"
+            },
+            "reviewedUnits": 13494,
+            "mandatoryRegressionsReviewed": 4176,
+            "findings": 315,
+            "contextObservations": 28,
+            "sourceRuntimeQuestions": 36,
+            "measuredUsage": {
+              "input_tokens": 239433971,
+              "cached_input_tokens": 236246272,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 560461,
+              "reasoning_output_tokens": 177662,
+              "total_tokens": 239994432
+            },
+            "usageBoundary": "Cumulative single-session reviewer counter including startup and all 64 review turns. Subsets and historical snapshots must not be added."
+          }
+        },
+        "correctionCycles": {
+          "1": {
+            "coordinatorDecisions": {
+              "path": "dist/th-independent-coordinator-20261117/cycle-01-final-decisions.json",
+              "sha256": "b19fa9171c6cacfeeca9bbd7f953e7180eabfb61603422fbf287a4b30e2b7303"
+            },
+            "reviewReceipt": {
+              "path": "dist/th-independent-review-evidence-20261117/index.json",
+              "sha256": "ac9ff6cee439928cbb8211bdcdeb2cde6704d9bf7f194e54d1bd215802a4717d"
+            },
+            "correctionReport": {
+              "path": "dist/th-independent-corrections-01-20261118/corrections.json",
+              "sha256": "12e8ebe7770c5ccdab8df55a18e2a632d5e8517dee9f8738501bd5efcfaef081"
+            },
+            "target": {
+              "path": "dist/th-independent-corrections-01-20261118/build/draft-ea32b91c0af80c3f.lang",
+              "sha256": "ea32b91c0af80c3fd199b16e8386be6e87c88f6f656ec326e8a4d7eb89673824"
+            },
+            "native": {
+              "path": "localization/locales/th/native-text/authored.json",
+              "sha256": "492386f988728c8723949a092eb5863fe9a13f92cb0cd59b956bd79a002a8cde"
+            },
+            "changedUnits": 361,
+            "buildVerification": {
+              "path": "dist/th-independent-corrections-01-20261118/build/verification.json",
+              "sha256": "994420af02e49f56b537264a6861a11076bbcea9c4af29cf247bf42272a98cc4"
+            },
+            "rebuildVerification": {
+              "path": "dist/th-independent-corrections-01-20261118/rebuild/verification.json",
+              "sha256": "049a47289886e875c571b1030f90df871915d07a657dbe052232f68758341cbb"
+            },
+            "sourceWriteReceipt": {
+              "path": "dist/th-independent-corrections-01-20261118/applied.json",
+              "sha256": "2bdaf2e311ca5a60079940924c0aca4923ade4ef6d6a90af60da74d4488b6e97"
+            },
+            "status": "Applied and reproduced. Exact delta review pending. The locked workforce template is unchanged pending owner decision.",
+            "pairedCorpus": {
+              "path": "dist/th-independent-corpus-02-20261118/manifest.json",
+              "sha256": "afb54cbc13e6f3c0cdb5810e5c43ec08863074e94bb488098d5afc052eadadd5"
+            },
+            "exactDelta": {
+              "path": "dist/th-independent-delta-02-20261118/manifest.json",
+              "sha256": "c213919979dbd8e1ebc5aced8a07486243d03a9ad8ba3fad21a5c8cdb7a84dfc"
+            },
+            "exactReviewUnits": 1600,
+            "mandatoryInDelta": 87
+          }
+        },
+        "pendingOwnerDecisions": [
+          {
+            "id": "english.lang:23005",
+            "source": "{CitizensCount} {SocialClass}",
+            "proposed": "{SocialClass} {CitizensCount}",
+            "reason": "An entire-value source lock preserves the English count-before-class order. One Thai-only exception would preserve placeholders, source IDs and all other language payloads.",
+            "authorizationStatus": "Requested and awaiting reply."
+          }
+        ],
+        "independentReviewInput": {
+          "manifest": {
+            "path": "dist/th-independent-delta-02-20261118/manifest.json",
+            "sha256": "c213919979dbd8e1ebc5aced8a07486243d03a9ad8ba3fad21a5c8cdb7a84dfc"
+          },
+          "kind": "Exact correction delta",
+          "cycle": 2,
+          "reviewUnits": 1600,
+          "target": {
+            "path": "dist/th-independent-corrections-01-20261118/build/draft-ea32b91c0af80c3f.lang",
+            "sha256": "ea32b91c0af80c3fd199b16e8386be6e87c88f6f656ec326e8a4d7eb89673824"
+          },
+          "pendingSourceTemplate": "english.lang:23005"
         }
       },
       "staticResources": {
