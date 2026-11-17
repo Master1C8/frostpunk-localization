@@ -1,0 +1,744 @@
+{
+  "schemaVersion": 1,
+  "locale": "th",
+  "reviewer": {
+    "provider": "openai",
+    "name": "gpt-6.1-sol",
+    "reasoning": "high"
+  },
+  "reviewKind": "Coordinator paired semantic audit, partial coverage",
+  "modelVerificationTurnId": "01a1e90f-5a34-7cb0-8076-1a88a0d4ed76",
+  "manifest": {
+    "path": "dist/th-semantic-preflight-20261117/manifest.json",
+    "sha256": "84db50d4d8a2d8e2382d89c0863443d6113c4316b1d11b7c79c1bdca72f54816"
+  },
+  "targetLangSha256": "db154be3ebec4c69eb8bc678fba6f48f35b227ab7583fbc7460d7e498a72a326",
+  "nativeDraftSha256": "c61951e6bf0392e2d27923e0d9026575692e49919479163a8dd762f8b7f94ba3",
+  "ranges": [
+    {
+      "first": 21357,
+      "last": 21588
+    }
+  ],
+  "nativeContexts": [],
+  "langReviewed": 232,
+  "nativeReviewed": 0,
+  "reviewedIdsSha256": "904895b14b6cead93880d43ffd812fb0d0566643038794705b5bd05e19ee98b0",
+  "reviewedPairedRowsSha256": "074c0d9df4e05fa1192756fdd5f66e5058893e4afcb32e15f7bdf0d783951fdd",
+  "regressionsReviewedInScope": 5,
+  "findings": [
+    {
+      "id": "english.lang:21398",
+      "reason": "Preserve movement toward rest, distinct from the corresponding already-resting status.",
+      "proposal": "กำลังไปพักหลังออกล่า",
+      "sourceUtf16Sha256": "298f9adcc2fe4c5ad0b1bda8e3a00864415c862294e8deb828afdbdbc5573a42",
+      "reviewedTargetUtf16Sha256": "97319e12bbf5a4dd8e8684d39b217e043b4f28386c7274bee396595764a87cd0"
+    },
+    {
+      "id": "english.lang:21452",
+      "reason": "Keep tolerance to environmental conditions as the reduced trait rather than conflating it with energy for work.",
+      "proposal": "[NOT USED] ช่วงนี้คนนี้ต้องทนอยู่ในสภาพสุดขั้ว จนไม่เหลือความทนทานต่อสภาพแวดล้อมแล้ว",
+      "sourceUtf16Sha256": "f75cb53bdb8e89d6512bae63addeccdef678b65e0b43462bcda45c4cd81d9489",
+      "reviewedTargetUtf16Sha256": "bfb366d91bca2f57921a0677d238a63d46fb6ea8cec72b8da5b98804d72728c5"
+    },
+    {
+      "id": "english.lang:21454",
+      "reason": "Use the same underlying endurance trait in the low, medium and high condition group.",
+      "proposal": "[NOT USED] ช่วงนี้คนนี้อยู่ในสภาพที่ย่ำแย่ ทำให้ความทนทานต่อสภาพแวดล้อมลดลง",
+      "sourceUtf16Sha256": "76637ff730a8c8be8dbe6be62a10ff7de288f72ac2a5ebad5e11db689dbba8f6",
+      "reviewedTargetUtf16Sha256": "7f2a1ae6339229e8a0694f2f3bd0b56c0d9d51fe542926ff801b7b32006b7e86"
+    },
+    {
+      "id": "english.lang:21494",
+      "reason": "Keep starving distinct from the separately defined critical point and avoid implying elective fasting.",
+      "proposal": "คนนี้ไม่ได้กินอาหารมานานจนอดอยาก และยอมทำทุกอย่างเพื่อขนมปังสักเศษ",
+      "sourceUtf16Sha256": "e6ef0427e4316809be79d42d4d6f009974350a2268df819b4d7689cc123a0f3a",
+      "reviewedTargetUtf16Sha256": "bfcbef768f07b1270afb815bef7517c898275ae4fcd7a0671e7e81700c71236b"
+    },
+    {
+      "id": "english.lang:21506",
+      "reason": "Use the any-class selector wording for an unrestricted class choice.",
+      "proposal": "ชนชั้นใดก็ได้",
+      "sourceUtf16Sha256": "f943e5d7d8197f43aab84d5588dd7381522d8d58e70578e21cc2464c8a9006e4",
+      "reviewedTargetUtf16Sha256": "d9697d78cebb1c0179d296b6a1b85f1694666c8c36b713803abb428c73ba381f"
+    },
+    {
+      "id": "english.lang:21509",
+      "reason": "Use the same exhausted status word as the exact legacy label while keeping both counts and their hierarchy.",
+      "proposal": "[NOT USED] มีคนเหนื่อย {CitizensBelowMaxLevelCount} คน ในจำนวนนี้หมดแรง {CitizensOnLowestLevelCount} คน",
+      "sourceUtf16Sha256": "b6118273e46bd2bc4dcfcfb357951bfd5105645b54ca8a92ac66f33131bc9a30",
+      "reviewedTargetUtf16Sha256": "d358d7f7dfeca0d392d433823ce8aa36e8b33b3f4486d38c58050b8330389b9b"
+    },
+    {
+      "id": "english.lang:21510",
+      "reason": "Use the same personal freezing status as the separate labels, distinguishing it from Very Cold.",
+      "proposal": "[NOT USED] มีคนหนาว {CitizensBelowMaxLevelCount} คน ในจำนวนนี้หนาวจนตัวแข็ง {CitizensOnLowestLevelCount} คน",
+      "sourceUtf16Sha256": "3dfd65443355e051e86dc175998ca8a93fb3039cc480544413ccf2bf118e1163",
+      "reviewedTargetUtf16Sha256": "b6c7641ede76ecc5c9057baeaf0cac1ae6f8abdf1137ac1990c159330cb13fdb"
+    },
+    {
+      "id": "english.lang:21513",
+      "reason": "Distinguish unsuitable homes from absence of shelter elsewhere in the same group.",
+      "proposal": "[NOT USED] ไม่มีบ้านที่สภาพดีพอ",
+      "sourceUtf16Sha256": "4c381e31542253d2eb8d748ed0b04a8e5cef4aba5b595d07663746a4360db0b4",
+      "reviewedTargetUtf16Sha256": "38f2b2c3f1581b52d53d8943483b4bb236733360f489b19f07a604942e502e56"
+    },
+    {
+      "id": "english.lang:21520",
+      "reason": "Use a construction assignment name that does not imply a separate trade class.",
+      "proposal": "คนงานก่อสร้าง",
+      "sourceUtf16Sha256": "5584cd18061dafd6fbfb26b1b87f635b7da2058bc2b5bc9f7dc5da012d7e1825",
+      "reviewedTargetUtf16Sha256": "73ff2df790afa0f9cc30935411b15038a77e87f4f56a2ea2096678947358ce50"
+    },
+    {
+      "id": "english.lang:21562",
+      "reason": "Use natural grammar while preserving the separate Severely Ill label, distinct from Gravely Ill.",
+      "proposal": "[NOT USED] อาการป่วยรุนแรง",
+      "sourceUtf16Sha256": "eeb84e75db0490c17f99dc4772bea7c5b0c9a723a5e0266c262d9c944ffdbfd9",
+      "reviewedTargetUtf16Sha256": "c5f835dbd5000f0507c24f24d36d4b870c2d0a554106dd39854c9f0b0abbef02"
+    },
+    {
+      "id": "english.lang:21579",
+      "reason": "Keep exhaustion conditional on being allowed to leave work.",
+      "proposal": "[NOT USED] คนนี้เหนื่อยมากและจะหมดแรงหากไม่ได้รับอนุญาตให้หยุดงาน",
+      "sourceUtf16Sha256": "621e60015958736759b8a9bf2e167d233691e357f3327ef3eb6326b73bd13b13",
+      "reviewedTargetUtf16Sha256": "b08d9f731b9610f732cfd7fdce20e69ee39b605825449fb8cf79c5de02b18118"
+    }
+  ],
+  "completeGroups": [
+    {
+      "prefix": "Population/ActionNames/GoingToHide",
+      "records": 1,
+      "orderedIdsSha256": "6a908fc814b5d0c7f641f20b5eb242eec89bcc3152876a79ecf3faf534fbf4bc"
+    },
+    {
+      "prefix": "Population/ActivityTypes/AutomatonIdle",
+      "records": 2,
+      "orderedIdsSha256": "d15b086278de533049d14312ccf9509ac22b12de7532b56f289d81a916c9afee"
+    },
+    {
+      "prefix": "Population/ActivityTypes/Building",
+      "records": 2,
+      "orderedIdsSha256": "35d0e37055f2d772faa0c141eadd7c654486a8afe4612720b26c402c8bad135d"
+    },
+    {
+      "prefix": "Population/ActivityTypes/Burial",
+      "records": 2,
+      "orderedIdsSha256": "7a162807e8347dd4b23b4ce6a611bc5f14749eaf7b024b29b20d4c240753e420"
+    },
+    {
+      "prefix": "Population/ActivityTypes/CarryingResources",
+      "records": 2,
+      "orderedIdsSha256": "cbb875db2f114af8cbcf31ebc3e6343f066bebe1c8c389c2c6d538029adc3390"
+    },
+    {
+      "prefix": "Population/ActivityTypes/ChildShelter",
+      "records": 2,
+      "orderedIdsSha256": "a734550cd525ff6d10f0640dac9f4c3b5936d7cc632fc783dce2214ce142abea"
+    },
+    {
+      "prefix": "Population/ActivityTypes/ChildShelter_Helpers",
+      "records": 2,
+      "orderedIdsSha256": "a09ca049061724fe292e5975346efe7d9ff848d540e07371cc33d69ccc2a5314"
+    },
+    {
+      "prefix": "Population/ActivityTypes/Deconstructing",
+      "records": 2,
+      "orderedIdsSha256": "28729ba5b90c586b00fa945e857e505b88ec3aa47fee2d18df9d94d9e8c7bcb1"
+    },
+    {
+      "prefix": "Population/ActivityTypes/Eating",
+      "records": 2,
+      "orderedIdsSha256": "f215e7c95bdd635ae7e3ce5e58d09bcde2d5da333158d2660e836c442636c0b9"
+    },
+    {
+      "prefix": "Population/ActivityTypes/Hunting",
+      "records": 2,
+      "orderedIdsSha256": "ec41fb62a30f21805f1141b4d5e98c5f2b43145430ce0c4bbb1b8fa968ee7677"
+    },
+    {
+      "prefix": "Population/ActivityTypes/InCareHouse",
+      "records": 2,
+      "orderedIdsSha256": "d83d527a9b2068edccb1add560f8e1dbc2a9ca42117482317b3dabaaef4a58e6"
+    },
+    {
+      "prefix": "Population/ActivityTypes/InPrison",
+      "records": 2,
+      "orderedIdsSha256": "7356cc971a27cf5c276b72cfdcdf33175cef8c0ff673173dab86374ccc73ece5"
+    },
+    {
+      "prefix": "Population/ActivityTypes/InTreatment",
+      "records": 2,
+      "orderedIdsSha256": "85b89966aa688da69226f55bc8f61400732b8fa64427bc4bb82e2957c7e17f01"
+    },
+    {
+      "prefix": "Population/ActivityTypes/LeavingCity",
+      "records": 1,
+      "orderedIdsSha256": "aca52ac7e0301405f4674d99a9d8c1e7edb593d570473aa0ce6b98e661cbac5a"
+    },
+    {
+      "prefix": "Population/ActivityTypes/OnExpedition",
+      "records": 2,
+      "orderedIdsSha256": "5eb5637885c65202b9f30626741ff8d39608e85d5eb61dec8982de4f5d32a8cb"
+    },
+    {
+      "prefix": "Population/ActivityTypes/Playing_Generator",
+      "records": 2,
+      "orderedIdsSha256": "a4c568973af0d94441c0ceae4d5fb5aa83e3b1ebf7f76bd690bf8a9656376aa9"
+    },
+    {
+      "prefix": "Population/ActivityTypes/Praying",
+      "records": 2,
+      "orderedIdsSha256": "a85961a0e75550fe274ceddd44739e552b87e67ce9c0fbbefd8f3907040f7606"
+    },
+    {
+      "prefix": "Population/ActivityTypes/Preparing_Hunt",
+      "records": 3,
+      "orderedIdsSha256": "0f63f1b22fbe44b75f690def4932c260f1db55b3043ec1ae41586e49f22f25ee"
+    },
+    {
+      "prefix": "Population/ActivityTypes/Protesting",
+      "records": 2,
+      "orderedIdsSha256": "332b39a3b299d2419fced4c2e617b9b52755f2104e819354ab6954bd6da3630e"
+    },
+    {
+      "prefix": "Population/ActivityTypes/PublicHouse",
+      "records": 2,
+      "orderedIdsSha256": "dffcc84d2d4f4fc04b80f31804c669bffb123425b59a1d58b2a499610c0931e5"
+    },
+    {
+      "prefix": "Population/ActivityTypes/Repairing",
+      "records": 2,
+      "orderedIdsSha256": "912faa9c61f47aa96f451b6f25224dff96a5d9cb68151dd38a4f8fb52b5794c6"
+    },
+    {
+      "prefix": "Population/ActivityTypes/RestingAfterHunt",
+      "records": 2,
+      "orderedIdsSha256": "d4c85ac92ba4e211bbe41741fd5a6b76c7570be367a40f4c205cd110a5daad07"
+    },
+    {
+      "prefix": "Population/ActivityTypes/Resting_Generator",
+      "records": 2,
+      "orderedIdsSha256": "ee759366a2b674ea56edd2e65ea0f23c9e2e2824dcf02ba42f0f5f28979a902e"
+    },
+    {
+      "prefix": "Population/ActivityTypes/Resting_Home",
+      "records": 2,
+      "orderedIdsSha256": "3a7fa3e2a94e96a9400bd092c1c65956efe1b2ed633ff06df460c368e0204851"
+    },
+    {
+      "prefix": "Population/ActivityTypes/Rioting",
+      "records": 2,
+      "orderedIdsSha256": "704fe7f722906c9a82cb8daf085276361507a838fc5f21e3969284a462db258a"
+    },
+    {
+      "prefix": "Population/ActivityTypes/RollCall_Light",
+      "records": 2,
+      "orderedIdsSha256": "9a6fa40e311a51cbb5eaa77b485f20b4a9178d093f9a28430424536c3c2c4062"
+    },
+    {
+      "prefix": "Population/ActivityTypes/RollCall_Religious",
+      "records": 2,
+      "orderedIdsSha256": "830f72c11857f147dfbdaa11bda280572634dff87663c271ee024d16e3f4504e"
+    },
+    {
+      "prefix": "Population/ActivityTypes/SpreadGodAndOrder",
+      "records": 2,
+      "orderedIdsSha256": "6f59d5efb7cfd6df925f68157b64e6a6342926abb3cc9149a3811edb963972d6"
+    },
+    {
+      "prefix": "Population/ActivityTypes/Suicide",
+      "records": 2,
+      "orderedIdsSha256": "986f1d42f2b82bf1a7358c7defed622d5ffeefb46d7913e85e17f4d46232eb23"
+    },
+    {
+      "prefix": "Population/ActivityTypes/Working",
+      "records": 3,
+      "orderedIdsSha256": "9bd41c7cd67ee7aa532176e0ae248afa49b49928752d43456bfa828996b0706a"
+    },
+    {
+      "prefix": "Population/ActivityTypes/Working_CensusStation",
+      "records": 3,
+      "orderedIdsSha256": "0470fad15cb21e151432b6beef2d94cf882d60587aac8376b52ba24c8efc1677"
+    },
+    {
+      "prefix": "Population/ActivityTypes/Working_Chapel",
+      "records": 3,
+      "orderedIdsSha256": "404c3788fc258d8d6dc09693d8bda53afe69fb7fba8b88fd550d366a74d0fc60"
+    },
+    {
+      "prefix": "Population/ActivityTypes/Working_CutWood",
+      "records": 2,
+      "orderedIdsSha256": "0d69b4fd5b350a2bbba740e1ec8e104413e876cb8cf4b007bec5e9fe71449e91"
+    },
+    {
+      "prefix": "Population/ActivityTypes/Working_Gathering",
+      "records": 2,
+      "orderedIdsSha256": "494d757237fff139691ca5e51e58a1eff4c7394d747397ffbac15149215eefb0"
+    },
+    {
+      "prefix": "Population/ActivityTypes/Working_GatheringPost",
+      "records": 3,
+      "orderedIdsSha256": "05ec16b10b4585574b1a00dda0529761e240b19378dc2e90e0382874490e3877"
+    },
+    {
+      "prefix": "Population/ActivityTypes/Working_GuardStation",
+      "records": 3,
+      "orderedIdsSha256": "f2efcfd34966bb918f82509ab3e27d0da5e6b7353d1fbc54a0fcb1c7d335cb6d"
+    },
+    {
+      "prefix": "Population/ActivityTypes/Working_InterventionCenter",
+      "records": 3,
+      "orderedIdsSha256": "d6c7c7970c35474858e97e422a2f236c234a617940e0dfb4ee901fd8f2dbba61"
+    },
+    {
+      "prefix": "Population/ActivityTypes/Working_SoupKitchen",
+      "records": 3,
+      "orderedIdsSha256": "7674b3da729ea29885f03edb54f82a8fdc2b3da0b0b57db870ca71b8557662cf"
+    },
+    {
+      "prefix": "Population/AgentTypes/Automaton",
+      "records": 2,
+      "orderedIdsSha256": "796fde5d69190cbd78faec4eb4a45e0a13e477e815677605d881596eefd66638"
+    },
+    {
+      "prefix": "Population/AgentTypes/AutomatonOrCitizen",
+      "records": 2,
+      "orderedIdsSha256": "ed99bbb43085605516069b81a7319c33512e769c86a87bc8fff07d3f97a1a75a"
+    },
+    {
+      "prefix": "Population/AgentTypes/Citizen",
+      "records": 2,
+      "orderedIdsSha256": "419b3e5e1743460564211ba4001d13e7452b0000a5ef0357bb615b29d18ece76"
+    },
+    {
+      "prefix": "Population/CitizenDisplayStatuses/Amputee",
+      "records": 2,
+      "orderedIdsSha256": "ebbe278d71dbd7928716215257ca51efb70ece242c15e53aafec68f960ae1b09"
+    },
+    {
+      "prefix": "Population/CitizenDisplayStatuses/Cannibal",
+      "records": 2,
+      "orderedIdsSha256": "759416a164fe4e9e84665f73a19b8f6e3651be619864d3b6c7ed01876bfcd320"
+    },
+    {
+      "prefix": "Population/CitizenDisplayStatuses/ChanceToFroze",
+      "records": 3,
+      "orderedIdsSha256": "8ff59f71ceaa70be95f2587841c826248d1b2cb142ed942b50a7a55c662348d3"
+    },
+    {
+      "prefix": "Population/CitizenDisplayStatuses/ChanceToGetSick",
+      "records": 3,
+      "orderedIdsSha256": "e0aacae78b8659a0417410f2c058a4295c6769d47b697c6b93e44a1b28ba0bf9"
+    },
+    {
+      "prefix": "Population/CitizenDisplayStatuses/Cold",
+      "records": 2,
+      "orderedIdsSha256": "013e5df1c1e48213f1928139d97716a709527dc53a6f9dda4c4bc96b46f6dcbd"
+    },
+    {
+      "prefix": "Population/CitizenDisplayStatuses/Dead",
+      "records": 2,
+      "orderedIdsSha256": "b8ccb69b99835ba3823f5d6fa3f7f5b99a5b823805029d83ffb28a11959afd48"
+    },
+    {
+      "prefix": "Population/CitizenDisplayStatuses/Exhausted",
+      "records": 3,
+      "orderedIdsSha256": "b389b9e04dcb570bdf16019ac4271b80e8b436dce4c07a3c25a74518075fde2b"
+    },
+    {
+      "prefix": "Population/CitizenDisplayStatuses/ExhaustedSleeping",
+      "records": 3,
+      "orderedIdsSha256": "e9c6a0de78bec705477578262243455ae2e436191db8b0632dfe04e9d5c74008"
+    },
+    {
+      "prefix": "Population/CitizenDisplayStatuses/Fed",
+      "records": 2,
+      "orderedIdsSha256": "d5a6e855d289dc33a79687b6d712b39df10a4be91582f7e0cc624c9b2c186e85"
+    },
+    {
+      "prefix": "Population/CitizenDisplayStatuses/Freezing",
+      "records": 2,
+      "orderedIdsSha256": "68d0f2df3ec1dede98000570ec7fcd35dca2abde31e1664f61adba2642771123"
+    },
+    {
+      "prefix": "Population/CitizenDisplayStatuses/GravelyIll",
+      "records": 2,
+      "orderedIdsSha256": "cade3afe68e9a810d7e998d5eacd8b16101d99180e871fe17e4ec0a55c725f6e"
+    },
+    {
+      "prefix": "Population/CitizenDisplayStatuses/Healthy",
+      "records": 2,
+      "orderedIdsSha256": "370b9e8f561401eadf90257bcbbe767f8ba52118da575068043f4e739d7ad941"
+    },
+    {
+      "prefix": "Population/CitizenDisplayStatuses/Homeless",
+      "records": 2,
+      "orderedIdsSha256": "53de806e45d7209c552c0d8899a9466af3991362ec0a8caa46e39b9ca13485ae"
+    },
+    {
+      "prefix": "Population/CitizenDisplayStatuses/Hungry",
+      "records": 2,
+      "orderedIdsSha256": "a5b803a0c386a9bf3eed59d4f7d84a3eb44a2a7bef23edea1b5643eeca4a75ae"
+    },
+    {
+      "prefix": "Population/CitizenDisplayStatuses/Hunting",
+      "records": 2,
+      "orderedIdsSha256": "61d4fb66fac80f31571d8749e9679548701403d3e4f05afd556b4221d3b9ede0"
+    },
+    {
+      "prefix": "Population/CitizenDisplayStatuses/Ill",
+      "records": 2,
+      "orderedIdsSha256": "742414e2a39f3c0ce3d2e3d1df15c03e2987e7205b4f72f5177dfe32797c684b"
+    },
+    {
+      "prefix": "Population/CitizenDisplayStatuses/InPalliativeCareGravelyIll",
+      "records": 2,
+      "orderedIdsSha256": "75b9c68b8e080970f3607f31ea93ba72bea8f0a8f2c7fd4d8ef70c643579ab45"
+    },
+    {
+      "prefix": "Population/CitizenDisplayStatuses/InPalliativeCareTerminallyIll",
+      "records": 2,
+      "orderedIdsSha256": "45cf5fbf7398dfedefdac2c9e587c0cd320107856b6777b4290211d0cc7676f4"
+    },
+    {
+      "prefix": "Population/CitizenDisplayStatuses/InTreatmentGravelyIll",
+      "records": 2,
+      "orderedIdsSha256": "df739dc6c81dc41a8b2c6ac0f1398d9d2e1f242084a9d731eab535735ea9c37f"
+    },
+    {
+      "prefix": "Population/CitizenDisplayStatuses/InTreatmentIll",
+      "records": 2,
+      "orderedIdsSha256": "024b64e32039e0a53e686fa8ea7d4773c928fad97ebee81d2bf7734c8163b3e5"
+    },
+    {
+      "prefix": "Population/CitizenDisplayStatuses/InTreatmentTerminallyIll",
+      "records": 2,
+      "orderedIdsSha256": "e2b16d1b9cc6f8e6905cb63d6ca89634c323b1f4e0947fad97e6c68a1e992b0f"
+    },
+    {
+      "prefix": "Population/CitizenDisplayStatuses/Rested",
+      "records": 3,
+      "orderedIdsSha256": "62a9d9a34b33292e2daacd0ac27cab4d65993e96f953ef40b388322c2b25aec8"
+    },
+    {
+      "prefix": "Population/CitizenDisplayStatuses/Starving",
+      "records": 2,
+      "orderedIdsSha256": "1efc7f64d6ccb96473fd583368ad47533ad361f8d846e1c72501d6acf11f99c8"
+    },
+    {
+      "prefix": "Population/CitizenDisplayStatuses/TerminallyIll",
+      "records": 2,
+      "orderedIdsSha256": "5a4c90ef1ccb4f24bc592079776426c62161f84c823af08fe7b25a7f09625a8f"
+    },
+    {
+      "prefix": "Population/CitizenDisplayStatuses/VeryHungry",
+      "records": 2,
+      "orderedIdsSha256": "0a31884d2584ecfc57b5e038cd80181bd339771bef825db7e00e918bb2647b96"
+    },
+    {
+      "prefix": "Population/CitizenDisplayStatuses/VeryStarving",
+      "records": 2,
+      "orderedIdsSha256": "1009b2424f95256026011127cf1ad5af60831ec58fa7dff79edfaf77205ab2f4"
+    },
+    {
+      "prefix": "Population/CitizenDisplayStatuses/Warm",
+      "records": 2,
+      "orderedIdsSha256": "bb8ca69ed430d4de69da06a376878f2ff5b2481743838336b1edb8f885898dbc"
+    },
+    {
+      "prefix": "Population/CitizenStates/Home",
+      "records": 1,
+      "orderedIdsSha256": "527d6bdcfae1257630f664d27e90ddcef9afa034a99f66fff534547ea81de851"
+    },
+    {
+      "prefix": "Population/CitizenStates/Homeless",
+      "records": 1,
+      "orderedIdsSha256": "2189c3158a7aeea738376f02be0336a25bdcea32936480df91326d1e19b09c23"
+    },
+    {
+      "prefix": "Population/General/AnySocialClass",
+      "records": 1,
+      "orderedIdsSha256": "0c776e766c58628c05bff220c05fbc6836b386e48e6e62b1b8ad4c44cb50d2bc"
+    },
+    {
+      "prefix": "Population/General/PopulationReportFoodState",
+      "records": 1,
+      "orderedIdsSha256": "736d2efaec61347a229bff18b7349464a9fa6f63d377a50ebc33bd8e79564537"
+    },
+    {
+      "prefix": "Population/General/PopulationReportHealthState",
+      "records": 1,
+      "orderedIdsSha256": "ad1d7bb4e4d0c0960f038d003f30f1a315b15769a083b18cb79f84cb6f83757a"
+    },
+    {
+      "prefix": "Population/General/PopulationReportRestState",
+      "records": 1,
+      "orderedIdsSha256": "f63ac4e9e07237b694921673baed862eb443b4f2e0d45aee6f94c06732ee6b48"
+    },
+    {
+      "prefix": "Population/General/PopulationReportWarmthState",
+      "records": 1,
+      "orderedIdsSha256": "90e4cdfe60d1824159d2713313b4d3bd8a147626c04268c189597c1150e0eadf"
+    },
+    {
+      "prefix": "Population/General/Unemployed",
+      "records": 1,
+      "orderedIdsSha256": "a3bc1519e8ee02967a66f9eb74e7d29bc2cda08190ade1f44c79b5a253512749"
+    },
+    {
+      "prefix": "Population/Riots/CoalSuppliesLevel",
+      "records": 1,
+      "orderedIdsSha256": "2224c6a5ee38486d536587d38c66d271d92123e3ea0b63351f1576356d8d04b5"
+    },
+    {
+      "prefix": "Population/Riots/DecentHome",
+      "records": 1,
+      "orderedIdsSha256": "436c164d4b2578cc1f74bfa0248d2af81f84e61ac901bb887687198b5e71178f"
+    },
+    {
+      "prefix": "Population/Riots/Food",
+      "records": 1,
+      "orderedIdsSha256": "31ab313089985a5ff27b5d256894207efa248445c6a0da184faea5702e309660"
+    },
+    {
+      "prefix": "Population/Riots/MedicalCare",
+      "records": 1,
+      "orderedIdsSha256": "5925983015219c9dfd8912e43686b57034d172e686d1389c5e94ccac278625f1"
+    },
+    {
+      "prefix": "Population/Riots/Shelter",
+      "records": 1,
+      "orderedIdsSha256": "91099049823897db410f38d60e46a7f8268a0f096d2a900cb99294abe6fd3a41"
+    },
+    {
+      "prefix": "Population/RoleNames/DefaultHide",
+      "records": 1,
+      "orderedIdsSha256": "5c3b637a873facbcb17de27d3bbb7875439fc1c9631fef3006727a3466531448"
+    },
+    {
+      "prefix": "Population/RoleNames/DefaultHome",
+      "records": 1,
+      "orderedIdsSha256": "3bd6250f79163cae88a804c1ee3b18e853652e1572125dd4f9a722dd666e9fd6"
+    },
+    {
+      "prefix": "Population/RoleNames/DefaultStay",
+      "records": 1,
+      "orderedIdsSha256": "4f991a17901839b458f4bbcad57b57763312bb98c6d0d08742a59f0af527f6ba"
+    },
+    {
+      "prefix": "Population/RoleNames/DefaultTask",
+      "records": 1,
+      "orderedIdsSha256": "70039535611820e7311ed479bb7486c7b0047f94398dfd245459f0c55c2fbadc"
+    },
+    {
+      "prefix": "Population/RoleNames/DefaultWork",
+      "records": 1,
+      "orderedIdsSha256": "4a23edb673034f19e5c27a830d8014ed291d387de7e5cd2e594ea5fda1021928"
+    },
+    {
+      "prefix": "Population/RoleNames/Hunters",
+      "records": 1,
+      "orderedIdsSha256": "517427162b9536bb0950d2f1ba2ae76b48f69fca34e963ff9f1fd601fed8dfa5"
+    },
+    {
+      "prefix": "Population/RoleNames/Patients",
+      "records": 1,
+      "orderedIdsSha256": "497e5cec1c30a5fe0c9b520e949bb4cff411e7c7223d271aab4d1bdbef787ea5"
+    },
+    {
+      "prefix": "Population/RoleNames/Scouts",
+      "records": 1,
+      "orderedIdsSha256": "0dd928e5605345605b20911f79d7c68bba657ec143a8a978f052501bef1ae26f"
+    },
+    {
+      "prefix": "Population/SocialClasses/Automata",
+      "records": 3,
+      "orderedIdsSha256": "e48a31245757429feb86e8b20cdb876e8b08519fa11d0804d2462943a28436cc"
+    },
+    {
+      "prefix": "Population/SocialClasses/Children",
+      "records": 3,
+      "orderedIdsSha256": "bec4200b70f69a36a123572a0c166409098ac91784fab358155ecd2c4346aea8"
+    },
+    {
+      "prefix": "Population/SocialClasses/Citizens",
+      "records": 3,
+      "orderedIdsSha256": "06cf421c85d0c3a7d8a5299ca55c01a5cdc4af9423d46a1f15488f741fbf5f68"
+    },
+    {
+      "prefix": "Population/SocialClasses/Convicts",
+      "records": 4,
+      "orderedIdsSha256": "3a321a2f77239ab89413b147a7fd48bc5841a19cf93c363ce7e127628b8413aa"
+    },
+    {
+      "prefix": "Population/SocialClasses/Specialists",
+      "records": 3,
+      "orderedIdsSha256": "437522fd519aa74846a7aac97be755fdcee9c5219ea3b9dcf11370808f9c68df"
+    },
+    {
+      "prefix": "Population/SocialClasses/Workers",
+      "records": 3,
+      "orderedIdsSha256": "9f5e1753b4dfb4aa167bea2e1a7935a5a0d2b49e2655b95b88a7965bb9397308"
+    },
+    {
+      "prefix": "Population/Statistics/Discontent",
+      "records": 2,
+      "orderedIdsSha256": "df32d766b52a6e129d0174a37254f49c145da826c861281e7e18af5699e5f587"
+    },
+    {
+      "prefix": "Population/Statistics/Food",
+      "records": 8,
+      "orderedIdsSha256": "c8b3323ae9597adb0cbd947796e6fbf41e22cb91c16a6d63756334817cd7408f"
+    },
+    {
+      "prefix": "Population/Statistics/Health",
+      "records": 9,
+      "orderedIdsSha256": "68d780a5c5a3a603798eb55764e0376b6259c1e041b4f9c3d3c1937287440e2b"
+    },
+    {
+      "prefix": "Population/Statistics/Morale",
+      "records": 10,
+      "orderedIdsSha256": "00c1fbdb2e0170a47718406b7d19dad85631c709450d5bd97fa54d0619f5bd26"
+    },
+    {
+      "prefix": "Population/Statistics/Rest",
+      "records": 8,
+      "orderedIdsSha256": "2fff69ab9391fcbadf5e2da520dbe5cb2352393c208db1d4990b6ceb1595dc11"
+    },
+    {
+      "prefix": "Population/Statistics/Warmth",
+      "records": 8,
+      "orderedIdsSha256": "e371a2a0c196ee3e12638ec878c2fcb8ff7433fb23e9404860bb5281af626cdd"
+    }
+  ],
+  "dependencyCandidates": [
+    {
+      "sourceIds": [
+        "english.lang:21360",
+        "english.lang:21361",
+        "english.lang:21362",
+        "english.lang:21363",
+        "english.lang:21366",
+        "english.lang:21367",
+        "english.lang:21376",
+        "english.lang:21377",
+        "english.lang:21378",
+        "english.lang:21379",
+        "english.lang:21380",
+        "english.lang:21381",
+        "english.lang:21394",
+        "english.lang:21395",
+        "english.lang:21398",
+        "english.lang:21399",
+        "english.lang:21520"
+      ],
+      "reason": "Keep stage-specific activity text, particularly heading toward work or rest versus already performing it. Keep actual landmark names and distinguish the generic builder role from the named Worker class."
+    },
+    {
+      "sourceIds": [
+        "english.lang:21449",
+        "english.lang:21450",
+        "english.lang:21451",
+        "english.lang:21452",
+        "english.lang:21453",
+        "english.lang:21454",
+        "english.lang:21455",
+        "english.lang:21456",
+        "english.lang:21467",
+        "english.lang:21468",
+        "english.lang:21510",
+        "english.lang:21581",
+        "english.lang:21582",
+        "english.lang:21583",
+        "english.lang:21584",
+        "english.lang:21585",
+        "english.lang:21586",
+        "english.lang:21587",
+        "english.lang:21588"
+      ],
+      "reason": "Keep personal freezing separate from Very Cold and environmental endurance distinct from temporary fatigue. Verify the matching report and canonical symptom names."
+    },
+    {
+      "sourceIds": [
+        "english.lang:21445",
+        "english.lang:21446",
+        "english.lang:21469",
+        "english.lang:21470",
+        "english.lang:21479",
+        "english.lang:21480",
+        "english.lang:21481",
+        "english.lang:21482",
+        "english.lang:21483",
+        "english.lang:21484",
+        "english.lang:21485",
+        "english.lang:21486",
+        "english.lang:21487",
+        "english.lang:21488",
+        "english.lang:21489",
+        "english.lang:21490",
+        "english.lang:21496",
+        "english.lang:21497",
+        "english.lang:21508",
+        "english.lang:21554",
+        "english.lang:21555",
+        "english.lang:21556",
+        "english.lang:21557",
+        "english.lang:21558",
+        "english.lang:21559",
+        "english.lang:21560",
+        "english.lang:21561",
+        "english.lang:21562"
+      ],
+      "reason": "Keep Infirmary and Medical Post separate and preserve illness grade, palliative care and active treatment. Check adjective-specific names separately from shared treatment and health descriptions."
+    },
+    {
+      "sourceIds": [
+        "english.lang:21459",
+        "english.lang:21460",
+        "english.lang:21461",
+        "english.lang:21462",
+        "english.lang:21463",
+        "english.lang:21464",
+        "english.lang:21491",
+        "english.lang:21492",
+        "english.lang:21493",
+        "english.lang:21509",
+        "english.lang:21570",
+        "english.lang:21573",
+        "english.lang:21574",
+        "english.lang:21575",
+        "english.lang:21576",
+        "english.lang:21577",
+        "english.lang:21578",
+        "english.lang:21579",
+        "english.lang:21580"
+      ],
+      "reason": "Translate the actual stored description and name, including exhaustion in the Rested panel and NEUTRAL in the Optimistic name. Preserve legacy prefixes and date-independent fatigue thresholds."
+    },
+    {
+      "sourceIds": [
+        "english.lang:21475",
+        "english.lang:21476",
+        "english.lang:21494",
+        "english.lang:21495",
+        "english.lang:21498",
+        "english.lang:21499",
+        "english.lang:21500",
+        "english.lang:21501",
+        "english.lang:21507",
+        "english.lang:21535",
+        "english.lang:21546",
+        "english.lang:21547",
+        "english.lang:21548",
+        "english.lang:21549",
+        "english.lang:21550",
+        "english.lang:21551",
+        "english.lang:21552",
+        "english.lang:21553"
+      ],
+      "reason": "Retain the actual hunger grades, distinct Food Rations and Raw Food, subset relationships and numeric pattern. Read back all five registered dynamic records exactly."
+    }
+  ],
+  "boundary": "Reviewed every one of 232 Population entries across the ten complete families. Verified all five mandatory and registered dynamic records, 78 legacy markers, exact class and building names, ranked conditions, matched entries and intentional original-key anomalies. Static LANG reconstruction and placeholder validations passed. Game substitution and visual layout remain unverified."
+}
