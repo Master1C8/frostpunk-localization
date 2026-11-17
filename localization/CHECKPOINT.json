@@ -3114,8 +3114,8 @@
     },
     "th": {
       "updatedAt": "2026-11-17",
-      "status": "Thai ordinary translation in progress; all 11 registered special-scene decisions passed",
-      "currentStage": "translate-edit",
+      "status": "Complete Thai draft and paired preflight verified. Paired semantic audit in progress.",
+      "currentStage": "editorial",
       "configuration": {
         "path": "localization/locales/th/config.json",
         "sha256": "5ad9deff3fb2c5d51edea1353518315c4b0debc0414a21163c5dfb5fbd34e9fa"
@@ -3141,14 +3141,14 @@
         "confirmedNativeDisplayUnits": 4,
         "totalDispositions": 23479
       },
-      "translatedReviewedUnits": 0,
+      "translatedReviewedUnits": 70,
       "stages": {
         "scope": "passed",
         "probe": "needs-review",
         "source": "passed",
         "glossary": "passed",
-        "translate-edit": "needs-review",
-        "editorial": "not-run",
+        "translate-edit": "passed",
+        "editorial": "needs-review",
         "resources": "needs-review",
         "package": "not-run",
         "runtime": "not-run",
@@ -3200,7 +3200,7 @@
             "sha256": "14e7fb8579347caf9037af9a415c86d773ff6bac1154340b792208e78ed39a62"
           }
         ],
-        "specialScenes": "11 shared cases pinned. Thai-specific solutions pending glossary-guided pretranslation work after the feasibility decision."
+        "specialScenes": "All 11 shared cases have Thai wording decisions bound to the reviewed build. Runtime behavior remains unverified."
       },
       "glossary": {
         "entries": 328,
@@ -3308,7 +3308,7 @@
         "reasoning_output_tokens": 1954,
         "total_tokens": 3033696
       },
-      "nextAction": "Continue direct English-to-Thai authoring at english.lang:22674 in UI/SelectionPanel/Controls. Use complete groups at the next path component within Controls; the independent Tabs group begins at 23184. This update verifies 1487 new LANG dispositions, including 34 exact protected or intentional values, and 14 bounded wording and glossary corrections. Fifteen stored picker autonyms retain their original codepoints. The remaining 629 LANG dispositions cover 419 SelectionPanel records, 33 table records, 126 tooltip records, five Trackers records, 38 WorldMapSelectionPanel records and eight upgrade records. All eleven special-scene drafts and four native display drafts are already recorded. Full semantic and independent dependency review, Thai runtime acceptance, and the final ZIP remain pending.",
+      "nextAction": "Continue the universal paired semantic audit at english.lang:66, Buildings/Chapel, against the frozen Thai review corpus. The last 629 LANG dispositions include four exact markers or controls and eleven post-authoring wording corrections. All 23475 LANG dispositions and four native display units are authored. The first semantic receipt covers 66 LANG units and four native fields. Keep its two proposals and the Steel terminology dependency candidate for one adjudicated correction batch. Independent dependency review requires current reviewer authorization. Final package and Thai runtime checks remain pending.",
       "ownerRenderingDecision": {
         "date": "2026-11-17",
         "scope": "Proceed with Thai text translation while rendering remains unverified. Launch authority and runtime acceptance remain pending."
@@ -3319,17 +3319,17 @@
           "path": "localization/locales/th/translation.json",
           "sha256": "a0e5538e44ed5b4f482a455ff33f3da20bd51e6e17bf3b05734e801cd0980d2d"
         },
-        "command": "python3 -B tools/build_th_draft.py --output dist/th-draft-117f-corrected",
+        "command": "python3 -B tools/build_th_draft.py --output dist/th-draft-119e-corrected",
         "verification": {
-          "path": "dist/th-draft-117f-corrected/verification.json",
-          "sha256": "43d50ed9a309a87365045864f2ed01d4d3194ad0876cf380f3301bf49ba3053b"
+          "path": "dist/th-draft-119e-corrected/verification.json",
+          "sha256": "6e2bf3d5bf06fe4e36d83e47fd6e17dd396f4501463edc9ac9911f9a7f0becf7"
         },
         "compiledLang": {
-          "path": "dist/th-draft-117f-corrected/draft-fcb2027cec769608.lang",
-          "sha256": "fcb2027cec76960874936dc48ec75603d121bbac453bd2c33121dbd72f38e09e"
+          "path": "dist/th-draft-119e-corrected/draft-db154be3ebec4c69.lang",
+          "sha256": "db154be3ebec4c69eb8bc678fba6f48f35b227ab7583fbc7460d7e498a72a326"
         },
-        "dispositions": 22846,
-        "translatedLangRecords": 21964,
+        "dispositions": 23475,
+        "translatedLangRecords": 22589,
         "intentionalExactValues": [
           "english.lang:3569",
           "english.lang:688",
@@ -4212,7 +4212,11 @@
           "english.lang:22240",
           "english.lang:22241",
           "english.lang:22242",
-          "english.lang:22243"
+          "english.lang:22243",
+          "english.lang:22686",
+          "english.lang:22928",
+          "english.lang:22985",
+          "english.lang:22990"
         ],
         "nativeUnitsAuthored": 4,
         "subtitleCues": 59,
@@ -10285,22 +10289,213 @@
             ],
             "dispositions": 15,
             "derived": {}
+          },
+          {
+            "path": "localization/locales/th/batches/118a-selection-citizens-buildings-and-evacuation.json",
+            "sha256": "a1fbaeeb2bf100325e0e8052a1ad737ba939fa94a70a78f691d9a9c8769ca502",
+            "ordinaryGroups": [
+              "UI/SelectionPanel/Controls/AffectedPlacesDetails",
+              "UI/SelectionPanel/Controls/Ambulatorium",
+              "UI/SelectionPanel/Controls/ArtifactsList",
+              "UI/SelectionPanel/Controls/Beacon",
+              "UI/SelectionPanel/Controls/Brazier",
+              "UI/SelectionPanel/Controls/Builders",
+              "UI/SelectionPanel/Controls/BuildingDescription",
+              "UI/SelectionPanel/Controls/BuildingState",
+              "UI/SelectionPanel/Controls/BuildingWorkSite",
+              "UI/SelectionPanel/Controls/CathedralDetails",
+              "UI/SelectionPanel/Controls/Cemetery",
+              "UI/SelectionPanel/Controls/Citizen",
+              "UI/SelectionPanel/Controls/CitizenTableButtons",
+              "UI/SelectionPanel/Controls/ConvertedOppositionists",
+              "UI/SelectionPanel/Controls/Convicts",
+              "UI/SelectionPanel/Controls/CrippleShelter",
+              "UI/SelectionPanel/Controls/Dangerous",
+              "UI/SelectionPanel/Controls/Deadly",
+              "UI/SelectionPanel/Controls/Destructable",
+              "UI/SelectionPanel/Controls/Docks",
+              "UI/SelectionPanel/Controls/EmploymentManagement",
+              "UI/SelectionPanel/Controls/EvacuationCenter"
+            ],
+            "dispositions": 111,
+            "derived": {}
+          },
+          {
+            "path": "localization/locales/th/batches/118b-selection-expeditions-generator-and-labour.json",
+            "sha256": "9bdb320b2b5614c3bcead13531add316e88fc46592898b2077e4cbcbc51e95ca",
+            "ordinaryGroups": [
+              "UI/SelectionPanel/Controls/ExecutionPlace",
+              "UI/SelectionPanel/Controls/ExecutionPlaceDetails",
+              "UI/SelectionPanel/Controls/ExpeditionBuilding",
+              "UI/SelectionPanel/Controls/ExpeditionBuildingOld",
+              "UI/SelectionPanel/Controls/FightingArena",
+              "UI/SelectionPanel/Controls/FinishedGeneratorPanel",
+              "UI/SelectionPanel/Controls/FoodSupply",
+              "UI/SelectionPanel/Controls/GatheringPost",
+              "UI/SelectionPanel/Controls/GeneratorConstruction",
+              "UI/SelectionPanel/Controls/GeneratorMain",
+              "UI/SelectionPanel/Controls/GuardsToConvictsRatioControl",
+              "UI/SelectionPanel/Controls/Harmful",
+              "UI/SelectionPanel/Controls/HidingPlace",
+              "UI/SelectionPanel/Controls/Issue",
+              "UI/SelectionPanel/Controls/KidsShelter",
+              "UI/SelectionPanel/Controls/LabourUnion",
+              "UI/SelectionPanel/Controls/Mourge",
+              "UI/SelectionPanel/Controls/MultipleCitizens",
+              "UI/SelectionPanel/Controls/NoTroublemakers",
+              "UI/SelectionPanel/Controls/Panopticon",
+              "UI/SelectionPanel/Controls/PassiveEffects",
+              "UI/SelectionPanel/Controls/Patients",
+              "UI/SelectionPanel/Controls/PenalColony",
+              "UI/SelectionPanel/Controls/PeopleWorkingConditions",
+              "UI/SelectionPanel/Controls/PeoplesMilitia"
+            ],
+            "dispositions": 133,
+            "derived": {}
+          },
+          {
+            "path": "localization/locales/th/batches/118c-selection-workforce-repair-and-resource-controls.json",
+            "sha256": "a714420a5afa73e7a5ffd1fbcf41696b9bc5abcbd3d1550977e9de881fdb6c50",
+            "ordinaryGroups": [
+              "UI/SelectionPanel/Controls/PlaceForCitizens",
+              "UI/SelectionPanel/Controls/PlacesWithPassiveEffects",
+              "UI/SelectionPanel/Controls/Plaster",
+              "UI/SelectionPanel/Controls/PointOfInterestDetails",
+              "UI/SelectionPanel/Controls/Prisoners",
+              "UI/SelectionPanel/Controls/Production",
+              "UI/SelectionPanel/Controls/PublicHouseCustomers",
+              "UI/SelectionPanel/Controls/RepairStation",
+              "UI/SelectionPanel/Controls/Research",
+              "UI/SelectionPanel/Controls/Residents",
+              "UI/SelectionPanel/Controls/Resource",
+              "UI/SelectionPanel/Controls/ResourceDepot",
+              "UI/SelectionPanel/Controls/ResourceDropOffPoint'",
+              "UI/SelectionPanel/Controls/ResourceDropOffPoint",
+              "UI/SelectionPanel/Controls/ResourceExtraction",
+              "UI/SelectionPanel/Controls/ResourceGathering",
+              "UI/SelectionPanel/Controls/ResourceSource",
+              "UI/SelectionPanel/Controls/ResourcesTransport",
+              "UI/SelectionPanel/Controls/ResoureDepotList",
+              "UI/SelectionPanel/Controls/RestoredResources",
+              "UI/SelectionPanel/Controls/Safe",
+              "UI/SelectionPanel/Controls/SelectionSize",
+              "UI/SelectionPanel/Controls/SettlementControlBuilding",
+              "UI/SelectionPanel/Controls/ShrineDetails",
+              "UI/SelectionPanel/Controls/SnowPit",
+              "UI/SelectionPanel/Controls/SocietyInfo",
+              "UI/SelectionPanel/Controls/SoulKitchen",
+              "UI/SelectionPanel/Controls/SteamHub",
+              "UI/SelectionPanel/Controls/TechnologyResearch",
+              "UI/SelectionPanel/Controls/TransportTimetable",
+              "UI/SelectionPanel/Controls/Troublemakers",
+              "UI/SelectionPanel/Controls/Unsafe",
+              "UI/SelectionPanel/Controls/Upgrade",
+              "UI/SelectionPanel/Controls/Upkeep",
+              "UI/SelectionPanel/Controls/VentilationPlant",
+              "UI/SelectionPanel/Controls/VentilationPlantAffectedBuildingsPanel",
+              "UI/SelectionPanel/Controls/VisitorsDetails",
+              "UI/SelectionPanel/Controls/WorkRigor",
+              "UI/SelectionPanel/Controls/WorkRigorInfo",
+              "UI/SelectionPanel/Controls/Workers"
+            ],
+            "dispositions": 138,
+            "derived": {}
+          },
+          {
+            "path": "localization/locales/th/batches/118d-selection-panel-tabs.json",
+            "sha256": "00de13aa0f1f125f3866551a581f0b05cbbc083c6438781c6d74d29a855b62e7",
+            "ordinaryGroups": [
+              "UI/SelectionPanel/Tabs"
+            ],
+            "dispositions": 37,
+            "derived": {}
+          },
+          {
+            "path": "localization/locales/th/batches/119a-ui-table-labels-and-empty-states.json",
+            "sha256": "98c00e77d21fd3eb2349726c3d0d907cada61f82f8a2bf4b836a53737972101f",
+            "ordinaryGroups": [
+              "UI/Tables"
+            ],
+            "dispositions": 33,
+            "derived": {}
+          },
+          {
+            "path": "localization/locales/th/batches/119b-ui-tooltips-buildings-difficulty-and-expeditions.json",
+            "sha256": "024f20d20a50d7335fb41912a4336fa6902703a2188ada19a1b4b94cd4621b21",
+            "ordinaryGroups": [
+              "UI/Tooltips/Buildings",
+              "UI/Tooltips/CitizenTable",
+              "UI/Tooltips/Construction",
+              "UI/Tooltips/ConvictsEfficency",
+              "UI/Tooltips/Difficulty",
+              "UI/Tooltips/Discontent",
+              "UI/Tooltips/Efficency",
+              "UI/Tooltips/Employment",
+              "UI/Tooltips/Expedition",
+              "UI/Tooltips/ForeCasting",
+              "UI/Tooltips/GeneratorRepairCenter",
+              "UI/Tooltips/Hope",
+              "UI/Tooltips/Improvements",
+              "UI/Tooltips/Intro"
+            ],
+            "dispositions": 76,
+            "derived": {}
+          },
+          {
+            "path": "localization/locales/th/batches/119c-ui-tooltips-research-needs-and-work-schedules.json",
+            "sha256": "9af6195cf6a0796f8ad448ba1aae56df7132aea2cddcaff2e0127831d7117012",
+            "ordinaryGroups": [
+              "UI/Tooltips/LastMinute",
+              "UI/Tooltips/MainScreenButtons",
+              "UI/Tooltips/NamingTheCity",
+              "UI/Tooltips/Needs",
+              "UI/Tooltips/Population",
+              "UI/Tooltips/Temperature",
+              "UI/Tooltips/TimePanel",
+              "UI/Tooltips/ToxicGases",
+              "UI/Tooltips/Trackers",
+              "UI/Tooltips/WorkPanel"
+            ],
+            "dispositions": 50,
+            "derived": {}
+          },
+          {
+            "path": "localization/locales/th/batches/119d-ui-trackers-and-world-map-selections.json",
+            "sha256": "626282ae767033bd86e7e9ba466f8a8f9a808e34035e63ed6adc5c08709b0e73",
+            "ordinaryGroups": [
+              "UI/Trackers",
+              "UI/WorldMapSelectionPanel"
+            ],
+            "dispositions": 43,
+            "derived": {}
+          },
+          {
+            "path": "localization/locales/th/batches/119e-upgrade-names-and-descriptions.json",
+            "sha256": "a0f9f69d3f6848bac536433924c18d11c12352f92b3e673b16025d05ccecb3be",
+            "ordinaryGroups": [
+              "Upgrades/Heater",
+              "Upgrades/PrefabConstructionOptimisation",
+              "Upgrades/Radiator",
+              "Upgrades/WasteRecycling"
+            ],
+            "dispositions": 8,
+            "derived": {}
           }
         ],
         "modelVerification": {
           "provider": "openai",
           "model": "gpt-6.1-sol",
           "reasoning": "high",
-          "turnId": "01a1e845-ffa0-7030-b9f8-171233d29c3c"
+          "turnId": "01a1e85a-3aee-7b30-953a-4f0df1e65624"
         },
         "measuredUsage": {
-          "phase": "Direct Thai authoring, edit and read-back of 1,487 citizen dialogue, population, resource, technology, tutorial, menu and UI entries",
+          "phase": "Finish Thai authoring, verify all LANG and native dispositions, freeze review corpus, and audit the first complete building groups and native displays",
           "cutoff": "Last session counter before checkpoint write. Commit and reporting tail excluded.",
-          "input_tokens": 13973472,
-          "cached_input_tokens": 13872128,
-          "output_tokens": 42106,
-          "reasoning_output_tokens": 3287,
-          "total_tokens": 14015578
+          "input_tokens": 12483175,
+          "cached_input_tokens": 12396928,
+          "output_tokens": 27616,
+          "reasoning_output_tokens": 5317,
+          "total_tokens": 12510791
         },
         "earlierMeasuredUsage": [
           {
@@ -10572,6 +10767,15 @@
             "output_tokens": 36112,
             "reasoning_output_tokens": 1591,
             "total_tokens": 6792079
+          },
+          {
+            "phase": "Direct Thai authoring, edit and read-back of 1,487 citizen dialogue, population, resource, technology, tutorial, menu and UI entries",
+            "cutoff": "Last session counter before checkpoint write. Commit and reporting tail excluded.",
+            "input_tokens": 13973472,
+            "cached_input_tokens": 13872128,
+            "output_tokens": 42106,
+            "reasoning_output_tokens": 3287,
+            "total_tokens": 14015578
           }
         ],
         "specialRegistryAuthoringCoverage": {
@@ -14396,7 +14600,126 @@
           "UI/OverlayButtonsPanel",
           "UI/PersistentNotifications",
           "UI/Quest",
-          "UI/QuestSchedule"
+          "UI/QuestSchedule",
+          "UI/SelectionPanel/Controls/AffectedPlacesDetails",
+          "UI/SelectionPanel/Controls/Ambulatorium",
+          "UI/SelectionPanel/Controls/ArtifactsList",
+          "UI/SelectionPanel/Controls/Beacon",
+          "UI/SelectionPanel/Controls/Brazier",
+          "UI/SelectionPanel/Controls/Builders",
+          "UI/SelectionPanel/Controls/BuildingDescription",
+          "UI/SelectionPanel/Controls/BuildingState",
+          "UI/SelectionPanel/Controls/BuildingWorkSite",
+          "UI/SelectionPanel/Controls/CathedralDetails",
+          "UI/SelectionPanel/Controls/Cemetery",
+          "UI/SelectionPanel/Controls/Citizen",
+          "UI/SelectionPanel/Controls/CitizenTableButtons",
+          "UI/SelectionPanel/Controls/ConvertedOppositionists",
+          "UI/SelectionPanel/Controls/Convicts",
+          "UI/SelectionPanel/Controls/CrippleShelter",
+          "UI/SelectionPanel/Controls/Dangerous",
+          "UI/SelectionPanel/Controls/Deadly",
+          "UI/SelectionPanel/Controls/Destructable",
+          "UI/SelectionPanel/Controls/Docks",
+          "UI/SelectionPanel/Controls/EmploymentManagement",
+          "UI/SelectionPanel/Controls/EvacuationCenter",
+          "UI/SelectionPanel/Controls/ExecutionPlace",
+          "UI/SelectionPanel/Controls/ExecutionPlaceDetails",
+          "UI/SelectionPanel/Controls/ExpeditionBuilding",
+          "UI/SelectionPanel/Controls/ExpeditionBuildingOld",
+          "UI/SelectionPanel/Controls/FightingArena",
+          "UI/SelectionPanel/Controls/FinishedGeneratorPanel",
+          "UI/SelectionPanel/Controls/FoodSupply",
+          "UI/SelectionPanel/Controls/GatheringPost",
+          "UI/SelectionPanel/Controls/GeneratorConstruction",
+          "UI/SelectionPanel/Controls/GeneratorMain",
+          "UI/SelectionPanel/Controls/GuardsToConvictsRatioControl",
+          "UI/SelectionPanel/Controls/Harmful",
+          "UI/SelectionPanel/Controls/HidingPlace",
+          "UI/SelectionPanel/Controls/Issue",
+          "UI/SelectionPanel/Controls/KidsShelter",
+          "UI/SelectionPanel/Controls/LabourUnion",
+          "UI/SelectionPanel/Controls/Mourge",
+          "UI/SelectionPanel/Controls/MultipleCitizens",
+          "UI/SelectionPanel/Controls/NoTroublemakers",
+          "UI/SelectionPanel/Controls/Panopticon",
+          "UI/SelectionPanel/Controls/PassiveEffects",
+          "UI/SelectionPanel/Controls/Patients",
+          "UI/SelectionPanel/Controls/PenalColony",
+          "UI/SelectionPanel/Controls/PeopleWorkingConditions",
+          "UI/SelectionPanel/Controls/PeoplesMilitia",
+          "UI/SelectionPanel/Controls/PlaceForCitizens",
+          "UI/SelectionPanel/Controls/PlacesWithPassiveEffects",
+          "UI/SelectionPanel/Controls/Plaster",
+          "UI/SelectionPanel/Controls/PointOfInterestDetails",
+          "UI/SelectionPanel/Controls/Prisoners",
+          "UI/SelectionPanel/Controls/Production",
+          "UI/SelectionPanel/Controls/PublicHouseCustomers",
+          "UI/SelectionPanel/Controls/RepairStation",
+          "UI/SelectionPanel/Controls/Research",
+          "UI/SelectionPanel/Controls/Residents",
+          "UI/SelectionPanel/Controls/Resource",
+          "UI/SelectionPanel/Controls/ResourceDepot",
+          "UI/SelectionPanel/Controls/ResourceDropOffPoint'",
+          "UI/SelectionPanel/Controls/ResourceDropOffPoint",
+          "UI/SelectionPanel/Controls/ResourceExtraction",
+          "UI/SelectionPanel/Controls/ResourceGathering",
+          "UI/SelectionPanel/Controls/ResourceSource",
+          "UI/SelectionPanel/Controls/ResourcesTransport",
+          "UI/SelectionPanel/Controls/ResoureDepotList",
+          "UI/SelectionPanel/Controls/RestoredResources",
+          "UI/SelectionPanel/Controls/Safe",
+          "UI/SelectionPanel/Controls/SelectionSize",
+          "UI/SelectionPanel/Controls/SettlementControlBuilding",
+          "UI/SelectionPanel/Controls/ShrineDetails",
+          "UI/SelectionPanel/Controls/SnowPit",
+          "UI/SelectionPanel/Controls/SocietyInfo",
+          "UI/SelectionPanel/Controls/SoulKitchen",
+          "UI/SelectionPanel/Controls/SteamHub",
+          "UI/SelectionPanel/Controls/TechnologyResearch",
+          "UI/SelectionPanel/Controls/TransportTimetable",
+          "UI/SelectionPanel/Controls/Troublemakers",
+          "UI/SelectionPanel/Controls/Unsafe",
+          "UI/SelectionPanel/Controls/Upgrade",
+          "UI/SelectionPanel/Controls/Upkeep",
+          "UI/SelectionPanel/Controls/VentilationPlant",
+          "UI/SelectionPanel/Controls/VentilationPlantAffectedBuildingsPanel",
+          "UI/SelectionPanel/Controls/VisitorsDetails",
+          "UI/SelectionPanel/Controls/WorkRigor",
+          "UI/SelectionPanel/Controls/WorkRigorInfo",
+          "UI/SelectionPanel/Controls/Workers",
+          "UI/SelectionPanel/Tabs",
+          "UI/Tables",
+          "UI/Tooltips/Buildings",
+          "UI/Tooltips/CitizenTable",
+          "UI/Tooltips/Construction",
+          "UI/Tooltips/ConvictsEfficency",
+          "UI/Tooltips/Difficulty",
+          "UI/Tooltips/Discontent",
+          "UI/Tooltips/Efficency",
+          "UI/Tooltips/Employment",
+          "UI/Tooltips/Expedition",
+          "UI/Tooltips/ForeCasting",
+          "UI/Tooltips/GeneratorRepairCenter",
+          "UI/Tooltips/Hope",
+          "UI/Tooltips/Improvements",
+          "UI/Tooltips/Intro",
+          "UI/Tooltips/LastMinute",
+          "UI/Tooltips/MainScreenButtons",
+          "UI/Tooltips/NamingTheCity",
+          "UI/Tooltips/Needs",
+          "UI/Tooltips/Population",
+          "UI/Tooltips/Temperature",
+          "UI/Tooltips/TimePanel",
+          "UI/Tooltips/ToxicGases",
+          "UI/Tooltips/Trackers",
+          "UI/Tooltips/WorkPanel",
+          "UI/Trackers",
+          "UI/WorldMapSelectionPanel",
+          "Upgrades/Heater",
+          "Upgrades/PrefabConstructionOptimisation",
+          "Upgrades/Radiator",
+          "Upgrades/WasteRecycling"
         ],
         "specialSceneDecisionGate": {
           "path": "localization/locales/th/special-cases/decisions.json",
@@ -14485,6 +14808,75 @@
           "preservedPhysicalStringIdentities": 27099,
           "scope": "In-memory original executable patch and fixed-slot read-back. The game was not installed or exercised. Public semantics and Thai glyph layout still require review."
         }
+      },
+      "editorial": {
+        "preflight": {
+          "manifest": {
+            "path": "dist/th-semantic-preflight-20261117/manifest.json",
+            "sha256": "84db50d4d8a2d8e2382d89c0863443d6113c4316b1d11b7c79c1bdca72f54816"
+          },
+          "pendingIndependentReview": true,
+          "records": 23479,
+          "outputs": {
+            "paired-corpus.jsonl": {
+              "sha256": "38be96263344eed5b0e385ebcaf848dec7a8b16019717d4091dff5ef1057fa48",
+              "bytes": 19360784
+            },
+            "packet-index.json": {
+              "sha256": "0a8cd9f24e9f503c368915ad5775df0b966b5e264f7dd7441468e422760d188b",
+              "bytes": 697058
+            },
+            "mandatory-regressions.json": {
+              "sha256": "81413ca6b8c57a001815199b3b9ca6126f8865217d31a47b3606a2ff2c2251ff",
+              "bytes": 235780
+            },
+            "glossary-th.json": {
+              "sha256": "41314996a77d442d8a1fba84967c3b43030b0d0601896c15caddf3b0345d5e67",
+              "bytes": 96516
+            }
+          },
+          "rebuild": {
+            "path": "dist/th-draft-119e-reproduced/verification.json",
+            "sha256": "2cd773ed4394c7508932ba85037a4fc064731770c51a0ebf8c10ed2245e30b1a"
+          },
+          "commands": [
+            "python3 -B tools/build_th_draft.py --output dist/th-draft-119e-corrected",
+            "python3 -B tools/build_th_draft.py --output dist/th-draft-119e-reproduced",
+            "python3 -B tools/prepare_th_review_bundle.py --output dist/th-semantic-preflight-20261117 --build-receipt dist/th-draft-119e-corrected/verification.json --rebuild-receipt dist/th-draft-119e-reproduced/verification.json"
+          ],
+          "negativeControl": "A valid but differently worded first LANG build and the valid reproduced LANG were rejected at receipt comparison before any output path was created.",
+          "scope": "Byte-identical rebuilds and round trips, exact ordered IDs and all protected syntax, reviewed glossary and roster hashes, all eleven source cases, verified native source and patches, and the pinned package font and license inputs. The final glyph set, package and runtime remain separate checks."
+        },
+        "totalRequiredUnits": 23479,
+        "semanticCoverageCredited": 70,
+        "semanticLangReviewed": 66,
+        "semanticNativeReviewed": 4,
+        "mandatoryRegressionUnits": 4176,
+        "reviewReceipts": [
+          {
+            "path": "localization/locales/th/audit/semantic-20261117/001-blueprints-beacon-buildings-and-native.json",
+            "sha256": "4ae24bfc5e0f3eca21876969752b76e5f6fa20d97c2a64a29051deecb3469145",
+            "langReviewed": 66,
+            "nativeReviewed": 4,
+            "regressionsReviewedInScope": 10
+          }
+        ],
+        "findingsRecorded": 2,
+        "knownTermConsistencyCandidates": [
+          {
+            "glossaryId": "frostpunk-steel",
+            "sourceIds": [
+              "english.lang:5",
+              "english.lang:7",
+              "english.lang:10",
+              "english.lang:11",
+              "english.lang:16",
+              "english.lang:18",
+              "english.lang:21693"
+            ],
+            "reason": "The approved processed resource term is longer than the current standalone label at 21693. Review its variant-bearing consumers and distinguish it from iron ore or glossary-approved building names."
+          }
+        ]
       }
     },
     "vi": {

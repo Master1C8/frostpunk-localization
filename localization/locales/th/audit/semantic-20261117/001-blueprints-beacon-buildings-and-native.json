@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "locale": "th",
+  "reviewer": {
+    "provider": "openai",
+    "name": "gpt-6.1-sol",
+    "reasoning": "high"
+  },
+  "reviewKind": "Coordinator paired semantic audit, partial coverage",
+  "modelVerificationTurnId": "01a1e85a-3aee-7b30-953a-4f0df1e65624",
+  "manifest": {
+    "path": "dist/th-semantic-preflight-20261117/manifest.json",
+    "sha256": "84db50d4d8a2d8e2382d89c0863443d6113c4316b1d11b7c79c1bdca72f54816"
+  },
+  "targetLangSha256": "db154be3ebec4c69eb8bc678fba6f48f35b227ab7583fbc7460d7e498a72a326",
+  "nativeDraftSha256": "c61951e6bf0392e2d27923e0d9026575692e49919479163a8dd762f8b7f94ba3",
+  "ranges": [
+    {
+      "first": 0,
+      "last": 65
+    }
+  ],
+  "nativeContexts": [
+    {
+      "id": "native.__ustring:20364802",
+      "context": "Read the dilemma prefix with positive numerals 1 and 21 and compare the site-count wording at 607. The statically appended count follows the stored colon and space. No live presentation was exercised."
+    },
+    {
+      "id": "native.__ustring:20365028",
+      "context": "The generic panel-result label covers the documented null and empty fallback cases. The Thai result label fits the slot and avoids implying that the player is being invited to submit comments."
+    },
+    {
+      "id": "native.__ustring:20365152",
+      "context": "The exact three-unit 24h display retains its conventional meaning. The related long LANG displays at 13416 and 23385 use a Thai hour abbreviation or full unit and fit their own text contracts."
+    },
+    {
+      "id": "native.__ustring:20365682",
+      "context": "Compared the nine typed fallback selections with the five bound LANG templates at 21603, 21631, 21642, 21646 and 21648. The short Thai marker denotes a failed lookup, as shown by the unresolved-entry branches, in each entity, destination, expedition and resource position. The two absent compiled default keys remain original-source questions."
+    }
+  ],
+  "langReviewed": 66,
+  "nativeReviewed": 4,
+  "regressionsReviewedInScope": 10,
+  "reviewedIdsSha256": "ec52009a6879609c06912fdc0e8f37de05b20a25ab1abfa7c66be0d6de9f4cc1",
+  "reviewedPairedRowsSha256": "add1dd89cf4085028a81b19acb5a8b36c87ffd29db25114ce0aa7bf4afd55bcc",
+  "findings": [
+    {
+      "id": "english.lang:20",
+      "reason": "The drill exposes ice-covered trees. The current wording only says it makes them visible and does not convey uncovering them.",
+      "proposal": "ใช้เทคโนโลยีไอน้ำขั้นสูงเปิดชั้นน้ำแข็งที่คลุมต้นไม้อยู่ ให้ไม้ได้สูงสุด {Count} ต่อวันทำงานปกติ",
+      "sourceUtf16Sha256": "cff2451fb16085151f346bf82cf7ae345c9128ec949d0df58b1045ff0537313c",
+      "reviewedTargetUtf16Sha256": "6d1149bdacd4cca563d6af1f26301a29fd8b7da9ce63e9680de72967d11a2e7b"
+    },
+    {
+      "id": "english.lang:29",
+      "reason": "Use the status of losing sight of the object seen from the Beacon. The Thai verb currently lacks a natural complement and makes the tower itself the observer.",
+      "proposal": "คลาดสายตาจากสิ่งที่หอสัญญาณพบ",
+      "sourceUtf16Sha256": "d1cdf2ac8acff4c47fb933071a22849534d442d30d316a77b4aa3dc3ed84dc9e",
+      "reviewedTargetUtf16Sha256": "d1e342f01a5efba41928e4b4546829968ecf8bbebd164166e5aa5798c9549d44"
+    }
+  ],
+  "dependencyCandidates": [
+    {
+      "glossaryId": "frostpunk-steel",
+      "sourceIds": [
+        "english.lang:5",
+        "english.lang:7",
+        "english.lang:10",
+        "english.lang:11",
+        "english.lang:16",
+        "english.lang:18",
+        "english.lang:21693"
+      ],
+      "reason": "The approved processed resource term is longer than the current standalone label at 21693. Review its variant-bearing consumers and distinguish it from iron ore or glossary-approved building names."
+    }
+  ],
+  "boundary": "Read all listed pairs once, plus the native contextual bindings. Findings are proposed for the semantic correction batch. Native runtime remains unverified."
+}
