@@ -1,0 +1,681 @@
+{
+  "schemaVersion": 1,
+  "locale": "th",
+  "reviewer": {
+    "provider": "openai",
+    "name": "gpt-6.1-sol",
+    "reasoning": "high"
+  },
+  "reviewKind": "Coordinator paired semantic audit, partial coverage",
+  "modelVerificationTurnId": "01a1e8a4-331b-7e21-a703-ffeb39883423",
+  "manifest": {
+    "path": "dist/th-semantic-preflight-20261117/manifest.json",
+    "sha256": "84db50d4d8a2d8e2382d89c0863443d6113c4316b1d11b7c79c1bdca72f54816"
+  },
+  "targetLangSha256": "db154be3ebec4c69eb8bc678fba6f48f35b227ab7583fbc7460d7e498a72a326",
+  "nativeDraftSha256": "c61951e6bf0392e2d27923e0d9026575692e49919479163a8dd762f8b7f94ba3",
+  "ranges": [
+    {
+      "first": 9335,
+      "last": 9865
+    }
+  ],
+  "nativeContexts": [],
+  "langReviewed": 531,
+  "nativeReviewed": 0,
+  "reviewedIdsSha256": "465715c5c89b3116fa5caf321b21d64d7bb81e97dcc562110dfb6b53e60aad81",
+  "reviewedPairedRowsSha256": "0ec8de57683f2c2690014b1c04b312a6a69d334095c4d2567cefb396f45f2d8f",
+  "regressionsReviewedInScope": 11,
+  "findings": [
+    {
+      "id": "english.lang:9359",
+      "reason": "The location was intended for other people. Keep that intended ownership, without narrowing it to what was built for an expected visitor.",
+      "proposal": "กัปตัน ประชากรในเมืองของเราครบ 100 คนแล้ว ทุกวันมีคนของเราได้กลับมาพบกันมากขึ้นเรื่อย ๆ\n\nแม้ที่นี่ไม่ได้เตรียมไว้สำหรับพวกเรา แต่มันกำลังกลายเป็นบ้านของพวกเรา",
+      "sourceUtf16Sha256": "aabc8bf8f5d33e5070b645c5769e976ae49807ee896e1b080d456bfa87b38eb4",
+      "reviewedTargetUtf16Sha256": "f5718e7342937607cf1acb808ac638f051f0511a39f6b11388f74a19c46ad293"
+    },
+    {
+      "id": "english.lang:9420",
+      "reason": "Use the approved wording for frostbite without adding the medically narrower implication of a visible wound.",
+      "proposal": "คนกลุ่มนี้ทั้งอ่อนล้าและบาดเจ็บจากความเย็นจัด เพราะเจอพายุหิมะรุนแรง เมื่อไม่มีแสงหอสัญญาณนำทาง เพื่อนบางคนจึงหลงหายไป",
+      "sourceUtf16Sha256": "2af27c865ccfdabae4fa2e187a8e8c971c98fc5f105c06a1d54cc71a9306a18d",
+      "reviewedTargetUtf16Sha256": "29a35382f1c0b520e467124ed7036d58c76ad8c9ea2c1efaeb2f5314fc8fd18d"
+    },
+    {
+      "id": "english.lang:9473",
+      "reason": "The speaker accuses the lords of coming to seize what belongs to the refugees. Keep the accusation and remove the awkward repeated noun.",
+      "proposal": "กัปตัน กรรมกรคนหนึ่งของเราเมาแล้วตะโกนเรื่องเหลวไหลเกี่ยวกับเหล่าขุนนาง ทำให้ผู้คนกลัว\n\n“เหล่าขุนนางมากับเรือลำนั้น! คอยดูเถอะ! พวกมันมากับไอ้ลอร์ดเครเวนเพื่อมาแย่งสิ่งที่เป็นของเราไป!” ",
+      "sourceUtf16Sha256": "25b393a1135c1f69679c586109c1208198084122b47879d70642722021213a48",
+      "reviewedTargetUtf16Sha256": "26b64efe31313fcebc80010291a911fc83406b2ab29381e80012f3698a263ff6"
+    },
+    {
+      "id": "english.lang:9485",
+      "reason": "The narrator expects the approaching people to have to beg. Preserve the urgency of that prediction and the uncertainty about their supplies.",
+      "proposal": "กัปตัน เหล่าขุนนางใกล้มาถึงแล้ว พวกเขามากันเยอะ แต่ดูน่าเวทนา ดูเหมือนไม่ได้เอาเสบียงอาหารมาด้วย\n\nเมื่อมาถึงเมืองในอีกไม่กี่ชั่วโมง พวกเขาจะไม่มีทางเลือกนอกจากวิงวอนขอความช่วยเหลือจากเรา ท่านจะต้องตัดสินชะตาของพวกเขา…",
+      "sourceUtf16Sha256": "757ef9875d307b89d58998510a598d2e2688263ee41d7dfe7e2729ba48828045",
+      "reviewedTargetUtf16Sha256": "4c735c17c706f730a8d7cecea3380205f68bf56e71093ecaa806e416f066b850"
+    },
+    {
+      "id": "english.lang:9506",
+      "reason": "The narrator puts the current group at at least one hundred. The size of the group still coming remains unspecified.",
+      "proposal": "กัปตัน เหล่าขุนนางมาถึงแล้ว พวกเขาอดอยาก มีอย่างน้อยหนึ่งร้อยคน ตั้งหนึ่งร้อยคน! และยังมีคนกำลังตามมาอีก พวกเขาวิงวอนให้เราเปิดทางให้เข้า แต่ถ้ารับไว้ เราก็ต้องแบ่งเสบียงอาหารให้และหาที่พักให้พวกเขา",
+      "sourceUtf16Sha256": "7d02ca21797e733ca2881a613fc74271180565913ae06ee9a403d2c3528a6fba",
+      "reviewedTargetUtf16Sha256": "223c3afe2370f6899d00eb755c6c96c29733839d46f40465b77437a3dab05c7d"
+    },
+    {
+      "id": "english.lang:9560",
+      "reason": "The speakers demand the larger ration allocation. Preserve the strident voice and both exact quantities.",
+      "proposal": "กัปตัน คนของเราบางคนโกรธแค้นที่ท่านให้เสบียงอาหาร 10 ส่วนแก่เหล่าขุนนางที่อดอยาก\n\n“นี่มันเหมือนตอนอยู่ลอนดอนไม่มีผิด! พวกเราทำงานหนักกว่าจะได้อาหารนี้มา แล้วพวกนั้นทำอะไรถึงสมควรได้กิน? ไม่ได้ทำอะไรเลย! ท่านให้พวกขุนนาง 10 ส่วน พวกเราที่เหลือเรียกร้องให้ได้ 100 ส่วน!”",
+      "sourceUtf16Sha256": "a638a03ce9807dd09d24fa68187b9794dfdd3c21a1851d137e0c46dead5aeeab",
+      "reviewedTargetUtf16Sha256": "07829378d253efb1edda83986463364af0e24c71c4efbe4c0b658467ca2e1041"
+    },
+    {
+      "id": "english.lang:9677",
+      "reason": "Craven is at the mercy of the townspeople, with no stated promise of mercy. Preserve the same wording in both arrival variants.",
+      "proposal": "ขุนนางไม่กี่คนต้อนเด็กกลุ่มใหญ่เข้ามาในเมือง ลอร์ดเครเวนอยู่ด้วย เขามองไปรอบ ๆ ด้วยความกลัวอย่างเห็นได้ชัด เขาสูญเสียอำนาจทั้งหมดแล้ว และชะตาของเขาอยู่ในมือคนของเรา\n\nเด็ก ๆ เงียบผิดปกติ “ส่วนใหญ่เป็นเด็กกำพร้า” ขุนนางคนหนึ่งที่พาพวกเขามาบอก",
+      "sourceUtf16Sha256": "77b06fd2d2215749d24f073d0028c34a59e1832bbd81a5c85b3db86542cc9d7f",
+      "reviewedTargetUtf16Sha256": "eb396f338abb068016be4b8583b186717860d563260dd19daa95611bfb63ea30"
+    },
+    {
+      "id": "english.lang:9681",
+      "reason": "Craven is at the mercy of the townspeople, with no stated promise of mercy. Preserve the same wording in both arrival variants.",
+      "proposal": "ขุนนางไม่กี่คนต้อนเด็กกลุ่มใหญ่เข้ามาในเมือง ลอร์ดเครเวนอยู่ด้วย เขามองไปรอบ ๆ ด้วยความกลัวอย่างเห็นได้ชัด เขาสูญเสียอำนาจทั้งหมดแล้ว และชะตาของเขาอยู่ในมือคนของเรา\n\nเด็ก ๆ เงียบผิดปกติ “ส่วนใหญ่เป็นเด็กกำพร้า” ขุนนางคนหนึ่งที่พาพวกเขามาบอก",
+      "sourceUtf16Sha256": "77b06fd2d2215749d24f073d0028c34a59e1832bbd81a5c85b3db86542cc9d7f",
+      "reviewedTargetUtf16Sha256": "eb396f338abb068016be4b8583b186717860d563260dd19daa95611bfb63ea30"
+    },
+    {
+      "id": "english.lang:9714",
+      "reason": "The unrepentant speaker retrospectively justifies the act he already carried out. Preserve his agency and the self-justification.",
+      "proposal": "กัปตัน เราจับชายที่เผาบ้านขุนนางได้แล้ว เขาเป็นคนของเราเองและไม่สำนึกผิด\n\n“ฉันทำสิ่งที่ต้องทำไปแล้ว เราต้องกำจัดพวกขุนนาง พวกมันไม่ควรอยู่ที่นี่”",
+      "sourceUtf16Sha256": "d34fb2a355472e6d51999359020fd960437b55da778e15fe063b996b14668c4c",
+      "reviewedTargetUtf16Sha256": "4f57d95108373823f27c80c5f6d01c15e5c422ae2f654ae6bab1c3ead28b0efe"
+    },
+    {
+      "id": "english.lang:9722",
+      "reason": "The narrator predicts violence if unresolved conflict descends into lawlessness. Keep the outcome in the same conditional chain.",
+      "proposal": "กัปตัน คนของเรามารวมตัวกันรอบเครื่องกำเนิดความร้อน พวกเขากำลังพูดต่อต้านการให้คนชาติตระกูลสูงมาอยู่ในเมืองของเรา\n\nอารมณ์กำลังเดือดพล่าน ถ้าเราไม่คลี่คลายความขัดแย้ง เมืองอาจตกอยู่ในภาวะไร้ขื่อแป… จนลงเอยด้วยความรุนแรงในที่สุด",
+      "sourceUtf16Sha256": "32a8ec2d0c0687ee064abf603701c1f829db785af7cabd9610f4b0060301ab20",
+      "reviewedTargetUtf16Sha256": "6358312c3367af49c0b9bbf7d8068415a040ff1c2e5cc10110dc14f561002d43"
+    },
+    {
+      "id": "english.lang:9786",
+      "reason": "Attribute the asserted direction of flight to townspeople. The source does not say they claim to have seen it personally.",
+      "proposal": "กัปตัน มีอาหารบางส่วนถูกขโมยจากโรงครัว คนของเราอ้างว่าหัวขโมยวิ่งหนีไปทางค่ายขุนนาง\n\n“พวกขุนนางไม่มีวันเปลี่ยน มันจะหาทางเกาะเรากินตลอด มันก็แค่พวกปรสิต!”",
+      "sourceUtf16Sha256": "3f3aa998fcceb3d3dbc8ecf7bc90ce2dfffc8e8fa00bd64a5d3dbc2d35c66724",
+      "reviewedTargetUtf16Sha256": "c1032e80326200687bab322819491dc3161df623925d206ded691a87bdaabfde"
+    },
+    {
+      "id": "english.lang:9812",
+      "reason": "Use the named central Stockpiles after the actual raid. Keep this separate from the suspicion in the Cookhouse and the later recovered goods.",
+      "proposal": "กัปตัน เหล่าขุนนางบุกปล้นคลังเสบียงกลางของเรา! พวกเขากำลังมุ่งหน้าไปยังค่ายพร้อมเสบียงที่ขโมยมา ",
+      "sourceUtf16Sha256": "58247f613da808f8bbb745fc9e886f53b48e7c77fec54dfa91aceaf5886670cd",
+      "reviewedTargetUtf16Sha256": "ed049e3f7bcd0155f958304813a59ae2dc37a5548b960f5eb273daa8af88d7ce"
+    },
+    {
+      "id": "english.lang:9813",
+      "reason": "Use the same central Stockpiles label as the report and capture outcome.",
+      "proposal": "เหล่าขุนนางปล้นคลังเสบียงกลาง",
+      "sourceUtf16Sha256": "c08bbe16b097e21ba7ef2f136743a8ea9adec2ed1a84e53ab49b187617bae59c",
+      "reviewedTargetUtf16Sha256": "30e718ef9d821ee398ba9a79a28eb81259b2d08bafd36f76463b8e6b525660eb"
+    },
+    {
+      "id": "english.lang:9828",
+      "reason": "Use the same central Stockpiles label as the raid report. Retain the completed arrest and recovery.",
+      "proposal": "กัปตัน ยามของเราจับขุนนางที่ปล้นคลังเสบียงกลางและเอาของที่ถูกขโมยคืนมาได้แล้ว เราควรทำอย่างไรกับพวกหัวขโมย?",
+      "sourceUtf16Sha256": "1df692b36e46a7f6f37dbbf7e7823d8bc0a7e0fa7ab050852731c0b6ff9fc404",
+      "reviewedTargetUtf16Sha256": "4e73100f27fd9d54823728f70b202d608db2da02959bf65af0853f147e260049"
+    },
+    {
+      "id": "english.lang:9851",
+      "reason": "The reply justifies a completed collective action. Use one wording across all three ending occurrences.",
+      "proposal": "เราทำสิ่งที่ต้องทำไปแล้ว",
+      "sourceUtf16Sha256": "a0796508a1e62ecacf235e3b74b505b3ca377ead19b6b1bf564f745345b6f52f",
+      "reviewedTargetUtf16Sha256": "e602f70a1c5d868c64cbb6e6b897c8389d62a8ef714bd9464277d2d58c76e93a"
+    },
+    {
+      "id": "english.lang:9855",
+      "reason": "The reply justifies a completed collective action. Use one wording across all three ending occurrences.",
+      "proposal": "เราทำสิ่งที่ต้องทำไปแล้ว",
+      "sourceUtf16Sha256": "a0796508a1e62ecacf235e3b74b505b3ca377ead19b6b1bf564f745345b6f52f",
+      "reviewedTargetUtf16Sha256": "e602f70a1c5d868c64cbb6e6b897c8389d62a8ef714bd9464277d2d58c76e93a"
+    },
+    {
+      "id": "english.lang:9863",
+      "reason": "The reply justifies a completed collective action. Use one wording across all three ending occurrences.",
+      "proposal": "เราทำสิ่งที่ต้องทำไปแล้ว",
+      "sourceUtf16Sha256": "a0796508a1e62ecacf235e3b74b505b3ca377ead19b6b1bf564f745345b6f52f",
+      "reviewedTargetUtf16Sha256": "e602f70a1c5d868c64cbb6e6b897c8389d62a8ef714bd9464277d2d58c76e93a"
+    },
+    {
+      "id": "english.lang:9864",
+      "reason": "The townspeople tried to reconcile with the lords across a social divide. Preserve that wider conflict and the imposed new order that follows.",
+      "proposal": "เราพยายามคลี่คลายความขัดแย้งระหว่างเรากับเหล่าขุนนาง แต่สุดท้ายก็ทำไม่ได้ เราจึงต้องจัดระเบียบสังคมขึ้นใหม่ ตอนนี้เราเป็นนาย ส่วนเหล่าขุนนางเป็นคนรับใช้เรา\n\nบางทีความไม่ไว้ใจกันอาจทำให้ความคิดเรื่องความเท่าเทียมไร้ทางสำเร็จมาตั้งแต่ต้น ไม่ว่าอย่างไร ตอนนี้เราไม่ได้เป็นหนึ่งเดียวกัน และอาจไม่มีวันเป็น",
+      "sourceUtf16Sha256": "b432800539c987a8c90542c9ed3b375ead1361203888b81af6e935cbcfc4451b",
+      "reviewedTargetUtf16Sha256": "9fa2b31e5842f087637b1a1a08fa669eff0c4243bf9f2dc072c920fb9c9401eb"
+    }
+  ],
+  "completeGroups": [
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[0]E: Intro",
+      "records": 3,
+      "orderedIdsSha256": "84c0c2422ee140633ef8bbeeccba145940e9311ec360ae40de2e3ced77c80a6d"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[1][OurPeople] E: Save Refugees - Most we saved",
+      "records": 4,
+      "orderedIdsSha256": "1ea9f388bb3bd3eb7aacddd368761ae972d359131ffcb9ed6eefe3667a0e73a7"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[1][OurPeople] E: Save Refugees - Not enough",
+      "records": 4,
+      "orderedIdsSha256": "896fd15d1e5f7db1a6ff04cedfc9c4c7a4625995fe5899c2daca7f9803c81df4"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[1][OurPeople] E: Save Refugees - We saved all",
+      "records": 5,
+      "orderedIdsSha256": "09226603f50fee2e4bfafc3f9207da163ad4333130b25e3516bf12c532b09b7a"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[1][OurPeople] S: Build Beacon",
+      "records": 5,
+      "orderedIdsSha256": "72aa97ca8e1821a41f7e5a344068188eaf7ec43bb3036b4536b21cefd4060f60"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[1][OurPeople] S: Population over 100",
+      "records": 5,
+      "orderedIdsSha256": "7131f5f6de3c9e6fa6453750242756b634fe01ab2b1a66e6e6ffb1ebca5dfaf3"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[1][OurPeople] S: Population over 200",
+      "records": 5,
+      "orderedIdsSha256": "c10e651aa02660b62374d499b7ef20b41c01b63eb31cde71b3610ef04a5c1c56"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[1][OurPeople] S: Rescue refugees consequence - fail",
+      "records": 5,
+      "orderedIdsSha256": "e5c71108db2297888f60ec143b9143edf98a0699c99f70fa0092ec3a2d58a86b"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[1][OurPeople] S: Rescue refugees consequence - mixed",
+      "records": 4,
+      "orderedIdsSha256": "acc6112180065cf272ce27e492bc85e193bcf76b5eb6170ec4630b6b3e78c728"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[1][OurPeople] S: Rescue refugees consequence - success",
+      "records": 5,
+      "orderedIdsSha256": "29d609fa68da0395081193d08c533265ff1252e5bbab49f8c92eede7c87a122c"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[1][OurPeople] S: Survivors - Black Spire",
+      "records": 5,
+      "orderedIdsSha256": "7f7795c4605795bf41c7a04771f1519de3d0d24c3af477e113acd2b0eeb455ff"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[1][OurPeople] S: Survivors - Missing Children",
+      "records": 5,
+      "orderedIdsSha256": "85cf9419529bad23369caa7f4745af81f758adbf0465e47739a92955040a18fd"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[1][OurPeople] S: Survivors - White Pass",
+      "records": 5,
+      "orderedIdsSha256": "ad5c18950bb4194db22d5a2ae83b8ef45a8713358b41698e425adf6072f0438a"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[1][OurPeople] S: Survivors01",
+      "records": 5,
+      "orderedIdsSha256": "989b3c10014d766c5e4afcb2b31be7116ddd20421a2539454926f470752933fc"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[1][OurPeople] S: Survivors02",
+      "records": 4,
+      "orderedIdsSha256": "de90139cd33b1ea7bccf1d5dc7ee53ae0f863685d9aa21297b0cb522fc776872"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[1][OurPeople] S: Survivors03 - noBeacon",
+      "records": 5,
+      "orderedIdsSha256": "81c685f8a6aebec49aedba967ca69b0485fa4faba83186ba1e4196216ea7d461"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[1][OurPeople] S: Survivors03",
+      "records": 4,
+      "orderedIdsSha256": "6559f3e23011318aba586d294b4357f14cbd81199d93bfaf6906a2b183eb46d4"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[1][OurPeople] S: Survivors04 - MissingChildren",
+      "records": 4,
+      "orderedIdsSha256": "330ff046ce00b1bfde40d1082df7e7c2dc6617993fe17c985af7f400b550784b"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[1][OurPeople] S: Survivors05 - noBeacon",
+      "records": 5,
+      "orderedIdsSha256": "cd5db0557c49672aada4c5df7e40c221c175666ffcc7c8d04e876101e7d7b4c7"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[1][OurPeople] S: Survivors05",
+      "records": 4,
+      "orderedIdsSha256": "4969795bf79f5a7330801b430afb5553d362fa040da9066e94d60f13e6f97acf"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[1][OurPeople] S: Survivors06 - UnknowShip- noBeacon",
+      "records": 4,
+      "orderedIdsSha256": "9649a00d4775ba5169eae1ce44dba4ac2e7e84ba5737abe2ef51547c000de66b"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[1][OurPeople] S: Survivors06 - UnknowShip",
+      "records": 4,
+      "orderedIdsSha256": "38538bc843e044d51876116e9d168cac6f766ca60868fccea33c3dfd7d9ea741"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[1][OurPeople] S: Survivors07 - LostRefugees-noBeacon",
+      "records": 4,
+      "orderedIdsSha256": "a0cd723c303cfe9230ecc6840265e9e2232933910ac159d2fe34e423c7afc235"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[1][OurPeople] S: Survivors07 - LostRefugees",
+      "records": 4,
+      "orderedIdsSha256": "2ef199fb44bb880b2a6bc193f95f04c7f382ef13ebfecdec0a32f2622e37d216"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[1][OurPeople] S: Survivors08 - noBeacon",
+      "records": 5,
+      "orderedIdsSha256": "059761e6d5f7cc59b33a9a91e169fe2c1ea1da57683d2988bdb74f9eb4cf190b"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[1][OurPeople] S: Survivors08",
+      "records": 4,
+      "orderedIdsSha256": "17c8344923612db2ca068417b88da6d1b7f88a6fb95c94b9cf0c681bdf410acf"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[1][OurPeople] S: Survivors09 - BlackSpire-noBeacon",
+      "records": 4,
+      "orderedIdsSha256": "b43b29dd78a96e1895ab56ae0918ebf2901d92ddb29e6ca67796823f5b1a101d"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[1][OurPeople] S: Survivors09 - BlackSpire",
+      "records": 4,
+      "orderedIdsSha256": "a7a59caad1f22fc9d1b1103bcddebb47554aae13d1a8bb30b1e1a4b7c0358a5d"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[1][OurPeople] S: Survivors10 - noBeacon",
+      "records": 4,
+      "orderedIdsSha256": "feab6261c814261ae5003afbb2891594b5142c66e5c94fd7afe7e6a75717c7e2"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[1][OurPeople] S: Survivors10",
+      "records": 4,
+      "orderedIdsSha256": "53a4a599892a67fd726ffff5b7e226fc4d17c6fed0cee5e65512cdb60de202ce"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[2][Strangers] 01 S: Rumors - Drunkman",
+      "records": 8,
+      "orderedIdsSha256": "1d78c6ca7010f5c6f10669d6585aff7bc0b9f07736f256aa2de0b0c9fb845e1a"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[2][Strangers] 02 E: Seen from beacon",
+      "records": 4,
+      "orderedIdsSha256": "f70a1eb05a1e7be129bcec098af715618c6109cfc2b7b294a8b337df4ae64549"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[2][Strangers] 03 S: Lords are unarmed",
+      "records": 4,
+      "orderedIdsSha256": "af20c98afe75276c6f1d73dd842e9cb9d52dcd30544fde4c266ab181896ab6c8"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[2][Strangers] 04 S: They are approaching",
+      "records": 4,
+      "orderedIdsSha256": "571fd21f441c86229cf03bf683548102143973016b75e9bbbb6d31edb6650398"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[3][Lords] S: Bring Lords to the City",
+      "records": 8,
+      "orderedIdsSha256": "a30f9397ed303c6bcb5b1279686d8d0d555a22228d6245b8d29a167b328fac9b"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[3][Lords] S: Radio Mast",
+      "records": 4,
+      "orderedIdsSha256": "0e37865cab7cb37eb7882316747d1e098f1f1d0dedb1fb508fc9248f44d0a22f"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[3a][Lords] E: Lords01 - HUNGER",
+      "records": 9,
+      "orderedIdsSha256": "3d34a44db1b5d2573258fa4411ebddb7627cb43ca0366d627440d561151de00f"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[3a][Lords] S: Before Sick Lords - no quest",
+      "records": 4,
+      "orderedIdsSha256": "a7fe7b5812de0595d23821a2f2abf276f74cf93ef56d879019fde6bd963bd0e7"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[3a][Lords] S: Before Sick Lords - quest failed",
+      "records": 4,
+      "orderedIdsSha256": "273761db0dd826fe9d985620c880edcdf59b9a9dbf5698a135c7b2eccc77d7e7"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[3a][Lords] S: Before Sick Lords - quest success",
+      "records": 4,
+      "orderedIdsSha256": "fe8302f1028ca6fcac76365262d100ff176f3ff82c8ff8a7b2b48e78d5509b97"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[3a][Lords] S: Lord Estabilished Camp1",
+      "records": 5,
+      "orderedIdsSha256": "aaae0441533e238eb757755d2b1791df23765198ad550c8d7245dfecfc1058cd"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[3a][Lords] S: More lords spotted1",
+      "records": 4,
+      "orderedIdsSha256": "cce53ffb275aa6bb22c8801ce6e65e0faec8851720f19348b5b9ca71cb7e017f"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[3a][Lords] S: Old Habits - go to work",
+      "records": 4,
+      "orderedIdsSha256": "5b272f46843c48af55f40f3894aa5227b3dcc0afcb81eaf25e6b0ca8899af9d4"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[3a][Lords] S: Old Habits - one day rest",
+      "records": 4,
+      "orderedIdsSha256": "f9b31cbfe12197dd3be0c7d5384a3f499470690b6d67a6e4b245c901950e97ad"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[3a][Lords] S: Old Habits",
+      "records": 7,
+      "orderedIdsSha256": "70dafc6af9ed66c016d8bbaf2194c7ffea46032878df3e36d620cf61cb7a5d02"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[3a][Lords] S: Starving lord - begin",
+      "records": 10,
+      "orderedIdsSha256": "31d37fe58147ab4a65babd111505ed42546249a11e769740887c7c175ac3f06e"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[3a][Lords] S: Starving lord2 - food for all",
+      "records": 8,
+      "orderedIdsSha256": "3cf4069c4dde339f726eb44cceafb027d8b55e37452d083f3f86032e68cf77bd"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[3a][Lords] S: Starving lord2 - food only for him",
+      "records": 4,
+      "orderedIdsSha256": "79869dd7196bc2e9e034047da4086533f26ecc64e27fad4c77cefe2901d9c234"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[3a][Lords] S: Starving lord2 - no food",
+      "records": 13,
+      "orderedIdsSha256": "a35865dc7fc5d20147d3a2977b6a8ad44c5b4f1a861c63c5d54c9035ec4e40b1"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[3a][Lords] S: Starving lord3 - Lords disappointed",
+      "records": 4,
+      "orderedIdsSha256": "b8a7e17fb27b770a7bff22e69cef3d54e6e5b2c3710864b70f5694283680071e"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[3a][Lords] S: Starving lord3 - Our People disappointed",
+      "records": 5,
+      "orderedIdsSha256": "fae1d6114ef27041e779736f8423de425559696593c671c585511267490bc26b"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[3a][Lords] S: Survivors11 - HungerLords from camp",
+      "records": 4,
+      "orderedIdsSha256": "69e738876c06d4143544750ecb24293d90c45610a86da592b16aae775a4ba1ab"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[3a][Lords] S: Survivors11 - HungerLords",
+      "records": 4,
+      "orderedIdsSha256": "b04310e628932b99bd67a6b7677ad9c201956b0f1f15b90d992501a58f7c7813"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[3b][Lords] E: Lords02 - SICK",
+      "records": 9,
+      "orderedIdsSha256": "cb0f8b174ded495548071929f3bd39b9fbd661c3a79629a577d21940ab44c63d"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[3b][Lords] S: Before Last Lords - no quest",
+      "records": 4,
+      "orderedIdsSha256": "bba98218c1ad08e9cbd88b7abe4f8608ed3ba88f073b804a5c516e5005f1c92c"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[3b][Lords] S: Before Last Lords - quest failed",
+      "records": 4,
+      "orderedIdsSha256": "bd4e0987966cc0917fc93eeab88ce9cd8fdee2b8783f8af6a655687022d5ae58"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[3b][Lords] S: Before Last Lords - quest success",
+      "records": 4,
+      "orderedIdsSha256": "c37e29d7bfa5d7f90a9466d94efe494772512edae8666efc2cb4c78af3191fca"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[3b][Lords] S: Lord Estabilished Camp2",
+      "records": 5,
+      "orderedIdsSha256": "02ad9fdcc67eb0891210826a2493e5575c19409d487dd70fafb768e28259fe60"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[3b][Lords] S: More lords spotted2",
+      "records": 4,
+      "orderedIdsSha256": "c81ccdf72884d6b80f6ec2be4ae942ee3bc1067c80e159431ae0171c3c8a31f2"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[3b][Lords] S: Sick Lords Problem - consequence - Ignore",
+      "records": 4,
+      "orderedIdsSha256": "13a220f8630e3f970940d1078aa3904e9fd28ce89690285357c70c2b1e57377c"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[3b][Lords] S: Sick Lords Problem",
+      "records": 8,
+      "orderedIdsSha256": "d142306b329e6df2cd2b585d575406f698161da0d907d5ee0830a05de6a74bbb"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[3b][Lords] S: Survivors12 - SickLords from camp",
+      "records": 4,
+      "orderedIdsSha256": "f4252da88563f9d860768ba906d9fdcf34ff069251858d49aab3a335db890b4f"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[3b][Lords] S: Survivors12 - SickLords",
+      "records": 4,
+      "orderedIdsSha256": "6ce59e0bc310c035889034d82a0d4df418f6f9261da1ad0687c820093b2c9b63"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[3c][Lords] E: Lords03 - CRAVEN",
+      "records": 7,
+      "orderedIdsSha256": "6906888d2e53548c7098f5f7c4ed58aba81fd71c58344c5619e6106745b60526"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[3c][Lords] S: Lord Craven - killed",
+      "records": 5,
+      "orderedIdsSha256": "57b23f0712a4960fad2a0c508c546e1dfe88d988362a2ad8fc95e4c103b03e5e"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[3c][Lords] S: Lord Craven - survived",
+      "records": 4,
+      "orderedIdsSha256": "1821d130808bfab0762f45c3e1b9abf531f0e8c9451f2c3438f36e5140289c34"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[3c][Lords] S: Lord Craven",
+      "records": 8,
+      "orderedIdsSha256": "ae839b01a2256e305c9950b1bcb302e5cc4dd78a82d236be3fded6589d4cd4d8"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[3c][Lords] S: Lord Estabilished Camp3",
+      "records": 5,
+      "orderedIdsSha256": "690c55cb1d2042cc18ac64642e7ecc05afaa6fe7a525b30edd1b33fa9812e5c0"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[3c][Lords] S: Survivors13 - LordCraven from camp",
+      "records": 4,
+      "orderedIdsSha256": "1eb621829bfc4ea458c8422285435cfafbc0be5ba0142dff508a6d95dcd6f857"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[3c][Lords] S: Survivors13 - LordCraven",
+      "records": 4,
+      "orderedIdsSha256": "05c7591fbdc8b98c86d66fdbe26f5e30581dbda39d5669a0b22292865b2e215f"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[4a][Class Conflict] 01 S: Canteen",
+      "records": 10,
+      "orderedIdsSha256": "76ebe753523e886c4684b76e8a764170dc8d8c068c812189e9fe0e2f28db67d9"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[4a][Class Conflict] 02 S: House",
+      "records": 7,
+      "orderedIdsSha256": "7cd03818ef4b8f9bc526d0408ed417441ebf1c2add92bac56e295122090ecb0e"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[4a][Class Conflict] 02a S: Guards catch guilty",
+      "records": 16,
+      "orderedIdsSha256": "60b305c32c42b2ed4ecd080baefe5938012fa828205bec01704d8daeb4311bdb"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[4a][Class Conflict] 03 E: Riot",
+      "records": 8,
+      "orderedIdsSha256": "2cdf0d505c8ad15842569353fc638c885c0df7fbefbd19af5f2092f383f600f4"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[4a][Class Conflict] 04 S: Robbery",
+      "records": 10,
+      "orderedIdsSha256": "55dd3d9d1b11bf6594b93bf1535d010e1db89b511e4c527d042a8c2ef316d5a0"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[4a][Class Conflict] 05 S: Rape",
+      "records": 13,
+      "orderedIdsSha256": "4466efd08ac251862b7bb1e6c5c2283a524fcb88e4ae16b57a9a4ded9c5e3ada"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[4a][Class Conflict] 06 S: Lynching",
+      "records": 13,
+      "orderedIdsSha256": "bd316ea04375c04fad859e7054555a20b20e7c1ba9b2c580a5bc24108575a898"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[4b][The Wall] 01 S: Help request",
+      "records": 11,
+      "orderedIdsSha256": "a0a13c691032cf87a3f64c9485da00db4ffd4af8a380f18a02411f317b00e366"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[4b][The Wall] 02a S: Agitator about helping",
+      "records": 4,
+      "orderedIdsSha256": "165777c97053ef669e6dcd28b7215e3cf2a94f9015476b276a845dd1f15a71c6"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[4b][The Wall] 02a S: Agitator about not helping",
+      "records": 4,
+      "orderedIdsSha256": "ec89cc02b8063f32f254326df52af379bae190ef9b68d1b4e1c8937ec8d370f3"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[4b][The Wall] 03a S: Food Steeling",
+      "records": 9,
+      "orderedIdsSha256": "076905479aac7d8a9879d07ed40a474cfee6d919935f0fdec4f8d9d4d8d8bb1d"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[4b][The Wall] 03b S: Food Steeling - Guard",
+      "records": 14,
+      "orderedIdsSha256": "25a69aa04785fa0afe4ddce9d41f954fb9ca3604a38dd809e5e40ae1ecdf2434"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[4b][The Wall] 04 S: Agitator about food steeling",
+      "records": 5,
+      "orderedIdsSha256": "53bf21028b038c3269c9d4966b8b86b87d164f2dc5c27dde001c7f7f20e5c8b2"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[4b][The Wall] 05 E: Lords diversion",
+      "records": 7,
+      "orderedIdsSha256": "60556a5316224ceecf3fc58c85d358592725f1ce1155db57ed206dc5b7259f62"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[4b][The Wall] 05a S: We caught some lords",
+      "records": 16,
+      "orderedIdsSha256": "b6cfa8ae801bacfd4adca759e5226dfd73b668b47db77b7ec69e9f40971d0431"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[4b][The Wall] 06 S: People want revenge",
+      "records": 4,
+      "orderedIdsSha256": "10796fb2b44702585fd247cdaec2873980596ae7b3ca99b722e627083c596809"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[4b][The Wall] 07 S: Resources for weapon",
+      "records": 8,
+      "orderedIdsSha256": "6c807dd76b3889eb72d3562f88d938be779b87642640446f20391a995b5ca39d"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[4b][The Wall] 08 S: People going crazy",
+      "records": 4,
+      "orderedIdsSha256": "a1f272d780e1be4bbe4d08f0e242db613220f5c56f665b79e858e56558f5e28f"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[5][End] E: Assimilation",
+      "records": 4,
+      "orderedIdsSha256": "10d3b94fb179582d515ccef8562d15d56d3db527803ae07b5771424ba08dd4a2"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[5][End] E: Camps demolished",
+      "records": 4,
+      "orderedIdsSha256": "10b88e1161aebcdb274e84d0ffdd756cbecf2db2cbcd649d779857892bfbd1f5"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[5][End] E: Lords go away",
+      "records": 4,
+      "orderedIdsSha256": "d514de7e20fa07d587650628fd5d1182d9697fdfce35352a1cfe3098cd5ab79e"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[5][End] E: Massacre",
+      "records": 4,
+      "orderedIdsSha256": "763e82daff10d15eddca7616474a3e157ecda58909db15b0b7a20627cec3580d"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[5][End] E: Partial Assimilation",
+      "records": 4,
+      "orderedIdsSha256": "c72b601ebfcdd83ddf449984816f08acc2428bb80c4650fd16c54047b09bff01"
+    }
+  ],
+  "dependencyCandidates": [
+    {
+      "glossaryId": "frostpunk-stockpiles",
+      "sourceIds": [
+        "english.lang:304",
+        "english.lang:6968",
+        "english.lang:6979",
+        "english.lang:7007",
+        "english.lang:7051",
+        "english.lang:9786",
+        "english.lang:9800",
+        "english.lang:9812",
+        "english.lang:9813",
+        "english.lang:9828",
+        "english.lang:19382"
+      ],
+      "reason": "Use the established label for confirmed raids on the central Stockpiles. Keep the Cookhouse theft, attempted theft and witness uncertainty distinct."
+    },
+    {
+      "glossaryId": "frostpunk-craven",
+      "sourceIds": [
+        "english.lang:9112",
+        "english.lang:9206",
+        "english.lang:9235",
+        "english.lang:9445",
+        "english.lang:9449",
+        "english.lang:9473",
+        "english.lang:9607",
+        "english.lang:9611",
+        "english.lang:9615",
+        "english.lang:9651",
+        "english.lang:9656",
+        "english.lang:9660",
+        "english.lang:9668",
+        "english.lang:9677",
+        "english.lang:9681"
+      ],
+      "reason": "Link the accounts, rumors, choices and alternate endings to the same character without merging their viewpoint, reliability or outcome."
+    },
+    {
+      "sourceIds": [
+        "english.lang:9383",
+        "english.lang:9388",
+        "english.lang:9393",
+        "english.lang:9415",
+        "english.lang:9436",
+        "english.lang:9440",
+        "english.lang:9453",
+        "english.lang:9457",
+        "english.lang:16743",
+        "english.lang:16806",
+        "english.lang:16824"
+      ],
+      "reason": "Bind the named destinations and lookouts to the same display names used by the exploration map. Keep the named site distinct from generic descriptions of the terrain."
+    }
+  ],
+  "boundary": "Reviewed all 531 paired records in the complete Refugees Scenario family, including the beacon and arrival alternatives, the three waves of nobles, the rumors and their consequences, the disputes and security decisions, and all five endings. Preserved the spoken points of view, all three registered dynamic templates in scope, explicit costs and deadlines, color tags, and separately ordered occurrences. Proposals passed preservation and ordered binary read-back."
+}
