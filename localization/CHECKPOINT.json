@@ -23953,7 +23953,7 @@
     "runtimeAcceptance": "Historical v5 visible title observation retained; full gameplay/visual acceptance unverified"
   },
   "vi": {
-    "status": "probe in progress; mass translation not started",
+    "status": "special-scene translation in progress; ordinary translation gate not yet passed",
     "date": "2026-11-18",
     "model": {
       "provider": "openai",
@@ -24014,11 +24014,14 @@
         "receipt": "localization/locales/vi/probe/static-v2-20261118.json",
         "sha256": "64aa1c19cd40db74f2aef1523c4bd5496267fd3237dd796ad76dec37850b9f5d",
         "reason": "First atlas lacked drawable glyphs in six built-in language-name labels, including some Latin, Arabic, Japanese and Korean characters.",
-        "status": "static read-back passed; not launched or visually reviewed",
+        "status": "isolated runtime reached menu, graphics, intro and initial objective; visual review pending",
         "coverage": "Both regular and bold candidate atlases include all codepoints in 16 stock language-name values, with positive space advance; 23 previous localization payloads exact.",
-        "limits": "Per-codepoint coverage does not prove Arabic joining, direction, actual picker font or readability. V1 visual evidence remains tied only to V1; no visual acceptance transferred. Complete final Vietnamese corpus and native labels remain pending.",
-        "tests": "test_frostpunk_custom_locales.py 5 passed; actual V2 bitmap read-back of every stock autonym passed."
-      }
+        "limits": "Per-codepoint coverage does not prove Arabic joining, direction, actual picker font or readability. V1 visual evidence remains tied only to V1; no visual acceptance transferred. Complete final Vietnamese corpus and native labels remain pending. Initial objective dismissal control was not recognized, so small HUD remains unverified.",
+        "tests": "test_frostpunk_custom_locales.py 5 passed; actual V2 bitmap read-back of every stock autonym passed.",
+        "runtimeReceipt": "localization/locales/vi/probe/runtime-v2-20261118.json",
+        "runtimeReceiptSha256": "ed568651d192c572a104957fd36e0fd3023924ce942a4de6bd12f6b9850336c7"
+      },
+      "translationRiskDecision": "On 2026-11-18, after explicit report that glyph detail, native labels and V2 visual feasibility were unverified, owner instructed translation to begin. Preserve all unmet feasibility/visual gates; no acceptance inferred."
     },
     "glossary": {
       "sourceCliParsedSha256": "eb81a152e9e07c75a3cd533def8b64025b8e005144b56f8405e7b85196de79aa",
@@ -24040,18 +24043,49 @@
       }
     },
     "coverage": {
-      "langTranslatedAndEdited": 0,
+      "langTranslatedAndEdited": 27,
       "nativeTranslatedAndEdited": 0,
-      "sourceInventoryExpected": "23475 ordered LANG and four confirmed native display units; input fingerprints, ordered ID/key/value parity, LANG byte reconstruction and native original values verified"
+      "sourceInventoryExpected": "23475 ordered LANG and four confirmed native display units; input fingerprints, ordered ID/key/value parity, LANG byte reconstruction and native original values verified",
+      "langIntentionalUnchanged": 2,
+      "langDispositions": 29
     },
     "remainingStages": "source binding, glossary readiness, special decisions, translate-edit, editorial, resources, package, runtime and delivery pending; screenshot upload/review not requested",
-    "nextAction": "Review the already prepared V1 detail crops only in a separately authorized fresh context. Then assess applicability to V2 and run authorized V2 runtime/visual checks, including picker, native labels and narrow HUD; no mass translation before feasibility.",
+    "nextAction": "Continue remaining special-scene groups and reconcile all eleven decisions before ordinary translation; retain unverified font/runtime/visual gates and independently authorized review pending.",
     "sourceBinding": {
       "receipt": "localization/locales/vi/probe/source-binding-20261118.json",
       "sha256": "f4f8d26753db4ba5c131312ec36533a6ccf4716b3c9082c543bda25a55c40d4f",
       "command": "python3 -B tools/verify_vi_source_binding.py",
       "status": "passed bounded source identity checks; native display classification relies on pinned source-role decision, runtime reachability unverified",
       "translatedAndEdited": 0
+    },
+    "translation": {
+      "configuration": "localization/locales/vi/translation.json",
+      "glossaryOrderedLayerSha256": "3e22e641766952bbb43fe45ac2070e1c52ad17b29cd312c2c4c06268f7fc23fc",
+      "latestVerification": "localization/locales/vi/probe/draft-007-verification.json",
+      "latestVerificationSha256": "a9fd7b72931fa3bfc1dce670441d71b9aa5326aaab86914724d4241f5315e5a0",
+      "compiledLangSha256": "9bbbbd2c547eef76c51714e334f259e7c2886dc59597279ae5d6e027c3b28b4b",
+      "artifact": "dist/vi-draft-007-20261118/draft-9bbbbd2c547eef76.lang",
+      "authoredDispositions": 29,
+      "changedRecords": 27,
+      "intentionalUnchanged": [
+        "english.lang:3569",
+        "english.lang:18778"
+      ],
+      "completeSpecialSceneDrafts": [
+        "FP-FOLIO",
+        "FP-TRAIN",
+        "FP-AUNT-BERTHA",
+        "FP-PLACEHOLDER-VERSE",
+        "FP-REACTION-ALLUSIONS",
+        "FP-CN-GREETINGS"
+      ],
+      "specialSceneCount": 11,
+      "wholeValueLocksChecked": 804,
+      "tests": "shared compiler complete read-back and token/preservation checks; test_localization_review_scope 7 passed; test_build_ru_draft 7 passed",
+      "editorial": "Immediate author editing per batch only; full semantic audit, independent review and correction deltas not run.",
+      "sourceNote": "Photo Mode greetings are Chinese text stored in the original English LANG; those two were translated directly from their actual source values.",
+      "buildAttemptNote": "A direct non-ASCII stdin helper failed before writing batch 006; shell still produced an unchanged draft-006. The authored JSON was subsequently written directly and validated in a fresh output; neither failed helper nor prior output was replayed.",
+      "formatAdaptations": "None; no Thai workforce format exception applied."
     }
   }
 }
