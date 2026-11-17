@@ -1,0 +1,582 @@
+{
+  "schemaVersion": 1,
+  "locale": "th",
+  "reviewer": {
+    "provider": "openai",
+    "name": "gpt-6.1-sol",
+    "reasoning": "high"
+  },
+  "reviewKind": "Coordinator paired semantic audit, partial coverage",
+  "modelVerificationTurnId": "01a1e8ff-fdb9-7253-97be-22868925532f",
+  "manifest": {
+    "path": "dist/th-semantic-preflight-20261117/manifest.json",
+    "sha256": "84db50d4d8a2d8e2382d89c0863443d6113c4316b1d11b7c79c1bdca72f54816"
+  },
+  "targetLangSha256": "db154be3ebec4c69eb8bc678fba6f48f35b227ab7583fbc7460d7e498a72a326",
+  "nativeDraftSha256": "c61951e6bf0392e2d27923e0d9026575692e49919479163a8dd762f8b7f94ba3",
+  "ranges": [
+    {
+      "first": 20451,
+      "last": 20618
+    }
+  ],
+  "nativeContexts": [],
+  "langReviewed": 168,
+  "nativeReviewed": 0,
+  "reviewedIdsSha256": "f783a444ea179d2c4274018451808880f30be304e4cc205d4c9355de60dfaffe",
+  "reviewedPairedRowsSha256": "2135074b663f386a1b1e4a2410d698be45e849b5b7ede1f1a8245ff5a8bc0752",
+  "regressionsReviewedInScope": 4,
+  "findings": [
+    {
+      "id": "english.lang:20459",
+      "reason": "Preserve the comparison with the boss's previous ideas without an ambiguous historical extent.",
+      "proposal": "นี่คงเป็นความคิดที่แย่ที่สุดเท่าที่นายเราเคยคิดมา",
+      "sourceUtf16Sha256": "97dbd2c864abea7a608c4120e377cd1d26459fbd4704710ab73e20da09a72873",
+      "reviewedTargetUtf16Sha256": "90b99836851583dbe8763a628598a6fd79267b7ab919a62d06e8b145b760ba79"
+    },
+    {
+      "id": "english.lang:20460",
+      "reason": "Retain the source emphasis distinguishing the specialists' own safety from the other groups.",
+      "proposal": "คราวนี้เขาเอาความปลอดภัยของพวกเราเองไปแลกกับประสิทธิภาพ",
+      "sourceUtf16Sha256": "8052490e3ba612272b3d6a4a399e3a4d19028b7a230913e32266c9e57efa799e",
+      "reviewedTargetUtf16Sha256": "0dd759d522e76bc6d0d49920dd4979cde63b52f0f5e55201d63dbfa2e08bf917"
+    },
+    {
+      "id": "english.lang:20461",
+      "reason": "Use an idiomatic shouted insult preserving the accusation of stealing jobs.",
+      "proposal": "โห่! กลับบ้านไป ไอ้พวกสวะแย่งงาน!",
+      "sourceUtf16Sha256": "e646d196495ef6a475346470cdd3d8e9fc93dff0f3abe388a82804c967db3386",
+      "reviewedTargetUtf16Sha256": "13cafd9162445d4801f335ba786c85f66d1b78f45a70977335ecf0b6367d8bc0"
+    },
+    {
+      "id": "english.lang:20466",
+      "reason": "Keep the comparison with guarding a dead cat and the explicit insult about laziness.",
+      "proposal": "ให้พวกผู้คุมงานเฝ้าแมวตายสักตัวยังทำไม่ได้เลย ไอ้พวกขี้เกียจ",
+      "sourceUtf16Sha256": "727183eaedcbdc171ca8710eb5bab4a6613dab91a1ae94ed24d298aa97fcb93a",
+      "reviewedTargetUtf16Sha256": "3a4c699c03e15cdd3f55e245bc748b0670d3a6055468f7fef5448e26767fbab2"
+    },
+    {
+      "id": "english.lang:20472",
+      "reason": "Use natural spoken Thai for the pep pills and keep the distinction from the explicit law name.",
+      "proposal": "ระวังเรื่องยาเม็ดกระตุ้นกันหน่อยนะทุกคน",
+      "sourceUtf16Sha256": "d6a67e0490965c49c3eccb78d420ac16391b650bf29846e9a90475a08afc3c8c",
+      "reviewedTargetUtf16Sha256": "7e7a6faaff65db241ced9c669ef906c57fa2d4c0c1c18113f0369c6c7e1b4a66"
+    },
+    {
+      "id": "english.lang:20482",
+      "reason": "Make the payoff of foresight and prior rescue-team drilling idiomatic.",
+      "proposal": "เห็นไหมว่าคุ้มแค่ไหนที่มองการณ์ไกลแล้วให้ทีมกู้ภัยฝึกซ้อมไว้",
+      "sourceUtf16Sha256": "9139740f8565e0ab791add4789bfb8f2cd7fec575b451149df3de04983c267c3",
+      "reviewedTargetUtf16Sha256": "e578811dd711262aca00b31deb83e160d73bf94d8c1af67dda3283ae7975c4ef"
+    },
+    {
+      "id": "english.lang:20489",
+      "reason": "Keep making up lost time in a natural spoken construction.",
+      "proposal": "เราเสียเวลาไปบ้าง แต่ก็ชดเชยได้!\n",
+      "sourceUtf16Sha256": "eb0a81c3c12451004727386ab7ed85ea32a7fc337f4bf4d6b021ab5f3243f1eb",
+      "reviewedTargetUtf16Sha256": "9055566cafcaa595ed92713a6a4d6d44e7c6003be0470937412b707779002c19"
+    },
+    {
+      "id": "english.lang:20490",
+      "reason": "Keep the explicit subject in the demand for their swift return after examination.",
+      "proposal": "ดี! พาพวกเขาไปให้หมอตรวจ เราต้องการให้พวกเขากลับมาทำงานเร็ว ๆ!\n",
+      "sourceUtf16Sha256": "2b5f45be3bcb1992b1e2869ac551bc52c5ebbc1c3b6b315d2d173dfc4e15a42b",
+      "reviewedTargetUtf16Sha256": "c39edd5a7d0ac0629d3676897279a9e8ad3e5200b1d8be5ea58ea82f04e9dcf0"
+    },
+    {
+      "id": "english.lang:20500",
+      "reason": "Keep the double meaning of work lost and literal fire without making the smoke the agent.",
+      "proposal": "บ้าฉิบ งานที่เราทำกำลังวอดเป็นควันไปหมด",
+      "sourceUtf16Sha256": "7c3472e4a9d49b12f819555601b7d9a58630d15b3ff358568d14a7a203c7ba41",
+      "reviewedTargetUtf16Sha256": "57b0535dbbfe35aff1877a55c450389d5b53f435469b7b564752b5af48d7485f"
+    },
+    {
+      "id": "english.lang:20504",
+      "reason": "Use the named Workers class where speakers distinguish the group from the specialist or engineering class.",
+      "proposal": "กรรมกรธรรมดาคงไม่เห็นค่าของแบบนี้อยู่แล้ว",
+      "sourceUtf16Sha256": "db6a8f0ead497ac4c65f7111b0fd623c2bf950e37970439b5684fc903a560fa7",
+      "reviewedTargetUtf16Sha256": "bcfbd168d9df2c96d979e7b3812fcfea053ad0f20edd2de136561549ecf98792"
+    },
+    {
+      "id": "english.lang:20513",
+      "reason": "Preserve the source's angry disbelief at the label without a contemporary stock insult.",
+      "proposal": "“ตัวแทน” บ้าอะไร!",
+      "sourceUtf16Sha256": "dfb6b033319cd2a2cc3b8f9453cd1f65f9da60daa1e6c418aa8bb47c9ed1cb49",
+      "reviewedTargetUtf16Sha256": "29e97e95f5c5212126d5c49b2329748841cde145ecdfc9c44c8a2dc0b45559d7"
+    },
+    {
+      "id": "english.lang:20515",
+      "reason": "Use the named Workers class where speakers distinguish the group from the specialist or engineering class.",
+      "proposal": "ฉันว่าเราให้กรรมกรมีอำนาจในเรื่องสำคัญมากเกินไป...",
+      "sourceUtf16Sha256": "92bad064305bf65a3edfb348dd814d65808c6ff895a3ada29e566e40ef1408d6",
+      "reviewedTargetUtf16Sha256": "628ded0c2996dd0384f86c91a8f3fc8e912e69d6a79801df46728eaa0214f829"
+    },
+    {
+      "id": "english.lang:20526",
+      "reason": "Preserve direct profanity and refusal to be silenced without turning the expletive into a death wish.",
+      "proposal": "ไอ้เหี้ยเอ๊ย! เราไม่ยอมให้ใครปิดปาก!",
+      "sourceUtf16Sha256": "c6d92019c45a7b5af26c71fd7215379de00e3458e8c63484243ad5f84300bd33",
+      "reviewedTargetUtf16Sha256": "63a26d72776e71ad084bde1e4b26662518fcee790e9b5674e9feb3fd6f6f94d9"
+    },
+    {
+      "id": "english.lang:20529",
+      "reason": "Use the named Workers class where speakers distinguish the group from the specialist or engineering class.",
+      "proposal": "รู้สึกเหมือนถูกหักหลัง แบบนี้กรรมกรจะยิ่งกล้าเล่นงานเรา",
+      "sourceUtf16Sha256": "5541c9fb2ba4b7ed468973827d8ec4df58a65ac7e3472422bd80065137e3e354",
+      "reviewedTargetUtf16Sha256": "dc59e285f6a109f97aec48b575b2e4a012e9ab368af614a94d10cf9ad913f0b5"
+    },
+    {
+      "id": "english.lang:20531",
+      "reason": "Use the named Workers class where speakers distinguish the group from the specialist or engineering class.",
+      "proposal": "ไม่อยากเชื่อเลยว่านายเข้าข้างกรรมกรเรื่องนี้",
+      "sourceUtf16Sha256": "e92051de95464421f05f0e267963081aa546f673f5087e1ccc3b3bdfc6447826",
+      "reviewedTargetUtf16Sha256": "213d90120a27e589b0ae2f9df5d660d240c5ba8ac139ff80637e658e10a362d2"
+    },
+    {
+      "id": "english.lang:20533",
+      "reason": "Complete the spoken retort's implied result and keep the threat to demonstrate resistance.",
+      "proposal": "ถ้าพวกนั้นคิดว่าจะรังแกเราได้ เราจะให้มันเห็นว่าเราไม่ยอม!",
+      "sourceUtf16Sha256": "7f536c32c92615a374d39952936e5671030fd359a9fc924010661fe327333a23",
+      "reviewedTargetUtf16Sha256": "719e01a06450d47e2a4092e0cf4ce4c11ea268e723edaac458b91fc927cc39cc"
+    },
+    {
+      "id": "english.lang:20550",
+      "reason": "Preserve the command to leave the targets alone, with no suggestion to leave them at a location.",
+      "proposal": "อย่ายุ่งกับพวกเขา ไอ้พวกฆาตกรเวร!",
+      "sourceUtf16Sha256": "bb37235a734277d7c9a54202099059159e3887bc28b96f2a301435cc2fbae72c",
+      "reviewedTargetUtf16Sha256": "cb2513af53a241b25c1939edace5c117078c76d37fac1a32f95bfb31cff602c0"
+    },
+    {
+      "id": "english.lang:20554",
+      "reason": "Preserve the completed planning claim as an accusation.",
+      "proposal": "ไอ้พวกหมูโสโครก พวกมันวางแผนเรื่องนี้ไว้แล้ว!",
+      "sourceUtf16Sha256": "dfa8db06b9682823a1e55dccdf8cf07eb1fea9c0fc60013e7b0f644c2e785b8a",
+      "reviewedTargetUtf16Sha256": "61c0076c82b9978b0a4ea177aea244b6431b31e66f35d5c6f0368b858621b73e"
+    },
+    {
+      "id": "english.lang:20567",
+      "reason": "Keep the demand not to release the alleged murderers and the idea of impunity, without a manner of travel.",
+      "proposal": "พวกมันเป็นฆาตกร! ปล่อยให้ลอยนวลไม่ได้นะ!",
+      "sourceUtf16Sha256": "e5af576d265b017b5a02bbd54beae705458851ef9ee9b9728fec56b3dff3f4c3",
+      "reviewedTargetUtf16Sha256": "c2f7f3a0515c42465f537be910acbceb1757b84fa5924ce259f44e44b58f0db5"
+    },
+    {
+      "id": "english.lang:20571",
+      "reason": "Use a natural idiom for complaining too late.",
+      "proposal": "อย่ามาคร่ำครวญกันทีหลังตอนที่สายเกินไปแล้วล่ะ",
+      "sourceUtf16Sha256": "c871533fa144e33da6e663fdd294d14f2f91d24167d3d9f884319f910b8be30f",
+      "reviewedTargetUtf16Sha256": "43847354aa539fe2d013bc188d72fd14a5d63868a05a06e4ffcd9b8a2cb44ff2"
+    },
+    {
+      "id": "english.lang:20573",
+      "reason": "Use the named Workers class where speakers distinguish the group from the specialist or engineering class.",
+      "proposal": "นายสนใจความรู้สึกกรรมกรมากกว่าความปลอดภัยของเรา",
+      "sourceUtf16Sha256": "72df9c8d97e49f1a441152c7742f8e705a87a75aa17a3118dce737061b548f7f",
+      "reviewedTargetUtf16Sha256": "a87ee2c592ef0a5feb1dff922fc74b63f8f4bb9af2b13356c1cda11fba474a9c"
+    },
+    {
+      "id": "english.lang:20578",
+      "reason": "Use the named Workers class and preserve having no say rather than only lacking final decision authority.",
+      "proposal": "เหลวไหล! กรรมกรไม่ควรมีสิทธิ์มีเสียงในโครงการที่ต้องใช้ความรู้ทางเทคนิคขนาดนี้!",
+      "sourceUtf16Sha256": "65dbd4addf03f6e4e5b44f335286d7cda86bbebbeb17c1b1e280c68666f88d29",
+      "reviewedTargetUtf16Sha256": "d35980b0a7ebe7b32a5d089800332ff2ad4477ed6293023cd3822a88c15c9a25"
+    },
+    {
+      "id": "english.lang:20587",
+      "reason": "Refer to safety briefings in both sibling outcomes, preserving their distinct evaluations.",
+      "proposal": "ขอบคุณพระเจ้า พวกเขารอดแล้ว! การชี้แจงเรื่องความปลอดภัยทั้งหมดนั่นได้ผล",
+      "sourceUtf16Sha256": "73899648017c7dae1563ef57541da82894bb953a14da8dee65820e5796fa7fdc",
+      "reviewedTargetUtf16Sha256": "702b7cbd4667ebbaf9023917edb52ef7df591b0be107e26b6d85354928acc2a1"
+    },
+    {
+      "id": "english.lang:20597",
+      "reason": "Preserve the price paid in other people's lives in a natural Thai equation.",
+      "proposal": "ราคาของการเพิกเฉยต่อความปลอดภัยในการทำงานคือชีวิตคนอื่น",
+      "sourceUtf16Sha256": "c04289f8459dfd9b7642e7a76f5ee2bcab8017aaff0636dd26946477ef7f4eef",
+      "reviewedTargetUtf16Sha256": "4bc9dafe39761a6a2631d4477e657d5b908521657775a31727eb747461277f6f"
+    },
+    {
+      "id": "english.lang:20601",
+      "reason": "Keep both the return on safety investment and the valuation of saving people.",
+      "proposal": "สิ่งที่ลงทุนไปกับความปลอดภัยในการทำงานได้ผลแล้ว... และเป็นผลที่มีค่าที่สุด",
+      "sourceUtf16Sha256": "825f25038ffe3412f40de18a988ee0dcea3ffc496cfd37427e28a6b1b2241642",
+      "reviewedTargetUtf16Sha256": "0e885ffb67c756a3ffa9a0081bce14ade6595970fe03ef1d713a243e1f0de1bf"
+    },
+    {
+      "id": "english.lang:20606",
+      "reason": "Refer to safety briefings in both sibling outcomes, preserving their distinct evaluations.",
+      "proposal": "ที่แท้การชี้แจงเรื่องความปลอดภัยก็มีประโยชน์จริง ๆ ใครจะไปคิด",
+      "sourceUtf16Sha256": "4f1a1864cd4555b404902c87dd7bb175939470ceb0c4d9218a11a36979fd0200",
+      "reviewedTargetUtf16Sha256": "7227206afdd0d8afa5bc60edf4b14cfb03aceb90abdfc6087faba373f875049d"
+    },
+    {
+      "id": "english.lang:20608",
+      "reason": "Keep blood on the addressee's hands as a charge of culpability.",
+      "proposal": "มือนายเปื้อนเลือดพวกเขาแล้ว! นายป้องกันเรื่องนี้ได้แท้ ๆ!\n",
+      "sourceUtf16Sha256": "b8d7c85523a620cc0368cb4f8fc15ae3fb66daf04dae2ec3e0cffeab8218b31e",
+      "reviewedTargetUtf16Sha256": "d3025cdec3539ddf93a9d792ca615a685b5a181901d87f5377fcfec56fcaf8ba"
+    },
+    {
+      "id": "english.lang:20610",
+      "reason": "Keep the speaker's claim that the workers' lives do not count, distinct from whether their lives have personal meaning.",
+      "proposal": "เหมือนที่พ่อเคยบอกไว้ไม่มีผิด ชีวิตพวกเราไม่สำคัญเลย",
+      "sourceUtf16Sha256": "76653b2f32e32a5755d3cf11b3fc5325ec6bac9fb7b4f69312c3a9683fa0a390",
+      "reviewedTargetUtf16Sha256": "25961fad522030d2dbed4aecc103a28b517f875959e5b1bd2d342467a51530a7"
+    },
+    {
+      "id": "english.lang:20613",
+      "reason": "Keep permanent damage. The paired scene outcome preserves reduced heating and a Generator that can be completed.",
+      "proposal": "เราทำเครื่องกำเนิดความร้อนเสียหายถาวรไปแล้ว... แต่เราต้องช่วยคนพวกนี้",
+      "sourceUtf16Sha256": "433ca047efce39b3bf490e81029b0287a46333fe43318f0173551cfbab004fcd",
+      "reviewedTargetUtf16Sha256": "aa35ae1bcef745fb04a6eea53e095d1cd137d1fd4e1ef520a2a43ffba21bcc10"
+    }
+  ],
+  "completeGroups": [
+    {
+      "prefix": "Oneliners/ScenarioBuilders/Consequences/S: Field pharmacy accidents",
+      "records": 8,
+      "orderedIdsSha256": "91f7f6636682b0842c2ab380cf8ddcafc7ab97d196c0afee4143dfb32fc4486e"
+    },
+    {
+      "prefix": "Oneliners/ScenarioBuilders/Consequences/S: Penal Colony - First convicts",
+      "records": 4,
+      "orderedIdsSha256": "ce7a6fc979e5a9065957336d29eb400357248a023b21afbc25394c9a81703f8f"
+    },
+    {
+      "prefix": "Oneliners/ScenarioBuilders/Consequences/S: Penal Colony - The great escape",
+      "records": 4,
+      "orderedIdsSha256": "0b5293e9ef8038e3eed076bd3df8fe0b2c4d6e07cb47e94d34f2ce5abe136ee4"
+    },
+    {
+      "prefix": "Oneliners/ScenarioBuilders/Consequences/[Stimulating Supplements] Cyclic consequence",
+      "records": 8,
+      "orderedIdsSha256": "09625a47d819b7dbb6376fccafddff378f489502a985e78601069167a178c191"
+    },
+    {
+      "prefix": "Oneliners/ScenarioBuilders/Consequences/[sB]E: [Crisis] 3a - Tunnel Explosion - ignore",
+      "records": 6,
+      "orderedIdsSha256": "d45b5aee38ae32d693b8fb085b262e49fdacac1674ae12d259d62ad2179fafed"
+    },
+    {
+      "prefix": "Oneliners/ScenarioBuilders/Consequences/[sB]E: [Crisis] 3a - Tunnel Explosion - rescue",
+      "records": 6,
+      "orderedIdsSha256": "8a7be412fd54f236ede835e98c62c8c7639231354a26bb0c2d5d3829997120e4"
+    },
+    {
+      "prefix": "Oneliners/ScenarioBuilders/Consequences/[sB]E: [Crisis] 3b - Tunnel Explosion - blow up",
+      "records": 6,
+      "orderedIdsSha256": "af4b7d9259043ac2d8915be8738e9d51520168cc222f0302dde7edaac7dc8955"
+    },
+    {
+      "prefix": "Oneliners/ScenarioBuilders/Consequences/[sB]S: Abolition of Privileges - Protecting the future",
+      "records": 3,
+      "orderedIdsSha256": "78c1765420d66059371d10778325d8d7d2ad2ac4d3d8f6fc46f95d9f27e59161"
+    },
+    {
+      "prefix": "Oneliners/ScenarioBuilders/Consequences/[sB]S: Abolition of Privileges - Sparking trouble",
+      "records": 6,
+      "orderedIdsSha256": "dfad4593cf8f76ab667206f4212b2ed70adfc2bff6deedc4aabb4324e1055bf8"
+    },
+    {
+      "prefix": "Oneliners/ScenarioBuilders/Consequences/[sB]S: Factory Inspectorate - Bonus - keep",
+      "records": 3,
+      "orderedIdsSha256": "642c60186b57a507acd859d53e43a80cb10c079317dd4ae9b2499f6c0de910de"
+    },
+    {
+      "prefix": "Oneliners/ScenarioBuilders/Consequences/[sB]S: Factory Inspectorate - Bonus - share",
+      "records": 6,
+      "orderedIdsSha256": "24bf8a7171fca778e97137bbbe432921faa750c305d4a5d73e1b9042e80f64f5"
+    },
+    {
+      "prefix": "Oneliners/ScenarioBuilders/Consequences/[sB]S: Labour Union - Vox populi - appoint",
+      "records": 3,
+      "orderedIdsSha256": "2abf3a6ba093f05efa1df29aa11b2ebcab5bdac7ba6e075256b10c9f214e8dae"
+    },
+    {
+      "prefix": "Oneliners/ScenarioBuilders/Consequences/[sB]S: Labour Union - Vox populi - elections",
+      "records": 3,
+      "orderedIdsSha256": "bed32dda0e3f52db458aba27c6570907fa696f345899f6866ab9650f1afa7e3f"
+    },
+    {
+      "prefix": "Oneliners/ScenarioBuilders/Consequences/[sB]S: Official Doctrine - All hail the generator",
+      "records": 6,
+      "orderedIdsSha256": "003a8b94255fe2e723bdaa49e30c49a582c808c156f6954eaf6b1d4e17004e47"
+    },
+    {
+      "prefix": "Oneliners/ScenarioBuilders/Consequences/[sB]S: Official Doctrine - Defiance - bribe",
+      "records": 3,
+      "orderedIdsSha256": "3e122a611874d3f50dfe33f58147ae5a2b7380c32a8c5612f300b7526a133d4c"
+    },
+    {
+      "prefix": "Oneliners/ScenarioBuilders/Consequences/[sB]S: Official Doctrine - Defiance - impose",
+      "records": 3,
+      "orderedIdsSha256": "1a3709ce6dc4f621ce7cbab4ffce7f50117bde6ff04e197b12313863395fb533"
+    },
+    {
+      "prefix": "Oneliners/ScenarioBuilders/Consequences/[sB]S: Overseers Station - Sacking - let it slide",
+      "records": 3,
+      "orderedIdsSha256": "0daec22bb0c71d1fb41d3c3584e8c89d2b4ecc0886b89aaf54bce12e6eb89d71"
+    },
+    {
+      "prefix": "Oneliners/ScenarioBuilders/Consequences/[sB]S: Overseers Station - Sacking - punish",
+      "records": 3,
+      "orderedIdsSha256": "772a2271a086920408ed2a7774341cce9d15ad1bb115d4288af19d02d4c7600a"
+    },
+    {
+      "prefix": "Oneliners/ScenarioBuilders/Consequences/[sB]S: Overseers Station - The slap - let it slide",
+      "records": 3,
+      "orderedIdsSha256": "913aee2663bb3537f506cfd54f353e2e468413302cdf349539d088ada463c7e2"
+    },
+    {
+      "prefix": "Oneliners/ScenarioBuilders/Consequences/[sB]S: Overseers Station - The slap - punish",
+      "records": 3,
+      "orderedIdsSha256": "ec6a934ac0633aed4a1bbc8dcf08f511ed894fcf54733387844bb19e07e45f8b"
+    },
+    {
+      "prefix": "Oneliners/ScenarioBuilders/Consequences/[sB]S: Round-Ups - Interference - back down",
+      "records": 3,
+      "orderedIdsSha256": "18746d048ab6148b013235f52f3bb4c7f5ce5a5a22d200d4cc08162f71ed99e9"
+    },
+    {
+      "prefix": "Oneliners/ScenarioBuilders/Consequences/[sB]S: Round-Ups - Interference - proceed",
+      "records": 3,
+      "orderedIdsSha256": "62d005571789037f39ca52daf03aa11576334f4b9fd0a431040cd2be8188606c"
+    },
+    {
+      "prefix": "Oneliners/ScenarioBuilders/Consequences/[sB]S: Round-Ups - Interference II - resign",
+      "records": 3,
+      "orderedIdsSha256": "ee943b97724cc323a0da0de6946fc9cf25e85c297834ddb8755fdd4f7e3e6ead"
+    },
+    {
+      "prefix": "Oneliners/ScenarioBuilders/Consequences/[sB]S: Round-Ups - Interference II - use force",
+      "records": 3,
+      "orderedIdsSha256": "310cdaeccf7f14114ddde8506cfadd19807a6673a1011bf297e0374856983231"
+    },
+    {
+      "prefix": "Oneliners/ScenarioBuilders/Consequences/[sB]S: Round-Ups - Interference IV",
+      "records": 3,
+      "orderedIdsSha256": "71de6461e230f2ec27a964d0c0d6a6d302d28a10435d823e80e6954be31fc0f6"
+    },
+    {
+      "prefix": "Oneliners/ScenarioBuilders/Consequences/[sB]S: Security Outpost - Burn baby burn - build",
+      "records": 6,
+      "orderedIdsSha256": "dd36e241693f4b520955530ca755e2cbdb8e4d578595b28afaa91c5e4985883c"
+    },
+    {
+      "prefix": "Oneliners/ScenarioBuilders/Consequences/[sB]S: Security Outpost - Burn baby burn - kill",
+      "records": 3,
+      "orderedIdsSha256": "507a69d8eb0bb9e5e405ea50a7c60aaadfa4fcdda4a5fa0297dd8e16137f880e"
+    },
+    {
+      "prefix": "Oneliners/ScenarioBuilders/Consequences/[sB]S: Security Outpost - Burn baby burn - release",
+      "records": 3,
+      "orderedIdsSha256": "26531185d6a6aa9f90bc81ef68b8979c700092e7074bb511aa402ecedcb7fd50"
+    },
+    {
+      "prefix": "Oneliners/ScenarioBuilders/Consequences/[sB]S: Security Outpost - Missing chemicals - do it",
+      "records": 3,
+      "orderedIdsSha256": "ec89e45d6043383d0bed2d43fb77a0a13cfbb74b2e7bea60d5ec6bfc8b12fd18"
+    },
+    {
+      "prefix": "Oneliners/ScenarioBuilders/Consequences/[sB]S: Security Outpost - Missing chemicals - let it slide",
+      "records": 3,
+      "orderedIdsSha256": "0c345d991d5061b3683d5b4655c4deb535611380d49b6b357d9c45ff84874f86"
+    },
+    {
+      "prefix": "Oneliners/ScenarioBuilders/Consequences/[sB]S: Security Outpost - Surveillance society",
+      "records": 3,
+      "orderedIdsSha256": "55432a3f7d3e8cc1f5ec3121f1cc15f3fda6f3a5e8e53e49583935fef2e84e07"
+    },
+    {
+      "prefix": "Oneliners/ScenarioBuilders/Consequences/[sB]S: Workers Councils - Engineers plea - get over",
+      "records": 3,
+      "orderedIdsSha256": "3d54c91cffba370ca927db09a4bb1cf546425ee9fd078e1a7a15f5ee8d9a76bb"
+    },
+    {
+      "prefix": "Oneliners/ScenarioBuilders/Consequences/[sB]S: Workers Councils - Engineers plea - worry not",
+      "records": 3,
+      "orderedIdsSha256": "0925d5cb3748c561b4f74d1f49e6a387ded5520c086ce2556b1b4b1f8f3c89e0"
+    },
+    {
+      "prefix": "Oneliners/ScenarioBuilders/Consequences/[sB][Fire] 02 - E:The fire broke out - save both",
+      "records": 6,
+      "orderedIdsSha256": "d40e1a75f7569520e366cc270c3b938c601bdaa4170e812d56b0e00d40513308"
+    },
+    {
+      "prefix": "Oneliners/ScenarioBuilders/Consequences/[sB][Fire] 02 - E:The fire broke out - save generator",
+      "records": 6,
+      "orderedIdsSha256": "e4edaf46adc5e7cb495c23e7ef9218c0f8c9f22fd6c122058c6f17a50836ff94"
+    },
+    {
+      "prefix": "Oneliners/ScenarioBuilders/Consequences/[sB][Fire] 02 - E:The fire broke out - save workers",
+      "records": 6,
+      "orderedIdsSha256": "09207369b126910a7e72aa2fec6e9c2e1208910d6502a5e2f67abf014cde29b3"
+    },
+    {
+      "prefix": "Oneliners/ScenarioBuilders/Consequences/[sB][Whiff of danger] 02 - E: Missing workers - save both",
+      "records": 6,
+      "orderedIdsSha256": "1bdfc55b49c2605f2a2243266f0ebc9f39a8c5e73e8f2fd9c647710b20c6a49c"
+    },
+    {
+      "prefix": "Oneliners/ScenarioBuilders/Consequences/[sB][Whiff of danger] 02 - E: Missing workers - save generator",
+      "records": 6,
+      "orderedIdsSha256": "b71ad7550d567c7c06419bef883029f57b5cc93e9afac0a24da091cbacf16e89"
+    },
+    {
+      "prefix": "Oneliners/ScenarioBuilders/Consequences/[sB][Whiff of danger] 02 - E: Missing workers - save workers",
+      "records": 6,
+      "orderedIdsSha256": "4e85c0d80bae967cd9f9d27a31e829c056f82197e36391cd7891dd3361e64bdc"
+    }
+  ],
+  "dependencyCandidates": [
+    {
+      "sourceIds": [
+        "english.lang:20329",
+        "english.lang:20330",
+        "english.lang:20331",
+        "english.lang:20332",
+        "english.lang:20451",
+        "english.lang:20452",
+        "english.lang:20453",
+        "english.lang:20454",
+        "english.lang:20455",
+        "english.lang:20456",
+        "english.lang:20457",
+        "english.lang:20458"
+      ],
+      "glossaryId": "frostpunk-dispensary",
+      "reason": "Keep dispensary and proper hospital distinct, preserving individual fears, medical uncertainty and the worker's accusation about the quack."
+    },
+    {
+      "sourceIds": [
+        "english.lang:20393",
+        "english.lang:20394",
+        "english.lang:20395",
+        "english.lang:20396",
+        "english.lang:20459",
+        "english.lang:20460",
+        "english.lang:20461",
+        "english.lang:20462",
+        "english.lang:20463",
+        "english.lang:20464",
+        "english.lang:20465",
+        "english.lang:20466"
+      ],
+      "glossaryId": "frostpunk-penal-colony",
+      "reason": "Check the complete arrival and escape reactions for the distinct specialist and worker viewpoints, method-neutral killing and the overseers' stated role."
+    },
+    {
+      "sourceIds": [
+        "english.lang:20475",
+        "english.lang:20476",
+        "english.lang:20477",
+        "english.lang:20478",
+        "english.lang:20479",
+        "english.lang:20480",
+        "english.lang:20481",
+        "english.lang:20482",
+        "english.lang:20483",
+        "english.lang:20484",
+        "english.lang:20485",
+        "english.lang:20486",
+        "english.lang:20487",
+        "english.lang:20488",
+        "english.lang:20489",
+        "english.lang:20490",
+        "english.lang:20491",
+        "english.lang:20492"
+      ],
+      "reason": "Compare all tunnel explosion alternatives. Keep the intentional disregard, live evacuation, help from the trained team and workplace safety counterfactual separate."
+    },
+    {
+      "sourceIds": [
+        "english.lang:20289",
+        "english.lang:20290",
+        "english.lang:20291",
+        "english.lang:20504",
+        "english.lang:20511",
+        "english.lang:20512",
+        "english.lang:20513",
+        "english.lang:20514",
+        "english.lang:20515",
+        "english.lang:20516",
+        "english.lang:20529",
+        "english.lang:20530",
+        "english.lang:20531",
+        "english.lang:20573",
+        "english.lang:20577",
+        "english.lang:20578",
+        "english.lang:20579",
+        "english.lang:20580",
+        "english.lang:20581",
+        "english.lang:20582"
+      ],
+      "glossaryId": "frostpunk-workers",
+      "reason": "Keep the named Worker class when explicitly positioned against the specialists and engineers. Keep the right to participate distinct from management's final decision."
+    },
+    {
+      "sourceIds": [
+        "english.lang:20538",
+        "english.lang:20539",
+        "english.lang:20540",
+        "english.lang:20541",
+        "english.lang:20542",
+        "english.lang:20543",
+        "english.lang:20544",
+        "english.lang:20545",
+        "english.lang:20546",
+        "english.lang:20547",
+        "english.lang:20548",
+        "english.lang:20549",
+        "english.lang:20550",
+        "english.lang:20551",
+        "english.lang:20552",
+        "english.lang:20553",
+        "english.lang:20554",
+        "english.lang:20555",
+        "english.lang:20559",
+        "english.lang:20560",
+        "english.lang:20561",
+        "english.lang:20562",
+        "english.lang:20563",
+        "english.lang:20564",
+        "english.lang:20565",
+        "english.lang:20566",
+        "english.lang:20567"
+      ],
+      "reason": "Keep protest, arrests, backing down, release and statements of culpability in their proper options, with shouted instructions and distinct targets."
+    },
+    {
+      "sourceIds": [
+        "english.lang:20583",
+        "english.lang:20586",
+        "english.lang:20587",
+        "english.lang:20588",
+        "english.lang:20595",
+        "english.lang:20596",
+        "english.lang:20597",
+        "english.lang:20598",
+        "english.lang:20599",
+        "english.lang:20602",
+        "english.lang:20604",
+        "english.lang:20606",
+        "english.lang:20608",
+        "english.lang:20610",
+        "english.lang:20613",
+        "english.lang:20614",
+        "english.lang:20615",
+        "english.lang:20616",
+        "english.lang:20617",
+        "english.lang:20618",
+        "english.lang:2682",
+        "english.lang:2683",
+        "english.lang:2694",
+        "english.lang:2712",
+        "english.lang:2736"
+      ],
+      "glossaryId": "frostpunk-generator",
+      "reason": "Compare both six-line rescue outcome groups and their neighboring variants against original Core and shaft outcomes. Keep permanent impairment distinct from total inoperability, the Core distinct from a Steam Core, and safety briefings distinct from training or technology."
+    }
+  ],
+  "boundary": "Reviewed all 168 paired Builder law and crisis consequence reactions in 39 complete source groups, including four mandatory regressions. Compared all three tunnel outcomes, both three-way excavation and Core outcomes, strike and surveillance consequences, repeated dosage warnings, approved role terminology and original branch evidence for reduced Generator performance. Ordered LANG reconstruction passed. Runtime selection and visual presentation remain unverified."
+}
