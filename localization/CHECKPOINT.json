@@ -23951,5 +23951,56 @@
     "privateRecoveryArchivesBytes": 75394905,
     "protectedLocalProfileArchive": "PreservedSaves/historical-runtime-profiles-20261103.zip",
     "runtimeAcceptance": "Historical v5 visible title observation retained; full gameplay/visual acceptance unverified"
+  },
+  "vi": {
+    "status": "probe in progress; mass translation not started",
+    "date": "2026-11-18",
+    "model": {
+      "provider": "openai",
+      "name": "gpt-6.1-terra",
+      "reasoning": "high",
+      "evidence": "current session metadata and turn context"
+    },
+    "scope": "GOG macOS x86_64 content 1.6.1; local text/font ZIP, independent Tiếng Việt (VN); no video, texture translation, publication or deployment",
+    "probe": {
+      "matrix": "localization/probe/feasibility-matrix.json",
+      "matrixSha256": "e3c82bd36ed0d7e677765b47ca13ae2769389d603680b35011b54869096b8534",
+      "fontManifestSha256": "7abed2fac4fce94d9f2fa199e043da5ada43497be19e12416d42ad2d3624880d",
+      "sampleOnly": true,
+      "sampleMissingFromAll": 27,
+      "missingByInspectedFace": {
+        "robotoslab-regular": 27,
+        "robotoslab-bold": 27,
+        "playfair": 27,
+        "baron": 34
+      },
+      "thaiRetainedFace": "Noto Sans Thai Looped Regular lacks extended Vietnamese precomposed characters in fc-scan charset; not a selected Vietnamese face",
+      "roleBindings": "not verified for all surfaces",
+      "candidateFonts": "not selected; licensed font, full uppercase and combining-mark coverage and metrics remain to be evaluated",
+      "NFC_NFD": "not tested in engine; preserve protected bytes",
+      "runtime": "not-run; no current launch authorization and /Applications/Frostpunk.app absent",
+      "status": "unverified; no static or runtime feasibility acceptance",
+      "remaining": "Evaluate licensed candidates, all actual role mappings and metrics with representative samples; real rendering, clipping, line spacing and persistence require authorized runtime. Final corpus coverage awaits translated corpus."
+    },
+    "glossary": {
+      "sourceCliParsedSha256": "eb81a152e9e07c75a3cd533def8b64025b8e005144b56f8405e7b85196de79aa",
+      "sourceRawSha256": "137dc08638889288c5a0ae22dd557b15034113ea394bf3ddd73dcd68b2541171",
+      "localeCanonicalJsonSha256": "aebce7483e9d1fac915dcfb3566ae0f3d75a51605c9b06b684a04e73a84f0eb6",
+      "localeHashRepresentation": "UTF-8 json.dumps ensure_ascii=false sort_keys=true separators=comma,colon",
+      "entries": 328,
+      "structural": "CLI reports matching IDs/order and no missing, extra or empty entries",
+      "baseline": "316 candidate entries exactly match current locale layer; two recorded clean self-review layers",
+      "additions": "12 extension entries exactly match current locale layer; two recorded clean self-review layers",
+      "evidence": "localization/glossary/locales/vi/review-status.json; localization/glossary/readiness/2026-10-29/ru-source-proposal/locale-extensions/reviews/vi.json",
+      "independentReview": "not authorized; pending",
+      "binding": "structural and recorded evidence checked; approval for game text remains gated on probe and applicable complete editorial evidence"
+    },
+    "coverage": {
+      "langTranslatedAndEdited": 0,
+      "nativeTranslatedAndEdited": 0,
+      "sourceInventoryExpected": "23475 ordered LANG and four native units; current fingerprint verification pending"
+    },
+    "remainingStages": "source binding, glossary readiness, special decisions, translate-edit, editorial, resources, package, runtime and delivery pending; screenshot upload/review not requested",
+    "nextAction": "Continue bounded font feasibility and reconcile all role bindings; obtain a specific runtime authorization or an owner risk decision before mass translation. Do not launch agents or game under prior locale permissions."
   }
 }
