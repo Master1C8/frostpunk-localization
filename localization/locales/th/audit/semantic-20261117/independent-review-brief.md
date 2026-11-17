@@ -37,7 +37,11 @@ Resolve the historical checkpoint with the `git show` commit and path in
 Return the exact reviewed stable IDs and evidence hashes, mandatory coverage,
 and findings keyed to the reviewed target UTF-16 SHA-256. Explain the source
 and contextual evidence and identify any bound dependencies. Report model
-verification and actual usage when available. Keep source and target inputs
+verification and actual usage when available. Use the receipt and index
+shape of the existing first zh-TW cycle at
+`dist/zh-TW-independent-review-evidence-20261113/index.json`. The coordinator
+uses `tools/verify_th_independent_review.py` to reconcile the new receipts
+against the Thai closure and target hashes. Keep source and target inputs
 read-only. The coordinator adjudicates findings and authors corrections.
 This assignment grants no descendants, runtime launches, publication or
 deployment. Subsequent correction review follows the exact pinned delta.

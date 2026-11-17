@@ -21288,6 +21288,19 @@
             "output_tokens": 4352,
             "reasoning_output_tokens": 675,
             "total_tokens": 826630
+          },
+          {
+            "phase": "Prepare independent receipt reconciliation and validation controls",
+            "turnId": "01a1e94a-aad6-7382-a047-7224bd8c0c0b",
+            "provider": "openai",
+            "model": "gpt-6.1-sol",
+            "reasoning": "high",
+            "cutoff": "Last journal counter before checkpoint write. Final Git integration and reporting tail excluded.",
+            "input_tokens": 1728631,
+            "cached_input_tokens": 1712512,
+            "output_tokens": 5567,
+            "reasoning_output_tokens": 1135,
+            "total_tokens": 1734198
           }
         ],
         "mandatoryRegressionsReviewed": 4176,
@@ -21369,13 +21382,18 @@
           "handoff": {
             "brief": {
               "path": "localization/locales/th/audit/semantic-20261117/independent-review-brief.md",
-              "sha256": "1083669605e8172961501b363168a7e9a43d1ec61aaf0451c348a6215e853b02"
+              "sha256": "99904b2c830c6fe87d44ab9f85a48fe9159120b3ee4d1de02c3fcd50d71ad0ce"
             },
             "navigation": {
               "path": "dist/th-independent-review-handoff-20261117/review-slices.json",
               "sha256": "04bb417a6b7d964a28dc55d6b8c47c464439ab5415c15a7ba9946af80d6a78bb"
             },
-            "sliceCount": 64
+            "sliceCount": 64,
+            "receiptVerifier": {
+              "path": "tools/verify_th_independent_review.py",
+              "sha256": "1626b9bc6503770081503b10608933ad41980d5cd8459739555363a8024a8106"
+            },
+            "receiptVerifierChecks": "Historical zh-TW evidence accepted by shared receipt reconciliation. Missing IDs, overlapping IDs, missing mandatory regressions, stale finding hashes and a stale LANG hash each rejected."
           }
         }
       },
