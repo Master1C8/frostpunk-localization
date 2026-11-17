@@ -3308,7 +3308,7 @@
         "reasoning_output_tokens": 1954,
         "total_tokens": 3033696
       },
-      "nextAction": "Continue direct Thai authoring of the remaining 928 registered dynamic values in complete UI or scene families. Settle the special-scene gate before ordinary translation.",
+      "nextAction": "Continue direct Thai authoring of the remaining 634 registered dynamic values in complete dependent groups, starting with historical patch notes and Frostland outcomes. Settle the special-scene gate before ordinary translation.",
       "ownerRenderingDecision": {
         "date": "2026-11-17",
         "scope": "Proceed with Thai text translation while rendering remains unverified. Launch authority and runtime acceptance remain pending."
@@ -3319,17 +3319,17 @@
           "path": "localization/locales/th/translation.json",
           "sha256": "46e3b066cffa7f3d372b10eac9897fb3f8d2d6ac1907e7a22f318914f61a94c5"
         },
-        "command": "python3 -B tools/build_th_draft.py --output dist/th-draft-012",
+        "command": "python3 -B tools/build_th_draft.py --output dist/th-draft-015-review",
         "verification": {
-          "path": "dist/th-draft-012/verification.json",
-          "sha256": "591b0595359a6ab5a033401b5a98191c41224f13453aacf6c941d373555b1c60"
+          "path": "dist/th-draft-015-review/verification.json",
+          "sha256": "88bcd0a092c791875c5afa818fb5bfa49f4cc25c3f2c20f5ffff5543a55ca76a"
         },
         "compiledLang": {
-          "path": "dist/th-draft-012/draft-2600a6ac95e9387f.lang",
-          "sha256": "2600a6ac95e9387fdf6a2f92c51f29dca95f9222388cb4c23781dbefdbea23d8"
+          "path": "dist/th-draft-015-review/draft-fb6593f9002df1f3.lang",
+          "sha256": "fb6593f9002df1f3561a5f1346fdfb38907aa7879c72044c4fce013a5dfba0e3"
         },
-        "dispositions": 1355,
-        "translatedLangRecords": 1287,
+        "dispositions": 1649,
+        "translatedLangRecords": 1565,
         "intentionalExactValues": [
           "english.lang:3569",
           "english.lang:688",
@@ -3398,7 +3398,23 @@
           "english.lang:22662",
           "english.lang:23377",
           "english.lang:23378",
-          "english.lang:23447"
+          "english.lang:23447",
+          "english.lang:15700",
+          "english.lang:15838",
+          "english.lang:15843",
+          "english.lang:15845",
+          "english.lang:545",
+          "english.lang:546",
+          "english.lang:554",
+          "english.lang:555",
+          "english.lang:556",
+          "english.lang:557",
+          "english.lang:558",
+          "english.lang:559",
+          "english.lang:563",
+          "english.lang:591",
+          "english.lang:606",
+          "english.lang:21535"
         ],
         "nativeUnitsAuthored": 0,
         "subtitleCues": 59,
@@ -3424,7 +3440,10 @@
             "29 previously bound cinematic format values",
             "Registered HUD and persistent notifications",
             "Registered SelectionPanel/Controls",
-            "Registered tooltips, expedition and related format families"
+            "Registered tooltips, expedition and related format families",
+            "Registered objectives, messages, loss notices and errors",
+            "Registered abilities, world map and environment",
+            "Registered buildings, expeditions and resources"
           ]
         },
         "pendingSpecialDrafts": [
@@ -3617,22 +3636,75 @@
             },
             "dispositions": 74,
             "derived": {}
+          },
+          {
+            "path": "localization/locales/th/batches/013-dynamic-objectives-events-and-errors.json",
+            "sha256": "68d6ea6ebe4f40d5a122c8e5ba50aa8b41aff2d51952fe7b0c64a6b764a6f9d2",
+            "caseGroups": {
+              "FP-DYNAMIC": [
+                "Quests/DefaultObjectiveTexts/",
+                "Generated/PopulationConfig/Agent loss types/",
+                "Generated/MessagesConfig/Messages/",
+                "Errors/"
+              ]
+            },
+            "dispositions": 145,
+            "derived": {}
+          },
+          {
+            "path": "localization/locales/th/batches/014-dynamic-abilities-world-map-and-environment.json",
+            "sha256": "88ac1a1ab4d5556b03d2fba367aa1289a717ed543c25b857a18ffc7d5b6c2916",
+            "caseGroups": {
+              "FP-DYNAMIC": [
+                "Generated/AbilitiesConfig/Abilities/",
+                "Generated/GameErrorsConfig/Errors/",
+                "Generated/Templates/GameEntities/",
+                "Interaction/",
+                "Generated/EnvironmentConfig/",
+                "Messages/WorldMap/",
+                "Generated/QuestsConfig/Quests/",
+                "Quests/General/",
+                "ConfigCommon/DilemmasConfig/",
+                "Generated/DiaryConfig/"
+              ]
+            },
+            "dispositions": 79,
+            "derived": {}
+          },
+          {
+            "path": "localization/locales/th/batches/015-dynamic-buildings-expeditions-and-resources.json",
+            "sha256": "0c48b1171a5a1451d29b3d4df6647e0f95b6acfc747876f7559c30e98f000e2a",
+            "caseGroups": {
+              "FP-DYNAMIC": [
+                "Buildings/",
+                "Environment/",
+                "Expeditions/",
+                "General/",
+                "Generated/AgentStatisticsConfig/",
+                "Generated/UIConfig/",
+                "Population/",
+                "Resources/",
+                "Technologies/"
+              ]
+            },
+            "dispositions": 70,
+            "derived": {}
           }
         ],
         "modelVerification": {
           "provider": "openai",
           "model": "gpt-6.1-sol",
           "reasoning": "high",
-          "turnId": "01a1e6d7-0ced-7cd3-b5d2-fd940337cfc3"
+          "turnId": "01a1e6dc-e5f6-7632-8356-15de7b2ad713"
         },
         "measuredUsage": {
-          "phase": "Dynamic HUD, selection panel, tooltip and expedition authoring, paired/native editing and static read-back including retry",
+          "phase": "Dynamic objectives, loss notices, errors, world map, weather, production and expedition authoring with immediate editing and static read-back",
           "cutoff": "Last cumulative session counter before this checkpoint write. Commit and reporting tail excluded.",
-          "input_tokens": 5293777,
-          "cached_input_tokens": 5266688,
-          "output_tokens": 12021,
-          "reasoning_output_tokens": 1303,
-          "total_tokens": 5305798
+          "input_tokens": 4875658,
+          "cached_input_tokens": 4848896,
+          "output_tokens": 11213,
+          "reasoning_output_tokens": 1003,
+          "total_tokens": 4886871
         },
         "earlierMeasuredUsage": [
           {
@@ -3661,6 +3733,15 @@
             "output_tokens": 14529,
             "reasoning_output_tokens": 2217,
             "total_tokens": 5090303
+          },
+          {
+            "phase": "Dynamic HUD, selection panel, tooltip and expedition authoring, paired/native editing and static read-back including retry",
+            "cutoff": "Last cumulative session counter before this checkpoint write. Commit and reporting tail excluded.",
+            "input_tokens": 5293777,
+            "cached_input_tokens": 5266688,
+            "output_tokens": 12021,
+            "reasoning_output_tokens": 1303,
+            "total_tokens": 5305798
           }
         ],
         "specialRegistryAuthoringCoverage": {
@@ -3669,7 +3750,7 @@
             "registered": 99
           },
           "FP-DYNAMIC": {
-            "drafted": 423,
+            "drafted": 717,
             "registered": 1351
           },
           "FP-CINEMATIC": {
@@ -3679,7 +3760,7 @@
         },
         "dynamicSubstitutionDiagnostics": {
           "status": "Human read of static examples after substituting diagnostic values into compiled LANG templates. Frostpunk formatting and actual argument domains remain unverified.",
-          "views": 13,
+          "views": 25,
           "sourceIds": [
             "english.lang:22415",
             "english.lang:22447",
@@ -3687,7 +3768,15 @@
             "english.lang:22818",
             "english.lang:23119",
             "english.lang:22390",
-            "english.lang:23389"
+            "english.lang:23389",
+            "english.lang:415",
+            "english.lang:21591",
+            "english.lang:21600",
+            "english.lang:21602",
+            "english.lang:13483",
+            "english.lang:543",
+            "english.lang:544",
+            "english.lang:13762"
           ]
         }
       }
