@@ -1,0 +1,448 @@
+{
+  "schemaVersion": 1,
+  "locale": "th",
+  "reviewer": {
+    "provider": "openai",
+    "name": "gpt-6.1-sol",
+    "reasoning": "high"
+  },
+  "reviewKind": "Coordinator paired semantic audit, partial coverage",
+  "modelVerificationTurnId": "01a1e924-5e12-7fd3-8c9c-91e6354125d0",
+  "manifest": {
+    "path": "dist/th-semantic-preflight-20261117/manifest.json",
+    "sha256": "84db50d4d8a2d8e2382d89c0863443d6113c4316b1d11b7c79c1bdca72f54816"
+  },
+  "targetLangSha256": "db154be3ebec4c69eb8bc678fba6f48f35b227ab7583fbc7460d7e498a72a326",
+  "nativeDraftSha256": "c61951e6bf0392e2d27923e0d9026575692e49919479163a8dd762f8b7f94ba3",
+  "ranges": [
+    {
+      "first": 22674,
+      "last": 22945
+    }
+  ],
+  "nativeContexts": [],
+  "langReviewed": 272,
+  "nativeReviewed": 0,
+  "reviewedIdsSha256": "2a9bed427484f088bebdd1fdf114f1322b8ec1c77efeb973e30178c255f33984",
+  "reviewedPairedRowsSha256": "e70479e29727ee601b1ebacaef0bc3d246e501418f360eb981a99a335b2c80a6",
+  "regressionsReviewedInScope": 272,
+  "findings": [
+    {
+      "id": "english.lang:22684",
+      "reason": "Use the neutral measured unit for the daily Coal quantity without changing the Count substitution.",
+      "proposal": "เตาผิงถ่านหินนี้เผาถ่านหินวันละ {Count} หน่วย",
+      "sourceUtf16Sha256": "199c2f02e4303e4ff5b891d66eeb199506ee5236542bb12a515df48e64404027",
+      "reviewedTargetUtf16Sha256": "ca10689c2d99a0b43b9be8a7acb6dd039328171c0f93f6e47b8c1a045c615535"
+    },
+    {
+      "id": "english.lang:22699",
+      "reason": "Keep the estimated-time header neutral about whether the player is waiting for arrival or completion.",
+      "proposal": "เวลาที่คาดไว้: {Time}",
+      "sourceUtf16Sha256": "5122484227afae68fb5f598adf061630bb6ea7358ed08736343264a663539ed0",
+      "reviewedTargetUtf16Sha256": "9aa1a2a9347f8377ddf07acaf2fa995a85e7b08cd8a9cf16ddc6a8a136b79837"
+    },
+    {
+      "id": "english.lang:22702",
+      "reason": "Use generic repair workers in the shared building repair time caption. Preserve the exact duration and headcount.",
+      "proposal": "เวลาซ่อม: {Duration} (ใช้คนซ่อม {MaxRepairerCount} คน)",
+      "sourceUtf16Sha256": "52f235ca1abcac00e46466cffc2f850c9303f555f2b480f3395d57ddecb1f80d",
+      "reviewedTargetUtf16Sha256": "fe93e240013cb09553b37968e72b4d8d933d97073a74a7459d5d00ead0cd98f0"
+    },
+    {
+      "id": "english.lang:22713",
+      "reason": "Keep the citizens receiving burial rather than suggesting they did the burying.",
+      "proposal": "พลเมืองที่ได้รับการฝัง: {Count}",
+      "sourceUtf16Sha256": "80a00572aad116e52fd1eb115789928269b9e54178b6fd61bb9fd3cea19ef2ce",
+      "reviewedTargetUtf16Sha256": "6ba44398ce45bb5845cfbe0e198d2b3c25e29bcf75e874e658dbbc9cb4ee18ae"
+    },
+    {
+      "id": "english.lang:22748",
+      "reason": "Use a natural expression for being inspired to mend their ways in both outcomes.",
+      "proposal": "|#color=4ac5e8|ผู้ทำผิด {Count} คน|#defaultcolor| ได้แรงใจให้กลับตัว",
+      "sourceUtf16Sha256": "2a00d7d4ddfb9c8c640a5f0ce68211042f72e4bd7649a93df0bac6e358f3d790",
+      "reviewedTargetUtf16Sha256": "21ee6064e4563dcbb29123b8141de967da757965d39ae39a1c124189634642ca"
+    },
+    {
+      "id": "english.lang:22749",
+      "reason": "Use a natural expression for being inspired to mend their ways in both outcomes.",
+      "proposal": "ยังไม่มีผู้ทำผิดคนใดได้รับแรงใจให้กลับตัว",
+      "sourceUtf16Sha256": "6769dab7a665c773f4435e71a7d9f189737e27ccd4fc059c002f0db946fe655e",
+      "reviewedTargetUtf16Sha256": "bbad25a4311f80b53d240073876f839a0972d68fe68f4d4d1b97f406291e6666"
+    },
+    {
+      "id": "english.lang:22757",
+      "reason": "Keep switching the resource selected for unloading rather than changing a resource being used. Preserve the original trailing separator.",
+      "proposal": "กำลังเปลี่ยนชนิดทรัพยากร ",
+      "sourceUtf16Sha256": "066ba29545991f52a6a6877844d88cbc80c370b263c1b756fbdb75abf8a24bce",
+      "reviewedTargetUtf16Sha256": "cb7571d29a17d9afb8e6451272451f74cb38f760eb96e0ef3ebcbf6ed05499e3"
+    },
+    {
+      "id": "english.lang:22776",
+      "reason": "Keep the two separate minimum requirements, cabins for those sent aboard and food for the journey.",
+      "proposal": "เราต้องจัดห้องพักให้พอสำหรับคนที่เราส่งขึ้นเดรดนอต และจัดอาหารให้พอตลอดการเดินทาง",
+      "sourceUtf16Sha256": "2b4ccd0052c938a3a7b16548932e7e30c85a5040ec1643c51ae685571faef997",
+      "reviewedTargetUtf16Sha256": "ba99903a58a5316afaab3a562c98a53e55b020211dfc71be2d396a9c38591796"
+    },
+    {
+      "id": "english.lang:22838",
+      "reason": "Keep the survey operation and the duration attached to it without reinterpreting the slot as arrival time.",
+      "proposal": "กำลังสำรวจจุดหมายเป็นเวลา {ScoutingTime}...",
+      "sourceUtf16Sha256": "8e2e9464ef0339d2755f2c4b8ce0aaa0a57b67ca127f12f09e3ec6d8a8461eee",
+      "reviewedTargetUtf16Sha256": "4b7bfa96df9643861996b2def1c954669acaffcf215b852f3100ca4593f8c5c1"
+    },
+    {
+      "id": "english.lang:22859",
+      "reason": "Use an explicit neutral unit for the exact Coal amount at the selected steam level.",
+      "proposal": "ต้องใช้ถ่านหิน {Count} หน่วยเพื่อเปิดระดับไอน้ำนี้",
+      "sourceUtf16Sha256": "ceba0455d64987a5df5c18b5e5962b2355c2888d0474e6ab3208acf303373dd8",
+      "reviewedTargetUtf16Sha256": "0a98123f5fe3b7ab3e41d930f0e7824528cf9b3665e8682cb7dc67f1fa1dd60b"
+    }
+  ],
+  "completeGroups": [
+    {
+      "prefix": "UI/SelectionPanel/Controls/AffectedPlacesDetails",
+      "records": 1,
+      "orderedIdsSha256": "7f935f5dceecf9b3bb03ac2e56e690dfc647a0a57a2a32155acb13507398a458"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/Ambulatorium",
+      "records": 2,
+      "orderedIdsSha256": "2647a69c2cc21bbc2049da06d638408ec14ecd730fb8fb8210b45137ee6d1752"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/ArtifactsList",
+      "records": 2,
+      "orderedIdsSha256": "d3f51b440a9ffefede4b858ef94dbcf9622a911d439dd1f7767ebd09d5ecd4c2"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/Beacon",
+      "records": 3,
+      "orderedIdsSha256": "40933e77856f28c59cfabadb2e3b74e9aec076d3b87a9ffef31a4ee9056a7f8f"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/Brazier",
+      "records": 3,
+      "orderedIdsSha256": "da67c445e3bf8c3bbbbff774e771820cae84dbcf04c26a1b1d0710006aa54da5"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/Builders",
+      "records": 8,
+      "orderedIdsSha256": "c290c0b87f16fb5503afa37298a9a7930837381b18da9ce32cae9a14fd11b24f"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/BuildingDescription",
+      "records": 1,
+      "orderedIdsSha256": "d39c30f705f174e2a190be9a7299961d2420c4aeaf60396163feb216423974c8"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/BuildingState",
+      "records": 11,
+      "orderedIdsSha256": "70462a1156eff7410c09ea948962a4f5b20fc4545258c922832deb49d1abacc7"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/BuildingWorkSite",
+      "records": 6,
+      "orderedIdsSha256": "96a6e38a421a0732dcc334d099b2a95c5d9eb5f5705a4c96f92e2e72bb0f46b0"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/CathedralDetails",
+      "records": 1,
+      "orderedIdsSha256": "fa45db5640bcd5f43cb371d56e6de392c2fdf88fc3411c1bdc4d02ee4d5c0d3d"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/Cemetery",
+      "records": 2,
+      "orderedIdsSha256": "26d97550264c72a301cd20941b08f1a09a63afddbcc5450487108ff4ad3e2caa"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/Citizen",
+      "records": 31,
+      "orderedIdsSha256": "be90ac4bf9136e8e564e2aa546227f84b651ecc160c5b6eaf54de98a0c326282"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/CitizenTableButtons",
+      "records": 3,
+      "orderedIdsSha256": "0b68c0406573ef8d425b82c44a1a70fc3af58930d22b55af54b07e610a85b011"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/ConvertedOppositionists",
+      "records": 3,
+      "orderedIdsSha256": "f5d7ec4e6f7125f9f7f85278262764ac1faa020e2c250fe345e896f16bafddd3"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/Convicts",
+      "records": 1,
+      "orderedIdsSha256": "8ee553e3f1b445ee2522f8bf2d9d795e3d89f8525880cb94999cfb6d0c448ddd"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/CrippleShelter",
+      "records": 2,
+      "orderedIdsSha256": "6779919ca0762e3f7487c6c7e7275a0a342356d17a679d5a24561da2ff51b814"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/Dangerous",
+      "records": 1,
+      "orderedIdsSha256": "7e77cfaa92d685b160ecde21c9089266aaca9510d12b07ae3585427b319f6f06"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/Deadly",
+      "records": 1,
+      "orderedIdsSha256": "032509cb4ebc1d60719ab0cf9e750675213920065d2b733cbf050be02a9e4492"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/Destructable",
+      "records": 1,
+      "orderedIdsSha256": "23e1b26b621a77eea4d52b3083d247c7bc9ab69e98f7c8968bcbaa425a7e0943"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/Docks",
+      "records": 3,
+      "orderedIdsSha256": "4cc5f3fb68d277d08488608f041e5aeee5b665096aabe3e7b00e03adf0cae7a8"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/EmploymentManagement",
+      "records": 7,
+      "orderedIdsSha256": "f5e6e560bfa66ddfa0d9ef8724a325be5d27fda7a5b79e79d18e79cad1e4e25c"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/EvacuationCenter",
+      "records": 38,
+      "orderedIdsSha256": "49ca715b0747fa59993b325eb9228e883cb46c6b2f1c3712291b09e272b05cd8"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/ExecutionPlace",
+      "records": 6,
+      "orderedIdsSha256": "9ceda1babccb9d0eddaad619ee541a1931caeb1c349c5dc0101bdb6241e91c45"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/ExecutionPlaceDetails",
+      "records": 4,
+      "orderedIdsSha256": "251eec3a9332e87d8f13920a50a580c1509874d856c6c4955dbfde647ecdb405"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/ExpeditionBuilding",
+      "records": 8,
+      "orderedIdsSha256": "c2fb83ce2f31e346df33b844f04ee19cf4948203bc7df952b139016eddae18b4"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/ExpeditionBuildingOld",
+      "records": 18,
+      "orderedIdsSha256": "d4e6dfa7ee9ecde8434f351ed58dfa7d9ae60c6b073ea1cf20f516ae42a5769d"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/FightingArena",
+      "records": 5,
+      "orderedIdsSha256": "8c20e3255016264d7e04954c200c9f90e7102c9c9861cc155d48e7ec1e833bd9"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/FinishedGeneratorPanel",
+      "records": 1,
+      "orderedIdsSha256": "a5fbd9dc61e050f4f773861bb27246ec4de5656d07742f4415f520ae0733f4ae"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/FoodSupply",
+      "records": 8,
+      "orderedIdsSha256": "0978faa567cdb55e6fd1f152e73dc2986188421cef3c518ba37265f8fedfb84a"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/GatheringPost",
+      "records": 2,
+      "orderedIdsSha256": "7fe232c3bedc2b0cdb1c2c03fe03841f1c856b5ede98f8ea75d2aab3885866f9"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/GeneratorConstruction",
+      "records": 2,
+      "orderedIdsSha256": "3e677e789b9ee77bc0b6ed124baec98c5160573a2027d25b22c9f1c57fd1ec8d"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/GeneratorMain",
+      "records": 63,
+      "orderedIdsSha256": "9f2049685f5b6300423528b84d5850ed8de0b70f4c2e4b35c1aff5f21d77d441"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/GuardsToConvictsRatioControl",
+      "records": 3,
+      "orderedIdsSha256": "125b60055f143d785e88e5013e9951aedccb15fc9de52163b981e6fa2798a6f9"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/Harmful",
+      "records": 1,
+      "orderedIdsSha256": "55eb34e43e75eb813a5e82fe9adc4cbc51a8e177b3bae6644d0b366d30b414c2"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/HidingPlace",
+      "records": 1,
+      "orderedIdsSha256": "f850cd92ef8e08027b617307cfdb93bf04bdcaac786bfc87b1947706d77486a4"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/Issue",
+      "records": 1,
+      "orderedIdsSha256": "14ea38816ca43eecfcac39956192c8fa18a3ad4f926cd874d49a9136667f5a8f"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/KidsShelter",
+      "records": 10,
+      "orderedIdsSha256": "ed3f4962c5c9c1c089f235bcf15f3363d740add75cc8521535b880b38ebf90bb"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/LabourUnion",
+      "records": 1,
+      "orderedIdsSha256": "d3b22bcd39cce9e6b7a6fbd68ed9553a330c9da272cee5d8628b88d4209dc5ea"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/Mourge",
+      "records": 1,
+      "orderedIdsSha256": "f21dd6d021cefd8d8e917e5dd206046ecf62d9c3ce45bf56d9354646450abdd0"
+    },
+    {
+      "prefix": "UI/SelectionPanel/Controls/MultipleCitizens",
+      "records": 6,
+      "orderedIdsSha256": "11296830db758fa1adcde5ad116a5e0a1cb81846e8968ff4803d4e7c21e4ede0"
+    }
+  ],
+  "dependencyCandidates": [
+    {
+      "sourceIds": [
+        "english.lang:22278",
+        "english.lang:22282",
+        "english.lang:22674",
+        "english.lang:22685",
+        "english.lang:22686",
+        "english.lang:22689",
+        "english.lang:22690",
+        "english.lang:22691",
+        "english.lang:22692",
+        "english.lang:22694",
+        "english.lang:22696",
+        "english.lang:22699",
+        "english.lang:22701",
+        "english.lang:22702",
+        "english.lang:22704",
+        "english.lang:22705",
+        "english.lang:22706",
+        "english.lang:22707",
+        "english.lang:22708",
+        "english.lang:22709",
+        "english.lang:22710"
+      ],
+      "reason": "Keep generic repair staffing, constructing versus upgrading versus dismantling, and the separate resource and duration templates. Preserve the whole-value retired marker and the distinct safety before and after values."
+    },
+    {
+      "sourceIds": [
+        "english.lang:22410",
+        "english.lang:22681",
+        "english.lang:22806",
+        "english.lang:22807",
+        "english.lang:22810",
+        "english.lang:22818",
+        "english.lang:22823",
+        "english.lang:22824",
+        "english.lang:22825",
+        "english.lang:22830",
+        "english.lang:22832",
+        "english.lang:22833",
+        "english.lang:22834",
+        "english.lang:22835",
+        "english.lang:22836",
+        "english.lang:22837",
+        "english.lang:22838",
+        "english.lang:22839",
+        "english.lang:22840"
+      ],
+      "reason": "Keep exact original flag order and branch slots, Foragers versus Beacon and outpost teams, execution duration and actor labels, and specific expedition timing and count relationships."
+    },
+    {
+      "sourceIds": [
+        "english.lang:14211",
+        "english.lang:21288",
+        "english.lang:22767",
+        "english.lang:22768",
+        "english.lang:22769",
+        "english.lang:22770",
+        "english.lang:22771",
+        "english.lang:22773",
+        "english.lang:22774",
+        "english.lang:22776",
+        "english.lang:22777",
+        "english.lang:22778",
+        "english.lang:22779",
+        "english.lang:22780",
+        "english.lang:22781",
+        "english.lang:22782",
+        "english.lang:22790",
+        "english.lang:22791",
+        "english.lang:22792",
+        "english.lang:22793",
+        "english.lang:22796",
+        "english.lang:22797",
+        "english.lang:22798",
+        "english.lang:22801",
+        "english.lang:22802",
+        "english.lang:22803",
+        "english.lang:22804"
+      ],
+      "glossaryId": "frostpunk-dreadnought",
+      "reason": "Distinguish cabins, cabin decks, Food Rations, Coal and Steam Cores, and readiness to depart or to transport cargo. Preserve the four specific balance alternatives and exact ratio with color and resource icon."
+    },
+    {
+      "sourceIds": [
+        "english.lang:10625",
+        "english.lang:12700",
+        "english.lang:21953",
+        "english.lang:22453",
+        "english.lang:22454",
+        "english.lang:22846",
+        "english.lang:22859",
+        "english.lang:22866",
+        "english.lang:22867",
+        "english.lang:22868",
+        "english.lang:22871",
+        "english.lang:22872",
+        "english.lang:22873",
+        "english.lang:22877",
+        "english.lang:22879",
+        "english.lang:22880",
+        "english.lang:22882",
+        "english.lang:22883",
+        "english.lang:22885",
+        "english.lang:22889",
+        "english.lang:22892",
+        "english.lang:22904",
+        "english.lang:22905",
+        "english.lang:22911",
+        "english.lang:22915",
+        "english.lang:22916"
+      ],
+      "glossaryId": "frostpunk-generator",
+      "reason": "Keep actual usability, ability to switch on, heat and fuel settings, breakage permanence and stress independent. Verify complete malfunction rows, signed fuel numbers and conditional risk forecasts."
+    },
+    {
+      "sourceIds": [
+        "english.lang:21366",
+        "english.lang:21367",
+        "english.lang:21529",
+        "english.lang:21530",
+        "english.lang:22928",
+        "english.lang:22929",
+        "english.lang:22930",
+        "english.lang:22931",
+        "english.lang:22932",
+        "english.lang:22933",
+        "english.lang:22934",
+        "english.lang:22935",
+        "english.lang:22936",
+        "english.lang:22937",
+        "english.lang:22938",
+        "english.lang:22940",
+        "english.lang:22941",
+        "english.lang:22942",
+        "english.lang:22943",
+        "english.lang:22944",
+        "english.lang:22945"
+      ],
+      "glossaryId": "frostpunk-child-shelter",
+      "reason": "Preserve children at the shelter, their assignment conditions, the separate treatment and workshop activities and own family at night. Keep collective group counts and locks exact."
+    }
+  ],
+  "boundary": "Reviewed all 272 English and Thai selection-panel pairs across 40 complete control groups. Verified all 272 mandatory regressions, 53 dynamic cases, three source conditionals, exact purpose and threshold text, five whole-value locks and the complete Generator and Dreadnought groups. Scoped count substitutions are static examples. Ordered LANG reconstruction passed. Real formatting and visual presentation remain unverified."
+}
