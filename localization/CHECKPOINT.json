@@ -3308,7 +3308,7 @@
         "reasoning_output_tokens": 1954,
         "total_tokens": 3033696
       },
-      "nextAction": "Continue direct Thai authoring of remaining cinematic baskets in serialized part order and remaining dynamic families. Validate the complete special-scene gate before ordinary batches. Runtime remains unverified pending separate launch authority.",
+      "nextAction": "Continue direct Thai authoring for the remaining registered dynamic families in complete dependent UI and scene groups. Verify all special-scene acceptance contracts before ordinary batches.",
       "ownerRenderingDecision": {
         "date": "2026-11-17",
         "scope": "Proceed with Thai text translation while rendering remains unverified. Launch authority and runtime acceptance remain pending."
@@ -3319,21 +3319,49 @@
           "path": "localization/locales/th/translation.json",
           "sha256": "46e3b066cffa7f3d372b10eac9897fb3f8d2d6ac1907e7a22f318914f61a94c5"
         },
-        "command": "python3 -B tools/build_th_draft.py --output dist/th-draft-006-reviewed",
+        "command": "python3 -B tools/build_th_draft.py --output dist/th-draft-009-final",
         "verification": {
-          "path": "dist/th-draft-006-reviewed/verification.json",
-          "sha256": "7fe92a6c2ae663cdb038fb6dc7215d68d2dbd37ac6a8de6db17b114edbcd6b1d"
+          "path": "dist/th-draft-009-final/verification.json",
+          "sha256": "234d15aa731f2e97aafce31676ed491033fb0ecb4a93c03f503cd9c0218e2d22"
         },
         "compiledLang": {
-          "path": "dist/th-draft-006-reviewed/draft-c1afd2bc3a65eccc.lang",
-          "sha256": "c1afd2bc3a65ecccb05e91c37bb2c894ee4625060201e91f67fcc6528fa50a7e"
+          "path": "dist/th-draft-009-final/draft-a9e0116514637d4a.lang",
+          "sha256": "a9e0116514637d4a8bf5cd6d19e58c94e36d949ebe8e5a7be6dca156dde08569"
         },
-        "dispositions": 274,
-        "translatedLangRecords": 271,
+        "dispositions": 1036,
+        "translatedLangRecords": 1005,
         "intentionalExactValues": [
           "english.lang:3569",
           "english.lang:688",
-          "english.lang:705"
+          "english.lang:705",
+          "english.lang:1380",
+          "english.lang:1382",
+          "english.lang:1384",
+          "english.lang:1386",
+          "english.lang:1388",
+          "english.lang:1390",
+          "english.lang:1394",
+          "english.lang:1395",
+          "english.lang:1398",
+          "english.lang:1399",
+          "english.lang:1400",
+          "english.lang:1403",
+          "english.lang:1447",
+          "english.lang:1448",
+          "english.lang:1513",
+          "english.lang:1516",
+          "english.lang:1581",
+          "english.lang:1583",
+          "english.lang:1644",
+          "english.lang:1646",
+          "english.lang:1695",
+          "english.lang:1696",
+          "english.lang:1747",
+          "english.lang:1749",
+          "english.lang:1815",
+          "english.lang:1817",
+          "english.lang:1994",
+          "english.lang:1996"
         ],
         "nativeUnitsAuthored": 0,
         "subtitleCues": 59,
@@ -3341,6 +3369,7 @@
         "creditsSourceHeadings": 139,
         "completedSpecialDrafts": [
           "FP-COND",
+          "FP-CINEMATIC",
           "FP-SUBTITLE",
           "FP-FOLIO",
           "FP-TRAIN",
@@ -3355,17 +3384,9 @@
             "dateMonthDependencyGroup",
             "cityRenameDependencyGroup",
             "prototypeIntroDependencyGroup"
-          ],
-          "FP-CINEMATIC": [
-            "General",
-            "FaithGeneral",
-            "OrderGeneral",
-            "NeutralGeneral",
-            "Six New London display values bound by the dynamic case"
           ]
         },
         "pendingSpecialDrafts": [
-          "FP-CINEMATIC remaining baskets",
           "FP-DYNAMIC remaining dependent groups"
         ],
         "batches": [
@@ -3447,22 +3468,71 @@
             "derived": {
               "cinematicConfigSha256": "d823f326e91148ea66cd7389f1cbd5ad78ac77032fd4b9dfc4ccc05bafb4b935"
             }
+          },
+          {
+            "path": "localization/locales/th/batches/007-cinematic-refugees-arks-winterhome.json",
+            "sha256": "4d89b9d38a35b7c76fa5823960bf137da9b77e179d663c186628df8408ec2345",
+            "caseGroups": {
+              "FP-CINEMATIC": [
+                "Refugees",
+                "TechHaven",
+                "Winterhome"
+              ]
+            },
+            "dispositions": 208,
+            "derived": {
+              "cinematicConfigSha256": "d823f326e91148ea66cd7389f1cbd5ad78ac77032fd4b9dfc4ccc05bafb4b935"
+            }
+          },
+          {
+            "path": "localization/locales/th/batches/008-cinematic-builders-and-on-the-edge.json",
+            "sha256": "928ecb077519b3cd1357d30df5bc4210c20c4178814f99b4c455705f60fe8354",
+            "caseGroups": {
+              "FP-CINEMATIC": [
+                "Builders - neutral",
+                "DLC3"
+              ]
+            },
+            "dispositions": 168,
+            "derived": {
+              "cinematicConfigSha256": "d823f326e91148ea66cd7389f1cbd5ad78ac77032fd4b9dfc4ccc05bafb4b935"
+            }
+          },
+          {
+            "path": "localization/locales/th/batches/009-cinematic-main-variants.json",
+            "sha256": "b90f89f6170d3ba7fcfee19681c298d5da1b31fa8860e50cd0ee98ce41f644af",
+            "caseGroups": {
+              "FP-CINEMATIC": [
+                "Faith",
+                "Order",
+                "Neutral",
+                "Neutral_PM",
+                "FaithMixed",
+                "NeutralSmallCommunity",
+                "OrderMixed",
+                "TinyCommunityNeutral"
+              ]
+            },
+            "dispositions": 386,
+            "derived": {
+              "cinematicConfigSha256": "d823f326e91148ea66cd7389f1cbd5ad78ac77032fd4b9dfc4ccc05bafb4b935"
+            }
           }
         ],
         "modelVerification": {
           "provider": "openai",
           "model": "gpt-6.1-sol",
           "reasoning": "high",
-          "turnId": "01a1e6ca-9731-7e31-9991-345891ec05ce"
+          "turnId": "01a1e6d0-3303-7b13-b1e2-6ea9be3011c2"
         },
         "measuredUsage": {
-          "phase": "Conditional and cinematic recap authoring, paired/native editing and static read-back including retries",
+          "phase": "Campaign and base-game cinematic authoring, paired/native editing and static read-back including retries",
           "cutoff": "Last cumulative session counter before this checkpoint write. Commit and reporting tail excluded.",
-          "input_tokens": 2954480,
-          "cached_input_tokens": 2926848,
-          "output_tokens": 12032,
-          "reasoning_output_tokens": 947,
-          "total_tokens": 2966512
+          "input_tokens": 5075774,
+          "cached_input_tokens": 5043200,
+          "output_tokens": 14529,
+          "reasoning_output_tokens": 2217,
+          "total_tokens": 5090303
         },
         "earlierMeasuredUsage": [
           {
@@ -3473,6 +3543,15 @@
             "output_tokens": 11525,
             "reasoning_output_tokens": 1384,
             "total_tokens": 3873294
+          },
+          {
+            "phase": "Conditional and cinematic recap authoring, paired/native editing and static read-back including retries",
+            "cutoff": "Last cumulative session counter before this checkpoint write. Commit and reporting tail excluded.",
+            "input_tokens": 2954480,
+            "cached_input_tokens": 2926848,
+            "output_tokens": 12032,
+            "reasoning_output_tokens": 947,
+            "total_tokens": 2966512
           }
         ],
         "specialRegistryAuthoringCoverage": {
@@ -3485,7 +3564,7 @@
             "registered": 1351
           },
           "FP-CINEMATIC": {
-            "drafted": 78,
+            "drafted": 840,
             "registered": 840
           }
         }
