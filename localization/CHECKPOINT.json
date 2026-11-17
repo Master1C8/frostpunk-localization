@@ -3308,7 +3308,7 @@
         "reasoning_output_tokens": 1954,
         "total_tokens": 3033696
       },
-      "nextAction": "Continue direct Thai authoring of the complete Consequences family, starting at english.lang:4529. Then translate the complete Diplomatic Dilemmas family.",
+      "nextAction": "Continue direct Thai authoring of CustomScenario in complete parents, starting with IntroEndless after the already-authored Intro. Then handle the separate Debug family.",
       "ownerRenderingDecision": {
         "date": "2026-11-17",
         "scope": "Proceed with Thai text translation while rendering remains unverified. Launch authority and runtime acceptance remain pending."
@@ -3319,17 +3319,17 @@
           "path": "localization/locales/th/translation.json",
           "sha256": "a0e5538e44ed5b4f482a455ff33f3da20bd51e6e17bf3b05734e801cd0980d2d"
         },
-        "command": "python3 -B tools/build_th_draft.py --output dist/th-draft-039d",
+        "command": "python3 -B tools/build_th_draft.py --output dist/th-draft-041",
         "verification": {
-          "path": "dist/th-draft-039d/verification.json",
-          "sha256": "ba44359b11aa1defaa51482533a2be81db287ff1021bdee30cec916b4fa3b98b"
+          "path": "dist/th-draft-041/verification.json",
+          "sha256": "518cd6fe587bb8af2693b0b1837431411a02ac3edd07fb58e7b43f5ce0a4cc0f"
         },
         "compiledLang": {
-          "path": "dist/th-draft-039d/draft-b571d5d94e694841.lang",
-          "sha256": "b571d5d94e694841f04c585e6b5978e9d6f04c7730cfb73dc2737a7a9703ac6e"
+          "path": "dist/th-draft-041/draft-621ed7af64cf8301.lang",
+          "sha256": "621ed7af64cf8301f49a5a027b4af6b3273124411a481164ebb2427479e68315"
         },
-        "dispositions": 6001,
-        "translatedLangRecords": 5543,
+        "dispositions": 6288,
+        "translatedLangRecords": 5830,
         "intentionalExactValues": [
           "english.lang:3569",
           "english.lang:688",
@@ -4591,6 +4591,24 @@
             ],
             "dispositions": 69,
             "derived": {}
+          },
+          {
+            "path": "localization/locales/th/batches/040-law-and-treatment-consequences.json",
+            "sha256": "f554378270654d97009739aa6022cb02ba5bb8272d3bffdc33b75b400ef6a733",
+            "ordinaryGroups": [
+              "Generated/DilemmasConfig/Dilemmas/Consequences"
+            ],
+            "dispositions": 137,
+            "derived": {}
+          },
+          {
+            "path": "localization/locales/th/batches/041-settlement-diplomacy.json",
+            "sha256": "5eb0558d9185bd54bd526e2d31fa8f06399543e1bf8418877875140a354d1382",
+            "ordinaryGroups": [
+              "Generated/DilemmasConfig/Dilemmas/CustomScenario - Diplomacy"
+            ],
+            "dispositions": 150,
+            "derived": {}
           }
         ],
         "modelVerification": {
@@ -4600,13 +4618,13 @@
           "turnId": "01a1e733-d798-7b93-8f46-c3a1a52f26ed"
         },
         "measuredUsage": {
-          "phase": "Thai authoring of Builders family letters, police and censorship branches, telegraph objectives, institutional telegrams and reminders",
+          "phase": "Thai authoring of Builders correspondence, law and treatment consequences, and the three settlement diplomacy branches",
           "cutoff": "Last session counter before checkpoint write. Commit and reporting tail excluded.",
-          "input_tokens": 4101392,
-          "cached_input_tokens": 4078848,
-          "output_tokens": 10173,
-          "reasoning_output_tokens": 2129,
-          "total_tokens": 4111565
+          "input_tokens": 8160046,
+          "cached_input_tokens": 8117376,
+          "output_tokens": 20133,
+          "reasoning_output_tokens": 3998,
+          "total_tokens": 8180179
         },
         "earlierMeasuredUsage": [
           {
@@ -5031,7 +5049,9 @@
           "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Telegram] 5 - Good work (neutral)",
           "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Telegram] 5 - Good work (right)",
           "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB][Discontent Related Events]S: High discontent cause strike risk",
-          "Generated/DilemmasConfig/Dilemmas/Builders TEMP"
+          "Generated/DilemmasConfig/Dilemmas/Builders TEMP",
+          "Generated/DilemmasConfig/Dilemmas/Consequences",
+          "Generated/DilemmasConfig/Dilemmas/CustomScenario - Diplomacy"
         ],
         "specialSceneDecisionGate": {
           "path": "localization/locales/th/special-cases/decisions.json",
