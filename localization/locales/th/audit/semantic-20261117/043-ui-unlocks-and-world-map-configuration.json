@@ -1,0 +1,1725 @@
+{
+  "schemaVersion": 1,
+  "locale": "th",
+  "reviewer": {
+    "provider": "openai",
+    "name": "gpt-6.1-sol",
+    "reasoning": "high"
+  },
+  "reviewKind": "Coordinator paired semantic audit, partial coverage",
+  "modelVerificationTurnId": "01a1e8ea-cd3d-7ae0-b204-8ad99c38de09",
+  "manifest": {
+    "path": "dist/th-semantic-preflight-20261117/manifest.json",
+    "sha256": "84db50d4d8a2d8e2382d89c0863443d6113c4316b1d11b7c79c1bdca72f54816"
+  },
+  "targetLangSha256": "db154be3ebec4c69eb8bc678fba6f48f35b227ab7583fbc7460d7e498a72a326",
+  "nativeDraftSha256": "c61951e6bf0392e2d27923e0d9026575692e49919479163a8dd762f8b7f94ba3",
+  "ranges": [
+    {
+      "first": 18636,
+      "last": 19124
+    }
+  ],
+  "nativeContexts": [],
+  "langReviewed": 489,
+  "nativeReviewed": 0,
+  "reviewedIdsSha256": "57701e94189d1863d81cffaa811e8a6056323cf73f034645968154bd8e2e42d1",
+  "reviewedPairedRowsSha256": "20d5c9dd59b86421203b322126269994b6e92fd5e0c4758b8aef0669943d0a14",
+  "regressionsReviewedInScope": 9,
+  "findings": [
+    {
+      "id": "english.lang:18659",
+      "reason": "Preserve the longer cold spells without adding a more severe temperature category.",
+      "proposal": "อุณหภูมิจะลดลงรวดเร็ว และช่วงอากาศหนาวจะยาวนานยิ่งขึ้น",
+      "sourceUtf16Sha256": "f5d7dd58a52e87b496cbf0bc053943974c126768af2e3f76c95fed48e906451b",
+      "reviewedTargetUtf16Sha256": "807a2dbbaceb36ce564ecb04b94f0519b05de14bfae36788fe0299eee6b86f0a"
+    },
+    {
+      "id": "english.lang:18744",
+      "reason": "The physician belonged to one of the first expeditions. Preserve the unspecified expedition among that early group.",
+      "proposal": "ชุดเครื่องมือผ่าตัดของเซอร์ทอมัส วอตเทอร์ส แพทย์ประจำหนึ่งในคณะสำรวจแดนเยือกแข็งชุดแรก ๆ พร้อมหน้าหนึ่งจากสมุดบันทึกส่วนตัวของเขา",
+      "sourceUtf16Sha256": "37415ab95087a634c7b2354617f6be87053768653e0e229f04a03dc72ad013fd",
+      "reviewedTargetUtf16Sha256": "fac34dd2a60107755a7e5e6677cba5404f97ca8355db800cd4e04d5fa0be16f8"
+    },
+    {
+      "id": "english.lang:18746",
+      "reason": "Use the clinical frostbite term and keep the narrator's comparison to the frequency and danger of bullet wounds.",
+      "proposal": "เครื่องมือที่ใช้ทุกวัน\n\nสมัยเป็นศัลยแพทย์สนาม ผมเห็นเรื่องเลวร้ายที่ต้องลงเอยด้วยการตัดแขนขามามากพอแล้ว แต่ไม่มีอะไรเตรียมใจผมให้พร้อมรับความจริงอันน่าสะพรึงของการใช้ชีวิตในแดนเฮลแห่งตำนานนอร์สนี้ได้ แค่พยายามเอาชีวิตรอดในอุณหภูมิแบบนี้ก็เหมือนอยู่ในสนามรบแล้ว การบาดเจ็บจากความเย็นจัดพบได้บ่อยพอ ๆ กับแผลกระสุน และอันตรายพอกัน\n\nจึงไม่น่าแปลกที่เครื่องมือที่เราได้จากลอนดอนราวกับยกมาจากหีบเครื่องมือสนามของผมเอง ทั้งหมดเน้นความเร็วและประสิทธิภาพแบบไม่ปรานี สำหรับการระงับความรู้สึก ผมได้อีเทอร์ขวดเล็กกับไม้สำหรับให้คนไข้กัด ขอพระเจ้าทรงเมตตาเราด้วย",
+      "sourceUtf16Sha256": "e1d391a3e2f540af145207281e1aea33ff4104474a8ef901b2b9a85230741cf4",
+      "reviewedTargetUtf16Sha256": "a0f4099fbe1e0631729d7d406ec7a999b804ad3d18de080e2cfd514551259481"
+    },
+    {
+      "id": "english.lang:18755",
+      "reason": "Keep the hunted animals as the subject of not being skittish, and preserve their scarcity as the limiting factor.",
+      "proposal": "เรื่องแปลกของการล่าสัตว์ในแดนเยือกแข็ง\n\nสิ่งแรกที่เราได้รู้คือ เมื่อสะพายปืนไรเฟิลตามปกติ ละอองหิมะละเอียดที่ลมพัดมาจะอุดลำกล้อง สิ่งที่สองคือ ถ้าหันปากกระบอกลง ปืนจะปักหิมะทุกครั้งที่เราสะดุดหรือขาจมหิมะถึงเข่า หลังจากนั้นวิธีที่เราเลือกใช้คือเอาถุงเท้าเก่าสวมปลายลำกล้อง แต่ตอนถ่ายภาพข้างบนผมถอดถุงเท้าออก จะได้ไม่เสียภาพลักษณ์นักสำรวจผู้ไม่กลัวอะไร\n\nไม่นานเราก็พบว่าการล่าสัตว์ในแดนเยือกแข็งต่างจากงานอดิเรกที่เราชอบในอังกฤษลิบลับ สัตว์ที่เราออกล่าไม่ใช่พวกขี้ตื่น แต่มีน้อยเสียจนกว่าจะได้สักตัวต้องย่ำหิมะลึกถึงเข่าค้นหาเป็นชั่วโมงแล้วชั่วโมงเล่า เราจึงลองล่าสัตว์โดยอาศัยคนชี้เป้าจากอากาศเป็นครั้งแรกในแดนเยือกแข็ง และจนถึงตอนนี้ก็ยังเป็นครั้งสุดท้าย ผมอาสาเพราะเป็นคนชอบผจญภัย (ข่าวลือว่ามีการพนันกันนั้นเป็นเรื่องแต่งทั้งเพ) เราทำว่าวแข็งแรงหลายตัวผูกต่อกัน ไม่ช้าผมก็ห้อยอยู่กับมันเหมือนกระต่ายป่าในกรงเล็บอินทรี มองหน้าเพื่อน ๆ ที่เงยขึ้นมามองผม พวกเขาซ่อนความกังวลไม่ค่อยมิด และยิ่งผมลอยสูงเท่าไร พวกเขาก็ยิ่งกังวลเท่านั้น ลมเย็นเยือกเหวี่ยงผมไปมา ผมพยายามมองหาเหยื่อไปพร้อมกับพยายามไม่มองลงข้างล่าง ซึ่งเอาเข้าจริงทำไม่ได้เลย\n\nเมื่อได้กลับมาเหยียบพื้นอย่างเป็นสุข ผมบอกเพื่อน ๆ ชัด ๆ ว่าแนวคิดนี้มีแวว แต่ถ้าจะให้ใช้ได้ เราต้องหาอะไรที่ทรงตัวได้ดีกว่านี้ และต้องหาอาสาสมัครคนใหม่ด้วย จนกว่าจะได้ทั้งสองอย่าง เราคงต้องพึ่งกับดักบ้าน ๆ ให้มากขึ้นและพึ่งปืนไรเฟิลให้น้อยลง",
+      "sourceUtf16Sha256": "2fe8dfb983d78341d1d0dffa2f9132a736ccdd0abaf205a4bbc302f47368f075",
+      "reviewedTargetUtf16Sha256": "5163a0733286c3ce7f465e0dd22d6e944648c4bb7aba62181c58110305af7088"
+    },
+    {
+      "id": "english.lang:18758",
+      "reason": "Keep the village departure as an inference from what the scouts saw. Their search uncovered no evidence of where the fishermen went.",
+      "proposal": "หมู่บ้านชาวประมงร้าง\n\n[...] ลมพายุโหมเข้ามาตอนเราอยู่กลางแจ้ง นี่เป็นพายุหิมะที่ประหลาดที่สุดเท่าที่ผมเคยพบ แต่บอกไม่ได้ว่าอะไรทำให้รู้สึกอย่างนั้น ระหว่างเสียงลมโหยหวนน่าขนลุกกับเงามืดมหึมาที่ก่อตัวขึ้นจากหิมะที่ม้วนตลบ\n\nเมื่อเราถึงหมู่บ้านในที่สุด เราโหยหาการต้อนรับอันอบอุ่น แต่พบเพียงน้ำแข็งกับความเงียบ ยิ่งนึกถึงชาวประมงที่เคยอยู่ที่นี่ได้ชัดเท่าไร ความผิดหวังก็ยิ่งทนได้ยากเท่านั้น พวกเขาเป็นคนร่าเริง แม้จะหยาบอยู่บ้าง ความหนาวและงานในทะเลขัดเกลาให้พวกเขาทรหด เป็นชุมชนที่สนิทแน่นแฟ้น แต่ก็เป็นมิตรกับคนแปลกหน้า เราค้นหาร่องรอยว่าพวกเขาหายไปไหน แต่ไม่พบอะไรเลย ดูเหมือนคนทั้งหมู่บ้านย้ายออกไป ขนทุกอย่างที่ขนได้ไปด้วย และที่ทำให้เราประหลาดใจคือพวกเขาล็อกประตูไว้\n\nพวกเขาเป็นคนดี ผมหวังว่าสักวันพวกเขาจะกลับมา",
+      "sourceUtf16Sha256": "184a687f29faa94d13ff214da15016ecb1c6fa55c7a1ccd595f6ca861b2255dc",
+      "reviewedTargetUtf16Sha256": "1a91f80d4e8c9406994269ca9b5d3d5dfff1ed2ffa5b4c03aa91b325b261f174"
+    },
+    {
+      "id": "english.lang:18764",
+      "reason": "Use the approved frostbite term and keep the chefs' burns without narrowing them to a scald from hot liquid. The contrast belongs to the rejected design.",
+      "proposal": "ครัวนรก\n\n[...] พูดจริง ๆ ผมไม่อยากเป็นใครก็ตามที่ต้องทำงานในนั้น แบบนี้ควรสร้างได้ง่ายด้วยวัสดุและเครื่องมือพื้น ๆ และต้องให้คนใช้ได้สะดวกสบายที่สุดเท่าที่ทำได้ แต่ทีมของมัมฟอร์ดสนใจแต่ข้อแรกจนละเลยข้อหลัง ผลคือล้มเหลวไม่เป็นท่า ได้เพิงแคบ ๆ ที่คนกินอาหารบาดเจ็บจากความเย็นจัด ส่วนคนทำอาหารเป็นแผลไหม้ มื้ออาหารเลยกลายเป็นการทรมานอย่างโหดร้ายเป็นพิเศษ ผมจะยืนกรานให้ทำแบบใหม่ที่ตรงกับข้อกำหนดทุกข้อของเรา\n\nแต่ผมกลัวว่าอีกไม่นาน ต่อให้มีครัวที่ดี เราก็คงไม่มีทั้งวัตถุดิบและเวลาทำอาหารดี ๆ ให้กิน เมื่อมีคนหลายร้อยชีวิตต้องกินทุกวัน ส่วนเครื่องเทศ คนมองว่าเปลืองพื้นที่อันมีค่าบนเดรดนอต มีการประเมินว่าเฉพาะเกลืออย่างเดียวเราก็กินเฉลี่ยเกิน 10 ปอนด์ต่อคนต่อปี นั่นแปลว่ายังไม่ถึงปีมันก็จะหมด\n\nที่รัก คุณนึกออกไหมว่าจะใช้ชีวิตอย่างไรถ้าไม่มีเกลือ",
+      "sourceUtf16Sha256": "b392227a9a332ce61c9c5df93d6ee87a59f5e9fc83db7b1d1344d44fd2912304",
+      "reviewedTargetUtf16Sha256": "76724dc1ada055e7625f97b5a9dbc89d4da2b7b4785554678a2ee9cc0f9250d5"
+    },
+    {
+      "id": "english.lang:18768",
+      "reason": "The narrator judges that the engineer was most likely misled. Preserve the strength of that inference.",
+      "proposal": "บันทึกของเฟรเดอริก สแตนโฮป มอร์ตัน วิศวกรวัย 26 ปีที่ได้รับจ้างให้สร้างเครื่องกำเนิดความร้อนรุ่นแรก ๆ เขาเชื่อว่ามันคือเครื่องแรกสุด แต่น่าจะถูกทำให้เข้าใจผิดมากกว่า",
+      "sourceUtf16Sha256": "33eb609e4f04deb526320476f3a35e544225e0015939b71d580679ad2a27d1d1",
+      "reviewedTargetUtf16Sha256": "938abfad7149294e5569bd4688c61f01deb5ff05d608e4b99f22eb252b95b96d"
+    },
+    {
+      "id": "english.lang:18770",
+      "reason": "Keep the resource pledge as shelter and subsistence, distinct from providing all broader necessities.",
+      "proposal": "ยูโทเปียสำหรับยุคของเรา\n\nผมหยุดคิดไม่ได้เลยว่าโครงการทั้งหมดนี้สิ้นเปลืองจนน่าอับอาย ใช้วัสดุมากมายจนน่าตกใจและตรากตรำกันหลายเดือนเพื่อสร้างสิ่งมหัศจรรย์นี้ไว้ที่นี่ ที่ซึ่งไม่มีใครได้เห็น นอกจากนักวิทยาศาสตร์ นายทุน และคนสำคัญอีกหยิบมือที่ได้รับคัดเลือก ผมพูดไม่ออกจริง ๆ\n\nว่ากันว่าพวกเขาไม่อยากให้คนตั้งความหวังไว้สูง เผื่อทั้งโครงการลงเอยด้วยความล้มเหลว แต่ผมมองไม่ออกเลยว่ากลไกที่เรียบง่ายและงดงามแบบนี้จะล้มเหลวได้อย่างไร เครื่องกำเนิดความร้อนคือกุญแจสู่อนาคตของเรา เมื่อพิสูจน์แล้วว่าแนวคิดนี้ใช้ได้ เราจะจัดหาที่พักพิงและอาหารพอยังชีพให้ทุกคนได้โดยใช้ทรัพยากรมหาศาลของจักรวรรดิ เราขอเพียงเวลา",
+      "sourceUtf16Sha256": "a2c85a31c56f1d50bb2325db12a559d68341a87c2537aaea53314e07e7b15534",
+      "reviewedTargetUtf16Sha256": "8acfc66d3b7bede7d58d149f0ed84a9adfc3e00afbdcf88dbd5e9a799677eb87"
+    },
+    {
+      "id": "english.lang:18776",
+      "reason": "Preserve the collective sense of the remaining jewels without declaring the title to be about a single piece.",
+      "proposal": "เครื่องเพชรที่เหลือของพระราชินี\n\nเจมส์ ผมอาศัยเส้นสายเก็บรักษาเครื่องเพชรชิ้นอื่นไว้แล้ว แต่เรื่องนี้คุณเป็นคนเดียวที่ผมรู้ว่าไว้ใจได้ ตอนนี้ของในพระคลังชุดโปรดที่สุดของพระราชินีแทบทุกชิ้นถูกประมูลไปหาเงินให้คณะสำรวจแล้ว กระทรวงการคลังเริ่มพูดถึงเรื่องที่ไม่น่าจะกล้าเอ่ย เครื่องราชกกุธภัณฑ์จะถูกขายไม่ได้! ถ้าต้องขโมยเพื่อรักษาไว้ ผมก็จะทำ ",
+      "sourceUtf16Sha256": "2b31c8bd2ed7394db90b0a2269e4f4b12aa8e10d7d726126e3579f1e5f2641dc",
+      "reviewedTargetUtf16Sha256": "bea31af854ef96ebcb983f5a9db67ff07571cb1a85f9fbb814df0a9a78c70969"
+    },
+    {
+      "id": "english.lang:18784",
+      "reason": "The clipping contains a letter to the editor. Use a display label that covers that material without classifying it as a news report.",
+      "proposal": "ข้อความตัดจากหนังสือพิมพ์",
+      "sourceUtf16Sha256": "c879c8933378189596029dc52018ee848e5c58b2c190a25040c104e6d7083571",
+      "reviewedTargetUtf16Sha256": "e1bf3a4628d96218ef4a2980a205411a5897a93f2b7dfc1d617efc6751726ebc"
+    },
+    {
+      "id": "english.lang:18832",
+      "reason": "Use the general medical facility category and keep the needs of both the local community and our people.",
+      "proposal": "สถานที่รักษาพยาบาลเบื้องต้นที่จะรองรับความต้องการด้านสุขภาพส่วนใหญ่ของคนในชุมชนและคนของเรา \nบ่อน้ำพุร้อนจะให้อาหารดิบ 30 หน่วยเป็นการตอบแทน",
+      "sourceUtf16Sha256": "093210dbfb2d2fb2398a170c4f1d8622b1a670e03cd21510e7d1230f3b690f3d",
+      "reviewedTargetUtf16Sha256": "965211db94d9067c1e509195d9ba18f5f481dd02104d7f3dc649064a602af2d1"
+    },
+    {
+      "id": "english.lang:18846",
+      "reason": "The remains are the material that will become fertiliser. Preserve the difference between the two stated outcomes.",
+      "proposal": "เราจะรวบรวมร่างผู้เสียชีวิตแล้วขุดหลุมหมักไว้ให้ เมื่อเวลาผ่านไปร่างเหล่านั้นจะกลายเป็นปุ๋ยและกลับสู่วัฏจักรชีวิต\nบ่อน้ำพุร้อนจะให้อาหารดิบ 30 หน่วยเป็นการตอบแทน",
+      "sourceUtf16Sha256": "a54586c6e59802d860fdb7b7fd53b3351c4c6a362e5e9413e4323d6e347acfe0",
+      "reviewedTargetUtf16Sha256": "8299b14b8f0769b5c1335b125874eb903ea67b735b179b5886b83723f14ad97b"
+    },
+    {
+      "id": "english.lang:18894",
+      "reason": "Express curing even the most serious cases, rather than just making treatment available.",
+      "proposal": "โรงพยาบาลจะรักษาผู้ป่วยให้หายได้แม้อาการหนักที่สุด เหมืองเด็กจะให้ถ่านหิน 100 หน่วยเป็นการตอบแทน",
+      "sourceUtf16Sha256": "0bd555e54c169fb5ab327250d3f09bc9538b389e57d784c79fdaf186e77e508e",
+      "reviewedTargetUtf16Sha256": "0e60997d712faa1a09894aa245713039930c967529308d2ce0c00e3a135d1009"
+    },
+    {
+      "id": "english.lang:18898",
+      "reason": "Preserve the workers required to replace the children. The neighboring Guards option requires people in general.",
+      "proposal": "กรรมกร 15 คนไปทำงานแทนเด็ก ๆ ที่อยากไปนิวลอนดอน เหมืองเด็กจะให้ถ่านหิน 100 หน่วยเป็นการตอบแทน ",
+      "sourceUtf16Sha256": "4998bdef639c2f7581138aa90417b48f4372eaf85371260aaad4091027eab9a3",
+      "reviewedTargetUtf16Sha256": "6e5f35c15165f083c9f5537da924ddba03b7446fa6767f03d4c1066b47328b80"
+    },
+    {
+      "id": "english.lang:18900",
+      "reason": "Preserve the workers required to replace the children. The neighboring Guards option requires people in general.",
+      "proposal": "กรรมกร 15 คนไปทำงานแทนเด็ก ๆ ที่อยากไปนิวลอนดอน พร้อมเสบียงส่วนหนึ่งให้เด็กเดินทางได้อย่างปลอดภัย เหมืองเด็กจะให้ถ่านหิน 100 หน่วยเป็นการตอบแทน",
+      "sourceUtf16Sha256": "5a167d5385ae68c0ae30203f005ed02ea1c7752f91adf5156fac6eb75ae711c5",
+      "reviewedTargetUtf16Sha256": "2954984db49c37f873673e4efee1dbe1ad109fa9e9a894e1208b12213d1fb08b"
+    },
+    {
+      "id": "english.lang:18914",
+      "reason": "More residents can be fed. Preserve the increased number of residents, not an increase in each person's ration.",
+      "proposal": "เมื่ออาหารมีน้อยขนาดนี้ โรงครัวที่เหมาะสมจะช่วยได้มาก ลดของเสียและช่วยให้ชาวค่ายซากเรือจำนวนมากขึ้นมีอาหารกิน พวกเขาจะให้ไม้เรา 50 หน่วยเป็นการตอบแทน",
+      "sourceUtf16Sha256": "c4baf5306dff4c9941b5a8db92b6ad77298d9e3cf5ede649c59cc111484a43aa",
+      "reviewedTargetUtf16Sha256": "e334a75517d6fac08450277bcd99e0702679378f084389a914c793ad5e5f0d95"
+    },
+    {
+      "id": "english.lang:18924",
+      "reason": "Keep the timber sent to us distinct from wood waste burned for charcoal. The source does not specify an additional processing step for the sent wood.",
+      "proposal": "การสร้างเตาเผาถ่านที่ค่ายซากเรือน่าจะแก้ปัญหาเชื้อเพลิงได้ถาวร พวกเขาจะเปลี่ยนเศษไม้เป็นถ่านและส่งไม้ให้เราได้",
+      "sourceUtf16Sha256": "5d1f5fc32a46afdb7f87d47a0e3238a823b1ee8dacbcad8fb43012e316593f02",
+      "reviewedTargetUtf16Sha256": "78d1d5191438118068834068606001d133294d7a0af2c41dd23be9013d917727"
+    },
+    {
+      "id": "english.lang:18954",
+      "reason": "Use the same vehicle wording as the map and express exactly double travel speed. Keep the resulting shorter travel time in the opening sentence.",
+      "proposal": "เราลดเวลาเดินทางของขบวนขนส่งได้ด้วยการปรับปรุงรถบรรทุก\nขบวนขนส่งจะเดินทางด้วยความเร็วเป็นสองเท่า",
+      "sourceUtf16Sha256": "8097994b82534ccb0fef25d9770516a7c81a6597c04093456cf3f583b524af0e",
+      "reviewedTargetUtf16Sha256": "92943366a5db4484926f561ec9e815382423b5d4a1272056f80e22f85458cb6a"
+    },
+    {
+      "id": "english.lang:18955",
+      "reason": "Use the same vehicle name as the associated transport speed description.",
+      "proposal": "ยกระดับรถบรรทุก",
+      "sourceUtf16Sha256": "14c5d6a4f19b42933f982f2e5211f7c3a170b9db3dc8f69ae5da9c17f1649863",
+      "reviewedTargetUtf16Sha256": "9de6031b1c26c761a53a1f6f8882b74d5760575ecc83f97db70ee096829efa3d"
+    },
+    {
+      "id": "english.lang:18962",
+      "reason": "Use the general medical facility category and keep the needs of both the local community and our people.",
+      "proposal": "สถานที่รักษาพยาบาลเบื้องต้นที่จะรองรับความต้องการด้านสุขภาพส่วนใหญ่ของคนในชุมชนและคนของเรา\nบ่อน้ำพุร้อนจะให้อาหารดิบ 30 หน่วยเป็นการตอบแทน",
+      "sourceUtf16Sha256": "0fee1ee1dcf28807357600f286e8eb738d95ad9d1935438452c72e432dbe3788",
+      "reviewedTargetUtf16Sha256": "567f2b6fb6cf50b7b00072c8d632298cca9d289b25c7d39d76e8b7c013df78b1"
+    },
+    {
+      "id": "english.lang:18970",
+      "reason": "The remains are the material that will become fertiliser. Preserve the difference between the two stated outcomes.",
+      "proposal": "เราจะช่วยรวบรวมร่างผู้เสียชีวิตแล้วขุดหลุมหมักไว้ให้ เมื่อเวลาผ่านไปร่างเหล่านั้นจะกลายเป็นปุ๋ย ทำให้ดินอุดมสมบูรณ์ขึ้นมาก\nบ่อน้ำพุร้อนจะให้อาหารดิบ 30 หน่วยเป็นการตอบแทน",
+      "sourceUtf16Sha256": "367283428dfc4c916705fbea42f5b21c4769c1b1337808baf0f4aba78232642e",
+      "reviewedTargetUtf16Sha256": "f416b72b76eb2186048dc1eadb69f7c6857ebea34b2f091a93719ac296d52cc2"
+    },
+    {
+      "id": "english.lang:18980",
+      "reason": "The stored reserves can include different resources. Use the generic resource term across all three settlement descriptions.",
+      "proposal": "สถานที่เก็บทรัพยากรอย่างปลอดภัยจะช่วยให้ชุมชนเพิ่มทรัพยากรสำรองฉุกเฉินได้\nบ่อน้ำพุร้อนจะให้อาหารดิบ 30 หน่วยเป็นการตอบแทน",
+      "sourceUtf16Sha256": "95e167f65b237effd2e0c511c411191e8a47864507a0bfa3d142ac9525559d8c",
+      "reviewedTargetUtf16Sha256": "bcfda84b78fe4d74ecc2086690aa72f899a09d76a7eea58ff48aa770ee126d96"
+    },
+    {
+      "id": "english.lang:18998",
+      "reason": "Use the same vehicle wording as the map and express exactly double travel speed. Keep the resulting shorter travel time in the opening sentence.",
+      "proposal": "เราลดเวลาเดินทางของขบวนขนส่งได้ด้วยการปรับปรุงรถบรรทุก\nขบวนขนส่งจะเดินทางด้วยความเร็วเป็นสองเท่า",
+      "sourceUtf16Sha256": "8097994b82534ccb0fef25d9770516a7c81a6597c04093456cf3f583b524af0e",
+      "reviewedTargetUtf16Sha256": "92943366a5db4484926f561ec9e815382423b5d4a1272056f80e22f85458cb6a"
+    },
+    {
+      "id": "english.lang:18999",
+      "reason": "Use the same vehicle name as the associated transport speed description.",
+      "proposal": "ยกระดับรถบรรทุก",
+      "sourceUtf16Sha256": "14c5d6a4f19b42933f982f2e5211f7c3a170b9db3dc8f69ae5da9c17f1649863",
+      "reviewedTargetUtf16Sha256": "9de6031b1c26c761a53a1f6f8882b74d5760575ecc83f97db70ee096829efa3d"
+    },
+    {
+      "id": "english.lang:19020",
+      "reason": "Preserve curing the most serious illnesses. Match the gameplay outcome claimed by the matching Infirmary description.",
+      "proposal": "โรงพยาบาลจะรักษาให้หายได้แม้เป็นโรคร้ายแรงที่สุด\nเหมืองเด็กจะให้ถ่านหิน 100 หน่วยเป็นการตอบแทน",
+      "sourceUtf16Sha256": "f8f2296a5544f4ca8f4fe223563c17945250b789ceb8fde4122c6d2bd965360f",
+      "reviewedTargetUtf16Sha256": "65d94323dde09059aa2df50d8f8baac3b6e2364eaa924966622c22ef948c8fb8"
+    },
+    {
+      "id": "english.lang:19024",
+      "reason": "The stored reserves can include different resources. Use the generic resource term across all three settlement descriptions.",
+      "proposal": "สถานที่เก็บทรัพยากรอย่างปลอดภัยจะช่วยให้ชุมชนเพิ่มทรัพยากรสำรองฉุกเฉินได้\nเหมืองเด็กจะให้ถ่านหิน 100 หน่วยเป็นการตอบแทน",
+      "sourceUtf16Sha256": "1d18b6f48eedf25ef6efe1545e1921798c4ff5cb8d51c4b1dc1b6822b18940d3",
+      "reviewedTargetUtf16Sha256": "852b334a11346c3146e05f808d65e148414811f38ec8ff2e47e83619d611728d"
+    },
+    {
+      "id": "english.lang:19048",
+      "reason": "Use the same vehicle wording as the map and express exactly double travel speed. Keep the resulting shorter travel time in the opening sentence.",
+      "proposal": "เราลดเวลาเดินทางของขบวนขนส่งได้ด้วยการปรับปรุงรถบรรทุก\nขบวนขนส่งจะเดินทางด้วยความเร็วเป็นสองเท่า",
+      "sourceUtf16Sha256": "8097994b82534ccb0fef25d9770516a7c81a6597c04093456cf3f583b524af0e",
+      "reviewedTargetUtf16Sha256": "92943366a5db4484926f561ec9e815382423b5d4a1272056f80e22f85458cb6a"
+    },
+    {
+      "id": "english.lang:19049",
+      "reason": "Use the same vehicle name as the associated transport speed description.",
+      "proposal": "ยกระดับรถบรรทุก",
+      "sourceUtf16Sha256": "14c5d6a4f19b42933f982f2e5211f7c3a170b9db3dc8f69ae5da9c17f1649863",
+      "reviewedTargetUtf16Sha256": "9de6031b1c26c761a53a1f6f8882b74d5760575ecc83f97db70ee096829efa3d"
+    },
+    {
+      "id": "english.lang:19052",
+      "reason": "More residents can be fed. Preserve the increased number of residents, not an increase in each person's ration.",
+      "proposal": "เมื่ออาหารมีน้อยขนาดนี้ การส่งเสบียงอาหารและมีโรงครัวที่เหมาะสมจะช่วยได้มาก ลดของเสียและช่วยให้ชาวค่ายซากเรือจำนวนมากขึ้นมีอาหารกิน",
+      "sourceUtf16Sha256": "1c27d74f2da9fcdf427d725077a97448a36c4519a39e336f76be6dfea0b057c2",
+      "reviewedTargetUtf16Sha256": "52aa92671cc0b0fabaadd1639c281d72284699669b7580883a05bf29b3abd2a3"
+    },
+    {
+      "id": "english.lang:19062",
+      "reason": "Keep the residents' current intense cold without adding a prediction of imminent death.",
+      "proposal": "คนในค่ายซากเรือกำลังหนาวจนตัวแข็ง เราช่วยได้โดยส่งถ่านหินไปให้ใช้ทำความร้อน\nค่ายซากเรือจะให้ไม้ 50 หน่วยและเหล็กกล้า 30 หน่วยเป็นการตอบแทน",
+      "sourceUtf16Sha256": "2d99f05470f2b7b96b38e96b242f28f9fdce406c58f2592f4a8df82e7fe0961f",
+      "reviewedTargetUtf16Sha256": "c684a34e726d05cee2e79bbe82df40f57adc0639ee8b35b4013e13e9ef8abe5b"
+    },
+    {
+      "id": "english.lang:19068",
+      "reason": "Keep the small number of new facilities indefinite, without assigning an exact design count.",
+      "proposal": "การสร้างโรงเลื่อยเพิ่มอีกไม่กี่แห่งจะเพิ่มปริมาณไม้ที่ชุมชนผลิตได้อย่างมาก และช่วยให้พวกเขาค้าขายกับเราได้มากขึ้น",
+      "sourceUtf16Sha256": "b572b403b5562843d3cc30c996425921e354c5570bfcb3b51fcaf1a5c3f31178",
+      "reviewedTargetUtf16Sha256": "563c2a54328040cd9ba6981a24796dbfc39c8906a4d02e164bcfba3c9b94869b"
+    },
+    {
+      "id": "english.lang:19072",
+      "reason": "Keep the small number of new facilities indefinite, without assigning an exact design count.",
+      "proposal": "เพื่อแก้ปัญหาการเข้าถึงการรักษาพยาบาลในค่ายซากเรือให้หมดไป เราสร้างโรงพยาบาลให้พวกเขาเพิ่มอีกไม่กี่แห่งได้ ต้องใช้วิศวกรเพิ่ม",
+      "sourceUtf16Sha256": "40f85e2e672be99821fc5b994ba86795b861cf2cd0359a8a71a9f317bf1c620b",
+      "reviewedTargetUtf16Sha256": "eee25a9e4d1035284b9b2019358b238fcbae969717b37434ce8dd82fed636551"
+    },
+    {
+      "id": "english.lang:19076",
+      "reason": "The stored reserves can include different resources. Use the generic resource term across all three settlement descriptions.",
+      "proposal": "สถานที่เก็บทรัพยากรอย่างปลอดภัยจะช่วยให้ชุมชนเพิ่มทรัพยากรสำรองฉุกเฉินได้",
+      "sourceUtf16Sha256": "5cfbb233fcdb98ab974f781d7f2c9e1136c72bade456c6a2d69bd4597fff3f6f",
+      "reviewedTargetUtf16Sha256": "df15d0b8894e7b7569ad72ecd6d05c302cf25b50220ed4bdd0bc3bc1405abcce"
+    },
+    {
+      "id": "english.lang:19080",
+      "reason": "Keep the timber sent to us distinct from wood waste burned for charcoal. The source does not specify an additional processing step for the sent wood.",
+      "proposal": "การสร้างเตาเผาถ่านที่ค่ายซากเรือน่าจะแก้ปัญหาเชื้อเพลิงได้ถาวร พวกเขาจะเปลี่ยนเศษไม้เป็นถ่านและส่งไม้ให้เราได้",
+      "sourceUtf16Sha256": "4a042c0eae15096443038edee006964b13be1a661564e6eada254cb4326359bb",
+      "reviewedTargetUtf16Sha256": "78d1d5191438118068834068606001d133294d7a0af2c41dd23be9013d917727"
+    },
+    {
+      "id": "english.lang:19102",
+      "reason": "Use the named Worker class, retaining the exact fifty required to resolve labour shortages.",
+      "proposal": "ส่งกรรมกร 50 คนไปชดเชยการขาดแรงงานในสถานที่จำเป็น",
+      "sourceUtf16Sha256": "1cb22c0ab818e8d23bbdc32cbb189a644b4b5bf754356180c8285112ad306a3f",
+      "reviewedTargetUtf16Sha256": "8a4b4592d65784067c4f055debdaccf4a884f375732b4a79c18f0f76f9fd4473"
+    },
+    {
+      "id": "english.lang:19103",
+      "reason": "Use the approved display name for the required Worker class.",
+      "proposal": "กรรมกร",
+      "sourceUtf16Sha256": "5376d06948baefd253b8f93dc33e35212907d2cd64611801cd24c7ca0ef6fda0",
+      "reviewedTargetUtf16Sha256": "e366a6611b4925759839aedbc53e86defeca3ccb64645cf35e379c05dad0aa24"
+    }
+  ],
+  "completeGroups": [
+    {
+      "prefix": "Generated/UIConfig/Automaton dismantle text",
+      "records": 1,
+      "orderedIdsSha256": "6c8e3e2415cf4935c161ba76546aa1fe09f61dc2476bbdbf1e9bf2944193b5d6"
+    },
+    {
+      "prefix": "Generated/UIConfig/Base modifier text",
+      "records": 1,
+      "orderedIdsSha256": "4cdafb7664a3c015de1f19142efada2b2c82d73595513dde43c8d8975d4521ef"
+    },
+    {
+      "prefix": "Generated/UIConfig/Deconstruct text",
+      "records": 1,
+      "orderedIdsSha256": "23c7e0ebbc789380baae312caa52728c018c0b4eea753a4de60e08a70cba1456"
+    },
+    {
+      "prefix": "Generated/UIConfig/DifficultySliders/DifficultySliderDefinition019",
+      "records": 5,
+      "orderedIdsSha256": "8149498c79252cb59198e0b7b7ba299887c55d7394fe737abe9233b09acfaac9"
+    },
+    {
+      "prefix": "Generated/UIConfig/DifficultySliders/DifficultySliderDefinition475",
+      "records": 5,
+      "orderedIdsSha256": "3cc7649c4b56b9cead2ab99e86372239b1bcc43b9defd6d6392e2c5597392471"
+    },
+    {
+      "prefix": "Generated/UIConfig/DifficultySliders/DifficultySliderDefinition583",
+      "records": 5,
+      "orderedIdsSha256": "23c487db91d95364e8d8e1c3537f555591249f920c3f4f726f6bd91a9cf60cfe"
+    },
+    {
+      "prefix": "Generated/UIConfig/DifficultySliders/DifficultySliderDefinition652",
+      "records": 5,
+      "orderedIdsSha256": "a602ed1953e3a019d0ab2ffe33b3677bc3f8807f05766bcb7d6b932ddadf9a69"
+    },
+    {
+      "prefix": "Generated/UIConfig/DifficultySliders/DifficultySliderDefinition884",
+      "records": 1,
+      "orderedIdsSha256": "5c0da9b33d8a24c72b4132973719fe1367e53c4c6c856a429fb1bd05e53a3134"
+    },
+    {
+      "prefix": "Generated/UIConfig/DifficultySliders/DifficultySliderDefinition931",
+      "records": 5,
+      "orderedIdsSha256": "569333f4717ffad90afc901269925ecc49b42bc51db0abd52ed5c4ed3c5051bd"
+    },
+    {
+      "prefix": "Generated/UIConfig/Economy sub panel names/Coal",
+      "records": 1,
+      "orderedIdsSha256": "05df49f0c41a9dc6fdd7dcf77eecf1067b2804b6ac3251fb5fa52d5a8d40fa45"
+    },
+    {
+      "prefix": "Generated/UIConfig/Economy sub panel names/Food",
+      "records": 1,
+      "orderedIdsSha256": "faa213fb65cc233743cfcd5b1d5af9a99d7289ca306f8544852102fbe65b488b"
+    },
+    {
+      "prefix": "Generated/UIConfig/Economy sub panel names/Health",
+      "records": 1,
+      "orderedIdsSha256": "95f5fff4ac434279625da572b4e2f003394dd0ae6a9b503962b97ea6620b0fcc"
+    },
+    {
+      "prefix": "Generated/UIConfig/Economy sub panel names/Housing",
+      "records": 1,
+      "orderedIdsSha256": "d9f44088cfbc9c0422a66d87ce96e9bab7e58dd5bf0f5e92192b4a051713673b"
+    },
+    {
+      "prefix": "Generated/UIConfig/Efficiency text",
+      "records": 1,
+      "orderedIdsSha256": "749e8f5f30bc97592905bf3c899a4c6bf4928ffd0a0819ddb4e4f93e3c02904a"
+    },
+    {
+      "prefix": "Generated/UIConfig/Food quality names/Bad",
+      "records": 1,
+      "orderedIdsSha256": "5ca7ee5a77173aa0961f6a1256539151f1705f17c4ce10b1d2cfcabb4dbf367b"
+    },
+    {
+      "prefix": "Generated/UIConfig/Food quality names/Good",
+      "records": 1,
+      "orderedIdsSha256": "53ec4cdd2398e77594116bb5fd84962cf09558f0d36618aad4cac505505e3d17"
+    },
+    {
+      "prefix": "Generated/UIConfig/Food quality names/Neutral",
+      "records": 1,
+      "orderedIdsSha256": "f8e396a6e1d871b1dba3948f27b97041addace19e7f034d48a407fb0ecb88e21"
+    },
+    {
+      "prefix": "Generated/UIConfig/Food quality names/Neutral sawdust",
+      "records": 1,
+      "orderedIdsSha256": "5b47a6f816c2db43d9f5b9ce1df13e1b20b3943a89797c1c1c5c70475e8c2284"
+    },
+    {
+      "prefix": "Generated/UIConfig/Food quality names/Very bad",
+      "records": 1,
+      "orderedIdsSha256": "3e5539ab982de2233d96d413907bef108b223bf1bb9e1033d9e45f1b9449122c"
+    },
+    {
+      "prefix": "Generated/UIConfig/Food quality names/Very good",
+      "records": 1,
+      "orderedIdsSha256": "d86e9b9e2c7258eaceb8b89b1ff44ab9ed1498f6a5f11ca3587d26fbeb289ed0"
+    },
+    {
+      "prefix": "Generated/UIConfig/Food quality tooltips/Bad",
+      "records": 1,
+      "orderedIdsSha256": "d6b36cf04b3161dac3b3121b000945e0ca19b495fb4cc35b7fd5951f11973c00"
+    },
+    {
+      "prefix": "Generated/UIConfig/Food quality tooltips/Neutral",
+      "records": 1,
+      "orderedIdsSha256": "05bd091fdc3312dad9a4c3ab00c2f13a9f9eec9d7e73af31f11d30e0c6a4d0b4"
+    },
+    {
+      "prefix": "Generated/UIConfig/Food quality tooltips/Neutral sawdust",
+      "records": 1,
+      "orderedIdsSha256": "cf3ca2a16ccf9a0a1eedc384ac6a21ecaa819a4543eebe0fbdacb413ae85a387"
+    },
+    {
+      "prefix": "Generated/UIConfig/Food quality tooltips/Very bad",
+      "records": 1,
+      "orderedIdsSha256": "80dc31a197d1ad4e36179f661ad8314580273d5caba094054313490535721b9d"
+    },
+    {
+      "prefix": "Generated/UIConfig/Food quality tooltips/Very good",
+      "records": 1,
+      "orderedIdsSha256": "5043e93fb3c1d70a7707fd0ee295f9e5867d4ba476a31f4cfdea8820d5c07700"
+    },
+    {
+      "prefix": "Generated/UIConfig/Generator construction sub panel names/Milestones",
+      "records": 1,
+      "orderedIdsSha256": "dd3909953b988320cc01b134d4bc76e2a1774ecbb0c2952192e68317346ab5cb"
+    },
+    {
+      "prefix": "Generated/UIConfig/Heat zone modifier text",
+      "records": 1,
+      "orderedIdsSha256": "8e2c3d2b88d318562513eaf6a4f3e182ae911c8c588f3a9a782616b5c40c5d12"
+    },
+    {
+      "prefix": "Generated/UIConfig/Long healing time text",
+      "records": 1,
+      "orderedIdsSha256": "db6712fa3722f9a303b4aa30563eb6f44c6b2b5c6a5f4c5365dc879b84decf90"
+    },
+    {
+      "prefix": "Generated/UIConfig/Main difficulty slider descriptions/Easy",
+      "records": 1,
+      "orderedIdsSha256": "dc61ad15a57a07313e814f1ff272c16caadb07559535e73c1376bbc1148b408e"
+    },
+    {
+      "prefix": "Generated/UIConfig/Main difficulty slider descriptions/Hard",
+      "records": 1,
+      "orderedIdsSha256": "cd7cea2da05a2fd04695d5631259ab3cb3406d0e7b40022ce60af64bebf447a4"
+    },
+    {
+      "prefix": "Generated/UIConfig/Main difficulty slider descriptions/Medium",
+      "records": 1,
+      "orderedIdsSha256": "82b3ebf9d41e28f52dc16a361f4bb19f09722198bf461a80db8a3c3d06d06448"
+    },
+    {
+      "prefix": "Generated/UIConfig/Main difficulty slider descriptions/Very Hard",
+      "records": 1,
+      "orderedIdsSha256": "ac5aaf126ea7731e1bfcaa5ade170a17a7a093d80834021c0b8139cc0bd5d4d2"
+    },
+    {
+      "prefix": "Generated/UIConfig/Multiple errors title text",
+      "records": 1,
+      "orderedIdsSha256": "fe9ff5b2af43648c3aa85a00ec0d68972810e279b16389c2ca49254ae709115b"
+    },
+    {
+      "prefix": "Generated/UIConfig/No frustration text",
+      "records": 1,
+      "orderedIdsSha256": "2c422201bbaabd652fbff70566171d8c9caf2e431daae4f8e48c5a25b16dc96e"
+    },
+    {
+      "prefix": "Generated/UIConfig/No issues citizen status tooltip text",
+      "records": 1,
+      "orderedIdsSha256": "c4f400aa92482af5902bbbe25bc59c1a672123eb3e34467f36afa7de63b1ce8c"
+    },
+    {
+      "prefix": "Generated/UIConfig/Place selection labour strike risk tooltip format",
+      "records": 1,
+      "orderedIdsSha256": "5d85ee28aa5f5bca9f8c825e4cecc3ebd1d84e9472cf649c61976dd06c9a14dd"
+    },
+    {
+      "prefix": "Generated/UIConfig/Place selection work safety tooltip format",
+      "records": 1,
+      "orderedIdsSha256": "6ac55831b2c095db5721a8850faf78cb0435f039268e92595983aaa0b005a57a"
+    },
+    {
+      "prefix": "Generated/UIConfig/Resource slot groups/ResourceSlotGroup479",
+      "records": 11,
+      "orderedIdsSha256": "cf8597394d30b699bf5d7db87ba8690e62a2d2364bab789f6f403ac6348fe50b"
+    },
+    {
+      "prefix": "Generated/UIConfig/Resource slot groups/ResourceSlotGroup882",
+      "records": 9,
+      "orderedIdsSha256": "a2dca6ba5987c90604e1fef5ba8f38b54878aa32e60ac52668a629342af4625c"
+    },
+    {
+      "prefix": "Generated/UIConfig/Resource slot groups/ResourceSlotGroup936",
+      "records": 11,
+      "orderedIdsSha256": "8cfe60126e2e9b08214fdee653530702270e5686c96159f8b7c69251e99306a5"
+    },
+    {
+      "prefix": "Generated/UIConfig/Strike risk from discontent tooltip text",
+      "records": 1,
+      "orderedIdsSha256": "cb7bf865f4922af7166e8e39d4fdcc5f6a1a439c8e6e8f543960bf559e5e1456"
+    },
+    {
+      "prefix": "Generated/UIConfig/Unknown modifier text",
+      "records": 1,
+      "orderedIdsSha256": "373d55c7d6282363c213acde3c4028f26a6c694951af3bb92ecf3a8d22d743d1"
+    },
+    {
+      "prefix": "Generated/UIConfig/Weather modifier text",
+      "records": 1,
+      "orderedIdsSha256": "23d9e5a524d96a3b625b808b5da7ebb300189034b4581df51980b7c5d0efed20"
+    },
+    {
+      "prefix": "Generated/UnlocksConfig/Unlocks/CataclysmPanel",
+      "records": 1,
+      "orderedIdsSha256": "33676c22b34ce7b8a35156273389306368ddce950d2bde29ad7cd6698dbcb709"
+    },
+    {
+      "prefix": "Generated/UnlocksConfig/Unlocks/IdeologyTree",
+      "records": 1,
+      "orderedIdsSha256": "e9975d5b43c4c87b77d154c069a4d994a740e0bdc0915519c95b50a06c1190a2"
+    },
+    {
+      "prefix": "Generated/UnlocksConfig/Unlocks/SociotechButton",
+      "records": 1,
+      "orderedIdsSha256": "429992750f8ce1789185e846d7b4e93a41625228cceee5cac798f06cd4f53e6a"
+    },
+    {
+      "prefix": "Generated/UnlocksConfig/Unlocks/TechTreeButton",
+      "records": 1,
+      "orderedIdsSha256": "49545f45664c5726caeb705a70530d6676bd01ab02792571eef6882f3068910f"
+    },
+    {
+      "prefix": "Generated/UnlocksConfig/Unlocks/TechnologyPanelOpened",
+      "records": 1,
+      "orderedIdsSha256": "27ee6464d5bc2b0c9ec214431c5e62baefdedeb1bb0010948ef5c3ec55e60499"
+    },
+    {
+      "prefix": "Generated/UnlocksConfig/Unlocks/[Winterhome] DreadnoughtResources",
+      "records": 1,
+      "orderedIdsSha256": "983128b7a3dfb666b7b52e4576546adc7d2b57d4a4bf4fda9590b4e52b30ac46"
+    },
+    {
+      "prefix": "Generated/UnlocksConfig/Unlocks/[Winterhome] Evacuation Center",
+      "records": 1,
+      "orderedIdsSha256": "740d82dead02f56e629f75ffda2345ba346fb9f5cc2a472bd05f0db8a1e9651f"
+    },
+    {
+      "prefix": "Generated/UnlocksConfig/Unlocks/[Winterhome] EvacuationCenterCoalUI",
+      "records": 1,
+      "orderedIdsSha256": "13bd699dda62c96e0b0d5450f03558a4a646ad639ae00beabb359228b8a7b412"
+    },
+    {
+      "prefix": "Generated/UnlocksConfig/Unlocks/[Winterhome] EvacuationCenterResourcesUI",
+      "records": 1,
+      "orderedIdsSha256": "37ac941a788872bfaf5100919453a83785bbd2463d8bf88c5181d10046d542c4"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Abadon depletable outpost button text",
+      "records": 1,
+      "orderedIdsSha256": "471ec2bf5acbe1a8ed292b099f8bce7bf419feb700ca481c7828d0ef8c4e4991"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Abandon outpost button text",
+      "records": 1,
+      "orderedIdsSha256": "8d822144b837d7b22ed5832bec6ef48457727aea3394d82954004fc02754cc46"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Artifacts/Memento01",
+      "records": 3,
+      "orderedIdsSha256": "7e47955e8771285580ee284b2fc3213662743b92bf9e5fc312f542f4bf3afe4f"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Artifacts/Memento02",
+      "records": 3,
+      "orderedIdsSha256": "895fe03911eaedcc6cd35155b1beacd24e1ef6a96d72e7bb0eb85b2d06d0c2a2"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Artifacts/Memento03",
+      "records": 3,
+      "orderedIdsSha256": "611de3788eb5bbac93416ccfa2bd7618748b5b35e41dd23351a5a5d2e4969295"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Artifacts/Memento04",
+      "records": 3,
+      "orderedIdsSha256": "4d7ddb312cea96f0060c641860fad34ac519462c71e9a4285a07af23afc0a84b"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Artifacts/Memento05",
+      "records": 3,
+      "orderedIdsSha256": "4895199c1b3c62e6c7200a4098669d679e1604e1ea5134240a80e6ed19ecd7eb"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Artifacts/Memento06",
+      "records": 3,
+      "orderedIdsSha256": "51f51d44b5440ac477845e4e54f84572801f7b64fad6c30d81ec4193913d9a15"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Artifacts/Memento07",
+      "records": 3,
+      "orderedIdsSha256": "dab4565529c84eb039a79b2ac07fbcaacdb57c9e9c90b12c738bc5414b1ec793"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Artifacts/Memento08",
+      "records": 3,
+      "orderedIdsSha256": "681ea604d854d95ac73ece7346eef9a69a0f16b394df6c6385f8fd55752409fc"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Artifacts/Memento09",
+      "records": 3,
+      "orderedIdsSha256": "386fbec368b9e2526eb2605836f045626f8158abc003e06c0bbd828e021c05a6"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Artifacts/Memento10",
+      "records": 3,
+      "orderedIdsSha256": "688b4c0f90cb825ced66fa4a74c9d8318402ea2bf814dace5097aecfdef11778"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Artifacts/Memento11",
+      "records": 3,
+      "orderedIdsSha256": "8f10fbbf986cb0381bf8ccf1c519e2fe581b40afea3947337f31bbe5da1176a0"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Artifacts/Memento12",
+      "records": 3,
+      "orderedIdsSha256": "dbd51971e371874be7893b95d360e6e67023b873af1a5e64d2cd055cb11c749d"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Artifacts/Memento13",
+      "records": 3,
+      "orderedIdsSha256": "8aed972bfbc1e9a799bb44d6fbc9eb2669c0d3b1885197d2dc716d2f0b516d6c"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Artifacts/Memento14",
+      "records": 3,
+      "orderedIdsSha256": "5d39e3ffaa1c29ae7a4c7110ceda88e829ed9d048c591a61f13a1b06ea3ec92a"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Artifacts/Memento15",
+      "records": 3,
+      "orderedIdsSha256": "956467715462ecf2ccaf44c0021bf37420cf74cbf519801e732343d594033958"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Artifacts/Memento16",
+      "records": 3,
+      "orderedIdsSha256": "7091fb7ad9138ce088ac91704f66fbd54261854fc7fe7aeaf6d14232e521f546"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Artifacts/Memento17",
+      "records": 3,
+      "orderedIdsSha256": "31c1ccefb3563211441486e98ff9770901931714bb1ea660471fced39646afbe"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Default expedition name",
+      "records": 1,
+      "orderedIdsSha256": "4f02364126d050c17d7fa092901ee4a1cd5a43b9311fb4ce99b139a89998b091"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Estimated time of arrival text",
+      "records": 1,
+      "orderedIdsSha256": "cd54bdde2d4060aaeab7f45defb7856bcafa5fb76fb243887934a41cb7db8d86"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Expedition status texts/Needs attention",
+      "records": 1,
+      "orderedIdsSha256": "cf43eb65e88968860da2baf0962b56009c109877d7ad85be49281544cc360225"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Expedition status texts/Normal",
+      "records": 1,
+      "orderedIdsSha256": "67ea3753a3eb460654767dabcea7f798f0cc37fa45c1eac9b20237c536dbf4f4"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Expedition status texts/Warning",
+      "records": 1,
+      "orderedIdsSha256": "9ed7182218061f9efc129721280b2bd877d13835d771994bf8733c4e7d52be6a"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Expedition task button texts/Build outpost",
+      "records": 1,
+      "orderedIdsSha256": "ca4ba64da2c6ec8a0bf957c7323847ff52c134d25bb28783a62b1aa44e551b84"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Expedition task button texts/Build settlement road",
+      "records": 1,
+      "orderedIdsSha256": "5316cfc79ecc7d96799e8631d085799bfbcd29134cf85b98dbe062170959bb1c"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Expedition task button texts/Escort survivors",
+      "records": 1,
+      "orderedIdsSha256": "394d8ba6e55fa25db2aff86dd1a98e12b4068931759e40a2d8cae4d52655ddaf"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Expedition task button texts/Retrieve artifacts",
+      "records": 1,
+      "orderedIdsSha256": "c97d84b48a3e4ab786d52c5f6e440663de8dce93249d0ca7fe271301561e89a8"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Expedition task button texts/Retrieve base resources",
+      "records": 1,
+      "orderedIdsSha256": "048f161539e0bc5307326ba5e4cf762bbc6a67c00aa9f2d708392b02af70952b"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Expedition task button texts/Retrieve survivors",
+      "records": 1,
+      "orderedIdsSha256": "13f764232e123ac84fbda99e65b5c0415a5bf0ffad5b2042dd7c514ae52bc980"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Expedition task button texts/Retrieve technologies",
+      "records": 1,
+      "orderedIdsSha256": "5d19d64649d1e975c49da3de4b9ee7132fa2db96fff4567f56e20bb285704549"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Expedition task button texts/Reveal",
+      "records": 1,
+      "orderedIdsSha256": "c432a2a7422075258c9f8de7f1dd53742c6b15d39577f01e364430fc5646c4ea"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Expedition task button texts/Send survivors",
+      "records": 1,
+      "orderedIdsSha256": "01b33f84fd44c75c1ed83f444c2a0d847ec6ce63967e5dd1aa812e074f1be934"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Leave food text",
+      "records": 1,
+      "orderedIdsSha256": "738e1095577ca6cb0b8ec04021326b4a0155e78707c723607c4963845db801e7"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Low supplies text",
+      "records": 1,
+      "orderedIdsSha256": "7479e02c9aa956d2ae160bdcfe7ddcbd6385a653e6857852c2b1ddc7acd2552f"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Preparing expedition text",
+      "records": 1,
+      "orderedIdsSha256": "16d13a3b901b880ca584baf869a9c7fe9788ab66d041b5208686385b7a0bc38a"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Resupply text",
+      "records": 1,
+      "orderedIdsSha256": "7b5538d727e19625942deefb35e5da0307f3566eb5f4c29532380b1b78cddf17"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvement categories/Food Output",
+      "records": 2,
+      "orderedIdsSha256": "54ca5d7f7277c20d4e3a485b26ca60b7379634cb9f1e97fc7f54d3484fae7732"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvement categories/Healthcare",
+      "records": 2,
+      "orderedIdsSha256": "47ee3153ee4d1d1d7fd3e902e3ff373d40bc08eff644c728dde5520bc4a445f0"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvement categories/Housing",
+      "records": 2,
+      "orderedIdsSha256": "893785073696ec74084ea43bb789a507d4e51a73164f49f8e192b0718748b712"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvement categories/Manpower",
+      "records": 2,
+      "orderedIdsSha256": "3a9ef1221c952bc2ed96cb5c89533a293bc867f74442cc198e9e51287e459ad6"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvement categories/Repairs",
+      "records": 2,
+      "orderedIdsSha256": "7e2e250eef7fe5300fa0a9f250907eac99e1fd17dcf5d86df5ed860fc7c5e13a"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvement categories/TestCategory",
+      "records": 2,
+      "orderedIdsSha256": "9a09e3a0529bf5d9212ff9d28194ab8e5b5ad01f7af1c7cbfb2fafc8b13c6f1b"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvement categories/[Path] Control",
+      "records": 2,
+      "orderedIdsSha256": "44faf78c05f2b973b8bab017bebf376ac2e811fff74516ab9f1670937341e8e4"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvement categories/[Path] Union",
+      "records": 2,
+      "orderedIdsSha256": "5dd481bdbe5a2d3937e305fdb7050de7c06ba0ac42243ce248d2df1a2a6f22b3"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvement categories/a_Food",
+      "records": 1,
+      "orderedIdsSha256": "b7927eeec9f58eb31f37507508558cd9acc82ecd6b5e6340c2fd205f554561e9"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvement categories/a_Housing and Healthcare",
+      "records": 1,
+      "orderedIdsSha256": "c9dc08abfaa5baa30aed11f28587c5e1b8b43788939a9c30288e6a53bb836526"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvement categories/a_Industry",
+      "records": 1,
+      "orderedIdsSha256": "5b4f4b7b1a3b26a643f01ce91c6910f1cd6ffcafffb6722b8113157ff93ab799"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/Ark Springs [0] Food Transport",
+      "records": 2,
+      "orderedIdsSha256": "eaf3f2bda51fd1f48057bb7d7a98f685b6a2c5d6773bfcd8f6cf771d632bebf5"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/Ark Springs [1] Basic Homes",
+      "records": 2,
+      "orderedIdsSha256": "9117b798028a62f6ab3bbcdee59da3fd8fc76d3e076ff27ddfc1b1e323a6e1ac"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/Ark Springs [1] Workforce I",
+      "records": 2,
+      "orderedIdsSha256": "c54719ea9b4a78f7a49f362bf94842e47c075343c8123242ddc3675e48fa39a0"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/Ark Springs [2C] - Healthcare",
+      "records": 2,
+      "orderedIdsSha256": "d94118e7072a4b07bca35c544a30bd6f9b9a76dd9a3bdae7155c286d4bd9f8e3"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/Ark Springs [2] Field reclaim",
+      "records": 2,
+      "orderedIdsSha256": "354656df77518d7dc3453d904b9274f1cd12fe3c7034216c90adae646996a919"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/Ark Springs [2] Pumps Renovation",
+      "records": 2,
+      "orderedIdsSha256": "ba2d060c949c61b3730e35d9a57bd1b97c58bccdcc3a5536796ff78cb5474fe4"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/Ark Springs [2] Workforce II",
+      "records": 2,
+      "orderedIdsSha256": "976fa6728f3ebe89acb62b974e74fa148355776ddeb51be41703d134d9647ba3"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/Ark Springs [3C] Infirmary",
+      "records": 2,
+      "orderedIdsSha256": "5a4223d309f48ff1288ce8bd3333ac24e7d08ccccb85772a24e4738aa150abbf"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/Ark Springs [4C] Cemetery",
+      "records": 2,
+      "orderedIdsSha256": "49f208997dd24a02c2aeb077511e256690dfb80560eb741e26ec4a5d1f3d55e8"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/Ark Springs [4C] Flood",
+      "records": 2,
+      "orderedIdsSha256": "e509d4fe31774cb0d67b693f88b8920bca64fc111dd408d0c81da9b2450cf877"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/Ark Springs [4U] Pit",
+      "records": 2,
+      "orderedIdsSha256": "c563fb8cb3770a435c25488c43e4e9ba402ceca4a110d1e5c2419082165ef0f0"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/Ark Springs [4U] Vent Hole",
+      "records": 2,
+      "orderedIdsSha256": "ef652969a36a2b21d12d9a8737edc86468c65160a3e5536ea5b4d263702babeb"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/Ark Springs [4] Field Repairs",
+      "records": 2,
+      "orderedIdsSha256": "a6c78025824be4a9ade9730be6e4d09a86f64170746bc038d2cfff7b61eee752"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/Ark Springs [4] Workforce III",
+      "records": 2,
+      "orderedIdsSha256": "ce5f6daa189a1fccb254c03a2cdf73ef178f3340c46849411474c4f6b008c75a"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/Ark Springs [5C] Watchtowers",
+      "records": 2,
+      "orderedIdsSha256": "6887c2ab1f8e485b7a1b128bbcfd6990042b54933ea1c2af420e2e434768b8cc"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/Ark Springs [5U] Joint Watch",
+      "records": 2,
+      "orderedIdsSha256": "7f4e6120987c8e274d49f5fe39fd68569cf21649e06074eb237b2622fba91b3e"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/Ark Springs [5] Comfortable Housing",
+      "records": 2,
+      "orderedIdsSha256": "1dfa2c58a3f88b0dfc236d79dad8d6496b8fd30467f1907468ec9a6fbc0f3f05"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/Ark Springs [5] Pumps",
+      "records": 2,
+      "orderedIdsSha256": "8db7eaf73b42f526289046626c31717444c03ae555b93af5b5d4797e90d3a9c1"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/Ark Springs [5] Workforce IV",
+      "records": 2,
+      "orderedIdsSha256": "630e512bf44f9da630e6e1838ef8e0a3c64724c96c64a0f1e7e4b96b92c896b4"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/Ark Springs [6] Variable: Control",
+      "records": 2,
+      "orderedIdsSha256": "230ae7ad826e981fd4c2b4485758e6b1f4b3038133b05e1de75b215ff9ffb384"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/Ark Springs [6] Variable: Union",
+      "records": 2,
+      "orderedIdsSha256": "971d00ddadb540f06dc010c919b6a2bdffe32db7afc532e18b23fda706320fe5"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/Ark Springs [TR] Trade Route",
+      "records": 2,
+      "orderedIdsSha256": "db5229c399724870df09dc6d259c4e64f958dac1b68734578050da660c99c5c0"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/Children's Mine [0] Coal Transport",
+      "records": 2,
+      "orderedIdsSha256": "2af54a7262db6c4fee5c180e65c4c05d916362facfafa6a8dd67ad24748163a6"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/Children's Mine [1] - Bring Food",
+      "records": 2,
+      "orderedIdsSha256": "694e5c16e46973baab4c9d45d1654e5ffb5bd7687d14a33e7686c160d5eba01f"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/Children's Mine [1] - Healthcare",
+      "records": 2,
+      "orderedIdsSha256": "e42f83dca45e09dc734796bd45f2420536941bf994173f546ecaae3bf7873e06"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/Children's Mine [1] - Rebuild Shelters",
+      "records": 2,
+      "orderedIdsSha256": "ac2b6d738d8e866420d04ef250785b30e626dafabb0bc327759e17dbd6d61367"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/Children's Mine [2] - Build houses",
+      "records": 2,
+      "orderedIdsSha256": "6c732ac6fe06e7c93dc6d300d39cc5c832bb702f77c90fb2f44c521f920f2c2e"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/Children's Mine [2] - Mining Equipment",
+      "records": 2,
+      "orderedIdsSha256": "3f0f4fd02e64a6c098f96fedae442d73948c02db7a42b4331c40f6f65a35248b"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/Children's Mine [2] - Rebuild Coal Mines",
+      "records": 2,
+      "orderedIdsSha256": "bc4974fda0a68b71d50da8eca8c20f5876706d83b90a9b2ecbf641d893376347"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/Children's Mine [3] - Basic food source",
+      "records": 2,
+      "orderedIdsSha256": "05feebbd5e0493d4db0455da337ff1970b385c67caac0fcedd017829c1dcaead"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/Children's Mine [3] - Cantine - Variable",
+      "records": 2,
+      "orderedIdsSha256": "53f1492207f6cc7450a44dd9f8f738d862901d91ae791118885259dac5a9d1d2"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/Children's Mine [3] - Custom tools - Variable",
+      "records": 2,
+      "orderedIdsSha256": "a039aeb1a6338a260ae715322fccfc1bb8b746a9d73f3bb09ec2083efd51a874"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/Children's Mine [3] - Expand the shafts",
+      "records": 2,
+      "orderedIdsSha256": "79c04b190121ed0978314a9d6734faf582a754382a1f4437080cb8e8a6db1133"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/Children's Mine [3] - Transport Depot",
+      "records": 2,
+      "orderedIdsSha256": "640baaf893ebcc33162f380936fa7076894b2de8566a6371f2020710143ef5a6"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/Children's Mine [4] - Better Healthcare",
+      "records": 2,
+      "orderedIdsSha256": "57363997f458dd1cec29fdbca94f5902bd67f0567b6e01aa8f9e78394115f0a8"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/Children's Mine [4] - Guards - Variable",
+      "records": 2,
+      "orderedIdsSha256": "2b565855de46a7c4ad1c7a15e1d2d5d501299baabb8e7a90be20aee84ae8885b"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/Children's Mine [4] - Replacements - Variable",
+      "records": 2,
+      "orderedIdsSha256": "669d3157e7fdb72a7078727986b938e7b176e8ea62605ba4da6b72513093bb07"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/Children's Mine [4] - Replacements with support - Variable",
+      "records": 2,
+      "orderedIdsSha256": "1fb9a417247c4d4e9329f71326318afb5d85cc3efd143189b5c681545a182fb7"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/Children's Mine [4] - Upgrade to Steam Mines",
+      "records": 2,
+      "orderedIdsSha256": "baa52f27a41ebda7639e0a02f848300a2db2811cc02dfb3f83b7536b03ab24f5"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/Children's Mine [5] - Replace the population",
+      "records": 2,
+      "orderedIdsSha256": "dd4109b1add2014686b7c633da4710a7ce524bbeaec29f0192c1e239ce4f8be4"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/Children's Mine [TR] Trade Route",
+      "records": 2,
+      "orderedIdsSha256": "7d124feb07e91b6f82770ca0966e0a0ad3e1083cd11a77c4fd638f65c62312d9"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/Shipwreck Camp [0] Wood & Steel Transport",
+      "records": 2,
+      "orderedIdsSha256": "5f4ceb3497db7de3925580c54f6aa38e247d78b38aae5c59b26d2f3e96ebe933"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/Shipwreck Camp [1] Improve the Acquisition of Resources",
+      "records": 2,
+      "orderedIdsSha256": "96f7a77ab5f8eb2c0906e3e8387e84f24a7f01ae09245d793b9561404a9230f7"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/Shipwreck Camp [1] Provide Medical Care",
+      "records": 2,
+      "orderedIdsSha256": "3b2440f439ada5631da3f629432f2e8ca76ca462a3ebb2e537f5000df29128e8"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/Shipwreck Camp [1] Support Food Production",
+      "records": 2,
+      "orderedIdsSha256": "20858c3147351cf0f0742b121b4ee3688d2a5468ee97a1a589d3bfea9e67ee4d"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/Shipwreck Camp [2C] Care House",
+      "records": 2,
+      "orderedIdsSha256": "f4aeca40431a1a2ef93ecdc48b70cd20fd061dbefc869bcd01eb96b445b86c3b"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/Shipwreck Camp [2] Coal Storage",
+      "records": 2,
+      "orderedIdsSha256": "7efce1f12dae63640208e9d5f1c9485fffaf81e2220c3973f460ee672f791474"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/Shipwreck Camp [2] Improve Heating",
+      "records": 2,
+      "orderedIdsSha256": "44b8f23dd7842bd75db4139048a84edf264cffa422c5bfb0841424bfbe381b06"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/Shipwreck Camp [3C] Send a major transport of food rations from our Outpost",
+      "records": 2,
+      "orderedIdsSha256": "09d6a5c27d36f8da89cffd11789d53b93bfc14df0dffcf0bbfbab79501aa6206"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/Shipwreck Camp [3] Charcoal Klins",
+      "records": 2,
+      "orderedIdsSha256": "0d4330e1537676de79ef516a07adc4b39f47b3c0a1a5733a5a8ed177168e72f2"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/Shipwreck Camp [3] Sawmills",
+      "records": 2,
+      "orderedIdsSha256": "6ad97417113bf0b6f1c7a8c3bd06ea229e4ca5e32560864b0c1473749449a7ad"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/Shipwreck Camp [4C] Heathed Barracks",
+      "records": 2,
+      "orderedIdsSha256": "ebbb573443a3e755d2dc5ac50962245922974d83898208cffdcf48d7af847c8e"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/Shipwreck Camp [4U] Separate Quarters",
+      "records": 2,
+      "orderedIdsSha256": "84758a3192bc1988caa537e284050b2d65a8bc39669920ba28dbca498fac3922"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/Shipwreck Camp [4U] Supplies for exlied",
+      "records": 2,
+      "orderedIdsSha256": "68ba1a79e8f732540ae73f96b0c8b74213a285c1a7fab027f4c81c64d233e74d"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/Shipwreck Camp [4] Better Healthcare",
+      "records": 2,
+      "orderedIdsSha256": "989225e47b54a5f34b33dd1b566942ca28217f6d098c1e5fff33c1348cf02c31"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/Shipwreck Camp [4] Steam Sawmills",
+      "records": 2,
+      "orderedIdsSha256": "789e3dfe8bb09021eb95932f43f31fb96b9d19a597161bb712eed43e9a40a1bd"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/Shipwreck Camp [5A] Create Camp Guard",
+      "records": 2,
+      "orderedIdsSha256": "68a264baa6bd21f540edf3faade44e4ecbac2b373a2b4b6412541b0d260e50b9"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/Shipwreck Camp [5A] Send people and resources",
+      "records": 2,
+      "orderedIdsSha256": "2b7c9e4ca93d09d10d4dfd9525f88d9eb08c2cf339e62600ef313023e840ec85"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/Shipwreck Camp [5B] Create Camp Guard",
+      "records": 2,
+      "orderedIdsSha256": "e0f330a420cb657a7dbc9a4e41e15680802da78cedbf1b4fc5c416c100114992"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/Shipwreck Camp [5B] Send people and resources",
+      "records": 2,
+      "orderedIdsSha256": "fbf7717e45fa5a124dc41deede88f7bdc11df8d89f7e7ed1053506fad6c57f91"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/Shipwreck Camp [TR] Trade Route",
+      "records": 2,
+      "orderedIdsSha256": "6894746bee0c721ad7e3248f1b7bafcfd5740ee4d5df2983e670dcff31bbe17e"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Endless] Ark Springs [0] Crysis: Damage Control - coal",
+      "records": 2,
+      "orderedIdsSha256": "f3afb5c3547fa593b9168c0ee07584bbb4c65abbca0d6545235fc688681b10b1"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Endless] Ark Springs [0] Crysis: Damage Control - wood",
+      "records": 2,
+      "orderedIdsSha256": "5e9594dbfa0506b67d9a9a21d68c50bd9fd2419fb99389bf8c662f43abaa9515"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Endless] Ark Springs [0] Food Transport",
+      "records": 2,
+      "orderedIdsSha256": "7383a9692a58ceccaf199ac3a5614e64a1be09da2bc9c0dd6af351ac3ccbd56d"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Endless] Ark Springs [0] Transports Upgrade",
+      "records": 2,
+      "orderedIdsSha256": "7f53ec149a8c08d2f35e35b5b53ba18f87b41bf83a18b52c82339d0218e7000b"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Endless] Ark Springs [1] Basic Homes",
+      "records": 2,
+      "orderedIdsSha256": "a2a4de27adb24da1eed9808ed536e29e92af0f59af63d54ea15fc2b404b6a644"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Endless] Ark Springs [1] Workforce I",
+      "records": 2,
+      "orderedIdsSha256": "e7e4d18ae3a26a01a32fa535e6dbe9323eaa51dd651e4288700bc3cac27ea677"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Endless] Ark Springs [2] Fields I",
+      "records": 2,
+      "orderedIdsSha256": "8509b2cd5ff4cf0a2328ff96b66e90939136255095b6d9e921e860853242ba1f"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Endless] Ark Springs [2] Healthcare",
+      "records": 2,
+      "orderedIdsSha256": "0b0e1e0d10e3677182e25dd39ace86c6560a38291e978227e3cd528a38c37ff8"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Endless] Ark Springs [2] Pumps Engine",
+      "records": 2,
+      "orderedIdsSha256": "c5e3bc6a0a4164f1879dc2fa1940ac22ef307e4fe4a871274d6979dcfb0859ee"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Endless] Ark Springs [2] Workforce II",
+      "records": 2,
+      "orderedIdsSha256": "8ac19d49d2a6d40327a5548b1a6e84ec474202ebe0880730057f71bd3c831f01"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Endless] Ark Springs [3] Bunkhouses",
+      "records": 2,
+      "orderedIdsSha256": "6662527a179661a06b8706d2df58c103a235c41df170f082c78606e2dafc8a79"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Endless] Ark Springs [3] Composting Pit",
+      "records": 2,
+      "orderedIdsSha256": "114dea79b4f0f44e4199178d14f325f681dde0110dd7bc59c569b1d905661f65"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Endless] Ark Springs [3] Fields II",
+      "records": 2,
+      "orderedIdsSha256": "561805802b7c1188df66823cecf6ca9e5852ee3492d966a6aaf335f87ed6e4e1"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Endless] Ark Springs [3] Workforce III",
+      "records": 2,
+      "orderedIdsSha256": "a862e341572d0be644745d801218eec4cde09be5c3a673cd5f90ff90f92a105e"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Endless] Ark Springs [4] Infirmary",
+      "records": 2,
+      "orderedIdsSha256": "8aec6e61a5b25f25f102422f2467941a7e9ceeca4e2a91859ee3f89f72c942dd"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Endless] Ark Springs [4] Pumps Renovation",
+      "records": 2,
+      "orderedIdsSha256": "346136f2fb37d5e9b33bac69f17e571802531900f160f82862eed8d20d79a904"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Endless] Ark Springs [4] Warehouse",
+      "records": 2,
+      "orderedIdsSha256": "2c09170333ce4b314c0c451a070af70e2919eece8aa1d2c181ffab74c2443e6a"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Endless] Ark Springs [4] Workforce IV",
+      "records": 2,
+      "orderedIdsSha256": "808b54f7642ba59c53f3f2230fe8a98a4bffe0db207c5538a7c5405ab8da611e"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Endless] Ark Springs [5] Comfortable Housing",
+      "records": 2,
+      "orderedIdsSha256": "4ee3308ab0611906807ed9a55a87c263f360a205339ab6eff7b1ad9af9aa78ba"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Endless] Ark Springs [5] Fields III",
+      "records": 2,
+      "orderedIdsSha256": "73e180f2d33f459892975417312c8ef77b28842f9d65c31d72155dc1f0ddf670"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Endless] Ark Springs [5] Flood",
+      "records": 2,
+      "orderedIdsSha256": "fa8d82be2560f9385af9f5d093638e58d24e375368b04c37581f47a0e24665fd"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Endless] Ark Springs [5] Vent Hole",
+      "records": 2,
+      "orderedIdsSha256": "1675a8b4b6889d59b1dc17247f6053ee6dfe861e3cbce3f20e4d9cd0f09701cd"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Endless] Ark Springs [5] Wall Drill",
+      "records": 2,
+      "orderedIdsSha256": "38004280f102633184d2f8101f76eb8d5b46e50408754ae57a33aead5b4fe441"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Endless] Ark Springs [5] Workforce V",
+      "records": 2,
+      "orderedIdsSha256": "f7c33d4dead5c248f2968716922bde17e0ff7d0d9c6556def2b5200741a541c6"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Endless] Children's Mine [0] Coal Transport",
+      "records": 2,
+      "orderedIdsSha256": "acb4dc3981c62969f811de5f51159163d8787293d160ab195f0f6b2bb4252428"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Endless] Children's Mine [0] Transports Upgrade",
+      "records": 2,
+      "orderedIdsSha256": "c9d9dccac007d20f6db28c88ccf37689b3cfc1184a7a89e51c97dcc2cf9f4c24"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Endless] Children's Mine [1] Basic Homes",
+      "records": 2,
+      "orderedIdsSha256": "572d4e56d6e46d09874590ce5b87baf19c1215b947017a50d9b47ca98a466774"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Endless] Children's Mine [1] Workforce I",
+      "records": 2,
+      "orderedIdsSha256": "65e0c2b04da1b297f32d03f4fb5304d67dfb2cd12611f101a9b5b6ffce408ac4"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Endless] Children's Mine [2] Coal Mine I",
+      "records": 2,
+      "orderedIdsSha256": "29b94fb8704c3b701840322f98bfbdd83a7808ce256f0a06be394846d18473df"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Endless] Children's Mine [2] Healthcare",
+      "records": 2,
+      "orderedIdsSha256": "cfb2552359c3653dee520e1283bfd0fa8ed0200a50eb53c8672365cab6fb37e6"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Endless] Children's Mine [2] Mining Tools",
+      "records": 2,
+      "orderedIdsSha256": "17bdd219e42d18633d87f1f816b3ab1d064f9da25dc0268002f61be83ba60114"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Endless] Children's Mine [2] Workforce II",
+      "records": 2,
+      "orderedIdsSha256": "79a5133c3d192e8c2ea3947c4ae99c312aeb12318b74ba008840f828548170f7"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Endless] Children's Mine [3] Bunkhouses",
+      "records": 2,
+      "orderedIdsSha256": "0bbe39c390494566c91f7ee5ee9b3997a52fbaff5e994ed3500be6f04c0aefb2"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Endless] Children's Mine [3] Coal Mine II",
+      "records": 2,
+      "orderedIdsSha256": "4f29044b86a8fd64ce9044db0e6c82a65bdbe4449d3303e7a07cf4745fd43803"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Endless] Children's Mine [3] Cookhouse",
+      "records": 2,
+      "orderedIdsSha256": "25ab20f7d853feac2edd42eb15d05c159e6d4eb81281ff4908ccdc0bcc54f5b2"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Endless] Children's Mine [3] Workforce III",
+      "records": 2,
+      "orderedIdsSha256": "2718d58d9a29e0ce03a94fd113406f9cc969d63b92117b85824ffbb343d8959e"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Endless] Children's Mine [4] Infirmary",
+      "records": 2,
+      "orderedIdsSha256": "041e77bb101c9d14db5107b1fe8bcb6c494798dc97cbfb12984a6b12f15b91c7"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Endless] Children's Mine [4] Steam Mine",
+      "records": 2,
+      "orderedIdsSha256": "6af44eb7454c13d23e37fd6c31271a1d3838530e0bf15fe5e96422b234d3f56b"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Endless] Children's Mine [4] Warehouse",
+      "records": 2,
+      "orderedIdsSha256": "a99f444a44171a5607b12c85b0ecc53090921aa9956196ad4f954cc3568d5f4e"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Endless] Children's Mine [4] Workforce IV",
+      "records": 2,
+      "orderedIdsSha256": "91633d1ba8cfa03ad184f5eb005692c08b8c290f1fc672d9be6eb70015ea6a12"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Endless] Children's Mine [5] Child Shelters",
+      "records": 2,
+      "orderedIdsSha256": "a72f599086aa657f1bac9e279efa8b002377e7146a4d9963bce6a4a26d485058"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Endless] Children's Mine [5] Coal Mine III",
+      "records": 2,
+      "orderedIdsSha256": "0df2f2d6d650edb12c1510506996a65831f377da00070520b5005f312553cc1f"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Endless] Children's Mine [5] Comfortable Housing",
+      "records": 2,
+      "orderedIdsSha256": "b3d065517036f18298198a6e51195f073c2d9b12e3b6ac682297de78f68e364c"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Endless] Children's Mine [5] Custom Tools",
+      "records": 2,
+      "orderedIdsSha256": "b7b4afcb158bef2f2516319e67cef81877f14c0d3d89d9c74994c97112294835"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Endless] Children's Mine [5] Hothouses",
+      "records": 2,
+      "orderedIdsSha256": "c86f8227f9a69fd9ba9cd057357b9f87e4122ef524818dff42a7528b3f109097"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Endless] Children's Mine [5] Workforce V",
+      "records": 2,
+      "orderedIdsSha256": "6205b05ed2214158ec2065dd000ddd603d133eaa62ae29e3def00fa049f7e010"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Endless] Children's mine [0] Crysis: Damage Control - food",
+      "records": 2,
+      "orderedIdsSha256": "4d95987bb3c21b6ac14e0a9d515f643994405cdedd66cc319846e9155e9ac73f"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Endless] Children's mine [0] Crysis: Damage Control - wood",
+      "records": 2,
+      "orderedIdsSha256": "08a26dbc98e1cc6d708c9ae70fbc6acccdd3a68e0893a604e43239262b224aa1"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Endless] Shipwreck Camp [0] Crysis: Damage Control - coal",
+      "records": 2,
+      "orderedIdsSha256": "4c63ea8df23b67b1181dca94e091e899b7fbc17e721b7771a56c24c7d8f69b63"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Endless] Shipwreck Camp [0] Crysis: Damage Control - food",
+      "records": 2,
+      "orderedIdsSha256": "738f328b3e65249405ca9d09280208ac2f1a6fee7c2eeb7c793a0883b681b6ac"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Endless] Shipwreck Camp [0] Transports Upgrade",
+      "records": 2,
+      "orderedIdsSha256": "0bd7d95c4babcd13da8ca8e04ce883af8be0a3c98b1c4a10b040278eeed389f3"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Endless] Shipwreck Camp [0] Wood Transport",
+      "records": 2,
+      "orderedIdsSha256": "dcd83b920871d5ed8b2fb5e44955a4e77174e2bf41e2f45daaeea725b9083dd3"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Endless] Shipwreck Camp [1] Basic Homes",
+      "records": 2,
+      "orderedIdsSha256": "fe157a65551c64aa79c10239075aceebcc7c9f4930be4f65a709af307f5bf190"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Endless] Shipwreck Camp [1] Workforce I",
+      "records": 2,
+      "orderedIdsSha256": "b1dd9e997101c6276aa0d8b0a51a01c2af1e197c9dcc11b5139e5d233ad75be4"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Endless] Shipwreck Camp [2] Coal I",
+      "records": 2,
+      "orderedIdsSha256": "a564ad4d05dfcc2d42537878738e19b6e10dd6c46674ef8109e0319af14ec2f5"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Endless] Shipwreck Camp [2] Healthcare",
+      "records": 2,
+      "orderedIdsSha256": "dc851256c2ffafffd907f38bad78d3b1d5a4bf05d7d37e905a0b94e573317b0d"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Endless] Shipwreck Camp [2] Resources",
+      "records": 2,
+      "orderedIdsSha256": "4171322c747146b95a507b8a11005bd91f92181eee833aae24333fa49ffc2a24"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Endless] Shipwreck Camp [2] Workforce II",
+      "records": 2,
+      "orderedIdsSha256": "7cdcc6c24f49cfe1ffb36d2b71995cf7a85e2d5692a7151187d906fbcd256612"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Endless] Shipwreck Camp [3] Bunkhouses",
+      "records": 2,
+      "orderedIdsSha256": "f20c97e3744671119a6c7a2fc2bfc54af9c807f8831ac226fd31570986753bf6"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Endless] Shipwreck Camp [3] Care House",
+      "records": 2,
+      "orderedIdsSha256": "c1336e8621a785dfe3b2a5dd2351bbb191154c91134c21871845585c85900b34"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Endless] Shipwreck Camp [3] Sawmill",
+      "records": 2,
+      "orderedIdsSha256": "0bb6f3b50ead4daf788ee4eea45addf93ad39dd600add93ce02bc05e54b0b699"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Endless] Shipwreck Camp [3] Workforce III",
+      "records": 2,
+      "orderedIdsSha256": "e6a0b1aee481be3140a7c946c5bf89261180798d15c079d4d75265d16cc31a52"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Endless] Shipwreck Camp [4] Infirmary",
+      "records": 2,
+      "orderedIdsSha256": "8d751bbf4591e8d5d1cd513225d0991e146f46a6e6c3f3c2363042ae56cae790"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Endless] Shipwreck Camp [4] Metal Tools",
+      "records": 2,
+      "orderedIdsSha256": "6508c5299549dc50fa3ee6abaf24a5e7119b0d9701d5336d95da9b02d614cf7e"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Endless] Shipwreck Camp [4] Warehouse",
+      "records": 2,
+      "orderedIdsSha256": "4b338546a9e2745cd868aa304ec11d94aae196efa1913edc6c7a475b6fff7ab1"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Endless] Shipwreck Camp [4] Workforce IV",
+      "records": 2,
+      "orderedIdsSha256": "5568e39579c6788f52f037a0d97fe409cf056b1bc6e7bdadc26f0e1d8615a756"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Endless] Shipwreck Camp [5] Charcoal Kilns",
+      "records": 2,
+      "orderedIdsSha256": "9a42aa528df13c9e7989448799380ce580150d10bde34473da57a1a1676aa790"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Endless] Shipwreck Camp [5] Comfortable Housing",
+      "records": 2,
+      "orderedIdsSha256": "26f1356eb6deaf0648d5c374c2d51a8ae6555e2bbbefb2380a9ac1519e5d15ac"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Endless] Shipwreck Camp [5] Heated Bunkhouses",
+      "records": 2,
+      "orderedIdsSha256": "28fac121fc0d13014bb68fcd4b251334ff8c2570874fdcad9e0869fcaf35964c"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Endless] Shipwreck Camp [5] Separate Quarters",
+      "records": 2,
+      "orderedIdsSha256": "088b093db2a47ec16406a899e81ab3833687f1e498d96eaa1b7abee13d490af0"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Endless] Shipwreck Camp [5] Steam Sawmill",
+      "records": 2,
+      "orderedIdsSha256": "d20dfd7865e516670aa514e45e02346fb06dfcadfd59a75ae5b5391566f5e3c9"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Endless] Shipwreck Camp [5] Workforce V",
+      "records": 2,
+      "orderedIdsSha256": "232bc80b142c2ba05089e775cc4e1ce72debfece574bddc21810519d7659aeaf"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Reconquest] Creve Neige - dummy periodic ppl",
+      "records": 2,
+      "orderedIdsSha256": "5c8172274cdff6435f5d23579c0ffb00f7a0f0f4b16c8b7307ee098334d8beee"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Reconquest] Creve Neige - dummy periodic wood",
+      "records": 2,
+      "orderedIdsSha256": "b7ad5e1bd1330dbdc859778de438567d67381f45898f8ef47d3e5fa9140e91f4"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Reconquest] NewLondon - Helping - Coal",
+      "records": 2,
+      "orderedIdsSha256": "bbfba2a91b163ed37bda043f8e5fe86d525db403cf4e3c69add9b383e6aaaa10"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Reconquest] NewLondon - Helping - Food",
+      "records": 2,
+      "orderedIdsSha256": "3628b4dcf74d90c68fc8d45e9c1ea705de20128c5c8096edfe9a80315ce2de56"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Reconquest] NewLondon - Helping - Materials",
+      "records": 2,
+      "orderedIdsSha256": "e6f248bb2192987ebd03a6972bc078a663a3305efe2dce6d3ffa6d69d235a1bf"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Reconquest] NewLondon - Helping - People",
+      "records": 2,
+      "orderedIdsSha256": "f6d625253801e9613d71ee563dded39b1630dacdfbfc9d25a873eeb084a1d1a7"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Reconquest] NewLondon - Transport 1",
+      "records": 2,
+      "orderedIdsSha256": "77455877b8b5e45ff080a1fd562d1bade17d7f8d30e0fec7becf810af34a3c17"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement improvements/[Reconquest] NewLondon - Transport periodic",
+      "records": 2,
+      "orderedIdsSha256": "7c648bee13076267fddddf7a5ed4ebccdf015ea7b1ccfbe4c80260fffd928540"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement statistics/Allegiance",
+      "records": 8,
+      "orderedIdsSha256": "8ee492453bbfe710b627584586f83cf73ba517016c86e48d884b5d68ce1ece9f"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Settlement statistics/Attitude",
+      "records": 4,
+      "orderedIdsSha256": "51a6a7aaa21f053e1e163fb5f5c36fea33cca8024c70b966c11416f72994a5f5"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Site Resource Amount Descriptions/ValueInRangeDescription260",
+      "records": 1,
+      "orderedIdsSha256": "0b28277789399ffbcff0d958edcd66df585be4bacc88cb91d85003f1ffd87924"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Site Resource Amount Descriptions/ValueInRangeDescription280",
+      "records": 1,
+      "orderedIdsSha256": "4cb047eb9a9aadd7636087874f392570bc7252fd2523f0843959ceea2b33e834"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Site Resource Amount Descriptions/ValueInRangeDescription389",
+      "records": 1,
+      "orderedIdsSha256": "9b1795bda44f5990f8318ec2b1ed2e9c0e188804c6fb7dea577b8ad9fcb6e1ca"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Site Resource Amount Descriptions/ValueInRangeDescription399",
+      "records": 1,
+      "orderedIdsSha256": "aafbde6f6668d7d45881b8918ce093557b11bf02a241553d1eedaa979651ce6c"
+    },
+    {
+      "prefix": "Generated/WorldMapConfig/Site Resource Amount Descriptions/ValueInRangeDescription604",
+      "records": 1,
+      "orderedIdsSha256": "a31a39d28ea5097a3c72d4c3484ef5128dd24df28bd5e9a8f8161acc7be60cf7"
+    }
+  ],
+  "dependencyCandidates": [
+    {
+      "sourceIds": [
+        "english.lang:18670",
+        "english.lang:18671",
+        "english.lang:18672",
+        "english.lang:18673",
+        "english.lang:18674",
+        "english.lang:18675",
+        "english.lang:18676",
+        "english.lang:18677",
+        "english.lang:18678",
+        "english.lang:18679",
+        "english.lang:18680",
+        "english.lang:14747",
+        "english.lang:14945",
+        "english.lang:14968"
+      ],
+      "reason": "Keep Gruel and Soup distinct under the TLA branch and retain the four other food-quality effects and names. The runtime predicate evaluation is unverified."
+    },
+    {
+      "sourceIds": [
+        "english.lang:13366",
+        "english.lang:13368",
+        "english.lang:13370",
+        "english.lang:13372",
+        "english.lang:13374",
+        "english.lang:13376",
+        "english.lang:13426",
+        "english.lang:13428",
+        "english.lang:13430",
+        "english.lang:13432",
+        "english.lang:13434",
+        "english.lang:18669",
+        "english.lang:18691",
+        "english.lang:18692",
+        "english.lang:18724"
+      ],
+      "reason": "Keep labor strike and work safety level names and risk quantities tied to their exact formats. Preserve separate two- and three-newline layouts and unresolved game-side formatting."
+    },
+    {
+      "sourceIds": [
+        "english.lang:11773",
+        "english.lang:18730",
+        "english.lang:22631",
+        "english.lang:23373"
+      ],
+      "reason": "Use the shared Technology Tree term for the separately bound unlock display. The quoted LANG value is distinct from the internal binary symbol and GUID."
+    },
+    {
+      "sourceIds": [
+        "english.lang:18777",
+        "english.lang:18778",
+        "english.lang:18779"
+      ],
+      "glossaryId": "frostpunk-first-folio",
+      "reason": "Keep the dated book label, four-line verse, intervening note and three-line closing verse of the source-selected special scene."
+    },
+    {
+      "sourceIds": [
+        "english.lang:13980",
+        "english.lang:13987",
+        "english.lang:13994",
+        "english.lang:18844",
+        "english.lang:18848",
+        "english.lang:18868",
+        "english.lang:18906",
+        "english.lang:18946",
+        "english.lang:18988",
+        "english.lang:18989",
+        "english.lang:18990",
+        "english.lang:18991"
+      ],
+      "glossaryId": "frostpunk-safe-route",
+      "reason": "Preserve the settlement Transport Depot tasks, linked route rewards and mutually exclusive Flood and Borehole alternatives without conflating heating improvements."
+    },
+    {
+      "sourceIds": [
+        "english.lang:18870",
+        "english.lang:18894",
+        "english.lang:18896",
+        "english.lang:18898",
+        "english.lang:18900",
+        "english.lang:18996",
+        "english.lang:19014",
+        "english.lang:19020",
+        "english.lang:19054",
+        "english.lang:19055",
+        "english.lang:19102",
+        "english.lang:19103"
+      ],
+      "reason": "Keep original trade amounts and repeated return line, actual worker requirements, cure results and the Engineers display anomaly. Review variants alongside their adjacent fields."
+    },
+    {
+      "sourceIds": [
+        "english.lang:6302",
+        "english.lang:16326",
+        "english.lang:18192",
+        "english.lang:18954",
+        "english.lang:18955",
+        "english.lang:18998",
+        "english.lang:18999",
+        "english.lang:19048",
+        "english.lang:19049"
+      ],
+      "reason": "Keep hauler terminology and the exact doubled travel speed aligned across the three settlement variants and the map labels."
+    },
+    {
+      "sourceIds": [
+        "english.lang:19120",
+        "english.lang:19121",
+        "english.lang:19122",
+        "english.lang:19123",
+        "english.lang:19124"
+      ],
+      "reason": "The resource quantities are stored as fragments. Verify the actual separator, resource label order and unit composition during authorized runtime QA."
+    }
+  ],
+  "boundary": "Reviewed 489 paired records for all generated UI configuration, nine unlock labels, and complete World Map configuration. Verified two conditional and four dynamic slots, all 17 three-field artifact parents and 141 two-field settlement improvement parents. Rebuilt and bound the 233-entry unlock catalog byte for byte. Preserved original source anomalies, quantities and controls. Actual payload selection, visibility and runtime composition remain unverified.",
+  "unlockCatalogVerification": {
+    "path": "localization/assets/common/configs/frostpunkunlocksconfig.bin",
+    "sha256": "c1819f62335e60414916639d2b808000390a2f8e17ba13bfe9a22038f28c1b40",
+    "orderedRoundTrip": "exact",
+    "binaryRecords": 233,
+    "displayBindings": [
+      {
+        "symbol": "SociotechButton",
+        "guid": "0175a1b425655ba9834471bc47f0098e",
+        "sourceId": "english.lang:18729",
+        "key": "Generated/UnlocksConfig/Unlocks/SociotechButton/Display name",
+        "sourceStart": 4,
+        "sourceEnd": 101
+      },
+      {
+        "symbol": "CataclysmPanel",
+        "guid": "e807277d29db0d816b4d64d8553388cc",
+        "sourceId": "english.lang:18727",
+        "key": "Generated/UnlocksConfig/Unlocks/CataclysmPanel/Display name",
+        "sourceStart": 101,
+        "sourceEnd": 196
+      },
+      {
+        "symbol": "TechTreeButton",
+        "guid": "3fccb9262edb51b42b480bf7084f52fa",
+        "sourceId": "english.lang:18730",
+        "key": "Generated/UnlocksConfig/Unlocks/TechTreeButton/Display name",
+        "sourceStart": 196,
+        "sourceEnd": 291
+      },
+      {
+        "symbol": "IdeologyTree",
+        "guid": "5e6405abe7c725bec74e6e6a3efba27a",
+        "sourceId": "english.lang:18728",
+        "key": "Generated/UnlocksConfig/Unlocks/IdeologyTree/Display name",
+        "sourceStart": 291,
+        "sourceEnd": 382
+      },
+      {
+        "symbol": "[Winterhome] DreadnoughtResources",
+        "guid": "1b7824df1e3ef1b6fb42dbc22f951e2b",
+        "sourceId": "english.lang:18732",
+        "key": "Generated/UnlocksConfig/Unlocks/[Winterhome] DreadnoughtResources/Display name",
+        "sourceStart": 590,
+        "sourceEnd": 723
+      },
+      {
+        "symbol": "[Winterhome] Evacuation Center",
+        "guid": "406cfaed00e6619c244c0b2093751b50",
+        "sourceId": "english.lang:18733",
+        "key": "Generated/UnlocksConfig/Unlocks/[Winterhome] Evacuation Center/Display name",
+        "sourceStart": 1001,
+        "sourceEnd": 1128
+      },
+      {
+        "symbol": "[Winterhome] EvacuationCenterResourcesUI",
+        "guid": "a26ba5bd41783cb2e0431084b04a9e1d",
+        "sourceId": "english.lang:18735",
+        "key": "Generated/UnlocksConfig/Unlocks/[Winterhome] EvacuationCenterResourcesUI/Display name",
+        "sourceStart": 2680,
+        "sourceEnd": 2827
+      },
+      {
+        "symbol": "[Winterhome] EvacuationCenterCoalUI",
+        "guid": "07946d34665d42bbbc430f11222ad355",
+        "sourceId": "english.lang:18734",
+        "key": "Generated/UnlocksConfig/Unlocks/[Winterhome] EvacuationCenterCoalUI/Display name",
+        "sourceStart": 2827,
+        "sourceEnd": 2964
+      },
+      {
+        "symbol": "TechnologyPanelOpened",
+        "guid": "1e123c4139e97c8d734d685824de5e63",
+        "sourceId": "english.lang:18731",
+        "key": "Generated/UnlocksConfig/Unlocks/TechnologyPanelOpened/Display name",
+        "sourceStart": 3302,
+        "sourceEnd": 3411
+      }
+    ],
+    "boundary": "The binary catalog is original and unmodified. The binding proves stored display identities; runtime reachability is unverified."
+  }
+}
