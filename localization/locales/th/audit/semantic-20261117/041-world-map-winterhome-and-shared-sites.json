@@ -1,0 +1,817 @@
+{
+  "schemaVersion": 1,
+  "locale": "th",
+  "reviewer": {
+    "provider": "openai",
+    "name": "gpt-6.1-sol",
+    "reasoning": "high"
+  },
+  "reviewKind": "Coordinator paired semantic audit, partial coverage",
+  "modelVerificationTurnId": "01a1e8e1-5ac5-78b0-ad70-cf370377a731",
+  "manifest": {
+    "path": "dist/th-semantic-preflight-20261117/manifest.json",
+    "sha256": "84db50d4d8a2d8e2382d89c0863443d6113c4316b1d11b7c79c1bdca72f54816"
+  },
+  "targetLangSha256": "db154be3ebec4c69eb8bc678fba6f48f35b227ab7583fbc7460d7e498a72a326",
+  "nativeDraftSha256": "c61951e6bf0392e2d27923e0d9026575692e49919479163a8dd762f8b7f94ba3",
+  "ranges": [
+    {
+      "first": 17363,
+      "last": 18003
+    }
+  ],
+  "nativeContexts": [],
+  "langReviewed": 641,
+  "nativeReviewed": 0,
+  "reviewedIdsSha256": "59eef1dbd5fbac078e95dae68afa5a6c19410b9f2303d5ebb4e5be7c78ae9018",
+  "reviewedPairedRowsSha256": "2850866bad6abd8cb2a95febd2bf7f28d1b72c9cb06dc96d4deac3c43fb8d607",
+  "regressionsReviewedInScope": 0,
+  "findings": [
+    {
+      "id": "english.lang:17392",
+      "reason": "The decision moves engineers stationed at the Weather Station to the city. Make the comparison clear without making them already stationed in Winterhome.",
+      "proposal": "สถานีตรวจอากาศปิดแล้ว เราตัดสินใจว่าวินเทอร์โฮมจำเป็นต้องใช้วิศวกรที่ประจำสถานีนี้มากกว่า",
+      "sourceUtf16Sha256": "90b36c88d4350b87a46d05aa858a21c88fdd81736f25a69e6af63ae9d163d849",
+      "reviewedTargetUtf16Sha256": "322d1db994d3a30238d8982398d40b609a8ab047e03a6eec6ba5c3575739e7f8"
+    },
+    {
+      "id": "english.lang:17397",
+      "reason": "Use natural wording for the forecasts that are prepared here and preserve their role in defending the city from the frost.",
+      "proposal": "ที่นี่จัดทำคำพยากรณ์อากาศที่สำคัญอย่างยิ่งต่อการวางแผนป้องกันเมืองจากความหนาว",
+      "sourceUtf16Sha256": "c3b199c85f16e4e867c8ec4d9e03180c409f7e630f68a343b003c42ddd77be5b",
+      "reviewedTargetUtf16Sha256": "edb6a24968411eaf61a7d64e8f83c6a5a36ffe1545306d36337ffbdb7ac151f7"
+    },
+    {
+      "id": "english.lang:17423",
+      "reason": "The shelter is at the frontier of exploration. The adjacent text identifies it as a forward exploration base without specifying a political boundary.",
+      "proposal": "ฐานสำรวจแนวหน้าแห่งนี้เป็นที่หลบภัยของนักวิทยาศาสตร์ของเราที่ออกสำรวจพื้นที่ไกลออกไปในแดนเยือกแข็ง",
+      "sourceUtf16Sha256": "805ce09207ee0a32d11f07cd6302bd83680ed41773232fba5bd89f412a7df549",
+      "reviewedTargetUtf16Sha256": "4fab6fd3630c18a5915be68420a15e744b6bf5396c5adf2e52fae8279a5d5360"
+    },
+    {
+      "id": "english.lang:17445",
+      "reason": "Describe a comfortable place to stay and preserve its suitability as a hideout.",
+      "proposal": "ถ้ำที่พักได้สบาย เหมาะจะใช้ซ่อนตัว",
+      "sourceUtf16Sha256": "bb0e3f54d531869654118f5e75ecc8ed2cae35e4487231bbbbb76d62c9cf18d1",
+      "reviewedTargetUtf16Sha256": "c739705da165384040307285ce1cd9ddd1cc97f1a398ee5e98bec6872c449484"
+    },
+    {
+      "id": "english.lang:17471",
+      "reason": "Express a strong inference about the timing of the sudden frost. It is neither a command nor an established historical date.",
+      "proposal": "ต้นไม้ตายหมด บางต้นปริแตกจากความเย็นจัดฉับพลันซึ่งคงเกิดขึ้นกลางฤดูร้อนอาร์กติก",
+      "sourceUtf16Sha256": "7693b7241bbd79ef02d9c2956bfb89c7c08a717f821f4de4de46b3a89ac6c2a7",
+      "reviewedTargetUtf16Sha256": "76585ae44fceab949374e4c039953430ce86c730ba79d7753f77d2124c9ad12a"
+    },
+    {
+      "id": "english.lang:17480",
+      "reason": "Use the established frozen-body wording and express the narrators' unwelcome recognition as a present inference.",
+      "proposal": "เต็นท์มากมาย ลังเปล่า เลื่อน... และร่างที่เยือกแข็งนับไม่ถ้วน เราหวั่นใจว่าคงรู้แล้วว่าคนเคราะห์ร้ายเหล่านี้มาจากไหน",
+      "sourceUtf16Sha256": "5851b4ea10f980ae6f3d1a850ef738586b76648294c8d6006f5797c311c1aa4f",
+      "reviewedTargetUtf16Sha256": "410141674fe03f2a1d965feca4c2e0769f94366523e3ad50bfdde92ab4cca8c1"
+    },
+    {
+      "id": "english.lang:17487",
+      "reason": "Keep the scouts' effort to leave the grave undisturbed as far as possible.",
+      "proposal": "เราพยายามแตะต้องหลุมศพเพียงเท่าที่จำเป็น",
+      "sourceUtf16Sha256": "d8b1df388f47bd7ae2cffb69227b977272bc2bfbaeec674e3079009280163f2b",
+      "reviewedTargetUtf16Sha256": "d34cebeed86d62042f435d9ca068a169b7a0ec8cbb660dd36e8626fb23ae67bc"
+    },
+    {
+      "id": "english.lang:17496",
+      "reason": "Use the ordinary heavy-trailer wording. Retain the bottom of the ravine and the connection to the third dreadnought in the adjacent field.",
+      "proposal": "ซากรถพ่วงขนาดหนักอยู่ก้นหุบเหวลึก",
+      "sourceUtf16Sha256": "778ac51d78c8d7be92258cd2988af953bfa2dff9e17f58a4fb3638f32565f64e",
+      "reviewedTargetUtf16Sha256": "2040b6ef2d3dbf800d4e873a270ad80fa6ae19decc5f96d7f3527207d599ebea"
+    },
+    {
+      "id": "english.lang:17513",
+      "reason": "Describe the visible formation without specifying a geological layer.",
+      "proposal": "กลุ่มน้ำแข็งและหินที่มีรูปร่างผิดตา",
+      "sourceUtf16Sha256": "97e3a945f992da45413acebad209c634568e8f42e83a3ee9f3d35c1c88ac38c2",
+      "reviewedTargetUtf16Sha256": "8ce7a6ae0c1b198d74a7ae9fae3cb4ff46aae25dce796dbbe9a0666904ebccda"
+    },
+    {
+      "id": "english.lang:17519",
+      "reason": "The hot springs heat the greenhouses. Make the equipment and energy relation clear and match the scenario copy during adjudication.",
+      "proposal": "ชุมชนเล็ก ๆ ที่สร้างอาศัยโขดหินเป็นที่กำบัง มีคนอยู่หลายสิบคน มีอาคารแข็งแรงหลายหลังและเรือนกระจกขนาดใหญ่สองหลังที่ใช้ความร้อนจากบ่อน้ำพุร้อน",
+      "sourceUtf16Sha256": "563a9961c9ccfaffc94a3c6f80c53b97d9feb40dbda4b9cb96af936e443c5b75",
+      "reviewedTargetUtf16Sha256": "e0d65b4786d5c26976f4a9646670ed43988e6a5c8753afeccfbee6c16ad190b0"
+    },
+    {
+      "id": "english.lang:17526",
+      "reason": "Match the exact Reconquest settlement description and retain the escalation from distrust to hostility without adding a subset.",
+      "proposal": "เรามาถึงชุมชนที่สร้างขึ้นรอบซากเรือ เราเดาว่าก่อนความหนาวเยือกแข็งจะมาเยือน ที่นี่คงเคยเป็นทะเล ชุมชนนี้มีคนอยู่มาก แต่พวกเขาต้อนรับเราด้วยความระแวง ถึงขั้นเป็นปฏิปักษ์",
+      "sourceUtf16Sha256": "606df2193d365b2b96507ab0bd7da683df07f1cf90739eb6ace4a5a8a9bb0c40",
+      "reviewedTargetUtf16Sha256": "66d153647ac2211df115451346acffbf7a36b0c538c61bad46bb9faf96236a24"
+    },
+    {
+      "id": "english.lang:17579",
+      "reason": "Match the identical Story wreckage and salvage text and describe the ship as powerful without a claim of political authority.",
+      "proposal": "ซากเดรดนอตทรงพลัง USS โพรมีธีอัส ยังมีเหล็กกล้าที่ใช้ได้อีกมาก เราตั้งฐานนอกเมืองที่นี่ได้",
+      "sourceUtf16Sha256": "443615eaa506a0c5d5bab5554b6d727c9f3de259c96e2395bc8fceb89533a690",
+      "reviewedTargetUtf16Sha256": "0f89048f64ce3af354e11ddbc48a5526ca19a12e894d5b215f8036dcbf3f3d64"
+    },
+    {
+      "id": "english.lang:17585",
+      "reason": "Match the identical Story wreckage and salvage text and describe the ship as powerful without a claim of political authority.",
+      "proposal": "คนของเราค่อย ๆ รื้อซาก USS โพรมีธีอัส อันทรงพลังเพื่อนำเศษโลหะไปใช้",
+      "sourceUtf16Sha256": "74318fd650cfeafc8718f55a90a8cbd5ba6aecf68a870b0c2ba0ff646889ee05",
+      "reviewedTargetUtf16Sha256": "95e335c4443356a7b2ab12161b2fb3ef17390f07fa9366fbd5fa0a3533cd9bbc"
+    },
+    {
+      "id": "english.lang:17631",
+      "reason": "Use the same frozen-body wording and preserve the fall from the cliff as an inference.",
+      "proposal": "เราปีนขึ้นไปตามทางเลียบหน้าผาแล้วพบซากเลื่อน มันต้องตกลงมาจากยอดผาแน่ ใต้ซากมีร่างที่ถูกทับจนแหลกและเยือกแข็ง",
+      "sourceUtf16Sha256": "c14eb92babacdb715272c63b3bb1f8db4a6d505bc7a11312ee6d7bc4b6f1fca1",
+      "reviewedTargetUtf16Sha256": "705ba583cab6afd0e76a5af59232a84055bba8d9f6af93593be098425ae0f877"
+    },
+    {
+      "id": "english.lang:17641",
+      "reason": "Preserve the alternative meanings of the cairn and keep the number of stones to remove unspecified.",
+      "proposal": "กองหินนี้อาจเป็นเพียงจุดสังเกต แต่อาจเป็นเครื่องหมายบอกที่ซ่อนของ – หรือหลุมศพ เราคงไม่รู้จนกว่าจะยกหินออกไปบ้าง",
+      "sourceUtf16Sha256": "f5d7473fd762ab990594f53d804fc87a1a4118e17648618b49dd483841fc279c",
+      "reviewedTargetUtf16Sha256": "27b353f89d943be0da94d8cf352bbfc874687b781d59293d1d6783d0ef46914a"
+    },
+    {
+      "id": "english.lang:17669",
+      "reason": "Make the clearly visible dark patch of exposed rock read naturally in both map states.",
+      "proposal": "เห็นหย่อมหินเปลือยสีเข้มได้ชัดจากไกล ๆ",
+      "sourceUtf16Sha256": "c4bf76b354af6ace2ea25c39f94d4670dc6b1964b52b7e0402bbab3acdf2cc0e",
+      "reviewedTargetUtf16Sha256": "31530d3affe3abf1c607376c4a7089311f87a10e6e676fe132ce90d188e1836b"
+    },
+    {
+      "id": "english.lang:17675",
+      "reason": "Make the clearly visible dark patch of exposed rock read naturally in both map states.",
+      "proposal": "เห็นหย่อมหินเปลือยสีเข้มได้ชัดจากไกล ๆ",
+      "sourceUtf16Sha256": "c4bf76b354af6ace2ea25c39f94d4670dc6b1964b52b7e0402bbab3acdf2cc0e",
+      "reviewedTargetUtf16Sha256": "31530d3affe3abf1c607376c4a7089311f87a10e6e676fe132ce90d188e1836b"
+    },
+    {
+      "id": "english.lang:17711",
+      "reason": "Retain a powerful avalanche as the cause of destruction and the possibility of recovering resources despite the snow.",
+      "proposal": "อาคารนี้พังเพราะหิมะถล่มครั้งใหญ่ หิมะอัดเต็มด้านใน แต่เราน่าจะยังเก็บกู้ทรัพยากรบางส่วนได้",
+      "sourceUtf16Sha256": "62ac1372c112f19425640df94bd88565ae45cd6fd7e7429b853fe377474330ec",
+      "reviewedTargetUtf16Sha256": "11a0c1af6971cb77d9a5d49a852b8bc721ef8d447c262902a48ed8bcf387c385"
+    },
+    {
+      "id": "english.lang:17755",
+      "reason": "The glacier fills the valley, and the dark object is at its base. Keep both spatial relationships.",
+      "proposal": "ธารน้ำแข็งกินพื้นที่เต็มหุบเขาเล็ก ๆ เห็นอะไรสีเข้มอยู่ตรงเชิงธาร",
+      "sourceUtf16Sha256": "b20ba00d0b5a4a9933becb44e7253086778a0936564505debb634b1160158d76",
+      "reviewedTargetUtf16Sha256": "99bd8320c5c0d9e54f31dbe6c0344f47a65f73ebe6ebb3d4c902cd6935b22ddc"
+    },
+    {
+      "id": "english.lang:17758",
+      "reason": "The isolated rock summit rises through the ice. Restore the isolation in all three display states.",
+      "proposal": "ยอดหินโดดเดี่ยวโผล่พ้นน้ำแข็ง",
+      "sourceUtf16Sha256": "34a90303526962abc65b7b1e6ba75953a45edcb0ab12edfc1a7e586d355236fc",
+      "reviewedTargetUtf16Sha256": "e291cf6c056dc89a7ab7b2af6315adbf08044e200c8d68ad8090b788a57e23f1"
+    },
+    {
+      "id": "english.lang:17760",
+      "reason": "The isolated rock summit rises through the ice. Restore the isolation in all three display states.",
+      "proposal": "ยอดหินโดดเดี่ยวโผล่พ้นน้ำแข็ง",
+      "sourceUtf16Sha256": "34a90303526962abc65b7b1e6ba75953a45edcb0ab12edfc1a7e586d355236fc",
+      "reviewedTargetUtf16Sha256": "e291cf6c056dc89a7ab7b2af6315adbf08044e200c8d68ad8090b788a57e23f1"
+    },
+    {
+      "id": "english.lang:17762",
+      "reason": "The isolated rock summit rises through the ice. Restore the isolation in all three display states.",
+      "proposal": "ยอดหินโดดเดี่ยวโผล่พ้นน้ำแข็ง",
+      "sourceUtf16Sha256": "34a90303526962abc65b7b1e6ba75953a45edcb0ab12edfc1a7e586d355236fc",
+      "reviewedTargetUtf16Sha256": "e291cf6c056dc89a7ab7b2af6315adbf08044e200c8d68ad8090b788a57e23f1"
+    },
+    {
+      "id": "english.lang:17944",
+      "reason": "Use natural wording for the recumbent shape of the rock consistently across all three display states.",
+      "proposal": "โขดหินนอนราบ",
+      "sourceUtf16Sha256": "f752253edba5eedc7b9260c85592726e38a6c8e52b1003f1ba8316a16171a9db",
+      "reviewedTargetUtf16Sha256": "c3d0568a8ade8aeb4bfcb40bbe440651e169892e130b294861458cf36df99094"
+    },
+    {
+      "id": "english.lang:17945",
+      "reason": "Use natural wording for the recumbent shape of the rock consistently across all three display states.",
+      "proposal": "โขดหินนอนราบ",
+      "sourceUtf16Sha256": "f752253edba5eedc7b9260c85592726e38a6c8e52b1003f1ba8316a16171a9db",
+      "reviewedTargetUtf16Sha256": "c3d0568a8ade8aeb4bfcb40bbe440651e169892e130b294861458cf36df99094"
+    },
+    {
+      "id": "english.lang:17946",
+      "reason": "Use natural wording for the recumbent shape of the rock consistently across all three display states.",
+      "proposal": "โขดหินนอนราบ",
+      "sourceUtf16Sha256": "f752253edba5eedc7b9260c85592726e38a6c8e52b1003f1ba8316a16171a9db",
+      "reviewedTargetUtf16Sha256": "c3d0568a8ade8aeb4bfcb40bbe440651e169892e130b294861458cf36df99094"
+    },
+    {
+      "id": "english.lang:17976",
+      "reason": "Match the exact Refugees forest text and preserve frozen trees without imposing a surface-ice interpretation.",
+      "proposal": "ป่าที่ต้นไม้เยือกแข็ง",
+      "sourceUtf16Sha256": "5269dd6f616778efa6fb2310218728c9c1403e4185438f98b11feee7746fe7b6",
+      "reviewedTargetUtf16Sha256": "acb865e83ad563b36dec51b07622bce8dee4294c73b219b24007c81f76aafda1"
+    },
+    {
+      "id": "english.lang:17978",
+      "reason": "Use the same Wood-processing description as the identical Refugees site.",
+      "proposal": "ป่านี้แทบไม่มีหิมะคลุมอย่างน่าประหลาด เราส่งทีมฐานนอกเมืองมาที่นี่และเริ่มแปรรูปไม้จากป่านี้ได้",
+      "sourceUtf16Sha256": "8eabcbf01827e55aaecaf1f3b35e29936e59f83ac7c20143529e9a2ae84d5ece",
+      "reviewedTargetUtf16Sha256": "e362096206de2784b540a8a8ddace9a9de9161ae3c3712dfc1d48983872ee8ee"
+    },
+    {
+      "id": "english.lang:17984",
+      "reason": "Match the exact Refugees forest text and preserve frozen trees without imposing a surface-ice interpretation.",
+      "proposal": "ป่าที่ต้นไม้เยือกแข็งตั้งอยู่บนทางลาดเอียงเล็กน้อย ทำไมถึงไม่ถูกหิมะกลบเหมือนที่อื่น",
+      "sourceUtf16Sha256": "3ec71261ab82cc29bd9a767291f563b8ef0004dc3e3cdba9a29a3e24d1eafd1a",
+      "reviewedTargetUtf16Sha256": "9a49b9ed1032c34b0b9ff3035e213be8da4a8b1a0e3e07554a592804b20e7534"
+    },
+    {
+      "id": "english.lang:17999",
+      "reason": "Use the same two-building reading and keep the sliver of smoke in this automated-mine variant.",
+      "proposal": "เราเห็นอาคารสองหลังและหอชักรอกสูง มีควันเป็นสายบาง ๆ ลอยขึ้นจากหอ",
+      "sourceUtf16Sha256": "2bb9a17413fccc42397f6b34e337f5650d8ef49333bd783247b8d48d505ae8ec",
+      "reviewedTargetUtf16Sha256": "16d19ef1182c1164cab183ef5372ca34ee4f721b896b707aacf4aa5d8504a9e0"
+    },
+    {
+      "id": "english.lang:18002",
+      "reason": "Match the two identical active-mine descriptions already reviewed. Preserve prior abandonment, reopening and current operations.",
+      "proposal": "คนของเราเปิดเหมืองถ่านหินแห่งนี้ขึ้นใหม่หลังจากหน่วยสำรวจพบว่าคนงานเหมืองทิ้งเหมืองร้างไว้ ตอนนี้คนของเรากำลังเดินเหมืองอยู่",
+      "sourceUtf16Sha256": "2c55944b756a07388646b22bf7a88744158b490a85af0b1a3c8d8b91bdd676dc",
+      "reviewedTargetUtf16Sha256": "c5c576e957c36a1597dd143e210c5a157f7650a56b8e9689fd52c49e8daa8996"
+    }
+  ],
+  "completeGroups": [
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Winterhome/[dread01]_Dreadnought",
+      "records": 9,
+      "orderedIdsSha256": "ce3446bd372a1ace95c8c537cc683991609492ce76c91e7efa251e7cc383278d"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Winterhome/[dread02]_Dismantled_Dreadnought_1",
+      "records": 9,
+      "orderedIdsSha256": "8e7d362db16f62a2e99144fb1b11cc6c521093bba7f7baccbab6b12c8b5e9206"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Winterhome/[dread03]_Dismantled_Dreadnought_2",
+      "records": 9,
+      "orderedIdsSha256": "a650016068ff143dc0f8b851b1f28a21c9e2513cf3710f444d0b8960c58fdcc4"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Winterhome/[lore01]_Weather_Station",
+      "records": 9,
+      "orderedIdsSha256": "9c938562244000c234270a309f2a34a2b7d34b620da12661f882c062aed734f8"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Winterhome/[lore02]_Coal_Mine",
+      "records": 8,
+      "orderedIdsSha256": "13a4c5b27bf236f603f01012b7c83c9a6c341f5e2426cb808454be104c41e11f"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Winterhome/[lore03]_Steel_Bridge",
+      "records": 9,
+      "orderedIdsSha256": "d04c82610f41dde5fcbf8f190b4b10e28ed710e047654d0dc181adcd3e9ec7cb"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Winterhome/[lore04]_Storm_Shelter",
+      "records": 9,
+      "orderedIdsSha256": "25ccd979c9e265f4a925432374d3495aadd2f97b7f918a158bc8d11c4c5e4c59"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Winterhome/[lore05]_Trail_South",
+      "records": 9,
+      "orderedIdsSha256": "b64968ff63f5dba108b30b4ac08ba3ad09c4b221090ea19fb11d0d027f3c5068"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Winterhome/[lore06]_Snow_Cliff",
+      "records": 9,
+      "orderedIdsSha256": "7307c17db864b1e32c15038a19680aedf99136d11eefc58bbd271f9df6c303c9"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Winterhome/[lore07]_Cave_under_Hill",
+      "records": 9,
+      "orderedIdsSha256": "55952d4dcada30209b229d3e39e4686bdfdb52a5b1fed43248ca8eff7e28ec5d"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Winterhome/[lore08]_Freshwater_Springs",
+      "records": 15,
+      "orderedIdsSha256": "87c782fa2c264e9e72807046476a57faf54418dc8d5fa968cc694075cdfeb880"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Winterhome/[lore09]_Frozen_Forest",
+      "records": 9,
+      "orderedIdsSha256": "89b80d1be9685edfdfbb7b947629e62926359cc1605cc4092d7cc01b0e4c4676"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Winterhome/[lore10]_Monument_of_Hope",
+      "records": 9,
+      "orderedIdsSha256": "47309b4bd5478c3fb893f5c75dceefc24fd135df556ba58f3a9ded8a99c4673a"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Winterhome/[lore11]_Mass_Grave",
+      "records": 9,
+      "orderedIdsSha256": "01fc0e2bff9c127cafd7eaf42e18d14c95fe9c812392b8ad014ef5b90a36602d"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Winterhome/[lore12]_Last_Stand",
+      "records": 9,
+      "orderedIdsSha256": "6bbe2fa3d4033083fc6a2fd551e890310c2a8379844a56b2042e6c7b7663f3d5"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Winterhome/[lore13]_Iron Deposit",
+      "records": 15,
+      "orderedIdsSha256": "b96f3bad9bfff03154803ec8c9e487b7f174b1902c39350032f5aa60bf845c24"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[settlement] Ark Springs",
+      "records": 7,
+      "orderedIdsSha256": "5258348d9d37383bef9cbaa4c2dc7934dc5bff44001cc3fe94a98ec518ea6e0a"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[settlement] Creve-Neige Ville",
+      "records": 7,
+      "orderedIdsSha256": "ef289bf974f7ce708fd1752f4f44f747049fd2ab6cc42fe2a552023ec44313d3"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[settlement] The Mine of the Lost Children",
+      "records": 8,
+      "orderedIdsSha256": "32b2e9f555fe2fe64bfa77f9e4ac55db32f36ecd8cf26eb8eccb4954007fc3be"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[storyquest1]StoryQuest",
+      "records": 10,
+      "orderedIdsSha256": "4044b2805fba7b649188c510fd66b9ba31ea41f1e44d379984736212ecbd6d04"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-coast]Fishing_Boat",
+      "records": 10,
+      "orderedIdsSha256": "614f8561a4a8b25cbf41352d3aea2d0b46f58eb7b88e028ba49321b3ce3c7acf"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-coast][outpost]Fishermen_Village",
+      "records": 15,
+      "orderedIdsSha256": "f4227ea35c5396ee032a34b95f7638f1713285f173e538e229f589a8a387831f"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-coast][outpost]Icebound_Dreadnought",
+      "records": 12,
+      "orderedIdsSha256": "14e4a790dfb1475967a229f15afdf47b2081ef17b06b60f27074512cc2c17c55"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-coast]resources01",
+      "records": 10,
+      "orderedIdsSha256": "cb4fbc0d6f315918b06133b21c062e49ab5aec4d2241473c6bedf9c3b8cb804e"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-coast]resources02",
+      "records": 10,
+      "orderedIdsSha256": "080a317fb548ee017b4749e6da1850a03ad2946b0618037dd8995b27e05ef187"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-coast]resources03",
+      "records": 10,
+      "orderedIdsSha256": "d1d39b927721af4297689d782ea664b57640ff1f3d455445a82cc55c496d4797"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-coast]resources04",
+      "records": 10,
+      "orderedIdsSha256": "9469978cc1550d3a706f1d3ba5716f89a9692e91cb70c7a796cbc585d3a22060"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-coast]resources05",
+      "records": 10,
+      "orderedIdsSha256": "057d5fad847c84299431f2b903c7c05baff2c6766c55140ffab5729270fa0067"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-coast]resources06",
+      "records": 10,
+      "orderedIdsSha256": "d65e14404bdd050e3051e3c2cf04f4b8bbc5f8d680652557a2e17f81be6d2ef2"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-coast]resources07",
+      "records": 10,
+      "orderedIdsSha256": "139b2a7ae235f303719d0f6d5d53cfd5d026b245bc59b2b9939cc577de943900"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-coast]resources08",
+      "records": 10,
+      "orderedIdsSha256": "5b354bd33b195a990d0bf2d77ccbbd6fbb9585d5716869c11c1161cdf743cd9d"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-coast]resources09",
+      "records": 10,
+      "orderedIdsSha256": "ff12a099d943cfac067c98355d3238d0a792ec2d9d4852c958c3b029c60877cc"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-coast]resources10",
+      "records": 10,
+      "orderedIdsSha256": "9fa3cdc28608607d46224fff3ba75a273a7942db494dbdee26db524e4ab002b8"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-coast]resources11",
+      "records": 10,
+      "orderedIdsSha256": "5ebce5229696d940621d4012ab8955f8e5a153801be5085d79290bb357f6f227"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-mountains]resources01",
+      "records": 6,
+      "orderedIdsSha256": "defbd7ae8136b67bdbac9ab14c9e637bfce8c47b2a4450ca9d51d1f52106121c"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-mountains]resources02",
+      "records": 6,
+      "orderedIdsSha256": "9a6f9f3a3e0681b3457d6bdc8f0cae575458c4332f7e183277df6534aa7d28ca"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-mountains]resources03",
+      "records": 6,
+      "orderedIdsSha256": "fcf90a0ee2420e94b4fa1939186782305180a19594e57f040c4f03306defe543"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-mountains]resources04",
+      "records": 6,
+      "orderedIdsSha256": "7098dadaeaf47ed3dfc5ec2bf9c93f7e2ee24a96ec61ac92e6934fa9e470b0b2"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-mountains]resources05",
+      "records": 6,
+      "orderedIdsSha256": "99221dc3c4f1a251d88ba72738f9228f319adf18b7bf030b68c6ecc2f9cd032a"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-mountains]resources06",
+      "records": 6,
+      "orderedIdsSha256": "f03f88f5135f8b103ebf4afcc7f74f8b5e515947e7f029d2a8eca378a9bc4cfa"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-mountains]resources07",
+      "records": 6,
+      "orderedIdsSha256": "a81b32b0621f968979554e0e1f1c5989c905080a92f9c0fe415868d7f385b7db"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-mountains]resources08",
+      "records": 6,
+      "orderedIdsSha256": "8e737a858059c15b49d7aaaff9e90cad61939d0daa494e45f6cd2db1f67107fe"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-mountains]resources09",
+      "records": 6,
+      "orderedIdsSha256": "5ce4c9aa4094234f1b92fda46c0dea51709f8e811b4f62cfa9c5bbcecba67e9f"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-mountains]resources10",
+      "records": 6,
+      "orderedIdsSha256": "4ffa313b0cec3a70e3f92ad08c3b82a2a53f92af2d791a2e51f98b86d67c73c7"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-mountains]resources11",
+      "records": 6,
+      "orderedIdsSha256": "aa8b9eff1ac2bb68bd22fdacd79dcf365bf7cbde5d0926b38a6fd933c58b7ea7"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-plain][cultural]Memento1",
+      "records": 8,
+      "orderedIdsSha256": "eb802caa845edb7400474b5e4e8e005b89b7651d69d58f9215c27e5791f929da"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-plain][cultural]Memento10",
+      "records": 8,
+      "orderedIdsSha256": "21de24d9123c37bde88820847020193a4218f09f706592f0aad6d8de4a64ef39"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-plain][cultural]Memento11",
+      "records": 8,
+      "orderedIdsSha256": "3b7cbf12f69aea60fb1e9969fef8f745ec82b01b00340ee6c117a424d1da91d5"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-plain][cultural]Memento12",
+      "records": 8,
+      "orderedIdsSha256": "5c2f18eba6e636f01fcde2dff9a3b226b2bdf8d5d22e8d9ec52381231e771f07"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-plain][cultural]Memento13",
+      "records": 8,
+      "orderedIdsSha256": "0550da9b4c6ec6da7e124ca2cd63d68064aad930fc8e1df33332f86954a04f6b"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-plain][cultural]Memento14",
+      "records": 8,
+      "orderedIdsSha256": "847e79e58147c2d4feefb26058f41938c79ac213ce966b5385e8a11a78370a4d"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-plain][cultural]Memento15",
+      "records": 8,
+      "orderedIdsSha256": "ac80d070c360dbcfb19fbbb943aa8a073116fb19213b3bbfbbc1ff3f47cc1823"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-plain][cultural]Memento2",
+      "records": 8,
+      "orderedIdsSha256": "1ffad13583e363f4250910d862a727cb6af11166beb6c50662a411a6f608921a"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-plain][cultural]Memento3",
+      "records": 8,
+      "orderedIdsSha256": "5b4b0788a6d9948ebd5a5452f80d087abc234bcb69cf31d1d45052a36dc7cc86"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-plain][cultural]Memento4",
+      "records": 8,
+      "orderedIdsSha256": "b4f5d544e784b08865c2c72035f9c8593730bae373924523850e9bf895e72e09"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-plain][cultural]Memento5",
+      "records": 8,
+      "orderedIdsSha256": "a4a9f549c9244f41e32355b6e50815a3ff75dd93a37440649f04a1bc535c81dd"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-plain][cultural]Memento6",
+      "records": 8,
+      "orderedIdsSha256": "b8a58ddec6627413327dee6f5a6ff0ecfa1b5b27e5278a8bd93bc1a33efdcef6"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-plain][cultural]Memento7",
+      "records": 8,
+      "orderedIdsSha256": "1ac527b8a4b67d2e4d006ee7b35de5a5f93f59776bf213b6d4a1a7acb96e86a1"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-plain][cultural]Memento8",
+      "records": 8,
+      "orderedIdsSha256": "03b9d6d87e1d94015a846fd3fbab10713c94b0cccde4adbdb7f353dc41a54140"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-plain][cultural]Memento9",
+      "records": 8,
+      "orderedIdsSha256": "21f142acfd66d15720513212f79db5064a34372973998ff516b311317d453572"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-plain][landmark]site01",
+      "records": 3,
+      "orderedIdsSha256": "2b8c6ad1d9ff93b8917a4d597ed462d6e4734194f0820eb23c277eb070dc92de"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-plain][landmark]site02",
+      "records": 3,
+      "orderedIdsSha256": "603d01c898cce60837d609a4ba0ecf1f3a69ade80a20efcf821f303d17c7c3bd"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-plain][landmark]site03",
+      "records": 3,
+      "orderedIdsSha256": "cdcb9e9990ccc86dfc604a5a76cc5952fe67b74edd17e3f0f6a2a728ab13a2a1"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-plain][landmark]site04",
+      "records": 3,
+      "orderedIdsSha256": "0dd4f6df68c14ed43fcd4eb9727105dc66fa93723dbd607be3b06c2e0b950cce"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-plain][landmark]site05",
+      "records": 3,
+      "orderedIdsSha256": "a3d0210439a1509ddf18992236a65d72fe6aec3d61645bc4f5c9ceac4d333417"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-plain][landmark]site06",
+      "records": 3,
+      "orderedIdsSha256": "0ba8f317ae8e23dea3fd9b3a1407d697ff2a7fb6b6ad636e9f6abd90a3f24055"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-plain][landmark]site07",
+      "records": 3,
+      "orderedIdsSha256": "0363cef563e54ea2d4d4563ca71d6a7daa8a6a08ead51982f45fbadb78f6e869"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-plain][landmark]site08",
+      "records": 3,
+      "orderedIdsSha256": "ea476f22825cc4f5e1fa1c056e8942d2d4492e81194c61ef22fdce4dfdc4bde1"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-plain][landmark]site09",
+      "records": 3,
+      "orderedIdsSha256": "bea9c69ac17a6a0d1ef988bf73cd7e4669eaa700f800bda676095b3f0e17eea3"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-plain][landmark]site10",
+      "records": 3,
+      "orderedIdsSha256": "f48ffb70c4ae39b4e92e568312bc8acba0bee75a14ded70e8f8c6fcfa3f37992"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-plain][landmark]site11",
+      "records": 3,
+      "orderedIdsSha256": "a47b39323f3c258daa9fec9faf0a49ea364348b622709cd1bc6d7e434d6ec926"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-plain][landmark]site12",
+      "records": 3,
+      "orderedIdsSha256": "c91ee3d66642fb5963460084e7e67f62373fd3dc0add7ca4642ce297d7f98352"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-plain][landmark]site13",
+      "records": 3,
+      "orderedIdsSha256": "6029e09ab2c27e2477ca6bd99706e13a777956b78715221c99d4b1e6ea492d91"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-plain][landmark]site14",
+      "records": 3,
+      "orderedIdsSha256": "0966ef5dd5d2b3140ffafaee36820c27c95647b1c01c5dbb6d381339e36f3656"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-plain][landmark]site15",
+      "records": 3,
+      "orderedIdsSha256": "2c3b2f60f242c2e0751fa328b87442ef241ad6fbb5e2d0887223b5414012ea9a"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-plain][landmark]site16",
+      "records": 3,
+      "orderedIdsSha256": "fca7d71d01764b3f58f3b18cc6d0447d00687d8728da944a4a11ffa031d2fe83"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-plain][landmark]site17",
+      "records": 4,
+      "orderedIdsSha256": "f6a3baf2d208fe80cc6f43cc5ca2dafd30ee38e7bf278e400459926d29bfc122"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-plain][landmark]site18",
+      "records": 3,
+      "orderedIdsSha256": "226283276128dcdb45abfd4eb9273c59a3b944bb0a7fabbf82b170366fb1cab4"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-plain][landmark]site19",
+      "records": 3,
+      "orderedIdsSha256": "82170ff4be333d480a2783aa0173b0890bd46c64273a7bee5fbd12d268c69a7b"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-plain][landmark]site20",
+      "records": 3,
+      "orderedIdsSha256": "0256710f37063e05017c56887d1f5df1f5614aa1adae36a3fbf7bf27601f27ef"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-plain][landmark]site21",
+      "records": 3,
+      "orderedIdsSha256": "7a84251d1e5044b4fd3c8f30d27bfebe97e3edf453d8457d57f5003ce751d6d2"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-plain][landmark]site22",
+      "records": 3,
+      "orderedIdsSha256": "86662aed180f5dc8e8d17e9cf1b8d4eb24b9d45b9f03d4cfd8ed465948dff683"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-plain][landmark]site23",
+      "records": 3,
+      "orderedIdsSha256": "ce151a6864b8b6f285293e9b7f65368dbd0c2a3915b975384d19387a2f05cd6c"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-plain][landmark]site24",
+      "records": 3,
+      "orderedIdsSha256": "e3ad95430e63d4ee45af19d97a5945e70f049e9ab5272aa3e3c8de8ef93b3e5c"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-plain][landmark]site25",
+      "records": 3,
+      "orderedIdsSha256": "45846b475329d0bace55f2b68c89f5bf4c9e0af5d6eb2de028ab66d6fa149753"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-plain][landmark]site26",
+      "records": 3,
+      "orderedIdsSha256": "6530d61897e07fced9f4d0fc578e1fb5b325630fbe56e6587d6e49719c50c304"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-plain][landmark]site27",
+      "records": 3,
+      "orderedIdsSha256": "b33fd4404f6b3dad8a6a40e5dc9ace26012a2639ddd5cf83c08b6bcf54e07fad"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-plain][landmark]site28",
+      "records": 3,
+      "orderedIdsSha256": "3b5217b854539fb1c8de2d8b1ecab5a5ddc218cc452d089034f80e4130ad8cc4"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-plain][landmark]site29",
+      "records": 3,
+      "orderedIdsSha256": "a3757eb03c61f2c0789b0c90fed0bf81d3ee2dc7b1853c471b0f8344600a024c"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-plain][landmark]site30",
+      "records": 3,
+      "orderedIdsSha256": "be7903e2b208d865f877025daea53e9b7c3b35739d74e04a9310f4013e87185c"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-plain][outpost]Frozen_Forest",
+      "records": 15,
+      "orderedIdsSha256": "3c6b9860065f6cacfbc49a93ecc001550edd79551e548b3268429a6b2c0a3892"
+    },
+    {
+      "prefix": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-plain][outpost]outpost_coal",
+      "records": 15,
+      "orderedIdsSha256": "4cf5a3a1d38e3fd9541f226f6e13189b2327e553cde2e7c69c33e7d921c43895"
+    }
+  ],
+  "dependencyCandidates": [
+    {
+      "sourceIds": [
+        "english.lang:17363",
+        "english.lang:17364",
+        "english.lang:17365",
+        "english.lang:17367",
+        "english.lang:17374",
+        "english.lang:17376",
+        "english.lang:17383",
+        "english.lang:17385",
+        "english.lang:17388",
+        "english.lang:17489",
+        "english.lang:17496",
+        "english.lang:17498"
+      ],
+      "glossaryId": "frostpunk-dreadnought",
+      "reason": "Keep the intact dreadnought, dismantled hull and exploded third wreck distinct. Link only the source-referenced boiler and trailer to the third craft."
+    },
+    {
+      "sourceIds": [
+        "english.lang:17409",
+        "english.lang:17410",
+        "english.lang:17411",
+        "english.lang:17414",
+        "english.lang:17505",
+        "english.lang:17506",
+        "english.lang:17507",
+        "english.lang:17510",
+        "english.lang:17516"
+      ],
+      "glossaryId": "frostpunk-steel",
+      "reason": "Keep the suspended bridge traffic distinct from depletion. The ore is processed into Steel for the city and stays distinct from the ore deposit itself."
+    },
+    {
+      "sourceIds": [
+        "english.lang:16407",
+        "english.lang:17519",
+        "english.lang:16456",
+        "english.lang:17526",
+        "english.lang:16500",
+        "english.lang:17535"
+      ],
+      "reason": "Use matching descriptions and names for duplicated settlement records. Verify the local geothermal heat source and distinguish an overall hostile reception from a separately quantified subset."
+    },
+    {
+      "sourceIds": [
+        "english.lang:17104",
+        "english.lang:17107",
+        "english.lang:17110",
+        "english.lang:17113",
+        "english.lang:17576",
+        "english.lang:17579",
+        "english.lang:17582",
+        "english.lang:17585"
+      ],
+      "glossaryId": "frostpunk-prometheus",
+      "reason": "Keep the American Prometheus wreck consistent across matching templates and separate from the Hephaestus and Winterhome ship identities."
+    },
+    {
+      "sourceIds": [
+        "english.lang:12270",
+        "english.lang:12271",
+        "english.lang:12272",
+        "english.lang:12273",
+        "english.lang:17722",
+        "english.lang:17723",
+        "english.lang:17724",
+        "english.lang:17725",
+        "english.lang:17726"
+      ],
+      "reason": "The generic Mountain Watchtower is a map landmark. Keep the approved Watchtower building name within its own law and outcomes."
+    },
+    {
+      "sourceIds": [
+        "english.lang:13521",
+        "english.lang:13522",
+        "english.lang:13523",
+        "english.lang:13524",
+        "english.lang:15765",
+        "english.lang:15766",
+        "english.lang:17763",
+        "english.lang:17764",
+        "english.lang:17765",
+        "english.lang:17766",
+        "english.lang:17769",
+        "english.lang:17875",
+        "english.lang:17876",
+        "english.lang:17877",
+        "english.lang:17878",
+        "english.lang:17881"
+      ],
+      "glossaryId": "frostpunk-relics",
+      "reason": "Keep the fifteen eight-slot Victoria-class wreck variants and the separate relic quest goals. Preserve the visible Survivors subtitle supplied by the source."
+    },
+    {
+      "sourceIds": [
+        "english.lang:16678",
+        "english.lang:16681",
+        "english.lang:16712",
+        "english.lang:16714",
+        "english.lang:16720",
+        "english.lang:17059",
+        "english.lang:17062",
+        "english.lang:17976",
+        "english.lang:17978",
+        "english.lang:17984",
+        "english.lang:17999",
+        "english.lang:18002"
+      ],
+      "reason": "Keep the two-building wording, forest frost state and shared extraction text consistent across complete outpost parents while retaining ordinary and automated mine distinctions."
+    }
+  ],
+  "boundary": "Reviewed 641 paired records across the complete Winterhome world map sites and shared settlements, story placeholder, coast and mountain sites, and all plain relic, landmark and outpost parents. Verified three Winterhome dreadnought contexts, duplicate settlement and outpost text, 15 Victoria-class site variants, 30 landmark parents and 19 exact removal-marked fields. The remaining shared Steam Core and resource sites are outside this receipt. Proposals passed protection and ordered LANG read-back."
+}
