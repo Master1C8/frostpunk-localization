@@ -41,13 +41,29 @@ def ordinal(identity):
 
 
 def batch_scope(batch, cases, cinematic_graph, source):
-    fields = {'caseId', 'caseIds', 'caseGroups', 'cinematicBaskets', 'dynamicPrefixes', 'ordinaryGroups'} & batch.keys()
+    fields = {'caseId', 'caseIds', 'caseGroups', 'cinematicBaskets', 'conditionalPrefixes', 'dynamicPrefixes', 'ordinaryGroups'} & batch.keys()
     if len(fields) != 1:
         raise ValueError('A batch must declare one source scope')
     if 'ordinaryGroups' in batch:
         groups = batch['ordinaryGroups']
         members = resolve_review_groups(source, groups)
         return groups, {f"english.lang:{row['ordinal']}" for row in members}
+    if 'conditionalPrefixes' in batch:
+        prefixes = batch['conditionalPrefixes']
+        registered = cases['FP-COND']['sourceIds']
+        expected = set()
+        if not prefixes or len(prefixes) != len(set(prefixes)):
+            raise ValueError('Conditional scope requires distinct complete prefixes')
+        for prefix in prefixes:
+            if not prefix or not prefix.endswith('/'):
+                raise ValueError('Conditional group requires a complete key prefix')
+            ids = {identity for identity in registered if source[ordinal(identity)]['key'].startswith(prefix)}
+            if not ids:
+                raise ValueError('Empty conditional group: ' + prefix)
+            if ids & expected:
+                raise ValueError('Overlapping conditional group: ' + prefix)
+            expected.update(ids)
+        return {'FP-COND': prefixes}, expected
     if 'dynamicPrefixes' in batch:
         prefixes = batch['dynamicPrefixes']
         context_prefixes = set(batch.get('dynamicContextPrefixes', []))

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "locale": "vi",
+  "sourceLocale": "en",
+  "sourceInventorySha256": "ab78e54cb50b095c8ef45cfe2e3cb4200dba2c00dc53bb8778b1e9aac9103230",
+  "sourceGlossaryRawSha256": "137dc08638889288c5a0ae22dd557b15034113ea394bf3ddd73dcd68b2541171",
+  "targetGlossaryLayerSha256": "3e22e641766952bbb43fe45ac2070e1c52ad17b29cd312c2c4c06268f7fc23fc",
+  "conditionalPrefixes": ["Buildings/Beacon/", "Buildings/PrefabFractory/", "Errors/Buildings/", "Errors/Streets/"],
+  "glossaryIds": ["frostpunk-beacon", "frostpunk-scouts", "frostpunk-factory", "frostpunk-automaton", "frostpunk-brazier", "frostpunk-generator"],
+  "translations": {
+    "english.lang:26": "Cho phép cử trinh sát tìm kiếm hàng hóa và người sống sót nơi hoang dã rồi đưa về |#if ScenarioReconquest|tiền đồn|#endif||#if ScenarioBuilders|trại|#endif||#if ScenarioBasic|thành phố|#endif| của chúng ta. Những người quan sát cũng sẽ phát hiện các nhóm người đang đến.",
+    "english.lang:248": "Nhà máy có thể sản xuất |#if nogenerator|các thiết bị tối tân|#else|người máy và các thiết bị tối tân khác|#endif| tại đây.",
+    "english.lang:431": "|#if nogenerator|Lò sưởi than này|#else|Lò phát nhiệt|#endif| đang tắt",
+    "english.lang:486": "Đường không kết nối với |#if nogenerator|vòng trung tâm|#else|Lò phát nhiệt|#endif|."
+  },
+  "intentionalUnchanged": {},
+  "authorEdit": {
+    "scope": "All registered conditional fields under four distinct building and error prefixes, with surrounding source labels read for context.",
+    "decision": "Retain each scenario-specific destination and each no-generator alternative; the Beacon carries both goods and survivors, while the separate lookouts detect incoming groups.",
+    "pending": "Actual scenario predicates, UI rendering, full semantic audit and independent review remain unverified."
+  }
+}
