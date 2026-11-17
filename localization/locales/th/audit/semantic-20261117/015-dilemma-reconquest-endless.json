@@ -1,0 +1,448 @@
+{
+  "schemaVersion": 1,
+  "locale": "th",
+  "reviewer": {
+    "provider": "openai",
+    "name": "gpt-6.1-sol",
+    "reasoning": "high"
+  },
+  "reviewKind": "Coordinator paired semantic audit, partial coverage",
+  "modelVerificationTurnId": "01a1e898-cb5f-7603-806c-63c6ce13dbcb",
+  "manifest": {
+    "path": "dist/th-semantic-preflight-20261117/manifest.json",
+    "sha256": "84db50d4d8a2d8e2382d89c0863443d6113c4316b1d11b7c79c1bdca72f54816"
+  },
+  "targetLangSha256": "db154be3ebec4c69eb8bc678fba6f48f35b227ab7583fbc7460d7e498a72a326",
+  "nativeDraftSha256": "c61951e6bf0392e2d27923e0d9026575692e49919479163a8dd762f8b7f94ba3",
+  "ranges": [
+    {
+      "first": 7432,
+      "last": 7809
+    }
+  ],
+  "nativeContexts": [],
+  "langReviewed": 378,
+  "nativeReviewed": 0,
+  "reviewedIdsSha256": "fd3d8f1366668c326a89a14f0350d8338bc636c01435f204cbe2c2fcfe77ca32",
+  "reviewedPairedRowsSha256": "42e9aae947ce4f6214d40dbe05b54271248637d6ef80a0ff3be290addb563c76",
+  "regressionsReviewedInScope": 28,
+  "findings": [
+    {
+      "id": "english.lang:7448",
+      "reason": "The source leaves the pronoun antecedent open following contradictory accounts of the claim. Keep the refusal to share without asserting an individually attributed refusal from both settlements.",
+      "proposal": "ท่าน สองชุมชนกำลังขัดแย้งกัน หน่วยสำรวจจากค่ายซากเรืออ้างว่าพบถ่านหินที่เก็บไว้กองใหญ่ และคนจากบ่อน้ำพุร้อนตามพวกเขาไปถึงที่ ส่วนหน่วยสำรวจจากบ่อน้ำพุร้อนแย้งว่าบังเอิญไปเจอเอง ไม่มีการยอมแบ่งของที่พบกัน และเราเกรงว่าถ้าปล่อยให้เรื่องบานปลายอาจลงเอยด้วยความรุนแรง เราควรทำอย่างไร?",
+      "sourceUtf16Sha256": "daef3a5f90f08e93b487116cac216576611f2541a38aaef19bd780480c4406d4",
+      "reviewedTargetUtf16Sha256": "ec91b32fd5a6d9ccd376940cf66e5264dfc2192c0501082ddcdd112400f6cb61"
+    },
+    {
+      "id": "english.lang:7465",
+      "reason": "The storm is a probable cause of the discovery, with no explicit material previously covering the stash.",
+      "proposal": "ท่าน ค่ายซากเรือกับเหมืองเด็กมีเรื่องขัดแย้งกัน โชคดีที่ตอนนี้ยังไม่เสียเลือดเนื้อ หน่วยสำรวจจากทั้งสองชุมชนพบอาหารเก็บถนอมไว้กองหนึ่ง พายุครั้งก่อนคงทำให้อาหารที่ซ่อนไว้โผล่ออกมา ทั้งสองฝ่ายอ้างว่าไปถึงก่อน ไม่มีใครยอมแบ่ง ถ้าปล่อยให้ตึงเครียดกว่านี้อาจถึงขั้นลงไม้ลงมือ เราควรทำอย่างไร?",
+      "sourceUtf16Sha256": "6cc7cd4c1db1bbe89f9f7490932e13ba1ace0eeafa54df464c5a25775ca5ee99",
+      "reviewedTargetUtf16Sha256": "f8527aba39c210e990757f7cbe711daaabbe053c6f9c14d15a05f009503c0734"
+    },
+    {
+      "id": "english.lang:7488",
+      "reason": "Use the same Steam Core classifier as the parts and costs already checked. The captured core count stays one.",
+      "proposal": "ไมตรีจากเหมืองเด็กจะหมดลง\nไมตรีจากค่ายซากเรือจะหมดลง\nเราจะได้แกนไอน้ำ 1 แกน",
+      "sourceUtf16Sha256": "2ff8f29f342883b513227d78b5441d80ae5e0373cc805f5b45eb9bbc1d42a197",
+      "reviewedTargetUtf16Sha256": "45a2c83eeb0659fa8eb8a2012f07bf342f1de0748fd13db1b6b523279d40721a"
+    },
+    {
+      "id": "english.lang:7499",
+      "reason": "Match the other Steam Core dispute choices and preserve the exact reward.",
+      "proposal": "ไมตรีจากบ่อน้ำพุร้อนจะหมดลง\nไมตรีจากเหมืองเด็กจะหมดลง\nเราจะได้แกนไอน้ำ 1 แกน",
+      "sourceUtf16Sha256": "7af6cc2f693816d77bc9cf61f7e39a327ba1c7dd5d5dbfdb9c8a9c0c166f356b",
+      "reviewedTargetUtf16Sha256": "2f6736fea335fd2d82692e25a7cfd61cea090b4b490b0e4432fddb1755036c98"
+    },
+    {
+      "id": "english.lang:7506",
+      "reason": "Match the other Steam Core dispute choices and preserve the exact reward.",
+      "proposal": "ไมตรีจากบ่อน้ำพุร้อนจะหมดลง\nไมตรีจากค่ายซากเรือจะหมดลง\nเราจะได้แกนไอน้ำ 1 แกน",
+      "sourceUtf16Sha256": "045be92c6303950d63ad984124a6165958f0aa199750f9ac3b4a658556ca31b4",
+      "reviewedTargetUtf16Sha256": "5c9f149dcc94c1e86d7e2f05b63ea55b4d1b5dae7de8a88970f777a45307812b"
+    },
+    {
+      "id": "english.lang:7510",
+      "reason": "The scouts found a core that may have been uncovered by a storm. Preserve the uncertainty without specifying what covered it.",
+      "proposal": "ท่าน เราได้รับคำขอให้ไกล่เกลี่ยข้อพิพาทระหว่างสองชุมชน หน่วยสำรวจจากค่ายซากเรือพบแกนไอน้ำ พายุครั้งก่อนอาจทำให้แกนนี้โผล่ออกมา คนจากบ่อน้ำพุร้อนแย้งว่าเป็นของพวกเขาและหายไปตอนเพิ่งมาถึงแถบนี้ ก่อนจะตั้งชุมชนเสียอีก พวกเขาอ้างว่าจำหมายเลขประจำเครื่องได้… แต่พวกเขาจะเอาแกนไอน้ำไปทำไม?",
+      "sourceUtf16Sha256": "8c654b39efcf651e5986e7654da2d9fc5dbee60f79a8bce75c5cd6f1ca56163f",
+      "reviewedTargetUtf16Sha256": "e5805e27a9ab6d9c6f266887f615991e0c3df5064173079386565a41481f405f"
+    },
+    {
+      "id": "english.lang:7540",
+      "reason": "The endangered crops are plants still growing. Use the same natural term as in the related Hot Springs event.",
+      "proposal": "พวกเรากำลังลำบาก พายุทำให้ระบบที่ให้ความร้อนแก่พืชเสียหาย พืชผลกำลังตกอยู่ในอันตราย พวกเราพยายามให้ความอบอุ่นแก่พืชด้วยเตาผิงถ่านหิน แต่เตาพวกนี้กินเชื้อเพลิงมาก เราต้องทุ่มเทหาถ่านหินไว้ให้พอและพักงานอื่นทั้งหมดไว้ก่อน\n\nการส่งและรับของทั้งหมดจะหยุดไปสามวัน หรืออาจน้อยกว่านั้นถ้าคุณมาช่วย",
+      "sourceUtf16Sha256": "a84f023e09fbf6b6f32f8646a50d048deea91514d767c1e9461fa933aaa05344",
+      "reviewedTargetUtf16Sha256": "6e533def2a6178ac68d2d1f8d77b576a7158b93f55c6a05a46ad10ffafd3c110"
+    },
+    {
+      "id": "english.lang:7544",
+      "reason": "Hot Springs as a settlement is thriving again after aid. Keep its recovery broad enough to cover the separate fuel and wood crises.",
+      "proposal": "พวกเราซาบซึ้งในความช่วยเหลือของคุณ เพราะได้คุณช่วย บ่อน้ำพุร้อนจึงกลับมาเจริญรุ่งเรืองอีกครั้ง ทีนี้เราค้าขายกันต่อได้แล้ว",
+      "sourceUtf16Sha256": "c13006d8235bf93d191c21d0971e321a0b2801462d335d3a39bf4b46ed1f78d3",
+      "reviewedTargetUtf16Sha256": "9f07ec3c383d9156ef82a1d9a9bd51b59f66b7443777747c706a25bb1a94fcac"
+    },
+    {
+      "id": "english.lang:7556",
+      "reason": "Use idiomatic wording for crops already lost, distinct from the crops still at risk.",
+      "proposal": "พวกเรามีข่าวร้าย พายุทำให้ระบบที่ให้ความร้อนแก่พืชเสียหาย พืชผลบางส่วนเสียหายไปแล้ว การซ่อมแซมและปลูกใหม่ต้องใช้เวลาและแรงมาก พวกเราต้องหยุดงานอื่นทั้งหมดเพื่อรักษาผลผลิตไว้\n\nรวมทั้งหยุดส่งและรับของตลอดสามวันข้างหน้า เว้นแต่คุณจะช่วยพวกเราได้",
+      "sourceUtf16Sha256": "45e022a843e4b634bbe6fcfacfb56673b9fbe275d003337303e8e8df73a37066",
+      "reviewedTargetUtf16Sha256": "74bcc3de23b9c19be2f56523f16b0e52180f9fed2b794f56a4b37e2082fa389c"
+    },
+    {
+      "id": "english.lang:7582",
+      "reason": "The representative asks for patience while food remains inaccessible. The residents will go hungry, with no deliberate fast or hunger strike.",
+      "proposal": "คือว่า… ขอให้คุณอดใจรอสักหน่อย พวกเราเก็บเสบียงอาหารไว้ในห้องเก็บสินค้าของเรือ หลังพายุ ฝาทางลงถูกฝังอยู่ใต้น้ำแข็งที่แข็งเหมือนหินเป็นตัน ๆ ต้องขุดกันหลายวันกว่าจะทะลุ ระหว่างนั้นพวกเราต้องทนหิวและทำงานอย่างอื่นไม่ได้เลย\n\nสามวันนี้เราจะค้าขายไม่ได้ เว้นแต่คุณจะช่วยสักแรง",
+      "sourceUtf16Sha256": "78b20b7afb74057087c1eb17325a9ae67a34037a1bfb7ee5e0247232e1d7d414",
+      "reviewedTargetUtf16Sha256": "54d37310d4e0f73ac4f581144403b1fcada9a1e97cde742b4a704f99ea93dd9f"
+    },
+    {
+      "id": "english.lang:7624",
+      "reason": "The brawl threatens community harmony. Keep that risk distinct from accomplished harm.",
+      "proposal": "คนของคุณเมาแล้วตะลุมบอนกันรุนแรง โชคร้ายที่ชายคนหนึ่งของเราเข้าไปพัวพันแล้วถูกซ้อมหนัก พวกเราไม่สนใจจะชี้ว่าใครผิด แต่ความก้าวร้าวแบบนี้ยอมรับไม่ได้ มันสั่นคลอนความกลมเกลียวของชุมชนเรา พวกเราคุยกับคนของเราเรียบร้อยแล้ว ทีนี้ขอให้คุณปรามคนของคุณด้วย",
+      "sourceUtf16Sha256": "a05d0cb6412917f80e68dc9e3adb5b25bc8b6aa59363b95acebd4ca24cd9e330",
+      "reviewedTargetUtf16Sha256": "b89343b3fad8f93b4dc6dc4481d7417adeea5208340a0ebe08e4f22a25ea6bff"
+    },
+    {
+      "id": "english.lang:7666",
+      "reason": "Openly applies to both distrust and fear. Preserve the speaker's concern about how outsiders visibly behave toward the camp.",
+      "proposal": "คนของคุณเริ่มทำตัวน่ารำคาญ พวกเขาล้อวิธีพูดของเรา แล้วยังถามซอกแซกเรื่องอดีตทั้งที่ไม่รู้เลยว่าพวกเราผ่านอะไรมาบ้าง หรือถูกใช้กฎหมายไม่เป็นธรรมเล่นงานอย่างไร พวกที่แสดงออกชัด ๆ ว่าระแวงและกลัวเรายิ่งแย่เข้าไปใหญ่ บอกให้พวกนั้นไปหาความรู้ใส่หัวบ้าง แล้วเลิกทำตัวโง่ ๆ เสียที",
+      "sourceUtf16Sha256": "a153222caa237bf679c89091e3ab3207cf21a6f4ad2c9db77b93a62e15625c2a",
+      "reviewedTargetUtf16Sha256": "06e2121bc1f0d70a3b4a073a63bfcfae14c107266e534e52b4b1430ebb4b1473"
+    },
+    {
+      "id": "english.lang:7673",
+      "reason": "The character thinks cleaning up after himself is beneath him. Retain that attitude and the speaker's belief that anger is justified.",
+      "proposal": "นี่ เรามีเรื่องแล้ว ยังไม่หนักหนาอะไร อย่างน้อยก็ในตอนนี้ คือว่าคนของคุณคนหนึ่งอู้งานอยู่เรื่อย เขาไม่ยอมทำอะไรเลย แม้แต่เก็บกวาดที่ตัวเองทำเลอะก็ยังคิดว่าไม่คู่ควรจะทำ คนแถวนี้เหลืออดกับไอ้ขี้เกียจนั่นเต็มที ก็สมควรอยู่หรอก ถ้าคุณสั่งให้เขาปรับปรุงตัวไม่ได้ก็รับกลับไป ไม่อย่างนั้นมีเรื่องแน่",
+      "sourceUtf16Sha256": "3f9b8f9abfb459e8de869fbb1140f2547189d920b09caca83a4fd7d5de103de3",
+      "reviewedTargetUtf16Sha256": "40f111f688c99b970d29e7babba55c956e3cdc0617b6a537965ff090624f2f5b"
+    },
+    {
+      "id": "english.lang:7692",
+      "reason": "The reply promises to take them seriously. Use an idiomatic player choice consistent with the preceding condescension.",
+      "proposal": "เราจะปฏิบัติต่อพวกเขาอย่างจริงจัง",
+      "sourceUtf16Sha256": "d4675082baeadbb1f3bc20ed1f9590b4e76ebf21c7fa0cc4c79b112102153e97",
+      "reviewedTargetUtf16Sha256": "29f0af665eaec5a6322739663f2c5a857cc94d398762ab7cf5abe5e2b0381ad1"
+    },
+    {
+      "id": "english.lang:7693",
+      "reason": "The children report condescending speech as if they mattered less. Keep their viewpoint and the adult comparison.",
+      "proposal": "เด็ก ๆ ของเราบอกว่าคนของคุณพูดกับพวกเขาอย่างดูแคลน ราวกับว่าพวกเขาสำคัญน้อยกว่าผู้ใหญ่ โปรดเข้าใจว่าเด็กเหล่านี้คือกำลังหลักของชุมชนเรา พวกเขาทำงานหนักโดยไม่บ่น บางคนเอาชีวิตรอดตามลำพังในพายุหิมะที่กลืนคณะสำรวจไปทั้งคณะมาแล้ว พวกเขาสมควรได้รับความเคารพเท่า ๆ กับพวกเราทุกคน ",
+      "sourceUtf16Sha256": "df42825b17bb628f99896eee0d1993f739ce3e9fe19489c55cd141c1d9420002",
+      "reviewedTargetUtf16Sha256": "ade8f87c301e29626e2d9ae441459771519664079b54d1339936f00292a41838"
+    },
+    {
+      "id": "english.lang:7745",
+      "reason": "The speaker demands immediate recall. Preserve the insistence in the same settlement voice as the Wall Drill complaint.",
+      "proposal": "คนของคุณคนหนึ่งกำลังก่อเรื่อง เขาหยาบคายใส่คนที่ไม่ได้ยั่วโมโหเขาเลยแม้แต่น้อย และชอบเยาะเย้ยวิถีชีวิตของเราเสียงดัง เด็กบางคนของเราโดดงานหลังได้ยินเขาพูดว่าเด็กไม่ควรถูกจ้างให้ทำงานเลย พวกเราเรียกร้องให้คุณเรียกคนคนนี้กลับไปทันที",
+      "sourceUtf16Sha256": "2b3cd4b3bd274341df9b208cc556c2aac32ef204470a56c4633bb749b8e9ef2c",
+      "reviewedTargetUtf16Sha256": "d4269ea74d63364a8052d79bc81c9bdec44fc59c98ae4d136e531a8a922f9736"
+    },
+    {
+      "id": "english.lang:7766",
+      "reason": "The settlement demands disassembly and relocation. Preserve both actions and their insistence.",
+      "proposal": "ไอ้ของน่ารังเกียจที่เรียกกันว่าเครื่องเจาะกำแพงน้ำแข็งกำลังทำลายชีวิตพวกเรา! มันดังจนผนังบ้านสั่น พวกเราพักผ่อนไม่ได้เลย! เราเรียกร้องให้คุณรื้อมันทันทีแล้วย้ายออกไปให้ไกลจากชุมชนกว่านี้ เราไม่สนว่าจะทำให้ใช้งานยุ่งยากขึ้น พวกเราอยู่แบบนี้ต่อไปไม่ได้แล้ว",
+      "sourceUtf16Sha256": "b0973ccc44762979e55518091761ab0356ee390ed2b70ee57c29309bae110f21",
+      "reviewedTargetUtf16Sha256": "b86ac8276ec59b826eafeaa42b157b6c50b4b121ec3e5af818da1cf49268f436"
+    }
+  ],
+  "completeGroups": [
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Reconquest Endless/Entries/[Conflicts] COAL HSvsCM",
+      "records": 9,
+      "orderedIdsSha256": "97fb44a11c1b63a3da695ed8764ceccc488df4517957b2141d06768b2a23d181"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Reconquest Endless/Entries/[Conflicts] COAL HSvsSC",
+      "records": 9,
+      "orderedIdsSha256": "7482a77f6a97250edde4832db8f2375b649b0594ba09a715fa185a83a87fa651"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Reconquest Endless/Entries/[Conflicts] COAL SCvsCM",
+      "records": 8,
+      "orderedIdsSha256": "32fa6e7fe32023031dde0c4cd403886d2d69c7428317b93b3002830ee59c7220"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Reconquest Endless/Entries/[Conflicts] FOOD CMvsSC",
+      "records": 9,
+      "orderedIdsSha256": "aa9e197d739e96d9e50391fab36132e08fcd1a684c30bbff4a51c7f66105f856"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Reconquest Endless/Entries/[Conflicts] FOOD HSvsCM",
+      "records": 9,
+      "orderedIdsSha256": "a3f4e0271981b5886e43bc990803ff36422f456488c9b4fa327605ab199aaa33"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Reconquest Endless/Entries/[Conflicts] FOOD HSvsSC",
+      "records": 9,
+      "orderedIdsSha256": "0da90775cd307b7cbd3763adb2e08f46278257f4897e8a7c69e8b12038dcfbe1"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Reconquest Endless/Entries/[Conflicts] SteamCores CMvsSC",
+      "records": 9,
+      "orderedIdsSha256": "f891121fed5edb2376f344f01376d4028a012803af3ce66aedf2c1d70b5ccc9b"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Reconquest Endless/Entries/[Conflicts] SteamCores HSvsCM",
+      "records": 9,
+      "orderedIdsSha256": "5a104f7a4d214101a069e41eff5e6c8125764bfb8174fd550397a79d629bc8ad"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Reconquest Endless/Entries/[Conflicts] SteamCores HSvsSC",
+      "records": 9,
+      "orderedIdsSha256": "d556e59c9e236baabf9a599ff5afaa6792b110146fc1a99f048dac7e2774b71c"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Reconquest Endless/Entries/[Crysis] Children's Mine - Crysis adressed",
+      "records": 4,
+      "orderedIdsSha256": "f940b9024a62cc42a4984a1c270d10f4bdc47bc07d00b5bf2b75b37ce6f94c80"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Reconquest Endless/Entries/[Crysis] Children's Mine - Crysis waited out",
+      "records": 4,
+      "orderedIdsSha256": "a744a60f1311a9b65efc53e1c99070c8ccddf74ed9217bbb17a1ab3a21cc3f6b"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Reconquest Endless/Entries/[Crysis] Children's Mine - FOOD",
+      "records": 7,
+      "orderedIdsSha256": "0f265bcc85bace37ff96de53c18481bba6ac86d2598c319256198240a4625069"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Reconquest Endless/Entries/[Crysis] Children's Mine - WOOD",
+      "records": 7,
+      "orderedIdsSha256": "b2dcb1b3a6b3d7706d9b2ab99c9e724fadcfd465677127c88e6c53439042c7e2"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Reconquest Endless/Entries/[Crysis] Hot Springs - COAL",
+      "records": 8,
+      "orderedIdsSha256": "82025963621e40c791a28f91b8c3baf4b090c822335145bf47cbd5cc4afac32c"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Reconquest Endless/Entries/[Crysis] Hot Springs - Crysis adressed",
+      "records": 4,
+      "orderedIdsSha256": "d57421b71c8922747e0c85aeaa2b09963cd36de87f7e2f56698eca818bc0966b"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Reconquest Endless/Entries/[Crysis] Hot Springs - Crysis waited out",
+      "records": 4,
+      "orderedIdsSha256": "030e8679e2c15e782c39fe508885a93dbd4f2337324a823b3096d6c3749b7801"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Reconquest Endless/Entries/[Crysis] Hot Springs - WOOD",
+      "records": 8,
+      "orderedIdsSha256": "d6266e3f740d5b706f86ed613bd87f6b255ced0f91291a9aedce843a44bcb827"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Reconquest Endless/Entries/[Crysis] Shipwreck Camp - COAL",
+      "records": 8,
+      "orderedIdsSha256": "d0b9517e4f262608293d3881c88c9c80daaf6e6fb18ed202b68764360c6e826e"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Reconquest Endless/Entries/[Crysis] Shipwreck Camp - Crysis adressed",
+      "records": 5,
+      "orderedIdsSha256": "683feede6be51e041c252fecbf5c2a8d4d70796a4c4266bfc6a5137a27ed065f"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Reconquest Endless/Entries/[Crysis] Shipwreck Camp - Crysis waited out",
+      "records": 5,
+      "orderedIdsSha256": "b31a2d919fa1af74eb6a51e00a8957a987a8ad1503bccd25cea6e853ddd9404f"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Reconquest Endless/Entries/[Crysis] Shipwreck Camp - FOOD",
+      "records": 8,
+      "orderedIdsSha256": "20f0df64cc15b3758d0a80c89464b90ebb30778afbd270549e9e1d671caa78b5"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Reconquest Endless/Entries/[Generic] Children's Mine - Brawl",
+      "records": 7,
+      "orderedIdsSha256": "d1caf5bc14b66cc0c84d560bf018318b2056e59cda4e6f9bef50f0a98dbec572"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Reconquest Endless/Entries/[Generic] Children's Mine - Customs",
+      "records": 7,
+      "orderedIdsSha256": "cd99764cd324ecf6e200eb6edeae946fe0e9fc016af24ce989c9cc2d2ac78f45"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Reconquest Endless/Entries/[Generic] Children's Mine - Slacker",
+      "records": 7,
+      "orderedIdsSha256": "7fdf4481158226c1f645c6fa4e2ec03071e3af941696e389a6511292fadcbe37"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Reconquest Endless/Entries/[Generic] Children's Mine - Theft",
+      "records": 7,
+      "orderedIdsSha256": "b2ab9f23f41f83d02ea4a0e8c0ded982abfb727168e19f7a4788360fea9d0f72"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Reconquest Endless/Entries/[Generic] Children's Mine - Work Conditions",
+      "records": 7,
+      "orderedIdsSha256": "36903aa099fa84a9891eec352dc226b3c5b30e8b4fb65a5137095f4103d2e109"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Reconquest Endless/Entries/[Generic] Hot Springs - Brawl",
+      "records": 7,
+      "orderedIdsSha256": "07193f7cff2d60738af1460399a3746a877f2080b52ddb9ea8fda67a8faf54b8"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Reconquest Endless/Entries/[Generic] Hot Springs - Customs",
+      "records": 7,
+      "orderedIdsSha256": "48cf1a0aa5c8f2a449f6cf3836066d64b99a2a59f605c2ccb829a42591ca4c6d"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Reconquest Endless/Entries/[Generic] Hot Springs - Slacker",
+      "records": 7,
+      "orderedIdsSha256": "4cc01c57583d844667322a2c6e0efa00185d9ca9b7fcc04e71ef52d988c8dabf"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Reconquest Endless/Entries/[Generic] Hot Springs - Theft",
+      "records": 7,
+      "orderedIdsSha256": "41b14a365e77c81606ba0eb08e8b1540ce9a56160522d1ec800489836668ffe4"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Reconquest Endless/Entries/[Generic] Hot Springs - Work Conditions",
+      "records": 7,
+      "orderedIdsSha256": "e417a648342526c44322aa2a23239ec0afedeaaefaefd9e1939e3df7e6f841fb"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Reconquest Endless/Entries/[Generic] Shipwreck Camp - Brawl",
+      "records": 7,
+      "orderedIdsSha256": "bd18772b1864f7d828b3479e26d22993f823ea1b0c4867818be107920c99a9d6"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Reconquest Endless/Entries/[Generic] Shipwreck Camp - Customs",
+      "records": 7,
+      "orderedIdsSha256": "83ab1365640a8b8936e05605edb1bc82d0e2dc4553d5e420d6f83451455bb6a8"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Reconquest Endless/Entries/[Generic] Shipwreck Camp - Slacker",
+      "records": 7,
+      "orderedIdsSha256": "2055b58af67dbe1927a7eefcd7016d7ef46950259c19dc17ea527e02d8f5994e"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Reconquest Endless/Entries/[Generic] Shipwreck Camp - Theft",
+      "records": 7,
+      "orderedIdsSha256": "4117b60f79cce0e71058783e9761e94b307decb7de0adfe5e196e9caf52aff2e"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Reconquest Endless/Entries/[Generic] Shipwreck Camp - Work Conditions",
+      "records": 7,
+      "orderedIdsSha256": "2ea6ba5a7e6f1b43147c0b0575205cedfa94f0df58561eb41b09e4bf5d63dc1d"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Reconquest Endless/Entries/[Improvements] Children's Mine 01 - Workforce",
+      "records": 6,
+      "orderedIdsSha256": "c8a7b84306c8cef46d061278334c53c0eadfb9d17b39c3a2e54240f2c7b8ffcb"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Reconquest Endless/Entries/[Improvements] Children's Mine 02 - Basic Healthcare",
+      "records": 6,
+      "orderedIdsSha256": "078bb222e37215d9198cc791b39f56c7a8a1a6e8ace45c9f3ca9cc790b3f3edc"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Reconquest Endless/Entries/[Improvements] Children's Mine 03 - Coal Mine",
+      "records": 6,
+      "orderedIdsSha256": "e39701b8467a4e08f5e557acc04848e8dfb177d7d6112b0dd33333648d641d51"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Reconquest Endless/Entries/[Improvements] Children's Mine 04 - Steam Mine",
+      "records": 6,
+      "orderedIdsSha256": "f1ba4a95367cca6d3ba1491a05e4e0b5574dfa3ee039572f705e732996a3e8cb"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Reconquest Endless/Entries/[Improvements] Children's Mine 05 - Proper Houses",
+      "records": 6,
+      "orderedIdsSha256": "5697dd8d0158d262295829055b4b115019d86fd3f174ef091abf44d27c4b24f0"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Reconquest Endless/Entries/[Improvements] Children's Mine 06 - HotHouses",
+      "records": 6,
+      "orderedIdsSha256": "df572f28940f8b38a6480b72a307969eaf177baae68f6fa9e3958ef507ee62c5"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Reconquest Endless/Entries/[Improvements] Hot Springs 1 - Fields",
+      "records": 7,
+      "orderedIdsSha256": "6791eeb9ac79550434f8b558319301fd1e9dddc43600ea3b3442b72a75a03a9f"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Reconquest Endless/Entries/[Improvements] Hot Springs 2 - Basic Dwellings",
+      "records": 8,
+      "orderedIdsSha256": "d5fec0ea855c7164eb8f96d90c5fa79b6b31eb4edbf240dc443944d6108092e0"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Reconquest Endless/Entries/[Improvements] Hot Springs 3 - Workforce 2",
+      "records": 7,
+      "orderedIdsSha256": "d5974c0f24a5753c5214eeccc22ad44445cf7e26c454f90e03b145b191e3e510"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Reconquest Endless/Entries/[Improvements] Hot Springs 4 - Infirmary",
+      "records": 7,
+      "orderedIdsSha256": "298ca258cf780ee3aa9c0cf3aff335068985880418b63c16d63fd0730797e533"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Reconquest Endless/Entries/[Improvements] Hot Springs 5 - Composting Pit",
+      "records": 7,
+      "orderedIdsSha256": "d2da300b6d3ca7066be1e30fd9d6873377eb154b3244e52cb59dc59306ef2661"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Reconquest Endless/Entries/[Improvements] Hot Springs 6 - Wall Drill",
+      "records": 7,
+      "orderedIdsSha256": "9609a117b7f7336d178626980d0acd186b5d5b4b237cd87f257ea69d91f888be"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Reconquest Endless/Entries/[Improvements] Shipwreck Camp 01 - Workforce 2",
+      "records": 7,
+      "orderedIdsSha256": "7667ef8d72e5b32ae6b706960ca98fb59a51139b14fc4e44e37249fa511b3ed1"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Reconquest Endless/Entries/[Improvements] Shipwreck Camp 02 - Resouce aquisition",
+      "records": 7,
+      "orderedIdsSha256": "196f1e44eb1317058a085fbf5d1d40710bda8bf03cd8804b1b825e3c3242a7ce"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Reconquest Endless/Entries/[Improvements] Shipwreck Camp 03 - Sawmills",
+      "records": 7,
+      "orderedIdsSha256": "1c628dc92a34ba7cb208b254007456a06ac04f1abc890185fe6fb766c080ce93"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Reconquest Endless/Entries/[Improvements] Shipwreck Camp 04 - Carehouse",
+      "records": 7,
+      "orderedIdsSha256": "4692ef7b961b80fb7ca0806f5768697b25a8126189a942315e3f1468ead87266"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Reconquest Endless/Entries/[Improvements] Shipwreck Camp 05 - Metal Cutting",
+      "records": 7,
+      "orderedIdsSha256": "ca8877a9256f72e12ac58adab3faead7d7710627d889d02e1c5865b3779d53ff"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Reconquest Endless/Entries/[Improvements] Shipwreck Camp 06 - Workforce 5",
+      "records": 7,
+      "orderedIdsSha256": "b3783f605c4e5783adacf4ae4b3c8f3c3b0be982cec323ddf38c7ad8821b446f"
+    }
+  ],
+  "dependencyCandidates": [
+    {
+      "glossaryId": "frostpunk-steam-core",
+      "sourceIds": [
+        "english.lang:6359",
+        "english.lang:6360",
+        "english.lang:7488",
+        "english.lang:7499",
+        "english.lang:7506"
+      ],
+      "reason": "Match the singular classifier across preparation costs and all three mediation rewards. Preserve all option amounts."
+    },
+    {
+      "sourceIds": [
+        "english.lang:7525",
+        "english.lang:7532",
+        "english.lang:7540",
+        "english.lang:7544",
+        "english.lang:7556",
+        "english.lang:7564",
+        "english.lang:7582"
+      ],
+      "reason": "Check settlement-specific voices against complete crisis and aid outcomes, preserving the exact wait period, trading directions and divergent causes."
+    }
+  ],
+  "boundary": "Reviewed all 378 paired records in the complete Reconquest Endless family. Kept the three settlement voices and the speakers within each settlement distinct. Rechecked resource amounts, trading directions and three-day interruptions, actions and outcomes, exploitation complaints, the children and adult narrators, the age references, and the evidence supporting or withholding responsibility. None of the records are in the registered special-case selector. Proposals passed preservation and ordered binary read-back."
+}
