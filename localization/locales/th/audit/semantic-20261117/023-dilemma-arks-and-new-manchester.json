@@ -1,0 +1,409 @@
+{
+  "schemaVersion": 1,
+  "locale": "th",
+  "reviewer": {
+    "provider": "openai",
+    "name": "gpt-6.1-sol",
+    "reasoning": "high"
+  },
+  "reviewKind": "Coordinator paired semantic audit, partial coverage",
+  "modelVerificationTurnId": "01a1e8aa-54e9-7dd3-9e73-326fea3a3c43",
+  "manifest": {
+    "path": "dist/th-semantic-preflight-20261117/manifest.json",
+    "sha256": "84db50d4d8a2d8e2382d89c0863443d6113c4316b1d11b7c79c1bdca72f54816"
+  },
+  "targetLangSha256": "db154be3ebec4c69eb8bc678fba6f48f35b227ab7583fbc7460d7e498a72a326",
+  "nativeDraftSha256": "c61951e6bf0392e2d27923e0d9026575692e49919479163a8dd762f8b7f94ba3",
+  "ranges": [
+    {
+      "first": 10190,
+      "last": 10437
+    }
+  ],
+  "nativeContexts": [],
+  "langReviewed": 248,
+  "nativeReviewed": 0,
+  "reviewedIdsSha256": "094f9c0fcbe206514ec326b60d2ca74ad8393dad0c672d22aecb6244a6ade9a7",
+  "reviewedPairedRowsSha256": "308903f97d13317d5de0443976ee2d6146054af8517d461b5a3a3a98326d29d1",
+  "regressionsReviewedInScope": 37,
+  "findings": [
+    {
+      "id": "english.lang:10195",
+      "reason": "The relevant sources are industrial ruins. Keep the reference broad and retain the two directions and uncertainty about finding cores.",
+      "proposal": "กัปตัน แกนไอน้ำของเราหมดแล้ว เรารู้ว่ามีซากสิ่งก่อสร้างทางอุตสาหกรรมอยู่ทั้งทางเหนือและทางใต้ เราอาจพบแกนไอน้ำเพิ่มที่นั่น",
+      "sourceUtf16Sha256": "1c894de50cf504f1f82f1bb49c429dfbe02e4ebb8905b3b44b053f39d5aa1f5e",
+      "reviewedTargetUtf16Sha256": "ff545d17ff370f4eac04fc9bf67c636db05e23f392f821f87929b23a6387a881"
+    },
+    {
+      "id": "english.lang:10204",
+      "reason": "The remaining missions are to save themselves and try to help the other city. Preserve both without imposing a sequence.",
+      "proposal": "กัปตัน เมล็ดพันธุ์ สปอร์ และต้นกล้าที่เรารวบรวมมาไม่มีเหลือแล้ว บางทีเราอาจทำมากกว่านี้เพื่อปกป้องพวกมันได้ แต่ถ้าทำอย่างนั้น พวกเราเองก็อาจไม่รอด\n\nตอนนี้ทำได้เพียงช่วยตัวเองให้รอดและพยายามช่วยผู้คนในนิวแมนเชสเตอร์",
+      "sourceUtf16Sha256": "f68563365da57ec11490978bb7b67916ee44d5d101e7853ed12be37fb5b6446a",
+      "reviewedTargetUtf16Sha256": "9db7a9a81d1e2fe3228c0aa1da8f55ef3ee7ff429550688aa4ff8417e1101040"
+    },
+    {
+      "id": "english.lang:10205",
+      "reason": "Use the same freeze verb for the storage buildings across the completed outcomes and the preventive warning.",
+      "proposal": "โรงเก็บรักษาต้นกล้าทุกแห่งเยือกแข็งแล้ว",
+      "sourceUtf16Sha256": "3b5850b0a37daf86643151462de966ed5c0f56ab1f127bd347f71502a4f72abe",
+      "reviewedTargetUtf16Sha256": "f030a65ab870ed5241a022251109c2f074f51131ab3ee9e13093390ebd3c9849"
+    },
+    {
+      "id": "english.lang:10209",
+      "reason": "Express the frozen state of the storage building and preserve the explicit loss of its contents.",
+      "proposal": "กัปตัน โรงเก็บรักษาต้นกล้าแห่งหนึ่งของเราเยือกแข็งแล้ว สิ่งที่อยู่ข้างในตายหมด… เราต้องไม่ให้เกิดเรื่องนี้อีก!",
+      "sourceUtf16Sha256": "9261d8a1f4f68a6a5c019c4a9dc187d366bf44c9ce516d223b2f43fecb3a218e",
+      "reviewedTargetUtf16Sha256": "e3481930c639d49331607a5b10b00f0cf0d3ae2ca4420d91b70a918d652c4a65"
+    },
+    {
+      "id": "english.lang:10218",
+      "reason": "Preserve possible freezing in the warning, with the same term as the completed and preventive variants.",
+      "proposal": "โรงเก็บรักษาต้นกล้าอาจเยือกแข็ง",
+      "sourceUtf16Sha256": "03edf326718cca462ee81084218763fcd91ba0c6c324885d2cadab84c22208f4",
+      "reviewedTargetUtf16Sha256": "9cf084ebceb4ea5e478ee05d97aafa617674004d84abe832bb72ef5bbc4f9d54"
+    },
+    {
+      "id": "english.lang:10221",
+      "reason": "Preserve the named temperature threshold and the distinction between all seedlings and many tropical seeds, without asserting a number of species.",
+      "proposal": "เราต้องดูแลไม่ให้โรงเก็บรักษาต้นกล้าเยือกแข็ง\n\nต้นกล้าทั้งหมดและเมล็ดพันธุ์เขตร้อนจำนวนมากไวต่อความหนาวมาก ถ้าอุณหภูมิในโรงเก็บแห่งใดต่ำกว่าระดับ|#color=4ac5e8|เย็น|#defaultcolor|นานเกินไป สิ่งล้ำค่าที่อยู่ข้างในจะเสียหายจนฟื้นคืนไม่ได้",
+      "sourceUtf16Sha256": "7ebf12871eb6fffe2f662d8f7c616a4b427ba428c42dbc8b6befb5e68f6fcad8",
+      "reviewedTargetUtf16Sha256": "bd6115a23202073b0d7e8cc0f316587e0b4c301c2cf1a779ec2297b36def100a"
+    },
+    {
+      "id": "english.lang:10281",
+      "reason": "The scouts observe that the residents look ill and underfed. Preserve the observation and avoid raising the degree of hunger to starvation here.",
+      "proposal": "เครื่องกำเนิดความร้อนเรืองแสงริบหรี่อยู่กลางเมืองที่เต็มไปด้วยเพิง มีคนอยู่มากเหลือเกิน… มากเกินไป พวกเขาดูเจ็บป่วยและได้รับอาหารไม่พอ ส่วนใหญ่ไม่มีแม้แต่หลังคาที่คุ้มหัวได้จริง ๆ\n\nไม่มีอะไรช่วยให้พวกเขารอดจากพายุได้ นอกจากเรา",
+      "sourceUtf16Sha256": "ef7330060c0d8fbc8fc4cc65c5f46df207354335d27ac7177ffb58413d013317",
+      "reviewedTargetUtf16Sha256": "b86991bc320fb3a501498177929eea7c47b075431d975e14d473f44e7a4f9427"
+    },
+    {
+      "id": "english.lang:10286",
+      "reason": "The account establishes separation and exhausted fuel without a required order. Preserve the frozen state of the bodies separately from the scouts' intention to bury them.",
+      "proposal": "รถตีนตะขาบลุยหิมะคันนี้ทั้งพลัดจากคณะสำรวจของเราเพราะพายุหิมะและเชื้อเพลิงหมด ร่างคนของเรายังอยู่ข้างใน แข็งเป็นน้ำแข็งไปแล้ว เราจะฝังร่างพวกเขาให้สมเกียรติ\n\nรถคันนี้สร้างก่อนมหาฤดูหนาว ไม่มีใครคาดว่าอากาศจะเลวร้ายขนาดนี้ มันไม่มีทางรอด ตอนนี้เราทำได้เพียงรื้อเอาทรัพยากร",
+      "sourceUtf16Sha256": "42faa493796e35121d51af30eea0a4c2561a11b0ef28e454b31a885ed5652c55",
+      "reviewedTargetUtf16Sha256": "f73d4c7d6cadf1e610b4bd0e1e06c56088dd7e2917aef719a6bdf34d7aec43f0"
+    },
+    {
+      "id": "english.lang:10296",
+      "reason": "Retain the severe degree of the messenger's frostbite and use the established injury term.",
+      "proposal": "ท่าน ชายคนหนึ่งเพิ่งมาถึงเมืองในสภาพอ่อนล้า บาดเจ็บจากความเย็นจัดอย่างหนัก และมีเรื่องน่าสะเทือนขวัญมาเล่า\n\nเขาบอกว่ามาจากเมืองใกล้ ๆ ที่ชื่อนิวแมนเชสเตอร์ คนที่นั่นส่วนใหญ่เป็นกรรมกรกับครอบครัว แต่ทรัพยากรกำลังจะหมดและพวกเขากำลังลำบาก ด้วยความกลัวพายุที่กำลังมา พวกเขาส่งหน่วยสำรวจออกไปขอความช่วยเหลือ เขาเป็นคนเดียวที่รอดมาได้ และวิงวอนให้เราช่วยคนของเขา",
+      "sourceUtf16Sha256": "6f91175d9bdca97ae11b0d1a2c63e07a9faab6bb4907df48107380fe1718f02a",
+      "reviewedTargetUtf16Sha256": "74ecbe8a3c2839f3c409679979380310afa40cc4db731be5b609b6dc8212e637"
+    },
+    {
+      "id": "english.lang:10301",
+      "reason": "The residents doubt the city can spare the resources, rather than whether it is willing to help.",
+      "proposal": "ท่าน ทุกคนเห็นใจเจ้าคนน่าสงสารที่มาถึงในสภาพบาดเจ็บจากความเย็นจัด แต่คนของเราบางคนไม่แน่ใจว่าเราพอจะแบ่งทรัพยากรที่ต้องใช้ปกป้องโรงเก็บรักษาต้นกล้าไปช่วยได้หรือไม่",
+      "sourceUtf16Sha256": "92c58613f06208116728b8db3325c2589a544bcd5fb951463a93782cdf47fa7e",
+      "reviewedTargetUtf16Sha256": "75b19ab499daea171e5bbca6ba2b33f383568f5458be711938fb2a0ae37586d1"
+    },
+    {
+      "id": "english.lang:10325",
+      "reason": "The messenger fears what may happen to the residents without aid. Put the possible consequence and its affected people directly in his reply.",
+      "proposal": "กัปตัน ชายจากนิวแมนเชสเตอร์อยากคุยกับท่านเรื่องช่วยเมืองของเขา\n\n“คนของผมกำลังอดอยาก ผมรู้ว่าท่านมีเสบียงอาหารพอจะช่วยพวกเขา ผมกลัวเรื่องที่อาจเกิดกับพวกเขาถ้าท่านไม่ช่วย ได้โปรดส่งอาหารไปนิวแมนเชสเตอร์เถอะ”",
+      "sourceUtf16Sha256": "77943e7cb25140e94fd12842b603354a8dbdf56aecb0bd77916aabc1961d4246",
+      "reviewedTargetUtf16Sha256": "5be68df271cf0d27d084a21a776f44d71884fb50004fb93bfa43087536ca1a12"
+    },
+    {
+      "id": "english.lang:10341",
+      "reason": "Preserve deep frostbite and the impossibility of saving those victims in New Manchester. Retain the counterfactual location and the distinction from the recovered branch.",
+      "proposal": "กัปตัน เราช่วยชีวิตผู้รอดชีวิตจากนิวแมนเชสเตอร์ไว้ได้ เขาขอบคุณแม้เราต้องตัดแขนของเขา\n\n“ขอบคุณครับ ถ้าอยู่ที่นิวแมนเชสเตอร์ ผมคงตายไปแล้ว พวกเราไม่มีทางช่วยผู้ที่บาดเจ็บจากความเย็นจัดจนถึงเนื้อเยื่อชั้นลึกได้” ดูเหมือนเมืองของเขาจะขาดความพร้อมจนน่าเป็นห่วง",
+      "sourceUtf16Sha256": "2bad0dfc80256aebf8c145e3cc4b18a96f7099f19b7c0fbedbe39c07c9eaf1ef",
+      "reviewedTargetUtf16Sha256": "1a9a42dd08c18d9f89d0b27ce70ad3a36d493e5b60bd6b925e4286d51d230494"
+    },
+    {
+      "id": "english.lang:10346",
+      "reason": "Match the deep frostbite wording in the parallel dialogue. This branch still describes a full recovery and discusses treatment rather than rescue.",
+      "proposal": "กัปตัน เรารักษาผู้ส่งสารจากนิวแมนเชสเตอร์ได้สำเร็จ เขาหายดีแล้ว\n\n“ขอบคุณครับ ถ้าผมอยู่ที่นิวแมนเชสเตอร์ตอนนั้น ผมคงตายไปแล้ว พวกเราไม่มีทางรักษาอาการบาดเจ็บจากความเย็นจัดลึกถึงเนื้อเยื่อแบบนี้ได้” ดูเหมือนเมืองของเขาจะขาดความพร้อมจนน่าเป็นห่วง",
+      "sourceUtf16Sha256": "c4509fe5c2cee44b0b455ddf966cbea6c1873a9990d4d6793ca04e3b2d946f46",
+      "reviewedTargetUtf16Sha256": "e9f46d1c6815688864421da1575071810ea6aa9df13d2e8eb379d1575c0b48c1"
+    },
+    {
+      "id": "english.lang:10373",
+      "reason": "Keep the moral appeal that follows the messenger's plea, without introducing an explicit new subject. Match the wording repeated by his carer.",
+      "proposal": "ท่าน ผู้รอดชีวิตจากนิวแมนเชสเตอร์อยากคุยกับท่าน\n\n“ผมรู้ว่าท่านมีภารกิจและมันสำคัญ แต่… คนของผมจะตายถ้าท่านไม่ช่วย ท่านจะปล่อยพวกเขาไว้ตามลำพังไม่ได้ จะทำแบบนั้นไม่ได้จริง ๆ ที่สำคัญคือต้องทำสิ่งที่ถูกต้อง”",
+      "sourceUtf16Sha256": "8490d7ba211268a321e54159d8d88c26ed2f2f27285d7a8ef8dda5ec9f5e6f88",
+      "reviewedTargetUtf16Sha256": "d80c90bf148ea5eac88c9e95212c61632a58f41472ef36cb3ddcc934aa86dffe"
+    },
+    {
+      "id": "english.lang:10381",
+      "reason": "The carer repeats the living messenger's final moral appeal in a distinct argument. Match that sentence while retaining her different viewpoint.",
+      "proposal": "ท่าน หญิงที่เคยดูแลผู้รอดชีวิตจากนิวแมนเชสเตอร์อยากคุยกับท่าน\n\n“เราช่วยเขาไว้ไม่ได้ แต่ยังช่วยคนของเขาได้ อย่าให้เขาเสียสละไปเปล่า ๆ ที่สำคัญคือต้องทำสิ่งที่ถูกต้อง”",
+      "sourceUtf16Sha256": "98ac7ca283cafc6e17a6a7f49bb989c4c519c92fb8ad839c5ebc5bb7e8fda60e",
+      "reviewedTargetUtf16Sha256": "7c1751ca656254bc22793b54799285fe0b13cb35aaec4d7eadb8233ceac40af8"
+    },
+    {
+      "id": "english.lang:10414",
+      "reason": "The letter accuses the leader of valuing ideals above people. Preserve that person-centered comparison and the final appeal for forgiveness.",
+      "proposal": "ท่าน ชายจากนิวแมนเชสเตอร์ออกจากเมืองของเราไปแล้วพร้อมเสบียงพื้นฐานบางส่วน เขาฝากข้อความไว้ให้ท่าน\n\n“โลกจบลงแบบนี้เอง เมื่ออุดมการณ์สำคัญกว่าผู้คน ขอพระเจ้าทรงให้อภัยท่าน เพราะพวกเราจะไม่ให้อภัย”",
+      "sourceUtf16Sha256": "c91074da662292892fe0b97b7e3ac8fd36b751c575ebb2b2bb51574cee376261",
+      "reviewedTargetUtf16Sha256": "859b586b4ee83944c93889537055667c9921fbf2a4af365ae3720e4721c7903f"
+    },
+    {
+      "id": "english.lang:10435",
+      "reason": "Keep the wholehearted degree of the writer's support and the private admissions of others who fear being shamed.",
+      "proposal": "ท่าน เราพบจดหมายถึงท่าน ไม่มีลายเซ็น\n\n“ท่าน ขอสนับสนุนการตัดสินใจช่วยนิวแมนเชสเตอร์ของท่านสุดหัวใจ รู้ว่ามีอีกหลายคนที่เห็นด้วย แต่พวกเขายอมบอกเรื่องนี้เป็นการส่วนตัวเท่านั้น เพราะคนที่เห็นว่าความเห็นอกเห็นใจเป็นความอ่อนแอทำให้พวกเขาอายจนไม่กล้าพูด”",
+      "sourceUtf16Sha256": "5bf5ab7364f33f9e9950ba0f28900e8778041a4a78e2b55735a757319453a2e9",
+      "reviewedTargetUtf16Sha256": "4a9ba6f68f2965a2a1b892ad7b2f9994eeaf31fa340b5ff626c2bd938662afb5"
+    }
+  ],
+  "completeGroups": [
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/TechHaven Scenario/Entries/E: Intro - Arks",
+      "records": 3,
+      "orderedIdsSha256": "1ce082f19f73ae01543b29473c138316c78eb3c0dda73f3031ae6d47075ce831"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/TechHaven Scenario/Entries/Searching for steamcores",
+      "records": 4,
+      "orderedIdsSha256": "68480b69129d3bedd5295a08c9b6e77cf4f1ebb8effd0d7192c6b14abcb90035"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/TechHaven Scenario/Entries/Storm hits the city",
+      "records": 4,
+      "orderedIdsSha256": "a199f5ec74fabe8b04eeed7c1e905b93e0201f22c9d17f561a3cc932aad610d7"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/TechHaven Scenario/Entries/[Arks] All Arks are dead - II Act",
+      "records": 5,
+      "orderedIdsSha256": "fb49ce469036b774bbbaa2231d80bbccf3d4aee81b6e88d3770bf6672e6715a0"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/TechHaven Scenario/Entries/[Arks] Ark is dead",
+      "records": 5,
+      "orderedIdsSha256": "8ad80a590205ddb19c7a7323095f8c99763b788abff346c0150253708cc60d95"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/TechHaven Scenario/Entries/[Arks] Ark is freezing",
+      "records": 4,
+      "orderedIdsSha256": "ba9a315ce85142b17210558bb954efbf621401f8e3539031ee72f92c7b7a8ae8"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/TechHaven Scenario/Entries/[Arks] Arks in danger",
+      "records": 4,
+      "orderedIdsSha256": "3ca3411f71e8c27b119e37eae16034b14eae2cc973efcdb6a69700ba7332f630"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/TechHaven Scenario/Entries/[Arks] Arks mechanics intro",
+      "records": 4,
+      "orderedIdsSha256": "cbe19a0cd2c9718ea8add97ea333ac3320ff7d694a65194336f9fedd594bd9fb"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/TechHaven Scenario/Entries/[Arks] Storm reminder",
+      "records": 4,
+      "orderedIdsSha256": "cb9024f30ed03142164c610c9d4ef1407854c966062d5483e25a1609ba61f380"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/TechHaven Scenario/Entries/[Frostland] FindFactoryPlan01 - Supplies",
+      "records": 5,
+      "orderedIdsSha256": "ae4960212dbc0561d3aae95bf6db6396ed2da109abca017d39f99db7dadecf66"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/TechHaven Scenario/Entries/[Frostland] FindFactoryPlan02 - Automaton",
+      "records": 6,
+      "orderedIdsSha256": "c8ce308ea15adc676f79be9a85d41d5aafdfca199f7542054b910268821df53b"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/TechHaven Scenario/Entries/[Frostland] FindFactoryPlan03 - LostTransport",
+      "records": 6,
+      "orderedIdsSha256": "341bffd1f32f8d10f953153321815f52104d5d32d29f3b3a3a442040d1ad5b86"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/TechHaven Scenario/Entries/[Frostland] FindWay01 - ExpeditionCamp",
+      "records": 6,
+      "orderedIdsSha256": "d931bd52c03ce2bae4f03c25686f778d19ff8b96b157bfcbe8191815d514e3c5"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/TechHaven Scenario/Entries/[Frostland] FindWay02 - BrokenVehicle",
+      "records": 6,
+      "orderedIdsSha256": "12648f679804210c6e87721ddfb1dd4a88ddb50b429f3647e113179df71c0a7e"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/TechHaven Scenario/Entries/[Frostland] FindWay03 - ObservationTower",
+      "records": 6,
+      "orderedIdsSha256": "74dbab259f516e7da7a590707f0dc20e8dbff02272cd1155d9364f6caed1c969"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/TechHaven Scenario/Entries/[Frostland] ManchesterDreadnought",
+      "records": 6,
+      "orderedIdsSha256": "8110fd263522822479d005cda63f0faf3e8ed1102452fefff4efac66d4840ac2"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/TechHaven Scenario/Entries/[Frostland] Misty Valley",
+      "records": 6,
+      "orderedIdsSha256": "ade8f35b9e4986489063727f4e166fb3701891a8d9a374556d0a544692978445"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/TechHaven Scenario/Entries/[Frostland] New Manchester",
+      "records": 9,
+      "orderedIdsSha256": "94608afad97ec735060bb79efe4a1644b26c952f5aa6110098857b1e4c985ee1"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/TechHaven Scenario/Entries/[Frostland] Snow Crawler",
+      "records": 5,
+      "orderedIdsSha256": "ba9ad6ff84c54d6a29f56ad45dc24ade3c159d4a31ac0797f02c53ed7a7f0ef7"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/TechHaven Scenario/Entries/[Frostland] South Pass",
+      "records": 6,
+      "orderedIdsSha256": "7014ea9211f62e3dcf4752233d0695aeffe6f1cb6b3339a265d53519937f8b9a"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/TechHaven Scenario/Entries/[NM] A Cry for help",
+      "records": 4,
+      "orderedIdsSha256": "dc352f8eea6889fea7d3fbb8998361f84ce4192ef959c44512275671505f305b"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/TechHaven Scenario/Entries/[NM] Doubt among your people",
+      "records": 5,
+      "orderedIdsSha256": "52c426a2b6848c8f25e406f52cb52e9c27cf1118c266691645abd7f3a3ee9633"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/TechHaven Scenario/Entries/[NM] Figures in the distance",
+      "records": 4,
+      "orderedIdsSha256": "045e471bf92b9786432a8e301b48457754a4011235c0e87b3b2d1d0cf5953925"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/TechHaven Scenario/Entries/[NM] Final Stretch 1",
+      "records": 6,
+      "orderedIdsSha256": "733ec8e566a7d1d2767222bc919acfe55baae5960dba5250bf843ce74dad63b8"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/TechHaven Scenario/Entries/[NM] ManchesterSurvivor - 01 help shelter",
+      "records": 7,
+      "orderedIdsSha256": "d79fa6ab4d488a0b4b95d9d6a81e7701a97a9ebf17ba27af54bf2b1dc809b0a5"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/TechHaven Scenario/Entries/[NM] ManchesterSurvivor - 02 help food",
+      "records": 7,
+      "orderedIdsSha256": "9df4eb530e1ab1c6eed1939b05964345fa35d424021316b4f5c73b9147aaa78a"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/TechHaven Scenario/Entries/[NM] ManchesterSurvivor - 03 help coal",
+      "records": 7,
+      "orderedIdsSha256": "4878b135b91c5842616fe01c85181038e1f776e407b6279825a3586f94f9d3c5"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/TechHaven Scenario/Entries/[NM] ManchesterSurvivor - dead",
+      "records": 5,
+      "orderedIdsSha256": "15d853da5dec30733df510abce4a7e2b53fe51fa090a68274d8a3210c5c84e6a"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/TechHaven Scenario/Entries/[NM] ManchesterSurvivor - disabled",
+      "records": 4,
+      "orderedIdsSha256": "c96c966071b8313fd9121f315b2224844cbee8ba4ab37ca047b08bd3d209eabd"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/TechHaven Scenario/Entries/[NM] ManchesterSurvivor - recover",
+      "records": 5,
+      "orderedIdsSha256": "feb5cfca09e596ab770f38f6370050496be5597602c6f6f3bba4c7c56568546d"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/TechHaven Scenario/Entries/[NM] ManchesterSurvivor",
+      "records": 4,
+      "orderedIdsSha256": "1b19bb2e6fc1a2a26f04f0ba7f3ad5360da84387c4226f629a3c2fee760967a6"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/TechHaven Scenario/Entries/[NM] Mutiny",
+      "records": 8,
+      "orderedIdsSha256": "97a7db502d2e2e762a3df715ed03498df0063d7a7bd6c7c85d18e063f0588823"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/TechHaven Scenario/Entries/[NM] No Help - Abandon Find NM",
+      "records": 8,
+      "orderedIdsSha256": "81a189048969b7cde56ac850d7c1a1aa469c06f3fcc34332ff8933be8f8539fd"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/TechHaven Scenario/Entries/[NM] NoHelp - 01 begging for help - survivor alive",
+      "records": 8,
+      "orderedIdsSha256": "dbc9ccc83725377e13d03e2397e8fcfa7aa6a560bfef19a187fa61be7cae5afd"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/TechHaven Scenario/Entries/[NM] NoHelp - 01 begging for help - survivor dead",
+      "records": 8,
+      "orderedIdsSha256": "11161429af0ceaa3fcb25024f4cd226b5256fa414719fff133b40164643871c4"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/TechHaven Scenario/Entries/[NM] NoHelp - 02 new refugees on horizon",
+      "records": 5,
+      "orderedIdsSha256": "129f024e560a7d90b73d62508ba335fd7180ff99ea28d5a54d426838bb8c4408"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/TechHaven Scenario/Entries/[NM] NoHelp - 03 survivors from NM gone",
+      "records": 8,
+      "orderedIdsSha256": "8a8e359b0354218e4e86a8d971da6d172603302c966a039d33d2f719ac3d9ac3"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/TechHaven Scenario/Entries/[NM] People Are Openly Defying You",
+      "records": 8,
+      "orderedIdsSha256": "60293d4f54c9daabc8b11df0fd6ca8dd82c115b2987f116cdcc0c0002a9b90bd"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/TechHaven Scenario/Entries/[NM] People Believe You",
+      "records": 7,
+      "orderedIdsSha256": "c6e61053297804ca1e752b380a3412453b8ebe3125f26509c616a0003ec29379"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/TechHaven Scenario/Entries/[NM] Scout left",
+      "records": 4,
+      "orderedIdsSha256": "fad28bfc0da7e071ddd6731898178c8a6a84702774f6917213c8f13b55ddb17a"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/TechHaven Scenario/Entries/[NM] Some Question Helping New Manchester",
+      "records": 7,
+      "orderedIdsSha256": "f14cb5fd68b60c894e70637ec014bc1f2d30b955c1f22440424747328cae7e62"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/TechHaven Scenario/Entries/[NM] Time is running out1",
+      "records": 5,
+      "orderedIdsSha256": "3aa32b9c27d884b595393d0ad9a9b3e0f5e6678f846af796d7bb4378bd184e0e"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/TechHaven Scenario/Entries/[NM] Time is running out2",
+      "records": 5,
+      "orderedIdsSha256": "6306508d02dc29e9b43fc8892c29bdcbbf312aac369ff86eac90f43a4e369037"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/TechHaven Scenario/Entries/[NM] Voice of support",
+      "records": 5,
+      "orderedIdsSha256": "8c243507eb6074489ed274c1595fb1c65836816eabf34b946400ab9de0f29e34"
+    }
+  ],
+  "dependencyCandidates": [
+    {
+      "glossaryId": "frostpunk-seedling-ark",
+      "sourceIds": [
+        "english.lang:10191",
+        "english.lang:10204",
+        "english.lang:10205",
+        "english.lang:10209",
+        "english.lang:10213",
+        "english.lang:10217",
+        "english.lang:10218",
+        "english.lang:10221",
+        "english.lang:10225"
+      ],
+      "reason": "Preserve the stages of risk, threatened loss, one Ark failing and all Arks failing. Keep the Chilly threshold and distinct measures used to provide heat."
+    },
+    {
+      "glossaryId": "frostpunk-new-manchester-messenger",
+      "sourceIds": [
+        "english.lang:10296",
+        "english.lang:10318",
+        "english.lang:10325",
+        "english.lang:10332",
+        "english.lang:10337",
+        "english.lang:10341",
+        "english.lang:10346",
+        "english.lang:10350",
+        "english.lang:10373",
+        "english.lang:10381",
+        "english.lang:10414",
+        "english.lang:10425",
+        "english.lang:10430"
+      ],
+      "reason": "Distinguish the messenger's appeals, injury and alternate outcomes from the appeal made by the carer and the separate appeal by the community."
+    }
+  ],
+  "boundary": "Reviewed all 248 paired records in the complete TechHaven Scenario family. Kept the Ark damage states and named temperature threshold, the recovered factory plan and automaton, the New Manchester aid choices and all messenger outcomes distinct. Rechecked the 21 dynamic fields in scope, the Tech icon, and the explicit staffing and bonus thresholds. Proposals passed preservation and ordered binary read-back."
+}

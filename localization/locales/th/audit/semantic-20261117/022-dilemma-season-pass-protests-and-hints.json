@@ -1,0 +1,392 @@
+{
+  "schemaVersion": 1,
+  "locale": "th",
+  "reviewer": {
+    "provider": "openai",
+    "name": "gpt-6.1-sol",
+    "reasoning": "high"
+  },
+  "reviewKind": "Coordinator paired semantic audit, partial coverage",
+  "modelVerificationTurnId": "01a1e8aa-54e9-7dd3-9e73-326fea3a3c43",
+  "manifest": {
+    "path": "dist/th-semantic-preflight-20261117/manifest.json",
+    "sha256": "84db50d4d8a2d8e2382d89c0863443d6113c4316b1d11b7c79c1bdca72f54816"
+  },
+  "targetLangSha256": "db154be3ebec4c69eb8bc678fba6f48f35b227ab7583fbc7460d7e498a72a326",
+  "nativeDraftSha256": "c61951e6bf0392e2d27923e0d9026575692e49919479163a8dd762f8b7f94ba3",
+  "ranges": [
+    {
+      "first": 9866,
+      "last": 10189
+    }
+  ],
+  "nativeContexts": [],
+  "langReviewed": 324,
+  "nativeReviewed": 0,
+  "reviewedIdsSha256": "d33deb3e35c573e4c36ba2841b710550821f9b56647eaf0d6b84fb0d16c4e181",
+  "reviewedPairedRowsSha256": "d4de7a3c5253e912d35387eb3659f4e5d01e616d718266a6c2d51998e2635d8f",
+  "regressionsReviewedInScope": 51,
+  "findings": [
+    {
+      "id": "english.lang:9869",
+      "reason": "The title describes the hulk's gloomy aspect. Preserve its distinct image alongside the explicit silence in the description.",
+      "proposal": "ซากเรือมืดทะมึน",
+      "sourceUtf16Sha256": "2f5e8fd83ed9711c8fd8cfc79e99c240ec7e701c64b923b9d0c404a08fdeb74d",
+      "reviewedTargetUtf16Sha256": "654ad8283f935f12adfe986a12c9f7984c1fa656abaea80e92e3507a8a232481"
+    },
+    {
+      "id": "english.lang:9893",
+      "reason": "Restore the crowd's insistence that any action will do. Keep the rising number of frostbite cases and the separate Triage outcome.",
+      "proposal": "กัปตัน ผู้ป่วยกับครอบครัวมารวมตัวกัน เรียกร้องให้เราทำสักอย่าง อะไรก็ได้ เพื่อช่วยพวกเขา แต่จำนวนผู้บาดเจ็บจากความเย็นจัดยังเพิ่มขึ้นเรื่อย ๆ และเราอาจช่วยผู้ป่วยทั้งหมดไม่ทัน \n\n\nท่านอาจใช้การคัดแยกผู้ป่วยเพื่อรักษาคนส่วนใหญ่ให้หาย แต่หลายคนจะต้องตาย",
+      "sourceUtf16Sha256": "5c3e6c7712b48e18322ba458cdf712a6b6b2c2db136ae39e48258f2e5d134cb4",
+      "reviewedTargetUtf16Sha256": "023b1ccd937343fda704ea2cbfe9dd41d7d643911927cbd4f18cf66498661989"
+    },
+    {
+      "id": "english.lang:10007",
+      "reason": "Prolonged homelessness pushes the crowd past endurance. Keep that causal relation and the separate Londoners' incitement.",
+      "proposal": "กัปตัน ฝูงชนที่โกรธแค้นกำลังประท้วง พวกเขาทนไม่ไหวแล้วหลังจากไร้ที่อยู่มานาน พวกชาวลอนดอนกำลังปลุกปั่นพวกเขา\nเราควรรีบให้สิ่งที่คนเหล่านี้ต้องการ ไม่อย่างนั้นชาวลอนดอนจะได้คนในกลุ่มนี้เข้าพวกอีกมาก ",
+      "sourceUtf16Sha256": "fe1d91f376b322e1107e6ae269399e62c624fd112f4c12846feaed3ee43de253",
+      "reviewedTargetUtf16Sha256": "ecc0138200123e6c5af14727f4c89717eaf063be82244b60fd492079a6a9e4f6"
+    },
+    {
+      "id": "english.lang:10019",
+      "reason": "Match the corresponding housing protest wording while preserving this branch's separate demand and absence of Londoners.",
+      "proposal": "กัปตัน ฝูงชนที่โกรธแค้นกำลังประท้วง พวกเขาทนไม่ไหวแล้วหลังจากไร้ที่อยู่มานาน พวกเขาเรียกร้องให้ท่านจัดการปัญหาทันที",
+      "sourceUtf16Sha256": "66ef61c0a2c05544c6582f6f8ff839abd81382b93856a3b0ded25f74baef9d2d",
+      "reviewedTargetUtf16Sha256": "5570ea3672af7402d0e76a819d997ef5250abfe1a1c8886c1953265b5423eed8"
+    },
+    {
+      "id": "english.lang:10025",
+      "reason": "Use natural Thai for the advice to consider other solutions. Retain the condition that the alternative actually solves the problem.",
+      "proposal": "กัปตัน เมื่อเจอข้อเรียกร้อง จำไว้ว่าผู้คนมักมองหาวิธีที่เร็วที่สุด ไม่ใช่วิธีที่ดีที่สุด ท่านไม่จำเป็นต้องทำตามทุกอย่างที่พวกเขาขอ ถ้าแก้ปัญหาได้ จะใช้วิธีของท่านเองก็ได้",
+      "sourceUtf16Sha256": "277d7a8f2b682d5c88a983d99d2d8031c1b9ea71ffca5122e1b136c3dd9a5dfa",
+      "reviewedTargetUtf16Sha256": "ade8729675c088387a21a544e38f59876460dc616bb935eb2b89fb79dffda4f0"
+    },
+    {
+      "id": "english.lang:10027",
+      "reason": "Name the protest over how heat is provided. Match the Heating Problem label's terminology.",
+      "proposal": "ประท้วงเรื่องการทำความร้อน",
+      "sourceUtf16Sha256": "61bddecbdb70b13fd73c841d34f626702d8e13df95468ad571f7459945ccf232",
+      "reviewedTargetUtf16Sha256": "3a36f15b654b03136a04c4d96b3bf9aa9070750a639ec037984e1284df765a6c"
+    },
+    {
+      "id": "english.lang:10048",
+      "reason": "Use one heating-system term across the four Riot captions. Retain the separate assembly and riot labels.",
+      "proposal": "จลาจลเรื่องการทำความร้อน",
+      "sourceUtf16Sha256": "a818773edb12c22bfd9bc3f22244f88c3ccf982f9027c3edb0dd56ca59cf4414",
+      "reviewedTargetUtf16Sha256": "5bfdbbc6c5329e5a1f7e48704261cb207a35547e3b0afb5b33eddfaf7144a48e"
+    },
+    {
+      "id": "english.lang:10060",
+      "reason": "Use one heating-system term across the four Riot captions. Retain the separate assembly and riot labels.",
+      "proposal": "จลาจลเรื่องการทำความร้อน",
+      "sourceUtf16Sha256": "a818773edb12c22bfd9bc3f22244f88c3ccf982f9027c3edb0dd56ca59cf4414",
+      "reviewedTargetUtf16Sha256": "5bfdbbc6c5329e5a1f7e48704261cb207a35547e3b0afb5b33eddfaf7144a48e"
+    },
+    {
+      "id": "english.lang:10072",
+      "reason": "Name the protest over how heat is provided. Match the Heating Problem label's terminology.",
+      "proposal": "ประท้วงเรื่องการทำความร้อน",
+      "sourceUtf16Sha256": "61bddecbdb70b13fd73c841d34f626702d8e13df95468ad571f7459945ccf232",
+      "reviewedTargetUtf16Sha256": "3a36f15b654b03136a04c4d96b3bf9aa9070750a639ec037984e1284df765a6c"
+    },
+    {
+      "id": "english.lang:10093",
+      "reason": "Use one heating-system term across the four Riot captions. Retain the separate assembly and riot labels.",
+      "proposal": "จลาจลเรื่องการทำความร้อน",
+      "sourceUtf16Sha256": "a818773edb12c22bfd9bc3f22244f88c3ccf982f9027c3edb0dd56ca59cf4414",
+      "reviewedTargetUtf16Sha256": "5bfdbbc6c5329e5a1f7e48704261cb207a35547e3b0afb5b33eddfaf7144a48e"
+    },
+    {
+      "id": "english.lang:10103",
+      "reason": "The caption means the workers are extremely cold. Keep the intensity without asserting they have already frozen solid.",
+      "proposal": "คนงานหนาวแทบแข็ง",
+      "sourceUtf16Sha256": "3b86b3d5c61312cdfb0fe74b61871b358c6b722a8ebb1ed4e5d2fd757d07fb04",
+      "reviewedTargetUtf16Sha256": "39c262ffaa96efc9d14853eccd089324359e73b56950670e5468521662727bbe"
+    },
+    {
+      "id": "english.lang:10105",
+      "reason": "Use one heating-system term across the four Riot captions. Retain the separate assembly and riot labels.",
+      "proposal": "จลาจลเรื่องการทำความร้อน",
+      "sourceUtf16Sha256": "a818773edb12c22bfd9bc3f22244f88c3ccf982f9027c3edb0dd56ca59cf4414",
+      "reviewedTargetUtf16Sha256": "5bfdbbc6c5329e5a1f7e48704261cb207a35547e3b0afb5b33eddfaf7144a48e"
+    },
+    {
+      "id": "english.lang:10114",
+      "reason": "The workers are protesting a continuing lack of heating. Avoid replacing this with an assertion that heating is present but insufficient.",
+      "proposal": "กัปตัน ฝูงชนมารวมตัวกันประท้วงที่ยังไม่มีการทำความร้อน ผู้คนทั้งโกรธทั้งอัดอั้น เพราะท่านบังคับให้พวกเขาทำงานในความหนาวจัดมานานเกินไป พวกเขาล้มป่วยกันอยู่เรื่อย ๆ เพราะเรื่องนี้ และตอนนี้ก็ทนไม่ไหวแล้ว พวกเขาเรียกร้องให้ท่านลงมือเดี๋ยวนี้!",
+      "sourceUtf16Sha256": "7046b93ad1e0cadeba58e4fd1a83880ab460f9e4b837fb4efcd64a8cde2f8139",
+      "reviewedTargetUtf16Sha256": "47ef298ec70e22b0609206bff109ef5003127e4933d5dccd750f35c334db8489"
+    },
+    {
+      "id": "english.lang:10115",
+      "reason": "The caption describes the workers suffering from extreme cold at work. Keep the exact trailing space.",
+      "proposal": "ผู้คนหนาวแทบแข็งในที่ทำงาน ",
+      "sourceUtf16Sha256": "41d36f130747972ca71c725a9328fb110797b1067761dcbfa0a156681089a304",
+      "reviewedTargetUtf16Sha256": "88c5522be86c04160cda99005c57b756dbb38e564f942080096aa591f2fe95bf"
+    },
+    {
+      "id": "english.lang:10129",
+      "reason": "Identify the two men as the challenger who killed and the man he challenged. The long-standing grievance is reported with uncertainty.",
+      "proposal": "ท่าน เพิ่งมีคนตายจากการดวลเป็นครั้งแรก ดูเหมือนผู้ลงมือจะคั่งแค้นคู่ดวลมานาน จึงเป็นฝ่ายท้าดวล ",
+      "sourceUtf16Sha256": "f3d967184f0106589cdff30c157dbd13eb5ea2f2e318de54a1f53eec24ce0c7f",
+      "reviewedTargetUtf16Sha256": "2f5b9eb006daba20879051a6dccc530d374fa57491a601a4598218a428e09251"
+    },
+    {
+      "id": "english.lang:10152",
+      "reason": "The player says the work is already in progress. Keep the distinction from volunteering to solve it.",
+      "proposal": "ฉันกำลังจัดการเรื่องนี้อยู่แล้ว",
+      "sourceUtf16Sha256": "5e1e9a31ed4b72a44fe9165ac6ce2733bf19905b3994a3598b3b28511891f21f",
+      "reviewedTargetUtf16Sha256": "2c6a2541bc8107d18474636d47e4403748c5eae42329320e7b4c3f8e244b1b27"
+    },
+    {
+      "id": "english.lang:10188",
+      "reason": "The practice once seemed unthinkable and is now accepted as a survival measure. Preserve the change of attitude and the decision to tally bodies.",
+      "proposal": "เมื่อก่อนเรื่องนี้เป็นสิ่งที่ไม่มีใครกล้าคิด แต่นี่คือโลกใหม่และเราต้องปรับตัว ตอนนี้ร่างผู้เสียชีวิตของเราอาจนำมาใช้ช่วยให้พวกเรารอดชีวิตได้ เราจึงเริ่มจดว่ามีร่างอยู่กี่ร่าง",
+      "sourceUtf16Sha256": "8e9e9e5bb76d2a6ee9de9c202cd367fc1aa65d8301ae0a6cfed616a2f52e8a1d",
+      "reviewedTargetUtf16Sha256": "7af9501bc5902845f829282ec168b1fe3d4302a25cb36984fdaa3268e9d424ca"
+    }
+  ],
+  "completeGroups": [
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/SeasonPass/Entries/BuildersFound",
+      "records": 4,
+      "orderedIdsSha256": "3bda1016d4eaa0111b69f02aaeddc11cf443622cd17d0dc4528f24ddbbaabb48"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/SeasonPass/Entries/BuildersMementoFound",
+      "records": 4,
+      "orderedIdsSha256": "b61ed974abd4d27a190b01952e2a1031fe8503c6c36bfbd8debfc9f58aef0db8"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/SeasonPass/Entries/FirstBridgeBuilt",
+      "records": 3,
+      "orderedIdsSha256": "26bd3bfa7a37e7cfb8b556daa4d870f46b1ea53a0d83064a5a8f45dc1915ed97"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/SeasonPass/Entries/ReconquestFound",
+      "records": 4,
+      "orderedIdsSha256": "ad7f04ad1d6774fcca4fdd77f9fd5e41fd517f81753382f28aad52d81c2ac777"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/SeasonPass/Entries/ReconquestMementoFound",
+      "records": 4,
+      "orderedIdsSha256": "03a0a2474c1aef59400f059467b1eba7506dc4c53bc5e4247547fa839459f7fb"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Simple Version Snops/Entries/[Health - Storm] Ultimat",
+      "records": 11,
+      "orderedIdsSha256": "15699cec460d7245c8a467b553594d58d237fe5b04c29e631f98dc5be9a3ceaf"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Simple Version Snops/Entries/[Health] Assembly",
+      "records": 16,
+      "orderedIdsSha256": "3a49091ab664a4714eea8c238c1e723a2b0f2abcb0f1edd83557514d414522b3"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Simple Version Snops/Entries/[Health] CTA",
+      "records": 13,
+      "orderedIdsSha256": "e31f920bf14357321ec8e26047b59bf09838ae7aa2da46a458bfd39ff3dc7b56"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Simple Version Snops/Entries/[Health] Protest - Londoners",
+      "records": 10,
+      "orderedIdsSha256": "ac5ffcbbf3004241c009d1e494539444d5bddb6c8ff4225ae2a0748e334609df"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Simple Version Snops/Entries/[Health] Protest",
+      "records": 9,
+      "orderedIdsSha256": "8ad6df059b7c3ddc9264c8fe567936cfd79ebe66829aab7524573937e21c0208"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Simple Version Snops/Entries/[No food] CTA",
+      "records": 9,
+      "orderedIdsSha256": "54952d13c0d41801a10f1d0a027632b2eb1a3a488626c42c1bec01287493ae61"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Simple Version Snops/Entries/[No food] Protest - Londoners",
+      "records": 12,
+      "orderedIdsSha256": "67005430c7eea0507f3441b5bef71a4541356964c8dca440468db0d327fe7593"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Simple Version Snops/Entries/[No food] Protest",
+      "records": 12,
+      "orderedIdsSha256": "525c16ed22977c97156fbc17cc41e52afbf5068273bc219fa4b3f7f37b6a4f28"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Simple Version Snops/Entries/[No shelter] Assembly",
+      "records": 12,
+      "orderedIdsSha256": "3d4edfc203672d1b4afce43bae1c813c00d6ceb978d9eea2384a40c52c25c335"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Simple Version Snops/Entries/[No shelter] CTA",
+      "records": 9,
+      "orderedIdsSha256": "ba7ab691670ea2f82849775baed4e26219d630236979ec5a6a58d36553cfa76f"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Simple Version Snops/Entries/[No shelter] Protest - Londoners",
+      "records": 12,
+      "orderedIdsSha256": "45295298583866bb1b2a46c011e6ffc4971ed844e505fcc8b84e70c460a32ace"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Simple Version Snops/Entries/[No shelter] Protest",
+      "records": 12,
+      "orderedIdsSha256": "ba8bfe7ab18abd52ffbae5a26f93abc6f0fd1a290ac4aded8589288f45b0104e"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Simple Version Snops/Entries/[SNOPS]S: Hint - People not always are right",
+      "records": 5,
+      "orderedIdsSha256": "4cd6ac981b8ab0b64b508c67d748c9c861925ed499d27cda412848a7329b6ca8"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Simple Version Snops/Entries/[Temperature - Home] Assembly",
+      "records": 12,
+      "orderedIdsSha256": "8815719e93fc23de8a742908c06f5e4877621035d0119be4b826556dbde92a28"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Simple Version Snops/Entries/[Temperature - Home] CTA",
+      "records": 9,
+      "orderedIdsSha256": "eb0abc6f5bccd91f79fd7ca00aa4071db1f463ac1c58ace6542ed315bba9b9a9"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Simple Version Snops/Entries/[Temperature - Home] Protest - Londoners",
+      "records": 12,
+      "orderedIdsSha256": "76ab9b5f68a5330972078d72689646c7007e8a4dcb81c17774ddbcf377d30b24"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Simple Version Snops/Entries/[Temperature - Home] Protest",
+      "records": 12,
+      "orderedIdsSha256": "d41af9c28f517037576179e8949addf336444321e8b8f4340230753cbeaf8d3c"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Simple Version Snops/Entries/[Temprature - work] Assembly",
+      "records": 12,
+      "orderedIdsSha256": "7ef41ff4a8a3dc39342037b50c84762d3f9782ce2ef204994bbd97c56ee8a1eb"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Simple Version Snops/Entries/[Temprature - work] CTA",
+      "records": 9,
+      "orderedIdsSha256": "b9c310de0b8482ba1d14e16584fe65f06067a249cbf13b7df8fd96c92735d3a3"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Simple Version Snops/Entries/[Temprature - work] Protest - Londoners",
+      "records": 12,
+      "orderedIdsSha256": "e20e153a510f92de17394074033bede3e9e544c32b859c24a120dab71ecb1440"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Simple Version Snops/Entries/[Temprature - work] Protest",
+      "records": 12,
+      "orderedIdsSha256": "6c73a9e8f19f18231ab8d38a6f35aa7a6fb9ade9408f8b48d537640dd37fc0a8"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Sociotech Hints/Entries/[Sociotech Hints]S: Cemetery relocation",
+      "records": 4,
+      "orderedIdsSha256": "5c6af55abe745f369dd557489e971511111c8c59f2bfb23c37ad8b3d780fcf43"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Sociotech Hints/Entries/[Sociotech Hints]S: Childwork",
+      "records": 6,
+      "orderedIdsSha256": "a409f154c56faabb48b774cd10a4250a5b056af12e621646e016528beb44a5ca"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Sociotech Hints/Entries/[Sociotech Hints]S: Dueling law - first casualty",
+      "records": 4,
+      "orderedIdsSha256": "0e191a34f812c531fe4420cc061a80a670b10ade485fa55215c7c8673558838f"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Sociotech Hints/Entries/[Sociotech Hints]S: Emergency shift - no cookhouse",
+      "records": 6,
+      "orderedIdsSha256": "b95bcf9c3461a14b05c67506d6a8a60edaad3487e5737b09170173ae93d16496"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Sociotech Hints/Entries/[Sociotech Hints]S: Emergency shift - no medicals",
+      "records": 6,
+      "orderedIdsSha256": "cff54e443e6588404ecf555ff26f0fd37573d0a9c731d2b20f8ec3c89a2ed4b6"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Sociotech Hints/Entries/[Sociotech Hints]S: First Gravely ill",
+      "records": 6,
+      "orderedIdsSha256": "6cacdc12fda5c56d7214e4564daff0ec05be3d9a9fb169c2629f4e1ea4917c8b"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Sociotech Hints/Entries/[Sociotech Hints]S: FirstDead",
+      "records": 9,
+      "orderedIdsSha256": "1a84c0f640aefc7fb3e2f4235cc9ec855aab904ff873cbfe366221a1f1f446f8"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Sociotech Hints/Entries/[Sociotech Hints]S: Hard Riggor",
+      "records": 6,
+      "orderedIdsSha256": "bedd774808adabc2250eb6e2b14cfcce6f1c52ff84744dfd0a1ab4f16f23929c"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Sociotech Hints/Entries/[Sociotech Hints]S: Poor soup or waste",
+      "records": 6,
+      "orderedIdsSha256": "47b184e184726b49cbcaeb6847b32758b0900b26e93f33e7de866d0eac1c178c"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Sociotech Hints/Entries/[Sociotech Hints]S: Sacred Heart's Hospital",
+      "records": 6,
+      "orderedIdsSha256": "06b2b7c1046590f0bc2763ca3e334e08de6872751314836f98c84e29868cc764"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Sociotech Hints/Entries/[Sociotech Hints]S: Sick from the dead",
+      "records": 6,
+      "orderedIdsSha256": "2eb097d1d3fb25053cf10b26717e63d5341917e359c1e6554b4166ee9ccf7c40"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Sociotech Hints/Entries/[Sociotech Hints]S: Sick from the warm SnowPit",
+      "records": 4,
+      "orderedIdsSha256": "88b9a6bb33aac82ad52b836e7947b3a9fe2b49d2ee22f511f5c3328947a00d76"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Sociotech Hints/Entries/[Sociotech] E: Bodies as a resource",
+      "records": 4,
+      "orderedIdsSha256": "81bad3044dcde9098f4a1cce9184fb709c8a3e94a0257db6109af9e6f82676cb"
+    }
+  ],
+  "dependencyCandidates": [
+    {
+      "sourceIds": [
+        "english.lang:9868",
+        "english.lang:9872",
+        "english.lang:9879",
+        "english.lang:9883"
+      ],
+      "reason": "The shipwreck and abandoned settlement scenes preserve separate relics, uncertain elapsed time and different evidence."
+    },
+    {
+      "sourceIds": [
+        "english.lang:10032",
+        "english.lang:10034",
+        "english.lang:10042",
+        "english.lang:10044",
+        "english.lang:10053",
+        "english.lang:10055",
+        "english.lang:10065",
+        "english.lang:10067",
+        "english.lang:10077",
+        "english.lang:10079",
+        "english.lang:10087",
+        "english.lang:10089",
+        "english.lang:10098",
+        "english.lang:10100",
+        "english.lang:10110",
+        "english.lang:10112"
+      ],
+      "reason": "The quest choices pair a deadline with a separate heating duration. Match the correct home or workplace and its exact count variable."
+    },
+    {
+      "sourceIds": [
+        "english.lang:10144",
+        "english.lang:10147",
+        "english.lang:10154",
+        "english.lang:10178",
+        "english.lang:10180",
+        "english.lang:10184",
+        "english.lang:10188"
+      ],
+      "reason": "Preserve the distinct healthcare and burial choices, risks and outcomes in the related legal hints."
+    }
+  ],
+  "boundary": "Reviewed all 324 records across the complete SeasonPass, Simple Version Snops and Sociotech Hints families. Paired both variants of the protests, the distinct deadlines and heating durations, the 27 registered dynamic fields, and the different legal and medical choices. Preserved the relics, chronology, and source whitespace. Proposals passed preservation and ordered binary read-back."
+}
