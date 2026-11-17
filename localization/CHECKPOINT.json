@@ -3114,7 +3114,7 @@
     },
     "th": {
       "updatedAt": "2026-11-18",
-      "status": "First independent dependency review complete. Corrections compiled and reproduced. Exact correction review, protected-template decision and final packaging remain pending.",
+      "status": "Both independent review passes reconciled. Three final corrections compiled and reproduced. The original protected workforce template is retained as a declared limitation. Final correction review and packaging remain pending.",
       "currentStage": "editorial",
       "configuration": {
         "path": "localization/locales/th/config.json",
@@ -3308,7 +3308,7 @@
         "reasoning_output_tokens": 1954,
         "total_tokens": 3033696
       },
-      "nextAction": "Prepare the exact current corpus and correction delta for the existing authorized read-only reviewer. Preserve the locked workforce template while awaiting the owner decision. Keep runtime and archival boundaries explicit.",
+      "nextAction": "Prepare and review the exact final correction delta in the same authorized read-only reviewer session, with the protected-format retention record available as context. Build and read back the local ZIP after acceptance.",
       "ownerRenderingDecision": {
         "date": "2026-11-17",
         "scope": "Proceed with Thai text translation while rendering remains unverified. Launch authority and runtime acceptance remain pending."
@@ -3321,12 +3321,12 @@
         },
         "command": "python3 -B tools/build_th_draft.py --output dist/th-draft-119e-corrected",
         "verification": {
-          "path": "dist/th-independent-corrections-01-20261118/build/verification.json",
-          "sha256": "994420af02e49f56b537264a6861a11076bbcea9c4af29cf247bf42272a98cc4"
+          "path": "dist/th-independent-corrections-02-20261118/build/verification.json",
+          "sha256": "cb75fd1649a5d0f752ea2bd6ac4531fed56e403f9b9d8c17d3611f9b82864fc8"
         },
         "compiledLang": {
-          "path": "dist/th-independent-corrections-01-20261118/build/draft-ea32b91c0af80c3f.lang",
-          "sha256": "ea32b91c0af80c3fd199b16e8386be6e87c88f6f656ec326e8a4d7eb89673824"
+          "path": "dist/th-independent-corrections-02-20261118/build/draft-e8938fdd9714c3f5.lang",
+          "sha256": "e8938fdd9714c3f526779a8a124e709b4596de0ba8651e72a77b1784f5dd2192"
         },
         "dispositions": 23475,
         "translatedLangRecords": 22589,
@@ -21671,7 +21671,7 @@
               "path": "dist/th-independent-corrections-01-20261118/applied.json",
               "sha256": "2bdaf2e311ca5a60079940924c0aca4923ade4ef6d6a90af60da74d4488b6e97"
             },
-            "status": "Applied and reproduced. Exact delta review pending. The locked workforce template is unchanged pending owner decision.",
+            "status": "Source-bound corrections independently reviewed through the exact 1600-unit delta. The workforce-format finding is a retained source constraint.",
             "pairedCorpus": {
               "path": "dist/th-independent-corpus-02-20261118/manifest.json",
               "sha256": "afb54cbc13e6f3c0cdb5810e5c43ec08863074e94bb488098d5afc052eadadd5"
@@ -21682,30 +21682,110 @@
             },
             "exactReviewUnits": 1600,
             "mandatoryInDelta": 87
+          },
+          "2": {
+            "coordinatorDecisions": {
+              "path": "dist/th-independent-coordinator-20261117/cycle-02-final-decisions.json",
+              "sha256": "eeeb53e4b08f73492f28b459d5b3b840b6ee0f6488de1c681ab436654a8562ff"
+            },
+            "reviewReceipt": {
+              "path": "dist/th-independent-review-evidence-20261117/cycle-02/verification.json",
+              "sha256": "90f96c597e805a946e3f75d740245866c49c84499e98d1ec6c0fe7552cd07354"
+            },
+            "correctionReport": {
+              "path": "dist/th-independent-corrections-02-20261118/corrections.json",
+              "sha256": "9a852c5d03f5c8eb6250a78d6add0f508f51debcc5d333d2703230dd126cd7a6"
+            },
+            "target": {
+              "path": "dist/th-independent-corrections-02-20261118/build/draft-e8938fdd9714c3f5.lang",
+              "sha256": "e8938fdd9714c3f526779a8a124e709b4596de0ba8651e72a77b1784f5dd2192"
+            },
+            "native": {
+              "path": "localization/locales/th/native-text/authored.json",
+              "sha256": "492386f988728c8723949a092eb5863fe9a13f92cb0cd59b956bd79a002a8cde"
+            },
+            "changedUnits": 3,
+            "buildVerification": {
+              "path": "dist/th-independent-corrections-02-20261118/build/verification.json",
+              "sha256": "cb75fd1649a5d0f752ea2bd6ac4531fed56e403f9b9d8c17d3611f9b82864fc8"
+            },
+            "rebuildVerification": {
+              "path": "dist/th-independent-corrections-02-20261118/rebuild/verification.json",
+              "sha256": "7a068ebc44add01f1d02a4ddc220513fbcee58468cee3ef687e4a22107922ae5"
+            },
+            "sourceWriteReceipt": {
+              "path": "dist/th-independent-corrections-02-20261118/applied.json",
+              "sha256": "316e9a1e3b18a09a8735ef1bf93a5cac84654b1704e31eca36e4db1cc935c330"
+            },
+            "reviewedUnits": 1600,
+            "mandatoryReviewedUnits": 87,
+            "independentFindings": 2,
+            "contextOnlyObservations": 1,
+            "usage": {
+              "path": "dist/th-independent-coordinator-20261117/cycle-02-usage.json",
+              "sha256": "d074fcaa9d922f05fbb8777359952bce94041a284fb88745c101b9ea05e6de15"
+            },
+            "nativeContextRecovery": {
+              "path": "dist/th-native-context-recovery-20261118/receipt.json",
+              "sha256": "0b1a2e081f1f066c5a0b265e74e21779542b1e23c06155ce963fb412680677c6"
+            },
+            "status": "Applied and reproduced. Exact three-correction review pending.",
+            "pairedCorpus": {
+              "path": "dist/th-independent-corpus-03-20261118/manifest.json",
+              "sha256": "6b58c7bcdab5186f6976e814f5f6a31f89580c3d336d780060d14c74535abae1"
+            },
+            "exactDelta": {
+              "path": "dist/th-independent-delta-03-20261118/manifest.json",
+              "sha256": "d6ee212f992719e50da290172834594d57d8038488430367a9f83d2637734d30"
+            },
+            "exactReviewUnits": 14,
+            "mandatoryInDelta": 0
           }
         },
-        "pendingOwnerDecisions": [
+        "independentReviewInput": {
+          "manifest": {
+            "path": "dist/th-independent-delta-03-20261118/manifest.json",
+            "sha256": "d6ee212f992719e50da290172834594d57d8038488430367a9f83d2637734d30"
+          },
+          "kind": "Exact final correction delta",
+          "cycle": 3,
+          "reviewUnits": 14,
+          "target": {
+            "path": "dist/th-independent-corrections-02-20261118/build/draft-e8938fdd9714c3f5.lang",
+            "sha256": "e8938fdd9714c3f526779a8a124e709b4596de0ba8651e72a77b1784f5dd2192"
+          },
+          "retainedSourceConstraints": [
+            {
+              "path": "localization/locales/th/audit/semantic-20261117/protected-workforce-format.json",
+              "sha256": "398cac514ee2e50b59055263660037b88f3b46bba6c3318037c5e72411afcdbd"
+            }
+          ]
+        },
+        "optionalOwnerDecisions": [
           {
             "id": "english.lang:23005",
             "source": "{CitizensCount} {SocialClass}",
             "proposed": "{SocialClass} {CitizensCount}",
             "reason": "An entire-value source lock preserves the English count-before-class order. One Thai-only exception would preserve placeholders, source IDs and all other language payloads.",
-            "authorizationStatus": "Requested and awaiting reply."
+            "authorizationStatus": "Thai-only exception remains unapproved. The original protected template is preserved under the existing instruction."
           }
         ],
-        "independentReviewInput": {
-          "manifest": {
-            "path": "dist/th-independent-delta-02-20261118/manifest.json",
-            "sha256": "c213919979dbd8e1ebc5aced8a07486243d03a9ad8ba3fad21a5c8cdb7a84dfc"
+        "retainedSourceConstraints": [
+          {
+            "path": "localization/locales/th/audit/semantic-20261117/protected-workforce-format.json",
+            "sha256": "398cac514ee2e50b59055263660037b88f3b46bba6c3318037c5e72411afcdbd"
+          }
+        ],
+        "protectedFormatReviewContext": {
+          "record": {
+            "path": "localization/locales/th/audit/semantic-20261117/protected-workforce-format.json",
+            "sha256": "398cac514ee2e50b59055263660037b88f3b46bba6c3318037c5e72411afcdbd"
           },
-          "kind": "Exact correction delta",
-          "cycle": 2,
-          "reviewUnits": 1600,
-          "target": {
-            "path": "dist/th-independent-corrections-01-20261118/build/draft-ea32b91c0af80c3f.lang",
-            "sha256": "ea32b91c0af80c3fd199b16e8386be6e87c88f6f656ec326e8a4d7eb89673824"
+          "runner": {
+            "path": "dist/th-independent-review-evidence-20261117/run_exact_delta-with-constraint.py",
+            "sha256": "33d66af6f85d321204edf1b5e5722c821f15ddb65dd4b3237a2ab35a3acbb879"
           },
-          "pendingSourceTemplate": "english.lang:23005"
+          "boundary": "The original protected format stays exact. The known Thai word-order limitation is recorded for independent contextual assessment and final delivery."
         }
       },
       "staticResources": {

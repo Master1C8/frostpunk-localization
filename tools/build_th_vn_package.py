@@ -7,7 +7,7 @@ from pathlib import Path
 import subprocess
 from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
-from build_es419_draft import ROOT, encode, load, sha
+from build_es419_draft import ROOT, encode, load, ordinal, sha
 from build_es419_vn_candidate import RUNTIME_ENGINE, RUNTIME_ORIGINAL, adapt_descriptor
 from build_es419_vn_package import verified_payload
 from build_th_bitmap_probe import add_font_registry, verify_bitmap
@@ -83,9 +83,11 @@ def verify_common(app, original_rows, project, resource, bitmap):
 def zip_payload(path, payload, licenses, manifest, candidate):
     status = ('Static review candidate. Independent Thai editorial acceptance is pending.' if candidate else
               'Independent Thai editorial review passed.')
+    limitations = '\n'.join(manifest.get('textLimitations', []))
     readme = f"""Frostpunk GOG macOS x86_64 1.6.1
 Separate languages: {', '.join(row['displayName'] for row in manifest['customLocales'])}
 {status}
+{limitations}
 Thai rendering, Apply and restart persistence await isolated game testing.
 
 Close Frostpunk and select a clean copy of the exact GOG build.
@@ -128,6 +130,8 @@ def main():
         raise ValueError('Use a bound font receipt and fresh output directory under dist/')
     th = load(CHECKPOINT.read_bytes())['locales']['th']
     editorial = th['editorial']
+    constraint_refs = editorial.get('retainedSourceConstraints', [])
+    constraints = [load(pinned(reference)) for reference in constraint_refs]
     acceptance_ref = None
     if args.candidate:
         candidate = editorial['correctedCandidate']
@@ -138,6 +142,7 @@ def main():
             raise ValueError('Final package requires independent editorial acceptance. Use --candidate for static checks.')
         receipt = load(pinned(acceptance_ref))
         assert (receipt['locale'], receipt['status'], receipt['reviewerModel']) == ('th', 'accepted', REVIEWER)
+        assert receipt.get('retainedSourceConstraints', []) == constraint_refs
         corpus_ref, target_ref = receipt['corpus'], receipt['target']
         assert receipt['fontCoverage'] == file_ref(font_path)
     corpus = load(pinned(corpus_ref))
@@ -189,6 +194,13 @@ def main():
     english_rows, thai_rows = parse_lang(english), parse_lang(translated)
     assert len(english_rows) == len(thai_rows) == 23475
     validate_target(english_rows, thai_rows)
+    for constraint in constraints:
+        assert constraint['locale'] == 'th' and constraint['knownLimitation'].strip()
+        protection = load(pinned(constraint['sourceProtection']))
+        locked, = [row for row in protection['wholeValueLocks'] if row['id'] == constraint['id']]
+        index = ordinal(constraint['id'])
+        assert locked['value'] == constraint['source'] == constraint['target']
+        assert english_rows[index]['value'] == thai_rows[index]['value'] == locked['value']
     resources = base / RESOURCES
     original_descriptor = load((base/DESCRIPTOR).read_bytes())
     for item in previous:
@@ -221,6 +233,7 @@ def main():
                     packageStatus='editorial-review-candidate' if args.candidate else 'editorial-accepted')
     manifest['customLocales'] = [{'runtimeName': r['name'], 'displayName': r['nativeName'], 'guidHex': r['guidHex']}
                                  for r in locales]
+    manifest['textLimitations'] = [constraint['knownLimitation'] for constraint in constraints]
     assert manifest['customLocales'][:-1] == baseline['customLocales']
     if acceptance_ref is not None:
         manifest['editorialAcceptance'] = {'sha256': acceptance_ref['sha256'], 'reviewerModel': REVIEWER,
