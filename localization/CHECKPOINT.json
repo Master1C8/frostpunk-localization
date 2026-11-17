@@ -3141,7 +3141,7 @@
         "confirmedNativeDisplayUnits": 4,
         "totalDispositions": 23479
       },
-      "translatedReviewedUnits": 70,
+      "translatedReviewedUnits": 1303,
       "stages": {
         "scope": "passed",
         "probe": "needs-review",
@@ -3308,7 +3308,7 @@
         "reasoning_output_tokens": 1954,
         "total_tokens": 3033696
       },
-      "nextAction": "Continue the universal paired semantic audit at english.lang:66, Buildings/Chapel, against the frozen Thai review corpus. The last 629 LANG dispositions include four exact markers or controls and eleven post-authoring wording corrections. All 23475 LANG dispositions and four native display units are authored. The first semantic receipt covers 66 LANG units and four native fields. Keep its two proposals and the Steel terminology dependency candidate for one adjudicated correction batch. Independent dependency review requires current reviewer authorization. Final package and Thai runtime checks remain pending.",
+      "nextAction": "Continue the universal paired semantic audit with the complete DLC3 cinematic basket beginning at english.lang:1299. Use the pinned cinematic structure and its serialized entry, part and line order. The first three evidence receipts cover LANG 0 through 1298 and the four native display fields. Credits were reviewed across all 201 editable spans. Preserve proposed corrections for one adjudicated package, including the resource, Steel Wreckage and relic dependencies. Independent review and final font, package and runtime checks remain pending.",
       "ownerRenderingDecision": {
         "date": "2026-11-17",
         "scope": "Proceed with Thai text translation while rendering remains unverified. Launch authority and runtime acceptance remain pending."
@@ -14848,8 +14848,8 @@
           "scope": "Byte-identical rebuilds and round trips, exact ordered IDs and all protected syntax, reviewed glossary and roster hashes, all eleven source cases, verified native source and patches, and the pinned package font and license inputs. The final glyph set, package and runtime remain separate checks."
         },
         "totalRequiredUnits": 23479,
-        "semanticCoverageCredited": 70,
-        "semanticLangReviewed": 66,
+        "semanticCoverageCredited": 1303,
+        "semanticLangReviewed": 1299,
         "semanticNativeReviewed": 4,
         "mandatoryRegressionUnits": 4176,
         "reviewReceipts": [
@@ -14859,9 +14859,23 @@
             "langReviewed": 66,
             "nativeReviewed": 4,
             "regressionsReviewedInScope": 10
+          },
+          {
+            "path": "localization/locales/th/audit/semantic-20261117/002-buildings-credits-expeditions-and-abilities.json",
+            "sha256": "833d823a42b6170a5777540bb4c3bc2e52ce1599f58b1adbca87fc691e91a44b",
+            "langReviewed": 1170,
+            "nativeReviewed": 0,
+            "regressionsReviewedInScope": 164
+          },
+          {
+            "path": "localization/locales/th/audit/semantic-20261117/003-builders-ending-cinematics.json",
+            "sha256": "2a7d87b23a6318b1be6739a458163c57972f3f292d651803a6ca23dbfbc4de83",
+            "langReviewed": 63,
+            "nativeReviewed": 0,
+            "regressionsReviewedInScope": 63
           }
         ],
-        "findingsRecorded": 2,
+        "findingsRecorded": 48,
         "knownTermConsistencyCandidates": [
           {
             "glossaryId": "frostpunk-steel",
@@ -14875,8 +14889,44 @@
               "english.lang:21693"
             ],
             "reason": "The approved processed resource term is longer than the current standalone label at 21693. Review its variant-bearing consumers and distinguish it from iron ore or glossary-approved building names."
+          },
+          {
+            "glossaryId": "frostpunk-steel",
+            "sourceIds": [
+              "english.lang:192",
+              "english.lang:21693",
+              "english.lang:21695"
+            ],
+            "reason": "Bind the resource and the Steel Wreckage deposit to their real labels and distinguish processed Steel from iron ore and established building names."
+          },
+          {
+            "glossaryId": "frostpunk-relics",
+            "sourceIds": [
+              "english.lang:451",
+              "english.lang:521",
+              "english.lang:23420"
+            ],
+            "reason": "The same recoverable relic appears in expedition restrictions, its movement state and the World Map label."
           }
-        ]
+        ],
+        "measuredUsage": [
+          {
+            "phase": "Paired semantic audit of buildings through Builders ending cinematics",
+            "turnId": "01a1e867-bcb0-7bc0-a796-7952348972d8",
+            "provider": "openai",
+            "model": "gpt-6.1-sol",
+            "reasoning": "high",
+            "cutoff": "Last journal counter before checkpoint write. Commit and reporting tail excluded.",
+            "input_tokens": 12485930,
+            "cached_input_tokens": 12399104,
+            "output_tokens": 17015,
+            "reasoning_output_tokens": 6668,
+            "total_tokens": 12502945
+          }
+        ],
+        "mandatoryRegressionsReviewed": 237,
+        "creditEditableSpansReviewed": 201,
+        "creditSpanFindingsRecorded": 3
       }
     },
     "vi": {

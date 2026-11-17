@@ -1,0 +1,407 @@
+{
+  "schemaVersion": 1,
+  "locale": "th",
+  "reviewer": {
+    "provider": "openai",
+    "name": "gpt-6.1-sol",
+    "reasoning": "high"
+  },
+  "reviewKind": "Coordinator paired semantic audit, partial coverage",
+  "modelVerificationTurnId": "01a1e867-bcb0-7bc0-a796-7952348972d8",
+  "manifest": {
+    "path": "dist/th-semantic-preflight-20261117/manifest.json",
+    "sha256": "84db50d4d8a2d8e2382d89c0863443d6113c4316b1d11b7c79c1bdca72f54816"
+  },
+  "targetLangSha256": "db154be3ebec4c69eb8bc678fba6f48f35b227ab7583fbc7460d7e498a72a326",
+  "nativeDraftSha256": "c61951e6bf0392e2d27923e0d9026575692e49919479163a8dd762f8b7f94ba3",
+  "ranges": [
+    {
+      "first": 66,
+      "last": 329
+    },
+    {
+      "first": 330,
+      "last": 330
+    },
+    {
+      "first": 331,
+      "last": 623
+    },
+    {
+      "first": 624,
+      "last": 721
+    },
+    {
+      "first": 722,
+      "last": 918
+    },
+    {
+      "first": 919,
+      "last": 1033
+    },
+    {
+      "first": 1034,
+      "last": 1115
+    },
+    {
+      "first": 1116,
+      "last": 1235
+    }
+  ],
+  "nativeContexts": [],
+  "langReviewed": 1170,
+  "nativeReviewed": 0,
+  "regressionsReviewedInScope": 164,
+  "reviewedIdsSha256": "a16c4cfa21d658ecfb3781b8e6a64a158207976a9e0ff96d6b8b031c4d524d1b",
+  "reviewedPairedRowsSha256": "c91dea4177e7d199f86f1209cf3b56bff5b68f62be069b391501345fb4d6ea0e",
+  "findings": [
+    {
+      "id": "english.lang:69",
+      "reason": "Make the input quantity a count of Wood and keep the Coal output explicit around Count.",
+      "proposal": "ใช้ความร้อนสูงเผาไม้ให้เป็นถ่าน โดยใช้ไม้ได้สูงสุด 70 หน่วยต่อวันทำงานปกติ และผลิตถ่านหินได้ {Count} หน่วย",
+      "sourceUtf16Sha256": "c87977270744c248e02996f4ec7737090ccb03afd3955a76bd0f553f86253401",
+      "reviewedTargetUtf16Sha256": "3c845c40335789ea803285c8e7c4ef77dbc11b69deb02dc5b4ed0deaad87b36b"
+    },
+    {
+      "id": "english.lang:76",
+      "reason": "Royal describes a connection to the crown. The draft specifically says dynasty.",
+      "proposal": "จัตุรัสหลวง",
+      "sourceUtf16Sha256": "940a2cc9f1a394ff4111347af6518cef80bbc8b33d8bf2ecf4b5d42b4b857691",
+      "reviewedTargetUtf16Sha256": "043fb2009554ef5efe3e7147e95e8aa7862d100867f37f8417d7573c7a237969"
+    },
+    {
+      "id": "english.lang:179",
+      "reason": "Use the pinned frostbite label for the harvesting hazard.",
+      "proposal": "แท่งแหลมของคาร์บอนไดออกไซด์แข็ง การเก็บอาจทำให้บาดเจ็บจากความเย็นจัด",
+      "sourceUtf16Sha256": "5f09210e228591d4022184991b89511c87fa0a6ad6ec0388f89a71f3bd971da6",
+      "reviewedTargetUtf16Sha256": "e7bc8c5417c120391c47ca746e04c86e20dcd49375b0cc3e1b691e80b35a341e"
+    },
+    {
+      "id": "english.lang:185",
+      "reason": "The hunters track their prey from above. The draft reduces this to looking for prey and obscures what happens in the air.",
+      "proposal": "นักล่าที่ประจำอยู่ที่นี่ออกล่าทุกคืน พวกเขาออกนอกเมืองไปตามรอยเหยื่อจากทางอากาศ และหาอาหารดิบได้สูงสุด {Count} ต่อวัน",
+      "sourceUtf16Sha256": "0510f7d39f8e84d67b75a2730b8f1f1b50370d29139a2f95c978713cc9b3b2f3",
+      "reviewedTargetUtf16Sha256": "069a26d3480a6ea5d0881bd6963f7e2ea73faeaa044ea57ca3a5578255f7861f"
+    },
+    {
+      "id": "english.lang:212",
+      "reason": "The building offers warmth outside the heat zone. The source does not specify an open fire.",
+      "proposal": "เป็นที่ให้ผู้คนอบอุ่นร่างกายนอกเขตความร้อน",
+      "sourceUtf16Sha256": "4cd55b7f3e2fc5a62613283c00ff9fbc6269a2afa253a92f9b06a53150bb590f",
+      "reviewedTargetUtf16Sha256": "953e89f150d301263ddca1a74930ac8933b533bbedd71060f651d3a9bfa8154b"
+    },
+    {
+      "id": "english.lang:214",
+      "reason": "Distinguish the general hospital description from the Infirmary it is compared to. Otherwise the Thai makes a hospital slower than itself.",
+      "proposal": "สถานรักษาพยาบาลที่ผู้มีศรัทธาเป็นผู้ดูแล รักษาผู้ป่วยทั่วไปและผู้ป่วยหนักให้หายช้ากว่าโรงพยาบาลเล็กน้อย แต่ไม่ต้องใช้วิศวกร ช่วยเพิ่มความหวังให้ผู้ป่วยเล็กน้อย",
+      "sourceUtf16Sha256": "7834b2675eb9e615c48bcd33725d203d8f9fac1790b534608fa27353fd015d7c",
+      "reviewedTargetUtf16Sha256": "6fad49ab6b83db836892f0ce97b1b38c79c5a0d6d44e0c2a98664e0763562525"
+    },
+    {
+      "id": "english.lang:218",
+      "reason": "The dwelling protects its residents from the weather. The draft says it prevents the weather itself.",
+      "proposal": "บ้านแสนสบายสำหรับ 10 คน ให้ที่กำบังจากสภาพอากาศภายนอกได้ดี",
+      "sourceUtf16Sha256": "9d2d560cdb16ada3da0c3ecbaadaf0c9b7f75e2cee957e8a2951e13df8a1c258",
+      "reviewedTargetUtf16Sha256": "90c69a6e6e294907cc073b56d5379b3a5c2a182e7b7daf276c85e261c320693a"
+    },
+    {
+      "id": "english.lang:239",
+      "reason": "Increasing effort is the effect of hearing the speeches. The current description labels the people as becoming more diligent.",
+      "proposal": "หอกระจายเสียงปลุกใจเปิดคำปราศรัยสั้น ๆ ที่บันทึกไว้ล่วงหน้า เพื่อกระตุ้นให้คนในที่ทำงานใกล้ ๆ ทุ่มเทกับงานมากขึ้น จึงช่วยเพิ่มประสิทธิภาพในการทำงาน",
+      "sourceUtf16Sha256": "142e8e2863d9b36aeba2f678e3949336b6dbeb05902f06149ef16564cb20b0db",
+      "reviewedTargetUtf16Sha256": "05ecda72fc3c43240e08fe5e19a52d0f55168f9b776741d9909ac1c30ece7b12"
+    },
+    {
+      "id": "english.lang:245",
+      "reason": "Hardy refers to resilience in general. The draft limits it to tolerance of cold.",
+      "proposal": "ปลูกพืชที่ทนต่อสภาพแวดล้อมได้ดีไม่กี่ชนิดที่นี่ ให้อาหารดิบได้สูงสุด {Count} ต่อวัน",
+      "sourceUtf16Sha256": "04857e11aa8e98694306da388810e0fe90ac5c67fdce4992f27330b104ed298b",
+      "reviewedTargetUtf16Sha256": "e09df8ce5ed183529532092e92f39f2cada09d9356c929f7868e0d4bc85c5e1e"
+    },
+    {
+      "id": "english.lang:275",
+      "reason": "During the workday specifies the part of the day in which meals are served.",
+      "proposal": "เสิร์ฟอาหารร้อนในช่วงเวลาทำงานเพื่อช่วยให้ผู้คนทนความหนาวได้ดีขึ้น",
+      "sourceUtf16Sha256": "7e1c9213de79526d69415cfd8ccace137d3397ce54f4ed7d1fc8545b80759fb3",
+      "reviewedTargetUtf16Sha256": "9831add5a79095794335d576e21b06a983d7433fb6c650ca928d99d2e2e2897b"
+    },
+    {
+      "id": "english.lang:327",
+      "reason": "Make the dwelling the source of protection against the weather, with adequate rather than strong protection.",
+      "proposal": "ที่พักสำหรับ 10 คน ให้ที่กำบังจากสภาพอากาศภายนอกได้พอสมควร",
+      "sourceUtf16Sha256": "80a80232e5510f02198c0f5a2dc52ea375e2388e00a6f63c56cb0c814c7ac7d0",
+      "reviewedTargetUtf16Sha256": "2e5f8d34b2b69b1ec0e41ae74bf7694f08c69659a229184899ee697283387d02"
+    },
+    {
+      "id": "english.lang:338",
+      "reason": "Retain that the supply scattered in a crash. The draft only says an accident occurred, with no indication of an impact.",
+      "proposal": "ถ่านหินทั้งหมดที่เราสำรองไว้กระจัดกระจายจากการชนกระแทก เราต้องเร่งรวบรวมถ่านหินเพื่อจุดเครื่องกำเนิดความร้อนและให้มันทำงานตลอดคืน ไม่อย่างนั้นพวกเราหลายคนจะหนาวตาย\n\nจากนั้นต้องจัดหาที่พักและดูแลความต้องการพื้นฐาน ขอพระเจ้าช่วยเราด้วย...",
+      "sourceUtf16Sha256": "ad6afc5cb28d4026dedf49af0ef855be0dc610765cd262800cbbf036ce0c4ecf",
+      "reviewedTargetUtf16Sha256": "0efd6dcb6c4d34f8257429fe161a0f0cafb4cc6a4e0eb5f20f6ef3693699e912"
+    },
+    {
+      "id": "english.lang:347",
+      "reason": "The final count covers sick and injured people as categories. The current Thai can be read as counting only people with both conditions.",
+      "proposal": "[NOT USED] จบแล้ว ขอบคุณพระเจ้า\n\nอาคารเสียหาย: {DamagedBuildings}\nอาคารถูกทำลาย: {DestroyedBuildings}\nพลเมืองเสียชีวิต: {KilledCitizens}\nพลเมืองที่ป่วยหรือบาดเจ็บ: {IllCitizens} ",
+      "sourceUtf16Sha256": "73a3fb509f4d518985660870af3aaa7304c31de5a857ba54c09574898b0f3a44",
+      "reviewedTargetUtf16Sha256": "5229086edf3571210745edb0bc66685a4a33eb6ee6222c5475a2ad32a44ccd4c"
+    },
+    {
+      "id": "english.lang:409",
+      "reason": "The missing-active-building error requires a functioning building. Use precise active wording distinct from the Generator capability exception.",
+      "proposal": "ต้องมีอาคาร {BuildingName} ที่ทำงานอยู่",
+      "sourceUtf16Sha256": "4eb6ff1309a1cac7e97132427f513fa59347953df4d2e9853a268b55c6f59924",
+      "reviewedTargetUtf16Sha256": "70e480fb31bab293498feb4a1f33634f1c4ecdc68bf556964485951c500cd390"
+    },
+    {
+      "id": "english.lang:410",
+      "reason": "The building must be working, rather than only capable of operation.",
+      "proposal": "ต้องมีอาคารประเภท {CategoryName} ที่ทำงานอยู่",
+      "sourceUtf16Sha256": "5677981230a30e075b89378f4b64f95838ebd2262d980a7d6b320ac90cf020d4",
+      "reviewedTargetUtf16Sha256": "e07e1490e2d1ba1e2c139436f695683451d67640df3c656971efff5959c1b806"
+    },
+    {
+      "id": "english.lang:411",
+      "reason": "The required count applies to working buildings.",
+      "proposal": "ต้องมี {BuildingName} ที่ทำงานอยู่ {Count} แห่ง",
+      "sourceUtf16Sha256": "2ef6f7393f19bbd56ed2c3b5edb9edd99a52fa4f4a2f2e505e394ed1d7970ecb",
+      "reviewedTargetUtf16Sha256": "8c873636ae3a2a6ac3b84c5064f19823c37876333fe0cdae9426f6fa3b254eed"
+    },
+    {
+      "id": "english.lang:412",
+      "reason": "The required count applies to working buildings of this category.",
+      "proposal": "ต้องมีอาคารประเภท {CategoryName} ที่ทำงานอยู่ {Count} แห่ง",
+      "sourceUtf16Sha256": "678109e71aba0beae4c9f820ce862d5d2d32904fd2314398f10bb7fb6f5c9560",
+      "reviewedTargetUtf16Sha256": "e382ab8269ccec73fa886c090f1a0bff228ed4dc67dca5c58879aa848ba7ce71"
+    },
+    {
+      "id": "english.lang:413",
+      "reason": "Keep the displayed functioning requirement for the counted buildings, despite the abbreviated key.",
+      "proposal": "ต้องมีอาคาร {BuildingName} ที่ทำงานอยู่ {Count} แห่ง",
+      "sourceUtf16Sha256": "67c51f0c97df8216728c7d1f7cd294387996207aa7632b591bfe8f72d12c7a6c",
+      "reviewedTargetUtf16Sha256": "b2fd56d976d43689267ecf4bd3363b531b0f6f4196b7dda4d0154ce10b333f61"
+    },
+    {
+      "id": "english.lang:425",
+      "reason": "Construction would physically block the placement slot. The current verb commonly means covering or obscuring it from view.",
+      "proposal": "การสร้างอาคารตรงนี้จะขวางพื้นที่สำหรับสิ่งปลูกสร้างสำคัญ",
+      "sourceUtf16Sha256": "d70c221540382ccddcc8766a535acc8d38c1c087791cfb2b6d52963c3ee5c687",
+      "reviewedTargetUtf16Sha256": "b928e30bc14a323d8fca3cb472ef5f738ebf8b18280418396652e8fb15d9e4e1"
+    },
+    {
+      "id": "english.lang:451",
+      "reason": "The restriction concerns the named relic resource. Use the pinned term linked to the relic map and archive surfaces.",
+      "proposal": "หน่วยสำรวจกำลังขนย้ายวัตถุหลงเหลือ ตอนนี้ออกคำสั่งอื่นให้พวกเขาไม่ได้",
+      "sourceUtf16Sha256": "53eb148fc5951469187df683632af0576866ecade82c57952ed1b2986e841f9b",
+      "reviewedTargetUtf16Sha256": "3d9cc2e4891b828d940618e99b464d27339e68ba9bd2609225ce41679a383e20"
+    },
+    {
+      "id": "english.lang:521",
+      "reason": "Use the same pinned relic name in the matching expedition state.",
+      "proposal": "กำลังขนวัตถุหลงเหลือกลับเมือง",
+      "sourceUtf16Sha256": "d332bdc90fff6a76ae40794ad3df6fadab34592bb605861e46840c8b0bff1ed8",
+      "reviewedTargetUtf16Sha256": "224228e750f74d4ca10602cf8c0921ddb72d7ef61310ec2c48c1020361750a6e"
+    },
+    {
+      "id": "english.lang:535",
+      "reason": "An unknown site may lack more than a name. Preserve the unexplored/unknown distinction in the label.",
+      "proposal": "สถานที่ที่ไม่รู้จัก",
+      "sourceUtf16Sha256": "ad76778df8b5fac35043fd61d27b9d523131b9dd6761710c2426a56d87f53ec4",
+      "reviewedTargetUtf16Sha256": "aac830df005d27a77ed0b4f3933e1e29be1159d877aed1cf960831f48af6bfd9"
+    },
+    {
+      "id": "english.lang:585",
+      "reason": "An expedition journal entry is not necessarily a daily log.",
+      "proposal": "รายการบันทึก",
+      "sourceUtf16Sha256": "ff56ff776b0026a782217a52edba3ea9fd4868edf64da47c213aad057d8967d4",
+      "reviewedTargetUtf16Sha256": "d878cb546a175bd6efa0e48e4c476fe135a981a2b09e58e7da5397c5edbd4856"
+    },
+    {
+      "id": "english.lang:595",
+      "reason": "Match the unknown-site label at 535 and avoid interpreting unknown as merely unnamed.",
+      "proposal": "สถานที่ที่ไม่รู้จัก",
+      "sourceUtf16Sha256": "5cf5febd7d4313dc5ce84d5400907ec4f1e8dc471a40a2fc3283a70862d85471",
+      "reviewedTargetUtf16Sha256": "aac830df005d27a77ed0b4f3933e1e29be1159d877aed1cf960831f48af6bfd9"
+    },
+    {
+      "id": "english.lang:601",
+      "reason": "Shipments include nonfood cargo. Keep the storage-full state applicable to any shipment.",
+      "proposal": "หยุดการจัดส่งแล้ว เพราะพื้นที่เก็บเต็ม",
+      "sourceUtf16Sha256": "5ce6584a64b5c20d666079933582b2ec19002d3e5def16e4033c2870e1215efd",
+      "reviewedTargetUtf16Sha256": "46dce70e4c94879c505a265d6c4b0c7b300a984dae0dd8a341861a032350d75a"
+    },
+    {
+      "id": "english.lang:724",
+      "reason": "The sermon is both long and ceremonial. The current Thai puts the length on a vaguely long rite instead of on the sermon.",
+      "proposal": "จะมีการเทศน์ประกอบพิธีเป็นเวลานานที่วิหาร\n|#color=4ac5e8|\nความหวังจะเพิ่มขึ้น\nความไม่พอใจจะลดลง",
+      "sourceUtf16Sha256": "9ed0302e49495bbebda707dd0f5b8d73b1e0a6e895e626f862faa8dc7e47d1d8",
+      "reviewedTargetUtf16Sha256": "f86a8dc7f573a7420edb0efec64f68ecdc504492c5c1e6c661b1241c09adf3fd"
+    },
+    {
+      "id": "english.lang:726",
+      "reason": "Keep the extended ceremonial sermon and the specific Londoners effect in its corresponding variant.",
+      "proposal": "จะมีการเทศน์ประกอบพิธีเป็นเวลานานที่วิหาร\n|#color=4ac5e8|\nความหวังจะเพิ่มขึ้น ชาวลอนดอนบางคนอาจกลับตัว",
+      "sourceUtf16Sha256": "371d2c1f1308551a42ed4e847f0976e5a2ee58ebd3e670843d2bf43b4b1e8c1a",
+      "reviewedTargetUtf16Sha256": "2afa0365e75bbf4db8b42e509a81297a5021ae9a7078ecad464ad533dcdeb536"
+    },
+    {
+      "id": "english.lang:734",
+      "reason": "The phrase denotes a worship service held in the evening. The shortened noun phrase reads as a cold rite.",
+      "proposal": "จะมีพิธีช่วงเย็นในสถานที่สักการะ ผู้คนจะมารวมตัวพูดคุยและสวดมนต์ จะแจกอาหารแก่ผู้เข้าร่วม\n|#color=4ac5e8|\nความหวังจะเพิ่มขึ้น\nความไม่พอใจจะลดลงเล็กน้อย",
+      "sourceUtf16Sha256": "89805c75692e8fdec385ae9b44f74c2fefba15423276bfb72b0920b0fa84c927",
+      "reviewedTargetUtf16Sha256": "eeacc8cd8294c58716493df689c1d51b09fd989ea120064bd183e616f4a830f0"
+    },
+    {
+      "id": "english.lang:736",
+      "reason": "Retain the time of the service and the distinct Londoners consequence in this variant.",
+      "proposal": "จะมีพิธีช่วงเย็นในสถานที่สักการะ ผู้คนจะมารวมตัวสนทนาและสวดมนต์ จะแจกอาหารแก่ผู้เข้าร่วม\n|#color=4ac5e8|\nความหวังจะเพิ่มขึ้น\nชาวลอนดอนบางคนอาจกลับตัว",
+      "sourceUtf16Sha256": "52fba40a730f00ce19f40cd7afeb5b2091391cef6cc64a85a53533452afd12bf",
+      "reviewedTargetUtf16Sha256": "c4057c6b560e0f5fce5fe119e691f43633a5f51a791f6902fc90c1689c6395d2"
+    },
+    {
+      "id": "english.lang:815",
+      "reason": "Make it explicit that the worship service is held in the evening, consistent with the same service phrase.",
+      "proposal": "พิธีช่วงเย็น",
+      "sourceUtf16Sha256": "7d64230a0baaff11675152df30a6f19ddf6fde855ec8aaf3427bd7fc470e0151",
+      "reviewedTargetUtf16Sha256": "59abefd1b9748729dfcfda3c32576d44bb5e1eab5e289636185d3a972853cbe5"
+    },
+    {
+      "id": "english.lang:882",
+      "reason": "The description offers a request for either people or resources. The current label implies both must be requested together.",
+      "proposal": "ขอการสนับสนุน",
+      "sourceUtf16Sha256": "adde7d7571d86a670a314ec71083c8311f9a85493dc2d71ee56e1a8b33050092",
+      "reviewedTargetUtf16Sha256": "eb064dd689d4eded0595810987affa210d5e318a11ac14e414993b23d9a66c45"
+    },
+    {
+      "id": "english.lang:960",
+      "reason": "The vandalism is done by the Londoners. The current wording assigns the damaged belongings to the Londoners instead.",
+      "proposal": "× ชาวลอนดอนทำให้ทรัพย์สินเสียหาย",
+      "sourceUtf16Sha256": "f9d87378b45608d2db01911bc5805db50361463027ae7211b2deeb942023b2c3",
+      "reviewedTargetUtf16Sha256": "b5d393d5be24f04d3587a68394e77a07c85fa65ebb580ff2d873ff205bd1735b"
+    },
+    {
+      "id": "english.lang:961",
+      "reason": "Preserve Londoners as the agents in this duplicate change reason.",
+      "proposal": "× ชาวลอนดอนทำให้ทรัพย์สินเสียหาย",
+      "sourceUtf16Sha256": "f9d87378b45608d2db01911bc5805db50361463027ae7211b2deeb942023b2c3",
+      "reviewedTargetUtf16Sha256": "b5d393d5be24f04d3587a68394e77a07c85fa65ebb580ff2d873ff205bd1735b"
+    },
+    {
+      "id": "english.lang:962",
+      "reason": "Preserve Londoners as the agents in this duplicate change reason.",
+      "proposal": "× ชาวลอนดอนทำให้ทรัพย์สินเสียหาย",
+      "sourceUtf16Sha256": "f9d87378b45608d2db01911bc5805db50361463027ae7211b2deeb942023b2c3",
+      "reviewedTargetUtf16Sha256": "b5d393d5be24f04d3587a68394e77a07c85fa65ebb580ff2d873ff205bd1735b"
+    },
+    {
+      "id": "english.lang:1055",
+      "reason": "This locomotion status means going for disassembly. It does not establish that the automaton is going to wait there.",
+      "proposal": "กำลังไปให้ถอดชิ้นส่วน",
+      "sourceUtf16Sha256": "2644a8ef6b03a7def22ac7dc65d0413ea855cfec84fd84a83f9db36884cbc057",
+      "reviewedTargetUtf16Sha256": "d7a97ae1a110d344c2c9e09ceb8b507153fe603f08e7254229b9b06ea30492b3"
+    },
+    {
+      "id": "english.lang:1076",
+      "reason": "The person mourns the dead. The current verb phrase can read as crying together with the corpse.",
+      "proposal": "กำลังร่ำไห้ให้ผู้ตาย",
+      "sourceUtf16Sha256": "6da34d982d93939e68862dcb3bd0688f52328bdf8775cc6cad32cd55b4bace6b",
+      "reviewedTargetUtf16Sha256": "e2b377d3b5a74154bc144c5995c1353def24129a1108613645bc14be0653b74c"
+    },
+    {
+      "id": "english.lang:1113",
+      "reason": "The fight is being started, rather than merely sought or imagined.",
+      "proposal": "กำลังเริ่มทะเลาะวิวาท",
+      "sourceUtf16Sha256": "1918d4d6bd4f4194a9e7154006a217cd02c8b55dc5b3be210104fc1cb1506da2",
+      "reviewedTargetUtf16Sha256": "526e9c136980e98c70f6d96a99696c1594544dc031d928ce68ea6856d59fa5a0"
+    },
+    {
+      "id": "english.lang:1201",
+      "reason": "Recovery from the Army Warehouse does not establish excavation. Use a warehouse retrieval verb for both materials.",
+      "proposal": "คนงานจะเก็บกู้ทั้งเหล็กกล้าและแกนไอน้ำ",
+      "sourceUtf16Sha256": "8eae0299266386609a13d8effdddca8098280ed3efcd69879f709ef93a57f0db",
+      "reviewedTargetUtf16Sha256": "034f6039644c9ff63ed73a00568563da108543bf168033be77340b7c324accb0"
+    },
+    {
+      "id": "english.lang:1204",
+      "reason": "No digging method is established for recovering the Steam Cores in this warehouse.",
+      "proposal": "คนงานจะเก็บกู้แกนไอน้ำ",
+      "sourceUtf16Sha256": "23b34a338c076459b8a455fa5819c72d1d058aadeb093ad91f17e5a83b9f1ed4",
+      "reviewedTargetUtf16Sha256": "ace81009befd0a7f92524bc1d92828169ac88d84934ac767181002c2ba2f1ce8"
+    },
+    {
+      "id": "english.lang:1207",
+      "reason": "Bind the upgraded warehouse blueprint to the same recovery action.",
+      "proposal": "คนงานจะเก็บกู้แกนไอน้ำ",
+      "sourceUtf16Sha256": "23b34a338c076459b8a455fa5819c72d1d058aadeb093ad91f17e5a83b9f1ed4",
+      "reviewedTargetUtf16Sha256": "ace81009befd0a7f92524bc1d92828169ac88d84934ac767181002c2ba2f1ce8"
+    },
+    {
+      "id": "english.lang:1210",
+      "reason": "Keep processed Steel distinct from ore, and avoid introducing a digging method in the warehouse.",
+      "proposal": "คนงานจะเก็บกู้เหล็กกล้า",
+      "sourceUtf16Sha256": "716e4517e5b7595e364f8c6a9c1e0725ebb11c80f14ed3d77c724272d87b962a",
+      "reviewedTargetUtf16Sha256": "88348603f1bfebead88190336dad79b55c46d45fb56a99c6a84cb24885f9ae38"
+    }
+  ],
+  "credits": {
+    "headingsPath": "localization/locales/th/credits/headings.json",
+    "headingsSha256": "847532efa38581b496a40348895f2e24051c67643d903e4bce041d57b89c7572",
+    "contractSha256": "1de01b6345f8f1c6533b02e6bbb731d8df49087b0f9441ecfa372636a377ca2f",
+    "reviewedEditableSpans": 201,
+    "protectedSourceLines": 1277,
+    "spanFindings": [
+      {
+        "id": "english.lang:330/line:612/span:0",
+        "parentId": "english.lang:330",
+        "source": "CINEMATIC & 3D ARTIST",
+        "reviewedTarget": "ศิลปินสร้างฉากภาพยนตร์และงาน 3 มิติ",
+        "reason": "Cinematic here concerns the game's cinematic sequences. The current term reads as scene creation for a film rather than in-game cinematics.",
+        "proposal": "ศิลปินด้านคัตซีนและงาน 3 มิติ"
+      },
+      {
+        "id": "english.lang:330/line:940/span:0",
+        "parentId": "english.lang:330",
+        "source": "CINEMATIC ARTIST",
+        "reviewedTarget": "ศิลปินสร้างฉากภาพยนตร์",
+        "reason": "The role refers to the game's cinematic sequences and should match the cinematic and 3D role.",
+        "proposal": "ศิลปินสร้างฉากคัตซีน"
+      },
+      {
+        "id": "english.lang:330/line:970/span:0",
+        "parentId": "english.lang:330",
+        "source": "SENIOR UI ARTIST",
+        "reviewedTarget": "ศิลปินส่วนติดต่อผู้ใช้อาวุโส",
+        "reason": "The modifier Senior applies to the artist. Its current position can attach it to the UI user.",
+        "proposal": "ศิลปินอาวุโสด้านส่วนติดต่อผู้ใช้"
+      }
+    ]
+  },
+  "dependencyCandidates": [
+    {
+      "glossaryId": "frostpunk-steel",
+      "sourceIds": [
+        "english.lang:192",
+        "english.lang:21693",
+        "english.lang:21695"
+      ],
+      "reason": "Bind the resource and the Steel Wreckage deposit to their real labels and distinguish processed Steel from iron ore and established building names."
+    },
+    {
+      "glossaryId": "frostpunk-relics",
+      "sourceIds": [
+        "english.lang:451",
+        "english.lang:521",
+        "english.lang:23420"
+      ],
+      "reason": "The same recoverable relic appears in expedition restrictions, its movement state and the World Map label."
+    }
+  ],
+  "reviewContext": [
+    "The 201 editable credit spans were read in contract order. Full reconstructed credits matched the compiled field, with names, legal notices, styles, padding and protected characters preserved. The span findings are proposed against authored headings only.",
+    "The exact day-month-year token layouts were read together with all 24 month names. Gregorian or locale-specific calendar conversion in game was outside this semantic pass.",
+    "The legacy Selfless Sacrifice display name at 872 intentionally describes a safety gain. Its paired on/off descriptions separately preserve the inverse effect stated in the original.",
+    "Checked the Generator capability status at 1020 without equating it to active operation. Generic working-building requirements at 409-413 have separate wording.",
+    "Context-only reads beyond the credited ranges establish resource-label and relic links. Their full scenes remain scheduled for review."
+  ],
+  "boundary": "All listed pairs were read once. The proposed rows passed an in-memory structural check and remain unapplied until complete audit adjudication."
+}
