@@ -1,0 +1,551 @@
+{
+  "schemaVersion": 1,
+  "locale": "th",
+  "reviewer": {
+    "provider": "openai",
+    "name": "gpt-6.1-sol",
+    "reasoning": "high"
+  },
+  "reviewKind": "Coordinator paired semantic audit, partial coverage",
+  "modelVerificationTurnId": "01a1e929-d246-77e2-89bc-7c7c138ca186",
+  "manifest": {
+    "path": "dist/th-semantic-preflight-20261117/manifest.json",
+    "sha256": "84db50d4d8a2d8e2382d89c0863443d6113c4316b1d11b7c79c1bdca72f54816"
+  },
+  "targetLangSha256": "db154be3ebec4c69eb8bc678fba6f48f35b227ab7583fbc7460d7e498a72a326",
+  "nativeDraftSha256": "c61951e6bf0392e2d27923e0d9026575692e49919479163a8dd762f8b7f94ba3",
+  "ranges": [
+    {
+      "first": 23221,
+      "last": 23474
+    }
+  ],
+  "nativeContexts": [],
+  "langReviewed": 254,
+  "nativeReviewed": 0,
+  "reviewedIdsSha256": "4da9607abc671d0983fcd9eafe8d9e767ee556039411c28b951974b58cb991b9",
+  "reviewedPairedRowsSha256": "695626ec1370f0d908e26ff5d9ed877f99c660ccc0d72175cf76d5a47ca364d1",
+  "regressionsReviewedInScope": 246,
+  "findings": [
+    {
+      "id": "english.lang:23232",
+      "reason": "Keep the Coal extraction category broad rather than limiting the empty state to mining.",
+      "proposal": "ขณะนี้ไม่มีการสกัดถ่านหินในเมือง",
+      "sourceUtf16Sha256": "09ce17062083cc3e6b2c96c3f67d85d04c55003e594cb4df768a897fd25517a7",
+      "reviewedTargetUtf16Sha256": "53dad6e3d2ea646da5d4b36765835cd155161268481d240554567d3dbbd76c17"
+    },
+    {
+      "id": "english.lang:23235",
+      "reason": "Use the operating-facility sense in the city health section.",
+      "proposal": "ไม่มีสถานรักษาพยาบาลที่เปิดทำการอยู่ในเมือง",
+      "sourceUtf16Sha256": "28a29b8c7cfa49cef9cb26f998439f9aab1ced20f444fb969365b841b6a1fe78",
+      "reviewedTargetUtf16Sha256": "ac204522d9e50de27ce255ff845a23c7fab8c1208292e733fa8de0e457f0f56b"
+    },
+    {
+      "id": "english.lang:23242",
+      "reason": "Use the generic workplace headcount context in this empty table rather than the named Worker class.",
+      "proposal": "ไม่มีคนทำงาน",
+      "sourceUtf16Sha256": "0ba353a5801868f4a16d7ff8223584c4fc0db532a3305ee172cd7db7e34d16a8",
+      "reviewedTargetUtf16Sha256": "b4d1029b929171821bb6ec4258fae8c8af7d40aab18773746d5003b822e9f6d8"
+    },
+    {
+      "id": "english.lang:23274",
+      "reason": "Keep this as a prioritised construction site without asserting there can only be one first place.",
+      "proposal": "กำหนดให้งานก่อสร้างนี้มีลำดับความสำคัญสูง...",
+      "sourceUtf16Sha256": "53483af428e63badb8b0a5204c3881f6201010507f6d54c5ce54edbcc8961eea",
+      "reviewedTargetUtf16Sha256": "6bd6005d8dc7f8ed5d6ca2bd363e352e415029ea02aaeee7ecd22e557b5bd609"
+    },
+    {
+      "id": "english.lang:23317",
+      "reason": "Keep the availability status without implying that available staff were previously exhausted.",
+      "proposal": "ไม่มีคนพร้อมเข้าทำงาน",
+      "sourceUtf16Sha256": "4a7a71bf9fac4cffd795e39f5d9579a958a01c76c61d2222344278c20db363a2",
+      "reviewedTargetUtf16Sha256": "70539d3b9425d01f267a0f47531aede87dc9258b3ee14fdb65ae7afd21c5fa07"
+    },
+    {
+      "id": "english.lang:23319",
+      "reason": "Use an idiomatic statement of workforce capacity at all workplaces.",
+      "proposal": "ทุกที่ทำงานมีคนเต็มแล้ว",
+      "sourceUtf16Sha256": "e190a5aeb1b140a06ba63adfdcf2985c0ef2259161958d533fc9941afa52791d",
+      "reviewedTargetUtf16Sha256": "788477e70ccb0808e8df8d155f99103d12ed4775c14900a2c925f05a08292ed2"
+    },
+    {
+      "id": "english.lang:23320",
+      "reason": "Preserve readiness and being on site without specifying a rendezvous.",
+      "proposal": "นักล่าจะรวบรวมเสบียงและออกเดินทาง\nเมื่อทุกคนพร้อมและอยู่ในพื้นที่แล้ว",
+      "sourceUtf16Sha256": "d1dccc3f6433a5008756195d34c7ce04f67bc66d866f809b0943ce0276e11b18",
+      "reviewedTargetUtf16Sha256": "759684a09627b2183f47754ffabe0f25fa860b245d2eb1fe7788a4aa3608c5f2"
+    },
+    {
+      "id": "english.lang:23340",
+      "reason": "Preserve readiness and being on site without specifying a rendezvous.",
+      "proposal": "ส่งคนที่พร้อมและอยู่ในพื้นที่แล้ว",
+      "sourceUtf16Sha256": "56f9bdd48026425ef715ad2d88e877c4be7fc9a8e773a74ab7d2254ae3aad664",
+      "reviewedTargetUtf16Sha256": "6aec8a4f1d7d077558e01f292220d74086401e8ecbb804d053038149fa8a562e"
+    },
+    {
+      "id": "english.lang:23381",
+      "reason": "Keep seeing to personal needs during regular free time.",
+      "proposal": "คนที่ทำงานกะปกติมีเวลาว่างจัดการสิ่งจำเป็นของตัวเอง",
+      "sourceUtf16Sha256": "762d2e95a23b44da69e3625eac2ed3664d04d79b322cba3b25d296bf325f7115",
+      "reviewedTargetUtf16Sha256": "3304f4f44f860993f3f7b1b9057f65bb330302f4e441b950c43e0c6931ad2c8d"
+    },
+    {
+      "id": "english.lang:23387",
+      "reason": "Keep shorter work hours and the purpose of the extra free time distinct.",
+      "proposal": "ผู้คนจะทำงานน้อยชั่วโมงลงและมีเวลาว่างจัดการสิ่งจำเป็นของตัวเอง",
+      "sourceUtf16Sha256": "771ad55d778bdf564ad4af4d7b863976fb422d584d8e243c547bd49b0d161ac7",
+      "reviewedTargetUtf16Sha256": "ec2c1f556048df007ea673afcf9ff0fa36c6d211e390f6ad2335047b8cbe655c"
+    },
+    {
+      "id": "english.lang:23434",
+      "reason": "Make the conditional search reward heading idiomatic without asserting discovery.",
+      "proposal": "สำรวจแล้วอาจพบ:",
+      "sourceUtf16Sha256": "5cda0d874b8c787ed51b2725c95b5882a18578ef7c5299dcdd2cccbfecbadc55",
+      "reviewedTargetUtf16Sha256": "d8eea081656a4f7a322e95f004beff189f88cd9c53364701907866cdff556b78"
+    }
+  ],
+  "completeGroups": [
+    {
+      "prefix": "UI/Tables/Building",
+      "records": 1,
+      "orderedIdsSha256": "579466e740aa759107adf5d84193e6d1bf3ce9dc4288cbf79f33efabfeb9452a"
+    },
+    {
+      "prefix": "UI/Tables/CitizenActivity",
+      "records": 1,
+      "orderedIdsSha256": "6a13ec7e252a7768d8e25290838d1e33cccf24fa7d52a2996f8979245e78053d"
+    },
+    {
+      "prefix": "UI/Tables/CitizenName",
+      "records": 1,
+      "orderedIdsSha256": "19e6c632e99b83ca01e932f837510076839b5ab98048052680983c6f1fd0cc1a"
+    },
+    {
+      "prefix": "UI/Tables/CitizenSocialClass",
+      "records": 1,
+      "orderedIdsSha256": "5847469e63641cc6acdcc60e9ef21c2d93a6be6eab893856df13d148c5f62e78"
+    },
+    {
+      "prefix": "UI/Tables/CitizenStatus",
+      "records": 1,
+      "orderedIdsSha256": "14581a9d8efa08fb59254835adfec1908bc92fbabd270f01b04f47545fc7d601"
+    },
+    {
+      "prefix": "UI/Tables/ConvictTableTag",
+      "records": 1,
+      "orderedIdsSha256": "e3ec68f47e741a629cbcecd192d89c54c234581c64750b8eebc43bc7523602fe"
+    },
+    {
+      "prefix": "UI/Tables/EfficiencyTableTag",
+      "records": 1,
+      "orderedIdsSha256": "45433f91ad740588d587f0609d6726de4990beb2d509bb005607f98a0dc6bea7"
+    },
+    {
+      "prefix": "UI/Tables/EmptyTablesDescription",
+      "records": 16,
+      "orderedIdsSha256": "17772533ec6c59c47439ab59f75b36bbec7f9f7e7a452f53159f3cf1f74b6b92"
+    },
+    {
+      "prefix": "UI/Tables/GravesDescription",
+      "records": 1,
+      "orderedIdsSha256": "80bb3238232b3290dc509a2b463a820b08ef8a164c6916dccaa4a47ab78b057e"
+    },
+    {
+      "prefix": "UI/Tables/RecoveryTime",
+      "records": 1,
+      "orderedIdsSha256": "cf20756f9c83e291b50864a0e4c8d1b2a315a21998ab2ed051cb0188ad128f4f"
+    },
+    {
+      "prefix": "UI/Tables/ReleaseTime",
+      "records": 1,
+      "orderedIdsSha256": "62ce3038f99e107fc56d82c00e05f31cc160d3635f42bd00cbeadc72f8266d38"
+    },
+    {
+      "prefix": "UI/Tables/ResourceAmount",
+      "records": 1,
+      "orderedIdsSha256": "ec44108cdadc12baa4f0900c70ba110f8c9cbc0a52f9c7a7d90443759f62cfc2"
+    },
+    {
+      "prefix": "UI/Tables/ResourceType",
+      "records": 1,
+      "orderedIdsSha256": "57855c1a8dc4aec3c430ce9da9cb3924b6c28d82bbc783cb131d72c01cf4ace1"
+    },
+    {
+      "prefix": "UI/Tables/Spectators",
+      "records": 1,
+      "orderedIdsSha256": "38cb0a38367de01372d47104ef94035916eb41d094eefe904711c9069d41ae19"
+    },
+    {
+      "prefix": "UI/Tables/VisitorName",
+      "records": 1,
+      "orderedIdsSha256": "a622617ae9699e06c223c94bc82dba5814ac44044c91d4ec75aa93806291cfb3"
+    },
+    {
+      "prefix": "UI/Tables/VisitorsTag",
+      "records": 1,
+      "orderedIdsSha256": "5234b09eb31a3cdc4715ccc17b5a45057ff1fd2950dfa19fdd22d879e0d1aaa0"
+    },
+    {
+      "prefix": "UI/Tables/Workforce",
+      "records": 1,
+      "orderedIdsSha256": "917a43cb9763df9a9c9c56f55f1a6b375cc743842883ffeaf4e5b9db7ec540b8"
+    },
+    {
+      "prefix": "UI/Tables/Worshippers",
+      "records": 1,
+      "orderedIdsSha256": "46897220ee7a9dca56f1b5ecd87b36b843240b95233b5174acbcde0e148fce88"
+    },
+    {
+      "prefix": "UI/Tooltips/Buildings",
+      "records": 16,
+      "orderedIdsSha256": "7af2fb6ef04647393dc4d93a776d74f665c1e950c412726b2c7b1e45b476d508"
+    },
+    {
+      "prefix": "UI/Tooltips/CitizenTable",
+      "records": 4,
+      "orderedIdsSha256": "2efe8b2ca063970755ef51442990c2d868d1b54441c19ea570d8a76dadf51ee1"
+    },
+    {
+      "prefix": "UI/Tooltips/Construction",
+      "records": 1,
+      "orderedIdsSha256": "873280140835aaceba40144db4aa8fb77befaac64fb85d1ce4e9924e983cec4d"
+    },
+    {
+      "prefix": "UI/Tooltips/ConvictsEfficency",
+      "records": 1,
+      "orderedIdsSha256": "cc3373788109e32a7615d14d7192b4db84caf25d9b3de687d03552a29377fe6c"
+    },
+    {
+      "prefix": "UI/Tooltips/Difficulty",
+      "records": 24,
+      "orderedIdsSha256": "40555b00a774440d1b198b349712d76a5f9671a76da62e02f451c5566c395eb1"
+    },
+    {
+      "prefix": "UI/Tooltips/Discontent",
+      "records": 6,
+      "orderedIdsSha256": "c5b335e2ccb82d553a57b9133aa536212d50683be198f3581b506fa19be7817b"
+    },
+    {
+      "prefix": "UI/Tooltips/Efficency",
+      "records": 10,
+      "orderedIdsSha256": "f6743350baef77e67cad612b9d7eb018c57dd27645404b36c8907eb7bec9b546"
+    },
+    {
+      "prefix": "UI/Tooltips/Employment",
+      "records": 4,
+      "orderedIdsSha256": "c4fb15485aac5ec07f8ed55847e1e7e79e68a6e0cb96d43073f0730765488859"
+    },
+    {
+      "prefix": "UI/Tooltips/Expedition",
+      "records": 23,
+      "orderedIdsSha256": "8bde4739f1511f78e02dcd548a567a545c1163c4b0e8194c28e9e95fe06f8bff"
+    },
+    {
+      "prefix": "UI/Tooltips/ForeCasting",
+      "records": 1,
+      "orderedIdsSha256": "400ffe00fc8e19cfd8e74c5d748f92c39aba8a89427e73ba917b19b3d4ed223d"
+    },
+    {
+      "prefix": "UI/Tooltips/GeneratorRepairCenter",
+      "records": 2,
+      "orderedIdsSha256": "a555b1c36158fb7fd061e43f0135fa5cfbc3fd3a2997e66ff172fe80b020078d"
+    },
+    {
+      "prefix": "UI/Tooltips/Hope",
+      "records": 2,
+      "orderedIdsSha256": "3a9e680b40015cf3f0751e7dd3725d35da55e8333bbaf4fcfe6a081938e883db"
+    },
+    {
+      "prefix": "UI/Tooltips/Improvements",
+      "records": 1,
+      "orderedIdsSha256": "5e20c57b88aee9015979adc1af7b3eabbbd369a2ec3d975d6fba351dbf222921"
+    },
+    {
+      "prefix": "UI/Tooltips/Intro",
+      "records": 2,
+      "orderedIdsSha256": "1e76ddfba3c7f0169e96f999ea272306e4c605a0d6bfe5e02f60aa5f97449aca"
+    },
+    {
+      "prefix": "UI/Tooltips/LastMinute",
+      "records": 19,
+      "orderedIdsSha256": "d5850373ffe0c63e13f04624f8f6bfdbccea5749765323598b215e8d522f5b5a"
+    },
+    {
+      "prefix": "UI/Tooltips/MainScreenButtons",
+      "records": 4,
+      "orderedIdsSha256": "9a1bfbcbababc200067ea554bb2e2ff595f7049199b5c15129f6c25237bd8d04"
+    },
+    {
+      "prefix": "UI/Tooltips/NamingTheCity",
+      "records": 1,
+      "orderedIdsSha256": "9362d35304a60cff236a74ffda82ed1f9ef28f32d3ba4f7d5bfa4aed788548ad"
+    },
+    {
+      "prefix": "UI/Tooltips/Needs",
+      "records": 6,
+      "orderedIdsSha256": "f7707b269e15acc8dde9bf948daaaac4b4d347ee84b4f59ed4a9ffdaa1df304a"
+    },
+    {
+      "prefix": "UI/Tooltips/Population",
+      "records": 8,
+      "orderedIdsSha256": "eaed0dcf3c6f57c7277016c52b4ce6c734cd0f91c7572f69ce9b87ce9da21106"
+    },
+    {
+      "prefix": "UI/Tooltips/Temperature",
+      "records": 4,
+      "orderedIdsSha256": "c4586b6f7803fe88a51e6fa3db017b825a2e8bb19c5758a0d4e39bc63c175475"
+    },
+    {
+      "prefix": "UI/Tooltips/TimePanel",
+      "records": 4,
+      "orderedIdsSha256": "c25178d430908f2fcb397294511f63de98a8792afb5e1b65ac240d79d1dc2178"
+    },
+    {
+      "prefix": "UI/Tooltips/ToxicGases",
+      "records": 5,
+      "orderedIdsSha256": "6885e44ab56f0d0d3520ffd9db8b871665b11bb129ac0796a69846020f64a086"
+    },
+    {
+      "prefix": "UI/Tooltips/Trackers",
+      "records": 4,
+      "orderedIdsSha256": "6e218731711669be1f2719a576e50137ff9a0d2d3716be873b58e5b26436d9d5"
+    },
+    {
+      "prefix": "UI/Tooltips/WorkPanel",
+      "records": 1,
+      "orderedIdsSha256": "af5c74ff32de3a347ba41175a8bddd391a98c841fa7ebac18b370ff204c08ce2"
+    },
+    {
+      "prefix": "UI/Trackers/AutomatonWorkplace",
+      "records": 1,
+      "orderedIdsSha256": "a5c4c3c9cf9f510f3873a40eaa619e164d4ed44291a62c1fc3355ce77bc125cb"
+    },
+    {
+      "prefix": "UI/Trackers/CitySelector",
+      "records": 1,
+      "orderedIdsSha256": "37c9c21f39846f5357af554cfbe68f52c83313063901bb4c12df3e9be5df5ffe"
+    },
+    {
+      "prefix": "UI/Trackers/CriticalEfficiency",
+      "records": 1,
+      "orderedIdsSha256": "73c94754c839dbf8cc3d6ce0e05c51bc3af447286cdfb5e349a92ba1351b4bb6"
+    },
+    {
+      "prefix": "UI/Trackers/LowCoal",
+      "records": 1,
+      "orderedIdsSha256": "cc8a394419d643e9db4d544ad58883678a8b1e341273cb2be7e06e3a4afb24e8"
+    },
+    {
+      "prefix": "UI/Trackers/LowCoalTooltip",
+      "records": 1,
+      "orderedIdsSha256": "964e844da6c2706154287a0f710affc09a9bbbaffbb0d5c6fbb3da1a5a2b7789"
+    },
+    {
+      "prefix": "UI/Trackers/LowEfficiency",
+      "records": 1,
+      "orderedIdsSha256": "3811ff14d4dab2e11fc7fc607ff73f662cfb25b42b2babb386b72e3f3905c7c0"
+    },
+    {
+      "prefix": "UI/Trackers/ManyTreated",
+      "records": 1,
+      "orderedIdsSha256": "97a38abee1e8d88f355ff2b5725f4cefc4a2a50d08cdc86c8075ccc260e3606e"
+    },
+    {
+      "prefix": "UI/Trackers/SomeTreated",
+      "records": 1,
+      "orderedIdsSha256": "e9a4a855e4d416e685a97f67751d403d08e0d1a305feae92adbcfa377321cc86"
+    },
+    {
+      "prefix": "UI/WorldMapSelectionPanel/Expedition",
+      "records": 5,
+      "orderedIdsSha256": "38a58c40afd2bc41228f28d04b24af06bc9884a429e5ae343d1312c424deb9c1"
+    },
+    {
+      "prefix": "UI/WorldMapSelectionPanel/ExpeditionSite",
+      "records": 43,
+      "orderedIdsSha256": "5f0df3aead97aa9bd06e20e30861c7299b27dd8c697e0e1425a8c82e58d9edf1"
+    },
+    {
+      "prefix": "UI/WorldMapSelectionPanel/UnloadPoint",
+      "records": 4,
+      "orderedIdsSha256": "18c0df0281512dc49bd06f80020e63f0625ba1411faa7fb352a91f771e29e1c3"
+    },
+    {
+      "prefix": "Upgrades/Heater",
+      "records": 2,
+      "orderedIdsSha256": "16c2c1bba3d81f3673d0e4fc86c5968b2a84aefb464c1e808bd745d44aa57c66"
+    },
+    {
+      "prefix": "Upgrades/PrefabConstructionOptimisation",
+      "records": 2,
+      "orderedIdsSha256": "345d3cab09b83d9315167a5f9536ac47901b10f44b85f62d929e0454d2100a99"
+    },
+    {
+      "prefix": "Upgrades/Radiator",
+      "records": 2,
+      "orderedIdsSha256": "86cddf9566a49270cdb5224a88959c1981b10dc997b5b947f53ab06774ded2d0"
+    },
+    {
+      "prefix": "Upgrades/WasteRecycling",
+      "records": 2,
+      "orderedIdsSha256": "39d5eedabc9dd1655e8dcf9b9a86c41eee50736fe3fd7489acf329ca6554a5b8"
+    }
+  ],
+  "dependencyCandidates": [
+    {
+      "sourceIds": [
+        "english.lang:21521",
+        "english.lang:21542",
+        "english.lang:23029",
+        "english.lang:23031",
+        "english.lang:23226",
+        "english.lang:23228",
+        "english.lang:23232",
+        "english.lang:23235",
+        "english.lang:23237",
+        "english.lang:23242",
+        "english.lang:23244",
+        "english.lang:23252",
+        "english.lang:23273",
+        "english.lang:23275",
+        "english.lang:23310",
+        "english.lang:23311",
+        "english.lang:23312",
+        "english.lang:23313",
+        "english.lang:23314",
+        "english.lang:23315",
+        "english.lang:23316",
+        "english.lang:23317",
+        "english.lang:23318",
+        "english.lang:23319"
+      ],
+      "reason": "Keep actual table groups, role labels, generic staff, employee class variants and availability separate. Compare group sizes and resource extraction without assuming a staffing or output mechanism."
+    },
+    {
+      "sourceIds": [
+        "english.lang:23276",
+        "english.lang:23277",
+        "english.lang:23278",
+        "english.lang:23279",
+        "english.lang:23280",
+        "english.lang:23281",
+        "english.lang:23282",
+        "english.lang:23283",
+        "english.lang:23284",
+        "english.lang:23285",
+        "english.lang:23286",
+        "english.lang:23287",
+        "english.lang:23288",
+        "english.lang:23289",
+        "english.lang:23290",
+        "english.lang:23291",
+        "english.lang:23292",
+        "english.lang:23293",
+        "english.lang:23294",
+        "english.lang:23295",
+        "english.lang:23296",
+        "english.lang:23297",
+        "english.lang:23298",
+        "english.lang:23299"
+      ],
+      "reason": "Preserve the source difficulty strings rather than normalizing them from their keys. The Hard/Society name must retain its original easy value, distinct from the Hard description."
+    },
+    {
+      "sourceIds": [
+        "english.lang:19366",
+        "english.lang:22631",
+        "english.lang:23373",
+        "english.lang:23375",
+        "english.lang:23376",
+        "english.lang:23377",
+        "english.lang:23378",
+        "english.lang:23379",
+        "english.lang:23380",
+        "english.lang:23381",
+        "english.lang:23382",
+        "english.lang:23383",
+        "english.lang:23384",
+        "english.lang:23385",
+        "english.lang:23386",
+        "english.lang:23387",
+        "english.lang:23388",
+        "english.lang:23389",
+        "english.lang:23390",
+        "english.lang:23391",
+        "english.lang:23392"
+      ],
+      "reason": "Keep the shared Technology Tree heading, the condition scopes, literal AM/PM strings and dash/space formatting. Preserve both working duration and the readiness and temperature slot hierarchy."
+    },
+    {
+      "sourceIds": [
+        "english.lang:23320",
+        "english.lang:23321",
+        "english.lang:23322",
+        "english.lang:23323",
+        "english.lang:23324",
+        "english.lang:23325",
+        "english.lang:23326",
+        "english.lang:23327",
+        "english.lang:23328",
+        "english.lang:23329",
+        "english.lang:23330",
+        "english.lang:23331",
+        "english.lang:23332",
+        "english.lang:23333",
+        "english.lang:23335",
+        "english.lang:23336",
+        "english.lang:23337",
+        "english.lang:23338",
+        "english.lang:23339",
+        "english.lang:23340",
+        "english.lang:23341"
+      ],
+      "reason": "Keep the separate instructions for dispatch or in-progress movement. Retain the TLA site/city branch, estimated arrival status and distinct team and facility names."
+    },
+    {
+      "sourceIds": [
+        "english.lang:23420",
+        "english.lang:23421",
+        "english.lang:23422",
+        "english.lang:23423",
+        "english.lang:23424",
+        "english.lang:23434",
+        "english.lang:23436",
+        "english.lang:23437",
+        "english.lang:23438",
+        "english.lang:23440",
+        "english.lang:23443",
+        "english.lang:23444",
+        "english.lang:23445",
+        "english.lang:23447",
+        "english.lang:23449",
+        "english.lang:23454",
+        "english.lang:23455",
+        "english.lang:23457",
+        "english.lang:23458",
+        "english.lang:23459",
+        "english.lang:23460",
+        "english.lang:23461",
+        "english.lang:23462",
+        "english.lang:23463",
+        "english.lang:23466"
+      ],
+      "reason": "Keep all map outcomes, actual conditional branches and dynamic cargo/time scope. Preserve distinct survivors, engineers, relics, artefacts and technologies, not one generic loot label."
+    },
+    {
+      "sourceIds": [
+        "english.lang:23467",
+        "english.lang:23468",
+        "english.lang:23469",
+        "english.lang:23470",
+        "english.lang:23471",
+        "english.lang:23472",
+        "english.lang:23473",
+        "english.lang:23474"
+      ],
+      "reason": "Preserve each original legacy upgrade, including visible NOT USED markers and the quantitative old Steam Core manufacture description. Keep case-bound key identities and original effect."
+    }
+  ],
+  "boundary": "Reviewed all 254 final LANG entries in Tables, Tooltips, Trackers, World Map Selection and Upgrades, including 246 mandatory regressions, 40 dynamic and six conditional rows. Kept three exact locks, the legacy Hard Society easy label, original manufacturing text and Steam Core reduction of 20 percent. Verified exact ordered LANG reconstruction. Actual branch behavior, dynamic settings and Thai game rendering remain unverified."
+}
