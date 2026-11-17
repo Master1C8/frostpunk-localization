@@ -3308,7 +3308,7 @@
         "reasoning_output_tokens": 1954,
         "total_tokens": 3033696
       },
-      "nextAction": "Continue direct English-to-Thai authoring through complete ordinary groups, beginning with Buildings. Retain special-scene decisions and protected values. Runtime, corpus-wide audits and packaging remain pending.",
+      "nextAction": "Continue direct English-to-Thai authoring in complete ordinary groups, next Dilemmas, Events, Expeditions, GameEndings, General and Generated/AbilitiesConfig. Retain prior special-scene decisions. Runtime, audits and packaging remain pending.",
       "ownerRenderingDecision": {
         "date": "2026-11-17",
         "scope": "Proceed with Thai text translation while rendering remains unverified. Launch authority and runtime acceptance remain pending."
@@ -3319,17 +3319,17 @@
           "path": "localization/locales/th/translation.json",
           "sha256": "a0e5538e44ed5b4f482a455ff33f3da20bd51e6e17bf3b05734e801cd0980d2d"
         },
-        "command": "python3 -B tools/build_th_draft.py --output dist/th-draft-023",
+        "command": "python3 -B tools/build_th_draft.py --output dist/th-draft-025-reviewed",
         "verification": {
-          "path": "dist/th-draft-023/verification.json",
-          "sha256": "eb2c5cad9c90973c35b2fc873b7fc2f66cd1361a389736ac0cc1452dd6f97ec8"
+          "path": "dist/th-draft-025-reviewed/verification.json",
+          "sha256": "d8d41605b5b118e73558486af23f23ff0f14cdfc48831055db818e5dd4744017"
         },
         "compiledLang": {
-          "path": "dist/th-draft-023/draft-31db5eef058724b1.lang",
-          "sha256": "31db5eef058724b1b6e82f23f155339460b67b8473753d35f5740f36f8053cd9"
+          "path": "dist/th-draft-025-reviewed/draft-a781912beb375b03.lang",
+          "sha256": "a781912beb375b03e87f0fd980146fe97fb768c49315b23b5ca9f1f2521eb0f0"
         },
-        "dispositions": 2296,
-        "translatedLangRecords": 1991,
+        "dispositions": 2723,
+        "translatedLangRecords": 2396,
         "intentionalExactValues": [
           "english.lang:3569",
           "english.lang:688",
@@ -3635,7 +3635,29 @@
           "english.lang:10268",
           "english.lang:10274",
           "english.lang:10283",
-          "english.lang:10288"
+          "english.lang:10288",
+          "english.lang:288",
+          "english.lang:289",
+          "english.lang:290",
+          "english.lang:382",
+          "english.lang:390",
+          "english.lang:394",
+          "english.lang:399",
+          "english.lang:405",
+          "english.lang:406",
+          "english.lang:408",
+          "english.lang:424",
+          "english.lang:429",
+          "english.lang:432",
+          "english.lang:433",
+          "english.lang:434",
+          "english.lang:435",
+          "english.lang:436",
+          "english.lang:485",
+          "english.lang:488",
+          "english.lang:489",
+          "english.lang:495",
+          "english.lang:497"
         ],
         "nativeUnitsAuthored": 0,
         "subtitleCues": 59,
@@ -3998,22 +4020,44 @@
             ],
             "dispositions": 13,
             "derived": {}
+          },
+          {
+            "path": "localization/locales/th/batches/024-buildings.json",
+            "sha256": "d6a89f19bc95f97908a0818f74ca799c5cf4824ec3baeb6a6fe7db2187d1578b",
+            "ordinaryGroups": [
+              "Buildings"
+            ],
+            "dispositions": 293,
+            "derived": {}
+          },
+          {
+            "path": "localization/locales/th/batches/025-weather-and-system-messages.json",
+            "sha256": "ff88b3ec01b039ef5a685ae591dca7d1f18bbc2dee040cb210843063d4bda809",
+            "ordinaryGroups": [
+              "ConfigCommon",
+              "DEMO",
+              "DevCommentary",
+              "Environment",
+              "Errors"
+            ],
+            "dispositions": 134,
+            "derived": {}
           }
         ],
         "modelVerification": {
           "provider": "openai",
           "model": "gpt-6.1-sol",
           "reasoning": "high",
-          "turnId": "01a1e6e7-524e-7011-b1cb-acca50bc8d88"
+          "turnId": "01a1e6ef-e5f4-7ca3-a287-602dddbd5f48"
         },
         "measuredUsage": {
-          "phase": "Final dynamic scene authoring, anonymous-address review, special-scene binding and initial ordinary blueprint group",
+          "phase": "Buildings, weather, development commentary and system error authoring with immediate paired/native review and static read-back",
           "cutoff": "Last session counter before checkpoint write. Commit and reporting tail excluded.",
-          "input_tokens": 7205027,
-          "cached_input_tokens": 7166720,
-          "output_tokens": 18913,
-          "reasoning_output_tokens": 2870,
-          "total_tokens": 7223940
+          "input_tokens": 5863462,
+          "cached_input_tokens": 5833728,
+          "output_tokens": 13938,
+          "reasoning_output_tokens": 2034,
+          "total_tokens": 5877400
         },
         "earlierMeasuredUsage": [
           {
@@ -4069,6 +4113,15 @@
             "output_tokens": 9645,
             "reasoning_output_tokens": 1435,
             "total_tokens": 3644772
+          },
+          {
+            "phase": "Final dynamic scene authoring, anonymous-address review, special-scene binding and initial ordinary blueprint group",
+            "cutoff": "Last session counter before checkpoint write. Commit and reporting tail excluded.",
+            "input_tokens": 7205027,
+            "cached_input_tokens": 7166720,
+            "output_tokens": 18913,
+            "reasoning_output_tokens": 2870,
+            "total_tokens": 7223940
           }
         ],
         "specialRegistryAuthoringCoverage": {
@@ -4119,7 +4172,13 @@
           ]
         },
         "ordinaryGroupsCompleted": [
-          "Blueprints"
+          "Blueprints",
+          "Buildings",
+          "ConfigCommon",
+          "DEMO",
+          "DevCommentary",
+          "Environment",
+          "Errors"
         ],
         "specialSceneDecisionGate": {
           "path": "localization/locales/th/special-cases/decisions.json",
