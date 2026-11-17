@@ -1,0 +1,930 @@
+{
+  "schemaVersion": 1,
+  "locale": "th",
+  "reviewer": {
+    "provider": "openai",
+    "name": "gpt-6.1-sol",
+    "reasoning": "high"
+  },
+  "reviewKind": "Coordinator paired semantic audit, partial coverage",
+  "modelVerificationTurnId": "01a1e87b-ddca-7e23-82c5-c7277ef8ca59",
+  "manifest": {
+    "path": "dist/th-semantic-preflight-20261117/manifest.json",
+    "sha256": "84db50d4d8a2d8e2382d89c0863443d6113c4316b1d11b7c79c1bdca72f54816"
+  },
+  "targetLangSha256": "db154be3ebec4c69eb8bc678fba6f48f35b227ab7583fbc7460d7e498a72a326",
+  "nativeDraftSha256": "c61951e6bf0392e2d27923e0d9026575692e49919479163a8dd762f8b7f94ba3",
+  "ranges": [
+    {
+      "first": 2800,
+      "last": 3438
+    }
+  ],
+  "nativeContexts": [],
+  "langReviewed": 639,
+  "nativeReviewed": 0,
+  "reviewedIdsSha256": "70977cf273b53e431ae371efcd275d45e9ca729529bd6f685eb2f51b8f741fe6",
+  "reviewedPairedRowsSha256": "9ce5f2663f4d6fdaf2004905e515175964c34f3cb396c92108da3608f3ed724e",
+  "regressionsReviewedInScope": 6,
+  "findings": [
+    {
+      "id": "english.lang:2813",
+      "reason": "Use the approved title for the project leader and retain the demand to address arson generally. Express loss of accrued construction progress without implying a separate timeline penalty.",
+      "proposal": "ไฟไหม้ลามไปทั่วพื้นที่ก่อสร้างอีกครั้ง คราวนี้คนวางเพลิงลงมือระหว่างกะทำงาน ทุกคนอพยพทันเพราะเคยซ้อมรับเหตุฉุกเฉิน แต่คนของเรา 10 คนถูกไฟลวกอย่างหนัก กรรมกรไม่พอใจ “นายใหญ่ต้องทำอะไรสักอย่างเรื่องการวางเพลิง! เราต้องมีกองกำลังประชาชน!”\n\nเราสูญเสียความคืบหน้าในการก่อสร้างไปมาก และซากจากไฟไหม้กองขวางเต็มพื้นที่ ท่านจะให้ความสำคัญกับอะไรก่อน",
+      "sourceUtf16Sha256": "ff958f5b5b02823ae179187be343db0bb28b89e1d370ec02dd59fe403f090365",
+      "reviewedTargetUtf16Sha256": "b8f596b53c53800e575635d32e68ab8263e2fd7bab0687679c0e0315386b5337"
+    },
+    {
+      "id": "english.lang:2821",
+      "reason": "The workers blame the project leader for the deaths. Use the approved title and retain the same progress-loss wording as the nonfatal variant without changing the ten fatalities here.",
+      "proposal": "คนวางเพลิงลงมืออีกครั้งในพื้นที่ก่อสร้าง คราวนี้ลงมือในเวลาทำงาน ผู้คนวิ่งหนีไฟกันอย่างไร้ทิศทาง และ 10 คนเสียชีวิตในกองเพลิง กรรมกรโกรธจัด “นายใหญ่ต้องรับผิดชอบต่อความตายของพวกเขา! เราต้องมีกองกำลังประชาชนไว้ป้องกันการวางเพลิง และต้องปรับปรุงความปลอดภัยจะได้ไม่มีใครบาดเจ็บล้มตาย!”\n\nเราสูญเสียความคืบหน้าในการก่อสร้างไปมาก และซากจากไฟไหม้กองขวางเต็มพื้นที่ ท่านจะให้ความสำคัญกับอะไรก่อน",
+      "sourceUtf16Sha256": "734e4ea8a266bfb41d0595d44caea7f0c2565cc72817c33303363d18648c575a",
+      "reviewedTargetUtf16Sha256": "0af85335e0b66324755fb4f3c70826d153403ab8aa3e1ddc3726eee1098635ad"
+    },
+    {
+      "id": "english.lang:2828",
+      "reason": "The workers accuse reactionaries of preserving the old order and warn of a resulting catastrophe. The draft describes restoring the old order and choosing to sacrifice humanity deliberately.",
+      "proposal": "ตัวแทนสภากรรมกรกลุ่มหนึ่งมาพบท่านเพื่อหารือเรื่องความปลอดภัยของเครื่องกำเนิดความร้อน “ผู้คนกังวลกันมาก ตอนนี้เรารู้แล้วว่ามีคนทรยศแฝงตัวอยู่ในหมู่พวกเรา พวกที่ยึดติดกับระเบียบเดิมจะทำทุกอย่างเพื่อรักษามันไว้ และสุดท้ายจะพามนุษยชาติไปสู่หายนะ! สิ่งที่เสี่ยงจะสูญเสียมีมากเกินไป เราต้องตั้งกองกำลังประชาชนติดอาวุธให้ลาดตระเวนในค่าย”",
+      "sourceUtf16Sha256": "b024e9d68fe1cba6b3874b92978042b054be744afaff550d79ee95f8e0053cf8",
+      "reviewedTargetUtf16Sha256": "56ae765c205fb55f12c276a0e2270fb6174baa4308499dd4988b5edd7a175ede"
+    },
+    {
+      "id": "english.lang:2835",
+      "reason": "The engineer claims he was waiting for a romantic date, while the foreman addresses the project leader by title. Preserve attribution and noun identity in the sabotage accusation.",
+      "proposal": "ท่าน กรรมกรกลุ่มหนึ่งอ้างว่าจับชายที่พวกเขาเห็นเดินเตร่อยู่แถวพื้นที่ก่อสร้างก่อนไฟไหม้ได้แล้ว\n\nวิศวกรอธิบายด้วยเสียงสั่นว่าเขากำลังรอคนที่นัดเดตกันไว้ แต่ไม่มีใครออกมายืนยันเรื่องของเขา หัวหน้าคนงานจ้องเขาตาขวาง “ยอมรับความจริงเถอะ นายใหญ่ พวกวิศวกรเกลียดความเปลี่ยนแปลง พวกเขาจงใจบ่อนทำลายงานก่อสร้างเพื่อให้นายใหญ่ถูกปลด เราต้องสั่งสอนพวกเขาสักหน่อย!”",
+      "sourceUtf16Sha256": "05c11e487a4efc81b0316d7912da1df5c7ac3c0d3b1854df792fccc00146d0b1",
+      "reviewedTargetUtf16Sha256": "ca716fd3acf8db707b7aa3682076a55ed82ca27ec8ee9a94cfc0ef1999b06af8"
+    },
+    {
+      "id": "english.lang:2842",
+      "reason": "The event removes a small amount of construction progress. Keep the magnitude distinct from the later fire and preserve the absence of casualties.",
+      "proposal": "ไฟไหม้สร้างความเสียหายหนักให้พื้นที่ก่อสร้าง โชคดีที่ไฟไหม้หลังเลิกงาน จึงไม่มีใครได้รับอันตราย ไฟลามเร็วผิดปกติจนน่าสงสัยว่าอาจมีคนวางเพลิง และมีคนแจ้งว่าเห็นใครบางคนเดินเตร่อยู่แถวพื้นที่ก่อสร้างก่อนเกิดไฟไหม้ไม่นาน \n\nเราสูญเสียความคืบหน้าในการก่อสร้างไปเล็กน้อย และซากจากไฟไหม้กองขวางเต็มพื้นที่ ท่านจะให้ความสำคัญกับอะไรก่อน",
+      "sourceUtf16Sha256": "cf77e939509bea4623b8920e4273356d2312b57736484009b4c36fc481fd130d",
+      "reviewedTargetUtf16Sha256": "941b641265966f551db9605f221aaa7007f3e817a15d910fd80907affa516f29"
+    },
+    {
+      "id": "english.lang:2849",
+      "reason": "Keep the same small construction loss as in the other initial fire outcome. This variant still has injuries.",
+      "proposal": "ไฟไหม้สร้างความเสียหายหนักให้พื้นที่ก่อสร้าง กรรมกรหลายคนได้รับบาดเจ็บ ไฟลามเร็วผิดปกติจนน่าสงสัยว่าอาจมีคนวางเพลิง และมีคนแจ้งว่าเห็นใครบางคนเดินเตร่อยู่แถวพื้นที่ก่อสร้างก่อนเกิดไฟไหม้ไม่นาน \n\nเราสูญเสียความคืบหน้าในการก่อสร้างไปเล็กน้อย และซากจากไฟไหม้กองขวางเต็มพื้นที่ ท่านจะให้ความสำคัญกับอะไรก่อน",
+      "sourceUtf16Sha256": "5048dab589227e9552570a0cc63120ac17685d67a58b0cc35f8e39b169adf1ec",
+      "reviewedTargetUtf16Sha256": "0914ee4e35e63be5de43e306bfee03aa365d64359cdf42a330c5b7f77a3dda11"
+    },
+    {
+      "id": "english.lang:2854",
+      "reason": "Eerie describes the fear caused by the camp falling silent. Retain the unsettling atmosphere without specifying how the engineer was killed.",
+      "proposal": "ท่าน มีคนพบวิศวกรที่ต้องสงสัยว่าวางเพลิงถูกแขวนอยู่กับนั่งร้าน มีคนกลัดแผ่นกระดาษแข็งไว้ที่หน้าอกของเขา บนนั้นเขียนคำเดียวว่า “คนทรยศ”\n\nผู้คนยังใช้ชีวิตตามปกติ แต่ไม่มีเสียงหยอกล้อและตะโกนโหวกเหวกอย่างทุกวัน ความเงียบชวนขนลุกปกคลุมทั้งค่าย",
+      "sourceUtf16Sha256": "47f037d6ab6713e7d4637f18e2e2109c082832601e008a25fe5298bf1c65045d",
+      "reviewedTargetUtf16Sha256": "a0edf18c1dcc9fa8c49121417b81c23781b0ef8c3fef6ce58eb302c6d7caaa53"
+    },
+    {
+      "id": "english.lang:2877",
+      "reason": "The inspector addresses the approved project-leader identity. Keep the speaker's register and the original trailing newline.",
+      "proposal": "วิศวกรคนหนึ่งจากสำนักงานตรวจโรงงานมาคุยกับท่าน\n\n“มีข่าวดีครับ นายใหญ่! บริษัทส่งยาสูบชั้นดีมาให้เพื่อฉลองการเปิดสำนักงานของเรา ของดีแบบนี้หาได้ยากในยุคนี้ เราแบ่งให้กรรมกรบ้างดีไหมครับ”\n",
+      "sourceUtf16Sha256": "40c0761bbcd81fd6be6f863891982ebb9dd85cf1eca8c8b42691c21aa471a3e3",
+      "reviewedTargetUtf16Sha256": "d62c9686590b4abdd6dbdd0c96d588d568f2337a5150f6e88e32e3287058f0c3"
+    },
+    {
+      "id": "english.lang:2898",
+      "reason": "The outcome assigns the gravely ill status. Use the same status-classification construction as the neighboring disabled outcome while keeping the treatment and discontent branches distinct.",
+      "proposal": "หญิงขายบริการที่ติดเชื้อจะถูกจัดเป็นผู้ป่วยหนัก\nความไม่พอใจจะเพิ่มขึ้น\n",
+      "sourceUtf16Sha256": "ba386bac9e7131bf0746cdb7991e0cede9e541e02eb635cf92c6f62766aadebd",
+      "reviewedTargetUtf16Sha256": "d2844c71f1862582f5f6d10c4341aac3b3871df186d323d29d3796028ad52dd6"
+    },
+    {
+      "id": "english.lang:2933",
+      "reason": "The dismissed worker accuses the project leader and uses a deliberate machine-versus-worker parallel. Keep the title and repeat the machine verb with natural Thai cadence.",
+      "proposal": "ขณะพาผู้สูญเสียแขนขาไปยังท่าเรือเพื่อส่งกลับลอนดอน ชายที่เคยอ้อนวอนท่านว่าอย่าส่งพวกเขากลับก็ตะโกนบอกคนที่มามุงดู\n\n“นายใหญ่บอกว่าพวกเราอยู่ต่อได้ แต่คำพูดของนายใหญ่ไม่มีค่าอะไร! คราวนี้ครอบครัวของเราจะต้องอดอยาก! เครื่องจักรพังก็ซ่อม แต่พอกรรมกรพังก็หาคนมาแทน! จำไว้ให้ดี พวกแกจะเป็นรายต่อไป!”",
+      "sourceUtf16Sha256": "1867786b127800544af169426b3105a08498075456532427e81a50f866a77e66",
+      "reviewedTargetUtf16Sha256": "db6111af78566ea6f554cf25165873992bd1784f558d8173c57a455232c52c8b"
+    },
+    {
+      "id": "english.lang:2960",
+      "reason": "The representative condemns idleness and says the engineers are fully capable of manual work. Avoid a calqued image and keep the two accusations distinct.",
+      "proposal": "ตัวแทนสหภาพตำหนิท่านเรื่องความเหลื่อมล้ำ “ท่านบอกว่าเรากำลังสร้างประวัติศาสตร์ เราคือความหวังสุดท้ายของมนุษยชาติ แต่ตอนที่กรรมกรทำงานแทบตาย พวกวิศวกรกลับเอาแต่นั่งเฉย พอกันที! โลกใหม่ไม่มีที่ให้อภิสิทธิ์เก่า ‘ให้ทุกคนทำตามกำลังความสามารถ’ พวกนั้นก็ทำงานใช้แรงได้อยู่แล้ว” ",
+      "sourceUtf16Sha256": "d57304b0de4b1a42ffafaf23e1f02439470d8c9952d3ec6e7ae84ff5850195bd",
+      "reviewedTargetUtf16Sha256": "e4add8e58776582ed18adaae684694c7e6f72d0a50f4a6e9ee9a2bd3b92fdd9a"
+    },
+    {
+      "id": "english.lang:2967",
+      "reason": "The mock quotation begins with a weary interjection. The draft adds an oath absent in the original and awkwardly repeats the explicit death line that follows.",
+      "proposal": "ท่าน กรรมกรกลุ่มหนึ่งมารายงานว่าเพื่อนร่วมงานคนหนึ่งเอาแต่ถอดใจ “หมอนั่นบ่นทั้งวัน เดี๋ยวก็ ‘เฮ้อ ยังไงก็ทำไม่ทัน’ เดี๋ยวก็ ‘พวกเราจะมาตายเปล่าที่นี่’ ไม่ก็ ‘วันสิ้นโลกใกล้เข้ามาแล้ว’ ‘มีหนอนในซุปของผม’ อะไรทำนองนี้ ทุกคนเอือมหมดแล้ว” \n\nพวกเขาเรียกร้องให้ท่านทำให้เขาเลิกทำแบบนี้ ไม่อย่างนั้นพวกเขาจะจัดการเอง",
+      "sourceUtf16Sha256": "0772f4d0c636c09eba727c0e919278f13e489b92dc7ed50c718388dc2288cb38",
+      "reviewedTargetUtf16Sha256": "fb64167c48f9e1bc9d278d98b3747172bc9797e2a0d27055d6a87b909e156bf3"
+    },
+    {
+      "id": "english.lang:2975",
+      "reason": "The dinner is an opportunity to win over the representatives. Keep persuasion as a possibility rather than assuming agreement.",
+      "proposal": "ท่าน ตัวแทนสภาปลุกระดมกรรมกรให้ประท้วงที่ท่านลงนามในกฎหมายหลักการทางการ\n\n“ทำไมท่านถึงพยายามปิดปากสภากรรมกร?!” ตัวแทนคนหนึ่งก้าวออกมาจากกลุ่มกรรมกร พลางชูประกาศที่ขยำอยู่ในกำปั้น “ท่านทำแบบนี้ไปเพื่ออะไร?! ท่านทำเกินไปแล้ว!” \n\nตัวแทนเหล่านี้ดูร้อนใจกันมาก... แต่เราอาจเชิญพวกเขามาร่วมโต๊ะกับท่าน เผื่อท่านจะโน้มน้าวพวกเขาได้ ",
+      "sourceUtf16Sha256": "dc5791e81f1434c93d89d1c914d1e15014870bbd5b364d5e20e7bed2ef114edf",
+      "reviewedTargetUtf16Sha256": "8e22e73a0fe865a126b54490b00dfc9371e63735a2195b1575df05eb54895190"
+    },
+    {
+      "id": "english.lang:3021",
+      "reason": "The informant's cellmates are alleged to be planning the attack. The reported plan calls for overpowering guards, with surprise as the means. The draft only says they will attack by surprise.",
+      "proposal": "ท่าน หัวหน้าผู้คุมงานรายงานว่านักโทษกำลังวางแผนก่อกบฏ! เราต้องเพิ่มผู้คุมงานประจำป้อมรักษาความปลอดภัยเพื่อหยุดพวกเขา \n\n“นักโทษคนหนึ่งแอบบอกยามว่าเพื่อนร่วมห้องขังของเขากำลังเตรียมโจมตีผู้คุมงานเต็มกำลัง พวกเขาวางแผนเล่นงานยามให้สิ้นท่าโดยไม่ให้ตั้งตัว แล้วเอาอาวุธของยามมาฆ่าพวกเราที่เหลือ พูดตามตรง ผมคงหยุดพวกนั้นไม่ได้หากท่านไม่เพิ่มผู้คุมงานให้ผม!”",
+      "sourceUtf16Sha256": "39d82c9b37d71f99eb0d7dd1e6612a447df3095385713c462e6cd35fa04c0928",
+      "reviewedTargetUtf16Sha256": "46a7b4ac7024bea60ea31d2f3186e9da00a4d3da3ceff69bbd7a26ac9e33038e"
+    },
+    {
+      "id": "english.lang:3039",
+      "reason": "Sending the juveniles back reduces the penal colony headcount. Avoid any implication of deaths and preserve the exact count of this outcome.",
+      "proposal": "จำนวนนักโทษของเราจะลดลง 10 คน",
+      "sourceUtf16Sha256": "fc049098a1b56aae342ad36dfadc31436cafe0be49beb5f6d9ccfc8c6f2f515b",
+      "reviewedTargetUtf16Sha256": "bb8f6c3280ddd5704fb1ccdfb111a2e4a0cf7ed599e6204869fc14aad231c2d8"
+    },
+    {
+      "id": "english.lang:3041",
+      "reason": "Sending the juveniles back reduces the penal colony headcount. Avoid any implication of deaths and preserve the exact count of this outcome.",
+      "proposal": "จำนวนนักโทษของเราจะลดลง 15 คน",
+      "sourceUtf16Sha256": "a28232c023c18d606a17a3664c568ea96cf47e275443be3f454a8c62c3efe1ff",
+      "reviewedTargetUtf16Sha256": "ddfb628923f43ab9f3cf9818b60c4cd6e9819529b873d71aa53af964fc297775"
+    },
+    {
+      "id": "english.lang:3043",
+      "reason": "Sending the juveniles back reduces the penal colony headcount. Avoid any implication of deaths and preserve the exact count of this outcome.",
+      "proposal": "จำนวนนักโทษของเราจะลดลง 20 คน",
+      "sourceUtf16Sha256": "8b7ff341feaee2b31bf2cddfb7b63bd20b7d91a6af99beed24947070bb261c88",
+      "reviewedTargetUtf16Sha256": "d446c8972a86d7100672176f82d7582cbde4fad7067cf8510a444cafa2458225"
+    },
+    {
+      "id": "english.lang:3045",
+      "reason": "Sending the juveniles back reduces the penal colony headcount. Avoid any implication of deaths and preserve the exact count of this outcome.",
+      "proposal": "จำนวนนักโทษของเราจะลดลง 25 คน",
+      "sourceUtf16Sha256": "79abf2755bc37d9e1edb71ecfb5f04ab67fe29844d4c36ce577b4770793125ea",
+      "reviewedTargetUtf16Sha256": "8976fb174da96a214cadd0c94fbe0bb939e2f1300e65b5ec45b931823341b701"
+    },
+    {
+      "id": "english.lang:3047",
+      "reason": "Sending the juveniles back reduces the penal colony headcount. Avoid any implication of deaths and preserve the exact count of this outcome.",
+      "proposal": "จำนวนนักโทษของเราจะลดลง 3 คน",
+      "sourceUtf16Sha256": "ff04715291a10156fd071feb8568cbea354c57b26570e010ca68a4fc5e4cd0c7",
+      "reviewedTargetUtf16Sha256": "9811da06fbe4bff846e4fa43e5d42d4ac250df7c9d4ae953767a9fe78aa37467"
+    },
+    {
+      "id": "english.lang:3049",
+      "reason": "Sending the juveniles back reduces the penal colony headcount. Avoid any implication of deaths and preserve the exact count of this outcome.",
+      "proposal": "จำนวนนักโทษของเราจะลดลง 30 คน",
+      "sourceUtf16Sha256": "601c02e33b64b3daad3a11008c0438d24b3c52df0590ee6898b942976c363114",
+      "reviewedTargetUtf16Sha256": "7213e1500498f89b3c4ef8a3feef7a8e65100029a1bcf1f7eaf9c6f4a9454e89"
+    },
+    {
+      "id": "english.lang:3051",
+      "reason": "Sending the juveniles back reduces the penal colony headcount. Avoid any implication of deaths and preserve the exact count of this outcome.",
+      "proposal": "จำนวนนักโทษของเราจะลดลง 35 คน",
+      "sourceUtf16Sha256": "d0c9dba7829384d6e5c9f00817a82320710e231efc469c5d6e16c3546802e1ef",
+      "reviewedTargetUtf16Sha256": "219b9f64ab6bac5ff7c735a3500fa86e0f511328c8039d25d4517d3033863144"
+    },
+    {
+      "id": "english.lang:3053",
+      "reason": "Sending the juveniles back reduces the penal colony headcount. Avoid any implication of deaths and preserve the exact count of this outcome.",
+      "proposal": "จำนวนนักโทษของเราจะลดลง 40 คน",
+      "sourceUtf16Sha256": "18a3bdb3869fd0c7fe36f25bb1b22e5298b89de82e6a03d9a9235ec4dc1dd762",
+      "reviewedTargetUtf16Sha256": "b086c13d5647f7e0dd72312be649e059bdbb53b01fb513bebfed9219862d5b0b"
+    },
+    {
+      "id": "english.lang:3055",
+      "reason": "Sending the juveniles back reduces the penal colony headcount. Avoid any implication of deaths and preserve the exact count of this outcome.",
+      "proposal": "จำนวนนักโทษของเราจะลดลง 45 คน",
+      "sourceUtf16Sha256": "bd2266a40c05dbd3bf6cc71af323050334d4fd4f3e5dc9b3d39f1c7e1b2d9723",
+      "reviewedTargetUtf16Sha256": "86ac5cd6299da1e9e720f5ebe9b5cbdcf7db6a3cb5a71043da45cf2294004c1a"
+    },
+    {
+      "id": "english.lang:3057",
+      "reason": "Sending the juveniles back reduces the penal colony headcount. Avoid any implication of deaths and preserve the exact count of this outcome.",
+      "proposal": "จำนวนนักโทษของเราจะลดลง 5 คน",
+      "sourceUtf16Sha256": "86cb884b1a0636c2d6fe50454d678f696d38162e61d361429518def6bd5f8e63",
+      "reviewedTargetUtf16Sha256": "b2aa0105adaba10a1b4d4f0165eca1eb14c53887d1484ecb924a482ee6f7ce6c"
+    },
+    {
+      "id": "english.lang:3059",
+      "reason": "Sending the juveniles back reduces the penal colony headcount. Avoid any implication of deaths and preserve the exact count of this outcome.",
+      "proposal": "จำนวนนักโทษของเราจะลดลง 50 คน",
+      "sourceUtf16Sha256": "d09e50292e8b6a355857189264f0ca05f8c37e5358fba1c5d1ae9740098971b0",
+      "reviewedTargetUtf16Sha256": "237df9bde3190d7836eda26131cfc30b67bc7385b0b964085a2c183c9d6bb022"
+    },
+    {
+      "id": "english.lang:3061",
+      "reason": "This is the manifest of the convict shipment. Use its transport role without presenting the prisoners as ordinary passengers.",
+      "proposal": "ท่าน นักโทษชุดใหม่เพิ่งมาถึง ตามบัญชีรายชื่อของเที่ยวนี้ พวกเขามาจากเรือนจำพาร์กเฮิร์สต์ นักโทษบางคนดูอายุไม่เกิน 14 ปี ทางบ้านคงจนตรอกถึงได้ส่งเด็กขนาดนี้มาให้เรา\n\nเราควรส่งนักโทษเยาวชนกลับไหม",
+      "sourceUtf16Sha256": "90cb93e0a40e73eea1609aa903cdd996cff1e06216ad53e5b35f1026d5e078e4",
+      "reviewedTargetUtf16Sha256": "eab64733ff7c0855ef5c7dd8d3a1e58c6ca00dbb3aff83fb56ab2e0f4a93579b"
+    },
+    {
+      "id": "english.lang:3065",
+      "reason": "The overseer describes insufficient staffing as the convict population grows. Preserve both displayed headcounts and the distinction between building outposts and staffing them.",
+      "proposal": "ท่าน หัวหน้าผู้คุมงานมาที่นี่เพื่อเตือนว่ากำลังคนไม่พอ\n\n“นักโทษเพิ่มขึ้นจนกำลังคนของเราไม่พอรับมือ ตอนนี้ผู้คุมงาน {overseers} คนประจำป้อมรักษาความปลอดภัยเพื่อเฝ้านักโทษ {convicts} คน\n\nเพื่อควบคุมนักโทษให้อยู่ในระเบียบ ขอแนะนำอย่างยิ่งให้สร้างป้อมรักษาความปลอดภัยเพิ่มและจัดคนไปประจำ มิฉะนั้นพวกอาชญากรอาจนึกว่าตัวเองหนีรอดได้...”",
+      "sourceUtf16Sha256": "286bf343b37a6e732d71fc396c29ce874d55a0adc4950a0b2910dc7f165d252e",
+      "reviewedTargetUtf16Sha256": "061ea25b6e5020d5caa926960ac69751b3ee0001ffb1c4549228f15c03d6a428"
+    },
+    {
+      "id": "english.lang:3066",
+      "reason": "Match the staffing shortage in the description, including the stored trailing space.",
+      "proposal": "กำลังคนไม่พอ ",
+      "sourceUtf16Sha256": "64036865e671917b5b473b5b15e5e831f9bee59b3174629084ac55f0f640a62f",
+      "reviewedTargetUtf16Sha256": "436ced5b1bfa6c32d83e249716b7ca86edc57ae0f8191ea69b4d1bcdf5a09743"
+    },
+    {
+      "id": "english.lang:3103",
+      "reason": "The militiaman says all reported individuals are searched. Use the search verb and avoid the ambiguous idea of inspecting people whenever there is a tip.",
+      "proposal": "กรรมกรหญิงที่ต้องสงสัยว่าพยายามก่อวินาศกรรมร้องเรียนว่าสมาชิกกองกำลังประชาชนคนหนึ่งตรวจค้นตัวเธออย่างละเอียด \n\n“น่าแปลกนะคะที่ไม่เคยสงสัยผู้ชายหรือผู้หญิงอายุมากเลย!” เธอกล่าว “ไม่จริง! เราตรวจค้นทุกคนที่มีคนแจ้งเรื่องเข้ามา!” สมาชิกกองกำลังตอบ",
+      "sourceUtf16Sha256": "0bd05e6497a91e5584573dd023edd0b220f16bfb2d2480999043ce7c3001736c",
+      "reviewedTargetUtf16Sha256": "6bf020900e187007f1caf1af3d52bc3c2d016c24d5abc958e09a476a131f8299"
+    },
+    {
+      "id": "english.lang:3109",
+      "reason": "The motives of the militia clique are alternatives under uncertainty. Keep the narrator's uncertainty and suggestion to intervene.",
+      "proposal": "ท่าน เราได้รับรายงานว่ามีวิศวกรกลุ่มเล็ก ๆ ในกองกำลังประชาชนที่ปฏิบัติต่ออดีตเพื่อนร่วมงานอย่างโหดร้ายเป็นพิเศษ ยังไม่รู้ว่าพวกเขาทำไปเพื่อล้างแค้นที่เคยถูกหยาม หรือเพื่อพิสูจน์ความภักดีต่ออุดมการณ์ ท่านอาจอยากเข้าไปจัดการเรื่องนี้ ",
+      "sourceUtf16Sha256": "813865c2226f197913e90d1ddf349d7cd59cabe6dbb19a442432240ad1621a26",
+      "reviewedTargetUtf16Sha256": "3945994b6d6669455e8ac0bddf3c186192e21d11f16d4ae512a619429b91dfbc"
+    },
+    {
+      "id": "english.lang:3128",
+      "reason": "The worker felt increasingly frustrated over time and can now get back to work. Preserve the half-pay condition without promising full occupational capacity.",
+      "proposal": "กรรมกรคนหนึ่งเดินเข้ามาหาท่านด้วยใบหน้ายิ้มแย้ม ท่าเดินของเขายังแข็ง ๆ เพราะเพิ่งใส่ขาเทียมที่ท่านสั่งให้ส่งมาจากมาตุภูมิเพื่อเขา\n\n“ผมแค่อยากขอบคุณครับ ผมทำงานในสถานดูแล ได้ค่าแรงแค่ครึ่งเดียว นานเข้าก็แทบจะเป็นบ้า ตอนนี้ผมกลับมาลุยงานได้แล้ว!” ",
+      "sourceUtf16Sha256": "6df35a12c2d3614fc31411092252c5d554cb7751b89352c249810301a8046b8d",
+      "reviewedTargetUtf16Sha256": "aba32f1dc5b017d8a523664a64e4fe6c4271fac27a62edbb3dea0ba4e51675cd"
+    },
+    {
+      "id": "english.lang:3214",
+      "reason": "The fitter addresses the project leader by the approved title, distinct from the overseers in his complaint.",
+      "proposal": "กรรมกรกลุ่มหนึ่งมาร้องเรียนว่าถูกจับตาดูตลอดเวลา\n\n“ผมทำเต็มที่แล้วจริง ๆ ครับ นายใหญ่ เชื่อผมเถอะ!” ช่างประกอบเครื่องผู้ชำนาญงานคนหนึ่งกล่าว “แต่ผมรู้สึกเหมือนเป็นอาชญากรเมื่อมีผู้คุมงานคอยจ้องอยู่ข้างหลังตลอด แสดงให้เห็นหน่อยสิครับว่าท่านไว้ใจเรา รื้อป้อมรักษาความปลอดภัยอย่างน้อยสักแห่งเถอะ”",
+      "sourceUtf16Sha256": "9cc7d32b8e21b1933b6aa2d202c4a4abfa41a94a67ebd8f3826344e0dc0cc20f",
+      "reviewedTargetUtf16Sha256": "491801655ce56ea89278feaea1a6b64c9fa77755c528f64b0e4eb8d115f77a75"
+    },
+    {
+      "id": "english.lang:3221",
+      "reason": "Use the same claim about searching reported individuals as in the other event, retaining the factory supplies allegation and the overseer's distinct identity.",
+      "proposal": "กรรมกรหญิงที่ต้องสงสัยว่าขโมยของใช้จากโรงงานร้องเรียนว่าผู้คุมงานคนหนึ่งตรวจค้นตัวเธออย่างละเอียด\n\n“น่าแปลกนะคะที่ไม่เคยสงสัยผู้ชายหรือผู้หญิงอายุมากเลย!” เธอกล่าว “ไม่จริง! เราตรวจค้นทุกคนที่มีคนแจ้งเรื่องเข้ามา!” ผู้คุมงานตอบ",
+      "sourceUtf16Sha256": "5b6b2ff4497a2811508b79dcfe640e631fd2446d2139923280a837b5ed1896f2",
+      "reviewedTargetUtf16Sha256": "5c2fade2c0f9c7a5a03e9837962be544e33d26f55d6c030fd230b2bb6708637d"
+    },
+    {
+      "id": "english.lang:3250",
+      "reason": "The dissenter is contrasting the penal colony with a religious congregation. Make the quoted rejoinder idiomatic in the context of forced prayer.",
+      "proposal": "ท่าน ผู้คุมงานบางคนบังคับให้นักโทษสวดมนต์ขณะทำงาน และให้มองหอเฝ้าระวังรอบทิศเป็น “ดวงตาของพระเจ้า” ที่เฝ้ามองพวกเขาขณะชดใช้บาป\n\nผู้คุมงานที่มีความคิดเป็นอิสระบางคน แม้จะเป็นคนส่วนน้อย ก็ขอให้ท่านสั่งห้าม “นี่ทัณฑนิคมนะ ไม่ใช่ที่ชุมนุมสวดมนต์!”",
+      "sourceUtf16Sha256": "8aa900800e487b9e8ec40e52d9f256f410ef5ea35097340f76985b1988b9963f",
+      "reviewedTargetUtf16Sha256": "2cdfbc4b234b53f7f40554ae0bc8e72d2b030511ac6b9948020a4dcc107f40d3"
+    },
+    {
+      "id": "english.lang:3265",
+      "reason": "They leave work early. The English does not establish where they go afterward.",
+      "proposal": "ท่าน รายงานจากสถานที่ทำงานที่ท่านเริ่มใช้กะสั้นเป็นครั้งแรกบอกว่าผู้คนชื่นชมการตัดสินใจของท่าน\n\nเมื่อเลิกงานเร็ว กรรมกรเดินออกจากที่ทำงานอย่างกระฉับกระเฉง เชิดหน้าขึ้นกว่าเดิม บางคนมีรอยยิ้ม หวังว่าพวกเขาจะใช้เวลาว่างที่เพิ่มขึ้นพักผ่อน",
+      "sourceUtf16Sha256": "bc4609c56e3ed3dbcfa0d6a99121c73fb93235e90e9ea7fc81bd983c19be80d0",
+      "reviewedTargetUtf16Sha256": "a29eea7bd9c4e5e9db87cff407b0ebc7ff5bfab4bc2384e9c4792ac61c8af524"
+    },
+    {
+      "id": "english.lang:3270",
+      "reason": "The foreman refers to the project leader. Use the approved title without changing the conditional warning.",
+      "proposal": "ท่าน ผู้คนบ่นว่ากฎหมายกะสั้นที่ท่านลงนามไว้สักพักแล้วยังไม่ถูกนำมาใช้\n\n“ผมได้ยินคำสัญญามามากพอแล้วในชีวิต จะไม่รอไปเรื่อย ๆ หรอก!” ช่างเชื่อมสูงวัยคนหนึ่งกล่าว หัวหน้าคนงานพยักหน้าแล้วพูดว่า “ถ้านายใหญ่คิดว่าพวกเราจะลืมสิ่งที่เขาพูด เขาคงต้องผิดหวัง คนเราจะมีกำลังใจทำงานได้ยากเมื่อรู้สึกว่าถูกหลอก”",
+      "sourceUtf16Sha256": "345520c241b23c5328455242aec59b67a4b8244cb95e7063e7606529e1b8f589",
+      "reviewedTargetUtf16Sha256": "56b5d1f0d1d8d5b7b5d6e2fc1a7b5cf8a7491763638909758d866df8598a68ca"
+    },
+    {
+      "id": "english.lang:3277",
+      "reason": "The speaker specifically compares the project leader with God. Retain the approved title and the decision to suspend short shifts.",
+      "proposal": "ท่าน การตัดสินใจระงับกะสั้นทำให้ผู้คนไม่พอใจกันอย่างกว้างขวาง\n\n“พระเจ้าทรงประทานให้และทรงเอาคืน แต่นายใหญ่ของเราไม่ใช่พระเจ้าเสียหน่อย!” คนหนึ่งพูด “ผิดหวังจัง วางแผนไว้ตั้งหลายอย่าง...” อีกคนเสริม พวกเขาหงุดหงิดทั้งที่ต้องกลับไปทำงานนานขึ้นและที่ท่านดูจะเปลี่ยนใจไปมา ท่านจะยอมถอยไหม",
+      "sourceUtf16Sha256": "f05ec13ad7a26907d1dfff6776dc763c93f05c8e0fa4491f0028ecb5b6c542bc",
+      "reviewedTargetUtf16Sha256": "089687498d61c6f0486cac4ab71ef9d20b6b231794b81ad1c40cfe4da6291d93"
+    },
+    {
+      "id": "english.lang:3293",
+      "reason": "Keep the speaker's understated observation about frequency, without upgrading their presumed cause of death to a confirmed finding.",
+      "proposal": "ท่าน เราพบศพคนหนึ่ง เพื่อนร่วมงานของผู้ตายบอกว่าพวกเขามักแบ่งยาเม็ดโคเคนให้เขา และเขาก็อยากได้เพิ่มทุกครั้ง เราคาดว่าเขาเสียชีวิตเพราะใช้ยาเกินขนาด น่าเสียดายที่อาการแบบนี้จากโคเคนไม่ใช่เรื่องที่พบได้ยาก",
+      "sourceUtf16Sha256": "0bf91df30a232c92d5f399cd21c175089d0cdd0bf5ba370919a4fc2e23d35d01",
+      "reviewedTargetUtf16Sha256": "cc9443b04c21683941aa65d09a45b00242bdc5f17e3439ccea9590cd9d2ca50e"
+    },
+    {
+      "id": "english.lang:3323",
+      "reason": "The narration leaves the duration imprecise. Avoid implying two to three hours when the choice description in the same parent specifies four.",
+      "proposal": "ท่าน แกนนำนัดหยุดงานที่ผู้คนนิยมหายตัวไป กรรมกรอยากหยุดงานสักไม่กี่ชั่วโมงเพื่อจัดการค้นหา\n\n“ต้องมีคนลักพาตัวเขาไปเมื่อคืนนี้แน่ คนที่อยู่เต็นท์เดียวกับเขาเพิ่งสังเกตว่าเขาหายไปตอนเช้า เราต้องออกค้นค่ายเดี๋ยวนี้ ตราบใดที่ยังมีโอกาสเจอเขาทั้งเป็น!”",
+      "sourceUtf16Sha256": "cde735c7f68534e29a30f2ee9dca286012d36cdb1f4921d50ce3865959187eac",
+      "reviewedTargetUtf16Sha256": "379f27b2f8667b303dbe6071cdedfdfeea285955e5de0fadeb961f7553adb1d9"
+    },
+    {
+      "id": "english.lang:3327",
+      "reason": "The narrator distinguishes indirect responsibility from the legal verdict and describes a strong reaction to his death. The draft implies a small degree of direct responsibility.",
+      "proposal": "ท่าน คนที่ถูกประหารวันนี้คือหัวหน้าวิศวกรเอง\n\nสุภาพบุรุษผู้ใจเย็นคนนี้กล่าวขอโทษที่เหยียบเท้าเพชฌฆาตเป็นคำพูดสุดท้าย เขาถูกตัดสินว่ามีความผิดฐานประมาทจนเกิดเหตุระเบิดในปล่องเมื่อไม่นานมานี้\n\nแม้ความรับผิดชอบของเขาจะเป็นเพียงทางอ้อม แต่กรรมกรเกลียดชังเขาอย่างแรงกล้า และการตายของเขาก็ทำให้พวกเขาดีอกดีใจกันยกใหญ่",
+      "sourceUtf16Sha256": "7b403e8c404d534240af5b4209185514d4ad30d47247a8a8f512843dfb139194",
+      "reviewedTargetUtf16Sha256": "d51ecfa889ee86d01ffff210a0762a1bce65197e658e78b965b43ec6c012bd7e"
+    },
+    {
+      "id": "english.lang:3339",
+      "reason": "Use the same language for the political reactionaries as in the abolition scene. The informer denounced people, rather than supplying unspecified tips about them.",
+      "proposal": "ท่าน การประหารวันนี้ทำให้เกิดเสียงฮือฮาไม่น้อย ผู้ถูกตัดสินประหารเป็นทั้งสมาชิกสหภาพแรงงาน ตัวแทนสภากรรมกร และสายให้กองกำลังประชาชนที่แจ้งข้อกล่าวหาต่อพวกที่ยึดติดกับระเบียบเดิมและคนทรยศไปหลายคน\n\nมีคนพบว่าเขาหลับขณะประจำหน้าที่ เขาถูกตัดสินประหารเพราะไปป์ของเขาเกือบทำให้เกิดไฟไหม้ เขาตายขณะร้องเรียกชื่อท่านและอ้อนวอนให้ท่านช่วยชีวิต\n",
+      "sourceUtf16Sha256": "359d5d96578383b249c495a22d923e17fec27a779b517abfc3b545c9aee73a1e",
+      "reviewedTargetUtf16Sha256": "7a99be72cd3d85805de427b31d2dc9e8bc3e568c0a0b4be242c3b777f7b4206c"
+    },
+    {
+      "id": "english.lang:3350",
+      "reason": "The representative stresses literal physical work. Retain that contrast without adding a destination outside.",
+      "proposal": "ท่าน สภากรรมกรขอ... ชา ตามธรรมเนียมแล้ว นโยบายของบริษัทให้สิทธิวิศวกรดื่มชาช่วงบ่ายที่โรงครัว สภากรรมกรขอให้ทุกคนได้รับสิทธินี้ด้วย “พวกเรานี่แหละที่ต้องยกของหนักจริง ๆ นะครับ สมควรได้ชาร้อนสักถ้วยเป็นครั้งคราวบ้างไม่ได้หรือ”",
+      "sourceUtf16Sha256": "5232987edcc734a9fc8de36dddaffdcadaefd3cb77ec59b9e3ee1841a4994111",
+      "reviewedTargetUtf16Sha256": "12e6d0ace81a7e67116a4386db8d6fd55f1e1a55fef60b24183a499fb9039e67"
+    },
+    {
+      "id": "english.lang:3371",
+      "reason": "The proposed Care House serves both groups, including people who only meet one condition. Match the diary proposal and preserve the figurative cost of dedication.",
+      "proposal": "สภากรรมกรเสนอให้สร้างสถานดูแลสำหรับกรรมกรที่ป่วยหนักหรือพิการ “สหายของเราต้องสูญเสียมากเพราะทุ่มเทให้กับงาน ท่านมีหน้าที่ทางศีลธรรมที่จะดูแลให้พวกเขาได้รับการปฏิบัติอย่างดี”",
+      "sourceUtf16Sha256": "ddac500bc762f24dd2e503cd2991fee0e148aa904e484f2901967c43384a2152",
+      "reviewedTargetUtf16Sha256": "5d623ce0605ccc591fc7ae936b38371b321b4cca75ab35e8b7b61ca30f6c42a3"
+    },
+    {
+      "id": "english.lang:3382",
+      "reason": "Render the warning of replaceability directly. The player is threatening the engineers' standing.",
+      "proposal": "ระวังไว้ ทุกคนถูกแทนที่ได้",
+      "sourceUtf16Sha256": "042108cd4afef6a802875143d568af3144a3bc412e7b5cfb96404b57fb6c78d1",
+      "reviewedTargetUtf16Sha256": "ce5200df62c86adec69c00764609a2deb5da8e71de54e7a837a96f967dab059d"
+    },
+    {
+      "id": "english.lang:3390",
+      "reason": "Use the approved tournament name from the same diary proposal. The object wears a bowler, a particular type of round hat.",
+      "proposal": "สภากรรมกรริเริ่มจัดแข่งเกมอันต์แซลลีหลังเลิกงาน กรรมกรสนุกกันใหญ่ ขว้างไม้ใส่ตุ๊กตาที่สวมหมวกโบว์เลอร์ใบเก่า\n\n“ฟาดเลย!” ผู้เล่นคนหนึ่งตะโกน “โดนหัวเต็ม ๆ! โอ้ ปาได้สวย! ให้ตายสิ ตุ๊กตาตัวนี้เหมือนไอ้หัวหน้าคนงานของฉันใส่หมวกงี่เง่านั่นไม่มีผิด”",
+      "sourceUtf16Sha256": "aa2da8da3eee6d6d0bc4903a7b62fdf1b0866dd669a9fad5c4afa29b0218b1c6",
+      "reviewedTargetUtf16Sha256": "a4b93d43d23341763dd98667e166a4a1e1cc42ac646c334ab99b150749114879"
+    },
+    {
+      "id": "english.lang:3391",
+      "reason": "The title affectionately refers to the same game. Use the glossary form and keep the playful tone.",
+      "proposal": "อันต์แซลลี เกมโปรดของเรา",
+      "sourceUtf16Sha256": "d9336b5af36c372300afe344e171c6bd4a7ee1bc165a8cfbc63e5e4e850f5f57",
+      "reviewedTargetUtf16Sha256": "ab80bd8eee5cdaf136d7615253f5603b3beebe0aa18cb73136e07903887965ae"
+    },
+    {
+      "id": "english.lang:3404",
+      "reason": "Use the project leader's approved title and the anniversary wording from the diary. The council asks for the remainder of the current day here.",
+      "proposal": "นายใหญ่ครับ สภากรรมกรอยากรำลึกถึงวันครบรอบเหตุจลาจลเรื่องขนมปังที่เอดินบะระ โดยให้ทุกคนหยุดงานตลอดเวลาที่เหลือของวันนี้เพื่อเป็นเกียรติแก่สหายที่ถูกกองทัพสังหาร\n\nแต่วิศวกรไม่เห็นด้วย “กระสุนอาจคร่าชีวิตพวกเขา แต่ภาวะโลกเย็นลงต่างหากที่ทำให้ผลผลิตเสียหาย เกิดความอดอยากและการจลาจล วิธีที่ดีที่สุดในการให้เกียรติผู้เคราะห์ร้ายคือทำงานต่อไปและสร้างเครื่องกำเนิดความร้อนให้เสร็จทันเวลา!”",
+      "sourceUtf16Sha256": "baa9ae61cd5516203c02b6478d8cc11c935f0dec71358581339e495099e91c3d",
+      "reviewedTargetUtf16Sha256": "395bf0db6759535743e0009bbe4cce0294b06840a951c4e06b192f55f4c49a2b"
+    },
+    {
+      "id": "english.lang:3407",
+      "reason": "The condition is to resume ordinary meals within three days. Align the event's choice with the paired diary proposal.",
+      "proposal": "คุณมีเวลา 3 วันในการจัดมื้ออาหารตามปกติให้ทุกคน",
+      "sourceUtf16Sha256": "7179df312e690ae186fcee359c6230a3c0072feb558fded9c27752ee41bcf4ce",
+      "reviewedTargetUtf16Sha256": "4725652d5e9fa32d0c43319fae44ac12fc2671505e2ff4eef94b67626f0b82e5"
+    },
+    {
+      "id": "english.lang:3411",
+      "reason": "The council wants to resume the ordinary meals at least temporarily. Match the choice and diary wording.",
+      "proposal": "สมาชิกสภากรรมกรตั้งคำถามถึงคุณค่าทางอาหารของโจ๊กเหลวที่จัดให้กรรมกร พวกเขาเรียกร้องให้ท่านกลับมาจัดมื้ออาหารตามปกติ อย่างน้อยก็สักระยะ",
+      "sourceUtf16Sha256": "6195e8763323ad0705ad34e5df4b993c194921aa32728087c619a3ef5fbe1996",
+      "reviewedTargetUtf16Sha256": "15ad03ff5c6b4a58a9876dc95eaefaa8666e2d3e45c81fdb4ea4ab08950bec78"
+    },
+    {
+      "id": "english.lang:3432",
+      "reason": "The workers repeat the slogan from the Short Shift diary proposal. Use the same natural phrasing without inserting the diary's separate demand for an eight-hour day.",
+      "proposal": "สภากรรมกรเรียกร้องให้ลดชั่วโมงทำงาน “งานที่เราทำกันอยู่นี้ทั้งหนักจนแทบหลังหักและอันตรายมาก ลดชั่วโมงงานเพื่อให้เรามีชีวิตยืนยาวขึ้น!”",
+      "sourceUtf16Sha256": "b0e6ffc787f3c9a56d65efdab6ad4e8292c86ec8e1780cf54033f9b410070d02",
+      "reviewedTargetUtf16Sha256": "183ef5ef4e3012954c210dfa811e72187c441219db82f8f30448beb1a9a459ff"
+    }
+  ],
+  "completeGroups": [
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Abolition of Privileges - Beneath me",
+      "records": 7,
+      "orderedIdsSha256": "4f63d9224f2f13e571530fe605d3f03066b9baa511df9a0b16301935b8b857ef"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Abolition of Privileges - Hellfire (safe)",
+      "records": 8,
+      "orderedIdsSha256": "40d3df726f319922c9467ef46bef632a647dbae34823f6e5138cb218f59b1968"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Abolition of Privileges - Hellfire",
+      "records": 8,
+      "orderedIdsSha256": "bcdb92619487aa2874f1b706acca8d50e2bba7a30cb1b2d4170353ecc006edfd"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Abolition of Privileges - Protecting the future",
+      "records": 7,
+      "orderedIdsSha256": "43dd49ef56a184eae842ac07f4ac8736c887de466ba1b3009a710ba8f7f2eaa4"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Abolition of Privileges - Saboteur",
+      "records": 7,
+      "orderedIdsSha256": "b375519790df59c990d78e71c687190112352c89561ef0cde8b5fee1fa6fbea5"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Abolition of Privileges - Sparking trouble (no victims)",
+      "records": 7,
+      "orderedIdsSha256": "bf2ad2df086d1d84ff91f8e38037f78927fd87a3ed9fc15d91c9f32d44a0eded"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Abolition of Privileges - Sparking trouble (victims)",
+      "records": 7,
+      "orderedIdsSha256": "ed6ab67da895354e3ba2d239a35451dcc9fee2f90ed98765bdb6540b172e2053"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Abolition of Privileges - Summary justice",
+      "records": 5,
+      "orderedIdsSha256": "e764fb4d9a10c078f9ac2a71610af956eed22dd66559aeab448d04d1d34642d4"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Abolition of Privileges - Trust me Im a doctor",
+      "records": 7,
+      "orderedIdsSha256": "f9ba8fa45fdfd2585ac89aaaa54f4fea3c12b4612213898b56c8deb64406c0b9"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Bath House - Hanky-panky",
+      "records": 9,
+      "orderedIdsSha256": "08faa6244712749e742f79cd32d306fcaf1705f9a7387dd1881f1abc09adb5e5"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Factory Inspectorate - Bonus",
+      "records": 7,
+      "orderedIdsSha256": "ba5cb0640ad08b508e077acbaa511ca2dc0ade24f545175c9df897e9ed12ea56"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Factory Inspectorate - Visible hand",
+      "records": 7,
+      "orderedIdsSha256": "28fbdff03c00b45b03612a81d8cfbf8febfdca24050c493aa19a0e4f86eaf434"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: House of Pleasure - The clap II",
+      "records": 9,
+      "orderedIdsSha256": "e4d6c28295d91ad3eb81bf79a70f0b1934d5c0a32127a9bc12a7538e63d54aba"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: House of Pleasure - The clap",
+      "records": 12,
+      "orderedIdsSha256": "8a01e8b58333768ff8ffc1e6428c59574b498d64182638af69e4e9518c1dacc1"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Labour Union - Empowerment",
+      "records": 7,
+      "orderedIdsSha256": "2807cea8b06d3cb5826ee0c802ffd9bbf9e4ebe3b43961fd4c2394e07e8d1f32"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Labour Union - Vox populi II",
+      "records": 7,
+      "orderedIdsSha256": "d09384fc5861d40782dd38ea97781d9217478cb05160d5bc569d99b6d795cc07"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Labour Union - Vox populi",
+      "records": 9,
+      "orderedIdsSha256": "a0e5cf432c8662b301b590befe0b217de5a4b85ededc08597bb8cb6af2e8bec1"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Medical Repatriation - Please don't send us home II",
+      "records": 5,
+      "orderedIdsSha256": "7b0b107db68722df86d800df4ba815392472c5d70989f7ca649465a4ba387bcd"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Medical Repatriation - Please don't send us home",
+      "records": 7,
+      "orderedIdsSha256": "9aaae43219e9b3f5e9639304582498206c9653cf0f9a012a7ac172d814e96d4f"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Morgue - bodies not prepared",
+      "records": 5,
+      "orderedIdsSha256": "cbe35acbcdd9fa1a1e0c1eed9e288a4344563ea37b11b97b0f61b1f0b687d6f8"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Official Doctrine - All hail the generator",
+      "records": 8,
+      "orderedIdsSha256": "26212972c1641573b73c05d6b68893146e6f4b1b47588460c240c4a129056086"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Official Doctrine - All hands on deck",
+      "records": 7,
+      "orderedIdsSha256": "0ea24d5974e7801dea6c1f6a14d57ad6edd40b31b34734b306e9c832af6923a2"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Official Doctrine - Defeatism",
+      "records": 7,
+      "orderedIdsSha256": "3f7db242007d73b193c47e16a54ce0af2d453d9af4b4c0ec2e15f4d9905fb6af"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Official Doctrine - Defiance",
+      "records": 8,
+      "orderedIdsSha256": "8113ec446b7112b64b345743d0a73874f4383495b71b725cc484e20fada1a94d"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Official Doctrine - Overzealous workers",
+      "records": 7,
+      "orderedIdsSha256": "95c9a448d0c16dca19d34b8b1a3f66d535bff4e519bedc6214a95eb8592d4930"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Official Doctrine - Rising frustration",
+      "records": 5,
+      "orderedIdsSha256": "d9f35b7453035934f4fea7df24e13d5896afa4363d290b0916063c56a6bbcc31"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: OnSite Burials - Introduced",
+      "records": 5,
+      "orderedIdsSha256": "c3b5e6295a7b16f952809a008d27e93b5c087e16152febc8f8c1b76ec3ce221d"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Overseers Station - Rising tensions",
+      "records": 7,
+      "orderedIdsSha256": "b136eac98f070b0b9d1dece8fdec1bf22b522bc6bcecbcc1ef5d6c5c6ab2de2a"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Overseers Station - Sacking",
+      "records": 7,
+      "orderedIdsSha256": "9dbafcd7ec2038aaceba197a59dcb706c9cb5ee4510bd4690a2b3429867f7001"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Overseers Station - The slap",
+      "records": 7,
+      "orderedIdsSha256": "f6677a4a7b45f4f535c3a7d07ea9c04dd878104b9c06c34ed24e89bed681cded"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Penal Colony - Convict lease",
+      "records": 4,
+      "orderedIdsSha256": "3d0c074ebe146c0018c0476c8c4131e73b52ae42b2eea8eb94c37d6becaa9b85"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Penal Colony - Convicts riot (warning)",
+      "records": 4,
+      "orderedIdsSha256": "2ff18674d4010ad91a7574091ca92b4db45c20262af8aa406f0f255718544fd4"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Penal Colony - First convicts",
+      "records": 7,
+      "orderedIdsSha256": "e73c0754a4523f74ea4759ec03bbda990f006d8ed71e453451eb4a4f142ef0c1"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Penal Colony - Keep em separated",
+      "records": 7,
+      "orderedIdsSha256": "b1a18f7afa9298f546b0dbb35e9b38844dc28a1242afbe222c2041d9da30b67b"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Penal Colony - New blood",
+      "records": 26,
+      "orderedIdsSha256": "7986354434be083130554d3e5a41ebdc953e334003f7ff94c1973e929e3bf444"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Penal Colony - Streched thin",
+      "records": 4,
+      "orderedIdsSha256": "0daacedc69386ae5790f337e50a16c64682eff5929b097477963e0c694a96d5d"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Penal Colony - The great escape",
+      "records": 5,
+      "orderedIdsSha256": "a75dc6ebec8b3ec01316bd0ef51d92c30fcf7d57d1203722bb50e29f42b25a45"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Penal Colony - Zero tolerance",
+      "records": 7,
+      "orderedIdsSha256": "85dc09336cf604dafef3492bcf2851866b81635307b0152208d63de42a4bb171"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Peoples Militia - Heinous crime II",
+      "records": 7,
+      "orderedIdsSha256": "3fdadfe30f12f1d342740bb7965373b58c32aad64d7cb083b46b031f0891a900"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Peoples Militia - Heinous crime",
+      "records": 5,
+      "orderedIdsSha256": "0065bd4db52cef7400a26ea8549a381946241e54beca9816f5d244f410d581f7"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Peoples Militia - No turning back",
+      "records": 7,
+      "orderedIdsSha256": "26f65e6aa5212320e682958e0ce057ee179dbf2d9cfb8afbc9aacbd88c4c82cf"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Peoples Militia - Wandering hands",
+      "records": 7,
+      "orderedIdsSha256": "10bddd43274a6c37c101fcc60906160fd68a49b9c2d5a2f9c7227572c0fb582c"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Peoples Militia - Zealots",
+      "records": 6,
+      "orderedIdsSha256": "9bfbdfa387ad651ae2bc725ac045e6cc3aa45bc95d1e596d3a2f8a05fa3774ff"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Propaganda - Engineer bashing",
+      "records": 7,
+      "orderedIdsSha256": "8f7a81088b393fa8d8b720a17701e3641fb61646f19cb2fbd09a8e1c1aad782a"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Propaganda - Graffiti",
+      "records": 7,
+      "orderedIdsSha256": "b0b576b56fd68a18bc5fd6075b05d7f76e58cac24f282505c42fb78b3e5ffa28"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Prostheses Shipments - Still useful",
+      "records": 5,
+      "orderedIdsSha256": "b0f04b28d4fe2134c33f280291d2a88a0717c5ef03388f8a27e10ef30c61ef49"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Public House - Teetotalers",
+      "records": 9,
+      "orderedIdsSha256": "ab7f1800150b7a08a090511c04921f9d47b93dd272abd02bd6d57480888ebe58"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Round-Ups - Habeas Corpus",
+      "records": 7,
+      "orderedIdsSha256": "8bdc58fe9a1c6bee539dd19e5abeab66b55609c429fd4cf86d8b726e2e530cfa"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Round-Ups - Interference II",
+      "records": 7,
+      "orderedIdsSha256": "da597448b32c554d17f3a35a9d914bf1a5d7b18d718f89cdaf1d3231ba61c083"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Round-Ups - Interference IV",
+      "records": 5,
+      "orderedIdsSha256": "992dd3ba592a0e700c3da420839a2f1d05aad99bd2ad1aba67eb1eca98808f6e"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Round-Ups - Interference",
+      "records": 7,
+      "orderedIdsSha256": "aa16a3b9e6cc267d81c440d0d3a694a984899ac86fd26cadda93412644f01100"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Round-Ups - The All-Seeing Eye",
+      "records": 7,
+      "orderedIdsSha256": "2be501cb60147eeb5bf6b864abe19dac823dfcd4a9133674b7b137e5d0d943a3"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Security Outpost - Broken promise",
+      "records": 5,
+      "orderedIdsSha256": "150cfa7804673b38ec5e850b868969a6c22ea62796eafe41b7a052cf04599b93"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Security Outpost - Burn baby burn",
+      "records": 9,
+      "orderedIdsSha256": "11e10869fa71ee20a0028fedcf7185ca80372a7a853411ac6b36890f311c3441"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Security Outpost - Discipline and punish",
+      "records": 9,
+      "orderedIdsSha256": "bc612b9e2b9fc69c959792427e7e0c2abd929a20ffbce241bc049ec714da6248"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Security Outpost - Missing chemicals",
+      "records": 7,
+      "orderedIdsSha256": "9590909034864f26dfb77c3ddf31431f6a2c6fb8a0df7753fead9154fff4e71c"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Security Outpost - Playtime is over",
+      "records": 7,
+      "orderedIdsSha256": "5e61fc273b745c59ceb5e0028e9273b5d227c5a7e8f2e8950e25cee749470058"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Security Outpost - Surveillance society",
+      "records": 7,
+      "orderedIdsSha256": "fa39f846931ba68e4b5a8e68254b33694db08f7e5d3b74f39db6caaa17be33c2"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Security Outpost - Wandering hands",
+      "records": 7,
+      "orderedIdsSha256": "3a94c10807e46641e280fc136c9e4d8587f367fb2238e296026f4c4210cf0d9d"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Servitude - Death from overwork",
+      "records": 5,
+      "orderedIdsSha256": "001ba724af66ae99015cfc6971e220d048cbc84cacaca3f378ea7eafcfcaa464"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Servitude - Just a little push",
+      "records": 5,
+      "orderedIdsSha256": "8bad5554fa03519df4081d38d84c9700564c55d14cdc4e3f1df1868c9167e67a"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Servitude - Miserable wretch",
+      "records": 5,
+      "orderedIdsSha256": "8f2b9a57caf46f2ee8b2d118297894ab4fdd6b556e81a80d5ee305c97a6e9019"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Servitude - Mortification",
+      "records": 7,
+      "orderedIdsSha256": "392493c63175e90e4f885e939929d1097759da3d8b97aebd584c3d4fe862da82"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Servitude - Public prayers",
+      "records": 7,
+      "orderedIdsSha256": "d5a14acbf8c3f73fe6c7173e174014282c62633c02a57d4f550437d345f404de"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Servitude - Too young to die",
+      "records": 5,
+      "orderedIdsSha256": "a8b08f92a426fe48efb804027fa8441af380297a90814d0f39a550553f5ed89d"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Servitude - Unfortunate father",
+      "records": 5,
+      "orderedIdsSha256": "306eec55a3d841e9020971093d9b371b37648ff194d4b3431ce4cf2ddcf9a7d3"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Short Shift - First Use",
+      "records": 5,
+      "orderedIdsSha256": "66dbf71b4698750e9045c8a7d4148281de3430fa086ecc034ca2b3bae99f6a54"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Short Shift - Never Used",
+      "records": 5,
+      "orderedIdsSha256": "990c4171dc87ef662b2cfbcc8fc6786c75dad9f7ca347a3f465ae767648e963b"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Short Shift - Turned Off",
+      "records": 7,
+      "orderedIdsSha256": "df3bcccb664320805b129a33b471c1e0a256c32cb496b0de851644dd7c78091b"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Stimulating Supplements - Cold turkey",
+      "records": 9,
+      "orderedIdsSha256": "2978b3c8b79588113204614ff454db750eee8504660ea625645cb83df9adb4ac"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Stimulating Supplements - First Overdosage",
+      "records": 7,
+      "orderedIdsSha256": "0912122721c3d2e78fb5ca63314f14007ccc7cd4717d7fb084325155f7c70a8e"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Stimulating Supplements - Next Overdosage",
+      "records": 7,
+      "orderedIdsSha256": "2bb692b5b0983d948b3e482c02ae5452ddfadaec520909d2e9f88170a47277d7"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Strike-busting - Escalating violence",
+      "records": 4,
+      "orderedIdsSha256": "0c545b5c5471022e70b98b94ae8d56158bbb5b6fab213fee70ba67969148e7d5"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Strike-busting - Without a trace (Search)",
+      "records": 5,
+      "orderedIdsSha256": "2a3f1a1a3c70d76ef418b81e13a1218a345f873d051862d71005cec37b736a58"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Strike-busting - Without a trace II",
+      "records": 7,
+      "orderedIdsSha256": "1a3c69f574d86e7fc6faf88be3110e723313bcd8905beceec609f48bcb2811e6"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Strike-busting - Without a trace",
+      "records": 7,
+      "orderedIdsSha256": "3158eaea457ebb19e5f60a02672da3273c5b98cb598040b1283f6f11ee24551b"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Terror - Chief engineer",
+      "records": 4,
+      "orderedIdsSha256": "af0cde7d48119e7d91f489196ecdb8d85c530351c3c9c9fcebd4770950f50dd8"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Terror - First execution",
+      "records": 4,
+      "orderedIdsSha256": "18894e6ea1fd46c692193fa01fe6716861a0e34366b7e4b6ad391148cfafa330"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Terror - Tribune of the people",
+      "records": 4,
+      "orderedIdsSha256": "97ff48d2f9420c237231d04ff2579f76ba5aae1ba535193a9acf814988093e6a"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Terror - True believer",
+      "records": 4,
+      "orderedIdsSha256": "a4c6bbb767a7316da94e89727b760f4b28a44196abf4cc56dad63e6e39c67459"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Terror - Unfortunate father",
+      "records": 4,
+      "orderedIdsSha256": "f472a76b43031173615c925f2c6cae81dbe7dfdfa40a60e80cf3ebf6913b8d1f"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Workers Councils - Afternoon tea",
+      "records": 7,
+      "orderedIdsSha256": "36ffc1b3c3815914c7072f1f9b9c33175e7430b2f5c91b8b0a45936963d3997b"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Workers Councils - Alternative design",
+      "records": 7,
+      "orderedIdsSha256": "6b892472b4582be273a2488f4d283383d7b27e563bc14ffad12c1420feb40522"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Workers Councils - Bath house",
+      "records": 7,
+      "orderedIdsSha256": "378e43f0f1b51469345e0bf18d96a0b4f75ced6ac30f5336864e3eafe9658e6a"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Workers Councils - Care house",
+      "records": 7,
+      "orderedIdsSha256": "bd5cfc9ad91effbe69730608345616c05bb02299b6eaf82d583fc4bf437540c8"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Workers Councils - Comfortable quarters",
+      "records": 7,
+      "orderedIdsSha256": "11aff1ae7b4702cf73c104e7767640d193685df3e1132b3b499bee6ea4044a46"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Workers Councils - Engineers plea",
+      "records": 7,
+      "orderedIdsSha256": "f3cf754f8bb32cac037988ed128e18535128fd240582a76329490425719af8a7"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Workers Councils - Good ol Aunt Sally",
+      "records": 5,
+      "orderedIdsSha256": "a18ddb4ca47b5b49d76f8674c3fd4f3adba8ebffe9112cc2fdbe9cd2e512fd86"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Workers Councils - Hearty meals",
+      "records": 7,
+      "orderedIdsSha256": "5ef61224ee87927dab960e11800a42360f69216a3d1df5c91d8b8ff7312a75e9"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Workers Councils - Never forget",
+      "records": 7,
+      "orderedIdsSha256": "59e5a079132b3d91c8243eda2e0545fafd64f48ea3806822a4ff9fda7cec119a"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Workers Councils - No more soup",
+      "records": 7,
+      "orderedIdsSha256": "769820c02d3271c218ef72c0ec072cf4f95782955fd00243f5501b8818af5c7a"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Workers Councils - Opiate of the masses",
+      "records": 7,
+      "orderedIdsSha256": "076c0068fd8213c07b45aa0e5dec3192900ef8fd9eb246815c2cd2b51ab1e489"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Workers Councils - Public house",
+      "records": 7,
+      "orderedIdsSha256": "638976551e8678b97428e26ada13d89395d049602d66bde09c5a1bddb02db15f"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Workers Councils - Short shift",
+      "records": 7,
+      "orderedIdsSha256": "9968963674d9a16a98f4c619cdad18aeee1d3e33bd6ec994e13963ce0a28595b"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Workers Councils - We can do it",
+      "records": 5,
+      "orderedIdsSha256": "4e0f56ddd4a0136f67b4c0761c22f3d0e12eb347b563e64a00d59b906355c76f"
+    }
+  ],
+  "dependencyCandidates": [
+    {
+      "glossaryId": "frostpunk-boss",
+      "sourceIds": [
+        "english.lang:2294",
+        "english.lang:2785",
+        "english.lang:2813",
+        "english.lang:2821",
+        "english.lang:2835",
+        "english.lang:2877",
+        "english.lang:2933",
+        "english.lang:3214",
+        "english.lang:3270",
+        "english.lang:3277",
+        "english.lang:3404"
+      ],
+      "reason": "Nine project-leader references in the remainder of the Builders Consequences family use the pinned title. Keep the correction consistent with the already scoped diary and foreman occurrences."
+    },
+    {
+      "glossaryId": "frostpunk-morgue",
+      "sourceIds": [
+        "english.lang:2192",
+        "english.lang:2945",
+        "english.lang:2946"
+      ],
+      "reason": "The named Morgue uses the pinned Thai term in this event. The earlier Discontent indicator uses an alternate translation and needs consistency adjudication."
+    },
+    {
+      "glossaryId": "frostpunk-aunt-sally",
+      "sourceIds": [
+        "english.lang:2265",
+        "english.lang:3390",
+        "english.lang:3391"
+      ],
+      "reason": "The diary and both event fields are now reviewed. The tournament and title proposals match the pinned game name."
+    },
+    {
+      "glossaryId": "frostpunk-care-house",
+      "sourceIds": [
+        "english.lang:2257",
+        "english.lang:2259",
+        "english.lang:3371"
+      ],
+      "reason": "The diary and event treat grievously ill people and disabled people as two eligible groups rather than requiring both."
+    },
+    {
+      "sourceIds": [
+        "english.lang:2271",
+        "english.lang:2273",
+        "english.lang:3404"
+      ],
+      "reason": "Use the same anniversary name. The diary requests one day off and the event gives the remainder of the current day."
+    },
+    {
+      "sourceIds": [
+        "english.lang:2275",
+        "english.lang:2277",
+        "english.lang:3407",
+        "english.lang:3411"
+      ],
+      "reason": "The diary and related promise and event all call for resuming ordinary meals. Keep the three-day deadline specific to the choice."
+    },
+    {
+      "sourceIds": [
+        "english.lang:2308",
+        "english.lang:2310",
+        "english.lang:3432"
+      ],
+      "reason": "Use the same short-shift slogan, with the additional demand for an eight-hour day in the diary only."
+    }
+  ],
+  "boundary": "Read and paired all complete remaining Builders Consequences parents, including separate fire and testimony variants, named laws, all 11 juvenile-convict counts, project-leader references, individual and group voices, medical status, staffing, culpability and the Council diary dependencies. Proposals passed in-memory source preservation and binary round trip. The ledger now covers all 701 occurrences in the family across this and the prior receipt. No runtime branch reachability is inferred."
+}
