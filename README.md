@@ -2856,3 +2856,42 @@ checks preservation and retry. It does not exercise a game loader or power-loss
 durability. The original installation is currently absent; this diagnostic uses
 receipt-verified extracted assets and does not refresh installation-integrity
 claims or runtime acceptance.
+
+## Thai text delivery, 2026-11-18
+
+The separate `ThaiVN` language uses the autonym `ภาษาไทย (VN)` and raw GUID
+`ddf39f53ecef498087f289c82e9cab16`. Its four font roles select the redistributable
+Noto Sans Thai Looped bitmap, with the required licensed supplementary glyphs.
+The accepted text covers 23,475 ordered LANG records and four native display
+fields against the reviewed 328-entry Thai glossary. The English fallback
+retains all 23,475 original record bodies and appends four custom autonyms.
+The other 15 built-in language payloads and the Russian, Latin American Spanish
+and Traditional Chinese VN packs remain byte-exact in the archive and installer
+read-back checks.
+
+The owner approved the exact Thai-only `english.lang:23005` transform to
+`{SocialClass} {CitizensCount}`. Both placeholders and the shared source contract
+are preserved. The other 803 whole-value locks remain exact. The grant, 33 guard
+regressions and final independent review are under
+`localization/locales/th/audit/format-adaptation-20261118/`.
+
+The current ZIP is
+`dist/th-package-final-v2-20261118/frostpunk-th-vn-1.6.1.zip`.
+Its adjacent `.zip.sha256` file and `localization/CHECKPOINT.json` bind delivery
+to the accepted target and actual package. The final source LANG SHA-256 is
+`0aa5026f88449e514be6878d2c6e2c9dd1d77f7bd2e07be4d864c2c7d0e9169b`.
+
+Run the normal text compiler and package factory from the canonical checkout.
+The factory uses the accepted corpus and font pins in CHECKPOINT, the original
+GOG macOS x86_64 content 1.6.1 bundle, and the verified three-locale baseline
+declared in `localization/locales/th/config.json`. Select fresh output folders.
+
+```sh
+python3 -B tools/build_th_draft.py --output dist/th-source-rebuild-new
+python3 -B tools/build_th_vn_package.py --source-app /path/to/Frostpunk.app --font-receipt dist/th-font-approved-format-20261118/receipt.json --output dist/th-package-rebuild-new
+```
+
+Thai contextual rendering, combining marks, word wrapping, narrow UI fields,
+picker, Apply and restart persistence await separately authorized isolated game
+testing. The delivery records zero Thai game launches. Source-only archival
+remains pending the missing mandatory workstation archival protocol.
