@@ -1,0 +1,539 @@
+{
+  "schemaVersion": 1,
+  "locale": "th",
+  "reviewer": {
+    "provider": "openai",
+    "name": "gpt-6.1-sol",
+    "reasoning": "high"
+  },
+  "reviewKind": "Coordinator paired semantic audit, partial coverage",
+  "modelVerificationTurnId": "01a1e877-cb02-7b10-a110-d8f55e88bd08",
+  "manifest": {
+    "path": "dist/th-semantic-preflight-20261117/manifest.json",
+    "sha256": "84db50d4d8a2d8e2382d89c0863443d6113c4316b1d11b7c79c1bdca72f54816"
+  },
+  "targetLangSha256": "db154be3ebec4c69eb8bc678fba6f48f35b227ab7583fbc7460d7e498a72a326",
+  "nativeDraftSha256": "c61951e6bf0392e2d27923e0d9026575692e49919479163a8dd762f8b7f94ba3",
+  "ranges": [
+    {
+      "first": 2315,
+      "last": 2799
+    }
+  ],
+  "nativeContexts": [],
+  "langReviewed": 485,
+  "nativeReviewed": 0,
+  "reviewedIdsSha256": "db587cc0210f1f0b71ea335f3928da08ad88a0ea4fc0779ed98fedcae6b15b75",
+  "reviewedPairedRowsSha256": "d9530be2801b46f4e2e7533f1b97d8b92eff68798f6b78ee48d4b86b35c79d7c",
+  "regressionsReviewedInScope": 55,
+  "findings": [
+    {
+      "id": "english.lang:2348",
+      "reason": "The objective is to feed the starving group. Express provision of food, keeping the deadline and population variable intact.",
+      "proposal": "คุณมีเวลา 3 วันในการจัดอาหารให้ผู้ที่กำลังอดอยาก {starving_people} คน",
+      "sourceUtf16Sha256": "6a043321db9df8bb7f17d7a756f27e8b6c1768f2dffa048ffceff2319d30e579",
+      "reviewedTargetUtf16Sha256": "939a80d5a1ff73343da5bdc3d4314653472cc319ac7ed6b14a9f2aa7e6b4f447"
+    },
+    {
+      "id": "english.lang:2386",
+      "reason": "The shortage involves health facilities generally. The parent offers both a Medical Post and an Infirmary. Use a generic noun instead of the glossary term for the former.",
+      "proposal": "ท่าน ประชาชนมารวมตัวประท้วงเพราะขาดแคลนสถานที่รักษาพยาบาล\n\nจำนวนผู้ป่วยที่ยังไม่ได้รับการรักษาเพิ่มขึ้นเรื่อย ๆ แต่ท่านดูเหมือนจะเพิกเฉยต่อปัญหานี้ ประชาชนเรียกร้องให้ท่านลงมือแก้ไข|#if strike| และอาจนัดหยุดงานหากท่านไม่ทำ|#endif|",
+      "sourceUtf16Sha256": "22d5ab37710af3f67f1773a613ac5b4f54ce3e1778809423a3476afbf92181e3",
+      "reviewedTargetUtf16Sha256": "46a84c6f84430c290c4bc402ccb0585b443cef95f740edff0d1067c56ee37512"
+    },
+    {
+      "id": "english.lang:2410",
+      "reason": "Feeding the population and stockpiling rations are two separately stated requirements. Keep the deadline and ration count.",
+      "proposal": "คุณมีเวลา 2 วันในการจัดอาหารให้ทุกคนและสะสมเสบียงอาหาร {count} ส่วน",
+      "sourceUtf16Sha256": "5e311172dc3ba1d38be871366bfe103a649905a5f4001db7adaa951279350604",
+      "reviewedTargetUtf16Sha256": "cc01da6780e6feafa1c850915951c6993b35b03d3baa034e04066ed500bcb2e7"
+    },
+    {
+      "id": "english.lang:2411",
+      "reason": "The choice promises feeding and a reserve. Name the reserve explicitly and preserve both actions.",
+      "proposal": "จัดอาหารให้พวกเขาและเก็บอาหารสำรองไว้บ้าง",
+      "sourceUtf16Sha256": "48f0399237cae1a2789fc6593e4d85cfb6a2bdec0312bfafbbab1d5753d89033",
+      "reviewedTargetUtf16Sha256": "9f9bb0aa9d972ba2aa571d2541c55313f363f15cfcd52694f0d38e56cbf70033"
+    },
+    {
+      "id": "english.lang:2412",
+      "reason": "Feeding the population and providing a new Raw Food source are two separately stated requirements. Keep the resource name exact.",
+      "proposal": "คุณมีเวลา 2 วันในการจัดอาหารให้ทุกคนและหาแหล่งอาหารดิบแห่งใหม่",
+      "sourceUtf16Sha256": "8fb2d96f21afd30a8f3d31e7185aeccfc19eb9d455bffb3ad87584da891ae835",
+      "reviewedTargetUtf16Sha256": "770ae5a4ac30369f9fb20e75db3b2f1bbf429bd6407aa06860f8bf27c3a689c9"
+    },
+    {
+      "id": "english.lang:2413",
+      "reason": "The choice promises feeding and greater food supply.",
+      "proposal": "จัดอาหารให้พวกเขาและเพิ่มปริมาณอาหาร",
+      "sourceUtf16Sha256": "b6473228098bc1bdfe1acc60a9a3df557e3d82e5f194a2ad4b4e58240da9a28c",
+      "reviewedTargetUtf16Sha256": "378c84bfd79042cd1178bf42f2bff57877ae6b8ba943820b296db9a7026bece3"
+    },
+    {
+      "id": "english.lang:2422",
+      "reason": "Match the promise to feed the population and stockpile rations, with this variant's three-day deadline.",
+      "proposal": "คุณมีเวลา 3 วันในการจัดอาหารให้ทุกคนและสะสมเสบียงอาหาร {count} ส่วน",
+      "sourceUtf16Sha256": "b54b510e7d52a2823fd162110e8300cfe977394397889a97f0f9fa6a0aec13c9",
+      "reviewedTargetUtf16Sha256": "8415b15a3dc043bdd6f39fdf9e9d20f1b54a96ad20a24f8222b935627cf84abf"
+    },
+    {
+      "id": "english.lang:2423",
+      "reason": "This choice repeats the feeding and reserve pledge in the earlier protest.",
+      "proposal": "จัดอาหารให้พวกเขาและเก็บอาหารสำรองไว้บ้าง",
+      "sourceUtf16Sha256": "48f0399237cae1a2789fc6593e4d85cfb6a2bdec0312bfafbbab1d5753d89033",
+      "reviewedTargetUtf16Sha256": "9f9bb0aa9d972ba2aa571d2541c55313f363f15cfcd52694f0d38e56cbf70033"
+    },
+    {
+      "id": "english.lang:2424",
+      "reason": "This is the feeding-only option. Keep the three-day deadline and put the focus on supplying the people.",
+      "proposal": "คุณมีเวลา 3 วันในการจัดอาหารให้ทุกคน",
+      "sourceUtf16Sha256": "60f2833d7549c1a62cfeae6d9469b0ee00dd4f07eeb1344167ce587fe721f82e",
+      "reviewedTargetUtf16Sha256": "0bd0799f599e00f43d5f80a1384047714c1fb1d7c7429a12ccaff4d80bd89ac5"
+    },
+    {
+      "id": "english.lang:2425",
+      "reason": "This is the feeding-only choice. Its action should match the deadline description.",
+      "proposal": "จัดอาหารให้พวกเขา",
+      "sourceUtf16Sha256": "424949029ec4574541d0cb023492eb86619556017df441cbc9876e17d0b9e336",
+      "reviewedTargetUtf16Sha256": "a0cc7618af1e161f051375d58830615c9b19b84c1e67734e6db33e76f2403807"
+    },
+    {
+      "id": "english.lang:2464",
+      "reason": "Retain the title's idiomatic image of homelessness. The existing wording calques the English roof expression.",
+      "proposal": "ไม่มีที่ซุกหัวนอน",
+      "sourceUtf16Sha256": "49f75ecabbdb5cf0d47fda9014fcbcc8d739e9f3ba9e9decbd988bacad7c2062",
+      "reviewedTargetUtf16Sha256": "05ac2547e9fe3f9afe0d482b4d6409e672a404186e003abcc01fb32bb039bc39"
+    },
+    {
+      "id": "english.lang:2586",
+      "reason": "Specify ordinary Food Rations, in contrast to the gruel served in this dilemma. Use the approved resource name, preserving the token and the three-day deadline.",
+      "proposal": "คุณมีเวลา 3 วันในการจัดหาเสบียงอาหารแบบปกติ {food} ส่วน",
+      "sourceUtf16Sha256": "a703bc9839d4bc5a122fea8382aa9aa66f692560c3a35ec489ac85902c9114ee",
+      "reviewedTargetUtf16Sha256": "f5d69e25224b1109c7f7219e064b00c34576025881e3b9f7f4045a787f7ddd18"
+    },
+    {
+      "id": "english.lang:2624",
+      "reason": "Taking its toll describes actual harm from overwork. The source links mounting agitation to exhaustion. The draft states an unspecified effect and uses a phrase often associated with fidgeting.",
+      "proposal": "ท่าน ประชาชนของเราอ่อนล้าจนหมดแรง บางคนทำงานกะยาวติดกันมาหลายวัน การตรากตรำทำให้พวกเขาทรุดโทรมและเริ่มกระวนกระวาย พวกเขาสมควรได้พักบ้าง|#if strike| หากท่านเพิกเฉย พวกเขาอาจนัดหยุดงาน|#endif|",
+      "sourceUtf16Sha256": "30f173d1ae1401583073b383b939b1892780572024e1d003bc40464e737126c7",
+      "reviewedTargetUtf16Sha256": "2a36b09a91424eb9cb5bf2e26738abbc343addc53c4efa67b07384744be0ba80"
+    },
+    {
+      "id": "english.lang:2629",
+      "reason": "The victims are a few workers. Use a bounded indefinite group and preserve the attributed connection to the savings policy, named location and safety tier.",
+      "proposal": "ท่าน มาตรการประหยัดของเราเกี่ยวข้องกับอุบัติเหตุที่มีผู้เสียชีวิต เครื่องจักรที่ทำงานผิดปกติทำให้กรรมกรของเราจำนวนหนึ่งเสียชีวิต เราแจ้งชะตากรรมของพวกเขาให้ญาติทราบแล้ว\n\n|#color=d21820|อุบัติเหตุครั้งนี้เกิดขึ้นเพราะความปลอดภัยในการทำงานที่ {BuildingName} อยู่ในระดับอันตรายถึงชีวิต",
+      "sourceUtf16Sha256": "5bd704989460bcbd6b7b45523a260faf4eb54183c4c1bfc6746b722d6173a9dc",
+      "reviewedTargetUtf16Sha256": "a69f4cbdd0a394b8e2746df1c9c519e4049d39f16317dfb6373af2792b6161d8"
+    },
+    {
+      "id": "english.lang:2676",
+      "reason": "The penalty removes some accrued progress on the Core. Express that progress loss explicitly while preserving the injury and Generator outcomes.",
+      "proposal": "เครื่องกำเนิดความร้อนจะมีคุณภาพตามปกติ กรรมกรจำนวนมากจะบาดเจ็บสาหัส ความคืบหน้าในการสร้างแกนกลางจะสูญเสียไปบางส่วน",
+      "sourceUtf16Sha256": "f18288d42a096fc6aa78fcf52885a16c74b8540bcdfaa99712f57c98fac05055",
+      "reviewedTargetUtf16Sha256": "bf8f08804d067d0674e09ce266a9784c06ef17f72b9442307a93ba23926a58bc"
+    },
+    {
+      "id": "english.lang:2679",
+      "reason": "Keep the identical progress-loss consequence in the other damper variant. Its disabled condition is distinct.",
+      "proposal": "เครื่องกำเนิดความร้อนจะมีคุณภาพตามปกติ กรรมกรจำนวนมากจะบาดเจ็บสาหัส ความคืบหน้าในการสร้างแกนกลางจะสูญเสียไปบางส่วน",
+      "sourceUtf16Sha256": "f18288d42a096fc6aa78fcf52885a16c74b8540bcdfaa99712f57c98fac05055",
+      "reviewedTargetUtf16Sha256": "bf8f08804d067d0674e09ce266a9784c06ef17f72b9442307a93ba23926a58bc"
+    },
+    {
+      "id": "english.lang:2703",
+      "reason": "The shaft scene concerns toxic fumes from underground. Use a term that does not imply smoke or a fire.",
+      "proposal": "ท่าน คนที่ทำงานอยู่ในส่วนลึกที่สุดของปล่องรายงานว่าได้ยินเสียงครืนและรู้สึกถึงแรงสั่นสะเทือนเบา ๆ จากด้านล่าง พวกเขาบอกว่ามึนหัวเพราะสูดไอพิษที่ลอดออกมาตามรอยแตก หากเกิดเหตุฉุกเฉิน เราอาจต้องเร่งอพยพพวกเขา\n\nเราจำเป็นต้องมีอุปกรณ์นิรภัยทั้งสำหรับผู้กู้ภัยและคนที่ทำงานในปล่อง อุปกรณ์นี้ยังช่วยป้องกันกรรมกรจากไอพิษ ทำให้ที่ทำงานปลอดภัยขึ้น เราควรเริ่มผลิตเลยไหม",
+      "sourceUtf16Sha256": "31907496a3054b255f5fb3c6cbe151365b18463104e1ab9d1e580a9e92d0ec31",
+      "reviewedTargetUtf16Sha256": "664bfe238d98b0ce86b954186ccdc3ff6303ef7e3e8cc9e2ac4b645a4af2d297"
+    },
+    {
+      "id": "english.lang:2727",
+      "reason": "The collapse exposes the heat source and releases deadly fumes. Preserve the fumes without adding smoke, and retain both the permanent capacity penalty and the alternative outcome.",
+      "proposal": "ท่าน เกิดอุบัติเหตุร้ายแรงในชั้นล่าง! พื้นที่ถล่มจนแหล่งความร้อนใต้ดินเปิดออก ไอพิษร้ายแรงแผ่คลุมคนของเรา\n\nเราปิดผนึกแหล่งความร้อนเพื่อช่วยพวกเขาได้ แต่กำลังที่เครื่องกำเนิดความร้อนใช้ได้จะลดลงอย่างถาวร หากปล่อยแหล่งความร้อนไว้เช่นนี้ คนของเราที่อยู่ใต้ดินจะตายทั้งหมด",
+      "sourceUtf16Sha256": "ee5bd25b67e2e1a06f45e75c3bee68a0950c2506373d90e62473cd6a77cd63c6",
+      "reviewedTargetUtf16Sha256": "8238980dab8d08f621de9d82b5b0eebf3cff6e845ba0d3932a345e6102c98312"
+    },
+    {
+      "id": "english.lang:2736",
+      "reason": "Keep the same underground fumes and the reported drop in emissions. The draft implies smoke leaking. Retain the engineers' estimate and certainty about the designed heating level.",
+      "proposal": "ท่าน สารหล่อเย็นฉุกเฉินที่เราเทลงไปปิดผนึกแหล่งความร้อนได้ผล ความร้อนลดลงและแหล่งความร้อนปล่อยไอพิษน้อยลง กรรมกรโผล่ขึ้นมาจากปล่อง หอบหายใจเอาอากาศเข้าปอด พวกเขาซาบซึ้งจนพูดไม่ออก หากท่านไม่ลงมือทันท่วงที เรื่องนี้อาจลงเอยต่างไปมาก\n\nแต่วิศวกรกังวล “ท่าน เราประเมินว่ากำลังที่ใช้ได้ลดลง 30-40% เครื่องกำเนิดความร้อนของเราจะไม่มีวันให้ความร้อนได้ถึงระดับที่ออกแบบไว้..”",
+      "sourceUtf16Sha256": "a818f37da2a426e2accaa631d03903260485574224bc753e2d6ab9135850f8f3",
+      "reviewedTargetUtf16Sha256": "d09daf8553e7ff0167e3713a0a8b53b7ff409a643a8f03cd70b83d8cadb0bac5"
+    },
+    {
+      "id": "english.lang:2740",
+      "reason": "The medics specifically tried to save the limbs. Keep preservation as the aim and maintain the sequence of injury, amputation and prior medication.",
+      "proposal": "ท่าน กรรมกรบางคนในพื้นที่ก่อสร้างหมดสติและล้มเข้าไปในเครื่องจักร เจ้าหน้าที่แพทย์พยายามรักษาแขนขาที่บาดเจ็บยับเยินไว้ แต่สุดท้ายก็ต้องตัดออก ผู้ประสบเหตุทุกคนเคยได้รับยาจากสถานจ่ายยา เจ้าหน้าที่แพทย์เตือนว่าหากยังใช้ยาทดลองเหล่านี้ต่อไป จะเกิดอันตรายอีกแน่นอน",
+      "sourceUtf16Sha256": "bf992b5823d6e866e4a965be5ab8644c33a82dd85f236689943bf94991b4dc27",
+      "reviewedTargetUtf16Sha256": "a30ae6d5f288a472d563dc941cefff194f8a70262dacd42518faced8eb6395be"
+    },
+    {
+      "id": "english.lang:2774",
+      "reason": "The source names the lasting amputee status. Use the glossary term while maintaining this branch's additional discontent outcome.",
+      "proposal": "คนคนนี้จะกลายเป็นผู้สูญเสียแขนขา\nความไม่พอใจจะเพิ่มขึ้นเล็กน้อย",
+      "sourceUtf16Sha256": "6b59ce6746b656cd21e56b0acd1205d19024427189b40a35c08bda2cc764ccf4",
+      "reviewedTargetUtf16Sha256": "251bb0a3eda928d0a0fb3819bdd88358f211138ef742f88403be1722d8f10dd9"
+    },
+    {
+      "id": "english.lang:2778",
+      "reason": "The source names the resulting amputee status here as well. This branch does not have the other choice's discontent line.",
+      "proposal": "คนคนนี้จะกลายเป็นผู้สูญเสียแขนขา",
+      "sourceUtf16Sha256": "da931f9d483733909b2e1f325b90edbf50878afb7677673bfdb13243475c0581",
+      "reviewedTargetUtf16Sha256": "ff58e467a193de6d21e93f3df597e6c132492b4536804a076fbfb6cd7c43cffc"
+    },
+    {
+      "id": "english.lang:2785",
+      "reason": "Boss is the project leader whom the foreman addresses, not the foreman's own title. Use the glossary term and retain the contrast between a request and manipulation.",
+      "proposal": "ท่าน หัวหน้าคนงานมาร้องเรียนว่าท่านเปลี่ยนเวลาทำงานตอนใกล้หมดกะสั้น กรรมกรมองว่าถูกตุกติก\n“นายใหญ่ครับ ทีแรกบอกว่าพวกเราจะได้ทำงานสั้นลงหน่อย สุดท้ายกลับยืดกะออกไป วันรุ่งขึ้นก็เหมือนเดิม บังเอิญหรือครับ ผมว่าไม่ใช่ ฟังนะครับ คนของผมไม่กลัวงานหนัก แต่ถ้ารู้สึกว่าถูกหลอกใช้ พวกเขาจะโมโหกว่าที่ท่านขอให้ทำตรง ๆ เยอะ พูดตามตรง ผมก็โทษพวกเขาไม่ลง”",
+      "sourceUtf16Sha256": "2d048743202e1bc81441164996f44a5e0cdf8be497555cde6c8b98e514c6bf16",
+      "reviewedTargetUtf16Sha256": "1bb7709beefe5462c5335680f978451e2cf652c0eae39ab4fc5e7c4275a38354"
+    },
+    {
+      "id": "english.lang:2799",
+      "reason": "Use a noun for the name of the attempted coup. The body continues to present suppression as the speaker's inference.",
+      "proposal": "ความพยายามก่อรัฐประหาร",
+      "sourceUtf16Sha256": "b7e3c67e01762c80577b337e87fa8cd3bbe9088100dcbb2919d619e6f4cf15e9",
+      "reviewedTargetUtf16Sha256": "99391acd3895e92e8ac103f02488f8a25483a1adc18552c9f1d25a111142305e"
+    }
+  ],
+  "completeGroups": [
+    {
+      "prefix": "Generated/DilemmasConfig/Categories/Accident",
+      "records": 1,
+      "orderedIdsSha256": "d4b5be783d80106c1a1ca05cc965840b2d31b4cb24b806df45532a658f2d0a5c"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Categories/Book of rules",
+      "records": 1,
+      "orderedIdsSha256": "a57d6c13f65508c280a3f5a0f67c5083958f51b1c34695dee171271b74efe33f"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Categories/Manifestation",
+      "records": 1,
+      "orderedIdsSha256": "fa78bd1c3a58e426ea6fbc597932926636695b5ecaa6a1aa7b223f8264386153"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Categories/Society",
+      "records": 1,
+      "orderedIdsSha256": "e9eff659e9b4b2f2f9a6a3e6a6cec8016c929e4f5b401afe238fec6f77d19b4d"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Alternative food source/Entries/S: Cannibalism (part1)",
+      "records": 11,
+      "orderedIdsSha256": "33fcbd2b67e1fcef620024e500039ece57b6ebb5c3675656a0af3b8bbb88e15a"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Alternative food source/Entries/S: Cannibalism (part2)",
+      "records": 11,
+      "orderedIdsSha256": "37026f8e674ef8e621aee9d229383450f5fa2aedda3bf9c0faf6aa3f6ea5966f"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Alternative food source/Entries/S: Cannibalism (part3)",
+      "records": 11,
+      "orderedIdsSha256": "8555bd33a01b1ec0c2e16735f90baf04c5ed1bc76c0f135f1bdb2349db928523"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Alternative food source/Entries/S: Cannibalism (part4)",
+      "records": 9,
+      "orderedIdsSha256": "3ec7149c52c3e5b8376fac375d472bb70e5fcd8d88e315e3eb4f2b74ab5a64d7"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders - Simple Version Snops/Entries/[Health] E: Protest",
+      "records": 12,
+      "orderedIdsSha256": "7c61eac7d95c08d985c35ae0cafc259c931ac84616a8b06f322a6ae6f0462a73"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders - Simple Version Snops/Entries/[Health] S: Assembly",
+      "records": 16,
+      "orderedIdsSha256": "e9c5ed4603550f81715991b302a6b0ece0e3226c8fa5dc34ce53ccb9dcf9ba7c"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders - Simple Version Snops/Entries/[Health] S: CTA",
+      "records": 13,
+      "orderedIdsSha256": "4cda587bbbff0577afe4998498511388f51bfc3ecbf20156246cda93709603ed"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders - Simple Version Snops/Entries/[No food] E: Protest",
+      "records": 15,
+      "orderedIdsSha256": "10c6de62ea3baad3a9c4252321be9e68420f2147edc9493be6f0d36e73f69e59"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders - Simple Version Snops/Entries/[No food] S: CTA",
+      "records": 11,
+      "orderedIdsSha256": "b1d177ef23574244a4a2d0faa40f342f08f307fe9e9bf006cd4cc0a01848ea5d"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders - Simple Version Snops/Entries/[No shelter] E: Protest",
+      "records": 13,
+      "orderedIdsSha256": "e0469da4e7be130f19c82cd8eb17367301c6e9f4618db2f133ec274e881a03f4"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders - Simple Version Snops/Entries/[No shelter] S: Assembly",
+      "records": 13,
+      "orderedIdsSha256": "9dd90ee64cad81319137d7975f6a3d9c6e53a5a39db609c0dec8cab6e521d337"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders - Simple Version Snops/Entries/[No shelter] S: CTA",
+      "records": 11,
+      "orderedIdsSha256": "f855f920d2a0ce3b9743878f35f9d277703a7b09266c2d28be0b216f6240dc18"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders - Simple Version Snops/Entries/[Safety] E: Protest",
+      "records": 4,
+      "orderedIdsSha256": "f7a45fec797ac67553818e83614843218ae873d7072e7c7e9c47e278fb654dda"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders - Simple Version Snops/Entries/[Safety] S: CTA",
+      "records": 11,
+      "orderedIdsSha256": "6fb0a330c6a8a010200e88652bb39aa0315a294d451b3a1b1af11675e508ebcb"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders - Simple Version Snops/Entries/[Temperature - Home] E: Protest",
+      "records": 15,
+      "orderedIdsSha256": "bf511016b012804b35cde894401fe349cc023d573435c42160e43c41bfac028a"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders - Simple Version Snops/Entries/[Temperature - Home] S: Assembly",
+      "records": 15,
+      "orderedIdsSha256": "68eb0982367ff563f3e06704c1cdaa5a0b4fca76244af2f040346889425ba0c9"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders - Simple Version Snops/Entries/[Temperature - Home] S: CTA",
+      "records": 11,
+      "orderedIdsSha256": "3d1374943ebc62602a20fe243fec5c30ab0b0057f0537766f0287397bd78253c"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders - Simple Version Snops/Entries/[Temperature - work] E: Protest",
+      "records": 14,
+      "orderedIdsSha256": "a7271477593c306eb5b096524a9d0fd6077afd60d887f9dfb7c3371cf8be8daf"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders - Simple Version Snops/Entries/[Temperature - work] S: Assembly",
+      "records": 14,
+      "orderedIdsSha256": "695175cd39a810b92cadd5c47cde13c65792e2ccbfd2db4209f97c37e62dd40d"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders - Simple Version Snops/Entries/[Temperature - work] S: CTA",
+      "records": 11,
+      "orderedIdsSha256": "cabdb9cf9d56805b73752fde1d05c5ae47d9195c35c3464169a5932ec491e6e0"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders - Simple Version Snops/Entries/[miniSNOPS] S: Corpse disposal (protest)",
+      "records": 9,
+      "orderedIdsSha256": "6aafbee5ed93a73a95341c548cd19271e7585fc9f3226a7c283abbc482dd944d"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders - Simple Version Snops/Entries/[miniSNOPS] S: Deadly workplaces (protest)",
+      "records": 12,
+      "orderedIdsSha256": "716f2aae7acc98ba6198b6a4c38e4d0a4e1134f7faffe5760e0e08c9381be3c6"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders - Simple Version Snops/Entries/[miniSNOPS] S: Decent food (protest)",
+      "records": 9,
+      "orderedIdsSha256": "c95180de1bdff0618d1dca94ab9ec272d7cbd84e36af5e5e1463ce7f9a33952b"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders - Simple Version Snops/Entries/[miniSNOPS] S: Double Shift (protest)",
+      "records": 12,
+      "orderedIdsSha256": "dbffad8779342ee2f4bf92afc8f0542465beb68931b0546367dcd5283d17d64e"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders - Simple Version Snops/Entries/[miniSNOPS] S: Emergency shift (protest)",
+      "records": 12,
+      "orderedIdsSha256": "a11e4db60ce2ac2e50f84300b7d3b5abbe17640b1bd83cb9aa2883329cbadf3b"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders - Simple Version Snops/Entries/[miniSNOPS] S: Work rigors (protest)",
+      "records": 12,
+      "orderedIdsSha256": "45b20c84864eb734cb8f9d986e123a90aba54acf7528b256f9206cb875bb9495"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Accidents/Entries/[sB]S: [Serious Accidents] Lacerated by the Machine",
+      "records": 5,
+      "orderedIdsSha256": "fc9ad69703ff80b2b61dfc4bc2e6de3cc544f311a563c0979c72819565f85597"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Accidents/Entries/[sB]S: [Serious Accidents] Victims of Scaffold Collapse",
+      "records": 5,
+      "orderedIdsSha256": "7fef700ae92c4a3557808552a83f179605d84d478b5f477c2c122a710e99b16b"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Accidents/Entries/[sB]S: [Serious Accidents] Workers Fall do Death",
+      "records": 5,
+      "orderedIdsSha256": "3648b2ba95ec08988ae6c08bd7ec3c4dca624e99abf310c7a4ef9fcb0a8e42e8"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Accidents/Entries/[sB]S: [Small Accidents] Damage to an Overburdened Machine",
+      "records": 5,
+      "orderedIdsSha256": "0ac008b5c77877fb25e7517919b1248214e6e81f5ef54d86d43c860dde4c8b79"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Accidents/Entries/[sB]S: [Small Accidents] Explosion Caused by Tool Failure",
+      "records": 5,
+      "orderedIdsSha256": "34dd42e021ae6ada971aae7016c816076aa2ca4e2aedc99aa35982ea163391bc"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Accidents/Entries/[sB]S: [Small Accidents] Scaffolding Damaged",
+      "records": 5,
+      "orderedIdsSha256": "47b841b9769d7b17027c1b2eacc6b02349ea9d76e09d225685bed141645c882c"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Accidents/Entries/[sB]S: [Toxic Gases] Toxic gases stop volatilizing",
+      "records": 4,
+      "orderedIdsSha256": "92dccebbcc88fc7b636bd4c881ee50c7ea08e84b8048b34a5b62024f891e937d"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Accidents/Entries/[sB][Fire] 01 - S:Warning",
+      "records": 9,
+      "orderedIdsSha256": "cdedae2d143751e2a1b45f82f16671878ae8bdaa11c382063972a51ce085ced0"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Accidents/Entries/[sB][Fire] 01a - S:Bulkheads",
+      "records": 6,
+      "orderedIdsSha256": "f5bd5c4d0ff4a2cc2792d2c10704592a00d04c771db93bc7ed3c3bdc540dfb99"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Accidents/Entries/[sB][Fire] 02 - E:The fire broke out",
+      "records": 21,
+      "orderedIdsSha256": "464b78e591e968f70499eea971507c0b57e4c90a9d2583128f8b6b2f75b2eeaa"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Accidents/Entries/[sB][Whiff of danger] 01 - S: Toxic working conditions",
+      "records": 9,
+      "orderedIdsSha256": "4ba86654b0855f2259ddbd25c3b48f40bebf551eb2bcb97e9c7c72eaec581d5d"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Accidents/Entries/[sB][Whiff of danger] 01a - S: Safety Equipment",
+      "records": 6,
+      "orderedIdsSha256": "3db7fc2d1dd2977491ff7378a87c04de01ccbfac7376ce87a1ed4e62b9383901"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Accidents/Entries/[sB][Whiff of danger] 02 - E: Missing workers",
+      "records": 18,
+      "orderedIdsSha256": "4c1205a077c3430e4fa67d8924eb1571232985aba745ca930b3c859d18fba4d4"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Accidents/Entries/[sB][Whiff of danger] 03a - S: Return of the heroes",
+      "records": 5,
+      "orderedIdsSha256": "8d431900e117a7ff70a04c545c54fe9dd00721db50bf6e1a8c72da974b37422d"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Accidents/Entries/[sB][Whiff of danger] 03b - S: No hope",
+      "records": 4,
+      "orderedIdsSha256": "92370cc7ee2ac38d5cb68fc43e8863cde2f9f333394f614454d9f2b0b5609b81"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/S: Field pharmacy - first amputations",
+      "records": 4,
+      "orderedIdsSha256": "eb4dac0c80f4c83371c137a5b535615b3dff8138d0bb2cd2cfb19dbffd6bd7c4"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/S: Field pharmacy - first death",
+      "records": 4,
+      "orderedIdsSha256": "7ee5140e92911eca0ae848fd54063c0cd87bcdb3b0e9b52d53edb54131caf1d6"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/S: Field pharmacy - first sickness",
+      "records": 7,
+      "orderedIdsSha256": "8344e80c4119e19c55f6be7391caca80ed64825a78cb616a9b2362b5d0ef42e4"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/S: Radical treatment - death",
+      "records": 4,
+      "orderedIdsSha256": "124b7f37ac6e2ddd3ddf857967e4a098c235f3cf9d4dfe2f4f00b519f7c72dfe"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/S: Radical treatment - force",
+      "records": 4,
+      "orderedIdsSha256": "99ffe9c95324f143c07788c86c3331f23c6de44cea707edd4fada695f6984a26"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/S: Radical treatment - promise",
+      "records": 4,
+      "orderedIdsSha256": "b110e11b9e7215b690d6e15d3ccbbb183202ecde4197e1388b51aebf42d29e90"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/S: Radical treatment aftermatch - prosthetics",
+      "records": 4,
+      "orderedIdsSha256": "09dd53af351ec76334018e488b93317534d794aef96ed4c54888ed3aef5045fe"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/S: Radical treatment aftermatch - repartiation",
+      "records": 4,
+      "orderedIdsSha256": "a822472fcd015e6ba5b07d5fa823105e0afc994ee8e83a367f70465d318c3ba1"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/S: Radical treatment",
+      "records": 9,
+      "orderedIdsSha256": "8e0e522e76f666cbc47a7f58cd70b2b423e711bd2751bbb048da8ca640be491c"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/S: Work rigors exploitation",
+      "records": 5,
+      "orderedIdsSha256": "4e7196f936e8d9beade34ec9203503ad4c57af3f52dfa2c7875348bfbfd032aa"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]E: Penal colony - Convicts riot averted [1 overseer]",
+      "records": 4,
+      "orderedIdsSha256": "b87ef142839abc0911b854a22577bd2d87f93ec2348f32759064dadb9171943f"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]E: Penal colony - Convicts riot averted [>1 overseer]",
+      "records": 4,
+      "orderedIdsSha256": "000d30e2c09644c389cd3ab1e02503f1ad67a51286a3ee2e02991d11a523500a"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]E: Peoples Militia - Coup attempt",
+      "records": 5,
+      "orderedIdsSha256": "b488722a2ae4102fc88fdc7cfa96df3f0c37b0236cb2936650c99ac4f8f61b94"
+    }
+  ],
+  "dependencyCandidates": [
+    {
+      "sourceIds": [
+        "english.lang:2348",
+        "english.lang:2410",
+        "english.lang:2411",
+        "english.lang:2412",
+        "english.lang:2413",
+        "english.lang:2422",
+        "english.lang:2423",
+        "english.lang:2424",
+        "english.lang:2425",
+        "english.lang:3988",
+        "english.lang:9947",
+        "english.lang:9948",
+        "english.lang:9949",
+        "english.lang:9950",
+        "english.lang:9958",
+        "english.lang:9959",
+        "english.lang:9960",
+        "english.lang:9961",
+        "english.lang:9970",
+        "english.lang:9971",
+        "english.lang:9972",
+        "english.lang:9973"
+      ],
+      "reason": "Exact repeated feeding or feeding-plus-supply objectives and choice captions. Resolve the ordinary feeding verb and check each timed requirement in its own parent."
+    },
+    {
+      "glossaryId": "frostpunk-food-rations",
+      "sourceIds": [
+        "english.lang:188",
+        "english.lang:2586",
+        "english.lang:4009",
+        "english.lang:4076",
+        "english.lang:11422"
+      ],
+      "reason": "Ordinary Food Rations is a mechanical contrast to thin gruel or modified meals. Review the scoped variants together and check the earlier building recipe wording."
+    },
+    {
+      "sourceIds": [
+        "english.lang:2464",
+        "english.lang:9997"
+      ],
+      "reason": "The same homelessness idiom has a separate occurrence under the base-game shelter dilemma. Keep the matching title after reading that full parent."
+    }
+  ],
+  "boundary": "Reviewed complete category groups and dilemma parents in corpus order. Kept protest, peaceful gathering and work-strike variants, conditional consequences, resource counts, deadline and safety tiers, equipment and staffing gates, and the differences in casualty or capacity outcomes. Preserved the original discrepancy between the tool-failure title and tool-misuse body. Proposals passed in-memory source preservation and binary round trip. Out-of-scope dependency occurrences remain uncredited."
+}
