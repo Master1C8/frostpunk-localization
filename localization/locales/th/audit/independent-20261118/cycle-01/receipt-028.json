@@ -1,0 +1,139 @@
+{
+  "closureManifestSha256": "0437f1b4a0b754f6f9487e35620592fb17414418350b094efe3cbef7fcb9969f",
+  "candidateLangSha256": "03bd3a0e3c17ff8d52e5cc18063e0be7c88c63473135aeefa3177ff5906fd121",
+  "reviewBatch": "028-notifications-abilities-and-builders-promises",
+  "reviewedIds": [
+    "english.lang:11789",
+    "english.lang:11790",
+    "english.lang:11791",
+    "english.lang:11792",
+    "english.lang:11793",
+    "english.lang:11794",
+    "english.lang:11795",
+    "english.lang:11796",
+    "english.lang:11797",
+    "english.lang:11798",
+    "english.lang:11799",
+    "english.lang:11800",
+    "english.lang:11801",
+    "english.lang:11803",
+    "english.lang:11805",
+    "english.lang:11806",
+    "english.lang:11807",
+    "english.lang:11811",
+    "english.lang:11815",
+    "english.lang:11817",
+    "english.lang:11819",
+    "english.lang:11821",
+    "english.lang:11823",
+    "english.lang:11827",
+    "english.lang:11831",
+    "english.lang:11835",
+    "english.lang:11837",
+    "english.lang:11838",
+    "english.lang:11839",
+    "english.lang:11841",
+    "english.lang:11843",
+    "english.lang:11845"
+  ],
+  "mandatoryRegressionIds": [
+    "english.lang:11803",
+    "english.lang:11807",
+    "english.lang:11811",
+    "english.lang:11815",
+    "english.lang:11819",
+    "english.lang:11823",
+    "english.lang:11827",
+    "english.lang:11831",
+    "english.lang:11835",
+    "english.lang:11839",
+    "english.lang:11843"
+  ],
+  "findings": [
+    {
+      "id": "english.lang:11793",
+      "reviewedTargetUtf16Sha256": "0f6584704e34624a83075967ab5bddd30fbb0d1c9fd838d97d7d95b1f18b87da",
+      "sourceUtf16Sha256": "84a2d126920937be4571c087a3148e3abd14bea365f24c6fbe6bda050a76d5ef",
+      "reason": "The scheduling description calls the rite \u0e02\u0e1a\u0e27\u0e19\u0e41\u0e2b\u0e48\u0e22\u0e32\u0e21\u0e04\u0e48\u0e33\u0e04\u0e37\u0e19, while the ability and its unlock use \u0e02\u0e1a\u0e27\u0e19\u0e41\u0e2b\u0e48\u0e22\u0e32\u0e21\u0e23\u0e32\u0e15\u0e23\u0e35. The 00:30 start time and Generator location are preserved.",
+      "dependencyIds": [
+        "english.lang:771",
+        "english.lang:772",
+        "english.lang:11794",
+        "english.lang:15065"
+      ]
+    },
+    {
+      "id": "english.lang:11794",
+      "reviewedTargetUtf16Sha256": "1e0b3a08ba31baa6b2025d2d741b3b3d2335fba902b711d3136904d8c419bc96",
+      "sourceUtf16Sha256": "33015da9bf401dfa2a0e4f83710c62c7215210409f03a6ad8cc79f8dff1c68a4",
+      "reason": "The scheduled notification's title uses a different Thai name from the Nighttime Procession ability that schedules it. Thai correctly identifies this as a planned event.",
+      "dependencyIds": [
+        "english.lang:772",
+        "english.lang:11793",
+        "english.lang:15065"
+      ]
+    },
+    {
+      "id": "english.lang:11795",
+      "reviewedTargetUtf16Sha256": "2e0da3b36f4f02c27cac587161789b138472eba03ea38d166e7e99318103c763",
+      "sourceUtf16Sha256": "29adb71a71a867562d7576ce5a67d879a58aef43f33101a4cd8f0dad575e3865",
+      "reason": "The description announcing the procession's start repeats the scheduling notification's alternate name for the same ability. It preserves the distinction between scheduling and starting.",
+      "dependencyIds": [
+        "english.lang:772",
+        "english.lang:11793",
+        "english.lang:11796"
+      ]
+    },
+    {
+      "id": "english.lang:11796",
+      "reviewedTargetUtf16Sha256": "199997831bfb517baf602ca8ae6cc980d68c3c686f406dcec897015d2cf9eed8",
+      "sourceUtf16Sha256": "7981261f7fb0489f3f88e75e2e359b02f352c4b61251dae7ee3c5028038cc4f4",
+      "reason": "The title announcing the procession's start also uses \u0e02\u0e1a\u0e27\u0e19\u0e41\u0e2b\u0e48\u0e22\u0e32\u0e21\u0e04\u0e48\u0e33\u0e04\u0e37\u0e19. The ability button and unlock notification use \u0e02\u0e1a\u0e27\u0e19\u0e41\u0e2b\u0e48\u0e22\u0e32\u0e21\u0e23\u0e32\u0e15\u0e23\u0e35 for this same rite.",
+      "dependencyIds": [
+        "english.lang:772",
+        "english.lang:11795",
+        "english.lang:15065"
+      ]
+    },
+    {
+      "id": "english.lang:11805",
+      "reviewedTargetUtf16Sha256": "687e80d9c699425acabc53d0be9e2a1a7e2a07def6dc2e198c6e2d4fcdf1b548",
+      "sourceUtf16Sha256": "95e3bc9fb46793f7b64ef0c3f4c328443725ed2bc6b00edd515f43d7343f3cac",
+      "reason": "The outcome says most of the hungry people have eaten. Thai uses \u0e2b\u0e34\u0e27\u0e42\u0e2b\u0e22, which suggests more severe hunger than the approved hungry state and the wording in the paired failure outcome.",
+      "dependencyIds": [
+        "english.lang:11680",
+        "english.lang:11803",
+        "english.lang:11806"
+      ]
+    },
+    {
+      "id": "english.lang:11806",
+      "reviewedTargetUtf16Sha256": "72dc15ae589257cd0e75e2d882f6b6980fbaeb411ad630d768ac2eede8846174",
+      "sourceUtf16Sha256": "e20420347e684d12b198017f689aa0e0ffa81d03fba42e6ed9fe4cf8afabf2e0",
+      "reason": "The success title repeats the stronger hunger wording used in the description. The source names the hungry group, which the glossary distinguishes from people who are already starving.",
+      "dependencyIds": [
+        "english.lang:11680",
+        "english.lang:11803",
+        "english.lang:11805"
+      ]
+    },
+    {
+      "id": "english.lang:11821",
+      "reviewedTargetUtf16Sha256": "6acb1b4bd4c19b1b6d12a84d029b4f79a8a3e206dfb39497da5c7e23b4378ed8",
+      "sourceUtf16Sha256": "df5e1f84eb5bda19913c33cf04c596896dbf994fec6121b8c5cbfe6ceaecb5e9",
+      "reason": "The success message uses \u0e04\u0e27\u0e32\u0e21\u0e1b\u0e25\u0e2d\u0e14\u0e20\u0e31\u0e22\u0e43\u0e19\u0e17\u0e35\u0e48\u0e17\u0e33\u0e07\u0e32\u0e19 for the named workplace-safety mechanic. The glossary, quest objective, and matching failure message use \u0e04\u0e27\u0e32\u0e21\u0e1b\u0e25\u0e2d\u0e14\u0e20\u0e31\u0e22\u0e43\u0e19\u0e01\u0e32\u0e23\u0e17\u0e33\u0e07\u0e32\u0e19.",
+      "dependencyIds": [
+        "english.lang:11819",
+        "english.lang:13881"
+      ]
+    }
+  ],
+  "contextOnlyEditorialObservations": [],
+  "sourceRuntimeQuestions": [
+    "When the strike predicate is true at english.lang:11819, do the unconditional all-workplaces strike-risk line and the conditional strike-risk line describe separate effects or the same effect twice? The Thai preserves both source lines and the predicate."
+  ],
+  "notes": [
+    "Reviewed all 32 indexed English and current Thai pairs across 24 notification groups, including all 11 mandatory regressions. Checked the pinned glossary, ability labels, law unlocks, quest objectives, and paired outcomes.",
+    "The coordinator verified the read-only session as OpenAI gpt-6.1-sol with High reasoning at startup. Per-slice token usage was unavailable."
+  ]
+}

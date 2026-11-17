@@ -3114,7 +3114,7 @@
     },
     "th": {
       "updatedAt": "2026-11-18",
-      "status": "Both independent review passes reconciled. Three final corrections compiled and reproduced. The original protected workforce template is retained as a declared limitation. Final correction review and packaging remain pending.",
+      "status": "Owner approved reversing the one protected Thai workforce display template. First package verification is retained as history. Narrow guard, exact correction review and replacement ZIP remain pending.",
       "currentStage": "editorial",
       "configuration": {
         "path": "localization/locales/th/config.json",
@@ -3308,7 +3308,7 @@
         "reasoning_output_tokens": 1954,
         "total_tokens": 3033696
       },
-      "nextAction": "Prepare and review the exact final correction delta in the same authorized read-only reviewer session, with the protected-format retention record available as context. Build and read back the local ZIP after acceptance.",
+      "nextAction": "Implement the source-bound Thai-only format authorization, preserve the shared source lock and all other languages, review the exact correction in the same authorized session, then rebuild and read back the replacement ZIP.",
       "ownerRenderingDecision": {
         "date": "2026-11-17",
         "scope": "Proceed with Thai text translation while rendering remains unverified. Launch authority and runtime acceptance remain pending."
@@ -21729,7 +21729,7 @@
               "path": "dist/th-native-context-recovery-20261118/receipt.json",
               "sha256": "0b1a2e081f1f066c5a0b265e74e21779542b1e23c06155ce963fb412680677c6"
             },
-            "status": "Applied and reproduced. Exact three-correction review pending.",
+            "status": "Applied, reproduced and accepted after clean exact 14-unit review.",
             "pairedCorpus": {
               "path": "dist/th-independent-corpus-03-20261118/manifest.json",
               "sha256": "6b58c7bcdab5186f6976e814f5f6a31f89580c3d336d780060d14c74535abae1"
@@ -21767,13 +21767,8 @@
             "source": "{CitizensCount} {SocialClass}",
             "proposed": "{SocialClass} {CitizensCount}",
             "reason": "An entire-value source lock preserves the English count-before-class order. One Thai-only exception would preserve placeholders, source IDs and all other language payloads.",
-            "authorizationStatus": "Thai-only exception remains unapproved. The original protected template is preserved under the existing instruction."
-          }
-        ],
-        "retainedSourceConstraints": [
-          {
-            "path": "localization/locales/th/audit/semantic-20261117/protected-workforce-format.json",
-            "sha256": "398cac514ee2e50b59055263660037b88f3b46bba6c3318037c5e72411afcdbd"
+            "authorizationStatus": "Owner explicitly approved the Thai-only exception on 2026-11-18.",
+            "ownerReply": "Разрешаю тайское исключение"
           }
         ],
         "protectedFormatReviewContext": {
@@ -21786,17 +21781,44 @@
             "sha256": "33d66af6f85d321204edf1b5e5722c821f15ddb65dd4b3237a2ab35a3acbb879"
           },
           "boundary": "The original protected format stays exact. The known Thai word-order limitation is recorded for independent contextual assessment and final delivery."
+        },
+        "finalDelta": {
+          "manifest": {
+            "path": "dist/th-independent-delta-03-20261118/manifest.json",
+            "sha256": "d6ee212f992719e50da290172834594d57d8038488430367a9f83d2637734d30"
+          },
+          "receipt": {
+            "path": "localization/locales/th/audit/independent-20261118/cycle-03/index.json",
+            "sha256": "b4395c16088e1bc0b3f52d9f548774656dcf1f39c7a77197d8984252307cdae9"
+          },
+          "verification": {
+            "path": "localization/locales/th/audit/independent-20261118/cycle-03/verification.json",
+            "sha256": "d869f475b7e01c06c640b95cb7ca128d35d6bb6af4405387cfa7b4af30d294f8"
+          },
+          "reviewedUnits": 14,
+          "mandatoryReviewedUnits": 0,
+          "clean": true
+        },
+        "supersededSourceConstraints": [
+          {
+            "path": "localization/locales/th/audit/semantic-20261117/protected-workforce-format.json",
+            "sha256": "398cac514ee2e50b59055263660037b88f3b46bba6c3318037c5e72411afcdbd"
+          }
+        ],
+        "previousIndependentEditorialAcceptance": {
+          "path": "localization/locales/th/audit/semantic-20261117/independent-editorial-acceptance.json",
+          "sha256": "3c5cdb55630c357d9827a08b4006b0bab456e7b4091b644019abf7136ddaccf8"
         }
       },
       "staticResources": {
-        "status": "Corpus atlas reproduced byte-identically. Live shaping and layout pending.",
+        "status": "Accepted-corpus bitmap reproduced byte-identically. Rendering remains unverified.",
         "receipt": {
-          "path": "dist/th-corpus-font-20261117/receipt.json",
-          "sha256": "07d0518d3d843252ba5b36352bdc6532cc6e2bb7300a7208d91c19672f40a959"
+          "path": "dist/th-font-final-20261118/receipt.json",
+          "sha256": "15c344de4d8d0ebaa8903b2846cd421c93555a4345f40c43c7df6942ba0e35f3"
         },
         "equivalentRebuild": {
-          "path": "dist/th-corpus-font-rebuild-20261117/receipt.json",
-          "sha256": "b2c28e5e50d879e031a2c09e20d39a328ed05296182dfaadb491cc13d629e949"
+          "path": "dist/th-font-final-rebuild-20261118/receipt.json",
+          "sha256": "edf21ae982d16b9beea3673501ec569df621377f578ecec51f6bcb619aad4c7a"
         },
         "codepoints": 226,
         "supplementaryCodepoints": 24,
@@ -21805,7 +21827,7 @@
           "OFL-1.1"
         ],
         "atlasSha256": "d7406b6522ebdbc31fe7161f3843ff848ed24698907733f590b4e7e3d4f81285",
-        "boundary": "Static corpus, drawable atlas and font mapping checks. Atlas inclusion does not verify contextual Thai or Arabic shaping, line breaking, defaults before Apply, or live metrics and clipping."
+        "runtime": "not-run"
       },
       "staticPackageCandidate": {
         "status": "Verified static installer candidate. Independent dependency review, exact correction review and final package acceptance pending.",
@@ -21839,6 +21861,26 @@
         "status": "Pending. Completion protocol is missing at its exact required workstation path.",
         "requiredProtocol": "/Users/antonkrutov/Desktop/ProjectStorageAudit/policies/SOURCE_ONLY_ARCHIVAL.md",
         "observed": "The ProjectStorageAudit directory and exact protocol file are absent. No archival cleanup, upload or deletion was performed."
+      },
+      "verifiedPreExceptionPackage": {
+        "status": "Verified static package created before the owner approved the Thai-only workforce format exception. Superseded for current delivery.",
+        "build": {
+          "path": "dist/th-package-final-20261118/build.json",
+          "sha256": "2aff4f14dbd968835875df3523e727856cf503e30f18a2e882316192cf7daedc"
+        },
+        "installationReadback": {
+          "path": "dist/th-package-final-install-test-20261118/receipt.json",
+          "sha256": "0587b6459ca52dfd1550a9e3f09ca438bab34cc91cf2ec11ad6ab06f1b1fb39f"
+        },
+        "zip": {
+          "path": "dist/th-package-final-20261118/frostpunk-th-vn-1.6.1.zip",
+          "sha256": "cbf77d20bf654ebbf0c17d2f6c49400aea0581905274e1dfbae380b234173ef7"
+        },
+        "checksum": {
+          "path": "dist/th-package-final-20261118/frostpunk-th-vn-1.6.1.zip.sha256",
+          "sha256": "019974e1ad72207cefc190e1ee6309864017cdf645fda0e2ab6547e8f73389c2"
+        },
+        "runtime": "not-run"
       }
     },
     "vi": {

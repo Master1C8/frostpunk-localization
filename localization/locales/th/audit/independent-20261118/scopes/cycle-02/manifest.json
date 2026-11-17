@@ -1,0 +1,464 @@
+{
+  "schemaVersion": 1,
+  "locale": "th",
+  "cycle": 2,
+  "reviewerModel": {
+    "provider": "openai",
+    "name": "gpt-6.1-sol",
+    "reasoning": "high"
+  },
+  "baseline": {
+    "path": "dist/th-semantic-preflight-20261117/manifest.json",
+    "sha256": "84db50d4d8a2d8e2382d89c0863443d6113c4316b1d11b7c79c1bdca72f54816"
+  },
+  "previousClosure": {
+    "path": "dist/th-independent-closure-v2-20261117/manifest.json",
+    "sha256": "0437f1b4a0b754f6f9487e35620592fb17414418350b094efe3cbef7fcb9969f"
+  },
+  "previousTarget": {
+    "path": "dist/th-semantic-corrected-20261117/build/draft-03bd3a0e3c17ff8d.lang",
+    "sha256": "03bd3a0e3c17ff8d52e5cc18063e0be7c88c63473135aeefa3177ff5906fd121"
+  },
+  "currentCorpus": {
+    "path": "dist/th-independent-corpus-02-20261118/manifest.json",
+    "sha256": "afb54cbc13e6f3c0cdb5810e5c43ec08863074e94bb488098d5afc052eadadd5"
+  },
+  "target": {
+    "path": "dist/th-independent-corrections-01-20261118/build/draft-ea32b91c0af80c3f.lang",
+    "sha256": "ea32b91c0af80c3fd199b16e8386be6e87c88f6f656ec326e8a4d7eb89673824"
+  },
+  "corrections": {
+    "path": "dist/th-independent-corrections-01-20261118/corrections.json",
+    "sha256": "12e8ebe7770c5ccdab8df55a18e2a632d5e8517dee9f8738501bd5efcfaef081"
+  },
+  "reviewUnits": 1600,
+  "reviewIdsSha256": "026bef2942b9fa1437a54c5705973dbf67cd9e1f97a6064a4d2c9e43ff39825d",
+  "correctedUnits": 361,
+  "newClosureUnits": 14757,
+  "newClosureIdsSha256": "8668e866081830ef99ed5fe133c575350f2862c42685c65e275c806be1273f00",
+  "retiredUnits": 0,
+  "mandatoryRegressionUnits": 4176,
+  "mandatoryInDelta": 87,
+  "inputs": [
+    {
+      "path": "/Users/antonkrutov/Desktop/SiteForMods/data/games/frostpunk/glossary.json",
+      "sha256": "137dc08638889288c5a0ae22dd557b15034113ea394bf3ddd73dcd68b2541171"
+    },
+    {
+      "path": "dist/th-draft-119e-corrected/draft-db154be3ebec4c69.lang",
+      "sha256": "db154be3ebec4c69eb8bc678fba6f48f35b227ab7583fbc7460d7e498a72a326"
+    },
+    {
+      "path": "dist/th-independent-closure-v2-20261117/closure-plan.json",
+      "sha256": "1127ea78077118b9f561fb2cce72f9efae4b7dcda3573001a04ea159fa421a57"
+    },
+    {
+      "path": "dist/th-independent-closure-v2-20261117/closure.json",
+      "sha256": "c985db56f954e68ce8a8478064a90a4ac76e34f169636979fc186b4509db5fd0"
+    },
+    {
+      "path": "dist/th-independent-closure-v2-20261117/manifest.json",
+      "sha256": "0437f1b4a0b754f6f9487e35620592fb17414418350b094efe3cbef7fcb9969f"
+    },
+    {
+      "path": "dist/th-independent-corpus-02-20261118/glossary-th.json",
+      "sha256": "41314996a77d442d8a1fba84967c3b43030b0d0601896c15caddf3b0345d5e67"
+    },
+    {
+      "path": "dist/th-independent-corpus-02-20261118/mandatory-regressions.json",
+      "sha256": "1d7ca897a70cdc03d7250133046d7aa8f906d9970d616c6b2827eb133100f775"
+    },
+    {
+      "path": "dist/th-independent-corpus-02-20261118/manifest.json",
+      "sha256": "afb54cbc13e6f3c0cdb5810e5c43ec08863074e94bb488098d5afc052eadadd5"
+    },
+    {
+      "path": "dist/th-independent-corpus-02-20261118/paired-corpus.jsonl",
+      "sha256": "80ff5bff6f870e10dc70ea32a93ddfa7c53e5837b9c08db8466c2b3b59f85757"
+    },
+    {
+      "path": "dist/th-independent-corrections-01-20261118/build/draft-ea32b91c0af80c3f.lang",
+      "sha256": "ea32b91c0af80c3fd199b16e8386be6e87c88f6f656ec326e8a4d7eb89673824"
+    },
+    {
+      "path": "dist/th-independent-corrections-01-20261118/corrections.json",
+      "sha256": "12e8ebe7770c5ccdab8df55a18e2a632d5e8517dee9f8738501bd5efcfaef081"
+    },
+    {
+      "path": "dist/th-independent-corrections-01-20261118/native-readback.json",
+      "sha256": "b7337411352869d704c2d9490ea8336c85aee27b7e27810ed96bf0c786bcfc6c"
+    },
+    {
+      "path": "dist/th-independent-review-evidence-20261117/index.json",
+      "sha256": "ac9ff6cee439928cbb8211bdcdeb2cde6704d9bf7f194e54d1bd215802a4717d"
+    },
+    {
+      "path": "dist/th-semantic-corrected-20261117/build/draft-03bd3a0e3c17ff8d.lang",
+      "sha256": "03bd3a0e3c17ff8d52e5cc18063e0be7c88c63473135aeefa3177ff5906fd121"
+    },
+    {
+      "path": "dist/th-semantic-corrected-pairs-20261117/manifest.json",
+      "sha256": "c8e20e6c1d30f540cc3b38e1218ba5d5c36fe61aeb6d5cb1b94eddd9d428def7"
+    },
+    {
+      "path": "dist/th-semantic-corrected-pairs-20261117/paired-corpus.jsonl",
+      "sha256": "ce00c34e483b6e77690e1bdda9a11e4fd9f146bf3c8833302665722d2399fd61"
+    },
+    {
+      "path": "dist/th-semantic-preflight-20261117/manifest.json",
+      "sha256": "84db50d4d8a2d8e2382d89c0863443d6113c4316b1d11b7c79c1bdca72f54816"
+    },
+    {
+      "path": "dist/th-semantic-preflight-20261117/paired-corpus.jsonl",
+      "sha256": "38be96263344eed5b0e385ebcaf848dec7a8b16019717d4091dff5ef1057fa48"
+    },
+    {
+      "path": "localization/assets/localizations/english.lang",
+      "sha256": "de699eadec1bae4a6e538be511cc0569946c6ed29383ddbdcf6115e6095bacd2"
+    },
+    {
+      "path": "localization/glossary/readiness/2026-10-29/source-roster-selection-20261031.json",
+      "sha256": "5e66f5b72c7c774b2997b68a4ef9b12a19d8489342c557287b414a3acc33f6fa"
+    },
+    {
+      "path": "localization/glossary/readiness/2026-10-29/source-selection-review-20261101.json",
+      "sha256": "445f9e7a66909b889da46b4c5371a847d450dfbae2b30a9c8c3776f4f46fa2b3"
+    },
+    {
+      "path": "localization/locales/th/audit/semantic-20261117/001-blueprints-beacon-buildings-and-native.json",
+      "sha256": "4ae24bfc5e0f3eca21876969752b76e5f6fa20d97c2a64a29051deecb3469145"
+    },
+    {
+      "path": "localization/locales/th/audit/semantic-20261117/002-buildings-credits-expeditions-and-abilities.json",
+      "sha256": "833d823a42b6170a5777540bb4c3bc2e52ce1599f58b1adbca87fc691e91a44b"
+    },
+    {
+      "path": "localization/locales/th/audit/semantic-20261117/003-builders-ending-cinematics.json",
+      "sha256": "2a7d87b23a6318b1be6739a458163c57972f3f292d651803a6ca23dbfbc4de83"
+    },
+    {
+      "path": "localization/locales/th/audit/semantic-20261117/004-on-the-edge-faith-and-neutral-endings.json",
+      "sha256": "ee485d489b2806f514dfe49410229b0760bc41474e98a6bd17c35159e9628220"
+    },
+    {
+      "path": "localization/locales/th/audit/semantic-20261117/005-order-refugees-arks-and-winterhome-endings.json",
+      "sha256": "813f6ba4d30b82884311d6d724a9df4b0e878459f67ea1474a796a4b3e34e98b"
+    },
+    {
+      "path": "localization/locales/th/audit/semantic-20261117/006-citizen-needs-overlays-and-diaries.json",
+      "sha256": "62f9cc043a6bc0b81180905de43de8f85691d79d15439665a92b077c4e7e985a"
+    },
+    {
+      "path": "localization/locales/th/audit/semantic-20261117/007-dilemma-categories-protests-accidents-and-medical-outcomes.json",
+      "sha256": "67cf8cb1159e8cfc78e942574bc651a51101779a058fc0023dacc6004e66d729"
+    },
+    {
+      "path": "localization/locales/th/audit/semantic-20261117/008-dilemma-builders-law-and-workers-council-consequences.json",
+      "sha256": "9ab0193e889eabfec8ebd24472082b8a2d340be81cfcf239a1d661a5380d555d"
+    },
+    {
+      "path": "localization/locales/th/audit/semantic-20261117/009-dilemma-builders-evacuation-frostland-and-strike-negotiations.json",
+      "sha256": "9cf39ea8e220c3570bed9ebfacd6f6cf2b6c4c9fe5c9fb898037365e63f17e69"
+    },
+    {
+      "path": "localization/locales/th/audit/semantic-20261117/010-dilemma-builders-cold-letters-telegrams-and-base-consequences.json",
+      "sha256": "8ba70293157291e228b079d4c789b9d9c9ca3f602b54e9cb62af144c2af205ad"
+    },
+    {
+      "path": "localization/locales/th/audit/semantic-20261117/011-dilemma-settlements-endless-default-and-automatons.json",
+      "sha256": "da799b6208a00775e7e57de5f15405aa82ef67cdf4eecdf1d30dcca207bd17d9"
+    },
+    {
+      "path": "localization/locales/th/audit/semantic-20261117/012-dilemma-storm-faith-and-story-expeditions.json",
+      "sha256": "96f64714e891c0457c45325d81217b82c9468eb6ab5797e25ad0fdd7d734f2d2"
+    },
+    {
+      "path": "localization/locales/th/audit/semantic-20261117/013-dilemma-shared-expeditions-christmas-and-londoners.json",
+      "sha256": "377ee2a6977e58bdaf9966d2d10264689ab9d1ea218f31d079915e4ae00c916e"
+    },
+    {
+      "path": "localization/locales/th/audit/semantic-20261117/014-dilemma-main-campaign-and-order.json",
+      "sha256": "e60432097122e728ea84879e0e27804a5ec0aba511367b274506bb72476392a6"
+    },
+    {
+      "path": "localization/locales/th/audit/semantic-20261117/015-dilemma-reconquest-endless.json",
+      "sha256": "d93e4307c1110bd8d47af2a50b746242452b21921b3faec795c6729d9b62dedf"
+    },
+    {
+      "path": "localization/locales/th/audit/semantic-20261117/016-dilemma-reconquest-frostland.json",
+      "sha256": "bc455d698ee46f9db8a688bdedf65a8d097d44ebc8b8c7e57dfa209d55f7b728"
+    },
+    {
+      "path": "localization/locales/th/audit/semantic-20261117/017-dilemma-reconquest-diplomacy.json",
+      "sha256": "42597561f8ca159256dce9d6191fe45277c0eaca91f4f836a57eee6f9c43b2cd"
+    },
+    {
+      "path": "localization/locales/th/audit/semantic-20261117/018-dilemma-reconquest-campaign.json",
+      "sha256": "ab28cd4d5cb0471d25595119442f7e974b5cc392fc909d4b7aef3a3b5039435e"
+    },
+    {
+      "path": "localization/locales/th/audit/semantic-20261117/019-dilemma-refugees-frostland.json",
+      "sha256": "1f371ff59176f2a2eac99fc516db816a741260e4e8e3ad2d04d2eee059657b31"
+    },
+    {
+      "path": "localization/locales/th/audit/semantic-20261117/020-dilemma-refugees-marked-scenes.json",
+      "sha256": "591772481cacc1dce97731a0ed36d2caad3d5583391d73e70a6a9e6e39b45eec"
+    },
+    {
+      "path": "localization/locales/th/audit/semantic-20261117/021-dilemma-refugees-campaign.json",
+      "sha256": "455d7cf81255082d00ff713079aa69b838fe10420fe9a66e7b467ee36d98ba80"
+    },
+    {
+      "path": "localization/locales/th/audit/semantic-20261117/022-dilemma-season-pass-protests-and-hints.json",
+      "sha256": "2f08aa5d2caaf784f86aab871e73441ee1f009ef3cbfec0a4105a68409da0811"
+    },
+    {
+      "path": "localization/locales/th/audit/semantic-20261117/023-dilemma-arks-and-new-manchester.json",
+      "sha256": "06293f90b6b7a4c7aa0f9c371264c8ac270f8fde82629f2e6c303190e05f39e3"
+    },
+    {
+      "path": "localization/locales/th/audit/semantic-20261117/024-dilemma-winterhome-endings-and-expeditions.json",
+      "sha256": "f33c8b7110235b05030b473872152ffb8acc1215e0d76e6e7e2f1d28af10d776"
+    },
+    {
+      "path": "localization/locales/th/audit/semantic-20261117/025-dilemma-winterhome-malfunctions.json",
+      "sha256": "dc47122a64f79cc8d6646b67ebfabc54852395a33cab2a15fc0cb3f3481dae7a"
+    },
+    {
+      "path": "localization/locales/th/audit/semantic-20261117/026-dilemma-winterhome-campaign-and-mini-protests.json",
+      "sha256": "710563a22a9c185982a8cb41dbc87078ab0d3e27c81070dbf5c4304c4da6ba8c"
+    },
+    {
+      "path": "localization/locales/th/audit/semantic-20261117/027-generated-config-and-hint-families.json",
+      "sha256": "7d61031c97ada0d21e2b48b3464bebee81fa5dc7723ab19ccf82310e62b94715"
+    },
+    {
+      "path": "localization/locales/th/audit/semantic-20261117/028-notifications-abilities-and-builders-promises.json",
+      "sha256": "c14f5eb5467cd0e520182c1117ce621f1582f2d4ebd4ac83988fe692dde43b68"
+    },
+    {
+      "path": "localization/locales/th/audit/semantic-20261117/029-notifications-builders-scenario.json",
+      "sha256": "9f882a1254316204a7ba9d78b8d2c026f689d59dc8a198578dc76dfb04418010"
+    },
+    {
+      "path": "localization/locales/th/audit/semantic-20261117/030-notifications-consequences-and-default.json",
+      "sha256": "9310783f38cd9d9d67c0a8f67430eae896ca0dc33e32c507ecf6fb7a7897a6eb"
+    },
+    {
+      "path": "localization/locales/th/audit/semantic-20261117/031-notifications-campaigns-tutorials-and-confirmations.json",
+      "sha256": "b542a43db2436701fa62635d5e3d9027e518bbcda977d841aa6d8f2e4598a729"
+    },
+    {
+      "path": "localization/locales/th/audit/semantic-20261117/032-modifiers-activities-and-population.json",
+      "sha256": "e9c79055cff5e481969372e5c8f0f796163d04642c27af6490ec22d032156ac9"
+    },
+    {
+      "path": "localization/locales/th/audit/semantic-20261117/033-quest-schedule-custom-default-and-reconquest.json",
+      "sha256": "a4e7eb0efcdadaa6e02a1fda83b1c25e4623f71f6c55a74df3e4ba6ba2f906ca"
+    },
+    {
+      "path": "localization/locales/th/audit/semantic-20261117/034-remaining-quests-scenarios-and-settings.json",
+      "sha256": "7b09dfe8239f70574827e90be1cd0116cc711bc4707aef778794b0b760082331"
+    },
+    {
+      "path": "localization/locales/th/audit/semantic-20261117/035-opposition-and-builders-laws.json",
+      "sha256": "be155fb54adecbe6207d4f774e7d344ea9766255948cbab4e15ab7764c1e499c"
+    },
+    {
+      "path": "localization/locales/th/audit/semantic-20261117/036-adaptation-faith-order-and-people-laws.json",
+      "sha256": "f2f26443834d1bf92732aceb04a73658699c34702fa8b383e825877f37079b9b"
+    },
+    {
+      "path": "localization/locales/th/audit/semantic-20261117/037-technologies-and-technology-categories.json",
+      "sha256": "9c3a18dbe11a0d332b263bb2cf9d22b1bcad944aa50c15fb8d278bffe215f6fe"
+    },
+    {
+      "path": "localization/locales/th/audit/semantic-20261117/038-building-and-resource-templates.json",
+      "sha256": "9551b2ae08984d676d74b16dfcb1cb58275b50bdbdecdb9d17126e25301a0400"
+    },
+    {
+      "path": "localization/locales/th/audit/semantic-20261117/039-world-map-cities-builders-and-reconquest.json",
+      "sha256": "d90e5965cc3b2e250d35b893784c5da2cdb850b56f466d3ce714f2ef00c986ad"
+    },
+    {
+      "path": "localization/locales/th/audit/semantic-20261117/040-world-map-refugees-story-and-arks.json",
+      "sha256": "4380b1d628a87871bfc9531e9598134f996d357e49bde19c13558e77b5ee7a5a"
+    },
+    {
+      "path": "localization/locales/th/audit/semantic-20261117/041-world-map-winterhome-and-shared-sites.json",
+      "sha256": "64f15587178704c0453c39925360afbb4d000a1ed7db2f10e3e1717ae632b225"
+    },
+    {
+      "path": "localization/locales/th/audit/semantic-20261117/042-world-map-remaining-sites-and-graphics-labels.json",
+      "sha256": "fb4f792e5f4ab66ca620734f884e0966bf9e542ca62ebb422e3767103b5c6c5e"
+    },
+    {
+      "path": "localization/locales/th/audit/semantic-20261117/043-ui-unlocks-and-world-map-configuration.json",
+      "sha256": "7370be10b92d3ecf23fefd51e6d4cc05079686f98a96ee673847e97783ec56ea"
+    },
+    {
+      "path": "localization/locales/th/audit/semantic-20261117/044-interaction-messages-and-tutorials.json",
+      "sha256": "aebc5e71a2e8a086f232b0c36f6723aeafae6119e1e9ca9186010ff21a007532"
+    },
+    {
+      "path": "localization/locales/th/audit/semantic-20261117/045-oneliners-act3-endless-and-assault.json",
+      "sha256": "7447fb06ca72930ac042907e9eb74da157b25668e203f2671b6a5ada5f50b385"
+    },
+    {
+      "path": "localization/locales/th/audit/semantic-20261117/046-oneliners-extra.json",
+      "sha256": "8cdf44c0ef007206d18f67e578afa9a390852c17e936543d19812ccc617cdfaf"
+    },
+    {
+      "path": "localization/locales/th/audit/semantic-20261117/047-oneliners-failures-and-social-reactions.json",
+      "sha256": "dad3fa293fdcbbfaddc40445f6bdbac4896ef0a3abce26338bff613be1ce5cba"
+    },
+    {
+      "path": "localization/locales/th/audit/semantic-20261117/048-oneliners-morning-moods.json",
+      "sha256": "2f66af3d3d414b57614a3b39aa5079c6a55cc37b023b97ed9b1da44fe1af5d67"
+    },
+    {
+      "path": "localization/locales/th/audit/semantic-20261117/049-oneliners-demolition-refugees-and-builders-acts.json",
+      "sha256": "37772110efbeb2077fefbea7e8860b7dd55075708a1fd6e9371072878db07883"
+    },
+    {
+      "path": "localization/locales/th/audit/semantic-20261117/050-oneliners-builders-book-of-laws.json",
+      "sha256": "646b9d850576b2f02497dc73c205aa41e3d792880bd0f1e5169a4c5a3df441d9"
+    },
+    {
+      "path": "localization/locales/th/audit/semantic-20261117/051-oneliners-builders-consequences.json",
+      "sha256": "2c08acd54f666a37d1ebd694a98bf4653d205d9032438b6f293b2d9f3055beee"
+    },
+    {
+      "path": "localization/locales/th/audit/semantic-20261117/052-oneliners-builders-convicts-and-endings.json",
+      "sha256": "3a59e4f75d44e9826cd2b8bdda35ed029e2a1009a7858218bbddcc63c40fe5fe"
+    },
+    {
+      "path": "localization/locales/th/audit/semantic-20261117/053-oneliners-reconquest-refugees-arks-and-sequences.json",
+      "sha256": "6ecdbd4d63a70aba1fb08ebcbce163cb64469f208fc54afe0220cc7f4871e1ee"
+    },
+    {
+      "path": "localization/locales/th/audit/semantic-20261117/054-oneliners-sociotech-reactions.json",
+      "sha256": "024604f1212d5ce8034c8feddab3bb4dac2c75240649ece5f6a5a8a06359d42b"
+    },
+    {
+      "path": "localization/locales/th/audit/semantic-20261117/055-oneliners-winterhome-and-temperature.json",
+      "sha256": "f4a696b8acd1031f26e4492e00da91a26c49b2d0c4e8e72a9f4f932da187ee13"
+    },
+    {
+      "path": "localization/locales/th/audit/semantic-20261117/056-population-action-and-status-labels.json",
+      "sha256": "664612fa25e113bcbe2414a85ac4562e44f01e9974b429ca426e51cdc533db8d"
+    },
+    {
+      "path": "localization/locales/th/audit/semantic-20261117/057-quests-resources-and-street-actions.json",
+      "sha256": "4bc67d1e1899b09fdb634bbb02524e5aa4d3a68070925a52ac787c2f766dbe6b"
+    },
+    {
+      "path": "localization/locales/th/audit/semantic-20261117/058-technologies-and-tutorials.json",
+      "sha256": "381fa4c7da8850046fef9675355619cf35a057cf48b94ffad5ed44e28f3fc50b"
+    },
+    {
+      "path": "localization/locales/th/audit/semantic-20261117/059-ui-actions-endings-formats-and-subtitles.json",
+      "sha256": "2d693f014acf8ed73e2a8f3fefa9c0df7e250ffe78c8dc7073aec2a35c3d5d8d"
+    },
+    {
+      "path": "localization/locales/th/audit/semantic-20261117/060-ui-menus-settings-and-patch-notes.json",
+      "sha256": "8c493c349eebdb0e5032860028ed44c622fa869282a03fea88c0b660dd094630"
+    },
+    {
+      "path": "localization/locales/th/audit/semantic-20261117/061-ui-economy-notifications-and-overlays.json",
+      "sha256": "48354e0fcb8600ada6d60a2a7d4ef01a58757d8f870b33c97c6742f9e8c57aab"
+    },
+    {
+      "path": "localization/locales/th/audit/semantic-20261117/062-ui-selection-construction-citizens-and-generator.json",
+      "sha256": "82f3bea95b2b4010d7eecbe7e4c87d6b739382d6c91eb16485b424ec2a841f71"
+    },
+    {
+      "path": "localization/locales/th/audit/semantic-20261117/063-ui-selection-workforce-logistics-and-tabs.json",
+      "sha256": "42bcbf430ab8c44db86d9de4466698a6b25a56015f58054311736e9d19bbd278"
+    },
+    {
+      "path": "localization/locales/th/audit/semantic-20261117/064-ui-tables-tooltips-map-and-upgrades.json",
+      "sha256": "5323c5aecc9176489c05f325d7790334b5d048b40ccdf5dfb7813b2e838ec996"
+    },
+    {
+      "path": "localization/locales/th/native-text/authored.json",
+      "sha256": "492386f988728c8723949a092eb5863fe9a13f92cb0cd59b956bd79a002a8cde"
+    },
+    {
+      "path": "localization/locales/th/probe/static-20261117.json",
+      "sha256": "402992ba3200fb51f64479dcb818a465d156087116e602155dc61fb3939302f1"
+    },
+    {
+      "path": "localization/source/cinematic-structure-validation.json",
+      "sha256": "4664fb92440337333fb3cbe3427ebd7eb647e4bc59e20747eff15fcf36b89d3e"
+    },
+    {
+      "path": "localization/source/cinematic-structure.json",
+      "sha256": "ec5f8980678666f92e089d04803a870e9af94ab1bce50299d89d6c7db5d4c02b"
+    },
+    {
+      "path": "localization/source/consumer-coverage.json",
+      "sha256": "7f258154eb2f19db21ced75b7e4edc87fd1f574e01fd878f914cd00d8f3e22db"
+    },
+    {
+      "path": "localization/source/credits-contract.json",
+      "sha256": "1de01b6345f8f1c6533b02e6bbb731d8df49087b0f9441ecfa372636a377ca2f"
+    },
+    {
+      "path": "localization/source/english-occurrences.jsonl",
+      "sha256": "ab78e54cb50b095c8ef45cfe2e3cb4200dba2c00dc53bb8778b1e9aac9103230"
+    },
+    {
+      "path": "localization/source/review/native-source-dispositions-20261101/role-ledger.json",
+      "sha256": "575d2adc55c662cd685384da8ec6c54cfc4ac12259d8f04ca54423e9e15dbd55"
+    },
+    {
+      "path": "localization/source/special-scenes.json",
+      "sha256": "81b1dd09a742ccd249a160cdae8a3a2b0ca982df855add0b5a0d47f5ec6b582b"
+    },
+    {
+      "path": "tools/prepare_th_editorial_closure.py",
+      "sha256": "831317929891c0cfca2cf92464a5d04c14711ee45a876f41449c40f0a643e81f"
+    },
+    {
+      "path": "tools/prepare_th_editorial_delta.py",
+      "sha256": "49adf20a96130af9acd0d81a1259943f65e8073f0273d71bd8bb4233b842d8a5"
+    },
+    {
+      "path": "tools/ru_editorial_review_sets.py",
+      "sha256": "e4637349d4ff3440d5954993a560de85257e89fccdd0e1deeb4a9d2a6f369f8b"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "dist/th-independent-delta-02-20261118/closure-plan.json",
+      "sha256": "2bf25692a8a1eb742dd5d257b76ad634a0da1788ad5334aae895d58d648a7c5c",
+      "bytes": 581381
+    },
+    {
+      "path": "dist/th-independent-delta-02-20261118/closure.json",
+      "sha256": "4c552a6d0a667c3e3af96aa3a1f09e118299188718e44bd47f83860682e8730d",
+      "bytes": 1797596
+    },
+    {
+      "path": "dist/th-independent-delta-02-20261118/delta.json",
+      "sha256": "5aeda006722fa5c0c3e960f6bcf7a18d123976929bd54aaade823b2a69ea6be1",
+      "bytes": 81924
+    },
+    {
+      "path": "dist/th-independent-delta-02-20261118/review-rows.jsonl",
+      "sha256": "72d56d4f7f3cdcc0aabbbfbb4fbf4446e1d0944cde1e84377a1d31ee7d862523",
+      "bytes": 2542048
+    },
+    {
+      "path": "dist/th-independent-delta-02-20261118/review-ids.txt",
+      "sha256": "026bef2942b9fa1437a54c5705973dbf67cd9e1f97a6064a4d2c9e43ff39825d",
+      "bytes": 29315
+    },
+    {
+      "path": "dist/th-independent-delta-02-20261118/closure-ids.txt",
+      "sha256": "8668e866081830ef99ed5fe133c575350f2862c42685c65e275c806be1273f00",
+      "bytes": 272974
+    }
+  ]
+}

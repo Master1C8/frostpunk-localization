@@ -1,0 +1,21 @@
+{
+  "closureManifestSha256": "c213919979dbd8e1ebc5aced8a07486243d03a9ad8ba3fad21a5c8cdb7a84dfc",
+  "candidateLangSha256": "ea32b91c0af80c3fd199b16e8386be6e87c88f6f656ec326e8a4d7eb89673824",
+  "reviewBatch": "th-delta-02-014-native",
+  "reviewedIds": [
+    "native.__ustring:20365028"
+  ],
+  "mandatoryRegressionIds": [
+    "native.__ustring:20365028"
+  ],
+  "findings": [],
+  "contextOnlyEditorialObservations": [],
+  "sourceRuntimeQuestions": [],
+  "notes": [
+    "Reviewed index 1599 only: English FEEDBACK, previous Thai \u0e1c\u0e25\u0e25\u0e31\u0e1e\u0e18\u0e4c, current Thai \u0e04\u0e33\u0e15\u0e2d\u0e1a. The current noun is appropriate for the response fallback. No editorial defect found.",
+    "Verified the restored reference ledger at SHA-256 e9598bbd54f5af7b0921d36005777dffdb4ea93604f4eb6963b758b2f227f410. Disassembly from LC_FUNCTION_STARTS boundaries confirmed the distinct empty-string and null-pointer fallback paths at 0x100487192\u20130x10048725a and 0x100487276\u20130x1004872d4, including their downstream TEXT setter.",
+    "Reviewed the source role-ledger context and separate Revealed sites prefix/count path through 0x1001172bb\u20130x100117346. Current Thai prefix \u0e1e\u0e1a\u0e2a\u0e16\u0e32\u0e19\u0e17\u0e35\u0e48: joins naturally with counts 1, 2 and 21. This context earns no additional ID coverage.",
+    "Pinned in-memory native read-back reproduced SHA-256 e4f1940d086c4d0de69467e981cb189a0b6b072bc53fd7455639b7d5798551fa. \u0e04\u0e33\u0e15\u0e2d\u0e1a occupies five UTF-16 units within the eight-unit source slot; bytes outside declared slots and physical string identities were preserved.",
+    "Static conclusions are bounded to the inspected consumers. Runtime visibility, rendering and exhaustive indirect-consumer coverage remain unverified. The 39 previously credited LANG fields were not reviewed again."
+  ]
+}
