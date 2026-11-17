@@ -21275,6 +21275,19 @@
             "output_tokens": 25479,
             "reasoning_output_tokens": 5089,
             "total_tokens": 4387628
+          },
+          {
+            "phase": "Verify frozen independent review inputs and prepare a bounded reviewer handoff",
+            "turnId": "01a1e948-1698-7472-9fee-4a718194f5c2",
+            "provider": "openai",
+            "model": "gpt-6.1-sol",
+            "reasoning": "high",
+            "cutoff": "Last journal counter before checkpoint write. Final Git integration and reporting tail excluded.",
+            "input_tokens": 822278,
+            "cached_input_tokens": 811904,
+            "output_tokens": 4352,
+            "reasoning_output_tokens": 675,
+            "total_tokens": 826630
           }
         ],
         "mandatoryRegressionsReviewed": 4176,
@@ -21352,7 +21365,18 @@
             "reasoning": "high"
           },
           "appliedChangeUnits": 1584,
-          "runtimeStatus": "Unverified. Zero Thai game launches."
+          "runtimeStatus": "Unverified. Zero Thai game launches.",
+          "handoff": {
+            "brief": {
+              "path": "localization/locales/th/audit/semantic-20261117/independent-review-brief.md",
+              "sha256": "1083669605e8172961501b363168a7e9a43d1ec61aaf0451c348a6215e853b02"
+            },
+            "navigation": {
+              "path": "dist/th-independent-review-handoff-20261117/review-slices.json",
+              "sha256": "04bb417a6b7d964a28dc55d6b8c47c464439ab5415c15a7ba9946af80d6a78bb"
+            },
+            "sliceCount": 64
+          }
         }
       },
       "staticResources": {
