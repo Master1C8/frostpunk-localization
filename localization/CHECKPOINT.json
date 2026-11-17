@@ -3114,7 +3114,7 @@
     },
     "th": {
       "updatedAt": "2026-11-17",
-      "status": "Coordinator edition, corpus font and static review ZIP verified. Fresh independent dependency review pending separate owner authorization.",
+      "status": "One authorized and model-verified independent reviewer is working on the pinned Thai closure. Candidate package remains available for static inspection.",
       "currentStage": "editorial",
       "configuration": {
         "path": "localization/locales/th/config.json",
@@ -3308,7 +3308,7 @@
         "reasoning_output_tokens": 1954,
         "total_tokens": 3033696
       },
-      "nextAction": "Run the authorized fresh independent reviewer on the pinned 13,494-unit closure and 4,176 mandatory regressions. Adjudicate findings, review exact correction deltas and reproduce font and installer checks from the final accepted text. Runtime testing requires separate isolated launch authority.",
+      "nextAction": "Reconcile the live read-only reviewer with its pinned session, exact slice receipts and actual usage. After the first closure report, adjudicate findings against the original English, rebuild and obtain exact delta review before final package acceptance. Game launch remains separately scoped.",
       "ownerRenderingDecision": {
         "date": "2026-11-17",
         "scope": "Proceed with Thai text translation while rendering remains unverified. Launch authority and runtime acceptance remain pending."
@@ -21363,7 +21363,7 @@
           }
         },
         "independentClosure": {
-          "status": "Prepared. Separate owner authorization for a fresh read-only reviewer is pending.",
+          "status": "Owner authorized one fresh read-only reviewer. Independent review launched and remains pending acceptance.",
           "manifest": {
             "path": "dist/th-independent-closure-v2-20261117/manifest.json",
             "sha256": "0437f1b4a0b754f6f9487e35620592fb17414418350b094efe3cbef7fcb9969f"
@@ -21394,6 +21394,25 @@
               "sha256": "1626b9bc6503770081503b10608933ad41980d5cd8459739555363a8024a8106"
             },
             "receiptVerifierChecks": "Historical zh-TW evidence accepted by shared receipt reconciliation. Missing IDs, overlapping IDs, missing mandatory regressions, stale finding hashes and a stale LANG hash each rejected."
+          },
+          "reviewerLaunch": {
+            "sessionId": "01a1e953-247b-7b53-89f4-aecae5a66988",
+            "authorization": "One independent reviewer, High Sol, fresh context with no inherited history, read-only.",
+            "coordination": {
+              "path": "dist/th-independent-review-evidence-20261117/coordination.json",
+              "sha256": "0996bc69b518daea71ba8c4fdcb06c19b071e4697bfd73f05f2bc0d2a7992b67"
+            },
+            "model": {
+              "provider": "openai",
+              "model": "gpt-6.1-sol",
+              "reasoning": "high"
+            },
+            "scope": {
+              "path": "dist/th-independent-closure-v2-20261117/manifest.json",
+              "sha256": "0437f1b4a0b754f6f9487e35620592fb17414418350b094efe3cbef7fcb9969f"
+            },
+            "startupWriteRejectionVerified": true,
+            "inheritedHistory": false
           }
         }
       },
