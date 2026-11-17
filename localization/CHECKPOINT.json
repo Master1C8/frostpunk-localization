@@ -3114,7 +3114,7 @@
     },
     "th": {
       "updatedAt": "2026-11-17",
-      "status": "Complete paired semantic audit and structurally verified correction proposals. Independent dependency review pending.",
+      "status": "Coordinator semantic corrections rebuilt and verified. Independent dependency review pending separate owner authorization.",
       "currentStage": "editorial",
       "configuration": {
         "path": "localization/locales/th/config.json",
@@ -3308,7 +3308,7 @@
         "reasoning_output_tokens": 1954,
         "total_tokens": 3033696
       },
-      "nextAction": "Apply the source-bound adjudicated corrections to the authored Thai inputs, build twice and verify exact equality with the proposed LANG or record any explicit adjudication changes. Prepare the first independent closure from the full mandatory catalog plus actual dependencies, and obtain separate authorization for the fresh read-only reviewer. Follow with exact correction reviews, final font and package readback.",
+      "nextAction": "Run the explicitly authorized fresh independent reviewer on the pinned 13,494-unit closure and all 4,176 mandatory regressions. Adjudicate findings and obtain exact correction review before final package acceptance. Prepare static font coverage in parallel. Game launch and runtime acceptance require separate isolated testing authority.",
       "ownerRenderingDecision": {
         "date": "2026-11-17",
         "scope": "Proceed with Thai text translation while rendering remains unverified. Launch authority and runtime acceptance remain pending."
@@ -21262,6 +21262,19 @@
             "output_tokens": 10551,
             "reasoning_output_tokens": 3110,
             "total_tokens": 7900445
+          },
+          {
+            "phase": "Coordinator adjudication, two source builds and independent closure preparation",
+            "turnId": "01a1e92f-7ca9-7c52-b3e5-0d448cd8cd87",
+            "provider": "openai",
+            "model": "gpt-6.1-sol",
+            "reasoning": "high",
+            "cutoff": "Last journal counter before this checkpoint write. Git integration and reporting tail excluded.",
+            "input_tokens": 884152,
+            "cached_input_tokens": 786816,
+            "output_tokens": 3780,
+            "reasoning_output_tokens": 450,
+            "total_tokens": 887932
           }
         ],
         "mandatoryRegressionsReviewed": 4176,
@@ -21285,6 +21298,57 @@
             "english.lang:15273"
           ],
           "boundary": "Proposal artifact only. Immutable reviewed inputs and authored batches are unchanged. Rebuild accepted corrections from authored inputs and prepare independent review closure."
+        },
+        "correctedCandidate": {
+          "status": "Applied and reproduced in two fresh builds. Independent editorial acceptance pending.",
+          "application": {
+            "path": "dist/th-semantic-corrected-20261117/corrections.json",
+            "sha256": "b45f830e370587975db32dc15dabe8034bcb90627c369784001b601eeee91f43"
+          },
+          "pairedCorpus": {
+            "path": "dist/th-semantic-corrected-pairs-20261117/manifest.json",
+            "sha256": "c8e20e6c1d30f540cc3b38e1218ba5d5c36fe61aeb6d5cb1b94eddd9d428def7"
+          },
+          "lang": {
+            "path": "dist/th-semantic-corrected-20261117/build/draft-03bd3a0e3c17ff8d.lang",
+            "sha256": "03bd3a0e3c17ff8d52e5cc18063e0be7c88c63473135aeefa3177ff5906fd121"
+          },
+          "build": {
+            "path": "dist/th-semantic-corrected-20261117/build/verification.json",
+            "sha256": "6d9ddae3fd4425adaa35555947692c6f030fc78f8b3252d3984d88fcb8665b99"
+          },
+          "equivalentRebuild": {
+            "path": "dist/th-semantic-corrected-20261117/rebuild/verification.json",
+            "sha256": "a157d267b30fb0f8c2c972055f10105fde8c02d4e000482cfd2ac36c541343a1"
+          },
+          "changedLangRecords": 1584,
+          "changedEditableCreditSpans": 3,
+          "changedNativeFields": 0,
+          "adjudicatedAdditionalLangRecords": 39,
+          "newlyTranslatedPreviouslyUnchanged": [
+            "english.lang:11564",
+            "english.lang:11532",
+            "english.lang:11502"
+          ],
+          "unchangedWholeValueLocks": 804
+        },
+        "independentClosure": {
+          "status": "Prepared. Separate owner authorization for a fresh read-only reviewer is pending.",
+          "manifest": {
+            "path": "dist/th-independent-closure-v2-20261117/manifest.json",
+            "sha256": "0437f1b4a0b754f6f9487e35620592fb17414418350b094efe3cbef7fcb9969f"
+          },
+          "cycle": 1,
+          "closureUnits": 13494,
+          "closureIdsSha256": "916c1f0a158d5fda3b97e997f93fe6bc844723c95d38d9b9d358e8212377b571",
+          "mandatoryRegressionUnits": 4176,
+          "reviewerModel": {
+            "provider": "openai",
+            "name": "gpt-6.1-sol",
+            "reasoning": "high"
+          },
+          "appliedChangeUnits": 1584,
+          "runtimeStatus": "Unverified. Zero Thai game launches."
         }
       }
     },
