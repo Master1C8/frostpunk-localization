@@ -3114,7 +3114,7 @@
     },
     "th": {
       "updatedAt": "2026-11-17",
-      "status": "Complete Thai draft and paired preflight verified. Paired semantic audit in progress.",
+      "status": "Complete paired semantic audit and structurally verified correction proposals. Independent dependency review pending.",
       "currentStage": "editorial",
       "configuration": {
         "path": "localization/locales/th/config.json",
@@ -3308,7 +3308,7 @@
         "reasoning_output_tokens": 1954,
         "total_tokens": 3033696
       },
-      "nextAction": "Reconcile the 64 paired semantic receipts and prepare the full independent dependency review and exact correction scope. The coordinator semantic audit covers all 23,475 LANG records, all four native units, all 201 editable credit spans and all 4,176 mandatory regressions. Carry the Wood Crates dependency in receipt 058 through adjudication. Keep frozen inputs immutable and review the exact accepted correction scope before final build, packaging and authorized runtime verification.",
+      "nextAction": "Apply the source-bound adjudicated corrections to the authored Thai inputs, build twice and verify exact equality with the proposed LANG or record any explicit adjudication changes. Prepare the first independent closure from the full mandatory catalog plus actual dependencies, and obtain separate authorization for the fresh read-only reviewer. Follow with exact correction reviews, final font and package readback.",
       "ownerRenderingDecision": {
         "date": "2026-11-17",
         "scope": "Proceed with Thai text translation while rendering remains unverified. Launch authority and runtime acceptance remain pending."
@@ -21251,22 +21251,41 @@
             "total_tokens": 6792365
           },
           {
-            "phase": "Complete paired semantic audit with the final tables tooltips map and upgrades",
+            "phase": "Complete paired semantic audit and combined proposal preflight",
             "turnId": "01a1e929-d246-77e2-89bc-7c7c138ca186",
             "provider": "openai",
             "model": "gpt-6.1-sol",
             "reasoning": "high",
-            "cutoff": "Last journal counter before checkpoint write. Commit and reporting tail excluded.",
-            "input_tokens": 3263465,
-            "cached_input_tokens": 3247744,
-            "output_tokens": 5673,
-            "reasoning_output_tokens": 1853,
-            "total_tokens": 3269138
+            "cutoff": "Last journal counter before proposal preflight checkpoint write. Commit and reporting tail excluded.",
+            "input_tokens": 7889894,
+            "cached_input_tokens": 7846016,
+            "output_tokens": 10551,
+            "reasoning_output_tokens": 3110,
+            "total_tokens": 7900445
           }
         ],
         "mandatoryRegressionsReviewed": 4176,
         "creditEditableSpansReviewed": 201,
-        "creditSpanFindingsRecorded": 3
+        "creditSpanFindingsRecorded": 3,
+        "adjudicationPreflight": {
+          "status": "Combined proposed LANG passed deterministic preflight. Editorial acceptance pending.",
+          "manifest": {
+            "path": "dist/th-semantic-adjudication-preflight-20261117/proposals.json",
+            "sha256": "fcdc428677b163fd655ada6fd5ff2eacaa4eebf8d2d36019b389e75e76216e75"
+          },
+          "proposedLang": {
+            "path": "dist/th-semantic-adjudication-preflight-20261117/thai-vn-proposals.lang",
+            "sha256": "f2c8bbbad8f81585246984416be3d69071ab8cd798be120820c619960097fcb0"
+          },
+          "changedLangRecords": 1545,
+          "changedCreditSpans": 3,
+          "nativeChanged": 0,
+          "crossScopeIds": [
+            "english.lang:192",
+            "english.lang:15273"
+          ],
+          "boundary": "Proposal artifact only. Immutable reviewed inputs and authored batches are unchanged. Rebuild accepted corrections from authored inputs and prepare independent review closure."
+        }
       }
     },
     "vi": {
