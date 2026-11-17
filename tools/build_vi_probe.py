@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Build a detached Vietnamese font/locale probe in a new task-owned app; never launch it."""
 import bisect
+import argparse
 import hashlib
 import io
 import json
@@ -45,7 +46,7 @@ SAMPLES = {
 
 def glyphs(path, chars):
     ordered = ''.join(sorted(chars))
-    result = load(subprocess.check_output(['hb-shape','--shapers=fallback','--no-glyph-names',
+    result = load(subprocess.check_output(['hb-shape','--shapers=fallback','--direction=ltr','--no-glyph-names',
                                            '--output-format=json',str(path),ordered]))
     assert len(result)==len(ordered) and [x['cl'] for x in result]==list(range(len(ordered)))
     return {c for c,r in zip(ordered,result) if r['g']}
@@ -99,7 +100,12 @@ def common_updates(resources, project, fonts):
 
 
 def main():
-    assert __debug__ and not OUT.exists()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--output', type=Path, default=OUT)
+    args = parser.parse_args()
+    out = args.output.resolve()
+    if not __debug__ or out == ROOT / 'dist' or not out.is_relative_to(ROOT / 'dist') or out.exists():
+        raise ValueError('Use enabled assertions and a fresh output directory under dist')
     config=load(CONFIG.read_bytes()); th=load(TH.read_bytes()); locale=config['runtimeIdentity']
     previous=th['probe']['previousLocales']+[th['runtimeIdentity']]
     font_path=ROOT/config['font']['path']; pinned(config['font'])
@@ -134,11 +140,14 @@ def main():
     assert expected_roles==set(locale['fontFaceOverrides'])
     # Include NFC Vietnamese letters, NFD diagnostic marks, ASCII and prior custom autonyms.
     alphabet=set(string.ascii_letters+string.digits+string.punctuation+' '+''.join(chr(i) for i in range(0x1ea0,0x1efa))+'ĂăÂâĐđÊêÔôƠơƯư')
+    autonyms = [row for row in rows if row['key'].startswith('UI/Menu/Settings/LanguageNames/')]
+    assert len(autonyms) == 16 and len({row['key'] for row in autonyms}) == 16
+    alphabet.update(''.join(row['value'] for row in autonyms))
     alphabet.update(''.join(x['nativeName'] for x in previous+[locale]))
     alphabet.update(''.join(v for _,v in SAMPLES.values()).replace('\n',''))
     primary_coverage=glyphs(font_path,alphabet)
     missing=alphabet-primary_coverage
-    supplements=[ROOT/'localization/locales/th/fonts'/name for name in ('NotoSansThaiLooped.ttf','NotoSans-endonyms-subset.ttf','NotoSansKR-endonyms-subset.ttf')]
+    supplements=[ROOT/'localization/locales/th/fonts'/name for name in ('NotoSansThaiLooped.ttf','NotoSans-endonyms-subset.ttf','NotoSansArabic-endonyms-subset.ttf','NotoSansKR-endonyms-subset.ttf')]
     sources=load((ROOT/'localization/locales/th/fonts/supplementary-sources.json').read_bytes())
     for item in sources['sources']:
         pinned(item['subset']); pinned(item['license'])
@@ -167,7 +176,7 @@ def main():
     rr=next(r for r in records_from_bytes(archive,'localizations') if r['name']=='fonts.config')
     assert read_payload(io.BytesIO(archive['localizations.dat']),rr)==updated
     old,index,strings,tail=common_updates(base/RESOURCE,project,fonts)
-    OUT.mkdir(); app=OUT/'Frostpunk.app'
+    out.mkdir(); app=out/'Frostpunk.app'
     subprocess.run(['/bin/cp','-cRP',str(base),str(app)],check=True);require_closed(app)
     updates={RESOURCE+'/'+name:raw for name,raw in archive.items()}
     updates.update({DESC:encode(descriptor),RESOURCE+'/common.idx':index,RESOURCE+'/common.str':strings})
@@ -201,10 +210,13 @@ def main():
              'configSha256':file_sha(CONFIG),'basePackage':config['basePackage'],'font':config['font'],
              'identity':locale,'langSha256':sha(lang),'packSha256':pack_hash,'changedOrdinals':list(SAMPLES),
              'preservedPayloads':preserved,'previousDescriptors':before_descriptor,'roleMappings':locale['fontFaceOverrides'],
-             'atlas':{'codepoints':len(alphabet),'heights':heights,'supplementaryCodepoints':[f'U+{ord(c):04X}' for c in sorted(missing)]},
+             'atlas':{'codepoints':len(alphabet),'heights':heights,'supplementaryCodepoints':[f'U+{ord(c):04X}' for c in sorted(missing)],
+                      'stockAutonymIds':[f"english.lang:{row['ordinal']}" for row in autonyms]},
              'changedFiles':changes,'signerProof':signer_proof,'fullTreeState':'installed',
-             'limitations':['Synthetic sample only; not final corpus coverage.','NFD mark placement, runtime mapping and clipping require game observation.','Native text labels are not translated in this synthetic fixture.','Stock framework strict-signature limitations unchanged.']}
-    (OUT/'receipt.json').write_bytes(encode(receipt))
-    print(OUT/'receipt.json')
+             'limitations':['Synthetic sample only; not final corpus coverage.','NFD mark placement, runtime mapping and clipping require game observation.',
+                            'Stock language-name codepoints are drawable, but Arabic shaping and actual picker behavior remain unverified.',
+                            'Native text labels are not translated in this synthetic fixture.','Stock framework strict-signature limitations unchanged.']}
+    (out/'receipt.json').write_bytes(encode(receipt))
+    print(out/'receipt.json')
 
 if __name__=='__main__': main()

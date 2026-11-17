@@ -23979,7 +23979,7 @@
       "candidateFonts": "Noto Sans candidate assembled for static probe; runtime suitability not established",
       "NFC_NFD": "not tested in engine; preserve protected bytes",
       "runtime": "isolated custom index 20, Apply and restart persistence observed; visual review pending",
-      "status": "unverified; full-frame visual review completed with unresolved marks and NFC/NFD",
+      "status": "unverified; V1 full-frame review needs detail crops; V2 stock-autonym coverage repaired, runtime and visual checks not run",
       "remaining": "Visually review pinned menu and intro captures, then verify native labels, small HUD, each role, clipping, line spacing and NFC/NFD behavior. Final corpus coverage awaits translation.",
       "ownerAuthorization": "2026-11-18: isolated Vietnamese font and language-switch probe in a task-owned copy; continue localization after feasibility is verified",
       "config": "localization/locales/vi/probe-config.json",
@@ -24009,6 +24009,15 @@
         "status": "needs-review",
         "scope": "two full-frame captures; no obvious tofu/edge clipping, marks and NFC/NFD unresolved",
         "next": "Two source-bound detail crops prepared; fresh authorized review context required under the bounded screenshot protocol."
+      },
+      "v2": {
+        "receipt": "localization/locales/vi/probe/static-v2-20261118.json",
+        "sha256": "64aa1c19cd40db74f2aef1523c4bd5496267fd3237dd796ad76dec37850b9f5d",
+        "reason": "First atlas lacked drawable glyphs in six built-in language-name labels, including some Latin, Arabic, Japanese and Korean characters.",
+        "status": "static read-back passed; not launched or visually reviewed",
+        "coverage": "Both regular and bold candidate atlases include all codepoints in 16 stock language-name values, with positive space advance; 23 previous localization payloads exact.",
+        "limits": "Per-codepoint coverage does not prove Arabic joining, direction, actual picker font or readability. V1 visual evidence remains tied only to V1; no visual acceptance transferred. Complete final Vietnamese corpus and native labels remain pending.",
+        "tests": "test_frostpunk_custom_locales.py 5 passed; actual V2 bitmap read-back of every stock autonym passed."
       }
     },
     "glossary": {
@@ -24036,7 +24045,7 @@
       "sourceInventoryExpected": "23475 ordered LANG and four confirmed native display units; input fingerprints, ordered ID/key/value parity, LANG byte reconstruction and native original values verified"
     },
     "remainingStages": "source binding, glossary readiness, special decisions, translate-edit, editorial, resources, package, runtime and delivery pending; screenshot upload/review not requested",
-    "nextAction": "Obtain authorization for a fresh reviewer context for the two prepared source-pixel detail crops; then evaluate remaining font roles, native labels, small HUD and complete final corpus. No mass translation before feasibility.",
+    "nextAction": "Review the already prepared V1 detail crops only in a separately authorized fresh context. Then assess applicability to V2 and run authorized V2 runtime/visual checks, including picker, native labels and narrow HUD; no mass translation before feasibility.",
     "sourceBinding": {
       "receipt": "localization/locales/vi/probe/source-binding-20261118.json",
       "sha256": "f4f8d26753db4ba5c131312ec36533a6ccf4716b3c9082c543bda25a55c40d4f",
