@@ -1,0 +1,1695 @@
+{
+  "schemaVersion": 1,
+  "locale": "th",
+  "reviewer": {
+    "provider": "openai",
+    "name": "gpt-6.1-sol",
+    "reasoning": "high"
+  },
+  "reviewKind": "Coordinator paired semantic audit, partial coverage",
+  "modelVerificationTurnId": "01a1e8b6-e0c9-72a3-8ade-bff0bcb1a72f",
+  "manifest": {
+    "path": "dist/th-semantic-preflight-20261117/manifest.json",
+    "sha256": "84db50d4d8a2d8e2382d89c0863443d6113c4316b1d11b7c79c1bdca72f54816"
+  },
+  "targetLangSha256": "db154be3ebec4c69eb8bc678fba6f48f35b227ab7583fbc7460d7e498a72a326",
+  "nativeDraftSha256": "c61951e6bf0392e2d27923e0d9026575692e49919479163a8dd762f8b7f94ba3",
+  "ranges": [
+    {
+      "first": 12345,
+      "last": 12822
+    }
+  ],
+  "nativeContexts": [],
+  "langReviewed": 478,
+  "nativeReviewed": 0,
+  "reviewedIdsSha256": "59e946f00e5addd8cf452e9798bcb513073a3cc00bf869217a53a637ca5d1a38",
+  "reviewedPairedRowsSha256": "6b61966337604ee1f830972b5fd3c0fa5c4db2bd75fd8ba70370048cb7a07359",
+  "regressionsReviewedInScope": 29,
+  "findings": [
+    {
+      "id": "english.lang:12349",
+      "reason": "The townspeople are divided. The source specifies one fearful group but no total number of factions.",
+      "proposal": "ผู้คนของคุณกำลังแตกแยก บางคนกลัวจนวางแผนจะออกจากเมืองไปลอนดอนในอีก 15 วัน พวกเขาจะอาศัยความไม่พอใจของคนอื่นมาชักชวนให้ร่วมเดินทางไปด้วย\n\nความกลัวอาจผลักให้ผู้คนทำอะไรลงไปด้วยความสิ้นคิด รักษาความสงบ ให้ความหวังแก่ผู้คน และรับมือกับความไม่พอใจเพื่อพาเมืองให้ผ่านวิกฤตสังคมที่กำลังก่อตัวไปอย่างปลอดภัย",
+      "sourceUtf16Sha256": "ee9c7b1f08c76ce0c113db5439449c53f3e2b5490fe10394163f9bf55814915b",
+      "reviewedTargetUtf16Sha256": "e198937eac6750e61452a6ddbe83e384dc2ee80206c7c1bee6cfe8f753e47c2b"
+    },
+    {
+      "id": "english.lang:12363",
+      "reason": "The people are starting to get out of control. Make the subject of control clear without asserting that unrest has already escalated completely.",
+      "proposal": "เราสร้างแนวป้องกันได้ไม่พอในเวลาที่กำหนด ผู้คนของเราทั้งกลัวและโกรธ เริ่มควบคุมพวกเขาไม่อยู่แล้ว",
+      "sourceUtf16Sha256": "19a6dfd2d98ff3d3440558a4387f5e6785081873dd66fc97609d149469a6109f",
+      "reviewedTargetUtf16Sha256": "c615196652dee7ec370900ac2482140f3a50d49aca91c5cd440714f05e791170"
+    },
+    {
+      "id": "english.lang:12381",
+      "reason": "Too many people still need to recover. Preserve the ongoing illness without implying that these people are already convalescing.",
+      "proposal": "คุณรักษาได้ไม่ครบทุกคน ยังมีคนป่วยอยู่มากเกินไป\n\n|#color=d21820|ความหวังลดลงอย่างมาก\nความไม่พอใจเพิ่มขึ้นอย่างมาก",
+      "sourceUtf16Sha256": "96d9a0386383a51b7dbf98f235b476803067373bd3db689fb035f53b37e93067",
+      "reviewedTargetUtf16Sha256": "34b3eb0ce5a73685072d6bdfd637291ff72e9815caa5677b5793abfd6356c9da"
+    },
+    {
+      "id": "english.lang:12385",
+      "reason": "The quest calls for new medical facilities in general. Preserve the category so it includes more than the named Medical Post building.",
+      "proposal": "เราต้องปรับตัวให้ทันกับการมาถึงของผู้ป่วยจำนวนมากโดยเร็วที่สุด เราต้องสร้างสถานที่รักษาพยาบาลเพิ่ม",
+      "sourceUtf16Sha256": "a22312b26827be50c2cd6ff0714681f621b9afb0fd5333eac777d5b7542f26e2",
+      "reviewedTargetUtf16Sha256": "391b0201ff72a63a716b2bd45e5ef61f8284cc943cc306a8dd4ee00c9cc12ea4"
+    },
+    {
+      "id": "english.lang:12387",
+      "reason": "Use the generic healthcare-facility wording. Preserve the separate failure effect on treatment.",
+      "proposal": "ถ้าไม่มีสถานที่รักษาพยาบาลแห่งใหม่ การรักษาผู้ป่วยจะยากขึ้น\n\n|#color=d21820|ความหวังลดลงอย่างมาก\nความไม่พอใจเพิ่มขึ้นอย่างมาก",
+      "sourceUtf16Sha256": "78a6b5505d969e29752c0114e94bb3aef694aa49544fae47f0665aafbb3aee4f",
+      "reviewedTargetUtf16Sha256": "315bec9e68c2cace4d19fd881887de5a96f36f2daa1971019eef66dfd39cc3bb"
+    },
+    {
+      "id": "english.lang:12389",
+      "reason": "Use the same generic name as the beginning and failure states. The new facilities make treating the sick much easier.",
+      "proposal": "สถานที่รักษาพยาบาลแห่งใหม่จะช่วยให้รักษาผู้ป่วยทุกคนได้ง่ายขึ้นมาก\n\n|#color=4ac5e8|ความหวังเพิ่มขึ้น",
+      "sourceUtf16Sha256": "96eb317d340f3d0ad228cdf73499f8f09a7b8dd4131ab7647f7d5b02686af1a3",
+      "reviewedTargetUtf16Sha256": "9ec0ff50ccb59697b0b535800e8ac55e6bd3565820f31d49de69e902ff2b7a3a"
+    },
+    {
+      "id": "english.lang:12407",
+      "reason": "Use the established generic amputee wording. Retain the one casualty and lord identity with no particular limb specified.",
+      "proposal": "มีขุนนางสูญเสียแขนขา 1 คน",
+      "sourceUtf16Sha256": "d01aa0dec0f583bda185eebb6fcdaeeb9a048146c2438f679d10935a9a6d29b6",
+      "reviewedTargetUtf16Sha256": "fff02a4ba3aa465f8fde91d8edf9499fd782b385598970478a6271b45ba4b2b6"
+    },
+    {
+      "id": "english.lang:12411",
+      "reason": "Use the established generic amputee wording. Retain the one casualty and lord identity with no particular limb specified.",
+      "proposal": "มีขุนนางสูญเสียแขนขา 1 คน",
+      "sourceUtf16Sha256": "d01aa0dec0f583bda185eebb6fcdaeeb9a048146c2438f679d10935a9a6d29b6",
+      "reviewedTargetUtf16Sha256": "fff02a4ba3aa465f8fde91d8edf9499fd782b385598970478a6271b45ba4b2b6"
+    },
+    {
+      "id": "english.lang:12461",
+      "reason": "Use the established expression for dying from cold. Preserve the need to actually start the Generator and the four original line breaks.",
+      "proposal": "เราต้องเดินเครื่องกำเนิดความร้อน เครื่องนี้ให้ความร้อนและพลังงานแก่สิ่งก่อสร้างอื่น ๆ ถ้าไม่มีมัน เราจะหนาวตาย\n\n\n\nสะสมถ่านหินสำรองแล้วเดินเครื่องกำเนิดความร้อน",
+      "sourceUtf16Sha256": "881f30e396f4ee2dac56da152ffc5e0aee2b721d87d2b284e825af7d8909826d",
+      "reviewedTargetUtf16Sha256": "3facbe87742c8a313a184c5dc212e26d909b870a597903b7410e0e11bc1f8be4"
+    },
+    {
+      "id": "english.lang:12477",
+      "reason": "Preserve the explicit causal role of the strongest winds in the scientists' forecast, as well as the unprecedented temperature drop.",
+      "proposal": "ท่าน... นักวิทยาศาสตร์แทบไม่เชื่อสายตาตัวเอง แต่พวกเขาตรวจผลคำนวณซ้ำแล้วซ้ำอีก พวกเขาบอกว่าแรงลมในช่วงที่พายุรุนแรงที่สุดจะทำให้อุณหภูมิดิ่งลงต่ำยิ่งกว่าที่เราเคยเจอมา\n\nเราจะออกล่าสัตว์ไม่ได้ พืชในเรือนกระจกจะแข็งตาย ใครก็ตามที่ยังอยู่นอกเมืองจะตาย เราก็เช่นกันถ้าทำให้บ้านอุ่นพอไม่ได้ เราต้องเตรียมตัว!\n|#color=d21820|\nความหวังลดลง",
+      "sourceUtf16Sha256": "5f89f4c646372043081cd5bed8df4f372f966b1acf7bf962f00597d23ef22a06",
+      "reviewedTargetUtf16Sha256": "ddd0dd80302f85e2e04986309773a63889583cd13f7b32623f0c6cd46d18b631"
+    },
+    {
+      "id": "english.lang:12483",
+      "reason": "The narrator questions whether anyone can be safe from the approaching cold. Keep that reservation attached to the report of the teams returning.",
+      "proposal": "ทุกคนที่ออกไปทำภารกิจนอกเมืองกลับมาอย่างปลอดภัยแล้ว\n\nถ้าเรียกว่าปลอดภัยจากความหนาวที่กำลังมาถึงได้ละก็นะ",
+      "sourceUtf16Sha256": "787ad765db532a7592ed6526ac639f9acaa0be05816b2e3f0cfe0b842d517f9d",
+      "reviewedTargetUtf16Sha256": "5c8e182a7657ab745dbfb5177a5b8522edfc86fbbb86902f5e1b879a5ef2cb00"
+    },
+    {
+      "id": "english.lang:12498",
+      "reason": "The objective secures the coal supply throughout the storm. The title should not narrow that to a stockpile target.",
+      "proposal": "ยังจัดหาถ่านหินให้เพียงพอไม่ได้",
+      "sourceUtf16Sha256": "9976387ad9efff56596bab1e7c866e5b29c9da78cf93c7a9102733466b2e93be",
+      "reviewedTargetUtf16Sha256": "55504591ce456ae1bf7907c3885f9b08071548ddf0aad448c46eeac3ba153c59"
+    },
+    {
+      "id": "english.lang:12500",
+      "reason": "Match the coal provision objective and the corresponding failure title, retaining success.",
+      "proposal": "จัดหาถ่านหินได้เพียงพอแล้ว",
+      "sourceUtf16Sha256": "fe2f1a0254bfdf33cc91ba13c7bb71a080943da48aa3405e67bcf7b466ebc8e0",
+      "reviewedTargetUtf16Sha256": "7b2ea7df9b8b96ee778106fd464a1956aa33e46042ca12871c6ed1402e250282"
+    },
+    {
+      "id": "english.lang:12543",
+      "reason": "The outpost gains autonomy over its food supply through the agreement. Avoid implying it produces the food locally.",
+      "proposal": "เป็นอิสระเรื่องอาหาร",
+      "sourceUtf16Sha256": "2d2276fe3e08289c639968a10caac7abbe22cc83f969328db48540ccded4455a",
+      "reviewedTargetUtf16Sha256": "bedb82038c28e1ab944c0a1a24d986388a7d6029c666ff37bca80667297aee80"
+    },
+    {
+      "id": "english.lang:12548",
+      "reason": "The food is owed under the supply arrangement. Keep the outpost's resentful voice without asserting already overdue arrears.",
+      "proposal": "ท่าน ข่าวที่นิวลอนดอน “ยินดี” แจ้งว่าจะส่งอาหารที่มีหน้าที่ต้องส่งให้เราต่อไปแพร่ไปทั่ว คนของเราทั้งขุ่นเคืองและวิตก ยิ่งพวกเขาขู่อย่างคลุมเครือว่าจะมี “ผลตามมา” ถ้าเราทำให้ไม่พอใจ ผู้คนก็ยิ่งโกรธ ตอนนี้ทุกคนพูดกันแต่ว่าเราควรใช้แกนไอน้ำช่วยตัวเองก่อน เพราะเราเป็นคนพบมัน และเราไม่มีเครื่องกำเนิดความร้อนอย่างคนนิวลอนดอน",
+      "sourceUtf16Sha256": "b97186d9fca50ebf67be83d0948cf2629f886f7c7cbaea2b698148aace097660",
+      "reviewedTargetUtf16Sha256": "f4430927d6f9bdcbdf2b59b5a78e277ed40a75c603431c3a1c707783a74e794e"
+    },
+    {
+      "id": "english.lang:12552",
+      "reason": "State that the workers noticed the smaller shipment while unloading it. Keep the comparison with normal deliveries and the uncertainty about its cause.",
+      "proposal": "ท่าน ขณะขนอาหารลงจากขบวนเที่ยวล่าสุดของนิวลอนดอน คนงานสังเกตว่าปริมาณน้อยกว่าปกติมาก แน่นอนว่าข่าวแพร่ไปทั่วฐานนอกเมืองแล้ว คนของเราทั้งกังวลและโกรธ หวังว่าจะเป็นแค่ความผิดพลาด และไม่มีเรื่องอะไรเกิดขึ้นที่บ้าน",
+      "sourceUtf16Sha256": "87656089b1cfe0f4e076a059150097d445572463b5e3490f70cd8deed684b340",
+      "reviewedTargetUtf16Sha256": "7673dedfed42ef64eb5a1978cd55d28a3c8e7bb889baa7014f1b4467bd5613bf"
+    },
+    {
+      "id": "english.lang:12562",
+      "reason": "Use the approved frostbite name followed by the severe degree. The same wording appears in the body and title.",
+      "proposal": "บาดเจ็บจากความเย็นจัดอย่างรุนแรง – ชาวเมืองคนหนึ่งต้องถูกตัดแขนหรือขา",
+      "sourceUtf16Sha256": "8c7001171c757bc5563f160914d11aa19eab77f432a4dcb4f6ba737656e30edd",
+      "reviewedTargetUtf16Sha256": "7eb8001bbdcbb79f7625cf1fb0c34fb679b51768eba32f9652f66a69c006cdd7"
+    },
+    {
+      "id": "english.lang:12563",
+      "reason": "Use the approved frostbite name followed by the severe degree. The same wording appears in the body and title.",
+      "proposal": "บาดเจ็บจากความเย็นจัดอย่างรุนแรง – ชาวเมืองคนหนึ่งต้องถูกตัดแขนหรือขา",
+      "sourceUtf16Sha256": "b9aea4aab45231d32987ecd5744314efe1a5c06d9fd5b80976188061a831cf81",
+      "reviewedTargetUtf16Sha256": "7eb8001bbdcbb79f7625cf1fb0c34fb679b51768eba32f9652f66a69c006cdd7"
+    },
+    {
+      "id": "english.lang:12567",
+      "reason": "Use the approved frostbite name followed by the mild degree. Preserve the separately stated state of grave illness.",
+      "proposal": "บาดเจ็บจากความเย็นจัดเล็กน้อย – ชาวเมืองคนหนึ่งป่วยหนัก",
+      "sourceUtf16Sha256": "e1f1eef936598cc615a9c8f3f91e326057d1a8826ab5a4419734f5df1f913b3f",
+      "reviewedTargetUtf16Sha256": "e83be6eb4534328a20b1a39b6a1c0a8d8a3754e66f50feaa51c15831e4cfe5ec"
+    },
+    {
+      "id": "english.lang:12589",
+      "reason": "Area effects act within a defined area, with no size asserted here. Preserve the two types and the three highlighted entities.",
+      "proposal": "สิ่งก่อสร้างที่มีผลในพื้นที่แบ่งเป็นสองประเภท บางอย่าง เช่น โรงเลื่อย มีพื้นที่ที่รวบรวม|#color=FFD000|ทรัพยากร|#defaultcolor|ได้ ส่วนอีกประเภทมีพื้นที่ที่ส่งผลต่อ|#color=FFD000|ผู้คน|#defaultcolor| (เช่น สถานสวดมนต์) หรือ|#color=FFD000|สถานที่|#defaultcolor| (เช่น ครัวสนาม)",
+      "sourceUtf16Sha256": "23f9e54443014c4d532212d22c197c7f14403656f11f427ea38b5bc488f7577c",
+      "reviewedTargetUtf16Sha256": "486c263baded8122729e97fc0d9a2fe66bda48aa7c2919b9fe575a551c0b30d4"
+    },
+    {
+      "id": "english.lang:12605",
+      "reason": "Use the matching Construction panel label and retain the placement on the walls and the separate Outpost Depot identity.",
+      "proposal": "ในฉากนี้ คุณสร้าง|#color=FFD000|ศูนย์ฐานนอกเมืองมียาม|#defaultcolor|เพื่อรักษาความปลอดภัยรอบเมืองและป้องกันการบุกรุกของเหล่าขุนนางได้\n\nศูนย์ฐานนอกเมืองมียามอยู่ในแท็บเทคโนโลยีของแผงการก่อสร้าง ให้สร้างตามผนังหลุมเหมือนกับศูนย์ฐานนอกเมืองที่มันใช้แทน",
+      "sourceUtf16Sha256": "05256933b9a97454218edc82b3c18e46d6d1cf10175697dd6e065a3d74a653d9",
+      "reviewedTargetUtf16Sha256": "5793afb4eefc4cfa8d5af38869963a81b7845067ed7c81a2b3a6c83dfdc8993a"
+    },
+    {
+      "id": "english.lang:12607",
+      "reason": "The example refers to all healthcare facilities, not specifically the Medical Post building.",
+      "proposal": "คลิกลูกศรซ้ายหรือขวาที่ด้านบนของหน้าต่างสิ่งก่อสร้างเพื่อสลับดู|#color=FFD000|สิ่งก่อสร้างชนิดเดียวกันทั้งหมด|#defaultcolor|ได้อย่างรวดเร็ว วิธีนี้มีประโยชน์เมื่อเมืองเริ่มขยายตัว เช่น เมื่อต้องการตรวจสภาพสถานที่รักษาพยาบาลทุกแห่ง",
+      "sourceUtf16Sha256": "4e0a9d18b04b0652299ef4c412ebd2929f2108378725fdbbb1680e6ea879c4ff",
+      "reviewedTargetUtf16Sha256": "5cd177ff542d009e9926fafbec71d39a1f4af5e8c0fcf01c15f0fb454b24e285"
+    },
+    {
+      "id": "english.lang:12611",
+      "reason": "Staffing the station can limit the severity of malfunctions. Keep that possibility and preserve the reference to actual Generator operation.",
+      "proposal": "|#color=FFD000|สถานีซ่อมแซม|#defaultcolor|เป็นสถานที่สำหรับตรวจและซ่อมเครื่องกำเนิดความร้อนที่ขัดข้อง ต้องสร้างตรงจุดข้างเครื่องกำเนิดความร้อน สถานีซ่อมแซมรับเฉพาะ|#color=FFD000|วิศวกร|#defaultcolor|เข้าทำงาน\n\nวิศวกรที่ประจำสถานีซ่อมแซมจะเริ่มซ่อมทันทีที่เกิดเหตุขัดข้อง ยิ่งมีวิศวกรมาก การซ่อมก็ยิ่งเสร็จเร็ว ตามปกติไม่จำเป็นต้องให้พวกเขาประจำสถานีเมื่อเครื่องกำเนิดความร้อนกำลังทำงาน แต่การให้คนประจำไว้อาจช่วยลดความรุนแรงของเหตุขัดข้อง ทำให้ซ่อมได้ง่ายและเร็วขึ้น",
+      "sourceUtf16Sha256": "a112eb31e9d0d4b10ab291deb056842690118294e7737540ec70860c28375d70",
+      "reviewedTargetUtf16Sha256": "a0a5e391c9225b53cd8b23fc78fe3513c67fbd380f0a8969d32f47beff37a98e"
+    },
+    {
+      "id": "english.lang:12612",
+      "reason": "Staffing the station can limit the severity of malfunctions. Keep that possibility and preserve the reference to actual Generator operation.",
+      "proposal": "วิศวกรที่ประจำสถานีซ่อมแซมจะเริ่มซ่อมทันทีที่เกิดเหตุขัดข้อง ยิ่งมีวิศวกรมาก การซ่อมก็ยิ่งเสร็จเร็ว ไม่จำเป็นต้องให้พวกเขาประจำสถานีเมื่อเครื่องกำเนิดความร้อนทำงานตามปกติ แต่การให้คนประจำไว้อาจช่วยลดความรุนแรงของเหตุขัดข้อง ทำให้ซ่อมได้ง่ายและเร็วขึ้น",
+      "sourceUtf16Sha256": "62e5c645f9bf9067d6378871a1e24fb3b121c9c3cd73f07865da298254f92442",
+      "reviewedTargetUtf16Sha256": "7fd69b8d780dd3a6059a2e63e0f702795f5d442ec290dbb51b9f90ae0f18a934"
+    },
+    {
+      "id": "english.lang:12618",
+      "reason": "The upgrade can reduce Coal usage. Make the scope of the sentence unambiguous by removing the possible reading of reduced available Coal.",
+      "proposal": "เครื่องกำเนิดความร้อนให้ความร้อนในพื้นที่วงกลมโดยรอบและใช้ถ่านหินอย่างน้อย 6 หน่วยต่อชั่วโมง คุณสามารถวิจัย|#color=FFD000|การปรับปรุงเครื่องกำเนิดความร้อน|#defaultcolor|เพื่อเพิ่มกำลังความร้อน ขยายเขตความร้อน และลดการใช้ถ่านหิน",
+      "sourceUtf16Sha256": "defc50fb2b38bbb525b5fe8ad260c70d7134dbee623d6ddda024e35b4ece242b",
+      "reviewedTargetUtf16Sha256": "f0bfb9ee34f57ee099b8a93c039590cc2cac495b08fe967b3452333e61a80d32"
+    },
+    {
+      "id": "english.lang:12641",
+      "reason": "The player constructs selected sections of the Generator. Use wording for assembly sections without confusing them with individual material components.",
+      "proposal": "|#color=FFD000||#defaultcolor|\n\nการสร้างเครื่องกำเนิดความร้อนมีหลายขั้นตอน ในแต่ละขั้น คุณจะสร้างส่วนหนึ่งหรือหลายส่วนของเครื่องตามที่เลือกจากแท็บเครื่องกำเนิดความร้อน",
+      "sourceUtf16Sha256": "0d61fb40dad5f907fb1cc97f79bcb66e2991000e883379dc713b296972bcfc2a",
+      "reviewedTargetUtf16Sha256": "4fdb56a4450fe633d99a56a65e90515ee82b14098ef44530c8c541a24b14b8a3"
+    },
+    {
+      "id": "english.lang:12686",
+      "reason": "The temporary fixes will not last. Preserve that limitation, repeated failures and eventual permanent failure as distinct facts.",
+      "proposal": "วิศวกรของเราตรวจเครื่องกำเนิดความร้อนเสร็จแล้ว พบจุดบกพร่องร้ายแรงถึงขั้นหายนะ!\n\nเครื่องจะขัดข้องซ้ำ ๆ ทุกครั้งที่ขัดข้อง ความเค้นในเครื่องกำเนิดความร้อนจะเริ่มสูงขึ้น เราจะซ่อมประคองไว้ได้ด้วยสถานีซ่อมแซม แต่ที่ซ่อมไว้จะอยู่ได้ไม่นาน ในที่สุดเครื่องกำเนิดความร้อนจะเสียจนซ่อมไม่ได้อีกและระเบิดจากความเค้นที่เพิ่มขึ้น\n\nวินเทอร์โฮมถึงคราวล่มสลายแล้ว",
+      "sourceUtf16Sha256": "0cc3579ec641cf5c3cb771f81504823e0fa478c3a878781eb554c533c898f971",
+      "reviewedTargetUtf16Sha256": "bfc3198b99b5bf534fd474fdfb058fec5ff81f6cf724efe72ff93c4376237d67"
+    },
+    {
+      "id": "english.lang:12688",
+      "reason": "The Dreadnought's deck space is converted into cabins. Use the same internal-level sense as the other cabin preparation instructions.",
+      "proposal": "ทางเดียวที่เหลือคืออพยพคนให้ได้มากที่สุดด้วยเดรดนอตที่เรายังรื้อไม่หมด\n\nก่อนอื่นต้องสร้างศูนย์อพยพ แล้วส่งวิศวกรไปปรับปรุงเดรดนอต เราต้องใช้เหล็กกล้าและแกนไอน้ำปรับพื้นที่แต่ละชั้นให้เป็นห้องพักสำหรับคนบนยาน และต้องใช้เสบียงอาหารเลี้ยงพวกเขาตลอดการเดินทาง",
+      "sourceUtf16Sha256": "17033d3966c1c1465be112b21d7b70b20f7f82f811ace065614b05e6d53c16a1",
+      "reviewedTargetUtf16Sha256": "00d745f641e7a0ea8e68b452af487d027c7bc812cbbf8d519e2262a6fa726604"
+    },
+    {
+      "id": "english.lang:12701",
+      "reason": "Match the earlier notification that the Generator is usable even when switched off. Retain the same capability wording across the four repaired-group titles.",
+      "proposal": "เครื่องกำเนิดความร้อนใช้การได้",
+      "sourceUtf16Sha256": "00dc5daaedecf3a112423797bdc8efb98ed3fbe6fb291de8a58c95d39edd86c2",
+      "reviewedTargetUtf16Sha256": "d67ffacf825d511a3783abf123991e38602b9da758aacbe6a929c04fba0d3ad8"
+    },
+    {
+      "id": "english.lang:12703",
+      "reason": "Match the earlier notification that the Generator is usable even when switched off. Retain the same capability wording across the four repaired-group titles.",
+      "proposal": "เครื่องกำเนิดความร้อนใช้การได้",
+      "sourceUtf16Sha256": "00dc5daaedecf3a112423797bdc8efb98ed3fbe6fb291de8a58c95d39edd86c2",
+      "reviewedTargetUtf16Sha256": "d67ffacf825d511a3783abf123991e38602b9da758aacbe6a929c04fba0d3ad8"
+    },
+    {
+      "id": "english.lang:12705",
+      "reason": "Match the earlier notification that the Generator is usable even when switched off. Retain the same capability wording across the four repaired-group titles.",
+      "proposal": "เครื่องกำเนิดความร้อนใช้การได้",
+      "sourceUtf16Sha256": "00dc5daaedecf3a112423797bdc8efb98ed3fbe6fb291de8a58c95d39edd86c2",
+      "reviewedTargetUtf16Sha256": "d67ffacf825d511a3783abf123991e38602b9da758aacbe6a929c04fba0d3ad8"
+    },
+    {
+      "id": "english.lang:12707",
+      "reason": "Match the earlier notification that the Generator is usable even when switched off. Retain the same capability wording across the four repaired-group titles.",
+      "proposal": "เครื่องกำเนิดความร้อนใช้การได้",
+      "sourceUtf16Sha256": "00dc5daaedecf3a112423797bdc8efb98ed3fbe6fb291de8a58c95d39edd86c2",
+      "reviewedTargetUtf16Sha256": "d67ffacf825d511a3783abf123991e38602b9da758aacbe6a929c04fba0d3ad8"
+    },
+    {
+      "id": "english.lang:12750",
+      "reason": "Use the same name as the related father-evacuation scenes, retaining distinct fulfilled and broken promises.",
+      "proposal": "พ่อที่อยู่ตามลำพัง",
+      "sourceUtf16Sha256": "7624a22ebca7ec45964828a5d6c3e7526c16f16fcf0c1cb96ed3511e2f935c1d",
+      "reviewedTargetUtf16Sha256": "0a233fa804cee93d14d7d5984986f8042f9ec8ed7d5abcb88efef5c79a53b932"
+    },
+    {
+      "id": "english.lang:12752",
+      "reason": "Use the same name as the related father-evacuation scenes, retaining distinct fulfilled and broken promises.",
+      "proposal": "พ่อที่อยู่ตามลำพัง",
+      "sourceUtf16Sha256": "7624a22ebca7ec45964828a5d6c3e7526c16f16fcf0c1cb96ed3511e2f935c1d",
+      "reviewedTargetUtf16Sha256": "0a233fa804cee93d14d7d5984986f8042f9ec8ed7d5abcb88efef5c79a53b932"
+    },
+    {
+      "id": "english.lang:12753",
+      "reason": "The worker is the father from the related scene and disposition. Use the named Worker class and preserve the one grave injury.",
+      "proposal": "กรรมกรบาดเจ็บ (ป่วยหนัก) 1 คน",
+      "sourceUtf16Sha256": "63cd7ecd740bb8b475e315688e798796ef987cd46a6e183e1ebf5b2958b6f5d3",
+      "reviewedTargetUtf16Sha256": "efc06232fa0cf7a9cc874f8cf210a64dd7e55cb580e46bbe5bf5ea948e7d6aa7"
+    },
+    {
+      "id": "english.lang:12767",
+      "reason": "Match the wording of the Builders variant for an identical source and retain the exact grave-illness count token.",
+      "proposal": "มีผู้บาดเจ็บ {gravelyIll} คน (ป่วยหนัก)",
+      "sourceUtf16Sha256": "a272e7801dd2b56e31255a9a8a273be5f6981fd33341abf40bc03a16007bb756",
+      "reviewedTargetUtf16Sha256": "c0e2d43fe39173f59c98f1828387d8099285fc901241de9731b1c184412c178f"
+    },
+    {
+      "id": "english.lang:12782",
+      "reason": "Use a natural confirmation for replacing the existing save, with the same verb as the button title.",
+      "proposal": "ต้องการบันทึกทับไฟล์เดิมหรือไม่",
+      "sourceUtf16Sha256": "833145854ca2787801b3251d6a44a58eb0121d958c06138930129d9ce3fda6a0",
+      "reviewedTargetUtf16Sha256": "8a1f48b743cb02402494b1cf57ad14942cc7a79675425239200d737055a051c6"
+    }
+  ],
+  "completeGroups": [
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Londoners/Entries/Londoners degenerating",
+      "records": 2,
+      "orderedIdsSha256": "8fb02ddd44b04eebae79a8bac138c024de4312d910ce953261be0237f4a126cd"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Londoners/Entries/Londoners generating",
+      "records": 2,
+      "orderedIdsSha256": "a0a19346bd5b2b69f6ab5e274233dfefb592b5f80c19fcb53ddbf6acc4f60364"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/LONDONERS GAMEPLAY INFO",
+      "records": 2,
+      "orderedIdsSha256": "72d0396358cc35d67071d4d2b887df950ea7d2f0732393d7e0dd72ae43f2482c"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/[Refugees] 001 SAVE YOUR PEOPLE - BEGIN",
+      "records": 2,
+      "orderedIdsSha256": "6153a2c7efeca57eed247d9973e1745aa0bebb916e01f4ef0336e918858b5643"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/[Refugees] 001 SAVE YOUR PEOPLE - FAIL",
+      "records": 2,
+      "orderedIdsSha256": "208e5702fc93ee538049e38bb215142fbff2299f0cc641151f0cd8c03b4b6f4f"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/[Refugees] 001 SAVE YOUR PEOPLE - MIX",
+      "records": 2,
+      "orderedIdsSha256": "740d9691fad0efcc0a46b52acb0ae6116fc8da4ca2bbca05afb84dd96345ecc6"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/[Refugees] 001 SAVE YOUR PEOPLE - SUCCESS",
+      "records": 2,
+      "orderedIdsSha256": "28645a6eeb89043acae9bfe6b4f4e7f95d21415e7b8feea3ea774204212b63d3"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/[Refugees] 003 FACE THE LORDS - BEGIN",
+      "records": 2,
+      "orderedIdsSha256": "d205a3397c0a15e7aa663d753e250cda3d27287c0b7e27c38d04f4fdbe66e782"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/[Refugees] BUILD THE WALL - BEGIN",
+      "records": 2,
+      "orderedIdsSha256": "2805e5dedce07598fffd908b14f449b4a35c445b5705293db572f6b4576d6b60"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/[Refugees] BUILD THE WALL - FAIL",
+      "records": 2,
+      "orderedIdsSha256": "3dc48f6a1f37d7b7a4d776948fb42ed66d651d4dd7b3edbf2ee08de50adac453"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/[Refugees] BUILD THE WALL - SUCCESS",
+      "records": 2,
+      "orderedIdsSha256": "7624cb9db6a0c4899d8ac7114e4c33c022fb831efcf557efe11faf31cbfe662a"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/[Refugees] FEED LORDS - all - BEGIN",
+      "records": 2,
+      "orderedIdsSha256": "22a8a63defdfcad4d1c66101bf5ee3147750064528022b9bd7c4fd9daaf436e1"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/[Refugees] FEED LORDS - all - FAIL",
+      "records": 2,
+      "orderedIdsSha256": "f0102de4c7306fa37c18b6bf1fd07e34c934d27a4e07f999e158c37ed39ffc23"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/[Refugees] FEED LORDS - all - SUCCESS",
+      "records": 2,
+      "orderedIdsSha256": "a763be28e96ccb4099edda9af5fafdb353ac3d5370944d822bb860e12c98c31c"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/[Refugees] FEED LORDS - infrastructure -- BEGIN",
+      "records": 2,
+      "orderedIdsSha256": "b4ba48a1c8f95431b944b09ea2cb0cde5e2116599711a69e504cef66f6aef141"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/[Refugees] FEED LORDS - infrastructure -- FAIL",
+      "records": 2,
+      "orderedIdsSha256": "7e8b2cb45d2235cd063b077d303b237ae127bab1830a761ba4f716ba85a35f5b"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/[Refugees] FEED LORDS - infrastructure -- SUCCESS",
+      "records": 2,
+      "orderedIdsSha256": "6df032e7d493ce387d2ddbbca8d804d6ce412c2813440a4d1cb29beea68b4c6a"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/[Refugees] HEAL LORDS - all - BEGIN",
+      "records": 2,
+      "orderedIdsSha256": "b805fb98d1392266e9dfaa9b2f9d92d1c5ba0f933b14b64ac878a0c610fb90ba"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/[Refugees] HEAL LORDS - all - FAIL",
+      "records": 2,
+      "orderedIdsSha256": "9879ebb3a53fde6a3b3b8e0f59f0ebc27c7d7e97eeb876dc70307b59e3306447"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/[Refugees] HEAL LORDS - all - SUCCESS",
+      "records": 2,
+      "orderedIdsSha256": "ba62371ca67c54a85118a0a72c1c798b561c4f51d5d6626a5b1c3d2f27006693"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/[Refugees] HEAL LORDS - infrastructure - BEGIN",
+      "records": 2,
+      "orderedIdsSha256": "97eea5fc7616f65698d9495db34e944bc45e2abc9163bf066963922c9905542e"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/[Refugees] HEAL LORDS - infrastructure - FAIL",
+      "records": 2,
+      "orderedIdsSha256": "56048eb4067e06819bd50da7687f95a86f3b79d952675f92417caf480007c2d9"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/[Refugees] HEAL LORDS - infrastructure - SUCCESS",
+      "records": 2,
+      "orderedIdsSha256": "4b3d8f64e292b142c6ec03a7f4584662682e39ef4202b0cf5c405e890e4b1677"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/[Refugees] NORMALIZE THE SITUATION - BEGIN",
+      "records": 2,
+      "orderedIdsSha256": "9f2f42dcc1299121b50032f4064b58b814238ef3054c6d63b84d6b85e6a99ef2"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/[Refugees] NORMALIZE THE SITUATION - FAIL",
+      "records": 2,
+      "orderedIdsSha256": "4555ca30b60e21f9ef5380bbd900faf4034da82e28e2d4b1d5427fd9390de996"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/[Refugees] NORMALIZE THE SITUATION - SUCCESS",
+      "records": 2,
+      "orderedIdsSha256": "a660d490fe566a5527986447686a3fedf868c9c8ffe2a4d3416933a332360755"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/[Refugees] U: 10 Lords were killed",
+      "records": 1,
+      "orderedIdsSha256": "8777a3455a706dca945ce1e68ab9b683f9ee35ea384fce71c2e0f6b026f50c19"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/[Refugees] U: 10 sleeping places were destroyed",
+      "records": 1,
+      "orderedIdsSha256": "538cfb5c99278ae3931d91f8d78092f2cefdeaead361247a2d3ccfdcd1479baf"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/[Refugees] U: 15 people were wounded",
+      "records": 1,
+      "orderedIdsSha256": "3a7717dc6d9642d870b523e403e69881bcae51f1e3ba0445fe2a9d276c28f141"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/[Refugees] U: 20 Lords were killed",
+      "records": 1,
+      "orderedIdsSha256": "61970c8b435bc11596ded2baa451dc8516bf2275c22762911ef501c78cd8d8a1"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/[Refugees] U: 40 Lords were wounded",
+      "records": 1,
+      "orderedIdsSha256": "40dd4ddb96794601d3880b0a75664a31a31f0a7291e41eaf2073408b460d3415"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/[Refugees] U: 5 Lords were seriously wounded",
+      "records": 1,
+      "orderedIdsSha256": "85d4b281c3cadb29d70f3b7f52061c4871fc914cc30cd7aa079ba8fbabd99637"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/[Refugees] U: 5 people were killed",
+      "records": 1,
+      "orderedIdsSha256": "fac92785d6165a0aafc9ef226eededae233a70e49c50ff2389b8578a34cc9dcd"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/[Refugees] U: 5 people were wounded",
+      "records": 1,
+      "orderedIdsSha256": "0798a7461f6679eb8e62af1eed78685770a16b1cc673606eb1da05ace8d9e467"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/[Refugees] U: 50 people were wounded",
+      "records": 1,
+      "orderedIdsSha256": "c571a2c5c1756512b2734bef76897a2ace2ed8915cf0b879c5a43fb5c5cc632c"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/[Refugees] U: 6 Lords were killed",
+      "records": 1,
+      "orderedIdsSha256": "932ba152317a3866d671169490be6d3b77f3425fa26d48b36458b8b2d45b0601"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/[Refugees] U: Contagious - ignore - consequence",
+      "records": 1,
+      "orderedIdsSha256": "ee342ec158a3cc5f60cd7d9f0c7bbf6ba25826610687dbe7d68fbda48e2fbeef"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/[Refugees] U: Contagious - send guard - consequence",
+      "records": 1,
+      "orderedIdsSha256": "95c7d0d6460ff05ff6a4469408601059124a68daa3a20afc0865edaa2f3e74b6"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/[Refugees] U: Drunkman was wounded",
+      "records": 1,
+      "orderedIdsSha256": "09ff0e7b0f2aabefbac96a4525805d29d178aab5bedc7441516c62f5cce4d035"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/[Refugees] U: Epidemy - consequence",
+      "records": 1,
+      "orderedIdsSha256": "5e9be0df28539f57d5e1692729a8a3ee0d93fa305068f39e5435fe627f33d1ff"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/[Refugees] U: Lord was disabled",
+      "records": 1,
+      "orderedIdsSha256": "4229358f6b7847ec6f7f709872abbc7853801fdbb1c0d027a4cdb4ed86029597"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/[Refugees] U: Lord was seriously wounded",
+      "records": 1,
+      "orderedIdsSha256": "a9be92847f11055609c9864cede416904146242cd10a3a1587912732f13e8765"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/[Refugees] U: Lord was wounded",
+      "records": 1,
+      "orderedIdsSha256": "217e0f8e1c0984125171f1a1c5a9bdd813b6bedf21c0a48abbe072bbd7e8ad0d"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/[Refugees] U: Lords were killed",
+      "records": 1,
+      "orderedIdsSha256": "2740f31e4cfa88624ddb8baf5b9616338a046f4f8a35b416c49e4e149b7d808a"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/[Refugees] U: New Sites Discovered",
+      "records": 1,
+      "orderedIdsSha256": "5a8759bd28fbbead41b1173c22fc25d4c1fd954731944f8ebedd76667e3ea5d0"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/[Refugees] U: People panic - consequence",
+      "records": 1,
+      "orderedIdsSha256": "8ffb3b3dfacba1d233634639e8ad378e7b007a0b7af4b9b84953b63e99ea77b7"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/[Refugees] U: Revenge Expedition",
+      "records": 2,
+      "orderedIdsSha256": "d364c3a78d1bc018ddbcc19f483d7ce77460c42df5442624d77266f087d8787a"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/[Refugees] U: Scout rumors - consequence",
+      "records": 1,
+      "orderedIdsSha256": "ba486995dfe504ae45ed5e6ce33168fac835e7c6c6499b764281954e9fa5f1a6"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/[Refugees] U: Sites Destroyed",
+      "records": 1,
+      "orderedIdsSha256": "3b1101c13dddebb324f56d3cd1ee29547cfc82e04f1bd0d66a0e1135c548edf0"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/[TechHeaven] 1 FIND FACTORY PLANS - BEGIN",
+      "records": 2,
+      "orderedIdsSha256": "3470ca274e3e84af8be9fc27b31db007f6afcab9e56c582aabbea91666fead61"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/[TechHeaven] 2 FACTORY - BEGIN",
+      "records": 2,
+      "orderedIdsSha256": "02f4d5b6a31b3152bcb45f9898233014610ff6f41d344574703b8ec1f5f5bdec"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/[TechHeaven] 3 AUTONOMOUS CITY - BEGIN",
+      "records": 2,
+      "orderedIdsSha256": "b7bc7e48621b489c59ea0974e22e96643060ebfe457c554cf79409f88be87929"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/[TechHeaven] 3 EXPLORE FROSTLAND",
+      "records": 2,
+      "orderedIdsSha256": "951ac02164478400f476e9d6a476fbc735481096d75a4b357b8fb5e26dcdb9d2"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/[TechHeaven] 3 PREPARE FOR THE STORM - BEGIN",
+      "records": 2,
+      "orderedIdsSha256": "f43c0abec4ae10086765a8080d6c9007a9714481ee34a94c2daf6536bf61cbdd"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/[TechHeaven] 4 AUTONOMUS CITY READY - BEGIN",
+      "records": 2,
+      "orderedIdsSha256": "428e0c096d800f9d06ee373891c1fb8de6b669402a4bfb668dff89cfbc13ba97"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/[TechHeaven] Help New Manchester FAIL",
+      "records": 2,
+      "orderedIdsSha256": "090e7ba4e6ebf2141617f2e9a6c273c2a3bebf017681fd1995b492d1249e51e3"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/[TechHeaven] Keep Infrastructure FAILED",
+      "records": 2,
+      "orderedIdsSha256": "6d1c8fdf7e3ed7792c27a6e34f95c1f3b094b425ebccf50b84c758713757af04"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/[TechHeaven] Keep Infrastructure SUCCESS",
+      "records": 2,
+      "orderedIdsSha256": "32c584f55210748a624b90bfb65c2da206d755955f3cb50773d5d9242afc61c8"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/[TechHeaven] Manchester1 - Finding the Way - finished-NewManchester never found",
+      "records": 2,
+      "orderedIdsSha256": "75448a6f7c1e0ab09791f093f41205b0a2917f66d3d5bb03f8af7a0de75f8210"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/[TechHeaven] Manchester1 - Finding the Way - finished-NewManchester",
+      "records": 2,
+      "orderedIdsSha256": "d10737059b54b5e0354c81233b4f1d01228121fcdeb45b2634c638382954afd4"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/[TechHeaven] Manchester1 - Finding the Way",
+      "records": 2,
+      "orderedIdsSha256": "7bb7a02c698a7528ed4ee57db0a5f7a04e1127230b2d1c4e66e810bf6a89a88e"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/[TechHeaven] Manchester2 - Shelter",
+      "records": 2,
+      "orderedIdsSha256": "31215d3abbb63ea1b2beae864b84c63a6bf6228bbc8d612caaeec98cefb3420b"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/[TechHeaven] Manchester2 - Shelter2",
+      "records": 2,
+      "orderedIdsSha256": "4ff8d38c6bd11baa6533b3a7a37f74e00d130271acb8e27c0a989e8a7bdaf6a7"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/[TechHeaven] Manchester3 - Food",
+      "records": 2,
+      "orderedIdsSha256": "c310baa313f22a45e974e5b0ce31bcd4575c08ab7f60fc732bd02ab943280412"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/[TechHeaven] Manchester4 - Coal",
+      "records": 2,
+      "orderedIdsSha256": "f7aff1c67c89e8950557e8ac726fa9a58779f4285ce74c92737721c690b0cc71"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/[TechHeaven] Manchester5 - New Manchester cared for",
+      "records": 2,
+      "orderedIdsSha256": "2b98f7b95ddfc0582f5940f43d04c6b50b88ced1fc25807e5f394e62df8e8903"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/[TechHeaven] The End - City not ready",
+      "records": 2,
+      "orderedIdsSha256": "3c440d2d0e3c6a26bc202482fc9a049f0adec06246f645d49a18885f5ec4975a"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/[TechHeaven] The End - Supplies Not Ready",
+      "records": 2,
+      "orderedIdsSha256": "0fd2a386159df716b9d4c35e6c711cf365172cecd6721a33a7c41ae41a9815ed"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/[TechHeaven] The End - Supplies Ready",
+      "records": 2,
+      "orderedIdsSha256": "f675c8a5fabd6669fd81f5673969a8a20c1b304820e16897b8b8f6599c563442"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Narrative Line/Entries/001 START",
+      "records": 2,
+      "orderedIdsSha256": "8202877acac70265b61503fb3a507c2fd5c3159c6f31ee5e985616d998dad9ea"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Narrative Line/Entries/001 SUCCESS",
+      "records": 2,
+      "orderedIdsSha256": "619f42c5605cec006b7a565642866b2ac7a22efe0a54f36949c7aeef89383999"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Narrative Line/Entries/002 SUCCESS - ALT",
+      "records": 2,
+      "orderedIdsSha256": "372149bdc705beb1453cf29f360efb974741600fac38799dfcede493feb1ddd8"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Narrative Line/Entries/002 SUCCESS",
+      "records": 2,
+      "orderedIdsSha256": "7d3f390b18dd8e3de5b4edd22625d399aaad9647a187015fd315ce77d0e24fc6"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Narrative Line/Entries/003 SUCCESS",
+      "records": 2,
+      "orderedIdsSha256": "9f67d31f4479474ef6f633756e522937784f464cebbbaf93f93d4c0d1617dd1f"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Narrative Line/Entries/005 REASSURE PEOPLE START",
+      "records": 2,
+      "orderedIdsSha256": "6a20b7948ec65f2a3a0e68e32d2693dac452d4e9b967f99679945a5d960fc48f"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Narrative Line/Entries/[DEBUG] Placeholder generator improvement info",
+      "records": 2,
+      "orderedIdsSha256": "08014464f59a7bfbad07b99ec9056be5bf0f417ac0afafa45f0a265d63d16ed8"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Scenario Endgame/Entries/001_Research tech START",
+      "records": 2,
+      "orderedIdsSha256": "b288cab4fdb591bc73b056b9567344b4a3c99ecd9abc10196a83240784a4b184"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Scenario Endgame/Entries/001_Research tech SUCCESS",
+      "records": 2,
+      "orderedIdsSha256": "e0af80e73d2e30f1e75525fb5b21d8c2fd477c32490184e6ab1ba1ad0c580dec"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Scenario Endgame/Entries/002_Prepare for the storm ALL SUCCESS",
+      "records": 2,
+      "orderedIdsSha256": "0af92a76988612e7f57c8f12d7d7368cca53f182737486022ee4d383e36dce6e"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Scenario Endgame/Entries/002_Prepare for the storm FOOD SUCCESS",
+      "records": 2,
+      "orderedIdsSha256": "1f065deb6ada74f258dfa1fd32923afbeacbc1d6f55a724ae8cae58f25eae755"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Scenario Endgame/Entries/002_Prepare for the storm OUTPOSTS SUCCESS",
+      "records": 2,
+      "orderedIdsSha256": "72ca33708b075f13d87eb2dc7e4a8fdcf9e04ca0d1dfded2cbeee62a2c7b244c"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Scenario Endgame/Entries/002_Prepare for the storm SURVIVORS SUCCESS",
+      "records": 2,
+      "orderedIdsSha256": "66af55f1307b4b6dae4f86acdad0c869fe1d41cf40033c57040f9d37e3ce6224"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Scenario Endgame/Entries/002_Prepare for the storm TEMPERATURE SUCCESS",
+      "records": 2,
+      "orderedIdsSha256": "353abe4b75e7cfc295ae62f4b31efaf68eeb9384fc92e892dee36563a207eaa9"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Scenario Endgame/Entries/004_Initial_Survive PREPARATION SUMMARY FAIL FULL",
+      "records": 2,
+      "orderedIdsSha256": "27339ee3408248f9b90feb50353fe0986fbd08e7dc84cdb2aacd127a80d5e1a1"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Scenario Endgame/Entries/004_Initial_Survive PREPARATION SUMMARY RESEARCH FAILURE",
+      "records": 2,
+      "orderedIdsSha256": "d0ff97434564d4afb02650d8e5b63f4af829154400eab3d980aa7961576e00cb"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Scenario Endgame/Entries/004_Initial_Survive PREPARATION SUMMARY SUCCESS FULL",
+      "records": 2,
+      "orderedIdsSha256": "c48995209d2dd952670e681c34ba067372ed95eef3eb624eb1bcba1d7fbd8544"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Scenario Endgame/Entries/004_Initial_Survive PREPARATION SUMMARY SUCCESS PARTIAL",
+      "records": 2,
+      "orderedIdsSha256": "64e086497b9e26a8018191040f787a0a58774a32e3fbcf5100c497a1d65db1c1"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Scenario Endgame/Entries/QUEST Coal Thumpers FAIL",
+      "records": 2,
+      "orderedIdsSha256": "6171a2e7ed44e243d13e950c37775d61d70f4ae40ce454b83c3815cf688187a9"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Scenario Endgame/Entries/QUEST Coal Thumpers SUCCESS",
+      "records": 2,
+      "orderedIdsSha256": "b796aeed9e4b3915db54db2c1761d1bce11f5120a6cf4ac03c60b915e29f02b7"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Scenario Endgame/Entries/QUEST Wood supplies FAIL",
+      "records": 2,
+      "orderedIdsSha256": "22161ffd69eacecd9335bdf6a19f0b60d660a158461d5751cb957702bd810884"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Scenario Endgame/Entries/QUEST Wood supplies SUCCESS",
+      "records": 2,
+      "orderedIdsSha256": "51709a3f3b947a0d06a19d8e95c039957ea806f93ce8b9492cdec4ea9cc51fd6"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Scenario Endgame/Entries/Storm Ends",
+      "records": 2,
+      "orderedIdsSha256": "f3ef5c6e879e935c637f047aeb31a29c7213cbfdbc616a49d6ad62e8c9cae065"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Main Scenario Endgame/Entries/Storm Start",
+      "records": 2,
+      "orderedIdsSha256": "fe72e7198fed6f07eec5e956f7a6d929a75964a81fdfcf2c3dc9fe4e694921c2"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Reconquest/Entries/ImprovementArrived",
+      "records": 2,
+      "orderedIdsSha256": "6797cfecb6f50075a092eee67634a3c9fe3e89f7d6574fc128c8128a0a094fb8"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Reconquest/Entries/SettlersArrived",
+      "records": 2,
+      "orderedIdsSha256": "d5163bb5cd2de6855696a2471f14b59e6395e85e0264fa289ba997b643aa7386"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Reconquest/Entries/[Reconquest] Act2 start",
+      "records": 2,
+      "orderedIdsSha256": "fa7de33fe1af20ab56330d86fe1745a70ab0b0531e5ffd89233eeb9896425647"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Reconquest/Entries/[Reconquest] Act3 start",
+      "records": 2,
+      "orderedIdsSha256": "b1003ee128fc006033f96f61b9510fdf2d9a126fa546226e286d46b7de10e180"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Reconquest/Entries/[Reconquest] Attitude up message",
+      "records": 2,
+      "orderedIdsSha256": "d72c4617c88c52941cf868700cc5e8161a939bb6c845c814e2a755ab9d28452c"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Reconquest/Entries/[Reconquest] End of Prototype",
+      "records": 2,
+      "orderedIdsSha256": "41c86edec0185538c919a3b31adad055570f0acdd9c8ed756ffde4088db5daa0"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Reconquest/Entries/[Reconquest] First shipment ready to be sent",
+      "records": 2,
+      "orderedIdsSha256": "810f1e7f0ab2f575e2092b61111c1e5e786d64f25f0199606d3b3968b6d90e3e"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Reconquest/Entries/[Reconquest] Intro",
+      "records": 2,
+      "orderedIdsSha256": "b973d494b679265faa1f1ff2cdfc9c7d2d8f78965575c8704717a68c3858f890"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Reconquest/Entries/[Reconquest] Intro2",
+      "records": 2,
+      "orderedIdsSha256": "87aa6ac8a5c5a740eb099dd79225d293c34558b0b81524e04a0e3cea1b9a71cd"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Reconquest/Entries/[Reconquest] LastQuest - Helping NL",
+      "records": 2,
+      "orderedIdsSha256": "9f7f470edb13137b61a81efbc3cf98b21a4a08e1916f7f4642fa6458f668d187"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Reconquest/Entries/[Reconquest] LastQuest - Taking population - first group",
+      "records": 2,
+      "orderedIdsSha256": "8d0f247d1a1fa42e398f4f379b28b3b7beb245a8c3eecd5fd8e6d93999461a8d"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Reconquest/Entries/[Reconquest] LastQuest - Taking population - second group",
+      "records": 2,
+      "orderedIdsSha256": "e84447f67478b9ca8fca3442bdd59786feb78b3cb112f27bb5e1e61906fd516f"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Reconquest/Entries/[Reconquest] LastQuest - Taking population - third group",
+      "records": 2,
+      "orderedIdsSha256": "6b19229b1ce78a6da7861c0f99381daed035e64a93721ffe3b3467b1ae1ac15a"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Reconquest/Entries/[Reconquest] LastQuest - Taking population",
+      "records": 2,
+      "orderedIdsSha256": "abc7d5b3cd4a01bfbcad22325a0e746de68fce5284c99fedfb9a33f7f62e85f7"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Reconquest/Entries/[Reconquest] New London Food Refuse",
+      "records": 2,
+      "orderedIdsSha256": "0fe72516ed33c7239c0d03eb9d92e17c688399df87a1e36089d581fc90078279"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Reconquest/Entries/[Reconquest] New London Wood Refuse",
+      "records": 2,
+      "orderedIdsSha256": "7768635f7761487b35dfc3e090ae2f38d8d68415935b3388b66a1773be586fa5"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Reconquest/Entries/[Reconquest] Resources ready to send to New London",
+      "records": 1,
+      "orderedIdsSha256": "c2243b9f7f2ac3e61d4a611a89a4104550bcf3009abc4934e56979841a5182b5"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Reconquest/Entries/[Reconquest] Seedling Farm connection established",
+      "records": 2,
+      "orderedIdsSha256": "6ea3e9dd7a2bb32f78189d36ecfa487f0b700b5450d30399e6bb8bec98b6c498"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Reconquest/Entries/[Reconquest] Seedling Farm found",
+      "records": 2,
+      "orderedIdsSha256": "f868ac0980339522c0ec6e109251c8bb9876c711400c249a64955d76d882ae9b"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Reconquest/Entries/[Reconquest] Start gathering resources",
+      "records": 2,
+      "orderedIdsSha256": "a6a0a3183ef975185b2d3d3b3c62e050ba6db4cba8499eaff8a2885fa2748d18"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Reconquest/Entries/[Reconquest] T1 First transport delivered",
+      "records": 2,
+      "orderedIdsSha256": "668f426f2c2d6ac753ea208279d49eef8a6f8b057577c84ac297da0af8be68b0"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Reconquest/Entries/[Reconquest] T2 Second transport delivered",
+      "records": 2,
+      "orderedIdsSha256": "e0cd1a500b035eff6d77addda9a82e407f7dc2444821f171a05aa59ef2a10a29"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Reconquest/Entries/[Reconquest] T3 Third transport delivered - Less food",
+      "records": 2,
+      "orderedIdsSha256": "9341efb3cd81b9826449d64493234ee53337641d5228f9f991a356da6ae20b56"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Reconquest/Entries/[Reconquest] T4 Recurrent transport delivered",
+      "records": 2,
+      "orderedIdsSha256": "db49bf96995d45f4ac89d3c726bd5613e65b99835a53da09cb216605d26343ba"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Temperature/Entries/U: First Sick Notification",
+      "records": 2,
+      "orderedIdsSha256": "077f1b4627a7f582ecb326d37cf005e078b6d8d4eef5b1df599c5b1e79083191"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Temperature/Entries/U: First temperature drop is coming",
+      "records": 2,
+      "orderedIdsSha256": "ecc7f81daf39720da26851ca0e15134836e987b67540e4eecf0f63c37870fa81"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Temperature/Entries/U: First temperature drop",
+      "records": 2,
+      "orderedIdsSha256": "96dabc0d2a5d17c4e32979b4cb19804294aa211860741538b71ad97005d88083"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Temperature/Entries/U: Freezing - Disable Notification",
+      "records": 2,
+      "orderedIdsSha256": "d7c48ddc40e8666e7d0230ee9a9d80ff61056992dabbfe0a9bdd026b2d759f1c"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Temperature/Entries/U: Generator Stress over 90%",
+      "records": 2,
+      "orderedIdsSha256": "22a93d706cffb5fca9824ba77b223ae792ae7e2690d33db01d2ddd7e21175ec5"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Temperature/Entries/U: Temperature Drop Notification",
+      "records": 1,
+      "orderedIdsSha256": "947ad4029fb4751f399e7204fd11939de5bafbea26b421101e4f03e65264b34c"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Temperature/Entries/U: Very Cold - Gravely Ill Notification",
+      "records": 1,
+      "orderedIdsSha256": "3488d32e34e94a42409a12477e13f59b4e2b32ccc98691ecd1fc82fe8a5e7c2c"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Tutorial/Entries/00. beacon built",
+      "records": 1,
+      "orderedIdsSha256": "dc919cda7b05e09ec3aba806e5acefed2eaf5bba126fc3c6047ece0876ed240d"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Tutorial/Entries/1. Camera movement",
+      "records": 1,
+      "orderedIdsSha256": "98abe3c520945d6f9d0915bf1bbcb216f36b893e586a60978891bd7cecb40fe2"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Tutorial/Entries/10. CoalThumper",
+      "records": 1,
+      "orderedIdsSha256": "b51a8f9f192d5218ea966c1cd68fddecaf26befdb4c467161e56984c6c463e27"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Tutorial/Entries/11. Abilities",
+      "records": 1,
+      "orderedIdsSha256": "b9823cd0cea4bc3af45114ab37dd6dbd9456cd46bac935aecaf93aed61e31830"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Tutorial/Entries/12. Weather Change",
+      "records": 1,
+      "orderedIdsSha256": "a32c4d371b1d99ce110304e2c630736eb6efedc9fc141f4e895ae269e9438925"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Tutorial/Entries/13. Overdrive",
+      "records": 1,
+      "orderedIdsSha256": "cb2c2a7bca21eaf7940bdd7323c255f20f826b75d56d677efd575abd6a04648c"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Tutorial/Entries/14. First Sick",
+      "records": 1,
+      "orderedIdsSha256": "6325941caeebff1b7b78f39a000e076932c4ea7ab6ca3059a9b81c660c021fc0"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Tutorial/Entries/15. First Disable",
+      "records": 1,
+      "orderedIdsSha256": "d473d5093e363921ed36133b5d3cefc099f5fa44b0000aeab2f801f9f65475f4"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Tutorial/Entries/16. Storage Limit",
+      "records": 1,
+      "orderedIdsSha256": "e3cacc3d2694fc1a1242643dd59a3bb6ccd91c781da0981e4e5df90d4297e691"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Tutorial/Entries/17. Heatzone requirement",
+      "records": 1,
+      "orderedIdsSha256": "ad447ec5844625d1eb67be1249abaf6e7e33a1f96130422b54f62353c3dcecba"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Tutorial/Entries/18. Beacon",
+      "records": 1,
+      "orderedIdsSha256": "823398a1c8b8cd8db3a63f8b2c991d274487fbb4a51da9f083ac3862ee75d193"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Tutorial/Entries/19. Hope and discontent",
+      "records": 2,
+      "orderedIdsSha256": "ded59516c8b44da4b0c6e682296297bc723f051bfbe4df6678de581b1402f7b5"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Tutorial/Entries/2. Game time speed",
+      "records": 1,
+      "orderedIdsSha256": "620d60bd4f0acd57148132389daae0c1283adc3c02b3cabfca112b718b8e849d"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Tutorial/Entries/20. Society",
+      "records": 1,
+      "orderedIdsSha256": "2404669cef6a261e019041e129c0bb37cb99f94840da11ea28c5dc4e09310d60"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Tutorial/Entries/21. Day night cycle",
+      "records": 1,
+      "orderedIdsSha256": "4142c5e4953d2f5e3f6bb6094210365c33421187e6eb124915ebd70628b0ee96"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Tutorial/Entries/22. Carehouse",
+      "records": 1,
+      "orderedIdsSha256": "893cfa4c90d1660822df325342d0c12458c3bcd45560d7f112b0f960e98a7dc8"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Tutorial/Entries/23. Sickabsence",
+      "records": 1,
+      "orderedIdsSha256": "76fc40171799f2d102a9643844b9f4019d2d65ba74b997237761993837ac14c4"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Tutorial/Entries/24. Scouts Reach Site",
+      "records": 1,
+      "orderedIdsSha256": "13d0aa34c5bc313f3ea6242254ebc17390325d45a23ea51634ca558ac1649e3a"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Tutorial/Entries/25. Automatons",
+      "records": 2,
+      "orderedIdsSha256": "eca29f6fc52c877b9e420112fa842b1bb87d2ccfa056f2cd9991cb73f7d30f9e"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Tutorial/Entries/26. Area effects",
+      "records": 2,
+      "orderedIdsSha256": "9d80002058014314f30e866a80f831f938b601eac21f7c3927615fabd1362f37"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Tutorial/Entries/27. Londoners",
+      "records": 2,
+      "orderedIdsSha256": "595dee9975698cc97ff091764b2311bff57b7e7027c6171c7e8c6b25f4069e35"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Tutorial/Entries/28. Outpost",
+      "records": 3,
+      "orderedIdsSha256": "0db0820d7ad4dfd5e2eff3924173acfed1c6d5edc1ead6b8defb517685517172"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Tutorial/Entries/29. Storm preparation introduction",
+      "records": 1,
+      "orderedIdsSha256": "2e54ee591ca7d7d87c0463b2e3750df18002860069c2626e7fac8405a8d547a4"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Tutorial/Entries/3. Assignments and resources",
+      "records": 1,
+      "orderedIdsSha256": "f2ca7318431bd597a5a00683160f56a91cf848896552a9a19f4978445aab30f3"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Tutorial/Entries/30. [TechHaven] Arks",
+      "records": 2,
+      "orderedIdsSha256": "6afb829a8f911ae6b397e4223c658435ebad6e91238954d9cf4fe2346e5614e4"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Tutorial/Entries/31. [TechHaven] Scouts",
+      "records": 3,
+      "orderedIdsSha256": "d0fcb7ad984590ce5dd0ff3bd8e178f58659c03693218b505341dec38d08994d"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Tutorial/Entries/32. [TechHaven] Manchester",
+      "records": 2,
+      "orderedIdsSha256": "e5e40cd5e9017a1dc4bd7acb3fa9c3a6d7a6cf1d8bf2afb8a461dda8728953c9"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Tutorial/Entries/33. [Refugees] Guard outpost",
+      "records": 2,
+      "orderedIdsSha256": "484ad97185b176462604045bd721fb141402cc6cbd154c23178bf35579921332"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Tutorial/Entries/34. Switching between buildings",
+      "records": 2,
+      "orderedIdsSha256": "ad702bc686b93fd25598ade63212ecf729ed2582e270e2e5e28d9cc243d576f1"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Tutorial/Entries/35. [Winterhome] Ruins",
+      "records": 2,
+      "orderedIdsSha256": "95428fe931ba37329b6a60da0dc555f253f574b881f60912b7c24444246c838f"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Tutorial/Entries/36. [Winterhome] Generator Malfunctions and Repair Station",
+      "records": 3,
+      "orderedIdsSha256": "bf4e11e39f88c6d71497cce499d212e80066dbd36d6acacc40eaff4369c5b3e7"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Tutorial/Entries/37. [Winterhome] Evacuation Center",
+      "records": 2,
+      "orderedIdsSha256": "e0ec30ca5cc8b3ed066da95e541e408806063ade693370c8e170a6d9291d7e8e"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Tutorial/Entries/37. [Winterhome] Launching Dreadnought",
+      "records": 2,
+      "orderedIdsSha256": "b254a2f5314fece562f1f20d4b27885f940d118220be7049a2c551a3409246c9"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Tutorial/Entries/4. Generator start",
+      "records": 2,
+      "orderedIdsSha256": "9da752305d37eaf95a4882bfe667ef787ea43d305bbfb36fa3fd67f397714442"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Tutorial/Entries/4. Temperature Overlay",
+      "records": 2,
+      "orderedIdsSha256": "d3d2eec12b6df135772fe6466c39d4b0def72d14d44d0b51fb29d4cc56bfb2f2"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Tutorial/Entries/5. Construction",
+      "records": 1,
+      "orderedIdsSha256": "4623949b4b58822f830be3a5aa451835f92b14c2908d61cf48a37cc6bf16b3b3"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Tutorial/Entries/6. Roads",
+      "records": 1,
+      "orderedIdsSha256": "5e58c3b61460edd6c33519417dc4bb98e48d6eb28ca8b240bb731dd413d9f8f1"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Tutorial/Entries/7. Food System",
+      "records": 2,
+      "orderedIdsSha256": "0bd943b25bd1a5b56a1ab1b872eaeb4b3ab40b0d539a9bc30b79de449b2b1b8e"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Tutorial/Entries/8. Research",
+      "records": 2,
+      "orderedIdsSha256": "91f74953d437210361c1bb5b0bd7bd798fd34949193344cd2f397d8674f86223"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Tutorial/Entries/9. Hunters",
+      "records": 1,
+      "orderedIdsSha256": "78c87f0828d69f3a1006795ebb2555dde28a556c1fa514a267a08e40af94bc6e"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Tutorial/Entries/[Builders] 1. Construction Site",
+      "records": 2,
+      "orderedIdsSha256": "93d1d41f90d59e8bb13a3913835a729a14a33abb05a82418f686232a52512790"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Tutorial/Entries/[Builders] 10. Foragers",
+      "records": 1,
+      "orderedIdsSha256": "99f5cb89b7fe715a6b0bf9fcf1600b486285f323f650281e51895407524c3efc"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Tutorial/Entries/[Builders] 2. Docks",
+      "records": 2,
+      "orderedIdsSha256": "65d1af3fae6d6d3d9cbf63fbf816c128b3cf99aeb58d2cad7b6d85ceb696745d"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Tutorial/Entries/[Builders] 3. Telegraph Station",
+      "records": 3,
+      "orderedIdsSha256": "bf32d5abbb52ea83a37a9aafad3c835810d4066ba114498f922cfd1955b59ab8"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Tutorial/Entries/[Builders] 4. Motivation",
+      "records": 3,
+      "orderedIdsSha256": "9365e388984e861871320cedd5514a818045cb74a3ffed49f1375056e9f3e342"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Tutorial/Entries/[Builders] 5. Generator Construction",
+      "records": 3,
+      "orderedIdsSha256": "8d04867c0a677eefe8a599872b31f91bdb7e934cddb51ab86e562ae2e6229409"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Tutorial/Entries/[Builders] 6. Work Safety",
+      "records": 2,
+      "orderedIdsSha256": "d57317e19779481364f296e32c0227d5b6658b4d043f4b896fb17f2d0fe9d5be"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Tutorial/Entries/[Builders] 7. Toxic Gases",
+      "records": 3,
+      "orderedIdsSha256": "1fa65f777a15097263c0597119dd61af8a595ece2e8afa0bfc616b22ceb1abc4"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Tutorial/Entries/[Builders] 8. Strikes",
+      "records": 2,
+      "orderedIdsSha256": "72e74912948b1bf74ae111919797adafda486cbf3ffa7e40c33526b35101ecee"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Tutorial/Entries/[Builders] 9. Convicts",
+      "records": 2,
+      "orderedIdsSha256": "2e708a7ecceed3fd8b522f2fec4cc3813366b6271d63171c1282b81e0773ffb5"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Tutorial/Entries/[Builders] Motivation",
+      "records": 2,
+      "orderedIdsSha256": "463aaf99f69d036d59b6e34ffad20e3b3bd4b2cb01a917cc6a91cd0cac1d4f4b"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Tutorial/Entries/[DLC3] Allegiance",
+      "records": 1,
+      "orderedIdsSha256": "7385dcf0fb2b6d8bc1da240aa6467e9ff7b54fa6cbaf6dc0b010e605cc5e03b6"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Tutorial/Entries/[DLC3] Army Warehouse",
+      "records": 3,
+      "orderedIdsSha256": "8761882fec9f1483c226713f40c8e9ef407a4cc0623514bec26ea9f009272fa9"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Tutorial/Entries/[DLC3] Attitude",
+      "records": 2,
+      "orderedIdsSha256": "6f87d0797b39914f570bd6d8a6f65e3bd6b0d85f5173489bf755e7e1e67a46c0"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Tutorial/Entries/[DLC3] Building Safe Path",
+      "records": 2,
+      "orderedIdsSha256": "69ba581e68b5711fb7609fe7c6cf943ca246dac11e1aa822dfc5f6270b304e20"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Tutorial/Entries/[DLC3] Connecting with the settlement",
+      "records": 3,
+      "orderedIdsSha256": "5dde77f50fb1ad5d2f1f6b4fb3abc8eb7554aefdded84c420ba67453a6d59cb2"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Tutorial/Entries/[DLC3] Improving the settlement",
+      "records": 3,
+      "orderedIdsSha256": "2d2fd6fd69ca26226f219c0d000708514978ed35c2d248945cf2b01d52f52308"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Tutorial/Entries/[DLC3] Outpost Administration",
+      "records": 3,
+      "orderedIdsSha256": "fc73060a2d50fa2df271f0ff004512c852c19c47669830e8217a8f706837cc6e"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Tutorial/Entries/[DLC3] Sending Shipments",
+      "records": 4,
+      "orderedIdsSha256": "a9bcb42204ee88714b6c91dddc10fa86d0aa299c69ecb3e50294411ada6169b0"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Tutorial/Entries/[DLC3] Transport Depot",
+      "records": 1,
+      "orderedIdsSha256": "cd4bd4452a94225dacfa8504879908b9fdb0f757155c9f4b7abecf77e9f3572f"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Winterhome Scenario/Entries/[Winterhome] 001 RESTORE HOPE - BEGIN",
+      "records": 2,
+      "orderedIdsSha256": "02e61effd65a8b600e9c32253ab54975c1fc3fa1914d2d5df1e6ae1f88e15612"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Winterhome Scenario/Entries/[Winterhome] 001 RESTORE HOPE - FALL",
+      "records": 2,
+      "orderedIdsSha256": "ae6229eb449f18efb742fdb295e22c2d6d4afe506e8fcdf69d4f2c68a5a8dd15"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Winterhome Scenario/Entries/[Winterhome] 001 RESTORE HOPE - SUCCESS",
+      "records": 2,
+      "orderedIdsSha256": "6df2208cb79427569e272eafcc306cb09781e9ee5c6fb26176cba8a76ca4a075"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Winterhome Scenario/Entries/[Winterhome] 002 BROKEN GENERATOR - BEGIN",
+      "records": 2,
+      "orderedIdsSha256": "abb1060345ede63e8235bdc0fb28fc243c74eb04436574cc51af4b6e61ee5abd"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Winterhome Scenario/Entries/[Winterhome] 002 BROKEN GENERATOR - FAIL",
+      "records": 2,
+      "orderedIdsSha256": "729f6c5bd8afdcc466abb7d346f3269c3263f833f9bc9de3631261fe5544d80a"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Winterhome Scenario/Entries/[Winterhome] 002 BROKEN GENERATOR - SUCCESS",
+      "records": 2,
+      "orderedIdsSha256": "b8f40819ca70035a4fb7368827b9b8570e3f78cba9e6354ec5af8700515db13e"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Winterhome Scenario/Entries/[Winterhome] 003 PREPARE EVACUATION - BEGIN",
+      "records": 2,
+      "orderedIdsSha256": "43168343725ca0011f436f2546464d8664074124a7ccdb92e3e69f6073757064"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Winterhome Scenario/Entries/[Winterhome] 004 SEND EXPEDITION - BEGIN",
+      "records": 2,
+      "orderedIdsSha256": "731412959f020022b0dc829124eb4633bbc8169fd2de7158461523d596bb2c39"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Winterhome Scenario/Entries/[Winterhome] 005 FINAL HOURS - BEGIN",
+      "records": 2,
+      "orderedIdsSha256": "e8973e91d8be27411caa45e2ae4601160a56d998c5dfca864627081c7db8e792"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Winterhome Scenario/Entries/[Winterhome] 005 FINAL HOURS - SUCCESS",
+      "records": 2,
+      "orderedIdsSha256": "ad2c3b6bb6ca5843b3180269f8fb0163bb012c5ab27ee3d38dca556d5715c0cd"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Winterhome Scenario/Entries/[Winterhome] 005 SEND EXPEDITION - FAIL",
+      "records": 2,
+      "orderedIdsSha256": "038ea3183fb0fec4165aec26100e9c0f3030d2e9fe6734281fbf4da70b873842"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Winterhome Scenario/Entries/[Winterhome] 005 SEND EXPEDITION - SUCCESS",
+      "records": 2,
+      "orderedIdsSha256": "d7730ab8f5c8bd679915b910f320c8603d4dc5dacd3c65c794b196b2a5789aed"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Winterhome Scenario/Entries/[Winterhome] Generator malfunction 1 - repaired",
+      "records": 2,
+      "orderedIdsSha256": "c10f9933a24c5634fe1373674c3846b5928a43b661450ec879bb24caecd82eb5"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Winterhome Scenario/Entries/[Winterhome] Generator malfunction 2 - repaired",
+      "records": 2,
+      "orderedIdsSha256": "67c06338e0c6536c4af5809c7e700eb3fa823107872165c21cfbf0121e0bbc16"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Winterhome Scenario/Entries/[Winterhome] Generator malfunction 3 - repaired",
+      "records": 2,
+      "orderedIdsSha256": "c4691a709c3b55a53e2108f54290a41f48400f12aad5cb70297854537a7285cb"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Winterhome Scenario/Entries/[Winterhome] Generator malfunction 4 - repaired",
+      "records": 2,
+      "orderedIdsSha256": "0c48572a511fd8a31e96215de8f30dc1f254db0e423f4398724b843797e68381"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Winterhome Scenario/Entries/[Winterhome] Newsflash: Evacuation Expedition Reached Target",
+      "records": 2,
+      "orderedIdsSha256": "4e196b9f80141f13684f4a42c8caae724de0a246cf65e21f30f2d51063797578"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Winterhome Scenario/Entries/[Winterhome] Repair Station built",
+      "records": 2,
+      "orderedIdsSha256": "c1a462795ea20137d26e83457bfe69eebd66f226313c04242c9b7a7bdd9b427d"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Winterhome Scenario/Entries/[Winterhome] U: 15 people were wounded",
+      "records": 1,
+      "orderedIdsSha256": "d41b2ae478d423798ed70d690786563e67bdbebcf39f6ee969ae4e61dc6c2888"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Winterhome Scenario/Entries/[Winterhome] U: 1St Generator Breakdown",
+      "records": 2,
+      "orderedIdsSha256": "8f93b3acc05980c85ee99a61f438015b063c40d936519c6db5ac1f490b255e2a"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Winterhome Scenario/Entries/[Winterhome] U: CYCLIC Repair the Generator - FAIL",
+      "records": 2,
+      "orderedIdsSha256": "1b09b0a31776a923dfb15c369960182ea07bd771a4fe428fae612e295d73e6b5"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Winterhome Scenario/Entries/[Winterhome] U: CYCLIC Repair the Generator - SUCCESS",
+      "records": 2,
+      "orderedIdsSha256": "431d3199748ec5ba2011e81ce12357d1fe29a39ac0984eb2e7c0baad774c03e8"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Winterhome Scenario/Entries/[Winterhome] U: Children first - 50 - FAIL",
+      "records": 2,
+      "orderedIdsSha256": "9dfed6d7f57f91fe64cab2d0423c5fa3f06ac58cd87cb4e2cba38f2ec0bc8fc7"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Winterhome Scenario/Entries/[Winterhome] U: Children first - 50 - SUCCESS",
+      "records": 2,
+      "orderedIdsSha256": "5237d3a9c11726a9b69083c03a6de781a984c4f4a87048c4e91ed82ae79bc237"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Winterhome Scenario/Entries/[Winterhome] U: Children first - all - FAIL",
+      "records": 2,
+      "orderedIdsSha256": "85f255dddfd8abdac6e6d80062065382fb9a8c422be95d6c48c3cb43a7b5740f"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Winterhome Scenario/Entries/[Winterhome] U: Children first - all - SUCCESS",
+      "records": 2,
+      "orderedIdsSha256": "30ffe25a62ac3617b31ccfa480d28d318a555aaea7f90bd5b3b126763f531b4f"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Winterhome Scenario/Entries/[Winterhome] U: Engineers are priority - 25 - FAIL",
+      "records": 2,
+      "orderedIdsSha256": "c70188807999acb76c7187f463e4cba0e04c30421b9bcbfc9f193ddd65137262"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Winterhome Scenario/Entries/[Winterhome] U: Engineers are priority - 25 - SUCCESS",
+      "records": 2,
+      "orderedIdsSha256": "eefd84cf8b8cc9276770f3af7f2cb3d5f1c391dd499e7608f6fa8d405d544cfc"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Winterhome Scenario/Entries/[Winterhome] U: Engineers are priority - all - FAIL",
+      "records": 2,
+      "orderedIdsSha256": "67ab378d80513aef92b69f9a5d4353261de1df1337cde34a5b032ce36ce1eee7"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Winterhome Scenario/Entries/[Winterhome] U: Engineers are priority - all - SUCCESS",
+      "records": 2,
+      "orderedIdsSha256": "ac33f5170fd13d875204ecdfd8efb1c269ade264373ae0e92830cd932413cedd"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Winterhome Scenario/Entries/[Winterhome] U: Generator Turn On",
+      "records": 2,
+      "orderedIdsSha256": "dce316f18825126bc212dec6bca77ea769584480b0b77f91bcef4e8e03ad889f"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Winterhome Scenario/Entries/[Winterhome] U: Generator is broken 16h",
+      "records": 2,
+      "orderedIdsSha256": "3be96ed667fcd8316f3b4ac7ddd328ecfc00d454c41420aca0d4301110b1bc42"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Winterhome Scenario/Entries/[Winterhome] U: Generator is broken 4h",
+      "records": 2,
+      "orderedIdsSha256": "1bfa940e49d848454fb2b81420f0285cdd5c2a1a8e4f481747e9bb06a1a0a966"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Winterhome Scenario/Entries/[Winterhome] U: Generator is broken 8h",
+      "records": 2,
+      "orderedIdsSha256": "34a99d6b17957e1389a2b580933f446b62ed3d1b2b907fa75c799c261f6d5a22"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Winterhome Scenario/Entries/[Winterhome] U: Generator is broken Permanent",
+      "records": 2,
+      "orderedIdsSha256": "6ba3d9f082c5b0d732eb35c8d46a6bf713849b013dd6f44cb96495a5b6c88e1e"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Winterhome Scenario/Entries/[Winterhome] U: Generator is fixed",
+      "records": 2,
+      "orderedIdsSha256": "f59e672dadf07dcf0a9bdd7ff78190cb98f1d525ed5edcbd4316adc0286a89ad"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Winterhome Scenario/Entries/[Winterhome] U: Launch Dreadnought Confirmation",
+      "records": 2,
+      "orderedIdsSha256": "bb6a97636ce4e804fe183ea65537ac2897f9e43df18dee6b8fd2c761f9304c84"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Winterhome Scenario/Entries/[Winterhome] U: Lonely Father - FAIL",
+      "records": 2,
+      "orderedIdsSha256": "1255cf320b499f9e1b1e3c126d0c931feeb038bdce7ddfd4bdf4b7f27581be56"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Winterhome Scenario/Entries/[Winterhome] U: Lonely Father - SUCCESS",
+      "records": 2,
+      "orderedIdsSha256": "ff3bfc6ff350819992fb55321c5515b8e273169a7f248d0cd314e1f9c9fc831a"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Winterhome Scenario/Entries/[Winterhome] U: Lonely Father was wounded",
+      "records": 1,
+      "orderedIdsSha256": "badd9be7ab2b64b34f919947c4b6bb8cc1ec7ddee06682e748b8f3062c1c37d2"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Winterhome Scenario/Entries/[Winterhome] U: Peoples found the truth",
+      "records": 2,
+      "orderedIdsSha256": "e8a41a4d78b7bb67e6b8fd0c3e06f7cd11857d98b8bc3750ea608e9848d94ce0"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Winterhome Scenario/Entries/[Winterhome] U: Price of Lies - FAIL",
+      "records": 2,
+      "orderedIdsSha256": "9fd8dfb9a71d4b7bc1f2f4ec9667d2b2a4b12f72e80f81eed775068153efee67"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Winterhome Scenario/Entries/[Winterhome] U: Price of Lies - SUCCESS",
+      "records": 2,
+      "orderedIdsSha256": "5dd213e480871c09b07ffe54c402df7b1e4495415486de367e7838879d6f731d"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Winterhome Scenario/Entries/[Winterhome] U: Save everyone - FAIL",
+      "records": 2,
+      "orderedIdsSha256": "aa1fee995f56166e60106d1411b855ffcdef5e9b235791f7b227277cc3986085"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Winterhome Scenario/Entries/[Winterhome] U: Save everyone - SUCCESS",
+      "records": 2,
+      "orderedIdsSha256": "b8c6f9ccfe8e26f5301efcbb4ccdd9f3a1eff3ecb6ea836470e8f09c35e6d8fe"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Winterhome Scenario/Entries/[Winterhome] U: Some people were killed",
+      "records": 1,
+      "orderedIdsSha256": "fbfd88b7b602d9bf1a3d35a25a87948e46b955864b16c8cc246edd5ef47400d7"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Winterhome Scenario/Entries/[Winterhome] U: Some people were wounded",
+      "records": 1,
+      "orderedIdsSha256": "192ac4e363f255e75dd25e53f3dba75a3652a1e3ec1021a76f0ebf254693203d"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Winterhome Scenario/Entries/[Winterhome] U: x people were killed",
+      "records": 1,
+      "orderedIdsSha256": "90f26767968f9e787b8f97a9b21918da1b394fe239eb60bcda8b1320c77590ab"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/Winterhome Scenario/Entries/[Winterhome] U: x people were wounded",
+      "records": 1,
+      "orderedIdsSha256": "880c275d0e44a9d4b272c9d50b2120d251bd8cc6ce7f918cc508c2411939954f"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/World Map/Entries/Default.reveal",
+      "records": 2,
+      "orderedIdsSha256": "b93eea37d3392c2f6ef7da170f9ef3c17df2795dc9d09ce6e2d8fc314fee4119"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/World Map/Entries/[Randomization].DeadCaptain.reveal",
+      "records": 2,
+      "orderedIdsSha256": "7ff58048cafadb11bdb06d21adc4e734ede233b5266dad98d4f07ca7a5e21d1e"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/_CONFIRMATION/Entries/BuildingsLimitReached",
+      "records": 2,
+      "orderedIdsSha256": "4f7bd908ea3289f34d8fc3cd20896320c549f29f6f68949844ee8285ffe1199d"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/_CONFIRMATION/Entries/Delete",
+      "records": 2,
+      "orderedIdsSha256": "fa6b8af89509b5ca895bf4dbb99f297a1be7247a73459bec501c13edb2ec4031"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/_CONFIRMATION/Entries/IncompatibleSave",
+      "records": 2,
+      "orderedIdsSha256": "90bc13eb5edec25916cf42336981684aa207b2a85cba022a129209ef01851cb7"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/_CONFIRMATION/Entries/Maybe play Main Scenario",
+      "records": 4,
+      "orderedIdsSha256": "b411918d6d0358b0704df1d51217a37542f8974f1f5c98c3b17a4494d299276c"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/_CONFIRMATION/Entries/Overwrite",
+      "records": 2,
+      "orderedIdsSha256": "0c8d9d9ec5c7ad4c88933440fe7a54ce5c6eb0d202230cf7d62c11ce927bfbfd"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/_CONFIRMATION/Entries/OverwriteIronmanSave",
+      "records": 2,
+      "orderedIdsSha256": "f03ef11e1a9d29aa8e742b49919eb2e8bf2b09c6f585d64356d8c5907c740320"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/_CONFIRMATION/Entries/Quit",
+      "records": 2,
+      "orderedIdsSha256": "efc92dbe43e5a72ce1bec17514d8a81a1fa002c6d1fdf3581f278750c0c1b8aa"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/_CONFIRMATION/Entries/Restart required",
+      "records": 2,
+      "orderedIdsSha256": "fa80934a54d75b3352fe3b34e76bdceb34fb6f0494571502168f201655595b5b"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/_CONFIRMATION/Entries/RestoreDefaultBindings",
+      "records": 2,
+      "orderedIdsSha256": "15ff4409e8720f68e6fe3d46425c8919e8a8a44b2e019f4e72e4236dfee562b5"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/_CONFIRMATION/Entries/SignInToGameCenter",
+      "records": 4,
+      "orderedIdsSha256": "9f0d59b6c937318d61c58bc4056ef7a9d9a459d2ac464373f7aa2f4b571c47e6"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/_CONFIRMATION/Entries/SignInToICloud",
+      "records": 2,
+      "orderedIdsSha256": "b68efcec06fdc9cf3cfe87ee06262bdd6dfe30679e2535e8e3647656a4913467"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/_CONFIRMATION/Entries/SignInToXboxLive",
+      "records": 4,
+      "orderedIdsSha256": "6d94c634a76b9dc1f2623665a18744d15eab76542424364384ed546e75cf0166"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/_CONFIRMATION/Entries/UnavailableDLC",
+      "records": 2,
+      "orderedIdsSha256": "80dd1a25773b0f6a3732216299f83663b83121460f593b5c0667e772076b5043"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/_GAMEPLAY/Entries/AutomatonOperational",
+      "records": 2,
+      "orderedIdsSha256": "def69cb21deb0f5effef8f2309691ec8fae2241247584d07cedcdd270a42e621"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/_GAMEPLAY/Entries/AutomatonsDied",
+      "records": 1,
+      "orderedIdsSha256": "918b7733f144cc30db850f2a2a8d0f89b29f0160896a7a548c33182239d8e582"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/_GAMEPLAY/Entries/CitizensDied",
+      "records": 1,
+      "orderedIdsSha256": "2ab97f88b576243f72de9f941c11e312282d794ac474aa879874c75e2b78419a"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/_GAMEPLAY/Entries/EmergencyRawFoodConsumption",
+      "records": 2,
+      "orderedIdsSha256": "cc9dc2be0688086be0bd863fdf8dddef7ea67289854722e872653fd74f2c0163"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/_GAMEPLAY/Entries/OldExpeditionNotPossible",
+      "records": 1,
+      "orderedIdsSha256": "47af452ef3edaee7b41a513abce9e4566ae4dcb7f5aaf466b172166bd1c0e0f2"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/_GAMEPLAY/Entries/OldExpeditionReady",
+      "records": 1,
+      "orderedIdsSha256": "5331eb2f5974b5e2dd855b1cb9de752701bd6660b4148aa9d3a6a2f07879f3d6"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/_GAMEPLAY/Entries/OutpostDepleted",
+      "records": 1,
+      "orderedIdsSha256": "cd68d1ba0b1d39447479c6a77047906224c2875733e0af11d222eae56f68f041"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/_GAMEPLAY/Entries/ResourceLow",
+      "records": 1,
+      "orderedIdsSha256": "b01f0b11192e38137ef097cdab6ea225f52ed1e5d566b1ea13b5941ad27f8b3a"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/_GAMEPLAY/Entries/ResourceRunningOut",
+      "records": 1,
+      "orderedIdsSha256": "77ba53d2cf864a638bc982cc17a28878baa3852d7c56ae284f369f5034fe53ef"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/_GAMEPLAY/Entries/SiteAdded",
+      "records": 2,
+      "orderedIdsSha256": "5b06d17f715f15a83f68c01503c3edd3f814a93514c293f92b7d7b3c910a1c8a"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/_GAMEPLAY/Entries/SiteExplored",
+      "records": 1,
+      "orderedIdsSha256": "e9b557292dc55fa6ed2dc428af505dd55d44f9751d6d8fdc84255e1cc7f66191"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/_GAMEPLAY/Entries/TechnologyLocked",
+      "records": 2,
+      "orderedIdsSha256": "546babc8b3a0987e7d2afa6a2c3990f22a62eb828730d7f3155a3b48cc1a4660"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/_GAMEPLAY/Entries/TechnologyResearched",
+      "records": 1,
+      "orderedIdsSha256": "8b952cb2b3fe6dcf57680f014c820248dc58ce97fdd3fc2b9e2dff1287665c1a"
+    },
+    {
+      "prefix": "Generated/MessagesConfig/Messages/_GAMEPLAY/Entries/WeatherDamage",
+      "records": 2,
+      "orderedIdsSha256": "39bc8d63a9d340907453cfaa882b3666215d3983737e598b355693d5f97245e5"
+    }
+  ],
+  "dependencyCandidates": [
+    {
+      "sourceIds": [
+        "english.lang:1020",
+        "english.lang:10620",
+        "english.lang:10621",
+        "english.lang:10625",
+        "english.lang:10626",
+        "english.lang:10650",
+        "english.lang:10651",
+        "english.lang:10675",
+        "english.lang:10676",
+        "english.lang:10701",
+        "english.lang:12611",
+        "english.lang:12612",
+        "english.lang:12700",
+        "english.lang:12701",
+        "english.lang:12703",
+        "english.lang:12705",
+        "english.lang:12707",
+        "english.lang:12710",
+        "english.lang:21953"
+      ],
+      "reason": "The numeric catalog annotation for 18691 binds LANG 1020. Its Generator capability must work even if switched off. Compare the shared captions, reactivation descriptions and actual-operation tutorial conditions without moving the Repair Station predicate. Adjudicate the matching earlier 1020 wording against the exact set."
+    },
+    {
+      "sourceIds": [
+        "english.lang:8417",
+        "english.lang:8785",
+        "english.lang:8794",
+        "english.lang:8951",
+        "english.lang:8984",
+        "english.lang:12523",
+        "english.lang:12655",
+        "english.lang:12656",
+        "english.lang:12657"
+      ],
+      "reason": "Verify the Army Warehouse name in the entry point, resource selection, physical discovery, mission explanation and tutorial."
+    },
+    {
+      "sourceIds": [
+        "english.lang:12031",
+        "english.lang:12402",
+        "english.lang:12412",
+        "english.lang:12562",
+        "english.lang:12563",
+        "english.lang:12567",
+        "english.lang:12712",
+        "english.lang:12753",
+        "english.lang:12767"
+      ],
+      "reason": "Preserve the separate injury terminology, counts, direct Frostbite thresholds and state changes."
+    },
+    {
+      "sourceIds": [
+        "english.lang:11769",
+        "english.lang:12145",
+        "english.lang:12605"
+      ],
+      "reason": "Use the same Construction panel label in the key binding and both help paths."
+    },
+    {
+      "sourceIds": [
+        "english.lang:11147",
+        "english.lang:11152",
+        "english.lang:11154",
+        "english.lang:11162",
+        "english.lang:12749",
+        "english.lang:12750",
+        "english.lang:12751",
+        "english.lang:12752",
+        "english.lang:12753"
+      ],
+      "reason": "The same evacuation request generates distinct outcomes and an injury notice. Keep the father as a named character and the worker role intact."
+    },
+    {
+      "sourceIds": [
+        "english.lang:11669",
+        "english.lang:12818",
+        "english.lang:12819"
+      ],
+      "reason": "The same error appears in both message tables. Check the scenario noun against other player-facing uses before accepting a consistency edit."
+    }
+  ],
+  "boundary": "Reviewed all 478 remaining notification records in their eleven complete families. Paired campaign, tutorial, weather, Winterhome repair, world-map, confirmation and gameplay messages. Verified the 19 registered dynamic records, exact quantities and hours, original Base label, 22 whole-value locks and the source annotation distinguishing Generator usability from operation. Proposals passed source preservation and ordered binary read-back.",
+  "sourceContextEvidence": [
+    {
+      "path": "localization/source/review/catalog-metadata-20261031/annotations.json",
+      "sha256": "43ed2d55aff65b4c79d761afba1cd3177a32093bcbc9592ae1aab02b8f6077f0",
+      "numericId": 18691,
+      "sourceId": "english.lang:1020"
+    }
+  ]
+}
