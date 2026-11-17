@@ -1,0 +1,501 @@
+{
+  "schemaVersion": 1,
+  "locale": "th",
+  "reviewer": {
+    "provider": "openai",
+    "name": "gpt-6.1-sol",
+    "reasoning": "high"
+  },
+  "reviewKind": "Coordinator paired semantic audit, partial coverage",
+  "modelVerificationTurnId": "01a1e920-b704-7f32-aa69-04ccc331fa2a",
+  "manifest": {
+    "path": "dist/th-semantic-preflight-20261117/manifest.json",
+    "sha256": "84db50d4d8a2d8e2382d89c0863443d6113c4316b1d11b7c79c1bdca72f54816"
+  },
+  "targetLangSha256": "db154be3ebec4c69eb8bc678fba6f48f35b227ab7583fbc7460d7e498a72a326",
+  "nativeDraftSha256": "c61951e6bf0392e2d27923e0d9026575692e49919479163a8dd762f8b7f94ba3",
+  "ranges": [
+    {
+      "first": 22276,
+      "last": 22673
+    }
+  ],
+  "nativeContexts": [],
+  "langReviewed": 398,
+  "nativeReviewed": 0,
+  "reviewedIdsSha256": "a8ac836d5a90add557f000250602169e09a9939f37dd39f827de4b593c13494e",
+  "reviewedPairedRowsSha256": "a219fd372a8ad611cc47be46d19022d2d5dc25b7dc7fa121b627fb10db52dc75",
+  "regressionsReviewedInScope": 398,
+  "findings": [
+    {
+      "id": "english.lang:22282",
+      "reason": "Use a generic laborer in the per-person gathering rate. Preserve the exact one worker and Thai resource and amount grammar.",
+      "proposal": "การรวบรวม: คนงาน 1 คนเก็บ {ResourceName} ได้ {ResourceAmountInBatch} ต่อ {GatheringDuration}",
+      "sourceUtf16Sha256": "96452faa3e5835bea14be640017a344c36228e1ffa5b2861b2f73df5a9a2681e",
+      "reviewedTargetUtf16Sha256": "b89bd5a2a3bddd6b6121a38e4860166b86afaa70c7561a91d1ebd30a646a7a88"
+    },
+    {
+      "id": "english.lang:22285",
+      "reason": "Make the field an explicit headcount capacity.",
+      "proposal": "จำนวนคนทำงานสูงสุด",
+      "sourceUtf16Sha256": "3337c016898d8b0db1bf563da4dcf34a9eac2967c32c13bcf81b82f728d1a926",
+      "reviewedTargetUtf16Sha256": "84286064bb9ed9e2d6b887e74c9efeed0133834661965bac82a08d8e79448e6d"
+    },
+    {
+      "id": "english.lang:22287",
+      "reason": "Keep the hourly operating expense rather than general expenses.",
+      "proposal": "ค่าดำเนินงานต่อชั่วโมง",
+      "sourceUtf16Sha256": "a50b7142df019154ef2b8af4feb4f590e352a4641080f987b27e5378123de1d3",
+      "reviewedTargetUtf16Sha256": "dbf05b0556482a65acd80edce5a98d871d37c310904036d60c030ffbd96f4922"
+    },
+    {
+      "id": "english.lang:22372",
+      "reason": "Use the approved Steel resource term in all three economy labels.",
+      "proposal": "เหล็กกล้าที่ได้รับ",
+      "sourceUtf16Sha256": "494a2ed4933ec34267ee986c7d6958ae542d1d38da268e897c024ccbcd5a2bb5",
+      "reviewedTargetUtf16Sha256": "301d488fc25a149db78070ffc85b53ea4a740aa7150e88744a9a23e3d9a33d45"
+    },
+    {
+      "id": "english.lang:22373",
+      "reason": "Use the approved Steel resource term in all three economy labels.",
+      "proposal": "สถานะเหล็กกล้า",
+      "sourceUtf16Sha256": "845c04db2bb86eec66cd6f711636b9887a40a74a08bd67997b97b5c90c0fe21f",
+      "reviewedTargetUtf16Sha256": "bb7767d37b5d167ec2863d96d333d82b141d0e4586b5e9f2da49ea14304dc296"
+    },
+    {
+      "id": "english.lang:22374",
+      "reason": "Use the approved Steel resource term in all three economy labels.",
+      "proposal": "เหล็กกล้าในคลัง",
+      "sourceUtf16Sha256": "f93d54cd36bfc48b21a004b87d66e09946b92975a2d9ef0ef50989115264556a",
+      "reviewedTargetUtf16Sha256": "19638cb5016356edd6b04acb54ab2de35d4fed17b9b6d0345824d32aaeb46501"
+    },
+    {
+      "id": "english.lang:22397",
+      "reason": "Preserve people's doubt and distinguish taking decisive action from only making a decision.",
+      "proposal": "หลังได้ข่าวเรื่องวินเทอร์โฮม ความเคลือบแคลงเริ่มแผ่ไปในหมู่ชาวเมือง บางคนคิดว่าการกลับไปเป็นทางที่ดีที่สุด เราต้องเฝ้าระวังและลงมืออย่างเด็ดขาด หากพลเมืองออกไปจำนวนมาก เมืองของเราก็จะถึงกาลอวสาน",
+      "sourceUtf16Sha256": "b00525d61aa05eaa3f81fe26bf5f0b1fd6dc260decd23e920ab71746bf5882dc",
+      "reviewedTargetUtf16Sha256": "55f14d8b618ef488cec96ea124b9f6097a20f7c1e947996fac6ab38d0eb480e8"
+    },
+    {
+      "id": "english.lang:22400",
+      "reason": "Use a concise severity label for the effects of the Londoners' actions.",
+      "proposal": "ระดับผลกระทบจากชาวลอนดอน",
+      "sourceUtf16Sha256": "7128b25d65c837619d2ef633974ac130ff3b8825a969e5c6c1d72f58868ada90",
+      "reviewedTargetUtf16Sha256": "c2cca48d04b7eac26097d28d8806ec5cd15e29cac225c45862d0afa7e90876ac"
+    },
+    {
+      "id": "english.lang:22445",
+      "reason": "Keep being forced to eat Raw Food explicit, without changing its contrast with Food Rations.",
+      "proposal": "ผู้คนจำต้องกินอาหารดิบจากคลังเสบียงกลาง อาหารดิบจะช่วยให้อิ่มได้ไม่เท่าเสบียงอาหาร",
+      "sourceUtf16Sha256": "9ef3caec3c0e392af1cc072eb43e4e7ebc03d65afdff13f0bd3eaded5a04b089",
+      "reviewedTargetUtf16Sha256": "e6761843dadab6f6311d7b684fc0350c18f2060b9ae4100b59ea30ddba207928"
+    },
+    {
+      "id": "english.lang:22454",
+      "reason": "Keep bringing the Generator back online as restoring actual operation, rather than only usability.",
+      "proposal": "เครื่องกำเนิดความร้อนดับลง\nอาคารทุกหลังที่ใช้ไอน้ำหรือต้องอยู่ในเขตความร้อนหยุดทำงาน\nถ้าไม่ทำให้เครื่องกลับมาทำงาน เราจะหนาวตาย!",
+      "sourceUtf16Sha256": "68997f521381f78d07b86e42eac6dcb89cecde9446710fd257d49bce58517992",
+      "reviewedTargetUtf16Sha256": "906e8ed7eba1984d1a3a1167771a0bf6ed41a8bbc24e7a09f21975731efe0a46"
+    },
+    {
+      "id": "english.lang:22487",
+      "reason": "Preserve the playful reference to a major production rescue rather than asserting a separate crisis. Retain historical year and studio attribution.",
+      "proposal": "แม้แต่ตรุษจีนก็หยุดการกอบกู้การผลิตครั้งใหญ่ของคุณไม่ได้\n11 bit studios ขอให้ทุกคนมีความสุขในปีหนูธาตุทอง!",
+      "sourceUtf16Sha256": "d16833e445583e8e828ca5ab9eaaf324a59fe09a20478b49e59023ae57a87925",
+      "reviewedTargetUtf16Sha256": "9107750771b6e0ab4227a7d6095d43ba0bfc6ddb354082928e1f5c0175b1802c"
+    },
+    {
+      "id": "english.lang:22492",
+      "reason": "Keep the photo caption as a greeting from the selected place.",
+      "proposal": "คำทักทายจาก",
+      "sourceUtf16Sha256": "63e15898297270c4a94c8accee6e502f480953248c9013fea8b9fc993da82314",
+      "reviewedTargetUtf16Sha256": "227815e3547d268e9d8fad6962e98434cf5575a16414c7267964352866acc002"
+    },
+    {
+      "id": "english.lang:22524",
+      "reason": "Match the exact Exhausted condition wording used in Population labels.",
+      "proposal": "หมดแรง {Count} คน",
+      "sourceUtf16Sha256": "9718b84d1ba081691c36173ce450deac3a9d13bf3d625fb454bde253c4789894",
+      "reviewedTargetUtf16Sha256": "8fa9771907611218da126e3af18317b7af1d778224dbe319448f879c44003c1a"
+    },
+    {
+      "id": "english.lang:22527",
+      "reason": "Match the distinct personal freezing condition, separately from Very Cold.",
+      "proposal": "หนาวจนตัวแข็ง {Count} คน",
+      "sourceUtf16Sha256": "4c93325d31f96c7e709e9f7cb4e6775d8ea59089c6840559ea86ea53bc3643a4",
+      "reviewedTargetUtf16Sha256": "771130abb5e9b7ab4c14d5d0bca6922bdd7e89e21dafac4ac81d3829287dab4a"
+    },
+    {
+      "id": "english.lang:22562",
+      "reason": "Keep materials extracted and the amount used for operating upkeep rather than specifically maintenance.",
+      "proposal": "จากวัสดุที่สกัดได้ {Gathered} ใช้ไปกับการดำเนินงาน {Upkeep}",
+      "sourceUtf16Sha256": "3f8cdf7641dde3d3cc2619b915c90fb6f26e37ee1714c0b783aea967f08af5e9",
+      "reviewedTargetUtf16Sha256": "405bf7a09594c85703f8f0744b341c978eb845c58b222864d35b35767bffa95f"
+    },
+    {
+      "id": "english.lang:22563",
+      "reason": "Count newly welcomed survivors without introducing a separate group classification.",
+      "proposal": "เราต้อนรับผู้รอดชีวิตเข้ามาใหม่ {Count} คน",
+      "sourceUtf16Sha256": "74eb8d52c7810a120a57001d8fd03f5861a4af84e743bbac766c6df609e6fdb9",
+      "reviewedTargetUtf16Sha256": "11d27163c2bc67e0adc7efa5924acc411b1e0e1449b9b4216c4a7a9875f08392"
+    },
+    {
+      "id": "english.lang:22583",
+      "reason": "Use a general cargo label covering transported resources whether or not the shipment is a sale.",
+      "proposal": "ของบรรทุก",
+      "sourceUtf16Sha256": "4a43feb801468523b69912c88a3bed3b063568d5317a1f0cdd76bcccadad8b01",
+      "reviewedTargetUtf16Sha256": "b1680134487c6ab6a8683b5a4464c6811047c3d37229426f88b1e494d5a6a0c0"
+    },
+    {
+      "id": "english.lang:22587",
+      "reason": "State that the shipment is in transit without assuming its direction.",
+      "proposal": "ของอยู่ระหว่างขนส่ง",
+      "sourceUtf16Sha256": "d14d264dbea86f21b755e59b1696cd5100ca7f1c56ba27aee4176a246fb12914",
+      "reviewedTargetUtf16Sha256": "3d6d2778b29a95e593512df0406e8e36a1776dc1933e4e0d34379235715bd13c"
+    },
+    {
+      "id": "english.lang:22656",
+      "reason": "Preserve the shutdown in progress, distinct from Generator down and malfunction captions.",
+      "proposal": "เครื่องกำเนิดความร้อนกำลังหยุดทำงาน!",
+      "sourceUtf16Sha256": "fbe310bd67b8c3f11b436ba74ba706c0ebfc0d7ae682dab7e5fa32d99c63d9f5",
+      "reviewedTargetUtf16Sha256": "43a9e4e1383fb8ee30ee6c912d872e6edbc1cb2febd4414891ed0110e597e00a"
+    }
+  ],
+  "completeGroups": [
+    {
+      "prefix": "UI/OtherPanels/ArtifactDepot",
+      "records": 1,
+      "orderedIdsSha256": "22954a016fa7f3b139e2d0e241d19a14736070482fbe6512f87fc29baf09c93e"
+    },
+    {
+      "prefix": "UI/OtherPanels/ConstructionHUD",
+      "records": 12,
+      "orderedIdsSha256": "902c5386db5263a6c7867369aad53da05dd97ce56a3b027ee0bf8224b245aa94"
+    },
+    {
+      "prefix": "UI/OtherPanels/ConstructionPanel",
+      "records": 6,
+      "orderedIdsSha256": "29e7251b2b558e47271346cd09e10df7208b590c513967ea562d88d7da05895e"
+    },
+    {
+      "prefix": "UI/OtherPanels/ConstructionSiteOverview",
+      "records": 17,
+      "orderedIdsSha256": "646fcd9eebe54e1b4632e696c5a653b562eaaaeb405937d42724960a54f30eca"
+    },
+    {
+      "prefix": "UI/OtherPanels/Controller",
+      "records": 3,
+      "orderedIdsSha256": "f681175ab08fbad34ab296ad69cf5672733e8b62b06c56ee507ae6aba8080949"
+    },
+    {
+      "prefix": "UI/OtherPanels/Economy",
+      "records": 68,
+      "orderedIdsSha256": "5ae7eeceb2b2da4b23ca752b2d6de089876342f5b82c4b8743108e2534fa6379"
+    },
+    {
+      "prefix": "UI/OtherPanels/Economy/ResourceBalanceBar",
+      "records": 4,
+      "orderedIdsSha256": "78743dd5b94060f36e0579d67f0388378de75ef0ef17bb07fca9e71ff9d2c92a"
+    },
+    {
+      "prefix": "UI/OtherPanels/Employment",
+      "records": 2,
+      "orderedIdsSha256": "10e3b34d45a6b4b07fe64ec0e4f2e0e67d27c34e60f2bcba04527adb7f59c75c"
+    },
+    {
+      "prefix": "UI/OtherPanels/ExpeditionConfirmation",
+      "records": 6,
+      "orderedIdsSha256": "7cae6b59dbf2fd4b444d43788988b2c6dd52d0e94bb0e3e56b4fe30253a52178"
+    },
+    {
+      "prefix": "UI/OtherPanels/Londoners",
+      "records": 8,
+      "orderedIdsSha256": "bc16209450bf06800ccf47ae28adbef35520d5ff1da863e09e73c67365cfb97b"
+    },
+    {
+      "prefix": "UI/OtherPanels/MainButtons",
+      "records": 4,
+      "orderedIdsSha256": "82f159281cca40a65db1c57f88e798748ea9ffa47a6711e2a013f5c30d9c3777"
+    },
+    {
+      "prefix": "UI/OtherPanels/Messages",
+      "records": 5,
+      "orderedIdsSha256": "51bcae1ac58586ba7a50395b99d1f69dea37d0dd30ff1f62c698debcd69d70b7"
+    },
+    {
+      "prefix": "UI/OtherPanels/NamingCityPanel",
+      "records": 2,
+      "orderedIdsSha256": "13432cdf359a3794f28b147918ecd85499a68cc27f97a0798a3429f7f7e49d64"
+    },
+    {
+      "prefix": "UI/OtherPanels/Notifications",
+      "records": 66,
+      "orderedIdsSha256": "b4fd54e6dccd696aa41539bebd1df717fd44222eb040aecb0bf19a80f8c3da92"
+    },
+    {
+      "prefix": "UI/OtherPanels/OppositionState",
+      "records": 1,
+      "orderedIdsSha256": "7fc65d729adc176dac4456aae65b113c1ae47308fa756796cbf9b9f03a17adef"
+    },
+    {
+      "prefix": "UI/OtherPanels/PassiveEffects",
+      "records": 2,
+      "orderedIdsSha256": "86ebb10713f1385d5318fe0c6fa408d3c829afe725c2cb019886f408e966464a"
+    },
+    {
+      "prefix": "UI/OtherPanels/PhotoMode",
+      "records": 30,
+      "orderedIdsSha256": "a20d0f40dd82c2cb2b08d53fea9ce0691e2af0d7bb29d50accc21fdfa04f3d43"
+    },
+    {
+      "prefix": "UI/OtherPanels/Population",
+      "records": 35,
+      "orderedIdsSha256": "bd33517053c8c6df2b009a2bd3fdc348bfe6cd6ea594088838f99ba3ce7ce339"
+    },
+    {
+      "prefix": "UI/OtherPanels/Report",
+      "records": 17,
+      "orderedIdsSha256": "5ca193ed0c967868aba299549ec6b002174fdfaf962b9ab31fb17eee8acd7663"
+    },
+    {
+      "prefix": "UI/OtherPanels/ResearchFinished",
+      "records": 4,
+      "orderedIdsSha256": "9412a4bff345e1948fcebc032562e710fbc369a1507d35f2b33168d12143ad26"
+    },
+    {
+      "prefix": "UI/OtherPanels/Resources",
+      "records": 4,
+      "orderedIdsSha256": "c79eaafed87caf0702292655103b8412867a66f27912150b1a572df099b53fbb"
+    },
+    {
+      "prefix": "UI/OtherPanels/SavingIndicator",
+      "records": 1,
+      "orderedIdsSha256": "a9ae5149a47da4dbb07f9b8cbe051cf24846d5ee9119ce093254e2844a6b1173"
+    },
+    {
+      "prefix": "UI/OtherPanels/SearchPanel",
+      "records": 6,
+      "orderedIdsSha256": "246d0679ebc0ab1a3cccabffa8958486003d37e7b81b54683ac58294b1935600"
+    },
+    {
+      "prefix": "UI/OtherPanels/SettlementPanel",
+      "records": 16,
+      "orderedIdsSha256": "184e0d32faa7ec55fd9a5fcb71ae0e1b9308adbb74ec5a7161fdd4f069f456fb"
+    },
+    {
+      "prefix": "UI/OtherPanels/SocietyStatePanel",
+      "records": 6,
+      "orderedIdsSha256": "6d4f6fd0a7195fe83c1933115f23d7bb243a08a1b3556e4b79378c7a8a6dcbcc"
+    },
+    {
+      "prefix": "UI/OtherPanels/Sociotech",
+      "records": 11,
+      "orderedIdsSha256": "e625cdf67c66cb5abfc9add7d5769594c848d56806ef2c590f444eacb6a77149"
+    },
+    {
+      "prefix": "UI/OtherPanels/TechnologyHUD",
+      "records": 20,
+      "orderedIdsSha256": "b93c303e35bd26e63cbc832e557b2065fb15fd3988fdefb0df004701e1614aa0"
+    },
+    {
+      "prefix": "UI/OtherPanels/Temperature",
+      "records": 6,
+      "orderedIdsSha256": "6ace174ba3ff7a34f90515509610b8158befe058c7f55e2978aaa9d42adbd7c2"
+    },
+    {
+      "prefix": "UI/OtherPanels/Time",
+      "records": 6,
+      "orderedIdsSha256": "55d0d8d4c22f99ec0211b8ac5fb5a32d009a21d684323ac26a5747b9f8426d90"
+    },
+    {
+      "prefix": "UI/OtherPanels/TutorialSummary",
+      "records": 2,
+      "orderedIdsSha256": "d8ad63eebd020ca6a883aaf3887253e9ea107463e4715aa33fddae63d8aafd76"
+    },
+    {
+      "prefix": "UI/OtherPanels/WeatherPanel",
+      "records": 3,
+      "orderedIdsSha256": "46c6ea3403ea99d5d8f41794a74adc8374bd0cd5cc4117c3bb62aaf88ddcf406"
+    },
+    {
+      "prefix": "UI/OtherPanels/WorldMapAccess",
+      "records": 2,
+      "orderedIdsSha256": "fd3195723163a2f377885daba805e367a5d15ed00dfb2da2d6bc4febd0e91b1b"
+    },
+    {
+      "prefix": "UI/OverlayButtonsPanel",
+      "records": 3,
+      "orderedIdsSha256": "caff0364f851d859cb53f9edc54ef0d232d6fe1c482dc5c71d9a14876854d678"
+    },
+    {
+      "prefix": "UI/PersistentNotifications",
+      "records": 5,
+      "orderedIdsSha256": "c6b171edbfb7b75eaabcb1d1e8a2f46721546173dec7f2d579f8740bd767b1aa"
+    },
+    {
+      "prefix": "UI/Quest/Builders",
+      "records": 7,
+      "orderedIdsSha256": "64862414625515d8f4711cdbb2183ac4531f9d8f173773423829221e410b9161"
+    },
+    {
+      "prefix": "UI/Quest/DLC3_SettlementProgress",
+      "records": 1,
+      "orderedIdsSha256": "a6ebefe2b17cb874f990702edcc612ecf593f007768b2efe8e61e1f03d820df1"
+    },
+    {
+      "prefix": "UI/Quest/modyfier",
+      "records": 1,
+      "orderedIdsSha256": "e16f1e8ace400968690ad02412aa5db8db48f140694f4971a84272981223df09"
+    },
+    {
+      "prefix": "UI/QuestSchedule",
+      "records": 5,
+      "orderedIdsSha256": "08e4a782a4deaec4ed34ee09cf22a4f1e0530905e8b57e2c531dad84ac817938"
+    }
+  ],
+  "dependencyCandidates": [
+    {
+      "sourceIds": [
+        "english.lang:192",
+        "english.lang:193",
+        "english.lang:21520",
+        "english.lang:21521",
+        "english.lang:21542",
+        "english.lang:22277",
+        "english.lang:22278",
+        "english.lang:22281",
+        "english.lang:22282",
+        "english.lang:22285",
+        "english.lang:22286",
+        "english.lang:22287"
+      ],
+      "reason": "Keep worker-class labels separate from per-person gathering rates, assignment headcounts and construction duration. Preserve simultaneous count and time inputs across Thai noun order."
+    },
+    {
+      "sourceIds": [
+        "english.lang:21693",
+        "english.lang:22317",
+        "english.lang:22318",
+        "english.lang:22319",
+        "english.lang:22342",
+        "english.lang:22363",
+        "english.lang:22365",
+        "english.lang:22366",
+        "english.lang:22367",
+        "english.lang:22368",
+        "english.lang:22371",
+        "english.lang:22372",
+        "english.lang:22373",
+        "english.lang:22374",
+        "english.lang:22379",
+        "english.lang:22380",
+        "english.lang:22410"
+      ],
+      "reason": "Keep Steel, coal and food identifiers exact along with signs, daily fractions and color controls. Preserve the original nested unclosed 22371 condition and both TLA and non-TLA arrival terms."
+    },
+    {
+      "sourceIds": [
+        "english.lang:10625",
+        "english.lang:12700",
+        "english.lang:21953",
+        "english.lang:22453",
+        "english.lang:22454",
+        "english.lang:22458",
+        "english.lang:22459",
+        "english.lang:22474",
+        "english.lang:22475",
+        "english.lang:22655",
+        "english.lang:22656",
+        "english.lang:22657",
+        "english.lang:22659"
+      ],
+      "glossaryId": "frostpunk-generator",
+      "reason": "Keep operation versus usability, loss of heating, shutdown in progress, and malfunction distinct. Preserve repeated persistent notifications and the source line breaks."
+    },
+    {
+      "sourceIds": [
+        "english.lang:22486",
+        "english.lang:22487",
+        "english.lang:22492",
+        "english.lang:22503",
+        "english.lang:22504",
+        "english.lang:22505",
+        "english.lang:22508",
+        "english.lang:22510"
+      ],
+      "reason": "Retain both Chinese-source greetings and their unchanged distinct festive years and studio credit, plus exact input keys, controls, caption placement and literal path binding."
+    },
+    {
+      "sourceIds": [
+        "english.lang:21450",
+        "english.lang:21509",
+        "english.lang:21510",
+        "english.lang:22414",
+        "english.lang:22415",
+        "english.lang:22424",
+        "english.lang:22427",
+        "english.lang:22429",
+        "english.lang:22434",
+        "english.lang:22464",
+        "english.lang:22513",
+        "english.lang:22519",
+        "english.lang:22522",
+        "english.lang:22524",
+        "english.lang:22525",
+        "english.lang:22526",
+        "english.lang:22527",
+        "english.lang:22529",
+        "english.lang:22530",
+        "english.lang:22535",
+        "english.lang:22538",
+        "english.lang:22545",
+        "english.lang:22547",
+        "english.lang:22562",
+        "english.lang:22563"
+      ],
+      "reason": "Keep people, machines and procedures as distinct counted values. Preserve nested population totals, statuses, method-related deaths, intake and food reports, and exact stock and count formats."
+    },
+    {
+      "sourceIds": [
+        "english.lang:22179",
+        "english.lang:22580",
+        "english.lang:22581",
+        "english.lang:22582",
+        "english.lang:22583",
+        "english.lang:22587",
+        "english.lang:22589",
+        "english.lang:22591",
+        "english.lang:22592",
+        "english.lang:22593",
+        "english.lang:22594",
+        "english.lang:22595",
+        "english.lang:22667"
+      ],
+      "reason": "Keep favour separate from allegiance, expedition actions separate from goods shipments, and unassigned transit status separate from known endpoints."
+    },
+    {
+      "sourceIds": [
+        "english.lang:19366",
+        "english.lang:22619",
+        "english.lang:22629",
+        "english.lang:22630",
+        "english.lang:22631",
+        "english.lang:22660",
+        "english.lang:22661",
+        "english.lang:22662",
+        "english.lang:22663",
+        "english.lang:22664",
+        "english.lang:22665",
+        "english.lang:22666",
+        "english.lang:22669",
+        "english.lang:22670",
+        "english.lang:22671",
+        "english.lang:22672",
+        "english.lang:22673",
+        "english.lang:23373"
+      ],
+      "reason": "Bind the Technology Tree, work progress, Builder milestones and deadlines to exact identifiers. Keep sign and color differences for ahead, behind and deadline rows."
+    }
+  ],
+  "boundary": "Reviewed all 398 UI entries across complete Other Panels, overlay controls, persistent notifications, quest progress and scheduling groups. Preserved all 14 exact locks, 148 dynamic entries, both conditional invariants, the nested unclosed source anomaly and both original Chinese greetings. Verified all 398 mandatory regressions, exact rates and color spans, and ordered LANG reconstruction. The illustrated substitutions are static checks. Thai layout, actual runtime substitutions and the original malformed branch's behavior remain unverified."
+}
