@@ -1,0 +1,75 @@
+{
+  "status": "needs-review",
+  "scope": "Two full-frame Vietnamese synthetic probe captures; no other surfaces reviewed",
+  "reviewer": {
+    "agent": "/root/vi_font_visual",
+    "sessionId": "01a1ebc1-e2b4-78c3-baff-ae194c779191",
+    "provider": "openai",
+    "model": "gpt-6.1-terra",
+    "reasoning": "high",
+    "authorization": "Owner explicitly authorized one read-only reviewer for the two font probe captures",
+    "usage": {
+      "inputTokens": 138226,
+      "cachedInputTokens": 114688,
+      "outputTokens": 834,
+      "reasoningOutputTokens": 107,
+      "totalTokens": 139060,
+      "boundary": "Session cumulative telemetry at completed review; reporting tail and platform overhead not measured."
+    }
+  },
+  "images": [
+    {
+      "name": "menu",
+      "original": {
+        "path": "localization/runtime/vi-probe-long-20261118/applied2.png",
+        "sha256": "7f9c08e509f4b8fc1d7c1fc82ff8f0d3519df39c9e5d7d265d4ced0a3714ba0e"
+      },
+      "preview": {
+        "path": "localization/runtime/vi-probe-long-20261118/previews/menu.webp",
+        "sha256": "299b4a4353bf205734d8f1630193960a44ad92b926bacf50879d725aa3b8407a"
+      },
+      "observation": "Six uppercase glyphs visible; no obvious tofu or field-edge clipping. Individual tone marks, dots below, exact glyphs and spacing unresolved at preview size.",
+      "result": "needs-review",
+      "detailCrop": {
+        "file": {
+          "path": "localization/runtime/vi-probe-long-20261118/previews/menu-detail.webp",
+          "sha256": "acd136fce9390fbee383b187a883ed40ddfc46ba73a0890bb80c99c585b48a8d"
+        },
+        "sourceBounds": [
+          1240,
+          1005,
+          400,
+          115
+        ],
+        "status": "prepared; not reviewed"
+      }
+    },
+    {
+      "name": "intro",
+      "original": {
+        "path": "localization/runtime/vi-probe-long-20261118/intro2.png",
+        "sha256": "22bc598975d21c4918d9ce153208416ceead32586375e90f9bd7a3da4c1868ee"
+      },
+      "preview": {
+        "path": "localization/runtime/vi-probe-long-20261118/previews/intro.webp",
+        "sha256": "ad74c0a7b4ae9d47acf1ccf8a63638dca4c72bddce94f0b5a3d8b9944da0814b"
+      },
+      "observation": "Three text rows visible without obvious tofu, overlap or field-edge clipping. Tone marks, dots below, NFC/NFD equivalence, exact spaces and blank-line handling unresolved at preview size.",
+      "result": "needs-review",
+      "detailCrop": {
+        "file": {
+          "path": "localization/runtime/vi-probe-long-20261118/previews/intro-detail.webp",
+          "sha256": "cdc79ab2f7dc409055aec57e5760b9c4bec00af539043a7dfa9a8ffacc1150fd"
+        },
+        "sourceBounds": [
+          480,
+          625,
+          750,
+          210
+        ],
+        "status": "prepared; not reviewed"
+      }
+    }
+  ],
+  "boundary": "Full-frame review only; no glyph-level pass, no native labels, small HUD, other roles or complete-corpus acceptance."
+}
