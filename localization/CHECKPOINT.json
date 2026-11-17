@@ -24043,11 +24043,11 @@
       }
     },
     "coverage": {
-      "langTranslatedAndEdited": 27,
+      "langTranslatedAndEdited": 28,
       "nativeTranslatedAndEdited": 0,
       "sourceInventoryExpected": "23475 ordered LANG and four confirmed native display units; input fingerprints, ordered ID/key/value parity, LANG byte reconstruction and native original values verified",
       "langIntentionalUnchanged": 2,
-      "langDispositions": 29
+      "langDispositions": 30
     },
     "remainingStages": "source binding, glossary readiness, special decisions, translate-edit, editorial, resources, package, runtime and delivery pending; screenshot upload/review not requested",
     "nextAction": "Continue remaining special-scene groups and reconcile all eleven decisions before ordinary translation; retain unverified font/runtime/visual gates and independently authorized review pending.",
@@ -24061,12 +24061,12 @@
     "translation": {
       "configuration": "localization/locales/vi/translation.json",
       "glossaryOrderedLayerSha256": "3e22e641766952bbb43fe45ac2070e1c52ad17b29cd312c2c4c06268f7fc23fc",
-      "latestVerification": "localization/locales/vi/probe/draft-007-verification.json",
-      "latestVerificationSha256": "a9fd7b72931fa3bfc1dce670441d71b9aa5326aaab86914724d4241f5315e5a0",
-      "compiledLangSha256": "9bbbbd2c547eef76c51714e334f259e7c2886dc59597279ae5d6e027c3b28b4b",
-      "artifact": "dist/vi-draft-007-20261118/draft-9bbbbd2c547eef76.lang",
-      "authoredDispositions": 29,
-      "changedRecords": 27,
+      "latestVerification": "localization/locales/vi/probe/draft-008-verification.json",
+      "latestVerificationSha256": "962ca020b071a414ca222525947dbf004e6f4947e18350005065e69ece61be9f",
+      "compiledLangSha256": "88ffdb28dad7c9806dd1928bdaf04de14148f6c6ac27744a5d8f25bd2293d145",
+      "artifact": "dist/vi-draft-008-20261118/draft-88ffdb28dad7c980.lang",
+      "authoredDispositions": 30,
+      "changedRecords": 28,
       "intentionalUnchanged": [
         "english.lang:3569",
         "english.lang:18778"
@@ -24074,6 +24074,7 @@
       "completeSpecialSceneDrafts": [
         "FP-FOLIO",
         "FP-TRAIN",
+        "FP-CREDITS",
         "FP-AUNT-BERTHA",
         "FP-PLACEHOLDER-VERSE",
         "FP-REACTION-ALLUSIONS",
@@ -24081,11 +24082,26 @@
       ],
       "specialSceneCount": 11,
       "wholeValueLocksChecked": 804,
-      "tests": "shared compiler complete read-back and token/preservation checks; test_localization_review_scope 7 passed; test_build_ru_draft 7 passed",
+      "tests": "shared compiler full read-back, placeholders and 804 locks exact; credits protected-span self-test passed; test_localization_review_scope 7 passed; test_build_ru_draft 7 passed",
       "editorial": "Immediate author editing per batch only; full semantic audit, independent review and correction deltas not run.",
       "sourceNote": "Photo Mode greetings are Chinese text stored in the original English LANG; those two were translated directly from their actual source values.",
-      "buildAttemptNote": "A direct non-ASCII stdin helper failed before writing batch 006; shell still produced an unchanged draft-006. The authored JSON was subsequently written directly and validated in a fresh output; neither failed helper nor prior output was replayed.",
-      "formatAdaptations": "None; no Thai workforce format exception applied."
+      "buildAttemptNote": "A direct non-ASCII stdin helper failed before writing batch 006; shell still produced an unchanged draft-006. The authored JSON was subsequently written directly and validated in a fresh output; neither failed helper nor prior output was replayed. Credits first build rejected a changed numeric 2 in a violin role; corrected the authored heading and reran in a fresh unused output. No output was created by the rejected build.",
+      "formatAdaptations": "None; no Thai workforce format exception applied.",
+      "credits": {
+        "editableSpans": 201,
+        "distinctHeadings": 139,
+        "wholeLangRecords": 1,
+        "status": "author draft and immediate edit; names, styles and legal text protected by target validator; runtime layout and independent review pending"
+      },
+      "measuredUsage": {
+        "scope": "cumulative coordinator session snapshot; not per-phase and includes earlier work",
+        "inputTokens": 83364675,
+        "cachedInputTokens": 83053952,
+        "outputTokens": 102437,
+        "reasoningOutputTokens": 20782,
+        "totalTokens": 83467112,
+        "boundary": "Last exposed cumulative token_count at checkpoint; subsequent reporting and platform overhead unmeasured."
+      }
     }
   }
 }
