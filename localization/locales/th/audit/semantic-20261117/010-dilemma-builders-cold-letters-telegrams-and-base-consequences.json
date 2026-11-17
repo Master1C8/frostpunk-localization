@@ -1,0 +1,974 @@
+{
+  "schemaVersion": 1,
+  "locale": "th",
+  "reviewer": {
+    "provider": "openai",
+    "name": "gpt-6.1-sol",
+    "reasoning": "high"
+  },
+  "reviewKind": "Coordinator paired semantic audit, partial coverage",
+  "modelVerificationTurnId": "01a1e885-bbab-7cf0-9bbb-d33cf24c5997",
+  "manifest": {
+    "path": "dist/th-semantic-preflight-20261117/manifest.json",
+    "sha256": "84db50d4d8a2d8e2382d89c0863443d6113c4316b1d11b7c79c1bdca72f54816"
+  },
+  "targetLangSha256": "db154be3ebec4c69eb8bc678fba6f48f35b227ab7583fbc7460d7e498a72a326",
+  "nativeDraftSha256": "c61951e6bf0392e2d27923e0d9026575692e49919479163a8dd762f8b7f94ba3",
+  "ranges": [
+    {
+      "first": 4087,
+      "last": 4665
+    }
+  ],
+  "nativeContexts": [],
+  "langReviewed": 579,
+  "nativeReviewed": 0,
+  "reviewedIdsSha256": "e6d92a445cf7eb6307e549d5dab14020237d9208b079c018d6653d256aa48550",
+  "reviewedPairedRowsSha256": "1d3d1a6eb4d8f1a22629acce07516b8e3131eaa103aeb68af56890bcc9c351f0",
+  "regressionsReviewedInScope": 42,
+  "findings": [
+    {
+      "id": "english.lang:4099",
+      "reason": "Use the same broad delivery request label as the shipment event. The order is not limited to food or provisions.",
+      "proposal": "ยื่นคำขอจัดส่ง",
+      "sourceUtf16Sha256": "5c7cc33c571187828e1dc550ec5f8d1f364f0b9cdb665cd4f31dd03f172abee7",
+      "reviewedTargetUtf16Sha256": "ea0e174d841fbb5e05bddcb29876f145ad75e2472a6daf63c6c264e9af58ed8c"
+    },
+    {
+      "id": "english.lang:4100",
+      "reason": "The reminder concerns reaching the company’s allotment and making use of it now. Avoid implying that the ability to make further orders has already been consumed.",
+      "proposal": "ท่าน ตอนนี้เรามีกำลังจัดส่งเต็มขีดจำกัดที่บริษัทจัดสรรให้แล้ว เราควรใช้โอกาสนี้ยื่นคำขอจัดส่งผ่านสถานีโทรเลข",
+      "sourceUtf16Sha256": "33ed7a26798242a77e747d25d0f4232bfda8b4f3f433555277f4b7b4a8763aa8",
+      "reviewedTargetUtf16Sha256": "08d097473409258fa7ed3b5fa912470aab2ac55666c66dddfaef80d33397389c"
+    },
+    {
+      "id": "english.lang:4101",
+      "reason": "Use the named logistical limit from the corresponding tutorial and transport UI.",
+      "proposal": "ถึงขีดจำกัดการขนส่งแล้ว",
+      "sourceUtf16Sha256": "4d9d1520bb23e7638a049633087afafb3dd342216a3ed41637f1d9eb74c1d114",
+      "reviewedTargetUtf16Sha256": "90a5da13acbd1040ddffb2145dc6f045edaffcc432c68006cca15ca572530e21"
+    },
+    {
+      "id": "english.lang:4102",
+      "reason": "The shared arc title covers the final days, not a single final day. Apply the same plural-safe title across every exact source occurrence.",
+      "proposal": "ช่วงวันท้าย ๆ",
+      "sourceUtf16Sha256": "cb1215a5aa85b97f52bd1a3e5435c7628dff718c2ed49454eaaae2975f614058",
+      "reviewedTargetUtf16Sha256": "ca6bba4f7d73fbd9323bf77c64e72c00717aed1937680668776a920e0b5f448e"
+    },
+    {
+      "id": "english.lang:4109",
+      "reason": "The shared arc title covers the final days, not a single final day. Apply the same plural-safe title across every exact source occurrence.",
+      "proposal": "ช่วงวันท้าย ๆ",
+      "sourceUtf16Sha256": "cb1215a5aa85b97f52bd1a3e5435c7628dff718c2ed49454eaaae2975f614058",
+      "reviewedTargetUtf16Sha256": "ca6bba4f7d73fbd9323bf77c64e72c00717aed1937680668776a920e0b5f448e"
+    },
+    {
+      "id": "english.lang:4116",
+      "reason": "The kiln converts Wood into the resource named Coal in the game. Keep the gameplay output and both research-gated options, avoiding a literal claim about manufacturing geological coal.",
+      "proposal": "ท่าน ถ่านหินสำรองเหลือน้อย เราน่าจะลองหาแหล่งอื่น \n\nนอกจากเก็บจากกองถ่านหินแล้ว เรายังใช้ไม้เพิ่มปริมาณถ่านหินสำรองได้หากเรา|#if kiln|สร้างเตาเผาถ่าน|#else|วิจัยแล้วสร้างเตาเผาถ่าน|#endif|",
+      "sourceUtf16Sha256": "04b8ef2ba139dca980a58ca0f0bad430c494c94dd7d6e6c46e388cb20ee45a88",
+      "reviewedTargetUtf16Sha256": "829714ff9d119bbf2b6ffbe4c5a93079a30f130862e9d8cc4cf35c593ac919b9"
+    },
+    {
+      "id": "english.lang:4118",
+      "reason": "The shared arc title covers the final days, not a single final day. Apply the same plural-safe title across every exact source occurrence.",
+      "proposal": "ช่วงวันท้าย ๆ",
+      "sourceUtf16Sha256": "cb1215a5aa85b97f52bd1a3e5435c7628dff718c2ed49454eaaae2975f614058",
+      "reviewedTargetUtf16Sha256": "ca6bba4f7d73fbd9323bf77c64e72c00717aed1937680668776a920e0b5f448e"
+    },
+    {
+      "id": "english.lang:4120",
+      "reason": "Use the pinned Frostbite term and keep prolonged contact as the cause. The separate amputation outcome retains its singular or variable count.",
+      "proposal": "ท่าน ปรากฏว่าคุณสมบัติการนำความร้อนเฉพาะตัวของวัสดุผสมเหล็กกล้าที่เราใช้สร้างเครื่องกำเนิดความร้อนมีผลข้างเคียงที่คาดไม่ถึง เครื่องที่ยังไม่ได้เปิดใช้งานเย็นจัดอย่างยิ่ง\n\nแม้จะสวมถุงมือ แต่คนของเราบางคนก็ได้รับบาดเจ็บจากความเย็นจัดเพียงเพราะสัมผัสเครื่องอยู่นาน\n\nน่าเศร้าที่เราต้องตัดแขนขาให้คนหนึ่งในกลุ่มนั้น",
+      "sourceUtf16Sha256": "070d33dfd60f2859513842527115dd00a3e602deb44aedc8c4dbb0a157cc296a",
+      "reviewedTargetUtf16Sha256": "cae0d3086870d6a61a12de6c24ee566fb61d8c0cd732ecd57e6ed2c126498485"
+    },
+    {
+      "id": "english.lang:4122",
+      "reason": "The shared arc title covers the final days, not a single final day. Apply the same plural-safe title across every exact source occurrence.",
+      "proposal": "ช่วงวันท้าย ๆ",
+      "sourceUtf16Sha256": "cb1215a5aa85b97f52bd1a3e5435c7628dff718c2ed49454eaaae2975f614058",
+      "reviewedTargetUtf16Sha256": "ca6bba4f7d73fbd9323bf77c64e72c00717aed1937680668776a920e0b5f448e"
+    },
+    {
+      "id": "english.lang:4124",
+      "reason": "Use the pinned Frostbite term and keep prolonged contact as the cause. The separate amputation outcome retains its singular or variable count.",
+      "proposal": "ท่าน ปรากฏว่าคุณสมบัติการนำความร้อนเฉพาะตัวของวัสดุผสมเหล็กกล้าที่เราใช้สร้างเครื่องกำเนิดความร้อนมีผลข้างเคียงที่คาดไม่ถึง เครื่องที่ยังไม่ได้เปิดใช้งานเย็นจัดอย่างยิ่ง\n\nแม้จะสวมถุงมือ แต่คนของเราบางคนก็ได้รับบาดเจ็บจากความเย็นจัดเพียงเพราะสัมผัสเครื่องอยู่นาน\n\nน่าเศร้าที่เราต้องตัดแขนขาให้คน {amputees} คน",
+      "sourceUtf16Sha256": "5d235f3eee62983202ffb0aa054a7cf9b2814d52587a7fbba9c8d5eb1ea65e29",
+      "reviewedTargetUtf16Sha256": "4a02a61e432bf64cfacd9194340877cfaace8b4df27bf9b64dc373bc6fd9738b"
+    },
+    {
+      "id": "english.lang:4126",
+      "reason": "The shared arc title covers the final days, not a single final day. Apply the same plural-safe title across every exact source occurrence.",
+      "proposal": "ช่วงวันท้าย ๆ",
+      "sourceUtf16Sha256": "cb1215a5aa85b97f52bd1a3e5435c7628dff718c2ed49454eaaae2975f614058",
+      "reviewedTargetUtf16Sha256": "ca6bba4f7d73fbd9323bf77c64e72c00717aed1937680668776a920e0b5f448e"
+    },
+    {
+      "id": "english.lang:4140",
+      "reason": "The shared arc title covers the final days, not a single final day. Apply the same plural-safe title across every exact source occurrence.",
+      "proposal": "ช่วงวันท้าย ๆ",
+      "sourceUtf16Sha256": "cb1215a5aa85b97f52bd1a3e5435c7628dff718c2ed49454eaaae2975f614058",
+      "reviewedTargetUtf16Sha256": "ca6bba4f7d73fbd9323bf77c64e72c00717aed1937680668776a920e0b5f448e"
+    },
+    {
+      "id": "english.lang:4144",
+      "reason": "The shared arc title covers the final days, not a single final day. Apply the same plural-safe title across every exact source occurrence.",
+      "proposal": "ช่วงวันท้าย ๆ",
+      "sourceUtf16Sha256": "cb1215a5aa85b97f52bd1a3e5435c7628dff718c2ed49454eaaae2975f614058",
+      "reviewedTargetUtf16Sha256": "ca6bba4f7d73fbd9323bf77c64e72c00717aed1937680668776a920e0b5f448e"
+    },
+    {
+      "id": "english.lang:4148",
+      "reason": "The shared arc title covers the final days, not a single final day. Apply the same plural-safe title across every exact source occurrence.",
+      "proposal": "ช่วงวันท้าย ๆ",
+      "sourceUtf16Sha256": "cb1215a5aa85b97f52bd1a3e5435c7628dff718c2ed49454eaaae2975f614058",
+      "reviewedTargetUtf16Sha256": "ca6bba4f7d73fbd9323bf77c64e72c00717aed1937680668776a920e0b5f448e"
+    },
+    {
+      "id": "english.lang:4155",
+      "reason": "The shared arc title covers the final days, not a single final day. Apply the same plural-safe title across every exact source occurrence.",
+      "proposal": "ช่วงวันท้าย ๆ",
+      "sourceUtf16Sha256": "cb1215a5aa85b97f52bd1a3e5435c7628dff718c2ed49454eaaae2975f614058",
+      "reviewedTargetUtf16Sha256": "ca6bba4f7d73fbd9323bf77c64e72c00717aed1937680668776a920e0b5f448e"
+    },
+    {
+      "id": "english.lang:4159",
+      "reason": "The shared arc title covers the final days, not a single final day. Apply the same plural-safe title across every exact source occurrence.",
+      "proposal": "ช่วงวันท้าย ๆ",
+      "sourceUtf16Sha256": "cb1215a5aa85b97f52bd1a3e5435c7628dff718c2ed49454eaaae2975f614058",
+      "reviewedTargetUtf16Sha256": "ca6bba4f7d73fbd9323bf77c64e72c00717aed1937680668776a920e0b5f448e"
+    },
+    {
+      "id": "english.lang:4172",
+      "reason": "The shared arc title covers the final days, not a single final day. Apply the same plural-safe title across every exact source occurrence.",
+      "proposal": "ช่วงวันท้าย ๆ",
+      "sourceUtf16Sha256": "cb1215a5aa85b97f52bd1a3e5435c7628dff718c2ed49454eaaae2975f614058",
+      "reviewedTargetUtf16Sha256": "ca6bba4f7d73fbd9323bf77c64e72c00717aed1937680668776a920e0b5f448e"
+    },
+    {
+      "id": "english.lang:4182",
+      "reason": "The shared arc title covers the final days, not a single final day. Apply the same plural-safe title across every exact source occurrence.",
+      "proposal": "ช่วงวันท้าย ๆ",
+      "sourceUtf16Sha256": "cb1215a5aa85b97f52bd1a3e5435c7628dff718c2ed49454eaaae2975f614058",
+      "reviewedTargetUtf16Sha256": "ca6bba4f7d73fbd9323bf77c64e72c00717aed1937680668776a920e0b5f448e"
+    },
+    {
+      "id": "english.lang:4187",
+      "reason": "This is an appeal addressed to the project leader. Put the address in natural Thai while retaining the variant without Sir at 4199.",
+      "proposal": "เพราะความหิวครับท่าน",
+      "sourceUtf16Sha256": "1d9da032a650359c7bbdf9e7a6c7b5a6caf3ebff35049060e2cfe7ccf574f595",
+      "reviewedTargetUtf16Sha256": "8ac7433d64a58e18a9fc33eaf2e1bed8a7e715f5963df82735f54b55bb4e0041"
+    },
+    {
+      "id": "english.lang:4188",
+      "reason": "The shared arc title covers the final days, not a single final day. Apply the same plural-safe title across every exact source occurrence.",
+      "proposal": "ช่วงวันท้าย ๆ",
+      "sourceUtf16Sha256": "cb1215a5aa85b97f52bd1a3e5435c7628dff718c2ed49454eaaae2975f614058",
+      "reviewedTargetUtf16Sha256": "ca6bba4f7d73fbd9323bf77c64e72c00717aed1937680668776a920e0b5f448e"
+    },
+    {
+      "id": "english.lang:4200",
+      "reason": "The shared arc title covers the final days, not a single final day. Apply the same plural-safe title across every exact source occurrence.",
+      "proposal": "ช่วงวันท้าย ๆ",
+      "sourceUtf16Sha256": "cb1215a5aa85b97f52bd1a3e5435c7628dff718c2ed49454eaaae2975f614058",
+      "reviewedTargetUtf16Sha256": "ca6bba4f7d73fbd9323bf77c64e72c00717aed1937680668776a920e0b5f448e"
+    },
+    {
+      "id": "english.lang:4205",
+      "reason": "The shared arc title covers the final days, not a single final day. Apply the same plural-safe title across every exact source occurrence.",
+      "proposal": "ช่วงวันท้าย ๆ",
+      "sourceUtf16Sha256": "cb1215a5aa85b97f52bd1a3e5435c7628dff718c2ed49454eaaae2975f614058",
+      "reviewedTargetUtf16Sha256": "ca6bba4f7d73fbd9323bf77c64e72c00717aed1937680668776a920e0b5f448e"
+    },
+    {
+      "id": "english.lang:4212",
+      "reason": "The shared arc title covers the final days, not a single final day. Apply the same plural-safe title across every exact source occurrence.",
+      "proposal": "ช่วงวันท้าย ๆ",
+      "sourceUtf16Sha256": "cb1215a5aa85b97f52bd1a3e5435c7628dff718c2ed49454eaaae2975f614058",
+      "reviewedTargetUtf16Sha256": "ca6bba4f7d73fbd9323bf77c64e72c00717aed1937680668776a920e0b5f448e"
+    },
+    {
+      "id": "english.lang:4214",
+      "reason": "Eerie indicates unsettling silence. Match its effect in the construction-camp scene and keep the lack of external contact separate from the colored Motivation warning.",
+      "proposal": "ค่ายตื่นขึ้นมาท่ามกลางความเงียบชวนขนลุก เมื่อเรือเที่ยวสุดท้ายออกไปแล้ว เราก็หวังพึ่งความช่วยเหลือจากข้างนอกไม่ได้อีก ไม่มีเสบียง ไม่มีจดหมาย ไม่มีทางอพยพหากเกิดเหตุฉุกเฉิน เราต้องพึ่งตัวเอง\n\n|#color=FFCD00|แรงจูงใจจะลดลงยิ่งกว่าเดิมทุกเช้า",
+      "sourceUtf16Sha256": "dfe2c3d29f08f67d54e5ab901c1b8113665b7794919525d837e84bb6610d1c2e",
+      "reviewedTargetUtf16Sha256": "46a896262772e52a7279240448522cddb50a61932d5c12ddbcb32dca5c13e385"
+    },
+    {
+      "id": "english.lang:4216",
+      "reason": "The shared arc title covers the final days, not a single final day. Apply the same plural-safe title across every exact source occurrence.",
+      "proposal": "ช่วงวันท้าย ๆ",
+      "sourceUtf16Sha256": "cb1215a5aa85b97f52bd1a3e5435c7628dff718c2ed49454eaaae2975f614058",
+      "reviewedTargetUtf16Sha256": "ca6bba4f7d73fbd9323bf77c64e72c00717aed1937680668776a920e0b5f448e"
+    },
+    {
+      "id": "english.lang:4316",
+      "reason": "The worker blames the project leader for the order to continue. Apply the pinned title and retain the witness's attribution.",
+      "proposal": "ท่าน คนในพื้นที่ก่อสร้างหยุดทำงานแล้ว!\n\nกรรมกรคนหนึ่งปีนขึ้นไปยืนบนรถเข็นล้อเดียวที่คว่ำอยู่แล้วตะโกนบอกเพื่อน ๆ ว่า “เพื่อนเราถูกฝังทั้งเป็นและทนทรมานหลายชั่วโมง รอความช่วยเหลือที่ไม่เคยมาถึง เพราะนายใหญ่สั่งให้เราทำงานต่อ! ต่อไปจะเป็นใครที่ต้องถูกสังเวยให้ส่งงานทันกำหนด?!”",
+      "sourceUtf16Sha256": "c84af41cef493936a87ce5bcac2ee1084668809b2e110844a07472735cdf0c74",
+      "reviewedTargetUtf16Sha256": "3ddbc2962c5e4830a787eef049d7b3f9e22ead7c14a437c500174f1da007e6ae"
+    },
+    {
+      "id": "english.lang:4338",
+      "reason": "These are the last delivery ships and their cargo is not specified here. Match the broader cut-off delivery wording.",
+      "proposal": "เรือขนส่งเที่ยวสุดท้ายจะออกในอีกสองวัน เห็นได้ชัดว่าคนของคุณรู้ว่ามีบางอย่างผิดปกติ บรรยากาศคุกรุ่นเหมือนกำลังจะเกิดการแข็งข้อ เตรียมรับสถานการณ์เลวร้ายที่สุดไว้คงจะดี",
+      "sourceUtf16Sha256": "3721aa910c80831abfdd44e9aeef4289ff1121f2dad855df0d8a23a7a8c80275",
+      "reviewedTargetUtf16Sha256": "1ab3c4bd7b5d7482d603d2f2e276380147e00089818063ca59345f27fbd5a9d1"
+    },
+    {
+      "id": "english.lang:4348",
+      "reason": "The workers prefer being alive and poor to being stranded. The first draft reads like giving consent to become poor.",
+      "proposal": "ท่าน คนของเรากลุ่มหนึ่งมาขอให้ท่านยอมให้พวกเขาขึ้นเรือเที่ยวสุดท้ายกลับบ้าน \n\n“พวกเราไม่ได้สมัครมาเป็นนักสำรวจขั้วโลก! เราไม่อยากติดอยู่ที่นี่ เรารู้ว่าบริษัทจะไล่เราออก แต่อยู่รอดแม้ต้องยากจนยังดีกว่า”",
+      "sourceUtf16Sha256": "869b7850b748d5d6094fd6250d2de69651537f004fa7fd2bf0a057898addc1b2",
+      "reviewedTargetUtf16Sha256": "77775942a7cb8c6cbe7234a3d88894741ac215f9d1e5e5b93d219f2774b6fb1e"
+    },
+    {
+      "id": "english.lang:4353",
+      "reason": "Use the same broad delivery request label as the shipment event. The order is not limited to food or provisions.",
+      "proposal": "ยื่นคำขอจัดส่ง",
+      "sourceUtf16Sha256": "b03a0d1fb5cc941044ef4244d8a8985a666cf2cb6acd51b31d6245c9f2d36ef1",
+      "reviewedTargetUtf16Sha256": "ea0e174d841fbb5e05bddcb29876f145ad75e2472a6daf63c6c264e9af58ed8c"
+    },
+    {
+      "id": "english.lang:4357",
+      "reason": "The authorities grant one final chance. The draft's duplicated time phrase is awkward and can obscure the emphatic finality.",
+      "proposal": "คุณทำงานขั้นสำคัญไม่ทันตามกำหนด ด้วยความยากของงานที่ได้รับมอบหมาย ทางการจึงตกลงให้โอกาสคุณอีกครั้งเดียว จากนี้ไปคุณต้องทำงานทุกขั้นให้ทันกำหนดโดยไม่มีข้อยกเว้น หากล่าช้าแม้เพียงเล็กน้อย คุณจะถูกปลด",
+      "sourceUtf16Sha256": "58b9ef5fc1d1b189ce941d079cf74b955dabc6958d48eecd8349f0c99d5c0aab",
+      "reviewedTargetUtf16Sha256": "09e35a799292bde87a52e2b5536671f69df6847d7068dd72b02a4592249b5929"
+    },
+    {
+      "id": "english.lang:4361",
+      "reason": "Censor is the active choice to remove part of the letter, contrasting with leaving it unchanged or intercepting letters. Use the same natural action label in all four occurrences.",
+      "proposal": "ตัดข้อความในจดหมาย",
+      "sourceUtf16Sha256": "4e49e8888d5851681595b6ca4a6147959637b4540dc966b1019766d8d3739f65",
+      "reviewedTargetUtf16Sha256": "5cf8bf634ef1481608b9f050eb6c9a4783aef35b031e160e5e6ff8b55b8ec14c"
+    },
+    {
+      "id": "english.lang:4369",
+      "reason": "The father returns home and stops working at the site. State the workforce change without suggesting a death.",
+      "proposal": "จำนวนกรรมกรของเราจะลดลงหนึ่งคน",
+      "sourceUtf16Sha256": "c1a5336cece24bbc06137abb8398adde7b33889889e34679b053e3d52d2f382e",
+      "reviewedTargetUtf16Sha256": "eaeef879364abb06a1cc272daca3ab2d0754bda00418a5cd8b307072954ccb0f"
+    },
+    {
+      "id": "english.lang:4387",
+      "reason": "The narrator worries the parcel could fuel such an economy. Keep the possible encouragement rather than saying this would create a new system.",
+      "proposal": "ท่าน แม้คนที่บ้านจำนวนมากกำลังเผชิญความอดอยาก แต่ญาติฐานะดีของวิศวกรคนหนึ่งส่งพัสดุขนาดใหญ่อัดแน่นด้วยของกินดี ๆ มาให้เขา เราควรเก็บอาหารไว้เองไหม อาจเกิดเรื่องวุ่นวายขึ้น หรืออาจถึงขั้นไปส่งเสริมระบบเศรษฐกิจคู่ขนาน ขออย่าให้เป็นอย่างนั้นเลย",
+      "sourceUtf16Sha256": "80d3a86dd01a08f7b72439b1320b4d98978976742e530067b3524a76800b62cc",
+      "reviewedTargetUtf16Sha256": "230ba62d1e1bce57447140dbd78bfc2f6025c854a45105eb65db843327ff3ccb"
+    },
+    {
+      "id": "english.lang:4405",
+      "reason": "Censor is the active choice to remove part of the letter, contrasting with leaving it unchanged or intercepting letters. Use the same natural action label in all four occurrences.",
+      "proposal": "ตัดข้อความในจดหมาย",
+      "sourceUtf16Sha256": "4e49e8888d5851681595b6ca4a6147959637b4540dc966b1019766d8d3739f65",
+      "reviewedTargetUtf16Sha256": "5cf8bf634ef1481608b9f050eb6c9a4783aef35b031e160e5e6ff8b55b8ec14c"
+    },
+    {
+      "id": "english.lang:4418",
+      "reason": "Censor is the active choice to remove part of the letter, contrasting with leaving it unchanged or intercepting letters. Use the same natural action label in all four occurrences.",
+      "proposal": "ตัดข้อความในจดหมาย",
+      "sourceUtf16Sha256": "4e49e8888d5851681595b6ca4a6147959637b4540dc966b1019766d8d3739f65",
+      "reviewedTargetUtf16Sha256": "5cf8bf634ef1481608b9f050eb6c9a4783aef35b031e160e5e6ff8b55b8ec14c"
+    },
+    {
+      "id": "english.lang:4427",
+      "reason": "Sending the suspect away reduces the local workforce. Preserve the exact headcount.",
+      "proposal": "จำนวนวิศวกรของเราจะลดลง 1 คน",
+      "sourceUtf16Sha256": "4dbb3cb2ffd5a932b6dbd207425c22a5e8972944b16f8a359087912884b6ed5c",
+      "reviewedTargetUtf16Sha256": "31ba8ad333674fa66c28361a1772b00a4ea57b54dadf7fa436f07fa2d9ee6fbc"
+    },
+    {
+      "id": "english.lang:4433",
+      "reason": "Releasing the engineer changes one person's population category. Keep both counts and avoid implying two separate arrivals or a death.",
+      "proposal": "ความไม่พอใจจะเพิ่มขึ้นมาก จำนวนนักโทษจะลดลง 1 คน และจะมีวิศวกรเพิ่มขึ้น 1 คน",
+      "sourceUtf16Sha256": "46602044266777aeaeee329b0be923492dd10c47f4b85cc91c987518e5e12195",
+      "reviewedTargetUtf16Sha256": "86e3f5b41d88dbdef0fd45014fc4392fb26be1a10929e00cab1b0f7c468bc4e4"
+    },
+    {
+      "id": "english.lang:4439",
+      "reason": "The police request more diligent cooperation in future. The need to work together is broader than a request for assistance.",
+      "proposal": "ท่าน ตำรวจแมนเชสเตอร์ส่งข่าวความคืบหน้าของคดีฆาตกรรมมาให้ แม้ตำรวจจะแสดงความไม่พอใจที่ดูเหมือนเราจะชักช้าในการส่งวิศวกรผู้ต้องสงสัยกลับบ้าน แต่ดูเหมือนจะไม่ต้องส่งเขากลับแล้ว เพราะระหว่างนั้นผู้ต้องสงสัยอีกคนได้สารภาพว่าเป็นคนฆ่า ตำรวจหวังว่าหากต้องประสานงานกันอีก เราจะร่วมมืออย่างจริงจังกว่านี้",
+      "sourceUtf16Sha256": "caf185ce2493dccbd3050d684b1ccf67e5a41fa46633b751384d922cee0c11f2",
+      "reviewedTargetUtf16Sha256": "d76558964c0fc3b72de3a927e15f60ad26bd42c419a5a0e48a934931af9b933b"
+    },
+    {
+      "id": "english.lang:4446",
+      "reason": "Censor is the active choice to remove part of the letter, contrasting with leaving it unchanged or intercepting letters. Use the same natural action label in all four occurrences.",
+      "proposal": "ตัดข้อความในจดหมาย",
+      "sourceUtf16Sha256": "4e49e8888d5851681595b6ca4a6147959637b4540dc966b1019766d8d3739f65",
+      "reviewedTargetUtf16Sha256": "5cf8bf634ef1481608b9f050eb6c9a4783aef35b031e160e5e6ff8b55b8ec14c"
+    },
+    {
+      "id": "english.lang:4462",
+      "reason": "Far from enough conveys the magnitude of the shortfall. The existing wording substitutes extra certainty for the magnitude inside the evacuation contingency.",
+      "proposal": "|#if 003_ahead|ขอแสดงความยินดีที่ทำงานขั้นสำคัญขั้นแรกเสร็จตามกำหนด|#endif||#if 003_behind|งานขั้นสำคัญขั้นแรกของคุณเสร็จแล้ว พยายามรักษากำหนดการไว้|#endif|\n\nขณะเดียวกัน หลังจากมีการตัดงบและเกิดอุบัติเหตุร้ายแรงที่พื้นที่ก่อสร้าง 107 โครงการนั้นก็ถูกยกเลิก และคนงานที่เหลือมีกำหนดต้องอพยพ หากคุณแบ่งกำลังคนได้ ให้สั่งหน่วยหาอาหารไปสำรวจตามพิกัดนี้และเก็บกู้วัสดุเท่าที่หาได้\n\nหากเกิดเรื่องที่ไม่มีใครอยากนึกถึง จำนวนเครื่องกำเนิดความร้อนที่เรามีจะน้อยกว่าที่ต้องใช้เพื่ออพยพทุกคนอยู่มาก ภารกิจของคุณจึงสำคัญยิ่งกว่าเดิม",
+      "sourceUtf16Sha256": "755d295c1e1d3cbb8edf1c4203504dc6b76d80f16ce06f376fa2f4e211330929",
+      "reviewedTargetUtf16Sha256": "02fae6c38fbe1f26c4556d3f49c74f88939a6890eca0aa1f8d2d34b784957760"
+    },
+    {
+      "id": "english.lang:4466",
+      "reason": "Making good time praises the pace, which is distinct from the other branch’s explicit concern about the schedule.",
+      "proposal": "|#if 004_ahead|ทำฐานรากเครื่องกำเนิดความร้อนได้ดีมาก งานของคุณคืบหน้าได้รวดเร็ว|#endif||#if 004_behind|เราได้รับแจ้งว่าฐานรากเสร็จแล้ว แต่ยังเป็นห่วงเรื่องกำหนดการของคุณ|#endif|\n\nทางนี้อากาศเลวร้ายและพืชผลเสียหาย ทำให้ผู้คนอพยพไปยังอาณานิคม ผู้ที่ยังอยู่ฝากความหวังไว้กับแผนอพยพที่รัฐบาลเพิ่งเปิดเผย นักการเมืองฝ่ายค้านกล่าวหาว่าบริษัทของเราค้ากำไรเกินควร แน่นอนว่าเป็นคำใส่ร้ายล้วน ๆ\n\nน่าเสียดายที่เราขาดการติดต่อกับพื้นที่ก่อสร้าง 120 เราแนบพิกัดมาด้วย และจะขอบคุณมากหากคุณแบ่งคนสักสองสามคนไปดูว่าพวกเขาเป็นอย่างไร\n",
+      "sourceUtf16Sha256": "f14ddfd0f0816dab14be359a67981b5fbdcf125f0b1dbc1a367957093c2772c9",
+      "reviewedTargetUtf16Sha256": "27e353803aa96c874fa0a7e46f0ecd5b18cf005643e649205c2fc5622bd71f7d"
+    },
+    {
+      "id": "english.lang:4470",
+      "reason": "These five outcomes share the world-cooling and Liverpool stakes passage. Use clear climate wording and the established construction-site term while preserving the account of survivors and the source’s contingent evacuation.",
+      "proposal": "ขอบคุณที่ไปตรวจสอบพื้นที่ก่อสร้าง 120 เราเสียใจเมื่อทราบชะตากรรมของพวกเขา\n\nขอย้ำว่าหากคุณบังเอิญพบผู้รอดชีวิต โปรดแจ้งให้เราทราบด้วยว่าพวกเขาให้ข้อมูลใหม่อะไรบ้าง\n\nจากรายงานทั่วโลก อุณหภูมิโลกยังลดลงต่อเนื่องโดยไม่มีทีท่าว่าจะช้าลง เมื่อโครงการเครื่องกำเนิดความร้อนอีกแห่งถูกยกเลิก พื้นที่ก่อสร้างของคุณก็กลายเป็นความหวังสุดท้ายของลิเวอร์พูล หากจำเป็นต้องอพยพ",
+      "sourceUtf16Sha256": "e43ad23f4263090962b7701ecbbf5b637335c236a1948ef4ff96b2a15e2a3cbe",
+      "reviewedTargetUtf16Sha256": "2000466999ba4eb5287c38a4710d7b3ea8ba2678f3c315b4aaf5d791342010ce"
+    },
+    {
+      "id": "english.lang:4474",
+      "reason": "These five outcomes share the world-cooling and Liverpool stakes passage. Use clear climate wording and the established construction-site term while preserving the account of survivors and the source’s contingent evacuation.",
+      "proposal": "ขอบคุณที่ไปตรวจสอบพื้นที่ก่อสร้าง 120 เราเสียใจเมื่อทราบชะตากรรมของพวกเขา\n\nน่าเสียดายอย่างยิ่งที่คุณไม่พบผู้รอดชีวิต เราคงไม่มีวันรู้ว่าเกิดอะไรขึ้น แม้เราจะสงสัยอย่างมากว่าเป็นการสมคบคิดของกลุ่มสหการนิยมในรูปแบบใดรูปแบบหนึ่ง|#if union| ขอให้เรื่องนี้เตือนใจให้คุณจับตาดูสหภาพเล็ก ๆ ที่คุณเห็นควรให้ก่อตั้งไว้ให้ดี|#endif|\n\nจากรายงานทั่วโลก อุณหภูมิโลกยังลดลงต่อเนื่องโดยไม่มีทีท่าว่าจะช้าลง เมื่อโครงการเครื่องกำเนิดความร้อนอีกแห่งถูกยกเลิก พื้นที่ก่อสร้างของคุณก็กลายเป็นความหวังสุดท้ายของลิเวอร์พูล หากจำเป็นต้องอพยพ",
+      "sourceUtf16Sha256": "e15878733aa6bc4978fa46d919af39dfca20348e5c824483b6aaf0c152e2ee36",
+      "reviewedTargetUtf16Sha256": "c60aba0be28cb1a7a675f5b3b25a0c5a55827eccbd451339e0780355e157677f"
+    },
+    {
+      "id": "english.lang:4478",
+      "reason": "These five outcomes share the world-cooling and Liverpool stakes passage. Use clear climate wording and the established construction-site term while preserving the account of survivors and the source’s contingent evacuation.",
+      "proposal": "ขอบคุณที่ไปตรวจสอบพื้นที่ก่อสร้าง 120 เราเสียใจเมื่อทราบชะตากรรมของพวกเขา\n\nคนงานที่คุณรับไว้ต้องรู้อะไรมากกว่าที่บอกแน่ เราสงสัยอย่างมากว่ามีผู้คิดบ่อนทำลายแฝงตัวอยู่ในหมู่พวกเขา ขอให้คุณคอยระวังพวกสหการนิยมที่เป็นอันตราย\n\nจากรายงานทั่วโลก อุณหภูมิโลกยังลดลงต่อเนื่องโดยไม่มีทีท่าว่าจะช้าลง เมื่อโครงการเครื่องกำเนิดความร้อนอีกแห่งถูกยกเลิก พื้นที่ก่อสร้างของคุณก็กลายเป็นความหวังสุดท้ายของลิเวอร์พูล หากจำเป็นต้องอพยพ",
+      "sourceUtf16Sha256": "0426cdbb74c771ef0c6e740f7c5729e3ba6647ece7292ef93f37f2163272ba73",
+      "reviewedTargetUtf16Sha256": "7262e1daaaf819c80263ce15a4df619461152f87a95736a76bbdf05cf2313e3d"
+    },
+    {
+      "id": "english.lang:4482",
+      "reason": "These five outcomes share the world-cooling and Liverpool stakes passage. Use clear climate wording and the established construction-site term while preserving the account of survivors and the source’s contingent evacuation.",
+      "proposal": "แม้คุณจะค้นหาผู้รอดชีวิตจากพื้นที่ก่อสร้าง 120 ไม่สำเร็จ เราก็ขอบคุณสำหรับความพยายาม\n\nเราคงไม่มีวันรู้ว่าเกิดอะไรขึ้น แม้เราจะสงสัยอย่างมากว่าเป็นการสมคบคิดของกลุ่มสหการนิยมในรูปแบบใดรูปแบบหนึ่ง|#if union| ขอให้เรื่องนี้เตือนใจให้คุณจับตาดูสหภาพเล็ก ๆ ที่คุณเห็นควรให้ก่อตั้งไว้ให้ดี|#endif|\n\nจากรายงานทั่วโลก อุณหภูมิโลกยังลดลงต่อเนื่องโดยไม่มีทีท่าว่าจะช้าลง เมื่อโครงการเครื่องกำเนิดความร้อนอีกแห่งถูกยกเลิก พื้นที่ก่อสร้างของคุณก็กลายเป็นความหวังสุดท้ายของลิเวอร์พูล หากจำเป็นต้องอพยพ",
+      "sourceUtf16Sha256": "34ee2ee221fdb9645aaeb14ea90cf96b621a3113cba6a83bec9595c46fb82ff4",
+      "reviewedTargetUtf16Sha256": "52fc3d461b649a850e1e6e32d87091e7695577ed066f314c0a23cdc11929fd05"
+    },
+    {
+      "id": "english.lang:4486",
+      "reason": "These five outcomes share the world-cooling and Liverpool stakes passage. Use clear climate wording and the established construction-site term while preserving the account of survivors and the source’s contingent evacuation.",
+      "proposal": "เราดีใจที่ทราบว่าคุณพบและรับผู้รอดชีวิตจากพื้นที่ก่อสร้าง 120 ไว้\n\nแม้ยังไม่ทราบแน่ชัดว่าเกิดอะไรขึ้นที่นั่น แต่เราสงสัยอย่างมากว่าเป็นการสมคบคิดของกลุ่มสหการนิยมในรูปแบบใดรูปแบบหนึ่ง ขอให้คุณคอยระวังผู้คิดบ่อนทำลายที่แฝงอยู่ในหมู่คนงานที่คุณรับไว้\n\nจากรายงานทั่วโลก อุณหภูมิโลกยังลดลงต่อเนื่องโดยไม่มีทีท่าว่าจะช้าลง เมื่อโครงการเครื่องกำเนิดความร้อนอีกแห่งถูกยกเลิก พื้นที่ก่อสร้างของคุณก็กลายเป็นความหวังสุดท้ายของลิเวอร์พูล หากจำเป็นต้องอพยพ",
+      "sourceUtf16Sha256": "1e1f4ae00f7fbb1411d660b09ac60941ac099ac71f5c4ef53d445acdeeb11fae",
+      "reviewedTargetUtf16Sha256": "110e1462a11aac0bd2a92535145e1a6992998431d7985d3c4c56a22bb0ef2890"
+    },
+    {
+      "id": "english.lang:4490",
+      "reason": "The machines will not be available for operation when the deadline arrives. Avoid implying that people operated available machines too late.",
+      "proposal": "|#if 005_ahead|เมื่อส่วนแกนกลางของเครื่องกำเนิดความร้อนเสร็จแล้ว โครงการก็คืบหน้าไปมากและกำลังจะถึงเส้นชัย ทำได้ดีมาก|#endif||#if 005_behind|เมื่อส่วนแกนกลางของเครื่องกำเนิดความร้อนเสร็จแล้ว โครงการก็ใกล้เสร็จสมบูรณ์ ขอบคุณพระเจ้า!|#endif|\n\nท่ามกลางความวุ่นวายทางการเมืองที่บ้าน ข่าวรั่วออกมาว่าเครื่องกำเนิดความร้อนส่วนใหญ่จะยังใช้งานไม่ได้เมื่อถึงกำหนด ทำให้ผู้คนแตกตื่นไปทั่ว รัฐบาลชั่วคราวจัดระบบจับสลาก แต่ผู้คนกล่าวหาว่ามีการโกง สถานการณ์ระส่ำระสายและทางการเตรียมรับมือเหตุจลาจล\n\nประเทศกำลังจมสู่ความโกลาหล",
+      "sourceUtf16Sha256": "9a13883c5775e06d4a20772ed789513ef9e5c8b77663e52421a3193edf36a8b8",
+      "reviewedTargetUtf16Sha256": "f9b9ff321be1bb03af7fcc863c2f06cd688610de2f011500d0b75d997d09d3ac"
+    },
+    {
+      "id": "english.lang:4514",
+      "reason": "Keep the actual generic temporary label. The draft reads as a claim that the consequence is widely observed.",
+      "proposal": "ผลทั่วไป",
+      "sourceUtf16Sha256": "d7240adb1164d16b914468e88560dc8e2c1ea59cbb169b2d661ca14b052adcd0",
+      "reviewedTargetUtf16Sha256": "eaf025a13b7b9f347fe00aba0c8acfb533ebd8491aff006460303e39e63e2d55"
+    },
+    {
+      "id": "english.lang:4540",
+      "reason": "The rescue failed to get the child out alive. Preserve the death and its cause without establishing when the body was removed.",
+      "proposal": "เราช่วยเด็กออกมาไม่ทัน เด็กไม่รอด บาดแผลจากเครื่องจักรสาหัสเกินไป เราทำทุกอย่างที่ทำได้แล้ว แต่ยังไม่พอ",
+      "sourceUtf16Sha256": "2e197d83ea854505fcfaacc832ea5c4254b8ea6017679973cbc56940ba320eef",
+      "reviewedTargetUtf16Sha256": "265aa4bf8974fb078f852592b30200602a322538688458771cac48e5f5bda024"
+    },
+    {
+      "id": "english.lang:4562",
+      "reason": "The child is severely chilled but alive and speaking. Retain the source’s idiom without the implication that the body is literally frozen.",
+      "proposal": "กัปตัน เราพบเด็กชายคนหนึ่งหนาวสะท้านถึงกระดูกอยู่ข้างหลุมศพใหม่ในสุสาน เขาคงอยู่ตรงนั้นมาหลายชั่วโมงแล้ว เขาอยากให้ท่านเรียกประชุมฉุกเฉิน เขาบอกว่าถ้าท่านยอม แม่ของเขาจะตื่นมาร่วมประชุมด้วย...",
+      "sourceUtf16Sha256": "fa29195104653196c41696040f0779a0c021bb8aeaf54665ef2c78774a936177",
+      "reviewedTargetUtf16Sha256": "5693ee2851f011a938d8784709a726ef5ab659efd85a551b483b86a7c89138f7"
+    },
+    {
+      "id": "english.lang:4604",
+      "reason": "This option explicitly changes the amount the children eat. The proposal and actual food outcome must agree.",
+      "proposal": "เด็กที่ทำงานจะได้กินเสบียงอาหารสองเท่า ความหวังจะเพิ่มขึ้น",
+      "sourceUtf16Sha256": "246974fe05b63bd1d1ddc257f389786d3b107bd70e9e05384952a49b71834cd5",
+      "reviewedTargetUtf16Sha256": "587b85ed38b600e89386bf0c2897516ef1bf5e17108804ef5e0a5be696c27c22"
+    },
+    {
+      "id": "english.lang:4649",
+      "reason": "Use the pinned amputee status without suggesting multiple limbs. Match the corresponding Builders branch.",
+      "proposal": "คนคนนี้จะกลายเป็นผู้สูญเสียแขนขา",
+      "sourceUtf16Sha256": "da931f9d483733909b2e1f325b90edbf50878afb7677673bfdb13243475c0581",
+      "reviewedTargetUtf16Sha256": "ff58e467a193de6d21e93f3df597e6c132492b4536804a076fbfb6cd7c43cffc"
+    },
+    {
+      "id": "english.lang:4657",
+      "reason": "The speaker justifies a completed action as necessary. Keep the first-person agency and the completed time without gender assumptions.",
+      "proposal": "ฉันทำไปเพราะจำเป็น",
+      "sourceUtf16Sha256": "ecd2da732300f13af405a520df84ab9cb0283f7eb979e1ce4b79855eb33505a1",
+      "reviewedTargetUtf16Sha256": "dcb93bdd632dcff6add50ba7b119034fcb42b88f60da17a422755767800b3a9d"
+    }
+  ],
+  "completeGroups": [
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: Transport Arrived - Engineers",
+      "records": 3,
+      "orderedIdsSha256": "37e4569a9242639fb8c57945cb8002efbdd479c1c776bc3b3e25eb5d10e9884b"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: Transport Arrived - Steam Cores",
+      "records": 4,
+      "orderedIdsSha256": "a982d02e2666c95a19cb7584fd3b3635926067f732865c75a3b78f99876df6d7"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: Transport Arrived - Workers",
+      "records": 3,
+      "orderedIdsSha256": "a2d149e79b3d41dfde66bf762b6bf6e5e33cdcef30260340809b1f3f6d87398e"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: Transport Reminder",
+      "records": 5,
+      "orderedIdsSha256": "4687ed6ded2be379ffc8989481a8a8fd02925e0d31e7f5f0ab70b57d8bc51ce5"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Act III] A little bit of warmth",
+      "records": 7,
+      "orderedIdsSha256": "6b2ee16383e8824ffdde72c8bf6bea5632dc40259224e6e730cf0d9d46cd8f72"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Act III] Best served cold",
+      "records": 5,
+      "orderedIdsSha256": "58130e51815c16f0d8382dc7b21f9935ad15b7b16c4f50dd79afd1a5740fc2ea"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Act III] Coal resources",
+      "records": 4,
+      "orderedIdsSha256": "98879972b3bd1c0409e34676fc8912f32da312c2e39038bad69423480f47cdc0"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Act III] Cold steel [1 amputee]",
+      "records": 4,
+      "orderedIdsSha256": "01cf59088187907759d1d2894ad6026239ed3bb1bc69a1cc1a3a251df9819d1c"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Act III] Cold steel [>1 amputee]",
+      "records": 4,
+      "orderedIdsSha256": "9a855ef887a4159099e835792ae8ad316234b2c9638fc6835f5e0dd7f16c8cfe"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Act III] Crazed preacher",
+      "records": 14,
+      "orderedIdsSha256": "832a543bb46b3607028c35a355f97bfb066b5de32fbf675d259e17f6006164ce"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Act III] Frozen",
+      "records": 4,
+      "orderedIdsSha256": "908b9684dc666a45e192ddb934233e02780fce6681e522856c57f41c9a34f51a"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Act III] Missing lookout II",
+      "records": 4,
+      "orderedIdsSha256": "9b7368bae2f9ab277204891b291a98f73b98a8d8bf00ba7006cb16657fff4ce0"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Act III] Missing lookout",
+      "records": 7,
+      "orderedIdsSha256": "0853eeca310ffd08bd420e3bb7350972e58fd4dc73ae7360ca4decba5f668057"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Act III] No way out",
+      "records": 4,
+      "orderedIdsSha256": "9d23160a59e83178aec0586273059be2cdaa69640a655abadabbc763978af87b"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Act III] Power hungry",
+      "records": 13,
+      "orderedIdsSha256": "d668f09c98fa823186fe5811b611354b4e42ab3462f651ab707c9a463354c6e9"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Act III] Sickness overload",
+      "records": 6,
+      "orderedIdsSha256": "4ce0ac0444da474850ffe256599b0eba20cc7411091c2d0c47b3758ad2c1a03f"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Act III] Steel resources",
+      "records": 4,
+      "orderedIdsSha256": "74c322bde580ae8954cc7bdda790ad96a22b6e04cc46a4333062811b4f7e08d7"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Act III] Taboo II",
+      "records": 6,
+      "orderedIdsSha256": "08e51ebabee69a4ab7e38d6671fdd9beeba802f8d5b44ad1edeec12fb7f8677f"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Act III] Taboo",
+      "records": 12,
+      "orderedIdsSha256": "5e3635b05eb1787289f0277a64227712b5b54e2a19fe06b366a6efb65824ab40"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Act III] Too damned cold (heating off)",
+      "records": 5,
+      "orderedIdsSha256": "045131f578d8a75034f4bfed3e3b3732f9fd89d983c77444a07d0cfe0662dd5c"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Act III] Too damned cold",
+      "records": 7,
+      "orderedIdsSha256": "16f27cd61f0d1535bb2ee5a903241ddf5270fd490c0eddd518abc944c64f3394"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Act III] We are alone",
+      "records": 4,
+      "orderedIdsSha256": "c68a63d5b396f588a1b9ca6ccce6e4fb14af4313834162713ab1299b12ce2e3f"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Act III] Winter's curse",
+      "records": 4,
+      "orderedIdsSha256": "d30cf526c90c3ae9ad42256f499451dabb214252699d64e971b9e298b5c1d8b5"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Act III] Wood resources",
+      "records": 4,
+      "orderedIdsSha256": "50c96ab1a5f34dc013cc48b32a9a16de4c42b7e4b1e8780005d2f21c9ad1fa80"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Act II] Bad omen - ver2",
+      "records": 5,
+      "orderedIdsSha256": "211cfb8a725e2f35de63729443e7ea7e57d8aea7cda35eda63da88b40a45939b"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Act II] Bad omen",
+      "records": 7,
+      "orderedIdsSha256": "59a3446759ba1a1b2c88dbda030ccfa5c36b0a9e07e78cbbdca3970aaef5c568"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Act II] Doomed",
+      "records": 4,
+      "orderedIdsSha256": "3dccadc1acef2fc796c549c7ee20013da0dad52a7240c9099698ba133bce44d8"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Act II] First snow",
+      "records": 4,
+      "orderedIdsSha256": "c54bb733550cc4d8db3375f350755cc6be38b39b4230255562df7a131558c3f5"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Act II] Generator Upgrades",
+      "records": 4,
+      "orderedIdsSha256": "d6c29ee0e0e41e97e6a7b05589c1cd0d4f4700c86d2e8384d09fc2f96ebeb518"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Act I] 1 - In the beginning",
+      "records": 4,
+      "orderedIdsSha256": "720846e1202028b26bbefd2fd8de5c64cb695e7861cc9a815436b4fda5b56356"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Act I] 2 - All work and no play",
+      "records": 6,
+      "orderedIdsSha256": "31ef649b2d48df2ae3b6ea327e9ccfc28189256213c890ac0a0f107c6a97b7c1"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Act I] 3 - Unhappy camper",
+      "records": 7,
+      "orderedIdsSha256": "588f25f673407dfd2bde4011341aca4131b2934f860e66dc7dfff4b6b9bb07c6"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Act I] 4 - Motivation",
+      "records": 6,
+      "orderedIdsSha256": "1bc08ca058b488be3bdfdaa8319ac9d188b54194bceba2967dd071228c268db5"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Act I] 5 - Sceptic",
+      "records": 9,
+      "orderedIdsSha256": "0ba97d7ac0dabdbb14dfb8d91f2dfbfffcb3edc3d22bd42080fd7a286d3080a4"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Act I] 6 - Releasing tension",
+      "records": 9,
+      "orderedIdsSha256": "b3bb71c159ce491ee58e2a82562d2772cca4374d96e1b90045d3feecbfdbf2fb"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Act I] Coal problem",
+      "records": 9,
+      "orderedIdsSha256": "e099946337f92dc002f01daf05814564f85582ecb91b6f6c894f49e82f722bde"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Crisis] 2 - Toxic Gases",
+      "records": 5,
+      "orderedIdsSha256": "f20dd70bf31786b9460c48647ae90c48f97e48e9f9ac0b330d46fdb30d1381c8"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Crisis] 4a - Strike (Safe rescue)",
+      "records": 5,
+      "orderedIdsSha256": "47c8ec2fcd3ef0f29e2ca3d84aefad603e7b08bf6993c392d94ad6b1f1e58a32"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Crisis] 4b - Strike (Unsafe rescue)",
+      "records": 5,
+      "orderedIdsSha256": "c9cca6f785df97e93125d3afab30e288856fae591aff33d55001eb926a07aaa7"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Crisis] 4c - Strike (No rescue)",
+      "records": 5,
+      "orderedIdsSha256": "a91bdf0e2915e000f1480dcc1119f7c5850738877314c93988fa07e2d1f3b918"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Crisis] 6a - First Strike Resolved",
+      "records": 4,
+      "orderedIdsSha256": "76a4d1db1cef4b7e5ef72c6d042191c8d67547898a8ca70d4f5537cb6cfa3850"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Cut-off] 2 - Rumours",
+      "records": 6,
+      "orderedIdsSha256": "29f1b3d9c9a98a0b562237e75e6dea0d206b2f90467a8a4411f430c4bd3939ea"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Cut-off] 3a - Growing tensions",
+      "records": 12,
+      "orderedIdsSha256": "3878ebb7c18920f8372d81aaa0da0145cd1e65e6588649fae5a2a71111384f39"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Cut-off] 3b - Let my people go",
+      "records": 10,
+      "orderedIdsSha256": "75cfcf62eb2451aab2aff1f1d4483ffa388f85c28b9d24d8780b41eba148e5cd"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Cut-off] Telegraph Station",
+      "records": 6,
+      "orderedIdsSha256": "daa40dbe4660623aa01c50da3e0c79d8058b1ee55910c9006cf941d51a87f242"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Deadline] Free pass",
+      "records": 3,
+      "orderedIdsSha256": "9afa5b26f46a5964a86bf74b1e18f82e8b0aa6b9df756042944879fe2781b5c8"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Letters] Father I",
+      "records": 7,
+      "orderedIdsSha256": "6046afb166959a4b0bbdd77ae75412aec14f6ec0de9463661e2009be9647d790"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Letters] Father II",
+      "records": 7,
+      "orderedIdsSha256": "0bc8c6727eb9c5f0acd2958d298052a05be953fd97d1724bbb605c4fcef95d36"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Letters] Father III (died)",
+      "records": 5,
+      "orderedIdsSha256": "76ec62abbada64e5e49451ae161060c2ac1d5c03f60cd2f3e17b745dde5315e0"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Letters] Father III (lives)",
+      "records": 5,
+      "orderedIdsSha256": "2a0208614dce57472a3f92413123c2728843362b8203f16fabe47e7f55504eff"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Letters] Food parcel",
+      "records": 6,
+      "orderedIdsSha256": "ec6d3d77877bc685fc1316a77d705c4add7482744961f54124a2c63dbe367e56"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Letters] Photo I",
+      "records": 6,
+      "orderedIdsSha256": "33a1ba05d10550662e80953f81756f965e9bc416872dae188b67d11a1c7575a8"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Letters] Photo II",
+      "records": 9,
+      "orderedIdsSha256": "5aaab56bb618b1de71499802f9ba4a872139f8e0099b11f7f1e8ca15c509abc6"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Letters] Raj",
+      "records": 9,
+      "orderedIdsSha256": "809608577a683af2914d7c911d738fdfec9ea9b7dba2a19aca75d9c039d39486"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Letters] Spy",
+      "records": 8,
+      "orderedIdsSha256": "0fa148857dedc7b4e6b046f3c5e0361e890eb039d8c89f8335cab7217d4fe00f"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Letters] Wanted I",
+      "records": 10,
+      "orderedIdsSha256": "f994b657335a197ed969937645a5ff0e7741e1245ff22f9c3537de6016dd3d22"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Letters] Wanted II (arrested)",
+      "records": 6,
+      "orderedIdsSha256": "88a0cff2b64c8138256a5f84b8985eda826faefc94334ece7db1ec48443e5d2e"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Letters] Wanted II (kept)",
+      "records": 4,
+      "orderedIdsSha256": "142fd084e9add88ae788b4ccf2c9c9b652c5ae13bc0c96b347cbd35711ffc7aa"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Letters] Wanted II (shipped)",
+      "records": 4,
+      "orderedIdsSha256": "ba6593a4ebe168bbe1bd9805498ee1c00b840d2cf8a032c8a861488f45851241"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Letters] War",
+      "records": 6,
+      "orderedIdsSha256": "4218343954ad98b236ec5f2e060b3fb2ec770a76cda1b625db3284a58f0d9e12"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Quest] Telegraph Station",
+      "records": 4,
+      "orderedIdsSha256": "3674cb146a092c1fe9d304a77b48bc95a50ad259f2a65ab64c93889c3c5a68a3"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Telegram] 1 - Open line of communication",
+      "records": 5,
+      "orderedIdsSha256": "c3f055641f84121d867c44630c1eedc016493a405e55169104c5e4da3f323b51"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Telegram] 2 - Political crisis NEW",
+      "records": 4,
+      "orderedIdsSha256": "f3f4d822361e2a3ec2258a4200b3648eea7e26ff1b16276c891102890a1f81d2"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Telegram] 3a - Lost contact",
+      "records": 4,
+      "orderedIdsSha256": "e4e6ecdc3ef5656d53b0a07869430b38e49c442f1f834e43bdbd6b163643d915"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Telegram] 3b - Last resort (no decision)",
+      "records": 4,
+      "orderedIdsSha256": "3cbd9e2938d76c33cd4542b9d8ef90499fc76c60ff886f01a76556159450264a"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Telegram] 3b - Last resort (no workers)",
+      "records": 4,
+      "orderedIdsSha256": "90d40e7bd104a557d90102cb1f46d2f5ac00cc02fd2cbd152fd94dc304faab7e"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Telegram] 3b - Last resort (workers)",
+      "records": 4,
+      "orderedIdsSha256": "53171e31cc227a83f52e5fb02c853d22c5506023876e5028a33580cbed4d6bdc"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Telegram] 3c - Workers fate (no workers)",
+      "records": 4,
+      "orderedIdsSha256": "45e264ceb4b35eee874957136cdaa20e7a90abdc5be88c616e44311fc52fd422"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Telegram] 3c - Workers fate (workers)",
+      "records": 4,
+      "orderedIdsSha256": "8699ac41cedcf21658c76c8566aeacd175317b2c18e6be828d5b79443bc19b76"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Telegram] 4 - Chaos rising",
+      "records": 4,
+      "orderedIdsSha256": "d779ea5769fab983d0f4c208d9381eb0692f01a854338f2db8e8a49b15e6c7e4"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Telegram] 4a - Crisis 107",
+      "records": 4,
+      "orderedIdsSha256": "d37f22b2c64ddf228bbd7051ed0e1afbb10c823e4b3fda6d5bdc20fd7e934be2"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Telegram] 5 - Good work (left)",
+      "records": 4,
+      "orderedIdsSha256": "b64fb588d40bb971d1982bfa9e942648aced98aff52e92cdf0aec4511ec13a45"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Telegram] 5 - Good work (neutral)",
+      "records": 4,
+      "orderedIdsSha256": "7545f3fa0d30f40b2d0cc3e288b3a4bdbfda94629c0d7f27054c90d74b31dc5a"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Telegram] 5 - Good work (right)",
+      "records": 4,
+      "orderedIdsSha256": "96866c35d51d47e5364b8c593fe26140ef6e2da3e9e16e1cddc712214c8e5802"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB][Discontent Related Events]S: High discontent cause strike risk",
+      "records": 4,
+      "orderedIdsSha256": "c8b3912eff522c5b002de14dee4e00724819059ac47ec86d9f03b39167ea4c20"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders TEMP/Entries/TO DO [sB]S: Social Parasites",
+      "records": 4,
+      "orderedIdsSha256": "614a20d05106d46fc7d743440545fbb2c25408f4319d4c8b69ba293312c929ec"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders TEMP/Entries/TO DO [sB]S: Workers Councils - NEGATIVE",
+      "records": 4,
+      "orderedIdsSha256": "02cde43c3355d2b8dd578182f9a9c68d2b944c7d7c443a25d50cb1e435184734"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders TEMP/Entries/TO DO [sB]S: Workers Councils - POSITIVE",
+      "records": 4,
+      "orderedIdsSha256": "098d6c9cbe61a7e2e0c4d4798e631ed2bd21659e69a966d10a85c88105c60e64"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Builders TEMP/Entries/TO DO [sB]U: Extended shift compensations -no food",
+      "records": 5,
+      "orderedIdsSha256": "7b0e9135dac3de978a3ce4527e905b6319189ad14825052ea5812eb201d85283"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Consequences/Entries/S: Accident - stuck in machine - depressed workers",
+      "records": 9,
+      "orderedIdsSha256": "391e25ab189312debafd4f49f0efadf303df448ff47b3d4ff10ccc32e351128b"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Consequences/Entries/S: Accident - stuck in machine - kid died",
+      "records": 4,
+      "orderedIdsSha256": "76b49896d0b9ccf422023d6426feb92824751bf3ea570f6b47615e52b64bf3c3"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Consequences/Entries/S: Accident - stuck in machine - kid survived",
+      "records": 5,
+      "orderedIdsSha256": "2b99ce80473f4e7e0097fe8fb55ebe24974b84ac8045aa288730266f9122c4ae"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Consequences/Entries/S: Accident - stuck in machine",
+      "records": 7,
+      "orderedIdsSha256": "4bfb094dd5143f59330fc14de1d55c435ecc8e03d438323bedc2e5f50b36fee9"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Consequences/Entries/S: Care House",
+      "records": 5,
+      "orderedIdsSha256": "cacd8a47881d9499e5772aa0e2840064d44e1e1a6d416a4ef4cc42b22f8b9583"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Consequences/Entries/S: Cemetery",
+      "records": 5,
+      "orderedIdsSha256": "1b04298e4f061733077f6646c0650a376a1d98fd0aab14465a8db6ea72c7966e"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Consequences/Entries/S: Emergency shift BIG DECISION",
+      "records": 7,
+      "orderedIdsSha256": "de26a23a751b7bf2f9bed8cb914d369f7f76347aa199cd26f8c959d1a1cfb70a"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Consequences/Entries/S: Emergency shift death - ADULT",
+      "records": 7,
+      "orderedIdsSha256": "d2ab1e643b552b2cec849606f8b77f56e7ca19d1791ce2fec44a701a3d9aa00e"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Consequences/Entries/S: Emergency shift death - KID",
+      "records": 7,
+      "orderedIdsSha256": "3740f0600bf35d50804a2586215c5a3ad87a4e44fa2b4dc1f093e429c42e4adb"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Consequences/Entries/S: Emergency shift death aftermatch",
+      "records": 7,
+      "orderedIdsSha256": "8daae63c12ec98dda98b72c4fdd895d18ac41ed315dec4102e5ec47754295346"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Consequences/Entries/S: House of Pleasure - Public House Suicide",
+      "records": 4,
+      "orderedIdsSha256": "7d7ee24965d196d151e8d97985a908ea64a92c4cf0ba30f60083a3e61964d0f2"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Consequences/Entries/S: Kids Shelter",
+      "records": 5,
+      "orderedIdsSha256": "1baa4271aaf86716a5c4bb652f2eabd8143f55d9f840cbb4e2d800984bb77b68"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Consequences/Entries/S: Light work kids - double rations",
+      "records": 7,
+      "orderedIdsSha256": "a681865e6d9ebfa02d030563d181061463bf9eb969c7c36af1df1ef5d1edcd52"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Consequences/Entries/S: Light work kids - forbidden from work",
+      "records": 7,
+      "orderedIdsSha256": "6625d0dbb8332c77e6574a87d516edbf8fbb9fc2b7c8f9f72d004eb8f37998f7"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Consequences/Entries/S: Light work kids",
+      "records": 7,
+      "orderedIdsSha256": "4c9f5f7eec6ea933b9b4a892a3d4ad654c0066424a25fa92ecb733b8b067b38a"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Consequences/Entries/S: Moonshine",
+      "records": 7,
+      "orderedIdsSha256": "ad0601d4b3ad52c45fa9bb8f2473963942ee99a70b658bf94de356c7590cab5d"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Consequences/Entries/S: Radical treatment aftermatch - death",
+      "records": 7,
+      "orderedIdsSha256": "413ef76e1f0021fa47316b4dd972fa2c3baf37a2ea6aff1df317e6589e8fa5c8"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Consequences/Entries/S: Radical treatment aftermatch Acceptance",
+      "records": 5,
+      "orderedIdsSha256": "ce6a6e21ae0ce9860ee49c77f9adfa2248d937116e061b3ca98c71ac9e48b865"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Consequences/Entries/S: Radical treatment aftermatch Despair",
+      "records": 7,
+      "orderedIdsSha256": "30e17129953a842801052edfaac325b384de15b8a0b77e068480c27bae37ae30"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Consequences/Entries/S: Radical treatment",
+      "records": 7,
+      "orderedIdsSha256": "ad131d5023d69fd0be3e4de19ad6f6ff2444d73b92967773400f24a3901e7fb0"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Consequences/Entries/S: SnowPits",
+      "records": 7,
+      "orderedIdsSha256": "b27fc72a777db7f695e96b2be938748d821c7dac27975f9b57c48d99b460a9a0"
+    },
+    {
+      "prefix": "Generated/DilemmasConfig/Dilemmas/Consequences/Entries/[Health]S: Sick from the dead",
+      "records": 4,
+      "orderedIdsSha256": "f0c646c057e98031a399e5697846b0486b8e9894e01e29dfe9e02d43f77d028e"
+    }
+  ],
+  "dependencyCandidates": [
+    {
+      "sourceIds": [
+        "english.lang:3956",
+        "english.lang:4099",
+        "english.lang:4100",
+        "english.lang:4101",
+        "english.lang:4351",
+        "english.lang:4353",
+        "english.lang:4354",
+        "english.lang:21949",
+        "english.lang:23107",
+        "english.lang:23203"
+      ],
+      "reason": "The shipment request and logistical limit have linked Telegraph Station event, tutorial and transport controls. Preserve the named capacity and the broader population or material shipment scope."
+    },
+    {
+      "sourceIds": [
+        "english.lang:4102",
+        "english.lang:4109",
+        "english.lang:4118",
+        "english.lang:4122",
+        "english.lang:4126",
+        "english.lang:4140",
+        "english.lang:4144",
+        "english.lang:4148",
+        "english.lang:4155",
+        "english.lang:4159",
+        "english.lang:4172",
+        "english.lang:4182",
+        "english.lang:4188",
+        "english.lang:4200",
+        "english.lang:4205",
+        "english.lang:4212",
+        "english.lang:4216"
+      ],
+      "reason": "One plural-safe title for all exact occurrences across the final days of the scenario."
+    },
+    {
+      "sourceIds": [
+        "english.lang:4361",
+        "english.lang:4405",
+        "english.lang:4418",
+        "english.lang:4446"
+      ],
+      "reason": "Use the same censorship action label across four distinct letter parents. The registered Aunt Bertha choice receives a wording-only proposal, and its four English clues remain exact."
+    },
+    {
+      "glossaryId": "frostpunk-amputees",
+      "sourceIds": [
+        "english.lang:2774",
+        "english.lang:2778",
+        "english.lang:4649"
+      ],
+      "reason": "The post-amputation choice describes the resulting population status. Preserve each additional consequence and the named Prosthetics law where it appears."
+    },
+    {
+      "sourceIds": [
+        "english.lang:4657",
+        "english.lang:11313"
+      ],
+      "reason": "The same completed first-person necessity line appears in two distinct contexts. Review each parent while maintaining tense and agency."
+    }
+  ],
+  "boundary": "Paired complete remaining Builders Scenario parents, all Builders TEMP and all base Consequences. Read all exit and medical variants, cut-off reports, rumor and police outcomes, and all letter and telegram branches. Checked the original bracketed placeholder, two-line placeholder verse, the Aunt Bertha case and its four exact English clues, the native branch flags, and trailing newlines. The Crisis interface source repeats strike in three descriptions. The translated drafts retain the effect stated by the complete parent. Proposals passed in-memory source preservation and binary round trip. No runtime reachability decision is inferred."
+}
