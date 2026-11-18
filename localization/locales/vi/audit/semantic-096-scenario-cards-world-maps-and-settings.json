@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "status": "Coordinator semantic reading completed for this packet. Findings pending the correction cycle.",
+  "baseline": {
+    "path": "localization/locales/vi/audit/baseline-20261118.json",
+    "sha256": "8e3e3e2b1772dd7f2b34ece791a678fd34e841d2548149217ce598808dfd14a5"
+  },
+  "langSha256": "39169f63df4aac8ede74a8abe0612dcf34eb09d0093ad39102ede05565e334ac",
+  "reviewer": {
+    "role": "coordinator",
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "coverage": {
+    "langIds": {
+      "first": "english.lang:14333",
+      "last": "english.lang:14528",
+      "count": 196
+    },
+    "nativeIds": []
+  },
+  "pairedLangValuesSha256": "ab68b7adfa0bf59f87d2b0cfe3c7f28733c89012c394e207aa2c658c7e9cc723",
+  "contextReviewed": [
+    "Reviewed all city, region, resource, population and timeline presets, including duplicate pairs and intentionally empty descriptions.",
+    "Read all scenario descriptions, victory and hazard settings, and each settings label. Compared the same environment descriptions and numeric resource rows and retained the original marker-only fields."
+  ],
+  "crossReferences": [
+    "The Endless map card terminology in packet 063.",
+    "Scenario names already used by menus and the confirmation at english.lang:12778."
+  ],
+  "findings": [
+    {
+      "id": "english.lang:14392",
+      "key": "Generated/ScenariosConfig/Scenarios/Reconquest/Description",
+      "reason": "Use the established visible Army Warehouse identity at the key scenario location.",
+      "baseline": "Sau khi Đại bão làm lộ một kho quân đội, chúng ta được cử từ New London đến lập tiền đồn ở đó. Thời thế đang thay đổi. Khi băng tan, chúng ta sẽ giữ vai trò gì?",
+      "proposedFullTarget": "Sau khi Đại bão làm lộ một Kho quân đội, chúng ta được cử từ New London đến lập tiền đồn ở đó. Thời thế đang thay đổi. Khi băng tan, chúng ta sẽ giữ vai trò gì?"
+    },
+    {
+      "id": "english.lang:14396",
+      "key": "Generated/ScenariosConfig/Scenarios/WINTERHOME/Description",
+      "reason": "Restore the completed building action in the opening line.",
+      "baseline": "Chúng ta xây thành phố để sống sót qua mùa đông dài. Giờ phải chạy đua với thời gian để cứu thành phố và chính mạng sống của mình khỏi tai họa đang tới.",
+      "proposedFullTarget": "Chúng ta đã xây thành phố để sống sót qua mùa đông dài. Giờ phải chạy đua với thời gian để cứu thành phố và chính mạng sống của mình khỏi tai họa đang tới."
+    },
+    {
+      "id": "english.lang:14416",
+      "key": "Generated/ScenariosConfig/Technology setups/Custom_Default/Description",
+      "reason": "Make the standard equipment qualification natural and keep the named workforce class in both sentences.",
+      "baseline": "Thiết lập công nghệ tiêu chuẩn\n\nPhòng thí nghiệm kỹ sư với trang thiết bị tiêu chuẩn. Kỹ sư có thể nghiên cứu mọi công nghệ.",
+      "proposedFullTarget": "Thiết lập công nghệ tiêu chuẩn\n\nPhòng thí nghiệm của Kỹ sư có trang thiết bị tiêu chuẩn. Kỹ sư có thể nghiên cứu mọi công nghệ."
+    },
+    {
+      "id": "english.lang:14515",
+      "key": "Generated/SettingsConfig/Settings/SettingCombo472/Display name",
+      "reason": "Use the game graphics term for texture quality in the settings label.",
+      "baseline": "Chất lượng kết cấu",
+      "proposedFullTarget": "Chất lượng họa tiết"
+    }
+  ]
+}
