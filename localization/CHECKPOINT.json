@@ -24052,7 +24052,7 @@
       "nativeDispositions": 4
     },
     "remainingStages": "Universal semantic audit, reproducible dependency closure, independent review with separate owner authorization, correction deltas, final font corpus coverage, packaging and install/read-back, and authorized final runtime verification.",
-    "nextAction": "Owner decisions pending for independent editorial review and candidate-specific isolated runtime checks. Static installation, read-back and installed font checks passed.",
+    "nextAction": "Continue from the saved independent review checkpoint when supported. Run candidate Apply/restart and remaining visual tests only with verified background input and per-game silence.",
     "sourceBinding": {
       "receipt": "localization/locales/vi/probe/source-binding-20261118.json",
       "sha256": "f4f8d26753db4ba5c131312ec36533a6ccf4716b3c9082c543bda25a55c40d4f",
@@ -27185,7 +27185,37 @@
         "lang": 23475,
         "native": 4
       },
-      "independentReview": "pending separate owner authorization",
+      "independentReview": {
+        "status": "Authorized reviewer stopped at a packet boundary. Full acceptance remains pending.",
+        "authorization": {
+          "path": "dist/vi-independent-cycle-01-scoped-20261118/reviewer-authorization.json",
+          "sha256": "d1e6e62c4088a416690bb17361a5d56946da2efe5bdce7b27354d37573910dad"
+        },
+        "progress": {
+          "path": "dist/vi-review-authorized-20261118/progress-003.json",
+          "sha256": "54522f289d22e89682df609678e796a246258698b2fd382948e7419814d7cda1"
+        },
+        "usage": {
+          "path": "dist/vi-review-authorized-20261118/usage-cutoff.json",
+          "sha256": "acdaab954f8d2b1f8e3d8f9c0b6d1507ddcc08489aceab1f4ff40d6fdf365d38"
+        },
+        "reviewedUnits": 153,
+        "reviewedMandatoryRegressions": 53,
+        "findings": 12,
+        "pendingUnits": 11226,
+        "pendingMandatoryRegressions": 4173,
+        "reason": "Shared execution context threshold exceeded; no supported same-reviewer fresh-context continuation exposed.",
+        "coordinatorMixedUsage": {
+          "from": "2026-11-18T13:34:11.049Z",
+          "through": "2026-11-18T13:43:26.436Z",
+          "input_tokens": 21426235,
+          "cached_input_tokens": 21369344,
+          "output_tokens": 11076,
+          "reasoning_output_tokens": 2778,
+          "total_tokens": 21437311,
+          "scope": "Coordinator activity includes game testing and review coordination. No exact orchestration-only attribution. Reporting tail excluded."
+        }
+      },
       "semanticPackets": [
         {
           "path": "localization/locales/vi/audit/semantic-001-blueprints-buildings-native.json",
@@ -28049,7 +28079,7 @@
       "englishCustomAutonymsAppended": 5,
       "previousCustomPacksByteExact": 4,
       "signature": "Primary wrapper and strict signing-only engine verified; whole-bundle file/link hashes verified; vendor framework layout unchanged.",
-      "runtime": "not run on the installed candidate",
+      "runtime": "Installed candidate started under default and preconfigured Vietnamese task profiles. Apply and post-Apply restart unverified.",
       "editorialAcceptance": "pending separate independent reviewer authorization",
       "measuredCoordinatorUsage": {
         "scope": "Mixed coordinator activity since the recorded translation-session snapshot. Cumulative telemetry delta, including cached input.",
@@ -28104,6 +28134,54 @@
         "flag": "--final",
         "status": "Verified rejection on the current unaccepted corpus before writing output.",
         "unitChecks": "Matching synthetic proof passes the gate; controls for stale target, changed closure, outstanding findings, or incomplete regressions fail. Both ZIP labels verified. No real final ZIP produced."
+      },
+      "runtimeEvidence": {
+        "default": {
+          "process": {
+            "path": "localization/runtime/vi-package-installed-20261118/process-final.json",
+            "sha256": "67f61c33c3259258c48b6a2c084358bb5c37af95c1ec6c33faa5c1bb54f88f4a"
+          },
+          "log": {
+            "path": "localization/runtime/vi-package-installed-20261118/stdout.log",
+            "sha256": "0b8ca81dc4e9ec3406309661f4b859ea73669093fb08c460bb338aa46f47546c"
+          },
+          "title": {
+            "path": "localization/runtime/vi-package-installed-20261118/title-visible.png",
+            "sha256": "d4c8a3337454e064f7a03f9932220df4f0d9cedd4beb6e7fbf212efc4a17a364"
+          },
+          "settings": {
+            "path": "localization/runtime/vi-package-installed-20261118/menu-english.png",
+            "sha256": "14de63a70b0c4a98d19f94c1045816f6d567e6161cdb7d36eb2ed7f9e23428d7"
+          }
+        },
+        "vietnamese": {
+          "process": {
+            "path": "localization/runtime/vi-package-installed-vietnamese-20261118/process-final.json",
+            "sha256": "8fdef3f601b6c48100badea495f5aebb7343fb6b95f2aded6b4a7ec51b1a8f5e"
+          },
+          "log": {
+            "path": "localization/runtime/vi-package-installed-vietnamese-20261118/stdout.log",
+            "sha256": "f40cdcd1d04deba3e65237145eea219f30dfa76770aaed887c8c8cbe8f0c151d"
+          },
+          "titleOcr": {
+            "path": "localization/runtime/vi-package-installed-vietnamese-20261118/title.ocr.json",
+            "sha256": "94ae9d4b9593ae7c48ed9e9ccf8419dfc561c54ccfb545af3f46114e71a31964"
+          },
+          "title": {
+            "path": "localization/runtime/vi-package-installed-vietnamese-20261118/title.png",
+            "sha256": "5c3b94c0e41377d218dc12d3cb443ffbf2a3d401e3cf17d22ecc35a40c75cf61"
+          },
+          "titlePreview": {
+            "path": "localization/runtime/vi-package-installed-vietnamese-20261118/previews/title.webp",
+            "sha256": "7c2a6baa3dd39804fd1e025894029949f395831a698ee9db904f238fac6de04e"
+          },
+          "menu": {
+            "path": "localization/runtime/vi-package-installed-vietnamese-20261118/entered-focused.png",
+            "sha256": "022bca6858cb9794257fc311df19e307573e1f529a10761f66fb8570e42549a5"
+          }
+        },
+        "result": "Vietnamese index 20, persisted custom name resolved from an existing isolated profile and native text activation observed. Title OCR and menu OCR identify the Vietnamese corpus.",
+        "limits": "Candidate Apply and a subsequent restart were not exercised. Native label consumers, small HUD, narrow fields and full visual review pending. Neither attempt was established silent. Owner now requires background-only and silent testing; both task-owned processes stopped."
       }
     }
   }
