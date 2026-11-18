@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "status": "Coordinator semantic reading completed for this packet. Findings pending the correction cycle.",
+  "baseline": {
+    "path": "localization/locales/vi/audit/baseline-20261118.json",
+    "sha256": "8e3e3e2b1772dd7f2b34ece791a678fd34e841d2548149217ce598808dfd14a5"
+  },
+  "langSha256": "39169f63df4aac8ede74a8abe0612dcf34eb09d0093ad39102ede05565e334ac",
+  "reviewer": {
+    "role": "coordinator",
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "coverage": {
+    "langIds": {
+      "first": "english.lang:19769",
+      "last": "english.lang:19876",
+      "count": 108
+    },
+    "nativeIds": []
+  },
+  "pairedLangValuesSha256": "085ff17d5a2631a576663ac086c46ec5053eae36f6a7d72cc6af93f2377b5035",
+  "contextReviewed": [
+    "Read seven complete Oneliners groups from Fails through MedicalCare Unrest, checking the distinct outcome and role of each utterance.",
+    "Compared parallel protest and unrest wording, and the pressure, counterfactuals and personal voice in the failure and departure lines."
+  ],
+  "crossReferences": [
+    "The Generator capability and speaker evidence rules in AGENTS.md."
+  ],
+  "findings": [
+    {
+      "id": "english.lang:19771",
+      "key": "Oneliners/Fails/All_Able_Died/Workers/1",
+      "reason": "Retain the assertion of capability before the separate assertion of necessity.",
+      "baseline": "Chúng ta làm được. Nhất định phải làm được.",
+      "proposedFullTarget": "Chúng ta có thể làm được. Và phải làm được."
+    },
+    {
+      "id": "english.lang:19796",
+      "key": "Oneliners/Fails/Order_Execution/Workers/2",
+      "reason": "Keep the hostile utterance in direct second-person address.",
+      "baseline": "Tôi sẽ đái lên mộ ông ta!",
+      "proposedFullTarget": "Tôi sẽ đái lên mộ ngươi!"
+    },
+    {
+      "id": "english.lang:19800",
+      "key": "Oneliners/Fails/Refugees_NotEnough/Workers/2",
+      "reason": "Restore the Captain's relationship to the speakers.",
+      "baseline": "Tất cả là lỗi của Đội trưởng.",
+      "proposedFullTarget": "Tất cả là lỗi của Đội trưởng chúng ta."
+    },
+    {
+      "id": "english.lang:19807",
+      "key": "Oneliners/Fails/TheArks_NMFalls/Specialists/3",
+      "reason": "Use a natural place construction with the original uncertainty.",
+      "baseline": "Tôi không tưởng tượng nổi giờ New Manchester đang xảy ra chuyện gì.",
+      "proposedFullTarget": "Tôi không tưởng tượng nổi giờ ở New Manchester đang xảy ra chuyện gì."
+    }
+  ]
+}
