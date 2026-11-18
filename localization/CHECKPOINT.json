@@ -24052,7 +24052,7 @@
       "nativeDispositions": 4
     },
     "remainingStages": "Universal semantic audit, reproducible dependency closure, independent review with separate owner authorization, correction deltas, final font corpus coverage, packaging and install/read-back, and authorized final runtime verification.",
-    "nextAction": "Independent review needs separate owner authorization. Candidate installation and original-payload read-back passed. Final runtime Apply/restart, diacritics and narrow-field checks remain pending.",
+    "nextAction": "Owner decisions pending for independent editorial review and candidate-specific isolated runtime checks. Static installation, read-back and installed font checks passed.",
     "sourceBinding": {
       "receipt": "localization/locales/vi/probe/source-binding-20261118.json",
       "sha256": "f4f8d26753db4ba5c131312ec36533a6ccf4716b3c9082c543bda25a55c40d4f",
@@ -28055,6 +28055,40 @@
         "reasoningOutputTokens": 46559,
         "totalTokens": 418429429,
         "limit": "Checkpoint commit, final reporting tail and platform overhead after the sample are unmeasured."
+      },
+      "installedFontInspection": {
+        "result": {
+          "path": "dist/vi-package-review-candidate-20261118/installed-fonts.json",
+          "sha256": "f1e6e556445f714a32dcb3fb2e9e21d74f7948c37e772cd5371f11877816b190"
+        },
+        "repetition": {
+          "path": "dist/vi-package-review-candidate-20261118/installed-fonts-rebuild.json",
+          "sha256": "f1e6e556445f714a32dcb3fb2e9e21d74f7948c37e772cd5371f11877816b190"
+        },
+        "recipe": {
+          "path": "tools/verify_vi_installed_fonts.py",
+          "sha256": "1307e606766df1b186f7313425d7df9d0db3c48036022af6b89ec7498b1bed63"
+        },
+        "roles": {
+          "josefin.ttf": "NotoSansVNRegular.ttf",
+          "playfair.ttf": "NotoSansVNRegular.ttf",
+          "robotoslab-regular.ttf": "NotoSansVNRegular.ttf",
+          "robotoslab-bold.ttf": "NotoSansVNBold.ttf"
+        },
+        "nfcScan": {
+          "lang": 23475,
+          "native": 4,
+          "nonNfcOwners": [],
+          "textRewritten": false
+        },
+        "casesPerWeight": 144,
+        "inkRangePixelsAtEm64": [
+          2,
+          84
+        ],
+        "lineHeightPixelsAtEm64": 88,
+        "runtime": "not run on this installed candidate",
+        "limits": "The bitmap line box is a static measurement. Source-font HarfBuzz equivalence does not establish engine NFD placement, line spacing or narrow-field fit."
       }
     }
   }
