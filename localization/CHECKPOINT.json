@@ -24052,7 +24052,7 @@
       "nativeDispositions": 4
     },
     "remainingStages": "Universal semantic audit, reproducible dependency closure, independent review with separate owner authorization, correction deltas, final font corpus coverage, packaging and install/read-back, and authorized final runtime verification.",
-    "nextAction": "Derive the reproducible editorial dependency closure against the corrected cycle 01 corpus and its font bindings. Independent editorial review needs separate owner authorization.",
+    "nextAction": "Assemble and statically verify the Vietnamese local ZIP candidate. Independent closure review is pending owner authorization.",
     "sourceBinding": {
       "receipt": "localization/locales/vi/probe/source-binding-20261118.json",
       "sha256": "f4f8d26753db4ba5c131312ec36533a6ccf4716b3c9082c543bda25a55c40d4f",
@@ -27940,6 +27940,78 @@
         "probeV2MissingFromBothFaces": 61,
         "runtime": "not run for these faces and corpus",
         "limitations": "NFD marks have individual glyphs. Combining placement, line spacing, narrow fields, picker shaping, and native rendering require game observation."
+      },
+      "dependencyClosure": {
+        "manifest": {
+          "path": "dist/vi-independent-cycle-01-scoped-20261118/manifest.json",
+          "sha256": "7a4b010ff4b44814991b48908d7eafb9fb2d2ee8cbf90819799273926e56a886"
+        },
+        "rebuild": {
+          "path": "dist/vi-independent-cycle-01-scoped-rebuild-20261118/manifest.json",
+          "sha256": "7a4b010ff4b44814991b48908d7eafb9fb2d2ee8cbf90819799273926e56a886"
+        },
+        "recipe": {
+          "path": "tools/prepare_vi_editorial_closure.py",
+          "sha256": "a63389140d7026c0b76890733f00bc7cdc7845b279b174a9269c7896eb7b7180"
+        },
+        "selectorPlan": {
+          "path": "dist/vi-independent-cycle-01-scoped-20261118/closure-plan.json",
+          "sha256": "dc9f3755a47b87d82033ebfbd3e12178af66e81f946a14bc4604bd416977b7c8"
+        },
+        "units": {
+          "semanticCoverage": 23479,
+          "changed": 1441,
+          "closure": 11379,
+          "mandatoryRegressions": 4226
+        },
+        "components": {
+          "changed": {
+            "count": 1441,
+            "idsSha256": "2faa48ca50be5d694f415f51b83312be4187028baa2efd65abe376bac8360ea8"
+          },
+          "context": {
+            "count": 7198,
+            "idsSha256": "bd5ce91c08c5743241c96349df11e6546a5c4a3a4c992c0ba1497de807e1e39f"
+          },
+          "repetitions": {
+            "count": 1643,
+            "idsSha256": "e5d75936f08f9a5f26ed2937e156aa96fce0003e9bd3a3a5a167d1326e368cc8"
+          },
+          "concepts-referents-risk": {
+            "count": 2779,
+            "idsSha256": "5b45257e60cecbfad40002d285e66cf125a9adc645d92c1f1320f47459dd510b"
+          },
+          "runtime-bindings": {
+            "count": 2267,
+            "idsSha256": "eb3d66ef088cfef82ecec771caf5cfeb9d7e5a766826a6256d4f01fc48f6d959"
+          },
+          "mandatory-regressions": {
+            "count": 4226,
+            "idsSha256": "7bbeb1566dc1e964770d973e184291fa206920da64511eea59ffce7e5b5439b3"
+          },
+          "current-cycle-corrections": {
+            "count": 1441,
+            "idsSha256": "2faa48ca50be5d694f415f51b83312be4187028baa2efd65abe376bac8360ea8"
+          },
+          "explicitly-invalidated": {
+            "count": 0,
+            "idsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        "changedIds": {
+          "path": "dist/vi-independent-cycle-01-scoped-20261118/changed-ids.txt",
+          "sha256": "2faa48ca50be5d694f415f51b83312be4187028baa2efd65abe376bac8360ea8"
+        },
+        "closureIds": {
+          "path": "dist/vi-independent-cycle-01-scoped-20261118/closure-ids.txt",
+          "sha256": "f2d01c28d544af82d8ddeab93c17efe994fb61b4f65dde08d372f6d07d6b6b91"
+        },
+        "mandatoryIdsSha256": "7bbeb1566dc1e964770d973e184291fa206920da64511eea59ffce7e5b5439b3",
+        "auditWorkflow": {
+          "path": "/Users/antonkrutov/.codex/instructions/game-localization-audit-workflow.md",
+          "sha256": "3fa62673e36744beab611c70ae3720ccbfc15ce39e7443db7cd97dbfeaa9a129"
+        },
+        "independentReview": "pending separate owner authorization"
       }
     }
   }
