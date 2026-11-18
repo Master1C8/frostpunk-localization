@@ -24052,7 +24052,7 @@
       "nativeDispositions": 4
     },
     "remainingStages": "Universal semantic audit, reproducible dependency closure, independent review with separate owner authorization, correction deltas, final font corpus coverage, packaging and install/read-back, and authorized final runtime verification.",
-    "nextAction": "Continue sequential independent review from the latest verified receipts. Use non-activating only input for the remaining background-muted runtime checks.",
+    "nextAction": "Trace and fix the missing picker glyph and verify the corrected background-muted runtime. Continue exact independent review from the latest credited range.",
     "sourceBinding": {
       "receipt": "localization/locales/vi/probe/source-binding-20261118.json",
       "sha256": "f4f8d26753db4ba5c131312ec36533a6ccf4716b3c9082c543bda25a55c40d4f",
@@ -27186,24 +27186,24 @@
         "native": 4
       },
       "independentReview": {
-        "status": "Owner authorized sequential fresh-context continuation inside this task. Two continuation assignments verified; a third is in progress.",
+        "status": "Three sequential continuation assignments verified. Fourth remains in progress.",
         "authorization": {
           "path": "dist/vi-independent-cycle-01-scoped-20261118/reviewer-authorization.json",
           "sha256": "d1e6e62c4088a416690bb17361a5d56946da2efe5bdce7b27354d37573910dad"
         },
         "progress": {
-          "path": "dist/vi-review-authorized-20261118/progress-008.json",
-          "sha256": "b08a3183678dbaa0471b8755171bee71db785810aa60251deda0ebdc243c93c6"
+          "path": "dist/vi-review-authorized-20261118/progress-011.json",
+          "sha256": "806e03ac2a08fa3b86d4561dcaff7c66378314597d54809ff6347e5801115aaa"
         },
         "usage": {
           "path": "dist/vi-review-authorized-20261118/usage-cutoff.json",
           "sha256": "acdaab954f8d2b1f8e3d8f9c0b6d1507ddcc08489aceab1f4ff40d6fdf365d38"
         },
-        "reviewedUnits": 402,
-        "reviewedMandatoryRegressions": 178,
-        "findings": 25,
-        "pendingUnits": 10977,
-        "pendingMandatoryRegressions": 4048,
+        "reviewedUnits": 566,
+        "reviewedMandatoryRegressions": 342,
+        "findings": 28,
+        "pendingUnits": 10813,
+        "pendingMandatoryRegressions": 3884,
         "reason": "Continue the exact reviewed prefix with one reviewer at a time. Supported local app-server can read the previous reviewer, but refuses to resume the unloaded subagent directly.",
         "coordinatorMixedUsage": {
           "from": "2026-11-18T13:34:11.049Z",
@@ -27223,6 +27223,10 @@
           {
             "path": "dist/vi-review-authorized-20261118/usage-cutoff-continuation-02.json",
             "sha256": "12f46932b182138d9aa08dfa24841c87470d781f04fd894b0afcf2737005e4e6"
+          },
+          {
+            "path": "dist/vi-review-authorized-20261118/usage-cutoff-continuation-03.json",
+            "sha256": "1658040e5ab36258a31962b18923f4ce4f026a18591c6edc0db24a921baf03dd"
           }
         ]
       },
@@ -28089,7 +28093,7 @@
       "englishCustomAutonymsAppended": 5,
       "previousCustomPacksByteExact": 4,
       "signature": "Primary wrapper and strict signing-only engine verified; whole-bundle file/link hashes verified; vendor framework layout unchanged.",
-      "runtime": "Installed candidate started under default and preconfigured Vietnamese task profiles. Apply and post-Apply restart unverified.",
+      "runtime": "Apply and candidate restart passed with silent/background instrumentation. Narrow menu and graphics fields captured. Picker autonym dropped U+1EBF and remains open.",
       "editorialAcceptance": "pending separate independent reviewer authorization",
       "measuredCoordinatorUsage": {
         "scope": "Mixed coordinator activity since the recorded translation-session snapshot. Cumulative telemetry delta, including cached input.",
@@ -28260,6 +28264,88 @@
         },
         "audioAndWindowGuard": "Task-only OpenAL interposition verified with an inaudible zero-buffer positive/negative control. SDL linked control verified foreground unchanged and blocked fullscreen and raising. Helpers passed through sandbox-exec via env. Installed app bytes unchanged.",
         "pending": "Candidate Apply, restart after Apply, narrow-field and native-label visual coverage. PID-targeted mouse clicks do not activate buttons."
+      },
+      "backgroundApplyAndRestart": {
+        "apply": {
+          "process-final.json": {
+            "path": "localization/runtime/vi-package-background-v4-20261118/process-final.json",
+            "sha256": "ffa5b079e65c877f5c960679bf048b45d4b1cf23793f8f3285ead0b350a0e3a6"
+          },
+          "stdout.log": {
+            "path": "localization/runtime/vi-package-background-v4-20261118/stdout.log",
+            "sha256": "241ab78689532eb7e2ac9754c4b3f3d1a37c08318be3aef92c4eb3b92deed394"
+          },
+          "picker-selected.png": {
+            "path": "localization/runtime/vi-package-background-v4-20261118/picker-selected.png",
+            "sha256": "33bc07c17f187d77e92aa4d86e0b01d9000e7c2d1571c1f87dfea4aeb0cedc88"
+          },
+          "foreground-after-apply.txt": {
+            "path": "localization/runtime/vi-package-background-v4-20261118/foreground-after-apply.txt",
+            "sha256": "e2aa96235e81ba8f968a1ba570bf15bdaf7e18ef6030e0c9c75eb66480767cf3"
+          }
+        },
+        "restart": {
+          "process-final.json": {
+            "path": "localization/runtime/vi-package-background-restart-20261118/process-final.json",
+            "sha256": "1224956a9ae51e72dd5e488a625955ca65f8390a2e1e33f46feafd27c750699e"
+          },
+          "stdout.log": {
+            "path": "localization/runtime/vi-package-background-restart-20261118/stdout.log",
+            "sha256": "2ed7218de161d316313eec373b8a77be1326d32bacf509bf96b2e401c2f85aef"
+          },
+          "profile-copy.json": {
+            "path": "localization/runtime/vi-package-background-restart-20261118/profile-copy.json",
+            "sha256": "4ea96408b00a5ceaa18da971d9b26e50792a4d12956dc658a5470e0970b45ea0"
+          },
+          "title.ocr.json": {
+            "path": "localization/runtime/vi-package-background-restart-20261118/title.ocr.json",
+            "sha256": "3816f29b5c9f2137cfba8aa398f0d3b4e79b3ad42904c25e89afae5a2d45b491"
+          },
+          "settings.ocr.json": {
+            "path": "localization/runtime/vi-package-background-restart-20261118/settings.ocr.json",
+            "sha256": "0c373d634f555cd860c8cc43db6f2cab482f4e361355bd143a37ec9843876745"
+          },
+          "graphics.png": {
+            "path": "localization/runtime/vi-package-background-restart-20261118/graphics.png",
+            "sha256": "2b0a26925dea30f64a9b9806f633a66972ea001f3934328a8f004bd1d06e2c54"
+          },
+          "graphics.ocr.json": {
+            "path": "localization/runtime/vi-package-background-restart-20261118/graphics.ocr.json",
+            "sha256": "638f7caff12c5c5b3b96140007512fe39eeb3203331f0327679ab7bfa93ac04b"
+          },
+          "foreground-after-graphics.txt": {
+            "path": "localization/runtime/vi-package-background-restart-20261118/foreground-after-graphics.txt",
+            "sha256": "14c257ccd2c76f5824224d974cc779df9633c0d7b432f97fd6edf164765b434d"
+          }
+        },
+        "pickerFinding": {
+          "expected": "Tiếng Việt (VN)",
+          "observed": "Ting Việt (VN)",
+          "missing": "U+1EBF",
+          "detail": {
+            "path": "localization/runtime/vi-package-background-v4-20261118/previews/picker-name-detail.webp",
+            "sha256": "173e8d9658497b95b2ad5040c7d7245de9d9975fb17eb80caae9553d143320bb"
+          },
+          "sourceCrop": [
+            740,
+            696,
+            244,
+            76
+          ],
+          "diagnosis": "All inspected stock font assets lack U+1EBF, both Vietnamese atlas faces contain it, and the exact picker face/runtime renderer choice remains to be traced."
+        },
+        "instrumentation": {
+          "queueSource": {
+            "path": "dist/vi-review-control-20261118/sdl-queued-input.c",
+            "sha256": "527bf1b5784fc9743cb765da0a1830117f1cdd8574c14c304b9d64f502698c5e"
+          },
+          "silentAudioSource": {
+            "path": "dist/vi-review-control-20261118/openal-silent.c",
+            "sha256": "e89b79d4e86838736375b85f88c946a689bd3c524a2348f0015d12c15fb0be27"
+          },
+          "boundary": "Test-only injected SDL events and OpenAL suppression. Candidate app file bytes were preserved; game remained inactive. Closed both isolated launches."
+        },
+        "visualScope": "Before-Apply picker full frame and native-pixel crop reviewed. Narrow post-restart graphics fields captured; visual assessment pending. Small HUD and rendered native text consumers remain pending."
       }
     }
   }
