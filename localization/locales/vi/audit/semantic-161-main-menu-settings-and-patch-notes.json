@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "status": "Coordinator semantic reading completed for this packet. Findings pending the correction cycle.",
+  "baseline": {
+    "path": "localization/locales/vi/audit/baseline-20261118.json",
+    "sha256": "8e3e3e2b1772dd7f2b34ece791a678fd34e841d2548149217ce598808dfd14a5"
+  },
+  "langSha256": "39169f63df4aac8ede74a8abe0612dcf34eb09d0093ad39102ede05565e334ac",
+  "reviewer": {
+    "role": "coordinator",
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "coverage": {
+    "langIds": {
+      "first": "english.lang:22050",
+      "last": "english.lang:22275",
+      "count": 226
+    },
+    "nativeIds": []
+  },
+  "pairedLangValuesSha256": "d736173529819506f38cc6629065c049c8c7db4c04b3a6716ce44e115d2efae7",
+  "contextReviewed": [
+    "Complete UI/Menu group including DLC pages, character profile descriptors, modes, lock text, historical change notes, and graphics, language, audio and input settings. Preserve autonyms exactly as stored, including the mixed-script existing Russian autonym, in the relevant settings keys. Use translated language names in the separate category labels.",
+    "Compare scenario and mode wording between patch notes, the mode switch and save decoration. Check map terminology against the map-selection context and keep original patch timing, version references, keys, technical identities and bullet markers."
+  ],
+  "crossReferences": [
+    "22073 and 6691–6750 Khúc ca Giáng sinh story label",
+    "11484–11582 Endless map selection labels differ from the unrelated world site Frozen Grove in 17154/17156/17159",
+    "22128–22131 Survivor Mode rules versus 22153 and 22187 labels",
+    "22228–22243 settings autonyms and 22258 locked placeholder",
+    "22202/22274 scenario prose"
+  ],
+  "findings": [
+    {
+      "id": "english.lang:22067",
+      "key": "UI/Menu/Characters/Colin2",
+      "reason": "Providing technology does not explicitly assert invention or development.",
+      "baseline": "Phát triển công nghệ cho thành phố",
+      "proposedFullTarget": "Cung cấp công nghệ cho thành phố"
+    },
+    {
+      "id": "english.lang:22153",
+      "key": "UI/Menu/Patch_1_0_1_notes",
+      "reason": "Use the displayed mode label in both historical patch-note mentions.",
+      "baseline": "|Point| Thêm Chế độ sinh tồn khắc nghiệt\n|Point| Thêm thành tựu cho Chế độ sinh tồn khắc nghiệt\n|Point| Giờ có thể dùng phím tắt để đặt tốc độ trò chơi thành Nhanh hoặc Rất nhanh\n|Point| Thợ săn trở về sau chuyến săn giờ phải nghỉ vài giờ - không thể lập tức cử họ làm việc khác\n|Point| Sửa lỗi ngăn hậu quả của Ca khẩn cấp tái diễn - hãy thận trọng khi bắt lực lượng lao động làm việc quá sức!\n|Point| Sửa lỗi đôi khi khiến đường mới xây không kết nối với mạng đường hiện có\n|Point| Tốc độ khai thác tài nguyên có thể thu gom giờ dựa trên hiệu suất hiện tại\n|Point| Thêm lưu/tải nhanh, phím mặc định: F5 và F9\n|Point| Thêm phím tắt chuyển đến công trình/cư dân tiếp theo hoặc trước đó, phím mặc định: [ và ]\n|Point| Sửa và điều chỉnh các lỗi khác",
+      "proposedFullTarget": "|Point| Thêm Chế độ sinh tồn\n|Point| Thêm thành tựu cho Chế độ sinh tồn\n|Point| Giờ có thể dùng phím tắt để đặt tốc độ trò chơi thành Nhanh hoặc Rất nhanh\n|Point| Thợ săn trở về sau chuyến săn giờ phải nghỉ vài giờ - không thể lập tức cử họ làm việc khác\n|Point| Sửa lỗi ngăn hậu quả của Ca khẩn cấp tái diễn - hãy thận trọng khi bắt lực lượng lao động làm việc quá sức!\n|Point| Sửa lỗi đôi khi khiến đường mới xây không kết nối với mạng đường hiện có\n|Point| Tốc độ khai thác tài nguyên có thể thu gom giờ dựa trên hiệu suất hiện tại\n|Point| Thêm lưu/tải nhanh, phím mặc định: F5 và F9\n|Point| Thêm phím tắt chuyển đến công trình/cư dân tiếp theo hoặc trước đó, phím mặc định: [ và ]\n|Point| Sửa và điều chỉnh các lỗi khác"
+    },
+    {
+      "id": "english.lang:22156",
+      "key": "UI/Menu/Patch_1_3_0_notes",
+      "reason": "Describe proper heating progression along the related technology or building line in natural Vietnamese.",
+      "baseline": "TÍNH NĂNG MỚI\n|Point| Thêm Chế độ vô tận\n\nSỬA LỖI\n|Point| Không thể bắt người khi tất cả nhân viên canh giữ đang bận, chẳng hạn đang xây dựng\n|Point| Người bệnh nặng sẽ đến Bệnh viện kịp thời hơn\n|Point| Người đói hoặc bị bệnh trong đội Trinh sát không còn khiến một số nhiệm vụ không thể hoàn thành\n|Point| Dòng Máy khoan vách băng giờ có tiến trình cấp nhiệt phù hợp\n|Point| Dùng nút chuột phải (RMB) để di chuyển góc nhìn không còn đóng bảng xây dựng\n|Point| Video sẽ không còn biến mất sau khi dùng Alt+Tab\n|Point| Sửa lỗi Trinh sát người máy đôi khi không phát hiện địa điểm mới\n|Point| Bảng kinh tế giờ hiển thị đúng số chỗ trống trong Nhà chăm sóc\n|Point| Sửa lỗi đôi khi khiến danh sách bản lưu biến mất khỏi trình đơn Lưu\n|Point| Người máy được phân công tại Lò than củi giờ được tính vào mục tiêu nhiệm vụ trong Những nhà bảo tồn\n|Point| Sửa cách lợi dụng việc xây lại tiền đồn để nhận thêm Than trong Sự sụp đổ của Winterhome\n|Point| Tối ưu hóa và cải thiện chất lượng hệ thống dựng bóng\n|Point| Nhiều sửa lỗi nhỏ khác không thể liệt kê hết",
+      "proposedFullTarget": "TÍNH NĂNG MỚI\n|Point| Thêm Chế độ vô tận\n\nSỬA LỖI\n|Point| Không thể bắt người khi tất cả nhân viên canh giữ đang bận, chẳng hạn đang xây dựng\n|Point| Người bệnh nặng sẽ đến Bệnh viện kịp thời hơn\n|Point| Người đói hoặc bị bệnh trong đội Trinh sát không còn khiến một số nhiệm vụ không thể hoàn thành\n|Point| Các phiên bản Máy khoan vách băng nay có cấp nhiệt tăng đúng theo từng bậc\n|Point| Dùng nút chuột phải (RMB) để di chuyển góc nhìn không còn đóng bảng xây dựng\n|Point| Video sẽ không còn biến mất sau khi dùng Alt+Tab\n|Point| Sửa lỗi Trinh sát người máy đôi khi không phát hiện địa điểm mới\n|Point| Bảng kinh tế giờ hiển thị đúng số chỗ trống trong Nhà chăm sóc\n|Point| Sửa lỗi đôi khi khiến danh sách bản lưu biến mất khỏi trình đơn Lưu\n|Point| Người máy được phân công tại Lò than củi giờ được tính vào mục tiêu nhiệm vụ trong Những nhà bảo tồn\n|Point| Sửa cách lợi dụng việc xây lại tiền đồn để nhận thêm Than trong Sự sụp đổ của Winterhome\n|Point| Tối ưu hóa và cải thiện chất lượng hệ thống dựng bóng\n|Point| Nhiều sửa lỗi nhỏ khác không thể liệt kê hết"
+    },
+    {
+      "id": "english.lang:22157",
+      "key": "UI/Menu/Patch_1_3_2_notes",
+      "reason": "Use the displayed Christmas story title.",
+      "baseline": "TÍNH NĂNG MỚI\n|Point| Thêm câu chuyện A Christmas Carol vào Chế độ vô tận\n\nĐIỀU CHỈNH NHỎ VÀ CÂN BẰNG\n|Point| Tối ưu hóa AI và đồ họa\n|Point| Nhiều sửa lỗi và cải tiến nhỏ",
+      "proposedFullTarget": "TÍNH NĂNG MỚI\n|Point| Thêm câu chuyện Khúc ca Giáng sinh vào Chế độ vô tận\n\nĐIỀU CHỈNH NHỎ VÀ CÂN BẰNG\n|Point| Tối ưu hóa AI và đồ họa\n|Point| Nhiều sửa lỗi và cải tiến nhỏ"
+    },
+    {
+      "id": "english.lang:22159",
+      "key": "UI/Menu/Patch_1_3_3_notes",
+      "reason": "Use the displayed Christmas story title in this note variant.",
+      "baseline": "TÍNH NĂNG MỚI\n|Point| Thêm Chế độ chụp ảnh\n|Point| Thêm ngôn ngữ: tiếng Ý, tiếng Nhật và tiếng Hàn\n|Point| Công trình mới: Kho tài nguyên lớn\n|Point| Thời tiết ngẫu nhiên trong Chế độ vô tận\n\nĐIỀU CHỈNH NHỎ VÀ CÂN BẰNG\n|Point| Diện mạo mới cho các Kho tài nguyên\n|Point| Câu chuyện Christmas Carol không còn khả dụng\n|Point| Các sửa lỗi và cải tiến nhỏ khác",
+      "proposedFullTarget": "TÍNH NĂNG MỚI\n|Point| Thêm Chế độ chụp ảnh\n|Point| Thêm ngôn ngữ: tiếng Ý, tiếng Nhật và tiếng Hàn\n|Point| Công trình mới: Kho tài nguyên lớn\n|Point| Thời tiết ngẫu nhiên trong Chế độ vô tận\n\nĐIỀU CHỈNH NHỎ VÀ CÂN BẰNG\n|Point| Diện mạo mới cho các Kho tài nguyên\n|Point| Câu chuyện Khúc ca Giáng sinh không còn khả dụng\n|Point| Các sửa lỗi và cải tiến nhỏ khác"
+    },
+    {
+      "id": "english.lang:22160",
+      "key": "UI/Menu/Patch_1_3_3_small_changes",
+      "reason": "Match the same wording in the abbreviated patch-note variant.",
+      "baseline": "|Point| Diện mạo mới cho các Kho tài nguyên\n|Point| Câu chuyện Christmas Carol không còn khả dụng\n|Point| Các sửa lỗi và cải tiến nhỏ khác",
+      "proposedFullTarget": "|Point| Diện mạo mới cho các Kho tài nguyên\n|Point| Câu chuyện Khúc ca Giáng sinh không còn khả dụng\n|Point| Các sửa lỗi và cải tiến nhỏ khác"
+    },
+    {
+      "id": "english.lang:22161",
+      "key": "UI/Menu/Patch_1_4_0_free_content",
+      "reason": "Match the three Vietnamese map-selection labels so players can find the named maps.",
+      "baseline": "GÓI BẢN ĐỒ MIỄN PHÍ \n|Point| Bản đồ Chế độ vô tận mới: Frozen Grove, Snowdrifts và Hanging Rock dựa trên bản đồ của các kịch bản Những nhà bảo tồn, Những người tị nạn và Sự sụp đổ của Winterhome\nTHAY ĐỔI VÀ SỬA LỖI\n|Point| Sửa lỗi không tạo được tệp lưu trong phiên bản tiếng Tây Ban Nha và tiếng Ý \n|Point| Sửa lỗi làm biến mất tệp lưu\n|Point| Tắt khả năng tương thích ngược với tệp lưu trước bản vá 1.3.3\n|Point| Nhiều sửa lỗi nhỏ",
+      "proposedFullTarget": "GÓI BẢN ĐỒ MIỄN PHÍ \n|Point| Bản đồ Chế độ vô tận mới: Rặng cây đóng băng, Đụn tuyết và Đá treo dựa trên bản đồ của các kịch bản Những nhà bảo tồn, Những người tị nạn và Sự sụp đổ của Winterhome\nTHAY ĐỔI VÀ SỬA LỖI\n|Point| Sửa lỗi không tạo được tệp lưu trong phiên bản tiếng Tây Ban Nha và tiếng Ý \n|Point| Sửa lỗi làm biến mất tệp lưu\n|Point| Tắt khả năng tương thích ngược với tệp lưu trước bản vá 1.3.3\n|Point| Nhiều sửa lỗi nhỏ"
+    },
+    {
+      "id": "english.lang:22163",
+      "key": "UI/Menu/Patch_1_4_1_notes",
+      "reason": "Match visible map names in this patch note, preserve all bullets and retain the original scope of the gameplay fixes.",
+      "baseline": "|Point| Sửa tìm đường của người máy trên bản đồ Những khe nứt - giờ chúng sẽ dùng cầu thay vì đi thẳng đến đích\n|Point| Người máy giờ có thể xây cầu\n|Point| Cải thiện khả năng tìm đường của cư dân\n|Point| Thêm các biến thể mới cho bản đồ Snowdrifts và Frozen Grove trong Chế độ vô tận\n|Point| Sửa một số lỗi tua nhanh thời gian\n|Point| Dễ đặt Trạm thu gom để bao phủ nhiều đống tài nguyên hơn trên một biến thể của bản đồ Những khe nứt\n|Point| Một đống Than không còn cản việc đặt Máy khoan vách băng trên một biến thể của bản đồ Crags\n|Point| Máy khoan vách băng hiển thị đúng lượng Gỗ có sẵn trong Chế độ vô tận\n|Point| Giờ có thể mở khóa thành tựu The Scientific Method, vol. 2\n|Point| Các sửa lỗi nhỏ khác\n\nMột số sửa lỗi có thể yêu cầu bắt đầu lượt chơi mới. Các bản lưu cũ vẫn có thể bị ảnh hưởng bởi lỗi tìm đường của người máy và vị trí tài nguyên.",
+      "proposedFullTarget": "|Point| Sửa tìm đường của người máy trên bản đồ Những khe nứt - giờ chúng sẽ dùng cầu thay vì đi thẳng đến đích\n|Point| Người máy giờ có thể xây cầu\n|Point| Cải thiện khả năng tìm đường của cư dân\n|Point| Thêm các biến thể mới cho bản đồ Đụn tuyết và Rặng cây đóng băng trong Chế độ vô tận\n|Point| Sửa một số lỗi tua nhanh thời gian\n|Point| Dễ đặt Trạm thu gom để bao phủ nhiều đống tài nguyên hơn trên một biến thể của bản đồ Những khe nứt\n|Point| Một đống Than không còn cản việc đặt Máy khoan vách băng trên một biến thể của bản đồ Vách đá\n|Point| Máy khoan vách băng hiển thị đúng lượng Gỗ có sẵn trong Chế độ vô tận\n|Point| Giờ có thể mở khóa thành tựu The Scientific Method, vol. 2\n|Point| Các sửa lỗi nhỏ khác\n\nMột số sửa lỗi có thể yêu cầu bắt đầu lượt chơi mới. Các bản lưu cũ vẫn có thể bị ảnh hưởng bởi lỗi tìm đường của người máy và vị trí tài nguyên."
+    },
+    {
+      "id": "english.lang:22187",
+      "key": "UI/Menu/Save/IronmanModeSaveName",
+      "reason": "Use the exact settings label in the save name without touching the scenario placeholder.",
+      "baseline": "{ScenarioName} - Chế độ sinh tồn khắc nghiệt",
+      "proposedFullTarget": "{ScenarioName} - Chế độ sinh tồn"
+    },
+    {
+      "id": "english.lang:22271",
+      "key": "UI/Menu/SoLongAndThanksForAllTheFish",
+      "reason": "Make the intended comparison of player and team experiences explicit.",
+      "baseline": "Cảm ơn bạn đã chơi Frostpunk và ủng hộ chúng tôi. Mong rằng hành trình ấy đã khiến bạn hồi hộp như chúng tôi, chạm đến cả trái tim lẫn tâm trí.\nHy vọng sẽ gặp lại bạn trong những dự án mà chúng tôi sắp bắt tay thực hiện.\n \nThân mến, đội ngũ Frostpunk",
+      "proposedFullTarget": "Cảm ơn bạn đã chơi Frostpunk và ủng hộ chúng tôi. Mong rằng hành trình ấy đã đem đến cho bạn cảm giác hồi hộp như chúng tôi từng trải qua, chạm đến cả trái tim lẫn tâm trí.\nHy vọng sẽ gặp lại bạn trong những dự án mà chúng tôi sắp bắt tay thực hiện.\n \nThân mến, đội ngũ Frostpunk"
+    }
+  ]
+}
