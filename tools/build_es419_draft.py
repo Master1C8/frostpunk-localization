@@ -30,8 +30,8 @@ def load(raw):
     return json.loads(raw, object_pairs_hook=unique_object)
 
 
-def encode(obj):
-    return (json.dumps(obj, ensure_ascii=False, indent=2) + '\n').encode('utf-8')
+def encode(obj, *, errors='strict'):
+    return (json.dumps(obj, ensure_ascii=False, indent=2) + '\n').encode('utf-8', errors=errors)
 
 
 def ordinal(identity):
@@ -329,10 +329,7 @@ def main(locale='es-419', configuration='config.json'):
                 or any(decoded[ordinal(identity)]['value'] != city_name for identity in city_group)):
             raise ValueError('City-name dependency group differs from the approved term or source')
     complete_cases = [case_id for case_id, case in cases.items() if set(case['sourceIds']) <= authored.keys()]
-    output.mkdir(parents=True)
     artifact = output / f'draft-{sha(compiled)[:16]}.lang'
-    artifact.write_bytes(compiled)
-    assert artifact.read_bytes() == compiled
     receipt = {
         **fingerprints,
         'registrySha256': sha(registry_raw), 'protectionSha256': sha(protection_raw),
@@ -346,7 +343,12 @@ def main(locale='es-419', configuration='config.json'):
         receipt.update(protectedFormatAuthorization=config['protectedFormatAdaptation'],
                        approvedProtectedFormats=adapted_ids,
                        wholeValueLocksExact=len(locks) - len(adapted_ids))
-    (output / 'verification.json').write_bytes(encode(receipt))
+    # Scope names can contain surrogateescaped bytes from legacy LANG keys.
+    receipt_bytes = encode(receipt, errors='backslashreplace')
+    output.mkdir(parents=True)
+    artifact.write_bytes(compiled)
+    assert artifact.read_bytes() == compiled
+    (output / 'verification.json').write_bytes(receipt_bytes)
     adaptation_summary = f'{len(adapted_ids)} approved format adaptations, ' if adapted_ids else ''
     print(f'{len(authored)} dispositions, {len(changed)} changed, '
           f'{len(locks) - len(adapted_ids)} locks exact, '
