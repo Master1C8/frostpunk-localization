@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "status": "Coordinator semantic reading completed for this packet. Findings pending the correction cycle.",
+  "baseline": {
+    "path": "localization/locales/vi/audit/baseline-20261118.json",
+    "sha256": "8e3e3e2b1772dd7f2b34ece791a678fd34e841d2548149217ce598808dfd14a5"
+  },
+  "langSha256": "39169f63df4aac8ede74a8abe0612dcf34eb09d0093ad39102ede05565e334ac",
+  "reviewer": {
+    "role": "coordinator",
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "coverage": {
+    "langIds": {
+      "first": "english.lang:2232",
+      "last": "english.lang:2360",
+      "count": 129
+    },
+    "nativeIds": []
+  },
+  "pairedLangValuesSha256": "55fec8107893f0af6285fb556b7400d5a6ae9a54ab724b3f14292c5e0d4d671b",
+  "contextReviewed": [
+    "Read both DiaryConfig parents and the first five DilemmasConfig groups. Included every Workers' Ideas proposal and approval or rejection counterpart, and all four connected Alternative Food Source event parents through Without us.",
+    "Reviewed source-supported family and co-worker relationships, the distinction between reporters and actor groups, anonymous speech, counts, source-scoped effects, action versus status wording and complete consequences."
+  ],
+  "findings": [
+    {
+      "id": "english.lang:2241",
+      "key": "Generated/DiaryConfig/Diary items/BrokenSeal/Entries/Stealing/Random texts/806",
+      "reason": "The source says the man claimed the food was for his own grandchildren. Các cháu alone can mean children in general in Vietnamese. Preserve the stated relationship without assigning the grandchildren to either side of the family.",
+      "baseline": "Một người đàn ông bị bắt quả tang trộm thức ăn khai rằng lấy cho các cháu, nhưng người này sống một mình.",
+      "proposedFullTarget": "Một người đàn ông bị bắt quả tang trộm thức ăn khai rằng lấy cho các cháu của mình, nhưng người này sống một mình."
+    },
+    {
+      "id": "english.lang:2302",
+      "key": "Generated/DiaryConfig/Diary items/WorkersIdeas/Entries/Random/Random texts/846",
+      "reason": "The vote gives foremen a stronger mandate and authority. The target changes the effect into personal prestige.",
+      "baseline": "Mọi Quản đốc đều nên được bầu. Có sự ủy nhiệm qua bầu cử, họ sẽ có thêm uy tín.",
+      "proposedFullTarget": "Mọi Quản đốc đều nên được bầu. Sự ủy nhiệm qua lá phiếu sẽ giúp họ có thêm thẩm quyền."
+    },
+    {
+      "id": "english.lang:2307",
+      "key": "Generated/DiaryConfig/Diary items/WorkersIdeas/Entries/Random/Text",
+      "reason": "VOTED DOWN is the result of a completed vote. The current phrase can be read as an instruction to cast a vote against the proposal.",
+      "baseline": "|#color=E60005|BỎ PHIẾU BÁC BỎ",
+      "proposedFullTarget": "|#color=E60005|BỊ BÁC QUA BIỂU QUYẾT"
+    },
+    {
+      "id": "english.lang:2334",
+      "key": "Generated/DilemmasConfig/Dilemmas/Alternative food source/Entries/S: Cannibalism (part2)/Choices/Ignore/Text",
+      "reason": "This is the choice to leave the families alone. Để mặc họ suggests abandoning them, which is a different action.",
+      "baseline": "Để mặc họ",
+      "proposedFullTarget": "Để họ yên"
+    },
+    {
+      "id": "english.lang:2359",
+      "key": "Generated/DilemmasConfig/Dilemmas/Alternative food source/Entries/S: Cannibalism (part4)/Description",
+      "reason": "The decision is about what to do with the departing group. The current closing question replaces them with the situation in general.",
+      "baseline": "Thưa ngài, một nhóm người đã đến nói lời từ biệt. Họ sẽ rời thành phố. Họ nói thà đón cái chết đang chờ họ nơi hoang địa còn hơn chịu đựng những gì đang diễn ra ở đây – họ không chịu sống chung với những người ăn thịt người thêm nữa.\n\nChúng ta nên xử lý chuyện này thế nào?",
+      "proposedFullTarget": "Thưa ngài, một nhóm người đã đến nói lời từ biệt. Họ sẽ rời thành phố. Họ nói thà đón cái chết đang chờ họ nơi hoang địa còn hơn chịu đựng những gì đang diễn ra ở đây – họ không chịu sống chung với những người ăn thịt người thêm nữa.\n\nChúng ta nên làm gì với họ?"
+    }
+  ]
+}
