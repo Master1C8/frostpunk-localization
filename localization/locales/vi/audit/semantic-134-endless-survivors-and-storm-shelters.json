@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "status": "Coordinator semantic reading completed for this packet. Findings pending the correction cycle.",
+  "baseline": {
+    "path": "localization/locales/vi/audit/baseline-20261118.json",
+    "sha256": "8e3e3e2b1772dd7f2b34ece791a678fd34e841d2548149217ce598808dfd14a5"
+  },
+  "langSha256": "39169f63df4aac8ede74a8abe0612dcf34eb09d0093ad39102ede05565e334ac",
+  "reviewer": {
+    "role": "coordinator",
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "coverage": {
+    "langIds": {
+      "first": "english.lang:18298",
+      "last": "english.lang:18395",
+      "count": 98
+    },
+    "nativeIds": []
+  },
+  "pairedLangValuesSha256": "eed7dc52226c914017e64d6e1d13ea1573af8fc8992f34b515883bde49a9354d",
+  "contextReviewed": [
+    "Read all remaining rescue, supply train, abandoned building and storm shelter sites through the end of the site family.",
+    "Compared arrival and revisiting clues, named shelters, visible malnutrition, and ongoing storm access and sealing. Preserved source padding."
+  ],
+  "crossReferences": [
+    "Storm Shelter wording in packet 126 and depleted shelter states in packet 133."
+  ],
+  "findings": [
+    {
+      "id": "english.lang:18317",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-plain]survivors05/Components/ExpeditionSiteComponentTemplate440/Description",
+      "reason": "Keep the group alive and severely underfed in the encounter, without stating they are already dying.",
+      "baseline": "Một nhóm người chào chúng ta khi chúng ta bước vào trại lều tuyết. Má hóp và bàn tay xương xẩu cho thấy họ đang chết đói.",
+      "proposedFullTarget": "Một nhóm người chào chúng ta khi chúng ta bước vào trại lều tuyết. Má hóp và bàn tay xương xẩu cho thấy họ đang đói lả."
+    },
+    {
+      "id": "english.lang:18323",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-plain]survivors06/Components/ExpeditionSiteComponentTemplate698/Depleted description",
+      "reason": "Use natural terrain phrasing for the blue shadows between dune crests.",
+      "baseline": "Vài đụn tuyết lớn có bóng xanh giữa những đỉnh đụn.",
+      "proposedFullTarget": "Vài đụn tuyết lớn với những khoảng bóng xanh giữa các đỉnh tuyết."
+    },
+    {
+      "id": "english.lang:18328",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-plain]survivors06/Components/ExpeditionSiteComponentTemplate698/Unvisited description",
+      "reason": "Match the exact same terrain sentence in the unvisited view.",
+      "baseline": "Vài đụn tuyết lớn có bóng xanh giữa những đỉnh đụn. Chúng ta thấy có lỗ trên một đụn.",
+      "proposedFullTarget": "Vài đụn tuyết lớn với những khoảng bóng xanh giữa các đỉnh tuyết. Chúng ta thấy có lỗ trên một đụn."
+    },
+    {
+      "id": "english.lang:18357",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-plain]survivors10/Components/ExpeditionSiteComponentTemplate695/Description",
+      "reason": "Use a natural comparative phrase and retain the children's apparent condition.",
+      "baseline": "Những giọng yếu ớt cất lên chào khi chúng ta đến gần lều. Có trẻ em ở đây. Các em trông chỉ đỡ suy dinh dưỡng hơn người lớn chút ít.",
+      "proposedFullTarget": "Những giọng yếu ớt cất lên chào khi chúng ta đến gần lều. Có trẻ em ở đây. Các em có vẻ chỉ bị suy dinh dưỡng nhẹ hơn người lớn đôi chút."
+    },
+    {
+      "id": "english.lang:18381",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-plain]town1/Components/ExpeditionSiteComponentTemplate943/Description",
+      "reason": "Keep the explicit period that the entrance will stay sealed.",
+      "baseline": "Cửa nơi trú bão đang mở. Một số người đang tất bật chuẩn bị trước khi bịt kín cửa để tránh bão.",
+      "proposedFullTarget": "Cửa nơi trú bão đang mở. Một số người đang tất bật chuẩn bị trước khi bịt kín cửa suốt thời gian bão diễn ra."
+    },
+    {
+      "id": "english.lang:18390",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-plain]town2/Components/ExpeditionSiteComponentTemplate089/Description",
+      "reason": "Keep the explicit period that the entrance will stay sealed.",
+      "baseline": "Cửa nơi trú bão lớn đang mở. Từng nhóm người đang tất bật chuẩn bị trước khi bịt kín cửa để tránh bão.",
+      "proposedFullTarget": "Cửa nơi trú bão lớn đang mở. Từng nhóm người đang tất bật chuẩn bị trước khi bịt kín cửa suốt thời gian bão diễn ra."
+    }
+  ]
+}
