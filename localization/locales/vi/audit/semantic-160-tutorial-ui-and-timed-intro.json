@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "status": "Coordinator semantic reading completed for this packet. Findings pending the correction cycle.",
+  "baseline": {
+    "path": "localization/locales/vi/audit/baseline-20261118.json",
+    "sha256": "8e3e3e2b1772dd7f2b34ece791a678fd34e841d2548149217ce598808dfd14a5"
+  },
+  "langSha256": "39169f63df4aac8ede74a8abe0612dcf34eb09d0093ad39102ede05565e334ac",
+  "reviewer": {
+    "role": "coordinator",
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "coverage": {
+    "langIds": {
+      "first": "english.lang:21937",
+      "last": "english.lang:22049",
+      "count": 113
+    },
+    "nativeIds": []
+  },
+  "pairedLangValuesSha256": "1241b79d6753fe8b1ed346a3543811372e0332c8a2bfe2df06c7149036af5294",
+  "contextReviewed": [
+    "Read whole tutorial, buttons, dismantling, ending messages, expedition and time format groups. Distinguish a Generator that is capable of being operated from an actually running one. Keep count and temperature tokens and the separate short-format units.",
+    "Reviewed text of the four timed intro tracks in playback order by shared FP-SUBTITLE evidence. Compared each of the 59 cue index and timestamp lines, including timestamp-line whitespace, against the pinned source. Subtitle width, synchronization in playback and actual visual fit remain not run."
+  ],
+  "crossReferences": [
+    "FP-SUBTITLE case in localization/source/special-scenes.json sha256 81b1dd09a742ccd249a160cdae8a3a2b0ca982df855add0b5a0d47f5ec6b582b",
+    "Vietnamese cue authoring localization/locales/vi/subtitles/intro-cues.json sha256 f3d0bbcc2316042232cd7f7a5c916f688136798f23366dcce2c229bdaae417f3; route corrections through cue ownership",
+    "21953–21959 capability and staffing",
+    "22013–22024 expedition membership versus team actions",
+    "22025–22045 time and temperature abbreviation uses",
+    "Baseline subtitle maxima 14.6, 16.0, 14.0 and 12.67 visible code points per second by track, with longest cues 79, 86, 77 and 77 code points; no width claim"
+  ],
+  "findings": [
+    {
+      "id": "english.lang:21956",
+      "key": "Tutorial/Winterhome/RepairStationStaff",
+      "reason": "Show staffing completeness as a headcount state, without evoking authorised employment tenure.",
+      "baseline": "Đủ biên chế",
+      "proposedFullTarget": "Đủ nhân sự"
+    },
+    {
+      "id": "english.lang:22020",
+      "key": "UI/Expedition/Device/AddScouts",
+      "reason": "The device adds a scout team, consistent with the adjacent add-outpost-team button and Scout Team membership.",
+      "baseline": "Thêm Trinh sát",
+      "proposedFullTarget": "Thêm đội Trinh sát"
+    },
+    {
+      "id": "english.lang:22047",
+      "key": "UI/IntroSubtitles/DCL3",
+      "reason": "Keep the act of giving something back in exchange for what the storm took.",
+      "baseline": "1\n00:00:04,500 --> 00:00:07,000 \nNgười ta nói tuyết đã chết.\n\n2\n00:00:08,000 --> 00:00:10,500\nNhưng chúng tôi đã biết điều ngược lại.\n\n3\n00:00:11,500 --> 00:00:15,500\nTuyết luôn biến đổi... \n\n4\n00:00:16,000 --> 00:00:18,500\nBất định... \n\n5\n00:00:19,000 --> 00:00:23,000\nKhông ngừng nghỉ.\n\n6\n00:00:23,500 --> 00:00:27,500\nChúng tôi đã sống sót qua Đại bão.\n\n7\n00:00:29,500 --> 00:00:34,000\nNó đã lấy đi của chúng tôi rất nhiều.\n\n8\n00:00:37,000 --> 00:00:41,000\nNhưng cũng để lại một thứ.\n\n9\n00:00:45,000 --> 00:00:49,500\nGió dữ đã phơi lộ những di vật của quá khứ.\n\n10\n00:00:50,000 --> 00:00:53,000\nNhững thứ có thể mang lại hy vọng cho tương lai.\n\n11\n00:00:53,500 --> 00:01:02,500\nNhiệm vụ rất đơn giản: đến địa điểm, dựng trại vững chắc và lập tuyến tiếp tế ổn định.\n\n12\n00:01:03,000 --> 00:01:07,000\nĐổi lại, chúng tôi sẽ nhận thức ăn và nhu yếu phẩm.\n\n13\n00:01:09,000 --> 00:01:12,000\nMột thỏa thuận công bằng.\n\n14\n00:01:13,000 --> 00:01:18,000\nNhưng... thỏa thuận có một đặc tính lạ.\n\n15\n00:01:19,000 --> 00:01:26,000\nGiống như tuyết, chúng thường đổi thay.\n\n",
+      "proposedFullTarget": "1\n00:00:04,500 --> 00:00:07,000 \nNgười ta nói tuyết đã chết.\n\n2\n00:00:08,000 --> 00:00:10,500\nNhưng chúng tôi đã biết điều ngược lại.\n\n3\n00:00:11,500 --> 00:00:15,500\nTuyết luôn biến đổi... \n\n4\n00:00:16,000 --> 00:00:18,500\nBất định... \n\n5\n00:00:19,000 --> 00:00:23,000\nKhông ngừng nghỉ.\n\n6\n00:00:23,500 --> 00:00:27,500\nChúng tôi đã sống sót qua Đại bão.\n\n7\n00:00:29,500 --> 00:00:34,000\nNó đã lấy đi của chúng tôi rất nhiều.\n\n8\n00:00:37,000 --> 00:00:41,000\nNhưng đổi lại, nó cũng cho chúng tôi một thứ.\n\n9\n00:00:45,000 --> 00:00:49,500\nGió dữ đã phơi lộ những di vật của quá khứ.\n\n10\n00:00:50,000 --> 00:00:53,000\nNhững thứ có thể mang lại hy vọng cho tương lai.\n\n11\n00:00:53,500 --> 00:01:02,500\nNhiệm vụ rất đơn giản: đến địa điểm, dựng trại vững chắc và lập tuyến tiếp tế ổn định.\n\n12\n00:01:03,000 --> 00:01:07,000\nĐổi lại, chúng tôi sẽ nhận thức ăn và nhu yếu phẩm.\n\n13\n00:01:09,000 --> 00:01:12,000\nMột thỏa thuận công bằng.\n\n14\n00:01:13,000 --> 00:01:18,000\nNhưng... thỏa thuận có một đặc tính lạ.\n\n15\n00:01:19,000 --> 00:01:26,000\nGiống như tuyết, chúng thường đổi thay.\n\n"
+    },
+    {
+      "id": "english.lang:22048",
+      "key": "UI/IntroSubtitles/Main",
+      "reason": "People who remained need to adapt. Do not imply they chose to stay geographically, as the following cue says the group departed.",
+      "baseline": "1\n00:00:03,000 --> 00:00:09,000\nChúng ta lang thang trong thế giới lạnh lẽo, tĩnh lặng. Không thấy chân trời.\n\n2\n00:00:11,000 --> 00:00:17,000\nNhững kẻ từng thống trị, nay mất hết kiêu hãnh và vinh quang.\n\n3\n00:00:20,000 --> 00:00:24,000\nCứ như mới hôm qua, ta còn quay bánh xe tiến bộ.\n\n4\n00:00:26,000 --> 00:00:29,000\nCho đến khi băng giá... chặn đứng tất cả.\n\n5\n00:00:30,000 --> 00:00:33,000\nĐột ngột. Không báo trước.\n\n6\n00:00:36,000 --> 00:00:41,000\nKhi vận thế đổi thay... tất cả chúng ta đều chịu chung...\n\n7\n00:00:41,000 --> 00:00:44,000\n...bất kể giàu nghèo hay giai cấp.\n\n8\n00:00:45,000 --> 00:00:53,000\nTa đã mất thế giới vào tay tuyết, cùng những dấu vết cuối cùng...\n\n9\n00:00:54,000 --> 00:00:56,000\n...của nhân tính.\n\n10\n00:01:10,000 --> 00:01:18,000\nTa từ biệt cuộc sống đủ đầy. Người ở lại phải học cách thích nghi.\n\n11\n00:01:19,000 --> 00:01:23,000\nTa quyết định rời mái nhà và đi về phương bắc.\n\n12\n00:01:26,000 --> 00:01:30,000\nTa lang thang nhiều tuần... Có lẽ nhiều tháng...\n\n13\n00:01:31,000 --> 00:01:36,000\nBỏ lại mọi điều ta từng tin đã làm nên con người mình.\n\n14\n00:01:38,000 --> 00:01:40,000\nChính hy vọng...\n\n15\n00:01:40,000 --> 00:01:42,000\n...đã thúc đẩy ta tiến bước.\n\n16\n00:01:44,000 --> 00:01:49,000\nChậm rãi. Từng bước một.\n\n17\n00:01:51,000 --> 00:01:54,000\nTa biết cái giá của chuyến đi.\n\n18\n00:01:55,000 --> 00:01:58,000\nVà ta đã trả giá.\n\n19\n00:01:58,000 --> 00:02:00,000\nCả trăm lần.\n\n20\n00:02:02,000 --> 00:02:06,000\nCuối cùng... thời khắc đã đến.\n\n21\n00:02:07,000 --> 00:02:12,000\nXây dựng thành phố cuối cùng trên trái đất.",
+      "proposedFullTarget": "1\n00:00:03,000 --> 00:00:09,000\nChúng ta lang thang trong thế giới lạnh lẽo, tĩnh lặng. Không thấy chân trời.\n\n2\n00:00:11,000 --> 00:00:17,000\nNhững kẻ từng thống trị, nay mất hết kiêu hãnh và vinh quang.\n\n3\n00:00:20,000 --> 00:00:24,000\nCứ như mới hôm qua, ta còn quay bánh xe tiến bộ.\n\n4\n00:00:26,000 --> 00:00:29,000\nCho đến khi băng giá... chặn đứng tất cả.\n\n5\n00:00:30,000 --> 00:00:33,000\nĐột ngột. Không báo trước.\n\n6\n00:00:36,000 --> 00:00:41,000\nKhi vận thế đổi thay... tất cả chúng ta đều chịu chung...\n\n7\n00:00:41,000 --> 00:00:44,000\n...bất kể giàu nghèo hay giai cấp.\n\n8\n00:00:45,000 --> 00:00:53,000\nTa đã mất thế giới vào tay tuyết, cùng những dấu vết cuối cùng...\n\n9\n00:00:54,000 --> 00:00:56,000\n...của nhân tính.\n\n10\n00:01:10,000 --> 00:01:18,000\nTa từ biệt cuộc sống đủ đầy. Đến lúc những người còn lại phải thích nghi.\n\n11\n00:01:19,000 --> 00:01:23,000\nTa quyết định rời mái nhà và đi về phương bắc.\n\n12\n00:01:26,000 --> 00:01:30,000\nTa lang thang nhiều tuần... Có lẽ nhiều tháng...\n\n13\n00:01:31,000 --> 00:01:36,000\nBỏ lại mọi điều ta từng tin đã làm nên con người mình.\n\n14\n00:01:38,000 --> 00:01:40,000\nChính hy vọng...\n\n15\n00:01:40,000 --> 00:01:42,000\n...đã thúc đẩy ta tiến bước.\n\n16\n00:01:44,000 --> 00:01:49,000\nChậm rãi. Từng bước một.\n\n17\n00:01:51,000 --> 00:01:54,000\nTa biết cái giá của chuyến đi.\n\n18\n00:01:55,000 --> 00:01:58,000\nVà ta đã trả giá.\n\n19\n00:01:58,000 --> 00:02:00,000\nCả trăm lần.\n\n20\n00:02:02,000 --> 00:02:06,000\nCuối cùng... thời khắc đã đến.\n\n21\n00:02:07,000 --> 00:02:12,000\nXây dựng thành phố cuối cùng trên trái đất."
+    }
+  ]
+}
