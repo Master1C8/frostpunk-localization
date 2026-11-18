@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "status": "Coordinator semantic reading completed for this packet. Findings pending the correction cycle.",
+  "baseline": {
+    "path": "localization/locales/vi/audit/baseline-20261118.json",
+    "sha256": "8e3e3e2b1772dd7f2b34ece791a678fd34e841d2548149217ce598808dfd14a5"
+  },
+  "langSha256": "39169f63df4aac8ede74a8abe0612dcf34eb09d0093ad39102ede05565e334ac",
+  "reviewer": {
+    "role": "coordinator",
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "coverage": {
+    "langIds": {
+      "first": "english.lang:5490",
+      "last": "english.lang:5629",
+      "count": 140
+    },
+    "nativeIds": []
+  },
+  "pairedLangValuesSha256": "8578f46e222b050586b40a4ee7c98b5d5bd3879af643f2716f2f851d8a5d78bd",
+  "contextReviewed": [
+    "Complete Endgame coal crisis and end-of-storm parents. Checked the difference between coal quantity, production loss and casualty counts, and the separate results of volunteer, refusal and spontaneous-help branches.",
+    "Complete Fails group covering faith, order, unrest, expulsion, extinction, Generator loss, and Arks failures. Checked no-Generator branches and past versus predicted deaths, and preserved the literal Refugees source stub.",
+    "Compared the two Final Warning choice groups and the signed or attributed voices in the coal note and written log."
+  ],
+  "findings": [
+    {
+      "id": "english.lang:5517",
+      "key": "Generated/DilemmasConfig/Dilemmas/Endgame/Entries/[coal crisis] Mines operational/Description",
+      "reason": "Use the same roof-support term as the preceding tunnel failure and replacement parents.",
+      "baseline": "Thưa ngài, các tình nguyện viên đã thay được những giá đỡ thiết yếu ở các tầng sâu trong những Mỏ than của chúng ta. Nguồn Than tạm thời được bảo đảm.\n\nNhưng cái giá phải trả rất lớn: {killedInCoalMinesCrisis} người của chúng ta đã hy sinh để cho chúng ta cơ hội sống sót.",
+      "proposedFullTarget": "Thưa ngài, các tình nguyện viên đã thay được những cột chống thiết yếu ở các tầng sâu trong những Mỏ than của chúng ta. Nguồn Than tạm thời được bảo đảm.\n\nNhưng cái giá phải trả rất lớn: {killedInCoalMinesCrisis} người của chúng ta đã hy sinh để cho chúng ta cơ hội sống sót."
+    },
+    {
+      "id": "english.lang:5528",
+      "key": "Generated/DilemmasConfig/Dilemmas/Endgame/Entries/[coal crisis] Spontaneous help/Description",
+      "reason": "Match the roof-support terminology across rescue outcomes and let the volunteer authors speak for themselves about their children before addressing the recipient.",
+      "baseline": "Thưa ngài, một nhóm người đã phớt lờ lệnh của ngài và vẫn đi mở các đường hầm trong mỏ. Không ai trong số họ trở về sống sót, nhưng họ đã thay được những giá đỡ còn lại. Các mỏ giờ đã an toàn.\n\nHọ để lại lời nhắn: “Cái chết của con trai và con gái chúng ta sẽ không vô ích. Chúng tôi sẽ giữ cho các mỏ hoạt động. Hãy đưa thành phố vượt qua cơn bão.”\nTổng cộng {killedInCoalMinesCrisis} người đã hy sinh để giữ cho các mỏ hoạt động.",
+      "proposedFullTarget": "Thưa ngài, một nhóm người đã phớt lờ lệnh của ngài và vẫn đi mở các đường hầm trong mỏ. Không ai trong số họ trở về sống sót, nhưng họ đã thay được những cột chống còn lại. Các mỏ giờ đã an toàn.\n\nHọ để lại lời nhắn: “Cái chết của con trai và con gái chúng tôi sẽ không vô ích. Chúng tôi sẽ giữ cho các mỏ hoạt động. Hãy đưa thành phố vượt qua cơn bão.”\nTổng cộng {killedInCoalMinesCrisis} người đã hy sinh để giữ cho các mỏ hoạt động."
+    },
+    {
+      "id": "english.lang:5532",
+      "key": "Generated/DilemmasConfig/Dilemmas/Endgame/Entries/[ending arc] Darkness before dawn/Description",
+      "reason": "Keep the object of anticipation rather than leaving an unfinished concessive clause.",
+      "baseline": "Thưa ngài, phần lớn mọi người đã rời nơi làm việc để về ở bên gia đình. Chỉ các cơ sở y tế còn hoạt động.\n\nCả thành phố nín thở chờ đợi, dù kết cục có ra sao.",
+      "proposedFullTarget": "Thưa ngài, phần lớn mọi người đã rời nơi làm việc để về ở bên gia đình. Chỉ các cơ sở y tế còn hoạt động.\n\nCả thành phố nín thở chờ xem mọi chuyện sẽ kết thúc ra sao."
+    },
+    {
+      "id": "english.lang:5552",
+      "key": "Generated/DilemmasConfig/Dilemmas/Fails/Entries/[Discontent Related Events]M: Death of a despot FAITH/Description",
+      "reason": "The verdict convicts the addressee of specified crimes, rather than merely accusing them of hostility.",
+      "baseline": "Những Người bảo vệ đức tin dẫn bạn xuyên qua đám đông vây quanh Lò phát nhiệt, tới Đài hành quyết. Một người đọc bản án: \"Ngươi đã bị kết tội chống lại Đức tin của chúng ta. Hình phạt là cái chết.\" Đám đông im bặt.\n\"Ngươi có lời gì cuối cùng không?\"",
+      "proposedFullTarget": "Những Người bảo vệ đức tin dẫn bạn xuyên qua đám đông vây quanh Lò phát nhiệt, tới Đài hành quyết. Một người đọc bản án: \"Ngươi đã bị tuyên có tội vì những tội ác chống lại Đức tin của chúng ta. Hình phạt là cái chết.\" Đám đông im bặt.\n\"Ngươi có lời gì cuối cùng không?\""
+    },
+    {
+      "id": "english.lang:5557",
+      "key": "Generated/DilemmasConfig/Dilemmas/Fails/Entries/[Discontent Related Events]M: Death of a despot ORDER/Description",
+      "reason": "The verdict convicts the addressee of specified crimes, rather than merely accusing them of hostility.",
+      "baseline": "Một đội lính gác dẫn bạn xuyên qua đám đông tụ tập quanh Lò phát nhiệt, tới Đài hành quyết. Một người đọc bản án: \"Ngươi đã bị kết tội chống lại thành phố và người dân. Hình phạt là cái chết.\" Đám đông im bặt.\n\"Ngươi có lời gì cuối cùng không?\"",
+      "proposedFullTarget": "Một đội lính gác dẫn bạn xuyên qua đám đông tụ tập quanh Lò phát nhiệt, tới Đài hành quyết. Một người đọc bản án: \"Ngươi đã bị tuyên có tội vì những tội ác chống lại thành phố và người dân. Hình phạt là cái chết.\" Đám đông im bặt.\n\"Ngươi có lời gì cuối cùng không?\""
+    },
+    {
+      "id": "english.lang:5562",
+      "key": "Generated/DilemmasConfig/Dilemmas/Fails/Entries/[Discontent Related Events]M: Let The World Burn (unrest)/Description",
+      "reason": "Summary judgement means a swift proceeding; the source does not separately say that it was careless.",
+      "baseline": "Một nhóm đàn ông mặt mày u ám kéo ngài |#if nogenerator|ra vòng trung tâm.|#else|đến dưới Lò phát nhiệt.|#endif| Đám đông bùng lên những tiếng la hét giận dữ. \"Treo cổ tên khốn!\" \"Ném hắn |#if nogenerator|qua mép!\"|#else|vào Lò phát nhiệt!\"|#endif|\n\nNgài bị xét xử qua loa và được miễn án tử để ghi nhận những nỗ lực của mình. Thay vào đó, ngài bị trục xuất khỏi thành phố.",
+      "proposedFullTarget": "Một nhóm đàn ông mặt mày u ám kéo ngài |#if nogenerator|ra vòng trung tâm.|#else|đến dưới Lò phát nhiệt.|#endif| Đám đông bùng lên những tiếng la hét giận dữ. \"Treo cổ tên khốn!\" \"Ném hắn |#if nogenerator|qua mép!\"|#else|vào Lò phát nhiệt!\"|#endif|\n\nNgài bị xét xử chóng vánh và được miễn án tử để ghi nhận những nỗ lực của mình. Thay vào đó, ngài bị trục xuất khỏi thành phố."
+    },
+    {
+      "id": "english.lang:5567",
+      "key": "Generated/DilemmasConfig/Dilemmas/Fails/Entries/[Discontent Related Events]S: Anger Boils Over/Choices/Hold on/Text",
+      "reason": "The paired tooltip establishes two days, consistent with the corresponding Last Autumn warning.",
+      "baseline": "Chúng ta phải cầm cự thêm vài ngày nữa",
+      "proposedFullTarget": "Chúng ta phải cầm cự thêm hai ngày nữa"
+    },
+    {
+      "id": "english.lang:5584",
+      "key": "Generated/DilemmasConfig/Dilemmas/Fails/Entries/[Extinction]M: All adult citizen died/Description",
+      "reason": "The source points to physical size without establishing that these are the oldest children.",
+      "baseline": "Sau khi người lớn cuối cùng chết, tất cả trẻ em tụ tập quanh bạn. \n\n\"Cha mẹ chúng tôi chết là tại ngài! Chúng tôi không muốn ngài điều hành mọi chuyện nữa.\" Những đứa lớn nhất chĩa vũ khí vào bạn. \"Chúng tôi không muốn ngài ở trong thành phố của chúng tôi.\"",
+      "proposedFullTarget": "Sau khi người lớn cuối cùng chết, tất cả trẻ em tụ tập quanh bạn. \n\n\"Cha mẹ chúng tôi chết là tại ngài! Chúng tôi không muốn ngài điều hành mọi chuyện nữa.\" Những đứa trẻ to con nhất chĩa vũ khí vào bạn. \"Chúng tôi không muốn ngài ở trong thành phố của chúng tôi.\""
+    },
+    {
+      "id": "english.lang:5596",
+      "key": "Generated/DilemmasConfig/Dilemmas/Fails/Entries/[Hope Related Event]M: Hope fail/Description",
+      "reason": "Summary judgement means a swift proceeding; the source does not separately say that it was careless.",
+      "baseline": "Một nhóm đàn ông mặt mày u ám áp giải ngài |#if nogenerator|đến vòng trung tâm.|#else|đến dưới Lò phát nhiệt.|#endif| Đám đông đang chờ trong im lặng. Mọi người nhìn ngài đi qua, nét mặt vô cảm, như thể họ đang nhìn tuyết rơi.\n\nNgài bị xét xử qua loa và được miễn án tử để ghi nhận những nỗ lực của mình. Thay vào đó, ngài bị trục xuất khỏi thành phố.",
+      "proposedFullTarget": "Một nhóm đàn ông mặt mày u ám áp giải ngài |#if nogenerator|đến vòng trung tâm.|#else|đến dưới Lò phát nhiệt.|#endif| Đám đông đang chờ trong im lặng. Mọi người nhìn ngài đi qua, nét mặt vô cảm, như thể họ đang nhìn tuyết rơi.\n\nNgài bị xét xử chóng vánh và được miễn án tử để ghi nhận những nỗ lực của mình. Thay vào đó, ngài bị trục xuất khỏi thành phố."
+    },
+    {
+      "id": "english.lang:5603",
+      "key": "Generated/DilemmasConfig/Dilemmas/Fails/Entries/[Hope Related Events ]M: The are packing/Choices/Hold on/Text",
+      "reason": "The paired tooltip establishes two days, matching the other Final Warning choice.",
+      "baseline": "Chúng ta phải cầm cự thêm vài ngày nữa",
+      "proposedFullTarget": "Chúng ta phải cầm cự thêm hai ngày nữa"
+    },
+    {
+      "id": "english.lang:5624",
+      "key": "Generated/DilemmasConfig/Dilemmas/Fails/Entries/[TechHaven] New Manchester Falls, Our City Falls/Description",
+      "reason": "Use a consistent first-person plural for the entire written testimony, whose last lines address an external eventual reader.",
+      "baseline": "Mọi người run rẩy khi bão ập vào thành phố. Người máy chẳng hề hấn gì, nhưng chúng ta không có đủ vật tư để cầm cự qua cơn bão. Chúng ta chưa chết. Nhưng đó chỉ là chuyện sớm muộn.\n\nChúng tôi không thể tưởng tượng mùa đông khủng khiếp này sẽ khắc nghiệt đến thế nào với chúng tôi... và với những người khác. Chúng tôi đã không gửi vật tư cho New Manchester. Thiếu số vật tư đó, họ không thể sống sót qua cơn bão. Tất cả chúng tôi sẽ chết vô ích.\n\nGiờ chuyện đó chẳng còn ý nghĩa gì nữa. Ai tìm được cuốn nhật ký này, cầu mong mọi điều tốt lành đến với bạn. Và xin hãy tha thứ cho chúng tôi.",
+      "proposedFullTarget": "Mọi người run rẩy khi bão ập vào thành phố. Người máy chẳng hề hấn gì, nhưng chúng tôi không có đủ vật tư để cầm cự qua cơn bão. Chúng tôi chưa chết. Nhưng đó chỉ là chuyện sớm muộn.\n\nChúng tôi không thể tưởng tượng mùa đông khủng khiếp này sẽ khắc nghiệt đến thế nào với chúng tôi... và với những người khác. Chúng tôi đã không gửi vật tư cho New Manchester. Thiếu số vật tư đó, họ không thể sống sót qua cơn bão. Tất cả chúng tôi sẽ chết vô ích.\n\nGiờ chuyện đó chẳng còn ý nghĩa gì nữa. Ai tìm được cuốn nhật ký này, cầu mong mọi điều tốt lành đến với bạn. Và xin hãy tha thứ cho chúng tôi."
+    }
+  ]
+}
