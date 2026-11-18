@@ -1,0 +1,262 @@
+{
+  "schemaVersion": 1,
+  "locale": "vi",
+  "caseId": "FP-COND",
+  "reviewer": "coordinator author; not independent",
+  "model": {
+    "provider": "openai",
+    "name": "gpt-6.1-terra",
+    "reasoning": "high"
+  },
+  "registrySha256": "81b1dd09a742ccd249a160cdae8a3a2b0ca982df855add0b5a0d47f5ec6b582b",
+  "sourceInventorySha256": "ab78e54cb50b095c8ef45cfe2e3cb4200dba2c00dc53bb8778b1e9aac9103230",
+  "glossaryLayerSha256": "3e22e641766952bbb43fe45ac2070e1c52ad17b29cd312c2c4c06268f7fc23fc",
+  "scope": "First 20 of 99 registered conditional records, in registry order; complete English parents and source/target text read.",
+  "decision": "Preserve each scenario location, factory alternative, heating identity and strike possibility versus certainty; keep workplace/home and healthcare/housing/food concerns distinct.",
+  "mechanical": "All 20 source and target conditional signatures match. Shared test_source_adjudication suite: 9 passed, including branch-scoped placeholder swap rejection. Combination counts are arithmetic upper bounds only; combinations were not enumerated, asserted reachable or rendered.",
+  "boundary": "79 conditional records remain outside this review. Parent choices are English context only; remaining target parent fields, actual branch reachability, font rendering, full semantic audit and independent review remain unverified.",
+  "rows": [
+    {
+      "id": "english.lang:26",
+      "key": "Buildings/Beacon/Description",
+      "source": "Allows us to send scouts to search the wilderness for goods and survivors and bring them to our |#if ScenarioReconquest|outpost|#endif||#if ScenarioBuilders|camp|#endif||#if ScenarioBasic|city|#endif|. Lookouts will also spot incoming groups of people.",
+      "target": "Cho phép cử trinh sát tìm kiếm hàng hóa và người sống sót nơi hoang dã rồi đưa về |#if ScenarioReconquest|tiền đồn|#endif||#if ScenarioBuilders|trại|#endif||#if ScenarioBasic|thành phố|#endif| của chúng ta. Những người quan sát cũng sẽ phát hiện các nhóm người đang đến.",
+      "batch": "localization/locales/vi/batches/022-conditional-buildings.json",
+      "batchSha256": "897e697c1ecb5bba9d3ed3e07a9e86b3b27720c40fba3ff6bbf4d0e3183bef9c",
+      "sourceConditions": [
+        "ScenarioBasic",
+        "ScenarioBuilders",
+        "ScenarioReconquest"
+      ],
+      "syntheticBooleanCombinations": 8
+    },
+    {
+      "id": "english.lang:248",
+      "key": "Buildings/PrefabFractory/Description",
+      "source": "A plant where |#if nogenerator|highly advanced devices|#else|automatons and other highly advanced devices|#endif| can be produced.",
+      "target": "Nhà máy có thể sản xuất |#if nogenerator|các thiết bị tối tân|#else|người máy và các thiết bị tối tân khác|#endif| tại đây.",
+      "batch": "localization/locales/vi/batches/022-conditional-buildings.json",
+      "batchSha256": "897e697c1ecb5bba9d3ed3e07a9e86b3b27720c40fba3ff6bbf4d0e3183bef9c",
+      "sourceConditions": [
+        "nogenerator"
+      ],
+      "syntheticBooleanCombinations": 2
+    },
+    {
+      "id": "english.lang:431",
+      "key": "Errors/Buildings/SteamSupplyTurnedOff",
+      "source": "|#if nogenerator|This Brazier|#else|The Generator|#endif| is turned off",
+      "target": "|#if nogenerator|Lò sưởi than này|#else|Lò phát nhiệt|#endif| đang tắt",
+      "batch": "localization/locales/vi/batches/022-conditional-buildings.json",
+      "batchSha256": "897e697c1ecb5bba9d3ed3e07a9e86b3b27720c40fba3ff6bbf4d0e3183bef9c",
+      "sourceConditions": [
+        "nogenerator"
+      ],
+      "syntheticBooleanCombinations": 2
+    },
+    {
+      "id": "english.lang:486",
+      "key": "Errors/Streets/NormalStreetNotConnectedToGenerator",
+      "source": "Street is not connected to the |#if nogenerator|central ring|#else|Generator|#endif|.",
+      "target": "Đường không kết nối với |#if nogenerator|vòng trung tâm|#else|Lò phát nhiệt|#endif|.",
+      "batch": "localization/locales/vi/batches/022-conditional-buildings.json",
+      "batchSha256": "897e697c1ecb5bba9d3ed3e07a9e86b3b27720c40fba3ff6bbf4d0e3183bef9c",
+      "sourceConditions": [
+        "nogenerator"
+      ],
+      "syntheticBooleanCombinations": 2
+    },
+    {
+      "id": "english.lang:2371",
+      "key": "Generated/DilemmasConfig/Dilemmas/Builders - Simple Version Snops/Entries/[Health] E: Protest/Description",
+      "source": "Sir, an angry crowd has gathered to protest against the deplorable state of our healthcare. Many of our workers have been ill for a long time, with no help in sight. They demand a new Infirmary|#if strike| and might go on strike if you don't open it|#endif|.",
+      "target": "Thưa ngài, một đám đông giận dữ đã tụ tập phản đối tình trạng y tế tồi tệ của chúng ta. Nhiều công nhân đã bị bệnh từ lâu mà vẫn chưa thấy có sự giúp đỡ nào. Họ đòi một Bệnh viện mới|#if strike| và có thể đình công nếu ngài không mở cơ sở này|#endif|.",
+      "batch": "localization/locales/vi/batches/023-conditional-health.json",
+      "batchSha256": "8b48c0b3c0bc9206a4f0d48eb2f16173bb23d4e22859f4eb74ecadc25907b1a9",
+      "sourceConditions": [
+        "strike"
+      ],
+      "syntheticBooleanCombinations": 2
+    },
+    {
+      "id": "english.lang:2386",
+      "key": "Generated/DilemmasConfig/Dilemmas/Builders - Simple Version Snops/Entries/[Health] S: Assembly/Description",
+      "source": "Sir, our people gathered to protest the lack of health facilities.\n\nThe number of untreated sick keeps rising, but you seem to ignore the problem. People demand that you take action|#if strike| and might go on strike if you don't do it|#endif|.",
+      "target": "Thưa ngài, người dân đã tụ tập phản đối tình trạng thiếu cơ sở y tế.\n\nSố người bệnh chưa được điều trị tiếp tục tăng, nhưng dường như ngài đang làm ngơ trước vấn đề này. Mọi người yêu cầu ngài hành động|#if strike| và có thể đình công nếu ngài không làm vậy|#endif|.",
+      "batch": "localization/locales/vi/batches/023-conditional-health.json",
+      "batchSha256": "8b48c0b3c0bc9206a4f0d48eb2f16173bb23d4e22859f4eb74ecadc25907b1a9",
+      "sourceConditions": [
+        "strike"
+      ],
+      "syntheticBooleanCombinations": 2
+    },
+    {
+      "id": "english.lang:2400",
+      "key": "Generated/DilemmasConfig/Dilemmas/Builders - Simple Version Snops/Entries/[Health] S: CTA/Description",
+      "source": "Sir, some of our employees are concerned about the rising number of untreated sick. They're asking you to address the problem|#if strike| and might go on strike if you don't do it|#endif|.",
+      "target": "Thưa ngài, một số nhân viên lo ngại số người bệnh chưa được điều trị đang tăng lên. Họ yêu cầu ngài giải quyết vấn đề|#if strike| và có thể đình công nếu ngài không làm vậy|#endif|.",
+      "batch": "localization/locales/vi/batches/023-conditional-health.json",
+      "batchSha256": "8b48c0b3c0bc9206a4f0d48eb2f16173bb23d4e22859f4eb74ecadc25907b1a9",
+      "sourceConditions": [
+        "strike"
+      ],
+      "syntheticBooleanCombinations": 2
+    },
+    {
+      "id": "english.lang:2414",
+      "key": "Generated/DilemmasConfig/Dilemmas/Builders - Simple Version Snops/Entries/[No food] E: Protest/Description",
+      "source": "Sir, our people are protesting! They're hungry and scared. Their friends are starving and some of them have died. They demand food – now!|#if strike| They'll go on strike if you ignore them.|#endif|",
+      "target": "Thưa ngài, người dân đang biểu tình! Họ đói và sợ hãi. Bạn bè họ đang đói lả, và một số người đã chết. Họ đòi thức ăn – ngay bây giờ!|#if strike| Họ sẽ đình công nếu ngài phớt lờ họ.|#endif|",
+      "batch": "localization/locales/vi/batches/024-conditional-food-housing-safety.json",
+      "batchSha256": "1627f74a236ec4e67f0c02867abace34d6fde9bf52b0f65b253630a85e1c6459",
+      "sourceConditions": [
+        "strike"
+      ],
+      "syntheticBooleanCombinations": 2
+    },
+    {
+      "id": "english.lang:2426",
+      "key": "Generated/DilemmasConfig/Dilemmas/Builders - Simple Version Snops/Entries/[No food] S: CTA/Description",
+      "source": "Sir, some of our people are here to talk about the lack of food. They've been hungry for days now and they fear that soon they'll begin to starve. They want you to do something|#if strike| and might go on strike if you don't|#endif|.  ",
+      "target": "Thưa ngài, một số người đến đây để nói về tình trạng thiếu thức ăn. Họ đã đói nhiều ngày và sợ rằng chẳng bao lâu nữa mình sẽ bắt đầu đói lả. Họ muốn ngài làm gì đó|#if strike| và có thể đình công nếu ngài không làm vậy|#endif|.  ",
+      "batch": "localization/locales/vi/batches/024-conditional-food-housing-safety.json",
+      "batchSha256": "1627f74a236ec4e67f0c02867abace34d6fde9bf52b0f65b253630a85e1c6459",
+      "sourceConditions": [
+        "strike"
+      ],
+      "syntheticBooleanCombinations": 2
+    },
+    {
+      "id": "english.lang:2438",
+      "key": "Generated/DilemmasConfig/Dilemmas/Builders - Simple Version Snops/Entries/[No shelter] E: Protest/Description",
+      "source": "Sir, people are angry about prolonged homelessness. They demand that you address their problem immediately|#if strike| and might go on strike if you don't do it|#endif|.",
+      "target": "Thưa ngài, mọi người tức giận vì tình trạng vô gia cư kéo dài. Họ yêu cầu ngài giải quyết vấn đề ngay lập tức|#if strike| và có thể đình công nếu ngài không làm vậy|#endif|.",
+      "batch": "localization/locales/vi/batches/024-conditional-food-housing-safety.json",
+      "batchSha256": "1627f74a236ec4e67f0c02867abace34d6fde9bf52b0f65b253630a85e1c6459",
+      "sourceConditions": [
+        "strike"
+      ],
+      "syntheticBooleanCombinations": 2
+    },
+    {
+      "id": "english.lang:2451",
+      "key": "Generated/DilemmasConfig/Dilemmas/Builders - Simple Version Snops/Entries/[No shelter] S: Assembly/Description",
+      "source": "Sir, our people are worried about the lack of housing. Last night was not the first they had to spend outside. They want you to see to their needs immediately |#if strike| and might go on strike if you don't do it|#endif|.",
+      "target": "Thưa ngài, mọi người lo lắng vì thiếu nhà ở. Đêm qua không phải là đêm đầu tiên họ phải ngủ ngoài trời. Họ muốn ngài đáp ứng nhu cầu của họ ngay lập tức |#if strike| và có thể đình công nếu ngài không làm vậy|#endif|.",
+      "batch": "localization/locales/vi/batches/024-conditional-food-housing-safety.json",
+      "batchSha256": "1627f74a236ec4e67f0c02867abace34d6fde9bf52b0f65b253630a85e1c6459",
+      "sourceConditions": [
+        "strike"
+      ],
+      "syntheticBooleanCombinations": 2
+    },
+    {
+      "id": "english.lang:2463",
+      "key": "Generated/DilemmasConfig/Dilemmas/Builders - Simple Version Snops/Entries/[No shelter] S: CTA/Description",
+      "source": "Sir, people are understandably concerned about the lack of shelter. They're falling ill from sleeping outside in the cold. You'd better do something about it|#if strike|, they might go on strike if you don't|#endif|.",
+      "target": "Thưa ngài, mọi người lo ngại về tình trạng thiếu chỗ trú, và điều đó hoàn toàn dễ hiểu. Họ đang bị bệnh vì phải ngủ ngoài trời lạnh. Ngài nên làm gì đó|#if strike|, họ có thể đình công nếu ngài không làm gì|#endif|.",
+      "batch": "localization/locales/vi/batches/024-conditional-food-housing-safety.json",
+      "batchSha256": "1627f74a236ec4e67f0c02867abace34d6fde9bf52b0f65b253630a85e1c6459",
+      "sourceConditions": [
+        "strike"
+      ],
+      "syntheticBooleanCombinations": 2
+    },
+    {
+      "id": "english.lang:2478",
+      "key": "Generated/DilemmasConfig/Dilemmas/Builders - Simple Version Snops/Entries/[Safety] S: CTA/Description",
+      "source": "Sir, some of our people are here to talk about the hazards at work. They've been worried about safety for days now and they fear that sooner or later someone will lose a finger or even a limb. They want you to do something|#if strike| and might go on strike if you ignore the problem|#endif|. ",
+      "target": "Thưa ngài, một số người đến đây để nói về những mối nguy tại nơi làm việc. Họ đã lo về an toàn nhiều ngày và sợ rằng sớm muộn gì cũng có người mất một ngón tay hoặc thậm chí cả một chi. Họ muốn ngài làm gì đó|#if strike| và có thể đình công nếu ngài phớt lờ vấn đề|#endif|. ",
+      "batch": "localization/locales/vi/batches/024-conditional-food-housing-safety.json",
+      "batchSha256": "1627f74a236ec4e67f0c02867abace34d6fde9bf52b0f65b253630a85e1c6459",
+      "sourceConditions": [
+        "strike"
+      ],
+      "syntheticBooleanCombinations": 2
+    },
+    {
+      "id": "english.lang:2492",
+      "key": "Generated/DilemmasConfig/Dilemmas/Builders - Simple Version Snops/Entries/[Temperature - Home] E: Protest/Description",
+      "source": "Sir, people are protesting! They've gathered in an angry crowd, because you've forced them to live in cold homes. They've suffered for too long and they've had enough. They demand that you do something immediately|#if strike| and will go on strike if you don't|#endif|.",
+      "target": "Thưa ngài, người dân đang biểu tình! Họ tụ tập thành một đám đông giận dữ vì ngài đã buộc họ sống trong những căn nhà lạnh lẽo. Họ đã chịu đựng quá lâu và không thể chịu thêm nữa. Họ yêu cầu ngài hành động ngay lập tức|#if strike| và sẽ đình công nếu ngài không làm vậy|#endif|.",
+      "batch": "localization/locales/vi/batches/025-conditional-heating.json",
+      "batchSha256": "549a80997f598a4a272357decf1b93193bceca743fe2e4fb20af6709a9bbea79",
+      "sourceConditions": [
+        "strike"
+      ],
+      "syntheticBooleanCombinations": 2
+    },
+    {
+      "id": "english.lang:2507",
+      "key": "Generated/DilemmasConfig/Dilemmas/Builders - Simple Version Snops/Entries/[Temperature - Home] S: Assembly/Description",
+      "source": "Sir, people have gathered to protest against the cold in their homes. They're angry that despite the health risks posed by the cold, you seem to be neglecting the problem. They want you to act|#if strike| and might go on strike if you don't|#endif|.",
+      "target": "Thưa ngài, người dân đã tụ tập phản đối cái lạnh trong nhà. Họ tức giận vì dù cái lạnh đe dọa sức khỏe, dường như ngài vẫn bỏ mặc vấn đề. Họ muốn ngài hành động|#if strike| và có thể đình công nếu ngài không làm vậy|#endif|.",
+      "batch": "localization/locales/vi/batches/025-conditional-heating.json",
+      "batchSha256": "549a80997f598a4a272357decf1b93193bceca743fe2e4fb20af6709a9bbea79",
+      "sourceConditions": [
+        "strike"
+      ],
+      "syntheticBooleanCombinations": 2
+    },
+    {
+      "id": "english.lang:2519",
+      "key": "Generated/DilemmasConfig/Dilemmas/Builders - Simple Version Snops/Entries/[Temperature - Home] S: CTA/Description",
+      "source": "Sir, some of our people are concerned about the low temperature in their quarters. They quite sensibly point out that it's easy to fall ill when it's cold, and ask you to address the problem.|#if strike| They might go on strike if you don't do it.|#endif|",
+      "target": "Thưa ngài, một số người lo lắng vì nhiệt độ thấp trong chỗ ở. Họ có lý khi chỉ ra rằng trời lạnh rất dễ khiến người ta mắc bệnh, và đề nghị ngài giải quyết vấn đề.|#if strike| Họ có thể đình công nếu ngài không làm vậy.|#endif|",
+      "batch": "localization/locales/vi/batches/025-conditional-heating.json",
+      "batchSha256": "549a80997f598a4a272357decf1b93193bceca743fe2e4fb20af6709a9bbea79",
+      "sourceConditions": [
+        "strike"
+      ],
+      "syntheticBooleanCombinations": 2
+    },
+    {
+      "id": "english.lang:2532",
+      "key": "Generated/DilemmasConfig/Dilemmas/Builders - Simple Version Snops/Entries/[Temperature - work] E: Protest/Description",
+      "source": "Sir, people are angry and frustrated with the continued lack of heating, You've forced them to work in the freezing cold for too long. They keep falling ill as a result, and they've had enough – they demand that you act now|#if strike| and will go on strike if you don't|#endif|!",
+      "target": "Thưa ngài, mọi người tức giận và bất bình vì tình trạng thiếu sưởi ấm kéo dài. Ngài đã buộc họ làm việc trong cái lạnh buốt quá lâu. Vì vậy họ liên tục bị bệnh và không chịu nổi nữa – họ yêu cầu ngài hành động ngay|#if strike| và sẽ đình công nếu ngài không làm vậy|#endif|!",
+      "batch": "localization/locales/vi/batches/025-conditional-heating.json",
+      "batchSha256": "549a80997f598a4a272357decf1b93193bceca743fe2e4fb20af6709a9bbea79",
+      "sourceConditions": [
+        "strike"
+      ],
+      "syntheticBooleanCombinations": 2
+    },
+    {
+      "id": "english.lang:2546",
+      "key": "Generated/DilemmasConfig/Dilemmas/Builders - Simple Version Snops/Entries/[Temperature - work] S: Assembly/Description",
+      "source": "Sir, a group of our people is protesting, frustrated with the temperature in their workplaces. They've tried to endure, but it's too much. They're getting sick more often because of the constant cold.|#if strike| They might go on strike if you don't help them.|#endif|",
+      "target": "Thưa ngài, một nhóm người đang biểu tình vì bất bình với nhiệt độ tại nơi làm việc. Họ đã cố chịu đựng, nhưng như vậy là quá sức. Họ bị bệnh thường xuyên hơn vì cái lạnh kéo dài.|#if strike| Họ có thể đình công nếu ngài không giúp đỡ.|#endif|",
+      "batch": "localization/locales/vi/batches/025-conditional-heating.json",
+      "batchSha256": "549a80997f598a4a272357decf1b93193bceca743fe2e4fb20af6709a9bbea79",
+      "sourceConditions": [
+        "strike"
+      ],
+      "syntheticBooleanCombinations": 2
+    },
+    {
+      "id": "english.lang:2558",
+      "key": "Generated/DilemmasConfig/Dilemmas/Builders - Simple Version Snops/Entries/[Temperature - work] S: CTA/Description",
+      "source": "Sir, some of our people are here to talk to you. They're used to working in the cold, but recently the temperature in their workplaces has fallen so low that it's become unbearable.|#if strike| They might go on strike if you don't help them.|#endif|",
+      "target": "Thưa ngài, một số người đến đây để nói chuyện với ngài. Họ đã quen làm việc trong giá lạnh, nhưng gần đây nhiệt độ tại nơi làm việc đã xuống thấp đến mức không thể chịu nổi.|#if strike| Họ có thể đình công nếu ngài không giúp đỡ.|#endif|",
+      "batch": "localization/locales/vi/batches/025-conditional-heating.json",
+      "batchSha256": "549a80997f598a4a272357decf1b93193bceca743fe2e4fb20af6709a9bbea79",
+      "sourceConditions": [
+        "strike"
+      ],
+      "syntheticBooleanCombinations": 2
+    },
+    {
+      "id": "english.lang:2567",
+      "key": "Generated/DilemmasConfig/Dilemmas/Builders - Simple Version Snops/Entries/[miniSNOPS] S: Corpse disposal (protest)/Description",
+      "source": "Sir, leaving the corpses in the streets is a health hazard and shows a lack of respect for the deceased. People are upset that we don't have a way to deal with the dead bodies|#if strike| and might go on strike if you ignore the problem|#endif|.",
+      "target": "Thưa ngài, để thi thể trên đường phố vừa gây nguy hại cho sức khỏe vừa thể hiện sự thiếu tôn trọng người đã khuất. Mọi người bất bình vì chúng ta không có cách xử lý các thi thể|#if strike| và có thể đình công nếu ngài phớt lờ vấn đề|#endif|.",
+      "batch": "localization/locales/vi/batches/026-conditional-protests.json",
+      "batchSha256": "be0447bc9f3ac5121910121c9d1a66a7e4943e8a1954ea3da101f1a0f2acad28",
+      "sourceConditions": [
+        "strike"
+      ],
+      "syntheticBooleanCombinations": 2
+    }
+  ]
+}
