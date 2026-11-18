@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "status": "Coordinator semantic reading completed for this packet. Findings pending the correction cycle.",
+  "baseline": {
+    "path": "localization/locales/vi/audit/baseline-20261118.json",
+    "sha256": "8e3e3e2b1772dd7f2b34ece791a678fd34e841d2548149217ce598808dfd14a5"
+  },
+  "langSha256": "39169f63df4aac8ede74a8abe0612dcf34eb09d0093ad39102ede05565e334ac",
+  "reviewer": {
+    "role": "coordinator",
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "coverage": {
+    "langIds": {
+      "first": "english.lang:17560",
+      "last": "english.lang:17636",
+      "count": 77
+    },
+    "nativeIds": []
+  },
+  "pairedLangValuesSha256": "9d305e356a02bb4387d31bb1481d609ee99c30b844e62bd0f057e9c39d5df348",
+  "contextReviewed": [
+    "Reviewed the repeated Fishing Village and USS Prometheus parents and all coastal salvage states through Cliff-side Path.",
+    "Checked exact removal markers and the distinction between salvaged, possible and unidentified equipment."
+  ],
+  "crossReferences": [
+    "Exact Fishing Village text in packet 119 and Prometheus descriptions in packet 123."
+  ],
+  "findings": [
+    {
+      "id": "english.lang:17573",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-coast][outpost]Fishermen_Village/Components/OutpostSlotComponentTemplate166/Description",
+      "reason": "Match the source's collective agency in the parallel Fishing Village text.",
+      "baseline": "Nhờ dụng cụ khoan băng đã được sửa, người của chúng ta đang đánh cá ở đây.",
+      "proposedFullTarget": "Nhờ dụng cụ khoan băng mà chúng ta đã sửa, người của chúng ta đang đánh cá ở đây."
+    },
+    {
+      "id": "english.lang:17576",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-coast][outpost]Icebound_Dreadnought/Components/ExpeditionSiteComponentTemplate848/Description",
+      "reason": "Match the exact Prometheus wreck text in the other site.",
+      "baseline": "Hầu hết máy móc trên USS Prometheus đã bị tháo dỡ và mang đi. Chiếc búa hơi nước khổng lồ dùng để phá những lớp băng dày nhất nằm hỏng bên mũi tàu.",
+      "proposedFullTarget": "Hầu hết máy móc trên USS Prometheus đã bị tháo dỡ và mang đi. Chiếc búa hơi nước khổng lồ dùng để phá những lớp băng dày nhất đã hỏng, nằm bên mũi tàu."
+    },
+    {
+      "id": "english.lang:17579",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-coast][outpost]Icebound_Dreadnought/Components/ExpeditionSiteComponentTemplate848/Explored description",
+      "reason": "Match the named resource in the other outpost state.",
+      "baseline": "Xác chiếc Dreadnought hùng mạnh USS Prometheus vẫn còn nhiều thép dùng được. Chúng ta có thể lập tiền đồn ở đây.",
+      "proposedFullTarget": "Xác chiếc Dreadnought hùng mạnh USS Prometheus vẫn còn nhiều Thép dùng được. Chúng ta có thể lập tiền đồn ở đây."
+    },
+    {
+      "id": "english.lang:17615",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-coast]resources03/Components/ExpeditionSiteComponentTemplate084/Unvisited description",
+      "reason": "The size of the boulders contributes to the terrain description.",
+      "baseline": "Bờ biển lổn nhổn đá tảng, tạo thành một mê cung lối đi kín gió.",
+      "proposedFullTarget": "Bờ biển lổn nhổn những tảng đá khổng lồ, tạo thành một mê cung lối đi kín gió."
+    },
+    {
+      "id": "english.lang:17629",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-coast]resources05/Components/ExpeditionSiteComponentTemplate779/Depleted description",
+      "reason": "Make the accident apply to the sled, without claiming the scouting team itself crashed.",
+      "baseline": "Lối men vách đá nơi chúng ta tìm thấy chiếc xe trượt của đội trinh sát bị nạn.",
+      "proposedFullTarget": "Lối men vách đá nơi chúng ta tìm thấy chiếc xe trượt bị nạn của đội trinh sát."
+    },
+    {
+      "id": "english.lang:17631",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-coast]resources05/Components/ExpeditionSiteComponentTemplate779/Description",
+      "reason": "The source describes the body's condition without establishing what crushed it.",
+      "baseline": "Chúng ta leo theo lối men vách đá và tìm thấy một chiếc xe trượt vỡ nát. Hẳn nó đã rơi từ đỉnh vách xuống. Bên dưới là một thi thể đông cứng bị đè nát.",
+      "proposedFullTarget": "Chúng ta leo theo lối men vách đá và tìm thấy một chiếc xe trượt vỡ nát. Hẳn nó đã rơi từ đỉnh vách xuống. Bên dưới là một thi thể đông cứng, dập nát."
+    }
+  ]
+}
