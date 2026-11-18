@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "status": "Coordinator semantic reading completed for this packet. Findings pending the correction cycle.",
+  "baseline": {
+    "path": "localization/locales/vi/audit/baseline-20261118.json",
+    "sha256": "8e3e3e2b1772dd7f2b34ece791a678fd34e841d2548149217ce598808dfd14a5"
+  },
+  "langSha256": "39169f63df4aac8ede74a8abe0612dcf34eb09d0093ad39102ede05565e334ac",
+  "reviewer": {
+    "role": "coordinator",
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "coverage": {
+    "langIds": {
+      "first": "english.lang:23254",
+      "last": "english.lang:23474",
+      "count": 221
+    },
+    "nativeIds": []
+  },
+  "pairedLangValuesSha256": "ca60907f58e068bb786f6352cddef9cefcda360d1dcf5bed5de83bd2f17e81b1",
+  "contextReviewed": [
+    "Read all Tooltips, Trackers, WorldMapSelectionPanel and Upgrades groups. Preserve source state even in legacy descriptions and mismatched keys. Compare duration, temperature and workforce phrasing with the earlier canonical labels.",
+    "Check both branches of camp versus outpost interactions and their renumbered placeholders, including the TLA-only total resource and timer branch. Keep transport and scout actions distinct. Retain line-end spaces in temperature headers and the working-day text. Actual tooltip layout, truncation and in-game behaviour remain unverified."
+  ],
+  "crossReferences": [
+    "23289 stored easy line remains easy under the hard key",
+    "23320/23340 readiness and presence",
+    "22631/23373 established Cây công nghệ",
+    "23384–23392 shift durations, temperature assembly and whitespace",
+    "23413/23414 sick absence variants",
+    "23421/23436/23440/23443/23462 camp and outpost alternatives",
+    "23469/23470 legacy Steam Core manufacture remains manufacture despite source typo"
+  ],
+  "findings": [
+    {
+      "id": "english.lang:23258",
+      "key": "UI/Tooltips/Buildings/HeatZoneRequired",
+      "reason": "Use the established heat-zone label convention from the heating panels.",
+      "baseline": "Cần nằm trong vùng nhiệt",
+      "proposedFullTarget": "Cần nằm trong Vùng nhiệt"
+    },
+    {
+      "id": "english.lang:23320",
+      "key": "UI/Tooltips/Expedition/AutomaticExpedition",
+      "reason": "Keep the presence requirement without inventing a formal rally point.",
+      "baseline": "Thợ săn sẽ thu gom vật tư và lên đường\nkhi tất cả đã tới điểm tập kết và sẵn sàng",
+      "proposedFullTarget": "Thợ săn sẽ thu gom vật tư và lên đường\nkhi tất cả đã có mặt và sẵn sàng"
+    },
+    {
+      "id": "english.lang:23338",
+      "key": "UI/Tooltips/Expedition/MaxScoutCountReached",
+      "reason": "The expedition device limits scout teams, not the number of people in one team; match the analogous limit labels.",
+      "baseline": "Đã đạt số Trinh sát tối đa",
+      "proposedFullTarget": "Đã đạt số đội Trinh sát tối đa"
+    },
+    {
+      "id": "english.lang:23379",
+      "key": "UI/Tooltips/Needs/Rest",
+      "reason": "Describe worse fatigue by degree, not as illness.",
+      "baseline": "Người mệt hoặc trong tình trạng nặng hơn đi chậm hơn. Người kiệt sức còn làm việc kém hiệu quả.",
+      "proposedFullTarget": "Người mệt hoặc đã kiệt sức đi chậm hơn. Người kiệt sức còn làm việc kém hiệu quả."
+    },
+    {
+      "id": "english.lang:23416",
+      "key": "UI/WorldMapSelectionPanel/Expedition/RemainingSupplies",
+      "reason": "The quantity tracks supplies carried by the unit, not the act of resupplying it.",
+      "baseline": "Tiếp tế: {RemainingSupplies} (trong tổng số {MaxSupplies})",
+      "proposedFullTarget": "Vật tư: {RemainingSupplies} (trong tổng số {MaxSupplies})"
+    },
+    {
+      "id": "english.lang:23459",
+      "key": "UI/WorldMapSelectionPanel/ExpeditionSite/Technologies",
+      "reason": "The node offers technology here. It is not an obligatory pickup.",
+      "baseline": "Có một công nghệ cần thu hồi tại đây",
+      "proposedFullTarget": "Có thể thu được một công nghệ tại đây"
+    },
+    {
+      "id": "english.lang:23460",
+      "key": "UI/WorldMapSelectionPanel/ExpeditionSite/TechnologiesExpedition",
+      "reason": "Use the same acquisition verb as the companion availability label, without suggesting it was previously owned.",
+      "baseline": "Ra lệnh cho Trinh sát thu hồi công nghệ.",
+      "proposedFullTarget": "Ra lệnh cho Trinh sát thu thập công nghệ."
+    }
+  ]
+}
