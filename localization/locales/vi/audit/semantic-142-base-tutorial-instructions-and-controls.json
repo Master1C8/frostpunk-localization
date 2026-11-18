@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "status": "Coordinator semantic reading completed for this packet. Findings pending the correction cycle.",
+  "baseline": {
+    "path": "localization/locales/vi/audit/baseline-20261118.json",
+    "sha256": "8e3e3e2b1772dd7f2b34ece791a678fd34e841d2548149217ce598808dfd14a5"
+  },
+  "langSha256": "39169f63df4aac8ede74a8abe0612dcf34eb09d0093ad39102ede05565e334ac",
+  "reviewer": {
+    "role": "coordinator",
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "coverage": {
+    "langIds": {
+      "first": "english.lang:19156",
+      "last": "english.lang:19201",
+      "count": 46
+    },
+    "nativeIds": []
+  },
+  "pairedLangValuesSha256": "5f33c1709e4bd41cfe073b386f08dbced6bb0567844b8cd530b3b8af4b01217f",
+  "contextReviewed": [
+    "Reviewed all tutorial text through the final legacy marker, with particular attention to mechanical thresholds, the condition of the sick, keyboard instructions and dispatch actions.",
+    "Checked protected highlighting, in-game time and quantity values, branch distinctions, and each original line ending and marker."
+  ],
+  "crossReferences": [
+    "Repair, construction, resource and scouting terms in the previous tutorial and site packets."
+  ],
+  "findings": [
+    {
+      "id": "english.lang:19157",
+      "key": "Messages/Tutorial/11Abilities",
+      "reason": "Keep the cost general. The source does not restrict all ability costs to resources.",
+      "baseline": "Bạn vừa mở khóa một kỹ năng mới của công trình nhờ ký ban hành luật. Kỹ năng của công trình có thể tác động đến xã hội theo nhiều cách. Mỗi kỹ năng cần thời gian hồi, và nhiều kỹ năng còn tốn tài nguyên. Xem chi tiết trong bảng thông tin công trình.",
+      "proposedFullTarget": "Bạn vừa mở khóa một kỹ năng mới của công trình nhờ ký ban hành luật. Kỹ năng của công trình có thể tác động đến xã hội theo nhiều cách. Mỗi kỹ năng cần thời gian hồi, và nhiều kỹ năng còn có chi phí. Xem chi tiết trong bảng thông tin công trình."
+    },
+    {
+      "id": "english.lang:19161",
+      "key": "Messages/Tutorial/14FirstSick",
+      "reason": "Retain both the possibility of grave illness and the separate possibility of death.",
+      "baseline": "Nhà ở hoặc nơi làm việc lạnh khiến người dân mắc bệnh. Nếu không được chăm sóc đúng cách, họ có thể bệnh nặng rồi tử vong. Người bệnh có thể được điều trị tại |#color=FFD000|Trạm y tế|#defaultcolor|, nhưng người bệnh nặng cần đến |#color=FFD000|Bệnh viện|#defaultcolor| để điều trị. Khi chưa xây được Bệnh viện, bạn có thể cứu họ bằng cách ký một trong hai luật:\nLuật |#color=FFD000|Điều trị triệt để|#defaultcolor| cho phép chữa người bệnh nặng tại Trạm y tế, nhưng một số người sẽ phải cắt cụt chi.\nLuật |#color=FFD000|Duy trì sự sống|#defaultcolor| cho phép giữ người bệnh nặng sống vô thời hạn tại Trạm y tế hoặc Nhà chăm sóc mà không điều trị bệnh.",
+      "proposedFullTarget": "Nhà ở hoặc nơi làm việc lạnh khiến người dân mắc bệnh. Nếu không được chăm sóc đúng cách, họ có thể trở bệnh nặng, thậm chí tử vong. Người bệnh có thể được điều trị tại |#color=FFD000|Trạm y tế|#defaultcolor|, nhưng người bệnh nặng cần đến |#color=FFD000|Bệnh viện|#defaultcolor| để điều trị. Khi chưa xây được Bệnh viện, bạn có thể cứu họ bằng cách ký một trong hai luật:\nLuật |#color=FFD000|Điều trị triệt để|#defaultcolor| cho phép chữa người bệnh nặng tại Trạm y tế, nhưng một số người sẽ phải cắt cụt chi.\nLuật |#color=FFD000|Duy trì sự sống|#defaultcolor| cho phép giữ người bệnh nặng sống vô thời hạn tại Trạm y tế hoặc Nhà chăm sóc mà không điều trị bệnh."
+    },
+    {
+      "id": "english.lang:19164",
+      "key": "Messages/Tutorial/17HeatzoneRequirement",
+      "reason": "Use the shared heat zone label in the generator range instruction.",
+      "baseline": "Nhiều công trình, chẳng hạn Nhà bếp hay Trạm y tế, chỉ hoạt động khi nhiệt độ bên trong từ mức |#color=FFD000|Se lạnh|#defaultcolor| trở lên. Hãy đặt chúng trong vùng sưởi quanh Lò phát nhiệt hoặc |#color=FFD000|Trạm hơi nước|#defaultcolor| để chúng có thể tiếp tục hoạt động khi trời lạnh hơn. Bạn cũng nên nghiên cứu và bật Máy sưởi.",
+      "proposedFullTarget": "Nhiều công trình, chẳng hạn Nhà bếp hay Trạm y tế, chỉ hoạt động khi nhiệt độ bên trong từ mức |#color=FFD000|Se lạnh|#defaultcolor| trở lên. Hãy đặt chúng trong Vùng nhiệt quanh Lò phát nhiệt hoặc |#color=FFD000|Trạm hơi nước|#defaultcolor| để chúng có thể tiếp tục hoạt động khi trời lạnh hơn. Bạn cũng nên nghiên cứu và bật Máy sưởi."
+    },
+    {
+      "id": "english.lang:19180",
+      "key": "Messages/Tutorial/4TemperatureOverlay",
+      "reason": "Use the shared heat zone concept in the temperature calculation.",
+      "baseline": "Nhiệt độ bên trong công trình phụ thuộc vào mức công suất Lò phát nhiệt (nếu công trình nằm trong vùng sưởi), khả năng cách nhiệt của công trình và điều kiện bên ngoài. Có sáu mức nhiệt độ:",
+      "proposedFullTarget": "Nhiệt độ bên trong công trình phụ thuộc vào mức công suất Lò phát nhiệt (nếu công trình nằm trong Vùng nhiệt), khả năng cách nhiệt của công trình và điều kiện bên ngoài. Có sáu mức nhiệt độ:"
+    },
+    {
+      "id": "english.lang:19181",
+      "key": "Messages/Tutorial/5Construction",
+      "reason": "The restriction is the person's current work state, not their employment status.",
+      "baseline": "Dùng mục Xây dựng ở cuối màn hình để ra lệnh xây hoặc tháo dỡ công trình và đường phố. Chỉ những người hiện không đi làm mới có thể tham gia xây dựng.",
+      "proposedFullTarget": "Dùng mục Xây dựng ở cuối màn hình để ra lệnh xây hoặc tháo dỡ công trình và đường phố. Chỉ những người đang không làm việc mới có thể tham gia xây dựng."
+    },
+    {
+      "id": "english.lang:19182",
+      "key": "Messages/Tutorial/5Construction2",
+      "reason": "Use the named Heat Zone twice and make its relationship to warmer buildings explicit.",
+      "baseline": "Công trình trong vùng sưởi ấm hơn, đem lại điều kiện sống và làm việc tốt hơn. Để tận dụng vùng sưởi, các công trình được bố trí theo lưới hướng tâm. Mọi công trình đều phải nối với Lò phát nhiệt bằng đường phố thì mới hoạt động.",
+      "proposedFullTarget": "Công trình nằm trong Vùng nhiệt sẽ ấm hơn, đem lại điều kiện sống và làm việc tốt hơn. Để tận dụng Vùng nhiệt, các công trình được bố trí theo lưới hướng tâm. Mọi công trình đều phải nối với Lò phát nhiệt bằng đường phố thì mới hoạt động."
+    },
+    {
+      "id": "english.lang:19189",
+      "key": "Messages/Tutorial/EndgameIntroduction",
+      "reason": "Preserve the storm causing both destruction and death, including the fate of parties caught outside.",
+      "baseline": "Đây là khởi đầu của hồi kết. Bão đang tới, và khi nó ập đến thành phố, bạn chỉ còn cách chờ cho bão qua.\nBão tiến về thành phố, hủy diệt mọi thứ trên đường đi, kể cả các Đội tiền đồn và Trinh sát còn mắc kẹt ở Miền băng giá. Bão mang theo |#color=FFD000|cái lạnh cực độ|#defaultcolor| khiến một số cơ sở ngừng hoạt động. Thành phố phải chuẩn bị kỹ mới có thể sống sót qua thiên tai này.",
+      "proposedFullTarget": "Đây là khởi đầu của hồi kết. Bão đang tới, và khi nó ập đến thành phố, bạn chỉ còn cách chờ cho bão qua.\nBão tiến về thành phố, tàn phá mọi thứ và giết chết mọi sinh vật trên đường đi, kể cả các Đội tiền đồn và Trinh sát còn mắc kẹt ở Miền băng giá. Bão mang theo |#color=FFD000|cái lạnh cực độ|#defaultcolor| khiến một số cơ sở ngừng hoạt động. Thành phố phải chuẩn bị kỹ mới có thể sống sót qua thiên tai này."
+    }
+  ]
+}
