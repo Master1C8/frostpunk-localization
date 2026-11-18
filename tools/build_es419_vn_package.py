@@ -11,12 +11,15 @@ from build_es419_vn_candidate import RU_DELIVERY, pinned
 from ru_vn_installer import sha as file_sha, state, verify_signature
 
 
-def appended_bytes(source, target):
+def appended_bytes(source, target, limit=-1):
     with source.open('rb') as original, target.open('rb') as installed:
         for chunk in iter(lambda:original.read(4*1024*1024), b''):
             if installed.read(len(chunk)) != chunk:
                 raise ValueError(f'Original archive prefix differs: {target.name}')
-        return installed.read()
+        appended = installed.read(limit)
+        if limit >= 0 and len(appended) != limit:
+            raise ValueError(f'Packaged archive append is short: {target.name}')
+        return appended
 
 
 def verified_payload(source, target, manifest):
@@ -25,7 +28,9 @@ def verified_payload(source, target, manifest):
         if 'mode' in rule:
             assert (target/relative).stat().st_mode & 0o777 == rule['mode']
         if 'append' in rule:
-            payload[rule['append']] = appended_bytes(source/rule['copySource'], target/relative)
+            picker = rule.get('appendPickerFont')
+            limit = picker['packagedTailBytes'] if picker else -1
+            payload[rule['append']] = appended_bytes(source/rule['copySource'], target/relative, limit)
         elif 'copySource' in rule:
             assert file_sha(source/rule['copySource']) == rule['target']
         else:

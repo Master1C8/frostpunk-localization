@@ -10,14 +10,18 @@ import subprocess
 import sys
 from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
+from PIL import ImageFont
+
 from build_es419_draft import ROOT, encode, load, sha
 from build_es419_vn_candidate import RUNTIME_ENGINE, RUNTIME_ORIGINAL, adapt_descriptor
 from build_es419_vn_package import verified_payload
+from build_th_bitmap_probe import build_bitmap
 from build_vi_probe import CONFIG, DESC, RESOURCE, TH, adapt_archive, common_updates, pinned, verify_bitmap
 from frostpunk_archive_overlay import append_overrides, records_from_bytes
-from frostpunk_assets import archive_records, names_from_str, parse_lang, read_payload
+from frostpunk_assets import RECORD, archive_records, names_from_str, parse_lang, read_payload
 from frostpunk_custom_locales import add_autonyms, check_locale, custom_project_config
 from frostpunk_language_pack import parse_pack
+from frostpunk_vi_picker_font import ATLAS_NAME, MISSING, STOCK_ATLAS_SHA256, extended_sections, stored_size, write_stored_atlas
 from ru_vn_installer import require_closed, sha as file_sha, state, verify_signature
 from sign_ru_native_candidate import verify_signer_changes
 from validate_source import validate_target
@@ -26,6 +30,8 @@ from validate_source import validate_target
 COMMON_DATA = RESOURCE + '/common.dat'
 INSTALLER = ROOT / 'tools/ru_vn_installer.py'
 CHECKPOINT = ROOT / 'localization/CHECKPOINT.json'
+PICKER_HELPER = ROOT / 'tools/frostpunk_vi_picker_font.py'
+PICKER_SUPPLEMENT = 'payload/vietnamese-picker.binfont'
 
 
 def ref(path):
@@ -83,20 +89,52 @@ def verify_localizations(stock, archive, english, translated, locales, registry,
                 assert sha(data) == preserved[locale['filename']]
 
 
-def verify_common(resources, previous, project, bitmaps):
+def picker_overlay(resources, stock_resources, stock_font, index, strings, tail):
+    pinned(stock_font)
+    face = ImageFont.truetype(str(ROOT / stock_font['path']), 31)
+    face.set_variation_by_axes([500 if axis['name'] == b'Weight' else axis['default']
+                               for axis in face.get_variation_axes()])
+    supplement = build_bitmap(face, {'e', MISSING})
+    verify_bitmap(supplement, {'e', MISSING})
+    original, = (row for row in archive_records(stock_resources, 'common') if row['name'] == ATLAS_NAME)
+    assert original['compressionFlag'] == 1
+    source_offset, source_packed = original['offset'], original['compressedBytes']
+    sections = extended_sections(stock_resources / 'common.dat', source_offset, source_packed, supplement)
+    identities = list(names_from_str(strings).values())
+    record = 11 + identities.index(ATLAS_NAME) * RECORD.size
+    assert RECORD.unpack_from(index, record)[1:] == (
+        source_packed, original['uncompressedBytes'], source_offset, 1)
+    patched = bytearray(index)
+    append_offset = (resources / 'common.dat').stat().st_size + len(tail)
+    struct.pack_into('<QQQ', patched, record + 4, stored_size(sections), sum(map(len, sections)), append_offset)
+    recipe = {'sourceOffset': source_offset, 'sourcePackedBytes': source_packed,
+              'supplement': PICKER_SUPPLEMENT}
+    return bytes(patched), recipe, sections, supplement
+
+
+def verify_common(resources, previous, project, bitmaps, picker_sections):
     rows = archive_records(resources, 'common')
     names = names_from_str((resources / 'common.str').read_bytes())
     by_name = {row['name']: row for row in rows}
     assert [row['name'] for row in rows] == list(names.values()) and list(names) == sorted(names)
     assert by_name.keys() == {row['name'] for row in previous} | bitmaps.keys()
     for row in previous:
-        if row['name'] != 'project.configbin':
+        if row['name'] not in {'project.configbin', ATLAS_NAME}:
             current = by_name[row['name']]
             assert all(current[key] == value for key, value in row.items() if key != 'ordinal')
     with (resources / 'common.dat').open('rb') as stream:
         assert read_payload(stream, by_name['project.configbin']) == project
         for name, data in bitmaps.items():
             assert read_payload(stream, by_name[name]) == data
+        expected = by_name[ATLAS_NAME]
+        assert expected['compressedBytes'] == stored_size(picker_sections)
+        assert expected['uncompressedBytes'] == sum(map(len, picker_sections))
+        raw = memoryview(read_payload(stream, expected))
+        offset = 0
+        for section in picker_sections:
+            assert raw[offset:offset + len(section)] == section
+            offset += len(section)
+        assert offset == len(raw)
 
 
 def accepted_editorial_evidence(editorial, target, native, fonts, closure_ref, closure):
@@ -313,6 +351,8 @@ def main():
     with (resources / 'common.dat').open('rb') as stream:
         row, = (item for item in common if item['name'] == 'project.configbin')
         assert read_payload(stream, row) == custom_project_config(stock_project, previous)
+    index, picker, picker_sections, supplement = picker_overlay(
+        resources, source_resources, config['font'], index, strings, tail)
 
     replacements = {RESOURCE + '/' + name: data for name, data in archive.items()}
     replacements.update({DESC: descriptor, RESOURCE + '/common.idx': index, RESOURCE + '/common.str': strings})
@@ -332,6 +372,11 @@ def main():
         'basePackage': config['basePackage'], 'target': target_ref, 'native': native_ref,
         'fonts': font_ref, 'closure': closure_ref, 'replacements': {key: sha(data) for key, data in replacements.items()},
         'commonTailSha256': sha(tail), 'signerProof': signer,
+        'languagePickerAtlas': {
+            'resource': ATLAS_NAME, 'stockAtlasSha256': STOCK_ATLAS_SHA256,
+            'supplementSha256': sha(supplement), 'glyph': 'U+1EBF',
+            'generatedArchiveBytes': stored_size(picker_sections),
+        },
     }
     output.mkdir()
     plan_path = output / 'binding-plan.json'
@@ -343,13 +388,17 @@ def main():
         (app / path).write_bytes(data)
     with (app / COMMON_DATA).open('ab') as stream:
         stream.write(tail)
-    verify_common(app / RESOURCE, common, project, bitmaps)
+        write_stored_atlas(stream, picker_sections)
+    verify_common(app / RESOURCE, common, project, bitmaps, picker_sections)
     subprocess.run(['/usr/bin/codesign', '--force', '--sign', '-', '--timestamp=none', str(app)], check=True)
     for name in (*replacements, COMMON_DATA, 'Contents/MacOS/Frostpunk', 'Contents/_CodeSignature/CodeResources'):
         manifest['files'][name]['target'] = file_sha(app / name)
     assert state(source, manifest) == 'original' and state(app, manifest) == 'installed'
     verify_signature(app)
+    packaged_tail = (resources / 'common.dat').stat().st_size - (source_resources / 'common.dat').stat().st_size + len(tail)
+    manifest['files'][COMMON_DATA]['appendPickerFont'] = {**picker, 'packagedTailBytes': packaged_tail}
     payload = verified_payload(source, app, manifest)
+    payload.update({PICKER_SUPPLEMENT: supplement, PICKER_HELPER.name: PICKER_HELPER.read_bytes()})
     manifest['payloadHashes'] = {name: sha(data) for name, data in payload.items()}
     suffix = '' if args.final else '-review-candidate'
     package = output / f'frostpunk-vi-vn-1.6.1{suffix}.zip'
@@ -363,7 +412,7 @@ def main():
         assert file_sha(clone / RUNTIME_ORIGINAL) == sha(original)
         assert file_sha(clone / RUNTIME_ENGINE) == sha(engine)
         assert (clone / DESC).read_bytes() == descriptor
-        verify_common(clone / RESOURCE, common, project, bitmaps)
+        verify_common(clone / RESOURCE, common, project, bitmaps, picker_sections)
         verify_localizations(source_resources, resources_archive(clone / RESOURCE), english,
                              translated, locales, registry, preserved)
 

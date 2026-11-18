@@ -107,6 +107,16 @@ def apply(app,package,manifest,replace=os.replace):
                 copy(path_in(app,rule['copySource']),target)
                 if 'append' in rule:
                     with target.open('ab') as out,(package/rule['append']).open('rb') as part:shutil.copyfileobj(part,out)
+                if 'appendPickerFont' in rule:
+                    from frostpunk_vi_picker_font import extended_sections, write_stored_atlas
+
+                    picker = rule['appendPickerFont']
+                    supplement = (package / picker['supplement']).read_bytes()
+                    sections = extended_sections(path_in(app, rule['copySource']),
+                                                 picker['sourceOffset'], picker['sourcePackedBytes'], supplement)
+                    with target.open('ab') as out:
+                        write_stored_atlas(out, sections)
+                    del sections
             else:copy(package/rule['payload'],target)
             if 'mode' in rule:target.chmod(rule['mode'])
             if value(target,rule)!=rule['target']:raise ValueError('Staged file differs: '+relative)
