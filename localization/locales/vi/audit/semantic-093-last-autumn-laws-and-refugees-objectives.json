@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "status": "Coordinator semantic reading completed for this packet. Findings pending the correction cycle.",
+  "baseline": {
+    "path": "localization/locales/vi/audit/baseline-20261118.json",
+    "sha256": "8e3e3e2b1772dd7f2b34ece791a678fd34e841d2548149217ce598808dfd14a5"
+  },
+  "langSha256": "39169f63df4aac8ede74a8abe0612dcf34eb09d0093ad39102ede05565e334ac",
+  "reviewer": {
+    "role": "coordinator",
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "coverage": {
+    "langIds": {
+      "first": "english.lang:14057",
+      "last": "english.lang:14161",
+      "count": 105
+    },
+    "nativeIds": []
+  },
+  "pairedLangValuesSha256": "221ee6a01a460bcc79e8d2f5194d99917a000e0e3c39ee6f88c19c329636592a",
+  "contextReviewed": [
+    "Read all remaining Last Autumn law and facility objectives, then the full Refugees scenario objectives through city defence.",
+    "Checked every count, workload class, survivor location, faction and strict social threshold. Preserved differences between passing a law, constructing a facility and operating it."
+  ],
+  "crossReferences": [
+    "Exact Security Outposts law heading at english.lang:14874. The singular law wording at english.lang:11988 through english.lang:11991 belongs in terminology closure.",
+    "Trail Bend, White Pass and Black Spire display groups at english.lang:16806, english.lang:16824 and english.lang:16743 match all three rescue objectives.",
+    "Engineers’ Lodgings and Council Square display names at english.lang:15710 and english.lang:15670."
+  ],
+  "findings": [
+    {
+      "id": "english.lang:14100",
+      "key": "Generated/QuestsConfig/Quests/Scenario Builders/Entries/[Sociotech Related] Engineers' Lodgings/Objectives/AssignAgentsQuestObjective118/Text",
+      "reason": "Use the named Kỹ sư class for the assignment condition while preserving the building's own name.",
+      "baseline": "Xây Khu ở kỹ sư cho mọi kỹ sư",
+      "proposedFullTarget": "Xây Khu ở kỹ sư cho mọi Kỹ sư"
+    },
+    {
+      "id": "english.lang:14141",
+      "key": "Generated/QuestsConfig/Quests/Scenarios/Entries/[Refugees] 003 FACE THE LORDS/Objectives/CustomQuestObjective364/Text",
+      "reason": "The objective identifies the arriving parties neutrally without implying an unruly mass movement.",
+      "baseline": "Giải quyết tình hình khi các nhóm thuộc Giới quý tộc kéo đến",
+      "proposedFullTarget": "Giải quyết tình hình khi các nhóm người thuộc Giới quý tộc đến"
+    },
+    {
+      "id": "english.lang:14145",
+      "key": "Generated/QuestsConfig/Quests/Scenarios/Entries/[Refugees] 003a FEED THE LORDS - all/Objectives/SatisfyCitizenNeedQuestObjective236/Text",
+      "reason": "Keep the universal feeding requirement in natural Vietnamese.",
+      "baseline": "Cho tất cả những người đang đói ăn",
+      "proposedFullTarget": "Cho mọi người đang đói được ăn"
+    },
+    {
+      "id": "english.lang:14151",
+      "key": "Generated/QuestsConfig/Quests/Scenarios/Entries/[Refugees] 003b HEAL THE LORDS - all/Objectives/ReachStatisticLevelForAgentsQuestObjective352/Text",
+      "reason": "The source calls for recovery, beyond providing treatment.",
+      "baseline": "Chữa trị cho người bệnh",
+      "proposedFullTarget": "Chữa khỏi cho người bệnh"
+    }
+  ]
+}
