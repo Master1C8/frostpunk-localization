@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "status": "Coordinator semantic reading completed for this packet. Findings pending the correction cycle.",
+  "baseline": {
+    "path": "localization/locales/vi/audit/baseline-20261118.json",
+    "sha256": "8e3e3e2b1772dd7f2b34ece791a678fd34e841d2548149217ce598808dfd14a5"
+  },
+  "langSha256": "39169f63df4aac8ede74a8abe0612dcf34eb09d0093ad39102ede05565e334ac",
+  "reviewer": {
+    "role": "coordinator",
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "coverage": {
+    "langIds": {
+      "first": "english.lang:17974",
+      "last": "english.lang:18089",
+      "count": 116
+    },
+    "nativeIds": []
+  },
+  "pairedLangValuesSha256": "6a8cf281bf116a03185800b4c50e56056c6bdad11c096926dea02ad7b2dbf7b8",
+  "contextReviewed": [
+    "Reviewed all repeated forest and mine states, then complete wreck, shelter, convoy, crate, automaton and supply sites through the second depot.",
+    "Checked salvage and outpost information against the earlier exact English matches. Distinguished hypotheses about wrecks from observed contents and preserved source padding."
+  ],
+  "crossReferences": [
+    "Frozen Forest wording in packet 119.",
+    "Automated Coal Mine and reopening text in packet 122.",
+    "Forager waypoint distinction in the earlier world-map audit."
+  ],
+  "findings": [
+    {
+      "id": "english.lang:17978",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-plain][outpost]Frozen_Forest/Components/ExpeditionSiteComponentTemplate256/Description",
+      "reason": "Match the exact Forest description and resource name.",
+      "baseline": "Khu rừng này lạ ở chỗ hầu như không có tuyết. Chúng ta có thể cử một Đội tiền đồn đến đây để bắt đầu đốn và chế biến cây lấy gỗ.",
+      "proposedFullTarget": "Khu rừng này lạ ở chỗ hầu như không có tuyết. Chúng ta có thể cử một Đội tiền đồn đến đây để bắt đầu đốn và chế biến cây lấy Gỗ."
+    },
+    {
+      "id": "english.lang:17981",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-plain][outpost]Frozen_Forest/Components/ExpeditionSiteComponentTemplate256/Explored description",
+      "reason": "Match the exact Forest outpost wording.",
+      "baseline": "Nếu cử một Đội tiền đồn đến đây, họ có thể dựng Xưởng cưa. Cây cối dồi dào sẽ là nguồn gỗ lâu dài cho chúng ta.",
+      "proposedFullTarget": "Nếu cử một Đội tiền đồn đến đây, họ có thể dựng Xưởng cưa. Cây cối dồi dào sẽ là nguồn Gỗ lâu dài cho chúng ta."
+    },
+    {
+      "id": "english.lang:17987",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-plain][outpost]Frozen_Forest/Components/OutpostSlotComponentTemplate824/Description",
+      "reason": "Match the shipment of the named resource.",
+      "baseline": "Người của chúng ta đốn cây và chuyển gỗ về thành phố.",
+      "proposedFullTarget": "Người của chúng ta đốn cây và chuyển Gỗ về thành phố."
+    },
+    {
+      "id": "english.lang:17993",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-plain][outpost]outpost_coal/Components/ExpeditionSiteComponentTemplate931/Description",
+      "reason": "The feature is automated while mining is stopped, as in the other parent.",
+      "baseline": "Mỏ than này vận hành tự động. Động cơ vẫn còn áp suất, nhưng việc khai thác đã dừng. Tuyết xung quanh không có dấu chân, và cả nơi này chìm trong im lặng rợn người.",
+      "proposedFullTarget": "Mỏ than này được tự động hóa. Động cơ vẫn còn áp suất, nhưng việc khai thác đã dừng. Tuyết xung quanh không có dấu chân, và cả nơi này chìm trong im lặng rợn người."
+    },
+    {
+      "id": "english.lang:18002",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-plain][outpost]outpost_coal/Components/OutpostSlotComponentTemplate124/Description",
+      "reason": "Match the exact source and previously checked reopening chronology.",
+      "baseline": "Người của chúng ta đang vận hành Mỏ than. Đội trinh sát phát hiện mỏ đã bị thợ mỏ bỏ lại, rồi chúng ta mở lại mỏ.",
+      "proposedFullTarget": "Người của chúng ta đang vận hành Mỏ than tại đây. Chúng ta đã mở lại mỏ sau khi đội trinh sát phát hiện nơi này đã bị thợ mỏ bỏ lại."
+    },
+    {
+      "id": "english.lang:18010",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-plain][steamcore]site02/Components/ExpeditionSiteComponentTemplate559/Depleted description",
+      "reason": "A waypoint is a navigation reference. The shelter already provides the separate place to stop.",
+      "baseline": "Một tiền đồn nghiên cứu cũ, giờ dùng làm nơi trú và điểm dừng cho đội trinh sát.",
+      "proposedFullTarget": "Một tiền đồn nghiên cứu cũ, giờ dùng làm nơi trú và điểm mốc cho đội trinh sát."
+    },
+    {
+      "id": "english.lang:18034",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-plain][steamcore]site06/Components/ExpeditionSiteComponentTemplate132/Depleted description",
+      "reason": "Make the human referent explicit in the massacre description and keep the final space.",
+      "baseline": "Nơi một đoàn xe chở Lõi hơi nước bị lũ gấu Bắc Cực đói ăn tàn sát ",
+      "proposedFullTarget": "Nơi những người trong đoàn xe chở Lõi hơi nước bị lũ gấu Bắc Cực đói ăn tàn sát "
+    },
+    {
+      "id": "english.lang:18052",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-plain][steamcore]site09/Components/ExpeditionSiteComponentTemplate255/Depleted description",
+      "reason": "Use the established named machine label in the corresponding site state.",
+      "baseline": "Bộ khung của một người máy. Chúng ta đã tháo hết các bộ phận còn tốt.",
+      "proposedFullTarget": "Bộ khung của một Người máy. Chúng ta đã tháo hết các bộ phận còn tốt."
+    },
+    {
+      "id": "english.lang:18054",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-plain][steamcore]site09/Components/ExpeditionSiteComponentTemplate255/Description",
+      "reason": "Use the established named machine label in the corresponding site state.",
+      "baseline": "Có vẻ người máy đã gặp sự cố nghiêm trọng. Ít nhất có thể chúng ta vẫn thu hồi được thứ gì đó.",
+      "proposedFullTarget": "Có vẻ Người máy đã gặp sự cố nghiêm trọng. Ít nhất có thể chúng ta vẫn thu hồi được thứ gì đó."
+    },
+    {
+      "id": "english.lang:18056",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-plain][steamcore]site09/Components/ExpeditionSiteComponentTemplate255/Unvisited description",
+      "reason": "Use the established named machine label in the corresponding site state.",
+      "baseline": "Thật khó tin, giữa nền tuyết trắng có một người máy đứng bất động.",
+      "proposedFullTarget": "Thật khó tin, giữa nền tuyết trắng có một Người máy đứng bất động."
+    }
+  ]
+}
