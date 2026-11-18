@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "status": "Coordinator semantic reading completed for this packet. Findings pending the correction cycle.",
+  "baseline": {
+    "path": "localization/locales/vi/audit/baseline-20261118.json",
+    "sha256": "8e3e3e2b1772dd7f2b34ece791a678fd34e841d2548149217ce598808dfd14a5"
+  },
+  "langSha256": "39169f63df4aac8ede74a8abe0612dcf34eb09d0093ad39102ede05565e334ac",
+  "reviewer": {
+    "role": "coordinator",
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "coverage": {
+    "langIds": {
+      "first": "english.lang:17178",
+      "last": "english.lang:17267",
+      "count": 90
+    },
+    "nativeIds": []
+  },
+  "pairedLangValuesSha256": "f047614cd380667913cacad4716f1ae3308871f84eb545fe695620938d45ff4e",
+  "contextReviewed": [
+    "Read complete sites from Jagged Rocks through Fortified Hut. Compared the approaches, explored descriptions and aftermaths of camps and storm shelters.",
+    "Verified Snow Burrows and Deep Hollow against the exact rescue objective names and preserved distinctions between confirmed deaths, unknown fates and possible survivors."
+  ],
+  "crossReferences": [
+    "The related survivor destinations at english.lang:13764 through english.lang:13769.",
+    "Nansen’s Storm Watch is the same named structure as in packet 115."
+  ],
+  "findings": [
+    {
+      "id": "english.lang:17218",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Story/Site_055_B2/Components/ExpeditionSiteComponentTemplate377/Description",
+      "reason": "Retain the observed amount of blood without asserting that a literal bucket was present or spilled.",
+      "baseline": "Xe trong đoàn bị hư hại do những cú đập mạnh. Tuyết bị giẫm nát và loang lổ máu, trông như cả xô máu đã đổ ra.",
+      "proposedFullTarget": "Xe trong đoàn bị hư hại do những cú đập mạnh. Tuyết bị giẫm nát và loang lổ máu, trông như có đến hàng xô máu."
+    },
+    {
+      "id": "english.lang:17236",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Story/Site_057_C0/Components/ExpeditionSiteComponentTemplate990/Description",
+      "reason": "Describe the abrupt terrain slope without asserting a collapse event.",
+      "baseline": "Địa hình đột ngột sụt xuống thành một hố sâu. Dưới đáy đầy đá có người bị thương và thi thể.",
+      "proposedFullTarget": "Địa hình ở đây đổ dốc đột ngột xuống một hố sâu. Dưới đáy đầy đá có người bị thương và thi thể."
+    },
+    {
+      "id": "english.lang:17263",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Story/Site_060_C3/Components/ExpeditionSiteComponentTemplate028/Description",
+      "reason": "Keep the hypothetical animal crossing without an unsupported claim of its recency.",
+      "baseline": "Hàng rào quanh căn nhà vùng Bắc Cực đã bị phá nát, như thể một bầy thú hoang vừa lao qua.",
+      "proposedFullTarget": "Hàng rào quanh căn nhà vùng Bắc Cực đã bị phá nát, như thể một bầy thú hoang đã lao qua."
+    }
+  ]
+}
