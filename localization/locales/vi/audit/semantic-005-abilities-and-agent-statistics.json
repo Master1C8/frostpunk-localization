@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "status": "Coordinator semantic reading completed for this packet. Findings pending the correction cycle.",
+  "baseline": {
+    "path": "localization/locales/vi/audit/baseline-20261118.json",
+    "sha256": "8e3e3e2b1772dd7f2b34ece791a678fd34e841d2548149217ce598808dfd14a5"
+  },
+  "langSha256": "39169f63df4aac8ede74a8abe0612dcf34eb09d0093ad39102ede05565e334ac",
+  "reviewer": {
+    "role": "coordinator",
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "coverage": {
+    "langIds": {
+      "first": "english.lang:722",
+      "last": "english.lang:1033",
+      "count": 312
+    },
+    "nativeIds": []
+  },
+  "pairedLangValuesSha256": "c5b3936e7cd66016457b89838bfd5dfcebe5ddacda4936408ee9e41191c982e7",
+  "contextReviewed": [
+    "Read complete AbilitiesConfig and AgentStatisticsConfig families. Checked scenario, toggle and tier alternatives side by side for scope, costs, time, direction of effects and labels.",
+    "Compared named ability and change reasons with matching gameplay labels and the corresponding Book of Laws references. Preserve source outliers such as Safe shift and Temporary safety measures, whose stored effects describe 24-hour work."
+  ],
+  "crossPacketChecks": [
+    {
+      "ids": [
+        "english.lang:788",
+        "english.lang:790",
+        "english.lang:944",
+        "english.lang:1012",
+        "english.lang:12213",
+        "english.lang:15034"
+      ],
+      "decision": "Retain the ability name Giảng đạo used in both ability labels and both authored agents' statistics. Recheck exact name reuse in the message and Book of Laws during their semantic packets."
+    },
+    {
+      "ids": [
+        "english.lang:902",
+        "english.lang:972",
+        "english.lang:11894",
+        "english.lang:14672"
+      ],
+      "decision": "Use Phát biểu khích lệ for the same named action in the Book of Laws and notification. Recheck those fields in their complete parents."
+    }
+  ],
+  "findings": [
+    {
+      "id": "english.lang:783",
+      "key": "Generated/AbilitiesConfig/Abilities/Roundup_Discontent/Description",
+      "reason": "The source names people accused in broad moral or civic terms. Avoid narrowing it to a legal finding of guilt and match the Roundup summary.",
+      "baseline": "Lính canh nhà tù sẽ truy bắt những người bị coi là có tội và tống họ vào tù. Họ sẽ nhắm vào những người bất mãn, những người bất đồng chính kiến và những kẻ gây rối khác. Tù nhân sẽ trở lại cộng đồng sau 4 ngày.\n|#color=4ac5e8|\nNhững người bị coi là có tội sẽ bị giam giữ\nBất mãn sẽ giảm",
+      "proposedFullTarget": "Lính gác nhà tù sẽ truy bắt những người vi phạm và tống họ vào tù. Họ sẽ nhắm vào những người bất mãn, những người bất đồng chính kiến và những kẻ gây rối khác. Tù nhân sẽ trở lại cộng đồng sau 4 ngày.\n|#color=4ac5e8|\nNhững người vi phạm sẽ bị giam giữ\nBất mãn sẽ giảm"
+    },
+    {
+      "id": "english.lang:785",
+      "key": "Generated/AbilitiesConfig/Abilities/Roundup_Londoners/Description",
+      "reason": "Align the repeated roundup action with 783 and retain the distinct Londoner scope in both the body and effect.",
+      "baseline": "Lính canh nhà tù sẽ truy bắt những người bị coi là có tội và tống họ vào tù. Họ sẽ nhắm vào Phe về London, những người bất đồng chính kiến và bất kỳ kẻ gây rối nào khác. Tù nhân sẽ trở lại cộng đồng sau 4 ngày.\n|#color=4ac5e8|\nPhe về London và những người khác bị coi là có tội sẽ bị giam giữ\nBất mãn sẽ giảm",
+      "proposedFullTarget": "Lính gác nhà tù sẽ truy bắt những người vi phạm và tống họ vào tù. Họ sẽ nhắm vào Phe về London, những người bất đồng chính kiến và bất kỳ kẻ gây rối nào khác. Tù nhân sẽ trở lại cộng đồng sau 4 ngày.\n|#color=4ac5e8|\nPhe về London và những người vi phạm khác sẽ bị giam giữ\nBất mãn sẽ giảm"
+    },
+    {
+      "id": "english.lang:897",
+      "key": "Generated/AbilitiesConfig/Abilities/[Builders] SuperchargeInstant1/Description",
+      "reason": "The ability adds an exact amount of progress immediately. The draft suggests increasing the speed of construction.",
+      "baseline": "Dùng 5 Bộ trao đổi hơi nước để đẩy nhanh ngay tiến độ xây Lò phát nhiệt thêm 10%.",
+      "proposedFullTarget": "Dùng 5 Bộ trao đổi hơi nước để tăng ngay tiến độ xây Lò phát nhiệt thêm 10%."
+    },
+    {
+      "id": "english.lang:899",
+      "key": "Generated/AbilitiesConfig/Abilities/[Builders] SuperchargeInstant2/Description",
+      "reason": "The second instant ability adds progress instead of increasing work speed, matching the 10% variant.",
+      "baseline": "Dùng 5 Bộ trao đổi hơi nước để đẩy nhanh ngay tiến độ xây Lò phát nhiệt thêm 20%.",
+      "proposedFullTarget": "Dùng 5 Bộ trao đổi hơi nước để tăng ngay tiến độ xây Lò phát nhiệt thêm 20%."
+    },
+    {
+      "id": "english.lang:907",
+      "key": "Generated/AbilitiesConfig/Abilities/[Reconquest] WoodenProps/Description",
+      "reason": "The Reconquest owner and linked technology identify the Warehouse as the Army Warehouse. Use the pinned label and support item name.",
+      "baseline": "Công nhân sẽ dùng các cột chống bằng gỗ để gia cố một phần Nhà kho, nhờ đó có thể làm việc nhanh và hiệu quả hơn.",
+      "proposedFullTarget": "Công nhân sẽ dùng Giá đỡ gỗ để gia cố một phần Kho quân đội, nhờ đó có thể làm việc nhanh và hiệu quả hơn."
+    },
+    {
+      "id": "english.lang:908",
+      "key": "Generated/AbilitiesConfig/Abilities/[Reconquest] WoodenProps/Display name",
+      "reason": "The approved glossary and unlocking technology use Giá đỡ gỗ for this ability.",
+      "baseline": "Cột chống gỗ",
+      "proposedFullTarget": "Giá đỡ gỗ"
+    },
+    {
+      "id": "english.lang:911",
+      "key": "Generated/AbilitiesConfig/Abilities/[Winterhome] Emergency repair I/Description",
+      "reason": "The source adds repair progress rather than raising the speed of repair.",
+      "baseline": "Đẩy nhanh tiến độ sửa Lò phát nhiệt thêm 10%.",
+      "proposedFullTarget": "Tăng tiến độ sửa Lò phát nhiệt thêm 10%."
+    },
+    {
+      "id": "english.lang:913",
+      "key": "Generated/AbilitiesConfig/Abilities/[Winterhome] Emergency repair II/Description",
+      "reason": "The source adds repair progress rather than raising the speed of repair.",
+      "baseline": "Đẩy nhanh tiến độ sửa Lò phát nhiệt thêm 20%.",
+      "proposedFullTarget": "Tăng tiến độ sửa Lò phát nhiệt thêm 20%."
+    },
+    {
+      "id": "english.lang:1022",
+      "key": "Generated/AgentStatisticsConfig/Hope/Disable reasons/Devotion/Description",
+      "reason": "The source describes the population's devotion to the addressee as the voice of truth. The draft merely says they believe the addressee has that role.",
+      "baseline": "Người dân hết lòng tin bạn là tiếng nói của chân lý. Bạn là hy vọng của họ.",
+      "proposedFullTarget": "Dân chúng hết lòng hướng về bạn, tiếng nói của chân lý. Bạn là hy vọng của họ."
+    }
+  ]
+}
