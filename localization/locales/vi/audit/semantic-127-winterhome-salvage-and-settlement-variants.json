@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "status": "Coordinator semantic reading completed for this packet. Findings pending the correction cycle.",
+  "baseline": {
+    "path": "localization/locales/vi/audit/baseline-20261118.json",
+    "sha256": "8e3e3e2b1772dd7f2b34ece791a678fd34e841d2548149217ce598808dfd14a5"
+  },
+  "langSha256": "39169f63df4aac8ede74a8abe0612dcf34eb09d0093ad39102ede05565e334ac",
+  "reviewer": {
+    "role": "coordinator",
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "coverage": {
+    "langIds": {
+      "first": "english.lang:17467",
+      "last": "english.lang:17559",
+      "count": 93
+    },
+    "nativeIds": []
+  },
+  "pairedLangValuesSha256": "dc28d810e0abdbc8c110cd215cfef31ecaa2e43653e79445014dc60e1b63611b",
+  "contextReviewed": [
+    "Read complete salvage, burial, trailer and iron deposit sites, then all three repeated settlement parents and the removal-marker and Fishing Boat templates.",
+    "Compared transport availability, output type, historical condition and candidate status variants. Retained all whole-value removal markers."
+  ],
+  "crossReferences": [
+    "Coal mine depletion and reconquest settlement names in packets 116 and 126.",
+    "The exact Children's Mine descriptions at english.lang:16499 and english.lang:16502."
+  ],
+  "findings": [
+    {
+      "id": "english.lang:17469",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Winterhome/[lore09]_Frozen_Forest/Components/ExpeditionSiteComponentTemplate985/Depleted description",
+      "reason": "Use a natural construction for cutting only as many trees as could be taken.",
+      "baseline": "Chúng ta đã chặt được nhiều cây nhất có thể mang theo.",
+      "proposedFullTarget": "Chúng ta đã đốn hết số cây có thể mang theo."
+    },
+    {
+      "id": "english.lang:17505",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Winterhome/[lore13]_Iron Deposit/Components/ExpeditionSiteComponentTemplate880/Depleted description",
+      "reason": "Keep the transport form general and match the earlier bridge notice.",
+      "baseline": "Chúng ta không thể khai thác mỏ sắt này vì xe chở tài nguyên không qua được cây cầu trên đường về thành phố.",
+      "proposedFullTarget": "Chúng ta không thể khai thác mỏ sắt này vì các chuyến chở tài nguyên không qua được cây cầu trên đường về thành phố."
+    },
+    {
+      "id": "english.lang:17516",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Winterhome/[lore13]_Iron Deposit/Components/OutpostSlotComponentTemplate776/Description",
+      "reason": "Use a natural cargo phrase and the Steel resource name.",
+      "baseline": "Tiền đồn đang xử lý quặng sắt và gửi các chuyến thép về thành phố.",
+      "proposedFullTarget": "Tiền đồn đang xử lý quặng sắt và gửi các chuyến hàng chở Thép về thành phố."
+    },
+    {
+      "id": "english.lang:17534",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[settlement] The Mine of the Lost Children/Components/ExpeditionSiteComponentTemplate427/Description",
+      "reason": "Apply the same exact source reading as in the corresponding Children's Mine state.",
+      "baseline": "Lần cuối chúng ta cử người xuống, mỏ vẫn còn xa mới cạn. Khói đang bốc lên từ các ống khói, có vẻ có người sống ở đây.",
+      "proposedFullTarget": "Lần cuối chúng ta cử người xuống, mỏ vẫn còn nhiều tài nguyên. Khói đang bốc lên từ các ống khói, có vẻ có người sống ở đây."
+    }
+  ]
+}
