@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "status": "Coordinator semantic reading completed for this packet. Findings pending the correction cycle.",
+  "baseline": {
+    "path": "localization/locales/vi/audit/baseline-20261118.json",
+    "sha256": "8e3e3e2b1772dd7f2b34ece791a678fd34e841d2548149217ce598808dfd14a5"
+  },
+  "langSha256": "39169f63df4aac8ede74a8abe0612dcf34eb09d0093ad39102ede05565e334ac",
+  "reviewer": {
+    "role": "coordinator",
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "coverage": {
+    "langIds": {
+      "first": "english.lang:139",
+      "last": "english.lang:329",
+      "count": 191
+    },
+    "nativeIds": []
+  },
+  "pairedLangValuesSha256": "1696872fb34c1ab6b8685af18632e18f0ca1c849e9c9da1b27a071fdbf65c2df",
+  "contextReviewed": [
+    "Completed all remaining Buildings owners, including complete alternate scout and hunter states, Generator states, and action transitions.",
+    "Compared seasonal and conditional tooltips, technology/upgrade names, production counts, stock/consumption rates, and related tiers for meaning and term consistency.",
+    "The guarded prototype placeholders and fully locked SteamHubV2 fields retain their distinct dispositions."
+  ],
+  "findings": [
+    {
+      "id": "english.lang:229",
+      "key": "Buildings/IronOreMine/Description",
+      "reason": "The ore comes from deep geological deposits. The wording currently says the Steelworks mines ore from other mines, the same error as in the Advanced Steelworks.",
+      "baseline": "Khai thác quặng sắt từ các mỏ sâu và chế biến để cung cấp tối đa {Count} Thép mỗi ngày làm việc tiêu chuẩn.",
+      "proposedFullTarget": "Khai thác quặng sắt từ các vỉa quặng sâu dưới lòng đất và chế biến để cung cấp tối đa {Count} Thép mỗi ngày làm việc tiêu chuẩn."
+    },
+    {
+      "id": "english.lang:248",
+      "key": "Buildings/PrefabFractory/Description",
+      "reason": "The opening turns the building description into a subject that manufactures things at an unexplained here. Tie the production to the described facility in both branches.",
+      "baseline": "Nhà máy có thể sản xuất |#if nogenerator|các thiết bị tối tân|#else|người máy và các thiết bị tối tân khác|#endif| tại đây.",
+      "proposedFullTarget": "Tại nhà máy này, có thể sản xuất |#if nogenerator|các thiết bị tối tân|#else|người máy và các thiết bị tối tân khác|#endif|."
+    },
+    {
+      "id": "english.lang:281",
+      "key": "Buildings/SteamCoalThumper/description",
+      "reason": "The steam is pumped into coal seams, in parallel with the standard Coal Thumper. The current description instead says it pumps steam into coal mines.",
+      "baseline": "Bằng cách bơm hơi nước áp suất cao vào các mỏ Than dưới lòng đất, Máy bơm than hơi nước đẩy tài nguyên quý giá này lên mặt đất, tạo thành đống chứa tối đa {Count} Than mỗi ngày làm việc tiêu chuẩn – đủ cho 4 Trạm thu gom.",
+      "proposedFullTarget": "Bằng cách bơm hơi nước áp suất cao vào các vỉa Than dưới lòng đất, Máy bơm than hơi nước đẩy tài nguyên quý giá này lên mặt đất, tạo thành đống chứa tối đa {Count} Than mỗi ngày làm việc tiêu chuẩn – đủ cho 4 Trạm thu gom."
+    },
+    {
+      "id": "english.lang:291",
+      "key": "Buildings/SteamIronOreMine/Description",
+      "reason": "The Steam Steelworks extracts ore from naturally occurring deep deposits. The current wording says it extracts from other mines, repeating the issue in the other Steelworks descriptions.",
+      "baseline": "Dùng sức hơi nước để khai thác quặng sắt từ các mỏ sâu và chế biến nhanh hơn, cung cấp tối đa {Count} Thép mỗi ngày làm việc tiêu chuẩn.",
+      "proposedFullTarget": "Dùng sức hơi nước để khai thác quặng sắt từ các vỉa quặng sâu dưới lòng đất và chế biến nhanh hơn, cung cấp tối đa {Count} Thép mỗi ngày làm việc tiêu chuẩn."
+    },
+    {
+      "id": "english.lang:294",
+      "key": "Buildings/SteamPlantation/Description",
+      "reason": "Efficient qualifies the hothouse. The current word order can instead describe the steam heating as efficient.",
+      "baseline": "Một Nhà kính được sưởi bằng hơi nước hiệu quả, nơi có thể trồng nhiều loại cây, cung cấp {Count} Thực phẩm sống mỗi ngày.",
+      "proposedFullTarget": "Một Nhà kính vận hành hiệu quả, được sưởi bằng hơi nước. Tại đây có thể trồng nhiều loại cây và thu được {Count} Thực phẩm sống mỗi ngày."
+    }
+  ]
+}
