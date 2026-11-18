@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "status": "Coordinator semantic reading completed for this packet. Findings pending the correction cycle.",
+  "baseline": {
+    "path": "localization/locales/vi/audit/baseline-20261118.json",
+    "sha256": "8e3e3e2b1772dd7f2b34ece791a678fd34e841d2548149217ce598808dfd14a5"
+  },
+  "langSha256": "39169f63df4aac8ede74a8abe0612dcf34eb09d0093ad39102ede05565e334ac",
+  "reviewer": {
+    "role": "coordinator",
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "coverage": {
+    "langIds": {
+      "first": "english.lang:14162",
+      "last": "english.lang:14242",
+      "count": 81
+    },
+    "nativeIds": []
+  },
+  "pairedLangValuesSha256": "2530dd474eb008731c1ca23f908678cfc1f0714a4cfdd1add5e82dbcb13a2084",
+  "contextReviewed": [
+    "Compared complete Arks and Winterhome quests through the evacuation promises. Checked grouped industry thresholds, New Manchester aid phases, evacuation fuel and fitting-out, children and workforce quotas, and optional punctuation and padding.",
+    "Reviewed all relief objective templates with both tokens intact and compared the workforce labels to their notice counterparts."
+  ],
+  "crossReferences": [
+    "Đoàn cứu viện in english.lang:12603 and Engineer priority notices in packet 080.",
+    "Factory, Arks and New Manchester context in packet 076."
+  ],
+  "unverifiedRuntime": [
+    "Dynamic relief cost list and agent count assembly in the in-game field."
+  ],
+  "findings": [
+    {
+      "id": "english.lang:14187",
+      "key": "Generated/QuestsConfig/Quests/Scenarios/Entries/[TechHeaven] 006 NEW MANCHESTER - SHELTER/Objectives/FormExpeditionQuestObjective106/Text",
+      "reason": "Separate resource collection from assigning automatons and use the established expedition name, preserving both placeholders and trailing space.",
+      "baseline": "Thu gom {ExpeditionCost}, {RequiredAgentCount} Người máy và cử đoàn cứu trợ đi ",
+      "proposedFullTarget": "Thu gom {ExpeditionCost}, chuẩn bị {RequiredAgentCount} Người máy rồi cử Đoàn cứu viện đi "
+    },
+    {
+      "id": "english.lang:14189",
+      "key": "Generated/QuestsConfig/Quests/Scenarios/Entries/[TechHeaven] 007 NEW MANCHESTER - FOOD/Objectives/FormExpeditionQuestObjective899/Text",
+      "reason": "Separate resource collection from assigning automatons and use the established expedition name, preserving both placeholders and trailing space.",
+      "baseline": "Thu gom {ExpeditionCost}, {RequiredAgentCount} Người máy và cử đoàn cứu trợ đi ",
+      "proposedFullTarget": "Thu gom {ExpeditionCost}, chuẩn bị {RequiredAgentCount} Người máy rồi cử Đoàn cứu viện đi "
+    },
+    {
+      "id": "english.lang:14191",
+      "key": "Generated/QuestsConfig/Quests/Scenarios/Entries/[TechHeaven] 008 NEW MANCHESTER - COAL/Objectives/FormExpeditionQuestObjective665/Text",
+      "reason": "Separate resource collection from assigning automatons and use the established expedition name, preserving both placeholders and trailing space.",
+      "baseline": "Thu gom {ExpeditionCost}, {RequiredAgentCount} Người máy và cử đoàn cứu trợ đi ",
+      "proposedFullTarget": "Thu gom {ExpeditionCost}, chuẩn bị {RequiredAgentCount} Người máy rồi cử Đoàn cứu viện đi "
+    },
+    {
+      "id": "english.lang:14205",
+      "key": "Generated/QuestsConfig/Quests/Scenarios/Entries/[Winterhome] 003 PREPARE EVACUATION/Objectives/UnloadAgentsQuestObjective513/Text",
+      "reason": "Use the named workforce class and preserve that the work is at the ship's location.",
+      "baseline": "Bố trí kỹ sư tại chỗ Dreadnought đậu.",
+      "proposedFullTarget": "Bố trí Kỹ sư tại chỗ Dreadnought đậu."
+    },
+    {
+      "id": "english.lang:14232",
+      "key": "Generated/QuestsConfig/Quests/Scenarios/Entries/[Winterhome] Engineers First - all/Displayed name",
+      "reason": "Match the workforce class spelling in the corresponding evacuation notice.",
+      "baseline": "Ưu tiên kỹ sư",
+      "proposedFullTarget": "Ưu tiên Kỹ sư"
+    },
+    {
+      "id": "english.lang:14233",
+      "key": "Generated/QuestsConfig/Quests/Scenarios/Entries/[Winterhome] Engineers First - all/Objectives/UnloadAgentsQuestObjective162/Text",
+      "reason": "Match the workforce class spelling in the corresponding evacuation notice.",
+      "baseline": "Đưa tất cả kỹ sư lên Dreadnought",
+      "proposedFullTarget": "Đưa tất cả Kỹ sư lên Dreadnought"
+    },
+    {
+      "id": "english.lang:14234",
+      "key": "Generated/QuestsConfig/Quests/Scenarios/Entries/[Winterhome] Engineers First - only 25/Displayed name",
+      "reason": "Match the workforce class spelling in the corresponding evacuation notice.",
+      "baseline": "Ưu tiên kỹ sư",
+      "proposedFullTarget": "Ưu tiên Kỹ sư"
+    },
+    {
+      "id": "english.lang:14235",
+      "key": "Generated/QuestsConfig/Quests/Scenarios/Entries/[Winterhome] Engineers First - only 25/Objectives/UnloadAgentsQuestObjective441/Text",
+      "reason": "Match the workforce class spelling in the corresponding evacuation notice.",
+      "baseline": "Đưa 25 kỹ sư lên Dreadnought",
+      "proposedFullTarget": "Đưa 25 Kỹ sư lên Dreadnought"
+    },
+    {
+      "id": "english.lang:14239",
+      "key": "Generated/QuestsConfig/Quests/Scenarios/Entries/[Winterhome] Price of Lies/Objectives/UnloadAgentsQuestObjective106/Text",
+      "reason": "Match the workforce class spelling in the corresponding evacuation notice.",
+      "baseline": "Đưa ít nhất 2 kỹ sư lên Dreadnought trong chuyến tiếp theo",
+      "proposedFullTarget": "Đưa ít nhất 2 Kỹ sư lên Dreadnought trong chuyến tiếp theo"
+    },
+    {
+      "id": "english.lang:14237",
+      "key": "Generated/QuestsConfig/Quests/Scenarios/Entries/[Winterhome] Lonely Father/Objectives/UnloadAgentsQuestObjective348/Text",
+      "reason": "Use the workforce class spelling in the distinct father objective.",
+      "baseline": "Đưa ít nhất 1 công nhân lên Dreadnought trong chuyến tiếp theo ",
+      "proposedFullTarget": "Đưa ít nhất 1 Công nhân lên Dreadnought trong chuyến tiếp theo "
+    }
+  ]
+}
