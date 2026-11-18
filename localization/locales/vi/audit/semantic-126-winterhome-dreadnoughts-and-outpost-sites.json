@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "status": "Coordinator semantic reading completed for this packet. Findings pending the correction cycle.",
+  "baseline": {
+    "path": "localization/locales/vi/audit/baseline-20261118.json",
+    "sha256": "8e3e3e2b1772dd7f2b34ece791a678fd34e841d2548149217ce598808dfd14a5"
+  },
+  "langSha256": "39169f63df4aac8ede74a8abe0612dcf34eb09d0093ad39102ede05565e334ac",
+  "reviewer": {
+    "role": "coordinator",
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "coverage": {
+    "langIds": {
+      "first": "english.lang:17363",
+      "last": "english.lang:17466",
+      "count": 104
+    },
+    "nativeIds": []
+  },
+  "pairedLangValuesSha256": "6a0a3fbc3416a3f7a31e5453d49edfb8a3ae62f723af55067807934d5cc59d3e",
+  "contextReviewed": [
+    "Read the three Dreadnought parents, Weather Station, working mine and bridge, Storm Shelter, southern trail, snow cliff, hidden cave and Freshwater Springs.",
+    "Checked distinctions between irreparable damage and overhaul, operating machines versus staffed facilities, and altered route or supply states."
+  ],
+  "crossReferences": [
+    "Winterhome Dreadnought and Coal objectives from packets 080 and 094.",
+    "Prior Steel Bridge, Freshwater Springs and prevailing-wind wording in packets 113, 117 and 123."
+  ],
+  "findings": [
+    {
+      "id": "english.lang:17388",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Winterhome/[dread03]_Dismantled_Dreadnought_2/Components/ExpeditionSiteComponentTemplate231/Unvisited description",
+      "reason": "Keep the single vivid description of the opening without redundant size adjectives.",
+      "baseline": "Bóng dáng đồ sộ của một chiếc Dreadnought sừng sững ở đằng xa. Trên thân tàu có một lỗ thủng lớn toang hoác.",
+      "proposedFullTarget": "Bóng dáng đồ sộ của một chiếc Dreadnought sừng sững ở đằng xa. Trên thân tàu có một lỗ thủng toang hoác."
+    },
+    {
+      "id": "english.lang:17394",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Winterhome/[lore01]_Weather_Station/Components/ExpeditionSiteComponentTemplate545/Description",
+      "reason": "Keep the team perspective and avoid repeating the same pronoun in the immediate clause.",
+      "baseline": "Các kỹ sư phụ trách dự báo thời tiết đón chúng ta khi chúng ta bước vào tòa nhà.",
+      "proposedFullTarget": "Các kỹ sư phụ trách dự báo thời tiết đón chúng ta khi cả đội bước vào tòa nhà."
+    },
+    {
+      "id": "english.lang:17405",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Winterhome/[lore02]_Coal_Mine/Components/OutpostSlotComponentTemplate080/Description",
+      "reason": "Use the workforce and Coal resource names in the working outpost state.",
+      "baseline": "Công nhân và kỹ sư làm việc ở Mỏ than cung cấp than đều đặn cho Winterhome.",
+      "proposedFullTarget": "Công nhân và Kỹ sư làm việc ở Mỏ than cung cấp Than đều đặn cho Winterhome."
+    },
+    {
+      "id": "english.lang:17409",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Winterhome/[lore03]_Steel_Bridge/Components/ExpeditionSiteComponentTemplate040/Depleted description",
+      "reason": "Use the named Automaton and avoid restricting resource transports to a specific vehicle kind.",
+      "baseline": "Từ khi chúng ta cử người máy về thành phố, tuyết bắt đầu dồn lại trên cầu, khiến xe chở tài nguyên không thể qua.",
+      "proposedFullTarget": "Từ khi chúng ta cử Người máy về thành phố, tuyết bắt đầu dồn lại trên cầu, khiến các chuyến chở tài nguyên không thể qua."
+    },
+    {
+      "id": "english.lang:17411",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Winterhome/[lore03]_Steel_Bridge/Components/ExpeditionSiteComponentTemplate040/Description",
+      "reason": "Use the shared Automaton label.",
+      "baseline": "Một người máy bảo trì cây cầu. Nhiệm vụ của nó là dọn sạch tuyết, phòng khi chúng ta cần chở tài nguyên qua khe sâu.",
+      "proposedFullTarget": "Một Người máy bảo trì cây cầu. Nhiệm vụ của nó là dọn sạch tuyết, phòng khi chúng ta cần chở tài nguyên qua khe sâu."
+    },
+    {
+      "id": "english.lang:17447",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Winterhome/[lore07]_Cave_under_Hill/Components/ExpeditionSiteComponentTemplate946/Description",
+      "reason": "Match the prevailing-wind expression used for sheltered sites.",
+      "baseline": "Cửa hang khuất tầm nhìn và được che khỏi hướng gió thường thổi tới.",
+      "proposedFullTarget": "Cửa hang khuất tầm nhìn và được che chắn khỏi luồng gió chính."
+    }
+  ]
+}
