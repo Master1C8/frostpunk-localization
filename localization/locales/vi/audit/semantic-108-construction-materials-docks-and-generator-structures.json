@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "status": "Coordinator semantic reading completed for this packet. Findings pending the correction cycle.",
+  "baseline": {
+    "path": "localization/locales/vi/audit/baseline-20261118.json",
+    "sha256": "8e3e3e2b1772dd7f2b34ece791a678fd34e841d2548149217ce598808dfd14a5"
+  },
+  "langSha256": "39169f63df4aac8ede74a8abe0612dcf34eb09d0093ad39102ede05565e334ac",
+  "reviewer": {
+    "role": "coordinator",
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "coverage": {
+    "langIds": {
+      "first": "english.lang:15490",
+      "last": "english.lang:15641",
+      "count": 152
+    },
+    "nativeIds": []
+  },
+  "pairedLangValuesSha256": "7dfcc652beb83fdc9276466991dc7eb16775bb08759f86dc2166529967a47f6e",
+  "contextReviewed": [
+    "Reviewed all category and building template records through the final Generator structure. Compared construction phases, types of docks, fishing facilities and repeat uses of structural descriptions.",
+    "Checked the unmodified operating cost, limit flags, custom insertions, and the distinction between a Foragers' Camp and the destination camp."
+  ],
+  "priorPacketMetadataCorrection": {
+    "path": "localization/locales/vi/audit/semantic-107-winterhome-repair-technologies.json",
+    "statement": "The cross-reference says Governor stress. It refers to Generator stress in the named packets."
+  },
+  "crossReferences": [
+    "Quarters and Camp names in packet 092.",
+    "Named Steel Composites resource in packet 105.",
+    "Generator milestones and part names in packets 090 and 092."
+  ],
+  "findings": [
+    {
+      "id": "english.lang:15490",
+      "key": "Generated/TechnologiesConfig/Technology categories/Builders_Generator/Display name",
+      "reason": "Use the same Generator name as the identical construction schedule regardless of sentence case.",
+      "baseline": "Xây dựng lò phát nhiệt",
+      "proposedFullTarget": "Xây dựng Lò phát nhiệt"
+    },
+    {
+      "id": "english.lang:15497",
+      "key": "Generated/Templates/GameEntities/Buildings/Builders/Brazier/Components/BuildingComponentTemplate935/Research finished popup description",
+      "reason": "Use the same heat zone term as in the effects and tutorial.",
+      "baseline": "Xây Lò sưởi than để tạo vùng sưởi ấm.",
+      "proposedFullTarget": "Xây Lò sưởi than để tạo Vùng nhiệt."
+    },
+    {
+      "id": "english.lang:15513",
+      "key": "Generated/Templates/GameEntities/Buildings/Builders/ConstructionSite/MetalPlateForge/Components/BuildingComponentTemplate777/Description",
+      "reason": "Use the named Steel Composites output while keeping generic ingredient names as written.",
+      "baseline": "Xưởng đúc tiên tiến kết hợp sắt, than và khoáng chất quý hiếm để sản xuất vật liệu thép tổ hợp chịu nhiệt.",
+      "proposedFullTarget": "Xưởng đúc tiên tiến kết hợp sắt, than và khoáng chất quý hiếm để sản xuất Vật liệu thép tổ hợp chịu nhiệt."
+    },
+    {
+      "id": "english.lang:15516",
+      "key": "Generated/Templates/GameEntities/Buildings/Builders/ConstructionSite/MetalPlateForge/Components/BuildingComponentTemplate777/Tech tree description",
+      "reason": "Use the named Steel Composites output while keeping generic ingredient names as written.",
+      "baseline": "Xưởng đúc tiên tiến kết hợp sắt, than và khoáng chất quý hiếm để sản xuất vật liệu thép tổ hợp chịu nhiệt.",
+      "proposedFullTarget": "Xưởng đúc tiên tiến kết hợp sắt, than và khoáng chất quý hiếm để sản xuất Vật liệu thép tổ hợp chịu nhiệt."
+    },
+    {
+      "id": "english.lang:15592",
+      "key": "Generated/Templates/GameEntities/Buildings/Builders/ForagersQuarters/Components/BuildingComponentTemplate899/Description",
+      "reason": "Use the distinct, established Foragers’ Camp site name in the tooltip and retain the destination camp and insertion.",
+      "baseline": "Cho phép cử Người tìm lương thực tìm vật tư trong vùng hoang vu và lập các trại tìm lương thực chuyển Thực phẩm sống về trại.{CustomParameter}",
+      "proposedFullTarget": "Cho phép cử Người tìm lương thực tìm vật tư trong vùng hoang vu và lập các Trại tìm lương thực để chuyển Thực phẩm sống về trại.{CustomParameter}"
+    }
+  ]
+}
