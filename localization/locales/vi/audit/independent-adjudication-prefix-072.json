@@ -1,0 +1,744 @@
+{
+  "schemaVersion": 1,
+  "locale": "vi",
+  "stage": "editorial",
+  "model": {
+    "provider": "openai",
+    "name": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "sourceReview": {
+    "path": "dist/vi-review-authorized-20261118/progress-072.json",
+    "sha256": "1794c8de5568f85c164a0db82f30a4f5d56e20cd85341e4bd8ece4c1a74379c4"
+  },
+  "priorAdjudication": {
+    "path": "localization/locales/vi/audit/independent-adjudication-prefix-066.json",
+    "sha256": "436e1e157302483c8a0575fd2ad1fc591a6c475728ac7f9df672f47cf83a9c84"
+  },
+  "cycleOneTarget": {
+    "path": "dist/vi-editorial-cycle-01-20261118/build/draft-f5e646744237f1f4.lang",
+    "sha256": "f5e646744237f1f465f72599bd32eb99dfacb1eb0335c90c0f8379df5f05d7ff"
+  },
+  "decisions": [
+    {
+      "id": "english.lang:5557",
+      "reviewBatch": "067-despot-executions-and-extinction",
+      "beforeUtf16Sha256": "2408826942721843a4ba7d6d28d2aa3427dcd579273e33c22b9ffb8b1600cfb0",
+      "afterUtf16Sha256": "eda3511b357a636be0aecf4da4eae9a2ddfc148aa1c7e92c7f393f4a40edec03",
+      "target": "Một đội lính gác dẫn bạn xuyên qua đám đông tụ tập quanh Lò phát nhiệt, tới Đài hành quyết. Một người đọc bản án: \"Ngươi đã bị tuyên có tội vì những tội ác chống lại thành phố của chúng ta và người dân nơi đây. Hình phạt là cái chết.\" Đám đông im bặt.\n\"Ngươi có lời gì cuối cùng không?\"",
+      "reason": "The Order verdict charges harm against the guards’ own city and its people. Keep that link and the quoted verdict.",
+      "reviewerDependencyIds": [
+        "english.lang:5552",
+        "english.lang:5555",
+        "english.lang:5556",
+        "english.lang:5558",
+        "english.lang:5559"
+      ]
+    },
+    {
+      "id": "english.lang:5562",
+      "reviewBatch": "067-despot-executions-and-extinction",
+      "beforeUtf16Sha256": "9b9aa4754ad58777b76a9a88ada1d05ce8e337dbaf504aac22d02027ec7c19d6",
+      "afterUtf16Sha256": "60d5736fe58a17133732d075f86e1b3b066d78b86adc93a1c30a7c518f33c8d3",
+      "target": "Một nhóm đàn ông mặt mày u ám kéo ngài |#if nogenerator|ra vòng trung tâm.|#else|đến dưới Lò phát nhiệt.|#endif| Đám đông gào lên giận dữ. \"Treo cổ tên khốn!\" \"Ném hắn |#if nogenerator|qua mép!\"|#else|vào Lò phát nhiệt!\"|#endif|\n\nNgài bị xét xử chóng vánh và được miễn án tử để ghi nhận những nỗ lực của mình. Thay vào đó, ngài bị trục xuất khỏi thành phố.",
+      "reason": "Keep the crowd’s act of shouting and both location-dependent alternatives intact.",
+      "reviewerDependencyIds": [
+        "english.lang:5560",
+        "english.lang:5561",
+        "english.lang:5563",
+        "english.lang:5564",
+        "english.lang:5596"
+      ]
+    },
+    {
+      "id": "english.lang:5580",
+      "reviewBatch": "067-despot-executions-and-extinction",
+      "beforeUtf16Sha256": "a743e64363dc32517f700c1b6aa4c65253ca5ee83482295737c4a40ad3e7868a",
+      "afterUtf16Sha256": "109bbfd092fd1acc7d3a3d59647fbfb74c7e9cba005671b2b28342fb74bf39ce",
+      "target": "Người trưởng thành lành lặn cuối cùng trong thành phố đã chết. Vài người mất chi tiến đến đối mặt với bạn, vẻ mặt nghiêm nghị.\n\n\"Chúng tôi không cần đến ngài nữa. Ngài đáng bị trục xuất, nhưng có lẽ vẫn còn làm được việc trong mỏ, trong lúc chúng tôi tìm cách điều hành thành phố này. Chắc chắn chúng tôi sẽ làm tốt hơn ngài.\"",
+      "reason": "The amputees confront the leader. Preserve the hostile encounter, possible work in the mines and comparison with the leader’s performance.",
+      "reviewerDependencyIds": [
+        "english.lang:5578",
+        "english.lang:5579",
+        "english.lang:5581",
+        "english.lang:5584"
+      ]
+    },
+    {
+      "id": "english.lang:5624",
+      "reviewBatch": "068-hope-failure-and-faith-consequences",
+      "beforeUtf16Sha256": "68c33e9ca77d252792d1352efb2496c45310b59825092770feb3d23fadffa1e6",
+      "afterUtf16Sha256": "b87b7ea8980d8ed21a06baf675a242da31982a59a3fa8cae06d8f03f110a22ac",
+      "target": "Mọi người run rẩy khi bão ập vào thành phố. Người máy chẳng hề hấn gì, nhưng chúng tôi không có đủ vật tư để cầm cự qua cơn bão. Chúng tôi chưa chết. Nhưng đó chỉ là chuyện sớm muộn.\n\nChúng tôi không thể tưởng tượng mùa đông khủng khiếp này sẽ khắc nghiệt đến thế nào với chúng tôi... và với những người khác. Chúng tôi đã không gửi vật tư cho New Manchester. Thiếu số vật tư đó, họ không thể sống sót qua cơn bão. Chúng tôi và họ đều sẽ chết vô ích.\n\nGiờ chuyện đó chẳng còn ý nghĩa gì nữa. Ai tìm được cuốn nhật ký này, cầu Chúa phù hộ cho bạn. Và xin hãy tha thứ cho chúng tôi.",
+      "reason": "The journal anticipates the death of the writers and the people of New Manchester. Keep the divine farewell as the journal writer’s wish.",
+      "reviewerDependencyIds": [
+        "english.lang:5622",
+        "english.lang:5623",
+        "english.lang:5625"
+      ]
+    },
+    {
+      "id": "english.lang:5656",
+      "reviewBatch": "068-hope-failure-and-faith-consequences",
+      "beforeUtf16Sha256": "962f805fd04b95b6ad78551f297dd67ac390cd8f0b6d3ea79edfb49476a7a266",
+      "afterUtf16Sha256": "58ee5110d6673aff2609f71b3613343134d09dcb394678f7ff6436d073a74ef9",
+      "target": "Thưa Đội trưởng, sắp có chuyện rồi. Người dân ngoài phố đang cãi nhau về vai trò của Người bảo vệ đức tin. Họ chưa đánh nhau, nhưng tình hình rất căng.\n\n\"Họ ở đây để giữ chúng ta trên con đường chính đạo, để bảo vệ chúng ta! Nếu bạn nghi ngờ chuyện đó thì tôi cũng nghi ngờ đức tin của bạn!\" một người hét lên. \"Bảo vệ chúng ta hay bảo vệ Đội trưởng? Đội trưởng đã sai họ giải tán cuộc biểu tình của chúng ta.\" Ngài sẽ giải quyết thế nào?",
+      "reason": "The speaker directly challenges the other speaker’s faith. Their accusation remains part of the argument.",
+      "reviewerDependencyIds": [
+        "english.lang:5648",
+        "english.lang:5650",
+        "english.lang:5652",
+        "english.lang:5655",
+        "english.lang:5657"
+      ]
+    },
+    {
+      "id": "english.lang:5750",
+      "reviewBatch": "068-hope-failure-and-faith-consequences",
+      "beforeUtf16Sha256": "2ac05b7ba8c910ea130f8eae7816938c85b03da7d06fee3f4eb927fb9452db69",
+      "afterUtf16Sha256": "1e589f1f3686ccca7f8507d5b043ce3cae2fa36c595008ef68466add6eaa9bbd",
+      "target": "Thưa ngài, một nhóm tín đồ trung thành nhất với ngài đã đánh đập một phụ nữ. Một người giảng đạo lên án người phụ nữ ấy trong bài giảng, gọi người phụ nữ ấy là đồ đĩ và bảo rằng người phụ nữ ấy dùng thân thể để hưởng lạc thay vì sinh con. Người phụ nữ bác bỏ những lời buộc tội ấy, nhưng mọi người không tin.",
+      "reason": "Attribute the severe insult and the sexual accusation to the preacher. Preserve the woman’s denial and the crowd’s response.",
+      "reviewerDependencyIds": [
+        "english.lang:5746",
+        "english.lang:5747",
+        "english.lang:5748",
+        "english.lang:5751"
+      ]
+    },
+    {
+      "id": "english.lang:5751",
+      "reviewBatch": "068-hope-failure-and-faith-consequences",
+      "beforeUtf16Sha256": "a7e43abae946bd26e7a9401ce5c703b41400e0bef2b92a8c629f3d9d87fb3e0b",
+      "afterUtf16Sha256": "0ddf094e508c292c241ecc5e7eb49314d5cf480e7683c08fbb6af822f33936cc",
+      "target": "Bị gán tiếng đĩ",
+      "reason": "The heading echoes the preacher’s insult as an accusation directed at the woman.",
+      "reviewerDependencyIds": [
+        "english.lang:5747",
+        "english.lang:5748",
+        "english.lang:5750"
+      ]
+    },
+    {
+      "id": "english.lang:5855",
+      "reviewBatch": "069-orthodox-and-first-frostland-expeditions",
+      "beforeUtf16Sha256": "8aabe127523538b7b44fc3511c6f8ed425baf350ccac67d304c4eea7d1e5117d",
+      "afterUtf16Sha256": "f4d9a248256c4281e6f79ea8b67f2eb7d84e4dc270532d5c50249164cc3d6cd8",
+      "target": "Trong những gì còn sót lại của đoàn thám hiểm chúng tôi có rất nhiều vật tư quý giá. Khi lục tìm các thùng hàng nằm rải rác trên tuyết phía sau đống đổ nát, chúng tôi tìm thấy những thi thể. Họ quấn lấy nhau, đông cứng thành một khối, như thể đã cố tìm chút hơi ấm cuối cùng trước khi chết. Chúng tôi chẳng thể làm gì cho họ, ngay cả chôn cất cũng không thể.\n\n",
+      "reason": "The scouts identify the wrecks as part of their own expedition. Keep the conjecture about the victims and the impossibility of burial.",
+      "reviewerDependencyIds": [
+        "english.lang:5843",
+        "english.lang:5852",
+        "english.lang:5853",
+        "english.lang:5854",
+        "english.lang:5856"
+      ]
+    },
+    {
+      "id": "english.lang:5894",
+      "reviewBatch": "069-orthodox-and-first-frostland-expeditions",
+      "beforeUtf16Sha256": "eb465404443e87805763501d9a1187db71251d182e21b8d9d9d56cbf874470fd",
+      "afterUtf16Sha256": "031e5002dd11b72c53dd4bf5a3f052054cbe637f9a916e169c3d4963557da0a2",
+      "target": "Không biết đường đến thành phố của chúng ta, những người sống sót sẽ chết trong lúc cố tìm thành phố ấy.",
+      "reason": "The survivors try to find the city that belongs to the player’s community. Preserve the forecast and its reason.",
+      "reviewerDependencyIds": [
+        "english.lang:5893",
+        "english.lang:5895",
+        "english.lang:5896",
+        "english.lang:5897",
+        "english.lang:5910",
+        "english.lang:5946",
+        "english.lang:5958"
+      ]
+    },
+    {
+      "id": "english.lang:5900",
+      "reviewBatch": "069-orthodox-and-first-frostland-expeditions",
+      "beforeUtf16Sha256": "ba377990dac7ab6db3e1e2adf910906d6b90282e1b71c93289e9af7684ef8abe",
+      "afterUtf16Sha256": "5345aa6fe1dd4dd12f845c8239c7df3a901cd22b2b7853e39895aebf558148d7",
+      "target": "Suy đồi, nhưng vẫn sống",
+      "reason": "Keep the heading’s moral judgment without disclosing the later reveal.",
+      "reviewerDependencyIds": [
+        "english.lang:5882",
+        "english.lang:5889",
+        "english.lang:5893",
+        "english.lang:5899",
+        "english.lang:6073"
+      ]
+    },
+    {
+      "id": "english.lang:5908",
+      "reviewBatch": "070-children-scouts-and-tesla-expeditions",
+      "beforeUtf16Sha256": "df5877279b2cf3c1c5e3dfaca10199c7bb26e2eb96ae19f393e3bf616bcf79e7",
+      "afterUtf16Sha256": "62b02f4ca472409921ec118e43935768cb5f058bc50675202a89fbb1ec9a5660",
+      "target": "Theo lệnh ngài, chúng tôi đã bỏ lại các em ({survivors}). Những đứa trẻ lớn tuổi nhất bắt đầu hoảng hốt tìm chúng tôi, rồi tất cả chạy theo dấu vết cũ của chúng tôi, vừa lao đi vừa hoảng loạn gọi: \"Đợi đã! Đừng bỏ chúng tôi!\" Phải một lúc sau, tiếng gọi của các em mới tắt dần ở phía xa.",
+      "reason": "Preserve the unspecified delay before the cries fade and the old tracks without naming a travel mode.",
+      "reviewerDependencyIds": [
+        "english.lang:5903",
+        "english.lang:5909",
+        "english.lang:5910",
+        "english.lang:5913"
+      ]
+    },
+    {
+      "id": "english.lang:5910",
+      "reviewBatch": "070-children-scouts-and-tesla-expeditions",
+      "beforeUtf16Sha256": "f5634d683cc9ef79d22d04cb623606fca12f613e87c593c95bd821a1e677b6df",
+      "afterUtf16Sha256": "d565140029198514ba5366ce3e48d1a77628f7a362092cf99b337c1589eaabc0",
+      "target": "Không biết đường đến thành phố của chúng ta, các em ({survivors}) sẽ chết trong lúc cố tìm thành phố ấy.",
+      "reason": "Keep the city as what the abandoned children try to find, and preserve the survivors token.",
+      "reviewerDependencyIds": [
+        "english.lang:5894",
+        "english.lang:5908",
+        "english.lang:5909",
+        "english.lang:5911",
+        "english.lang:5913",
+        "english.lang:5915",
+        "english.lang:5946",
+        "english.lang:5958"
+      ]
+    },
+    {
+      "id": "english.lang:5935",
+      "reviewBatch": "070-children-scouts-and-tesla-expeditions",
+      "beforeUtf16Sha256": "f24134da974e55c6aa90110b4c0351f741a07d60daeda10bda0c620d240d7f76",
+      "afterUtf16Sha256": "792ad006dfd711e76c689ef3e06818492b9153b4cb258b66b38d68a0f4310c48",
+      "target": "Chúng tôi phải giúp những người sống sót",
+      "reason": "The scouts help the people in the cave, who participate in the outcome. Keep the narrator’s necessity.",
+      "reviewerDependencyIds": [
+        "english.lang:5932",
+        "english.lang:5934",
+        "english.lang:5936",
+        "english.lang:5937"
+      ]
+    },
+    {
+      "id": "english.lang:5937",
+      "reviewBatch": "070-children-scouts-and-tesla-expeditions",
+      "beforeUtf16Sha256": "f24134da974e55c6aa90110b4c0351f741a07d60daeda10bda0c620d240d7f76",
+      "afterUtf16Sha256": "792ad006dfd711e76c689ef3e06818492b9153b4cb258b66b38d68a0f4310c48",
+      "target": "Chúng tôi phải giúp những người sống sót",
+      "reason": "Use the identical help heading for the parallel outcome.",
+      "reviewerDependencyIds": [
+        "english.lang:5932",
+        "english.lang:5934",
+        "english.lang:5935",
+        "english.lang:5936"
+      ]
+    },
+    {
+      "id": "english.lang:5939",
+      "reviewBatch": "070-children-scouts-and-tesla-expeditions",
+      "beforeUtf16Sha256": "4b66738df3b939127b68bcf685f4983175ffdd741db67cb04024719cd5aa494f",
+      "afterUtf16Sha256": "8750c1ec0c98ea5a7c9eb61bfbd68ae13a0149298811832b5eaa6cfef112181d",
+      "target": "Chúng tôi nghe thấy tiếng thét kinh hoàng vọng ra từ một hang trên sườn đồi. Khi chúng tôi tiến lại gần, mấy con gấu Bắc Cực quay về phía chúng tôi, chắn ngang cửa hang. Có người mắc kẹt bên trong, và lũ thú đang lần lượt vồ từng người rồi ăn thịt họ!\n\n",
+      "reason": "The beasts catch and eat the victims. Preserve both ongoing acts and keep the exact two trailing line feeds.",
+      "reviewerDependencyIds": [
+        "english.lang:5927",
+        "english.lang:5929",
+        "english.lang:5932",
+        "english.lang:5934",
+        "english.lang:5936",
+        "english.lang:5940"
+      ]
+    },
+    {
+      "id": "english.lang:5946",
+      "reviewBatch": "070-children-scouts-and-tesla-expeditions",
+      "beforeUtf16Sha256": "a111f84eb8748c1ee748ea02d1df3513e5607d61b714efccd9c3ae7fa9840f93",
+      "afterUtf16Sha256": "911ce5bc76aecfe466f328b192a1703e2eeffed88fd345daeef170ba8e85a171",
+      "target": "Vì không biết đường về thành phố của chúng ta, những người sống sót sẽ chết trong lúc cố tìm thành phố ấy.",
+      "reason": "The lack of directions makes the survivors’ attempt to find our city fatal. Match the parallel forecast.",
+      "reviewerDependencyIds": [
+        "english.lang:5894",
+        "english.lang:5910",
+        "english.lang:5945",
+        "english.lang:5947",
+        "english.lang:5948",
+        "english.lang:5949",
+        "english.lang:5958"
+      ]
+    },
+    {
+      "id": "english.lang:5958",
+      "reviewBatch": "070-children-scouts-and-tesla-expeditions",
+      "beforeUtf16Sha256": "a111f84eb8748c1ee748ea02d1df3513e5607d61b714efccd9c3ae7fa9840f93",
+      "afterUtf16Sha256": "911ce5bc76aecfe466f328b192a1703e2eeffed88fd345daeef170ba8e85a171",
+      "target": "Vì không biết đường về thành phố của chúng ta, những người sống sót sẽ chết trong lúc cố tìm thành phố ấy.",
+      "reason": "Keep the same fatal forecast and its destination as in the paired branch.",
+      "reviewerDependencyIds": [
+        "english.lang:5894",
+        "english.lang:5910",
+        "english.lang:5946",
+        "english.lang:5957",
+        "english.lang:5959",
+        "english.lang:5960",
+        "english.lang:5961"
+      ]
+    },
+    {
+      "id": "english.lang:5963",
+      "reviewBatch": "070-children-scouts-and-tesla-expeditions",
+      "beforeUtf16Sha256": "7a9c955719234be80c188b6907a60b32c25372848a3104e54f16d670a77af0a1",
+      "afterUtf16Sha256": "7888cb241a5f2179dfdf4c3d8363c8196ccb6b365b1634159098b64333617066",
+      "target": "Những công nhân đi cùng đoàn xe kể rằng họ đang trên đường đến Winterhome. \"Lẽ ra chúng tôi phải đi theo tín hiệu từ Đài tín hiệu, nhưng chúng tôi không bắt được tín hiệu\", họ nói. \"Chúng tôi đã thử rà tìm có hệ thống, nhưng rồi hết nhiên liệu.\"\n\n",
+      "reason": "The workers used a systematic search in response to losing the signal. No pre-existing itinerary is established.",
+      "reviewerDependencyIds": [
+        "english.lang:5953",
+        "english.lang:5954",
+        "english.lang:5957",
+        "english.lang:5964"
+      ]
+    },
+    {
+      "id": "english.lang:6010",
+      "reviewBatch": "070-children-scouts-and-tesla-expeditions",
+      "beforeUtf16Sha256": "28181043bcbc4ea2e77117e64dfec4d9acf0545079ed3ae85814eb6b9d226683",
+      "afterUtf16Sha256": "72df511f4f694b9ac289fec43de3f1d06c24573714403b355eaea1023d1b4c9f",
+      "target": "Chúng tôi đã lục tung cả ngôi làng để lấy Gỗ và thu được tổng cộng {bothResources}.",
+      "reason": "The collectors ransack the village while searching for Wood. Preserve the total resource token.",
+      "reviewerDependencyIds": [
+        "english.lang:6011",
+        "english.lang:6012",
+        "english.lang:6014",
+        "english.lang:6016",
+        "english.lang:6017",
+        "english.lang:6020"
+      ]
+    },
+    {
+      "id": "english.lang:6020",
+      "reviewBatch": "070-children-scouts-and-tesla-expeditions",
+      "beforeUtf16Sha256": "31f0590f69f44dc65ab71caa569b9cdcdbd5b799c3ab0e0ad58392b141925d8d",
+      "afterUtf16Sha256": "a8ccf8ffb56bbe71d18c3911d64d6e9a542b3654026b54a38fa5ee0724fed552",
+      "target": "Làng chài này từng cung cấp thực phẩm cho Thành phố Tesla. Khi lục tìm trong làng, chúng tôi thấy một lá thư: \"Mike, đừng trở lại thành phố. Tesla điên rồi. Ông ta đã đuổi hết những người mất chi và những người đau ốm. Cha mẹ Jerry và bà Beth cũng nằm trong số đó. Chắc chắn sẽ có đổ máu, và chẳng còn lâu đâu.\"\n\nNgôi làng bị bỏ lại nhưng mọi thứ vẫn ngăn nắp. Chúng ta có thể cử một đội tới đây đánh cá.",
+      "reason": "Describe how orderly the village was left, preserving contrast with the ransacking branch.",
+      "reviewerDependencyIds": [
+        "english.lang:6010",
+        "english.lang:6016",
+        "english.lang:6019",
+        "english.lang:6021"
+      ]
+    },
+    {
+      "id": "english.lang:6034",
+      "reviewBatch": "070-children-scouts-and-tesla-expeditions",
+      "beforeUtf16Sha256": "b62f6cff72f0636f4cdf248034b77fda4caefa56cf931087c106cff99aad3a89",
+      "afterUtf16Sha256": "d150bb28e734699d42b288495d27cfa12b9b0e75122d13370de5048d7ef6f2f0",
+      "target": "Chúng tôi đưa những người bị lưu đày đang hấp hối ({survivors}) ra khỏi các căn nhà tuyết và chuẩn bị cho họ lên đường về thành phố. Một số người cựa mình, lơ mơ tỉnh lại từ cơn mê như chết rồi cầu phúc cho những người bạn vắng mặt vì đã đưa người đến giúp. Chúng tôi không thể nói cho họ sự thật. Ít nhất là chưa thể lúc này.",
+      "reason": "The exiles stir from a near-death sleep just enough to react. Preserve their blessing and the scouts’ inability to tell them the truth yet.",
+      "reviewerDependencyIds": [
+        "english.lang:6035",
+        "english.lang:6036",
+        "english.lang:6037",
+        "english.lang:6039",
+        "english.lang:6044",
+        "english.lang:6049"
+      ]
+    },
+    {
+      "id": "english.lang:6067",
+      "reviewBatch": "071-ice-crevasse-and-scientist-camps",
+      "beforeUtf16Sha256": "087aaefe47e19008995911748c1f8ecb49e2c2b70bd2fc6f2391231cfc674082",
+      "afterUtf16Sha256": "82f82d3919d078636e8b7e44d8c6ef83e7e800457f78260288d49fc7f5d3a7be",
+      "target": "Chúng tôi không tìm thấy người đàn ông đã trông thấy từ xa. Khi lục tìm trong hốc trú ẩn của người ấy, chúng tôi tìm được nhật ký của một nhà khoa học đã chạy khỏi Winterhome. Sau khi thành phố đói kém rơi vào hỗn loạn, người lãnh đạo, một đại úy quân đội, tự phong mình làm người cai trị nắm toàn quyền. Ông ta tìm cách dùng vũ lực để áp đặt trật tự. Nhiều người bất mãn đã rời bỏ thành phố, còn phần lớn những người ở lại nổi dậy chống ông ta.",
+      "reason": "The Army captain installs himself as absolute ruler. Keep the attempted imposition of order and the distinction between people leaving and rebelling.",
+      "reviewerDependencyIds": [
+        "english.lang:6064",
+        "english.lang:6068"
+      ]
+    },
+    {
+      "id": "english.lang:6082",
+      "reviewBatch": "071-ice-crevasse-and-scientist-camps",
+      "beforeUtf16Sha256": "da60628f4fcdc22148b3f11425d1293e817989ab421669756eb444753df72c62",
+      "afterUtf16Sha256": "d8e1dc09efb0193037efc923861dbc73fe22e548abd6fb6119ce13fea108d0a3",
+      "target": "Những người này đã sức cùng lực kiệt. Dù đã trú trong một khe nứt băng, nhiều người vẫn bị bỏng lạnh nặng và hạ thân nhiệt. Chúng tôi vẫn có thể giúp họ nếu hành động nhanh và đưa họ về thành phố của chúng ta. Họ không thể tự đứng vững. Có người gần như không nói nổi.",
+      "reason": "The survivors cannot stand unaided. Keep the remaining possibility of rescue directed to the scouts’ city.",
+      "reviewerDependencyIds": [
+        "english.lang:6076",
+        "english.lang:6077",
+        "english.lang:6078",
+        "english.lang:6079",
+        "english.lang:6080",
+        "english.lang:6083"
+      ]
+    },
+    {
+      "id": "english.lang:6085",
+      "reviewBatch": "071-ice-crevasse-and-scientist-camps",
+      "beforeUtf16Sha256": "51116f45f40f5ceb728be287158375153df12f155601fa6f60d6767e53fa8474",
+      "afterUtf16Sha256": "7f61f18ab8d8cbc3057fcf8e0c327c5efef877c7d66f88628d08f9c4e6516a81",
+      "target": "Chúng tôi đã chỉ đường cho các nhà khoa học ({survivors}) tự về thành phố của chúng ta.",
+      "reason": "The scouts give directions to their city and the scientists travel independently, unlike the escort branch.",
+      "reviewerDependencyIds": [
+        "english.lang:6086",
+        "english.lang:6087",
+        "english.lang:6088",
+        "english.lang:6089",
+        "english.lang:6090",
+        "english.lang:6145",
+        "english.lang:6146",
+        "english.lang:6147",
+        "english.lang:6148"
+      ]
+    },
+    {
+      "id": "english.lang:6091",
+      "reviewBatch": "071-ice-crevasse-and-scientist-camps",
+      "beforeUtf16Sha256": "7882951abeed238461df203292ad201b62243281f0d8f7be060d6814c7e26fe9",
+      "afterUtf16Sha256": "f7e91c5fe2530026d3e3b6564f4534d734e049d8d690ea32c4ddb7b843fbabe4",
+      "target": "Các nhà khoa học ({survivors}) đã chạy nạn về phía bắc.",
+      "reason": "The scientists flee danger toward the north. Preserve the count token without identifying the means of travel.",
+      "reviewerDependencyIds": [
+        "english.lang:6092",
+        "english.lang:6093",
+        "english.lang:6094",
+        "english.lang:6151",
+        "english.lang:6152"
+      ]
+    },
+    {
+      "id": "english.lang:6092",
+      "reviewBatch": "071-ice-crevasse-and-scientist-camps",
+      "beforeUtf16Sha256": "4c7868b83288c8b7065be01c03449d7c049b77e42d6555028c16bbd40d1ce451",
+      "afterUtf16Sha256": "33ef0c4bf28afdef31ecf261542fa51d52506391216284b1bd4665cbd50f88aa",
+      "target": "Họ ({survivors}) sẽ chạy nạn về phía bắc và có lẽ sẽ chết.",
+      "reason": "The matching forecast preserves flight toward the north, the count token and probable death.",
+      "reviewerDependencyIds": [
+        "english.lang:6091",
+        "english.lang:6093",
+        "english.lang:6094",
+        "english.lang:6151",
+        "english.lang:6152"
+      ]
+    },
+    {
+      "id": "english.lang:6115",
+      "reviewBatch": "071-ice-crevasse-and-scientist-camps",
+      "beforeUtf16Sha256": "9aefc10b9275867bb8ddb3bf4d3f8a24df80b63cfa722ca9816fd985e1c80ef7",
+      "afterUtf16Sha256": "62588e2c7a5022995760450abc9786da57bb787a9ae8ea8bc19bad28caf057e6",
+      "target": "Tất cả những người này đều bệnh nặng đến mức nguy kịch. Họ còn sống đã là chuyện lạ, vì trong các hốc tuyết chỉ đỡ buốt hơn miền hoang vu băng giá bên ngoài một chút. Họ sẽ không trụ nổi một ngày nếu chúng tôi không đưa họ về thành phố ngay.",
+      "reason": "All the people are in a life-threatening condition. Preserve the one-day limit and the immediate rescue condition.",
+      "reviewerDependencyIds": [
+        "english.lang:6110",
+        "english.lang:6111",
+        "english.lang:6112",
+        "english.lang:6113",
+        "english.lang:6116"
+      ]
+    },
+    {
+      "id": "english.lang:6129",
+      "reviewBatch": "071-ice-crevasse-and-scientist-camps",
+      "beforeUtf16Sha256": "aecbe2e61fc2b7a0a293f91a540c356c6781319f4e0a4d0ff61e13ac234cc9ba",
+      "afterUtf16Sha256": "f09c6fabbe1d2c08c61256aba566ff7a3a3b12191177a3e8a64c0f5a6fb8a71d",
+      "target": "Hố lòng chảo lớn",
+      "reason": "Identify the landform without asserting how it was formed.",
+      "reviewerDependencyIds": [
+        "english.lang:6030",
+        "english.lang:6133",
+        "english.lang:6134"
+      ]
+    },
+    {
+      "id": "english.lang:6133",
+      "reviewBatch": "071-ice-crevasse-and-scientist-camps",
+      "beforeUtf16Sha256": "a0180d6c61c7c6c71584c8fc1206ba2dc48adba36aa4e29e7529f1724c49335a",
+      "afterUtf16Sha256": "9d1c011bf5c19a67f0c3a4970d66ae2ca55ebb55b503c1bc56c976a663259842",
+      "target": "Hố lòng chảo mới hình thành, băng vỡ quanh vành hố. Chúng tôi lục tìm trong trại nhưng không thấy manh mối nào về số phận các nhà khoa học.\n\nMọi thứ khá ngăn nắp, dù chưa đâu vào đấy hẳn. Có vẻ họ ra ngoài làm gì đó rồi không trở về. Có lẽ họ tìm cách xuống hố rồi lạc giữa đám băng vỡ như mê cung, hoặc gặp bão tuyết, hoặc cả hai?",
+      "reason": "Use the same crater term as in the title. Preserve the conjectures and do not treat an impact as confirmed.",
+      "reviewerDependencyIds": [
+        "english.lang:6030",
+        "english.lang:6129",
+        "english.lang:6134"
+      ]
+    },
+    {
+      "id": "english.lang:6142",
+      "reviewBatch": "071-ice-crevasse-and-scientist-camps",
+      "beforeUtf16Sha256": "fad56efe658787f0924001428746027a5a68d4a7b7fce5d6b78b0c4bdd1c8099",
+      "afterUtf16Sha256": "4a45575d1494f6cddc5ceb19a79eeb0a82b097a72cabcc0c5a4527abde6cf0e0",
+      "target": "Những người này hẳn đã rơi xuống hố khi chạy trốn cơn bão đang ập đến. Ít nhất một nửa đã chết vì cú ngã, nhưng có vẻ chúng tôi vẫn có thể cứu những người bị thương. Miễn là chúng tôi cố định họ trên xe trượt rồi nhanh chóng đưa về thành phố.",
+      "reason": "The scouts see a possible rescue, subject to putting the wounded on sleds and returning quickly.",
+      "reviewerDependencyIds": [
+        "english.lang:6135",
+        "english.lang:6137",
+        "english.lang:6138",
+        "english.lang:6139",
+        "english.lang:6140",
+        "english.lang:6143"
+      ]
+    },
+    {
+      "id": "english.lang:6144",
+      "reviewBatch": "071-ice-crevasse-and-scientist-camps",
+      "beforeUtf16Sha256": "ea70a63d0042b94d3b3485bc7164466e1183783838355704b6d7c86c24e7021c",
+      "afterUtf16Sha256": "d8d408baf6d07b4ebbe2234fdd8285e69c6ff6c1c1668105222b50295d500235",
+      "target": "Trại Compass",
+      "reason": "Use the approved proper name Trại Compass. Its dependent map and caption labels remain subject to the correction closure.",
+      "reviewerDependencyIds": [
+        "english.lang:6145",
+        "english.lang:6148",
+        "english.lang:6154"
+      ]
+    },
+    {
+      "id": "english.lang:6145",
+      "reviewBatch": "071-ice-crevasse-and-scientist-camps",
+      "beforeUtf16Sha256": "51116f45f40f5ceb728be287158375153df12f155601fa6f60d6767e53fa8474",
+      "afterUtf16Sha256": "7f61f18ab8d8cbc3057fcf8e0c327c5efef877c7d66f88628d08f9c4e6516a81",
+      "target": "Chúng tôi đã chỉ đường cho các nhà khoa học ({survivors}) tự về thành phố của chúng ta.",
+      "reason": "Keep the same independent directions to our city as in the paired scientists scene.",
+      "reviewerDependencyIds": [
+        "english.lang:6085",
+        "english.lang:6086",
+        "english.lang:6087",
+        "english.lang:6146",
+        "english.lang:6147",
+        "english.lang:6148",
+        "english.lang:6149",
+        "english.lang:6150"
+      ]
+    },
+    {
+      "id": "english.lang:6151",
+      "reviewBatch": "071-ice-crevasse-and-scientist-camps",
+      "beforeUtf16Sha256": "7882951abeed238461df203292ad201b62243281f0d8f7be060d6814c7e26fe9",
+      "afterUtf16Sha256": "f7e91c5fe2530026d3e3b6564f4534d734e049d8d690ea32c4ddb7b843fbabe4",
+      "target": "Các nhà khoa học ({survivors}) đã chạy nạn về phía bắc.",
+      "reason": "Use the same flight wording as in the paired scientists report and preserve the token.",
+      "reviewerDependencyIds": [
+        "english.lang:6091",
+        "english.lang:6092",
+        "english.lang:6152",
+        "english.lang:6153",
+        "english.lang:6154"
+      ]
+    },
+    {
+      "id": "english.lang:6152",
+      "reviewBatch": "071-ice-crevasse-and-scientist-camps",
+      "beforeUtf16Sha256": "8b7014b9a602c0bd08f8ea8705907e7bc31cc40b9c764fbef1b928311242e996",
+      "afterUtf16Sha256": "a189fd343e7b010b9967d24bcfa29be509b69a1679304ca10a89041e0e9aef95",
+      "target": "Họ sẽ chạy nạn về phía bắc và có lẽ sẽ chết.",
+      "reason": "The forecast preserves flight to the north and uncertainty about death without adding a population token absent from this variant.",
+      "reviewerDependencyIds": [
+        "english.lang:6091",
+        "english.lang:6092",
+        "english.lang:6151",
+        "english.lang:6153",
+        "english.lang:6154"
+      ]
+    }
+  ],
+  "preflight": {
+    "lang": {
+      "path": "dist/vi-independent-proposal-preflight-20261118/adjudicated-prefix-072.lang",
+      "sha256": "3f52ac1fa1a44f7a35444ecca7a21d5c5ef9db726a59285e19da858364e66306"
+    },
+    "changedLang": [
+      "english.lang:26",
+      "english.lang:69",
+      "english.lang:214",
+      "english.lang:242",
+      "english.lang:285",
+      "english.lang:301",
+      "english.lang:320",
+      "english.lang:330",
+      "english.lang:347",
+      "english.lang:367",
+      "english.lang:369",
+      "english.lang:496",
+      "english.lang:502",
+      "english.lang:503",
+      "english.lang:504",
+      "english.lang:505",
+      "english.lang:506",
+      "english.lang:561",
+      "english.lang:610",
+      "english.lang:742",
+      "english.lang:773",
+      "english.lang:839",
+      "english.lang:840",
+      "english.lang:991",
+      "english.lang:1102",
+      "english.lang:1283",
+      "english.lang:1302",
+      "english.lang:1406",
+      "english.lang:1415",
+      "english.lang:1427",
+      "english.lang:1452",
+      "english.lang:1471",
+      "english.lang:1489",
+      "english.lang:1517",
+      "english.lang:1552",
+      "english.lang:1557",
+      "english.lang:1592",
+      "english.lang:1625",
+      "english.lang:1635",
+      "english.lang:1652",
+      "english.lang:1667",
+      "english.lang:1704",
+      "english.lang:1712",
+      "english.lang:1729",
+      "english.lang:1766",
+      "english.lang:1778",
+      "english.lang:1785",
+      "english.lang:1826",
+      "english.lang:1845",
+      "english.lang:1862",
+      "english.lang:1896",
+      "english.lang:1903",
+      "english.lang:1905",
+      "english.lang:1915",
+      "english.lang:1916",
+      "english.lang:1946",
+      "english.lang:1947",
+      "english.lang:1981",
+      "english.lang:1986",
+      "english.lang:2012",
+      "english.lang:2024",
+      "english.lang:2039",
+      "english.lang:2058",
+      "english.lang:2239",
+      "english.lang:2294",
+      "english.lang:2298",
+      "english.lang:2400",
+      "english.lang:2414",
+      "english.lang:2451",
+      "english.lang:2600",
+      "english.lang:2612",
+      "english.lang:2625",
+      "english.lang:2780",
+      "english.lang:2798",
+      "english.lang:2819",
+      "english.lang:2842",
+      "english.lang:2849",
+      "english.lang:2884",
+      "english.lang:2940",
+      "english.lang:2960",
+      "english.lang:2999",
+      "english.lang:3006",
+      "english.lang:3013",
+      "english.lang:3021",
+      "english.lang:3061",
+      "english.lang:3077",
+      "english.lang:3103",
+      "english.lang:3175",
+      "english.lang:3207",
+      "english.lang:3226",
+      "english.lang:3236",
+      "english.lang:3243",
+      "english.lang:3260",
+      "english.lang:3316",
+      "english.lang:3331",
+      "english.lang:3377",
+      "english.lang:3441",
+      "english.lang:3446",
+      "english.lang:3460",
+      "english.lang:3465",
+      "english.lang:3491",
+      "english.lang:3557",
+      "english.lang:3584",
+      "english.lang:3586",
+      "english.lang:3589",
+      "english.lang:3635",
+      "english.lang:3636",
+      "english.lang:3637",
+      "english.lang:3648",
+      "english.lang:3649",
+      "english.lang:3650",
+      "english.lang:3677",
+      "english.lang:3747",
+      "english.lang:3776",
+      "english.lang:3977",
+      "english.lang:3983",
+      "english.lang:3984",
+      "english.lang:4046",
+      "english.lang:4052",
+      "english.lang:4054",
+      "english.lang:4075",
+      "english.lang:4088",
+      "english.lang:4095",
+      "english.lang:4112",
+      "english.lang:4138",
+      "english.lang:4154",
+      "english.lang:4157",
+      "english.lang:4170",
+      "english.lang:4176",
+      "english.lang:4183",
+      "english.lang:4186",
+      "english.lang:4197",
+      "english.lang:4299",
+      "english.lang:4354",
+      "english.lang:4392",
+      "english.lang:4443",
+      "english.lang:4449",
+      "english.lang:4462",
+      "english.lang:4478",
+      "english.lang:4490",
+      "english.lang:4524",
+      "english.lang:4784",
+      "english.lang:4820",
+      "english.lang:4834",
+      "english.lang:4873",
+      "english.lang:5010",
+      "english.lang:5057",
+      "english.lang:5221",
+      "english.lang:5256",
+      "english.lang:5272",
+      "english.lang:5292",
+      "english.lang:5338",
+      "english.lang:5346",
+      "english.lang:5369",
+      "english.lang:5389",
+      "english.lang:5390",
+      "english.lang:5403",
+      "english.lang:5409",
+      "english.lang:5411",
+      "english.lang:5434",
+      "english.lang:5446",
+      "english.lang:5484",
+      "english.lang:5495",
+      "english.lang:5533",
+      "english.lang:5557",
+      "english.lang:5562",
+      "english.lang:5580",
+      "english.lang:5624",
+      "english.lang:5656",
+      "english.lang:5750",
+      "english.lang:5751",
+      "english.lang:5855",
+      "english.lang:5894",
+      "english.lang:5900",
+      "english.lang:5908",
+      "english.lang:5910",
+      "english.lang:5935",
+      "english.lang:5937",
+      "english.lang:5939",
+      "english.lang:5946",
+      "english.lang:5958",
+      "english.lang:5963",
+      "english.lang:6010",
+      "english.lang:6020",
+      "english.lang:6034",
+      "english.lang:6067",
+      "english.lang:6082",
+      "english.lang:6085",
+      "english.lang:6091",
+      "english.lang:6092",
+      "english.lang:6115",
+      "english.lang:6129",
+      "english.lang:6133",
+      "english.lang:6142",
+      "english.lang:6144",
+      "english.lang:6145",
+      "english.lang:6151",
+      "english.lang:6152"
+    ],
+    "locksChecked": 804,
+    "orderedReadBack": "passed"
+  },
+  "boundary": "Author decisions in preflight. Static branch views do not verify rendering. Cycle-one text and installer remain pinned."
+}
