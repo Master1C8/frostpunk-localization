@@ -24052,7 +24052,7 @@
       "nativeDispositions": 4
     },
     "remainingStages": "Finish independent editorial review and exact correction deltas, rebind the accepted corpus and fonts, build/install/read back the final ZIP, and exercise the applicable authorized runtime scope on that ZIP.",
-    "nextAction": "Continue the exact first-cycle independent review at english.lang:3964. Adjudicate findings and recheck the exact correction delta.",
+    "nextAction": "Continue the exact first-cycle independent review at english.lang:4359. Adjudicate findings and recheck the exact correction delta.",
     "sourceBinding": {
       "receipt": "localization/locales/vi/probe/source-binding-20261118.json",
       "sha256": "f4f8d26753db4ba5c131312ec36533a6ccf4716b3c9082c543bda25a55c40d4f",
@@ -27186,24 +27186,24 @@
         "native": 4
       },
       "independentReview": {
-        "status": "Verified partial independent coverage through continuation 11. Acceptance pending.",
+        "status": "Verified partial independent coverage through continuation 12. Acceptance pending.",
         "authorization": {
           "path": "dist/vi-independent-cycle-01-scoped-20261118/reviewer-authorization.json",
           "sha256": "d1e6e62c4088a416690bb17361a5d56946da2efe5bdce7b27354d37573910dad"
         },
         "progress": {
-          "path": "dist/vi-review-authorized-20261118/progress-048.json",
-          "sha256": "0ac4941748d261b0c4e03f67c13ca090d3187faa12157fca44abfe50f90b4b4a"
+          "path": "dist/vi-review-authorized-20261118/progress-052.json",
+          "sha256": "a51ab18e1cf39b3303168447778385642beeba21aaa4f48fe95d92159bdeb900"
         },
         "usage": {
           "path": "dist/vi-review-authorized-20261118/usage-cutoff.json",
           "sha256": "acdaab954f8d2b1f8e3d8f9c0b6d1507ddcc08489aceab1f4ff40d6fdf365d38"
         },
-        "reviewedUnits": 2213,
-        "reviewedMandatoryRegressions": 1130,
-        "findings": 112,
-        "pendingUnits": 9166,
-        "pendingMandatoryRegressions": 3096,
+        "reviewedUnits": 2444,
+        "reviewedMandatoryRegressions": 1163,
+        "findings": 132,
+        "pendingUnits": 8935,
+        "pendingMandatoryRegressions": 3063,
         "reason": "Owner authorized sequential in-chat continuation. The next reviewer continues on the immutable cycle-one target.",
         "coordinatorMixedUsage": {
           "from": "2026-11-18T13:34:11.049Z",
@@ -27259,13 +27259,17 @@
           {
             "path": "dist/vi-review-authorized-20261118/usage-cutoff-continuation-11.json",
             "sha256": "67f6815aa72066c13cce816b42a9b310256eb152a9244a8ca0d1ed4888f315b1"
+          },
+          {
+            "path": "dist/vi-review-authorized-20261118/usage-cutoff-continuation-12.json",
+            "sha256": "e273caa84645d232b098a46a2bb67e8ebf223b0ac8430f6d88c91aa8bda014c2"
           }
         ],
-        "reviewedPrefixIdsSha256": "cf386699ae71a96bbacdc2fe4b17e5cd48c53aa0ad7050f63938e8b5f6fb4822",
-        "nextReviewId": "english.lang:3964",
+        "reviewedPrefixIdsSha256": "ba77f2efe345a2d5bb9d4d8b2479a15ae4b8b390743da560fd635cab43c99435",
+        "nextReviewId": "english.lang:4359",
         "latestReviewerModelVerification": {
-          "path": "dist/vi-review-authorized-20261118/model-verification-continuation-11.json",
-          "sha256": "33652b1c35f55a85ab0e9be79df77a42dfa3a9607a27ee512daf1d78ba41fa92"
+          "path": "dist/vi-review-authorized-20261118/model-verification-continuation-12.json",
+          "sha256": "866ca14c16ebd0f3bfcaf668a2ca6f385954f108008a450bd4245a0e5aa57d42"
         },
         "partialFindingsAdjudication": {
           "receipt": {
@@ -27315,10 +27319,10 @@
             "sha256": "e05f3b278111941aa01e72740bdcabd588664bc66c931cc4f2f92a86911a57b4"
           },
           "latestPreflightLang": {
-            "path": "dist/vi-independent-proposal-preflight-20261118/adjudicated-prefix-048.lang",
-            "sha256": "73d2fb8f5cf96736a16b14ae092e95d2373756d9d89d1643dc16c7fab385567f"
+            "path": "dist/vi-independent-proposal-preflight-20261118/adjudicated-prefix-052.lang",
+            "sha256": "6cb0303e6a5c8a6a79b74c79f202ab6b0f8af361fff2ce979e776ecc4ad38e24"
           },
-          "latestPreflightChangedLang": 114,
+          "latestPreflightChangedLang": 134,
           "continuation06Adjudication": {
             "path": "localization/locales/vi/audit/independent-adjudication-prefix-024.json",
             "sha256": "b3bac5f90be36605b7b1dd0143632659bd65907a303d0ae04ec08dd53337f4a6"
@@ -27342,6 +27346,18 @@
           "continuation11Adjudication": {
             "path": "localization/locales/vi/audit/independent-adjudication-prefix-048.json",
             "sha256": "2970c5b001598bf501b81d385f0c4a50b2be4d624231d24937ca6c35a60811df"
+          },
+          "continuation12Adjudication": {
+            "path": "localization/locales/vi/audit/independent-adjudication-prefix-052.json",
+            "sha256": "6cc3636b156a815ab53aa6833ee1e5e037b484b48975acd606ae35ff3bbffadf"
+          },
+          "authoringReplayThroughContinuation11": {
+            "receipt": {
+              "path": "dist/vi-independent-proposal-preflight-20261118/authoring-replay-prefix-048/receipt.json",
+              "sha256": "feea69bf68ae350066e90b24912b554bf1b39bb28e5dc4c469947b1734856a79"
+            },
+            "changedLangRecords": 114,
+            "legacyKeyRegression": "The authored overlays escape surrogate U+DC92 as JSON. All 16 matching LANG keys retain byte 0x92 in the normal compiler output."
           }
         },
         "batchReceiptValidation": {
@@ -27350,14 +27366,14 @@
             "sha256": "e19f8db85f6c1c38e985233bbd813bc6d002ab2d063ea76fcbb49b0fb13ee8aa"
           },
           "progress": {
-            "path": "dist/vi-review-authorized-20261118/progress-048.json",
-            "sha256": "0ac4941748d261b0c4e03f67c13ca090d3187faa12157fca44abfe50f90b4b4a"
+            "path": "dist/vi-review-authorized-20261118/progress-052.json",
+            "sha256": "a51ab18e1cf39b3303168447778385642beeba21aaa4f48fe95d92159bdeb900"
           },
           "verifiedPrefix": {
-            "batches": 48,
-            "units": 2213,
-            "reviewerContexts": 12,
-            "findings": 112
+            "batches": 52,
+            "units": 2444,
+            "reviewerContexts": 13,
+            "findings": 132
           },
           "checks": [
             "Exact target-value hash for every credited ID",
@@ -27400,6 +27416,10 @@
           {
             "path": "dist/vi-review-authorized-20261118/reviewer-authorization-continuation-11.json",
             "sha256": "b0f648615d31f40bedfe12cf768b982f49cefadde817efe13da7d071b1ca966b"
+          },
+          {
+            "path": "dist/vi-review-authorized-20261118/reviewer-authorization-continuation-12.json",
+            "sha256": "00a084d534d782b91b9f1d9cf8c03c33204e7c4c94909b489242a7f850c9b88d"
           }
         ],
         "resumedCoordinatorMixedUsage": {
@@ -27425,9 +27445,9 @@
         },
         "coordinatorContinuation": {
           "status": "Checkpointed at the complete context group boundary.",
-          "nextReviewId": "english.lang:3964",
-          "nextOffset": 2213,
-          "lastMeasuredInputWindow": 315038,
+          "nextReviewId": "english.lang:4359",
+          "nextOffset": 2444,
+          "lastMeasuredInputWindow": 331166,
           "reason": "The reused coordinator context remains above the shared planning ceiling. Resume from the verified prefix in the next supported continuation."
         },
         "coordinatorUsageContinuation10": {
@@ -27449,6 +27469,16 @@
           "reasoning_output_tokens": 521,
           "total_tokens": 2497836,
           "scope": "Measured mixed coordinator review and correction work. No exact orchestration subtotal. Preparation before dispatch and reporting tail excluded."
+        },
+        "coordinatorUsageContinuation12": {
+          "from": "2026-11-18T20:03:12.667Z",
+          "through": "2026-11-18T20:08:23.870Z",
+          "input_tokens": 4200450,
+          "cached_input_tokens": 4185600,
+          "output_tokens": 4981,
+          "reasoning_output_tokens": 1489,
+          "total_tokens": 4205431,
+          "scope": "Mixed coordinator work with review dispatch, evidence verification, authoring replay and adjudication. Exact orchestration-only usage unavailable. Preparation before dispatch and reporting tail excluded."
         }
       },
       "semanticPackets": [
