@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "status": "Coordinator semantic reading completed for this packet. Findings pending the correction cycle.",
+  "baseline": {
+    "path": "localization/locales/vi/audit/baseline-20261118.json",
+    "sha256": "8e3e3e2b1772dd7f2b34ece791a678fd34e841d2548149217ce598808dfd14a5"
+  },
+  "langSha256": "39169f63df4aac8ede74a8abe0612dcf34eb09d0093ad39102ede05565e334ac",
+  "reviewer": {
+    "role": "coordinator",
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "coverage": {
+    "langIds": {
+      "first": "english.lang:21357",
+      "last": "english.lang:21588",
+      "count": 232
+    },
+    "nativeIds": []
+  },
+  "pairedLangValuesSha256": "ce1de71f6a57bf50bb09db34f2cf665c858214112487d60798d56adf9eaf5dc6",
+  "contextReviewed": [
+    "Read Population ActionNames through Statistics, including the three phase activity labels, singular/plural labels and every protected dormant placeholder and marker. Keep duplicate display strings aligned and do not translate ordinal labels or technical identities.",
+    "Checked Infirmary, Medical Post and Child Shelter against canonical display labels and checked Workforce across every exact value. Keep the four repeated count templates count-neutral with intact placeholders. Historical descriptions retain their actual meanings even when the key is misleading."
+  ],
+  "crossReferences": [
+    "23/18841/18935/18977/19377/21896 Infirmary = Bệnh viện; align the earlier Oneliners occurrence 21153 during correction closure",
+    "244/19375/19425 Medical Post = Trạm y tế",
+    "19422/21521/22766/23252 Workforce = Nhân lực",
+    "21461/21493 identical exhaustion text under separate statuses",
+    "21450/21468/21584 frostbite threshold wording and 21510 count template",
+    "21486/21488/21490 active treatment labels"
+  ],
+  "findings": [
+    {
+      "id": "english.lang:21359",
+      "key": "Population/ActivityTypes/AutomatonIdle/InPlace",
+      "reason": "Idle signifies an unoccupied state, without asserting that the citizen is waiting for something.",
+      "baseline": "Đang chờ",
+      "proposedFullTarget": "Rảnh rỗi"
+    },
+    {
+      "id": "english.lang:21368",
+      "key": "Population/ActivityTypes/ChildShelter_Helpers/GoingToPlace",
+      "reason": "Use ordinary support wording without the domestic worker sense of giúp việc.",
+      "baseline": "Đang đi giúp việc",
+      "proposedFullTarget": "Đang đi hỗ trợ"
+    },
+    {
+      "id": "english.lang:21369",
+      "key": "Population/ActivityTypes/ChildShelter_Helpers/InPlace",
+      "reason": "Keep the paired active state consistent with the help-out approach phase.",
+      "baseline": "Đang giúp việc",
+      "proposedFullTarget": "Đang hỗ trợ"
+    },
+    {
+      "id": "english.lang:21447",
+      "key": "Population/CitizenDisplayStatuses/Cannibal/Description",
+      "reason": "Starvation is the coercive cause, stronger than an ordinary bout of hunger.",
+      "baseline": "Cơn đói đã buộc người này ăn thịt đồng loại – và bạn đã cho phép.",
+      "proposedFullTarget": "Cái đói cùng cực đã buộc người này ăn thịt đồng loại – và bạn đã cho phép."
+    },
+    {
+      "id": "english.lang:21494",
+      "key": "Population/CitizenDisplayStatuses/Starving/Description",
+      "reason": "Going without food need not be voluntary. Preserve the long deprivation without assigning intent.",
+      "baseline": "Người này đã nhịn đói lâu ngày, nay đói lả và sẵn sàng làm bất cứ điều gì để có một mẩu bánh mì.",
+      "proposedFullTarget": "Người này đã lâu không có gì ăn, nay đói lả và sẵn sàng làm bất cứ điều gì để có một mẩu bánh mì."
+    },
+    {
+      "id": "english.lang:21510",
+      "key": "Population/General/PopulationReportWarmthState",
+      "reason": "Keep the freezing status consistent with other citizen state labels in the count template.",
+      "baseline": "[NOT USED] {CitizensBelowMaxLevelCount} người bị lạnh, trong đó {CitizensOnLowestLevelCount} người đang cóng.",
+      "proposedFullTarget": "[NOT USED] {CitizensBelowMaxLevelCount} người bị lạnh, trong đó {CitizensOnLowestLevelCount} người rét cóng."
+    }
+  ]
+}
