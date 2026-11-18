@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "status": "Coordinator semantic reading completed for this packet. Findings pending the correction cycle.",
+  "baseline": {
+    "path": "localization/locales/vi/audit/baseline-20261118.json",
+    "sha256": "8e3e3e2b1772dd7f2b34ece791a678fd34e841d2548149217ce598808dfd14a5"
+  },
+  "langSha256": "39169f63df4aac8ede74a8abe0612dcf34eb09d0093ad39102ede05565e334ac",
+  "reviewer": {
+    "role": "coordinator",
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "coverage": {
+    "langIds": {
+      "first": "english.lang:11885",
+      "last": "english.lang:11955",
+      "count": 71
+    },
+    "nativeIds": []
+  },
+  "pairedLangValuesSha256": "41bc24f99dce14574afeede3c47e338fdd402a0a2fc5cbc40d95918f70a2f1e6",
+  "contextReviewed": [
+    "Read the rescue and Generator test variants, ability notices, accident count, militia and overseer outcomes, both general strike branches and the forager destination notices.",
+    "Reviewed the complete workplace heat and strike-risk notices, efficiency effects and paired food, building and law promises through Comfortable Quarters. Recorded the anomalous Care House wording by exact source ID."
+  ],
+  "crossReferences": [
+    "Completed Generator upgrades at english.lang:11881 through english.lang:11884 establish the names for the three later completion messages.",
+    "Foragers terminology at english.lang:18411, and the user-facing mission titles in the current range."
+  ],
+  "sourceAnomalies": [
+    "english.lang:11950 says 'You built a Care House law as promised.' The paired failure, heading and action describe building the facility. Keep this source anomaly visible in audit evidence."
+  ],
+  "findings": [
+    {
+      "id": "english.lang:11893",
+      "key": "Generated/MessagesConfig/Messages/Builders Scenario/Entries/[Builders] ABILITY Motivational speech/Description",
+      "reason": "Experience can come from more than tenure. Preserve the most experienced workers.",
+      "baseline": "Lời động viên của những người làm việc lâu năm nhất sẽ giúp tăng Động lực.",
+      "proposedFullTarget": "Lời động viên của những người lao động giàu kinh nghiệm nhất sẽ giúp tăng Động lực."
+    },
+    {
+      "id": "english.lang:11897",
+      "key": "Generated/MessagesConfig/Messages/Builders Scenario/Entries/[Builders] Accident Daily Summary/Title",
+      "reason": "Describe safety as insufficient at the workplace in natural Vietnamese.",
+      "baseline": "Hôm nay có {Accidents} tai nạn do an toàn nơi làm việc thấp.",
+      "proposedFullTarget": "Hôm nay có {Accidents} tai nạn vì mức an toàn tại nơi làm việc quá thấp."
+    },
+    {
+      "id": "english.lang:11900",
+      "key": "Generated/MessagesConfig/Messages/Builders Scenario/Entries/[Builders] Build Peoples Militia SUCCESS/Description",
+      "reason": "Restore that something may go wrong. An unspecified occurrence alone is insufficient.",
+      "baseline": "Bạn đã xây xong trụ sở Dân quân đúng hạn.\n\nNếu có chuyện xảy ra khi những chuyến tàu cuối cùng rời đi, bạn có thể trông cậy vào họ.",
+      "proposedFullTarget": "Bạn đã xây xong trụ sở Dân quân đúng hạn.\n\nNếu có chuyện bất trắc khi những chuyến tàu cuối cùng rời đi, bạn có thể trông cậy vào họ."
+    },
+    {
+      "id": "english.lang:11904",
+      "key": "Generated/MessagesConfig/Messages/Builders Scenario/Entries/[Builders] Build Security Outposts SUCCESS/Description",
+      "reason": "Use the same adverse-contingency wording as the militia success.",
+      "baseline": "Bạn đã xây xong các Đồn an ninh đúng hạn.\n\nNếu có chuyện xảy ra khi những chuyến tàu cuối cùng rời đi, bạn có thể trông cậy vào các giám sát viên có vũ trang.",
+      "proposedFullTarget": "Bạn đã xây xong các Đồn an ninh đúng hạn.\n\nNếu có chuyện bất trắc khi những chuyến tàu cuối cùng rời đi, bạn có thể trông cậy vào các giám sát viên có vũ trang."
+    },
+    {
+      "id": "english.lang:11911",
+      "key": "Generated/MessagesConfig/Messages/Builders Scenario/Entries/[Builders] ForagersReturnWithTreasure/Title",
+      "reason": "The dynamically named party returns as a unit.",
+      "baseline": "Người tìm lương thực {ExpeditionName} đã trở về thành phố an toàn",
+      "proposedFullTarget": "Đội tìm lương thực {ExpeditionName} đã trở về thành phố an toàn"
+    },
+    {
+      "id": "english.lang:11944",
+      "key": "Generated/MessagesConfig/Messages/Builders Scenario/Entries/[Builders] Pass Bath House FAIL/Description",
+      "reason": "Use the same player-address register as the corresponding success.",
+      "baseline": "Ngài đã thất hứa xây Nhà tắm trong thời hạn đã định.\n\n|#color=d21820|Động lực giảm\n\nBất mãn tăng\n\n|#if strike|Nguy cơ Đình công tăng|#endif|",
+      "proposedFullTarget": "Bạn đã thất hứa xây Nhà tắm trong thời hạn đã định.\n\n|#color=d21820|Động lực giảm\n\nBất mãn tăng\n\n|#if strike|Nguy cơ Đình công tăng|#endif|"
+    },
+    {
+      "id": "english.lang:11948",
+      "key": "Generated/MessagesConfig/Messages/Builders Scenario/Entries/[Builders] Pass Care House FAIL/Description",
+      "reason": "Use the same player-address register as the corresponding success.",
+      "baseline": "Ngài đã thất hứa xây Nhà chăm sóc trong thời hạn đã định.\n\n|#color=d21820|Động lực giảm\n\nBất mãn tăng\n\n|#if strike|Nguy cơ Đình công tăng|#endif|",
+      "proposedFullTarget": "Bạn đã thất hứa xây Nhà chăm sóc trong thời hạn đã định.\n\n|#color=d21820|Động lực giảm\n\nBất mãn tăng\n\n|#if strike|Nguy cơ Đình công tăng|#endif|"
+    },
+    {
+      "id": "english.lang:11952",
+      "key": "Generated/MessagesConfig/Messages/Builders Scenario/Entries/[Builders] Pass Comfortable Quaters FAIL/Description",
+      "reason": "Use the same player-address register as the corresponding success.",
+      "baseline": "Ngài đã thất hứa thông qua luật \"Chỗ ở thoải mái\".\n\n|#color=d21820|Động lực giảm\n\nBất mãn tăng\n\n|#if strike|Nguy cơ Đình công tăng|#endif|",
+      "proposedFullTarget": "Bạn đã thất hứa thông qua luật \"Chỗ ở thoải mái\".\n\n|#color=d21820|Động lực giảm\n\nBất mãn tăng\n\n|#if strike|Nguy cơ Đình công tăng|#endif|"
+    }
+  ]
+}
