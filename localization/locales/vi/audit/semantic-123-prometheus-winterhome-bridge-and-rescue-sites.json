@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "status": "Coordinator semantic reading completed for this packet. Findings pending the correction cycle.",
+  "baseline": {
+    "path": "localization/locales/vi/audit/baseline-20261118.json",
+    "sha256": "8e3e3e2b1772dd7f2b34ece791a678fd34e841d2548149217ce598808dfd14a5"
+  },
+  "langSha256": "39169f63df4aac8ede74a8abe0612dcf34eb09d0093ad39102ede05565e334ac",
+  "reviewer": {
+    "role": "coordinator",
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "coverage": {
+    "langIds": {
+      "first": "english.lang:17088",
+      "last": "english.lang:17177",
+      "count": 90
+    },
+    "nativeIds": []
+  },
+  "pairedLangValuesSha256": "cf179ceb45bccb60ae31a83ad2fd91fe503feaa8c431810f375e1edf6d507e7d",
+  "contextReviewed": [
+    "Reviewed each complete fishing, Prometheus, research station, exile colony, bridge, scientist shelter and survivor site through Camp Vulcan.",
+    "Checked the bridge plaque's date and identity, ship and facility names, observed versus inferred habitation, and Ice Crevasse's exact rescue label."
+  ],
+  "crossReferences": [
+    "Ice Crevasse objectives at english.lang:13766 and english.lang:13767 and the prior displays in packet 090.",
+    "Steam Core, Steel and Automaton terminology from the reviewed technology and site records."
+  ],
+  "findings": [
+    {
+      "id": "english.lang:17104",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Story/Site_019_Icebound_Dreadnought/Components/ExpeditionSiteComponentTemplate495/Description",
+      "reason": "Render the hammer's state and position naturally without making it still work.",
+      "baseline": "Hầu hết máy móc trên USS Prometheus đã bị tháo dỡ và mang đi. Chiếc búa hơi nước khổng lồ dùng để phá những lớp băng dày nhất nằm hỏng bên mũi tàu.",
+      "proposedFullTarget": "Hầu hết máy móc trên USS Prometheus đã bị tháo dỡ và mang đi. Chiếc búa hơi nước khổng lồ dùng để phá những lớp băng dày nhất đã hỏng, nằm bên mũi tàu."
+    },
+    {
+      "id": "english.lang:17107",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Story/Site_019_Icebound_Dreadnought/Components/ExpeditionSiteComponentTemplate495/Explored description",
+      "reason": "Use the named resource in the outpost opportunity.",
+      "baseline": "Xác chiếc Dreadnought hùng mạnh USS Prometheus vẫn còn nhiều thép dùng được. Chúng ta có thể lập tiền đồn ở đây.",
+      "proposedFullTarget": "Xác chiếc Dreadnought hùng mạnh USS Prometheus vẫn còn nhiều Thép dùng được. Chúng ta có thể lập tiền đồn ở đây."
+    },
+    {
+      "id": "english.lang:17119",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Story/Site_020_Research_Station/Components/ExpeditionSiteComponentTemplate608/Description",
+      "reason": "Match the named Research Station and keep the violent breach generic.",
+      "baseline": "Cửa trạm nghiên cứu đã bị phá tung. Bên trong có dấu vết ẩu đả: đồ đạc vỡ, dụng cụ khoa học hư hại và những vệt máu bắn.",
+      "proposedFullTarget": "Cửa Trạm nghiên cứu đã bị phá tung. Bên trong có dấu vết ẩu đả: đồ đạc vỡ, dụng cụ khoa học hư hại và những vệt máu bắn."
+    },
+    {
+      "id": "english.lang:17137",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Story/Site_022_Burned_Bridge/Components/ExpeditionSiteComponentTemplate126/Description",
+      "reason": "Use the named machine in the report and keep the complete absence of snow.",
+      "baseline": "Tấm biển đồng thau trên tháp cầu ghi: “Do người dân Winterhome xây dựng vào năm 1887 Công nguyên”. Một người máy vẫn hoạt động và dọn sạch tuyết trên cầu!",
+      "proposedFullTarget": "Tấm biển đồng thau trên tháp cầu ghi: “Do người dân Winterhome xây dựng vào năm 1887 Công nguyên”. Một Người máy vẫn hoạt động và dọn sạch tuyết trên cầu!"
+    },
+    {
+      "id": "english.lang:17140",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Story/Site_022_Burned_Bridge/Components/ExpeditionSiteComponentTemplate126/Unvisited description",
+      "reason": "Restore the observation that the bridge is free of snow, rather than nearly clear.",
+      "baseline": "Đường mòn đi qua cây cầu thép thanh thoát bắc qua một khe sâu khổng lồ. Điều lạ là trên cầu hầu như không có tuyết.",
+      "proposedFullTarget": "Đường mòn đi qua cây cầu thép thanh thoát bắc qua một khe sâu khổng lồ. Điều lạ là trên cầu không hề có tuyết."
+    }
+  ]
+}
