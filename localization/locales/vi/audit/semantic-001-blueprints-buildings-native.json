@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "status": "Coordinator semantic reading completed for this packet. Findings pending the correction cycle.",
+  "baseline": {
+    "path": "localization/locales/vi/audit/baseline-20261118.json",
+    "sha256": "8e3e3e2b1772dd7f2b34ece791a678fd34e841d2548149217ce598808dfd14a5"
+  },
+  "langSha256": "39169f63df4aac8ede74a8abe0612dcf34eb09d0093ad39102ede05565e334ac",
+  "nativeDraft": {
+    "path": "localization/locales/vi/native-text/authored.json",
+    "sha256": "a5e970d19589abd9750859064cfc18bc4855c6c7a542367ca8bf70cfa6ace878"
+  },
+  "nativeSourceRoles": {
+    "path": "localization/source/review/native-source-dispositions-20261101/role-ledger.json",
+    "sha256": "575d2adc55c662cd685384da8ec6c54cfc4ac12259d8f04ca54423e9e15dbd55"
+  },
+  "reviewer": {
+    "role": "coordinator",
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "coverage": {
+    "langIds": {
+      "first": "english.lang:0",
+      "last": "english.lang:138",
+      "count": 139
+    },
+    "nativeIds": [
+      "native.__ustring:20364802",
+      "native.__ustring:20365028",
+      "native.__ustring:20365682",
+      "native.__ustring:20365152"
+    ]
+  },
+  "pairedLangValuesSha256": "62cfacc480b6866329a2699761ae4cce4b3f9b287b714e82857366d7fe4cb998",
+  "contextReviewed": [
+    "All Blueprints plus complete building owners through CoalThumper. Reviewed names with descriptions, upgrade and count fields, and Beacon outcome alternatives.",
+    "All native display consumers in the pinned role ledger. FEEDBACK retains uppercase and fits eight units. The generic (Thiếu) fallback matches the documented unresolved parameter branches. The 24h label retains its original numeric and unit meaning. Generated filename stem stays protected."
+  ],
+  "findings": [
+    {
+      "id": "english.lang:16",
+      "key": "Buildings/AdvancedSteelMine/Description",
+      "reason": "Deep deposits are ore-bearing geological deposits. The current wording adds separate deep mines as the place where extraction happens.",
+      "baseline": "Cơ sở hiện đại này khai thác quặng sắt từ các mỏ sâu để sản xuất tối đa {Count} Thép mỗi ngày làm việc tiêu chuẩn.",
+      "proposedFullTarget": "Cơ sở hiện đại này khai thác quặng sắt từ các vỉa quặng sâu dưới lòng đất để sản xuất tối đa {Count} Thép mỗi ngày làm việc tiêu chuẩn."
+    },
+    {
+      "id": "english.lang:34",
+      "key": "Buildings/Beacon/Expedition/Resources/Desc",
+      "reason": "The description speculates that the shapes are wreckage. The phrase xác một thứ gì đó can be read as the body of an unidentified organism.",
+      "baseline": "Trinh sát của chúng ta đã thấy những hình thù lạ ở chân trời. Trông như xác một thứ gì đó. Ta có thể cử đoàn đến xem có thu hồi được thứ gì hữu ích không.",
+      "proposedFullTarget": "Trinh sát của chúng ta đã thấy những hình thù lạ ở chân trời. Trông như tàn tích của thứ gì đó. Ta có thể cử đoàn đến xem có thu hồi được thứ gì hữu ích không."
+    },
+    {
+      "id": "english.lang:39",
+      "key": "Buildings/Beacon/Expedition/Resources/Name",
+      "reason": "The source identifies wreckage. Xác đổ nát is an unnatural collocation and does not clearly name the sighting.",
+      "baseline": "Phát hiện xác đổ nát",
+      "proposedFullTarget": "Phát hiện tàn tích"
+    },
+    {
+      "id": "english.lang:133",
+      "key": "Buildings/CoalMine/Description",
+      "reason": "Underground deposits are the geological source. The target makes this mine extract coal from other mines.",
+      "baseline": "Khai thác tối đa {Count} Than mỗi ngày làm việc tiêu chuẩn từ các mỏ dưới lòng đất.",
+      "proposedFullTarget": "Khai thác tối đa {Count} Than mỗi ngày làm việc tiêu chuẩn từ các vỉa than dưới lòng đất."
+    },
+    {
+      "id": "english.lang:137",
+      "key": "Buildings/CoalThumper/description",
+      "reason": "The pump sends water into underground coal deposits. The target changes the deposits into coal mines.",
+      "baseline": "Bằng cách bơm nước có áp suất vào các mỏ Than dưới lòng đất, Máy bơm than đẩy tài nguyên quý giá này lên mặt đất, tạo thành đống chứa tối đa {Count} Than mỗi ngày làm việc tiêu chuẩn – đủ cho 2 Trạm thu gom.",
+      "proposedFullTarget": "Bằng cách bơm nước có áp suất vào các vỉa Than dưới lòng đất, Máy bơm than đẩy tài nguyên quý giá này lên mặt đất, tạo thành đống chứa tối đa {Count} Than mỗi ngày làm việc tiêu chuẩn – đủ cho 2 Trạm thu gom."
+    },
+    {
+      "id": "native.__ustring:20364802",
+      "reason": "The integer counts locations revealed to the player by the dilemma outcome. Điểm đã thấy reads as places already seen. The proposed prefix describes discoveries and preserves the colon and count boundary.",
+      "baseline": "Điểm đã thấy: ",
+      "proposedFullTarget": "Điểm tìm thấy: "
+    }
+  ]
+}
