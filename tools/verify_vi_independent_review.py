@@ -59,14 +59,7 @@ def changed_between(old, new, order, native_order):
     return result
 
 
-def exact_review_scope(scope_ref, scope, closure, delta_ref):
-    if scope['cycle'] == 1:
-        if delta_ref is not None:
-            raise ValueError('The first independent cycle covers the full closure')
-        return closure['closureIds'], None
-    if delta_ref is None:
-        raise ValueError('A later cycle requires its reproducible correction delta')
-    plan = load(pinned(delta_ref))
+def correction_delta(scope_ref, scope, closure, plan, *, prepare=False):
     assert plan['currentClosure'] == scope_ref
     previous_ref = plan['previousClosure']
     corrections = load(pinned(scope['corrections']))
@@ -82,10 +75,39 @@ def exact_review_scope(scope_ref, scope, closure, delta_ref):
     order = source + baseline['nativeDisplayIds']
     assert len(order) == len(set(order)) == scope['units']['semanticCoverage']
     corrected = changed_between(previous, scope, order, baseline['nativeDisplayIds'])
+    assert corrected == closure['changedIds']
     invalidations = plan['invalidated']
+    if 'invalidationsInput' in plan:
+        assert load(pinned(plan['invalidationsInput'])) == invalidations
     assert set(invalidations) <= set(old_closure['closureIds'])
     assert all(item['reason'].strip() and pinned(item['evidence']) for item in invalidations.values())
-    exact = delta_review(order, old_closure, closure, corrected, invalidations, plan['retirementReasons'])
+    retired = plan.get('retirementReasons', {})
+    if prepare:
+        current = set(closure['closureIds'])
+        removed = set(old_closure['closureIds']) - current
+        memberships = {identity: [] for identity in removed}
+        for name, component in old_closure['components'].items():
+            for identity in removed.intersection(component['ids']):
+                memberships[identity].append(name)
+        assert not removed.intersection(set(corrected) | set(invalidations))
+        assert all(memberships.values())
+        retired = {
+            identity: 'Unchanged value outside the recomputed dependency closure. Previous components: '
+            + ', '.join(memberships[identity]) + '.'
+            for identity in order if identity in removed
+        }
+    return delta_review(order, old_closure, closure, corrected, invalidations, retired)
+
+
+def exact_review_scope(scope_ref, scope, closure, delta_ref):
+    if scope['cycle'] == 1:
+        if delta_ref is not None:
+            raise ValueError('The first independent cycle covers the full closure')
+        return closure['closureIds'], None
+    if delta_ref is None:
+        raise ValueError('A later cycle requires its reproducible correction delta')
+    plan = load(pinned(delta_ref))
+    exact = correction_delta(scope_ref, scope, closure, plan)
     assert plan['reviewIds'] == exact['reviewIds']
     return exact['reviewIds'], exact
 
