@@ -114,8 +114,9 @@ def delta_review(order, previous, current, corrected, invalidated, retired_reaso
     known = set(order)
     for closure in (previous, current):
         ids = closure['closureIds']
-        if (len(ids) != len(set(ids)) or not set(ids) <= known or
-                ids != [i for i in order if i in set(ids)] or ids_hash(ids) != closure['closureIdsSha256']):
+        members = set(ids)
+        if (len(ids) != len(members) or not members <= known or
+                ids != [i for i in order if i in members] or ids_hash(ids) != closure['closureIdsSha256']):
             raise ValueError('Closure list missing, unknown or fingerprint differs; reconstruct or reread full current closure')
     old, new = set(previous['closureIds']), set(current['closureIds'])
     corrected, invalidated = set(corrected), set(invalidated)

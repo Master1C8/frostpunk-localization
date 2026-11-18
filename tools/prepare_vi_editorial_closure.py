@@ -197,10 +197,26 @@ def main():
     replay = read(applied['rebuildVerification'])
     assert {k: v for k, v in build.items() if k != 'artifact'} == {k: v for k, v in replay.items() if k != 'artifact'}
     assert build['artifact'] == applied['newLang']['path']
-    before_build = read(baseline['draftReceipt'])
+    if applied['cycle'] == 1:
+        assert 'previousClosure' not in applied
+        before_target = {'path': read(baseline['draftReceipt'])['artifact'], 'sha256': baseline['langSha256']}
+        before_native_ref = baseline['nativeDraft']
+        earlier_unchanged = None
+    else:
+        earlier = read(applied['previousClosure'])
+        assert earlier['locale'] == 'vi' and earlier['cycle'] + 1 == applied['cycle']
+        assert earlier['baseline'] == editorial['baseline']
+        earlier_correction = read(earlier['corrections'])
+        before_target, before_native_ref = earlier['target'], earlier['native']
+        assert (earlier_correction['newLang'], earlier_correction['nativeAuthored']) == (
+            before_target, before_native_ref)
+        earlier_build = read(earlier_correction['buildVerification'])
+        assert (earlier_build['artifact'], earlier_build['compiledLangSha256']) == (
+            before_target['path'], before_target['sha256'])
+        earlier_unchanged = set(earlier_build['unchangedDispositions'])
     inventory = [load(line) for line in pin(baseline['inventory']['path'], baseline['inventory']['sha256']).splitlines()]
     original = parse_lang(pin('localization/assets/localizations/english.lang', build['sourceLangSha256']))
-    before = parse_lang(pin(before_build['artifact'], baseline['langSha256']))
+    before = parse_lang(pin(before_target['path'], before_target['sha256']))
     after = parse_lang(pin(applied['newLang']['path'], applied['newLang']['sha256']))
     assert len(original) == len(before) == len(after) == len(inventory) == 23475
     validate_target(original, before)
@@ -215,13 +231,15 @@ def main():
         assert source['value'] == inventory_row['value'] and identity == f"english.lang:{source['ordinal']}"
         if identity in locked:
             assert source['value'] == old['value'] == new['value'] == locked[identity]
-        for destination, row in zip(paired, (old, new)):
-            assert (row['value'] == source['value']) == (identity in reasons)
+        for destination, row, unchanged in zip(
+                paired, (old, new), (reasons if earlier_unchanged is None else earlier_unchanged, reasons)):
+            assert (row['value'] == source['value']) == (identity in unchanged)
             destination.append(paired_row(identity, source['value'], row['value'], key=row['key'],
                                           role=inventory_row['role'], owner=owners[identity],
-                                          wholeValueLock=identity in locked, intentionalUnchanged=reasons.get(identity)))
+                                          wholeValueLock=identity in locked,
+                                          intentionalUnchanged=reasons.get(identity) if identity in unchanged else None))
 
-    old_native, new_native = [read(ref) for ref in (baseline['nativeDraft'], applied['nativeAuthored'])]
+    old_native, new_native = [read(ref) for ref in (before_native_ref, applied['nativeAuthored'])]
     role_ref = new_native['sourceRoleLedger']
     assert old_native['sourceRoleLedger'] == role_ref
     roles = read(role_ref)
@@ -229,7 +247,7 @@ def main():
     assert static_native['authored'] == applied['nativeAuthored']
     assert static_native['check']['unchangedBytesOutsideTextSlots']
     for rows, draft, ref in zip(paired, (old_native, new_native),
-                                (baseline['nativeDraft'], applied['nativeAuthored'])):
+                                (before_native_ref, applied['nativeAuthored'])):
         rows.extend(native_pairs(draft, roles, baseline['nativeDisplayIds'], ref['path']))
     previous, current = paired
     by_id = {row['id']: row for row in current}

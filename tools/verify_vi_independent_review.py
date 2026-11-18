@@ -69,6 +69,8 @@ def exact_review_scope(scope_ref, scope, closure, delta_ref):
     plan = load(pinned(delta_ref))
     assert plan['currentClosure'] == scope_ref
     previous_ref = plan['previousClosure']
+    corrections = load(pinned(scope['corrections']))
+    assert corrections['previousClosure'] == previous_ref
     previous, old_closure, _ = closure_documents(previous_ref)
     assert previous['baseline'] == scope['baseline'] and previous['cycle'] + 1 == scope['cycle']
     old_review = load(pinned(plan['previousVerification']))
