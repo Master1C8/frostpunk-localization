@@ -77,6 +77,37 @@ not every IEC telegram sender; adult and child-inclusive Mine voices stay distin
 Use the versioned source-selection decision and full case evidence, not a bare
 generic-policy link, when checking current roster coverage.
 
+## Shared source preparation across locales
+
+Prepare and verify the source inventory, assets and special scenes once per
+supported game build. For GOG macOS 1.6.1, reuse the canonical ordered English
+LANG inventory and native display inventory, the extracted assets, and
+`localization/source/special-scenes.json`. The shared evidence owns scene
+membership, source and playback order, cue indices and timestamps, branch and
+resource identities, asset dependencies, and known source anomalies.
+
+At locale entry, verify the shared input fingerprints and reference the shared
+evidence by stable occurrence or case ID and hash. Record only the locale's
+wording, glossary binding, adaptation decisions, and locale-dependent checks.
+For example, check how translated fragments join, whether wordplay survives,
+and how the selected fonts render diacritics and fit narrow fields or timed
+subtitles. Use compact references to the authored text and evidence instead of
+copying source rows, dependency lists, or shared review receipts into each
+locale record. Apply the required locale gates using those references. Record
+runtime and visual checks as not run when they have not been performed for the
+applicable locale.
+
+Reopen shared preparation only for changed source bytes, tools or rules that
+affect the result, or a newly discovered source dependency. Update the canonical
+source evidence once and recheck only the affected closure in started locales.
+A target wording or font change reopens the affected locale checks.
+
+Regression: a new locale for unchanged GOG macOS 1.6.1 reuses the four intro
+subtitle tracks' 59 cue indices and timings and their recorded video dependencies.
+Review the target wording and subtitle fit for that locale without extracting the
+videos or reconstructing the source cue inventory again. A changed source
+timestamp reopens the affected track and its dependent locale evidence.
+
 ## Independent language delivery
 
 Never borrow, rename or replace a built-in language slot, including Ancient,
