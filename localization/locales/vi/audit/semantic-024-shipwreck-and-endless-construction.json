@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "status": "Coordinator semantic reading completed for this packet. Findings pending the correction cycle.",
+  "baseline": {
+    "path": "localization/locales/vi/audit/baseline-20261118.json",
+    "sha256": "8e3e3e2b1772dd7f2b34ece791a678fd34e841d2548149217ce598808dfd14a5"
+  },
+  "langSha256": "39169f63df4aac8ede74a8abe0612dcf34eb09d0093ad39102ede05565e334ac",
+  "reviewer": {
+    "role": "coordinator",
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "coverage": {
+    "langIds": {
+      "first": "english.lang:4768",
+      "last": "english.lang:4891",
+      "count": 124
+    },
+    "nativeIds": []
+  },
+  "pairedLangValuesSha256": "8552d3bc2deb1ee486de7702b7f9703d3ffaf3f5ef2e6a370d6c74b0374ece63",
+  "contextReviewed": [
+    "Complete Shipwreck Camp diplomatic greeting, objectives and resource menus. Read the two manpower requests as requests, distinct from the confirmed outbound engineer support.",
+    "Read all three Custom Scenario intro parents and the storm, shelter and survivor sightings and arrival variants, including the four literal angle annotations in the prototype intro.",
+    "Read all Rushed Construction consequences, introductory and last-chance explanations, the two generator completion outcomes and the Endless work-safety introduction."
+  ],
+  "findings": [
+    {
+      "id": "english.lang:4784",
+      "key": "Generated/DilemmasConfig/Dilemmas/CustomScenario - Diplomacy/Entries/[Diplomacy] Shipwreck Camp - Quest 1/Description",
+      "reason": "Use ordinary phrasing about providing meals to the sheltered workers with both source highlight spans intact.",
+      "baseline": "Chúng tôi cần |#color=FFCD00|nguồn thức ăn ổn định|#defaultcolor| để nuôi |#color=FFCD00|công nhân|#defaultcolor| đang sống trong những chỗ trú lùa gió.",
+      "proposedFullTarget": "Chúng tôi cần |#color=FFCD00|nguồn thức ăn ổn định|#defaultcolor| để có đủ ăn cho |#color=FFCD00|công nhân|#defaultcolor| đang sống trong những chỗ trú lùa gió."
+    },
+    {
+      "id": "english.lang:4820",
+      "key": "Generated/DilemmasConfig/Dilemmas/CustomScenario/Entries/Intro/Description",
+      "reason": "Match the inclusive first-person perspective of the companion survival choice. Keep each of the four source annotations and the line endings unchanged.",
+      "baseline": "Chúng tôi chạy trốn khỏi <starting population> và vượt biển để đến miền bắc băng giá. Trên đường đi, đoàn người của chúng tôi gặp bão tuyết và bị phân tán.\n\nMột số ít trong chúng tôi đã đến được <landing site>. \n\nChúng tôi nên tập trung vào <goal> và tìm kiếm trong <region> để đạt được mục tiêu ấy.\n\nDù làm gì, chúng tôi cũng nên chuẩn bị cho điều tồi tệ nhất, giờ đây khi thế giới mà chúng tôi từng biết đã sụp đổ.",
+      "proposedFullTarget": "Chúng ta chạy trốn khỏi <starting population> và vượt biển để đến miền bắc băng giá. Trên đường đi, đoàn người của chúng ta gặp bão tuyết và bị phân tán.\n\nMột số ít trong chúng ta đã đến được <landing site>. \n\nChúng ta nên tập trung vào <goal> và tìm kiếm trong <region> để đạt được mục tiêu ấy.\n\nDù làm gì, chúng ta cũng nên chuẩn bị cho điều tồi tệ nhất, giờ đây khi thế giới mà chúng ta từng biết đã sụp đổ."
+    },
+    {
+      "id": "english.lang:4837",
+      "key": "Generated/DilemmasConfig/Dilemmas/CustomScenario/Entries/SurvivorsOnTheHorizon/Description",
+      "reason": "Preserve the reported group movement without treating the strangers as a military unit.",
+      "baseline": "Thưa Đội trưởng, những người quan sát ở Đài tín hiệu báo có một nhóm người lạ đang đi về phía chúng ta.",
+      "proposedFullTarget": "Thưa Đội trưởng, những người quan sát ở Đài tín hiệu báo có những người lạ đang đi thành đoàn về phía chúng ta."
+    },
+    {
+      "id": "english.lang:4842",
+      "key": "Generated/DilemmasConfig/Dilemmas/CustomScenario/Entries/SurvivorsReachedCityBig/Displayed name",
+      "reason": "Use an idiomatic label for the larger survivor arrival while preserving its contrast with the smaller group.",
+      "baseline": "Đám đông người sống sót",
+      "proposedFullTarget": "Một đoàn đông người sống sót"
+    },
+    {
+      "id": "english.lang:4869",
+      "key": "Generated/DilemmasConfig/Dilemmas/CustomScenario/Entries/[Builders] Emergency Finish Consequence_safetypackaging/Description",
+      "reason": "Refer to the original factory packaging without a calqued noun phrase.",
+      "baseline": "Thưa ngài, một công nhân đến báo về những việc làm sai quy cách trong lúc gấp rút hoàn tất giai đoạn vừa rồi. Chúng tôi e chúng có thể ảnh hưởng đến hiệu suất Lò phát nhiệt.\n\n\"Tôi không phải kẻ mách lẻo, nhưng đã được dặn thấy làm ẩu thì phải báo, đúng không? Mấy kẻ cẩu thả ở đội khác ban đầu ném ván, thanh gỗ, xơ chèn và các thứ rác khác qua lan can. Rồi họ thấy làm thế mất công quá, bèn lắp luôn bộ cân bằng thủy lực còn nguyên bao bì nhà máy.\"",
+      "proposedFullTarget": "Thưa ngài, một công nhân đến báo về những việc làm sai quy cách trong lúc gấp rút hoàn tất giai đoạn vừa rồi. Chúng tôi e chúng có thể ảnh hưởng đến hiệu suất Lò phát nhiệt.\n\n\"Tôi không phải kẻ mách lẻo, nhưng đã được dặn thấy làm ẩu thì phải báo, đúng không? Mấy kẻ cẩu thả ở đội khác ban đầu ném ván, thanh gỗ, xơ chèn và các thứ rác khác qua lan can. Rồi họ thấy làm thế mất công quá, bèn lắp luôn bộ cân bằng thủy lực còn nguyên bao bì xuất xưởng.\""
+    },
+    {
+      "id": "english.lang:4873",
+      "key": "Generated/DilemmasConfig/Dilemmas/CustomScenario/Entries/[Builders] Emergency Finish Introduction/Description",
+      "reason": "The saved object is the work completed on the stage, following the preceding warning that progress may be lost.",
+      "baseline": "Thưa ngài, cơn bão sắp tới đe dọa việc xây Lò phát nhiệt! Khi bão ập đến, toàn bộ tiến độ của giai đoạn hiện tại sẽ mất. Nhưng chúng ta có thể đẩy nhanh thi công để sớm hoàn tất. Nếu kịp trước khi bão tới, giai đoạn đã hoàn thành sẽ an toàn.\n\nXây dựng gấp sẽ gây trục trặc khi đưa Lò phát nhiệt vào sử dụng, nên phải cân nhắc kỹ trước khi dùng khả năng này.",
+      "proposedFullTarget": "Thưa ngài, cơn bão sắp tới đe dọa việc xây Lò phát nhiệt! Khi bão ập đến, toàn bộ tiến độ của giai đoạn hiện tại sẽ mất. Nhưng chúng ta có thể đẩy nhanh thi công để sớm hoàn tất. Nếu kịp trước khi bão tới, phần việc đã hoàn thành sẽ được giữ lại.\n\nXây dựng gấp sẽ gây trục trặc khi đưa Lò phát nhiệt vào sử dụng, nên phải cân nhắc kỹ trước khi dùng khả năng này."
+    },
+    {
+      "id": "english.lang:4880",
+      "key": "Generated/DilemmasConfig/Dilemmas/CustomScenario/Entries/[Builders] Endless Intro/Description",
+      "reason": "The first sentence refers to the past construction effort that ended in the explosion, before the return to London.",
+      "baseline": "Lò phát nhiệt chúng ta đang xây đã phát nổ. Trở về London, chúng ta thấy thành phố bị bạo lực và hỗn loạn tàn phá. Chúng ta đưa gia đình chạy về công trường, nơi duy nhất còn chút hy vọng. Giờ nhiệm vụ còn khó hơn trước - phải xây lại Lò phát nhiệt từ đầu.\n\nTrước hết, chúng ta phải dọn đống đổ nát và tìm bản vẽ Lò phát nhiệt. Không thể phí thời gian. Thời tiết sẽ tiếp tục xấu đi trong 50 ngày - rồi sẽ trở nên dữ dội. Không có Lò phát nhiệt, chúng ta sẽ không sống nổi.",
+      "proposedFullTarget": "Lò phát nhiệt chúng ta xây dở đã phát nổ. Trở về London, chúng ta thấy thành phố bị bạo lực và hỗn loạn tàn phá. Chúng ta đưa gia đình chạy về công trường, nơi duy nhất còn chút hy vọng. Giờ nhiệm vụ còn khó hơn trước - phải xây lại Lò phát nhiệt từ đầu.\n\nTrước hết, chúng ta phải dọn đống đổ nát và tìm bản vẽ Lò phát nhiệt. Không thể phí thời gian. Thời tiết sẽ tiếp tục xấu đi trong 50 ngày - rồi sẽ trở nên dữ dội. Không có Lò phát nhiệt, chúng ta sẽ không sống nổi."
+    },
+    {
+      "id": "english.lang:4883",
+      "key": "Generated/DilemmasConfig/Dilemmas/CustomScenario/Entries/[Builders] Endless Outro/Description",
+      "reason": "Use the same natural description for the impending catastrophe in both completion branches.",
+      "baseline": "Xong rồi - bất chấp mọi trở ngại, chúng ta đã hoàn thành Lò phát nhiệt. Phải làm tắt vài chỗ nên lò không hoàn toàn đạt tiêu chuẩn khắt khe và có một số |#color=FFCD00|khiếm khuyết|#defaultcolor| chỉ lộ ra khi khởi động. Nhưng ít nhất vẫn khởi động được.\n\nGiờ chúng ta có cơ hội sống sót qua mùa đông tận thế đang tới. Chúng ta sẽ cầm cự được bao lâu?",
+      "proposedFullTarget": "Xong rồi - bất chấp mọi trở ngại, chúng ta đã hoàn thành Lò phát nhiệt. Phải làm tắt vài chỗ nên lò không hoàn toàn đạt tiêu chuẩn khắt khe và có một số |#color=FFCD00|khiếm khuyết|#defaultcolor| chỉ lộ ra khi khởi động. Nhưng ít nhất vẫn khởi động được.\n\nGiờ chúng ta có cơ hội sống sót qua mùa đông hủy diệt sắp tới. Chúng ta sẽ cầm cự được bao lâu?"
+    },
+    {
+      "id": "english.lang:4886",
+      "key": "Generated/DilemmasConfig/Dilemmas/CustomScenario/Entries/[Builders] Endless Outro_Perfect/Description",
+      "reason": "Use the same natural description for the impending catastrophe in both completion branches.",
+      "baseline": "Chúng ta làm được rồi! Thật khó tin! Bất chấp mọi trở ngại, chúng ta đã hoàn thành Lò phát nhiệt. Hơn nữa, lò đáp ứng đầy đủ các tiêu chuẩn khắt khe. Lò ở tình trạng hoàn hảo và có thể khởi động ngay.\n\nGiờ chúng ta có cơ hội sống sót qua mùa đông tận thế đang tới. Chúng ta sẽ cầm cự được bao lâu?",
+      "proposedFullTarget": "Chúng ta làm được rồi! Thật khó tin! Bất chấp mọi trở ngại, chúng ta đã hoàn thành Lò phát nhiệt. Hơn nữa, lò đáp ứng đầy đủ các tiêu chuẩn khắt khe. Lò ở tình trạng hoàn hảo và có thể khởi động ngay.\n\nGiờ chúng ta có cơ hội sống sót qua mùa đông hủy diệt sắp tới. Chúng ta sẽ cầm cự được bao lâu?"
+    }
+  ]
+}
