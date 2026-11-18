@@ -70,26 +70,35 @@ def main():
     checkpoint = ROOT / 'localization/CHECKPOINT.json'
     checkpoint_raw = checkpoint.read_bytes()
     editorial = load(checkpoint_raw)['vi']['editorial']
-    review = editorial['independentReview']
-    replay_ref = review['partialFindingsAdjudication']['contextReferralAuthorPreflight']['authoringReplay']
+    previous = load(pinned(editorial['correctionCycle']))
+    cycle = previous['cycle']
+    if cycle == 1:
+        review = editorial['independentReview']
+        replay_ref = review['partialFindingsAdjudication']['contextReferralAuthorPreflight']['authoringReplay']
+    else:
+        review = editorial['correctionDelta']
+        assert review['cycle'] == cycle
+        replay_ref = review['partialFindingsAdjudication']['authoringReplay']
     adjudication = verify_adjudication(replay_ref)
     replay = load(pinned(replay_ref))
     assert replay['review'] == review['progress'] and replay['closure'] == editorial['dependencyClosure']['manifest']
-    previous = load(pinned(editorial['correctionCycle']))
-    assert previous['cycle'] == 1 and previous['newLang'] == replay['before']
+    assert previous['newLang'] == replay['before']
     independent = None
     if args.apply:
         if not adjudication['coverageComplete']:
             raise ValueError('Complete independent coverage is required before applying corrections')
-        chain_ref = review['reviewerAuthorizationChain']
+        delta_ref = review.get('plan')
+        chain_ref = (load(pinned(review['verification']))['reviewerEvidence'] if delta_ref
+                     else review['reviewerAuthorizationChain'])
         evidence = load(pinned(chain_ref))
         assert evidence['coverageIndex'] == review['progress']
         scope = replay['closure']
         reviewer = load_verified_reviewer(evidence, scope)
         continuations = [load_verified_reviewer(load(pinned(item)), scope) for item in evidence['continuations']]
-        independent = validate(load(pinned(review['progress'])), reviewer, scope, continuations=continuations)
+        independent = validate(load(pinned(review['progress'])), reviewer, scope, delta_ref,
+                               continuations=continuations)
         assert independent['findings'] == adjudication['findings']
-        independent.update(reviewIndex=review['progress'], reviewerEvidence=chain_ref, deltaPlan=None)
+        independent.update(reviewIndex=review['progress'], reviewerEvidence=chain_ref, deltaPlan=delta_ref)
 
     head = git('rev-parse', 'HEAD').decode().strip()
     if args.apply:
@@ -160,13 +169,17 @@ def main():
         report['buildVerification'] = final_ref
         report['sourceWrites'] = reference(output / 'applied.json')
         applied = dict(
-            previous, **special, cycle=2, baseCommit=head, previousClosure=replay['closure'],
+            previous, **special, cycle=cycle + 1, baseCommit=head, previousClosure=replay['closure'],
             newLang=reference(final['artifact']), buildVerification=final_ref, rebuildVerification=preflight_ref,
             changedLang=adjudication['changedLang'], changedNative=[], sourceWrites=report['sourceWrites'],
             configuration=reference(authored / 'translation.json'),
-            independentReview='First closure verified. Applied correction delta awaiting independent review.',
+            independentReview='Previous review verified. Applied correction delta awaiting independent review.',
+            previousIndependentVerification=independent_ref,
             runtime='Not run on this corrected artifact.',
         )
+        for stale in ('dependencyDecisions', 'explicitInvalidations', 'firstIndependentVerification',
+                      'adjudicationVerification'):
+            applied.pop(stale, None)
         with (output / 'corrections.json').open('xb') as stream:
             stream.write(encode(applied))
     with (output / 'verification.json').open('xb') as stream:

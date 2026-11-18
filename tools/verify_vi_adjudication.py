@@ -6,7 +6,7 @@ from pathlib import Path
 from build_es419_draft import ROOT, encode, load, sha
 from build_vi_probe import pinned
 from frostpunk_assets import parse_lang
-from verify_vi_independent_review import closure_documents, reference
+from verify_vi_independent_review import closure_documents, exact_review_scope, reference
 
 
 def value_sha256(value):
@@ -21,7 +21,7 @@ def verify_adjudication(replay_ref):
     assert scope['cycle'] == review['reviewCycle'] and replay['before'] == scope['target']
     assert review['scope']['closureManifestSha256'] == replay['closure']['sha256']
     assert review['scope']['candidateLangSha256'] == replay['before']['sha256']
-    order = closure['closureIds']
+    order, _ = exact_review_scope(replay['closure'], scope, closure, review.get('deltaPlan'))
     covered = review['reviewedIds']
     assert covered == order[:len(covered)] and review['pendingIds'] == order[len(covered):]
     assert set(review['mandatoryRegressionIds']) == set(covered) & mandatory
@@ -36,8 +36,12 @@ def verify_adjudication(replay_ref):
             findings[identity] = finding['reviewedTargetUtf16Sha256']
     assert len(findings) == review['findings']
 
-    refs = [replay['adjudication'], replay['contextualRepeats'], *replay['adjudicationContinuations'],
-            replay['contextReferrals'], *replay.get('additionalContextReferrals', [])]
+    if scope['cycle'] == 1:
+        refs = [replay['adjudication'], replay['contextualRepeats'], *replay['adjudicationContinuations'],
+                replay['contextReferrals'], *replay.get('additionalContextReferrals', [])]
+    else:
+        assert replay['deltaPlan'] == review['deltaPlan']
+        refs = replay['adjudicationInputs']
     corrected = {}
     retained = {}
     before = parse_lang(pinned(replay['before']))
