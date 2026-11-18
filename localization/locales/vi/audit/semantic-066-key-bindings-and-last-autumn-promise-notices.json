@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "status": "Coordinator semantic reading completed for this packet. Findings pending the correction cycle.",
+  "baseline": {
+    "path": "localization/locales/vi/audit/baseline-20261118.json",
+    "sha256": "8e3e3e2b1772dd7f2b34ece791a678fd34e841d2548149217ce598808dfd14a5"
+  },
+  "langSha256": "39169f63df4aac8ede74a8abe0612dcf34eb09d0093ad39102ede05565e334ac",
+  "reviewer": {
+    "role": "coordinator",
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "coverage": {
+    "langIds": {
+      "first": "english.lang:11756",
+      "last": "english.lang:11830",
+      "count": 75
+    },
+    "nativeIds": []
+  },
+  "pairedLangValuesSha256": "0f5721414f6a1e10bcd682920f24f1513c38117d59506a0d52987b12958f4829",
+  "contextReviewed": [
+    "Read all keyboard action bindings from camera movement through menu confirmation.",
+    "Reviewed ability notifications through the final roundup entry and all Last Autumn promise results through the burial promise, including effects, color markup, and the conditional strike branches."
+  ],
+  "crossReferences": [
+    "Technology Tree uses Cây công nghệ in the bound control and the interface at english.lang:22631 and english.lang:23373.",
+    "Burial promise action and health context at english.lang:11412 through english.lang:11418."
+  ],
+  "findings": [
+    {
+      "id": "english.lang:11768",
+      "key": "Generated/InteractionConfig/Key bindings/HUD - Show workplace trackers/Display name",
+      "reason": "Keep the binding label nominal, separate from the action Show trackers at 11775.",
+      "baseline": "Hiển thị chỉ báo hiệu suất",
+      "proposedFullTarget": "Chỉ báo hiệu suất"
+    },
+    {
+      "id": "english.lang:11793",
+      "key": "Generated/MessagesConfig/Messages/Abilities/Entries/[Ability] Morning procession planed/Description",
+      "reason": "The procession starts near the Generator and does not imply being in it.",
+      "baseline": "Cuộc rước đêm sẽ bắt đầu lúc 00:30 tại Lò phát nhiệt.",
+      "proposedFullTarget": "Cuộc rước đêm sẽ bắt đầu lúc 00:30 bên Lò phát nhiệt."
+    },
+    {
+      "id": "english.lang:11795",
+      "key": "Generated/MessagesConfig/Messages/Abilities/Entries/[Ability] Morning procession starting/Description",
+      "reason": "Use the same near-Generator location as the scheduled procession.",
+      "baseline": "Cuộc rước đêm đang bắt đầu tại Lò phát nhiệt.",
+      "proposedFullTarget": "Cuộc rước đêm đang bắt đầu bên Lò phát nhiệt."
+    },
+    {
+      "id": "english.lang:11797",
+      "key": "Generated/MessagesConfig/Messages/Abilities/Entries/[Ability] Public Conversion planed/Description",
+      "reason": "Keep the location alongside the Generator at the scheduled penance.",
+      "baseline": "Buổi Sám hối công khai sẽ bắt đầu lúc 22:00 tại Lò phát nhiệt.",
+      "proposedFullTarget": "Buổi Sám hối công khai sẽ bắt đầu lúc 22:00 bên Lò phát nhiệt."
+    },
+    {
+      "id": "english.lang:11799",
+      "key": "Generated/MessagesConfig/Messages/Abilities/Entries/[Ability] Public Conversion starting/Description",
+      "reason": "Use the same near-Generator location as the scheduled penance.",
+      "baseline": "Buổi Sám hối công khai đang bắt đầu tại Lò phát nhiệt.",
+      "proposedFullTarget": "Buổi Sám hối công khai đang bắt đầu bên Lò phát nhiệt."
+    },
+    {
+      "id": "english.lang:11803",
+      "key": "Generated/MessagesConfig/Messages/Builders - SNOPS/Entries/[Quest] Food FAIL/Description",
+      "reason": "Use normal player address in the notification narrator, while the worker quote at 11807 retains distinct address.",
+      "baseline": "Phần lớn mọi người vẫn đói và giờ lo lắng cho ngày mai, khi biết rằng hôm nay ngài còn không thể cho họ ăn.\n\n|#color=d21820|Động lực giảm\n\nBất mãn tăng\n\n|#if strike|Nguy cơ Đình công tăng|#endif|",
+      "proposedFullTarget": "Phần lớn mọi người vẫn đói và giờ lo lắng cho ngày mai, khi biết rằng hôm nay bạn còn không thể cho họ ăn.\n\n|#color=d21820|Động lực giảm\n\nBất mãn tăng\n\n|#if strike|Nguy cơ Đình công tăng|#endif|"
+    },
+    {
+      "id": "english.lang:11815",
+      "key": "Generated/MessagesConfig/Messages/Builders - SNOPS/Entries/[Quest] Temprature FAIL/Description",
+      "reason": "Match the success branch's narrator register.",
+      "baseline": "Ngài đã hứa mang lại hơi ấm cho mọi người. Ngài đã thất hứa.\n\n|#color=d21820|Động lực giảm\n\nBất mãn tăng\n\n|#if strike|Nguy cơ Đình công tăng|#endif|",
+      "proposedFullTarget": "Bạn đã hứa mang lại hơi ấm cho mọi người. Bạn đã thất hứa.\n\n|#color=d21820|Động lực giảm\n\nBất mãn tăng\n\n|#if strike|Nguy cơ Đình công tăng|#endif|"
+    },
+    {
+      "id": "english.lang:11819",
+      "key": "Generated/MessagesConfig/Messages/Builders - SNOPS/Entries/[Quest] Work Safety FAIL/Description",
+      "reason": "Match the success branch's narrator register.",
+      "baseline": "Ngài đã hứa cải thiện an toàn nơi làm việc. Ngài đã thất hứa.\n\n|#color=d21820|Động lực giảm\n\nBất mãn tăng\n\nNguy cơ Đình công tăng ở mọi nơi làm việc\n\n|#if strike|Nguy cơ Đình công tăng|#endif|",
+      "proposedFullTarget": "Bạn đã hứa cải thiện an toàn nơi làm việc. Bạn đã thất hứa.\n\n|#color=d21820|Động lực giảm\n\nBất mãn tăng\n\nNguy cơ Đình công tăng ở mọi nơi làm việc\n\n|#if strike|Nguy cơ Đình công tăng|#endif|"
+    },
+    {
+      "id": "english.lang:11823",
+      "key": "Generated/MessagesConfig/Messages/Builders - SNOPS/Entries/[_Quest] miniSNOPs Better Food FAIL/Description",
+      "reason": "Match the success branch's narrator register.",
+      "baseline": "Ngài đã không cung cấp đủ Bữa ăn thịnh soạn cho mọi người. Họ thất vọng.\n\n|#color=d21820|Động lực giảm\n\nBất mãn tăng\n\n|#if strike|Nguy cơ Đình công tăng|#endif|",
+      "proposedFullTarget": "Bạn đã không cung cấp đủ Bữa ăn thịnh soạn cho mọi người. Họ thất vọng.\n\n|#color=d21820|Động lực giảm\n\nBất mãn tăng\n\n|#if strike|Nguy cơ Đình công tăng|#endif|"
+    },
+    {
+      "id": "english.lang:11827",
+      "key": "Generated/MessagesConfig/Messages/Builders - SNOPS/Entries/[_Quest] miniSNOPs Corpse Disposal FAIL/Description",
+      "reason": "Use the same narrator register as the other promise notices.",
+      "baseline": "Ngài đã hứa tạo một nơi dành cho người chết, nhưng không thực hiện được.\n\n|#color=d21820|Động lực giảm\n\nBất mãn tăng\n\n|#if strike|Nguy cơ Đình công tăng|#endif|",
+      "proposedFullTarget": "Bạn đã hứa tạo một nơi dành cho người chết, nhưng không thực hiện được.\n\n|#color=d21820|Động lực giảm\n\nBất mãn tăng\n\n|#if strike|Nguy cơ Đình công tăng|#endif|"
+    }
+  ]
+}
