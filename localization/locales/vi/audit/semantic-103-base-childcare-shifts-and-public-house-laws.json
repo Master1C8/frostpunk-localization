@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "status": "Coordinator semantic reading completed for this packet. Findings pending the correction cycle.",
+  "baseline": {
+    "path": "localization/locales/vi/audit/baseline-20261118.json",
+    "sha256": "8e3e3e2b1772dd7f2b34ece791a678fd34e841d2548149217ce598808dfd14a5"
+  },
+  "langSha256": "39169f63df4aac8ede74a8abe0612dcf34eb09d0093ad39102ede05565e334ac",
+  "reviewer": {
+    "role": "coordinator",
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "coverage": {
+    "langIds": {
+      "first": "english.lang:15183",
+      "last": "english.lang:15246",
+      "count": 64
+    },
+    "nativeIds": []
+  },
+  "pairedLangValuesSha256": "6412808283ef59749cac16edfb42c3b3c2adf1fa44930df50404019c9a4e450a",
+  "contextReviewed": [
+    "Read the complete final set of base laws including both child labour tiers, apprenticeships, extended and emergency shifts, the Public House, Fighting Arena and duelling.",
+    "Compared day care versus lodging, all versus most places, injury versus death and the distinct intermittent and permanent effects."
+  ],
+  "crossReferences": [
+    "Child Shelter notices at english.lang:12228 through english.lang:12231.",
+    "The exact pugilism opening at english.lang:14786 in packet 098."
+  ],
+  "findings": [
+    {
+      "id": "english.lang:15184",
+      "key": "Generated/SocietyConfig/Sociotechs/[People - level 0] Child shelters/Display name",
+      "reason": "Use the Child Shelter building name in the plural law heading.",
+      "baseline": "Các nhà trẻ",
+      "proposedFullTarget": "Các Nhà trẻ"
+    },
+    {
+      "id": "english.lang:15188",
+      "key": "Generated/SocietyConfig/Sociotechs/[People - level 0] Child shelters/Positive effect descriptions/497",
+      "reason": "A place in a day shelter does not establish residence there.",
+      "baseline": "bố trí chỗ ở Nhà trẻ cho tất cả trẻ em sẽ tăng Hy vọng vĩnh viễn",
+      "proposedFullTarget": "bố trí chỗ tại Nhà trẻ cho tất cả trẻ em sẽ tăng Hy vọng vĩnh viễn"
+    },
+    {
+      "id": "english.lang:15215",
+      "key": "Generated/SocietyConfig/Sociotechs/[People - level 1] Fightclub/Description",
+      "reason": "Match the exact opening in the associated Last Autumn law.",
+      "baseline": "Không gì xả căng thẳng bằng xem vài hiệp đấm nhau hết mình.",
+      "proposedFullTarget": "Không gì giúp giải tỏa căng thẳng bằng xem vài hiệp đấm nhau hết mình."
+    },
+    {
+      "id": "english.lang:15226",
+      "key": "Generated/SocietyConfig/Sociotechs/[People - level 1] Kids work in hard jobs/Popup notification text",
+      "reason": "Keep the explicit scope of most workplaces.",
+      "baseline": "Có thể bố trí trẻ em làm việc ở hầu hết các nơi.",
+      "proposedFullTarget": "Có thể bố trí trẻ em làm việc ở hầu hết các nơi làm việc."
+    },
+    {
+      "id": "english.lang:15227",
+      "key": "Generated/SocietyConfig/Sociotechs/[People - level 1] Kids work in hard jobs/Positive effect descriptions/124",
+      "reason": "Apply the same explicit scope to the companion effect.",
+      "baseline": "có thể bố trí trẻ em làm việc ở hầu hết các nơi",
+      "proposedFullTarget": "có thể bố trí trẻ em làm việc ở hầu hết các nơi làm việc"
+    }
+  ]
+}
