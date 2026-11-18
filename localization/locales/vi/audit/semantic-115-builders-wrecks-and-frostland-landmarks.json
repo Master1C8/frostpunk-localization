@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "status": "Coordinator semantic reading completed for this packet. Findings pending the correction cycle.",
+  "baseline": {
+    "path": "localization/locales/vi/audit/baseline-20261118.json",
+    "sha256": "8e3e3e2b1772dd7f2b34ece791a678fd34e841d2548149217ce598808dfd14a5"
+  },
+  "langSha256": "39169f63df4aac8ede74a8abe0612dcf34eb09d0093ad39102ede05565e334ac",
+  "reviewer": {
+    "role": "coordinator",
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "coverage": {
+    "langIds": {
+      "first": "english.lang:16336",
+      "last": "english.lang:16426",
+      "count": 91
+    },
+    "nativeIds": []
+  },
+  "pairedLangValuesSha256": "5907a85845e034e349d4a466b2e86b2180b9eb58845f4491c72c5b03a572d870",
+  "contextReviewed": [
+    "Read the complete Site 107, cave, fishery, observatory, pass, valley, settlement, beach and Tesla City descriptions and discovery variants.",
+    "Checked the reported versus inferred conclusions, distinct human and animal evidence, site labels and relative time claims."
+  ],
+  "crossReferences": [
+    "Nansen, Nikola Tesla and Hot Springs use their established site or character identities.",
+    "Site 107 preserves the construction site number in the preceding Builder objectives and reports."
+  ],
+  "findings": [
+    {
+      "id": "english.lang:16339",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Builders/65. Generator Gamma/Components/ExpeditionSiteComponentTemplate452/Description",
+      "reason": "The residents are preparing the coffins for transport. Keep the preparatory state explicit.",
+      "baseline": "Vẫn còn người ở đây. Họ đang thu dọn đồ đạc và chuẩn bị chuyển đi hàng chục quan tài. Một kỹ sư trẻ bước tới chỗ chúng ta.",
+      "proposedFullTarget": "Vẫn còn người ở đây. Họ đang thu dọn đồ đạc và chuẩn bị hàng chục quan tài để chuyển đi. Một kỹ sư trẻ bước tới chỗ chúng ta."
+    },
+    {
+      "id": "english.lang:16365",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Reconquest/04. Skull Cave/Components/ExpeditionSiteComponentTemplate086/Depleted description",
+      "reason": "The text explicitly says that the mother is dead. Keep the cubs present without implying that they all died.",
+      "baseline": "Trong hang này, chúng ta tìm thấy một con gấu mẹ đã chết cùng đàn con, giữa rất nhiều xương của những nạn nhân của nó.",
+      "proposedFullTarget": "Trong hang này, chúng ta tìm thấy xác một con gấu mẹ bên đàn con, giữa rất nhiều xương của những nạn nhân của nó."
+    },
+    {
+      "id": "english.lang:16416",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Reconquest/11. Windy Beach/Components/ExpeditionSiteComponentTemplate192/Description",
+      "reason": "The winds carried away part of the ice-covered beach. Keep the removed area and the underlying rock explicit.",
+      "baseline": "Hóa ra chẳng có thành phố nào trong hố. Gió cực mạnh đã cuốn đi một phần băng tuyết phủ trên bãi biển, để lộ lớp đá trơ bên dưới.",
+      "proposedFullTarget": "Hóa ra chẳng có thành phố nào trong hố. Gió cực mạnh đã cuốn đi một phần bãi biển phủ băng tuyết, để lộ lớp đá trơ bên dưới."
+    },
+    {
+      "id": "english.lang:16423",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Reconquest/12. City of Rats/Components/ExpeditionSiteComponentTemplate617/Description",
+      "reason": "Use idiomatic Vietnamese for the location of the former city without giving it posture.",
+      "baseline": "Phải, Thành phố Tesla từng đứng ở đây. Một minh chứng cho công nghệ, niềm kiêu hãnh của con người và sức mạnh của thiên nhiên, được ghi lại bằng sự im lặng và tĩnh mịch.",
+      "proposedFullTarget": "Phải, Thành phố Tesla từng tọa lạc ở đây. Một minh chứng cho công nghệ, niềm kiêu hãnh của con người và sức mạnh của thiên nhiên, được ghi lại bằng sự im lặng và tĩnh mịch."
+    },
+    {
+      "id": "english.lang:16425",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Reconquest/12. City of Rats/Components/ExpeditionSiteComponentTemplate617/Unvisited description",
+      "reason": "Use the same phrasing in the distant scouting variant.",
+      "baseline": "Theo bản đồ, Thành phố Tesla kiêu hãnh từng đứng ở đó. Cùng đi xem chuyện gì đã xảy ra.",
+      "proposedFullTarget": "Theo bản đồ, Thành phố Tesla kiêu hãnh từng tọa lạc ở đó. Cùng đi xem chuyện gì đã xảy ra."
+    }
+  ]
+}
