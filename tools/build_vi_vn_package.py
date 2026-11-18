@@ -99,11 +99,46 @@ def verify_common(resources, previous, project, bitmaps):
             assert read_payload(stream, by_name[name]) == data
 
 
+def accepted_editorial_evidence(editorial, target, native, fonts, closure_ref, closure):
+    acceptance_ref = editorial.get('independentEditorialAcceptance')
+    if acceptance_ref is None:
+        raise ValueError('Final ZIP requires verified independent Vietnamese editorial acceptance')
+    acceptance = load(pinned(acceptance_ref))
+    if (acceptance.get('locale'), acceptance.get('status')) != ('vi', 'accepted'):
+        raise ValueError('Independent Vietnamese editorial acceptance is still pending')
+    if any(acceptance.get(key) != expected for key, expected in {
+        'target': target, 'native': native, 'fontCoverage': fonts, 'closure': closure_ref,
+        'glossaryLayerSha256': closure['glossaryLayerSha256'],
+    }.items()):
+        raise ValueError('Editorial acceptance is bound to different Vietnamese inputs')
+
+    verification_ref = acceptance['finalVerification']
+    verified = load(pinned(verification_ref))
+    if not (
+        verified.get('locale') == 'vi'
+        and verified.get('target') == target
+        and verified.get('native') == native
+        and verified.get('closure') == closure_ref
+        and verified.get('currentClosureIdsSha256') == closure['closureIdsSha256']
+        and verified.get('mandatoryRegressionsInCurrentClosure') == closure['units']['mandatoryRegressions']
+        and verified.get('findings') == 0
+        and verified.get('clean') is True
+    ):
+        raise ValueError('No clean independent review for the current Vietnamese closure')
+    return {'acceptance': acceptance_ref, 'verification': verification_ref,
+            'closureIdsSha256': closure['closureIdsSha256']}
+
+
 def write_zip(path, payload, manifest, licenses):
     names = ', '.join(row['displayName'] for row in manifest['customLocales'])
+    status = {
+        'editorial-review-candidate': 'Local Vietnamese candidate. Independent editorial review is pending.',
+        'editorial-accepted': 'Independent Vietnamese editorial review passed.',
+    }[manifest['packageStatus']]
     readme = f"""Frostpunk GOG macOS x86_64, content 1.6.1
 Separate languages included: {names}
-Local Vietnamese candidate. Independent editorial review and in-game checks are pending.
+{status}
+In-game checks for this exact ZIP are recorded separately.
 
 Extract the ZIP and close Frostpunk. Select a clean copy of the exact GOG build.
 Check:   python3 install.py "/path/to/Frostpunk.app"
@@ -183,6 +218,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--source-app', type=Path, required=True)
     parser.add_argument('--output', type=Path, required=True)
+    parser.add_argument('--final', action='store_true',
+                        help='Build the final ZIP for the independently accepted corpus')
     args = parser.parse_args()
     source, output = ((ROOT / path).resolve() for path in (args.source_app, args.output))
     if output.exists() or output == ROOT / 'dist' or not output.is_relative_to(ROOT / 'dist'):
@@ -197,6 +234,12 @@ def main():
     target_ref, native_ref = correction['newLang'], correction['nativeAuthored']
     assert closure['target'] == font['target'] == target_ref and closure['native'] == font['native'] == native_ref
     assert closure['fonts'] == font_ref and closure['corrections'] == editorial['correctionCycle']
+    status = 'editorial-review-candidate'
+    editorial_evidence = None
+    if args.final:
+        editorial_evidence = accepted_editorial_evidence(
+            editorial, target_ref, native_ref, font_ref, closure_ref, closure)
+        status = 'editorial-accepted'
     build = load(pinned(correction['buildVerification']))
     assert build['compiledLangSha256'] == target_ref['sha256'] and build['wholeValueLocksChecked'] == 804
     assert not build.get('protectedFormatAuthorization') and not build.get('approvedProtectedFormats')
@@ -277,9 +320,11 @@ def main():
                    ('editorialAcceptance', 'protectedFormatAuthorization', 'approvedProtectedFormats')}
     manifest['predecessorThaiVN'] = predecessor
     manifest.update(displayName=locale['nativeName'], runtimeName=locale['name'],
-                    packageStatus='editorial-review-candidate', editorialCandidate=target_ref,
+                    packageStatus=status, editorialCandidate=target_ref,
                     nativeDraft=native_ref, fontCoverage=font_ref, independentReviewInput=closure_ref,
                     fontLicenses={name: sha(data) for name, data in licenses.items()})
+    if editorial_evidence is not None:
+        manifest['editorialAcceptance'] = editorial_evidence
     manifest['customLocales'].append({'runtimeName': locale['name'], 'displayName': locale['nativeName'],
                                       'guidHex': locale['guidHex']})
     plan = {
@@ -306,7 +351,8 @@ def main():
     verify_signature(app)
     payload = verified_payload(source, app, manifest)
     manifest['payloadHashes'] = {name: sha(data) for name, data in payload.items()}
-    package = output / 'frostpunk-vi-vn-1.6.1-review-candidate.zip'
+    suffix = '' if args.final else '-review-candidate'
+    package = output / f'frostpunk-vi-vn-1.6.1{suffix}.zip'
     manifest_hash = write_zip(package, payload, manifest, licenses)
     checksum = package.with_suffix('.zip.sha256')
     checksum.write_text(f'{file_sha(package)}  {package.name}\n', encoding='ascii')
@@ -332,8 +378,10 @@ def main():
         'previousCustomPacksByteExact': sum(name.endswith('.lngp') for name in preserved),
         'preservedPayloads': {name: digest for name, digest in preserved.items() if name != 'fonts.config'},
         'nativeReadBack': native_check, 'projectConfigSha256': sha(project), 'fontRegistrySha256': sha(registry),
-        'languagePackSha256': pack_hash, 'runtime': 'not run on the installed candidate',
+        'languagePackSha256': pack_hash, 'runtime': 'not run on this installed ZIP',
     }
+    if editorial_evidence is not None:
+        receipt['editorialAcceptance'] = editorial_evidence
     (output / 'build.json').write_bytes(encode(receipt))
     print(package)
 
