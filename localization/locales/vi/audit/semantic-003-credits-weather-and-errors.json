@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "status": "Coordinator semantic reading completed for this packet. Findings pending the correction cycle.",
+  "baseline": {
+    "path": "localization/locales/vi/audit/baseline-20261118.json",
+    "sha256": "8e3e3e2b1772dd7f2b34ece791a678fd34e841d2548149217ce598808dfd14a5"
+  },
+  "langSha256": "39169f63df4aac8ede74a8abe0612dcf34eb09d0093ad39102ede05565e334ac",
+  "reviewer": {
+    "role": "coordinator",
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "coverage": {
+    "langIds": {
+      "first": "english.lang:330",
+      "last": "english.lang:497",
+      "count": 168
+    },
+    "nativeIds": []
+  },
+  "pairedLangValuesSha256": "e5fadbd4c5924c28428b7e85e2f9e2a5e8b20d617f84e72239d4823c3c024088",
+  "credits": {
+    "editableOccurrences": 201,
+    "distinctSourceHeadings": 139,
+    "sourceContract": {
+      "path": "localization/source/credits-contract.json",
+      "sha256": "1de01b6345f8f1c6533b02e6bbb731d8df49087b0f9441ecfa372636a377ca2f"
+    },
+    "authoredHeadings": {
+      "path": "localization/locales/vi/credits/headings.json",
+      "sha256": "190bd0ce3d43d8e1d10f7666421dd07d74d5d898c06140c578ffac7c07ff655b"
+    },
+    "allProtectedTextExact": true
+  },
+  "contextReviewed": [
+    "Reviewed all 201 editable credit occurrences by their 142 distinct headings and roles, including exact repeats. Rebuilt and compared the full credits record, including all names, legal text and formatting outside the editable spans.",
+    "Read all ConfigCommon, DEMO, DevCommentary, Dilemmas, Environment and Errors fields in this packet, including weather thresholds and error prerequisites. Kept hypothetical effects, invalid target and unavailable resource states distinct."
+  ],
+  "findings": [
+    {
+      "id": "english.lang:330/line:453/span:0",
+      "ownerId": "english.lang:330",
+      "reason": "The concertmaster leads the orchestra from the first-violin desk. The existing translation is a generic section-leader title and does not identify the first-violin role.",
+      "baseline": "BÈ TRƯỞNG DÀN NHẠC",
+      "proposedCompleteEditableSpan": "TRƯỞNG DÀN NHẠC – VIOLIN 1",
+      "rebuild": "Apply the span replacement through the canonical credits adapter and verify the complete resulting record."
+    },
+    {
+      "id": "english.lang:340",
+      "key": "DevCommentary/CommentaryDescriptionTEST",
+      "reason": "The casual joke is phrased as an awkward literal reference to receiving nice objects. The same voice then names the designers as the butt of the joke and retracts that description for the final commentary.",
+      "baseline": "Ban đầu, Lò phát nhiệt cần cả than lẫn băng để vận hành và tạo hơi nước. Chúng tôi thậm chí đã làm vài phiên bản công trình Thu gom băng. Thế nhưng chúng ta chẳng bao giờ được hưởng đồ hay cả, và mấy kẻ xấu xa bên thiết kế đã bỏ ý tưởng ấy. Đây là bản thử của Bình luận nhà phát triển. Trong bản chính thức, tôi sẽ không gọi các nhà thiết kế là kẻ xấu xa.",
+      "proposedFullTarget": "Ban đầu, Lò phát nhiệt cần cả than lẫn băng để vận hành và tạo hơi nước. Chúng tôi thậm chí đã làm vài phiên bản công trình Thu gom băng. Nhưng cứ có gì hay là lại chẳng giữ được: mấy kẻ xấu xa bên thiết kế đã gạt bỏ ý tưởng ấy. Đây là bản thử của Bình luận nhà phát triển. Trong bản chính thức, tôi sẽ không gọi các nhà thiết kế là kẻ xấu xa."
+    },
+    {
+      "id": "english.lang:367",
+      "key": "Environment/Weather/Blizzard/Description",
+      "reason": "Use the approved Heat Zone name and explicitly keep heated buildings as a second safe location.",
+      "baseline": "Bão tuyết ập vào khu định cư! Nhiệt độ đã hạ xuống mức nguy hiểm. Những người mắc kẹt ngoài vùng sưởi và các công trình được sưởi ấm có thể nhanh chóng chết cóng!",
+      "proposedFullTarget": "Bão tuyết ập vào khu định cư! Nhiệt độ đã hạ xuống mức nguy hiểm. Những người không kịp vào Vùng nhiệt hay công trình được sưởi ấm có thể nhanh chóng chết cóng!"
+    },
+    {
+      "id": "english.lang:369",
+      "key": "Environment/Weather/Blizzard/NotificationText",
+      "reason": "Use the approved Heat Zone name and keep both protected locations in the scope of the warning.",
+      "baseline": "Bão tuyết ập vào khu định cư! Nhiệt độ đã hạ xuống mức nguy hiểm. Hãy hết sức thận trọng khi cử người ra ngoài vùng sưởi và các công trình được sưởi ấm: nguy cơ chết cóng rất cao!",
+      "proposedFullTarget": "Bão tuyết ập vào khu định cư! Nhiệt độ đã hạ xuống mức nguy hiểm. Hãy hết sức thận trọng khi cử người ra khỏi Vùng nhiệt hay công trình được sưởi ấm: nguy cơ chết cóng rất cao!"
+    },
+    {
+      "id": "english.lang:370",
+      "key": "Environment/Weather/Clear/Desc",
+      "reason": "Use the approved Heat Zone name Vùng nhiệt for this named mechanic.",
+      "baseline": "[NOT USED] Trời lạnh nhưng quang đãng, không có tác động bất lợi. Người trong vùng sưởi sẽ giữ được ấm. Ra ngoài, họ sẽ mất nhiệt dần.",
+      "proposedFullTarget": "[NOT USED] Trời lạnh nhưng quang đãng, không có tác động bất lợi. Người trong Vùng nhiệt sẽ giữ được ấm. Ra ngoài, họ sẽ mất nhiệt dần."
+    },
+    {
+      "id": "english.lang:373",
+      "key": "Environment/Weather/Cold/Desc",
+      "reason": "Use the approved Heat Zone name Vùng nhiệt for this named mechanic.",
+      "baseline": "[NOT USED] Trời lạnh. Trong vùng sưởi, người dân chỉ thấy lạnh; ra ngoài, họ sẽ mất nhiệt nhanh hơn nhiều. Ban đêm, người ở trong lều sẽ thấy lạnh, còn người ở nhà tập thể vẫn thấy dễ chịu.",
+      "proposedFullTarget": "[NOT USED] Trời lạnh. Trong Vùng nhiệt, người dân chỉ thấy lạnh; ra ngoài, họ sẽ mất nhiệt nhanh hơn nhiều. Ban đêm, người ở trong lều sẽ thấy lạnh, còn người ở nhà tập thể vẫn thấy dễ chịu."
+    },
+    {
+      "id": "english.lang:376",
+      "key": "Environment/Weather/VeryCold/Desc",
+      "reason": "Use the approved Heat Zone name Vùng nhiệt for this named mechanic.",
+      "baseline": "[NOT USED] Thời tiết rất khắc nghiệt. Ngay trong vùng sưởi cũng đã lạnh, và ban đêm thì rét cóng. Lều không còn che được rét về đêm. Chỉ ở nhà tập thể mới giữ được tương đối ấm. Ra ngoài vùng sưởi rất nguy hiểm và sẽ bị cóng. Mức tiêu thụ nhiên liệu tăng gấp đôi vì cần nhiều công suất hơn để duy trì nhiệt độ.",
+      "proposedFullTarget": "[NOT USED] Thời tiết rất khắc nghiệt. Ngay trong Vùng nhiệt cũng đã lạnh, và ban đêm thì rét cóng. Lều không còn che được rét về đêm. Chỉ ở nhà tập thể mới giữ được tương đối ấm. Ra ngoài Vùng nhiệt rất nguy hiểm và sẽ bị cóng. Mức tiêu thụ nhiên liệu tăng gấp đôi vì cần nhiều công suất hơn để duy trì nhiệt độ."
+    },
+    {
+      "id": "english.lang:427",
+      "key": "Errors/Buildings/RequiresHeatZone",
+      "reason": "Use the approved Heat Zone name Vùng nhiệt for this named mechanic.",
+      "baseline": "Công trình này cần nằm trong vùng sưởi",
+      "proposedFullTarget": "Công trình này cần nằm trong Vùng nhiệt"
+    }
+  ]
+}
