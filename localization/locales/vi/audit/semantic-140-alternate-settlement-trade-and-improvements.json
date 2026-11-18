@@ -1,0 +1,240 @@
+{
+  "schemaVersion": 1,
+  "status": "Coordinator semantic reading completed for this packet. Findings pending the correction cycle.",
+  "baseline": {
+    "path": "localization/locales/vi/audit/baseline-20261118.json",
+    "sha256": "8e3e3e2b1772dd7f2b34ece791a678fd34e841d2548149217ce598808dfd14a5"
+  },
+  "langSha256": "39169f63df4aac8ede74a8abe0612dcf34eb09d0093ad39102ede05565e334ac",
+  "reviewer": {
+    "role": "coordinator",
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "coverage": {
+    "langIds": {
+      "first": "english.lang:18952",
+      "last": "english.lang:19091",
+      "count": 140
+    },
+    "nativeIds": []
+  },
+  "pairedLangValuesSha256": "12bb1a78cfde3a86b68781faae2dce6ea27976ea9029ea582b1ab31ab3838848",
+  "contextReviewed": [
+    "Reviewed all alternate Hot Springs, Children's Mine and Shipwreck Camp trade and upgrade parents, including the four matching emergency aid entries.",
+    "Checked trade levels and fixed amounts, mutually exclusive upgrades, the scope of worker and housing support, and the duplicated Coal return in the original text."
+  ],
+  "crossReferences": [
+    "Initial settlement upgrades in packets 138 and 139.",
+    "Canonical Coal, Wood and Steel resource labels in packet 136."
+  ],
+  "sourceAnomalies": [
+    "english.lang:19014 repeats the same return twice. Both clauses are retained, including their original line break."
+  ],
+  "findings": [
+    {
+      "id": "english.lang:18990",
+      "key": "Generated/WorldMapConfig/Settlement improvements/[Endless] Ark Springs [5] Vent Hole/Description",
+      "reason": "Match the protected scope of the parallel Borehole choice without introducing active habitat protection.",
+      "baseline": "Chúng ta sẽ cố làm cho việc sản xuất thực phẩm an toàn hơn mà vẫn bảo vệ môi trường sống tự nhiên và những nơi quan trọng đối với cư dân. Họ sẽ hài lòng về điều đó.\nKhông còn thực hiện được Đổi hướng dòng nước tràn.",
+      "proposedFullTarget": "Chúng ta sẽ cố làm cho việc sản xuất thực phẩm an toàn hơn mà không tàn phá môi trường sống tự nhiên hay những nơi quan trọng đối với cư dân. Họ sẽ hài lòng về điều đó.\nKhông còn thực hiện được Đổi hướng dòng nước tràn."
+    },
+    {
+      "id": "english.lang:18996",
+      "key": "Generated/WorldMapConfig/Settlement improvements/[Endless] Children's Mine [0] Coal Transport/Description",
+      "reason": "Use the named Coal resource in the exact return amount.",
+      "baseline": "Mỏ trẻ em thiếu tài nguyên thiết yếu, nhưng đã trữ được một ít than để trao đổi. Họ sẽ gửi cho chúng ta từ 125 đến 175 đơn vị than.",
+      "proposedFullTarget": "Mỏ trẻ em thiếu tài nguyên thiết yếu, nhưng đã trữ được một ít than để trao đổi. Họ sẽ gửi cho chúng ta từ 125 đến 175 đơn vị Than."
+    },
+    {
+      "id": "english.lang:19000",
+      "key": "Generated/WorldMapConfig/Settlement improvements/[Endless] Children's Mine [1] Basic Homes/Description",
+      "reason": "Use the named Coal resource in the exact return amount.",
+      "baseline": "Vật liệu sửa Nhà tập thể và những chỗ ở khác. Đổi lại, Mỏ trẻ em sẽ gửi cho chúng ta 100 đơn vị than.",
+      "proposedFullTarget": "Vật liệu sửa Nhà tập thể và những chỗ ở khác. Đổi lại, Mỏ trẻ em sẽ gửi cho chúng ta 100 đơn vị Than."
+    },
+    {
+      "id": "english.lang:19002",
+      "key": "Generated/WorldMapConfig/Settlement improvements/[Endless] Children's Mine [1] Workforce I/Description",
+      "reason": "Use the named Coal resource in the exact return amount.",
+      "baseline": "Khu định cư này cần thêm công nhân. Chúng ta có thể đề nghị vài gia đình chuyển đến Mỏ trẻ em để giúp cư dân.\nĐổi lại, Mỏ trẻ em sẽ gửi cho chúng ta 100 đơn vị than.",
+      "proposedFullTarget": "Khu định cư này cần thêm công nhân. Chúng ta có thể đề nghị vài gia đình chuyển đến Mỏ trẻ em để giúp cư dân.\nĐổi lại, Mỏ trẻ em sẽ gửi cho chúng ta 100 đơn vị Than."
+    },
+    {
+      "id": "english.lang:19004",
+      "key": "Generated/WorldMapConfig/Settlement improvements/[Endless] Children's Mine [2] Coal Mine I/Description",
+      "reason": "Use the named Coal resource in the exact return amount.",
+      "baseline": "Vật liệu để xây lại và bảo trì Mỏ than.\nĐổi lại, Mỏ trẻ em sẽ gửi cho chúng ta 100 đơn vị than.",
+      "proposedFullTarget": "Vật liệu để xây lại và bảo trì Mỏ than.\nĐổi lại, Mỏ trẻ em sẽ gửi cho chúng ta 100 đơn vị Than."
+    },
+    {
+      "id": "english.lang:19006",
+      "key": "Generated/WorldMapConfig/Settlement improvements/[Endless] Children's Mine [2] Healthcare/Description",
+      "reason": "Use the named Coal resource in the exact return amount.",
+      "baseline": "Vật liệu dựng Trạm y tế và người để vận hành trạm. Đổi lại, Mỏ trẻ em sẽ gửi cho chúng ta 100 đơn vị than.",
+      "proposedFullTarget": "Vật liệu dựng Trạm y tế và người để vận hành trạm. Đổi lại, Mỏ trẻ em sẽ gửi cho chúng ta 100 đơn vị Than."
+    },
+    {
+      "id": "english.lang:19008",
+      "key": "Generated/WorldMapConfig/Settlement improvements/[Endless] Children's Mine [2] Mining Tools/Description",
+      "reason": "Use the named Coal resource in the exact return amount.",
+      "baseline": "Do Mỏ trẻ em thiếu thép, dụng cụ của họ được làm sơ sài và đã gần hỏng. Chúng ta sẽ gửi dụng cụ mới.\nĐổi lại, Mỏ trẻ em sẽ gửi cho chúng ta 100 đơn vị than.",
+      "proposedFullTarget": "Do Mỏ trẻ em thiếu thép, dụng cụ của họ được làm sơ sài và đã gần hỏng. Chúng ta sẽ gửi dụng cụ mới.\nĐổi lại, Mỏ trẻ em sẽ gửi cho chúng ta 100 đơn vị Than."
+    },
+    {
+      "id": "english.lang:19010",
+      "key": "Generated/WorldMapConfig/Settlement improvements/[Endless] Children's Mine [2] Workforce II/Description",
+      "reason": "Use the named Coal resource in the exact return amount.",
+      "baseline": "Vẫn còn nhiều việc, nhưng cư dân ở đây không đông. Chúng ta có thể cử thêm người và gửi kèm vật liệu để họ tự làm nhà.\nĐổi lại, Mỏ trẻ em sẽ gửi cho chúng ta 100 đơn vị than.",
+      "proposedFullTarget": "Vẫn còn nhiều việc, nhưng cư dân ở đây không đông. Chúng ta có thể cử thêm người và gửi kèm vật liệu để họ tự làm nhà.\nĐổi lại, Mỏ trẻ em sẽ gửi cho chúng ta 100 đơn vị Than."
+    },
+    {
+      "id": "english.lang:19012",
+      "key": "Generated/WorldMapConfig/Settlement improvements/[Endless] Children's Mine [3] Bunkhouses/Description",
+      "reason": "Use the named Coal resource in the exact return amount.",
+      "baseline": "Vật liệu dựng Nhà tập thể cho những người mới đến khu định cư.\nĐổi lại, Mỏ trẻ em sẽ gửi cho chúng ta 100 đơn vị than.",
+      "proposedFullTarget": "Vật liệu dựng Nhà tập thể cho những người mới đến khu định cư.\nĐổi lại, Mỏ trẻ em sẽ gửi cho chúng ta 100 đơn vị Than."
+    },
+    {
+      "id": "english.lang:19016",
+      "key": "Generated/WorldMapConfig/Settlement improvements/[Endless] Children's Mine [3] Cookhouse/Description",
+      "reason": "Use the named Coal resource in the exact return amount.",
+      "baseline": "Vật liệu dựng nơi phân phát thức ăn cho trẻ em và người lớn.\nĐổi lại, Mỏ trẻ em sẽ gửi cho chúng ta 100 đơn vị than.",
+      "proposedFullTarget": "Vật liệu dựng nơi phân phát thức ăn cho trẻ em và người lớn.\nĐổi lại, Mỏ trẻ em sẽ gửi cho chúng ta 100 đơn vị Than."
+    },
+    {
+      "id": "english.lang:19018",
+      "key": "Generated/WorldMapConfig/Settlement improvements/[Endless] Children's Mine [3] Workforce III/Description",
+      "reason": "Use the named Coal resource in the exact return amount.",
+      "baseline": "Vẫn còn nhiều việc, nhưng thiếu công nhân khiến tiến độ chậm lại. Chúng ta có thể cử thêm người đến giúp cư dân.\nĐổi lại, Mỏ trẻ em sẽ gửi cho chúng ta 100 đơn vị than.",
+      "proposedFullTarget": "Vẫn còn nhiều việc, nhưng thiếu công nhân khiến tiến độ chậm lại. Chúng ta có thể cử thêm người đến giúp cư dân.\nĐổi lại, Mỏ trẻ em sẽ gửi cho chúng ta 100 đơn vị Than."
+    },
+    {
+      "id": "english.lang:19020",
+      "key": "Generated/WorldMapConfig/Settlement improvements/[Endless] Children's Mine [4] Infirmary/Description",
+      "reason": "Use the named Coal resource in the exact return amount.",
+      "baseline": "Bệnh viện sẽ chữa được cả những bệnh nặng nhất.\nĐổi lại, Mỏ trẻ em sẽ gửi cho chúng ta 100 đơn vị than.",
+      "proposedFullTarget": "Bệnh viện sẽ chữa được cả những bệnh nặng nhất.\nĐổi lại, Mỏ trẻ em sẽ gửi cho chúng ta 100 đơn vị Than."
+    },
+    {
+      "id": "english.lang:19022",
+      "key": "Generated/WorldMapConfig/Settlement improvements/[Endless] Children's Mine [4] Steam Mine/Description",
+      "reason": "Use the named Coal resource in the exact return amount.",
+      "baseline": "Mỏ than hơi nước sẽ khai thác than nhanh hơn nữa.\nĐổi lại, Mỏ trẻ em sẽ gửi cho chúng ta 100 đơn vị than.",
+      "proposedFullTarget": "Mỏ than hơi nước sẽ khai thác than nhanh hơn nữa.\nĐổi lại, Mỏ trẻ em sẽ gửi cho chúng ta 100 đơn vị Than."
+    },
+    {
+      "id": "english.lang:19024",
+      "key": "Generated/WorldMapConfig/Settlement improvements/[Endless] Children's Mine [4] Warehouse/Description",
+      "reason": "Use the named Coal resource in the exact return amount.",
+      "baseline": "Có nơi cất giữ tài nguyên an toàn sẽ giúp khu định cư tăng lượng dự trữ khẩn cấp.\nĐổi lại, Mỏ trẻ em sẽ gửi cho chúng ta 100 đơn vị than.",
+      "proposedFullTarget": "Có nơi cất giữ tài nguyên an toàn sẽ giúp khu định cư tăng lượng dự trữ khẩn cấp.\nĐổi lại, Mỏ trẻ em sẽ gửi cho chúng ta 100 đơn vị Than."
+    },
+    {
+      "id": "english.lang:19026",
+      "key": "Generated/WorldMapConfig/Settlement improvements/[Endless] Children's Mine [4] Workforce IV/Description",
+      "reason": "Use the named Coal resource in the exact return amount.",
+      "baseline": "Chúng ta vẫn cần thêm người làm việc trong mỏ và giữ an toàn cho khu định cư.\nĐổi lại, Mỏ trẻ em sẽ gửi cho chúng ta 100 đơn vị than.",
+      "proposedFullTarget": "Chúng ta vẫn cần thêm người làm việc trong mỏ và giữ an toàn cho khu định cư.\nĐổi lại, Mỏ trẻ em sẽ gửi cho chúng ta 100 đơn vị Than."
+    },
+    {
+      "id": "english.lang:19030",
+      "key": "Generated/WorldMapConfig/Settlement improvements/[Endless] Children's Mine [5] Coal Mine III/Description",
+      "reason": "Use the named Coal resource in the exact return amount.",
+      "baseline": "Vật liệu cần để tiếp cận các vỉa than dồi dào ở sâu hơn.\nĐổi lại, Mỏ trẻ em sẽ gửi cho chúng ta 100 đơn vị than.",
+      "proposedFullTarget": "Vật liệu cần để tiếp cận các vỉa than dồi dào ở sâu hơn.\nĐổi lại, Mỏ trẻ em sẽ gửi cho chúng ta 100 đơn vị Than."
+    },
+    {
+      "id": "english.lang:19032",
+      "key": "Generated/WorldMapConfig/Settlement improvements/[Endless] Children's Mine [5] Comfortable Housing/Description",
+      "reason": "Use the named Coal resource in the exact return amount.",
+      "baseline": "Vật liệu xây nhà ở tử tế.\nĐổi lại, Mỏ trẻ em sẽ gửi cho chúng ta 100 đơn vị than.",
+      "proposedFullTarget": "Vật liệu xây nhà ở tử tế.\nĐổi lại, Mỏ trẻ em sẽ gửi cho chúng ta 100 đơn vị Than."
+    },
+    {
+      "id": "english.lang:19036",
+      "key": "Generated/WorldMapConfig/Settlement improvements/[Endless] Children's Mine [5] Hothouses/Description",
+      "reason": "Use the named Coal resource in the exact return amount.",
+      "baseline": "Vật liệu dựng Nhà kính để có nguồn thực phẩm cơ bản.\nĐổi lại, Mỏ trẻ em sẽ gửi cho chúng ta 100 đơn vị than.",
+      "proposedFullTarget": "Vật liệu dựng Nhà kính để có nguồn thực phẩm cơ bản.\nĐổi lại, Mỏ trẻ em sẽ gửi cho chúng ta 100 đơn vị Than."
+    },
+    {
+      "id": "english.lang:19038",
+      "key": "Generated/WorldMapConfig/Settlement improvements/[Endless] Children's Mine [5] Workforce V/Description",
+      "reason": "Use the named Coal resource in the exact return amount.",
+      "baseline": "Một nhóm công nhân và chuyên gia được tuyển chọn để nâng năng suất khu định cư lên tầm cao mới.\nĐổi lại, Mỏ trẻ em sẽ gửi cho chúng ta 100 đơn vị than.",
+      "proposedFullTarget": "Một nhóm công nhân và chuyên gia được tuyển chọn để nâng năng suất khu định cư lên tầm cao mới.\nĐổi lại, Mỏ trẻ em sẽ gửi cho chúng ta 100 đơn vị Than."
+    },
+    {
+      "id": "english.lang:19014",
+      "key": "Generated/WorldMapConfig/Settlement improvements/[Endless] Children's Mine [3] Coal Mine II/Description",
+      "reason": "Use the named Coal resource in both original return clauses and preserve the duplication.",
+      "baseline": "Vật liệu mở rộng và gia cố các giếng của Mỏ than. Đổi lại, Mỏ trẻ em sẽ gửi cho chúng ta 100 đơn vị than.\nĐổi lại, Mỏ trẻ em sẽ gửi cho chúng ta 100 đơn vị than.",
+      "proposedFullTarget": "Vật liệu mở rộng và gia cố các giếng của Mỏ than. Đổi lại, Mỏ trẻ em sẽ gửi cho chúng ta 100 đơn vị Than.\nĐổi lại, Mỏ trẻ em sẽ gửi cho chúng ta 100 đơn vị Than."
+    },
+    {
+      "id": "english.lang:19052",
+      "key": "Generated/WorldMapConfig/Settlement improvements/[Endless] Shipwreck Camp [1] Basic Homes/Description",
+      "reason": "Use the complete shipment noun phrase.",
+      "baseline": "Với lượng thực phẩm ít ỏi như vậy, một chuyến Khẩu phần ăn và một Nhà bếp đúng nghĩa có thể giảm lãng phí và giúp nuôi sống thêm nhiều cư dân Trại tàu đắm.",
+      "proposedFullTarget": "Với lượng thực phẩm ít ỏi như vậy, một chuyến hàng chở Khẩu phần ăn và một Nhà bếp đúng nghĩa có thể giảm lãng phí và giúp nuôi sống thêm nhiều cư dân Trại tàu đắm."
+    },
+    {
+      "id": "english.lang:19054",
+      "key": "Generated/WorldMapConfig/Settlement improvements/[Endless] Shipwreck Camp [1] Workforce I/Description",
+      "reason": "Use exact named resources in the trade return sentence.",
+      "baseline": "Khu định cư cần thêm công nhân. Chúng ta có thể đề nghị vài gia đình chuyển đến Trại tàu đắm để giúp cư dân.\nĐổi lại, Trại tàu đắm sẽ gửi cho chúng ta 50 đơn vị gỗ và 30 đơn vị thép.",
+      "proposedFullTarget": "Khu định cư cần thêm công nhân. Chúng ta có thể đề nghị vài gia đình chuyển đến Trại tàu đắm để giúp cư dân.\nĐổi lại, Trại tàu đắm sẽ gửi cho chúng ta 50 đơn vị Gỗ và 30 đơn vị Thép."
+    },
+    {
+      "id": "english.lang:19056",
+      "key": "Generated/WorldMapConfig/Settlement improvements/[Endless] Shipwreck Camp [2] Coal I/Description",
+      "reason": "Use exact named resources in the trade return sentence.",
+      "baseline": "Nguồn thực phẩm ở Trại tàu đắm không theo kịp số công nhân ngày càng tăng. Chúng ta có thể gửi thực phẩm đến giúp họ.\nĐổi lại, Trại tàu đắm sẽ gửi cho chúng ta 50 đơn vị gỗ và 30 đơn vị thép.",
+      "proposedFullTarget": "Nguồn thực phẩm ở Trại tàu đắm không theo kịp số công nhân ngày càng tăng. Chúng ta có thể gửi thực phẩm đến giúp họ.\nĐổi lại, Trại tàu đắm sẽ gửi cho chúng ta 50 đơn vị Gỗ và 30 đơn vị Thép."
+    },
+    {
+      "id": "english.lang:19062",
+      "key": "Generated/WorldMapConfig/Settlement improvements/[Endless] Shipwreck Camp [2] Workforce II/Description",
+      "reason": "Use exact named resources in the trade return sentence.",
+      "baseline": "Cư dân Trại tàu đắm đang rét cóng. Chúng ta có thể giúp họ bằng một chuyến than để sưởi ấm.\nĐổi lại, Trại tàu đắm sẽ gửi cho chúng ta 50 đơn vị gỗ và 30 đơn vị thép.",
+      "proposedFullTarget": "Cư dân Trại tàu đắm đang rét cóng. Chúng ta có thể giúp họ bằng một chuyến than để sưởi ấm.\nĐổi lại, Trại tàu đắm sẽ gửi cho chúng ta 50 đơn vị Gỗ và 30 đơn vị Thép."
+    },
+    {
+      "id": "english.lang:19064",
+      "key": "Generated/WorldMapConfig/Settlement improvements/[Endless] Shipwreck Camp [3] Bunkhouses/Description",
+      "reason": "Use exact named resources in the trade return sentence.",
+      "baseline": "Thêm thực phẩm để nuôi số người đến khu định cư ngày càng đông.\nĐổi lại, Trại tàu đắm sẽ gửi cho chúng ta 50 đơn vị gỗ và 30 đơn vị thép.",
+      "proposedFullTarget": "Thêm thực phẩm để nuôi số người đến khu định cư ngày càng đông.\nĐổi lại, Trại tàu đắm sẽ gửi cho chúng ta 50 đơn vị Gỗ và 30 đơn vị Thép."
+    },
+    {
+      "id": "english.lang:19070",
+      "key": "Generated/WorldMapConfig/Settlement improvements/[Endless] Shipwreck Camp [3] Workforce III/Description",
+      "reason": "Use exact named resources in the trade return sentence.",
+      "baseline": "Chúng ta vẫn cần thêm than để sưởi ấm khu vực và bảo vệ sức khỏe của cư dân.\nĐổi lại, Trại tàu đắm sẽ gửi cho chúng ta 50 đơn vị gỗ và 30 đơn vị thép.",
+      "proposedFullTarget": "Chúng ta vẫn cần thêm than để sưởi ấm khu vực và bảo vệ sức khỏe của cư dân.\nĐổi lại, Trại tàu đắm sẽ gửi cho chúng ta 50 đơn vị Gỗ và 30 đơn vị Thép."
+    },
+    {
+      "id": "english.lang:19078",
+      "key": "Generated/WorldMapConfig/Settlement improvements/[Endless] Shipwreck Camp [4] Workforce IV/Description",
+      "reason": "Use exact named resources in the trade return sentence.",
+      "baseline": "Để đáp ứng nhu cầu sưởi ấm của cộng đồng ngày càng đông, chúng ta sẽ gửi thêm một chuyến than.\nĐổi lại, Trại tàu đắm sẽ gửi cho chúng ta 50 đơn vị gỗ và 30 đơn vị thép.",
+      "proposedFullTarget": "Để đáp ứng nhu cầu sưởi ấm của cộng đồng ngày càng đông, chúng ta sẽ gửi thêm một chuyến than.\nĐổi lại, Trại tàu đắm sẽ gửi cho chúng ta 50 đơn vị Gỗ và 30 đơn vị Thép."
+    },
+    {
+      "id": "english.lang:19082",
+      "key": "Generated/WorldMapConfig/Settlement improvements/[Endless] Shipwreck Camp [5] Comfortable Housing/Description",
+      "reason": "Use exact named resources in the trade return sentence.",
+      "baseline": "Chúng ta nên tiếp tục hỗ trợ y tế cho Trại tàu đắm bằng cách cử thêm kỹ sư đến làm việc tại các cơ sở y tế. Sau nhiều ngày giá rét, rất nhiều người đã mắc bệnh.\nĐổi lại, Trại tàu đắm sẽ gửi cho chúng ta 50 đơn vị gỗ và 30 đơn vị thép.",
+      "proposedFullTarget": "Chúng ta nên tiếp tục hỗ trợ y tế cho Trại tàu đắm bằng cách cử thêm kỹ sư đến làm việc tại các cơ sở y tế. Sau nhiều ngày giá rét, rất nhiều người đã mắc bệnh.\nĐổi lại, Trại tàu đắm sẽ gửi cho chúng ta 50 đơn vị Gỗ và 30 đơn vị Thép."
+    },
+    {
+      "id": "english.lang:19090",
+      "key": "Generated/WorldMapConfig/Settlement improvements/[Endless] Shipwreck Camp [5] Workforce V/Description",
+      "reason": "Use exact named resources in the trade return sentence.",
+      "baseline": "Thêm một chuyến thực phẩm để nuôi số người đến khu định cư ngày càng đông.\nĐổi lại, Trại tàu đắm sẽ gửi cho chúng ta 50 đơn vị gỗ và 30 đơn vị thép.",
+      "proposedFullTarget": "Thêm một chuyến thực phẩm để nuôi số người đến khu định cư ngày càng đông.\nĐổi lại, Trại tàu đắm sẽ gửi cho chúng ta 50 đơn vị Gỗ và 30 đơn vị Thép."
+    }
+  ]
+}
