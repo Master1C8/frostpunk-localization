@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "status": "Coordinator semantic reading completed for this packet. Findings pending the correction cycle.",
+  "baseline": {
+    "path": "localization/locales/vi/audit/baseline-20261118.json",
+    "sha256": "8e3e3e2b1772dd7f2b34ece791a678fd34e841d2548149217ce598808dfd14a5"
+  },
+  "langSha256": "39169f63df4aac8ede74a8abe0612dcf34eb09d0093ad39102ede05565e334ac",
+  "reviewer": {
+    "role": "coordinator",
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "coverage": {
+    "langIds": {
+      "first": "english.lang:5953",
+      "last": "english.lang:6063",
+      "count": 111
+    },
+    "nativeIds": []
+  },
+  "pairedLangValuesSha256": "8546766d913a11cf085d04d530797b6b3a7c2f17e9bb2e05101612b8e5676dcb",
+  "contextReviewed": [
+    "Complete Frostland Story parents 014 through 022. Read the convoy's signal and fuel account, both mining and village resource dispositions, the three Tesla locations and the storm-and-asteroid hypothesis.",
+    "Compared choice labels, risks and realised outcomes for the exiles, Tesla City and the bridge automaton, with all resource, danger and population markers kept in place.",
+    "Checked the different quoted voices, alleged justice, unknown scout fate, source date and ship identity, potential outpost use, and survival uncertainty."
+  ],
+  "findings": [
+    {
+      "id": "english.lang:5959",
+      "key": "Generated/DilemmasConfig/Dilemmas/Frostland Story/Entries/[Frostland] 014 Workers Convoy/Choices/Leave survivors to their fate/Text",
+      "reason": "Use the same abandonment choice as the springs and observatory. Keep it distinct from sending survivors with a route.",
+      "baseline": "Để mặc những người sống sót tự lo",
+      "proposedFullTarget": "Bỏ mặc những người sống sót"
+    },
+    {
+      "id": "english.lang:6002",
+      "key": "Generated/DilemmasConfig/Dilemmas/Frostland Story/Entries/[Frostland] 017 Inventors End/Choices/Talk to survivors/Default outcome text",
+      "reason": "The Americans claim to have dispensed justice upon the inventor. Keep the quotation marks and its doubtful framing.",
+      "baseline": "Thấy chúng tôi không có ý xấu, những người Mỹ kể cách họ đã \"đòi lại công lý\" từ nhà phát minh sau khi trục xuất Tesla khỏi thành phố. Chúng tôi chôn thi thể đầy thương tích của Tesla trong hang và đang về nhà cùng những con người khốn khổ này ({survivors}).",
+      "proposedFullTarget": "Thấy chúng tôi không có ý xấu, những người Mỹ kể cách họ đã \"thi hành công lý\" với nhà phát minh sau khi trục xuất Tesla khỏi thành phố. Chúng tôi chôn thi thể đầy thương tích của Tesla trong hang và đang về nhà cùng những con người khốn khổ này ({survivors})."
+    },
+    {
+      "id": "english.lang:6020",
+      "key": "Generated/DilemmasConfig/Dilemmas/Frostland Story/Entries/[Frostland] 018 Fishermen Village/Description",
+      "reason": "Use the canonical term for amputees in the quoted warning.",
+      "baseline": "Làng chài này từng cung cấp thực phẩm cho Thành phố Tesla. Khi lục tìm trong làng, chúng tôi thấy một lá thư: \"Mike, đừng trở lại thành phố. Tesla điên rồi. Ông ta đã đuổi hết những người bị mất tay chân và những người đau ốm. Cha mẹ Jerry và bà Beth cũng nằm trong số đó. Chắc chắn sẽ có đổ máu, và chẳng còn lâu đâu.\"\n\nNgôi làng vẫn còn nguyên vẹn khi dân làng rời đi. Chúng ta có thể cử một đội tới đây đánh cá.",
+      "proposedFullTarget": "Làng chài này từng cung cấp thực phẩm cho Thành phố Tesla. Khi lục tìm trong làng, chúng tôi thấy một lá thư: \"Mike, đừng trở lại thành phố. Tesla điên rồi. Ông ta đã đuổi hết những người mất chi và những người đau ốm. Cha mẹ Jerry và bà Beth cũng nằm trong số đó. Chắc chắn sẽ có đổ máu, và chẳng còn lâu đâu.\"\n\nNgôi làng vẫn còn nguyên vẹn khi dân làng rời đi. Chúng ta có thể cử một đội tới đây đánh cá."
+    },
+    {
+      "id": "english.lang:6025",
+      "key": "Generated/DilemmasConfig/Dilemmas/Frostland Story/Entries/[Frostland] 019 Icebound Dreadnought/Description",
+      "reason": "The amount of steel makes an outpost worthwhile. Give the sentence a natural predicate.",
+      "baseline": "Chiếc Dreadnought đã bị tháo hết máy móc còn dùng được, nhưng riêng phần thân tàu cũng có đủ Thép để đáng lập một tiền đồn ở đây.\n\nTrên đài chỉ huy, chúng tôi tìm thấy cuốn nhật ký có những mệnh lệnh cuối cùng của Tesla: \"Chuyển toàn bộ vật tư và những người sống sót còn lành lặn lên tàu Hephaestus. Chỉ đưa người mất chi lên tàu nếu có Chi giả để họ làm được việc.\"",
+      "proposedFullTarget": "Chiếc Dreadnought đã bị tháo hết máy móc còn dùng được, nhưng riêng phần thân tàu cũng có nhiều Thép đến mức đáng lập một tiền đồn ở đây.\n\nTrên đài chỉ huy, chúng tôi tìm thấy cuốn nhật ký có những mệnh lệnh cuối cùng của Tesla: \"Chuyển toàn bộ vật tư và những người sống sót còn lành lặn lên tàu Hephaestus. Chỉ đưa người mất chi lên tàu nếu có Chi giả để họ làm được việc.\""
+    },
+    {
+      "id": "english.lang:6030",
+      "key": "Generated/DilemmasConfig/Dilemmas/Frostland Story/Entries/[Frostland] 020 Research Station/Description",
+      "reason": "Retain the incomplete opening and make the link from the observations to the claim about volcanic ash readable without turning the asteroid hypothesis into fact.",
+      "baseline": "Trong trạm đã bị lục phá, chúng tôi tìm thấy nhật ký ghi âm của Tesla. Một giọng nói cất lên: \"... tất cả những biến đổi quan sát được, như mặt trời tối dần, tro núi lửa không thể gây ra mức lạnh như thế này. Nhưng nếu trận động đất lớn năm 1887 ở Patagonia là do một tiểu hành tinh va vào thì sao...?\" Tiếp đó là tiếng la hét, tiếng đổ vỡ, rồi im lặng.\n\nNhiều dấu chân từ cửa trạm dẫn về phía núi.",
+      "proposedFullTarget": "Trong trạm đã bị lục phá, chúng tôi tìm thấy nhật ký ghi âm của Tesla. Một giọng nói cất lên: \"... xét những biến đổi đã quan sát được, như việc mặt trời tối dần, tro núi lửa không thể là nguyên nhân khiến trời lạnh đến mức này. Nhưng nếu trận động đất lớn năm 1887 ở Patagonia là do một tiểu hành tinh va vào thì sao...?\" Tiếp đó là tiếng la hét, tiếng đổ vỡ, rồi im lặng.\n\nNhiều dấu chân từ cửa trạm dẫn về phía núi."
+    },
+    {
+      "id": "english.lang:6039",
+      "key": "Generated/DilemmasConfig/Dilemmas/Frostland Story/Entries/[Frostland] 021 Rebels Colony/Choices/Leave exiles to their fate/Default outcome text",
+      "reason": "Use the same blessing as in the rescue branch without adding an explicitly named recipient of the prayer.",
+      "baseline": "Khi chúng tôi sắp ra khỏi căn nhà tuyết, vài người bị lưu đày cựa mình tỉnh khỏi cơn mê như chết. Vừa thấy chúng tôi, họ liền cầu Chúa ban phúc cho những người bạn vắng mặt vì đã tìm được người đến cứu. Chúng tôi kiếm cớ đi ra ngoài rồi rời khu định cư, không ngoảnh lại.",
+      "proposedFullTarget": "Khi chúng tôi sắp ra khỏi căn nhà tuyết, vài người bị lưu đày cựa mình tỉnh khỏi cơn mê như chết. Vừa thấy chúng tôi, họ liền cầu phúc cho những người bạn vắng mặt vì đã tìm được người đến cứu. Chúng tôi kiếm cớ đi ra ngoài rồi rời khu định cư, không ngoảnh lại."
+    },
+    {
+      "id": "english.lang:6053",
+      "key": "Generated/DilemmasConfig/Dilemmas/Frostland Story/Entries/[Frostland] 022 Steel Bridge/Choices/Dismantle it/Default outcome text",
+      "reason": "Use the glossary capitalisation for the automaton being dismantled.",
+      "baseline": "Chúng tôi đã tắt và tháo dỡ người máy, thu được một lượng tài nguyên đáng kể ({bothResources}). Khi công việc gần xong, những làn tuyết đầu tiên bắt đầu phủ xuống cây cầu giờ đã vắng bóng người máy.",
+      "proposedFullTarget": "Chúng tôi đã tắt và tháo dỡ Người máy, thu được một lượng tài nguyên đáng kể ({bothResources}). Khi công việc gần xong, những làn tuyết đầu tiên bắt đầu phủ xuống cây cầu giờ đã vắng bóng người máy."
+    },
+    {
+      "id": "english.lang:6055",
+      "key": "Generated/DilemmasConfig/Dilemmas/Frostland Story/Entries/[Frostland] 022 Steel Bridge/Choices/Dismantle it/Description",
+      "reason": "Use the glossary capitalisation in the choice description as well.",
+      "baseline": "Tắt và tháo dỡ người máy để nhận {resbonus}.",
+      "proposedFullTarget": "Tắt và tháo dỡ Người máy để nhận {resbonus}."
+    },
+    {
+      "id": "english.lang:6061",
+      "key": "Generated/DilemmasConfig/Dilemmas/Frostland Story/Entries/[Frostland] 022 Steel Bridge/Choices/Send it to the city/Text",
+      "reason": "The automaton travels independently after the scouts reprogram it, rather than being carried or escorted by them.",
+      "baseline": "Đưa Người máy về thành phố",
+      "proposedFullTarget": "Cho Người máy về thành phố"
+    }
+  ]
+}
