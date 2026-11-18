@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "status": "Coordinator semantic reading completed for this packet. Findings pending the correction cycle.",
+  "baseline": {
+    "path": "localization/locales/vi/audit/baseline-20261118.json",
+    "sha256": "8e3e3e2b1772dd7f2b34ece791a678fd34e841d2548149217ce598808dfd14a5"
+  },
+  "langSha256": "39169f63df4aac8ede74a8abe0612dcf34eb09d0093ad39102ede05565e334ac",
+  "reviewer": {
+    "role": "coordinator",
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "coverage": {
+    "langIds": {
+      "first": "english.lang:12024",
+      "last": "english.lang:12076",
+      "count": 53
+    },
+    "nativeIds": []
+  },
+  "pairedLangValuesSha256": "bd18b915a3e73b842ff48e7b75cf550eb030af1909ef23c38b3ba89f75f4cbd3",
+  "contextReviewed": [
+    "Reviewed the Workshop research notice, temperature display, transport, injuries and gas forecasts including exact count placeholders and the retained space.",
+    "Read the complete facility outcomes through Agitators, comparing severity, labour classes and the two maximum-Discontent conditions. The Morgue starts the following range."
+  ],
+  "crossReferences": [
+    "Builders law and facility pairs in packets 068 and 069.",
+    "Explicit Kỹ sư and Công nhân in the nearby promotion notification at english.lang:11847 and english.lang:11848."
+  ],
+  "findings": [
+    {
+      "id": "english.lang:12031",
+      "key": "Generated/MessagesConfig/Messages/Builders Scenario/Entries/[Builders] U: x people were wounded/Title",
+      "reason": "Use a clear severity phrase for the game state inside the source parentheses.",
+      "baseline": "{gravelyIll} người bị thương (trở bệnh nặng)",
+      "proposedFullTarget": "{gravelyIll} người bị thương (rơi vào tình trạng bệnh nặng)"
+    },
+    {
+      "id": "english.lang:12037",
+      "key": "Generated/MessagesConfig/Messages/Builders Scenario/Entries/[Quest] SOCIOTECH Bathhouse FAIL/Description",
+      "reason": "Keep disappointment distinct from the extreme disappointment stated in 12061 and 12069.",
+      "baseline": "Bạn đã hứa xây Nhà tắm nhưng không giữ lời. Dân chúng rất thất vọng.\n\n|#color=d21820|Động lực giảm\n\nBất mãn tăng",
+      "proposedFullTarget": "Bạn đã hứa xây Nhà tắm nhưng không giữ lời. Dân chúng thất vọng.\n\n|#color=d21820|Động lực giảm\n\nBất mãn tăng"
+    },
+    {
+      "id": "english.lang:12040",
+      "key": "Generated/MessagesConfig/Messages/Builders Scenario/Entries/[Quest] SOCIOTECH Bathhouse SUCCESS/Title",
+      "reason": "The result establishes the facility as built, without a separate opening action.",
+      "baseline": "Đã mở Nhà tắm",
+      "proposedFullTarget": "Đã xây xong Nhà tắm"
+    },
+    {
+      "id": "english.lang:12053",
+      "key": "Generated/MessagesConfig/Messages/Builders Scenario/Entries/[Quest] SOCIOTECH Engineers Houses Failure/Description",
+      "reason": "Keep the named workforce class in the housing requirement.",
+      "baseline": "Bạn đã không bố trí chỗ ở tốt hơn cho toàn bộ kỹ sư. Dân chúng thất vọng vì bạn không giữ lời.\n\n|#color=d21820|Động lực giảm\n\nBất mãn tăng",
+      "proposedFullTarget": "Bạn đã không bố trí chỗ ở tốt hơn cho toàn bộ Kỹ sư. Dân chúng thất vọng vì bạn không giữ lời.\n\n|#color=d21820|Động lực giảm\n\nBất mãn tăng"
+    },
+    {
+      "id": "english.lang:12055",
+      "key": "Generated/MessagesConfig/Messages/Builders Scenario/Entries/[Quest] SOCIOTECH Engineers Houses Success/Description",
+      "reason": "Match the workforce class labels and compare both groups' accommodation rather than comparing accommodation with the people themselves.",
+      "baseline": "Tất cả kỹ sư đều được bố trí chỗ ở tốt hơn công nhân.\n\n|#color=4ac5e8|Động lực tăng",
+      "proposedFullTarget": "Tất cả Kỹ sư đều được bố trí chỗ ở tốt hơn chỗ của Công nhân.\n\n|#color=4ac5e8|Động lực tăng"
+    },
+    {
+      "id": "english.lang:12073",
+      "key": "Generated/MessagesConfig/Messages/Builders Scenario/Entries/[Quest] SOCIOTECH Mechanical Agitators FAIL/Description",
+      "reason": "Preserve the loss of trust without adding a gradual timeline.",
+      "baseline": "Bạn đã ban hành luật dùng Loa cổ động để khích lệ dân chúng, nhưng lại chẳng xây chiếc loa nào. Họ dần mất niềm tin vào năng lực của bạn.\n\n|#color=d21820|Động lực giảm\n\nBất mãn tăng",
+      "proposedFullTarget": "Bạn đã ban hành luật dùng Loa cổ động để khích lệ dân chúng, nhưng lại chẳng xây chiếc loa nào. Điều này làm suy giảm niềm tin của họ vào năng lực của bạn.\n\n|#color=d21820|Động lực giảm\n\nBất mãn tăng"
+    }
+  ]
+}
