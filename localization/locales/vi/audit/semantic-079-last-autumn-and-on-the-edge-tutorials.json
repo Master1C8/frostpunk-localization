@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "status": "Coordinator semantic reading completed for this packet. Findings pending the correction cycle.",
+  "baseline": {
+    "path": "localization/locales/vi/audit/baseline-20261118.json",
+    "sha256": "8e3e3e2b1772dd7f2b34ece791a678fd34e841d2548149217ce598808dfd14a5"
+  },
+  "langSha256": "39169f63df4aac8ede74a8abe0612dcf34eb09d0093ad39102ede05565e334ac",
+  "reviewer": {
+    "role": "coordinator",
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "coverage": {
+    "langIds": {
+      "first": "english.lang:12629",
+      "last": "english.lang:12675",
+      "count": 47
+    },
+    "nativeIds": []
+  },
+  "pairedLangValuesSha256": "df794d9c0269eba9bf1669c3cc892db0f4e0e8c3cde23d55cb647aac7194d40b",
+  "contextReviewed": [
+    "Reviewed the complete Last Autumn tutorials, including the retained empty color spans, Dock limits, Telegraph logistics, production stages and safety levels.",
+    "Reviewed the complete On the Edge tutorials on routes, Favour, improvements, contacts and shipments. Checked the user-facing button, panels, buildings and all protected line boundaries."
+  ],
+  "crossReferences": [
+    "Sách luật in the binding at english.lang:11772.",
+    "Motivation efficiency effects at english.lang:11928 through english.lang:11931.",
+    "Trade and shipment notifications at english.lang:12509 through english.lang:12555."
+  ],
+  "findings": [
+    {
+      "id": "english.lang:12632",
+      "key": "Generated/MessagesConfig/Messages/Tutorial/Entries/[Builders] 2. Docks/Description fields/TutorialMessageTextDescriptionField533/Description",
+      "reason": "Keep the in-game Docks building label and make the direct action unloading cargo from ships.",
+      "baseline": "|#color=FFD000||#defaultcolor|\n\nCác bến cảng dỡ Than, Gỗ và Thép từ những con tàu chở hàng lấy tại địa phương. Bạn phải chọn loại tài nguyên cho từng bến. Bạn có thể xây tối đa 4 bến cảng.",
+      "proposedFullTarget": "|#color=FFD000||#defaultcolor|\n\nCác Bến cảng bốc dỡ Than, Gỗ và Thép do tàu chở đến từ các nguồn cung địa phương. Bạn phải chọn loại tài nguyên cho từng bến. Bạn có thể xây tối đa 4 bến cảng."
+    },
+    {
+      "id": "english.lang:12638",
+      "key": "Generated/MessagesConfig/Messages/Tutorial/Entries/[Builders] 4. Motivation/Description fields/TutorialMessageTextDescriptionField930/Description",
+      "reason": "The 30% penalty is exact under the threshold. Preserve the severity independently.",
+      "baseline": "|#color=FFD000||#defaultcolor|\n\nHãy giữ Động lực trên 75% để tăng Hiệu suất 30% ở mọi nơi làm việc.\n\nBằng mọi giá, đừng để Động lực xuống dưới 25%, nếu không Hiệu suất sẽ giảm tới 30%.",
+      "proposedFullTarget": "|#color=FFD000||#defaultcolor|\n\nHãy giữ Động lực trên 75% để tăng Hiệu suất 30% ở mọi nơi làm việc.\n\nBằng mọi giá, đừng để Động lực xuống dưới 25%, nếu không Hiệu suất sẽ giảm mạnh, đúng 30%."
+    },
+    {
+      "id": "english.lang:12643",
+      "key": "Generated/MessagesConfig/Messages/Tutorial/Entries/[Builders] 6. Work Safety/Description fields/TutorialMessageTextDescriptionField713/Description",
+      "reason": "Preserve risk rather than stating that injury to health is certain in every shift.",
+      "baseline": "|#color=FFD000||#defaultcolor|\n\nMọi công việc tại công trường đều tiềm ẩn nguy hiểm. Đôi khi sẽ xảy ra thảm họa, nhưng bạn có thể thông qua luật lao động và ứng dụng công nghệ mới để tăng An toàn lao động, giảm nguy cơ tổn hại sức khỏe và tai nạn.\n\nCác mức An toàn lao động gồm An toàn (không gây hại sức khỏe, không có nguy cơ tai nạn), Không lành mạnh và Có hại (gây hại sức khỏe, không có nguy cơ tai nạn), rồi đến Nguy hiểm và Chết người (gây hại nghiêm trọng cho sức khỏe, có nguy cơ tai nạn).",
+      "proposedFullTarget": "|#color=FFD000||#defaultcolor|\n\nMọi công việc tại công trường đều tiềm ẩn nguy hiểm. Đôi khi sẽ xảy ra thảm họa, nhưng bạn có thể thông qua luật lao động và ứng dụng công nghệ mới để tăng An toàn lao động, giảm nguy cơ tổn hại sức khỏe và tai nạn.\n\nCác mức An toàn lao động gồm An toàn (không gây hại sức khỏe, không có nguy cơ tai nạn), Không lành mạnh và Có hại (có nguy cơ ảnh hưởng sức khỏe, không có nguy cơ tai nạn), rồi đến Nguy hiểm và Chết người (có nguy cơ ảnh hưởng nghiêm trọng đến sức khỏe và nguy cơ tai nạn)."
+    },
+    {
+      "id": "english.lang:12650",
+      "key": "Generated/MessagesConfig/Messages/Tutorial/Entries/[Builders] 9. Convicts/Description fields/TutorialMessageTextDescriptionField257/Description",
+      "reason": "Communicate that the Telegraph Station is the channel used to order convicts.",
+      "baseline": "|#color=FFD000||#defaultcolor|\n\nTù nhân là nguồn nhân lực rẻ và dễ sai bảo. Những xưởng chỉ bố trí tù nhân làm việc ít có nguy cơ đình công hơn nhiều.\n\nSau khi xây Khu lao động khổ sai, bạn có thể yêu cầu chở tù nhân đến qua Trạm điện báo. \n\nMọi Khu lao động khổ sai và nơi có tù nhân làm việc phải được các Đồn an ninh canh gác.",
+      "proposedFullTarget": "|#color=FFD000||#defaultcolor|\n\nTù nhân là nguồn nhân lực rẻ và dễ sai bảo. Những xưởng chỉ bố trí tù nhân làm việc ít có nguy cơ đình công hơn nhiều.\n\nSau khi xây Khu lao động khổ sai, bạn có thể dùng Trạm điện báo để yêu cầu các chuyến chở tù nhân đến. \n\nMọi Khu lao động khổ sai và nơi có tù nhân làm việc phải được các Đồn an ninh canh gác."
+    },
+    {
+      "id": "english.lang:12652",
+      "key": "Generated/MessagesConfig/Messages/Tutorial/Entries/[Builders] Motivation/Description fields/TutorialMessageTextDescriptionField139/Description",
+      "reason": "Use the same Book of Laws label as the keyboard binding.",
+      "baseline": "Động lực giảm mỗi sáng. Bạn có thể bù lại phần giảm hằng ngày bằng Sổ luật, một số công trình và kỹ năng.\n\nHãy để ý Động lực vì nó ảnh hưởng đến Hiệu suất của công nhân.",
+      "proposedFullTarget": "Động lực giảm mỗi sáng. Bạn có thể bù lại phần giảm hằng ngày bằng Sách luật, một số công trình và kỹ năng.\n\nHãy để ý Động lực vì nó ảnh hưởng đến Hiệu suất của công nhân."
+    },
+    {
+      "id": "english.lang:12655",
+      "key": "Generated/MessagesConfig/Messages/Tutorial/Entries/[DLC3] Army Warehouse/Description fields/TutorialMessageTextDescriptionField802/Description",
+      "reason": "Express the one-resource-at-a-time restriction idiomatically.",
+      "baseline": "Sau khi tìm thấy Lõi hơi nước trong Kho quân đội, bạn có thể chọn cho công nhân thu hồi Thép hoặc Lõi hơi nước. Ban đầu, mỗi lúc chỉ có thể thu hồi một loại tài nguyên. ",
+      "proposedFullTarget": "Sau khi tìm thấy Lõi hơi nước trong Kho quân đội, bạn có thể chọn cho công nhân thu hồi Thép hoặc Lõi hơi nước. Ban đầu, chỉ có thể thu hồi một loại tài nguyên tại một thời điểm. "
+    },
+    {
+      "id": "english.lang:12663",
+      "key": "Generated/MessagesConfig/Messages/Tutorial/Entries/[DLC3] Connecting with the settlement/Description fields/TutorialMessageTextDescriptionField717/Description",
+      "reason": "Use neutral representative communications language for talking with settlements.",
+      "baseline": "Để liên lạc, giao thương hoặc trò chuyện với một khu định cư khác, hãy xây Trạm giao thương ở đó. Bạn cần một đơn vị mới để làm việc này – Đội xây dựng, được tập hợp tại Trạm vận tải.",
+      "proposedFullTarget": "Để liên lạc, giao thương hoặc trao đổi với một khu định cư khác, hãy xây Trạm giao thương ở đó. Bạn cần một đơn vị mới để làm việc này – Đội xây dựng, được tập hợp tại Trạm vận tải."
+    }
+  ]
+}
