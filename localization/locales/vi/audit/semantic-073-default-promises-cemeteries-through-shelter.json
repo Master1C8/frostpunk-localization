@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "status": "Coordinator semantic reading completed for this packet. Findings pending the correction cycle.",
+  "baseline": {
+    "path": "localization/locales/vi/audit/baseline-20261118.json",
+    "sha256": "8e3e3e2b1772dd7f2b34ece791a678fd34e841d2548149217ce598808dfd14a5"
+  },
+  "langSha256": "39169f63df4aac8ede74a8abe0612dcf34eb09d0093ad39102ede05565e334ac",
+  "reviewer": {
+    "role": "coordinator",
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "coverage": {
+    "langIds": {
+      "first": "english.lang:12216",
+      "last": "english.lang:12285",
+      "count": 70
+    },
+    "nativeIds": []
+  },
+  "pairedLangValuesSha256": "ab714df72a500f984ab37357c8c50fc21b400e1056af5b3778ae698b5c876b32",
+  "contextReviewed": [
+    "Reviewed complete failure and success entries for burial and relocation, propaganda, childcare, faith and order facilities, food, hope, healthcare, and shelter.",
+    "Compared the Default outcomes with corresponding Builders variants. Checked the named buildings in the Watchtowers pair and kept Hope distinct from the Builders Motivation effect."
+  ],
+  "crossReferences": [
+    "Builders Agitators failure at english.lang:12073.",
+    "Watchtowers paired fields at english.lang:12270 through english.lang:12273 are the Neighbourhood Watch building, separate from named scouting sites."
+  ],
+  "findings": [
+    {
+      "id": "english.lang:12216",
+      "key": "Generated/MessagesConfig/Messages/Default/Entries/[Quest] Burials FAIL 2/Description",
+      "reason": "Preserve exhumation and relocation of the same bodies without assuming skeletal remains.",
+      "baseline": "Bạn đã hứa cải táng người chết và đưa hài cốt đến một Nghĩa trang mới. Bạn đã thất hứa, khiến dân chúng phẫn nộ.\n\n|#color=d21820|Bất mãn tăng",
+      "proposedFullTarget": "Bạn đã hứa khai quật thi thể người đã khuất để chuyển đến một Nghĩa trang mới. Bạn đã thất hứa, khiến dân chúng phẫn nộ.\n\n|#color=d21820|Bất mãn tăng"
+    },
+    {
+      "id": "english.lang:12224",
+      "key": "Generated/MessagesConfig/Messages/Default/Entries/[Quest] Census Station FAIL/Description",
+      "reason": "Preserve the stated damage to trust without adding a gradual timeline.",
+      "baseline": "Trung tâm tuyên truyền mà bạn định mở đâu rồi? Dân chúng dần mất niềm tin vào năng lực của bạn.\n\n|#color=d21820|Hy vọng giảm\n\nBất mãn tăng",
+      "proposedFullTarget": "Trung tâm tuyên truyền mà bạn định mở đâu rồi? Niềm tin của dân chúng vào năng lực của bạn đã suy giảm.\n\n|#color=d21820|Hy vọng giảm\n\nBất mãn tăng"
+    },
+    {
+      "id": "english.lang:12232",
+      "key": "Generated/MessagesConfig/Messages/Default/Entries/[Quest] Faith Keepers FAIL/Description",
+      "reason": "Describe the effect on trust, without adding a gradual timeline.",
+      "baseline": "Khi ký luật Người bảo vệ đức tin, bạn đã hứa giữ an toàn và trật tự cho dân chúng, nhưng lại không thành lập lực lượng này. Họ dần mất niềm tin vào năng lực của bạn.\n\n|#color=d21820|Hy vọng giảm\n\nBất mãn tăng",
+      "proposedFullTarget": "Khi ký luật Người bảo vệ đức tin, bạn đã hứa giữ an toàn và trật tự cho dân chúng, nhưng lại không thành lập lực lượng này. Điều này làm suy giảm niềm tin của họ vào năng lực của bạn.\n\n|#color=d21820|Hy vọng giảm\n\nBất mãn tăng"
+    },
+    {
+      "id": "english.lang:12236",
+      "key": "Generated/MessagesConfig/Messages/Default/Entries/[Quest] Fight Clube FAIL/Description",
+      "reason": "Match the stated degree of annoyance.",
+      "baseline": "Bạn đã ký luật lập Võ đài nhưng lại không xây. Dân chúng rất bực mình.\n\n|#color=d21820|Hy vọng giảm\n\nBất mãn tăng",
+      "proposedFullTarget": "Bạn đã ký luật lập Võ đài nhưng lại không xây. Dân chúng bực mình.\n\n|#color=d21820|Hy vọng giảm\n\nBất mãn tăng"
+    },
+    {
+      "id": "english.lang:12241",
+      "key": "Generated/MessagesConfig/Messages/Default/Entries/[Quest] Food FAIL/Title",
+      "reason": "Describe the shortage of rations in aggregate rather than an individual portion's size.",
+      "baseline": "Khẩu phần ăn vẫn quá ít!",
+      "proposedFullTarget": "Vẫn thiếu Khẩu phần ăn!"
+    },
+    {
+      "id": "english.lang:12244",
+      "key": "Generated/MessagesConfig/Messages/Default/Entries/[Quest] Guardpost FAIL/Description",
+      "reason": "Name the organized guard force naturally in Vietnamese.",
+      "baseline": "Bạn đã ban hành luật lập lực lượng gác, nhưng không xây các Trạm gác cần thiết. Dân chúng tự hỏi liệu bạn có đủ năng lực lãnh đạo họ hay không.\n\n|#color=d21820|Hy vọng giảm\n\nBất mãn tăng",
+      "proposedFullTarget": "Bạn đã ban hành luật lập lực lượng lính gác, nhưng không xây các Trạm gác cần thiết. Dân chúng tự hỏi liệu bạn có đủ năng lực lãnh đạo họ hay không.\n\n|#color=d21820|Hy vọng giảm\n\nBất mãn tăng"
+    },
+    {
+      "id": "english.lang:12258",
+      "key": "Generated/MessagesConfig/Messages/Default/Entries/[Quest] House of Prayer FAIL/Description",
+      "reason": "Describe the resulting loss of confidence in the leader's piety without adding a gradual timeline.",
+      "baseline": "Bạn đã hứa xây các Nhà cầu nguyện nhưng không giữ lời. Dân chúng dần hoài nghi lòng mộ đạo của bạn.\n\n|#color=d21820|Hy vọng giảm\n\nBất mãn tăng",
+      "proposedFullTarget": "Bạn đã hứa xây các Nhà cầu nguyện nhưng không giữ lời. Dân chúng đã bớt tin vào lòng mộ đạo của bạn.\n\n|#color=d21820|Hy vọng giảm\n\nBất mãn tăng"
+    },
+    {
+      "id": "english.lang:12266",
+      "key": "Generated/MessagesConfig/Messages/Default/Entries/[Quest] Mechanical Agitators FAIL/Description",
+      "reason": "Match the corresponding Builders notice's trust effect.",
+      "baseline": "Bạn đã ban hành luật dùng Loa cổ động để khích lệ dân chúng, nhưng lại chẳng xây chiếc loa nào. Họ dần mất niềm tin vào năng lực của bạn.\n\n|#color=d21820|Hy vọng giảm\n\nBất mãn tăng",
+      "proposedFullTarget": "Bạn đã ban hành luật dùng Loa cổ động để khích lệ dân chúng, nhưng lại chẳng xây chiếc loa nào. Điều này làm suy giảm niềm tin của họ vào năng lực của bạn.\n\n|#color=d21820|Hy vọng giảm\n\nBất mãn tăng"
+    },
+    {
+      "id": "english.lang:12274",
+      "key": "Generated/MessagesConfig/Messages/Default/Entries/[Quest] Prison FAIL/Description",
+      "reason": "Describe the effect on confidence in the leader's competence.",
+      "baseline": "Bạn đã ký luật Nhà tù để tăng cường an ninh, nhưng không xây Nhà tù kịp thời. Dân chúng dần mất niềm tin vào năng lực của bạn.\n\n|#color=d21820|Hy vọng giảm\n\nBất mãn tăng",
+      "proposedFullTarget": "Bạn đã ký luật Nhà tù để tăng cường an ninh, nhưng không xây Nhà tù kịp thời. Điều này làm suy giảm niềm tin của dân chúng vào năng lực của bạn.\n\n|#color=d21820|Hy vọng giảm\n\nBất mãn tăng"
+    },
+    {
+      "id": "english.lang:12278",
+      "key": "Generated/MessagesConfig/Messages/Default/Entries/[Quest] Prosthetics FAIL/Description",
+      "reason": "Make the failed action of signing clear and describe its trust effect.",
+      "baseline": "Bạn đã hứa giúp người mất chi bằng cách ký luật Cấp chi giả, nhưng không làm được. Dân chúng dần mất niềm tin vào năng lực của bạn.\n\n|#color=d21820|Hy vọng giảm\n\nBất mãn tăng",
+      "proposedFullTarget": "Bạn đã hứa ký luật Cấp chi giả để giúp người mất chi, nhưng không thực hiện được. Việc này làm suy giảm niềm tin của dân chúng vào năng lực của bạn.\n\n|#color=d21820|Hy vọng giảm\n\nBất mãn tăng"
+    }
+  ]
+}
