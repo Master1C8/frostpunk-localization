@@ -24052,7 +24052,7 @@
       "nativeDispositions": 4
     },
     "remainingStages": "Universal semantic audit, reproducible dependency closure, independent review with separate owner authorization, correction deltas, final font corpus coverage, packaging and install/read-back, and authorized final runtime verification.",
-    "nextAction": "Continue from the saved independent review checkpoint when supported. Run candidate Apply/restart and remaining visual tests only with verified background input and per-game silence.",
+    "nextAction": "Continue sequential independent review from the latest verified receipts. Use non-activating only input for the remaining background-muted runtime checks.",
     "sourceBinding": {
       "receipt": "localization/locales/vi/probe/source-binding-20261118.json",
       "sha256": "f4f8d26753db4ba5c131312ec36533a6ccf4716b3c9082c543bda25a55c40d4f",
@@ -27186,25 +27186,25 @@
         "native": 4
       },
       "independentReview": {
-        "status": "Authorized reviewer stopped at a packet boundary. Full acceptance remains pending.",
+        "status": "Owner authorized sequential fresh-context continuation inside this task. Two continuation assignments verified; a third is in progress.",
         "authorization": {
           "path": "dist/vi-independent-cycle-01-scoped-20261118/reviewer-authorization.json",
           "sha256": "d1e6e62c4088a416690bb17361a5d56946da2efe5bdce7b27354d37573910dad"
         },
         "progress": {
-          "path": "dist/vi-review-authorized-20261118/progress-003.json",
-          "sha256": "54522f289d22e89682df609678e796a246258698b2fd382948e7419814d7cda1"
+          "path": "dist/vi-review-authorized-20261118/progress-008.json",
+          "sha256": "b08a3183678dbaa0471b8755171bee71db785810aa60251deda0ebdc243c93c6"
         },
         "usage": {
           "path": "dist/vi-review-authorized-20261118/usage-cutoff.json",
           "sha256": "acdaab954f8d2b1f8e3d8f9c0b6d1507ddcc08489aceab1f4ff40d6fdf365d38"
         },
-        "reviewedUnits": 153,
-        "reviewedMandatoryRegressions": 53,
-        "findings": 12,
-        "pendingUnits": 11226,
-        "pendingMandatoryRegressions": 4173,
-        "reason": "Shared execution context threshold exceeded; no supported same-reviewer fresh-context continuation exposed.",
+        "reviewedUnits": 402,
+        "reviewedMandatoryRegressions": 178,
+        "findings": 25,
+        "pendingUnits": 10977,
+        "pendingMandatoryRegressions": 4048,
+        "reason": "Continue the exact reviewed prefix with one reviewer at a time. Supported local app-server can read the previous reviewer, but refuses to resume the unloaded subagent directly.",
         "coordinatorMixedUsage": {
           "from": "2026-11-18T13:34:11.049Z",
           "through": "2026-11-18T13:43:26.436Z",
@@ -27214,7 +27214,17 @@
           "reasoning_output_tokens": 2778,
           "total_tokens": 21437311,
           "scope": "Coordinator activity includes game testing and review coordination. No exact orchestration-only attribution. Reporting tail excluded."
-        }
+        },
+        "continuationUsage": [
+          {
+            "path": "dist/vi-review-authorized-20261118/usage-cutoff-continuation-01.json",
+            "sha256": "fe7d845ba806ebb67ac026e79b0353dc3282725d9452cce91e407a52620f3c9e"
+          },
+          {
+            "path": "dist/vi-review-authorized-20261118/usage-cutoff-continuation-02.json",
+            "sha256": "12f46932b182138d9aa08dfa24841c87470d781f04fd894b0afcf2737005e4e6"
+          }
+        ]
       },
       "semanticPackets": [
         {
@@ -28182,6 +28192,74 @@
         },
         "result": "Vietnamese index 20, persisted custom name resolved from an existing isolated profile and native text activation observed. Title OCR and menu OCR identify the Vietnamese corpus.",
         "limits": "Candidate Apply and a subsequent restart were not exercised. Native label consumers, small HUD, narrow fields and full visual review pending. Neither attempt was established silent. Owner now requires background-only and silent testing; both task-owned processes stopped."
+      },
+      "backgroundRuntimeEvidence": {
+        "status": "Muted and background startup passed for default and preconfigured Vietnamese profiles. PID-targeted Enter passed. Pointer hover passed; opening Settings with background click did not.",
+        "initialAttempt": {
+          "process": {
+            "path": "localization/runtime/vi-package-background-20261118/process-final.json",
+            "sha256": "b9d47bc6726524cb66359ef04e43629b1fa9771522afa577d19e4956ac19809d"
+          },
+          "log": {
+            "path": "localization/runtime/vi-package-background-20261118/stdout.log",
+            "sha256": "00962a397ca9e5d02b24e2ec6c301d445abd4e52fafe529d91e7e33e7b969f4b"
+          },
+          "outcome": "DYLD helper was not loaded through the outer sandbox environment. Task-owned process stopped; silence was not established."
+        },
+        "default": {
+          "title.ocr.json": {
+            "path": "localization/runtime/vi-package-background-v2-20261118/title.ocr.json",
+            "sha256": "99fbe2acfb0d5f01fe3a99c4f5c56ed7b81c52fa2cf8211238b1b73ef78037d9"
+          },
+          "after-enter.ocr.json": {
+            "path": "localization/runtime/vi-package-background-v2-20261118/after-enter.ocr.json",
+            "sha256": "49f4efea0bb988e6069ac6559bfd863386f65dd6d23ed129bfb1b8993d960408"
+          },
+          "settings-click-state.ocr.json": {
+            "path": "localization/runtime/vi-package-background-v2-20261118/settings-click-state.ocr.json",
+            "sha256": "518bc704f62ccdb3907959ddd9e3ea88cc8fedc8b1213b3b69dbe043b9338703"
+          },
+          "foreground-after-input.txt": {
+            "path": "localization/runtime/vi-package-background-v2-20261118/foreground-after-input.txt",
+            "sha256": "903ae6e55727fb236c7bd6f4528060c4c362adbf965d94cf719e17f04f9791ca"
+          },
+          "process": {
+            "path": "localization/runtime/vi-package-background-v2-20261118/process-final.json",
+            "sha256": "9ace1e1a7064427d42da1dae7f1098691fbeb4c00c3bf5c0c10b73421fb1f794"
+          },
+          "log": {
+            "path": "localization/runtime/vi-package-background-v2-20261118/stdout.log",
+            "sha256": "eabd58d9b9b58ba6457728dac40a75896d562431cf5ca5a4d2ca82f1557c38a8"
+          }
+        },
+        "vietnamese": {
+          "title.ocr.json": {
+            "path": "localization/runtime/vi-package-background-v3-20261118/title.ocr.json",
+            "sha256": "e8a34ec0959955b1196f8573d7aee9c5023e90fd72493bf07d817aab3a76d4bb"
+          },
+          "menu.ocr.json": {
+            "path": "localization/runtime/vi-package-background-v3-20261118/menu.ocr.json",
+            "sha256": "a65601536c73ebefa71cae40dbb68d9b800a84757716f2a1dba286998e22381c"
+          },
+          "after-click.ocr.json": {
+            "path": "localization/runtime/vi-package-background-v3-20261118/after-click.ocr.json",
+            "sha256": "83af4f756247fbdee6c70b54758c662eab18ccd26d3d9773b1d408ac0f6f8493"
+          },
+          "foreground-after-input.txt": {
+            "path": "localization/runtime/vi-package-background-v3-20261118/foreground-after-input.txt",
+            "sha256": "a531064eac815ecceb656c71d3ffd78396633951cbb6e4adc87b735bb729edd0"
+          },
+          "process": {
+            "path": "localization/runtime/vi-package-background-v3-20261118/process-final.json",
+            "sha256": "13d94448fbe72f24e1a660d9bbfafe9235a429e6d7ca05087313afe85fad55c2"
+          },
+          "log": {
+            "path": "localization/runtime/vi-package-background-v3-20261118/stdout.log",
+            "sha256": "974a4b7c1e03f9b85805871d093071a0497e883b858624adb0b22d6ea26b6129"
+          }
+        },
+        "audioAndWindowGuard": "Task-only OpenAL interposition verified with an inaudible zero-buffer positive/negative control. SDL linked control verified foreground unchanged and blocked fullscreen and raising. Helpers passed through sandbox-exec via env. Installed app bytes unchanged.",
+        "pending": "Candidate Apply, restart after Apply, narrow-field and native-label visual coverage. PID-targeted mouse clicks do not activate buttons."
       }
     }
   }
