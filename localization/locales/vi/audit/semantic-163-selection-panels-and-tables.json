@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "status": "Coordinator semantic reading completed for this packet. Findings pending the correction cycle.",
+  "baseline": {
+    "path": "localization/locales/vi/audit/baseline-20261118.json",
+    "sha256": "8e3e3e2b1772dd7f2b34ece791a678fd34e841d2548149217ce598808dfd14a5"
+  },
+  "langSha256": "39169f63df4aac8ede74a8abe0612dcf34eb09d0093ad39102ede05565e334ac",
+  "reviewer": {
+    "role": "coordinator",
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "coverage": {
+    "langIds": {
+      "first": "english.lang:22674",
+      "last": "english.lang:23253",
+      "count": 580
+    },
+    "nativeIds": []
+  },
+  "pairedLangValuesSha256": "a8d5335059d65793af73ac274433a64d10a221a58bab38ce6782205896179755",
+  "contextReviewed": [
+    "Read complete SelectionPanel Controls and Tabs plus Tables. Verify operation state, building names and employment classes, and compare the Dreadnought readiness permutations, Generator stress and subsequent malfunction or repair outcomes.",
+    "Read timed and counted values with protected markup, controls, whitespace, numerals and nested conditions. Keep scanner warnings, work shifts and rank indicators separate. Scan the whole pinned target for Cyrillic characters absent from matching source values; observed one affected record, 22685."
+  ],
+  "crossReferences": [
+    "22681/22806/22807 conditional variants",
+    "22685 unique additional Cyrillic characters on the baseline",
+    "51/13829/15216 and 22843/22844 Võ đài",
+    "21956/23049–23057 repair staff distinctions",
+    "21368/21369 and 22932–22937 children’s help-out wording",
+    "21521/22613/22766/23006/23252 workforce labels and forms",
+    "23031 keep %1/%2",
+    "23163–23168 consumption scopes"
+  ],
+  "findings": [
+    {
+      "id": "english.lang:22685",
+      "key": "UI/SelectionPanel/Controls/Builders/ConstructionProgress",
+      "reason": "Remove both unintended Cyrillic characters from the Vietnamese label.",
+      "baseline": "Хтиến độ xây dựng",
+      "proposedFullTarget": "Tiến độ xây dựng"
+    },
+    {
+      "id": "english.lang:22713",
+      "key": "UI/SelectionPanel/Controls/Cemetery/ResidentsCount",
+      "reason": "Mark residents as the people buried, not the agents who buried someone.",
+      "baseline": "Cư dân đã chôn cất: {Count}",
+      "proposedFullTarget": "Cư dân đã được an táng: {Count}"
+    },
+    {
+      "id": "english.lang:22843",
+      "key": "UI/SelectionPanel/Controls/FightingArena/FightingArenaInactive",
+      "reason": "Use the canonical Fighting Arena display name, as on the adjacent reopening timer.",
+      "baseline": "Đấu trường đã đóng cửa",
+      "proposedFullTarget": "Võ đài đã đóng cửa"
+    },
+    {
+      "id": "english.lang:22846",
+      "key": "UI/SelectionPanel/Controls/FinishedGeneratorPanel/FinishedGeneratorDescription",
+      "reason": "Improvement raises the number it might save, without guaranteeing those future rescues.",
+      "baseline": "Lò phát nhiệt là trái tim của thành phố tương lai. Ta chưa thể bật lò, nhưng vẫn có thể nâng cấp để cứu được nhiều người hơn và tăng cơ hội sống sót về lâu dài của họ.",
+      "proposedFullTarget": "Lò phát nhiệt là trái tim của thành phố tương lai. Ta chưa thể bật lò, nhưng vẫn có thể nâng cấp để có thể cứu nhiều người hơn và tăng cơ hội sống sót về lâu dài của họ."
+    },
+    {
+      "id": "english.lang:22849",
+      "key": "UI/SelectionPanel/Controls/FoodSupply/DiscontentNone",
+      "reason": "The stated consequence is more frequent illness.",
+      "baseline": "Người ăn món này dễ mắc bệnh hơn",
+      "proposedFullTarget": "Người ăn món này mắc bệnh thường xuyên hơn"
+    },
+    {
+      "id": "english.lang:22932",
+      "key": "UI/SelectionPanel/Controls/KidsShelter/EngineerKids",
+      "reason": "Retain the protected line break and use support terminology for the children’s assistance with research.",
+      "baseline": "Theo luật, trẻ em ở Nhà trẻ sẽ đến\ngiúp việc tại các Xưởng nghiên cứu, qua đó tăng hiệu suất.",
+      "proposedFullTarget": "Theo luật, trẻ em ở Nhà trẻ sẽ đến\nhỗ trợ tại các Xưởng nghiên cứu, qua đó tăng hiệu suất."
+    },
+    {
+      "id": "english.lang:22933",
+      "key": "UI/SelectionPanel/Controls/KidsShelter/EngineerKidsTableText",
+      "reason": "Keep this current state aligned with the child shelter work benefit description.",
+      "baseline": "Trẻ em đang giúp việc tại các cơ sở kỹ thuật",
+      "proposedFullTarget": "Trẻ em đang hỗ trợ tại các cơ sở kỹ thuật"
+    },
+    {
+      "id": "english.lang:22936",
+      "key": "UI/SelectionPanel/Controls/KidsShelter/MedicalKids",
+      "reason": "Retain the protected line break and use support terminology for the children’s assistance with care.",
+      "baseline": "Theo luật, trẻ em ở Nhà trẻ sẽ đến\ngiúp việc tại các cơ sở điều trị, qua đó tăng hiệu suất.",
+      "proposedFullTarget": "Theo luật, trẻ em ở Nhà trẻ sẽ đến\nhỗ trợ tại các cơ sở điều trị, qua đó tăng hiệu suất."
+    },
+    {
+      "id": "english.lang:22937",
+      "key": "UI/SelectionPanel/Controls/KidsShelter/MedicalKidsTableText",
+      "reason": "Keep this current state aligned with the child shelter medical benefit description.",
+      "baseline": "Trẻ em đang giúp việc tại các cơ sở y tế",
+      "proposedFullTarget": "Trẻ em đang hỗ trợ tại các cơ sở y tế"
+    },
+    {
+      "id": "english.lang:23006",
+      "key": "UI/SelectionPanel/Controls/PlaceForCitizens/EmployementManager/Employees/ClassCitizensCount",
+      "reason": "Use the agreed compact workforce label and retain the population count token.",
+      "baseline": "Lực lượng lao động: {CitizensCount}",
+      "proposedFullTarget": "Nhân lực: {CitizensCount}"
+    },
+    {
+      "id": "english.lang:23051",
+      "key": "UI/SelectionPanel/Controls/RepairStation/FullStaff",
+      "reason": "Use the same full-staff label as the Winterhome tutorial and distinguish it from merely adequate staffing.",
+      "baseline": "Đủ biên chế",
+      "proposedFullTarget": "Đủ nhân sự"
+    },
+    {
+      "id": "english.lang:23131",
+      "key": "UI/SelectionPanel/Controls/SocietyInfo/ManifestationDetails",
+      "reason": "The source does not specify that the protest is in the street.",
+      "baseline": "Vấn đề cấp thiết nhất có thể khiến người dân sớm xuống đường phản đối.",
+      "proposedFullTarget": "Vấn đề cấp thiết nhất có thể khiến người dân sớm biểu tình."
+    },
+    {
+      "id": "english.lang:23165",
+      "key": "UI/SelectionPanel/Controls/Upkeep/TextUpkeepTitle",
+      "reason": "This is an amount of resource consumed, consistent with the adjacent label and rate.",
+      "baseline": "Tổng chi phí duy trì: {Upkeep} / giờ",
+      "proposedFullTarget": "Tổng mức tiêu thụ: {Upkeep} / giờ"
+    },
+    {
+      "id": "english.lang:23190",
+      "key": "UI/SelectionPanel/Tabs/BuildingStrike",
+      "reason": "The building currently cannot function and will remain in that state pending resolution.",
+      "baseline": "Người làm việc ở đây đang đình công. Cơ sở sẽ ngừng hoạt động cho đến khi cuộc đình công được giải quyết.",
+      "proposedFullTarget": "Người làm việc ở đây đang đình công. Cơ sở không thể hoạt động cho đến khi cuộc đình công được giải quyết."
+    }
+  ]
+}
