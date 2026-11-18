@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "status": "Coordinator semantic reading completed for this packet. Findings pending the correction cycle.",
+  "baseline": {
+    "path": "localization/locales/vi/audit/baseline-20261118.json",
+    "sha256": "8e3e3e2b1772dd7f2b34ece791a678fd34e841d2548149217ce598808dfd14a5"
+  },
+  "langSha256": "39169f63df4aac8ede74a8abe0612dcf34eb09d0093ad39102ede05565e334ac",
+  "reviewer": {
+    "role": "coordinator",
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "coverage": {
+    "langIds": {
+      "first": "english.lang:16995",
+      "last": "english.lang:17087",
+      "count": 93
+    },
+    "nativeIds": []
+  },
+  "pairedLangValuesSha256": "e91422b85f6ed17b9f25c07157111610dd44c2f2724de0b17b3fd1c0c93f680a",
+  "contextReviewed": [
+    "Read the complete Freshwater Springs, hideout, observatory, convoy, automated coal mine, Tesla City and Tesla's Grave states.",
+    "Checked named locations, alternate explored headings, indications of possible habitation, the distinction between automated equipment and active production, and the exact leading and trailing spaces."
+  ],
+  "crossReferences": [
+    "Freshwater Springs name matches the alternate Winterhome records and rescue notices in packet 061.",
+    "Exact mine reopening sentence in packet 118."
+  ],
+  "findings": [
+    {
+      "id": "english.lang:17008",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Story/Site_010_Unfinished_Shelter/Components/ExpeditionSiteComponentTemplate254/Description",
+      "reason": "Keep explicit evacuation as something the children underwent.",
+      "baseline": "Một số trẻ em sơ tán khỏi Winterhome đang ẩn náu trong hang này. Không có người lớn nào sống sót ở đây. Chúng ta nên nói chuyện với các em và đưa các em về thành phố.",
+      "proposedFullTarget": "Một số trẻ em được sơ tán khỏi Winterhome đang ẩn náu trong hang này. Không có người lớn nào sống sót ở đây. Chúng ta nên nói chuyện với các em và đưa các em về thành phố."
+    },
+    {
+      "id": "english.lang:17044",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Story/Site_014_Fugitives_Camp/Components/ExpeditionSiteComponentTemplate174/Description",
+      "reason": "Maintain the stated weakness without intensifying it to exhaustion.",
+      "baseline": "Đoàn xe này chở những công nhân đi lạc trong bão tuyết. Họ đã kiệt sức và không còn lương thực. Chúng ta nên nghe họ kể chuyện rồi hộ tống họ về thành phố.",
+      "proposedFullTarget": "Đoàn xe này chở những công nhân đi lạc trong bão tuyết. Họ yếu sức và không còn lương thực. Chúng ta nên nghe họ kể chuyện rồi hộ tống họ về thành phố."
+    },
+    {
+      "id": "english.lang:17053",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Story/Site_015_Coal_Mine/Components/ExpeditionSiteComponentTemplate796/Description",
+      "reason": "The mine is automated, but extraction is currently stopped.",
+      "baseline": "Mỏ than này vận hành tự động. Động cơ vẫn còn áp suất, nhưng việc khai thác đã dừng. Tuyết xung quanh không có dấu chân, và cả nơi này chìm trong im lặng rợn người.",
+      "proposedFullTarget": "Mỏ than này được tự động hóa. Động cơ vẫn còn áp suất, nhưng việc khai thác đã dừng. Tuyết xung quanh không có dấu chân, và cả nơi này chìm trong im lặng rợn người."
+    },
+    {
+      "id": "english.lang:17062",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Story/Site_015_Coal_Mine/Components/OutpostSlotComponentTemplate260/Description",
+      "reason": "Match the exact mine reopening wording in the previous outpost.",
+      "baseline": "Người của chúng ta đang vận hành Mỏ than. Đội trinh sát phát hiện mỏ đã bị thợ mỏ bỏ lại, rồi chúng ta mở lại mỏ.",
+      "proposedFullTarget": "Người của chúng ta đang vận hành Mỏ than tại đây. Chúng ta đã mở lại mỏ sau khi đội trinh sát phát hiện nơi này đã bị thợ mỏ bỏ lại."
+    },
+    {
+      "id": "english.lang:17066",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Story/Site_016_Tesla_City/Components/ExpeditionSiteComponentTemplate056/Depleted description",
+      "reason": "Use a natural wording for stray lightning while keeping the physical cause.",
+      "baseline": "Số phận của thành phố bị bỏ hoang và bị những tia sét phóng lung tung tàn phá này nhắc chúng ta rằng công nghệ là con dao hai lưỡi.",
+      "proposedFullTarget": "Số phận của thành phố bị bỏ hoang và bị những tia sét đánh tứ tung tàn phá này nhắc chúng ta rằng công nghệ là con dao hai lưỡi."
+    }
+  ]
+}
