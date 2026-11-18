@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "status": "Coordinator semantic reading completed for this packet. Findings pending the correction cycle.",
+  "baseline": {
+    "path": "localization/locales/vi/audit/baseline-20261118.json",
+    "sha256": "8e3e3e2b1772dd7f2b34ece791a678fd34e841d2548149217ce598808dfd14a5"
+  },
+  "langSha256": "39169f63df4aac8ede74a8abe0612dcf34eb09d0093ad39102ede05565e334ac",
+  "reviewer": {
+    "role": "coordinator",
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "coverage": {
+    "langIds": {
+      "first": "english.lang:18639",
+      "last": "english.lang:18737",
+      "count": 99
+    },
+    "nativeIds": []
+  },
+  "pairedLangValuesSha256": "70fc9702d9725c440093df8a8f303a1c7fc6838e247ca0d8b138282dc965e00c",
+  "contextReviewed": [
+    "Read difficulty sliders, economy and meal labels, risk and safety tooltip structures, resource name repetitions and adjacent validation and outpost strings.",
+    "Checked exact token sequences, branch selection, whitespace, the two empty unlock names and the repeated resource labels."
+  ],
+  "crossReferences": [
+    "Endless difficulty labels at english.lang:11468, english.lang:11520 and english.lang:11561.",
+    "Heat Zone usage in packets 082, 086 and 108."
+  ],
+  "unverifiedRuntime": [
+    "Rendered concatenation of the risk and safety modifiers."
+  ],
+  "findings": [
+    {
+      "id": "english.lang:18641",
+      "key": "Generated/UIConfig/DifficultySliders/DifficultySliderDefinition019/Difficulty levels/Medium/Description",
+      "reason": "Keep the comparison on the speed at which the logistics limit rises.",
+      "baseline": "Thu gom tài nguyên và nghiên cứu diễn ra với tốc độ bình thường. Giới hạn hậu cần tăng ở mức bình thường. ",
+      "proposedFullTarget": "Thu gom tài nguyên và nghiên cứu diễn ra với tốc độ bình thường. Giới hạn hậu cần tăng với tốc độ bình thường. "
+    },
+    {
+      "id": "english.lang:18654",
+      "key": "Generated/UIConfig/DifficultySliders/DifficultySliderDefinition652/Difficulty levels/Easy/Description",
+      "reason": "Express the probability modifier directly.",
+      "baseline": "Người dân ít mắc bệnh hơn và no lâu hơn",
+      "proposedFullTarget": "Người dân ít có nguy cơ mắc bệnh hơn và no lâu hơn"
+    },
+    {
+      "id": "english.lang:18658",
+      "key": "Generated/UIConfig/DifficultySliders/DifficultySliderDefinition652/DifficultyName",
+      "reason": "Match the exact repeated difficulty category in the preceding settings.",
+      "baseline": "Nhu cầu người dân",
+      "proposedFullTarget": "Nhu cầu của người dân"
+    },
+    {
+      "id": "english.lang:18665",
+      "key": "Generated/UIConfig/Economy sub panel names/Coal",
+      "reason": "Use the shared economy resource label.",
+      "baseline": "Quản lý than",
+      "proposedFullTarget": "Quản lý Than"
+    },
+    {
+      "id": "english.lang:18682",
+      "key": "Generated/UIConfig/Heat zone modifier text",
+      "reason": "Use the same named zone as in the technology, construction and generator effects.",
+      "baseline": "Vùng sưởi ấm",
+      "proposedFullTarget": "Vùng nhiệt"
+    },
+    {
+      "id": "english.lang:18734",
+      "key": "Generated/UnlocksConfig/Unlocks/[Winterhome] EvacuationCenterCoalUI/Display name",
+      "reason": "Use the Coal resource name in the transport suspension.",
+      "baseline": "Các chuyến chở than đã bị đình chỉ",
+      "proposedFullTarget": "Các chuyến chở Than đã bị đình chỉ"
+    }
+  ]
+}
