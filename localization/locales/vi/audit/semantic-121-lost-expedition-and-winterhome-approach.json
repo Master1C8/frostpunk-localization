@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "status": "Coordinator semantic reading completed for this packet. Findings pending the correction cycle.",
+  "baseline": {
+    "path": "localization/locales/vi/audit/baseline-20261118.json",
+    "sha256": "8e3e3e2b1772dd7f2b34ece791a678fd34e841d2548149217ce598808dfd14a5"
+  },
+  "langSha256": "39169f63df4aac8ede74a8abe0612dcf34eb09d0093ad39102ede05565e334ac",
+  "reviewer": {
+    "role": "coordinator",
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "coverage": {
+    "langIds": {
+      "first": "english.lang:16902",
+      "last": "english.lang:16994",
+      "count": 93
+    },
+    "nativeIds": []
+  },
+  "pairedLangValuesSha256": "a8b1d21e5d5a8fc084c18683da8f20913c3ea30a3ab38587db0a10cb3d093be5",
+  "contextReviewed": [
+    "Reviewed the vault, vehicle, Lost Expedition, American landing, research shelter, Winterhome and Weather Station parents. Compared each unvisited, inspected, depleted and operating option.",
+    "Checked the inscription and flag names, historical uncertainty and Wood salvage, without treating operational as proof of running."
+  ],
+  "crossReferences": [
+    "Lost Expedition objectives in packets 090 and 091.",
+    "Weather Station and Former Winterhome contexts in packets 116 and 117."
+  ],
+  "findings": [
+    {
+      "id": "english.lang:16904",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Refugees/[t-plain][steamcore]Iron_Bank/Components/ExpeditionSiteComponentTemplate631/Depleted description",
+      "reason": "Use the established faction designation and a natural name for a secured vault.",
+      "baseline": "Một hầm két mà giới quý tộc định dùng để bảo toàn của cải.",
+      "proposedFullTarget": "Một hầm kiên cố mà Giới quý tộc định dùng để bảo toàn của cải."
+    },
+    {
+      "id": "english.lang:16909",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Refugees/[t-plain][steamcore]Iron_Bank/Components/ExpeditionSiteComponentTemplate631/Unvisited description",
+      "reason": "Use the natural name for a bank vault.",
+      "baseline": "Một cánh cửa gỉ sét đồ sộ gắn vào vách đá dựng đứng. Trông như cửa hầm két ngân hàng.",
+      "proposedFullTarget": "Một cánh cửa gỉ sét đồ sộ gắn vào vách đá dựng đứng. Trông như cửa kho tiền của ngân hàng."
+    },
+    {
+      "id": "english.lang:16940",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Story/Site_003_Temporary_Settlement/Components/ExpeditionSiteComponentTemplate360/Depleted description",
+      "reason": "Make clear that human lives were sacrificed by the genius, rather than the genius personally giving their own life.",
+      "baseline": "Trên đá có khắc dòng chữ: \"Cầu Chúa tha thứ cho thiên tài đã hy sinh mạng người nhân danh tiến bộ, bởi chúng tôi không thể. Những người bị lưu đày khỏi Thành phố Tesla.\"",
+      "proposedFullTarget": "Trên đá có khắc dòng chữ: \"Cầu Chúa tha thứ cho thiên tài đã đánh đổi mạng người nhân danh tiến bộ, bởi chúng tôi không thể. Những người bị lưu đày khỏi Thành phố Tesla.\""
+    },
+    {
+      "id": "english.lang:16967",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Story/Site_006_Frozen_Convoy/Components/ExpeditionSiteComponentTemplate060/Depleted description",
+      "reason": "Identify both groups as people with parallel nouns.",
+      "baseline": "Một nơi trú được xây cho các nhà khoa học và thám hiểm từ một thành phố khác. Chúng ta đã lấy hết vật tư ở đó.",
+      "proposedFullTarget": "Một nơi trú được xây cho các nhà khoa học và nhà thám hiểm từ một thành phố khác. Chúng ta đã lấy hết vật tư ở đó."
+    },
+    {
+      "id": "english.lang:16984",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Story/Site_007_City_Ruins/Components/OutpostSlotComponentTemplate763/Description",
+      "reason": "Use the named resource in the shipping clause.",
+      "baseline": "Người của chúng ta đang tháo dỡ dần các đống đổ nát, gửi gỗ thu hồi được về thành phố.",
+      "proposedFullTarget": "Người của chúng ta đang tháo dỡ dần các đống đổ nát, gửi Gỗ thu hồi được về thành phố."
+    },
+    {
+      "id": "english.lang:16990",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Story/Site_008_Abandoned_Weather_Station/Components/ExpeditionSiteComponentTemplate718/Description",
+      "reason": "Keep the impression of equipment usability without establishing that it is currently running.",
+      "baseline": "Không có ai trong trạm khí tượng, nhưng mọi thứ có vẻ vẫn hoạt động. Chúng ta có thể thử tìm hiểu các nhà khoa học Winterhome đang nghiên cứu gì.",
+      "proposedFullTarget": "Không có ai trong trạm khí tượng, nhưng mọi thứ có vẻ vẫn dùng được. Chúng ta có thể thử tìm hiểu các nhà khoa học Winterhome đang nghiên cứu gì."
+    }
+  ]
+}
