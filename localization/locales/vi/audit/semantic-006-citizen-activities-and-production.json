@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "status": "Coordinator semantic reading completed for this packet. Findings pending the correction cycle.",
+  "baseline": {
+    "path": "localization/locales/vi/audit/baseline-20261118.json",
+    "sha256": "8e3e3e2b1772dd7f2b34ece791a678fd34e841d2548149217ce598808dfd14a5"
+  },
+  "langSha256": "39169f63df4aac8ede74a8abe0612dcf34eb09d0093ad39102ede05565e334ac",
+  "reviewer": {
+    "role": "coordinator",
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "coverage": {
+    "langIds": {
+      "first": "english.lang:1034",
+      "last": "english.lang:1235",
+      "count": 202
+    },
+    "nativeIds": []
+  },
+  "pairedLangValuesSha256": "ffa67f0339b42892887aa2c12bd7445932cf4daa530766583439e3d087ac1284",
+  "contextReviewed": [
+    "Read all AlignmentConfig, BehaviourSystemConfig, BlueprintsConfig and BuildingsConfig records. Compared action phase labels against their owners and neighboring labels, keeping travel, participation and attendance distinct.",
+    "Reviewed production input/output identities, duplicate scenario blueprints, resource names, and all explicit locked building captions. Compared the Cookhouse sawdust meal label with its Book of Laws unlock reference."
+  ],
+  "crossPacketChecks": [
+    {
+      "ids": [
+        "english.lang:1162",
+        "english.lang:14973"
+      ],
+      "decision": "Use the actual Cookhouse label Bữa ăn trộn mùn cưa in the law unlock description. Recheck the full law parent during its semantic packet."
+    }
+  ],
+  "findings": [
+    {
+      "id": "english.lang:1102",
+      "key": "Generated/BehaviourSystemConfig/Activity types/Lynching/Activity going to place display name (verb)",
+      "reason": "Lynching identifies a killing by a mob. The existing caption describes a generic illegal execution without the crowd.",
+      "baseline": "Đang đến chỗ xử tử trái phép",
+      "proposedFullTarget": "Đang đến nơi đám đông xử tử người"
+    },
+    {
+      "id": "english.lang:1103",
+      "key": "Generated/BehaviourSystemConfig/Activity types/Lynching/Activity in place display name (verb)",
+      "reason": "Keep the mob as the actor and distinguish taking part from being present.",
+      "baseline": "Đang tham gia vụ xử tử trái phép",
+      "proposedFullTarget": "Đang tham gia vụ xử tử do đám đông tự ý tiến hành"
+    },
+    {
+      "id": "english.lang:1104",
+      "key": "Generated/BehaviourSystemConfig/Activity types/Lynching/Activity occupation display name (noun, plural)",
+      "reason": "Keep the mob as the actor while preserving mere presence and no claim of participation.",
+      "baseline": "Có mặt tại vụ xử tử trái phép",
+      "proposedFullTarget": "Có mặt tại vụ xử tử do đám đông tự ý tiến hành"
+    },
+    {
+      "id": "english.lang:1115",
+      "key": "Generated/BehaviourSystemConfig/Activity types/StreetFight/Activity occupation display name (noun, plural)",
+      "reason": "StreetFight is a current activity. Kẻ hay gây gổ makes the caption a lasting character trait.",
+      "baseline": "Kẻ hay gây gổ",
+      "proposedFullTarget": "Người tham gia ẩu đả"
+    }
+  ]
+}
