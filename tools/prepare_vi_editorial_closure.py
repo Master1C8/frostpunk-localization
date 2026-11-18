@@ -266,6 +266,24 @@ def main():
         ROOT / editorial['corpusFonts']['candidate']['path']: 'Corpus-backed font-role bindings and remaining runtime questions.',
         ROOT / applied['nativeVerification']['path']: 'Exact native read-back evidence and current boundary.',
     }
+    adjudicated_context = []
+    dependency_ref = applied.get('dependencyDecisions')
+    if dependency_ref is not None:
+        decisions = read(dependency_ref)
+        assert applied['cycle'] > 1 and decisions['locale'] == 'vi'
+        assert decisions['previousClosure'] == applied['previousClosure']
+        assert decisions['target'] == applied['newLang'] and decisions['native'] == applied['nativeAuthored']
+        context_spec[ROOT / dependency_ref['path']] = 'Adjudicated cross-context dependencies for this correction cycle.'
+        for identity, decision in decisions['byCorrection'].items():
+            assert identity in changed and decision['dependencies'], identity
+            read(decision['evidence'])
+            assert all(i in by_id and i != identity and reason.strip()
+                       for i, reason in decision['dependencies'].items()), identity
+            adjudicated_context.append({
+                'id': 'independent-context-' + identity,
+                'reason': 'Correction requires its explicitly adjudicated contextual dependencies.',
+                'sourceIds': [i for i in by_id if i in decision['dependencies']],
+            })
     catalog = load(pin(REGRESSIONS))
     for ref in catalog['inputs'].values():
         pin(ref['path'], ref['sha256'])
@@ -300,7 +318,7 @@ def main():
         'nativeContext': {i: {'files': [role_ref['path']], 'unitIds': baseline['nativeDisplayIds']}
                           for i in applied['changedNative']},
         'cycleCorrectedIds': changed_order,
-        'selectors': glossary + list(semantic_selectors(packets, current, changed)),
+        'selectors': glossary + list(semantic_selectors(packets, current, changed)) + adjudicated_context,
         'contextFiles': [dict(reference(path), reason=reason) for path, reason in context_spec.items()],
     }
     closure = build_closure(previous, current, plan, mandatory)
