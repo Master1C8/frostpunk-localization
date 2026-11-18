@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "status": "Coordinator semantic reading completed for this packet. Findings pending the correction cycle.",
+  "baseline": {
+    "path": "localization/locales/vi/audit/baseline-20261118.json",
+    "sha256": "8e3e3e2b1772dd7f2b34ece791a678fd34e841d2548149217ce598808dfd14a5"
+  },
+  "langSha256": "39169f63df4aac8ede74a8abe0612dcf34eb09d0093ad39102ede05565e334ac",
+  "reviewer": {
+    "role": "coordinator",
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "coverage": {
+    "langIds": {
+      "first": "english.lang:16605",
+      "last": "english.lang:16682",
+      "count": 78
+    },
+    "nativeIds": []
+  },
+  "pairedLangValuesSha256": "292323d9dac88329c095a8e130c5d0fd3c48d46037b3558417945f69b393d955",
+  "contextReviewed": [
+    "Reviewed the three Safe Route camp groups, including all complete stage, explored and unvisited names and descriptions. Checked exact status padding and repeated camp supplies text.",
+    "Reviewed Coal Mine discovery, reopening, depletion and working outpost states as one parent."
+  ],
+  "crossReferences": [
+    "Safe Route objectives and related tutorial in packets 079 and 092."
+  ],
+  "sourceAnomalies": [
+    "The same parent has 'Stage: Rock Bridge' at english.lang:16643 and 'Rock Ridge' at english.lang:16645 and english.lang:16646. The different source labels are retained."
+  ],
+  "findings": [
+    {
+      "id": "english.lang:16681",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Refugees/Site_015_Coal_Mine/Components/OutpostSlotComponentTemplate673/Description",
+      "reason": "Keep the discovery and reopening order while using natural relative clauses.",
+      "baseline": "Người của chúng ta đang vận hành Mỏ than. Đội trinh sát phát hiện mỏ đã bị thợ mỏ bỏ lại, rồi chúng ta mở lại mỏ.",
+      "proposedFullTarget": "Người của chúng ta đang vận hành Mỏ than tại đây. Chúng ta đã mở lại mỏ sau khi đội trinh sát phát hiện nơi này đã bị thợ mỏ bỏ lại."
+    }
+  ]
+}
