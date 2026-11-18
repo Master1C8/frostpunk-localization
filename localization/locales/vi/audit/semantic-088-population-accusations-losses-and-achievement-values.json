@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "status": "Coordinator semantic reading completed for this packet. Findings pending the correction cycle.",
+  "baseline": {
+    "path": "localization/locales/vi/audit/baseline-20261118.json",
+    "sha256": "8e3e3e2b1772dd7f2b34ece791a678fd34e841d2548149217ce598808dfd14a5"
+  },
+  "langSha256": "39169f63df4aac8ede74a8abe0612dcf34eb09d0093ad39102ede05565e334ac",
+  "reviewer": {
+    "role": "coordinator",
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "coverage": {
+    "langIds": {
+      "first": "english.lang:13436",
+      "last": "english.lang:13516",
+      "count": 81
+    },
+    "nativeIds": []
+  },
+  "pairedLangValuesSha256": "36a8ce53438da8654d3765d03a5ac4c669d6639420448df1bce5fdaf67ca7d87",
+  "contextReviewed": [
+    "Read every accusation fragment and loss notification, checking each specific cause or outcome and the two dynamic list/count tokens.",
+    "Reviewed complete Administration staff entries, and the schedule and achievement values before the Archives. Kept the displayed plural staff wording under the original singular key and retained the exact New London achievement input."
+  ],
+  "crossReferences": [
+    "Protected New London and achievement input in the shared dynamic dependency evidence.",
+    "Roundups name in the legal and notification groups around english.lang:11980 and english.lang:12314."
+  ],
+  "unverifiedRuntime": [
+    "Accusation and ListOfTheLost assembly, and the achievement matcher input handling."
+  ],
+  "findings": [
+    {
+      "id": "english.lang:13442",
+      "key": "Generated/PopulationConfig/Agent loss types/Execution/Description texts/KeyValuePair177/Key",
+      "reason": "Use the political offence wording for treason rather than a generic betrayal.",
+      "baseline": "phản bội",
+      "proposedFullTarget": "tội phản nghịch"
+    },
+    {
+      "id": "english.lang:13452",
+      "key": "Generated/PopulationConfig/Agent loss types/Execution/Description texts/KeyValuePair426/Key",
+      "reason": "Use the political offence wording for treason rather than a generic betrayal.",
+      "baseline": "phản bội",
+      "proposedFullTarget": "tội phản nghịch"
+    },
+    {
+      "id": "english.lang:13479",
+      "key": "Generated/PopulationConfig/Agent loss types/[Builders] Body sent to london/Notification text",
+      "reason": "Keep England as the destination without claiming that it was every person's home.",
+      "baseline": "{LossCount} thi thể được gửi về Anh: {ListOfTheLost}.",
+      "proposedFullTarget": "{LossCount} thi thể được chuyển đến Anh: {ListOfTheLost}."
+    },
+    {
+      "id": "english.lang:13489",
+      "key": "Generated/PopulationConfig/Agent loss types/[Builders] Froze/Notification text",
+      "reason": "This population loss describes freezing to death rather than simply being chilled.",
+      "baseline": "{LossCount} người bị cóng khi ngủ: {ListOfTheLost}.",
+      "proposedFullTarget": "{LossCount} người chết cóng trong lúc ngủ: {ListOfTheLost}."
+    },
+    {
+      "id": "english.lang:13496",
+      "key": "Generated/PopulationConfig/Agent loss types/[Builders] Round-Up/Notification text",
+      "reason": "Retain the roundup action and match the wording in the legal and narrative notices.",
+      "baseline": "{LossCount} người thiệt mạng trong một cuộc vây bắt: {ListOfTheLost}.",
+      "proposedFullTarget": "{LossCount} người thiệt mạng trong một cuộc truy bắt hàng loạt: {ListOfTheLost}."
+    }
+  ]
+}
