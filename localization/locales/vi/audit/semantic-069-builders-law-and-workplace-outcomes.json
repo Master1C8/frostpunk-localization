@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "status": "Coordinator semantic reading completed for this packet. Findings pending the correction cycle.",
+  "baseline": {
+    "path": "localization/locales/vi/audit/baseline-20261118.json",
+    "sha256": "8e3e3e2b1772dd7f2b34ece791a678fd34e841d2548149217ce598808dfd14a5"
+  },
+  "langSha256": "39169f63df4aac8ede74a8abe0612dcf34eb09d0093ad39102ede05565e334ac",
+  "reviewer": {
+    "role": "coordinator",
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "coverage": {
+    "langIds": {
+      "first": "english.lang:11956",
+      "last": "english.lang:12023",
+      "count": 68
+    },
+    "nativeIds": []
+  },
+  "pairedLangValuesSha256": "ed69a48294fb0266c712ccff92bae8613c91a971253f4e697aa89a34dd7621b9",
+  "contextReviewed": [
+    "Read every law promise and title through Workers' Councils, including deadlines and source differences between a plan and a promise.",
+    "Verified the riot and strike notices, the named workplace safety threshold and both Surveillance Society outcomes. Checked placeholder and conditional strike selectors plus source line padding."
+  ],
+  "crossReferences": [
+    "Care House anomaly recorded in the previous packet.",
+    "An toàn as the safety threshold in the loading hint at english.lang:11755."
+  ],
+  "sourceAnomalies": [
+    "english.lang:11978 says 'You built a Public House law as promised.' Its title explicitly covers both signature and construction. The baseline already renders the building as constructed under the law."
+  ],
+  "findings": [
+    {
+      "id": "english.lang:11960",
+      "key": "Generated/MessagesConfig/Messages/Builders Scenario/Entries/[Builders] Pass Hearty Meals FAIL/Description",
+      "reason": "Match the second-person register of the paired success and adjacent law notices.",
+      "baseline": "Ngài đã thất hứa thông qua luật \"Bữa ăn thịnh soạn\".\n\n|#color=d21820|Động lực giảm\n\nBất mãn tăng\n\n|#if strike|Nguy cơ Đình công tăng|#endif|",
+      "proposedFullTarget": "Bạn đã thất hứa thông qua luật \"Bữa ăn thịnh soạn\".\n\n|#color=d21820|Động lực giảm\n\nBất mãn tăng\n\n|#if strike|Nguy cơ Đình công tăng|#endif|"
+    },
+    {
+      "id": "english.lang:11976",
+      "key": "Generated/MessagesConfig/Messages/Builders Scenario/Entries/[Builders] Pass Public House FAIL/Description",
+      "reason": "Match the second-person register of the paired success and adjacent law notices.",
+      "baseline": "Ngài đã thất hứa xây Quán rượu trong thời hạn đã định.\n\n|#color=d21820|Động lực giảm\n\nBất mãn tăng\n\n|#if strike|Nguy cơ Đình công tăng|#endif|",
+      "proposedFullTarget": "Bạn đã thất hứa xây Quán rượu trong thời hạn đã định.\n\n|#color=d21820|Động lực giảm\n\nBất mãn tăng\n\n|#if strike|Nguy cơ Đình công tăng|#endif|"
+    },
+    {
+      "id": "english.lang:11984",
+      "key": "Generated/MessagesConfig/Messages/Builders Scenario/Entries/[Builders] Pass Safety Procedures FAIL/Description",
+      "reason": "Match the second-person register of the paired success and adjacent law notices.",
+      "baseline": "Ngài đã thất hứa thông qua luật \"Quy trình an toàn\".\n\n|#color=d21820|Động lực giảm\n\nBất mãn tăng\n\n|#if strike|Nguy cơ Đình công tăng|#endif|",
+      "proposedFullTarget": "Bạn đã thất hứa thông qua luật \"Quy trình an toàn\".\n\n|#color=d21820|Động lực giảm\n\nBất mãn tăng\n\n|#if strike|Nguy cơ Đình công tăng|#endif|"
+    },
+    {
+      "id": "english.lang:11996",
+      "key": "Generated/MessagesConfig/Messages/Builders Scenario/Entries/[Builders] Pass Short Shift FAIL/Description",
+      "reason": "Match the second-person register of the paired success and adjacent law notices.",
+      "baseline": "Ngài đã thất hứa thông qua luật \"Ca ngắn\".\n\n|#color=d21820|Động lực giảm\n\nBất mãn tăng\n\n|#if strike|Nguy cơ Đình công tăng|#endif|",
+      "proposedFullTarget": "Bạn đã thất hứa thông qua luật \"Ca ngắn\".\n\n|#color=d21820|Động lực giảm\n\nBất mãn tăng\n\n|#if strike|Nguy cơ Đình công tăng|#endif|"
+    },
+    {
+      "id": "english.lang:12017",
+      "key": "Generated/MessagesConfig/Messages/Builders Scenario/Entries/[Builders] Safe Construction Site FAIL/Title",
+      "reason": "Use the same quoted, nominal promise label in both headings and preserve the construction site as its subject.",
+      "baseline": "Đã thất hứa bảo đảm an toàn công trường",
+      "proposedFullTarget": "Đã thất hứa “Công trường an toàn”"
+    },
+    {
+      "id": "english.lang:12019",
+      "key": "Generated/MessagesConfig/Messages/Builders Scenario/Entries/[Builders] Safe Construction Site SUCCESS/Title",
+      "reason": "Use the same promise label as the failure heading.",
+      "baseline": "Đã giữ lời hứa bảo đảm an toàn công trường",
+      "proposedFullTarget": "Đã giữ lời hứa “Công trường an toàn”"
+    }
+  ]
+}
