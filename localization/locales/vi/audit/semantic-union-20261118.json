@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "status": "Complete coordinator semantic receipt union verified. Correction review and canonical rebuild pending.",
+  "baseline": {
+    "path": "localization/locales/vi/audit/baseline-20261118.json",
+    "sha256": "8e3e3e2b1772dd7f2b34ece791a678fd34e841d2548149217ce598808dfd14a5"
+  },
+  "orderedSemanticPacketReferencesSha256": "362381555c6e226e5d4f204ff03c7cb1e9db1272f79db58d67f88c3a11081d76",
+  "pairedValueHashConvention": "UTF-8 compact ASCII-escaped JSON array of ordered [id,key,sourceValue,baselineTargetValue] arrays",
+  "packets": 164,
+  "coverage": {
+    "lang": 23475,
+    "native": [
+      "native.__ustring:20364802",
+      "native.__ustring:20365028",
+      "native.__ustring:20365682",
+      "native.__ustring:20365152"
+    ]
+  },
+  "findings": {
+    "total": 1441,
+    "langOwners": 1440,
+    "creditsSpanOwners": 1,
+    "nativeOwners": 1
+  },
+  "correctedCandidateValuesSha256": "8667fcd2f01da9af89e1102109d5bc4ee86d8ca2af58d3c48e21b8f3d98db245",
+  "candidateHashConvention": "UTF-8 compact ASCII-escaped JSON array of [stable owner ID,complete target value] in inventory order followed by native receipt order, no newline",
+  "candidateValidation": "Every packet reference, pinned pair hash, occurrence membership and baseline value verified. Proposed owner IDs are unique. One credit-span candidate adjusted to satisfy the digit contract; shared LANG validation, whole-value locks and protected-span checks passed on the resulting candidate values in memory.",
+  "proposalAdjudication": [
+    {
+      "id": "english.lang:330/line:453/span:0",
+      "proposal": "TRƯỞNG DÀN NHẠC – VIOLIN 1",
+      "structuralRejection": "Credit span introduced a new Arabic numeral, which the normal compiler rejects.",
+      "candidate": "TRƯỞNG BÈ VĨ CẦM THỨ NHẤT",
+      "reason": "Keep the first-violin section leadership explicit and express the ordinal in words."
+    }
+  ],
+  "independentReview": "pending separate owner authorization",
+  "runtime": "not run for the full corpus"
+}
