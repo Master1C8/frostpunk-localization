@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "status": "Coordinator semantic reading completed for this packet. Findings pending the correction cycle.",
+  "baseline": {
+    "path": "localization/locales/vi/audit/baseline-20261118.json",
+    "sha256": "8e3e3e2b1772dd7f2b34ece791a678fd34e841d2548149217ce598808dfd14a5"
+  },
+  "langSha256": "39169f63df4aac8ede74a8abe0612dcf34eb09d0093ad39102ede05565e334ac",
+  "reviewer": {
+    "role": "coordinator",
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "coverage": {
+    "langIds": {
+      "first": "english.lang:12351",
+      "last": "english.lang:12420",
+      "count": 70
+    },
+    "nativeIds": []
+  },
+  "pairedLangValuesSha256": "fd4955767f46f2309eb0af8626efe522ab66defbf74e9ba03d8fd6dfe0f2f1ea",
+  "contextReviewed": [
+    "Reviewed the complete Refugees rescue, defence, food, health and class conflict outcomes before the Arks opening.",
+    "Read all associated injury, death, discovery and retaliation notifications in order. Distinguished the faction name from individual people, and rescue outcomes from separate completed deaths."
+  ],
+  "crossReferences": [
+    "Chronology and source evidence in the preceding Refugees Dilemmas audit.",
+    "The earlier injury and health-state notices at english.lang:12031 and english.lang:12032."
+  ],
+  "findings": [
+    {
+      "id": "english.lang:12355",
+      "key": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/[Refugees] 001 SAVE YOUR PEOPLE - MIX/Description",
+      "reason": "Keep the partial rescue outcome without specifying the fate of everyone who was not rescued.",
+      "baseline": "Bạn đã cứu được nhiều người, nhưng vẫn có người thiệt mạng.",
+      "proposedFullTarget": "Bạn đã cứu được nhiều người, nhưng chưa cứu được tất cả."
+    },
+    {
+      "id": "english.lang:12359",
+      "key": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/[Refugees] 003 FACE THE LORDS - BEGIN/Description",
+      "reason": "So many does not by itself assert that too many have arrived.",
+      "baseline": "Viễn cảnh có quá nhiều người thuộc Giới quý tộc đến đây khiến dân chúng căng thẳng, điều đó cũng dễ hiểu. Xung đột giữa các tầng lớp có thể đe dọa tương lai thành phố. Chỉ trong vài ngày tới, trật tự xã hội của chúng ta có thể thay đổi hoàn toàn.",
+      "proposedFullTarget": "Viễn cảnh có đông người thuộc Giới quý tộc đến đây như vậy khiến dân chúng căng thẳng, điều đó cũng dễ hiểu. Xung đột giữa các tầng lớp có thể đe dọa tương lai thành phố. Chỉ trong vài ngày tới, trật tự xã hội của chúng ta có thể thay đổi hoàn toàn."
+    },
+    {
+      "id": "english.lang:12367",
+      "key": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/[Refugees] FEED LORDS - all - BEGIN/Description",
+      "reason": "Keep the magnitude of the arrivals without a separate judgment that the count is excessive.",
+      "baseline": "Quá nhiều người đói khát vừa đến, chúng ta phải hành động ngay. Hãy lo thức ăn và chỗ ở cho họ sớm nhất có thể.",
+      "proposedFullTarget": "Nhiều người đói lả đến như vậy, chúng ta phải hành động ngay. Hãy lo thức ăn và chỗ ở cho họ sớm nhất có thể."
+    },
+    {
+      "id": "english.lang:12369",
+      "key": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/[Refugees] FEED LORDS - all - FAIL/Description",
+      "reason": "Retain that some people have been left without necessities.",
+      "baseline": "Quá nhiều người vẫn thiếu những thứ thiết yếu.\n\n|#color=d21820|Hy vọng giảm mạnh\nBất mãn tăng mạnh",
+      "proposedFullTarget": "Quá nhiều người vẫn chưa được lo những thứ thiết yếu.\n\n|#color=d21820|Hy vọng giảm mạnh\nBất mãn tăng mạnh"
+    },
+    {
+      "id": "english.lang:12373",
+      "key": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/[Refugees] FEED LORDS - infrastructure -- BEGIN/Description",
+      "reason": "Match the exact first sentence from the related basic needs quest.",
+      "baseline": "Quá nhiều người đói khát vừa đến, chúng ta phải hành động ngay. Ngoài việc lo chỗ ở cho họ, chúng ta cần những nguồn Thực phẩm sống hiệu quả hơn, như Nhà chứa tàu bay thợ săn hoặc Nhà kính công nghiệp.",
+      "proposedFullTarget": "Nhiều người đói lả đến như vậy, chúng ta phải hành động ngay. Ngoài việc lo chỗ ở cho họ, chúng ta cần những nguồn Thực phẩm sống hiệu quả hơn, như Nhà chứa tàu bay thợ săn hoặc Nhà kính công nghiệp."
+    },
+    {
+      "id": "english.lang:12375",
+      "key": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/[Refugees] FEED LORDS - infrastructure -- FAIL/Description",
+      "reason": "Preserve prevention of starvation without implying a specified death outcome.",
+      "baseline": "Bạn đã không xây được các cơ sở cung cấp thực phẩm tiên tiến hơn. Thiếu chúng, việc giúp dân chúng khỏi chết đói sẽ khó khăn hơn nhiều.\n\n|#color=d21820|Hy vọng giảm mạnh\nBất mãn tăng mạnh",
+      "proposedFullTarget": "Bạn đã không xây được các cơ sở cung cấp thực phẩm tiên tiến hơn. Thiếu chúng, việc giúp dân chúng khỏi lâm cảnh đói lả sẽ khó khăn hơn nhiều.\n\n|#color=d21820|Hy vọng giảm mạnh\nBất mãn tăng mạnh"
+    },
+    {
+      "id": "english.lang:12379",
+      "key": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/[Refugees] HEAL LORDS - all - BEGIN/Description",
+      "reason": "Keep the large number of arrivals separate from the stated consequence.",
+      "baseline": "Quá nhiều người bệnh vừa đến, khiến thành phố lâm nguy. Chúng ta phải chữa trị cho tất cả họ sớm nhất có thể.",
+      "proposedFullTarget": "Việc có nhiều người bệnh đến như vậy khiến thành phố lâm nguy. Chúng ta phải chữa trị cho tất cả họ sớm nhất có thể."
+    },
+    {
+      "id": "english.lang:12385",
+      "key": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/[Refugees] HEAL LORDS - infrastructure - BEGIN/Description",
+      "reason": "Match the large influx wording without an extra judgment of excess.",
+      "baseline": "Chúng ta phải nhanh chóng thích ứng với việc quá nhiều người bệnh vừa đến. Cần xây thêm cơ sở y tế.",
+      "proposedFullTarget": "Chúng ta phải nhanh chóng thích ứng với việc có nhiều người bệnh vừa đến. Cần xây thêm cơ sở y tế."
+    },
+    {
+      "id": "english.lang:12414",
+      "key": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/[Refugees] U: Lords were killed/Title",
+      "reason": "Use the established faction spelling in the dynamic count.",
+      "baseline": "{LossCount} người thuộc giới quý tộc đã bị giết",
+      "proposedFullTarget": "{LossCount} người thuộc Giới quý tộc đã bị giết"
+    },
+    {
+      "id": "english.lang:12417",
+      "key": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/[Refugees] U: Revenge Expedition/Description",
+      "reason": "Make clear that people set out to destroy the camps and that completion is still anticipated.",
+      "baseline": "Dân chúng đã đi phá hủy trại của Giới quý tộc. Chỉ vài giờ nữa mọi chuyện sẽ kết thúc.",
+      "proposedFullTarget": "Dân chúng đã lên đường đi phá các trại của Giới quý tộc. Chỉ vài giờ nữa mọi chuyện sẽ kết thúc."
+    }
+  ]
+}
