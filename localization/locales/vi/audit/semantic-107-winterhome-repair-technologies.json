@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "status": "Coordinator semantic reading completed for this packet. Findings pending the correction cycle.",
+  "baseline": {
+    "path": "localization/locales/vi/audit/baseline-20261118.json",
+    "sha256": "8e3e3e2b1772dd7f2b34ece791a678fd34e841d2548149217ce598808dfd14a5"
+  },
+  "langSha256": "39169f63df4aac8ede74a8abe0612dcf34eb09d0093ad39102ede05565e334ac",
+  "reviewer": {
+    "role": "coordinator",
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "coverage": {
+    "langIds": {
+      "first": "english.lang:15460",
+      "last": "english.lang:15489",
+      "count": 30
+    },
+    "nativeIds": []
+  },
+  "pairedLangValuesSha256": "1b769e9105750025059a2c386979aed53a3940d9cba50a539a6e1636f3b32b2f",
+  "contextReviewed": [
+    "Read all Winterhome repair technology parents, distinguishing advance in repair progress from Generator stress reduction and station efficiency.",
+    "Checked original placeholders and marker wording, two Emergency Repair II variants, all percentages and the Unicode minus in the workforce reduction."
+  ],
+  "crossReferences": [
+    "Repair Station efficiency labels in packet 086 and Governor stress effects in packets 082 and 086."
+  ],
+  "sourceAnomalies": [
+    "The exact same Emergency Repair II display name belongs to the separate 20% efficiency and doubled progress parents. Both wording sets retain their respective figures."
+  ],
+  "findings": [
+    {
+      "id": "english.lang:15466",
+      "key": "Generated/TechnologiesConfig/Technologies/[Winterhome] E 3_RC Ability-GeneratorStress/Description",
+      "reason": "Use the corresponding Generator proper name in the stress effect.",
+      "baseline": "Cho phép dùng một Lõi hơi nước để giảm ứng suất lò phát nhiệt đi 20%.",
+      "proposedFullTarget": "Cho phép dùng một Lõi hơi nước để giảm ứng suất Lò phát nhiệt đi 20%."
+    },
+    {
+      "id": "english.lang:15468",
+      "key": "Generated/TechnologiesConfig/Technologies/[Winterhome] E 3_RC Ability-GeneratorStress/Short description",
+      "reason": "Use the corresponding Generator proper name in the stress effect.",
+      "baseline": "Giờ có thể dùng một Lõi hơi nước để giảm ứng suất lò phát nhiệt.",
+      "proposedFullTarget": "Giờ có thể dùng một Lõi hơi nước để giảm ứng suất Lò phát nhiệt."
+    },
+    {
+      "id": "english.lang:15469",
+      "key": "Generated/TechnologiesConfig/Technologies/[Winterhome] E 3_RC Ability/Description",
+      "reason": "Use the named supply resources in the repair ability text.",
+      "baseline": "Cho phép dùng gỗ và thép để tăng tiến độ sửa Lò phát nhiệt thêm 10%.",
+      "proposedFullTarget": "Cho phép dùng Gỗ và Thép để tăng tiến độ sửa Lò phát nhiệt thêm 10%."
+    },
+    {
+      "id": "english.lang:15471",
+      "key": "Generated/TechnologiesConfig/Technologies/[Winterhome] E 3_RC Ability/Short description",
+      "reason": "Use the named supply resources in the repair ability text.",
+      "baseline": "Giờ có thể dùng gỗ và thép để tăng tiến độ sửa Lò phát nhiệt thêm 10%.",
+      "proposedFullTarget": "Giờ có thể dùng Gỗ và Thép để tăng tiến độ sửa Lò phát nhiệt thêm 10%."
+    },
+    {
+      "id": "english.lang:15479",
+      "key": "Generated/TechnologiesConfig/Technologies/[Winterhome] E 5_RC Less workers/Display name",
+      "reason": "Use the full technology optimization term and the work shift identity.",
+      "baseline": "Tối ưu ca làm",
+      "proposedFullTarget": "Tối ưu hóa ca làm việc"
+    }
+  ]
+}
