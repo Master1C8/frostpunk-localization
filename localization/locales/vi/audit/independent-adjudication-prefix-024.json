@@ -1,0 +1,204 @@
+{
+  "schemaVersion": 1,
+  "locale": "vi",
+  "stage": "editorial",
+  "model": {
+    "provider": "openai",
+    "name": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "sourceReview": {
+    "path": "dist/vi-review-authorized-20261118/progress-024.json",
+    "sha256": "f2e60b4f744a40370f2922fff27abd79ef951295c844dacff331b1495f25d7c0"
+  },
+  "priorAdjudication": {
+    "path": "localization/locales/vi/audit/independent-adjudication-prefix-021.json",
+    "sha256": "e05f3b278111941aa01e72740bdcabd588664bc66c931cc4f2f92a86911a57b4"
+  },
+  "cycleOneTarget": {
+    "path": "dist/vi-editorial-cycle-01-20261118/build/draft-f5e646744237f1f4.lang",
+    "sha256": "f5e646744237f1f465f72599bd32eb99dfacb1eb0335c90c0f8379df5f05d7ff"
+  },
+  "decisions": [
+    {
+      "id": "english.lang:2239",
+      "reviewBatch": "022-citizen-needs-overlays-diary",
+      "beforeUtf16Sha256": "c45a745161ebc9462eb2930c767d3a57ab771f63332cddec0f82d7f487670007",
+      "afterUtf16Sha256": "5e61bc10c11153f90bc4cfecb3f1cda4dfa1f7e7ee4204b5ea0697050cf3ece6",
+      "target": "Chúng tôi tìm thấy thức ăn được cất giấu dưới tuyết. Có lẽ ai đó đã giấu số thức ăn ấy để chuẩn bị trốn đi.",
+      "reason": "The whole find is a hidden stock of food. “Tìm thấy một chỗ giấu thức ăn” makes the direct object a hiding place and leaves the actual recovery implicit, although the paired result explicitly reports recovered food.",
+      "reviewerDependencyIds": [
+        "english.lang:2240",
+        "english.lang:2241",
+        "english.lang:2242",
+        "english.lang:2243"
+      ]
+    },
+    {
+      "id": "english.lang:2294",
+      "reviewBatch": "022-citizen-needs-overlays-diary",
+      "beforeUtf16Sha256": "12274364dd37a34b8d448b887275dce9ff0ec92603d581b470f087c60e1fb937",
+      "afterUtf16Sha256": "1754f185d96670ee4f668055ae797be8e6c050904c93ac46e4e14b619ccdb5f0",
+      "target": "Tôi nghĩ đã đến lúc thay đổi. Tổ chức bầu cử để chọn Sếp mới đi.",
+      "reason": "Restore the approved title Sếp and retain the worker’s conversational invitation.",
+      "reviewerDependencyIds": [
+        "english.lang:2293",
+        "english.lang:2298",
+        "english.lang:2302",
+        "english.lang:2314"
+      ]
+    },
+    {
+      "id": "english.lang:2298",
+      "reviewBatch": "022-citizen-needs-overlays-diary",
+      "beforeUtf16Sha256": "7eec3585ee356e76a297108e80cd44284fc422b33f508ea71448ef43306e7d32",
+      "afterUtf16Sha256": "b70a2860e13b72230284d6fd7c3a423487af01fcde6c8f6354128149ebc39f53",
+      "target": "Bình đẳng là phải được đại diện ngang nhau. Một nửa số đại biểu công nhân nên là phụ nữ.",
+      "reason": "The first sentence asserts equality of actual representation, as the half-share in the second sentence illustrates. “Có quyền đại diện” instead asserts equal entitlement to represent.",
+      "reviewerDependencyIds": [
+        "english.lang:2294",
+        "english.lang:2302",
+        "english.lang:2314"
+      ]
+    },
+    {
+      "id": "english.lang:2400",
+      "reviewBatch": "023-alternative-food-builders-health",
+      "beforeUtf16Sha256": "8a3b771ffc8ddf45371072005ce06f1f2035562d2a71af382dda6d6a49b4c133",
+      "afterUtf16Sha256": "99e097cb3ab8a9adf712b0af9bc8fd89d2db7da5533cb664fa31d72c45fc95e0",
+      "target": "Thưa ngài, một số nhân viên của chúng ta lo ngại số người bệnh chưa được điều trị đang tăng lên. Họ đề nghị ngài giải quyết vấn đề|#if strike| và có thể đình công nếu ngài không làm vậy|#endif|.",
+      "reason": "Preserve the speaker’s shared workplace and keep this request weaker than the later demand.",
+      "reviewerDependencyIds": [
+        "english.lang:2371",
+        "english.lang:2386",
+        "english.lang:2391",
+        "english.lang:2393",
+        "english.lang:2395",
+        "english.lang:2397",
+        "english.lang:2399",
+        "english.lang:2401"
+      ],
+      "staticBranchViews": {
+        "inactive": "Thưa ngài, một số nhân viên của chúng ta lo ngại số người bệnh chưa được điều trị đang tăng lên. Họ đề nghị ngài giải quyết vấn đề.",
+        "active": "Thưa ngài, một số nhân viên của chúng ta lo ngại số người bệnh chưa được điều trị đang tăng lên. Họ đề nghị ngài giải quyết vấn đề và có thể đình công nếu ngài không làm vậy."
+      }
+    },
+    {
+      "id": "english.lang:2414",
+      "reviewBatch": "024-builders-food-shelter-safety-home",
+      "beforeUtf16Sha256": "ed8c728678f8d106c4b70009f521c3aabb6f436976bac25965499064bee76838",
+      "afterUtf16Sha256": "1555ef58a9b2e11e4a8d005c1ef1815975e11449c3546a3f8671785c0b10f736",
+      "target": "Thưa ngài, người dân của chúng ta đang biểu tình! Họ đói và sợ hãi. Bạn bè họ đang đói lả, và trong số đó đã có người chết. Họ đòi thức ăn – ngay bây giờ!|#if strike| Họ sẽ đình công nếu ngài phớt lờ họ.|#endif|",
+      "reason": "Preserve our people and identify the dead as a subset of the protesters’ starving friends.",
+      "reviewerDependencyIds": [
+        "english.lang:2407",
+        "english.lang:2410",
+        "english.lang:2415",
+        "english.lang:2426"
+      ],
+      "staticBranchViews": {
+        "inactive": "Thưa ngài, người dân của chúng ta đang biểu tình! Họ đói và sợ hãi. Bạn bè họ đang đói lả, và trong số đó đã có người chết. Họ đòi thức ăn – ngay bây giờ!",
+        "active": "Thưa ngài, người dân của chúng ta đang biểu tình! Họ đói và sợ hãi. Bạn bè họ đang đói lả, và trong số đó đã có người chết. Họ đòi thức ăn – ngay bây giờ! Họ sẽ đình công nếu ngài phớt lờ họ."
+      }
+    },
+    {
+      "id": "english.lang:2451",
+      "reviewBatch": "024-builders-food-shelter-safety-home",
+      "beforeUtf16Sha256": "5ef1f3a1470231bc547dacc91022532c86449b231a138bf16d55513a19ddeb37",
+      "afterUtf16Sha256": "879e63fe6d609f0b7fb3608acfcb133f0c4fdf4d4ecfec2c1d6e415f4fae8cce",
+      "target": "Thưa ngài, người dân của chúng ta lo lắng vì thiếu nhà ở. Đêm qua không phải là lần đầu họ phải qua đêm ngoài trời. Họ muốn ngài đáp ứng nhu cầu của họ ngay lập tức|#if strike| và có thể đình công nếu ngài không làm vậy|#endif|.",
+      "reason": "Preserve the community viewpoint and spending the night outdoors. Keep the single separator inside the optional strike clause, where it applies in both assembled states.",
+      "reviewerDependencyIds": [
+        "english.lang:2438",
+        "english.lang:2449",
+        "english.lang:2450",
+        "english.lang:2452",
+        "english.lang:2463"
+      ],
+      "staticBranchViews": {
+        "inactive": "Thưa ngài, người dân của chúng ta lo lắng vì thiếu nhà ở. Đêm qua không phải là lần đầu họ phải qua đêm ngoài trời. Họ muốn ngài đáp ứng nhu cầu của họ ngay lập tức.",
+        "active": "Thưa ngài, người dân của chúng ta lo lắng vì thiếu nhà ở. Đêm qua không phải là lần đầu họ phải qua đêm ngoài trời. Họ muốn ngài đáp ứng nhu cầu của họ ngay lập tức và có thể đình công nếu ngài không làm vậy."
+      }
+    }
+  ],
+  "preflight": {
+    "lang": {
+      "path": "dist/vi-independent-proposal-preflight-20261118/adjudicated-prefix-024.lang",
+      "sha256": "cf05f3973dcbe0fcdf7857f024fde2e3a53943d58c735b79bcb925ae14108253"
+    },
+    "changedLang": [
+      "english.lang:26",
+      "english.lang:69",
+      "english.lang:214",
+      "english.lang:242",
+      "english.lang:285",
+      "english.lang:301",
+      "english.lang:320",
+      "english.lang:330",
+      "english.lang:347",
+      "english.lang:367",
+      "english.lang:369",
+      "english.lang:496",
+      "english.lang:502",
+      "english.lang:503",
+      "english.lang:504",
+      "english.lang:505",
+      "english.lang:506",
+      "english.lang:561",
+      "english.lang:610",
+      "english.lang:742",
+      "english.lang:773",
+      "english.lang:839",
+      "english.lang:840",
+      "english.lang:991",
+      "english.lang:1102",
+      "english.lang:1283",
+      "english.lang:1302",
+      "english.lang:1406",
+      "english.lang:1415",
+      "english.lang:1427",
+      "english.lang:1452",
+      "english.lang:1471",
+      "english.lang:1489",
+      "english.lang:1517",
+      "english.lang:1552",
+      "english.lang:1557",
+      "english.lang:1592",
+      "english.lang:1625",
+      "english.lang:1635",
+      "english.lang:1652",
+      "english.lang:1667",
+      "english.lang:1704",
+      "english.lang:1712",
+      "english.lang:1729",
+      "english.lang:1766",
+      "english.lang:1778",
+      "english.lang:1785",
+      "english.lang:1826",
+      "english.lang:1845",
+      "english.lang:1862",
+      "english.lang:1896",
+      "english.lang:1903",
+      "english.lang:1905",
+      "english.lang:1915",
+      "english.lang:1916",
+      "english.lang:1946",
+      "english.lang:1947",
+      "english.lang:1981",
+      "english.lang:1986",
+      "english.lang:2012",
+      "english.lang:2024",
+      "english.lang:2039",
+      "english.lang:2058",
+      "english.lang:2239",
+      "english.lang:2294",
+      "english.lang:2298",
+      "english.lang:2400",
+      "english.lang:2414",
+      "english.lang:2451"
+    ],
+    "locksChecked": 804,
+    "orderedReadBack": "passed"
+  },
+  "boundary": "Author decisions in preflight. Branch views are short static compositions. The independent corpus and review ZIP remain pinned until the complete pass."
+}
