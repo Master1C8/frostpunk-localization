@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "status": "Coordinator semantic reading completed for this packet. Findings pending the correction cycle.",
+  "baseline": {
+    "path": "localization/locales/vi/audit/baseline-20261118.json",
+    "sha256": "8e3e3e2b1772dd7f2b34ece791a678fd34e841d2548149217ce598808dfd14a5"
+  },
+  "langSha256": "39169f63df4aac8ede74a8abe0612dcf34eb09d0093ad39102ede05565e334ac",
+  "reviewer": {
+    "role": "coordinator",
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "coverage": {
+    "langIds": {
+      "first": "english.lang:3325",
+      "last": "english.lang:3493",
+      "count": 169
+    },
+    "nativeIds": []
+  },
+  "pairedLangValuesSha256": "6ca3d9a44792f3499fd72d3410a74a6dc3e8c1831df1f47c2a8eef496ca5eefa",
+  "contextReviewed": [
+    "Read 169 pairs across 31 complete event parents covering Terror, Workers’ Councils, evacuation, extinction and project failure. Compared both Act II and III variants, outcomes with and without a finished Generator, and the alternative reasons for dismissal.",
+    "Reviewed each speaker's evidence and claims, exact law and building identities, percent and duration, uncertain predictions and final outcome conditions. Retained the narrator's attribution when the text reports accusations, and the differing source whitespace in repeated endings."
+  ],
+  "findings": [
+    {
+      "id": "english.lang:3339",
+      "key": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Terror - True believer/Description",
+      "reason": "The man is convicted of nearly causing a fire with his pipe. The current sentence treats the pipe as the actor and adds a dozing-off nuance to the fact that he was found asleep.",
+      "baseline": "Thưa ngài, vụ hành quyết hôm nay gây xôn xao. Người bị kết án là thành viên Công đoàn, đại diện Hội đồng công nhân, đồng thời là người chỉ điểm cho Dân quân, từng tố giác nhiều kẻ phản động và phản bội.\n\nNgười này bị phát hiện ngủ gật tại vị trí trực và bị kết án vì chiếc tẩu suýt gây cháy. Lúc chết, người này vẫn gào tên ngài và van xin ngài cứu mạng.\n",
+      "proposedFullTarget": "Thưa ngài, vụ hành quyết hôm nay gây xôn xao. Người bị kết án là thành viên Công đoàn, đại diện Hội đồng công nhân, đồng thời là người chỉ điểm cho Dân quân, từng tố giác nhiều kẻ phản động và phản bội.\n\nNgười này bị phát hiện đang ngủ tại vị trí trực và bị kết án vì suýt gây cháy do chiếc tẩu. Lúc chết, người này vẫn gào tên ngài và van xin ngài cứu mạng.\n"
+    },
+    {
+      "id": "english.lang:3374",
+      "key": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Workers Councils - Comfortable quarters/Choices/Accept/Description",
+      "reason": "Use the exact Comfortable Quarters law title in the deadline, matching the Book of Laws and the other law prompts.",
+      "baseline": "Ngài có 3 ngày để thông qua luật \"Khu ở tiện nghi\"",
+      "proposedFullTarget": "Ngài có 3 ngày để thông qua luật \"Chỗ ở thoải mái\""
+    },
+    {
+      "id": "english.lang:3435",
+      "key": "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Workers Councils - We can do it/Choices/I see/Description",
+      "reason": "Global applies the efficiency increase throughout the project. Hiệu suất chung can be read as an averaged score.",
+      "baseline": "Hiệu suất chung sẽ tăng 10% trong 1 ngày.",
+      "proposedFullTarget": "Hiệu suất sẽ tăng 10% ở mọi nơi trong 1 ngày."
+    },
+    {
+      "id": "english.lang:3441",
+      "key": "Generated/DilemmasConfig/Dilemmas/Builders Endings/Entries/[sB]M: [Act III] Evacuation (neutral)/Description",
+      "reason": "Crew in this closing account is not specified as the sailors who operate the ship. Preserve the group ambiguity and conditional raffle.",
+      "baseline": "Lò phát nhiệt khổng lồ khuất khỏi tầm mắt, lọt thỏm dưới những ngọn núi sừng sững. Chẳng bao lâu, cả núi non cũng chìm sau đường chân trời. Bạn đã vượt qua mọi trở ngại, nhưng tương lai vẫn mờ mịt.\n\nĐế quốc đang hỗn loạn. Người ta tranh nhau việc làm, thức ăn và hơi ấm. Viên chức công ty đón bạn lên tàu nói rằng nếu điều tồi tệ nhất xảy ra, thủy thủ đoàn sẽ bốc thăm để giành một chỗ bên Lò phát nhiệt.\n\nBốc thăm. Bạn nhìn khắp những gương mặt mệt mỏi mà tự hào của mọi người. Biển dâng sóng trong gió lạnh. Bạn tự hỏi liệu tất cả công sức ấy rốt cuộc có phải chỉ để người khác hưởng hay không. ",
+      "proposedFullTarget": "Lò phát nhiệt khổng lồ khuất khỏi tầm mắt, lọt thỏm dưới những ngọn núi sừng sững. Chẳng bao lâu, cả núi non cũng chìm sau đường chân trời. Bạn đã vượt qua mọi trở ngại, nhưng tương lai vẫn mờ mịt.\n\nĐế quốc đang hỗn loạn. Người ta tranh nhau việc làm, thức ăn và hơi ấm. Viên chức công ty đón bạn lên tàu nói rằng nếu điều tồi tệ nhất xảy ra, sẽ có một cuộc bốc thăm cho người trong đoàn để giành một chỗ bên Lò phát nhiệt.\n\nBốc thăm. Bạn nhìn khắp những gương mặt mệt mỏi mà tự hào của mọi người. Biển dâng sóng trong gió lạnh. Bạn tự hỏi liệu tất cả công sức ấy rốt cuộc có phải chỉ để người khác hưởng hay không. "
+    },
+    {
+      "id": "english.lang:3460",
+      "key": "Generated/DilemmasConfig/Dilemmas/Builders Endings/Entries/[sB]M: [Act II] Evacuation (neutral)/Description",
+      "reason": "Same raffle wording as 3441, preserving this occurrence's exact ending.",
+      "baseline": "Lò phát nhiệt khổng lồ khuất khỏi tầm mắt, lọt thỏm dưới những ngọn núi sừng sững. Chẳng bao lâu, cả núi non cũng chìm sau đường chân trời. Bạn đã vượt qua mọi trở ngại, nhưng tương lai vẫn mờ mịt.\n\nĐế quốc đang hỗn loạn. Người ta tranh nhau việc làm, thức ăn và hơi ấm. Viên chức công ty đón bạn lên tàu nói rằng nếu điều tồi tệ nhất xảy ra, thủy thủ đoàn sẽ bốc thăm để giành một chỗ bên Lò phát nhiệt.\n\nBốc thăm. Bạn nhìn khắp những gương mặt mệt mỏi mà tự hào của mọi người. Biển dâng sóng trong gió lạnh. Bạn tự hỏi liệu tất cả công sức ấy rốt cuộc có phải chỉ để người khác hưởng hay không.",
+      "proposedFullTarget": "Lò phát nhiệt khổng lồ khuất khỏi tầm mắt, lọt thỏm dưới những ngọn núi sừng sững. Chẳng bao lâu, cả núi non cũng chìm sau đường chân trời. Bạn đã vượt qua mọi trở ngại, nhưng tương lai vẫn mờ mịt.\n\nĐế quốc đang hỗn loạn. Người ta tranh nhau việc làm, thức ăn và hơi ấm. Viên chức công ty đón bạn lên tàu nói rằng nếu điều tồi tệ nhất xảy ra, sẽ có một cuộc bốc thăm cho người trong đoàn để giành một chỗ bên Lò phát nhiệt.\n\nBốc thăm. Bạn nhìn khắp những gương mặt mệt mỏi mà tự hào của mọi người. Biển dâng sóng trong gió lạnh. Bạn tự hỏi liệu tất cả công sức ấy rốt cuộc có phải chỉ để người khác hưởng hay không."
+    },
+    {
+      "id": "english.lang:3446",
+      "key": "Generated/DilemmasConfig/Dilemmas/Builders Endings/Entries/[sB]M: [Act III] Evacuation (servitude)/Description",
+      "reason": "The narrator doubts the convicts will witness the next project's completion without explicitly claiming they will die first. Also retain the scale of the engineering feat and the protagonist's eagerness to see home.",
+      "baseline": "Lò phát nhiệt khổng lồ dần khuất khỏi tầm mắt, lọt thỏm dưới những ngọn núi sừng sững. Bạn đã hoàn thành một kỳ công kỹ thuật tuyệt mỹ, nhưng tương lai vẫn bất định.\n\nKhi người của bạn trở về chỗ nghỉ, bạn nhớ lại những gương mặt khổ sở của các Tù nhân bị gió buốt quất vào. Họ đang trên tàu chở tù đến một công trình khác. Bạn không nghĩ họ sẽ còn sống để thấy công trình ấy hoàn thành.\n\nNhưng quê nhà mà bạn nóng lòng muốn gặp lại đang rối ren. Các Tù nhân sẽ không được chứng kiến thế giới mới bạn xây nên, còn người của bạn thì sao? Phải chăng sự hy sinh của họ hoàn toàn vì người khác?",
+      "proposedFullTarget": "Lò phát nhiệt khổng lồ dần khuất khỏi tầm mắt, lọt thỏm dưới những ngọn núi sừng sững. Bạn đã hoàn thành một kỳ công kỹ thuật vĩ đại bậc nhất, nhưng tương lai vẫn bất định.\n\nKhi người của bạn trở về chỗ nghỉ, bạn nhớ lại những gương mặt khổ sở của các Tù nhân bị gió buốt quất vào. Họ đang trên tàu chở tù đến một công trình khác. Bạn không nghĩ họ sẽ được chứng kiến công trình ấy hoàn thành.\n\nNhưng quê nhà mà bạn nóng lòng muốn trở về đang rối ren. Các Tù nhân sẽ không được chứng kiến thế giới mới bạn xây nên, còn người của bạn thì sao? Phải chăng sự hy sinh của họ hoàn toàn vì người khác?"
+    },
+    {
+      "id": "english.lang:3465",
+      "key": "Generated/DilemmasConfig/Dilemmas/Builders Endings/Entries/[sB]M: [Act II] Evacuation (servitude)/Description",
+      "reason": "The narrator doubts the convicts will witness the next project's completion without explicitly claiming they will die first. Also retain the scale of the engineering feat and the protagonist's eagerness to see home.",
+      "baseline": "Lò phát nhiệt khổng lồ dần khuất khỏi tầm mắt, lọt thỏm dưới những ngọn núi sừng sững. Bạn đã hoàn thành một kỳ công kỹ thuật tuyệt mỹ, nhưng tương lai vẫn bất định.\n\nKhi người của bạn trở về chỗ nghỉ, bạn nhớ lại những gương mặt khổ sở của các Tù nhân bị gió buốt quất vào. Họ đang trên tàu chở tù đến một công trình khác. Bạn không nghĩ họ sẽ còn sống để thấy công trình ấy hoàn thành.\n\nNhưng quê nhà mà bạn nóng lòng muốn gặp lại đang rối ren. Các Tù nhân sẽ không được chứng kiến thế giới mới bạn xây nên, còn người của bạn thì sao? Phải chăng sự hy sinh của họ hoàn toàn vì người khác?",
+      "proposedFullTarget": "Lò phát nhiệt khổng lồ dần khuất khỏi tầm mắt, lọt thỏm dưới những ngọn núi sừng sững. Bạn đã hoàn thành một kỳ công kỹ thuật vĩ đại bậc nhất, nhưng tương lai vẫn bất định.\n\nKhi người của bạn trở về chỗ nghỉ, bạn nhớ lại những gương mặt khổ sở của các Tù nhân bị gió buốt quất vào. Họ đang trên tàu chở tù đến một công trình khác. Bạn không nghĩ họ sẽ được chứng kiến công trình ấy hoàn thành.\n\nNhưng quê nhà mà bạn nóng lòng muốn trở về đang rối ren. Các Tù nhân sẽ không được chứng kiến thế giới mới bạn xây nên, còn người của bạn thì sao? Phải chăng sự hy sinh của họ hoàn toàn vì người khác?"
+    },
+    {
+      "id": "english.lang:3478",
+      "key": "Generated/DilemmasConfig/Dilemmas/Builders FAILS/Entries/[Extinction]M: All citizen died - Generator unfinished/Description",
+      "reason": "The draft's temporal clause lacks a natural connection to the unanswered message. Keep the direction, the unanswered state and the subsequent weeks.",
+      "baseline": "Im lặng bao trùm công trường. Vài tuần sau bức điện cuối cùng từ quê nhà vẫn không được hồi đáp, bão tuyết ập tới, vùi khu trại và Lò phát nhiệt dang dở dưới một tấm khăn liệm tuyết dày. Hết tháng này qua tháng khác, tuyết chất thành đụn ngày một cao. Khi bão tuyết cuối cùng cũng tan, chẳng còn dấu vết của thành phố chưa bao giờ thành hình.",
+      "proposedFullTarget": "Im lặng bao trùm công trường. Bức điện cuối cùng từ quê nhà chẳng được hồi đáp. Vài tuần sau, bão tuyết ập tới, vùi khu trại và Lò phát nhiệt dang dở dưới một tấm khăn liệm tuyết dày. Hết tháng này qua tháng khác, tuyết chất thành đụn ngày một cao. Khi bão tuyết cuối cùng cũng tan, chẳng còn dấu vết của thành phố chưa bao giờ thành hình."
+    },
+    {
+      "id": "english.lang:3482",
+      "key": "Generated/DilemmasConfig/Dilemmas/Builders FAILS/Entries/[sB]E: Penal colony - Convicts riot (fail)/Description",
+      "reason": "Coming for us conveys the imminent threat to those who remain, rather than a neutral search for their location.",
+      "baseline": "Thưa ngài, chúng ta tiêu rồi! Các Tù nhân đã tấn công và giết hết những Người giám sát lao động!  \n\nMang theo dụng cụ và vũ khí tự chế, những kẻ phạm tội đã áp đảo được lính canh. Những người giám sát chiến đấu đến cùng, nhưng họ quá ít và đều bị tàn sát. \n\nGiờ các Tù nhân đang đến tìm chúng ta. Hết rồi.",
+      "proposedFullTarget": "Thưa ngài, chúng ta tiêu rồi! Các Tù nhân đã tấn công và giết hết những Người giám sát lao động!  \n\nMang theo dụng cụ và vũ khí tự chế, những kẻ phạm tội đã áp đảo được lính canh. Những người giám sát chiến đấu đến cùng, nhưng họ quá ít và đều bị tàn sát. \n\nGiờ đến lượt chúng ta. Các Tù nhân đang kéo tới. Hết rồi."
+    },
+    {
+      "id": "english.lang:3491",
+      "key": "Generated/DilemmasConfig/Dilemmas/Builders FAILS/Entries/[sB]M: First strike fail/Description",
+      "reason": "The prolonged stoppage raised alarms high within the company. Phải lưu tâm makes the response mere notice without concern.",
+      "baseline": "Bạn đã không giải quyết được cuộc đình công trong thời gian hợp lý. Dù bạn nghĩ gì về yêu cầu của công nhân, cũng không thể cứ phớt lờ họ, vậy mà bạn đã làm đúng như thế. Hậu quả là công việc đình trệ hoàn toàn và các cấp lãnh đạo công ty đã phải lưu tâm. Bạn bị sa thải và bị đưa về quê trên chuyến tàu rời đi đầu tiên.\n\nNgười thay bạn đang trên đường đến. Mong đó là một trong những nhân vật kiệt xuất của ngành công nghiệp - phải tầm cỡ ấy mới hoàn thành Lò phát nhiệt đúng hạn.",
+      "proposedFullTarget": "Bạn đã không giải quyết được cuộc đình công trong thời gian hợp lý. Dù bạn nghĩ gì về yêu cầu của công nhân, cũng không thể cứ phớt lờ họ, vậy mà bạn đã làm đúng như thế. Hậu quả là công việc đình trệ hoàn toàn, khiến giới lãnh đạo cấp cao của công ty lo ngại. Bạn bị sa thải và bị đưa về quê trên chuyến tàu rời đi đầu tiên.\n\nNgười thay bạn đang trên đường đến. Mong đó là một trong những nhân vật kiệt xuất của ngành công nghiệp - phải tầm cỡ ấy mới hoàn thành Lò phát nhiệt đúng hạn."
+    }
+  ]
+}
