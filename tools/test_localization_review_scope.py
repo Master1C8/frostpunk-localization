@@ -2,7 +2,7 @@ import json
 from pathlib import Path
 import unittest
 
-from localization_review_scope import complete_review_scope
+from localization_review_scope import complete_review_scope, index_review_groups, resolve_review_groups
 
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -53,6 +53,16 @@ class CompleteReviewScopeTests(unittest.TestCase):
             complete_review_scope(self.rows, {'missing'}, self.groups)
         with self.assertRaisesRegex(ValueError, 'Duplicate occurrence ID'):
             complete_review_scope(self.rows + [self.rows[0]], self.ids, self.groups)
+
+    def test_indexed_resolution_preserves_group_and_occurrence_order(self):
+        rows = [{'key': key} for key in ['A', 'B', 'A/Child', 'AA', 'A/Child', 'B/Child']]
+        index = index_review_groups(rows)
+        groups = ['B', 'A']
+        self.assertEqual(resolve_review_groups(rows, groups, index=index),
+                         [rows[i] for i in (1, 5, 0, 2, 4)])
+        for groups, reason in [(['A', 'A/Child'], 'Overlapping'), (['Absent'], 'Unknown')]:
+            with self.subTest(groups=groups), self.assertRaisesRegex(ValueError, reason):
+                resolve_review_groups(rows, groups, index=index)
 
 
 if __name__ == '__main__':

@@ -13,7 +13,7 @@ from frostpunk_cinematics import build_report
 from frostpunk_credits import DEFAULT_CONTRACT, apply_authored_headings
 from frostpunk_subtitles import TRACKS, apply_authored_cues
 from frostpunk_locale_formats import format_adaptation_applied, load_format_adaptations
-from localization_review_scope import resolve_review_groups
+from localization_review_scope import index_review_groups, resolve_review_groups
 from prepare_source_handoff import TOKEN, spans
 from validate_source import validate_target
 
@@ -40,13 +40,13 @@ def ordinal(identity):
     return int(identity.split(':')[1])
 
 
-def batch_scope(batch, cases, cinematic_graph, source):
+def batch_scope(batch, cases, cinematic_graph, source, *, review_group_index=None):
     fields = {'caseId', 'caseIds', 'caseGroups', 'cinematicBaskets', 'conditionalPrefixes', 'dynamicPrefixes', 'ordinaryGroups'} & batch.keys()
     if len(fields) != 1:
         raise ValueError('A batch must declare one source scope')
     if 'ordinaryGroups' in batch:
         groups = batch['ordinaryGroups']
-        members = resolve_review_groups(source, groups)
+        members = resolve_review_groups(source, groups, index=review_group_index)
         return groups, {f"english.lang:{row['ordinal']}" for row in members}
     if 'conditionalPrefixes' in batch:
         prefixes = batch['conditionalPrefixes']
@@ -259,6 +259,7 @@ def main(locale='es-419', configuration='config.json'):
         assert sha(source_raw) == config['selectorProbe']['binding']['sourceSha256']
     source = parse_lang(source_raw)
     assert build_lang(source) == source_raw
+    review_group_index = index_review_groups(source)
     target = [row.copy() for row in source]
     fingerprints = {
         'sourceLangSha256': sha(source_raw),
@@ -287,7 +288,8 @@ def main(locale='es-419', configuration='config.json'):
         if ordinary and not decisions_verified:
             verify_special_decisions(config, cases, target, authored, fingerprints, sha(registry_raw), locale_root)
             decisions_verified = True
-        scope, expected = batch_scope(batch, cases, cinematic_graph, source)
+        scope, expected = batch_scope(batch, cases, cinematic_graph, source,
+                                      review_group_index=review_group_index)
         values = dict(batch['translations'])
         derived = {}
         if 'cinematicBaskets' in batch:

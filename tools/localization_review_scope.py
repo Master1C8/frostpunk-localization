@@ -1,5 +1,19 @@
 """Resolve complete stored-field review scopes without flattening duplicate keys."""
 
+from collections import defaultdict
+
+
+def index_review_groups(rows):
+    """Index each row under its exact key and each slash-delimited ancestor."""
+    index = defaultdict(list)
+    for row in rows:
+        key = row['key']
+        index[key].append(row)
+        for position, character in enumerate(key):
+            if character == '/':
+                index[key[:position]].append(row)
+    return dict(index)
+
 
 def complete_review_scope(rows, authored_ids, explicit_groups=None):
     by_id = {row['id']: row for row in rows}
@@ -26,7 +40,7 @@ def complete_review_scope(rows, authored_ids, explicit_groups=None):
     return groups, [row for row in rows if row['id'] in ids]
 
 
-def resolve_review_groups(rows, groups):
+def resolve_review_groups(rows, groups, *, index=None):
     """Return complete stored membership for explicit, disjoint key prefixes."""
     if not groups or len(set(groups)) != len(groups):
         raise ValueError('Empty or duplicate complete groups')
@@ -39,7 +53,10 @@ def resolve_review_groups(rows, groups):
         raise ValueError('Overlapping complete groups')
     covered = []
     for group in groups:
-        members = [row for row in rows if row['key'] == group or row['key'].startswith(group + '/')]
+        if index is None:
+            members = [row for row in rows if row['key'] == group or row['key'].startswith(group + '/')]
+        else:
+            members = index.get(group)
         if not members:
             raise ValueError('Unknown complete group: ' + group)
         covered.extend(members)
