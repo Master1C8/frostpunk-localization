@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "status": "Coordinator semantic reading completed for this packet. Findings pending the correction cycle.",
+  "baseline": {
+    "path": "localization/locales/vi/audit/baseline-20261118.json",
+    "sha256": "8e3e3e2b1772dd7f2b34ece791a678fd34e841d2548149217ce598808dfd14a5"
+  },
+  "langSha256": "39169f63df4aac8ede74a8abe0612dcf34eb09d0093ad39102ede05565e334ac",
+  "reviewer": {
+    "role": "coordinator",
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "coverage": {
+    "langIds": {
+      "first": "english.lang:5059",
+      "last": "english.lang:5238",
+      "count": 180
+    },
+    "nativeIds": []
+  },
+  "pairedLangValuesSha256": "6757e9427f0d34aedb1f1eb843c188c2290202fc3d82d502cf69df0bc8257c20",
+  "contextReviewed": [
+    "Verified all 116 complete Debug records are explicitly marked and exactly equal to the English values, including test choice text, newlines and anomalous spellings",
+    "Reviewed all Default parents through Using the overdrive, including faith and order branches, separate full and inactive prison cases, new arrivals, and the cold and treatment messages",
+    "Compared both TLA conditions in the Steam Core hint and kept both locations and scout roles distinct."
+  ],
+  "exactHoldRange": {
+    "first": "english.lang:5059",
+    "last": "english.lang:5174",
+    "count": 116
+  },
+  "findings": [
+    {
+      "id": "english.lang:5181",
+      "key": "Generated/DilemmasConfig/Dilemmas/Default/Entries/S: A Place of Execution - order/Description",
+      "reason": "Preserve the institutional label used by the New Order for the person it designates as a public enemy.",
+      "baseline": "Thưa ngài, một Đài hành quyết đã được dựng bên Lò phát nhiệt. Mỗi khi ngài ra lệnh sử dụng đài, một kẻ thù của dân chúng sẽ bị hành quyết. Việc đó sẽ làm giảm mạnh bất mãn.",
+      "proposedFullTarget": "Thưa ngài, một Đài hành quyết đã được dựng bên Lò phát nhiệt. Mỗi khi ngài ra lệnh sử dụng đài, một kẻ thù của nhân dân sẽ bị hành quyết. Việc đó sẽ làm giảm mạnh bất mãn."
+    },
+    {
+      "id": "english.lang:5210",
+      "key": "Generated/DilemmasConfig/Dilemmas/Default/Entries/[Economy Hints]S: First steam core building/Description",
+      "reason": "The source specifies expeditions as the means of finding the cores.",
+      "baseline": "Chúng ta vừa sử dụng Lõi hơi nước đầu tiên. Lõi hơi nước là linh kiện cần thiết cho công nghệ tiên tiến. Chúng ta không thể chế tạo Lõi hơi nước |#if TLA|tại công trường|#else|trong thành phố|#endif|, vì vậy hãy hy vọng |#if TLA|Người tìm lương thực|#else|Trinh sát|#endif| sẽ tìm thấy chúng trong các chuyến đi.",
+      "proposedFullTarget": "Chúng ta vừa sử dụng Lõi hơi nước đầu tiên. Lõi hơi nước là linh kiện cần thiết cho công nghệ tiên tiến. Chúng ta không thể chế tạo Lõi hơi nước |#if TLA|tại công trường|#else|trong thành phố|#endif|, vì vậy hãy hy vọng |#if TLA|Người tìm lương thực|#else|Trinh sát|#endif| sẽ tìm thấy chúng trong các chuyến thám hiểm."
+    },
+    {
+      "id": "english.lang:5214",
+      "key": "Generated/DilemmasConfig/Dilemmas/Default/Entries/[Living Conditions]S: Freezing on the ground/Choices/I see/Text",
+      "reason": "Restore collective responsibility and obligation in the choice.",
+      "baseline": "ĐỪNG ĐỂ CHUYỆN NÀY TÁI DIỄN",
+      "proposedFullTarget": "CHÚNG TA KHÔNG ĐƯỢC ĐỂ CHUYỆN NÀY TÁI DIỄN"
+    },
+    {
+      "id": "english.lang:5219",
+      "key": "Generated/DilemmasConfig/Dilemmas/Default/Entries/[Living Conditions]S: Generator is off/Choices/I don't have enough coal/Text",
+      "reason": "The choice calls for gathering an unspecified amount of coal first.",
+      "baseline": "TRƯỚC HẾT PHẢI THU GOM THAN",
+      "proposedFullTarget": "TRƯỚC HẾT PHẢI THU GOM MỘT ÍT THAN"
+    }
+  ]
+}
