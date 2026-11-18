@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "status": "Coordinator semantic reading completed for this packet. Findings pending the correction cycle.",
+  "baseline": {
+    "path": "localization/locales/vi/audit/baseline-20261118.json",
+    "sha256": "8e3e3e2b1772dd7f2b34ece791a678fd34e841d2548149217ce598808dfd14a5"
+  },
+  "langSha256": "39169f63df4aac8ede74a8abe0612dcf34eb09d0093ad39102ede05565e334ac",
+  "reviewer": {
+    "role": "coordinator",
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "coverage": {
+    "langIds": {
+      "first": "english.lang:16139",
+      "last": "english.lang:16240",
+      "count": 102
+    },
+    "nativeIds": []
+  },
+  "pairedLangValuesSha256": "7396dbb35e4447d0e9e672e02b66dc3defba9729f9477b1a20cfc3dc46275463",
+  "contextReviewed": [
+    "Read every site state from Mountain Pass through Bald Hill, preserving the distinction between observed evidence, a suspected cause and an explicit outcome.",
+    "Checked the three engraved names, the bilingual tavern sign, exact site name padding and the repeated descriptive alternatives."
+  ],
+  "sourceAnomalies": [
+    "The Three Graves text at english.lang:16192 belongs to the Nature’s Sculpture parent. Its stored body matches english.lang:16176 and is retained."
+  ],
+  "crossReferences": [
+    "The prior avalanche site at english.lang:16130 through english.lang:16138 and Site 120 quest context at english.lang:14050 through english.lang:14053."
+  ],
+  "findings": [
+    {
+      "id": "english.lang:16151",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Builders/28. Generator South/Components/ExpeditionSiteComponentTemplate224/Description",
+      "reason": "Make clear that the place was almost finished when the explosion interrupted construction.",
+      "baseline": "Nơi này giống trại của chúng ta đến rợn người, nhưng đã bị lửa và bạo loạn tàn phá. Có vẻ Lò phát nhiệt của họ đã gần hoàn thành thì phát nổ.",
+      "proposedFullTarget": "Nơi này giống trại của chúng ta đến rợn người, nhưng đã bị lửa và bạo loạn tàn phá. Có vẻ Lò phát nhiệt của họ đã được xây gần xong thì phát nổ."
+    },
+    {
+      "id": "english.lang:16158",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Builders/31. Collapsed Mine/Components/ExpeditionSiteComponentTemplate262/Description",
+      "reason": "The mine evacuation refers to people being moved out, not the mine itself being moved.",
+      "baseline": "Đây là một mỏ than đã được sơ tán sau vụ sập.",
+      "proposedFullTarget": "Đây là một mỏ than mà mọi người đã rời đi để sơ tán sau vụ sập."
+    },
+    {
+      "id": "english.lang:16160",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Builders/31. Collapsed Mine/Components/ExpeditionSiteComponentTemplate262/Exploration instant effects/ExpeditionSiteComponentTemplate::ExplorationInstantEffect549/ExplorationDescriptionText",
+      "reason": "Match the repeated mine description while preserving the inspection paragraphs.",
+      "baseline": "Chúng ta thấy vài công trình công nghiệp ở đó. Không thấy khói hay dấu hiệu hoạt động nào khác.\n\nĐây là một mỏ than đã được sơ tán sau vụ sập.",
+      "proposedFullTarget": "Chúng ta thấy vài công trình công nghiệp ở đó. Không thấy khói hay dấu hiệu hoạt động nào khác.\n\nĐây là một mỏ than mà mọi người đã rời đi để sơ tán sau vụ sập."
+    },
+    {
+      "id": "english.lang:16199",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Builders/44. Twisted Rails/Components/ExpeditionSiteComponentTemplate684/Description",
+      "reason": "Use natural syntax and keep the partly buried position of the rails.",
+      "baseline": "Hàng trăm thanh ray khổng lồ, nặng vô cùng nằm ở đây, một phần chìm trong nền đất đóng băng.",
+      "proposedFullTarget": "Hàng trăm thanh ray khổng lồ, nặng vô cùng nằm ở đây, vùi một phần trong nền đất đóng băng."
+    },
+    {
+      "id": "english.lang:16201",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Builders/44. Twisted Rails/Components/ExpeditionSiteComponentTemplate684/Exploration instant effects/ExpeditionSiteComponentTemplate::ExplorationInstantEffect259/ExplorationDescriptionText",
+      "reason": "Apply the same description inside the full report.",
+      "baseline": "Có thứ gì nhô lên giữa đá, trông như một ngọn cỏ khô khổng lồ.\n\nHàng trăm thanh ray khổng lồ, nặng vô cùng nằm ở đây, một phần chìm trong nền đất đóng băng.",
+      "proposedFullTarget": "Có thứ gì nhô lên giữa đá, trông như một ngọn cỏ khô khổng lồ.\n\nHàng trăm thanh ray khổng lồ, nặng vô cùng nằm ở đây, vùi một phần trong nền đất đóng băng."
+    },
+    {
+      "id": "english.lang:16219",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Builders/46. EIC Steam Cores Store/Components/ExpeditionSiteComponentTemplate493/Description",
+      "reason": "Keep the name of the resource type in the report.",
+      "baseline": "Trong kho có hàng chục thùng dùng để chở lõi hơi nước – từng ấy lõi đủ cấp năng lượng cho cả một hạm đội Dreadnought. Hầu hết các thùng đều rỗng.",
+      "proposedFullTarget": "Trong kho có hàng chục thùng dùng để chở Lõi hơi nước – từng ấy lõi đủ cấp năng lượng cho cả một hạm đội Dreadnought. Hầu hết các thùng đều rỗng."
+    },
+    {
+      "id": "english.lang:16226",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Builders/47. Trappers Cabin/Components/ExpeditionSiteComponentTemplate671/Description",
+      "reason": "Match the prevailing winds phrasing in the Hanging Rock sites.",
+      "baseline": "Túp lều được dựng chắc chắn và có tảng đá che những luồng gió thường thổi qua.",
+      "proposedFullTarget": "Túp lều được dựng chắc chắn và có tảng đá che chắn khỏi những luồng gió chính."
+    }
+  ]
+}
