@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "status": "Coordinator semantic reading completed for this packet. Findings pending the correction cycle.",
+  "baseline": {
+    "path": "localization/locales/vi/audit/baseline-20261118.json",
+    "sha256": "8e3e3e2b1772dd7f2b34ece791a678fd34e841d2548149217ce598808dfd14a5"
+  },
+  "langSha256": "39169f63df4aac8ede74a8abe0612dcf34eb09d0093ad39102ede05565e334ac",
+  "reviewer": {
+    "role": "coordinator",
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "coverage": {
+    "langIds": {
+      "first": "english.lang:12286",
+      "last": "english.lang:12350",
+      "count": 65
+    },
+    "nativeIds": []
+  },
+  "pairedLangValuesSha256": "daf348fb7ea681ce09d43e839e16d31244379db27c725f98c64dd20450e8917f",
+  "contextReviewed": [
+    "Read all remaining Default facility promises, burial and duel notices, and the paired meal, shift and funeral promises before the Londoners arc.",
+    "Checked the Londoners gains and losses, the distinct 15-day departure plan and the conditional risk of desperate acts. Preserved the game effect markup and space after the warmth success sentence."
+  ],
+  "crossReferences": [
+    "Piety wording in the paired Houses of Prayer outcome at english.lang:12258.",
+    "Emergency Shift and normal work hours in the Builders arc at english.lang:11835 through english.lang:11846."
+  ],
+  "sourceAnomalies": [
+    "english.lang:12322 and english.lang:12323 intentionally retain the source distinction between Hope rising in the body and Discontent falling in the title."
+  ],
+  "findings": [
+    {
+      "id": "english.lang:12286",
+      "key": "Generated/MessagesConfig/Messages/Default/Entries/[Quest] Public House FAIL/Description",
+      "reason": "Keep the stated disappointment without increasing its degree.",
+      "baseline": "Bạn đã ban hành luật để dân chúng được nghỉ ngơi, thư giãn, nhưng lại không xây Quán rượu kịp thời. Họ rất thất vọng.\n\n|#color=d21820|Hy vọng giảm\n\nBất mãn tăng",
+      "proposedFullTarget": "Bạn đã ban hành luật để dân chúng được nghỉ ngơi, thư giãn, nhưng lại không xây Quán rượu kịp thời. Họ thất vọng.\n\n|#color=d21820|Hy vọng giảm\n\nBất mãn tăng"
+    },
+    {
+      "id": "english.lang:12288",
+      "key": "Generated/MessagesConfig/Messages/Default/Entries/[Quest] Public House SUCCESS/Description",
+      "reason": "Keep the public house reference while expressing the opportunity to unwind in natural Vietnamese.",
+      "baseline": "Quán rượu đã được dựng lên theo luật mới. Dân chúng nóng lòng đến chỗ nghỉ mới để xả hơi.\n\n|#color=4ac5e8|Hy vọng tăng",
+      "proposedFullTarget": "Quán rượu đã được dựng lên theo luật mới. Dân chúng nóng lòng đến quán mới để xả hơi.\n\n|#color=4ac5e8|Hy vọng tăng"
+    },
+    {
+      "id": "english.lang:12290",
+      "key": "Generated/MessagesConfig/Messages/Default/Entries/[Quest] Public penance FAIL/Description",
+      "reason": "Keep the resulting loss of confidence in piety consistent with the exact phrase in 12258.",
+      "baseline": "Bạn đã hứa với dân chúng sẽ ký luật Sám hối công khai nhưng không giữ lời. Họ dần hoài nghi lòng mộ đạo của bạn.\n\n|#color=d21820|Hy vọng giảm\n\nBất mãn tăng",
+      "proposedFullTarget": "Bạn đã hứa với dân chúng sẽ ký luật Sám hối công khai nhưng không giữ lời. Dân chúng đã bớt tin vào lòng mộ đạo của bạn.\n\n|#color=d21820|Hy vọng giảm\n\nBất mãn tăng"
+    },
+    {
+      "id": "english.lang:12294",
+      "key": "Generated/MessagesConfig/Messages/Default/Entries/[Quest] Shrine FAIL/Description",
+      "reason": "The source expresses discouragement without the added degree.",
+      "baseline": "Bạn đã hứa dựng Miếu thờ để khuyến khích dân chúng cầu nguyện, nhưng lại không dựng kịp thời. Họ rất nản lòng.\n\n|#color=d21820|Hy vọng giảm\n\nBất mãn tăng",
+      "proposedFullTarget": "Bạn đã hứa dựng Miếu thờ để khuyến khích dân chúng cầu nguyện, nhưng lại không dựng kịp thời. Họ nản lòng.\n\n|#color=d21820|Hy vọng giảm\n\nBất mãn tăng"
+    },
+    {
+      "id": "english.lang:12300",
+      "key": "Generated/MessagesConfig/Messages/Default/Entries/[Quest] Snow Pit SUCCESS/Description",
+      "reason": "Dumping is dismissive and does not describe deliberately burying the bodies.",
+      "baseline": "Hố tuyết đã sẵn sàng. Giờ chúng ta có thể xử lý thi thể.\n\nNhưng điều đó chẳng khiến dân chúng hài lòng hơn hay có thêm hy vọng. Vùi người đã khuất trong tuyết thì có gì đáng tự hào đâu.",
+      "proposedFullTarget": "Hố tuyết đã sẵn sàng. Giờ chúng ta có thể xử lý thi thể.\n\nNhưng điều đó chẳng khiến dân chúng hài lòng hơn hay có thêm hy vọng. Vứt thi thể người đã khuất xuống tuyết thì có gì đáng tự hào đâu."
+    },
+    {
+      "id": "english.lang:12302",
+      "key": "Generated/MessagesConfig/Messages/Default/Entries/[Quest] Temple FAIL/Description",
+      "reason": "Match the repeated piety consequence.",
+      "baseline": "Bạn đã hứa xây một Đền thờ nguy nga nhưng không làm kịp. Dân chúng dần hoài nghi lòng mộ đạo của bạn.\n\n|#color=d21820|Hy vọng giảm\n\nBất mãn tăng",
+      "proposedFullTarget": "Bạn đã hứa xây một Đền thờ nguy nga nhưng không làm kịp. Dân chúng đã bớt tin vào lòng mộ đạo của bạn.\n\n|#color=d21820|Hy vọng giảm\n\nBất mãn tăng"
+    },
+    {
+      "id": "english.lang:12318",
+      "key": "Generated/MessagesConfig/Messages/Default/Entries/[Quest] Warm Soup Station FAIL/Description",
+      "reason": "Match the ordinary discouragement in the related meal and facility notices.",
+      "baseline": "Bạn đã hứa lo bữa ăn nóng cho mọi người tại nơi làm việc, nhưng không xây các Bếp dã chiến kịp thời. Dân chúng rất nản lòng.\n\n|#color=d21820|Hy vọng giảm\n\nBất mãn tăng",
+      "proposedFullTarget": "Bạn đã hứa lo bữa ăn nóng cho mọi người tại nơi làm việc, nhưng không xây các Bếp dã chiến kịp thời. Dân chúng nản lòng.\n\n|#color=d21820|Hy vọng giảm\n\nBất mãn tăng"
+    },
+    {
+      "id": "english.lang:12333",
+      "key": "Generated/MessagesConfig/Messages/Default/Entries/[_Quest] miniSNOPs Decent Food FAIL/Description",
+      "reason": "Keep the stated annoyance without increasing its degree.",
+      "baseline": "Bạn đã không lo đủ thức ăn tử tế cho dân chúng. Họ rất bực mình.\n\n|#color=d21820|Hy vọng giảm\n\nBất mãn tăng",
+      "proposedFullTarget": "Bạn đã không lo đủ thức ăn tử tế cho dân chúng. Họ bực mình.\n\n|#color=d21820|Hy vọng giảm\n\nBất mãn tăng"
+    },
+    {
+      "id": "english.lang:12339",
+      "key": "Generated/MessagesConfig/Messages/Default/Entries/[_Quest] miniSNOPs Emergency Shifts SUCCESS/Description",
+      "reason": "Recover the explicit need for respite and keep the source description of unceasing work.",
+      "baseline": "Bạn đã cho dân chúng nghỉ ngơi sau những ngày làm việc triền miên. Ai cũng thấy nhẹ nhõm.\n\n|#color=4ac5e8|Hy vọng tăng",
+      "proposedFullTarget": "Bạn đã cho dân chúng một khoảng nghỉ mà họ rất cần sau những ngày làm việc triền miên. Ai cũng thấy nhẹ nhõm.\n\n|#color=4ac5e8|Hy vọng tăng"
+    },
+    {
+      "id": "english.lang:12349",
+      "key": "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios/Entries/LONDONERS GAMEPLAY INFO/Description",
+      "reason": "Avoid implying that everyone in the breakaway group is necessarily returning to their own home.",
+      "baseline": "Dân chúng đang chia rẽ. Một số người sợ đến mức định rời thành phố để về London sau 15 ngày. Họ sẽ lợi dụng sự bất mãn để lôi kéo thêm người đi cùng.\n\nNỗi sợ có thể khiến người ta làm liều. Hãy giữ yên ổn, mang lại hy vọng cho dân chúng và kiềm chế sự bất mãn để đưa thành phố vượt qua cuộc khủng hoảng xã hội đang cận kề.",
+      "proposedFullTarget": "Dân chúng đang chia rẽ. Một số người sợ đến mức định rời thành phố để đến London sau 15 ngày. Họ sẽ lợi dụng sự bất mãn để lôi kéo thêm người đi cùng.\n\nNỗi sợ có thể khiến người ta làm liều. Hãy giữ yên ổn, mang lại hy vọng cho dân chúng và kiềm chế sự bất mãn để đưa thành phố vượt qua cuộc khủng hoảng xã hội đang cận kề."
+    }
+  ]
+}
