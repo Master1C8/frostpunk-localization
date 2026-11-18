@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "status": "Coordinator semantic reading completed for this packet. Findings pending the correction cycle.",
+  "baseline": {
+    "path": "localization/locales/vi/audit/baseline-20261118.json",
+    "sha256": "8e3e3e2b1772dd7f2b34ece791a678fd34e841d2548149217ce598808dfd14a5"
+  },
+  "langSha256": "39169f63df4aac8ede74a8abe0612dcf34eb09d0093ad39102ede05565e334ac",
+  "reviewer": {
+    "role": "coordinator",
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "coverage": {
+    "langIds": {
+      "first": "english.lang:12823",
+      "last": "english.lang:12921",
+      "count": 99
+    },
+    "nativeIds": []
+  },
+  "pairedLangValuesSha256": "596dcb17157cc12651609a7c274c4e98fa59c0a16dadef50ecae50dea9c4ec13",
+  "contextReviewed": [
+    "Read every modifier from Heater through Transplantations, distinguishing modifier values from internal numeric labels.",
+    "Compared all coverage thresholds for Houses of Prayer, Guard Stations and Watchtowers, then all 24 faction, tavern and temple bonus fragments in their four complete parents."
+  ],
+  "sourceAnomalies": [
+    "The visible halved wording at english.lang:12828 and english.lang:12829 is preserved despite the underlying Building_0.75_Efficiency key."
+  ],
+  "unverifiedRuntime": [
+    "Actual join and rendering of the 24 Bonus levels fragments."
+  ],
+  "findings": [
+    {
+      "id": "english.lang:12842",
+      "key": "Generated/ModifiersConfig/Modifiers/CustomModifier_GeneratorIncreasedCoalConsumption/Description",
+      "reason": "Use the Coal resource label and make the comparison explicitly one of consumption.",
+      "baseline": "Lò phát nhiệt đang tiêu thụ lượng than gấp đôi bình thường",
+      "proposedFullTarget": "Lò phát nhiệt đang tiêu thụ lượng Than gấp đôi mức bình thường"
+    },
+    {
+      "id": "english.lang:12844",
+      "key": "Generated/ModifiersConfig/Modifiers/CustomModifier_HighPressureB/Description",
+      "reason": "Use the same proper name as the Generator stress error at 11623 and the warning at 12564.",
+      "baseline": "Ứng suất lò phát nhiệt tăng nhanh hơn 75% và giảm chậm hơn 75%.",
+      "proposedFullTarget": "Ứng suất Lò phát nhiệt tăng nhanh hơn 75% và giảm chậm hơn 75%."
+    },
+    {
+      "id": "english.lang:12854",
+      "key": "Generated/ModifiersConfig/Modifiers/CustomScenario_GeneratorRangeDebuff/Description",
+      "reason": "Align the heat zone name and make the 20% reduction natural.",
+      "baseline": "Tất cả vùng sưởi ấm thu nhỏ 20%",
+      "proposedFullTarget": "Tất cả Vùng nhiệt thu hẹp 20%"
+    },
+    {
+      "id": "english.lang:12917",
+      "key": "Generated/ModifiersConfig/Modifiers/SOCIOTECH: FieldKitchens_Heat/Description",
+      "reason": "Describe the heat bonus directly without implying heating is an action of the places themselves.",
+      "baseline": "Những nơi làm việc trong phạm vi ảnh hưởng được sưởi ấm hơn nhờ các bữa ăn nóng do công trình này cung cấp.",
+      "proposedFullTarget": "Những nơi làm việc trong phạm vi ảnh hưởng ấm hơn nhờ các bữa ăn nóng do công trình này cung cấp."
+    },
+    {
+      "id": "english.lang:12918",
+      "key": "Generated/ModifiersConfig/Modifiers/SOCIOTECH: FieldKitchens_Heat/Display name",
+      "reason": "Name the heating bonus as a modifier.",
+      "baseline": "Tăng mức sưởi từ Bếp dã chiến",
+      "proposedFullTarget": "Mức sưởi tăng nhờ Bếp dã chiến"
+    }
+  ]
+}
