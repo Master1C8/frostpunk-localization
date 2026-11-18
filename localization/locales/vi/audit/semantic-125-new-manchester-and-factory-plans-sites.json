@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "status": "Coordinator semantic reading completed for this packet. Findings pending the correction cycle.",
+  "baseline": {
+    "path": "localization/locales/vi/audit/baseline-20261118.json",
+    "sha256": "8e3e3e2b1772dd7f2b34ece791a678fd34e841d2548149217ce598808dfd14a5"
+  },
+  "langSha256": "39169f63df4aac8ede74a8abe0612dcf34eb09d0093ad39102ede05565e334ac",
+  "reviewer": {
+    "role": "coordinator",
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "coverage": {
+    "langIds": {
+      "first": "english.lang:17268",
+      "last": "english.lang:17362",
+      "count": 95
+    },
+    "nativeIds": []
+  },
+  "pairedLangValuesSha256": "991601abbe0ee0a9e18df0add1e5f842ea5ba92de4efb1b5a20157cd71a8164c",
+  "contextReviewed": [
+    "Read complete New Manchester approach, expedition, machinery, buried supplies and Steam Core route parents before the Winterhome Dreadnought.",
+    "Compared city states and alternative directions, equipment recoverability, prior travel and the exact Factory and Steam Core objective names."
+  ],
+  "crossReferences": [
+    "Đèo phía nam and Thung lũng sương mù in english.lang:14177 and english.lang:14178.",
+    "Bản vẽ Nhà máy in the objective and equipment notices in packets 076 and 094."
+  ],
+  "findings": [
+    {
+      "id": "english.lang:17314",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/TechHaven/[expedition-extra]Snowcrawler/Components/ExpeditionSiteComponentTemplate004/Description",
+      "reason": "Keep direction of travel without suggesting a return to a prior home.",
+      "baseline": "Một trong những chiếc xe bánh xích chạy trên tuyết bị thất lạc trên đường về phương bắc. Tháo dỡ nó sẽ cho chúng ta thêm tài nguyên.",
+      "proposedFullTarget": "Một trong những chiếc xe bánh xích chạy trên tuyết bị thất lạc trên đường tiến về phương bắc. Tháo dỡ nó sẽ cho chúng ta thêm tài nguyên."
+    },
+    {
+      "id": "english.lang:17318",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/TechHaven/[expedition-extra]Snowcrawler/Components/ExpeditionSiteComponentTemplate004/Unvisited description",
+      "reason": "Keep direction of travel without suggesting a return to a prior home.",
+      "baseline": "Một chiếc xe bánh xích hỏng bị tuyết phủ một phần. Hẳn đây là một trong những chiếc xe thất lạc trong bão tuyết trên đường về phương bắc.",
+      "proposedFullTarget": "Một chiếc xe bánh xích hỏng bị tuyết phủ một phần. Hẳn đây là một trong những chiếc xe thất lạc trong bão tuyết trên đường tiến về phương bắc."
+    },
+    {
+      "id": "english.lang:17329",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/TechHaven/[quest]Expedition02/Components/ExpeditionSiteComponentTemplate758/Depleted description",
+      "reason": "Use the shared machine label in the depleted site description.",
+      "baseline": "Một gò tuyết đồ sộ đánh dấu nơi người máy bị hỏng từng nằm.",
+      "proposedFullTarget": "Một gò tuyết đồ sộ đánh dấu nơi Người máy bị hỏng từng nằm."
+    },
+    {
+      "id": "english.lang:17331",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/TechHaven/[quest]Expedition02/Components/ExpeditionSiteComponentTemplate758/Description",
+      "reason": "Use the shared machine label in the recovery description.",
+      "baseline": "Chỉ phần trên của người máy nhô khỏi tuyết. Đào nó lên sẽ mất công, nhưng có lẽ đáng làm.",
+      "proposedFullTarget": "Chỉ phần trên của Người máy nhô khỏi tuyết. Đào nó lên sẽ mất công, nhưng có lẽ đáng làm."
+    },
+    {
+      "id": "english.lang:17333",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/TechHaven/[quest]Expedition02/Components/ExpeditionSiteComponentTemplate758/Explored arc subtitle",
+      "reason": "Match the named objective in the quest and notifications.",
+      "baseline": "Tìm bản thiết kế Nhà máy",
+      "proposedFullTarget": "Tìm bản vẽ Nhà máy"
+    },
+    {
+      "id": "english.lang:17335",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/TechHaven/[quest]Expedition02/Components/ExpeditionSiteComponentTemplate758/Unvisited description",
+      "reason": "Use the shared machine label in the distant description.",
+      "baseline": "Một đụn tuyết lớn phủ lên người máy bị hỏng mà chúng ta phải bỏ lại trên đường từ Anh tới.",
+      "proposedFullTarget": "Một đụn tuyết lớn phủ lên Người máy bị hỏng mà chúng ta phải bỏ lại trên đường từ Anh tới."
+    },
+    {
+      "id": "english.lang:17340",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/TechHaven/[quest]Expedition03/Components/ExpeditionSiteComponentTemplate921/Description",
+      "reason": "Match the exact object of the search and use a verb appropriate to exploring a vehicle wreck.",
+      "baseline": "Phương tiện chính của đoàn thám hiểm, bị bỏ lại vì mắc cứng trong một khe nứt. Khám xét nó sẽ khó khăn, nhưng chúng ta phải tìm bản thiết kế Nhà máy ở trên xe.",
+      "proposedFullTarget": "Phương tiện chính của đoàn thám hiểm, bị bỏ lại vì mắc cứng trong một khe nứt. Việc thăm dò sẽ khó khăn, nhưng chúng ta phải tìm bản vẽ Nhà máy trên xe."
+    }
+  ]
+}
