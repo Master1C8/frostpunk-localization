@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "status": "Coordinator semantic reading completed for this packet. Findings pending the correction cycle.",
+  "baseline": {
+    "path": "localization/locales/vi/audit/baseline-20261118.json",
+    "sha256": "8e3e3e2b1772dd7f2b34ece791a678fd34e841d2548149217ce598808dfd14a5"
+  },
+  "langSha256": "39169f63df4aac8ede74a8abe0612dcf34eb09d0093ad39102ede05565e334ac",
+  "reviewer": {
+    "role": "coordinator",
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "coverage": {
+    "langIds": {
+      "first": "english.lang:16042",
+      "last": "english.lang:16138",
+      "count": 97
+    },
+    "nativeIds": []
+  },
+  "pairedLangValuesSha256": "b07341b5298d47796cd1a77558037c720bf64c3f42f8cf2cfeae2650be69fd11",
+  "contextReviewed": [
+    "Read the settlement origins and all forager site states through the Avalanche Field, distinguishing observed tracks, weather and terrain, resource exhaustion and actual camp deliveries.",
+    "Compared complete site variants, including the repeated names with trailing padding and the separate visited and not-yet-visited descriptions."
+  ],
+  "crossReferences": [
+    "Foragers' Camp names in packet 092 and Foragers' Quarters in packet 108.",
+    "Army Warehouse and Outpost 11 identities in the opening scenario and world map."
+  ],
+  "findings": [
+    {
+      "id": "english.lang:16044",
+      "key": "Generated/Templates/GameEntities/WorldMap/City-Reconquest/Components/CityComponentTemplate644/Description",
+      "reason": "Use the named Army Warehouse identity where the description refers to the Outpost 11 operation.",
+      "baseline": "Tiền đồn của chúng ta. Chúng ta được cử đến đây từ New London để lấy tài nguyên từ một kho quân đội cũ.",
+      "proposedFullTarget": "Tiền đồn của chúng ta. Chúng ta được cử đến đây từ New London để lấy tài nguyên từ Kho quân đội cũ."
+    },
+    {
+      "id": "english.lang:16046",
+      "key": "Generated/Templates/GameEntities/WorldMap/City-Winterhome/Components/CityComponentTemplate517/Description",
+      "reason": "Keep the collective pledge in natural Vietnamese without specifying that those defenders died.",
+      "baseline": "Thành phố của chúng ta, nơi trú ẩn duy nhất trước cái rét chết người. Chính tay chúng ta xây nên và lấy mạng sống để bảo vệ.",
+      "proposedFullTarget": "Thành phố của chúng ta, nơi trú ẩn duy nhất trước cái rét chết người. Chính tay chúng ta xây nên và đã đem cả mạng sống ra bảo vệ."
+    },
+    {
+      "id": "english.lang:16066",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Builders/04. [food] Moose Hunting Grounds/Components/ExpeditionSiteComponentTemplate872/Explored description",
+      "reason": "Many animals does not assert that multiple different species come to the watering place.",
+      "baseline": "Nơi nhiều loài thú đến uống nước. Chúng ta có thể lập trại ở đây và săn chúng một thời gian.",
+      "proposedFullTarget": "Nơi có nhiều thú đến uống nước. Chúng ta có thể lập trại ở đây và săn chúng một thời gian."
+    },
+    {
+      "id": "english.lang:16080",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Builders/09. Fish Skin and Bladders/Components/ExpeditionSiteComponentTemplate351/Exploration instant effects/ExpeditionSiteComponentTemplate::ExplorationInstantEffect619/ExplorationDescriptionText",
+      "reason": "Describe the outcrop standing alone with natural landscape wording.",
+      "baseline": "Hàng chục con chim lượn vòng phía trên một mỏm đá cô độc ở tít đằng xa.\n\nRất nhiều chim làm tổ trên mỏm đá không thể tiếp cận này. Mặt đất xung quanh đầy xác cá.",
+      "proposedFullTarget": "Hàng chục con chim lượn vòng phía trên một mỏm đá đứng riêng lẻ ở tít đằng xa.\n\nRất nhiều chim làm tổ trên mỏm đá không thể tiếp cận này. Mặt đất xung quanh đầy xác cá."
+    },
+    {
+      "id": "english.lang:16083",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Builders/09. Fish Skin and Bladders/Components/ExpeditionSiteComponentTemplate351/Unvisited description",
+      "reason": "Describe the outcrop standing alone with natural landscape wording.",
+      "baseline": "Hàng chục con chim lượn vòng phía trên một mỏm đá cô độc ở tít đằng xa.",
+      "proposedFullTarget": "Hàng chục con chim lượn vòng phía trên một mỏm đá đứng riêng lẻ ở tít đằng xa."
+    }
+  ]
+}
