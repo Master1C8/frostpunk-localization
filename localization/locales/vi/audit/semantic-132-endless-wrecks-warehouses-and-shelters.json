@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "status": "Coordinator semantic reading completed for this packet. Findings pending the correction cycle.",
+  "baseline": {
+    "path": "localization/locales/vi/audit/baseline-20261118.json",
+    "sha256": "8e3e3e2b1772dd7f2b34ece791a678fd34e841d2548149217ce598808dfd14a5"
+  },
+  "langSha256": "39169f63df4aac8ede74a8abe0612dcf34eb09d0093ad39102ede05565e334ac",
+  "reviewer": {
+    "role": "coordinator",
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "coverage": {
+    "langIds": {
+      "first": "english.lang:18090",
+      "last": "english.lang:18193",
+      "count": 104
+    },
+    "nativeIds": []
+  },
+  "pairedLangValuesSha256": "ff4fea162acb916948b25b113872b17333dee81f3099a46b89094630d79b44a5",
+  "contextReviewed": [
+    "Read each duplicated vehicle, sawmill, warehouse and snowcat parent, then the tree, pit, shelter, campsite and abandoned wreck groups.",
+    "Compared each site's visual evidence with its salvage and casualty descriptions. Checked that possible survivors, an unsuccessful search and confirmed events remain distinct."
+  ],
+  "crossReferences": [
+    "Snowcat in the earlier wreck site at english.lang:16913 through english.lang:16919."
+  ],
+  "findings": [
+    {
+      "id": "english.lang:18173",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-plain]resources09/Components/ExpeditionSiteComponentTemplate746/Description",
+      "reason": "Preserve that the scouts might find supplies rather than implying supplies can necessarily be found.",
+      "baseline": "Một căn lán nhỏ ghép sơ sài bằng ván thùng vỡ. Không có ai ở đây, nhưng có thể tìm được ít vật tư.",
+      "proposedFullTarget": "Một căn lán nhỏ ghép sơ sài bằng ván thùng vỡ. Không có ai ở đây, nhưng có lẽ chúng ta sẽ tìm được ít vật tư."
+    },
+    {
+      "id": "english.lang:18181",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-plain]resources10/Components/ExpeditionSiteComponentTemplate658/Description",
+      "reason": "Keep the observation limited to the result of the scouts’ search.",
+      "baseline": "Ánh đèn dẫn chúng ta đến một khu trại. Không có ai sống sót, chỉ có thi thể nằm la liệt. Chuyện gì đã xảy ra ở đây?",
+      "proposedFullTarget": "Ánh đèn dẫn chúng ta đến một khu trại. Chúng ta không tìm thấy ai sống sót, chỉ thấy thi thể nằm la liệt. Chuyện gì đã xảy ra ở đây?"
+    }
+  ]
+}
