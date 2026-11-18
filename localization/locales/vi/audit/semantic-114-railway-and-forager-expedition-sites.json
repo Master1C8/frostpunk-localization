@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "status": "Coordinator semantic reading completed for this packet. Findings pending the correction cycle.",
+  "baseline": {
+    "path": "localization/locales/vi/audit/baseline-20261118.json",
+    "sha256": "8e3e3e2b1772dd7f2b34ece791a678fd34e841d2548149217ce598808dfd14a5"
+  },
+  "langSha256": "39169f63df4aac8ede74a8abe0612dcf34eb09d0093ad39102ede05565e334ac",
+  "reviewer": {
+    "role": "coordinator",
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "coverage": {
+    "langIds": {
+      "first": "english.lang:16241",
+      "last": "english.lang:16335",
+      "count": 95
+    },
+    "nativeIds": []
+  },
+  "pairedLangValuesSha256": "da609978158351a5af6afcc3080f880bff97a4a3df6dfe1a9c412fefcb1614ee",
+  "contextReviewed": [
+    "Read all railway, terminal, field kitchen, rapids, forager and convoy sites through the Icy Plateau, preserving observation, investigation and resource states.",
+    "Compared the track and station wording, visible wreck and crate variants, frostbite differences, and the repeated text inside longer reports."
+  ],
+  "sourceAnomalies": [
+    "The Three Graves text at english.lang:16276 belongs to the Field Kitchen parent. Its body is retained from the stored source."
+  ],
+  "crossReferences": [
+    "Crève-neige remains the exact French proper name in the prior railway references and these four site references."
+  ],
+  "findings": [
+    {
+      "id": "english.lang:16242",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Builders/49. EIC Train Station/Components/ExpeditionSiteComponentTemplate223/Depleted description",
+      "reason": "State that Crève-neige departed from the station.",
+      "baseline": "Có vẻ đây là ga đường sắt mà Crève-neige từng khởi hành. Nhưng Crève-neige là cái quái gì chứ?!",
+      "proposedFullTarget": "Có vẻ đây là ga đường sắt nơi Crève-neige từng khởi hành. Nhưng Crève-neige là cái quái gì chứ?!"
+    },
+    {
+      "id": "english.lang:16278",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Builders/58. Field Kitchen/Components/ExpeditionSiteComponentTemplate099/UI content variants/ExpeditionSiteUIContent736/Descriptions/Visited",
+      "reason": "Keep a short time before winter without implying immediately before.",
+      "baseline": "Chúng ta không tìm thấy thức ăn trong bếp dã chiến, dù hẳn nơi này được dùng ngay trước khi mùa đông đến. Trong hai nồi lớn bên trong có một ít băng.",
+      "proposedFullTarget": "Chúng ta không tìm thấy thức ăn trong bếp dã chiến, dù hẳn nơi này được dùng không lâu trước khi mùa đông đến. Trong hai nồi lớn bên trong có một ít băng."
+    },
+    {
+      "id": "english.lang:16289",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Builders/59. Cove by the Stream/Components/ExpeditionSiteComponentTemplate590/UI content variants/ExpeditionSiteUIContent445/Descriptions/Visited",
+      "reason": "Keep the layer of ice and the bottom of the gorge while avoiding stacked repetitions of dưới.",
+      "baseline": "Ở đây, gần nguồn, con suối hẹp và chảy dữ dội. Chúng ta nghe tiếng suối róc rách dưới lớp băng dưới đáy hẻm núi.",
+      "proposedFullTarget": "Ở đây, gần nguồn, con suối hẹp và chảy dữ dội. Chúng ta nghe tiếng suối róc rách dưới lớp băng ở đáy hẻm núi."
+    },
+    {
+      "id": "english.lang:16324",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Builders/63. Convoy in Distress/Components/ExpeditionSiteComponentTemplate409/Description",
+      "reason": "Keep a group gathered in a circle rather than specifying posture.",
+      "baseline": "Các tài xế đã xuống xe và đứng thành vòng tròn. Họ có vẻ đang lo lắng.",
+      "proposedFullTarget": "Các tài xế đã xuống xe và tụ lại thành vòng tròn. Họ có vẻ đang lo lắng."
+    },
+    {
+      "id": "english.lang:16330",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Builders/64. Ice Plateau/Components/ExpeditionSiteComponentTemplate061/Depleted description",
+      "reason": "Make the disappearing referent the railway, not the locomotive.",
+      "baseline": "Chúng ta lần theo đường ray của Crève-neige đến đây thì nó biến mất dưới lớp băng.",
+      "proposedFullTarget": "Chúng ta lần theo đường ray của Crève-neige đến đây thì đường ray khuất hẳn dưới lớp băng."
+    }
+  ]
+}
