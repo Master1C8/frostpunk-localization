@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "status": "Coordinator semantic reading completed for this packet. Findings pending the correction cycle.",
+  "baseline": {
+    "path": "localization/locales/vi/audit/baseline-20261118.json",
+    "sha256": "8e3e3e2b1772dd7f2b34ece791a678fd34e841d2548149217ce598808dfd14a5"
+  },
+  "langSha256": "39169f63df4aac8ede74a8abe0612dcf34eb09d0093ad39102ede05565e334ac",
+  "reviewer": {
+    "role": "coordinator",
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "coverage": {
+    "langIds": {
+      "first": "english.lang:17637",
+      "last": "english.lang:17732",
+      "count": 96
+    },
+    "nativeIds": []
+  },
+  "pairedLangValuesSha256": "dbb51c551f7d9d4e0a210f011a33d7b38268789d2268cb80437162f35d33ac0d",
+  "contextReviewed": [
+    "Read every state for the cairn, fishing steamer, ice boat, whalers' cabin and signal tower, then the cave, mine, ruined facilities, watchtower and narrow valley.",
+    "Kept protected removal markers and exact padding. Checked the boundary between uncertain salvage and confirmed abandonment and between an ordinary watchtower and the named law building."
+  ],
+  "crossReferences": [
+    "Mountain Watchtower at english.lang:17722 through english.lang:17726 remains distinct from the Watchtowers law and construction notifications."
+  ],
+  "findings": [
+    {
+      "id": "english.lang:17661",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-coast]resources08/Components/ExpeditionSiteComponentTemplate663/Description",
+      "reason": "Use natural cause and impact wording while preserving the trailing space.",
+      "baseline": "Xác thuyền này còn rất mới. Người ta đã gắn lưỡi trượt cho thuyền lướt trên băng, và nó đã đâm vỡ trên đá. ",
+      "proposedFullTarget": "Xác thuyền này còn rất mới. Người ta đã gắn lưỡi trượt cho thuyền lướt trên băng, rồi thuyền đâm vào đá và vỡ nát. "
+    },
+    {
+      "id": "english.lang:17681",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-coast]resources10/Components/ExpeditionSiteComponentTemplate516/Description",
+      "reason": "Bunks are sleeping berths. The source does not establish that they are stacked.",
+      "baseline": "Nhà dựng bằng gỗ trôi dạt và lợp vải buồm. Bên trong có hơn chục giường tầng.",
+      "proposedFullTarget": "Nhà dựng bằng gỗ trôi dạt và lợp vải buồm. Bên trong có hơn một chục chỗ nằm."
+    },
+    {
+      "id": "english.lang:17711",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-mountains]resources03/Components/ExpeditionSiteComponentTemplate173/Description",
+      "reason": "Keep the inferred salvage opportunity rather than an unqualified guarantee.",
+      "baseline": "Một trận tuyết lở dữ dội đã phá hủy tòa nhà này. Bên trong đầy tuyết, nhưng chúng ta vẫn có thể thu hồi một ít tài nguyên.",
+      "proposedFullTarget": "Một trận tuyết lở dữ dội đã phá hủy tòa nhà này. Bên trong đầy tuyết, nhưng có lẽ chúng ta vẫn thu hồi được một ít tài nguyên."
+    }
+  ]
+}
