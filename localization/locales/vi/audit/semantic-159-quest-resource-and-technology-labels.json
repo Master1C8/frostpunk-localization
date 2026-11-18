@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "status": "Coordinator semantic reading completed for this packet. Findings pending the correction cycle.",
+  "baseline": {
+    "path": "localization/locales/vi/audit/baseline-20261118.json",
+    "sha256": "8e3e3e2b1772dd7f2b34ece791a678fd34e841d2548149217ce598808dfd14a5"
+  },
+  "langSha256": "39169f63df4aac8ede74a8abe0612dcf34eb09d0093ad39102ede05565e334ac",
+  "reviewer": {
+    "role": "coordinator",
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "coverage": {
+    "langIds": {
+      "first": "english.lang:21589",
+      "last": "english.lang:21936",
+      "count": 348
+    },
+    "nativeIds": []
+  },
+  "pairedLangValuesSha256": "46b47dd443ae0c456dae7bb6c029d734db05cdf2ae36c34a98e7d207b31911ee",
+  "contextReviewed": [
+    "All Quests, Resources, Streets, TEST_LONG and Technologies groups. Read quest templates against their actual ordered placeholders, then compare technology unlock, effect and completion text across the same tier or building.",
+    "Expand both branch sides for 21786/21788/21789/21791 and 21830/21833 conceptually. Preserve numerical effects, scenario conditions, punctuation and whitespace. Verify the locked TEST_LONG filler and all marker-only values against the pinned baseline."
+  ],
+  "crossReferences": [
+    "21589–21596 activation counts and singular labels",
+    "21600–21602 assignment conditions",
+    "21625–21628 to/by and settler count forms",
+    "21635–21637 survivor objectives",
+    "21667–21674 resource display descriptions",
+    "21803–21829 Generator power, range, consumption and stress",
+    "21844–21858 Infirmary and Medical Post distinction",
+    "21866–21868 retain the actual Hunter effects despite the legacy technology key",
+    "21899–21907 Steam Hub settings",
+    "21918–21932 five research tier groups"
+  ],
+  "findings": [
+    {
+      "id": "english.lang:21610",
+      "key": "Quests/DefaultObjectiveTexts/DisbandAllExpeditions",
+      "reason": "Dissolve expedition groups and close static outposts, preserving distinct actions for the two objects.",
+      "baseline": "Giải tán tất cả đoàn thám hiểm và Tiền đồn",
+      "proposedFullTarget": "Giải tán mọi đoàn thám hiểm và đóng tất cả Tiền đồn"
+    },
+    {
+      "id": "english.lang:21635",
+      "key": "Quests/DefaultObjectiveTexts/RescueAnySurvivorsFromSite",
+      "reason": "Use natural rescue-from wording for a named site.",
+      "baseline": "Cứu những người sống sót từ {SiteName}",
+      "proposedFullTarget": "Cứu những người sống sót khỏi {SiteName}"
+    },
+    {
+      "id": "english.lang:21637",
+      "key": "Quests/DefaultObjectiveTexts/RescueSurvivorsFromSite",
+      "reason": "Match the companion counted rescue objective.",
+      "baseline": "Cứu {SurvivorCount} người sống sót từ {SiteName}",
+      "proposedFullTarget": "Cứu {SurvivorCount} người sống sót khỏi {SiteName}"
+    },
+    {
+      "id": "english.lang:21667",
+      "key": "Resources/Descriptions/CoalMineable",
+      "reason": "Keep the foreseeable horizon without reducing it to the immediate future.",
+      "baseline": "Mạch than antraxit này đủ dùng trong tương lai gần. Ta chỉ cần thiết kế và xây một Mỏ than ở đây.",
+      "proposedFullTarget": "Mạch than antraxit này đủ dùng trong thời gian tới, theo dự tính hiện nay. Ta chỉ cần thiết kế và xây một Mỏ than ở đây."
+    },
+    {
+      "id": "english.lang:21671",
+      "key": "Resources/Descriptions/FrozenTreesMineable",
+      "reason": "The ice has preserved the dead trees, rather than merely burying them.",
+      "baseline": "Những cây này đã chết vì rét buốt và bị vùi trong lớp băng cứng như đá. Cần Máy khoan vách băng để lấy chúng.",
+      "proposedFullTarget": "Những cây này đã chết vì rét buốt và được giữ nguyên trong lớp băng cứng như đá. Cần Máy khoan vách băng để lấy chúng."
+    },
+    {
+      "id": "english.lang:21821",
+      "key": "Technologies/GeneratorUpgrade_lesscoal/Description",
+      "reason": "Express the percentage as a reduction in consumption of the named resource.",
+      "baseline": "Lò phát nhiệt sẽ tiêu thụ ít hơn 10% Than.",
+      "proposedFullTarget": "Lò phát nhiệt sẽ giảm mức tiêu thụ Than 10%."
+    },
+    {
+      "id": "english.lang:21823",
+      "key": "Technologies/GeneratorUpgrade_lesscoal/ShortDescription",
+      "reason": "Match the companion Generator notification with its effective-from-now qualification.",
+      "baseline": "Từ nay Lò phát nhiệt tiêu thụ ít hơn 10% Than.",
+      "proposedFullTarget": "Từ nay Lò phát nhiệt giảm mức tiêu thụ Than 10%."
+    },
+    {
+      "id": "english.lang:21905",
+      "key": "Technologies/SteamHubUpgrade_lesscoal/Description",
+      "reason": "Keep the quantitative reduction attached to fuel consumption.",
+      "baseline": "Trạm hơi nước sẽ tiêu thụ ít hơn 33% Than.",
+      "proposedFullTarget": "Trạm hơi nước sẽ giảm mức tiêu thụ Than 33%."
+    },
+    {
+      "id": "english.lang:21907",
+      "key": "Technologies/SteamHubUpgrade_lesscoal/ShortDescription",
+      "reason": "Keep the companion fuel-reduction confirmation in the same construction.",
+      "baseline": "Từ nay Trạm hơi nước tiêu thụ ít hơn 33% Than.",
+      "proposedFullTarget": "Từ nay Trạm hơi nước giảm mức tiêu thụ Than 33%."
+    }
+  ]
+}
