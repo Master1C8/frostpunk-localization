@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "status": "Coordinator semantic reading completed for this packet. Findings pending the correction cycle.",
+  "baseline": {
+    "path": "localization/locales/vi/audit/baseline-20261118.json",
+    "sha256": "8e3e3e2b1772dd7f2b34ece791a678fd34e841d2548149217ce598808dfd14a5"
+  },
+  "langSha256": "39169f63df4aac8ede74a8abe0612dcf34eb09d0093ad39102ede05565e334ac",
+  "reviewer": {
+    "role": "coordinator",
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "coverage": {
+    "langIds": {
+      "first": "english.lang:15741",
+      "last": "english.lang:15865",
+      "count": 125
+    },
+    "nativeIds": []
+  },
+  "pairedLangValuesSha256": "f7a297801ba5bbb3e6aa3fe03735f624f769fb5e20f6b772fb3d61821a6e2d7a",
+  "contextReviewed": [
+    "Read the complete cultural, exploration, administration, evacuation, Generator repair, storage and civic building templates before gatherable resources.",
+    "Checked both legacy marker pairs, storage and evacuation tooltips, spacing around the Seedling Ark paragraph and all count and level templates."
+  ],
+  "crossReferences": [
+    "Christmas Tree building label at english.lang:15751 identifies the object referred to in notification english.lang:12145. The notification variant remains a dependency closure item.",
+    "Temple bonus fragments at english.lang:12910 through english.lang:12915 were read with the template at english.lang:15861.",
+    "Field Kitchen heating wording in packet 082."
+  ],
+  "unverifiedRuntime": [
+    "The source Level token plausibly takes the Temple bonus fragments. The six candidate joins were read as text; the actual selection and render remain unverified."
+  ],
+  "findings": [
+    {
+      "id": "english.lang:15765",
+      "key": "Generated/Templates/GameEntities/Buildings/Cultural/Monument/Components/BuildingComponentTemplate463/Description",
+      "reason": "Use the shared named relic type in the Archives description.",
+      "baseline": "Nơi cất giữ an toàn và trưng bày mọi di vật từ quá khứ mà chúng ta đã thu thập.",
+      "proposedFullTarget": "Nơi cất giữ an toàn và trưng bày mọi Di vật từ quá khứ mà chúng ta đã thu thập."
+    },
+    {
+      "id": "english.lang:15779",
+      "key": "Generated/Templates/GameEntities/Buildings/Expedition/EvacuationCenter/Components/ExpeditionSendingComponentTemplate317/Add slot text",
+      "reason": "Use the same dispatch verb as the Evacuation Centre action.",
+      "baseline": "Cử chuyến vận chuyển mới",
+      "proposedFullTarget": "Gửi chuyến vận chuyển mới"
+    },
+    {
+      "id": "english.lang:15803",
+      "key": "Generated/Templates/GameEntities/Buildings/Reconquest/Vault/Components/BuildingComponentTemplate657/Description",
+      "reason": "Keep the source's speculative worldwide scope.",
+      "baseline": "Kho ngầm khổng lồ do quân đội xây dựng, chưa rõ nhằm mục đích gì – có lẽ để duy trì quyền thống trị của đế quốc sau ngày tận thế.",
+      "proposedFullTarget": "Kho ngầm khổng lồ do quân đội xây dựng, chưa rõ nhằm mục đích gì – có lẽ để duy trì quyền thống trị của đế quốc trên thế giới sau ngày tận thế."
+    },
+    {
+      "id": "english.lang:15818",
+      "key": "Generated/Templates/GameEntities/Buildings/SeasonPass/Village_EasterEgg/Components/SelectionCustomInfoComponentTemplate203/Description",
+      "reason": "Retain the stated conclusion from the evidence, with source uncertainty limited to the reason for the colony's location.",
+      "baseline": "Tàn tích của một khu định cư lớn. Chúng ta tìm thấy dấu vết của một hệ thống tiếp tế từ bên ngoài, nên đây hẳn không phải một thuộc địa tự túc. Chưa rõ vì sao thuộc địa được lập ở đây.",
+      "proposedFullTarget": "Tàn tích của một khu định cư lớn. Chúng ta tìm thấy dấu vết của một hệ thống tiếp tế từ bên ngoài, nên đây không phải một thuộc địa tự túc. Chưa rõ vì sao thuộc địa được lập ở đây."
+    },
+    {
+      "id": "english.lang:15819",
+      "key": "Generated/Templates/GameEntities/Buildings/SeasonPass/Village_EasterEgg/Components/SelectionCustomInfoComponentTemplate203/Details description",
+      "reason": "Apply the same explicit conclusion in both exact descriptions.",
+      "baseline": "Tàn tích của một khu định cư lớn. Chúng ta tìm thấy dấu vết của một hệ thống tiếp tế từ bên ngoài, nên đây hẳn không phải một thuộc địa tự túc. Chưa rõ vì sao thuộc địa được lập ở đây.",
+      "proposedFullTarget": "Tàn tích của một khu định cư lớn. Chúng ta tìm thấy dấu vết của một hệ thống tiếp tế từ bên ngoài, nên đây không phải một thuộc địa tự túc. Chưa rõ vì sao thuộc địa được lập ở đây."
+    },
+    {
+      "id": "english.lang:15828",
+      "key": "Generated/Templates/GameEntities/Buildings/Sociotech/Cemetery/Components/BuildingComponentTemplate114/Selection panel description",
+      "reason": "Use the same amount-loss construction as in the related Last Autumn text.",
+      "baseline": "Chôn cất tử tế cần thời gian, nhưng sau khi ban hành luật Tang lễ có nghi thức, việc đó có thể giảm một nửa mức mất hy vọng do có người qua đời.",
+      "proposedFullTarget": "Chôn cất tử tế cần thời gian, nhưng sau khi ban hành luật Tang lễ có nghi thức, việc đó có thể giảm một nửa lượng Hy vọng mất đi khi có người qua đời."
+    },
+    {
+      "id": "english.lang:15836",
+      "key": "Generated/Templates/GameEntities/Buildings/Sociotech/FightClube/Components/PlaceForAgentComponentTemplate497/POIs/PointOfInterestTemplate947/Description text",
+      "reason": "Make explicit what the spectators are watching in a natural panel label.",
+      "baseline": "Số người đang xem đấu",
+      "proposedFullTarget": "Số người đang xem trận đấu"
+    },
+    {
+      "id": "english.lang:15863",
+      "key": "Generated/Templates/GameEntities/Buildings/Sociotech/WarmSoup/Components/PassiveEffectsComponentTemplate232/Description text",
+      "reason": "Match the Field Kitchen effect wording checked in packet 082.",
+      "baseline": "Những nơi làm việc trong phạm vi ảnh hưởng được sưởi ấm hơn nhờ các bữa ăn nóng do công trình này cung cấp.",
+      "proposedFullTarget": "Những nơi làm việc trong phạm vi ảnh hưởng ấm hơn nhờ các bữa ăn nóng do công trình này cung cấp."
+    }
+  ]
+}
