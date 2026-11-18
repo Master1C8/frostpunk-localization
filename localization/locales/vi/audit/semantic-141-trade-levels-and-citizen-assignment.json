@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "status": "Coordinator semantic reading completed for this packet. Findings pending the correction cycle.",
+  "baseline": {
+    "path": "localization/locales/vi/audit/baseline-20261118.json",
+    "sha256": "8e3e3e2b1772dd7f2b34ece791a678fd34e841d2548149217ce598808dfd14a5"
+  },
+  "langSha256": "39169f63df4aac8ede74a8abe0612dcf34eb09d0093ad39102ede05565e334ac",
+  "reviewer": {
+    "role": "coordinator",
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "coverage": {
+    "langIds": {
+      "first": "english.lang:19092",
+      "last": "english.lang:19155",
+      "count": 64
+    },
+    "nativeIds": []
+  },
+  "pairedLangValuesSha256": "a497a0e377c31df4327b0ae703e82609b3368e1e803435a9171d0087e0baad58",
+  "contextReviewed": [
+    "Read the remaining trade offers and settlement relation and Favour values, then all citizen assignment outcomes and legacy markers before the tutorials.",
+    "Checked the Favour category against the trading tutorial, and read exact count and destination placeholders in ordinary, failed and conditional assignment messages."
+  ],
+  "crossReferences": [
+    "Thiện chí in the settlement guide at english.lang:12658 and favour increase notices at english.lang:12517 and english.lang:12518."
+  ],
+  "unverifiedRuntime": [
+    "Count and name substitution, and the exact concatenation of settlement resource quantity labels."
+  ],
+  "findings": [
+    {
+      "id": "english.lang:19116",
+      "key": "Generated/WorldMapConfig/Settlement statistics/Attitude/Display name",
+      "reason": "Use the same named Favour mechanic as the tutorial and related notifications.",
+      "baseline": "Thiện cảm:",
+      "proposedFullTarget": "Thiện chí:"
+    },
+    {
+      "id": "english.lang:19125",
+      "key": "Interaction/CommandConfirmations/BackToWorkNotNeeded",
+      "reason": "Keep the existing-work state distinct from the completed return to work.",
+      "baseline": "{CitizensCount} người đã làm việc rồi.",
+      "proposedFullTarget": "{CitizensCount} người vốn đã đang làm việc."
+    },
+    {
+      "id": "english.lang:19131",
+      "key": "Interaction/CommandConfirmations/StayAssignment",
+      "reason": "Use the established assignment verb for people rather than the verb generally used for cargo.",
+      "baseline": "{CitizensCount} người được gửi đến {BuildingName}.",
+      "proposedFullTarget": "{CitizensCount} người được điều đến {BuildingName}."
+    }
+  ]
+}
