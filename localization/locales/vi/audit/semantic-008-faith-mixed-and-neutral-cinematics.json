@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "status": "Coordinator semantic reading completed for this packet. Findings pending the correction cycle.",
+  "baseline": {
+    "path": "localization/locales/vi/audit/baseline-20261118.json",
+    "sha256": "8e3e3e2b1772dd7f2b34ece791a678fd34e841d2548149217ce598808dfd14a5"
+  },
+  "langSha256": "39169f63df4aac8ede74a8abe0612dcf34eb09d0093ad39102ede05565e334ac",
+  "reviewer": {
+    "role": "coordinator",
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "coverage": {
+    "langIds": {
+      "first": "english.lang:1451",
+      "last": "english.lang:1698",
+      "count": 248
+    },
+    "nativeIds": []
+  },
+  "pairedLangValuesSha256": "cca02214b83f72b1701fb2a414e697692cbcd89151194bf08733d636e9763c52",
+  "contextReviewed": [
+    "Read all paired records in seven complete cinematic baskets. Compared serialized fragment order, including the accepted and failed crossed-the-line alternatives, dialogue about the price of building the city, and the post-storm survival question restricted to the small community.",
+    "Read all conditionally selected event captions in the mixed and neutral retrospectives, matching repeated law, treatment and project terms. Preserved the deliberate distinction between choosing and being forced to ration, counted population placeholders, temperate display formatters and exact year values."
+  ],
+  "cinematicStructure": {
+    "path": "localization/source/cinematic-structure.json",
+    "sha256": "ec5f8980678666f92e089d04803a870e9af94ab1bce50299d89d6c7db5d4c02b",
+    "baskets": [
+      "FaithGeneral",
+      "FaithMixed",
+      "General",
+      "Neutral",
+      "NeutralGeneral",
+      "NeutralSmallCommunity",
+      "Neutral_PM"
+    ],
+    "uniqueBindings": 248,
+    "scope": "Exact serialized binding union verified. Predicate reachability and timing in game remain unverified."
+  },
+  "crossPacketChecks": [
+    {
+      "source": "Was this city worth it?",
+      "decision": "Review any identical phrasing in subsequent endings against the complete sequence and keep the value-of-the-city question distinct from the broader But was it worth it?."
+    },
+    {
+      "source": "Prostheses for amputees",
+      "decision": "Use the approved Chi giả and Người mất chi in the retrospectives. Avoid inferring the method of loss."
+    }
+  ],
+  "findings": [
+    {
+      "id": "english.lang:1468",
+      "key": "Generated/CinematicsConfig/Baskets/FaithGeneral/Entries/Basket 4/Content/CinematicBasketPart366/TextSequence/TextLines/CinematicConditionedTextSequenceLine314/TextLine/DisplayText",
+      "reason": "The phrase một cuộc vật lộn is a strained calque in a complete narration line. Use a finite clause with the same narrator and daily struggle.",
+      "baseline": "Và mỗi ngày đều là một cuộc vật lộn",
+      "proposedFullTarget": "Và ngày nào chúng tôi cũng phải vật lộn"
+    },
+    {
+      "id": "english.lang:1534",
+      "key": "Generated/CinematicsConfig/Baskets/General/Entries/Basket 4/Content/CinematicBasketPart295/TextSequence/TextLines/CinematicConditionedTextSequenceLine816/TextLine/DisplayText",
+      "reason": "The phrase một cuộc vật lộn is a strained calque in a complete narration line. Use a finite clause with the same narrator and daily struggle.",
+      "baseline": "Và mỗi ngày đều là một cuộc vật lộn",
+      "proposedFullTarget": "Và ngày nào chúng tôi cũng phải vật lộn"
+    },
+    {
+      "id": "english.lang:1600",
+      "key": "Generated/CinematicsConfig/Baskets/NeutralGeneral/Entries/Basket 4/Content/CinematicBasketPart805/TextSequence/TextLines/CinematicConditionedTextSequenceLine223/TextLine/DisplayText",
+      "reason": "The phrase một cuộc vật lộn is a strained calque in a complete narration line. Use a finite clause with the same narrator and daily struggle.",
+      "baseline": "Và mỗi ngày đều là một cuộc vật lộn",
+      "proposedFullTarget": "Và ngày nào chúng tôi cũng phải vật lộn"
+    },
+    {
+      "id": "english.lang:1469",
+      "key": "Generated/CinematicsConfig/Baskets/FaithMixed/Entries/Basket 5 - faith mixed/Content/CinematicBasketPart083/TextSequence/TextLines/CinematicConditionedTextSequenceLine007/TextLine/DisplayText",
+      "reason": "Use the approved Người mất chi identity for amputees. The current phrase adds an explicit act of cutting where the capsule names a patient group.",
+      "baseline": "Chi giả cho người bị cắt cụt chi",
+      "proposedFullTarget": "Chi giả cho người mất chi"
+    },
+    {
+      "id": "english.lang:1563",
+      "key": "Generated/CinematicsConfig/Baskets/Neutral/Entries/Basket 5 - neutral/Content/CinematicBasketPart231/TextSequence/TextLines/CinematicConditionedTextSequenceLine563/TextLine/DisplayText",
+      "reason": "Use the approved Người mất chi identity for amputees. The current phrase adds an explicit act of cutting where the capsule names a patient group.",
+      "baseline": "Chi giả cho người bị cắt cụt chi",
+      "proposedFullTarget": "Chi giả cho người mất chi"
+    },
+    {
+      "id": "english.lang:1633",
+      "key": "Generated/CinematicsConfig/Baskets/NeutralSmallCommunity/Entries/Basket 5 - neutral small community/Content/CinematicBasketPart864/TextSequence/TextLines/CinematicConditionedTextSequenceLine898/TextLine/DisplayText",
+      "reason": "Use the approved Người mất chi identity for amputees. The current phrase adds an explicit act of cutting where the capsule names a patient group.",
+      "baseline": "Chi giả cho người bị cắt cụt chi",
+      "proposedFullTarget": "Chi giả cho người mất chi"
+    },
+    {
+      "id": "english.lang:1670",
+      "key": "Generated/CinematicsConfig/Baskets/Neutral_PM/Entries/Basket 5 - neutral/Content/CinematicBasketPart237/TextSequence/TextLines/CinematicConditionedTextSequenceLine583/TextLine/DisplayText",
+      "reason": "Use the approved Người mất chi identity for amputees. The current phrase adds an explicit act of cutting where the capsule names a patient group.",
+      "baseline": "Chi giả cho người bị cắt cụt chi",
+      "proposedFullTarget": "Chi giả cho người mất chi"
+    },
+    {
+      "id": "english.lang:1508",
+      "key": "Generated/CinematicsConfig/Baskets/FaithMixed/Entries/Basket 6B - faith mixed/Content/CinematicBasketPart455/TextSequence/TextLines/CinematicConditionedTextSequenceLine229/TextLine/DisplayText",
+      "reason": "The question weighs the city against what it cost. The existing wording stops after có đáng, making it unclear whether it asks about the city or the preceding price.",
+      "baseline": "Thành phố này có đáng không?",
+      "proposedFullTarget": "Có đáng đánh đổi để có thành phố này không?"
+    },
+    {
+      "id": "english.lang:1509",
+      "key": "Generated/CinematicsConfig/Baskets/FaithMixed/Entries/Basket 7 - faith mixed/Content/CinematicBasketPart168/TextSequence/TextLines/CinematicConditionedTextSequenceLine439/TextLine/DisplayText",
+      "reason": "The question weighs the city against what it cost. The existing wording stops after có đáng, making it unclear whether it asks about the city or the preceding price.",
+      "baseline": "Thành phố này có đáng không?",
+      "proposedFullTarget": "Có đáng đánh đổi để có thành phố này không?"
+    },
+    {
+      "id": "english.lang:1693",
+      "key": "Generated/CinematicsConfig/Baskets/Neutral_PM/Entries/Basket 6B - neutral/Content/CinematicBasketPart426/TextSequence/TextLines/CinematicConditionedTextSequenceLine368/TextLine/DisplayText",
+      "reason": "The question weighs the city against what it cost. The existing wording stops after có đáng, making it unclear whether it asks about the city or the preceding price.",
+      "baseline": "Thành phố này có đáng không?",
+      "proposedFullTarget": "Có đáng đánh đổi để có thành phố này không?"
+    }
+  ]
+}
