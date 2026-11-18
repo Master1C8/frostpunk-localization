@@ -1,0 +1,249 @@
+{
+  "schemaVersion": 1,
+  "locale": "vi",
+  "caseId": "FP-COND",
+  "reviewer": "coordinator author; not independent",
+  "model": {
+    "provider": "openai",
+    "name": "gpt-6.1-terra",
+    "reasoning": "high"
+  },
+  "registrySha256": "81b1dd09a742ccd249a160cdae8a3a2b0ca982df855add0b5a0d47f5ec6b582b",
+  "sourceInventorySha256": "ab78e54cb50b095c8ef45cfe2e3cb4200dba2c00dc53bb8778b1e9aac9103230",
+  "glossaryLayerSha256": "3e22e641766952bbb43fe45ac2070e1c52ad17b29cd312c2c4c06268f7fc23fc",
+  "scope": "Last 19 of 99 registry records, with related source parents or bounded tutorial neighbors and source/target values.",
+  "decision": "Preserve scenario-dependent camp and outpost actions, staffing and resource differences, 15 percent and heat improvements, death versus execution and the original nested/unclosed 22371 conditional.",
+  "mechanical": "All 19 source and target conditional signatures match. Boolean counts are arithmetic upper bounds, not tested predicate reachability.",
+  "pending": "Actual conditional rendering and reachability, target neighbor completion, special-scene dependency closure, full semantic audit and independent review remain unverified.",
+  "rows": [
+    {
+      "id": "english.lang:18794",
+      "key": "Generated/WorldMapConfig/Expedition task button texts/Build outpost",
+      "source": "|#if TLA|The foragers will set up camp here|#else|The outpost team will build and man an outpost here|#endif|",
+      "target": "|#if TLA|Người tìm lương thực sẽ lập trại tại đây|#else|Đội tiền đồn sẽ xây dựng và túc trực tại một tiền đồn ở đây|#endif|",
+      "batch": "localization/locales/vi/batches/035-conditional-diplomacy-ui.json",
+      "batchSha256": "a7afe60a5ce778d115b41093c98527d7c1aa0fca3e5080651a348d2b2b1f11c0",
+      "sourceConditions": [
+        "TLA"
+      ],
+      "booleanCombinationUpperBound": 2
+    },
+    {
+      "id": "english.lang:19183",
+      "key": "Messages/Tutorial/6Roads",
+      "source": "All structures in the city must be connected to the |#color=FFD000||#if nogenerator|central ring|#else|Generator|#endif||#defaultcolor| with streets, otherwise they won’t function. To build a street, open the Construction panel and click the Build Street icon.",
+      "target": "Mọi công trình trong thành phố phải được nối với |#color=FFD000||#if nogenerator|vòng trung tâm|#else|Lò phát nhiệt|#endif||#defaultcolor| bằng đường phố, nếu không chúng sẽ không hoạt động. Để xây đường phố, mở bảng Xây dựng và nhấp vào biểu tượng Xây đường phố.",
+      "batch": "localization/locales/vi/batches/035-conditional-diplomacy-ui.json",
+      "batchSha256": "a7afe60a5ce778d115b41093c98527d7c1aa0fca3e5080651a348d2b2b1f11c0",
+      "sourceConditions": [
+        "nogenerator"
+      ],
+      "booleanCombinationUpperBound": 2
+    },
+    {
+      "id": "english.lang:21786",
+      "key": "Technologies/GatheringUpgrade/Description",
+      "source": "Employing better tools and methods, people gathering resources |#if Winterhome|from ruins and Coal Piles|#else|from Coal Piles, Wood Crates, and Steel Wreckage|#endif| will work 15% faster, whether using Gathering Posts or not.",
+      "target": "Nhờ công cụ và phương pháp tốt hơn, những người thu gom tài nguyên |#if Winterhome|từ đống đổ nát và đống Than|#else|từ đống Than, thùng Gỗ và phế liệu Thép|#endif| sẽ làm việc nhanh hơn 15%, dù có dùng Trạm thu gom hay không.",
+      "batch": "localization/locales/vi/batches/034-conditional-technologies.json",
+      "batchSha256": "60664c903e0eaaf786e9478718f267c8c3532807ae689841dd5d8b091037c560",
+      "sourceConditions": [
+        "Winterhome"
+      ],
+      "booleanCombinationUpperBound": 2
+    },
+    {
+      "id": "english.lang:21788",
+      "key": "Technologies/GatheringUpgrade/ShortDescription",
+      "source": "Resources from |#if Winterhome|Ruins and Coal Piles|#else|Coal Piles, Wood Crates, and Steel Wreckage|#endif| are now gathered 15% faster.",
+      "target": "Tài nguyên từ |#if Winterhome|đống đổ nát và đống Than|#else|đống Than, thùng Gỗ và phế liệu Thép|#endif| giờ được thu gom nhanh hơn 15%.",
+      "batch": "localization/locales/vi/batches/034-conditional-technologies.json",
+      "batchSha256": "60664c903e0eaaf786e9478718f267c8c3532807ae689841dd5d8b091037c560",
+      "sourceConditions": [
+        "Winterhome"
+      ],
+      "booleanCombinationUpperBound": 2
+    },
+    {
+      "id": "english.lang:21789",
+      "key": "Technologies/GatheringUpgrade2/Description",
+      "source": "Thanks to advanced workplace organisation, resources from |#if Winterhome|Ruins and Coal Piles|#else|Coal Piles, Wood Crates, and Steel Wreckage|#endif| will be gathered 15% faster.",
+      "target": "Nhờ cách tổ chức công việc tiên tiến, tài nguyên từ |#if Winterhome|đống đổ nát và đống Than|#else|đống Than, thùng Gỗ và phế liệu Thép|#endif| sẽ được thu gom nhanh hơn 15%.",
+      "batch": "localization/locales/vi/batches/034-conditional-technologies.json",
+      "batchSha256": "60664c903e0eaaf786e9478718f267c8c3532807ae689841dd5d8b091037c560",
+      "sourceConditions": [
+        "Winterhome"
+      ],
+      "booleanCombinationUpperBound": 2
+    },
+    {
+      "id": "english.lang:21791",
+      "key": "Technologies/GatheringUpgrade2/ShortDescription",
+      "source": "Resources from |#if Winterhome|Ruins and Coal Piles|#else|Coal Piles, Wood Crates, and Steel Wreckage|#endif| are now gathered 15% faster.",
+      "target": "Tài nguyên từ |#if Winterhome|đống đổ nát và đống Than|#else|đống Than, thùng Gỗ và phế liệu Thép|#endif| giờ được thu gom nhanh hơn 15%.",
+      "batch": "localization/locales/vi/batches/034-conditional-technologies.json",
+      "batchSha256": "60664c903e0eaaf786e9478718f267c8c3532807ae689841dd5d8b091037c560",
+      "sourceConditions": [
+        "Winterhome"
+      ],
+      "booleanCombinationUpperBound": 2
+    },
+    {
+      "id": "english.lang:21830",
+      "key": "Technologies/HealthcareUpgrade/Description",
+      "source": "|#if ScenarioReconquest|Medical Posts, Infirmaries|#else|Medical Posts, Infirmaries, Houses of Healing|#endif| and Care Houses will be warmer (+1 heat level).",
+      "target": "|#if ScenarioReconquest|Trạm y tế, Bệnh viện|#else|Trạm y tế, Bệnh viện, Nhà chữa bệnh|#endif| và Nhà chăm sóc sẽ ấm hơn (+1 cấp nhiệt).",
+      "batch": "localization/locales/vi/batches/034-conditional-technologies.json",
+      "batchSha256": "60664c903e0eaaf786e9478718f267c8c3532807ae689841dd5d8b091037c560",
+      "sourceConditions": [
+        "ScenarioReconquest"
+      ],
+      "booleanCombinationUpperBound": 2
+    },
+    {
+      "id": "english.lang:21833",
+      "key": "Technologies/HealthcareUpgrade2/Description",
+      "source": "|#if ScenarioReconquest|Medical Posts, Infirmaries|#else|Medical Posts, Infirmaries, Houses of Healing|#endif| and Care Houses will be even warmer (+1 heat level).",
+      "target": "|#if ScenarioReconquest|Trạm y tế, Bệnh viện|#else|Trạm y tế, Bệnh viện, Nhà chữa bệnh|#endif| và Nhà chăm sóc sẽ ấm hơn nữa (+1 cấp nhiệt).",
+      "batch": "localization/locales/vi/batches/034-conditional-technologies.json",
+      "batchSha256": "60664c903e0eaaf786e9478718f267c8c3532807ae689841dd5d8b091037c560",
+      "sourceConditions": [
+        "ScenarioReconquest"
+      ],
+      "booleanCombinationUpperBound": 2
+    },
+    {
+      "id": "english.lang:22371",
+      "key": "UI/OtherPanels/Economy/SteamhubsCountTag",
+      "source": "|#if TLA||#if DLC3|Braziers|#else|Steam Hubs|#endif| (|#color=FFCD00|{Count}|#defaultcolor|)",
+      "target": "|#if TLA||#if DLC3|Lò sưởi than|#else|Trạm hơi nước|#endif| (|#color=FFCD00|{Count}|#defaultcolor|)",
+      "batch": "localization/locales/vi/batches/035-conditional-diplomacy-ui.json",
+      "batchSha256": "a7afe60a5ce778d115b41093c98527d7c1aa0fca3e5080651a348d2b2b1f11c0",
+      "sourceConditions": [
+        "DLC3",
+        "TLA"
+      ],
+      "booleanCombinationUpperBound": 4
+    },
+    {
+      "id": "english.lang:22410",
+      "key": "UI/OtherPanels/Messages/ScoutsReturnedWithTag",
+      "source": "|#if TLA|Foragers|#else|Scouts|#endif| have arrived with:",
+      "target": "|#if TLA|Người tìm lương thực|#else|Trinh sát|#endif| đã đến, mang theo:",
+      "batch": "localization/locales/vi/batches/035-conditional-diplomacy-ui.json",
+      "batchSha256": "a7afe60a5ce778d115b41093c98527d7c1aa0fca3e5080651a348d2b2b1f11c0",
+      "sourceConditions": [
+        "TLA"
+      ],
+      "booleanCombinationUpperBound": 2
+    },
+    {
+      "id": "english.lang:22681",
+      "key": "UI/SelectionPanel/Controls/Beacon/OutpostTeamBlocked",
+      "source": "You need a functioning |#if TLA|Foragers' Quarters|#else|Beacon|#endif| to communicate with |#if TLA|foragers|#else|outpost teams|#endif|.",
+      "target": "Cần có |#if TLA|Trạm tìm lương thực|#else|Đài tín hiệu|#endif| đang hoạt động để liên lạc với |#if TLA|Người tìm lương thực|#else|các Đội tiền đồn|#endif|.",
+      "batch": "localization/locales/vi/batches/035-conditional-diplomacy-ui.json",
+      "batchSha256": "a7afe60a5ce778d115b41093c98527d7c1aa0fca3e5080651a348d2b2b1f11c0",
+      "sourceConditions": [
+        "TLA"
+      ],
+      "booleanCombinationUpperBound": 2
+    },
+    {
+      "id": "english.lang:22806",
+      "key": "UI/SelectionPanel/Controls/ExecutionPlace/ExecutedDate",
+      "source": "|#if TLA|Executed {Date} days since arrival.|#else|Survived {Date} days before being executed.|#endif|",
+      "target": "|#if TLA|Bị hành quyết sau {Date} ngày kể từ khi đến.|#else|Sống sót {Date} ngày trước khi bị hành quyết.|#endif|",
+      "batch": "localization/locales/vi/batches/035-conditional-diplomacy-ui.json",
+      "batchSha256": "a7afe60a5ce778d115b41093c98527d7c1aa0fca3e5080651a348d2b2b1f11c0",
+      "sourceConditions": [
+        "TLA"
+      ],
+      "booleanCombinationUpperBound": 2
+    },
+    {
+      "id": "english.lang:22807",
+      "key": "UI/SelectionPanel/Controls/ExecutionPlace/ExecutedTag",
+      "source": "Executed |#if TLA|troublemakers|#else|criminals|#endif|:",
+      "target": "|#if TLA|Người gây rối|#else|Tội phạm|#endif| đã bị hành quyết:",
+      "batch": "localization/locales/vi/batches/035-conditional-diplomacy-ui.json",
+      "batchSha256": "a7afe60a5ce778d115b41093c98527d7c1aa0fca3e5080651a348d2b2b1f11c0",
+      "sourceConditions": [
+        "TLA"
+      ],
+      "booleanCombinationUpperBound": 2
+    },
+    {
+      "id": "english.lang:23328",
+      "key": "UI/Tooltips/Expedition/GoToCity",
+      "source": "Go to the |#if TLA|construction site|#else|city|#endif|",
+      "target": "Đến |#if TLA|công trường|#else|thành phố|#endif|",
+      "batch": "localization/locales/vi/batches/035-conditional-diplomacy-ui.json",
+      "batchSha256": "a7afe60a5ce778d115b41093c98527d7c1aa0fca3e5080651a348d2b2b1f11c0",
+      "sourceConditions": [
+        "TLA"
+      ],
+      "booleanCombinationUpperBound": 2
+    },
+    {
+      "id": "english.lang:23421",
+      "key": "UI/WorldMapSelectionPanel/ExpeditionSite/BuildOutpostButton",
+      "source": "|#if TLA|Set up camp|#else|Build an Outpost|#endif|",
+      "target": "|#if TLA|Lập trại|#else|Xây tiền đồn|#endif|",
+      "batch": "localization/locales/vi/batches/035-conditional-diplomacy-ui.json",
+      "batchSha256": "a7afe60a5ce778d115b41093c98527d7c1aa0fca3e5080651a348d2b2b1f11c0",
+      "sourceConditions": [
+        "TLA"
+      ],
+      "booleanCombinationUpperBound": 2
+    },
+    {
+      "id": "english.lang:23436",
+      "key": "UI/WorldMapSelectionPanel/ExpeditionSite/LeaveSiteButton",
+      "source": "|#if TLA|Leave the camp|#else|Dismantle the outpost|#endif|",
+      "target": "|#if TLA|Rời trại|#else|Tháo dỡ tiền đồn|#endif|",
+      "batch": "localization/locales/vi/batches/035-conditional-diplomacy-ui.json",
+      "batchSha256": "a7afe60a5ce778d115b41093c98527d7c1aa0fca3e5080651a348d2b2b1f11c0",
+      "sourceConditions": [
+        "TLA"
+      ],
+      "booleanCombinationUpperBound": 2
+    },
+    {
+      "id": "english.lang:23440",
+      "key": "UI/WorldMapSelectionPanel/ExpeditionSite/NeedToBeExplored",
+      "source": "Send |#if TLA|foragers|#else|scouts|#endif| here to learn more about this place.",
+      "target": "Cử |#if TLA|Người tìm lương thực|#else|Trinh sát|#endif| đến đây để tìm hiểu thêm về địa điểm này.",
+      "batch": "localization/locales/vi/batches/035-conditional-diplomacy-ui.json",
+      "batchSha256": "a7afe60a5ce778d115b41093c98527d7c1aa0fca3e5080651a348d2b2b1f11c0",
+      "sourceConditions": [
+        "TLA"
+      ],
+      "booleanCombinationUpperBound": 2
+    },
+    {
+      "id": "english.lang:23443",
+      "key": "UI/WorldMapSelectionPanel/ExpeditionSite/OutpostEstimationBenefitsText",
+      "source": "The |#if TLA|camp|#else|outpost|#endif| will deliver {Cargo} every {Interval}|#if TLA| – in total: {Resources} over the next {Time}|#else||#endif|.",
+      "target": "|#if TLA|Trại|#else|Tiền đồn|#endif| sẽ chuyển {Cargo} cứ {Interval} một lần|#if TLA| – tổng cộng: {Resources} trong {Time} tới|#else||#endif|.",
+      "batch": "localization/locales/vi/batches/016-expedition-sites.json",
+      "batchSha256": "9e778e9c4a726b38f2af2a62515c7f315e241fdb85f76b733a9d68b16ec33288",
+      "sourceConditions": [
+        "TLA"
+      ],
+      "booleanCombinationUpperBound": 2
+    },
+    {
+      "id": "english.lang:23462",
+      "key": "UI/WorldMapSelectionPanel/ExpeditionSite/WorkingTimeLeftText",
+      "source": "The |#if TLA|camp|#else|outpost|#endif| will be working for {Time}, delivering {Cargo} every {Interval}.",
+      "target": "|#if TLA|Trại|#else|Tiền đồn|#endif| sẽ hoạt động trong {Time}, chuyển {Cargo} cứ {Interval} một lần.",
+      "batch": "localization/locales/vi/batches/016-expedition-sites.json",
+      "batchSha256": "9e778e9c4a726b38f2af2a62515c7f315e241fdb85f76b733a9d68b16ec33288",
+      "sourceConditions": [
+        "TLA"
+      ],
+      "booleanCombinationUpperBound": 2
+    }
+  ]
+}
