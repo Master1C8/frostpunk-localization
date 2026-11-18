@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "status": "Coordinator semantic reading completed for this packet. Findings pending the correction cycle.",
+  "baseline": {
+    "path": "localization/locales/vi/audit/baseline-20261118.json",
+    "sha256": "8e3e3e2b1772dd7f2b34ece791a678fd34e841d2548149217ce598808dfd14a5"
+  },
+  "langSha256": "39169f63df4aac8ede74a8abe0612dcf34eb09d0093ad39102ede05565e334ac",
+  "reviewer": {
+    "role": "coordinator",
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "coverage": {
+    "langIds": {
+      "first": "english.lang:22276",
+      "last": "english.lang:22673",
+      "count": 398
+    },
+    "nativeIds": []
+  },
+  "pairedLangValuesSha256": "2ef3c002705c2cb6b0a268514473f896da7b64741aceb9f9f17fdd09ef425489",
+  "contextReviewed": [
+    "Read all OtherPanels groups through WorldMapAccess, plus the complete OverlayButtonsPanel, PersistentNotifications, Quest and QuestSchedule families. Check the state and comparison expressed by each related pair, the death report heads with their dependent item fragments, and the schedule labels with variable times.",
+    "Preserve all colour boundaries, SFX and key names, typed resource identities, stock and count placeholders, known source condition structure and deferred renderer checks. Review both explicit language variants of the arrival message and both seasonal Photo Mode greetings against the canonical source values."
+  ],
+  "crossReferences": [
+    "22278/22282/22286 construction and resource templates",
+    "22365–22371 coloured and branch-scoped resource groups; retain the source control structure of 22371",
+    "22414–22443 population loss notifications",
+    "22453/22655 generator outage and 22474/22659 heating outage",
+    "22486/22487 seasonal greetings",
+    "22513–22547 compact population counts and separators",
+    "22549–22557 report lead-in and causes",
+    "22613 workforce uses Nhân lực with both source placeholders and spacing",
+    "22669–22673 timing and colour scopes"
+  ],
+  "findings": [
+    {
+      "id": "english.lang:22282",
+      "key": "UI/OtherPanels/ConstructionHUD/GatheringDescription",
+      "reason": "Place the amount immediately before the material, suitable for any injected resource display name.",
+      "baseline": "Thu gom: 1 công nhân thu gom {ResourceName} với lượng {ResourceAmountInBatch} mỗi {GatheringDuration}",
+      "proposedFullTarget": "Thu gom: 1 công nhân thu gom {ResourceAmountInBatch} {ResourceName} mỗi {GatheringDuration}"
+    },
+    {
+      "id": "english.lang:22353",
+      "key": "UI/OtherPanels/Economy/LegendResourceEarnings",
+      "reason": "Use a nominal resource gain label alongside consumption and storage labels.",
+      "baseline": "Thu được {Resource}",
+      "proposedFullTarget": "Lượng {Resource} thu được"
+    },
+    {
+      "id": "english.lang:22434",
+      "key": "UI/OtherPanels/Notifications/DeadAgentsLackOfMaintenance",
+      "reason": "Vietnamese needs an explicit count noun here. The parent is the automaton breakdown notification.",
+      "baseline": "{LossCount} bị hỏng do thiếu bảo dưỡng: {ListOfTheLost}.",
+      "proposedFullTarget": "{LossCount} người máy bị hỏng do thiếu bảo dưỡng: {ListOfTheLost}."
+    },
+    {
+      "id": "english.lang:22468",
+      "key": "UI/OtherPanels/Notifications/ResourceRunningOut",
+      "reason": "Use the natural near-depletion construction, distinct from the empty-stock alert.",
+      "baseline": "Chúng ta đang cạn {ResourceName}!",
+      "proposedFullTarget": "Chúng ta sắp hết {ResourceName}!"
+    },
+    {
+      "id": "english.lang:22487",
+      "key": "UI/OtherPanels/PhotoMode/Chinskie_pozdrowienie_2020_rat",
+      "reason": "Retain the playful claim that the holiday cannot stop the player’s own large-scale effort to save production.",
+      "baseline": "Ngay cả Tết Nguyên đán cũng không thể ngăn bạn tự cứu nền sản xuất trên quy mô lớn.\n11 bit studios chúc mọi người năm Canh Tý vui vẻ!",
+      "proposedFullTarget": "Tết Nguyên đán cũng chẳng cản nổi bạn dốc sức cứu lấy sản xuất.\n11 bit studios chúc mọi người năm Canh Tý vui vẻ!"
+    },
+    {
+      "id": "english.lang:22562",
+      "key": "UI/OtherPanels/Report/Materials",
+      "reason": "Express upkeep as maintaining operations without naming an unstated building.",
+      "baseline": "Trong số {Gathered} vật liệu khai thác, {Upkeep} đã được dùng để duy trì.",
+      "proposedFullTarget": "Trong số {Gathered} vật liệu khai thác, {Upkeep} đã được dùng để duy trì hoạt động."
+    },
+    {
+      "id": "english.lang:22604",
+      "key": "UI/OtherPanels/Sociotech/EmergancyLawsDiscription",
+      "reason": "Question subjects are brought up by inhabitants, and the Vietnamese needs the complement relationship.",
+      "baseline": "Những vấn đề người dân sẽ hỏi bạn mỗi sáng.",
+      "proposedFullTarget": "Những vấn đề mà người dân sẽ hỏi bạn mỗi sáng."
+    },
+    {
+      "id": "english.lang:22632",
+      "key": "UI/OtherPanels/TechnologyHUD/TotalProgress",
+      "reason": "Label the progress value, rather than making it look like the current technology’s name.",
+      "baseline": "Nghiên cứu hiện tại: {Progress}",
+      "proposedFullTarget": "Tiến độ nghiên cứu: {Progress}"
+    }
+  ]
+}
