@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "status": "Coordinator semantic reading completed for this packet. Findings pending the correction cycle.",
+  "baseline": {
+    "path": "localization/locales/vi/audit/baseline-20261118.json",
+    "sha256": "8e3e3e2b1772dd7f2b34ece791a678fd34e841d2548149217ce598808dfd14a5"
+  },
+  "langSha256": "39169f63df4aac8ede74a8abe0612dcf34eb09d0093ad39102ede05565e334ac",
+  "reviewer": {
+    "role": "coordinator",
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "coverage": {
+    "langIds": {
+      "first": "english.lang:498",
+      "last": "english.lang:721",
+      "count": 224
+    },
+    "nativeIds": []
+  },
+  "pairedLangValuesSha256": "6a3445ed2408f8bf3f67a569f876d6df7f892945ab0a3206632c0b4d22739359",
+  "contextReviewed": [
+    "Read all event cohorts with counts and health states, the expedition forms with their actual placeholder participants, ending verdicts and general interface strings.",
+    "Read both date formats and all 24 month labels. The unchanged keycap labels retain familiar physical identities, including the legacy Numpad key."
+  ],
+  "unverifiedRuntime": [
+    "Whether the deprecated FoodLeft fragment has a runtime consumer and what delimiters it uses.",
+    "Date rendering and short label widths."
+  ],
+  "priorPacketMetadataCorrection": {
+    "path": "localization/locales/vi/audit/semantic-003-credits-weather-and-errors.json",
+    "statement": "The prose says 142 distinct headings. There are 139 distinct source headings, including the three intentional unchanged instrument names. The prior count field of 139 and all 201 span occurrences are correct."
+  },
+  "findings": [
+    {
+      "id": "english.lang:502",
+      "key": "Events/Survivors/Days10-16/Day10",
+      "reason": "The source states harsh conditions took a toll. Unlike the next event, it does not specify exhaustion.",
+      "baseline": "[NOT USED] Thưa ngài, một nhóm gồm 14 công nhân, 7 kỹ sư và 7 trẻ em vừa đến thành phố. Trông họ tệ hơn hẳn nhóm trước. Điều kiện khắc nghiệt ngoài vùng hoang địa đã khiến họ kiệt quệ.",
+      "proposedFullTarget": "[NOT USED] Thưa ngài, một nhóm gồm 14 công nhân, 7 kỹ sư và 7 trẻ em vừa đến thành phố. Trông họ tệ hơn hẳn nhóm trước. Họ đã phải chịu nhiều khổ sở vì điều kiện khắc nghiệt ngoài vùng hoang địa."
+    },
+    {
+      "id": "english.lang:580",
+      "key": "Expeditions/FrostlandSites/SurvivorPanelHeader/MixedPopulation",
+      "reason": "The MixedPopulation case identifies mixed kinds of survivors. The draft implies several groups.",
+      "baseline": "Nhiều nhóm người sống sót",
+      "proposedFullTarget": "Người sống sót thuộc nhiều thành phần"
+    },
+    {
+      "id": "english.lang:582",
+      "key": "Expeditions/GenericSiteDepletedDescription",
+      "reason": "The location is a waypoint, with no requirement that scouts stop there to rest.",
+      "baseline": "Một điểm dừng chân mà Trinh sát của chúng ta đã khảo sát.",
+      "proposedFullTarget": "Một điểm mốc mà Trinh sát của chúng ta đã khảo sát."
+    },
+    {
+      "id": "english.lang:583",
+      "key": "Expeditions/GenericSiteDescription",
+      "reason": "The site is a waypoint from which further exploration is possible. The draft makes it sound like a rest stop.",
+      "baseline": "Một địa điểm nổi bật ở Miền băng giá. Ta có thể dùng nơi này làm điểm dừng chân để thám hiểm xa hơn.",
+      "proposedFullTarget": "Một địa điểm nổi bật ở Miền băng giá. Ta có thể dùng nơi này làm điểm mốc để thám hiểm xa hơn."
+    },
+    {
+      "id": "english.lang:596",
+      "key": "Expeditions/Location/Stationed",
+      "reason": "The draft reads as an idle person. The tooltip describes an expedition stationed at a location.",
+      "baseline": "Nhàn rỗi ({CurrentLocation})",
+      "proposedFullTarget": "Đang dừng ({CurrentLocation})"
+    },
+    {
+      "id": "english.lang:601",
+      "key": "Expeditions/OutpostDeliveriesStopped",
+      "reason": "The OutpostDeliveriesStopped state refers to suspension of deliveries. The draft reads as a single shipment stopped.",
+      "baseline": "Chuyến hàng đã dừng – kho đã đầy",
+      "proposedFullTarget": "Đã ngừng chuyển hàng – kho đã đầy"
+    },
+    {
+      "id": "english.lang:616",
+      "key": "Expeditions/SurvivorPanelHeader/MixedPopulation",
+      "reason": "Match the mixed-population panel header used in occurrence 580.",
+      "baseline": "Nhiều nhóm người sống sót",
+      "proposedFullTarget": "Người sống sót thuộc nhiều thành phần"
+    },
+    {
+      "id": "english.lang:626",
+      "key": "GameEndings/Victory_OTE",
+      "reason": "Prevailed is a successful outcome beyond holding out. Keep the distinction from the separate survived ending.",
+      "baseline": "Chúng ta đã trụ vững",
+      "proposedFullTarget": "Chúng ta đã giành thắng lợi"
+    }
+  ]
+}
