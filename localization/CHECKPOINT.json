@@ -23953,13 +23953,13 @@
     "runtimeAcceptance": "Historical v5 visible title observation retained; full gameplay/visual acceptance unverified"
   },
   "vi": {
-    "status": "special-scene translation in progress; ordinary translation gate not yet passed",
+    "status": "ordinary translation underway; author pretranslation decision bound; release acceptance pending",
     "date": "2026-11-18",
     "model": {
       "provider": "openai",
-      "name": "gpt-6.1-terra",
-      "reasoning": "high",
-      "evidence": "current session metadata and turn context"
+      "name": "gpt-6.2-sol",
+      "reasoning": "medium",
+      "verification": "This chat session metadata; owner explicitly authorized Sol and medium for this task."
     },
     "scope": "GOG macOS x86_64 content 1.6.1; local text/font ZIP, independent Tiếng Việt (VN); no video, texture translation, publication or deployment",
     "probe": {
@@ -24043,14 +24043,14 @@
       }
     },
     "coverage": {
-      "langTranslatedAndEdited": 1930,
+      "langTranslatedAndEdited": 2054,
       "nativeTranslatedAndEdited": 0,
       "sourceInventoryExpected": "23475 ordered LANG and four confirmed native display units; input fingerprints, ordered ID/key/value parity, LANG byte reconstruction and native original values verified",
-      "langIntentionalUnchanged": 353,
-      "langDispositions": 2283
+      "langIntentionalUnchanged": 355,
+      "langDispositions": 2409
     },
     "remainingStages": "source binding, glossary readiness, special decisions, translate-edit, editorial, resources, package, runtime and delivery pending; screenshot upload/review not requested",
-    "nextAction": "Reconcile eleven special-scene decisions and dependencies before ordinary translation; playback, font and independent review remain pending.",
+    "nextAction": "Continue complete ordinary English source groups in larger batches. Keep special-scene decisions pinned and recheck affected wording on change.",
     "sourceBinding": {
       "receipt": "localization/locales/vi/probe/source-binding-20261118.json",
       "sha256": "f4f8d26753db4ba5c131312ec36533a6ccf4716b3c9082c543bda25a55c40d4f",
@@ -24061,12 +24061,12 @@
     "translation": {
       "configuration": "localization/locales/vi/translation.json",
       "glossaryOrderedLayerSha256": "3e22e641766952bbb43fe45ac2070e1c52ad17b29cd312c2c4c06268f7fc23fc",
-      "latestVerification": "localization/locales/vi/probe/draft-115-verification.json",
-      "latestVerificationSha256": "b251b918d8ceeb95f30e081c508dcc1a89a9369bd5be5613a225c6b329ec9441",
-      "compiledLangSha256": "1bda0e0844f3a3fad6faecf764d47f4172a21902d366b5d2aeb181b1cdb2b6b5",
-      "artifact": "dist/vi-draft-115-20261118/draft-1bda0e0844f3a3fa.lang",
-      "authoredDispositions": 2283,
-      "changedRecords": 1930,
+      "latestVerification": "localization/locales/vi/probe/draft-116-verification.json",
+      "latestVerificationSha256": "a1063fceb8cc2479eaec734b2e6096c9c33182e857b62393bdb17f73ec4988a0",
+      "compiledLangSha256": "faa6ded597e42e2b20aa59c585140cf702973ab2dbdeb7172024fc289561f44b",
+      "artifact": "dist/vi-draft-116-20261118/draft-faa6ded597e42e2b.lang",
+      "authoredDispositions": 2409,
+      "changedRecords": 2054,
       "intentionalUnchanged": [
         "english.lang:3569",
         "english.lang:18778",
@@ -24420,7 +24420,9 @@
         "english.lang:8099",
         "english.lang:8105",
         "english.lang:8111",
-        "english.lang:8117"
+        "english.lang:8117",
+        "english.lang:19453",
+        "english.lang:19454"
       ],
       "completeSpecialSceneDrafts": 11,
       "specialSceneCount": 11,
@@ -24879,6 +24881,24 @@
         },
         "status": "source-bound author review and bounded positive/negative static checks passed",
         "boundary": "Actual renderer, formatter, date lookup, achievement, prototype substitution, semantic audit and independent review remain unverified."
+      },
+      "ordinaryEntry": {
+        "decisions": {
+          "path": "localization/locales/vi/special-cases/decisions.json",
+          "sha256": "9de1379ceb021c42956680c092915a20741bd1ea0852976ee89368243785e897"
+        },
+        "cases": 11,
+        "firstBatch": "localization/locales/vi/batches/096-interface-and-temple.json",
+        "batchDispositions": 126,
+        "templeStaticComposition": [
+          "Chỉ một số ít người có thể đến Đền thờ.",
+          "Không có người có thể đến Đền thờ.",
+          "Hơn một nửa số người có thể đến Đền thờ.",
+          "Không nhiều người có thể đến Đền thờ.",
+          "Tất cả mọi người có thể đến Đền thờ.",
+          "Gần như tất cả mọi người có thể đến Đền thờ."
+        ],
+        "boundary": "Static composition and LANG read-back passed. Actual game rendering, final corpus, semantic audit, and independent review pending."
       }
     }
   }
