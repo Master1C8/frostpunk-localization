@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "status": "Coordinator semantic reading completed for this packet. Findings pending the correction cycle.",
+  "baseline": {
+    "path": "localization/locales/vi/audit/baseline-20261118.json",
+    "sha256": "8e3e3e2b1772dd7f2b34ece791a678fd34e841d2548149217ce598808dfd14a5"
+  },
+  "langSha256": "39169f63df4aac8ede74a8abe0612dcf34eb09d0093ad39102ede05565e334ac",
+  "reviewer": {
+    "role": "coordinator",
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "coverage": {
+    "langIds": {
+      "first": "english.lang:20246",
+      "last": "english.lang:20288",
+      "count": 43
+    },
+    "nativeIds": []
+  },
+  "pairedLangValuesSha256": "4e1e476b57231fad1b9c0621b9c2e5c27df2b16c4418a51f4a89a5e21810b678",
+  "contextReviewed": [
+    "Read complete Act2 and Act3 subgroups, including accident reactions, weather alarm, the repeated boarding cohorts and all exact x placeholders.",
+    "Distinguished attributed blame, continuing cold, fast-changing ship access and the role labels stated by the speakers."
+  ],
+  "crossReferences": [
+    "The project decision protects source-equal literal ASCII x placeholders."
+  ],
+  "findings": [
+    {
+      "id": "english.lang:20252",
+      "key": "Oneliners/ScenarioBuilders/Act2/[sB]E: [Crisis] 4b - General Strike (Rescue)/Workers/1",
+      "reason": "Express the stated value of workers' lives without adding an explicit comparison.",
+      "baseline": "Không thể để chuyện đó lặp lại! Mạng công nhân cũng đáng quý!",
+      "proposedFullTarget": "Không thể để chuyện đó lặp lại! Mạng sống của công nhân phải được coi trọng!"
+    },
+    {
+      "id": "english.lang:20257",
+      "key": "Oneliners/ScenarioBuilders/Act2/[sB]E: [Crisis] 4c - Construction Site Strike/Workers/2",
+      "reason": "The utterance warns against ending up like the others without explicitly naming their fate.",
+      "baseline": "Chúng ta đâu muốn chết như những người tội nghiệp ấy!",
+      "proposedFullTarget": "Chúng ta đâu muốn có kết cục như những người tội nghiệp ấy!"
+    },
+    {
+      "id": "english.lang:20261",
+      "key": "Oneliners/ScenarioBuilders/Act3/Second snow/Workers/1",
+      "reason": "For good means for the foreseeable future or permanently, not simply arriving in earnest.",
+      "baseline": "Mùa đông đến thật rồi... Chúng ta tiêu rồi.",
+      "proposedFullTarget": "Mùa đông đến rồi và sẽ chẳng qua đi... Chúng ta tiêu rồi."
+    }
+  ]
+}
