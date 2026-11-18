@@ -1,0 +1,510 @@
+{
+  "schemaVersion": 1,
+  "caseId": "FP-DYNAMIC",
+  "locale": "vi",
+  "sourceInventorySha256": "ab78e54cb50b095c8ef45cfe2e3cb4200dba2c00dc53bb8778b1e9aac9103230",
+  "registrySha256": "81b1dd09a742ccd249a160cdae8a3a2b0ca982df855add0b5a0d47f5ec6b582b",
+  "targetGlossaryLayerSha256": "3e22e641766952bbb43fe45ac2070e1c52ad17b29cd312c2c4c06268f7fc23fc",
+  "model": {
+    "provider": "openai",
+    "name": "gpt-6.1-terra",
+    "reasoning": "high"
+  },
+  "reviewer": "coordinator; not independent",
+  "scope": "Three complete registered dynamic dependency groups; paired values, dates and prototype wording read.",
+  "positive": "26 date fields match reviewed Vietnamese month mapping and exact two formatter templates; all 40 city fields match glossary; all four prototype angle annotations retained.",
+  "negative": "The same check rejected missing October, changed expected city name and changed prototype annotation in separate synthetic mutations.",
+  "preparationNote": "First check failed before writing because English May occurs in both month families and the diagnostic used a shared mapping; this corrected check keys by stable occurrence ID.",
+  "boundary": "String equality is not engine date, achievement, annotation substitution, character shaping or runtime rendering; full dynamic semantic audit and independent review remain pending.",
+  "groups": {
+    "dateMonthDependencyGroup": [
+      {
+        "id": "english.lang:688",
+        "source": "{Day} {LongMonthName} {Year}",
+        "target": "{Day} {LongMonthName} {Year}",
+        "batch": "localization/locales/vi/batches/008-calendar.json",
+        "batchSha256": "d67d444d9da4d34d006b7844268cf81bb1ea0070dbf12a8a2b9a0e8957fb9ce0"
+      },
+      {
+        "id": "english.lang:689",
+        "source": "April",
+        "target": "tháng tư",
+        "batch": "localization/locales/vi/batches/008-calendar.json",
+        "batchSha256": "d67d444d9da4d34d006b7844268cf81bb1ea0070dbf12a8a2b9a0e8957fb9ce0"
+      },
+      {
+        "id": "english.lang:690",
+        "source": "August",
+        "target": "tháng tám",
+        "batch": "localization/locales/vi/batches/008-calendar.json",
+        "batchSha256": "d67d444d9da4d34d006b7844268cf81bb1ea0070dbf12a8a2b9a0e8957fb9ce0"
+      },
+      {
+        "id": "english.lang:691",
+        "source": "December",
+        "target": "tháng mười hai",
+        "batch": "localization/locales/vi/batches/008-calendar.json",
+        "batchSha256": "d67d444d9da4d34d006b7844268cf81bb1ea0070dbf12a8a2b9a0e8957fb9ce0"
+      },
+      {
+        "id": "english.lang:692",
+        "source": "February",
+        "target": "tháng hai",
+        "batch": "localization/locales/vi/batches/008-calendar.json",
+        "batchSha256": "d67d444d9da4d34d006b7844268cf81bb1ea0070dbf12a8a2b9a0e8957fb9ce0"
+      },
+      {
+        "id": "english.lang:693",
+        "source": "January",
+        "target": "tháng một",
+        "batch": "localization/locales/vi/batches/008-calendar.json",
+        "batchSha256": "d67d444d9da4d34d006b7844268cf81bb1ea0070dbf12a8a2b9a0e8957fb9ce0"
+      },
+      {
+        "id": "english.lang:694",
+        "source": "July",
+        "target": "tháng bảy",
+        "batch": "localization/locales/vi/batches/008-calendar.json",
+        "batchSha256": "d67d444d9da4d34d006b7844268cf81bb1ea0070dbf12a8a2b9a0e8957fb9ce0"
+      },
+      {
+        "id": "english.lang:695",
+        "source": "June",
+        "target": "tháng sáu",
+        "batch": "localization/locales/vi/batches/008-calendar.json",
+        "batchSha256": "d67d444d9da4d34d006b7844268cf81bb1ea0070dbf12a8a2b9a0e8957fb9ce0"
+      },
+      {
+        "id": "english.lang:696",
+        "source": "March",
+        "target": "tháng ba",
+        "batch": "localization/locales/vi/batches/008-calendar.json",
+        "batchSha256": "d67d444d9da4d34d006b7844268cf81bb1ea0070dbf12a8a2b9a0e8957fb9ce0"
+      },
+      {
+        "id": "english.lang:697",
+        "source": "May",
+        "target": "tháng năm",
+        "batch": "localization/locales/vi/batches/008-calendar.json",
+        "batchSha256": "d67d444d9da4d34d006b7844268cf81bb1ea0070dbf12a8a2b9a0e8957fb9ce0"
+      },
+      {
+        "id": "english.lang:698",
+        "source": "November",
+        "target": "tháng mười một",
+        "batch": "localization/locales/vi/batches/008-calendar.json",
+        "batchSha256": "d67d444d9da4d34d006b7844268cf81bb1ea0070dbf12a8a2b9a0e8957fb9ce0"
+      },
+      {
+        "id": "english.lang:699",
+        "source": "October",
+        "target": "tháng mười",
+        "batch": "localization/locales/vi/batches/008-calendar.json",
+        "batchSha256": "d67d444d9da4d34d006b7844268cf81bb1ea0070dbf12a8a2b9a0e8957fb9ce0"
+      },
+      {
+        "id": "english.lang:700",
+        "source": "September",
+        "target": "tháng chín",
+        "batch": "localization/locales/vi/batches/008-calendar.json",
+        "batchSha256": "d67d444d9da4d34d006b7844268cf81bb1ea0070dbf12a8a2b9a0e8957fb9ce0"
+      },
+      {
+        "id": "english.lang:705",
+        "source": "{Day} {ShortMonthName} {Year}",
+        "target": "{Day} {ShortMonthName} {Year}",
+        "batch": "localization/locales/vi/batches/008-calendar.json",
+        "batchSha256": "d67d444d9da4d34d006b7844268cf81bb1ea0070dbf12a8a2b9a0e8957fb9ce0"
+      },
+      {
+        "id": "english.lang:706",
+        "source": "Apr",
+        "target": "thg tư",
+        "batch": "localization/locales/vi/batches/008-calendar.json",
+        "batchSha256": "d67d444d9da4d34d006b7844268cf81bb1ea0070dbf12a8a2b9a0e8957fb9ce0"
+      },
+      {
+        "id": "english.lang:707",
+        "source": "Aug",
+        "target": "thg tám",
+        "batch": "localization/locales/vi/batches/008-calendar.json",
+        "batchSha256": "d67d444d9da4d34d006b7844268cf81bb1ea0070dbf12a8a2b9a0e8957fb9ce0"
+      },
+      {
+        "id": "english.lang:708",
+        "source": "Dec",
+        "target": "thg mười hai",
+        "batch": "localization/locales/vi/batches/008-calendar.json",
+        "batchSha256": "d67d444d9da4d34d006b7844268cf81bb1ea0070dbf12a8a2b9a0e8957fb9ce0"
+      },
+      {
+        "id": "english.lang:709",
+        "source": "Feb",
+        "target": "thg hai",
+        "batch": "localization/locales/vi/batches/008-calendar.json",
+        "batchSha256": "d67d444d9da4d34d006b7844268cf81bb1ea0070dbf12a8a2b9a0e8957fb9ce0"
+      },
+      {
+        "id": "english.lang:710",
+        "source": "Jan",
+        "target": "thg một",
+        "batch": "localization/locales/vi/batches/008-calendar.json",
+        "batchSha256": "d67d444d9da4d34d006b7844268cf81bb1ea0070dbf12a8a2b9a0e8957fb9ce0"
+      },
+      {
+        "id": "english.lang:711",
+        "source": "Jul",
+        "target": "thg bảy",
+        "batch": "localization/locales/vi/batches/008-calendar.json",
+        "batchSha256": "d67d444d9da4d34d006b7844268cf81bb1ea0070dbf12a8a2b9a0e8957fb9ce0"
+      },
+      {
+        "id": "english.lang:712",
+        "source": "Jun",
+        "target": "thg sáu",
+        "batch": "localization/locales/vi/batches/008-calendar.json",
+        "batchSha256": "d67d444d9da4d34d006b7844268cf81bb1ea0070dbf12a8a2b9a0e8957fb9ce0"
+      },
+      {
+        "id": "english.lang:713",
+        "source": "Mar",
+        "target": "thg ba",
+        "batch": "localization/locales/vi/batches/008-calendar.json",
+        "batchSha256": "d67d444d9da4d34d006b7844268cf81bb1ea0070dbf12a8a2b9a0e8957fb9ce0"
+      },
+      {
+        "id": "english.lang:714",
+        "source": "May",
+        "target": "thg năm",
+        "batch": "localization/locales/vi/batches/008-calendar.json",
+        "batchSha256": "d67d444d9da4d34d006b7844268cf81bb1ea0070dbf12a8a2b9a0e8957fb9ce0"
+      },
+      {
+        "id": "english.lang:715",
+        "source": "Nov",
+        "target": "thg mười một",
+        "batch": "localization/locales/vi/batches/008-calendar.json",
+        "batchSha256": "d67d444d9da4d34d006b7844268cf81bb1ea0070dbf12a8a2b9a0e8957fb9ce0"
+      },
+      {
+        "id": "english.lang:716",
+        "source": "Oct",
+        "target": "thg mười",
+        "batch": "localization/locales/vi/batches/008-calendar.json",
+        "batchSha256": "d67d444d9da4d34d006b7844268cf81bb1ea0070dbf12a8a2b9a0e8957fb9ce0"
+      },
+      {
+        "id": "english.lang:717",
+        "source": "Sep",
+        "target": "thg chín",
+        "batch": "localization/locales/vi/batches/008-calendar.json",
+        "batchSha256": "d67d444d9da4d34d006b7844268cf81bb1ea0070dbf12a8a2b9a0e8957fb9ce0"
+      }
+    ],
+    "cityRenameDependencyGroup": [
+      {
+        "id": "english.lang:1515",
+        "source": "New London",
+        "target": "New London",
+        "batch": "localization/locales/vi/batches/010-new-london.json",
+        "batchSha256": "ef158a5d385c81883a95aafc56af40a4d6e80b60565d5033a4ae8f54c278c88f"
+      },
+      {
+        "id": "english.lang:1582",
+        "source": "New London",
+        "target": "New London",
+        "batch": "localization/locales/vi/batches/010-new-london.json",
+        "batchSha256": "ef158a5d385c81883a95aafc56af40a4d6e80b60565d5033a4ae8f54c278c88f"
+      },
+      {
+        "id": "english.lang:1643",
+        "source": "New London",
+        "target": "New London",
+        "batch": "localization/locales/vi/batches/010-new-london.json",
+        "batchSha256": "ef158a5d385c81883a95aafc56af40a4d6e80b60565d5033a4ae8f54c278c88f"
+      },
+      {
+        "id": "english.lang:1698",
+        "source": "New London",
+        "target": "New London",
+        "batch": "localization/locales/vi/batches/010-new-london.json",
+        "batchSha256": "ef158a5d385c81883a95aafc56af40a4d6e80b60565d5033a4ae8f54c278c88f"
+      },
+      {
+        "id": "english.lang:1814",
+        "source": "New London",
+        "target": "New London",
+        "batch": "localization/locales/vi/batches/010-new-london.json",
+        "batchSha256": "ef158a5d385c81883a95aafc56af40a4d6e80b60565d5033a4ae8f54c278c88f"
+      },
+      {
+        "id": "english.lang:1997",
+        "source": "New London",
+        "target": "New London",
+        "batch": "localization/locales/vi/batches/010-new-london.json",
+        "batchSha256": "ef158a5d385c81883a95aafc56af40a4d6e80b60565d5033a4ae8f54c278c88f"
+      },
+      {
+        "id": "english.lang:8415",
+        "source": "New London",
+        "target": "New London",
+        "batch": "localization/locales/vi/batches/010-new-london.json",
+        "batchSha256": "ef158a5d385c81883a95aafc56af40a4d6e80b60565d5033a4ae8f54c278c88f"
+      },
+      {
+        "id": "english.lang:8418",
+        "source": "New London",
+        "target": "New London",
+        "batch": "localization/locales/vi/batches/010-new-london.json",
+        "batchSha256": "ef158a5d385c81883a95aafc56af40a4d6e80b60565d5033a4ae8f54c278c88f"
+      },
+      {
+        "id": "english.lang:8437",
+        "source": "New London",
+        "target": "New London",
+        "batch": "localization/locales/vi/batches/010-new-london.json",
+        "batchSha256": "ef158a5d385c81883a95aafc56af40a4d6e80b60565d5033a4ae8f54c278c88f"
+      },
+      {
+        "id": "english.lang:8440",
+        "source": "New London",
+        "target": "New London",
+        "batch": "localization/locales/vi/batches/010-new-london.json",
+        "batchSha256": "ef158a5d385c81883a95aafc56af40a4d6e80b60565d5033a4ae8f54c278c88f"
+      },
+      {
+        "id": "english.lang:8443",
+        "source": "New London",
+        "target": "New London",
+        "batch": "localization/locales/vi/batches/010-new-london.json",
+        "batchSha256": "ef158a5d385c81883a95aafc56af40a4d6e80b60565d5033a4ae8f54c278c88f"
+      },
+      {
+        "id": "english.lang:8446",
+        "source": "New London",
+        "target": "New London",
+        "batch": "localization/locales/vi/batches/010-new-london.json",
+        "batchSha256": "ef158a5d385c81883a95aafc56af40a4d6e80b60565d5033a4ae8f54c278c88f"
+      },
+      {
+        "id": "english.lang:8449",
+        "source": "New London",
+        "target": "New London",
+        "batch": "localization/locales/vi/batches/010-new-london.json",
+        "batchSha256": "ef158a5d385c81883a95aafc56af40a4d6e80b60565d5033a4ae8f54c278c88f"
+      },
+      {
+        "id": "english.lang:8452",
+        "source": "New London",
+        "target": "New London",
+        "batch": "localization/locales/vi/batches/010-new-london.json",
+        "batchSha256": "ef158a5d385c81883a95aafc56af40a4d6e80b60565d5033a4ae8f54c278c88f"
+      },
+      {
+        "id": "english.lang:8456",
+        "source": "New London",
+        "target": "New London",
+        "batch": "localization/locales/vi/batches/010-new-london.json",
+        "batchSha256": "ef158a5d385c81883a95aafc56af40a4d6e80b60565d5033a4ae8f54c278c88f"
+      },
+      {
+        "id": "english.lang:8460",
+        "source": "New London",
+        "target": "New London",
+        "batch": "localization/locales/vi/batches/010-new-london.json",
+        "batchSha256": "ef158a5d385c81883a95aafc56af40a4d6e80b60565d5033a4ae8f54c278c88f"
+      },
+      {
+        "id": "english.lang:8467",
+        "source": "New London",
+        "target": "New London",
+        "batch": "localization/locales/vi/batches/010-new-london.json",
+        "batchSha256": "ef158a5d385c81883a95aafc56af40a4d6e80b60565d5033a4ae8f54c278c88f"
+      },
+      {
+        "id": "english.lang:8959",
+        "source": "New London",
+        "target": "New London",
+        "batch": "localization/locales/vi/batches/010-new-london.json",
+        "batchSha256": "ef158a5d385c81883a95aafc56af40a4d6e80b60565d5033a4ae8f54c278c88f"
+      },
+      {
+        "id": "english.lang:8966",
+        "source": "New London",
+        "target": "New London",
+        "batch": "localization/locales/vi/batches/010-new-london.json",
+        "batchSha256": "ef158a5d385c81883a95aafc56af40a4d6e80b60565d5033a4ae8f54c278c88f"
+      },
+      {
+        "id": "english.lang:8973",
+        "source": "New London",
+        "target": "New London",
+        "batch": "localization/locales/vi/batches/010-new-london.json",
+        "batchSha256": "ef158a5d385c81883a95aafc56af40a4d6e80b60565d5033a4ae8f54c278c88f"
+      },
+      {
+        "id": "english.lang:8978",
+        "source": "New London",
+        "target": "New London",
+        "batch": "localization/locales/vi/batches/010-new-london.json",
+        "batchSha256": "ef158a5d385c81883a95aafc56af40a4d6e80b60565d5033a4ae8f54c278c88f"
+      },
+      {
+        "id": "english.lang:8985",
+        "source": "New London",
+        "target": "New London",
+        "batch": "localization/locales/vi/batches/010-new-london.json",
+        "batchSha256": "ef158a5d385c81883a95aafc56af40a4d6e80b60565d5033a4ae8f54c278c88f"
+      },
+      {
+        "id": "english.lang:8992",
+        "source": "New London",
+        "target": "New London",
+        "batch": "localization/locales/vi/batches/010-new-london.json",
+        "batchSha256": "ef158a5d385c81883a95aafc56af40a4d6e80b60565d5033a4ae8f54c278c88f"
+      },
+      {
+        "id": "english.lang:8996",
+        "source": "New London",
+        "target": "New London",
+        "batch": "localization/locales/vi/batches/010-new-london.json",
+        "batchSha256": "ef158a5d385c81883a95aafc56af40a4d6e80b60565d5033a4ae8f54c278c88f"
+      },
+      {
+        "id": "english.lang:9000",
+        "source": "New London",
+        "target": "New London",
+        "batch": "localization/locales/vi/batches/010-new-london.json",
+        "batchSha256": "ef158a5d385c81883a95aafc56af40a4d6e80b60565d5033a4ae8f54c278c88f"
+      },
+      {
+        "id": "english.lang:9004",
+        "source": "New London",
+        "target": "New London",
+        "batch": "localization/locales/vi/batches/010-new-london.json",
+        "batchSha256": "ef158a5d385c81883a95aafc56af40a4d6e80b60565d5033a4ae8f54c278c88f"
+      },
+      {
+        "id": "english.lang:9008",
+        "source": "New London",
+        "target": "New London",
+        "batch": "localization/locales/vi/batches/010-new-london.json",
+        "batchSha256": "ef158a5d385c81883a95aafc56af40a4d6e80b60565d5033a4ae8f54c278c88f"
+      },
+      {
+        "id": "english.lang:9012",
+        "source": "New London",
+        "target": "New London",
+        "batch": "localization/locales/vi/batches/010-new-london.json",
+        "batchSha256": "ef158a5d385c81883a95aafc56af40a4d6e80b60565d5033a4ae8f54c278c88f"
+      },
+      {
+        "id": "english.lang:9016",
+        "source": "New London",
+        "target": "New London",
+        "batch": "localization/locales/vi/batches/010-new-london.json",
+        "batchSha256": "ef158a5d385c81883a95aafc56af40a4d6e80b60565d5033a4ae8f54c278c88f"
+      },
+      {
+        "id": "english.lang:9020",
+        "source": "New London",
+        "target": "New London",
+        "batch": "localization/locales/vi/batches/010-new-london.json",
+        "batchSha256": "ef158a5d385c81883a95aafc56af40a4d6e80b60565d5033a4ae8f54c278c88f"
+      },
+      {
+        "id": "english.lang:9024",
+        "source": "New London",
+        "target": "New London",
+        "batch": "localization/locales/vi/batches/010-new-london.json",
+        "batchSha256": "ef158a5d385c81883a95aafc56af40a4d6e80b60565d5033a4ae8f54c278c88f"
+      },
+      {
+        "id": "english.lang:9031",
+        "source": "New London",
+        "target": "New London",
+        "batch": "localization/locales/vi/batches/010-new-london.json",
+        "batchSha256": "ef158a5d385c81883a95aafc56af40a4d6e80b60565d5033a4ae8f54c278c88f"
+      },
+      {
+        "id": "english.lang:9038",
+        "source": "New London",
+        "target": "New London",
+        "batch": "localization/locales/vi/batches/010-new-london.json",
+        "batchSha256": "ef158a5d385c81883a95aafc56af40a4d6e80b60565d5033a4ae8f54c278c88f"
+      },
+      {
+        "id": "english.lang:9045",
+        "source": "New London",
+        "target": "New London",
+        "batch": "localization/locales/vi/batches/010-new-london.json",
+        "batchSha256": "ef158a5d385c81883a95aafc56af40a4d6e80b60565d5033a4ae8f54c278c88f"
+      },
+      {
+        "id": "english.lang:13516",
+        "source": "New London",
+        "target": "New London",
+        "batch": "localization/locales/vi/batches/010-new-london.json",
+        "batchSha256": "ef158a5d385c81883a95aafc56af40a4d6e80b60565d5033a4ae8f54c278c88f"
+      },
+      {
+        "id": "english.lang:16597",
+        "source": "New London",
+        "target": "New London",
+        "batch": "localization/locales/vi/batches/010-new-london.json",
+        "batchSha256": "ef158a5d385c81883a95aafc56af40a4d6e80b60565d5033a4ae8f54c278c88f"
+      },
+      {
+        "id": "english.lang:16599",
+        "source": "New London",
+        "target": "New London",
+        "batch": "localization/locales/vi/batches/010-new-london.json",
+        "batchSha256": "ef158a5d385c81883a95aafc56af40a4d6e80b60565d5033a4ae8f54c278c88f"
+      },
+      {
+        "id": "english.lang:16601",
+        "source": "New London",
+        "target": "New London",
+        "batch": "localization/locales/vi/batches/010-new-london.json",
+        "batchSha256": "ef158a5d385c81883a95aafc56af40a4d6e80b60565d5033a4ae8f54c278c88f"
+      },
+      {
+        "id": "english.lang:16603",
+        "source": "New London",
+        "target": "New London",
+        "batch": "localization/locales/vi/batches/010-new-london.json",
+        "batchSha256": "ef158a5d385c81883a95aafc56af40a4d6e80b60565d5033a4ae8f54c278c88f"
+      },
+      {
+        "id": "english.lang:16604",
+        "source": "New London",
+        "target": "New London",
+        "batch": "localization/locales/vi/batches/010-new-london.json",
+        "batchSha256": "ef158a5d385c81883a95aafc56af40a4d6e80b60565d5033a4ae8f54c278c88f"
+      }
+    ],
+    "prototypeIntroDependencyGroup": [
+      {
+        "id": "english.lang:4819",
+        "source": "We have to survive",
+        "target": "Chúng ta phải sống sót",
+        "batch": "localization/locales/vi/batches/009-prototype-intro.json",
+        "batchSha256": "66879d7a9184ec0f560865cec83cf200c2187218b3918c4749a52d8dbabadb5f"
+      },
+      {
+        "id": "english.lang:4820",
+        "source": "We fled from <starting population> and crossed the sea to reach the frozen north. On the way, our convoy was hit by a blizzard and scattered.\n\nA handful of us managed to reach <landing site>. \n\nWe should focus on <goal> and search the <region> to achieve it.\n\nWhatever we do, we should expect the worst now that the world as we know it has crumbled.",
+        "target": "Chúng tôi chạy trốn khỏi <starting population> và vượt biển để đến miền bắc băng giá. Trên đường đi, đoàn người của chúng tôi gặp bão tuyết và bị phân tán.\n\nMột số ít trong chúng tôi đã đến được <landing site>. \n\nChúng tôi nên tập trung vào <goal> và tìm kiếm trong <region> để đạt được mục tiêu ấy.\n\nDù làm gì, chúng tôi cũng nên chuẩn bị cho điều tồi tệ nhất, giờ đây khi thế giới mà chúng tôi từng biết đã sụp đổ.",
+        "batch": "localization/locales/vi/batches/009-prototype-intro.json",
+        "batchSha256": "66879d7a9184ec0f560865cec83cf200c2187218b3918c4749a52d8dbabadb5f"
+      },
+      {
+        "id": "english.lang:4821",
+        "source": "A New Story",
+        "target": "Một câu chuyện mới",
+        "batch": "localization/locales/vi/batches/009-prototype-intro.json",
+        "batchSha256": "66879d7a9184ec0f560865cec83cf200c2187218b3918c4749a52d8dbabadb5f"
+      }
+    ]
+  }
+}
