@@ -24052,7 +24052,7 @@
       "nativeDispositions": 4
     },
     "remainingStages": "Universal semantic audit, reproducible dependency closure, independent review with separate owner authorization, correction deltas, final font corpus coverage, packaging and install/read-back, and authorized final runtime verification.",
-    "nextAction": "Review the correction candidates and apply accepted values to their canonical batch, subtitle, credits and native owners. Rebuild and derive dependency closure.",
+    "nextAction": "Derive reproducible dependency closure for correction cycle 01 and verify final-corpus glyph coverage. Independent editorial review still needs separate authorization.",
     "sourceBinding": {
       "receipt": "localization/locales/vi/probe/source-binding-20261118.json",
       "sha256": "f4f8d26753db4ba5c131312ec36533a6ccf4716b3c9082c543bda25a55c40d4f",
@@ -24063,10 +24063,10 @@
     "translation": {
       "configuration": "localization/locales/vi/translation.json",
       "glossaryOrderedLayerSha256": "3e22e641766952bbb43fe45ac2070e1c52ad17b29cd312c2c4c06268f7fc23fc",
-      "latestVerification": "localization/locales/vi/probe/draft-346-verification.json",
-      "latestVerificationSha256": "fb0b7534113f2bb678c7b9c326e5c4134ab551d1f4f324985f91d49f6da590f5",
-      "compiledLangSha256": "39169f63df4aac8ede74a8abe0612dcf34eb09d0093ad39102ede05565e334ac",
-      "artifact": "dist/vi-draft-346-20261118/draft-39169f63df4aac8e.lang",
+      "latestVerification": "dist/vi-editorial-cycle-01-20261118/build/verification.json",
+      "latestVerificationSha256": "4fbf67912a66785e836fa2aa12509aa77b901f05d2f5730d82c683f1c55b1508",
+      "compiledLangSha256": "f5e646744237f1f465f72599bd32eb99dfacb1eb0335c90c0f8379df5f05d7ff",
+      "artifact": "dist/vi-editorial-cycle-01-20261118/build/draft-f5e646744237f1f4.lang",
       "authoredDispositions": 23475,
       "changedRecords": 22486,
       "intentionalUnchanged": [
@@ -25643,11 +25643,11 @@
         "validation": "UI and Tutorial prefixes fully dispositioned, including four derived subtitle records; LANG read-back passed."
       },
       "nativeAuthored": {
-        "path": "localization/locales/vi/native-text/authored.json",
-        "sha256": "a5e970d19589abd9750859064cfc18bc4855c6c7a542367ca8bf70cfa6ace878",
-        "verification": "localization/locales/vi/probe/native-authored-verification.json",
-        "verificationSha256": "2c3679ebb4f79b83415d6b7a136eca5f0dc7b0a36cb68468792b809e8827ce13",
-        "validation": "Three UTF-16 slots and one exact display value. Existing four custom locale descriptor entries exact in detached check. Game display and final package not run."
+        "path": "localization/locales/vi/native-text/editorial-cycle-01.json",
+        "sha256": "b2a332d57fdb9a39f5985f5f7b402e702cb947bff084b8322cde0d01aed49a3d",
+        "verification": "localization/locales/vi/audit/native-editorial-cycle-01-static.json",
+        "verificationSha256": "d058d23462a7189d3e1686a5aeb15bc825ed7ffc7e5215c4f56d845aaf7ae9f0",
+        "validation": "Static native-slot and descriptor read-back passed"
       },
       "buildingsClosure": {
         "batch": "localization/locales/vi/batches/113-building-names-and-descriptions.json",
@@ -27844,7 +27844,15 @@
           "sha256": "472552190a009ca9ec1e5eb9f42efb8e9e121255347dbf1b2a1d258da6535144"
         }
       ],
-      "recordedFindings": 1441
+      "recordedFindings": 1441,
+      "semanticUnion": {
+        "path": "localization/locales/vi/audit/semantic-union-20261118.json",
+        "sha256": "fc71f5d374c09a6e9a857cca50ccf86ee31b8ece9811be0af143fe8470ef2b29"
+      },
+      "correctionCycle": {
+        "path": "localization/locales/vi/audit/corrections-cycle-01.json",
+        "sha256": "083b32a2dbf43be46ff4defba93680f7fa5caaff813690370d5ec3d25910f0aa"
+      }
     }
   }
 }
