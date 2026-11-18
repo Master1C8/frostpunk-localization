@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "status": "Coordinator semantic reading completed for this packet. Findings pending the correction cycle.",
+  "baseline": {
+    "path": "localization/locales/vi/audit/baseline-20261118.json",
+    "sha256": "8e3e3e2b1772dd7f2b34ece791a678fd34e841d2548149217ce598808dfd14a5"
+  },
+  "langSha256": "39169f63df4aac8ede74a8abe0612dcf34eb09d0093ad39102ede05565e334ac",
+  "reviewer": {
+    "role": "coordinator",
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "coverage": {
+    "langIds": {
+      "first": "english.lang:12556",
+      "last": "english.lang:12628",
+      "count": 73
+    },
+    "nativeIds": []
+  },
+  "pairedLangValuesSha256": "42c95ceb80a10f2d1b2c3d00d982b44f5c89cab35e95cc939f653a03ef44a992",
+  "contextReviewed": [
+    "Read the temperature and Generator warnings plus all base, Arks, Refugees and Winterhome tutorial fields before the Last Autumn tutorial group.",
+    "Checked exact legacy marker strings, source spacing within the People span, all heat, recharge, food and efficiency quantities, Repair Station condition differences, and the Send and Launch calls to action."
+  ],
+  "crossReferences": [
+    "Mechanical emergency register in the Winterhome Generator audit.",
+    "Sawmill, Workshop and Cookhouse terminology in packet 065 and button bindings in packet 066.",
+    "Winterhome Repair Station, evacuation and Dreadnought source relationships from earlier complete parents."
+  ],
+  "findings": [
+    {
+      "id": "english.lang:12565",
+      "key": "Generated/MessagesConfig/Messages/Temperature/Entries/U: Generator Stress over 90%/Title",
+      "reason": "Use mechanical emergency wording consistent with the Generator failure notices.",
+      "baseline": "Ứng suất Lò phát nhiệt ở mức NGUY KỊCH!",
+      "proposedFullTarget": "Ứng suất Lò phát nhiệt ở mức NGUY CẤP!"
+    },
+    {
+      "id": "english.lang:12589",
+      "key": "Generated/MessagesConfig/Messages/Tutorial/Entries/26. Area effects/Description fields/TutorialMessageTextDescriptionField528/Description",
+      "reason": "Describe two kinds of building effect without suggesting that the structures autonomously gather resources.",
+      "baseline": "Có hai loại công trình có hiệu ứng theo khu vực. Một số công trình, như Xưởng cưa, có thể thu gom |#color=FFD000|tài nguyên|#defaultcolor| trong khu vực nhất định. Số khác tác động đến |#color=FFD000|con người|#defaultcolor| (ví dụ như Nhà cầu nguyện) hoặc |#color=FFD000|địa điểm|#defaultcolor| (như Bếp dã chiến) trong phạm vi của chúng.",
+      "proposedFullTarget": "Có hai loại công trình có hiệu ứng theo khu vực. Một số công trình, như Xưởng cưa, cho phép thu gom |#color=FFD000|tài nguyên|#defaultcolor| trong một phạm vi nhất định. Số khác tác động đến |#color=FFD000|con người|#defaultcolor| (ví dụ như Nhà cầu nguyện) hoặc |#color=FFD000|địa điểm|#defaultcolor| (như Bếp dã chiến) trong phạm vi của chúng."
+    },
+    {
+      "id": "english.lang:12601",
+      "key": "Generated/MessagesConfig/Messages/Tutorial/Entries/31. [TechHaven] Scouts/Description fields/TutorialMessageTextDescriptionField405/Description",
+      "reason": "The choice is between types of scout teams that can be formed.",
+      "baseline": "Để chọn loại Trinh sát muốn lập, hãy bấm các mũi tên trong bảng Đài tín hiệu.",
+      "proposedFullTarget": "Để chọn loại đội Trinh sát muốn lập, hãy bấm các mũi tên trong bảng Đài tín hiệu."
+    },
+    {
+      "id": "english.lang:12605",
+      "key": "Generated/MessagesConfig/Messages/Tutorial/Entries/33. [Refugees] Guard outpost/Description fields/TutorialMessageTextDescriptionField992/Description",
+      "reason": "Use the shared Construction panel capitalization and a plural reference for all the structures.",
+      "baseline": "Trong kịch bản này, bạn có thể xây |#color=FFD000|Trạm điều phối tiền đồn có lính gác|#defaultcolor| để bảo vệ vành đai thành phố trước sự xâm nhập của Giới quý tộc.\n\nTrạm này nằm trong thẻ Công nghệ ở bảng Xây dựng. Hãy xây chúng trên vách hố, như với các Trạm điều phối tiền đồn mà chúng thay thế.",
+      "proposedFullTarget": "Trong kịch bản này, bạn có thể xây |#color=FFD000|Trạm điều phối tiền đồn có lính gác|#defaultcolor| để bảo vệ vành đai thành phố trước sự xâm nhập của Giới quý tộc.\n\nTrạm này nằm trong thẻ Công nghệ ở Bảng xây dựng. Hãy xây các trạm này trên vách hố, như với các Trạm điều phối tiền đồn mà chúng thay thế."
+    },
+    {
+      "id": "english.lang:12608",
+      "key": "Generated/MessagesConfig/Messages/Tutorial/Entries/34. Switching between buildings/Title",
+      "reason": "Express switching from one building to another in idiomatic Vietnamese.",
+      "baseline": "CHUYỂN GIỮA CÁC CÔNG TRÌNH",
+      "proposedFullTarget": "CHUYỂN QUA LẠI GIỮA CÁC CÔNG TRÌNH"
+    },
+    {
+      "id": "english.lang:12609",
+      "key": "Generated/MessagesConfig/Messages/Tutorial/Entries/35. [Winterhome] Ruins/Description fields/TutorialMessageTextDescriptionField753/Description",
+      "reason": "Make fires the cause of the buildings' destruction in natural prose.",
+      "baseline": "|#color=FFD000|Đống đổ nát|#defaultcolor| là phần còn lại của những công trình đã bị cháy phá hủy. Không thể tháo dỡ chúng, và chúng cản trở việc xây mới. Dọn dẹp mất thời gian nhưng sẽ thu được Thép hoặc Gỗ.\n\nĐể dọn đống đổ nát, hãy bố trí người làm việc ngay tại đó hoặc tại |#color=FFD000|Trạm thu gom|#defaultcolor| gần đó. Để bố trí người, hãy bấm vào đống đổ nát hoặc Trạm thu gom rồi dùng bảng phân công. ",
+      "proposedFullTarget": "|#color=FFD000|Đống đổ nát|#defaultcolor| là phần còn lại của những công trình đã bị hỏa hoạn phá hủy. Không thể tháo dỡ chúng, và chúng cản trở việc xây mới. Dọn dẹp mất thời gian nhưng sẽ thu được Thép hoặc Gỗ.\n\nĐể dọn đống đổ nát, hãy bố trí người làm việc ngay tại đó hoặc tại |#color=FFD000|Trạm thu gom|#defaultcolor| gần đó. Để bố trí người, hãy bấm vào đống đổ nát hoặc Trạm thu gom rồi dùng bảng phân công. "
+    },
+    {
+      "id": "english.lang:12611",
+      "key": "Generated/MessagesConfig/Messages/Tutorial/Entries/36. [Winterhome] Generator Malfunctions and Repair Station/Description fields/TutorialMessageTextDescriptionField517/Description",
+      "reason": "Use the workforce name for the restriction in the highlighted text.",
+      "baseline": "Cần có |#color=FFD000|Trạm sửa chữa|#defaultcolor| để kiểm tra và sửa Lò phát nhiệt bị trục trặc. Phải đặt trạm ngay cạnh lò. Chỉ |#color=FFD000|kỹ sư|#defaultcolor| mới làm việc tại đây.\n\nKỹ sư ở Trạm sửa chữa sẽ bắt đầu sửa ngay khi có sự cố. Càng nhiều kỹ sư thì việc sửa chữa càng sớm hoàn tất. Khi lò hoạt động, thường không cần giữ họ ở trạm, nhưng làm vậy có thể giảm mức độ nghiêm trọng của sự cố để sửa dễ hơn và nhanh hơn.",
+      "proposedFullTarget": "Cần có |#color=FFD000|Trạm sửa chữa|#defaultcolor| để kiểm tra và sửa Lò phát nhiệt bị trục trặc. Phải đặt trạm ngay cạnh lò. Chỉ |#color=FFD000|Kỹ sư|#defaultcolor| mới làm việc tại đây.\n\nKỹ sư ở Trạm sửa chữa sẽ bắt đầu sửa ngay khi có sự cố. Càng nhiều kỹ sư thì việc sửa chữa càng sớm hoàn tất. Khi lò hoạt động, thường không cần giữ họ ở trạm, nhưng làm vậy có thể giảm mức độ nghiêm trọng của sự cố để sửa dễ hơn và nhanh hơn."
+    },
+    {
+      "id": "english.lang:12614",
+      "key": "Generated/MessagesConfig/Messages/Tutorial/Entries/37. [Winterhome] Evacuation Center/Description fields/TutorialMessageTextDescriptionField281/Description",
+      "reason": "The highlighted People label belongs to the cargo tab. Preserve its exact protected space.",
+      "baseline": "Trung tâm sơ tán gửi |#color=FFD000|người |#defaultcolor| đến Dreadnought cùng tài nguyên để bố trí |#color=FFD000|Khoang ở|#defaultcolor| và chuẩn bị |#color=FFD000|Lương thực|#defaultcolor|. Bấm vào các thẻ rồi dùng các nút để thay đổi thành phần chuyến vận chuyển.\n\nĐể gửi chuyến vận chuyển, bấm nút |#color=FFD000|GỬI|#defaultcolor|.",
+      "proposedFullTarget": "Trung tâm sơ tán gửi |#color=FFD000|Người |#defaultcolor| đến Dreadnought cùng tài nguyên để bố trí |#color=FFD000|Khoang ở|#defaultcolor| và chuẩn bị |#color=FFD000|Lương thực|#defaultcolor|. Bấm vào các thẻ rồi dùng các nút để thay đổi thành phần chuyến vận chuyển.\n\nĐể gửi chuyến vận chuyển, bấm nút |#color=FFD000|GỬI|#defaultcolor|."
+    },
+    {
+      "id": "english.lang:12624",
+      "key": "Generated/MessagesConfig/Messages/Tutorial/Entries/7. Food System/Description fields/TutorialMessageTextDescriptionField763/Description",
+      "reason": "Raw Food is the direct object of the scouts' occasional finds; use the mass resource referent.",
+      "baseline": "|#color=FFD000|Nhà bếp|#defaultcolor| chế biến thức ăn cho dân chúng. Nhà bếp làm được 2 Khẩu phần ăn từ 1 đơn vị Thực phẩm sống. |#color=FFD000|Thợ săn|#defaultcolor| và |#color=FFD000|Nhà kính|#defaultcolor| cung cấp Thực phẩm sống. Đôi khi Trinh sát cũng tìm được chúng trong lúc thăm dò. Khi hết Khẩu phần ăn, dân chúng sẽ bắt đầu ăn Thực phẩm sống.",
+      "proposedFullTarget": "|#color=FFD000|Nhà bếp|#defaultcolor| chế biến thức ăn cho dân chúng. Nhà bếp làm được 2 Khẩu phần ăn từ 1 đơn vị Thực phẩm sống. |#color=FFD000|Thợ săn|#defaultcolor| và |#color=FFD000|Nhà kính|#defaultcolor| cung cấp Thực phẩm sống. Đôi khi Trinh sát cũng tìm được Thực phẩm sống trong lúc thăm dò. Khi hết Khẩu phần ăn, dân chúng sẽ bắt đầu ăn Thực phẩm sống."
+    }
+  ]
+}
