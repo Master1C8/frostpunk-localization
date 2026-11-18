@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "status": "Coordinator semantic reading completed for this packet. Findings pending the correction cycle.",
+  "baseline": {
+    "path": "localization/locales/vi/audit/baseline-20261118.json",
+    "sha256": "8e3e3e2b1772dd7f2b34ece791a678fd34e841d2548149217ce598808dfd14a5"
+  },
+  "langSha256": "39169f63df4aac8ede74a8abe0612dcf34eb09d0093ad39102ede05565e334ac",
+  "reviewer": {
+    "role": "coordinator",
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "coverage": {
+    "langIds": {
+      "first": "english.lang:16794",
+      "last": "english.lang:16901",
+      "count": 108
+    },
+    "nativeIds": []
+  },
+  "pairedLangValuesSha256": "8a52014b49916317bb6ed642cb41cfd3ff1a288abfcfba5ac5faf6619eba0089",
+  "contextReviewed": [
+    "Reviewed the complete Red Flag Camp, Trail Bend and White Pass states, then ship, fishery, industrial ruins and aircraft sites through Aircraft Wreck.",
+    "Compared the alternative rescue aftermaths and their distinct signs, the resource salvage descriptions and the exact named locations."
+  ],
+  "crossReferences": [
+    "Trail Bend and White Pass objectives at english.lang:14137 and english.lang:14138.",
+    "Lords' Camp heading in packet 119."
+  ],
+  "findings": [
+    {
+      "id": "english.lang:16805",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Refugees/[ref]Trail_Bend-dead/Components/ExpeditionSiteComponentTemplate074/Depleted description",
+      "reason": "Make the late arrival of help explicit without implying the group waited until help arrived.",
+      "baseline": "Đường mòn vòng quanh một chỗ trũng ở đó. Một nhóm người của chúng ta từng cắm trại dưới ấy, chờ cứu viện đến quá muộn.",
+      "proposedFullTarget": "Đường mòn vòng quanh một chỗ trũng ở đó. Một nhóm người của chúng ta từng cắm trại dưới ấy, chờ cứu viện, nhưng cứu viện đã đến quá muộn."
+    },
+    {
+      "id": "english.lang:16843",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Refugees/[ref]Wretched_Hulks/Components/ExpeditionSiteComponentTemplate317/Description",
+      "reason": "Use the established faction name in the reference to the stolen ships.",
+      "baseline": "Những con tàu chúng ta đánh cắp từ giới quý tộc. Giờ chúng đã bị băng ép nát, thứ gì không được bắt chặt bằng bu lông đều đã bị lấy đi.",
+      "proposedFullTarget": "Những con tàu chúng ta đánh cắp từ Giới quý tộc. Giờ chúng đã bị băng ép nát, thứ gì không được bắt chặt bằng bu lông đều đã bị lấy đi."
+    },
+    {
+      "id": "english.lang:16895",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Refugees/[t-plain][steamcore]Crash_Site/Components/ExpeditionSiteComponentTemplate622/Depleted description",
+      "reason": "Use the natural term for a machine described in the explorers' unfamiliar vocabulary.",
+      "baseline": "Xác một cỗ máy bay lớn có cánh. Chúng ta đã lấy hết những gì dùng được.",
+      "proposedFullTarget": "Xác một cỗ máy biết bay cỡ lớn có cánh. Chúng ta đã lấy hết những gì dùng được."
+    },
+    {
+      "id": "english.lang:16897",
+      "key": "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Refugees/[t-plain][steamcore]Crash_Site/Components/ExpeditionSiteComponentTemplate622/Description",
+      "reason": "Use the same deliberate unfamiliarity in the reported discovery.",
+      "baseline": "Đây hẳn là xác một cỗ máy bay có cánh, một thiết kế mới mà chúng ta chỉ nghe đồn loáng thoáng. Không ngờ người ta đã thật sự chế tạo được nó.",
+      "proposedFullTarget": "Đây hẳn là xác một cỗ máy biết bay có cánh, một thiết kế mới mà chúng ta chỉ nghe đồn loáng thoáng. Không ngờ người ta đã thật sự chế tạo được nó."
+    }
+  ]
+}
