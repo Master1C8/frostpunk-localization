@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "status": "Coordinator semantic reading completed for this packet. Findings pending the correction cycle.",
+  "baseline": {
+    "path": "localization/locales/vi/audit/baseline-20261118.json",
+    "sha256": "8e3e3e2b1772dd7f2b34ece791a678fd34e841d2548149217ce598808dfd14a5"
+  },
+  "langSha256": "39169f63df4aac8ede74a8abe0612dcf34eb09d0093ad39102ede05565e334ac",
+  "reviewer": {
+    "role": "coordinator",
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "coverage": {
+    "langIds": {
+      "first": "english.lang:12768",
+      "last": "english.lang:12822",
+      "count": 55
+    },
+    "nativeIds": []
+  },
+  "pairedLangValuesSha256": "fb9eec9a56737f340dadf1c8105c983fb6a2a15740b873c8734ae23167d189a0",
+  "contextReviewed": [
+    "Reviewed the complete World Map, confirmation and gameplay notification families before Modifiers.",
+    "Kept source-specific platform names, save compatibility effects, administrative confirmations and all dynamic resource and location tokens. Verified duplicated notice wording, legacy marker locks and trailing punctuation."
+  ],
+  "crossReferences": [
+    "Scout arrival and area labels in the base tutorial notices.",
+    "Technology lock wording at english.lang:11669."
+  ],
+  "findings": [
+    {
+      "id": "english.lang:12776",
+      "key": "Generated/MessagesConfig/Messages/_CONFIRMATION/Entries/IncompatibleSave/Description",
+      "reason": "Distinguish a potential game crash from a hang in this compatibility warning.",
+      "baseline": "Bản lưu này không tương thích với phiên bản Frostpunk của bạn. Nếu tải bản lưu, trò chơi có thể bị treo và đội hỗ trợ sẽ không thể giúp bạn.\nBạn vẫn muốn tiếp tục chứ?",
+      "proposedFullTarget": "Bản lưu này không tương thích với phiên bản Frostpunk của bạn. Nếu tải bản lưu, trò chơi có thể thoát đột ngột và đội hỗ trợ sẽ không thể giúp bạn.\nBạn vẫn muốn tiếp tục chứ?"
+    },
+    {
+      "id": "english.lang:12790",
+      "key": "Generated/MessagesConfig/Messages/_CONFIRMATION/Entries/RestoreDefaultBindings/Description",
+      "reason": "The control bindings include actions beyond keys; preserve the broader reset scope.",
+      "baseline": "Bạn có chắc muốn khôi phục các phím điều khiển mặc định không?",
+      "proposedFullTarget": "Bạn có chắc muốn khôi phục thiết lập điều khiển mặc định không?"
+    },
+    {
+      "id": "english.lang:12806",
+      "key": "Generated/MessagesConfig/Messages/_GAMEPLAY/Entries/AutomatonsDied/Description",
+      "reason": "Use the established automaton label in the dynamic quantity notice.",
+      "baseline": "{LossCount} người máy của chúng ta đã hỏng!",
+      "proposedFullTarget": "{LossCount} Người máy của chúng ta đã hỏng!"
+    },
+    {
+      "id": "english.lang:12808",
+      "key": "Generated/MessagesConfig/Messages/_GAMEPLAY/Entries/EmergencyRawFoodConsumption/Description",
+      "reason": "The game says people will not wait to receive meals from the Cookhouse; it does not state uncompleted cooking.",
+      "baseline": "Dân chúng đói đến mức không chịu đợi Nhà bếp nấu xong.",
+      "proposedFullTarget": "Dân chúng đói đến mức không chịu chờ đến lúc được ăn ở Nhà bếp."
+    },
+    {
+      "id": "english.lang:12812",
+      "key": "Generated/MessagesConfig/Messages/_GAMEPLAY/Entries/OutpostDepleted/Title",
+      "reason": "Make resource depletion explicit so a long outpost name still reads naturally.",
+      "baseline": "{Outpost} đã cạn!",
+      "proposedFullTarget": "Tài nguyên tại {Outpost} đã cạn!"
+    },
+    {
+      "id": "english.lang:12814",
+      "key": "Generated/MessagesConfig/Messages/_GAMEPLAY/Entries/ResourceRunningOut/Description",
+      "reason": "Keep imminence distinct from the earlier low-resource threshold.",
+      "baseline": "Chúng ta đang cạn {ResourceName}!",
+      "proposedFullTarget": "Chúng ta sắp hết {ResourceName}!"
+    }
+  ]
+}
