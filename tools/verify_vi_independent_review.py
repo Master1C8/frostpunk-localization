@@ -88,13 +88,52 @@ def exact_review_scope(scope_ref, scope, closure, delta_ref):
     return exact['reviewIds'], exact
 
 
-def validate(index, verified_reviewer, scope_ref, delta_ref=None):
+def verify_review_batches(index, reviewers, selected, mandatory, hashes, pins):
+    primary, *continuations = reviewers
+    if index.get('reviewerContinuations', []) != continuations:
+        raise ValueError('Independent reviewer continuations differ from verified sessions')
+    by_session = {reviewer['sessionId']: slot for slot, reviewer in enumerate(reviewers)}
+    if len(by_session) != len(reviewers) or '' in by_session:
+        raise ValueError('Missing or repeated independent reviewer session')
+
+    receipts = []
+    last_slot = -1
+    for item in index['receipts']:
+        raw = pinned(item)
+        if len(raw) != item['bytes']:
+            raise ValueError('Independent review receipt size differs')
+        receipt = load(raw)
+        ids = receipt['reviewedIds']
+        identity = receipt.get('reviewer', primary)
+        slot = by_session.get(identity['sessionId'])
+        if slot is None or identity != reviewers[slot] or slot not in (last_slot, last_slot + 1):
+            raise ValueError('Unexpected reviewer assignment or continuation order')
+        last_slot = slot
+        if not ids or any(key not in selected for key in ids):
+            raise ValueError('Empty or out-of-scope independent review batch')
+        if receipt['reviewedTargetHashes'] != {key: hashes[key] for key in ids}:
+            raise ValueError('Independent review batch target hashes differ')
+        if receipt['unresolved'] != []:
+            raise ValueError('Independent review batch has unresolved items')
+        if any(finding['id'] not in ids for finding in receipt['findings']):
+            raise ValueError('Independent finding does not belong to its review batch')
+        receipts.append(receipt)
+    if last_slot != len(reviewers) - 1:
+        raise ValueError('Verified reviewer assignment is missing its receipts')
+    return verify_receipts(receipts, selected, mandatory, hashes, pins)
+
+
+def validate(index, verified_reviewer, scope_ref, delta_ref=None, *, continuations=()):
     scope, closure, mandatory = closure_documents(scope_ref)
     assert index['locale'] == scope['locale'] == 'vi' and index['reviewCycle'] == scope['cycle']
     assert index['reviewer'] == verified_reviewer and verified_reviewer['inheritedHistory'] is False
     assert verified_reviewer['sessionId'].strip() and verified_reviewer['provider'] == 'openai'
     if 'astra' in verified_reviewer['model'].casefold():
         raise ValueError('Astra localization review is prohibited')
+    model_fields = ('provider', 'model', 'reasoningEffort', 'inheritedHistory')
+    for reviewer in continuations:
+        if any(reviewer[key] != verified_reviewer[key] for key in model_fields):
+            raise ValueError('Reviewer continuation changes the verified model or context policy')
     assert index.get('deltaPlan') == delta_ref
     review_ids, delta = exact_review_scope(scope_ref, scope, closure, delta_ref)
     pins = {
@@ -112,19 +151,28 @@ def validate(index, verified_reviewer, scope_ref, delta_ref=None):
     for row in rows:
         assert values[row['id']] == row['target'] and hashes[row['id']] == row['targetUtf16Sha256']
     selected = set(review_ids)
-    receipts = [load(pinned(item)) for item in index['receipts']]
-    assert receipts and all(receipt['reviewedIds'] for receipt in receipts)
-    assert all(f['id'] in receipt['reviewedIds'] for receipt in receipts for f in receipt['findings'])
-    findings = verify_receipts(receipts, selected, selected & mandatory, hashes, pins)
+    findings = verify_review_batches(
+        index, [verified_reviewer, *continuations], selected, selected & mandatory, hashes, pins)
     return {
         'schemaVersion': 1, 'locale': 'vi', 'cycle': scope['cycle'], 'closure': scope_ref,
         'target': scope['target'], 'native': scope['native'], 'reviewer': verified_reviewer,
+        'reviewerContinuations': list(continuations),
         'reviewedUnits': len(review_ids), 'reviewIdsSha256': ids_hash(review_ids),
         'currentClosureIdsSha256': scope['closureIdsSha256'],
         'mandatoryRegressionsInCurrentClosure': len(mandatory),
         'mandatoryRegressionsReviewedThisCycle': len(selected & mandatory),
         'findings': findings, 'clean': findings == 0, 'delta': delta,
     }
+
+
+def load_verified_reviewer(evidence, scope_ref):
+    if (evidence['locale'] != 'vi' or evidence['closure'] != scope_ref
+            or not evidence['authorizationEvidence'].strip()):
+        raise ValueError('Independent reviewer authorization is missing or bound to a different closure')
+    model_verification = load(pinned(evidence['modelVerification']))
+    if model_verification['reviewer'] != evidence['reviewer']:
+        raise ValueError('Independent reviewer model evidence differs')
+    return evidence['reviewer']
 
 
 def main():
@@ -143,11 +191,11 @@ def main():
         raise ValueError('Use a new verification receipt under dist/')
     index_ref, reviewer_ref, scope_ref = map(reference, (args.index, args.verified_reviewer, args.closure))
     evidence = load(pinned(reviewer_ref))
-    assert evidence['locale'] == 'vi' and evidence['authorizationEvidence'].strip()
-    model_verification = load(pinned(evidence['modelVerification']))
-    assert model_verification['reviewer'] == evidence['reviewer']
+    reviewer = load_verified_reviewer(evidence, scope_ref)
+    continuations = [load_verified_reviewer(load(pinned(item)), scope_ref)
+                     for item in evidence.get('continuations', [])]
     delta_ref = reference(args.delta_plan) if args.delta_plan else None
-    verified = validate(load(pinned(index_ref)), evidence['reviewer'], scope_ref, delta_ref)
+    verified = validate(load(pinned(index_ref)), reviewer, scope_ref, delta_ref, continuations=continuations)
     verified.update(reviewIndex=index_ref, reviewerEvidence=reviewer_ref, deltaPlan=delta_ref)
     with output.open('xb') as stream:
         stream.write(encode(verified))

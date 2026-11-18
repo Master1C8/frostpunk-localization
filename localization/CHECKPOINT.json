@@ -27249,9 +27249,47 @@
             "sha256": "3ac1539c4f021430b100e55d8e5f02382ee174cd622ecf05f247598c9901f1d2"
           },
           "findingsAdjudicated": 47,
-          "exactRepeatDependenciesPendingContext": 7,
+          "exactRepeatDependenciesPendingContext": 0,
           "wholeValueLocksChecked": 804,
-          "status": "Structurally validated preflight. The first independent review and the installed candidate remain pinned to the original cycle-one LANG."
+          "status": "Structurally validated preflight. The first independent review and the installed candidate remain pinned to the original cycle-one LANG.",
+          "contextualRepeatDecisions": {
+            "path": "localization/locales/vi/audit/independent-cinematic-repeats-prefix-017.json",
+            "sha256": "81899bac1d747803afb09bbe8b5806b6ac29877315441920cf7a900c9e334f52"
+          },
+          "contextualRepeatsAdjudicated": 7,
+          "combinedPreflightLang": {
+            "path": "dist/vi-independent-proposal-preflight-20261118/adjudicated-with-repetitions.lang",
+            "sha256": "45bd2cb7599416655a386e8605cce8496f6e0869c6b60e48c01f7bd7a9250a17"
+          },
+          "combinedPreflightChangedLang": 54
+        },
+        "batchReceiptValidation": {
+          "recipe": {
+            "path": "tools/verify_vi_independent_review.py",
+            "sha256": "f631299a928a6625203740b8aec99a5302ec60d4be494a70a7bb0541f110a54e"
+          },
+          "progress": {
+            "path": "dist/vi-review-authorized-20261118/progress-017.json",
+            "sha256": "d9180b9b2218665aac14173cffb181782e89d083cfb9b089e551ada35715d3b8"
+          },
+          "verifiedPrefix": {
+            "batches": 17,
+            "units": 976,
+            "reviewerContexts": 5,
+            "findings": 47
+          },
+          "checks": [
+            "Exact target-value hash for every credited ID",
+            "Verified reviewer identity and sequential assignment order",
+            "No unresolved items in receipts"
+          ],
+          "negativeControls": [
+            "Missing reviewer continuation",
+            "Wrong per-ID target hash",
+            "Unresolved item",
+            "Receipt attributed to a different session"
+          ],
+          "scope": "Partial-prefix receipt preflight. Acceptance requires the full exact review set and pinned authorization/model evidence for every reviewer context."
         }
       },
       "semanticPackets": [
