@@ -1,0 +1,424 @@
+{
+  "schemaVersion": 1,
+  "locale": "id",
+  "stage": "runtime",
+  "status": "Exact final ZIP runtime checks completed with one visual finding",
+  "game": "Frostpunk GOG macOS x86_64 content 1.6.1",
+  "package": {
+    "path": "dist/id-final-package-20261119/frostpunk-id-vn-1.6.1.zip",
+    "sha256": "f14ce80aec0ee3b82d0e0788959f2147deab8aeb78b09d23229a42549dfe45c9"
+  },
+  "identity": {
+    "runtimeName": "IndonesianVN",
+    "displayName": "Bahasa Indonesia (VN)",
+    "guidHex": "12516374fcc945c399becd4cf6905fde"
+  },
+  "ownerAuthorization": {
+    "dateTimeUtc": "2026-11-19T14:27:11.908Z",
+    "scope": "Exact final package in a task-owned copy, in the background without sound."
+  },
+  "sandboxAndInput": "Separate writable test homes with network denied; SDL background and dummy audio; OpenAL mute shim confirmed by both process logs. Per-process queue sent guarded UI clicks. Capture used the verified native window ID.",
+  "checks": {
+    "fullPickerAutonym": {
+      "status": "passed",
+      "lines": [
+        "Bahasa Indonesia",
+        "(VN)"
+      ]
+    },
+    "apply": {
+      "status": "passed",
+      "configuration": {
+        "path": "localization/runtime/id-final-zip-apply-native-20261119/home/Library/Application Support/11bitstudios/Frostpunk/config.bin",
+        "sha256": "f24538d6662cb089834b86589e67d4611a5d26a9becb7e743fe21fde214d1123"
+      },
+      "offset": 292
+    },
+    "freshRestartPersistence": {
+      "status": "passed",
+      "initialConfigurationSha256": "f24538d6662cb089834b86589e67d4611a5d26a9becb7e743fe21fde214d1123",
+      "distinctPids": [
+        88433,
+        89267
+      ],
+      "localizedTitle": [
+        "→ TEKAN TOMBOL APA SAJA UNTUK MULAI «"
+      ]
+    },
+    "sampledNarrowGraphicsFields": {
+      "status": "needs-review",
+      "ocr": [
+        "LAYAR PENUH",
+        "VSYNC",
+        "RESOLUSI",
+        "SKALA RENDER",
+        "KUALITAS GRAFIS",
+        "• KUALITAS BAYANGAN",
+        "• KUALITAS TEKSTUR",
+        "ljendela tanpa",
+        "bingkaiy",
+        "2560 x1600 (60",
+        "1.0x",
+        "Tinggi",
+        "Tinggi",
+        "Tinggi"
+      ],
+      "visual": {
+        "status": "finding",
+        "passedSampledFields": [
+          "Resolusi (two lines for 2560 x 1600 (60 Hz))",
+          "Skala Render (1.0x)",
+          "Kualitas Grafis",
+          "Kualitas Bayangan",
+          "Kualitas Tekstur"
+        ],
+        "finding": {
+          "classification": "partial clipping",
+          "sourceId": "english.lang:22217",
+          "displayValue": "Layar penuh (jendela tanpa bingkai)",
+          "location": "Top option row, left column on the Graphics tab, value between arrows.",
+          "observation": "The three-line value exceeds the visible top edge of the scroll area. The upper part of the first line is clipped. The rest of the value and its adjacent arrows are visible. A subsequent frame retained the same layout."
+        },
+        "previewMetadata": {
+          "path": "localization/runtime/id-final-zip-restart-native-20261119/final-graphics-layout.preview.json",
+          "sha256": "f9f067c4a640ef02840840bbe56052af719d1009d03f63eabaa0e2eb4bd81d6c"
+        },
+        "preview": {
+          "path": "localization/runtime/id-final-zip-restart-native-20261119/previews/final-graphics-layout.webp",
+          "sha256": "3c5d0f3faabff66749eb5cc6cf6c7efe3565a0060d41876898e9c21e6f58174d"
+        }
+      }
+    },
+    "openingScenarioSmallHudLabels": {
+      "status": "passed",
+      "labels": [
+        "KETIDAKPUASAN",
+        "HARAPAN",
+        "HARI 1"
+      ],
+      "referenceMatch": {
+        "imageSha256": "5d855a0c857669c7aa6f7c2cb80819aed7c4f3db85a6870f2aa94ed7f3bb7b77",
+        "dimensions": [
+          2560,
+          1656
+        ],
+        "scores": {
+          "discontent": 0.8776042461395264,
+          "hope": 0.8732482194900513,
+          "day": 0.9974467754364014
+        },
+        "references": {
+          "discontent": {
+            "path": "localization/runtime/id-exact-zip-hud-20261119/hud-extra-05.png",
+            "sha256": "42dc64fe2fe00bd6692884b08b3cb604c51db0217bc1c86dcd47712b9288c522",
+            "referenceBoundsAt2x": [
+              1190,
+              1534,
+              1375,
+              1559
+            ],
+            "currentBoundsAt2x": [
+              1190,
+              1517,
+              1375,
+              1542
+            ],
+            "minimumCorrelation": 0.79
+          },
+          "hope": {
+            "path": "localization/runtime/id-exact-zip-hud-20261119/hud-extra-05.png",
+            "sha256": "42dc64fe2fe00bd6692884b08b3cb604c51db0217bc1c86dcd47712b9288c522",
+            "referenceBoundsAt2x": [
+              1228,
+              1569,
+              1339,
+              1594
+            ],
+            "currentBoundsAt2x": [
+              1228,
+              1552,
+              1339,
+              1577
+            ],
+            "minimumCorrelation": 0.79
+          },
+          "day": {
+            "path": "localization/runtime/id-exact-zip-hud-20261119/hud-extra-05.png",
+            "sha256": "42dc64fe2fe00bd6692884b08b3cb604c51db0217bc1c86dcd47712b9288c522",
+            "referenceBoundsAt2x": [
+              1423,
+              96,
+              1486,
+              120
+            ],
+            "currentBoundsAt2x": [
+              1423,
+              114,
+              1486,
+              138
+            ],
+            "minimumCorrelation": 0.74
+          }
+        }
+      },
+      "visual": {
+        "status": "passed",
+        "observation": "Full-frame WebP80 review at 1280x828 shows KETIDAKPUASAN and HARAPAN completely inside the two bars, and HARI 1 and WAKTU KERJA legible in the small interface. Letter spacing, alignment and clearance in those sampled regions are sufficient. No OS or other external overlay obscured the text. A fresh guarded frame independently passed the three aligned raster matches.",
+        "previewMetadata": {
+          "path": "localization/runtime/id-final-zip-hud-template-20261119/hud-diagnostic-full.preview.json",
+          "sha256": "81f7b97dd5a7a5e329fba4eac5c7db83719f1b790ab0100568b0a99b17c0c389"
+        },
+        "preview": {
+          "path": "localization/runtime/id-final-zip-hud-template-20261119/previews/hud-diagnostic-full.webp",
+          "sha256": "8f4839dc4f5f02b57485a92a3d1e1603eba4fb32235924a51af5084afa3b86f0"
+        },
+        "rawReviewedFrame": {
+          "path": "localization/runtime/id-final-zip-hud-template-20261119/hud-diagnostic-1795099248.png",
+          "sha256": "ba390b68e17b88ce666018644e0682d50c705d59b27a1d3068b3af71974c0399"
+        }
+      }
+    },
+    "postRunTreeAndSignature": {
+      "status": "passed",
+      "receipt": {
+        "path": "localization/runtime/id-final-zip-hud-template-20261119/post-run-installed.json",
+        "sha256": "b91da3f2de1b703b39e392412c344517de95eeb74781893b9f75f0db789f2992"
+      }
+    }
+  },
+  "attempts": {
+    "firstCapture": {
+      "result": "Stopped before any clicks. The launch produced a transitional 1280x828 frame while the runner required a 2560x1656 frame. The next runner accepted both native capture sizes and waited for a positive marker.",
+      "files": [
+        {
+          "path": "localization/runtime/id-final-zip-apply-20261119/process-final.json",
+          "sha256": "b24b290034d2c502c096f1a63ea3d4c56309e328cd9c758272692b7cc46a6741"
+        },
+        {
+          "path": "localization/runtime/id-final-zip-apply-20261119/driver.log",
+          "sha256": "f35ae8846575943b8f1f459fe8ee7a9483f8b75bcc8b0145b7377fcf5ceee6a2"
+        },
+        {
+          "path": "localization/runtime/id-final-zip-apply-20261119/title-current.png",
+          "sha256": "1de6dc3959d48c3b44bb0163c49c2bc51f3b98662d85218b6d3660f240e81cfe"
+        }
+      ]
+    },
+    "apply": {
+      "files": [
+        {
+          "path": "localization/runtime/id-final-zip-apply-native-20261119/setup.json",
+          "sha256": "4fde37433b742dde0c67718cfcf3f32cb131b77162554e229944f7f7fb61f99e"
+        },
+        {
+          "path": "localization/runtime/id-final-zip-apply-native-20261119/process-final.json",
+          "sha256": "9d7264629c39c9dab288c2f20ea3d58825ec0d27402167ed8c2b590013976a8c"
+        },
+        {
+          "path": "localization/runtime/id-final-zip-apply-native-20261119/game.sb",
+          "sha256": "56cb21b9930dbb6faf9cebe546e3f09bda8cb0cf32f3a0da4a47ddb747954c86"
+        },
+        {
+          "path": "localization/runtime/id-final-zip-apply-native-20261119/stdout.log",
+          "sha256": "96c0a1effab19c2b9b3311e5f9996f55fb6961026a2e5d771cd837ca6d7261ee"
+        },
+        {
+          "path": "localization/runtime/id-final-zip-apply-native-20261119/driver.log",
+          "sha256": "7e244d06a1548f0c731c17e86838ba3fbec7a52147ad573810672f19a1eaea74"
+        },
+        {
+          "path": "localization/runtime/id-final-zip-apply-native-20261119/drive-apply.py",
+          "sha256": "ae019817d0c2729924050293e8bf1c1342a4f1b782dc9c0e0dbe6976b69ded7e"
+        },
+        {
+          "path": "localization/runtime/id-final-zip-apply-native-20261119/phase-passed.json",
+          "sha256": "36e7d131b1512948791dd39cd19835433d4b822cc934190a27a9c6dbed7cc6e4"
+        },
+        {
+          "path": "localization/runtime/id-final-zip-apply-native-20261119/picker-6.png",
+          "sha256": "830ebd7b49627a5942ed98c64fa1a86c531d60eb953f6a65fc05378914fad0eb"
+        },
+        {
+          "path": "localization/runtime/id-final-zip-apply-native-20261119/picker-6.match.json",
+          "sha256": "11c2ff1dd7d3f0ed87332315d35dc3474d92483465a3554d22cdc830de62a9ad"
+        },
+        {
+          "path": "localization/runtime/id-final-zip-apply-native-20261119/picker-6.foreground.txt",
+          "sha256": "a3c8556130947ed7dc5e6fef3bfd0c5b8abe601331c8cef69389e755afb7ef60"
+        },
+        {
+          "path": "localization/runtime/id-final-zip-apply-native-20261119/picker-6.window.json",
+          "sha256": "b2816197cbc0f764ce2700f821796bd27aa437ecc909267e010b00166d6df21f"
+        },
+        {
+          "path": "localization/runtime/id-final-zip-apply-native-20261119/picker-6.ocr.json",
+          "sha256": "6d46eb6072783ab598b769e68bab8691e7373b364d5366f6fa8a56fad835f21b"
+        },
+        {
+          "path": "localization/runtime/id-final-zip-apply-native-20261119/picker-6.preview.json",
+          "sha256": "85bf6fd613717c27f81b00b4e73b2c7294b2c50499cca874853dd6522fda0341"
+        }
+      ]
+    },
+    "restart": {
+      "files": [
+        {
+          "path": "localization/runtime/id-final-zip-restart-native-20261119/setup.json",
+          "sha256": "4fde37433b742dde0c67718cfcf3f32cb131b77162554e229944f7f7fb61f99e"
+        },
+        {
+          "path": "localization/runtime/id-final-zip-restart-native-20261119/process-final.json",
+          "sha256": "a08b572cbb82bce312ccb317443ad023fbf353454cdeed80ba6047fdb95c68af"
+        },
+        {
+          "path": "localization/runtime/id-final-zip-restart-native-20261119/game.sb",
+          "sha256": "a4739e6da0159ae1e13ced4faf78c832e9aad6ae1fe4ab35d577d5383555887e"
+        },
+        {
+          "path": "localization/runtime/id-final-zip-restart-native-20261119/stdout.log",
+          "sha256": "05e9286056e1a924fa32f5932be21bf2ae516e0fadf25d2085213d308558b9ed"
+        },
+        {
+          "path": "localization/runtime/id-final-zip-restart-native-20261119/driver.log",
+          "sha256": "98e145a11c150859d761cf727c5534fcb8b01c70ab75456802fda530eeffb893"
+        },
+        {
+          "path": "localization/runtime/id-final-zip-restart-native-20261119/drive.py",
+          "sha256": "dec17d658066acb8d8f12bf9c222b5137adca53214db75b0406f3af05b3ce32a"
+        },
+        {
+          "path": "localization/runtime/id-final-zip-restart-native-20261119/title.png",
+          "sha256": "3b9c20bbaacc6a402c1a8360aa66c7faa2d645c99acad977a8874b0e52e11ac6"
+        },
+        {
+          "path": "localization/runtime/id-final-zip-restart-native-20261119/title.ocr.json",
+          "sha256": "4b6c07818cc8f2f39b7aac567a7cb3fa71b0bf3125c594f21d3abc24926ceb97"
+        },
+        {
+          "path": "localization/runtime/id-final-zip-restart-native-20261119/title.foreground.txt",
+          "sha256": "a6079f4cfb6a04c3d611a88ad560f54ba5a658001a59a6f77270472dbc2b1d41"
+        },
+        {
+          "path": "localization/runtime/id-final-zip-restart-native-20261119/title.window.json",
+          "sha256": "c1a99dd62a331247d39a9c963720660891d3f19fdda1c575979fe8ac39b1f4de"
+        },
+        {
+          "path": "localization/runtime/id-final-zip-restart-native-20261119/graphics.png",
+          "sha256": "28f492822e8c0604c8148940f8af59491dfdf1ec07a653dadcac4ef4814e8f18"
+        },
+        {
+          "path": "localization/runtime/id-final-zip-restart-native-20261119/graphics-return.png",
+          "sha256": "147046e42ac6046ab1f44e1dd12af527d4f6b89a6448b59be213dde98ec02bca"
+        },
+        {
+          "path": "localization/runtime/id-final-zip-restart-native-20261119/graphics.ocr.json",
+          "sha256": "fc81b927241971f78e711d7ddaaa51694b5d73179d8589b87e2f1db0e67aad28"
+        },
+        {
+          "path": "localization/runtime/id-final-zip-restart-native-20261119/graphics.foreground.txt",
+          "sha256": "a6079f4cfb6a04c3d611a88ad560f54ba5a658001a59a6f77270472dbc2b1d41"
+        },
+        {
+          "path": "localization/runtime/id-final-zip-restart-native-20261119/graphics.window.json",
+          "sha256": "c1a99dd62a331247d39a9c963720660891d3f19fdda1c575979fe8ac39b1f4de"
+        },
+        {
+          "path": "localization/runtime/id-final-zip-restart-native-20261119/observe-hud.py",
+          "sha256": "7265d935aa17387d7836215ef8442a4921d3c569f282432fc22e3bf049313bd3"
+        },
+        {
+          "path": "localization/runtime/id-final-zip-restart-native-20261119/scenario-sample-13.png",
+          "sha256": "02016fa63ca03c3ce37a7663040449ace665ac8ddaeabf704376a27810873410"
+        },
+        {
+          "path": "localization/runtime/id-final-zip-restart-native-20261119/scoped-visual-decision.json",
+          "sha256": "4a29923dd95a5965f571a7a24f43daf5a93f2d401a958d53aa937101448d61b6"
+        }
+      ],
+      "hudRouteResult": "Scenario card was present (later reference match 0.988 at 2560x1656). macOS Vision stalled on those rendered frames, so the guarded composite route stopped before further clicks."
+    },
+    "hudFollowUp": {
+      "files": [
+        {
+          "path": "localization/runtime/id-final-zip-hud-template-20261119/setup.json",
+          "sha256": "4fde37433b742dde0c67718cfcf3f32cb131b77162554e229944f7f7fb61f99e"
+        },
+        {
+          "path": "localization/runtime/id-final-zip-hud-template-20261119/process-final.json",
+          "sha256": "2d0370ff4bfe81e1c2219285fb8e1e92b614d31526ba8b041e6ec55b9928e021"
+        },
+        {
+          "path": "localization/runtime/id-final-zip-hud-template-20261119/game.sb",
+          "sha256": "0946c576f6c3382c7d93d4fd0462af4a5b63602a05f76bb80c406bd4306ba9d2"
+        },
+        {
+          "path": "localization/runtime/id-final-zip-hud-template-20261119/stdout.log",
+          "sha256": "9eb126cde778bcdc01af81d8673a92c8ce5e92fea6a8639cf0287b0cb916a80c"
+        },
+        {
+          "path": "localization/runtime/id-final-zip-hud-template-20261119/driver.log",
+          "sha256": "4db64152a4b13222217de1ab1dc53e2e622d9b720e525a22758929162c3efce7"
+        },
+        {
+          "path": "localization/runtime/id-final-zip-hud-template-20261119/drive-hud-template.py",
+          "sha256": "958ec8a2eb5c9bb1dfb704b6f5cb8a51f367bf9c1a0f28f1eec5904a27a22d5c"
+        },
+        {
+          "path": "localization/runtime/id-final-zip-hud-template-20261119/scenario-ready.match.json",
+          "sha256": "a547e73f323235a91943e64817832a9a2e7bd3082a9b46dae5351bf79a6ac580"
+        },
+        {
+          "path": "localization/runtime/id-final-zip-hud-template-20261119/recover-home-navigation.py",
+          "sha256": "eba6ee4826fd7825c9870ad03958e5551a99e21687b2ba5d1551644fda26e88d"
+        },
+        {
+          "path": "localization/runtime/id-final-zip-hud-template-20261119/recovery-settings.receipt.json",
+          "sha256": "cbadb4251a2e3c3e3687f94cfca91f67e09cf3626ef5851de6a857c240c4934a"
+        },
+        {
+          "path": "localization/runtime/id-final-zip-hud-template-20261119/recovery-home.receipt.json",
+          "sha256": "fcac8d268f3563c0cab2c22ba2dde65f5a7079c807d7807c1493746b2431a739"
+        },
+        {
+          "path": "localization/runtime/id-final-zip-hud-template-20261119/capture-aligned-hud.py",
+          "sha256": "da8c4d4a96e00a3ad6b043f1e081c0af8455590e07a1fad3144d7f4a2a438f8e"
+        },
+        {
+          "path": "localization/runtime/id-final-zip-hud-template-20261119/hud.png",
+          "sha256": "5d855a0c857669c7aa6f7c2cb80819aed7c4f3db85a6870f2aa94ed7f3bb7b77"
+        },
+        {
+          "path": "localization/runtime/id-final-zip-hud-template-20261119/hud.match.json",
+          "sha256": "4474e23e6794e03972093cb4c515d83d286193b97ea003f2f9dc4197be23b053"
+        },
+        {
+          "path": "localization/runtime/id-final-zip-hud-template-20261119/hud.foreground.txt",
+          "sha256": "8406a89a549df86c70f2cc46d7737e01c05b2ffc7bb2a2373c1228a5409ab4af"
+        },
+        {
+          "path": "localization/runtime/id-final-zip-hud-template-20261119/hud.window.json",
+          "sha256": "b31f88f540d5240ac1fae6aa9f64167c50550431f1d4a696a5ba2656a7370dce"
+        }
+      ],
+      "captureMethod": "Reopened the same verified installation with the exact applied profile. Corrected the menu click using the existing home and settings markers. A bounded background driver matched the scenario control. A guarded capture registered the HUD against three known native raster references, with displacement of -17px for the society bars and +18px for the day. The unaligned driver did not reach its original HUD match and was stopped after the independent verified capture."
+    }
+  },
+  "remainingCoverage": [
+    "Four native display surfaces visually unconfirmed. Installed slot contents and runtime bridge activation were verified; the attempted full-day shift route did not reach the control.",
+    "Other gameplay branches and special scenes outside the sampled opening and law-book entry unrun.",
+    "Corpus-wide clipping, wrapping, and line spacing unrun."
+  ],
+  "measuredUsage": {
+    "scope": "Coordinator session delta for the authorized exact-package runtime turn, including retries and evidence review through the cutoff. Final write, commit and reporting tail excluded.",
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium",
+    "baselineUtc": "2026-11-19T14:03:43.125Z",
+    "cutoffUtc": "2026-11-19T14:43:41.803Z",
+    "inputTokens": 8207439,
+    "cachedInputTokens": 8111872,
+    "outputTokens": 30204,
+    "reasoningOutputTokens": 9189,
+    "totalTokens": 8237643
+  }
+}
