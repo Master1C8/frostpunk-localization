@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build and install-check the local Indonesian VN text and font review candidate."""
+"""Build and install-check the local Indonesian VN text and font ZIP."""
 
 import argparse
 from copy import deepcopy
@@ -32,6 +32,7 @@ DESC = RESOURCE + '/VNLocalizations/locales.json'
 COMMON_DATA = RESOURCE + '/common.dat'
 PICKER = 'fonts/notosanscjksc-medium.otf.binfont'
 PICKER_FILES = {'payload/vietnamese-picker.binfont', 'frostpunk_vi_picker_font.py'}
+REVIEWER_MODEL = {'provider': 'openai', 'model': 'gpt-6.2-sol', 'reasoningEffort': 'medium'}
 
 
 def ref(path):
@@ -133,11 +134,60 @@ def verify_common(base, installed, rows, project, picker, target_project, tail, 
             assert sha(read_payload(after, by_name[role['archivePath']])) == role['sha256']
 
 
+def accepted_editorial_evidence(editorial, closure_ref, closure):
+    acceptance_ref = editorial.get('independentEditorialAcceptance')
+    if acceptance_ref is None:
+        raise ValueError('Final Indonesian ZIP requires verified independent editorial acceptance')
+    acceptance = load(pinned(acceptance_ref))
+    expected = {
+        'locale': 'id',
+        'status': 'accepted',
+        'target': closure['target'],
+        'native': closure['native'],
+        'fontCoverage': closure['fonts'],
+        'closure': closure_ref,
+        'glossaryLayerSha256': closure['glossaryLayerSha256'],
+    }
+    if any(acceptance.get(key) != value for key, value in expected.items()):
+        raise ValueError('Editorial acceptance differs from the current Indonesian inputs')
+    verification_ref = acceptance['finalVerification']
+    verification = load(pinned(verification_ref))
+    verified_bindings = {
+        key: value for key, value in expected.items() if key != 'status'
+    }
+    verified_bindings.update(
+        currentClosureIdsSha256=closure['closureIdsSha256'],
+        mandatoryIdsSha256=closure['mandatoryIdsSha256'],
+        mandatoryRegressionsInCurrentClosure=closure['units']['mandatoryRegressions'],
+        cycle=closure['cycle'],
+    )
+    if (any(verification.get(key) != value for key, value in verified_bindings.items())
+            or verification.get('clean') is not True or verification.get('findings') != 0):
+        raise ValueError('The current Indonesian review verification is incomplete or has findings')
+    reviewer = verification['reviewer']
+    if (any(reviewer.get(key) != value for key, value in REVIEWER_MODEL.items())
+            or reviewer.get('inheritedHistory') is not False or not reviewer.get('sessionId', '').strip()):
+        raise ValueError('Independent Indonesian reviewer identity or approved model differs')
+    if closure['cycle'] == 1 and (
+            verification.get('reviewIdsSha256') != closure['closureIdsSha256']
+            or verification.get('reviewedUnits') != closure['units']['closure']
+            or verification.get('mandatoryRegressionsReviewedThisCycle') != closure['units']['mandatoryRegressions']):
+        raise ValueError('The first Indonesian review must cover the full closure')
+    if closure['cycle'] > 1 and not verification.get('delta'):
+        raise ValueError('A later Indonesian review must bind its exact correction delta')
+    return {'acceptance': acceptance_ref, 'verification': verification_ref,
+            'closureIdsSha256': closure['closureIdsSha256']}
+
+
 def write_zip(path, payload, manifest, licenses):
     names = ', '.join(item['displayName'] for item in manifest['customLocales'])
+    status = {
+        'editorial-review-candidate': 'Local Indonesian review candidate. Independent editorial review is pending.',
+        'editorial-accepted': 'Independent Indonesian editorial review passed.',
+    }[manifest['packageStatus']]
     readme = f"""Frostpunk GOG macOS x86_64, content 1.6.1
 Separate in-game languages included: {names}
-Local Indonesian review candidate. Independent editorial review is pending.
+{status}
 Runtime evidence for this exact ZIP is recorded separately.
 
 Extract the ZIP and close Frostpunk. Use a clean copy of the exact GOG build.
@@ -170,6 +220,7 @@ def main():
         raise RuntimeError('Package assembly requires validation assertions')
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--output', required=True, type=Path)
+    parser.add_argument('--final', action='store_true', help='Require verified editorial acceptance')
     args = parser.parse_args()
     output = (ROOT / args.output).resolve()
     assert output.is_relative_to(ROOT / 'dist') and output != ROOT / 'dist' and not output.exists()
@@ -180,6 +231,7 @@ def main():
     cycle = load(pinned(editorial['correctionCycle']))
     closure_ref = editorial['dependencyClosure']['manifest']
     closure = load(pinned(closure_ref))
+    editorial_evidence = accepted_editorial_evidence(editorial, closure_ref, closure) if args.final else None
     font_ref = editorial['corpusFonts']
     fonts = load(pinned(font_ref))
     native_ref = fonts['native']
@@ -267,9 +319,12 @@ def main():
                        ('editorialAcceptance', 'editorialCandidate', 'fontCoverage',
                         'independentReviewInput', 'nativeDraft') if key in manifest}
     manifest['predecessorVietnameseVN'] = {'package': config['basePackage'], **previous_status}
+    status = 'editorial-accepted' if editorial_evidence else 'editorial-review-candidate'
     manifest.update(runtimeName=locale['name'], displayName=locale['nativeName'],
-                    packageStatus='editorial-review-candidate', editorialCandidate=cycle['target'],
+                    packageStatus=status, editorialCandidate=cycle['target'],
                     nativeDraft=native_ref, fontCoverage=font_ref, independentReviewInput=closure_ref)
+    if editorial_evidence:
+        manifest['editorialAcceptance'] = editorial_evidence
     manifest['customLocales'].append({'runtimeName': locale['name'], 'displayName': locale['nativeName'],
                                       'guidHex': locale['guidHex']})
     plan = {'sourceApp': str(source.relative_to(ROOT)), 'basePackage': config['basePackage'],
@@ -296,7 +351,8 @@ def main():
                                  if name not in assembly_helpers}
     payload = {**verified_payload(source, app, manifest), **assembly_helpers}
     manifest['payloadHashes'] = {name: sha(data) for name, data in payload.items()}
-    package = output / 'frostpunk-id-vn-1.6.1-review-candidate.zip'
+    filename = 'frostpunk-id-vn-1.6.1.zip' if editorial_evidence else 'frostpunk-id-vn-1.6.1-review-candidate.zip'
+    package = output / filename
     checksum = package.with_suffix('.zip.sha256')
     manifest_hash = write_zip(package, payload, manifest, licenses)
     checksum.write_text(f'{file_sha(package)}  {package.name}\n', encoding='ascii')
@@ -323,6 +379,8 @@ def main():
         'preservedPayloads': preserved, 'nativeReadBack': native_check, 'projectConfigSha256': sha(project_bytes),
         'languagePackSha256': pack_hash, 'runtime': 'not run on this installed ZIP',
     }
+    if editorial_evidence:
+        receipt['editorialAcceptance'] = editorial_evidence
     (output / 'build.json').write_bytes(encode(receipt))
     print(package)
 
