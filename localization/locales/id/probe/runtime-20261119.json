@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "locale": "id",
+  "stage": "probe",
+  "fixture": {
+    "path": "localization/locales/id/probe/static-20261119.json",
+    "sha256": "a274b5efc1851c1f26e75b3acb781e50ed28392d599b9ec55a09c5a4cf03ed1e"
+  },
+  "status": "scoped launch checks passed; probe acceptance needs review",
+  "attemptsBeforeSuccessfulApply": [
+    {
+      "process": {
+        "path": "localization/runtime/id-synthetic-apply-20261119/process-final.json",
+        "sha256": "e25491ae0a172711eeb0b12e08a441f71427956da37e54a1cd3e354755a51480"
+      },
+      "log": {
+        "path": "localization/runtime/id-synthetic-apply-20261119/stdout.log",
+        "sha256": "0e2ad5b45acf960dcbdeebdea04cca610888905be5996d5d4c3ad96ad608c61a"
+      },
+      "diagnostic": "Background-state guard refused the initial window. No input submitted."
+    },
+    {
+      "process": {
+        "path": "localization/runtime/id-synthetic-apply-retry-20261119/process-final.json",
+        "sha256": "d0d26e90bdbcba9364409cdbd9484807ac000232ec0a4e1a09f957c6e3fbc147"
+      },
+      "log": {
+        "path": "localization/runtime/id-synthetic-apply-retry-20261119/stdout.log",
+        "sha256": "246d9c7d23ef79f1ae7528d6a2438e32c3544f2eeefd020b8dcc57c0deb1edbe"
+      },
+      "diagnostic": "Background-state wait recovered, but full-frame Vision OCR exceeded its timeout. No input submitted."
+    },
+    {
+      "process": {
+        "path": "localization/runtime/id-synthetic-apply-template-20261119/process-final.json",
+        "sha256": "0199e4c7aee2f991ee1da384f6834f0fb788d214d34f86c7582cbebe3fc0962d"
+      },
+      "log": {
+        "path": "localization/runtime/id-synthetic-apply-template-20261119/stdout.log",
+        "sha256": "61d72a5befa2f78d8b3e7382152ae6d6919c1c69423b3e9e97e2bb6a13238904"
+      },
+      "diagnostic": "Template guard navigated to the full Indonesian autonym. One-line OCR assertion rejected the two-line label before Apply."
+    }
+  ],
+  "apply": {
+    "status": "passed",
+    "process": {
+      "path": "localization/runtime/id-synthetic-apply-wrapped-20261119/process-final.json",
+      "sha256": "a2ed44d3620406442f368923caf0c6a6e6cdc1f0052c873d3935399dbf425512"
+    },
+    "log": {
+      "path": "localization/runtime/id-synthetic-apply-wrapped-20261119/stdout.log",
+      "sha256": "b824822ad77e77e375b457a4f0fcba1a34a1c012e5711ccceeca8bcdc3529713"
+    },
+    "phase": {
+      "path": "localization/runtime/id-synthetic-apply-wrapped-20261119/phase-passed.json",
+      "sha256": "8a007ec1319d03666fa55b31224e5636826ced0203ded6f157f6ff62c5653b41"
+    },
+    "profileSha256": "f24538d6662cb089834b86589e67d4611a5d26a9becb7e743fe21fde214d1123",
+    "customNameOffset": 292,
+    "pickerBackground": {
+      "path": "localization/runtime/id-synthetic-apply-wrapped-20261119/picker-6.foreground.txt",
+      "sha256": "febc9ed5b9fd8b965d7ba9b07916d384c7a53b6a57ad335de5dd0498d074c3d3"
+    }
+  },
+  "picker": {
+    "status": "passed for full synthetic label; rendered on two lines",
+    "capture": {
+      "path": "localization/runtime/id-synthetic-apply-wrapped-20261119/picker-6.png",
+      "sha256": "2c4382405e51c6e4ee4b797b041527ce81bdf6e7e135d9243637d011cf8b2f07"
+    },
+    "preparedCrop": {
+      "path": "localization/runtime/id-synthetic-apply-wrapped-20261119/previews/picker-6-label.webp",
+      "sha256": "cf31a7b655418833982e81e2d197b469295e89c77993d930fd73a0b54f250e1a"
+    },
+    "cropMetadata": {
+      "path": "localization/runtime/id-synthetic-apply-wrapped-20261119/picker-6.preview.json",
+      "sha256": "73dd2bf05d44144fb53ec05620acbeb5cb24579f8d2154c76216efd29231c14c"
+    },
+    "ocr": {
+      "path": "localization/runtime/id-synthetic-apply-wrapped-20261119/picker-6.ocr.json",
+      "sha256": "23f3107f4e2f2040019a28586b80a141822f0c5970b64411b590973d763e220f"
+    }
+  },
+  "restart": {
+    "status": "passed persistent name and activation on fresh process; post-title UI route not verified",
+    "process": {
+      "path": "localization/runtime/id-synthetic-restart-20261119/process-final.json",
+      "sha256": "b21d1848aa9f4fd7b6d228645c3c622fe7f1a8f3aef1c474e354da1b0f5b275f"
+    },
+    "log": {
+      "path": "localization/runtime/id-synthetic-restart-20261119/stdout.log",
+      "sha256": "6e160aeba6d3a3731b406c19ed1a64b6b21d2b4178ca2cf57b4dd3f878d22521"
+    },
+    "profileSha256": "f24538d6662cb089834b86589e67d4611a5d26a9becb7e743fe21fde214d1123",
+    "titleCapture": {
+      "path": "localization/runtime/id-synthetic-restart-20261119/title-unmatched.png",
+      "sha256": "ad635f077048292e129a4986afbabc6da4bba0e42d158373a1d63fd6bbef4ceb"
+    },
+    "preparedFrame": {
+      "path": "localization/runtime/id-synthetic-restart-20261119/previews/title-unmatched.webp",
+      "sha256": "bd5592041aada439d1c6d551add95b73a4d741de2f0318c2333d6d78c293b52c"
+    },
+    "frameMetadata": {
+      "path": "localization/runtime/id-synthetic-restart-20261119/title-unmatched.preview.json",
+      "sha256": "ce69b23841d172252172fd0bd0c9a0f1418cfc88428dcf1f080a93112fa8c8c5"
+    },
+    "boundary": "Visible title and bridge active after restart. A stock title template mismatch stopped the settings route."
+  },
+  "unrun": [
+    "Indonesian native label rendering",
+    "Small HUD",
+    "Narrow and multiline representative fields",
+    "In-game line spacing",
+    "Final ZIP installation and launch"
+  ],
+  "riskDecision": "Owner explicitly accepted the open scoped rendering risks for translation to proceed after the synthetic Apply/restart checks."
+}
