@@ -1,0 +1,890 @@
+{
+  "schemaVersion": 1,
+  "locale": "id",
+  "stage": "editorial",
+  "role": "author semantic audit",
+  "model": {
+    "provider": "openai",
+    "name": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "manifest": {
+    "path": "dist/id-semantic-input-v2-20261119/manifest.json",
+    "sha256": "9ad7bf0e0a31667cc16e9354ce9e1eaaf57139ccf18dbe0160e7cb8f8c0bbcfb"
+  },
+  "target": {
+    "path": "dist/id-draft-complete-20261119/draft-9477dd18b6ce472a.lang",
+    "sha256": "9477dd18b6ce472a6d84f2c256f702f29d152da3cb17092ae8ffbd6c580a51b8"
+  },
+  "reviewedUnits": 501,
+  "mandatoryRegressionsReviewed": 1,
+  "findingsProposed": 28,
+  "packets": [
+    {
+      "packet": "136-dilemmas-shared-frostland-coast-and-mountain-supplies",
+      "reviewedIds": [
+        "english.lang:6170",
+        "english.lang:6171",
+        "english.lang:6172",
+        "english.lang:6175",
+        "english.lang:6176",
+        "english.lang:6177",
+        "english.lang:6180",
+        "english.lang:6181",
+        "english.lang:6182",
+        "english.lang:6185",
+        "english.lang:6186",
+        "english.lang:6187",
+        "english.lang:6190",
+        "english.lang:6191",
+        "english.lang:6192",
+        "english.lang:6195",
+        "english.lang:6196",
+        "english.lang:6197",
+        "english.lang:6200",
+        "english.lang:6201",
+        "english.lang:6202",
+        "english.lang:6205",
+        "english.lang:6206",
+        "english.lang:6207",
+        "english.lang:6210",
+        "english.lang:6211",
+        "english.lang:6212",
+        "english.lang:6215",
+        "english.lang:6216",
+        "english.lang:6217",
+        "english.lang:6220",
+        "english.lang:6221",
+        "english.lang:6222",
+        "english.lang:6225",
+        "english.lang:6226",
+        "english.lang:6227",
+        "english.lang:6230",
+        "english.lang:6231",
+        "english.lang:6232",
+        "english.lang:6235",
+        "english.lang:6236",
+        "english.lang:6237",
+        "english.lang:6240",
+        "english.lang:6241",
+        "english.lang:6242",
+        "english.lang:6245",
+        "english.lang:6246",
+        "english.lang:6247",
+        "english.lang:6250",
+        "english.lang:6251",
+        "english.lang:6252",
+        "english.lang:6255",
+        "english.lang:6256",
+        "english.lang:6257",
+        "english.lang:6260",
+        "english.lang:6261",
+        "english.lang:6262",
+        "english.lang:6265",
+        "english.lang:6266",
+        "english.lang:6267",
+        "english.lang:6270",
+        "english.lang:6271",
+        "english.lang:6272",
+        "english.lang:6275",
+        "english.lang:6276",
+        "english.lang:6277"
+      ],
+      "orderedPairedRowsSha256": "4808f91c3989661ba63be924c02b0716cbf43585eadbf97ec6633e558aeaa1bd",
+      "mandatoryRegressionIds": [
+        "english.lang:6186"
+      ],
+      "observations": "Read all 66 shared coastal and mountain fields. Compared shelter decisions, altruistic inference from the cairn supplies, the source of resources and metal salvage, heavy runners, the crash site, and the inferred rescue of the steamer crew.",
+      "findings": [
+        {
+          "id": "english.lang:6201",
+          "reason": "The log infers rescue from the absence of bodies and records, while leaving the crew’s fate uncertain.",
+          "proposedTarget": "Kami memeriksa bangkai kapal penangkap ikan bertenaga uap ini. Agaknya kapal ini karam di sini bertahun-tahun lalu. Tidak ada jasad di dalamnya dan kami tidak menemukan buku catatan, jadi awaknya mungkin berhasil diselamatkan. ",
+          "dependencies": [
+            "Fishing steamer, no bodies and no log"
+          ],
+          "status": "proposed for adjudication after this pass"
+        },
+        {
+          "id": "english.lang:6206",
+          "reason": "Identify the accident as the cause of the damage used to infer the boat’s speed.",
+          "proposedTarget": "Perahu layar ini dimodifikasi agar bisa meluncur di atas es dengan bilah seluncur. Dilihat dari kerusakan akibat kecelakaan itu, perahu ini pasti melaju luar biasa cepat. Sayang sekali kami hanya bisa membongkarnya untuk mengambil bahan-bahannya.",
+          "dependencies": [
+            "Adapted sailing vessel on skates and dismantling"
+          ],
+          "status": "proposed for adjudication after this pass"
+        },
+        {
+          "id": "english.lang:6236",
+          "reason": "Use the Indonesian word for the Empire, established by the royal insignia and Generator expedition.",
+          "proposedTarget": "Saat menggali salju, kami menemukan sumber daya yang berlimpah. Sayangnya, ada temuan lain. Longsoran salju menewaskan semua orang yang bekerja di sini. Jasad mereka sudah membeku kaku.\n\nPakaian yang relatif tipis dan lencana Korps Pencari Tambang Kerajaan menunjukkan bahwa mereka mungkin penjelajah yang dikirim ke utara untuk mencari lokasi Generator saat musim dingin besar mulai datang. Mungkin lebih baik mereka tak sempat menyaksikan runtuhnya Kekaisaran.",
+          "dependencies": [
+            "Royal Prospector Corps and the stated cause of death"
+          ],
+          "status": "proposed for adjudication after this pass"
+        },
+        {
+          "id": "english.lang:6251",
+          "reason": "The expedition was well supplied. The evidence does not establish completeness of its equipment.",
+          "proposedTarget": "Kami menemukan sisa-sisa perkemahan yang nyaris seluruhnya terkubur salju. Dilihat dari perlengkapan yang tersimpan di peti dan semua jasad yang ditemukan di dalam tenda, rombongan dengan banyak perbekalan ini terkubur longsoran salju di tengah malam.",
+          "dependencies": [
+            "Crates, tents and night-time avalanche"
+          ],
+          "status": "proposed for adjudication after this pass"
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "packet": "137-dilemmas-shared-frostland-steam-core-salvage-and-mementos",
+      "reviewedIds": [
+        "english.lang:6280",
+        "english.lang:6281",
+        "english.lang:6282",
+        "english.lang:6285",
+        "english.lang:6286",
+        "english.lang:6287",
+        "english.lang:6290",
+        "english.lang:6291",
+        "english.lang:6292",
+        "english.lang:6295",
+        "english.lang:6296",
+        "english.lang:6297",
+        "english.lang:6300",
+        "english.lang:6301",
+        "english.lang:6302",
+        "english.lang:6305",
+        "english.lang:6306",
+        "english.lang:6307",
+        "english.lang:6310",
+        "english.lang:6311",
+        "english.lang:6312",
+        "english.lang:6315",
+        "english.lang:6316",
+        "english.lang:6317",
+        "english.lang:6320",
+        "english.lang:6321",
+        "english.lang:6322",
+        "english.lang:6324",
+        "english.lang:6325",
+        "english.lang:6326",
+        "english.lang:6327",
+        "english.lang:6328",
+        "english.lang:6330",
+        "english.lang:6331",
+        "english.lang:6332",
+        "english.lang:6334",
+        "english.lang:6335",
+        "english.lang:6336",
+        "english.lang:6337",
+        "english.lang:6338",
+        "english.lang:6340",
+        "english.lang:6341",
+        "english.lang:6342",
+        "english.lang:6343",
+        "english.lang:6344",
+        "english.lang:6346",
+        "english.lang:6347",
+        "english.lang:6348",
+        "english.lang:6350",
+        "english.lang:6351",
+        "english.lang:6352",
+        "english.lang:6353",
+        "english.lang:6354",
+        "english.lang:6356",
+        "english.lang:6357",
+        "english.lang:6358",
+        "english.lang:6359",
+        "english.lang:6360",
+        "english.lang:6362",
+        "english.lang:6363",
+        "english.lang:6364",
+        "english.lang:6365",
+        "english.lang:6367",
+        "english.lang:6368",
+        "english.lang:6369",
+        "english.lang:6370",
+        "english.lang:6371",
+        "english.lang:6373",
+        "english.lang:6374",
+        "english.lang:6375",
+        "english.lang:6376",
+        "english.lang:6377",
+        "english.lang:6379",
+        "english.lang:6380",
+        "english.lang:6381",
+        "english.lang:6383",
+        "english.lang:6384",
+        "english.lang:6385",
+        "english.lang:6386",
+        "english.lang:6387"
+      ],
+      "orderedPairedRowsSha256": "ffcd63dbee78ab81f01a8227892f27ce14fa6f4d429e0501b7f90dcd0dc989c1",
+      "mandatoryRegressionIds": [],
+      "observations": "Read all 80 shared plains core and memento fields. Compared nine Steam Core sites and four distinct wreck variants for functionality, spare parts, dismantling timing, disjoint success and failure reports, and exact cost and reward amounts.",
+      "findings": [
+        {
+          "id": "english.lang:6335",
+          "reason": "The success describes retrieving valuables from the wreck. The separate report starts the journey back.",
+          "proposedTarget": "Itu pertaruhan besar, tetapi para pengintai kita berhasil memeriksa bangkai kapal tanpa persiapan. Mereka berhasil mengambil barang-barang berharga yang tersimpan di dalamnya. ",
+          "dependencies": [
+            "english.lang:6331",
+            "english.lang:6368",
+            "english.lang:6384"
+          ],
+          "status": "proposed for adjudication after this pass"
+        },
+        {
+          "id": "english.lang:6351",
+          "reason": "The success describes retrieving valuables from the wreck. The separate report starts the journey back.",
+          "proposedTarget": "Itu pertaruhan besar, tetapi para pengintai kita berhasil memeriksa bangkai kapal tanpa persiapan. Mereka berhasil mengambil barang-barang berharga yang tersimpan di dalamnya. ",
+          "dependencies": [
+            "english.lang:6331",
+            "english.lang:6368",
+            "english.lang:6384"
+          ],
+          "status": "proposed for adjudication after this pass"
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "packet": "138-dilemmas-shared-frostland-plain-supply-caches",
+      "reviewedIds": [
+        "english.lang:6390",
+        "english.lang:6391",
+        "english.lang:6392",
+        "english.lang:6395",
+        "english.lang:6396",
+        "english.lang:6397",
+        "english.lang:6400",
+        "english.lang:6401",
+        "english.lang:6402",
+        "english.lang:6405",
+        "english.lang:6406",
+        "english.lang:6407",
+        "english.lang:6410",
+        "english.lang:6411",
+        "english.lang:6412",
+        "english.lang:6415",
+        "english.lang:6416",
+        "english.lang:6417",
+        "english.lang:6420",
+        "english.lang:6421",
+        "english.lang:6422",
+        "english.lang:6425",
+        "english.lang:6426",
+        "english.lang:6427",
+        "english.lang:6430",
+        "english.lang:6431",
+        "english.lang:6432",
+        "english.lang:6435",
+        "english.lang:6436",
+        "english.lang:6437",
+        "english.lang:6440",
+        "english.lang:6441",
+        "english.lang:6442"
+      ],
+      "orderedPairedRowsSha256": "0e4ea4da2b084339313142e02eda6c76455a3e172946211ac516c21cb4c29595",
+      "mandatoryRegressionIds": [],
+      "observations": "Read all 33 plains cache fields. Compared eleven complete sites for anonymous crate provenance, wood salvage, confirmed dead bodies versus speculation about the scene, and evidence from the working light and untouched supplies.",
+      "findings": [
+        {
+          "id": "english.lang:6411",
+          "reason": "Preserve moderate effort.",
+          "proposedTarget": "Setelah mengerahkan cukup tenaga, kami berhasil mengeluarkan peti-peti berisi persediaan dari bawah salju. Persediaan ini akan berguna di kota kita.",
+          "dependencies": [
+            "Crates removed from under snow"
+          ],
+          "status": "proposed for adjudication after this pass"
+        },
+        {
+          "id": "english.lang:6421",
+          "reason": "Preserve cutting this tree into pieces as the only remaining use.",
+          "proposedTarget": "Pohon ini cukup besar. Pasti indah waktu masih hijau. Menyedihkan melihatnya sekarang. Yang bisa kami lakukan kini hanyalah memotongnya menjadi beberapa bagian dan mengambil kayunya.",
+          "dependencies": [
+            "Single tree and the salvaged wood"
+          ],
+          "status": "proposed for adjudication after this pass"
+        },
+        {
+          "id": "english.lang:6436",
+          "reason": "The scouts find bodies that are still locked together after a deadly fight.",
+          "proposedTarget": "Sebagian besar korban tewas akibat kekerasan. Jasad beberapa di antaranya masih saling bertaut, seolah pertarungan maut itu belum usai. Persediaannya masih utuh dan lampunya menyala dengan daya dari pembangkit listrik tenaga angin. Orang-orang ini jelas sudah bersiap dengan baik. Aneh sekali.",
+          "dependencies": [
+            "The victims, intact supplies and working wind generator"
+          ],
+          "status": "proposed for adjudication after this pass"
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "packet": "139-dilemmas-shared-frostland-remaining-supply-caches",
+      "reviewedIds": [
+        "english.lang:6445",
+        "english.lang:6446",
+        "english.lang:6447",
+        "english.lang:6450",
+        "english.lang:6451",
+        "english.lang:6452",
+        "english.lang:6455",
+        "english.lang:6456",
+        "english.lang:6457",
+        "english.lang:6460",
+        "english.lang:6461",
+        "english.lang:6462",
+        "english.lang:6465",
+        "english.lang:6466",
+        "english.lang:6467",
+        "english.lang:6470",
+        "english.lang:6471",
+        "english.lang:6472",
+        "english.lang:6475",
+        "english.lang:6476",
+        "english.lang:6477",
+        "english.lang:6480",
+        "english.lang:6481",
+        "english.lang:6482",
+        "english.lang:6485",
+        "english.lang:6486",
+        "english.lang:6487",
+        "english.lang:6490",
+        "english.lang:6491",
+        "english.lang:6492",
+        "english.lang:6495",
+        "english.lang:6496",
+        "english.lang:6497"
+      ],
+      "orderedPairedRowsSha256": "631c2dd645acc7f584a0f2f71059ca9378cb79bfa320477e2d1a9aedd2a72d08",
+      "mandatoryRegressionIds": [],
+      "observations": "Read all 33 remaining plains resource fields. Compared eleven complete sites for the effects of cold on wood, evidence for an explosion, abandoned-building uncertainty, and a crashed airship with no body. Preserved the allegation in the title and the refusal to speculate in the body.",
+      "findings": [
+        {
+          "id": "english.lang:6446",
+          "reason": "The cold-damaged wood has few uses. Only the later sentence speaks to what the scouts take.",
+          "proposedTarget": "Banyak pohon retak karena dingin. Kayu dari pohon-pohon itu hanya bisa dipakai untuk keperluan tertentu. Kami akan mengambil apa yang masih bisa dipakai.",
+          "dependencies": [
+            "Cracked trees and selective salvage"
+          ],
+          "status": "proposed for adjudication after this pass"
+        },
+        {
+          "id": "english.lang:6466",
+          "reason": "The wreck explicitly belongs to the airship.",
+          "proposedTarget": "Saat menggali salju yang masuk ke dalam bangkai kapal udara, kami menemukan persediaan, tetapi tak menemukan jasad. Kapal udara ini hanya mengalami sedikit kerusakan dalam kecelakaan itu. Mungkin kapal ini mendarat setelah kehabisan bahan bakar.",
+          "dependencies": [
+            "Relatively little damage and possible fuel exhaustion"
+          ],
+          "status": "proposed for adjudication after this pass"
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "packet": "140-dilemmas-shared-frostland-survivors-and-volunteers",
+      "reviewedIds": [
+        "english.lang:6500",
+        "english.lang:6501",
+        "english.lang:6503",
+        "english.lang:6504",
+        "english.lang:6506",
+        "english.lang:6507",
+        "english.lang:6508",
+        "english.lang:6509",
+        "english.lang:6512",
+        "english.lang:6513",
+        "english.lang:6515",
+        "english.lang:6516",
+        "english.lang:6518",
+        "english.lang:6519",
+        "english.lang:6520",
+        "english.lang:6521",
+        "english.lang:6524",
+        "english.lang:6525",
+        "english.lang:6527",
+        "english.lang:6528",
+        "english.lang:6530",
+        "english.lang:6531",
+        "english.lang:6532",
+        "english.lang:6533",
+        "english.lang:6536",
+        "english.lang:6537",
+        "english.lang:6539",
+        "english.lang:6540",
+        "english.lang:6542",
+        "english.lang:6543",
+        "english.lang:6544",
+        "english.lang:6545",
+        "english.lang:6548",
+        "english.lang:6549",
+        "english.lang:6551",
+        "english.lang:6552",
+        "english.lang:6554",
+        "english.lang:6555",
+        "english.lang:6556",
+        "english.lang:6557",
+        "english.lang:6560",
+        "english.lang:6561",
+        "english.lang:6563",
+        "english.lang:6564",
+        "english.lang:6566",
+        "english.lang:6567",
+        "english.lang:6568",
+        "english.lang:6569",
+        "english.lang:6572",
+        "english.lang:6573",
+        "english.lang:6575",
+        "english.lang:6576",
+        "english.lang:6578",
+        "english.lang:6579",
+        "english.lang:6580",
+        "english.lang:6581",
+        "english.lang:6584",
+        "english.lang:6585",
+        "english.lang:6587",
+        "english.lang:6588",
+        "english.lang:6590",
+        "english.lang:6591",
+        "english.lang:6592",
+        "english.lang:6593",
+        "english.lang:6596",
+        "english.lang:6597",
+        "english.lang:6599",
+        "english.lang:6600",
+        "english.lang:6602",
+        "english.lang:6603",
+        "english.lang:6604",
+        "english.lang:6605",
+        "english.lang:6608",
+        "english.lang:6609",
+        "english.lang:6611",
+        "english.lang:6612",
+        "english.lang:6614",
+        "english.lang:6615",
+        "english.lang:6616",
+        "english.lang:6617",
+        "english.lang:6620",
+        "english.lang:6621",
+        "english.lang:6623",
+        "english.lang:6624",
+        "english.lang:6626",
+        "english.lang:6627",
+        "english.lang:6628",
+        "english.lang:6629",
+        "english.lang:6632",
+        "english.lang:6633",
+        "english.lang:6635",
+        "english.lang:6636",
+        "english.lang:6638",
+        "english.lang:6639",
+        "english.lang:6640",
+        "english.lang:6641",
+        "english.lang:6644",
+        "english.lang:6645",
+        "english.lang:6647",
+        "english.lang:6648",
+        "english.lang:6650",
+        "english.lang:6651",
+        "english.lang:6652",
+        "english.lang:6653",
+        "english.lang:6656",
+        "english.lang:6657",
+        "english.lang:6658",
+        "english.lang:6659",
+        "english.lang:6660",
+        "english.lang:6662",
+        "english.lang:6663",
+        "english.lang:6664",
+        "english.lang:6665"
+      ],
+      "orderedPairedRowsSha256": "ca461afdf70d6341951c2148ce17268901fe6310f38e25690408588d6067ea13",
+      "mandatoryRegressionIds": [],
+      "observations": "Read all 113 survivor fields, with earlier exact dynamic counterparts in packet 043. Compared the thirteen parties and the town volunteers, tracked offers, departure and escort as separate outcomes, and compared food, clothing, rest, scientist and engineer roles, and uncertain transport and missing-person histories.",
+      "findings": [
+        {
+          "id": "english.lang:6532",
+          "reason": "Preserve hunger without increasing its severity, alongside insufficient clothing.",
+          "proposedTarget": "Kebanyakan yang ada di sini anak-anak. Mereka lapar, dan pakaian mereka tak cukup untuk melindungi diri. Mereka tak akan selamat dalam keadaan seperti ini.",
+          "dependencies": [
+            "Children and separate accompanying adults"
+          ],
+          "status": "proposed for adjudication after this pass"
+        },
+        {
+          "id": "english.lang:6592",
+          "reason": "Keep the reported slight overuse and sudden ignition, without specifying how the vehicle was pushed.",
+          "proposedTarget": "Saat kami mendekati kereta-kereta luncur, orang-orang mulai keluar. Kata mereka, mereka terdampar setelah kendaraan berantai mereka digunakan agak melampaui kemampuannya hingga tiba-tiba terbakar. Persediaan mereka sudah habis. ",
+          "dependencies": [
+            "People emerging from sleds and exhausted supplies"
+          ],
+          "status": "proposed for adjudication after this pass"
+        },
+        {
+          "id": "english.lang:6640",
+          "reason": "Preserve hunger without increasing its severity, alongside fatigue and the researchers’ euphemism.",
+          "proposedTarget": "Para ilmuwan ini dikirim kemari untuk melakukan penelitian dasar. Luar biasa mereka bisa bertahan begitu lama setelah terputus dari pasokan. Mereka lelah, lapar, dan siap untuk, kata mereka, \"mencari suasana baru\". ",
+          "dependencies": [
+            "Basic researchers and cut-off supplies"
+          ],
+          "status": "proposed for adjudication after this pass"
+        },
+        {
+          "id": "english.lang:6652",
+          "reason": "Return from hunting identifies no home at the site where the captain was found.",
+          "proposedTarget": "Kami menemukan jasad seorang dewasa. Kata anak-anak, itu kapten kapal. Ia kembali dari berburu dengan batuk parah dan meninggal tak lama kemudian. Orang-orang dewasa lainnya sudah pergi lebih dulu untuk mencari pertolongan.",
+          "dependencies": [
+            "Ship captain, children’s account and adults looking for help"
+          ],
+          "status": "proposed for adjudication after this pass"
+        }
+      ],
+      "unresolved": [
+        "The exact dynamic rows have prior packet 043 coverage. Choice reachability and resources at runtime remain unrun."
+      ]
+    },
+    {
+      "packet": "141-dilemmas-generic-expeditions-and-landmarks",
+      "reviewedIds": [
+        "english.lang:6667",
+        "english.lang:6668",
+        "english.lang:6669",
+        "english.lang:6670",
+        "english.lang:6671",
+        "english.lang:6672",
+        "english.lang:6673",
+        "english.lang:6676",
+        "english.lang:6677",
+        "english.lang:6678",
+        "english.lang:6679",
+        "english.lang:6680",
+        "english.lang:6681",
+        "english.lang:6682",
+        "english.lang:6683",
+        "english.lang:6684",
+        "english.lang:6687",
+        "english.lang:6688"
+      ],
+      "orderedPairedRowsSha256": "05c4b2618545f42787858cf28a88436095b2b06489a5110e6ad09b262903130c",
+      "mandatoryRegressionIds": [],
+      "observations": "Read all 18 generic Frostland fields with earlier map and insertion counterparts. Compared catalogue map names, abandoned supplies, separate survivor choices and choices that do or do not provide help, and the lethal cold forecast.",
+      "findings": [
+        {
+          "id": "english.lang:6671",
+          "reason": "Align the discovery title with its exact English map caption. Preserve the separate navigation-point wording.",
+          "proposedTarget": "Penanda lokasi baru",
+          "dependencies": [
+            "english.lang:589",
+            "Earlier dynamic navigation insertions"
+          ],
+          "status": "proposed for adjudication after this pass"
+        },
+        {
+          "id": "english.lang:6683",
+          "reason": "Retain the more specific lethal freezing outcome.",
+          "proposedTarget": "Tanpa bantuan kita, mereka akan mati membeku.",
+          "dependencies": [
+            "Generic site survival and earlier fatal cold wording"
+          ],
+          "status": "proposed for adjudication after this pass"
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "packet": "142-dilemmas-christmas-choices-and-seven-outcomes",
+      "reviewedIds": [
+        "english.lang:6691",
+        "english.lang:6692",
+        "english.lang:6693",
+        "english.lang:6694",
+        "english.lang:6695",
+        "english.lang:6696",
+        "english.lang:6697",
+        "english.lang:6698",
+        "english.lang:6699",
+        "english.lang:6700",
+        "english.lang:6701",
+        "english.lang:6702",
+        "english.lang:6703",
+        "english.lang:6704",
+        "english.lang:6705",
+        "english.lang:6707",
+        "english.lang:6708",
+        "english.lang:6709",
+        "english.lang:6710",
+        "english.lang:6711",
+        "english.lang:6712",
+        "english.lang:6713",
+        "english.lang:6715",
+        "english.lang:6717",
+        "english.lang:6718",
+        "english.lang:6719",
+        "english.lang:6720",
+        "english.lang:6721",
+        "english.lang:6722",
+        "english.lang:6723",
+        "english.lang:6724",
+        "english.lang:6725",
+        "english.lang:6726",
+        "english.lang:6727",
+        "english.lang:6728",
+        "english.lang:6729",
+        "english.lang:6730",
+        "english.lang:6731",
+        "english.lang:6732",
+        "english.lang:6733",
+        "english.lang:6734",
+        "english.lang:6735",
+        "english.lang:6736",
+        "english.lang:6737",
+        "english.lang:6738",
+        "english.lang:6739",
+        "english.lang:6740",
+        "english.lang:6741",
+        "english.lang:6742",
+        "english.lang:6743",
+        "english.lang:6744",
+        "english.lang:6745",
+        "english.lang:6746",
+        "english.lang:6747",
+        "english.lang:6748",
+        "english.lang:6749",
+        "english.lang:6750",
+        "english.lang:6751",
+        "english.lang:6752",
+        "english.lang:6753"
+      ],
+      "orderedPairedRowsSha256": "603c41d7883ed66a451a3638a6a4e1a0fd0dd1eee4ee57dc40a2486c77149c84",
+      "mandatoryRegressionIds": [],
+      "observations": "Read all 60 Christmas fields with their three earlier dynamic cost records. Compared the speaker’s two introductions, meal and gift obligations, Hope, the seven distinct endings, children’s attitudes at meals, and the Dickens allusions.",
+      "findings": [
+        {
+          "id": "english.lang:6696",
+          "reason": "Keep the Dickens character allusion in both event titles.",
+          "proposedTarget": "Roh Natal Masa Lalu ",
+          "dependencies": [
+            "Christmas story frame and both occurrences"
+          ],
+          "status": "proposed for adjudication after this pass"
+        },
+        {
+          "id": "english.lang:6703",
+          "reason": "Christmas has become an unusual custom remembered from earlier times. Keep the elderly speaker’s phrasing natural.",
+          "proposedTarget": "Seorang pria tua datang menemui Anda. \"Pak, kalau Bapak lupa karena evakuasi dan badai, itu wajar. Tapi saya masih ingat. Ini sudah akhir Desember, dan dulu itu tandanya Natal sudah dekat!\" katanya.\n\n\"Tahun-Tahun Kelam begitu berat bagi kita sampai bagi banyak anak muda Natal cuma tradisi ganjil dari masa lalu. Untuk menjaga tradisi, kita bisa merayakannya dengan makan bersama dan bertukar hadiah. Tapi yang paling penting adalah memberi orang harapan bahwa tahun ini akan berbeda.\"",
+          "dependencies": [
+            "The speaker’s same-paragraph proposal to preserve the tradition"
+          ],
+          "status": "proposed for adjudication after this pass"
+        },
+        {
+          "id": "english.lang:6704",
+          "reason": "Keep the Dickens character allusion in both event titles.",
+          "proposedTarget": "Roh Natal Masa Lalu ",
+          "dependencies": [
+            "Christmas story frame and both occurrences"
+          ],
+          "status": "proposed for adjudication after this pass"
+        },
+        {
+          "id": "english.lang:6728",
+          "reason": "The children are surprised there is enough food for a second helping.",
+          "proposedTarget": "Bintang-bintang berkelip di atas Generator. Warga keluar dari rumah dan berkumpul di sekitarnya untuk makan dan berbagi sukacita. Anak-anak melahap makanan kesukaan mereka, masih tak percaya makanannya cukup untuk mengambil porsi kedua. \n\nApa pun yang terjadi, kenangan akan hari bahagia ini akan tetap bersama mereka, menjadi cahaya harapan di saat tergelap.",
+          "dependencies": [
+            "Christmas meal under high and low Hope"
+          ],
+          "status": "proposed for adjudication after this pass"
+        },
+        {
+          "id": "english.lang:6738",
+          "reason": "The children are unusually quiet at the meal. The source does not describe a personality change.",
+          "proposedTarget": "Sebuah bintang bersinar terang di atas Generator. Warga pulang untuk menikmati hidangan sederhana bersama keluarga dan kawan. Anak-anak duduk di meja makan, lebih diam dari biasanya. Betapa berbedanya Natal ini dari yang diceritakan orang tua mereka.\n\nNamun, di sekeliling mereka ada senyum, gelak tawa, dan salam yang tulus. Kenangan akan hari istimewa ini akan tetap bersama mereka, menjadi cahaya harapan di saat tergelap.",
+          "dependencies": [
+            "Modest family meal and the different Natals in their parents’ accounts"
+          ],
+          "status": "proposed for adjudication after this pass"
+        },
+        {
+          "id": "english.lang:6743",
+          "reason": "The children are surprised there is enough food for a second helping.",
+          "proposedTarget": "Bintang-bintang bersinar dingin di atas Generator. Warga keluar dari rumah dan berkumpul di sekitarnya untuk makan dan berbagi keluh kesah. Anak-anak melahap makanan kesukaan mereka, masih tak percaya makanannya cukup untuk mengambil porsi kedua.\n\nSuasana muram itu tampaknya tak memengaruhi anak-anak. Kenangan akan hari istimewa ini akan terus hidup dalam ingatan mereka – sekelumit bayangan dunia yang dulu lebih ramah dan lebih hangat.",
+          "dependencies": [
+            "Christmas meal under high and low Hope"
+          ],
+          "status": "proposed for adjudication after this pass"
+        }
+      ],
+      "unresolved": [
+        "Eleven arc occurrences use Kidung Natal. UI/Menu/Christmas_name 22073 intentionally keeps the English title as recorded during authoring. Reconcile both labels against menu function and arc identity during adjudication."
+      ]
+    },
+    {
+      "packet": "143-dilemmas-londoners-recruitment-and-departure",
+      "reviewedIds": [
+        "english.lang:6754",
+        "english.lang:6755",
+        "english.lang:6756",
+        "english.lang:6757",
+        "english.lang:6758",
+        "english.lang:6759",
+        "english.lang:6760",
+        "english.lang:6761",
+        "english.lang:6762",
+        "english.lang:6763",
+        "english.lang:6764",
+        "english.lang:6765",
+        "english.lang:6766",
+        "english.lang:6767",
+        "english.lang:6768",
+        "english.lang:6769",
+        "english.lang:6770",
+        "english.lang:6771",
+        "english.lang:6772",
+        "english.lang:6773",
+        "english.lang:6774",
+        "english.lang:6775",
+        "english.lang:6776",
+        "english.lang:6777",
+        "english.lang:6778",
+        "english.lang:6779",
+        "english.lang:6780",
+        "english.lang:6781",
+        "english.lang:6782",
+        "english.lang:6783",
+        "english.lang:6784",
+        "english.lang:6785",
+        "english.lang:6786",
+        "english.lang:6787",
+        "english.lang:6788",
+        "english.lang:6789",
+        "english.lang:6790",
+        "english.lang:6791",
+        "english.lang:6792",
+        "english.lang:6793",
+        "english.lang:6794",
+        "english.lang:6795",
+        "english.lang:6797",
+        "english.lang:6798",
+        "english.lang:6800",
+        "english.lang:6801",
+        "english.lang:6802",
+        "english.lang:6803",
+        "english.lang:6804",
+        "english.lang:6806",
+        "english.lang:6807",
+        "english.lang:6808",
+        "english.lang:6810",
+        "english.lang:6811",
+        "english.lang:6812",
+        "english.lang:6813",
+        "english.lang:6814",
+        "english.lang:6816",
+        "english.lang:6817",
+        "english.lang:6819",
+        "english.lang:6821",
+        "english.lang:6823",
+        "english.lang:6825",
+        "english.lang:6826",
+        "english.lang:6827",
+        "english.lang:6828",
+        "english.lang:6829",
+        "english.lang:6830",
+        "english.lang:6831",
+        "english.lang:6832",
+        "english.lang:6833",
+        "english.lang:6834",
+        "english.lang:6836",
+        "english.lang:6837",
+        "english.lang:6839",
+        "english.lang:6841",
+        "english.lang:6843",
+        "english.lang:6845",
+        "english.lang:6846",
+        "english.lang:6847",
+        "english.lang:6848",
+        "english.lang:6849",
+        "english.lang:6850",
+        "english.lang:6851",
+        "english.lang:6852",
+        "english.lang:6853",
+        "english.lang:6854",
+        "english.lang:6856",
+        "english.lang:6857",
+        "english.lang:6859",
+        "english.lang:6861",
+        "english.lang:6863",
+        "english.lang:6865",
+        "english.lang:6866",
+        "english.lang:6867",
+        "english.lang:6868",
+        "english.lang:6869",
+        "english.lang:6870"
+      ],
+      "orderedPairedRowsSha256": "331b88b847c1180faba1f35b9963f82b31f81c7666b3d52f65323ad44be5d2e7",
+      "mandatoryRegressionIds": [],
+      "observations": "Read all 98 Londoners fields and all 19 attached dynamic outcomes in packet 044. Compared the two victories and Faith or Order reactions, initial recruitment and reversals, departure and the Food Ration alternative, the displayed Hope and casualty effects, and the three separate crowd reactions with the same selectable actions and signed count changes.",
+      "findings": [
+        {
+          "id": "english.lang:6765",
+          "reason": "Several people decided to stay, as the linked description establishes.",
+          "proposedTarget": "Kelompok pertama Warga London bersedia tinggal",
+          "dependencies": [
+            "english.lang:6764",
+            "Recruitment and the first turning point"
+          ],
+          "status": "proposed for adjudication after this pass"
+        },
+        {
+          "id": "english.lang:6769",
+          "reason": "Make explicit that existing Londoners are joined by additional residents.",
+          "proposedTarget": "Lebih banyak warga bergabung dengan Warga London",
+          "dependencies": [
+            "english.lang:6768",
+            "First recruitment and its contrasting recovery scene"
+          ],
+          "status": "proposed for adjudication after this pass"
+        },
+        {
+          "id": "english.lang:6813",
+          "reason": "The active qualifier belongs on Guard Station. Carry the comparison into the source-identical mechanic group.",
+          "proposedTarget": "Memerlukan Pos Penjaga yang aktif atau Penjaga Iman",
+          "dependencies": [
+            "english.lang:5654",
+            "english.lang:6788",
+            "english.lang:6791",
+            "Exact English mechanic group of 67 rows"
+          ],
+          "status": "proposed for adjudication after this pass"
+        },
+        {
+          "id": "english.lang:6833",
+          "reason": "The active qualifier belongs on Guard Station. Carry the comparison into the source-identical mechanic group.",
+          "proposedTarget": "Memerlukan Pos Penjaga yang aktif atau Penjaga Iman",
+          "dependencies": [
+            "english.lang:5654",
+            "english.lang:6788",
+            "english.lang:6791",
+            "Exact English mechanic group of 67 rows"
+          ],
+          "status": "proposed for adjudication after this pass"
+        },
+        {
+          "id": "english.lang:6853",
+          "reason": "The active qualifier belongs on Guard Station. Carry the comparison into the source-identical mechanic group.",
+          "proposedTarget": "Memerlukan Pos Penjaga yang aktif atau Penjaga Iman",
+          "dependencies": [
+            "english.lang:5654",
+            "english.lang:6788",
+            "english.lang:6791",
+            "Exact English mechanic group of 67 rows"
+          ],
+          "status": "proposed for adjudication after this pass"
+        }
+      ],
+      "unresolved": [
+        "Reconcile all 67 exact Guard Station or Faith Keepers source matches after assessing their scene owners, preserving the separate standalone active Faith Keepers guard at 6788. Runtime predicates, resource counts and caption widths remain unrun."
+      ]
+    }
+  ],
+  "nextPacket": "144-dilemmas-londoners-graffiti-and-patrols"
+}
