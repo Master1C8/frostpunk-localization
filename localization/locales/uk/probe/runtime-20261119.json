@@ -1,0 +1,96 @@
+{
+  "locale": "uk",
+  "stage": "probe",
+  "status": "passed bounded picker, apply and fresh activation",
+  "fixture": {
+    "path": "localization/locales/uk/probe/static-20261119.json",
+    "sha256": "69a501f2a8179021e7132ee76da8199d6c55f126b5cb04e5161a87cd696bc40b"
+  },
+  "attempts": [
+    {
+      "process": {
+        "path": "localization/runtime/uk-synthetic-apply-20261119/process-final.json",
+        "sha256": "417cdd895eb36441d5fc66a1b5cc07fd07a0db6530e5112230280b4c4374dfea"
+      },
+      "log": {
+        "path": "localization/runtime/uk-synthetic-apply-20261119/stdout.log",
+        "sha256": "9bf75d1734d9a1d5e5dcc20b7ba6168be91ebf04ede2db28c8160282e7d433f3"
+      }
+    },
+    {
+      "process": {
+        "path": "localization/runtime/uk-synthetic-apply-visual-20261119/process-final.json",
+        "sha256": "8cba50706200d4dc2f1a59246b93dbac88f057af7c0d5b624432ffbe81dc0200"
+      },
+      "log": {
+        "path": "localization/runtime/uk-synthetic-apply-visual-20261119/stdout.log",
+        "sha256": "7b2f7f12da44ccbfa0dae5a4069514feb5a8427dd4fbd37622e8b7f8bb751cde"
+      }
+    },
+    {
+      "process": {
+        "path": "localization/runtime/uk-synthetic-restart-20261119/process-final.json",
+        "sha256": "22d493408fab6c22f301976ff7bead1ab27af9777f4f92288e1e46e7eef07fd3"
+      },
+      "log": {
+        "path": "localization/runtime/uk-synthetic-restart-20261119/stdout.log",
+        "sha256": "f130df4d0e61df07611c7371d3e6e8771c388e451cb89d754eb0c3565b1451f1"
+      }
+    }
+  ],
+  "initialAttempt": "The picker wrapped from Default through the custom languages. The second frame showed Ukrainian; the seventh frame was Indonesian. The OCR helper crashed at the seventh frame before Apply.",
+  "picker": {
+    "status": "passed visual check of full single-line label",
+    "label": "Українська (VN)",
+    "nativeCrop": {
+      "path": "localization/runtime/uk-synthetic-apply-20261119/previews/picker-2-evidence.webp",
+      "sha256": "1d46268fb187e0fd30367d5090f983d579cba344eb144b4520caf295db1120bb"
+    },
+    "cropMetadata": {
+      "path": "localization/runtime/uk-synthetic-apply-20261119/picker-2.preview.json",
+      "sha256": "864ede7d9959de675f46eb6179b1c4d9a15eb5bf5229d739bf13ead8b9299410"
+    },
+    "background": {
+      "path": "localization/runtime/uk-synthetic-apply-20261119/picker-2.foreground.txt",
+      "sha256": "e76e6743b7a63750a3bc3c3ebf4ea6a7962f975c1e9389e4d2ca5ee9baa0d7b0"
+    },
+    "beforeApplyComparison": {
+      "path": "localization/runtime/uk-synthetic-apply-visual-20261119/picker-2-confirmed.json",
+      "sha256": "a6ec88e4bb28cdbc4eae7969941e4f91a82fcd888e6d6914cff6f37b76a63e15"
+    }
+  },
+  "apply": {
+    "status": "passed",
+    "phase": {
+      "path": "localization/runtime/uk-synthetic-apply-visual-20261119/phase-passed.json",
+      "sha256": "ab6159713b13317ad7844e693aaccee24916b1f74683e95fd3ffe5a05f04445d"
+    },
+    "configuration": {
+      "path": "localization/runtime/uk-synthetic-apply-visual-20261119/home/Library/Application Support/11bitstudios/Frostpunk/config.bin",
+      "sha256": "30a51b3b72df0dc04ceee8ea7240cef527ddceccfb1986931c409d381908fcdd"
+    },
+    "index": 21
+  },
+  "freshRestart": {
+    "status": "passed stored name and active locale on a distinct background process",
+    "pid": 18856,
+    "title": {
+      "path": "localization/runtime/uk-synthetic-restart-20261119/restart-title.ocr.json",
+      "sha256": "75e7b9ef77a9a99756b0d2cccceed7ef56a7f68d5649aae5e869bf28f7dc10e3"
+    },
+    "titlePreparation": {
+      "path": "localization/runtime/uk-synthetic-restart-20261119/restart-title.preview.json",
+      "sha256": "f396bdb35ada72a1fbd4578d1e04353e161fd5492b66c76afeb980baf277df56"
+    },
+    "background": {
+      "path": "localization/runtime/uk-synthetic-restart-20261119/restart-title.foreground.txt",
+      "sha256": "c321469d2dbc487513dfd6466974baa4328910624b94f3166dcc0ae72727ba9a"
+    },
+    "boundary": "Fresh launch loaded the exact applied configuration and displayed the title and menu. The copied title template did not match the new face. CPU OCR located the title and the guarded click opened the menu. The bounded route stopped before confirming the restarted picker and graphics."
+  },
+  "outstanding": [
+    "Actual native labels, small HUD, decomposed combinations, wrapping, clipping, and line spacing.",
+    "Full final corpus coverage and exact installed ZIP checks."
+  ],
+  "authorization": "Owner approved both isolated background and silent Ukrainian runs in this chat."
+}
