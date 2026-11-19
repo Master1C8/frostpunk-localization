@@ -22049,8 +22049,8 @@
       "runtimeGuidHex": "12516374fcc945c399becd4cf6905fde",
       "translatedReviewedUnits": 23479,
       "sourceDenominator": 23479,
-      "status": "Independent editorial review passed. Final local packaging and exact ZIP runtime checks are pending.",
-      "currentStage": "package",
+      "status": "Editorially accepted local Indonesian text and font ZIP verified and installed. Exact final ZIP runtime pending.",
+      "currentStage": "runtime",
       "scope": "Indonesian text and fonts, local ZIP for GOG macOS x86_64 content 1.6.1. Requested runtime name IndonesianVN and autonym Bahasa Indonesia (VN).",
       "modelGate": {
         "approved": {"provider": "openai", "model": "gpt-6.2-sol", "reasoning": "medium"},
@@ -23440,13 +23440,98 @@
         "translate-edit": "passed",
         "editorial": "passed",
         "resources": "passed",
-        "package": "needs-review",
+        "package": "passed",
         "runtime": "not-run",
         "screenshot-upload": "not-applicable",
         "screenshot-review": "not-applicable",
         "delivery": "needs-review"
       },
-      "nextAction": "Build and verify the editorially accepted ZIP, then obtain current authorization for exact-package runtime."
+      "finalPackage": {
+        "status": "editorial-accepted, installed and verified; exact runtime pending owner authorization",
+        "build": {
+          "path": "dist/id-final-package-20261119/build.json",
+          "sha256": "137bd3ae4a06a4d18b79a1c9dc6c9f41e8bc57992e86a9c7a6faa8194d8e6cf1"
+        },
+        "zip": {
+          "path": "dist/id-final-package-20261119/frostpunk-id-vn-1.6.1.zip",
+          "sha256": "f14ce80aec0ee3b82d0e0788959f2147deab8aeb78b09d23229a42549dfe45c9"
+        },
+        "checksum": {
+          "path": "dist/id-final-package-20261119/frostpunk-id-vn-1.6.1.zip.sha256",
+          "sha256": "3f2d04b4e70f1a49c9b0c8e0228e47bdbb31956ac631a08ae17276cc1fe96a2b"
+        },
+        "sizeBytes": 20395506,
+        "packageManifestSha256": "90bf1ebf6cbf709aa932d43e95be71cbcc64fe9702b95c508c5e3d41593418b6",
+        "installationReadBack": {
+          "path": "dist/id-final-package-20261119/installation-test/receipt.json",
+          "sha256": "bb99f98a0a231ebf82becd69d0a97f213786d92dcd1b2baff1a4cafb7e26b393"
+        },
+        "installationApp": "dist/id-final-package-20261119/installation-test/Frostpunk.app",
+        "languagePackSha256": "e4c26f3c89e5373770b1625c2428769173f14d2bf89eee8e2e6af5aed45277d9",
+        "runtimeIdentity": {
+          "runtimeName": "IndonesianVN",
+          "displayName": "Bahasa Indonesia (VN)",
+          "guidHex": "12516374fcc945c399becd4cf6905fde"
+        },
+        "target": {
+          "path": "dist/id-correction-cycle-03-20261119/build/draft-67048a4d342e0e1c.lang",
+          "sha256": "67048a4d342e0e1ccd002de0c44cc15649154a5ec9c429466d08ea033d4d3f15"
+        },
+        "native": {
+          "path": "localization/locales/id/native-text/authored.json",
+          "sha256": "180b42832f0cc219b6683ee93e1ebd0e2dfcc85d50d40d09f94eea94cdb985ec"
+        },
+        "fonts": {
+          "path": "dist/id-correction-cycle-03-20261119/font-coverage.json",
+          "sha256": "c9b61e2925f8013206596810d9f34962fcfe46585e7837bcbe77fb317b8f882d"
+        },
+        "closure": {
+          "path": "dist/id-editorial-delta-03-20261119/manifest.json",
+          "sha256": "6e17a4041c18a6f771984cbd2dffaa4c2fe014e75407f940f307563298f3e6dd"
+        },
+        "editorialAcceptance": {
+          "acceptance": {
+            "path": "localization/locales/id/audit/independent-editorial-acceptance.json",
+            "sha256": "3d196d99122044e9ebd4eeb4150f14797a230e63dcb90bf20504fcd5a0ddf4ab"
+          },
+          "verification": {
+            "path": "dist/id-editorial-delta-03-review-20261119/verification.json",
+            "sha256": "caded0a63c54602d2249f047c9373ba82d4ec88d6b9e0d4ff83dabaefe50c4b9"
+          },
+          "closureIdsSha256": "a07d2e84c6e20e731bbda399c94cbb19acd86909843029c8879816f090a19d45"
+        },
+        "preservation": {
+          "otherStockLangPayloadsByteExact": 15,
+          "originalEnglishRecordBodiesByteExact": 23475,
+          "existingVNLocalePacksByteExact": 5,
+          "builtInSlotsReplaced": 0,
+          "originalExecutableSha256": "0d8855638bc3faff4a2cf57dffe326b58418cf7185e348623a4d8115c23a78ca",
+          "priorVietnamesePackage": {
+            "path": "dist/vi-final-package-20261119/frostpunk-vi-vn-1.6.1.zip",
+            "sha256": "3aa37e727a7c272391343cfbc9854ef30c7b6dd36376794571669844ee5686a4"
+          }
+        },
+        "runtime": {
+          "status": "not run on exact final ZIP; owner authorization requested",
+          "previousCandidateEvidence": {
+            "path": "localization/locales/id/audit/exact-zip-runtime-20261119.json",
+            "sha256": "dc13fde9097b1739a7d4f5c3565e1f5572904485d6d963c6944f82dc3a94a979"
+          },
+          "requestedChecks": [
+            "Full picker name",
+            "Apply",
+            "Fresh restart persistence",
+            "Sampled narrow fields",
+            "Small HUD labels"
+          ],
+          "outstandingOtherChecks": [
+            "Four native display surfaces visually unconfirmed. Installed slot contents and runtime bridge activation were verified; the attempted full-day shift route did not reach the control.",
+            "Other gameplay branches and special scenes outside the sampled opening and law-book entry unrun.",
+            "Corpus-wide clipping, wrapping, and line spacing unrun."
+          ]
+        }
+      },
+      "nextAction": "Await current owner authorization to run this exact installed final ZIP in the background without sound."
     },
     "uk": {
       "runtimeLanguageId": null,
