@@ -1,0 +1,468 @@
+{
+  "schemaVersion": 1,
+  "locale": "id",
+  "stage": "editorial",
+  "role": "author semantic audit",
+  "model": {
+    "provider": "openai",
+    "name": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "manifest": {
+    "path": "dist/id-semantic-input-v2-20261119/manifest.json",
+    "sha256": "9ad7bf0e0a31667cc16e9354ce9e1eaaf57139ccf18dbe0160e7cb8f8c0bbcfb"
+  },
+  "target": {
+    "path": "dist/id-draft-complete-20261119/draft-9477dd18b6ce472a.lang",
+    "sha256": "9477dd18b6ce472a6d84f2c256f702f29d152da3cb17092ae8ffbd6c580a51b8"
+  },
+  "reviewedUnits": 104,
+  "mandatoryRegressionsReviewed": 104,
+  "findingsProposed": 5,
+  "packets": [
+    {
+      "packet": "010-intro-subtitles",
+      "reviewedIds": [
+        "english.lang:22046",
+        "english.lang:22047",
+        "english.lang:22048",
+        "english.lang:22049"
+      ],
+      "orderedPairedRowsSha256": "beb6454d4bc9820c1501e6b7e8dede2291672be68b57dc3433a745d9175c616a",
+      "mandatoryRegressionIds": [
+        "english.lang:22046",
+        "english.lang:22047",
+        "english.lang:22048",
+        "english.lang:22049"
+      ],
+      "observations": "Read all four tracks and all 59 source and target cues in order. Checked exact timing lines and cue indices. Compared attribution, the company quotation, supply agreement, solidarity, the cost of the expedition, and the failed decision with complete neighboring cues.",
+      "findings": [
+        {
+          "id": "english.lang:22046",
+          "subunit": "cue:2",
+          "reason": "The adjective akrab suggests an interpersonal relationship when describing the city walls. The narrator is referring to the recognisable walls left behind.",
+          "proposedCue": "Sudah 5 minggu sejak kami meninggalkan tembok Birmingham yang sudah kami kenal.",
+          "dependencies": [
+            "Complete Builders intro and exact cue interval"
+          ],
+          "status": "proposed for adjudication after this pass"
+        },
+        {
+          "id": "english.lang:22049",
+          "subunit": "cue:5",
+          "reason": "Raih introduces obtaining the opportunity whereas the narrator deliberately used the final chance and failed.",
+          "proposedCue": "Kami gunakan kesempatan terakhir kami.",
+          "dependencies": [
+            "Complete Winterhome intro and exact cue interval"
+          ],
+          "status": "proposed for adjudication after this pass"
+        }
+      ],
+      "unresolved": [
+        "Subtitle wrap, glyph routing and exact visual duration remain unrun."
+      ]
+    },
+    {
+      "packet": "011-credits",
+      "reviewedIds": [
+        "english.lang:330"
+      ],
+      "orderedPairedRowsSha256": "aecd54a3481eb1cf9afa3e6bb33904122f0c64ac953adaa0fed95c97249585cc",
+      "mandatoryRegressionIds": [
+        "english.lang:330"
+      ],
+      "observations": "Read all 1277 source and localized lines. Compared every editable role, title, staff and sponsor line. Reconstructed the exact target from the 201 approved spans and confirmed byte-equivalent names, companies, padding and legal/font notices outside these spans.",
+      "findings": [
+        {
+          "id": "english.lang:330",
+          "subunit": "editable headings at lines 17, 499, 507, 1172 and 1211",
+          "reason": "Locked product and company prefixes leave Indonesian compound order reversed or make the title sound like a location where babies or pets appear. Keep those protected prefixes exact and separate the credited category from its project or company name.",
+          "proposedHeadings": {
+            "VERSION DEVELOPMENT": "– PENGEMBANGAN VERSI",
+            "ON THE EDGE BABIES": "DI UJUNG BATAS – BAYI",
+            "ON THE EDGE PETS": "DI UJUNG BATAS – HEWAN PELIHARAAN",
+            "BABIES": "– BAYI",
+            "SHAREHOLDERS": "– PEMEGANG SAHAM"
+          },
+          "dependencies": [
+            "201 editable spans and all unchanged names/notices/spacing",
+            "Title glossary and multiline width"
+          ],
+          "status": "proposed for adjudication after this pass"
+        }
+      ],
+      "unresolved": [
+        "Runtime line width, staffing columns and credits display remain unrun."
+      ]
+    },
+    {
+      "packet": "012-conditional-buildings",
+      "reviewedIds": [
+        "english.lang:26",
+        "english.lang:248",
+        "english.lang:431",
+        "english.lang:486"
+      ],
+      "orderedPairedRowsSha256": "d13ccfaf672be86dcf7de801e17b81f3d5f45178d9ded355e56ca1f89f165653",
+      "mandatoryRegressionIds": [
+        "english.lang:26",
+        "english.lang:248",
+        "english.lang:431",
+        "english.lang:486"
+      ],
+      "observations": "Read all four building and street conditionals. Compared expedition destinations, advanced devices, enabled-state message and central-ring versus Generator connections.",
+      "findings": [],
+      "unresolved": []
+    },
+    {
+      "packet": "013-conditional-health-food-shelter",
+      "reviewedIds": [
+        "english.lang:2371",
+        "english.lang:2386",
+        "english.lang:2400",
+        "english.lang:2414",
+        "english.lang:2426",
+        "english.lang:2438",
+        "english.lang:2451",
+        "english.lang:2463"
+      ],
+      "orderedPairedRowsSha256": "b45d2cf58de65bbc0e8088071ba5feb74c6f23331c538784a8f7022d2acb67a9",
+      "mandatoryRegressionIds": [
+        "english.lang:2371",
+        "english.lang:2386",
+        "english.lang:2400",
+        "english.lang:2414",
+        "english.lang:2426",
+        "english.lang:2438",
+        "english.lang:2451",
+        "english.lang:2463"
+      ],
+      "observations": "Read all eight health, food and housing dialogues. Compared each enabled and suppressed strike clause and distinguished the already-dead and hungry groups.",
+      "findings": [],
+      "unresolved": []
+    },
+    {
+      "packet": "014-conditional-safety-and-heating",
+      "reviewedIds": [
+        "english.lang:2478",
+        "english.lang:2492",
+        "english.lang:2507",
+        "english.lang:2519",
+        "english.lang:2532",
+        "english.lang:2546",
+        "english.lang:2558"
+      ],
+      "orderedPairedRowsSha256": "c0de5ef1b81bc1e1d2f8fb8ab196be67ddada2158006bd3c4edb37c1a9a2eda7",
+      "mandatoryRegressionIds": [
+        "english.lang:2478",
+        "english.lang:2492",
+        "english.lang:2507",
+        "english.lang:2519",
+        "english.lang:2532",
+        "english.lang:2546",
+        "english.lang:2558"
+      ],
+      "observations": "Read all seven safety, home and workplace reports. Checked hypotheticals and thresholds, strike threat versus possible strike and the absence of any invented outdoor workplace.",
+      "findings": [],
+      "unresolved": []
+    },
+    {
+      "packet": "015-conditional-mini-snops",
+      "reviewedIds": [
+        "english.lang:2567",
+        "english.lang:2588",
+        "english.lang:2600",
+        "english.lang:2612",
+        "english.lang:2624"
+      ],
+      "orderedPairedRowsSha256": "7b7ed6338a08296e4109d5cb67a58567bcb214b7ad49bdda713be734b62060eb",
+      "mandatoryRegressionIds": [
+        "english.lang:2567",
+        "english.lang:2588",
+        "english.lang:2600",
+        "english.lang:2612",
+        "english.lang:2624"
+      ],
+      "observations": "Read the five miniSNOPS protest descriptions, preserving their separate triggers, plain demands and conditional strike consequences.",
+      "findings": [],
+      "unresolved": []
+    },
+    {
+      "packet": "016-conditional-last-ships",
+      "reviewedIds": [
+        "english.lang:3872",
+        "english.lang:3882",
+        "english.lang:3898",
+        "english.lang:3911",
+        "english.lang:3924"
+      ],
+      "orderedPairedRowsSha256": "b943437653b17c0157844f47bc09df33b85f183880f289422e9f114eea90abcd",
+      "mandatoryRegressionIds": [
+        "english.lang:3872",
+        "english.lang:3882",
+        "english.lang:3898",
+        "english.lang:3911",
+        "english.lang:3924"
+      ],
+      "observations": "Read the four Last Delivery branches and the patrol branch. Checked distinct groups, choice to stay or leave when GeneratorFinished, and the institution-specific militia and overseer spans.",
+      "findings": [],
+      "unresolved": []
+    },
+    {
+      "packet": "017-conditional-builders-act-three",
+      "reviewedIds": [
+        "english.lang:4112",
+        "english.lang:4116",
+        "english.lang:4157",
+        "english.lang:4170",
+        "english.lang:4210",
+        "english.lang:4222"
+      ],
+      "orderedPairedRowsSha256": "fadfa06e8626ea8aa16257b24edde2424bd5a497065ddca55d4803e3bddc3074",
+      "mandatoryRegressionIds": [
+        "english.lang:4112",
+        "english.lang:4116",
+        "english.lang:4157",
+        "english.lang:4170",
+        "english.lang:4210",
+        "english.lang:4222"
+      ],
+      "observations": "Read all six Act III conditionals by event and branch alternatives. Preserved accusation uncertainty, distinct armed institutions, research versus construction and the separate heater actions.",
+      "findings": [
+        {
+          "id": "english.lang:4210",
+          "reason": "The current request makes apakah depend on meminta. Rewrite the polite request with the existing two alternative action bodies so both yield a complete sentence.",
+          "proposedTarget": "Pak, orang-orang yang bekerja di lokasi pembangunan mengeluhkan hawa dingin yang tak tertahankan. Dengan sopan, mereka meminta Bapak untuk |#if heater|menyalakan|#else|memasang lalu menyalakan|#endif| pemanas di dekat tempat kerja mereka.",
+          "dependencies": [
+            "Both heater branches",
+            "Existing workplace referent"
+          ],
+          "status": "proposed for adjudication after this pass"
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "packet": "018-conditional-builders-letters",
+      "reviewedIds": [
+        "english.lang:4364",
+        "english.lang:4393",
+        "english.lang:4411",
+        "english.lang:4449"
+      ],
+      "orderedPairedRowsSha256": "2f1f6f082e9543507af5c1e5f0ee75dc757eb11aed42e52b6a45fe6151467e72",
+      "mandatoryRegressionIds": [
+        "english.lang:4364",
+        "english.lang:4393",
+        "english.lang:4411",
+        "english.lang:4449"
+      ],
+      "observations": "Read all four complete conditional letters. Checked introduction presence, relationship and age boundaries, the India uprising versus return to England and the political purpose of the propaganda variant.",
+      "findings": [],
+      "unresolved": []
+    },
+    {
+      "packet": "019-conditional-builders-telegrams",
+      "reviewedIds": [
+        "english.lang:4462",
+        "english.lang:4466",
+        "english.lang:4474",
+        "english.lang:4482",
+        "english.lang:4490"
+      ],
+      "orderedPairedRowsSha256": "049db0d512294bf0d53aba9a98306a18eca51f9f7c7961a0ce056c1a257a8bb7",
+      "mandatoryRegressionIds": [
+        "english.lang:4462",
+        "english.lang:4466",
+        "english.lang:4474",
+        "english.lang:4482",
+        "english.lang:4490"
+      ],
+      "observations": "Read all five telegrams in chronology. Checked milestone timing contrast, Site 107 and 120 outcomes, qualified suspicion and official allegations, the union warning, and the provisional government’s undetermined lottery claim.",
+      "findings": [],
+      "unresolved": []
+    },
+    {
+      "packet": "020-conditional-failures-diplomacy-and-advice",
+      "reviewedIds": [
+        "english.lang:5210",
+        "english.lang:5562",
+        "english.lang:5588",
+        "english.lang:5596",
+        "english.lang:8414",
+        "english.lang:8417",
+        "english.lang:8473",
+        "english.lang:11658"
+      ],
+      "orderedPairedRowsSha256": "e144fdef0a2fe6266b826fa221101c30302c723845a5cf3a8bec1f2265fbc188",
+      "mandatoryRegressionIds": [
+        "english.lang:5210",
+        "english.lang:5562",
+        "english.lang:5588",
+        "english.lang:5596",
+        "english.lang:8414",
+        "english.lang:8417",
+        "english.lang:8473",
+        "english.lang:11658"
+      ],
+      "observations": "Read the eight conditional failure, expedition, diplomacy and activation fields. Checked alternate steel and Steam Core tasks, supplying New London in both contract branches, source technical literal delimiters already present in the English source, and option-scoped agency.",
+      "findings": [
+        {
+          "id": "english.lang:8417",
+          "reason": "The generic lower-case gudang loses the named Army Warehouse referent. The same Warehouse supplying Steel or Steam Cores is spelled Gudang Militer in the linked rate-of-retrieval event and building display.",
+          "proposedTarget": "Tugas Anda adalah menjelajahi Gudang Militer dan mengambil sebanyak mungkin Baja |#if SteamCoresFound|dan Inti Uap |#endif|yang bisa ditemukan. Kami mengharapkan setidaknya satu kiriman setiap beberapa hari. |#if ShipmentForShipment|Kami baru akan mengirim makanan setelah Anda mengirimkan pasokan kepada kami.|#else|Kami akan mengirim makanan setiap hari.|#endif|",
+          "dependencies": [
+            "english.lang:8951",
+            "english.lang:15804",
+            "Full Warehouse order, identical source references and all shipments and Steel/Steam Cores predicates"
+          ],
+          "status": "proposed for adjudication after this pass"
+        }
+      ],
+      "unresolved": [
+        "Source spelling |else| in english.lang:8473 was retained exactly. Reachability and fallback interpretation remain unrun."
+      ]
+    },
+    {
+      "packet": "021-conditional-promise-failures",
+      "reviewedIds": [
+        "english.lang:11803",
+        "english.lang:11807",
+        "english.lang:11811",
+        "english.lang:11815",
+        "english.lang:11819",
+        "english.lang:11823",
+        "english.lang:11827",
+        "english.lang:11831",
+        "english.lang:11835",
+        "english.lang:11839",
+        "english.lang:11843",
+        "english.lang:11944",
+        "english.lang:11948",
+        "english.lang:11952",
+        "english.lang:11960",
+        "english.lang:11976",
+        "english.lang:11984",
+        "english.lang:11996"
+      ],
+      "orderedPairedRowsSha256": "4fa9fb0e9a7c065c9314c827eaf40fe853da43a29ea2aae21fd494b0adb2979e",
+      "mandatoryRegressionIds": [
+        "english.lang:11803",
+        "english.lang:11807",
+        "english.lang:11811",
+        "english.lang:11815",
+        "english.lang:11819",
+        "english.lang:11823",
+        "english.lang:11827",
+        "english.lang:11831",
+        "english.lang:11835",
+        "english.lang:11839",
+        "english.lang:11843",
+        "english.lang:11944",
+        "english.lang:11948",
+        "english.lang:11952",
+        "english.lang:11960",
+        "english.lang:11976",
+        "english.lang:11984",
+        "english.lang:11996"
+      ],
+      "observations": "Read all eighteen unit descriptions and penalty blocks. Checked the difference between citywide workplace risk and the extra scoped warning, and each broken promise’s building, law, deadline and consequence.",
+      "findings": [],
+      "unresolved": []
+    },
+    {
+      "packet": "022-conditional-faith-and-order",
+      "reviewedIds": [
+        "english.lang:15041",
+        "english.lang:15055",
+        "english.lang:15089",
+        "english.lang:15090",
+        "english.lang:15096",
+        "english.lang:15103",
+        "english.lang:15105",
+        "english.lang:15177",
+        "english.lang:15182"
+      ],
+      "orderedPairedRowsSha256": "50b4c86094c9368fef131cf170f86daffe4eb24755f64354499ae82b7df97640",
+      "mandatoryRegressionIds": [
+        "english.lang:15041",
+        "english.lang:15055",
+        "english.lang:15089",
+        "english.lang:15090",
+        "english.lang:15096",
+        "english.lang:15103",
+        "english.lang:15105",
+        "english.lang:15177",
+        "english.lang:15182"
+      ],
+      "observations": "Read all nine Faith and Order law variants and matched the expected Londoner effect versus alternatives. Checked the difference between voluntary conduct, forced renunciation and deaths.",
+      "findings": [],
+      "unresolved": []
+    },
+    {
+      "packet": "023-conditional-tutorial-and-technology",
+      "reviewedIds": [
+        "english.lang:18670",
+        "english.lang:18794",
+        "english.lang:19183",
+        "english.lang:21786",
+        "english.lang:21788",
+        "english.lang:21789",
+        "english.lang:21791",
+        "english.lang:21830",
+        "english.lang:21833"
+      ],
+      "orderedPairedRowsSha256": "26e20e41c501ab99291014210ce53ea4e634bfe070390019d7753186ee58d0b1",
+      "mandatoryRegressionIds": [
+        "english.lang:18670",
+        "english.lang:18794",
+        "english.lang:19183",
+        "english.lang:21786",
+        "english.lang:21788",
+        "english.lang:21789",
+        "english.lang:21791",
+        "english.lang:21830",
+        "english.lang:21833"
+      ],
+      "observations": "Read nine food, expedition, road, research and healthcare UI fields. Evaluated branches for exact technology effects, set membership, 15 percent and one heat level, and distinguish central-ring road guidance.",
+      "findings": [],
+      "unresolved": []
+    },
+    {
+      "packet": "024-conditional-economy-and-expedition-ui",
+      "reviewedIds": [
+        "english.lang:22371",
+        "english.lang:22410",
+        "english.lang:22681",
+        "english.lang:22806",
+        "english.lang:22807",
+        "english.lang:23328",
+        "english.lang:23421",
+        "english.lang:23436",
+        "english.lang:23440",
+        "english.lang:23443",
+        "english.lang:23462"
+      ],
+      "orderedPairedRowsSha256": "4d8f52e0bfe8ad5d73b316255e392a31087a936f37acd826fe4db0d492d412b8",
+      "mandatoryRegressionIds": [
+        "english.lang:22371",
+        "english.lang:22410",
+        "english.lang:22681",
+        "english.lang:22806",
+        "english.lang:22807",
+        "english.lang:23328",
+        "english.lang:23421",
+        "english.lang:23436",
+        "english.lang:23440",
+        "english.lang:23443",
+        "english.lang:23462"
+      ],
+      "observations": "Read all eleven economy, execution, and expedition fields. Compared brace substitutions and reviewed the split camp or outpost terms, final punctuation, timing and separate execution categories.",
+      "findings": [],
+      "unresolved": [
+        "The nested and unclosed conditional skeleton in english.lang:22371 is source-identical. Runtime renderer handling and exact assembled widths remain unrun."
+      ]
+    }
+  ],
+  "nextPacket": "025-cinematic-general-variants"
+}
