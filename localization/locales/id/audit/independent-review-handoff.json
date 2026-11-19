@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "locale": "id",
+  "stage": "editorial",
+  "role": "Independent reviewer of the Indonesian text correction closure",
+  "status": "Prepared, pending separate owner authorization. No reviewer launched.",
+  "workspace": "/Users/antonkrutov/Desktop/frostpunk",
+  "launchRequirements": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium",
+    "inheritChatHistory": false,
+    "descendantAgents": false,
+    "ownerMustAuthorizeThisReviewer": true,
+    "note": "This is the proposed reviewer configuration. The approved coordinator model does not authorize a reviewer launch."
+  },
+  "workflow": {
+    "path": "/Users/antonkrutov/.codex/instructions/game-localization-audit-workflow.md",
+    "sha256": "3fa62673e36744beab611c70ae3720ccbfc15ce39e7443db7cd97dbfeaa9a129"
+  },
+  "scope": "Read-only Frostpunk GOG macOS x86_64 content 1.6.1. Review the paired canonical English and Indonesian text for the exact correction closure. The coordinator owns changes and Git integration.",
+  "bindings": {
+    "closure": {
+      "path": "dist/id-editorial-closure-cycle-01-bounded-20261119/manifest.json",
+      "sha256": "ceed639e5204f2e623983c93fa25caa98cd064ef8dbb8947f15b756805172d43"
+    },
+    "target": {
+      "path": "dist/id-correction-cycle-01-20261119/build/draft-6085006acc15f2f0.lang",
+      "sha256": "6085006acc15f2f044cbd487128a332fb64b9f73e663aa0fa808ff387ac1b37a"
+    },
+    "fonts": {
+      "path": "dist/id-correction-cycle-01-20261119/font-coverage.json",
+      "sha256": "3bfa18ad878a672826262d3038f363b793a45b00a48b4c9fb5ed3e47eab58040"
+    },
+    "native": {
+      "path": "localization/locales/id/native-text/authored.json",
+      "sha256": "180b42832f0cc219b6683ee93e1ebd0e2dfcc85d50d40d09f94eea94cdb985ec"
+    },
+    "candidateZip": {
+      "path": "dist/id-package-review-candidate-20261119/frostpunk-id-vn-1.6.1-review-candidate.zip",
+      "sha256": "3c5f0e0ba078cd272fd4374d686b0601c2720e018307a59aa708f792e3b5f509"
+    },
+    "runtimeEvidence": {
+      "path": "localization/locales/id/audit/exact-zip-runtime-20261119.json",
+      "sha256": "dc13fde9097b1739a7d4f5c3565e1f5572904485d6d963c6944f82dc3a94a979"
+    },
+    "nativeRuntimeFollowUp": {
+      "path": "localization/locales/id/audit/native-runtime-followup-20261119.json",
+      "sha256": "47dfc1ca4d59db051d0f241192266104dea65db84d365cae9fe702b42b7cd73e"
+    },
+    "specialScenes": {
+      "path": "localization/source/special-scenes.json",
+      "sha256": "81b1dd09a742ccd249a160cdae8a3a2b0ca982df855add0b5a0d47f5ec6b582b"
+    },
+    "indonesianSpecialDecisions": {
+      "path": "localization/locales/id/special-cases/decisions.json",
+      "sha256": "2da4c4789403b9b589d3b1b07b731656b2425559f170410b9de865e854a6f2d9"
+    }
+  },
+  "inputs": {
+    "review-rows.jsonl": {
+      "path": "dist/id-editorial-closure-cycle-01-bounded-20261119/review-rows.jsonl",
+      "sha256": "820b56bfea74602bd1dc1d1b3695d79d9b56aaf5d0f567fe836c16980bc49cf6"
+    },
+    "closure-ids.txt": {
+      "path": "dist/id-editorial-closure-cycle-01-bounded-20261119/closure-ids.txt",
+      "sha256": "45bb75d8add98255f70921c0bb892b3fb3ce6b28ec2377a72e0aa07fb77ff25d"
+    },
+    "changed-ids.txt": {
+      "path": "dist/id-editorial-closure-cycle-01-bounded-20261119/changed-ids.txt",
+      "sha256": "120abf9ed2700bbe2e0f66d2bf7134d842d1eebb3d0c5c39694475b0bb544507"
+    },
+    "closure-plan.json": {
+      "path": "dist/id-editorial-closure-cycle-01-bounded-20261119/closure-plan.json",
+      "sha256": "ecbabaa0d8b1016d14e03ad35b94e4e256bf63fa2170d31b1990a3a1e6007851"
+    },
+    "closure.json": {
+      "path": "dist/id-editorial-closure-cycle-01-bounded-20261119/closure.json",
+      "sha256": "2e0034485c7aa8ae35ee0644c0d82a5ee81efd7904754d4ba38da3bd05c20d66"
+    },
+    "mandatory-regressions.json": {
+      "path": "dist/id-editorial-closure-cycle-01-bounded-20261119/mandatory-regressions.json",
+      "sha256": "7338130e2ce3da8b27dfdea92ced8d9b89262b6fa633acdfcd835dcd30ca3973"
+    },
+    "glossary-id.json": {
+      "path": "dist/id-editorial-closure-cycle-01-bounded-20261119/glossary-id.json",
+      "sha256": "5d1150c7fd1d50de0f8009a7062a4be6156c5f944e0d6240a105314d14826d0d"
+    }
+  },
+  "requiredCoverage": {
+    "semanticCoverage": 23479,
+    "changed": 1060,
+    "closure": 10382,
+    "mandatoryRegressions": 4461
+  },
+  "instructions": [
+    "Before reviewing, verify the fingerprints of the manifest, exact target, and read inputs. Use the manifest for bounded context needed to resolve each finding. Reconcile the exact ordered IDs in review-rows.jsonl with closure-ids.txt and all mandatory regression IDs.",
+    "Review all 10382 closure units and all 4461 mandatory regression IDs, which are included in that closure. Keep complete parents, variant sequences and consumers together. Treat previous author judgments as context and derive an independent judgment directly from canonical English, the pinned glossary and scene evidence.",
+    "Check meaning, speaker and agency, scope, quantifiers, uncertainty, register, glossary identity, consistency, assembly, native slots, placeholders, branch-scoped tokens, tags, exact locks and text layout obligations. Keep unavailable runtime behavior and known source anomalies explicit. The scope excludes video or texture translation, game execution, publication, deployment, Git operations that change state, and all source or build mutations.",
+    "Return exact ordered coverage by stable ID with its SHA-256, explicit mandatory coverage, artifact bindings, and findings with stable IDs, severity, source and target evidence, reason, affected dependencies, and suggested correction where warranted. Report any unread or unresolved units. A clean receipt requires verified exact coverage and no unresolved editorial findings.",
+    "If a later authorized cycle changes the text, review the corrected IDs, newly added closure IDs and previously reviewed IDs invalidated by evidence. Retain removed IDs in the delta record. Bind the clean final receipt to the exact unchanged artifact and delta hashes."
+  ]
+}
