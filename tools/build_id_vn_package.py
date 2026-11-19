@@ -173,8 +173,14 @@ def accepted_editorial_evidence(editorial, closure_ref, closure):
             or verification.get('reviewedUnits') != closure['units']['closure']
             or verification.get('mandatoryRegressionsReviewedThisCycle') != closure['units']['mandatoryRegressions']):
         raise ValueError('The first Indonesian review must cover the full closure')
-    if closure['cycle'] > 1 and not verification.get('delta'):
-        raise ValueError('A later Indonesian review must bind its exact correction delta')
+    if closure['cycle'] > 1:
+        delta_record = closure['outputs']['delta.json']
+        delta = load(pinned({'path': str(Path(closure_ref['path']).with_name('delta.json')),
+                             'sha256': delta_record['sha256']}))
+        if (verification.get('delta') != delta
+                or verification.get('reviewedUnits') != len(delta['reviewIds'])
+                or verification.get('reviewIdsSha256') != delta['reviewIdsSha256']):
+            raise ValueError('A later Indonesian review must bind its exact correction delta')
     return {'acceptance': acceptance_ref, 'verification': verification_ref,
             'closureIdsSha256': closure['closureIdsSha256']}
 

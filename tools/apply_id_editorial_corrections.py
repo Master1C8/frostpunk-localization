@@ -67,12 +67,69 @@ def adjudicated_edits(editorial, pin):
     return index, decisions, covered
 
 
+def independently_adjudicated_edits(state, decision_path, pin):
+    def read(ref):
+        return load(pin(ref['path'], ref['sha256']))
+
+    editorial = state['editorial']
+    decisions = load(pin(decision_path))
+    closure_ref = editorial['dependencyClosure']['manifest']
+    closure = read(closure_ref)
+    verification = read(decisions['verification'])
+    assert decisions['locale'] == verification['locale'] == closure['locale'] == 'id'
+    assert verification['closure'] == decisions['previousClosure'] == closure_ref
+    assert verification['cycle'] == closure['cycle']
+    assert verification['target'] == closure['target'] and verification['native'] == closure['native']
+    index = read(verification['index'])
+    findings = {}
+    for packet in [*index['receipts'], *index.get('contextFindings', [])]:
+        receipt = read(packet)
+        for i, finding in enumerate(receipt['findings']):
+            findings[(receipt['reviewBatch'], i)] = finding
+    assert len(findings) == verification['findings']
+    recorded = {}
+    edits = {}
+    for decision in decisions['decisions']:
+        key = (decision['reviewBatch'], decision['findingIndex'])
+        finding = findings[key]
+        assert key not in recorded and finding['id'] == decision['id'] and decision['reason'].strip()
+        recorded[key] = decision['decision']
+        assert decision['decision'] in {'accept', 'revise', 'reject'}
+        if decision['decision'] == 'reject':
+            assert 'edit' not in decision
+            continue
+        identity = finding['id']
+        source = {
+            'id': identity, 'reason': decision['reason'],
+            'sourceUtf16Sha256': utf16_hash(finding['source']),
+            'reviewedTargetUtf16Sha256': finding['reviewedTargetUtf16Sha256'],
+        }
+        edit = decision['edit']
+        assert set(edit) in ({'proposedTarget'}, {'proposedHeadings'}, {'proposedCue', 'subunit'})
+        if identity in edits:
+            current = edits[identity]
+            assert 'proposedHeadings' in edit and 'proposedHeadings' in current
+            assert not edit['proposedHeadings'].keys() & current['proposedHeadings'].keys()
+            current['proposedHeadings'].update(edit['proposedHeadings'])
+        else:
+            edits[identity] = {**source, **edit}
+    assert set(recorded) == findings.keys(), 'Each independent finding needs an explicit decision'
+    current = read(closure['corrections'])
+    prior = read(editorial['input'])
+    manifest = {**prior, 'target': closure['target'], 'native': current['native'],
+                'targetManifest': current['buildVerification']}
+    ref = {'path': str(decision_path.relative_to(ROOT)), 'sha256': sha(pin(decision_path))}
+    return manifest, list(edits.values()), ref, closure_ref, closure['cycle'] + 1
+
+
 def main():
     if not __debug__:
         raise RuntimeError('Correction application requires validation assertions')
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--output', required=True, type=Path)
     parser.add_argument('--preflight-only', action='store_true')
+    parser.add_argument('--independent-decisions', type=Path,
+                        help='Apply the completely adjudicated findings of an exact independent review')
     args = parser.parse_args()
     output = (ROOT / args.output).resolve()
     assert output.is_relative_to(DIST) and output != DIST and not output.exists()
@@ -99,15 +156,24 @@ def main():
     state = load(pin(CHECKPOINT))['locales']['id']
     editorial = state['editorial']
     manifest_ref = editorial['input']
-    manifest = load(by_ref(manifest_ref))
+    independent_ref = previous_closure = None
+    cycle_number = 1
+    if args.independent_decisions:
+        manifest, edits, independent_ref, previous_closure, cycle_number = independently_adjudicated_edits(
+            state, (ROOT / args.independent_decisions).resolve(), pin)
+        extra_ref = None
+        adjudication_refs = []
+    else:
+        manifest = load(by_ref(manifest_ref))
+        complete, edits, covered = adjudicated_edits(editorial, pin)
+        if not args.preflight_only:
+            assert complete == len(editorial['readingReceipts'])
+            assert len(covered) == editorial['findingsProposed']
+        extra_ref = editorial.get('supplementalAdjudication')
+        adjudication_refs = editorial['adjudicationReceipts']
     assert manifest['locale'] == 'id'
     assert editorial['semanticUnitsAudited'] == manifest['records'] == 23479
     assert editorial['mandatoryRegressionsAudited'] == manifest['regressionUnits'] == 4461
-    complete, edits, covered = adjudicated_edits(editorial, pin)
-    if not args.preflight_only:
-        assert complete == len(editorial['readingReceipts'])
-        assert len(covered) == editorial['findingsProposed']
-    extra_ref = editorial.get('supplementalAdjudication')
     if extra_ref:
         extra = load(by_ref(extra_ref))
         assert extra['locale'] == 'id' and extra['manifest'] == manifest_ref
@@ -228,13 +294,24 @@ def main():
         if touched:
             affected[case['id']] = touched
             info['targetValuesSha256'] = after
-    assert affected
-    case_file['authorEditorialRebinding'] = {
-        'baseline': manifest_ref, 'previousDecision': old_case_ref,
-        'adjudicationReceipts': editorial['adjudicationReceipts'],
-        'caseIds': list(affected), 'compiledLangSha256': sha(expected),
-    }
-    case_ref['sha256'] = sha(encode(case_file))
+    if independent_ref:
+        if affected:
+            case_file['independentEditorialRebinding'] = {
+                'previousDecision': old_case_ref, 'adjudication': independent_ref,
+                'caseIds': list(affected), 'compiledLangSha256': sha(expected),
+            }
+            case_ref['sha256'] = sha(encode(case_file))
+        else:
+            del documents[(ROOT / case_ref['path']).resolve()]
+            del documents[config_path]
+    else:
+        assert affected
+        case_file['authorEditorialRebinding'] = {
+            'baseline': manifest_ref, 'previousDecision': old_case_ref,
+            'adjudicationReceipts': adjudication_refs,
+            'caseIds': list(affected), 'compiledLangSha256': sha(expected),
+        }
+        case_ref['sha256'] = sha(encode(case_file))
     writes = {path: encode(doc) for path, doc in documents.items()}
     for path in writes:
         assert git('show', head + ':' + str(path.relative_to(ROOT))) == frozen[path], path
@@ -261,7 +338,7 @@ def main():
         planned, planned_ref = compile_to(output / 'preflight')
     plan = {
         'schemaVersion': 1, 'locale': 'id', 'sourceCommit': head, 'baseline': manifest_ref,
-        'adjudicationReceipts': editorial['adjudicationReceipts'], 'changedIds': changed,
+        'adjudicationReceipts': adjudication_refs, 'changedIds': changed,
         'supplementalAdjudication': extra_ref,
         'preflightBuild': planned_ref, 'afterLangSha256': sha(expected),
         'files': [
@@ -269,6 +346,8 @@ def main():
              'afterSha256': sha(data)} for path, data in sorted(writes.items())
         ],
     }
+    if independent_ref:
+        plan.update(independentAdjudication=independent_ref, previousClosure=previous_closure)
     if args.preflight_only:
         (output / 'preflight.json').write_bytes(encode(plan))
         print(f'Preflight verified {len(changed)} corrections in {len(writes)} authored files.')
@@ -292,16 +371,16 @@ def main():
     assert all({k: v for k, v in receipt.items() if k != 'artifact'} ==
                {k: v for k, v in primary.items() if k != 'artifact'} for receipt in (planned, replay))
     final = {
-        **plan, 'cycle': 1, 'beforeLang': manifest['target'],
+        **plan, 'cycle': cycle_number, 'beforeLang': manifest['target'],
         'target': {'path': primary['artifact'], 'sha256': sha(expected)},
         'native': manifest['native'], 'changedNativeIds': [],
         'buildVerification': primary_ref, 'rebuildVerification': replay_ref,
         'sourceWriteReceipt': {'path': str(applied.relative_to(ROOT)), 'sha256': sha(applied.read_bytes())},
-        'configuration': {'path': str(config_path.relative_to(ROOT)), 'sha256': sha(writes[config_path])},
+        'configuration': {'path': str(config_path.relative_to(ROOT)), 'sha256': sha(writes.get(config_path, pin(config_path)))},
         'specialSceneChanges': affected, 'specialSceneDecisions': case_ref,
         'subtitleCueEdits': changed_cues, 'creditSpanEdits': changed_spans,
         'adjudicationTally': dict(Counter(
-            edit['decision'] for ref in editorial['adjudicationReceipts']
+            edit['decision'] for ref in ([independent_ref] if independent_ref else adjudication_refs)
             for edit in load(by_ref(ref))['decisions'])),
     }
     (output / 'corrections.json').write_bytes(encode(final))
