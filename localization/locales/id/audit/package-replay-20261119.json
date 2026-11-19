@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "locale": "id",
+  "status": "passed",
+  "scope": "Re-derived resources from the clean and predecessor bundles and the exact text inputs. Verified installed resources and signatures, then reconstructed the ZIP from installed files and the predecessor helpers. No new application copy was created or launched.",
+  "inputs": {
+    "build": {
+      "path": "dist/id-package-review-candidate-20261119/build.json",
+      "sha256": "4d5b12fc10d5195eb6911049c64ca8d8430009b8a49822c19b844013f9acfd04"
+    },
+    "candidate": {
+      "path": "dist/id-package-review-candidate-20261119/frostpunk-id-vn-1.6.1-review-candidate.zip",
+      "sha256": "3c5f0e0ba078cd272fd4374d686b0601c2720e018307a59aa708f792e3b5f509"
+    },
+    "checksum": {
+      "path": "dist/id-package-review-candidate-20261119/frostpunk-id-vn-1.6.1-review-candidate.zip.sha256",
+      "sha256": "484eb3783cac70e75c10b6df52e8a75030d0d58d797764522c47735e502cf8ab"
+    },
+    "target": {
+      "path": "dist/id-correction-cycle-01-20261119/build/draft-6085006acc15f2f0.lang",
+      "sha256": "6085006acc15f2f044cbd487128a332fb64b9f73e663aa0fa808ff387ac1b37a"
+    },
+    "fonts": {
+      "path": "dist/id-correction-cycle-01-20261119/font-coverage.json",
+      "sha256": "3bfa18ad878a672826262d3038f363b793a45b00a48b4c9fb5ed3e47eab58040"
+    },
+    "native": {
+      "path": "localization/locales/id/native-text/authored.json",
+      "sha256": "180b42832f0cc219b6683ee93e1ebd0e2dfcc85d50d40d09f94eea94cdb985ec"
+    },
+    "closure": {
+      "path": "dist/id-editorial-closure-cycle-01-bounded-20261119/manifest.json",
+      "sha256": "ceed639e5204f2e623983c93fa25caa98cd064ef8dbb8947f15b756805172d43"
+    },
+    "predecessor": {
+      "path": "dist/vi-final-package-20261119/frostpunk-vi-vn-1.6.1.zip",
+      "sha256": "3aa37e727a7c272391343cfbc9854ef30c7b6dd36376794571669844ee5686a4"
+    },
+    "installedApp": "dist/id-package-review-candidate-20261119/installation-test/Frostpunk.app"
+  },
+  "verification": {
+    "cleanPredecessorInstalledTreeAndSignatures": "passed",
+    "resourceArchiveAndAllLanguageBodies": "passed",
+    "projectIndexTailAndFontRoles": "passed",
+    "nativeDescriptorAndSigningOnlyEngine": "passed",
+    "payloadAndDeterministicZipSerialization": "passed"
+  },
+  "replayed": {
+    "path": "dist/id-zip-replay-20261119/frostpunk-id-vn-1.6.1-review-candidate.zip",
+    "sha256": "3c5f0e0ba078cd272fd4374d686b0601c2720e018307a59aa708f792e3b5f509"
+  },
+  "runtimeEvidence": {
+    "path": "localization/locales/id/audit/exact-zip-runtime-20261119.json",
+    "sha256": "dc13fde9097b1739a7d4f5c3565e1f5572904485d6d963c6944f82dc3a94a979"
+  },
+  "environment": {
+    "os": "macOS-27.2.1-arm64-arm-64bit",
+    "python": "3.9.6",
+    "zlib": "1.2.12"
+  },
+  "command": "env PYTHONPATH=tools python3 -B dist/id-zip-replay-20261119/replay.py",
+  "recipe": {
+    "path": "dist/id-zip-replay-20261119/replay.py",
+    "sha256": "fd14c4fd109f93f2c9d60f261eb853d7abb1cad47225e76405e406ab444e764b"
+  }
+}
