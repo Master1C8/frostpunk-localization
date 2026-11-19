@@ -1,0 +1,921 @@
+{
+  "schemaVersion": 1,
+  "locale": "id",
+  "stage": "editorial",
+  "role": "author semantic audit",
+  "model": {
+    "provider": "openai",
+    "name": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "manifest": {
+    "path": "dist/id-semantic-input-v2-20261119/manifest.json",
+    "sha256": "9ad7bf0e0a31667cc16e9354ce9e1eaaf57139ccf18dbe0160e7cb8f8c0bbcfb"
+  },
+  "target": {
+    "path": "dist/id-draft-complete-20261119/draft-9477dd18b6ce472a.lang",
+    "sha256": "9477dd18b6ce472a6d84f2c256f702f29d152da3cb17092ae8ffbd6c580a51b8"
+  },
+  "reviewedUnits": 473,
+  "mandatoryRegressionsReviewed": 55,
+  "findingsProposed": 30,
+  "packets": [
+    {
+      "packet": "197-dilemmas-winterhome-escalating-generator-failures",
+      "reviewedIds": [
+        "english.lang:10672",
+        "english.lang:10673",
+        "english.lang:10674",
+        "english.lang:10675",
+        "english.lang:10676",
+        "english.lang:10677",
+        "english.lang:10678",
+        "english.lang:10679",
+        "english.lang:10680",
+        "english.lang:10681",
+        "english.lang:10682",
+        "english.lang:10683",
+        "english.lang:10684",
+        "english.lang:10685",
+        "english.lang:10686",
+        "english.lang:10687",
+        "english.lang:10688",
+        "english.lang:10689",
+        "english.lang:10690",
+        "english.lang:10691",
+        "english.lang:10692",
+        "english.lang:10693",
+        "english.lang:10694",
+        "english.lang:10695",
+        "english.lang:10696",
+        "english.lang:10697",
+        "english.lang:10698",
+        "english.lang:10699",
+        "english.lang:10700",
+        "english.lang:10701",
+        "english.lang:10702",
+        "english.lang:10703",
+        "english.lang:10704",
+        "english.lang:10705",
+        "english.lang:10706",
+        "english.lang:10707",
+        "english.lang:10708",
+        "english.lang:10709",
+        "english.lang:10710",
+        "english.lang:10711",
+        "english.lang:10712",
+        "english.lang:10713",
+        "english.lang:10714",
+        "english.lang:10715",
+        "english.lang:10716",
+        "english.lang:10717",
+        "english.lang:10718",
+        "english.lang:10719",
+        "english.lang:10720",
+        "english.lang:10721",
+        "english.lang:10722",
+        "english.lang:10723",
+        "english.lang:10724",
+        "english.lang:10725",
+        "english.lang:10726",
+        "english.lang:10727",
+        "english.lang:10728",
+        "english.lang:10729",
+        "english.lang:10730",
+        "english.lang:10731",
+        "english.lang:10732",
+        "english.lang:10733",
+        "english.lang:10734",
+        "english.lang:10735",
+        "english.lang:10736"
+      ],
+      "orderedPairedRowsSha256": "dc685f4a7cd0e6649bd201f32f8c30ae1b4d661a091cd155c0cf267dc21f0a20",
+      "mandatoryRegressionIds": [
+        "english.lang:10672",
+        "english.lang:10673",
+        "english.lang:10674",
+        "english.lang:10675",
+        "english.lang:10676",
+        "english.lang:10697",
+        "english.lang:10698",
+        "english.lang:10699",
+        "english.lang:10700",
+        "english.lang:10701"
+      ],
+      "observations": "Read all 65 later Generator failure fields. Compared the third and fourth heat penalties, all staffing branches, confirmed damage versus appearance, regained ability to use or switch on the Generator, near panic versus restored order, imminent and permanent failure and the separate Prostheses-dependent evacuation.",
+      "findings": [
+        {
+          "id": "english.lang:10680",
+          "reason": "This fully staffed branch states confidently that repairs will still be completed in a reasonable time.",
+          "proposedTarget": "Pak, kerusakan serius membuat Generator mati dan tekanannya kembali naik! Warga kita hampir panik. Banyak yang terang-terangan bicara soal meninggalkan pos mereka dan menuju Dreadnought.\n\nKerusakan kali ini lebih sulit diperbaiki. Personel Stasiun Perbaikan lengkap, jadi perbaikannya masih akan selesai dalam waktu yang wajar.",
+          "dependencies": [
+            "Compare the uncertainty in the adequately staffed 10685"
+          ],
+          "status": "proposed for adjudication after this pass"
+        },
+        {
+          "id": "english.lang:10695",
+          "reason": "This was an empty Repair Station. Preserve the hypothetical adequate staffing rather than implying it already exists.",
+          "proposedTarget": "Pak, kerusakan serius membuat Generator mati dan tekanannya kembali naik! Warga kita hampir panik. Banyak yang terang-terangan bicara soal meninggalkan pos mereka dan menuju Dreadnought.\n\nTak ada seorang pun di Stasiun Perbaikan, sehingga kerusakannya makin parah. Perbaikannya akan sulit dan bisa memakan waktu lama sekalipun nanti personelnya cukup.",
+          "dependencies": [
+            "Third failure and corresponding 10645 and 10670"
+          ],
+          "status": "proposed for adjudication after this pass"
+        },
+        {
+          "id": "english.lang:10725",
+          "reason": "Keep the bitter city-ending contrast between hoped-for salvation and actual ruin.",
+          "proposedTarget": "Pak, kita harus pergi. Generator sudah rusak dan tak bisa diperbaiki. Dalam hitungan jam, tekanannya akan mencapai batas kritis dan Generator akan meledak. Jika masih ada barang atau orang yang ingin Anda kirim ke Dreadnought, lakukan sekarang.\n\nInilah akhir Winterhome. Warga berkumpul di jalan untuk melihat terakhir kali jantung kota kita: Generator yang seharusnya menyelamatkan kita, tetapi akhirnya justru membawa kita pada kehancuran.",
+          "dependencies": [
+            "Permanent failure, immediate dispatch and the city’s end"
+          ],
+          "status": "proposed for adjudication after this pass"
+        },
+        {
+          "id": "english.lang:10726",
+          "reason": "Use a direct Indonesian title for the arrival of the end.",
+          "proposedTarget": "Akhir sudah tiba",
+          "dependencies": [
+            "Permanent Generator breakdown"
+          ],
+          "status": "proposed for adjudication after this pass"
+        },
+        {
+          "id": "english.lang:10730",
+          "reason": "The pressure-system leak is patched in one place and two leaks appear elsewhere.",
+          "proposedTarget": "Pak, para insinyur yang memantau Generator memperingatkan bahwa kerusakan total sudah di ambang mata.\n\n\"Kerusakan pada sistem pentingnya begitu meluas. Setiap kali kami menambal kebocoran di satu titik sistem bertekanan, muncul dua kebocoran baru di tempat lain. Tak ada lagi yang bisa kami lakukan.\"",
+          "dependencies": [
+            "Critical systems and imminent failure warning"
+          ],
+          "status": "proposed for adjudication after this pass"
+        }
+      ],
+      "unresolved": [
+        "The same display caption can apply when the Generator is usable but still switched off. Runtime transitions and actual penalties remain unrun."
+      ]
+    },
+    {
+      "packet": "198-dilemmas-winterhome-unrest-and-missing-children",
+      "reviewedIds": [
+        "english.lang:10737",
+        "english.lang:10738",
+        "english.lang:10739",
+        "english.lang:10740",
+        "english.lang:10741",
+        "english.lang:10742",
+        "english.lang:10743",
+        "english.lang:10744",
+        "english.lang:10745",
+        "english.lang:10746",
+        "english.lang:10747",
+        "english.lang:10748",
+        "english.lang:10749",
+        "english.lang:10750",
+        "english.lang:10751",
+        "english.lang:10752",
+        "english.lang:10753",
+        "english.lang:10754",
+        "english.lang:10755",
+        "english.lang:10756",
+        "english.lang:10757",
+        "english.lang:10758",
+        "english.lang:10759",
+        "english.lang:10760",
+        "english.lang:10761",
+        "english.lang:10762",
+        "english.lang:10763",
+        "english.lang:10764",
+        "english.lang:10765",
+        "english.lang:10766",
+        "english.lang:10767",
+        "english.lang:10768",
+        "english.lang:10769",
+        "english.lang:10770",
+        "english.lang:10771",
+        "english.lang:10772",
+        "english.lang:10773",
+        "english.lang:10774",
+        "english.lang:10775",
+        "english.lang:10776",
+        "english.lang:10777",
+        "english.lang:10778",
+        "english.lang:10779",
+        "english.lang:10780",
+        "english.lang:10781",
+        "english.lang:10782",
+        "english.lang:10783",
+        "english.lang:10784"
+      ],
+      "orderedPairedRowsSha256": "212bac8243e5342592db08443664bde40bbebda4d4e5fd9320b0da462039e4c1",
+      "mandatoryRegressionIds": [],
+      "observations": "Read all 48 unrest and missing children fields. Compared three levels of urgency and Hope/Discontent effects, optional versus certain injury, the 30 children and five adults and the five searchers, unknown destinations and outcomes, and the two groups of bodies and associated choices.",
+      "findings": [
+        {
+          "id": "english.lang:10741",
+          "reason": "Keep the active qualifier on Guard Station in the repeated pair of alternative prerequisites.",
+          "proposedTarget": "Memerlukan Pos Penjaga yang aktif atau Penjaga Iman",
+          "dependencies": [
+            "English mechanic family of 67 exact rows and separately worded standalone prerequisites"
+          ],
+          "status": "proposed for adjudication after this pass"
+        },
+        {
+          "id": "english.lang:10743",
+          "reason": "Retain the quoted risk of freezing without adding the explicit death verb to this shorter source wording.",
+          "proposedTarget": "Kapten, Generator sudah rusak selama beberapa jam. Kalau tidak segera diperbaiki, kita akan membeku di sini.",
+          "dependencies": [
+            "First concern after several hours and more severe later warnings"
+          ],
+          "status": "proposed for adjudication after this pass"
+        },
+        {
+          "id": "english.lang:10749",
+          "reason": "Keep the active qualifier on Guard Station in the repeated pair of alternative prerequisites.",
+          "proposedTarget": "Memerlukan Pos Penjaga yang aktif atau Penjaga Iman",
+          "dependencies": [
+            "English mechanic family of 67 exact rows and separately worded standalone prerequisites"
+          ],
+          "status": "proposed for adjudication after this pass"
+        },
+        {
+          "id": "english.lang:10757",
+          "reason": "Keep the active qualifier on Guard Station in the repeated pair of alternative prerequisites.",
+          "proposedTarget": "Memerlukan Pos Penjaga yang aktif atau Penjaga Iman",
+          "dependencies": [
+            "English mechanic family of 67 exact rows and separately worded standalone prerequisites"
+          ],
+          "status": "proposed for adjudication after this pass"
+        },
+        {
+          "id": "english.lang:10780",
+          "reason": "Preserve the idea that the dead already suffered consequences for their crimes.",
+          "proposedTarget": "Mereka sudah menerima ganjaran atas kejahatan mereka",
+          "dependencies": [
+            "The choice to leave the bodies and distinct appeal to decent folk"
+          ],
+          "status": "proposed for adjudication after this pass"
+        },
+        {
+          "id": "english.lang:10783",
+          "reason": "People talk about disposing of the bodies. Avoid describing that as an established plan or desire.",
+          "proposedTarget": "Pak, kami melihat jenazah di Lubang Salju dipisahkan menjadi dua tumpukan. Di satu sisi terbaring korban kebakaran dan upaya brutal meredam kerusuhan, banyak di antaranya dengan luka tembak. Di sisi lain terbaring jasad hangus para pelakunya, yaitu pemimpin terdahulu dan anak buahnya. Sebagian orang membicarakan kemungkinan membuang mereka ke luar kota, jauh dari \"orang-orang baik\". ",
+          "dependencies": [
+            "Two groups in the Snow Pit and no action taken yet"
+          ],
+          "status": "proposed for adjudication after this pass"
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "packet": "199-dilemmas-winterhome-rescues-and-evacuation-warnings",
+      "reviewedIds": [
+        "english.lang:10785",
+        "english.lang:10786",
+        "english.lang:10787",
+        "english.lang:10788",
+        "english.lang:10789",
+        "english.lang:10790",
+        "english.lang:10791",
+        "english.lang:10792",
+        "english.lang:10793",
+        "english.lang:10794",
+        "english.lang:10795",
+        "english.lang:10796",
+        "english.lang:10797",
+        "english.lang:10798",
+        "english.lang:10799",
+        "english.lang:10800",
+        "english.lang:10801",
+        "english.lang:10802",
+        "english.lang:10803",
+        "english.lang:10804",
+        "english.lang:10805",
+        "english.lang:10806",
+        "english.lang:10807",
+        "english.lang:10808",
+        "english.lang:10809",
+        "english.lang:10810",
+        "english.lang:10811",
+        "english.lang:10812",
+        "english.lang:10813",
+        "english.lang:10814",
+        "english.lang:10815",
+        "english.lang:10816",
+        "english.lang:10817",
+        "english.lang:10818",
+        "english.lang:10819",
+        "english.lang:10820",
+        "english.lang:10821",
+        "english.lang:10822",
+        "english.lang:10823",
+        "english.lang:10824",
+        "english.lang:10825",
+        "english.lang:10826",
+        "english.lang:10827",
+        "english.lang:10828",
+        "english.lang:10829",
+        "english.lang:10830",
+        "english.lang:10831",
+        "english.lang:10832",
+        "english.lang:10833",
+        "english.lang:10834",
+        "english.lang:10835",
+        "english.lang:10836",
+        "english.lang:10837",
+        "english.lang:10838",
+        "english.lang:10839",
+        "english.lang:10840",
+        "english.lang:10841",
+        "english.lang:10842",
+        "english.lang:10843",
+        "english.lang:10844",
+        "english.lang:10845",
+        "english.lang:10846",
+        "english.lang:10847",
+        "english.lang:10848",
+        "english.lang:10849",
+        "english.lang:10850",
+        "english.lang:10851",
+        "english.lang:10852",
+        "english.lang:10853",
+        "english.lang:10854",
+        "english.lang:10855",
+        "english.lang:10856",
+        "english.lang:10857",
+        "english.lang:10858",
+        "english.lang:10859"
+      ],
+      "orderedPairedRowsSha256": "1aec80e2bb2dd7a52742a278f3331df05869ef0618439e6dae1af3e980253db1",
+      "mandatoryRegressionIds": [
+        "english.lang:10808",
+        "english.lang:10809",
+        "english.lang:10810",
+        "english.lang:10811",
+        "english.lang:10812",
+        "english.lang:10817",
+        "english.lang:10818",
+        "english.lang:10819",
+        "english.lang:10820",
+        "english.lang:10821",
+        "english.lang:10826",
+        "english.lang:10827",
+        "english.lang:10828",
+        "english.lang:10829",
+        "english.lang:10830",
+        "english.lang:10831",
+        "english.lang:10832"
+      ],
+      "observations": "Read all 75 rescue and warning fields. Compared four child outcomes, different medical interventions and deadlines without implying a completed cure, exact found groups, guardhouse and previous leader distinctions, cessation alternatives, limited supplies, and the two-day Hope ultimatum and disobedience requirements.",
+      "findings": [
+        {
+          "id": "english.lang:10792",
+          "reason": "Keep the child in the dead father’s arms without introducing a subsequent action or motion.",
+          "proposedTarget": "Pak, orang-orang kita sudah menyingkirkan puing-puing, tetapi mereka terlambat. Mereka menemukan jasad seorang anak yang terbakar parah dalam pelukan ayahnya, yang juga telah tewas.",
+          "dependencies": [
+            "Related saved, amputation and late treatment alternatives"
+          ],
+          "status": "proposed for adjudication after this pass"
+        },
+        {
+          "id": "english.lang:10802",
+          "reason": "Use a natural idiom for lifelong scarring while preserving the identified child’s survival.",
+          "proposedTarget": "Pak, kami berhasil menyelamatkan nyawa anak yang mengalami luka bakar itu. Bekas luka itu akan menyertainya seumur hidup, tetapi ia bisa selamat saja sudah merupakan mukjizat. Warga bersukacita mendengar kabar ini.",
+          "dependencies": [
+            "The survival report and separate amputation or death outcomes"
+          ],
+          "status": "proposed for adjudication after this pass"
+        },
+        {
+          "id": "english.lang:10858",
+          "reason": "People are publicly discussing overthrowing the Captain. The source does not state they have discussed a method.",
+          "proposedTarget": "Pak, orang-orang terang-terangan membicarakan kemungkinan menggulingkan Anda. Mereka sudah putus asa dan tidak melihat masa depan bagi kota kita. Mereka menyalahkan Anda.\nApa yang harus kita lakukan?",
+          "dependencies": [
+            "The lack of hope, two days, and separate guards and Faith Keepers disobedience"
+          ],
+          "status": "proposed for adjudication after this pass"
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "packet": "200-dilemmas-winterhome-backup-and-locked-prototypes",
+      "reviewedIds": [
+        "english.lang:10860",
+        "english.lang:10861",
+        "english.lang:10862",
+        "english.lang:10863",
+        "english.lang:10864",
+        "english.lang:10865",
+        "english.lang:10866",
+        "english.lang:10867",
+        "english.lang:10868",
+        "english.lang:10869",
+        "english.lang:10870",
+        "english.lang:10871",
+        "english.lang:10872",
+        "english.lang:10873",
+        "english.lang:10874",
+        "english.lang:10875",
+        "english.lang:10876",
+        "english.lang:10877",
+        "english.lang:10878",
+        "english.lang:10879",
+        "english.lang:10880",
+        "english.lang:10881",
+        "english.lang:10882",
+        "english.lang:10883",
+        "english.lang:10884",
+        "english.lang:10885",
+        "english.lang:10886",
+        "english.lang:10887",
+        "english.lang:10888",
+        "english.lang:10889",
+        "english.lang:10890",
+        "english.lang:10891",
+        "english.lang:10892",
+        "english.lang:10893",
+        "english.lang:10894",
+        "english.lang:10895",
+        "english.lang:10896",
+        "english.lang:10897",
+        "english.lang:10898",
+        "english.lang:10899",
+        "english.lang:10900",
+        "english.lang:10901",
+        "english.lang:10902",
+        "english.lang:10903",
+        "english.lang:10904",
+        "english.lang:10905",
+        "english.lang:10906",
+        "english.lang:10907",
+        "english.lang:10908",
+        "english.lang:10909",
+        "english.lang:10910",
+        "english.lang:10911",
+        "english.lang:10912",
+        "english.lang:10913",
+        "english.lang:10914",
+        "english.lang:10915",
+        "english.lang:10916",
+        "english.lang:10917",
+        "english.lang:10918",
+        "english.lang:10919",
+        "english.lang:10920",
+        "english.lang:10921",
+        "english.lang:10922",
+        "english.lang:10923",
+        "english.lang:10924",
+        "english.lang:10925",
+        "english.lang:10926",
+        "english.lang:10927",
+        "english.lang:10928",
+        "english.lang:10929",
+        "english.lang:10930",
+        "english.lang:10931",
+        "english.lang:10932",
+        "english.lang:10933",
+        "english.lang:10934",
+        "english.lang:10935",
+        "english.lang:10936",
+        "english.lang:10937",
+        "english.lang:10938",
+        "english.lang:10939"
+      ],
+      "orderedPairedRowsSha256": "0bab26b733f3188faae4c615e98d88ad75193f69c9ceab2d6869c7d3cc6c8fe0",
+      "mandatoryRegressionIds": [],
+      "observations": "Read all 80 backup and prototype fields. Confirmed 77 explicit whole-value locks with identical source and target hashes. Reviewed the three editable fields in their actual context: the alternate hunt account and title and the eyewitness sabotage rumour. Preserved the separate official story.",
+      "findings": [],
+      "unresolved": [
+        "The source labels govern locked dispositions. Prototype reachability has not been tested and no prototype fact was used to change the canonical scenario."
+      ]
+    },
+    {
+      "packet": "201-dilemmas-winterhome-protected-frostland-prototypes",
+      "reviewedIds": [
+        "english.lang:10940",
+        "english.lang:10941",
+        "english.lang:10942",
+        "english.lang:10943",
+        "english.lang:10944",
+        "english.lang:10945",
+        "english.lang:10946",
+        "english.lang:10947",
+        "english.lang:10948"
+      ],
+      "orderedPairedRowsSha256": "1a08d9323d27893e5addcf57ab1d2f1d91b16b7ac37d910810111e25eb4a7bb0",
+      "mandatoryRegressionIds": [],
+      "observations": "Read all nine marked and byte-identical Frostland prototype fields. Compared the physical shelter identities and distinct capacities, their stated uncertainty and the trailing space on the third shelter. Retained all markers and whole values.",
+      "findings": [],
+      "unresolved": []
+    },
+    {
+      "packet": "202-dilemmas-winterhome-wip-evacuation-and-public-order",
+      "reviewedIds": [
+        "english.lang:10949",
+        "english.lang:10950",
+        "english.lang:10951",
+        "english.lang:10952",
+        "english.lang:10953",
+        "english.lang:10954",
+        "english.lang:10956",
+        "english.lang:10957",
+        "english.lang:10958",
+        "english.lang:10959",
+        "english.lang:10960",
+        "english.lang:10961",
+        "english.lang:10962",
+        "english.lang:10963",
+        "english.lang:10964",
+        "english.lang:10965",
+        "english.lang:10967",
+        "english.lang:10968",
+        "english.lang:10969",
+        "english.lang:10970",
+        "english.lang:10971",
+        "english.lang:10972",
+        "english.lang:10973",
+        "english.lang:10974",
+        "english.lang:10975",
+        "english.lang:10976",
+        "english.lang:10977",
+        "english.lang:10978",
+        "english.lang:10979",
+        "english.lang:10980",
+        "english.lang:10981",
+        "english.lang:10982",
+        "english.lang:10983",
+        "english.lang:10984",
+        "english.lang:10985",
+        "english.lang:10986",
+        "english.lang:10987",
+        "english.lang:10988",
+        "english.lang:10989",
+        "english.lang:10990",
+        "english.lang:10991",
+        "english.lang:10992",
+        "english.lang:10993",
+        "english.lang:10994",
+        "english.lang:10995",
+        "english.lang:10996",
+        "english.lang:10997",
+        "english.lang:10998",
+        "english.lang:10999",
+        "english.lang:11000",
+        "english.lang:11001",
+        "english.lang:11002",
+        "english.lang:11003",
+        "english.lang:11004",
+        "english.lang:11005",
+        "english.lang:11006",
+        "english.lang:11007",
+        "english.lang:11008",
+        "english.lang:11009",
+        "english.lang:11010",
+        "english.lang:11011",
+        "english.lang:11012",
+        "english.lang:11013",
+        "english.lang:11014",
+        "english.lang:11015",
+        "english.lang:11016",
+        "english.lang:11017",
+        "english.lang:11018",
+        "english.lang:11019",
+        "english.lang:11020",
+        "english.lang:11021",
+        "english.lang:11022",
+        "english.lang:11023",
+        "english.lang:11024",
+        "english.lang:11025",
+        "english.lang:11026",
+        "english.lang:11027",
+        "english.lang:11028",
+        "english.lang:11029",
+        "english.lang:11030",
+        "english.lang:11031",
+        "english.lang:11032",
+        "english.lang:11033",
+        "english.lang:11034"
+      ],
+      "orderedPairedRowsSha256": "18441c4ca6579d9d2b2c99f39afbe740ef50d1e73c4a76088241da491b9c86d4",
+      "mandatoryRegressionIds": [
+        "english.lang:10957",
+        "english.lang:10958",
+        "english.lang:10959",
+        "english.lang:10960",
+        "english.lang:10961",
+        "english.lang:10962",
+        "english.lang:10963",
+        "english.lang:10964",
+        "english.lang:10965",
+        "english.lang:10967",
+        "english.lang:11027",
+        "english.lang:11028",
+        "english.lang:11029",
+        "english.lang:11030",
+        "english.lang:11031",
+        "english.lang:11032",
+        "english.lang:11033",
+        "english.lang:11034"
+      ],
+      "observations": "Read all 84 WIP evacuation and public order fields with two exact dynamic raid/riot bodies at 10955 and 10966 in packet 051. Compared personal departures versus evacuation, planned and completed evacuation, resource kinds and counts, high or low Hope, 24 extra hours, pending Generator failure, and distinct peaceful or forceful choices.",
+      "findings": [
+        {
+          "id": "english.lang:10953",
+          "reason": "Keep the active qualifier on Guard Station in the repeated pair of alternative prerequisites.",
+          "proposedTarget": "Memerlukan Pos Penjaga yang aktif atau Penjaga Iman",
+          "dependencies": [
+            "English mechanic family of 67 exact rows and separately worded standalone prerequisites"
+          ],
+          "status": "proposed for adjudication after this pass"
+        },
+        {
+          "id": "english.lang:10961",
+          "reason": "Keep the active qualifier on Guard Station in the repeated pair of alternative prerequisites.",
+          "proposedTarget": "Memerlukan Pos Penjaga yang aktif atau Penjaga Iman",
+          "dependencies": [
+            "English mechanic family of 67 exact rows and separately worded standalone prerequisites"
+          ],
+          "status": "proposed for adjudication after this pass"
+        },
+        {
+          "id": "english.lang:10964",
+          "reason": "Keep the active qualifier on Guard Station in the repeated pair of alternative prerequisites.",
+          "proposedTarget": "Memerlukan Pos Penjaga yang aktif atau Penjaga Iman",
+          "dependencies": [
+            "English mechanic family of 67 exact rows and separately worded standalone prerequisites"
+          ],
+          "status": "proposed for adjudication after this pass"
+        },
+        {
+          "id": "english.lang:10972",
+          "reason": "Keep the active qualifier on Guard Station in the repeated pair of alternative prerequisites.",
+          "proposedTarget": "Memerlukan Pos Penjaga yang aktif atau Penjaga Iman",
+          "dependencies": [
+            "English mechanic family of 67 exact rows and separately worded standalone prerequisites"
+          ],
+          "status": "proposed for adjudication after this pass"
+        },
+        {
+          "id": "english.lang:10977",
+          "reason": "Identify the people filling the Dreadnought as evacuees in this formal capacity discussion.",
+          "proposedTarget": "Saat Dreadnought makin penuh oleh warga yang dievakuasi, warga yang masih berada di kota datang menemui Anda.\n\n\"Kami tahu ini akan berakhir bagaimana. Tak ada kabin untuk kami. Sekarang hampir semua orang sudah naik, biarkan kami memilih cara menghabiskan hari-hari terakhir kami.\"\nSebagian ingin meninggalkan Winterhome dan mengadu nasib di Tanah Beku. Yang lain berencana tetap di kota dan menghadapi akhir dengan bermartabat.",
+          "dependencies": [
+            "Two high/low Hope variants and remaining townspeople"
+          ],
+          "status": "proposed for adjudication after this pass"
+        },
+        {
+          "id": "english.lang:10983",
+          "reason": "Keep the active qualifier on Guard Station in the repeated pair of alternative prerequisites.",
+          "proposedTarget": "Memerlukan Pos Penjaga yang aktif atau Penjaga Iman",
+          "dependencies": [
+            "English mechanic family of 67 exact rows and separately worded standalone prerequisites"
+          ],
+          "status": "proposed for adjudication after this pass"
+        },
+        {
+          "id": "english.lang:11004",
+          "reason": "Keep the active qualifier on Guard Station in the repeated pair of alternative prerequisites.",
+          "proposedTarget": "Memerlukan Pos Penjaga yang aktif atau Penjaga Iman",
+          "dependencies": [
+            "English mechanic family of 67 exact rows and separately worded standalone prerequisites"
+          ],
+          "status": "proposed for adjudication after this pass"
+        },
+        {
+          "id": "english.lang:11006",
+          "reason": "The forecast describes stress starting to build after the unrecoverable breakdown.",
+          "proposedTarget": "Pak, Generator dalam kondisi kritis. Generator bisa rusak kapan saja dan kita tak akan bisa memperbaikinya. Tekanannya akan mulai naik hingga Generator meledak.\n\nWarga yang masih berada di kota mulai panik. Jika kita tidak bertindak, mereka akan meninggalkan pos dan berlari menyelamatkan diri. Tak lama sesudahnya Generator akan meledak.",
+          "dependencies": [
+            "Critical condition and forecast of a possible breakdown"
+          ],
+          "status": "proposed for adjudication after this pass"
+        },
+        {
+          "id": "english.lang:11010",
+          "reason": "Keep the active qualifier on Guard Station in the repeated pair of alternative prerequisites.",
+          "proposedTarget": "Memerlukan Pos Penjaga yang aktif atau Penjaga Iman",
+          "dependencies": [
+            "English mechanic family of 67 exact rows and separately worded standalone prerequisites"
+          ],
+          "status": "proposed for adjudication after this pass"
+        },
+        {
+          "id": "english.lang:11016",
+          "reason": "The forecast describes stress starting to build after the unrecoverable breakdown.",
+          "proposedTarget": "Pak, Generator dalam kondisi kritis. Generator bisa rusak kapan saja dan kita tak akan bisa memperbaikinya. Tekanannya akan mulai naik hingga Generator meledak.\n\nHanya segelintir orang yang masih berada di Winterhome, tetapi para insinyur kita siap bertahan sampai akhir agar bisa memberangkatkan sebanyak mungkin angkutan evakuasi. Pengorbanan mereka akan memberi kita tambahan 24 jam.",
+          "dependencies": [
+            "Critical condition and forecast of a possible breakdown"
+          ],
+          "status": "proposed for adjudication after this pass"
+        },
+        {
+          "id": "english.lang:11023",
+          "reason": "Keep the active qualifier on Guard Station in the repeated pair of alternative prerequisites.",
+          "proposedTarget": "Memerlukan Pos Penjaga yang aktif atau Penjaga Iman",
+          "dependencies": [
+            "English mechanic family of 67 exact rows and separately worded standalone prerequisites"
+          ],
+          "status": "proposed for adjudication after this pass"
+        },
+        {
+          "id": "english.lang:11031",
+          "reason": "Keep the active qualifier on Guard Station in the repeated pair of alternative prerequisites.",
+          "proposedTarget": "Memerlukan Pos Penjaga yang aktif atau Penjaga Iman",
+          "dependencies": [
+            "English mechanic family of 67 exact rows and separately worded standalone prerequisites"
+          ],
+          "status": "proposed for adjudication after this pass"
+        }
+      ],
+      "unresolved": [
+        "Include the repeated prerequisite in the source-identical group adjudication. The runtime resolution of optional force and actual extra 24 hours remains unrun."
+      ]
+    },
+    {
+      "packet": "203-dilemmas-winterhome-story-opening-and-dreadnought",
+      "reviewedIds": [
+        "english.lang:11035",
+        "english.lang:11036",
+        "english.lang:11037",
+        "english.lang:11038",
+        "english.lang:11039",
+        "english.lang:11040",
+        "english.lang:11041",
+        "english.lang:11042",
+        "english.lang:11043",
+        "english.lang:11044",
+        "english.lang:11045",
+        "english.lang:11046",
+        "english.lang:11047",
+        "english.lang:11048",
+        "english.lang:11049",
+        "english.lang:11050",
+        "english.lang:11051",
+        "english.lang:11052",
+        "english.lang:11053",
+        "english.lang:11054",
+        "english.lang:11055",
+        "english.lang:11056",
+        "english.lang:11057",
+        "english.lang:11058",
+        "english.lang:11059",
+        "english.lang:11060",
+        "english.lang:11061",
+        "english.lang:11062",
+        "english.lang:11063",
+        "english.lang:11064",
+        "english.lang:11065",
+        "english.lang:11066",
+        "english.lang:11067",
+        "english.lang:11068",
+        "english.lang:11069",
+        "english.lang:11070",
+        "english.lang:11071",
+        "english.lang:11072",
+        "english.lang:11073",
+        "english.lang:11074",
+        "english.lang:11075",
+        "english.lang:11076",
+        "english.lang:11077",
+        "english.lang:11078",
+        "english.lang:11079",
+        "english.lang:11080",
+        "english.lang:11081"
+      ],
+      "orderedPairedRowsSha256": "5cc4c889d05e9de4fc0ccb8a9d8a437f83d05bcc3c591569b9405da6cbad0720",
+      "mandatoryRegressionIds": [
+        "english.lang:11041",
+        "english.lang:11042",
+        "english.lang:11043",
+        "english.lang:11044",
+        "english.lang:11045",
+        "english.lang:11046",
+        "english.lang:11047",
+        "english.lang:11048",
+        "english.lang:11049",
+        "english.lang:11050"
+      ],
+      "observations": "Read all 47 opening and Dreadnought story fields. Verified exact locked empty values 11042 and 11047. Compared failure and launch alternatives, current revolt story versus prototype, the report and possible continuity, severe fuel shortage versus readiness, explicit lie marker and the separate true path and 10 percent work effect.",
+      "findings": [
+        {
+          "id": "english.lang:11064",
+          "reason": "Preserve the moment of horror that makes the foreman hesitate, rather than just general surprise.",
+          "proposedTarget": "Saat kami mencapai Dreadnought dengan angkutan terakhir dari Winterhome, sekelompok pekerja keluar dari mesin raksasa itu.\n\n\"Ayo muat Batu Bara supaya kita bisa berangkat,\" kata mandor sambil menggosok kedua telapak tangan. Melihat raut ngeri di wajah kami, ia ragu. \"Kalian membawa Batu Bara, kan? Tanpanya kita tak bisa menyalakan Dreadnought!\"\n\n\"Kami... mengira Batu Baranya sudah dikirim. Kami sudah membuat kesalahan besar...\"",
+          "dependencies": [
+            "The fuel misunderstanding and failure to start"
+          ],
+          "status": "proposed for adjudication after this pass"
+        },
+        {
+          "id": "english.lang:11073",
+          "reason": "Keep the categorical metaphor of the report being a death sentence for Winterhome.",
+          "proposedTarget": "Laporan Generator sudah selesai. Isinya adalah vonis mati bagi Winterhome.\n\nStruktur Inti Generator dipenuhi retakan. Seluruh konstruksinya pasti dirakit dengan terburu-buru dan dalam suhu yang amat dingin. Kita masih bisa menambalnya untuk sementara, tetapi kerusakan total tinggal menunggu waktu.",
+          "dependencies": [
+            "Cracked core, repair only temporary, and looming ultimate failure"
+          ],
+          "status": "proposed for adjudication after this pass"
+        }
+      ],
+      "unresolved": [
+        "Empty values have explicit unchanged reasons and identical empty UTF-16 hashes. Runtime availability and any rendered sequence remain unrun."
+      ]
+    },
+    {
+      "packet": "204-dilemmas-winterhome-child-evacuation-and-dreadnought-preparation",
+      "reviewedIds": [
+        "english.lang:11082",
+        "english.lang:11083",
+        "english.lang:11084",
+        "english.lang:11085",
+        "english.lang:11086",
+        "english.lang:11087",
+        "english.lang:11088",
+        "english.lang:11089",
+        "english.lang:11090",
+        "english.lang:11091",
+        "english.lang:11092",
+        "english.lang:11093",
+        "english.lang:11094",
+        "english.lang:11095",
+        "english.lang:11096",
+        "english.lang:11097",
+        "english.lang:11098",
+        "english.lang:11099",
+        "english.lang:11100",
+        "english.lang:11101",
+        "english.lang:11102",
+        "english.lang:11103",
+        "english.lang:11104",
+        "english.lang:11105",
+        "english.lang:11106",
+        "english.lang:11107",
+        "english.lang:11108",
+        "english.lang:11109",
+        "english.lang:11110",
+        "english.lang:11111",
+        "english.lang:11112",
+        "english.lang:11113",
+        "english.lang:11114",
+        "english.lang:11115",
+        "english.lang:11116",
+        "english.lang:11117",
+        "english.lang:11118",
+        "english.lang:11119",
+        "english.lang:11120",
+        "english.lang:11121",
+        "english.lang:11122",
+        "english.lang:11123",
+        "english.lang:11124",
+        "english.lang:11125",
+        "english.lang:11126",
+        "english.lang:11127",
+        "english.lang:11128",
+        "english.lang:11129",
+        "english.lang:11130",
+        "english.lang:11131",
+        "english.lang:11132",
+        "english.lang:11133",
+        "english.lang:11134",
+        "english.lang:11135",
+        "english.lang:11136",
+        "english.lang:11137",
+        "english.lang:11138",
+        "english.lang:11139",
+        "english.lang:11140",
+        "english.lang:11141",
+        "english.lang:11142",
+        "english.lang:11143",
+        "english.lang:11144",
+        "english.lang:11145",
+        "english.lang:11146"
+      ],
+      "orderedPairedRowsSha256": "9e132940c199186fb3bea8ccb9e299233441f3dc9d2ddfc887a59702331dd4d6",
+      "mandatoryRegressionIds": [],
+      "observations": "Read all 65 child evacuation and preparation fields. Compared youngest versus all, exact 50 and five days, foreseen cold and injury, timeliness and three work-efficiency outcomes, the 50 departure alternative, sufficient fuel versus supply or cabin readiness, and the exact need for 300 Steel, one Steam Core, and 250 Food Rations.",
+      "findings": [
+        {
+          "id": "english.lang:11103",
+          "reason": "The report states everyone works with greater determination without asserting they had stopped altogether.",
+          "proposedTarget": "Pak, semua anak sudah dievakuasi ke Dreadnought. Warga lega mengetahui anak-anak itu aman, dan semua orang bekerja dengan tekad yang lebih kuat.",
+          "dependencies": [
+            "Distinction between late fulfillment and on-time success after all children have reached the Dreadnought"
+          ],
+          "status": "proposed for adjudication after this pass"
+        },
+        {
+          "id": "english.lang:11122",
+          "reason": "Keep the active qualifier on Guard Station in the repeated pair of alternative prerequisites.",
+          "proposedTarget": "Memerlukan Pos Penjaga yang aktif atau Penjaga Iman",
+          "dependencies": [
+            "English mechanic family of 67 exact rows and separately worded standalone prerequisites"
+          ],
+          "status": "proposed for adjudication after this pass"
+        }
+      ],
+      "unresolved": []
+    }
+  ],
+  "nextPacket": "205-dilemmas-winterhome-evacuation-capacity-and-repair-research"
+}
