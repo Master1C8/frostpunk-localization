@@ -181,6 +181,12 @@ def accepted_editorial_evidence(editorial, closure_ref, closure):
                 or verification.get('reviewedUnits') != len(delta['reviewIds'])
                 or verification.get('reviewIdsSha256') != delta['reviewIdsSha256']):
             raise ValueError('A later Indonesian review must bind its exact correction delta')
+    from verify_id_independent_review import verify
+
+    index_ref, authorization_ref = verification['index'], verification['authorization']
+    replay = verify(load(pinned(index_ref)), load(pinned(authorization_ref)), closure_ref)
+    if verification != {**replay, 'index': index_ref, 'authorization': authorization_ref}:
+        raise ValueError('Independent Indonesian review verification cannot be replayed')
     return {'acceptance': acceptance_ref, 'verification': verification_ref,
             'closureIdsSha256': closure['closureIdsSha256']}
 
