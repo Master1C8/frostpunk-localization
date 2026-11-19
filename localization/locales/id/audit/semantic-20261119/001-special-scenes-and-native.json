@@ -1,0 +1,372 @@
+{
+  "schemaVersion": 1,
+  "locale": "id",
+  "stage": "editorial",
+  "role": "author semantic audit",
+  "model": {
+    "provider": "openai",
+    "name": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "manifest": {
+    "path": "dist/id-semantic-input-v2-20261119/manifest.json",
+    "sha256": "9ad7bf0e0a31667cc16e9354ce9e1eaaf57139ccf18dbe0160e7cb8f8c0bbcfb"
+  },
+  "target": {
+    "path": "dist/id-draft-complete-20261119/draft-9477dd18b6ce472a.lang",
+    "sha256": "9477dd18b6ce472a6d84f2c256f702f29d152da3cb17092ae8ffbd6c580a51b8"
+  },
+  "reviewedUnits": 102,
+  "mandatoryRegressionsReviewed": 102,
+  "findingsProposed": 1,
+  "packets": [
+    {
+      "packet": "001-first-folio",
+      "reviewedIds": [
+        "english.lang:18777",
+        "english.lang:18778",
+        "english.lang:18779"
+      ],
+      "orderedPairedRowsSha256": "c7c11698cab9a20250c14619e366e83632541d95009bef754cfce8d090944d4c",
+      "mandatoryRegressionIds": [
+        "english.lang:18777",
+        "english.lang:18778",
+        "english.lang:18779"
+      ],
+      "observations": "Read the complete journal entry, title and book description. Checked the two quoted passages, framing letter, Wetherby signature, dates, counts and death image against their source roles.",
+      "findings": [],
+      "unresolved": [
+        "Journal order and display fit remain unrun."
+      ]
+    },
+    {
+      "packet": "002-creve-neige",
+      "reviewedIds": [
+        "english.lang:3569",
+        "english.lang:3570",
+        "english.lang:3571",
+        "english.lang:3572",
+        "english.lang:3573"
+      ],
+      "orderedPairedRowsSha256": "44b9ed50e3868dce574afa7cb01a00c33af11260fd8d93ab8befdf97566dc7ac",
+      "mandatoryRegressionIds": [
+        "english.lang:3569",
+        "english.lang:3570",
+        "english.lang:3571",
+        "english.lang:3572",
+        "english.lang:3573"
+      ],
+      "observations": "Read the station dialogue, its choice and outcome, and the {siteName} arc subtitle. Checked preserved name, stated old French stationmaster, subjective misunderstanding and open suspicion.",
+      "findings": [],
+      "unresolved": [
+        "Runtime order and dynamic site-name injection remain unrun."
+      ]
+    },
+    {
+      "packet": "003-sickness-placeholder-verse",
+      "reviewedIds": [
+        "english.lang:4172",
+        "english.lang:4173",
+        "english.lang:4174",
+        "english.lang:4175",
+        "english.lang:4176",
+        "english.lang:4177"
+      ],
+      "orderedPairedRowsSha256": "567db230e9614da711cd741a8f2c6c0e53314b259351c5d126201812c6791530",
+      "mandatoryRegressionIds": [
+        "english.lang:4172",
+        "english.lang:4173",
+        "english.lang:4174",
+        "english.lang:4175",
+        "english.lang:4176",
+        "english.lang:4177"
+      ],
+      "observations": "Read the complete sickness exchange including the placebo lyric, the Roundups prerequisite and its opaque occupant count. Read the count in both singular and plural contexts.",
+      "findings": [
+        {
+          "id": "english.lang:4176",
+          "reason": "The second line currently reads as a broken construction about something the narrator tries to shout. The original says that writing is fun precisely because the material cannot be spoken aloud.",
+          "proposedTarget": "TEKS HILANG, TEKS HILANG, TAK ADA YANG TERSISA\nOH, ASYIKNYA MENULIS YANG TAK BISA KUUCAPKAN DENGAN LANTANG",
+          "dependencies": [
+            "The entire placeholder verse and sickness exchange",
+            "Special-case target value fingerprint",
+            "Same-source repetitions if present",
+            "Stored two-line layout and in-game fit"
+          ],
+          "status": "proposed for adjudication after this pass"
+        }
+      ],
+      "unresolved": [
+        "Runtime renderer and fit of verse remain unrun."
+      ]
+    },
+    {
+      "packet": "004-reactive-allusions",
+      "reviewedIds": [
+        "english.lang:19675",
+        "english.lang:19676",
+        "english.lang:19677",
+        "english.lang:19678",
+        "english.lang:19679"
+      ],
+      "orderedPairedRowsSha256": "90dfa36d6a82973c14255196b6b52d800bcd9aac3c817f309b7744258f42fc3d",
+      "mandatoryRegressionIds": [
+        "english.lang:19675",
+        "english.lang:19676",
+        "english.lang:19677",
+        "english.lang:19678",
+        "english.lang:19679"
+      ],
+      "observations": "Read all anonymous reaction lines with their local roles. Checked the machine sound, first-person predator metaphor, Johnny question and absence of an imported identity.",
+      "findings": [],
+      "unresolved": [
+        "Occurrence reachability and selection remain unrun."
+      ]
+    },
+    {
+      "packet": "005-photo-mode-studio-greetings",
+      "reviewedIds": [
+        "english.lang:22486",
+        "english.lang:22487"
+      ],
+      "orderedPairedRowsSha256": "e6a67cd422bd6ce05272b0f7fc4e10ffe636b9db37a46da55181c38f27370642",
+      "mandatoryRegressionIds": [
+        "english.lang:22486",
+        "english.lang:22487"
+      ],
+      "observations": "Read both original Chinese source greetings and both two-line Indonesian adaptations. Checked the studio identity, the separate year signs and the playful production survival wording.",
+      "findings": [],
+      "unresolved": [
+        "Runtime date trigger and line fit remain unrun."
+      ]
+    },
+    {
+      "packet": "006-aunt-bertha",
+      "reviewedIds": [
+        "english.lang:4413",
+        "english.lang:4414",
+        "english.lang:4415",
+        "english.lang:4416",
+        "english.lang:4417",
+        "english.lang:4418",
+        "english.lang:4419",
+        "english.lang:4420"
+      ],
+      "orderedPairedRowsSha256": "f7dd1a5c1fde197c2d8173b13d127013d567545f63d983390518c3ade3c18fcc",
+      "mandatoryRegressionIds": [
+        "english.lang:4413",
+        "english.lang:4414",
+        "english.lang:4415",
+        "english.lang:4416",
+        "english.lang:4417",
+        "english.lang:4418",
+        "english.lang:4419",
+        "english.lang:4420"
+      ],
+      "observations": "Read the full Bibi Bertha letter event, four example phrases and three responses. Checked suspicion and quote scope, the Terror prerequisite, Motivation effect and absence of a solved code or confirmed family relationship.",
+      "findings": [],
+      "unresolved": [
+        "No independent underlying letter corpus was established. Numeric and physical letter derivation was not assumed."
+      ]
+    },
+    {
+      "packet": "007-date-month-dependencies",
+      "reviewedIds": [
+        "english.lang:688",
+        "english.lang:689",
+        "english.lang:690",
+        "english.lang:691",
+        "english.lang:692",
+        "english.lang:693",
+        "english.lang:694",
+        "english.lang:695",
+        "english.lang:696",
+        "english.lang:697",
+        "english.lang:698",
+        "english.lang:699",
+        "english.lang:700",
+        "english.lang:705",
+        "english.lang:706",
+        "english.lang:707",
+        "english.lang:708",
+        "english.lang:709",
+        "english.lang:710",
+        "english.lang:711",
+        "english.lang:712",
+        "english.lang:713",
+        "english.lang:714",
+        "english.lang:715",
+        "english.lang:716",
+        "english.lang:717"
+      ],
+      "orderedPairedRowsSha256": "6399102f1a3ae885bf069067d4a1c6a4bf65b55e89cc597ff82e856eeb46eb6a",
+      "mandatoryRegressionIds": [
+        "english.lang:688",
+        "english.lang:689",
+        "english.lang:690",
+        "english.lang:691",
+        "english.lang:692",
+        "english.lang:693",
+        "english.lang:694",
+        "english.lang:695",
+        "english.lang:696",
+        "english.lang:697",
+        "english.lang:698",
+        "english.lang:699",
+        "english.lang:700",
+        "english.lang:705",
+        "english.lang:706",
+        "english.lang:707",
+        "english.lang:708",
+        "english.lang:709",
+        "english.lang:710",
+        "english.lang:711",
+        "english.lang:712",
+        "english.lang:713",
+        "english.lang:714",
+        "english.lang:715",
+        "english.lang:716",
+        "english.lang:717"
+      ],
+      "observations": "Read both date templates and all 24 month values. Checked all targets in day-month-year order and the width-conscious Indonesian abbreviations against the original fields.",
+      "findings": [],
+      "unresolved": [
+        "Runtime date formatter and the visual width of assembled dates remain unrun."
+      ]
+    },
+    {
+      "packet": "008-new-london-name-dependencies",
+      "reviewedIds": [
+        "english.lang:1515",
+        "english.lang:1582",
+        "english.lang:1643",
+        "english.lang:1698",
+        "english.lang:1814",
+        "english.lang:1997",
+        "english.lang:8415",
+        "english.lang:8418",
+        "english.lang:8437",
+        "english.lang:8440",
+        "english.lang:8443",
+        "english.lang:8446",
+        "english.lang:8449",
+        "english.lang:8452",
+        "english.lang:8456",
+        "english.lang:8460",
+        "english.lang:8467",
+        "english.lang:8959",
+        "english.lang:8966",
+        "english.lang:8973",
+        "english.lang:8978",
+        "english.lang:8985",
+        "english.lang:8992",
+        "english.lang:8996",
+        "english.lang:9000",
+        "english.lang:9004",
+        "english.lang:9008",
+        "english.lang:9012",
+        "english.lang:9016",
+        "english.lang:9020",
+        "english.lang:9024",
+        "english.lang:9031",
+        "english.lang:9038",
+        "english.lang:9045",
+        "english.lang:13516",
+        "english.lang:16597",
+        "english.lang:16599",
+        "english.lang:16601",
+        "english.lang:16603",
+        "english.lang:16604"
+      ],
+      "orderedPairedRowsSha256": "328aed91dcefe7ac49bb3c56cd53d229e124703a1e3ec032fab5f1db377c97e6",
+      "mandatoryRegressionIds": [
+        "english.lang:1515",
+        "english.lang:1582",
+        "english.lang:1643",
+        "english.lang:1698",
+        "english.lang:1814",
+        "english.lang:1997",
+        "english.lang:8415",
+        "english.lang:8418",
+        "english.lang:8437",
+        "english.lang:8440",
+        "english.lang:8443",
+        "english.lang:8446",
+        "english.lang:8449",
+        "english.lang:8452",
+        "english.lang:8456",
+        "english.lang:8460",
+        "english.lang:8467",
+        "english.lang:8959",
+        "english.lang:8966",
+        "english.lang:8973",
+        "english.lang:8978",
+        "english.lang:8985",
+        "english.lang:8992",
+        "english.lang:8996",
+        "english.lang:9000",
+        "english.lang:9004",
+        "english.lang:9008",
+        "english.lang:9012",
+        "english.lang:9016",
+        "english.lang:9020",
+        "english.lang:9024",
+        "english.lang:9031",
+        "english.lang:9038",
+        "english.lang:9045",
+        "english.lang:13516",
+        "english.lang:16597",
+        "english.lang:16599",
+        "english.lang:16601",
+        "english.lang:16603",
+        "english.lang:16604"
+      ],
+      "observations": "Read both exact New London values and their occurrence contexts for all 40 IDs. Verified one display spelling across scenario subtitles, diplomacy owners, Frostland stages and the expected-input label.",
+      "findings": [],
+      "unresolved": [
+        "Actual achievement comparison and normalization remain unrun."
+      ]
+    },
+    {
+      "packet": "009-prototype-intro",
+      "reviewedIds": [
+        "english.lang:4819",
+        "english.lang:4820",
+        "english.lang:4821"
+      ],
+      "orderedPairedRowsSha256": "fe3f920dfa863edc90101ebd608fb38dc276d2352625f14ed21882450cc5eeea",
+      "mandatoryRegressionIds": [
+        "english.lang:4819",
+        "english.lang:4820",
+        "english.lang:4821"
+      ],
+      "observations": "Read the complete prototype intro and its choice and title. Checked all four opaque annotations, the convoy, the stated arc and the source line break and whitespace sequence.",
+      "findings": [],
+      "unresolved": [
+        "Runtime treatment and visibility of the annotations remain unrun."
+      ]
+    },
+    {
+      "packet": "native-confirmed-display",
+      "reviewedIds": [
+        "native.__ustring:20364802",
+        "native.__ustring:20365028",
+        "native.__ustring:20365152",
+        "native.__ustring:20365682"
+      ],
+      "orderedPairedRowsSha256": "4b0fe873d1c46d474a02d4815cc53fcc1f04c1066259f951398658efb24e4522",
+      "mandatoryRegressionIds": [
+        "native.__ustring:20364802",
+        "native.__ustring:20365028",
+        "native.__ustring:20365152",
+        "native.__ustring:20365682"
+      ],
+      "observations": "Read the source and target of the four confirmed native units and the recorded consumers. Checked the trailing-space count join, uppercase FEEDBACK slot, compact full-day form and the missing-pointer fallback across the six native consumer owners.",
+      "findings": [],
+      "unresolved": [
+        "Rendering and runtime reachability of the exact installed localized strings remain unrun."
+      ]
+    }
+  ],
+  "nextPacket": "010-intro-subtitles"
+}
