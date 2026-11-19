@@ -1,0 +1,352 @@
+{
+  "schemaVersion": 1,
+  "locale": "uk",
+  "baseline": {
+    "path": "dist/uk-semantic-baseline-20261120/manifest.json",
+    "sha256": "4394be726515c6f1912e8484d8dcd17552475f63868f3f073a9d5c6c30d4ba4e"
+  },
+  "target": {
+    "path": "dist/uk-ordinary-105-20261120/draft-b731b162a6aae4c0.lang",
+    "sha256": "b731b162a6aae4c094ef401da65085c03a2495ca4e5b7e1cfd3798c5d9d9008c"
+  },
+  "model": {
+    "provider": "openai",
+    "name": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "role": "coordinator semantic review",
+  "packets": [
+    {
+      "id": "011-credits",
+      "reviewedIds": [
+        "english.lang:330"
+      ],
+      "mandatoryRegressionIds": [
+        "english.lang:330"
+      ],
+      "targetUtf16Sha256": {
+        "english.lang:330": "07a2a4ef751f0e0106b8313f347b121706bf268b3240f81236dd2a57b3dbd109"
+      },
+      "context": "Read all 139 distinct translated heading values and compared their 201 exact placements in the 1,277-line credits. Reproduced the candidate with the authored sheet and verified styles, names, brands, padding and legal text through the exact-span adapter and its negative controls.",
+      "findings": []
+    },
+    {
+      "id": "018-conditional-builders-letters",
+      "reviewedIds": [
+        "english.lang:4364",
+        "english.lang:4393",
+        "english.lang:4411",
+        "english.lang:4449"
+      ],
+      "mandatoryRegressionIds": [
+        "english.lang:4364",
+        "english.lang:4393",
+        "english.lang:4411",
+        "english.lang:4449"
+      ],
+      "targetUtf16Sha256": {
+        "english.lang:4364": "43db80aa25de8aa6a9074296107a13ef19e9ef2739fe7efbb06e43c903054b5e",
+        "english.lang:4393": "49c87b06c9544890b6666af368f70628e028bfc2c9f70c6a1940639df2fbbac2",
+        "english.lang:4411": "51cd4d51d3f353a16fa59973d34d5f44a0a7f7bc77337de4f9f06a754c3258de",
+        "english.lang:4449": "f55c7bc9ea43be97dda080347d148b254db101f8babd328ba4c4a87232e1ae3a"
+      },
+      "context": "Read all four letter cases with each introductory variant and the India propaganda option. Preserved who writes and who receives each letter.",
+      "findings": [
+        {
+          "id": "english.lang:4393",
+          "reason": "The letter is from a lady friend, whereas знайома weakens the relationship to acquaintance.",
+          "proposedTarget": "|#if lettersintrodone|Сере, |#else|Сере, постачальні судна час від часу привозять пошту для команди. З міркувань безпеки всі листи розкривають і читають, але іноді ми можемо звернутися до вас по вказівки.\n\nЦього разу |#endif|надійшов пристрасний лист від подруги до когось із наших людей, а з ним і… вельми відверта світлина. Невже ми дозволимо таку безсоромну розпусту?"
+        }
+      ]
+    },
+    {
+      "id": "019-conditional-builders-telegrams",
+      "reviewedIds": [
+        "english.lang:4462",
+        "english.lang:4466",
+        "english.lang:4474",
+        "english.lang:4482",
+        "english.lang:4490"
+      ],
+      "mandatoryRegressionIds": [
+        "english.lang:4462",
+        "english.lang:4466",
+        "english.lang:4474",
+        "english.lang:4482",
+        "english.lang:4490"
+      ],
+      "targetUtf16Sha256": {
+        "english.lang:4462": "f11dded2f3a5b9019fc45eec18d982b2abfdc359fe56b03674ad1b2fbd2aa0a4",
+        "english.lang:4466": "126eabb5d03342b1a1034f1ec6e434297bd49e7fab5e835a916bc4495c8f76b7",
+        "english.lang:4474": "388f775897d38b4ec7b8300c378f3ce12c949eed3302211718e7c7d9970195c2",
+        "english.lang:4482": "aa04a2be15a00fc18eb89c8697d83b82067acd140ad0f8087974750000db5975",
+        "english.lang:4490": "664f1cd770cd9b8dc5e7fe657e692c7f14057bbde2fb7eabe5af2b433db6d447"
+      },
+      "context": "Compared the telegrams across schedule and union alternatives. Kept the alleged profiteering, retrospective accidents and contingency of evacuation distinct.",
+      "findings": [
+        {
+          "id": "english.lang:4490",
+          "reason": "Operational here is being ready to operate by the deadline. Не запрацюють recasts this as an actual start by that deadline.",
+          "proposedTarget": "|#if 005_ahead|Тепер, коли серце Генератора готове, проєкт упевнено просувається до завершення. Чудова робота.|#endif||#if 005_behind|Серце Генератора готове, проєкт нарешті добігає кінця, слава Богу!|#endif|\n\nНа тлі політичних потрясінь удома стало відомо, що більшість генераторів не будуть готові до роботи вчасно. Це спричинило загальну паніку. Тимчасовий уряд запровадив лотерею, але люди стверджують, що її підлаштовано. Ситуація напружена, і влада готується до заворушень.\n\nКраїна занурюється в хаос."
+        }
+      ]
+    },
+    {
+      "id": "020-conditional-failures-diplomacy-and-advice",
+      "reviewedIds": [
+        "english.lang:5210",
+        "english.lang:5562",
+        "english.lang:5588",
+        "english.lang:5596",
+        "english.lang:8414",
+        "english.lang:8417",
+        "english.lang:8473",
+        "english.lang:11658"
+      ],
+      "mandatoryRegressionIds": [
+        "english.lang:5210",
+        "english.lang:5562",
+        "english.lang:5588",
+        "english.lang:5596",
+        "english.lang:8414",
+        "english.lang:8417",
+        "english.lang:8473",
+        "english.lang:11658"
+      ],
+      "targetUtf16Sha256": {
+        "english.lang:5210": "5bbd6cd79e0f88c7df4f7a198c428653ae64226a7984d978203143d2a2503269",
+        "english.lang:5562": "d14db511cbd71635d638ccac78705d4858d6f2cac0a388eb404e4f51cdc1a235",
+        "english.lang:5588": "da8de260dbe57a0c0602255d898325abac07540dccd9e76dd4b1e643d3c86eb2",
+        "english.lang:5596": "1fea48a11132b2e4654118b27036b04573fb56219f96520648082b7865b8c1d1",
+        "english.lang:8414": "9bc6640fe1a5bb91f3832fb8bf3b7909d37fc150c9f3392bb98d968e32f4d7f6",
+        "english.lang:8417": "25d3d8b9729c00ba51ddeafe74456312a3e1a5e2c5da6d9a80d627481b1abc05",
+        "english.lang:8473": "c187e5932b3744f32b7953e5a5659a91671d6a59ab0fa02ff88f9befc34e9ed5",
+        "english.lang:11658": "e83e53e900b55acb2b169b708ff567a323cfd37b207f90b93ae74d20048ffa69"
+      },
+      "context": "Read all eight uses across equipment advice, banishment, extinction, relations, and the action gate. Preserved the legacy bare else marker at 8473 for runtime follow-up.",
+      "findings": []
+    },
+    {
+      "id": "021-conditional-promise-failures",
+      "reviewedIds": [
+        "english.lang:11803",
+        "english.lang:11807",
+        "english.lang:11811",
+        "english.lang:11815",
+        "english.lang:11819",
+        "english.lang:11823",
+        "english.lang:11827",
+        "english.lang:11831",
+        "english.lang:11835",
+        "english.lang:11839",
+        "english.lang:11843",
+        "english.lang:11944",
+        "english.lang:11948",
+        "english.lang:11952",
+        "english.lang:11960",
+        "english.lang:11976",
+        "english.lang:11984",
+        "english.lang:11996"
+      ],
+      "mandatoryRegressionIds": [
+        "english.lang:11803",
+        "english.lang:11807",
+        "english.lang:11811",
+        "english.lang:11815",
+        "english.lang:11819",
+        "english.lang:11823",
+        "english.lang:11827",
+        "english.lang:11831",
+        "english.lang:11835",
+        "english.lang:11839",
+        "english.lang:11843",
+        "english.lang:11944",
+        "english.lang:11948",
+        "english.lang:11952",
+        "english.lang:11960",
+        "english.lang:11976",
+        "english.lang:11984",
+        "english.lang:11996"
+      ],
+      "targetUtf16Sha256": {
+        "english.lang:11803": "149eb1f4db3c497c17a52f4b65ae0d87b52cba69462b53d16c215b1f1249be91",
+        "english.lang:11807": "80cbc9ff2d88d5fa1da2ce159d7b8e5d322bd6c51890014d1cf01acd29fbeb53",
+        "english.lang:11811": "d35917759703d0ded45095e8c8b79359ead6dc40a4700d7774eb245ccf192571",
+        "english.lang:11815": "fa1f08c3ddb3b47689076e401d1337b73ff4474b624212d77fcf51e0634894cb",
+        "english.lang:11819": "0572c0122cbe30dcb4512e4b912c70187ec475112618006a276b531b21fda8af",
+        "english.lang:11823": "861ad14124b06fc2d2ded3226c45549dacc737addbcda46cdf44b2c993582a13",
+        "english.lang:11827": "26cc6f3326a007ec9d18cc187ebb70e4ac484efd5910a6e1161c9fae3ddd22bc",
+        "english.lang:11831": "7d4e844eef212f3e5bbfae8135afad749ea022f5bf19b6a91fb70a503d6ab109",
+        "english.lang:11835": "ae9436c3c240680ac36a048581b3211d6a1b2fa662c6ffdeeeff93aaba734949",
+        "english.lang:11839": "5fb388e81e344deca6829b963ead939d1d3f428a0cb3a50b7b21f651af55809b",
+        "english.lang:11843": "5fb388e81e344deca6829b963ead939d1d3f428a0cb3a50b7b21f651af55809b",
+        "english.lang:11944": "73b30d51178ea3e647e1666300dea6718e256852751421fdb66f5085a90e4bfe",
+        "english.lang:11948": "fe20c88d4389ae6bddd62f9c57ab4f93bbd885a2b7fb37b9b5cf5b1a626680d2",
+        "english.lang:11952": "e32e53bea510c89a643aa0f923094a35bbff6a7f09ebd3fb7fd50b286b56fc42",
+        "english.lang:11960": "356a7de31187ead6c09546f5e68198b22d824a880640056ec34b9c6d334f0fce",
+        "english.lang:11976": "e54d5bd4cfa4e5bd091609ab4d9010ef23e00b12d0f3d15d50c5a52c96723d58",
+        "english.lang:11984": "935eb223064b7f2f0b8d89696d19bc08ad34d9581374f2031f0bf390068be4e0",
+        "english.lang:11996": "84bc6381ccd3872211ca8da0e336300a092f30b107306346fa0de2003567a12e"
+      },
+      "context": "Reviewed all 18 failed promises with both strike-clause variants. Preserved the unconditional all-workplace effect at 11819 and the two distinct promise repetitions.",
+      "findings": [
+        {
+          "id": "english.lang:11807",
+          "reason": "The source reports feeling both cheated and dispirited. The target awkwardly coordinates a predicate adjective with a past event and makes the second feeling sound like a separate transition.",
+          "proposedTarget": "«Йому байдуже до хворих. Його хвилюють самі строки», — бурмочуть деякі робітники. Вони почуваються ошуканими й пригніченими.\n\n|#color=d21820|Мотивація знижується\n\nНевдоволення зростає\n\n|#if strike|Ризик страйку зростає|#endif|"
+        }
+      ]
+    },
+    {
+      "id": "022-conditional-faith-and-order",
+      "reviewedIds": [
+        "english.lang:15041",
+        "english.lang:15055",
+        "english.lang:15089",
+        "english.lang:15090",
+        "english.lang:15096",
+        "english.lang:15103",
+        "english.lang:15105",
+        "english.lang:15177",
+        "english.lang:15182"
+      ],
+      "mandatoryRegressionIds": [
+        "english.lang:15041",
+        "english.lang:15055",
+        "english.lang:15089",
+        "english.lang:15090",
+        "english.lang:15096",
+        "english.lang:15103",
+        "english.lang:15105",
+        "english.lang:15177",
+        "english.lang:15182"
+      ],
+      "targetUtf16Sha256": {
+        "english.lang:15041": "26690e9d1b973cff802bd3f23dd6d4586c4655620b0c8d5dbb16791445c50d0d",
+        "english.lang:15055": "ff9751e6729923be1aba3d095aa6b9f0b70d0d27d700666398e62a75a05fb1cd",
+        "english.lang:15089": "abc2bbdb6b9d29ef9f41911cacf6a9864400512dd5be445a5345c8d73360243d",
+        "english.lang:15090": "9da662eb39082c9b06eb183861d789008d857eb86b90c8b687b06b679a7e21f0",
+        "english.lang:15096": "47c40465cf0b7bb21d9aa0b0158f140aa47d3bcb99b7728a90b37f9197cc1685",
+        "english.lang:15103": "8971da1d878c643b48c624a837c34f513771253c08613ebf9685002284a9e768",
+        "english.lang:15105": "690ba6630fed30eb076c2d6c0bcf0a30a45f67184443c26d6f505b038d8e6719",
+        "english.lang:15177": "1cd418ee550aa27786936fcc641bc679bcb808b66bc3d9063956912211c61ae5",
+        "english.lang:15182": "690ba6630fed30eb076c2d6c0bcf0a30a45f67184443c26d6f505b038d8e6719"
+      },
+      "context": "Compared the Faith and Order alternatives, with and without Londoners. Preserved the difference between dying and being killed, and corrected faction capitalization proposals across the scoped occurrences.",
+      "findings": [
+        {
+          "id": "english.lang:15041",
+          "reason": "The named faction is Лондонці in the approved layer. Restore its capital in this inflected occurrence.",
+          "proposedTarget": "|#if default|кожне застосування підвищує надію й дає невеликий шанс переконати когось із Лондонців залишитися|#else|кожне застосування підвищує надію та знижує невдоволення|#endif|"
+        },
+        {
+          "id": "english.lang:15055",
+          "reason": "The named faction is Лондонці in the approved layer. Restore its capital in this inflected occurrence.",
+          "proposedTarget": "|#if default|Лондонці час від часу можуть виправитися|#endif|"
+        },
+        {
+          "id": "english.lang:15089",
+          "reason": "The named faction is Лондонці in the approved layer. Restore its capital in this inflected occurrence.",
+          "proposedTarget": "|#if default|час від часу люди цілими групами покидатимуть Лондонців|#else|час від часу знижується невдоволення|#endif|"
+        },
+        {
+          "id": "english.lang:15096",
+          "reason": "The named faction is Лондонці in the approved layer. Restore its capital in this inflected occurrence.",
+          "proposedTarget": "|#if default|з кожним застосуванням частина людей покидає Лондонців|#endif|"
+        },
+        {
+          "id": "english.lang:15103",
+          "reason": "The named faction is Лондонці in the approved layer. Restore its capital in this inflected occurrence.",
+          "proposedTarget": "|#if default|Дехто з Лондонців загине.|#else|Дехто з єретиків загине.|#endif|"
+        },
+        {
+          "id": "english.lang:15177",
+          "reason": "The named faction is Лондонці in the approved layer. Restore its capital in this inflected occurrence.",
+          "proposedTarget": "|#if default|Декого з Лондонців уб’ють.|#else|Декого з ворогів народу вб’ють.|#endif|"
+        }
+      ]
+    },
+    {
+      "id": "023-conditional-tutorial-and-technology",
+      "reviewedIds": [
+        "english.lang:18670",
+        "english.lang:18794",
+        "english.lang:19183",
+        "english.lang:21786",
+        "english.lang:21788",
+        "english.lang:21789",
+        "english.lang:21791",
+        "english.lang:21830",
+        "english.lang:21833"
+      ],
+      "mandatoryRegressionIds": [
+        "english.lang:18670",
+        "english.lang:18794",
+        "english.lang:19183",
+        "english.lang:21786",
+        "english.lang:21788",
+        "english.lang:21789",
+        "english.lang:21791",
+        "english.lang:21830",
+        "english.lang:21833"
+      ],
+      "targetUtf16Sha256": {
+        "english.lang:18670": "bd2425623227e931e311031c7cfdbe64e5f6e0a6422c2916c3df6a9efeb970cf",
+        "english.lang:18794": "24456c692b8d7c8bbb7c09ad75f5da9186fd321d5efe8b1043630a3a6d28c5c8",
+        "english.lang:19183": "97a1a440f12ad7650160b58bdc7130384c1b2dcd734308dac0eb514e4f192924",
+        "english.lang:21786": "280e8e01f52bcb984e3fabe2eabaf0b1cdf752a41efa0c78b7e4c743db5a03d5",
+        "english.lang:21788": "bc23435d41f19dc37f3d812017770efbbbfef5a0bfbda893e1929d662cdfe8e8",
+        "english.lang:21789": "d521291e434ac1eafecc401e5f36155f07e5a25618ee4ccde20f91301d828bcf",
+        "english.lang:21791": "bc23435d41f19dc37f3d812017770efbbbfef5a0bfbda893e1929d662cdfe8e8",
+        "english.lang:21830": "74c0008982e3ccb2c5da7668e6a06e5407218a264644f65f9b509589e7dfcbf9",
+        "english.lang:21833": "bde78717b48754412dd1f9c8ee3b1c0e908f6e84aad8e8a9292cd43c73cfe326"
+      },
+      "context": "Reviewed both food labels, expedition site staffing, the road tutorial and the paired gathering and healthcare improvements. Kept resource types, scope exclusions and distinct first and second tiers.",
+      "findings": []
+    },
+    {
+      "id": "024-conditional-economy-and-expedition-ui",
+      "reviewedIds": [
+        "english.lang:22371",
+        "english.lang:22410",
+        "english.lang:22681",
+        "english.lang:22806",
+        "english.lang:22807",
+        "english.lang:23328",
+        "english.lang:23421",
+        "english.lang:23436",
+        "english.lang:23440",
+        "english.lang:23443",
+        "english.lang:23462"
+      ],
+      "mandatoryRegressionIds": [
+        "english.lang:22371",
+        "english.lang:22410",
+        "english.lang:22681",
+        "english.lang:22806",
+        "english.lang:22807",
+        "english.lang:23328",
+        "english.lang:23421",
+        "english.lang:23436",
+        "english.lang:23440",
+        "english.lang:23443",
+        "english.lang:23462"
+      ],
+      "targetUtf16Sha256": {
+        "english.lang:22371": "240dc0179fec62454f578644f073f3c96f663d271aca926c819d02646974bf97",
+        "english.lang:22410": "2fc77974993868bd247c0ba58efaa13ded3995f4851bea25bbe0b77e2736c382",
+        "english.lang:22681": "326c5345235243ba878e7668df550fad15fd75e34e9782d979ff940018cdcb12",
+        "english.lang:22806": "99098caec045be4a34feff6d734231fd64498db4577c6efead7e389bceaae587",
+        "english.lang:22807": "7aa6188a29f812b4c8636619defd24ffa87f7f33a530dd649d33459bde0116bd",
+        "english.lang:23328": "5080d13d396d79d7a8da398ba19f36939f8497e7bd07318ba8594c591e8f6ef9",
+        "english.lang:23421": "da604c53e206a8981cc0cb536ce83d53547a8a3ec0c2558a40847a3050ccbf62",
+        "english.lang:23436": "8762d5e4c86f1d8029a778a3624a67d30831f720d5420ffd1b656c7d0e55efb4",
+        "english.lang:23440": "c5719d77f4f17d13451329ae8ce3cc7178cd9235fb0f257922c2d02a684a16b0",
+        "english.lang:23443": "c8da398392e45c27631b32bfda6ab2e59c229fd1629ab3b88c8e40b9816a1227",
+        "english.lang:23462": "84aafbf775bc8529d590caf5e36d53ebaa1d8d3953e531b2019328d9f135496b"
+      },
+      "context": "Reviewed the eleven UI and economy alternatives. Kept the legacy opening predicate at 22371 and the empty else at 23443 as authored source controls, and left reachability and injected argument behavior for the applicable technical checks.",
+      "findings": []
+    }
+  ]
+}
