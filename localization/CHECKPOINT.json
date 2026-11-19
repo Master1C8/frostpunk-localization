@@ -22049,8 +22049,8 @@
       "runtimeGuidHex": "12516374fcc945c399becd4cf6905fde",
       "translatedReviewedUnits": 23479,
       "sourceDenominator": 23479,
-      "status": "needs-review",
-      "currentStage": "editorial",
+      "status": "local Indonesian text and font review candidate verified and installed; exact runtime and independent editorial acceptance pending",
+      "currentStage": "runtime",
       "scope": "Indonesian text and fonts, local ZIP for GOG macOS x86_64 content 1.6.1. Requested runtime name IndonesianVN and autonym Bahasa Indonesia (VN).",
       "modelGate": {
         "approved": {"provider": "openai", "model": "gpt-6.2-sol", "reasoning": "medium"},
@@ -23259,6 +23259,86 @@
           "independentStatus": "pending"
         }
       },
+      "reviewCandidate": {
+        "status": "review candidate, independent editorial acceptance pending",
+        "build": {
+          "path": "dist/id-package-review-candidate-20261119/build.json",
+          "sha256": "4d5b12fc10d5195eb6911049c64ca8d8430009b8a49822c19b844013f9acfd04"
+        },
+        "zip": {
+          "path": "dist/id-package-review-candidate-20261119/frostpunk-id-vn-1.6.1-review-candidate.zip",
+          "sha256": "3c5f0e0ba078cd272fd4374d686b0601c2720e018307a59aa708f792e3b5f509"
+        },
+        "sizeBytes": 20394727,
+        "checksum": {
+          "path": "dist/id-package-review-candidate-20261119/frostpunk-id-vn-1.6.1-review-candidate.zip.sha256",
+          "sha256": "484eb3783cac70e75c10b6df52e8a75030d0d58d797764522c47735e502cf8ab"
+        },
+        "packageManifestSha256": "c0eca8c0d0c9edd89ed1de53815faa977e9e12c16353211c75e9e358234a19d8",
+        "installationReadBack": {
+          "path": "dist/id-package-review-candidate-20261119/installation-test/receipt.json",
+          "sha256": "7f334607b8ff5fc5f5f9529075fbea63b2f860881afc8636e5cd25f3c7e3daf7"
+        },
+        "installationApp": "dist/id-package-review-candidate-20261119/installation-test/Frostpunk.app",
+        "languagePackSha256": "017feb4cb04541ca01c6dfc24a1df508e435984307b6a150cbeb403dd07f9239",
+        "runtimeIdentity": {
+          "runtimeName": "IndonesianVN",
+          "displayName": "Bahasa Indonesia (VN)",
+          "guidHex": "12516374fcc945c399becd4cf6905fde"
+        },
+        "target": {
+          "path": "dist/id-correction-cycle-01-20261119/build/draft-6085006acc15f2f0.lang",
+          "sha256": "6085006acc15f2f044cbd487128a332fb64b9f73e663aa0fa808ff387ac1b37a"
+        },
+        "native": {
+          "path": "localization/locales/id/native-text/authored.json",
+          "sha256": "180b42832f0cc219b6683ee93e1ebd0e2dfcc85d50d40d09f94eea94cdb985ec"
+        },
+        "fonts": {
+          "path": "dist/id-correction-cycle-01-20261119/font-coverage.json",
+          "sha256": "3bfa18ad878a672826262d3038f363b793a45b00a48b4c9fb5ed3e47eab58040"
+        },
+        "closure": {
+          "path": "dist/id-editorial-closure-cycle-01-bounded-20261119/manifest.json",
+          "sha256": "ceed639e5204f2e623983c93fa25caa98cd064ef8dbb8947f15b756805172d43"
+        },
+        "preservation": {
+          "otherStockLangPayloadsByteExact": 15,
+          "originalEnglishRecordBodiesByteExact": 23475,
+          "existingVNLocalePacksByteExact": 5,
+          "builtInSlotsReplaced": 0,
+          "originalExecutableSha256": "0d8855638bc3faff4a2cf57dffe326b58418cf7185e348623a4d8115c23a78ca",
+          "priorVietnamesePackage": {
+            "path": "dist/vi-final-package-20261119/frostpunk-vi-vn-1.6.1.zip",
+            "sha256": "3aa37e727a7c272391343cfbc9854ef30c7b6dd36376794571669844ee5686a4"
+          }
+        },
+        "runtime": {
+          "status": "not-run on this installed ZIP; current owner authorization requested",
+          "requestedChecks": [
+            "Apply",
+            "Fresh-process language persistence",
+            "Complete picker autonym",
+            "Representative narrow fields",
+            "Small HUD labels"
+          ],
+          "outstandingOtherChecks": [
+            "Native display surfaces",
+            "Distinct gameplay branches",
+            "Corpus-wide clipping, wrapping and line spacing"
+          ]
+        },
+        "measuredUsage": {
+          "scope": "Complete author audit, adjudication, source correction, deterministic dependency closure, resources and local review-candidate verification. Session delta through recorded cutoff; reporting tail excluded.",
+          "baselineUtc": "2026-11-19T08:53:56.141Z",
+          "cutoffUtc": "2026-11-19T09:53:37.895Z",
+          "inputTokens": 55172703,
+          "cachedInputTokens": 54732544,
+          "outputTokens": 102971,
+          "reasoningOutputTokens": 23685,
+          "totalTokens": 55275674
+        }
+      },
       "stages": {
         "scope": "passed",
         "probe": "needs-review",
@@ -23266,14 +23346,14 @@
         "glossary": "passed",
         "translate-edit": "passed",
         "editorial": "needs-review",
-        "resources": "not-run",
-        "package": "not-run",
+        "resources": "passed",
+        "package": "passed",
         "runtime": "not-run",
         "screenshot-upload": "not-applicable",
         "screenshot-review": "not-applicable",
-        "delivery": "not-run"
+        "delivery": "needs-review"
       },
-      "nextAction": "Build, verify and install the local Indonesian review-candidate ZIP in the task-owned copy. Independent editorial acceptance and launch of the exact installed ZIP remain pending."
+      "nextAction": "Await owner authorization to run the exact installed ZIP in the background with silent audio. Retain review-candidate status pending separately authorized independent editorial review."
     },
     "uk": {
       "runtimeLanguageId": null,
