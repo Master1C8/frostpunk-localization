@@ -22049,8 +22049,8 @@
       "runtimeGuidHex": "12516374fcc945c399becd4cf6905fde",
       "translatedReviewedUnits": 23479,
       "sourceDenominator": 23479,
-      "status": "Independent correction cycle 3 rebuilt and under review.",
-      "currentStage": "editorial",
+      "status": "Independent editorial review passed. Final local packaging and exact ZIP runtime checks are pending.",
+      "currentStage": "package",
       "scope": "Indonesian text and fonts, local ZIP for GOG macOS x86_64 content 1.6.1. Requested runtime name IndonesianVN and autonym Bahasa Indonesia (VN).",
       "modelGate": {
         "approved": {"provider": "openai", "model": "gpt-6.2-sol", "reasoning": "medium"},
@@ -22844,7 +22844,7 @@
           "verificationSha256": "b4db74b07ead585aa234ce39a7e69755e2069f1ca8d049b84938f044187ab6a2",
           "sameLangBytes": true
         },
-        "independentReview": "Full first-cycle closure reviewed. The latest correction delta is pending."
+        "independentReview": "Full first-cycle closure and all required correction deltas reviewed; final delta clean."
       },
       "editorial": {
         "deterministicPreflight": "passed",
@@ -23103,7 +23103,7 @@
         "mandatoryRegressionUnits": 4461,
         "previousAcceptedLocaleRelease": null,
         "independentReview": {
-          "status": "correction-delta review in progress",
+          "status": "clean",
           "launchEvidence": {
             "path": "dist/id-editorial-independent-20261119/authorization.json",
             "sha256": "8517860222f2cb9e12c4b17f6ca0a15a9c530a29330d775d40a5ae21e53b496e"
@@ -23154,11 +23154,19 @@
               "path": "dist/id-editorial-delta-02-review-20261119/verification.json",
               "sha256": "578ef198e9fe68bacd5d2a60fc7dae08369826b34b81e8ab69eb28c38ca41642"
             }
-          ]
+          ],
+          "finalVerification": {
+            "path": "dist/id-editorial-delta-03-review-20261119/verification.json",
+            "sha256": "caded0a63c54602d2249f047c9373ba82d4ec88d6b9e0d4ff83dabaefe50c4b9"
+          }
         },
         "independentReviewHandoff": {
           "path": "localization/locales/id/audit/independent-review-handoff.json",
           "sha256": "9c28e51fcb9522e65af6943047f9dd8703e4171abe7c609ea58efed62282516c"
+        },
+        "independentEditorialAcceptance": {
+          "path": "localization/locales/id/audit/independent-editorial-acceptance.json",
+          "sha256": "3d196d99122044e9ebd4eeb4150f14797a230e63dcb90bf20504fcd5a0ddf4ab"
         },
         "exactCorrectionDelta": "29 exact stable-ID corrections in the current independent cycle. The reproduced delta contains 169 IDs.",
         "findingsAdjudicated": 1063,
@@ -23313,7 +23321,7 @@
           "orderedIdsSha256": "a07d2e84c6e20e731bbda399c94cbb19acd86909843029c8879816f090a19d45",
           "changedIdsSha256": "fd08ba5fee8d110b4eb9f98fc54fa4d2d2abb39622ac70f131047c4e03fa9ed3",
           "mandatoryIdsSha256": "4f309c613a59943ce0aaf1a75507bc778cece189444284594d6147741eba372e",
-          "independentStatus": "correction-delta review in progress"
+          "independentStatus": "clean"
         }
       },
       "reviewCandidate": {
@@ -23430,15 +23438,15 @@
         "source": "passed",
         "glossary": "passed",
         "translate-edit": "passed",
-        "editorial": "needs-review",
+        "editorial": "passed",
         "resources": "passed",
-        "package": "passed",
-        "runtime": "passed",
+        "package": "needs-review",
+        "runtime": "not-run",
         "screenshot-upload": "not-applicable",
         "screenshot-review": "not-applicable",
         "delivery": "needs-review"
       },
-      "nextAction": "Retain review-candidate status while independent editorial acceptance is pending."
+      "nextAction": "Build and verify the editorially accepted ZIP, then obtain current authorization for exact-package runtime."
     },
     "uk": {
       "runtimeLanguageId": null,
