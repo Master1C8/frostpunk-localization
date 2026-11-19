@@ -1,0 +1,181 @@
+{
+  "schemaVersion": 1,
+  "locale": "id",
+  "stage": "runtime",
+  "status": "passed",
+  "scope": "Targeted runtime retest of the borderless fullscreen setting in the new final ZIP, GOG macOS x86_64 content 1.6.1.",
+  "package": {
+    "path": "dist/id-final-fullscreen-fix-20261119/frostpunk-id-vn-1.6.1.zip",
+    "sha256": "8fe26ef81391b282aea56273413358e5d0660ffb90c1f16229f8d6b8b907c8b1"
+  },
+  "checksum": {
+    "path": "dist/id-final-fullscreen-fix-20261119/frostpunk-id-vn-1.6.1.zip.sha256",
+    "sha256": "fec14d7cbfb69f0e52c7ddb4e750ee4a29aa9df5e08b7c3d886cd577d26d6ef6"
+  },
+  "previousEvidence": {
+    "path": "localization/locales/id/audit/final-zip-runtime-20261119.json",
+    "sha256": "89009d641f99e76cf5c5b6d078f8b32b5e3f2fff64b88e59fdbbb53157e3d2c9"
+  },
+  "ownerAuthorizationUtc": "2026-11-19T14:45:28.626Z",
+  "correction": {
+    "id": "english.lang:22217",
+    "context": "UI/Menu/Settings/FullScreenBorderlessWindow",
+    "before": "Layar penuh (jendela tanpa bingkai)",
+    "after": "Layar penuh tanpa bingkai",
+    "finding": {
+      "path": "localization/locales/id/audit/final-zip-runtime-20261119.json",
+      "sha256": "89009d641f99e76cf5c5b6d078f8b32b5e3f2fff64b88e59fdbbb53157e3d2c9"
+    },
+    "authored": {
+      "path": "localization/locales/id/batches/092-ui-main-menu-language-and-settings.json",
+      "sha256": "d7bf20f378250225d45e11de0dd093f8b8166018e637c0e832948297aa139ae8"
+    },
+    "allOtherRecordBytesExact": true
+  },
+  "reviewVerification": {
+    "path": "dist/id-fullscreen-revision-20261119/verification.json",
+    "sha256": "90fae2cf632b50ad2732431afcb1e4898d51712b8b56b01d14e1f81daf19e5bf"
+  },
+  "navigation": "The OCR observer stalled before posting input. The coordinator suspended that observer and used verified raster markers in the same process: title, menu, graphics tab and stable settings fields. The latter marker excludes the edited row. Final wording and fit were judged on the source-bound visual capture.",
+  "visual": {
+    "status": "passed",
+    "observed": "Layar penuh tanpa bingkai",
+    "lines": [
+      "Layar penuh",
+      "tanpa bingkai"
+    ],
+    "frame": {
+      "path": "localization/runtime/id-fullscreen-revision-20261119/graphics-settled.png",
+      "sha256": "ce21804aadbecf87e1fcc885e0c58f258efa96cf1080eafcc49a38106087712b"
+    },
+    "location": "Top Graphics option, opposite LAYAR PENUH",
+    "observation": "Both complete lines fit between the two selectors. First-line ascenders and second-line descenders are visible. The option has clearance from the upper scroll fading boundary and VSYNC beneath it. No external overlay obscures the sampled row."
+  },
+  "preview": {
+    "path": "localization/runtime/id-fullscreen-revision-20261119/previews/graphics-final-layout.webp",
+    "sha256": "8a818800e6d552195cee06aeb259fd9defb5cb9db68752e258ba7a0fa9da3ffc"
+  },
+  "previewMetadata": {
+    "path": "localization/runtime/id-fullscreen-revision-20261119/graphics-final-layout.preview.json",
+    "sha256": "c7c89671ae2f1d9b0789b1598321a068a06bd89954a5e98c88dbd8afd1410a82"
+  },
+  "changedZipPayloadsVersusPredecessor": [
+    "payload/localizations.dat.append",
+    "payload/localizations.idx",
+    "payload/FrostpunkVNLauncher",
+    "payload/CodeResources"
+  ],
+  "launcherSignerProof": {
+    "signatureOffset": 13584,
+    "oldSignatureBytes": 416,
+    "newSignatureBytes": 416,
+    "allowedHeaderSpans": [
+      [
+        1592,
+        1600
+      ],
+      [
+        1072,
+        1080
+      ],
+      [
+        1088,
+        1096
+      ]
+    ],
+    "allOtherPreSignatureBytesExact": true
+  },
+  "readBack": {
+    "before": {
+      "path": "localization/runtime/id-fullscreen-revision-20261119/pre-run-installed.json",
+      "sha256": "98f09b0c5af873e820024ce063d347a8096704e062bd67edbe86ee8efb1a1638"
+    },
+    "after": {
+      "path": "localization/runtime/id-fullscreen-revision-20261119/post-run-installed.json",
+      "sha256": "98f09b0c5af873e820024ce063d347a8096704e062bd67edbe86ee8efb1a1638"
+    }
+  },
+  "captureFiles": [
+    {
+      "path": "localization/runtime/id-fullscreen-revision-20261119/setup.json",
+      "sha256": "fe847dc065fd4cc78b96e51a36a828be4f18674f481e82b6a28a9dbb05b77bda"
+    },
+    {
+      "path": "localization/runtime/id-fullscreen-revision-20261119/process-final.json",
+      "sha256": "1380f3bb68aebdea44fdeb55f83b97c7e9bab109bae8e6ab7873629516a96940"
+    },
+    {
+      "path": "localization/runtime/id-fullscreen-revision-20261119/stdout.log",
+      "sha256": "cc76cc25549459e9c783d84001a914776b55402be6f2d396b1bd07bbc8c9e3d7"
+    },
+    {
+      "path": "localization/runtime/id-fullscreen-revision-20261119/game.sb",
+      "sha256": "1e367c98c13fef6ad053b33fd4b753a4befa8a56b907770917826a91d4f24c60"
+    },
+    {
+      "path": "localization/runtime/id-fullscreen-revision-20261119/driver.log",
+      "sha256": "8c963cec825405fb3a4a86e75b01459fbd9939b4813462194a76c4d8462688f7"
+    },
+    {
+      "path": "localization/runtime/id-fullscreen-revision-20261119/drive-fullscreen.py",
+      "sha256": "a020d9d42ec787ba34c4de7ffdd378929980ad2ed242505eded2f2678bd7c53e"
+    },
+    {
+      "path": "localization/runtime/id-fullscreen-revision-20261119/drive-fullscreen-matched.py",
+      "sha256": "c782fc409018500bd1dbe8a6baf69146717bc444a0dc4657f630d774f079c8e1"
+    },
+    {
+      "path": "localization/runtime/id-fullscreen-revision-20261119/matched-driver.log",
+      "sha256": "80b5f3a437a67f5781f01a1bcade64f5b1dc4191cbf851972b97925a30df982c"
+    },
+    {
+      "path": "localization/runtime/id-fullscreen-revision-20261119/title.match.json",
+      "sha256": "e7c601c764dd9b400ad319d0dc697efc866c2800a82f183fe4187669d2228e94"
+    },
+    {
+      "path": "localization/runtime/id-fullscreen-revision-20261119/menu.match.json",
+      "sha256": "861fd8a568374e8d2dfb6868ac266fe8cc15167742be384768961540f9c34e7a"
+    },
+    {
+      "path": "localization/runtime/id-fullscreen-revision-20261119/settings.match.json",
+      "sha256": "b398dcb21d83ac592487f152bc87cd82f900e6e320f0236532284c570b0a2a14"
+    },
+    {
+      "path": "localization/runtime/id-fullscreen-revision-20261119/graphics.png",
+      "sha256": "3e2276e9a179478db2726f070e7e529b6b3bcd84bfb6be25827653b3ff739701"
+    },
+    {
+      "path": "localization/runtime/id-fullscreen-revision-20261119/graphics-settled.png",
+      "sha256": "ce21804aadbecf87e1fcc885e0c58f258efa96cf1080eafcc49a38106087712b"
+    },
+    {
+      "path": "localization/runtime/id-fullscreen-revision-20261119/graphics-settled.foreground.txt",
+      "sha256": "caa9da07965b4a2160ff78a9329c7704e06e92b54b5f59d97175a0e2535481e5"
+    },
+    {
+      "path": "localization/runtime/id-fullscreen-revision-20261119/graphics-settled.window.json",
+      "sha256": "65b9bf9cb654da3fa3cabe1ec4fe8ac0da6a485866abfb61c4333935718318b1"
+    },
+    {
+      "path": "localization/runtime/id-fullscreen-revision-20261119/graphics-settled.match.json",
+      "sha256": "97037242d5d119d5e2aff024c6039e54d8658b29b61430fd32168ca803f5ce5a"
+    }
+  ],
+  "remainingCoverage": [
+    "Four native display surfaces visually unconfirmed. Installed slot contents and runtime bridge activation were verified; the attempted full-day shift route did not reach the control.",
+    "Other gameplay branches and special scenes outside the sampled opening and law-book entry unrun.",
+    "Corpus-wide clipping, wrapping, and line spacing unrun."
+  ],
+  "measuredUsage": {
+    "scope": "Coordinator exact correction and runtime turn through visual result. Separate review-lane usage overlaps the coordinator interval; final write, commit and reporting tail excluded.",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium",
+    "baselineUtc": "2026-11-19T14:44:35.217Z",
+    "cutoffUtc": "2026-11-19T14:57:24.034Z",
+    "input_tokens": 10388761,
+    "cached_input_tokens": 10315904,
+    "output_tokens": 21865,
+    "reasoning_output_tokens": 5357,
+    "total_tokens": 10410626
+  }
+}
