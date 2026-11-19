@@ -107,11 +107,25 @@ def main():
     if not args.preflight_only:
         assert complete == len(editorial['readingReceipts'])
         assert len(covered) == editorial['findingsProposed']
+    extra_ref = editorial.get('supplementalAdjudication')
+    if extra_ref:
+        extra = load(by_ref(extra_ref))
+        assert extra['locale'] == 'id' and extra['manifest'] == manifest_ref
+        for ref in extra['sourceEvidence']:
+            by_ref(ref)
+        for edit in extra['decisions']:
+            assert edit['id'] not in covered and edit['decision'] == 'accept'
+            assert edit['reason'].strip() and edit['dependencyIds']
+            edits.append(edit)
     source = parse_lang(by_ref(manifest['source']))
     previous = parse_lang(by_ref(manifest['target']))
     target = [row.copy() for row in previous]
     assert len(source) == len(previous) == 23475
     validate_target(source, previous)
+    if extra_ref:
+        all_ids = {f"english.lang:{row['ordinal']}" for row in source}
+        for edit in extra['decisions']:
+            assert set(edit['dependencyIds']) <= all_ids and edit['id'] in edit['dependencyIds']
     build = load(by_ref(manifest['targetManifest']))
     assert build['preservationAndReadback'] == 'passed'
     owners, _, _ = authoring_index(build, pin)
@@ -248,6 +262,7 @@ def main():
     plan = {
         'schemaVersion': 1, 'locale': 'id', 'sourceCommit': head, 'baseline': manifest_ref,
         'adjudicationReceipts': editorial['adjudicationReceipts'], 'changedIds': changed,
+        'supplementalAdjudication': extra_ref,
         'preflightBuild': planned_ref, 'afterLangSha256': sha(expected),
         'files': [
             {'path': str(path.relative_to(ROOT)), 'beforeSha256': sha(frozen[path]),
