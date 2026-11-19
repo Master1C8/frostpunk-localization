@@ -105,7 +105,7 @@ def independently_adjudicated_edits(state, decision_path, pin):
             'reviewedTargetUtf16Sha256': finding['reviewedTargetUtf16Sha256'],
         }
         edit = decision['edit']
-        assert set(edit) in ({'proposedTarget'}, {'proposedHeadings'}, {'proposedCue', 'subunit'})
+        assert set(edit) in ({'proposedTarget'}, {'proposedHeadings'}, {'proposedCue', 'subunit'}, {'proposedCues'})
         if identity in edits:
             current = edits[identity]
             assert 'proposedHeadings' in edit and 'proposedHeadings' in current
@@ -220,15 +220,16 @@ def main():
         assert edit['sourceUtf16Sha256'] == utf16_hash(original)
         assert edit['reviewedTargetUtf16Sha256'] == utf16_hash(old)
         batch = load(pin(owners[identity]))
-        if 'proposedCue' in edit:
+        if 'proposedCue' in edit or 'proposedCues' in edit:
             sheet = document(batch['subtitleCues'])['tracks'][identity]['cues']
-            index = edit['subunit'].removeprefix('cue:')
-            assert index in sheet and apply_authored_cues(original, sheet) == old
-            assert sheet[index] != edit['proposedCue']
-            sheet[index] = edit['proposedCue']
+            updates = edit['proposedCues'] if 'proposedCues' in edit else {
+                edit['subunit'].removeprefix('cue:'): edit['proposedCue']}
+            assert updates and updates.keys() <= sheet.keys() and apply_authored_cues(original, sheet) == old
+            assert all(sheet[index] != wording for index, wording in updates.items())
+            sheet.update(updates)
             value = apply_authored_cues(original, sheet)
             assert frame(value) == frame(old)
-            changed_cues[identity] = [index]
+            changed_cues[identity] = sorted(updates, key=int)
         elif 'proposedHeadings' in edit:
             contract = load(pin(DEFAULT_CONTRACT))
             assert contract['sourceId'] == identity
