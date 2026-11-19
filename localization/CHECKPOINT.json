@@ -23563,7 +23563,7 @@
       "sourceDenominator": 23479,
       "currentStage": "translate-edit",
       "scope": "Standard Ukrainian text and fonts for GOG macOS x86_64 content 1.6.1; local ZIP.",
-      "status": "Complete Ukrainian LANG draft through packet 326. Build verification covers all 23,475 LANG dispositions, 22,609 changed values, 804 exact whole-value locks and 11 special-scene drafts. Four native dispositions retain static verification. Semantic, independent closure, package and final runtime acceptance remain open.",
+      "status": "The complete Ukrainian draft has a reproducible bilingual audit baseline. Semantic reading has begun with six special-scene packets and the four native text labels. One proposed correction is pending adjudication.",
       "stages": {
         "scope": "passed",
         "probe": "needs-review",
@@ -23710,7 +23710,7 @@
         "status": "not-run",
         "authorization": "pending"
       },
-      "nextAction": "Freeze the complete draft for the universal 23,479-unit Ukrainian semantic audit. Include resource-label continuations at 19120–19124 and Logistical Nightmare at 4991, 12849 and 13680. Bind subsequent audits and correction deltas to the actual compiled draft. Verify fonts and interface in an isolated runtime test of the exact final ZIP.",
+      "nextAction": "Continue with dynamic date and city-name packets. Audit every bilingual unit and retain source and target hashes. Independent closure requires separate authorization before launch.",
       "usage": {
         "scope": "Current chat cumulative preflight, probe and retries to the measured cutoff; reporting tail excluded.",
         "cutoffUtc": "2026-11-19T15:39:30.112Z",
@@ -24623,7 +24623,25 @@
         "fixedCuePairs": 59,
         "creditsHeadings": 201,
         "wholeValueLocksExact": 804,
-        "semanticAudit": "not-run",
+        "semanticAudit": {
+          "status": "in-progress",
+          "reviewed": 33,
+          "total": 23479,
+          "findings": 1,
+          "mandatoryRegressionsReviewed": 33,
+          "mandatoryRegressionsTotal": 4352,
+          "baseline": {
+            "path": "dist/uk-semantic-baseline-20261120/manifest.json",
+            "sha256": "4394be726515c6f1912e8484d8dcd17552475f63868f3f073a9d5c6c30d4ba4e"
+          },
+          "receipts": [
+            {
+              "path": "localization/locales/uk/audit/semantic-001-special-scenes-and-native.json",
+              "sha256": "7cd5c09d2430fd514224960855e50cc3dbb3128044b4b0c1367f4c3c0cfffc59"
+            }
+          ],
+          "nextPacket": "007-date-month-dependencies"
+        },
         "independentAudit": "not-run",
         "exactPackageRuntime": "not-run",
         "authoredTextConvention": "Use NFC for newly authored Ukrainian wording and U+2019 as literary apostrophe. Keep all protected source fragments exact.",
