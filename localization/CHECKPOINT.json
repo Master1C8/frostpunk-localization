@@ -22049,8 +22049,8 @@
       "runtimeGuidHex": "12516374fcc945c399becd4cf6905fde",
       "translatedReviewedUnits": 23479,
       "sourceDenominator": 23479,
-      "status": "local Indonesian text and font review candidate verified and installed; exact runtime and independent editorial acceptance pending",
-      "currentStage": "runtime",
+      "status": "Local Indonesian text and font review candidate installed and verified in silent background runtime; independent editorial acceptance pending.",
+      "currentStage": "editorial",
       "scope": "Indonesian text and fonts, local ZIP for GOG macOS x86_64 content 1.6.1. Requested runtime name IndonesianVN and autonym Bahasa Indonesia (VN).",
       "modelGate": {
         "approved": {"provider": "openai", "model": "gpt-6.2-sol", "reasoning": "medium"},
@@ -23314,23 +23314,39 @@
           }
         },
         "runtime": {
-          "status": "not-run on this installed ZIP; current owner authorization requested",
+          "status": "passed for the requested local runtime checks",
+          "evidence": {
+            "path": "localization/locales/id/audit/exact-zip-runtime-20261119.json",
+            "sha256": "dc13fde9097b1739a7d4f5c3565e1f5572904485d6d963c6944f82dc3a94a979"
+          },
           "preparation": {
             "path": "dist/id-package-review-candidate-20261119/runtime-preparation.json",
             "sha256": "6e16a659939aae7d2f2b651d8b4e1faad09ec7299267527086422ad9c41b282f"
           },
-          "requestedChecks": [
-            "Apply",
-            "Fresh-process language persistence",
-            "Complete picker autonym",
-            "Representative narrow fields",
-            "Small HUD labels"
-          ],
+          "checks": {
+            "fullPickerAutonym": "passed",
+            "apply": "passed",
+            "restartPersistence": "passed",
+            "sampledNarrowGraphicsFields": "passed",
+            "openingScenarioSmallHudLabels": "passed",
+            "postRunInstalledTreeAndSignature": "passed"
+          },
           "outstandingOtherChecks": [
-            "Native display surfaces",
-            "Distinct gameplay branches",
-            "Corpus-wide clipping, wrapping and line spacing"
-          ]
+            "Four native display surfaces visually unrun; the bridge logged native text activation.",
+            "Distinct gameplay branches and special scenes outside the sampled opening unrun.",
+            "Corpus-wide clipping, wrapping, and line spacing unrun.",
+            "Independent editorial acceptance pending."
+          ],
+          "measuredUsage": {
+            "scope": "Coordinator cumulative session delta for exact installed ZIP runtime checks. The last reporting tail is outside the measurement.",
+            "baselineUtc": "2026-11-19T10:03:00.028Z",
+            "cutoffUtc": "2026-11-19T10:14:34.493Z",
+            "inputTokens": 7766950,
+            "cachedInputTokens": 7608192,
+            "outputTokens": 16529,
+            "reasoningOutputTokens": 1819,
+            "totalTokens": 7783479
+          }
         },
         "measuredUsage": {
           "scope": "Complete author audit, adjudication, source correction, deterministic dependency closure, resources and local review-candidate verification. Session delta through recorded cutoff; reporting tail excluded.",
@@ -23352,12 +23368,12 @@
         "editorial": "needs-review",
         "resources": "passed",
         "package": "passed",
-        "runtime": "not-run",
+        "runtime": "passed",
         "screenshot-upload": "not-applicable",
         "screenshot-review": "not-applicable",
         "delivery": "needs-review"
       },
-      "nextAction": "Await owner authorization to run the exact installed ZIP in the background with silent audio. Retain review-candidate status pending separately authorized independent editorial review."
+      "nextAction": "Retain review-candidate status while independent editorial acceptance is pending."
     },
     "uk": {
       "runtimeLanguageId": null,
