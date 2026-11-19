@@ -23559,17 +23559,17 @@
       "runtimeLanguageId": "UkrainianVN",
       "runtimeGuidHex": "d8d52ac920734fe38141a899c456e31d",
       "autonym": "Українська (VN)",
-      "translatedReviewedUnits": 0,
+      "translatedReviewedUnits": 104,
       "sourceDenominator": 23479,
-      "currentStage": "probe",
+      "currentStage": "translate-edit",
       "scope": "Standard Ukrainian text and fonts for GOG macOS x86_64 content 1.6.1; local ZIP.",
-      "status": "Synthetic picker, Apply and fresh activation passed; outstanding renderer checks require an owner decision before mass translation.",
+      "status": "Owner approved proceeding with the recorded probe limits. Twelve special-scene batches passed full source-structure validation and compiled readback.",
       "stages": {
         "scope": "passed",
         "probe": "needs-review",
         "source": "passed",
         "glossary": "passed",
-        "translate-edit": "not-run",
+        "translate-edit": "needs-review",
         "editorial": "not-run",
         "resources": "not-run",
         "package": "not-run",
@@ -23704,13 +23704,13 @@
           "sha256": "fb306370f9949cabe1f194d59948ec81b21390b79038df13ead97b9d5142de67"
         },
         "runtimeStatus": "passed bounded picker, Apply and fresh activation; other paths need review",
-        "ownerRiskDecision": "Pending. Asked whether mass translation may begin with the recorded outstanding renderer checks."
+        "ownerRiskDecision": "Owner explicitly authorized mass Ukrainian translation on 2026-11-20 with the listed font and UI checks open, and directed that they be revisited on the final exact ZIP."
       },
       "independentEditorialReview": {
         "status": "not-run",
         "authorization": "pending"
       },
-      "nextAction": "Record the owner decision or complete the outstanding feasibility checks, then complete the shared special-scenes entry gate.",
+      "nextAction": "Resume at remaining FP-COND conditional groups, then finish FP-DYNAMIC and FP-CINEMATIC in their complete contexts. Reuse the date/city/prototype dependencies and the completed four building/street conditional fields. Pass all eleven special-scene gates before ordinary batches.",
       "usage": {
         "scope": "Current chat cumulative preflight, probe and retries to the measured cutoff; reporting tail excluded.",
         "cutoffUtc": "2026-11-19T15:39:30.112Z",
@@ -23720,6 +23720,61 @@
         "output_tokens": 30787,
         "reasoning_output_tokens": 7071,
         "total_tokens": 10917390
+      },
+      "draft": {
+        "configuration": {
+          "path": "localization/locales/uk/translation.json",
+          "sha256": "7f57368a2d91b887c0d0452e12b09f70c5f1c3f3785fac9cbdb9f9615e14661e"
+        },
+        "compiler": "python3 -B tools/build_uk_draft.py --output dist/<fresh-directory>",
+        "verification": {
+          "path": "dist/uk-special-scenes-005-20261120/verification.json",
+          "sha256": "3b53293ad90b9443bc4e60b99e9f61d146d71deed9d212eadf04644ce2217544"
+        },
+        "artifact": {
+          "path": "dist/uk-special-scenes-005-20261120/draft-fa6e33bf5cdff3b0.lang",
+          "sha256": "fa6e33bf5cdff3b09cd48ddeb4790b42dd35d0bed08c7e436c19497488d18a53"
+        },
+        "authoredLangDispositions": 107,
+        "changedLangUnits": 104,
+        "intentionalUnchanged": [
+          "english.lang:3569",
+          "english.lang:688",
+          "english.lang:705"
+        ],
+        "nativeAuthoredDispositions": 0,
+        "completeSpecialCaseDrafts": [
+          "FP-SUBTITLE",
+          "FP-FOLIO",
+          "FP-TRAIN",
+          "FP-CREDITS",
+          "FP-AUNT-BERTHA",
+          "FP-PLACEHOLDER-VERSE",
+          "FP-REACTION-ALLUSIONS",
+          "FP-CN-GREETINGS"
+        ],
+        "openSpecialCaseDrafts": [
+          "FP-COND",
+          "FP-DYNAMIC",
+          "FP-CINEMATIC"
+        ],
+        "fixedCuePairs": 59,
+        "creditsHeadings": 201,
+        "wholeValueLocksExact": 804,
+        "semanticAudit": "not-run",
+        "independentAudit": "not-run",
+        "exactPackageRuntime": "not-run",
+        "authoredTextConvention": "Use NFC for newly authored Ukrainian wording and U+2019 as literary apostrophe. Keep all protected source fragments exact."
+      },
+      "currentMeasuredUsage": {
+        "scope": "Cumulative current chat including prior probe, review and first special-scene batches; reporting tail excluded. Overlaps prior probe snapshot.",
+        "cutoffUtc": "2026-11-19T19:02:48.345Z",
+        "input_tokens": 14768214,
+        "cached_input_tokens": 14369792,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 45399,
+        "reasoning_output_tokens": 9360,
+        "total_tokens": 14813613
       }
     },
     "ar": {
