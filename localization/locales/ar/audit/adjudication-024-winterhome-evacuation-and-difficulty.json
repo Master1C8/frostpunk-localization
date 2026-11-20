@@ -1,0 +1,965 @@
+{
+  "schemaVersion": 1,
+  "locale": "ar",
+  "role": "coordinator exact correction reread",
+  "baseline": {
+    "path": "dist/ar-semantic-baseline-20261120/manifest.json",
+    "sha256": "a413e951aec6718ebc9d1634ce1c36e2fa9adfddf94ab42eafd3f9b0ab40d3ad"
+  },
+  "model": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "readingReceiptRange": [
+    54,
+    58
+  ],
+  "readingReceipts": [
+    {
+      "path": "localization/locales/ar/audit/semantic-054-winterhome-evacuation-endings.json",
+      "sha256": "59a939716c73b5bfe151a2dd72349670d7808db69208ec3d12ead7e6f3fae100"
+    },
+    {
+      "path": "localization/locales/ar/audit/semantic-055-winterhome-priorities-final-hours.json",
+      "sha256": "8f5b7431978247479bb6f7c98fc640e09e249fc62331a622bc0bafa062e452ed"
+    },
+    {
+      "path": "localization/locales/ar/audit/semantic-056-winterhome-panic-and-shifts.json",
+      "sha256": "58fa148291dd6917b9389a5291591cde32a4877fe7914899854711badd00a7b5"
+    },
+    {
+      "path": "localization/locales/ar/audit/semantic-057-endless-settings-weather-errors.json",
+      "sha256": "c906d1d3210560de8966ddf65d6ddac264da57954d06748a470a17f797ab94a4"
+    },
+    {
+      "path": "localization/locales/ar/audit/semantic-058-system-errors-and-loading-hints.json",
+      "sha256": "69cfbfe1e37f924729891c690e43971773a20b39b93ce79b8537febd0c7100dd"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "english.lang:10913",
+      "decision": "accept",
+      "reason": "The opening rumour covers the sighting and possible motive. The witnesses and tentative attribution of the Generator failure retain their status.",
+      "sourceUtf16Sha256": "780abb12479907017d0615871da5584138838ae1dd170e52c4e4dd5f003ccc7e",
+      "reviewedTargetUtf16Sha256": "6e547995b599a43464cb297883822ce2d6b0ee6f21722ef2514b41f426d4021f",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:10914",
+          "english.lang:10921"
+        ],
+        "specialScenes": [],
+        "context": "Read the linked choice, outcome or setting in both languages."
+      },
+      "target": "تتردّد شائعات عن شخص يتسلّل قرب المولّد في ساعة متأخّرة من الليل، وقد يكون عازمًا على التخريب. وقد تقدّم بضعة مواطنين بشهادات عيان. لعلّه المسؤول عن عطل المولّد. هل نفتح تحقيقًا؟"
+    },
+    {
+      "id": "english.lang:10955",
+      "decision": "revise",
+      "reason": "The group plans to leave independently, after raiding the approved stockpile location. Wood and rations each retain their own quantity.",
+      "sourceUtf16Sha256": "31b795e354a307e5cd72090d62bd085e757bd11580e7b5d76e59f5e8910be06b",
+      "reviewedTargetUtf16Sha256": "e9630c7a341b16779e40621cfb979fc6188c15501cc6a3171672fdf48d8adeba",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:10950",
+          "english.lang:10958",
+          "english.lang:10966"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Read the linked choice, outcome or setting in both languages. Tested distinct adjacent fixture values for the ration, wood and applicable steel substitutions."
+      },
+      "target": "يا سيدي، تستعدّ مجموعة من الناس للذهاب إلى الدرادنوت من تلقاء أنفسهم! داهموا منطقة المخزون المركزي وسرقوا ما يعينهم في رحلتهم (حصص الطعام: {f_rations}، والخشب: {wood}).\n\nيزداد مَن تبقّوا في وينترهوم يأساً يوماً بعد يوم، فيما تمتلئ الأماكن المحدودة على متن الدرادنوت..."
+    },
+    {
+      "id": "english.lang:10966",
+      "decision": "revise",
+      "reason": "The crowd forcibly enters the centre with the intention of reaching the Dreadnought independently. The three resources remain distinct.",
+      "sourceUtf16Sha256": "6459b6b3a5ed6dfc607623ba5e116d68034c029c55f92908f25d6c10a9abc7d6",
+      "reviewedTargetUtf16Sha256": "059c78d1742ba263da26c931bb9f89ade2b2a7e261ecb097018dab2fa8acff87",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:10955"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Read the linked choice, outcome or setting in both languages. Tested distinct adjacent fixture values for the ration, wood and applicable steel substitutions."
+      },
+      "target": "يا سيدي، يقتحم حشد يائس مركز الإجلاء ليتوجّه أفراده إلى الدرادنوت من تلقاء أنفسهم! نهبوا ما يحتاجون إليه للرحلة (حصص الطعام: {f_rations}، والخشب: {wood}، والفولاذ: {steel}).\n\nالأوضاع تخرج عن السيطرة!"
+    },
+    {
+      "id": "english.lang:10977",
+      "decision": "accept",
+      "reason": "The wording depicts more evacuees boarding as the space fills. Those left in the city name both possible choices for their final days.",
+      "sourceUtf16Sha256": "8351fcef08315585ca2443176294310cafaa8758fbc1d13ffb2639f8a16d37bc",
+      "reviewedTargetUtf16Sha256": "514425254df6215f7f2b05c0dc32e3d527d00e16881ae8d8f7ff7f4ce5a7a78e",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:10985",
+          "english.lang:10991"
+        ],
+        "specialScenes": [],
+        "context": "Read the linked choice, outcome or setting in both languages."
+      },
+      "target": "مع تزايد عدد مَن يُجلَون على متن الدرادنوت، يأتي إليك مَن بقوا في المدينة ليتحدّثوا معك.\n\n«ندرك إلى أين تسير الأمور. لم تعد هناك مقصورات لنا. والآن وقد صعد الجميع تقريبًا إلى متن الدرادنوت، دعنا نختر كيف نقضي أيامنا الأخيرة».\nيريد بعضهم مغادرة وينترهوم وتجربة حظّهم في الأراضي المتجمّدة. وينوي آخرون البقاء في المدينة ومواجهة النهاية بكرامة."
+    },
+    {
+      "id": "english.lang:11016",
+      "decision": "revise",
+      "reason": "The engineers offer to remain and the 24-hour gain depends on their sacrifice. The report does not say it has already happened.",
+      "sourceUtf16Sha256": "017c12ef1f38aa8e2abf7dd82abd8ccd9c28c631ac0e4418a159223a7263a7f9",
+      "reviewedTargetUtf16Sha256": "4bca39715ae1c9c980f775ffaf2f23f8ecf700b028c84a6339edb27a4dbe73f4",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:11012",
+          "english.lang:11014"
+        ],
+        "specialScenes": [],
+        "context": "Read the linked choice, outcome or setting in both languages."
+      },
+      "target": "سيدي، المولّد في حالة حرجة. قد يتعطّل في أيّ لحظة ولن نستطيع إصلاحه. سيبدأ إجهاد المولّد بالازدياد حتى ينفجر.\n\nلم يبقَ في وينترهوم سوى حفنة من الناس، لكن مهندسينا مستعدّون للبقاء حتى النهاية لإرسال أكبر عدد ممكن من مركبات الإجلاء. لو قدّموا هذه التضحية، لمنحونا 24 ساعة إضافية."
+    },
+    {
+      "id": "english.lang:11033",
+      "decision": "accept",
+      "reason": "The quoted rebuke challenges the Captain's decision over who survives, and the story specifies who previously got priority.",
+      "sourceUtf16Sha256": "519e1810253c10cffb8135f48cb11115a8178f6cd99efa3694883bc87d35b5fa",
+      "reviewedTargetUtf16Sha256": "d1b0e11cf377f79519f3dba0f807752d3a2e33352ba52cf32e96d71ad51edf24",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:11030",
+          "english.lang:11032"
+        ],
+        "specialScenes": [],
+        "context": "Read the linked choice, outcome or setting in both languages."
+      },
+      "target": "سيدي، تريد مجموعة كبيرة من الغاضبين مغادرة المدينة والتوجّه إلى الدرادنوت بمفردها! يشعرون بأنك خدعتهم لأنك أعطيت بعض الناس الأولوية في ركوب مركبات الإجلاء.\n\n«كفاك تصرّفًا وكأنك الإله!» يصيح عامل وهو يلوّح بقبضته الملطّخة بالشحم. «لن تقرّر بعد اليوم من ينجو ومن يموت!»"
+    },
+    {
+      "id": "english.lang:11060",
+      "decision": "revise",
+      "reason": "The repair is hasty and provisional. The new leader first restores the city before pursuing the failure investigation.",
+      "sourceUtf16Sha256": "14215b67e05c36ae60fa4778fcdc1b7ad534924a5c24a68bcfebf775a0b073a2",
+      "reviewedTargetUtf16Sha256": "64c34295c925e5fcd654afe4604970fd7679f8bd74b407412971f2637da793c1",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:11073",
+          "english.lang:11074"
+        ],
+        "specialScenes": [],
+        "context": "Read the linked choice, outcome or setting in both languages."
+      },
+      "target": "مولّدنا لا يعمل كما ينبغي.\n\nتجاهل قائدنا المشكلة لأسابيع، حتى دفعنا البرد الذي لا يُطاق والقمع الوحشي إلى الثورة عليه. قاوم قبل أن يسقط، فاحترق نصف المدينة عن آخره في القتال.\n\nبعد أن أُصلح المولّد إصلاحاً مؤقّتاً على عجل، أصبحت أولى مهامّك بصفتك القائد الجديد إعادة إعمار وينترهوم وإقناع أهلها بأن لها مستقبلًا. عندئذ ستتمكّن من تقصّي أسباب أعطال المولّد."
+    },
+    {
+      "id": "english.lang:11073",
+      "decision": "accept",
+      "reason": "ترقيعه captures the temporary fixes. The report still infers hurried construction and forecasts inevitable failure.",
+      "sourceUtf16Sha256": "c7078cbaa9ec6f450036ee3ea219db435072152fe38849dbc84dcaca3212185d",
+      "reviewedTargetUtf16Sha256": "676445678005cc0903a55d8d3e1328090e478f182d45b8fff7ad2cdd6429e0d1",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:11060",
+          "english.lang:11074"
+        ],
+        "specialScenes": [],
+        "context": "Read the linked choice, outcome or setting in both languages."
+      },
+      "target": "تقرير المولّد جاهز، وفيه حكم بالموت على وينترهوم.\n\nالبنية الأساسية للمولّد ملأى بالشقوق. لا بدّ أنّه جُمّع كلّه على عجل شديد وفي برد قارس. يمكننا مواصلة ترقيعه بعض الوقت، لكن تعطّله نهائيًّا مسألة وقت لا غير."
+    },
+    {
+      "id": "english.lang:11107",
+      "decision": "accept",
+      "reason": "The children undergo necessary amputations. The speaking doctor asks for urgent prostheses without claiming to have performed the operations.",
+      "sourceUtf16Sha256": "9e4356b06fad8a98b4b770486cb6c20fc2a0e0626e55d1ee5f0e79f669cb154f",
+      "reviewedTargetUtf16Sha256": "dac2d2b32e26c53b50d61ba9453ced2d2bc762b6492de0f6934dc751b2c6bd6f",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:11108",
+          "english.lang:11116"
+        ],
+        "specialScenes": [],
+        "context": "Read the linked choice, outcome or setting in both languages."
+      },
+      "target": "سيدي، جاء طبيب لمقابلتك. يريد أن يحدّثك عن الأطفال الذين بُترت أطرافهم.\n\n«اضطرّ بعض أطفالنا إلى الخضوع لعمليات بتر، ولن ينجوا من الرحلة الخطرة إلى الدرادنوت. لكي نتمكّن من إجلائهم علينا تزويدهم بأطراف اصطناعية، وعلى وجه السرعة»."
+    },
+    {
+      "id": "english.lang:11112",
+      "decision": "accept",
+      "reason": "The Hope effect uses the established rising verb and retains this entry's exact direction, degree, ending and other outcome lines.",
+      "sourceUtf16Sha256": "76babdb7e5b72b58138bd90b785b685f6c785ae597bf82f08d422e989054a5df",
+      "reviewedTargetUtf16Sha256": "2f9ba5f63cb5a2cb855d754af1433ca61ff039a1286e00762e184c2085e6e40c",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:5644",
+          "english.lang:11113",
+          "english.lang:11114"
+        ],
+        "specialScenes": [],
+        "context": "Compared the matched effects and checked the surrounding resource, evacuation or survivor lines where present."
+      },
+      "target": "أمامك مهلة قدرها 5 أيام لإرسال 50 طفلًا إلى الدرادنوت\nسيرتفع الأمل قليلاً"
+    },
+    {
+      "id": "english.lang:11114",
+      "decision": "accept",
+      "reason": "The Hope effect uses the established rising verb and retains this entry's exact direction, degree, ending and other outcome lines.",
+      "sourceUtf16Sha256": "59f191b91901baf2c88cb5d095c49a986c40e5a15f87b685edf153d429bfafbd",
+      "reviewedTargetUtf16Sha256": "e438ad49f01d527c8d010ef0dc567b552f4fbeb60172233645311a41864007bb",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:6919",
+          "english.lang:11112",
+          "english.lang:11115"
+        ],
+        "specialScenes": [],
+        "context": "Compared the matched effects and checked the surrounding resource, evacuation or survivor lines where present."
+      },
+      "target": "أمامك مهلة قدرها 5 أيام لإرسال جميع الأطفال إلى الدرادنوت.\nسيرتفع الأمل."
+    },
+    {
+      "id": "english.lang:11165",
+      "decision": "accept",
+      "reason": "The priority decision occurred when other people lacked an opportunity. The wording does not establish whether they later had one.",
+      "sourceUtf16Sha256": "d6a05b078d6237780ae5b7c99e9619b16d3fa10d6eeadab1eb2352f82b7fde2c",
+      "reviewedTargetUtf16Sha256": "dc3cb22572fb5280e4b5e7214530b513ace83e27d303dabe9f0ba944834ea670",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:11152",
+          "english.lang:11160"
+        ],
+        "specialScenes": [],
+        "context": "Read the linked choice, outcome or setting in both languages."
+      },
+      "target": "سيدي، بعض أهلنا غاضبون لأنك أرسلت الأب إلى الدرادنوت ليلتقي بابنه، في وقت لم تتح فيه للآخرين فرصة الذهاب. يقولون إنّ الجميع يريدون الذهاب، وإنّ تمييزه على هذا النحو مجحف."
+    },
+    {
+      "id": "english.lang:11182",
+      "decision": "accept",
+      "reason": "The Hope effect uses the established rising verb and retains this entry's exact direction, degree, ending and other outcome lines.",
+      "sourceUtf16Sha256": "535607776e844f13ae55eebf9fd0c8e0051f28b20d15dadc126f8e31899bfd8f",
+      "reviewedTargetUtf16Sha256": "0e9025daa6d2a420d2cc17e36cf6df2c7ec530d56372981bb360805d69e47aaf",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:10779",
+          "english.lang:11112"
+        ],
+        "specialScenes": [],
+        "context": "Compared the matched effects and checked the surrounding resource, evacuation or survivor lines where present."
+      },
+      "target": "سيرتفع الأمل قليلاً"
+    },
+    {
+      "id": "english.lang:11187",
+      "decision": "accept",
+      "reason": "The Hope effect uses the established rising verb and retains this entry's exact direction, degree, ending and other outcome lines.",
+      "sourceUtf16Sha256": "1c9ddf71a102cb201b3e0fa184614fcf95b76e12b0dbc29615615418fce897ed",
+      "reviewedTargetUtf16Sha256": "7f1e4a268758727f4032e76b6fa7831a9dfeb8a440d4e05c6bbfd80a9f96536f",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:10779",
+          "english.lang:11112"
+        ],
+        "specialScenes": [],
+        "context": "Compared the matched effects and checked the surrounding resource, evacuation or survivor lines where present."
+      },
+      "target": "سيرتفع الأمل قليلاً."
+    },
+    {
+      "id": "english.lang:11192",
+      "decision": "accept",
+      "reason": "The Hope effect uses the established rising verb and retains this entry's exact direction, degree, ending and other outcome lines.",
+      "sourceUtf16Sha256": "1c9ddf71a102cb201b3e0fa184614fcf95b76e12b0dbc29615615418fce897ed",
+      "reviewedTargetUtf16Sha256": "7f1e4a268758727f4032e76b6fa7831a9dfeb8a440d4e05c6bbfd80a9f96536f",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:10779",
+          "english.lang:11112"
+        ],
+        "specialScenes": [],
+        "context": "Compared the matched effects and checked the surrounding resource, evacuation or survivor lines where present."
+      },
+      "target": "سيرتفع الأمل قليلاً."
+    },
+    {
+      "id": "english.lang:11197",
+      "decision": "accept",
+      "reason": "The Hope effect uses the established rising verb and retains this entry's exact direction, degree, ending and other outcome lines.",
+      "sourceUtf16Sha256": "535607776e844f13ae55eebf9fd0c8e0051f28b20d15dadc126f8e31899bfd8f",
+      "reviewedTargetUtf16Sha256": "0e9025daa6d2a420d2cc17e36cf6df2c7ec530d56372981bb360805d69e47aaf",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:10779",
+          "english.lang:11112"
+        ],
+        "specialScenes": [],
+        "context": "Compared the matched effects and checked the surrounding resource, evacuation or survivor lines where present."
+      },
+      "target": "سيرتفع الأمل قليلاً"
+    },
+    {
+      "id": "english.lang:11216",
+      "decision": "revise",
+      "reason": "The promise gives a fixed number as evidence of the claimed intention, without asserting sincerity or that the people have been sent.",
+      "sourceUtf16Sha256": "dbcc291575c7d9e3f36481bff204c14333feb4d3dc0225d64559c211268d97b5",
+      "reviewedTargetUtf16Sha256": "f88d9ad25da162fa6cc024be721fd37639ecfe0c602348accf9fd60bd7f47da3",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:11217",
+          "english.lang:11220"
+        ],
+        "specialScenes": [],
+        "context": "Read the linked choice, outcome or setting in both languages."
+      },
+      "target": "تعد بإرسال 300 شخص لتدلّل على نواياك."
+    },
+    {
+      "id": "english.lang:11229",
+      "decision": "accept",
+      "reason": "The speaker is uncertain about what the problem is, while the sounds and worsening condition remain observations.",
+      "sourceUtf16Sha256": "c0c1f4f7d6944f2de4e2a37c4ef23a6525c2d293a27e00c09c56dcd4f4278fc2",
+      "reviewedTargetUtf16Sha256": "46dcee46c0b37fcdb490e889fc765da1cfc35fe9354d7dae865512a2eeab02b2",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:11234",
+          "english.lang:11239"
+        ],
+        "specialScenes": [],
+        "context": "Read the linked choice, outcome or setting in both languages."
+      },
+      "target": "سيدي، سُمعت أصوات صرير غريبة من المولّد الليلة الماضية. أيًّا تكن المشكلة، يبدو أنها تتفاقم.\n\nبدأت الشائعات تنتشر في المدينة، والناس يخشون تعطّل المولّد مرّة أخرى. علينا فحصه فورًا."
+    },
+    {
+      "id": "english.lang:11234",
+      "decision": "accept",
+      "reason": "Initial fear and mounting panic remain separate. The steam escapes in jets at explicitly high pressure.",
+      "sourceUtf16Sha256": "7dc2f81bf1e09d0377224f8c1317825dcc5393285fb7ebb502db2b826999dd44",
+      "reviewedTargetUtf16Sha256": "588cbc9414a7f4f8907f7bee627625745d1f19c4dd8e61810b534ab73c3cce2c",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:11229",
+          "english.lang:11239"
+        ],
+        "specialScenes": [],
+        "context": "Read the linked choice, outcome or setting in both languages."
+      },
+      "target": "سيدي، تجمّع حشد خائف حول المولّد، يراقب بقلق نفثات البخار الشديد الضغط وهي تتسرّب من عدّة مواضع. علينا معرفة ما يحدث للمولّد فورًا، فالذعر بدأ يدبّ بين الناس!"
+    },
+    {
+      "id": "english.lang:11243",
+      "decision": "revise",
+      "reason": "The last working vehicle is one of the machines that brought the people to their city. The engineer only speculates that evacuation may require keeping it intact.",
+      "sourceUtf16Sha256": "5d91d84407ea09b88609179a2d20b7fc84b7d2b2059d64ccdefd068cc3058547",
+      "reviewedTargetUtf16Sha256": "517542cac38750a89e8338538e7939551c4f0b8d7466e74e9bd571ae6759a5fb",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:11080",
+          "english.lang:11130",
+          "english.lang:11244"
+        ],
+        "specialScenes": [],
+        "context": "Read the linked choice, outcome or setting in both languages."
+      },
+      "target": "يستوقفك كبير مهندسي الفريق الذي يتقصّى سبب عطل المولّد ويأخذك جانبًا. يبدو عليه القلق.\n\n«كنت أفكّر في آخر درادنوت من المركبات التي أقلّتنا إلى هنا. إنه الوحيد الذي لم نفكّكه بعد. بدا في البداية أننا سنضطرّ إلى تفكيكه لإصلاح المولّد... لكنني أظنّ الآن أننا قد نحتاج إليه سليمًا في نهاية المطاف. تحسّبًا، كما تعلم، لاضطرارنا إلى مغادرة المدينة»."
+    },
+    {
+      "id": "english.lang:11251",
+      "decision": "accept",
+      "reason": "The Hope effect uses the established rising verb and retains this entry's exact direction, degree, ending and other outcome lines.",
+      "sourceUtf16Sha256": "535607776e844f13ae55eebf9fd0c8e0051f28b20d15dadc126f8e31899bfd8f",
+      "reviewedTargetUtf16Sha256": "0e9025daa6d2a420d2cc17e36cf6df2c7ec530d56372981bb360805d69e47aaf",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:10779",
+          "english.lang:11112"
+        ],
+        "specialScenes": [],
+        "context": "Compared the matched effects and checked the surrounding resource, evacuation or survivor lines where present."
+      },
+      "target": "سيرتفع الأمل قليلاً"
+    },
+    {
+      "id": "english.lang:11253",
+      "decision": "accept",
+      "reason": "Relief is still only apparent and partial. The appreciation is for ongoing cleanup without assigning those efforts to the Captain alone.",
+      "sourceUtf16Sha256": "de0e92a23dc6c93513e867847c29a6fb31f3d68a55dd6c59947061bed3768a5d",
+      "reviewedTargetUtf16Sha256": "1dd9a228fa46958a1cd1b457ef05bb4d5463564fc1f83b3cc6b92286c12bfd51",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:11258"
+        ],
+        "specialScenes": [],
+        "context": "Read the linked choice, outcome or setting in both languages."
+      },
+      "target": "لاحظ الناس الجهود المتواصلة لإزالة الأنقاض من المدينة وقدّروها. وما زال أمامنا، بالطبع، عمل كثير، لكن يبدو أن وينترهوم بدأت بالفعل تتنفّس بشيء من الارتياح."
+    },
+    {
+      "id": "english.lang:11256",
+      "decision": "accept",
+      "reason": "The Hope effect uses the established rising verb and retains this entry's exact direction, degree, ending and other outcome lines.",
+      "sourceUtf16Sha256": "535607776e844f13ae55eebf9fd0c8e0051f28b20d15dadc126f8e31899bfd8f",
+      "reviewedTargetUtf16Sha256": "0e9025daa6d2a420d2cc17e36cf6df2c7ec530d56372981bb360805d69e47aaf",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:10779",
+          "english.lang:11112"
+        ],
+        "specialScenes": [],
+        "context": "Compared the matched effects and checked the surrounding resource, evacuation or survivor lines where present."
+      },
+      "target": "سيرتفع الأمل قليلاً"
+    },
+    {
+      "id": "english.lang:11283",
+      "decision": "revise",
+      "reason": "The crowd takes three named resources from the stores. Its stated intention to leave remains separate from completed action.",
+      "sourceUtf16Sha256": "04f1c0f9d37efde9a3df66934839a1b5337dd8a141ba125052befc9453d46e35",
+      "reviewedTargetUtf16Sha256": "0a0255399a90a2e32c5816d1600f9517128baaf70468b3eb882511bab5cbcec9",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:11294",
+          "english.lang:10966"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Read the linked choice, outcome or setting in both languages. Tested distinct adjacent fixture values for the ration, wood and applicable steel substitutions."
+      },
+      "target": "يا سيدي، نهب حشدٌ يائسٌ الموارد الآتية من المخازن (حصص الطعام: {f_rations}، والخشب: {wood}، والفولاذ: {steel})! إنّهم يعتزمون مغادرة المدينة.\n\nيصيحون: «علينا الخروج من هنا! الدرادنوت ممتلئ، والمولّد سيقتلنا عاجلاً أم آجلاً! فرصتنا الوحيدة هي الفرار إلى ينابيع المياه العذبة ومحاولة البقاء فيها»."
+    },
+    {
+      "id": "english.lang:11293",
+      "decision": "accept",
+      "reason": "The standalone command specifically identifies the people and their destination.",
+      "sourceUtf16Sha256": "b94ca1bc5abc9f1d4afe5269cb427c79908b70f5176899987344bc56fc4effd1",
+      "reviewedTargetUtf16Sha256": "8a2fe2a548e60d3e8e50c38d982cff667c6f6f8d64bd84d9764a3ccc458afdd3",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:11290",
+          "english.lang:11294"
+        ],
+        "specialScenes": [],
+        "context": "Read the linked choice, outcome or setting in both languages."
+      },
+      "target": "امنع الناس من الذهاب إلى ينابيع المياه العذبة"
+    },
+    {
+      "id": "english.lang:11294",
+      "decision": "revise",
+      "reason": "The three resources and branches of the crowd's intended departure remain distinct. The conditional fallback is in their speech.",
+      "sourceUtf16Sha256": "5b6c1986487462cc051d540c8a8167cfdebf6dd070abfe7c5a15bc6a2af3e2a7",
+      "reviewedTargetUtf16Sha256": "85f9387d31f0c85e0480eacf8bde7e3e0ca2561bb37cec1a6d604ee722a9112c",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:11283",
+          "english.lang:10966"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Read the linked choice, outcome or setting in both languages. Tested distinct adjacent fixture values for the ration, wood and applicable steel substitutions."
+      },
+      "target": "يا سيدي، نهب حشدٌ يائسٌ الموارد الآتية من المخازن (حصص الطعام: {f_rations}، والخشب: {wood}، والفولاذ: {steel})! بعضهم يريد الفرار إلى الدرادنوت، والآخرون سيجرّبون حظّهم في الأراضي المتجمّدة.\n\nيصيحون: «هذه المدينة هالكة! المولّد سيقتلنا جميعاً عاجلاً أم آجلاً! إن لم نستطع الصعود إلى الدرادنوت، ففرصتنا الوحيدة هي الفرار إلى ينابيع المياه العذبة ومحاولة البقاء فيها»."
+    },
+    {
+      "id": "english.lang:11299",
+      "decision": "accept",
+      "reason": "The note describes the couple's union in death in a natural shared voice, following the account of the discovery.",
+      "sourceUtf16Sha256": "7891be8dcc6fb0d68f449e602a98f3f8ea86ad832bfe6311d3569bb25753033b",
+      "reviewedTargetUtf16Sha256": "8536eeea23a7a6881ace1f06afafbfb9ff3d0ce4ddbbec199beca73fce5608b2",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:11300"
+        ],
+        "specialScenes": [],
+        "context": "Read the linked choice, outcome or setting in both languages."
+      },
+      "target": "سيدي، عُثر على زوجين مسنّين ميتين في فراشهما. تناولا السمّ معًا. ووجدنا هذه الرسالة بجوار جثمانيهما:\n\n«نعرف ما يخبّئه لنا المستقبل، سواء هنا أم على متن الدرادنوت. نأبى أن يفرّق الموت بيننا، فها هو الموت يجمعنا الآن»."
+    },
+    {
+      "id": "english.lang:11302",
+      "decision": "accept",
+      "reason": "The Hope effect uses the established rising verb and retains this entry's exact direction, degree, ending and other outcome lines.",
+      "sourceUtf16Sha256": "ad848ca345b02d0f57720276cf4917170f44493ed9275f9edcf792bde391a9fb",
+      "reviewedTargetUtf16Sha256": "ef0544a5259f6d014ad88276161759d98687f40c9f3554b8e1bab62957171533",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:10779",
+          "english.lang:11112"
+        ],
+        "specialScenes": [],
+        "context": "Compared the matched effects and checked the surrounding resource, evacuation or survivor lines where present."
+      },
+      "target": "سيغادر بضعة رجال وجميع الأطفال المدينة\nسيرتفع الأمل قليلاً"
+    },
+    {
+      "id": "english.lang:11314",
+      "decision": "accept",
+      "reason": "The report describes outward composure and lack of visible anger. The watchers' resignation and lack of anywhere to go remain explicit.",
+      "sourceUtf16Sha256": "84cf79632acb676705b35a8924225723d3317f58dfb7be1cfa0683e67a74c3c2",
+      "reviewedTargetUtf16Sha256": "809cb507637f00a2d47ea572e7fd8d6417d528f52fac0ebdf4e4f0edc3467275",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:11313",
+          "english.lang:11315"
+        ],
+        "specialScenes": [],
+        "context": "Read the linked choice, outcome or setting in both languages."
+      },
+      "target": "يهرع الناس في كلّ اتّجاه محاولين إنجاز ما تبقّى من مهامّ في اللحظات الأخيرة. وتبرز وسط هذه الجلبة مجموعة من أشخاص لا يتحرّكون. إنهم مبتورو الأطراف. ليس لهم مكان يذهبون إليه.\n\nيراقبون أصدقاءهم وجيرانهم دون أن يبدوا أيّ انفعال، بعضهم واقف، وآخرون ممّن فقدوا ساقًا أو ساقين يجلسون على صناديق أو براميل فارغة. ينظر بعضهم نحوك، لكن لا غضب في وجوههم، بل استسلام فحسب."
+    },
+    {
+      "id": "english.lang:11315",
+      "decision": "accept",
+      "reason": "The caption assigns no identity to the people who left them behind, and keeps the focus on their being left.",
+      "sourceUtf16Sha256": "4cd30dd4c124b044a34ed15e9641b1188c9225c148b33ec3f532808b858fe320",
+      "reviewedTargetUtf16Sha256": "380da5b1f1bd53d1375e45c684516880022046b67b0adc133a886ef5d55a6e75",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:11314"
+        ],
+        "specialScenes": [],
+        "context": "Read the linked choice, outcome or setting in both languages."
+      },
+      "target": "تُركوا خلف الركب"
+    },
+    {
+      "id": "english.lang:11340",
+      "decision": "revise",
+      "reason": "The denunciation occurs by the stockpile. The two stolen resources equip the group and the departure remains conditional.",
+      "sourceUtf16Sha256": "d26a425bae8778a89d010e528e0e7d10dd80b06358b549e09b2a984073381bff",
+      "reviewedTargetUtf16Sha256": "aef260b65e21b79685fa96a05f965db78f1903fcfb4b39b07a92f155a6c18767",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:11335",
+          "english.lang:10955",
+          "english.lang:11378"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Read the linked choice, outcome or setting in both languages. Tested distinct adjacent fixture values for the ration, wood and applicable steel substitutions."
+      },
+      "target": "يصيح أحدهم قرب المخزون المركزي: «لا تصدّقوا ذلك المخادع! المدينة الأخرى كذبة! علينا إنقاذ أنفسنا!»\n\nبعدما انكشف خداعك، لم يعد الناس يثقون بأنك ستُجليهم. سرقت جماعة كبيرة ما يعين أفرادها على الرحلة (حصص الطعام: {f_rations}، والخشب: {wood}). إن لم نوقفهم، فسيغادرون وينترهوم ويتوجّهون إلى الدرادنوت بمفردهم."
+    },
+    {
+      "id": "english.lang:11346",
+      "decision": "accept",
+      "reason": "The Hope effect uses the established rising verb and retains this entry's exact direction, degree, ending and other outcome lines.",
+      "sourceUtf16Sha256": "f95e590a6603d61c1f4a24b9cfc63582a6287e466f75d4c13fb0fa410c4ec93c",
+      "reviewedTargetUtf16Sha256": "a703151788fb97f310ab98b304a51635c51049161dfe0b7b67a313101e4e5074",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:6919",
+          "english.lang:11114"
+        ],
+        "specialScenes": [],
+        "context": "Compared the matched effects and checked the surrounding resource, evacuation or survivor lines where present."
+      },
+      "target": "سيرتفع الأمل."
+    },
+    {
+      "id": "english.lang:11348",
+      "decision": "accept",
+      "reason": "Coal both starts the vehicle and supplies it during the long trip. Food Rations and accommodation remain separate requirements.",
+      "sourceUtf16Sha256": "80181a9a9b741cd22a17657b42ceac4e402a405458e3676cb9ca79b090967c19",
+      "reviewedTargetUtf16Sha256": "d136c92708a44170888ba16a85397cafa6bcfbda62e8e395672c617deaf94235",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:11064",
+          "english.lang:11130"
+        ],
+        "specialScenes": [],
+        "context": "Read the linked choice, outcome or setting in both languages."
+      },
+      "target": "تمكّنّا من إعادة بناء الدرادنوت. بدأ الناس يصدّقون أنّ الأمل لم يضع كلّه. لكنّ هذه مجرّد بداية.\n\nفي البداية، علينا إرسال ما يكفي من الفحم إلى الدرادنوت لتشغيله وتكوين مخزون من الفحم يكفي لرحلة طويلة. ولكي نمنح الناس فرصة النجاة في الطريق، علينا توفير حصص الطعام وأماكن إقامة ملائمة لهم. سيتطلّب ذلك موارد كثيرة."
+    },
+    {
+      "id": "english.lang:11378",
+      "decision": "revise",
+      "reason": "The stockpiles are raided and each stolen resource retains its own counter. The report still asks whether to stop the departure.",
+      "sourceUtf16Sha256": "cf553a3b7e5e4f70f18bbd46ac7a859759f7b14b8889d78730423ec0c308d1fe",
+      "reviewedTargetUtf16Sha256": "e95ba8df9cf6aa31a86bcbc71cf3e2f2d6319f5c6ddfe65c1eec680b03065b7a",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:10955",
+          "english.lang:11340",
+          "english.lang:11405"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Read the linked choice, outcome or setting in both languages. Tested distinct adjacent fixture values for the ration, wood and applicable steel substitutions."
+      },
+      "target": "يا سيدي، ساءت المعنويات في المدينة حتى بات الناس يسعون يائسين إلى الفرار نحو الدرادنوت قبل أن يمتلئ. داهم بعضهم منطقة المخزون المركزي وسرقوا ما يعينهم في رحلتهم (حصص الطعام: {f_rations}، والخشب: {wood}). هل نمنعهم من الرحيل؟"
+    },
+    {
+      "id": "english.lang:11394",
+      "decision": "accept",
+      "reason": "The crowd has entered the centre violently and is leaving the city. The three counters remain associated with the stolen resources.",
+      "sourceUtf16Sha256": "180da5dbc81f75b65bfa5e60544b34579b79f24320a161080425a2e0657b09f4",
+      "reviewedTargetUtf16Sha256": "c401a0628ea80d1e0022f9ecec08fd1fcf26bcf1003b7236a0408037c14373da",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:10966",
+          "english.lang:11294",
+          "english.lang:11378"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Read the linked choice, outcome or setting in both languages. Tested distinct adjacent fixture values for the ration, wood and applicable steel substitutions."
+      },
+      "target": "يا سيدي، انخفضت معنويات أهلنا حتى اقتحم حشد يائس مركز الإجلاء! نهبوا الموارد الآتية (حصص الطعام: {f_rations}، والخشب: {wood}، والفولاذ: {steel})، وهم يغادرون المدينة فراراً إلى الدرادنوت.\n\nالأوضاع تخرج عن السيطرة!"
+    },
+    {
+      "id": "english.lang:11405",
+      "decision": "accept",
+      "reason": "The theft and independent bid to reach the Dreadnought remain conditional, following the workers' already-started protest.",
+      "sourceUtf16Sha256": "3fe765f0eb4593df56960f05f021aeec77219ce7988586a3bb18b6f905e59479",
+      "reviewedTargetUtf16Sha256": "583a96155ace9317db37000aef503d0879a039acbae54ba4c707d9958624fa9c",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:11378",
+          "english.lang:11394",
+          "english.lang:11410"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Read the linked choice, outcome or setting in both languages. Tested distinct adjacent fixture values for the ration, wood and applicable steel substitutions."
+      },
+      "target": "يا سيدي، دبّ الذعر بين العمّال! هجر بعضهم أماكن عملهم وذهبوا إلى مركز الإجلاء. يصرخون بأنّهم لن يعملوا دقيقةً أخرى ما لم يكن لهم مكان على متن الدرادنوت. وكثيرون آخرون ينضمّون إليهم.\n\nإن لم نفعل شيئاً، فسيسرقون ما يحتاجون إليه لتجهيز أنفسهم (حصص الطعام: {f_rations}، والخشب: {wood}) ويحاولون بلوغ الدرادنوت بمفردهم!"
+    },
+    {
+      "id": "english.lang:11459",
+      "decision": "accept",
+      "reason": "The same rate comparison applies to both collection and research; the amount of resources in Frostland is a third distinct effect.",
+      "sourceUtf16Sha256": "39bbc4c37f43e1c609aa79b18d8889da1b61747371513a72bca4b486dec3dfae",
+      "reviewedTargetUtf16Sha256": "0c5df9ecbcc7c4466eb32208138dd31a85d41aa9528a01dc450821a4176f3e9d",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:11460",
+          "english.lang:11461"
+        ],
+        "specialScenes": [],
+        "context": "Compared the mirrored difficulty settings and matched their identical source wording across modes."
+      },
+      "target": "سيجري جمع الموارد والبحث في التقنيات بوتيرة أسرع، وستتوفّر موارد أكثر في الأراضي المتجمّدة"
+    },
+    {
+      "id": "english.lang:11460",
+      "decision": "accept",
+      "reason": "The same rate comparison applies to both collection and research; the amount of resources in Frostland is a third distinct effect.",
+      "sourceUtf16Sha256": "d351756c5212ab764ce08e68510ce6670a61a1d83b43e04d2035d6808cffcc4f",
+      "reviewedTargetUtf16Sha256": "74f3c9ed4997aea06725e6f4584ad5f2d36136b18cbd569646dcf4d803506b22",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:11459",
+          "english.lang:11461",
+          "english.lang:11462"
+        ],
+        "specialScenes": [],
+        "context": "Compared the mirrored difficulty settings and matched their identical source wording across modes."
+      },
+      "target": "سيجري جمع الموارد والبحث في التقنيات بوتيرة أبطأ، وستقلّ الموارد المتاحة في الأراضي المتجمّدة"
+    },
+    {
+      "id": "english.lang:11467",
+      "decision": "accept",
+      "reason": "High probability of illness and fast onset of hunger remain absolute descriptions at this tier, alongside the different relative wording at Hard.",
+      "sourceUtf16Sha256": "66e5fd1d0d9184740d438f0dca804f2af33276ac3a735e390b57cb68fe140cef",
+      "reviewedTargetUtf16Sha256": "09d56dcac3b3be4f8a75eb390ae1629e4045a45734279a4c1bdc4a59f7598210",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:11465",
+          "english.lang:11466"
+        ],
+        "specialScenes": [],
+        "context": "Read the Very Hard, Hard and normal settings in the mode's source and Arabic."
+      },
+      "target": "سيكون احتمال إصابة الناس بالمرض كبيرًا جدًّا، وسيجوعون بسرعة"
+    },
+    {
+      "id": "english.lang:11506",
+      "decision": "accept",
+      "reason": "The positive and negative influences here are game events. The population's resulting optimism remains explicit.",
+      "sourceUtf16Sha256": "c25ed6806041bd6e30ec071827d157735673bb03e5310df36bb87273159a1bc2",
+      "reviewedTargetUtf16Sha256": "0092553c3bb8d2474ccab07a9a583c8a90974b8371da0febad8c3419c53f6001",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:11474",
+          "english.lang:11475"
+        ],
+        "specialScenes": [],
+        "context": "Compared the corresponding difficulty level and the pessimistic counterpart."
+      },
+      "target": "سيتأثّر الناس بالمحن بدرجة أقلّ، وستسعدهم الأحداث الطيّبة بسهولة أكبر، فيكونون متفائلين"
+    },
+    {
+      "id": "english.lang:11511",
+      "decision": "accept",
+      "reason": "The same rate comparison applies to both collection and research; the amount of resources in Frostland is a third distinct effect.",
+      "sourceUtf16Sha256": "39bbc4c37f43e1c609aa79b18d8889da1b61747371513a72bca4b486dec3dfae",
+      "reviewedTargetUtf16Sha256": "0c5df9ecbcc7c4466eb32208138dd31a85d41aa9528a01dc450821a4176f3e9d",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:11459",
+          "english.lang:11460"
+        ],
+        "specialScenes": [],
+        "context": "Compared the mirrored difficulty settings and matched their identical source wording across modes."
+      },
+      "target": "سيجري جمع الموارد والبحث في التقنيات بوتيرة أسرع، وستتوفّر موارد أكثر في الأراضي المتجمّدة"
+    },
+    {
+      "id": "english.lang:11512",
+      "decision": "accept",
+      "reason": "The same rate comparison applies to both collection and research; the amount of resources in Frostland is a third distinct effect.",
+      "sourceUtf16Sha256": "d351756c5212ab764ce08e68510ce6670a61a1d83b43e04d2035d6808cffcc4f",
+      "reviewedTargetUtf16Sha256": "74f3c9ed4997aea06725e6f4584ad5f2d36136b18cbd569646dcf4d803506b22",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:11459",
+          "english.lang:11461",
+          "english.lang:11462"
+        ],
+        "specialScenes": [],
+        "context": "Compared the mirrored difficulty settings and matched their identical source wording across modes."
+      },
+      "target": "سيجري جمع الموارد والبحث في التقنيات بوتيرة أبطأ، وستقلّ الموارد المتاحة في الأراضي المتجمّدة"
+    },
+    {
+      "id": "english.lang:11519",
+      "decision": "accept",
+      "reason": "High probability of illness and fast onset of hunger remain absolute descriptions at this tier, alongside the different relative wording at Hard.",
+      "sourceUtf16Sha256": "66e5fd1d0d9184740d438f0dca804f2af33276ac3a735e390b57cb68fe140cef",
+      "reviewedTargetUtf16Sha256": "09d56dcac3b3be4f8a75eb390ae1629e4045a45734279a4c1bdc4a59f7598210",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:11465",
+          "english.lang:11466"
+        ],
+        "specialScenes": [],
+        "context": "Read the Very Hard, Hard and normal settings in the mode's source and Arabic."
+      },
+      "target": "سيكون احتمال إصابة الناس بالمرض كبيرًا جدًّا، وسيجوعون بسرعة"
+    },
+    {
+      "id": "english.lang:11547",
+      "decision": "accept",
+      "reason": "The same rate comparison applies to both collection and research; the amount of resources in Frostland is a third distinct effect.",
+      "sourceUtf16Sha256": "39bbc4c37f43e1c609aa79b18d8889da1b61747371513a72bca4b486dec3dfae",
+      "reviewedTargetUtf16Sha256": "0c5df9ecbcc7c4466eb32208138dd31a85d41aa9528a01dc450821a4176f3e9d",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:11459",
+          "english.lang:11460"
+        ],
+        "specialScenes": [],
+        "context": "Compared the mirrored difficulty settings and matched their identical source wording across modes."
+      },
+      "target": "سيجري جمع الموارد والبحث في التقنيات بوتيرة أسرع، وستتوفّر موارد أكثر في الأراضي المتجمّدة"
+    },
+    {
+      "id": "english.lang:11548",
+      "decision": "accept",
+      "reason": "The same rate comparison applies to both collection and research; the amount of resources in Frostland is a third distinct effect.",
+      "sourceUtf16Sha256": "d351756c5212ab764ce08e68510ce6670a61a1d83b43e04d2035d6808cffcc4f",
+      "reviewedTargetUtf16Sha256": "74f3c9ed4997aea06725e6f4584ad5f2d36136b18cbd569646dcf4d803506b22",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:11459",
+          "english.lang:11461",
+          "english.lang:11462"
+        ],
+        "specialScenes": [],
+        "context": "Compared the mirrored difficulty settings and matched their identical source wording across modes."
+      },
+      "target": "سيجري جمع الموارد والبحث في التقنيات بوتيرة أبطأ، وستقلّ الموارد المتاحة في الأراضي المتجمّدة"
+    },
+    {
+      "id": "english.lang:11552",
+      "decision": "accept",
+      "reason": "The positive and negative influences here are game events. The population's resulting optimism remains explicit.",
+      "sourceUtf16Sha256": "c25ed6806041bd6e30ec071827d157735673bb03e5310df36bb87273159a1bc2",
+      "reviewedTargetUtf16Sha256": "0092553c3bb8d2474ccab07a9a583c8a90974b8371da0febad8c3419c53f6001",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:11474",
+          "english.lang:11475"
+        ],
+        "specialScenes": [],
+        "context": "Compared the corresponding difficulty level and the pessimistic counterpart."
+      },
+      "target": "سيتأثّر الناس بالمحن بدرجة أقلّ، وستسعدهم الأحداث الطيّبة بسهولة أكبر، فيكونون متفائلين"
+    },
+    {
+      "id": "english.lang:11560",
+      "decision": "accept",
+      "reason": "High probability of illness and fast onset of hunger remain absolute descriptions at this tier, alongside the different relative wording at Hard.",
+      "sourceUtf16Sha256": "66e5fd1d0d9184740d438f0dca804f2af33276ac3a735e390b57cb68fe140cef",
+      "reviewedTargetUtf16Sha256": "09d56dcac3b3be4f8a75eb390ae1629e4045a45734279a4c1bdc4a59f7598210",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:11465",
+          "english.lang:11466"
+        ],
+        "specialScenes": [],
+        "context": "Read the Very Hard, Hard and normal settings in the mode's source and Arabic."
+      },
+      "target": "سيكون احتمال إصابة الناس بالمرض كبيرًا جدًّا، وسيجوعون بسرعة"
+    },
+    {
+      "id": "english.lang:11587",
+      "decision": "accept",
+      "reason": "The manner of building is up to the player. The weather, resources and blizzard duration stay descriptive.",
+      "sourceUtf16Sha256": "3ed9d311900c75440dd77aa65092cc1554a08d6863680d5aba0e1cee8a598d88",
+      "reviewedTargetUtf16Sha256": "de71f0374a4a1d2c7968d819f348d41ca6921440adcc02456326de19ded6f131",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:11562"
+        ],
+        "specialScenes": [],
+        "context": "Read the linked choice, outcome or setting in both languages."
+      },
+      "target": "موارد وفيرة، وطقس معتدل، وعواصف ثلجيّة قصيرة. ابنِ المدينة على النحو الذي تراه مناسبًا."
+    },
+    {
+      "id": "english.lang:11670",
+      "decision": "accept",
+      "reason": "The named Sawmill is what can be dismantled after surrounding trees are cut down.",
+      "sourceUtf16Sha256": "f4413be2441efcdd7c0e0dab66088e28d7481d7cc4172ccfe8420c46d020c031",
+      "reviewedTargetUtf16Sha256": "f6846470fc5bfde5ea0f8e3bc86237b73ac39b3e905575ed6440c96fa0b1386d",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:11671",
+          "english.lang:11737"
+        ],
+        "specialScenes": [],
+        "context": "Read the linked choice, outcome or setting in both languages."
+      },
+      "target": "حين تُقطع جميع الأشجار القريبة من منشرة، فكّك المنشرة وابحث عن موقع مناسب لمنشرة جديدة."
+    },
+    {
+      "id": "english.lang:11671",
+      "decision": "accept",
+      "reason": "The repeated tip identifies the same building and the same threshold for dismantling it.",
+      "sourceUtf16Sha256": "f4413be2441efcdd7c0e0dab66088e28d7481d7cc4172ccfe8420c46d020c031",
+      "reviewedTargetUtf16Sha256": "f6846470fc5bfde5ea0f8e3bc86237b73ac39b3e905575ed6440c96fa0b1386d",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:11670",
+          "english.lang:11737"
+        ],
+        "specialScenes": [],
+        "context": "Read the linked choice, outcome or setting in both languages."
+      },
+      "target": "حين تُقطع جميع الأشجار القريبة من منشرة، فكّك المنشرة وابحث عن موقع مناسب لمنشرة جديدة."
+    },
+    {
+      "id": "english.lang:11672",
+      "decision": "accept",
+      "reason": "The infinite timber source belongs to the Wall Drills, independently of their greater output.",
+      "sourceUtf16Sha256": "600971ea8e0f81d4791026d6fca3abaaac014f1c5820d1345fe8f95b05d0e5b0",
+      "reviewedTargetUtf16Sha256": "f064dfde6e06926bc244f2d361077f6a4ed6d63f5bd62f9700dd5ed41cf5d15f",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:11670",
+          "english.lang:11671"
+        ],
+        "specialScenes": [],
+        "context": "Read the linked choice, outcome or setting in both languages."
+      },
+      "target": "مثاقب الجدار بديل جيّد للمناشر. فهي توفّر خشبًا أكثر، ولا ينفد مصدر الخشب الذي تعتمد عليه."
+    },
+    {
+      "id": "english.lang:11696",
+      "decision": "accept",
+      "reason": "The locative phrase applies to southern countries and colonies in parallel. The account leaves their political ties unspecified.",
+      "sourceUtf16Sha256": "7bfb0cbe3550515692d0522cfaf80d1d60d0b53b54a159662bc57a50677a1d1a",
+      "reviewedTargetUtf16Sha256": "3392361b0c56e1f7da7f9f2d3e466696bc7e1547a76e4d2954f4cfc6f95cd9c0",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:11681",
+          "english.lang:11697"
+        ],
+        "specialScenes": [],
+        "context": "Read the linked choice, outcome or setting in both languages."
+      },
+      "target": "كانت البلدان والمستعمرات في الجنوب أوّل من سقط. لم تكن مستعدّة للبرد، فسرعان ما غرقت في الفوضى. ومات الملايين من المرض والجوع."
+    },
+    {
+      "id": "english.lang:11706",
+      "decision": "revise",
+      "reason": "The lethal consequence of one mistake too many is stated directly within the conditional warning about reacting to crises.",
+      "sourceUtf16Sha256": "a0a4f0f0f4348b2c6f50acf66323420fff94a908a41643aff45537db68d94f4d",
+      "reviewedTargetUtf16Sha256": "cd7ca9dddfc44e7756e581d6aa05d42521a4ec24dd77d541fb344496148d9f7a",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:11718",
+          "english.lang:11719"
+        ],
+        "specialScenes": [],
+        "context": "Read the linked choice, outcome or setting in both languages."
+      },
+      "target": "خطّط مسبقًا. إن اقتصرت على التعامل مع الأزمات حين تقع، فزلّةٌ أخرى يتعذّر تداركها ستودي بحياة شعبك أو بحياتك أنت."
+    },
+    {
+      "id": "english.lang:11707",
+      "decision": "accept",
+      "reason": "قدرة التدفئة identifies the relevant kind of power and distinguishes it from the higher coal consumption that follows.",
+      "sourceUtf16Sha256": "82d85cd2894fa5c44052a4a1b034ad1d3f69e2126a39443d6e3c5bed225997a8",
+      "reviewedTargetUtf16Sha256": "26119be6295e0b39e2473dd414fe5fc95c927b01387572d647fa1808256ec4fd",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:11622",
+          "english.lang:11623"
+        ],
+        "specialScenes": [],
+        "context": "Read the linked choice, outcome or setting in both languages."
+      },
+      "target": "عند تركيب سخّانات إضافية أو ترقية المولّد، تذكّر أنّ زيادة قدرة التدفئة تعني زيادة استهلاك الفحم."
+    },
+    {
+      "id": "english.lang:11723",
+      "decision": "accept",
+      "reason": "طالبوا retains the escalation once the unmet request is made again.",
+      "sourceUtf16Sha256": "081ac33945728074558755ec1ecb3a23a0b6caab58957711e5008e775e64520a",
+      "reviewedTargetUtf16Sha256": "2dd9d3362adaa4a5229d49579ac2192225e36cef1c60f0cf159da8ae0bd30d72",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:11724",
+          "english.lang:11725"
+        ],
+        "specialScenes": [],
+        "context": "Read the linked choice, outcome or setting in both languages."
+      },
+      "target": "إذا تجاهلت طلبات شعبك وحاجاته، عادوا بعد حين وطالبوا بالمزيد."
+    },
+    {
+      "id": "english.lang:11738",
+      "decision": "revise",
+      "reason": "The hint calls for greater collection capacity to handle higher dock output and leaves how to increase it open.",
+      "sourceUtf16Sha256": "43c3451fd2baf47995e7d93e918703054836dbbad68dafea8ee5b949578a82e9",
+      "reviewedTargetUtf16Sha256": "8b4cce0ed00fdc7630e7c2e631217be942cfbdb094447ae82b80c2b9bdef0878",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:11736",
+          "english.lang:11751"
+        ],
+        "specialScenes": [],
+        "context": "Read the linked choice, outcome or setting in both languages."
+      },
+      "target": "تفرغ الطرز المتقدّمة من الأرصفة كمّيّات أكبر بكثير من الموارد. تذكّر رفع قدرة منشآت جمع الموارد!"
+    }
+  ],
+  "verification": {
+    "layer": "in-memory LANG parsing and round trip",
+    "acceptedDeltaSha256": "31640aee59d1d9cd08776fda80f2bd8ad71d2113ad5379a467a4ee009f2f4b5b",
+    "runtime": "not run"
+  }
+}
