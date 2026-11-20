@@ -1,0 +1,580 @@
+{
+  "schemaVersion": 1,
+  "locale": "ar",
+  "role": "coordinator exact correction reread",
+  "baseline": {
+    "path": "dist/ar-semantic-baseline-20261120/manifest.json",
+    "sha256": "a413e951aec6718ebc9d1634ce1c36e2fa9adfddf94ab42eafd3f9b0ab40d3ad"
+  },
+  "model": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "readingReceiptRange": [
+    59,
+    62
+  ],
+  "readingReceipts": [
+    {
+      "path": "localization/locales/ar/audit/semantic-059-abilities-and-builders-construction.json",
+      "sha256": "049e3f8c34cbe1db40a64e298032ce30a57870dcce6b7d51a7d1237a5419fcbf"
+    },
+    {
+      "path": "localization/locales/ar/audit/semantic-060-builders-promises-and-upgrades.json",
+      "sha256": "ede44073ed7f45b1e0f72e3d8797f0d3c2b26b66d02b6386825aee46637190a9"
+    },
+    {
+      "path": "localization/locales/ar/audit/semantic-061-builders-laws-and-public-services.json",
+      "sha256": "053df21e38221eb5568438566bbc33b477fc8f71c974336f2c7c3de05ef361e4"
+    },
+    {
+      "path": "localization/locales/ar/audit/semantic-062-default-abilities-and-building-notices.json",
+      "sha256": "374810b036b2577911f1ab2fd92eb89aca4e969addaa5cc2cf80ca5e14129c73"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "english.lang:11803",
+      "decision": "accept",
+      "reason": "Placing حتّى with the failure to feed keeps the contrast between today and tomorrow. The strike consequence stays conditional.",
+      "sourceUtf16Sha256": "cf1ebec5872258ee2d8aa71c3b90647343f1b313748b767e48af42259afdbea8",
+      "reviewedTargetUtf16Sha256": "1ca4ecff3dccacca454234b4786477349e108b0cb69d58d6767592e0b72e5342",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:11804",
+          "english.lang:11805"
+        ],
+        "specialScenes": [
+          "FP-COND"
+        ],
+        "context": "Compared the related source and Arabic messages and read the corrected outcome in its own field. Expanded both strike condition states offline to check that the two shared effects remain separate."
+      },
+      "target": "لا يزال معظم الناس جائعين، وهم الآن قلقون بشأن الغد، إذ يعلمون أنك تعجز حتى عن إطعامهم اليوم.\n\n|#color=d21820|ينخفض الحافز\n\nيزداد السخط\n\n|#if strike|يزداد خطر الإضراب|#endif|"
+    },
+    {
+      "id": "english.lang:11833",
+      "decision": "accept",
+      "reason": "The promise is fulfilled with adequate decent food and keeps its wording consistent with the failed counterpart.",
+      "sourceUtf16Sha256": "19d3c4c63813894a607e5e5261bcf460bbdc39c3cb7f2c6b3ab4618111aab2ad",
+      "reviewedTargetUtf16Sha256": "c44a6be8831d209a8d156ca64f275772472bce5a45741dd8638c6ab8ad4ea99a",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:11831"
+        ],
+        "specialScenes": [],
+        "context": "Compared the related source and Arabic messages and read the corrected outcome in its own field."
+      },
+      "target": "وعدت شعبك بما يكفي من الطعام اللائق ووفيت بوعدك.\n\n|#color=4ac5e8|يزداد الحافز"
+    },
+    {
+      "id": "english.lang:11835",
+      "decision": "accept",
+      "reason": "The named Emergency Shift is what people were forced to work despite the promise. The same three outcome lines remain as in the source.",
+      "sourceUtf16Sha256": "b17ea630dd91f182c98931d0485400770b5330de85c264b10306444c64427f07",
+      "reviewedTargetUtf16Sha256": "8959ceab69a2461e8763f2d344ee3a3d8342fa6e7c797c265e6b4bec07838eee",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:11426",
+          "english.lang:11431",
+          "english.lang:11837"
+        ],
+        "specialScenes": [
+          "FP-COND"
+        ],
+        "context": "Compared the related source and Arabic messages and read the corrected outcome in its own field. Expanded both strike condition states offline to check that the two shared effects remain separate."
+      },
+      "target": "أجبرت الناس على العمل في وردية الطوارئ بعدما وعدتهم بألّا تفعل.\n\n|#color=d21820|ينخفض الحافز\n\nيزداد السخط\n\n|#if strike|يزداد خطر الإضراب|#endif|"
+    },
+    {
+      "id": "english.lang:11847",
+      "decision": "accept",
+      "reason": "The number of workers was promoted and the outcome establishes their new status as engineers.",
+      "sourceUtf16Sha256": "62676575fe8d03b778743f1edf82c9b114f34fa342e24d61ad72d29c3e430f3e",
+      "reviewedTargetUtf16Sha256": "402a70eeaea45c5cde122cc9aeff56cb25b564a9546b8a87d55bcd918ededfd8",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:11848",
+          "english.lang:11609"
+        ],
+        "specialScenes": [],
+        "context": "Compared the related source and Arabic messages and read the corrected outcome in its own field."
+      },
+      "target": "رُقّي 5 من عمّالنا وأصبحوا مهندسين"
+    },
+    {
+      "id": "english.lang:11848",
+      "decision": "accept",
+      "reason": "The identical heading keeps the passive promotion and the same fixed number as the description.",
+      "sourceUtf16Sha256": "62676575fe8d03b778743f1edf82c9b114f34fa342e24d61ad72d29c3e430f3e",
+      "reviewedTargetUtf16Sha256": "402a70eeaea45c5cde122cc9aeff56cb25b564a9546b8a87d55bcd918ededfd8",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:11847",
+          "english.lang:11609"
+        ],
+        "specialScenes": [],
+        "context": "Compared the related source and Arabic messages and read the corrected outcome in its own field."
+      },
+      "target": "رُقّي 5 من عمّالنا وأصبحوا مهندسين"
+    },
+    {
+      "id": "english.lang:11849",
+      "decision": "accept",
+      "reason": "The task is to remove stacked materials around the planned site, alongside tents and scouting for food.",
+      "sourceUtf16Sha256": "ddc8ac6f429eabd519060adeb8798f8a04e4cef78e34b6610bc7c52c2c974f76",
+      "reviewedTargetUtf16Sha256": "14e31713144c8c3fa338f1f80cbd0d68c103e61e309bd07b6a8a7c02a330b314",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:11850",
+          "english.lang:11853"
+        ],
+        "specialScenes": [],
+        "context": "Compared the related source and Arabic messages and read the corrected outcome in its own field."
+      },
+      "target": "قبل بدء البناء، عليك إنشاء البنية التحتية اللازمة. أقم أوّلًا خيامًا لجميع عمّالك وابدأ بإزالة الموادّ المكدّسة حول موقع الإنشاء المخطّط له. ستحتاج أيضًا إلى جامعي المؤن لاستكشاف السهول والبحث عن مصادر للطعام."
+    },
+    {
+      "id": "english.lang:11881",
+      "decision": "revise",
+      "reason": "Each of the three named upgrades explicitly requires a substantial amount of labour as well as resources.",
+      "sourceUtf16Sha256": "b7421b615f0c6d80949cbd40c5dd41c74a906dc5eb5e33938f48e6031e026b98",
+      "reviewedTargetUtf16Sha256": "34c2ec6b1efb7fdeb8dba09e41c072d7784b781ebf5e26b8515725b81e79c7b4",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:825",
+          "english.lang:11883"
+        ],
+        "specialScenes": [],
+        "context": "Compared the related source and Arabic messages and read the corrected outcome in its own field."
+      },
+      "target": "عليك تركيب ثلاث ترقيات لزيادة سعة المدينة التي يحميها المولّد: نظام الأنابيب الصاعدة، والتشغيل الفائق، ومنافذ الحرارة.\n\nيتطلّب إتمام كلّ ترقية موارد كثيرة وقدراً كبيراً من العمل."
+    },
+    {
+      "id": "english.lang:11893",
+      "decision": "revise",
+      "reason": "The most experienced employees' words affect the named Motivation level. The wording preserves the causal relationship.",
+      "sourceUtf16Sha256": "5014838602352bfb44044dc58f275b8b35fc2e6bde43a908173cd24c87a828a2",
+      "reviewedTargetUtf16Sha256": "4e232cf3f7288290c42b26f64cfc68d3b04042a4639568c656e04bcd6fc735b3",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:11894",
+          "english.lang:11895"
+        ],
+        "specialScenes": [],
+        "context": "Compared the related source and Arabic messages and read the corrected outcome in its own field."
+      },
+      "target": "سترفع كلمات أكثر موظّفينا خبرةً مستوى الحافز."
+    },
+    {
+      "id": "english.lang:11936",
+      "decision": "accept",
+      "reason": "The deadline is the one previously announced. The affected choice keeps its specific law or facility and its source distinction between breaking a promise and failing to pass a law.",
+      "sourceUtf16Sha256": "f8ae75a8391959c05799a979db74a5a3755634372df0149bd38df48b43a23743",
+      "reviewedTargetUtf16Sha256": "28d56f376a516eeb79a680b40a56e52a695aa3499a2b9236bbf7e094704b060a",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:11944",
+          "english.lang:11948"
+        ],
+        "specialScenes": [],
+        "context": "Enumerated the fifteen notices with the same English deadline phrase and checked this notice's coloured consequences and whitespace against its source."
+      },
+      "target": "أخلفت وعدك بفتح بيت دعارة في غضون المهلة المعلنة.\n\n|#color=d21820|ينخفض الحافز\n\nيزداد السخط"
+    },
+    {
+      "id": "english.lang:11940",
+      "decision": "accept",
+      "reason": "The deadline is the one previously announced. The affected choice keeps its specific law or facility and its source distinction between breaking a promise and failing to pass a law.",
+      "sourceUtf16Sha256": "ef364a251935b352fede1fbf39e6bec23bd6363d02c00f103fbd5906cad2f405",
+      "reviewedTargetUtf16Sha256": "2afd4cdb5c45411dc8fe81514c08900334461f65e93bd5b6167232673980a8fa",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:11944",
+          "english.lang:11948"
+        ],
+        "specialScenes": [],
+        "context": "Enumerated the fifteen notices with the same English deadline phrase and checked this notice's coloured consequences and whitespace against its source."
+      },
+      "target": "أخلفت وعدك بإقرار قانون «إلغاء الامتيازات» في غضون المهلة المعلنة.\n\n|#color=d21820|ينخفض الحافز\n\nيزداد السخط"
+    },
+    {
+      "id": "english.lang:11956",
+      "decision": "accept",
+      "reason": "The deadline is the one previously announced. The affected choice keeps its specific law or facility and its source distinction between breaking a promise and failing to pass a law.",
+      "sourceUtf16Sha256": "c0580f59d5df45fffcc09e09459c10724144b929660b2280b86667871c5a8d0b",
+      "reviewedTargetUtf16Sha256": "1958bd470e2001934cb7b5f1ad49d56dbf017528bd8d4b66aaa17b0005de8d48",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:11944",
+          "english.lang:11948"
+        ],
+        "specialScenes": [],
+        "context": "Enumerated the fifteen notices with the same English deadline phrase and checked this notice's coloured consequences and whitespace against its source."
+      },
+      "target": "أخلفت وعدك بتوقيع أوّل قانون للسلامة في غضون المهلة المعلنة.\n\n|#color=d21820|ينخفض الحافز\n\nيزداد السخط"
+    },
+    {
+      "id": "english.lang:11964",
+      "decision": "accept",
+      "reason": "The deadline is the one previously announced. The affected choice keeps its specific law or facility and its source distinction between breaking a promise and failing to pass a law.",
+      "sourceUtf16Sha256": "188dbc4e18c5466122ada2851f53676f2c26be311b0ac6cd02d02edf9e473d70",
+      "reviewedTargetUtf16Sha256": "85ec71920be54ed62001353efa285fb26a4b03a5948cb9cd6e6a2222d06369f8",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:11944",
+          "english.lang:11948"
+        ],
+        "specialScenes": [],
+        "context": "Enumerated the fifteen notices with the same English deadline phrase and checked this notice's coloured consequences and whitespace against its source."
+      },
+      "target": "أخلفت وعدك بإقرار قانون «المشرفون» في غضون المهلة المعلنة.\n\n|#color=d21820|ينخفض الحافز\n\nيزداد السخط"
+    },
+    {
+      "id": "english.lang:11968",
+      "decision": "accept",
+      "reason": "The deadline is the one previously announced. The affected choice keeps its specific law or facility and its source distinction between breaking a promise and failing to pass a law.",
+      "sourceUtf16Sha256": "5b07f990a667e4b825f81b24d8ff344be200593753b10d5ce4b2d4a8fc574a85",
+      "reviewedTargetUtf16Sha256": "4d9a17df66e240ff8214a0020c1c93fd88590fa8c0ad5e52a879e1c4e9b732ad",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:11944",
+          "english.lang:11976"
+        ],
+        "specialScenes": [],
+        "context": "Enumerated the fifteen notices with the same English deadline phrase and checked this notice's coloured consequences and whitespace against its source."
+      },
+      "target": "لم تتمكّن من إقرار قانون «المستعمرة العقابية» في غضون المهلة المعلنة.\n\n|#color=d21820|ينخفض الحافز\n\nيزداد السخط"
+    },
+    {
+      "id": "english.lang:11972",
+      "decision": "accept",
+      "reason": "The deadline is the one previously announced. The affected choice keeps its specific law or facility and its source distinction between breaking a promise and failing to pass a law.",
+      "sourceUtf16Sha256": "084fb3cf60dc83f56873dd14deffc1c641572ea83c99ddd6cd3cbb00d19bf1f3",
+      "reviewedTargetUtf16Sha256": "7bd626c9e7ddf2bcd12caec7406f240ad951a0348e6138e1d04db84f4658c733",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:11944",
+          "english.lang:11976"
+        ],
+        "specialScenes": [],
+        "context": "Enumerated the fifteen notices with the same English deadline phrase and checked this notice's coloured consequences and whitespace against its source."
+      },
+      "target": "أخلفت وعدك بإقرار قانون «الميليشيا الشعبية» في غضون المهلة المعلنة.\n\n|#color=d21820|ينخفض الحافز\n\nيزداد السخط"
+    },
+    {
+      "id": "english.lang:11980",
+      "decision": "accept",
+      "reason": "The deadline is the one previously announced. The affected choice keeps its specific law or facility and its source distinction between breaking a promise and failing to pass a law.",
+      "sourceUtf16Sha256": "365a6654b826d8a2cacb5593d338be238e34c777ed061caa36cdf696ee5b41e8",
+      "reviewedTargetUtf16Sha256": "466d02a457ee164aeca9a6148a564eee3dc9dba71d169d979ca8790796318cd2",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:11944",
+          "english.lang:11976"
+        ],
+        "specialScenes": [],
+        "context": "Enumerated the fifteen notices with the same English deadline phrase and checked this notice's coloured consequences and whitespace against its source."
+      },
+      "target": "لم تتمكّن من إقرار قانون «حملات الاعتقال» في غضون المهلة المعلنة. \n\n|#color=d21820|ينخفض الحافز\n\nيزداد السخط"
+    },
+    {
+      "id": "english.lang:11988",
+      "decision": "accept",
+      "reason": "The deadline is the one previously announced. The affected choice keeps its specific law or facility and its source distinction between breaking a promise and failing to pass a law.",
+      "sourceUtf16Sha256": "e7906a85de9a6aa7b60f4a9f8be451b0e21b2e5ae634a7ab05967ab1e63f5798",
+      "reviewedTargetUtf16Sha256": "e3a7ef260032450eab25656ecb76947559779071f8be708089d08899ee8adbd1",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:11944",
+          "english.lang:11976"
+        ],
+        "specialScenes": [],
+        "context": "Enumerated the fifteen notices with the same English deadline phrase and checked this notice's coloured consequences and whitespace against its source."
+      },
+      "target": "أخلفت وعدك بإقرار قانون «النقطة الأمنية» في غضون المهلة المعلنة.\n\n|#color=d21820|ينخفض الحافز\n\nيزداد السخط"
+    },
+    {
+      "id": "english.lang:11992",
+      "decision": "accept",
+      "reason": "The deadline is the one previously announced. The affected choice keeps its specific law or facility and its source distinction between breaking a promise and failing to pass a law.",
+      "sourceUtf16Sha256": "0e4718869118f00e2ac427bffd16cb2f2fe8dab115088982df074effea3eee0b",
+      "reviewedTargetUtf16Sha256": "b7dba2b7209bd332fc1d4cbf9fdbdb5b377d9ad6748d2ab6b5f544ae8185574d",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:11944",
+          "english.lang:11976"
+        ],
+        "specialScenes": [],
+        "context": "Enumerated the fifteen notices with the same English deadline phrase and checked this notice's coloured consequences and whitespace against its source."
+      },
+      "target": "لم تتمكّن من إقرار قانون «الاستعباد» في غضون المهلة المعلنة.\n\n|#color=d21820|ينخفض الحافز\n\nيزداد السخط"
+    },
+    {
+      "id": "english.lang:12000",
+      "decision": "accept",
+      "reason": "The deadline is the one previously announced. The affected choice keeps its specific law or facility and its source distinction between breaking a promise and failing to pass a law.",
+      "sourceUtf16Sha256": "8a9ab7346a27a93fab8bccdf0273980f61758d4a7efb84564701a0507e9e85a7",
+      "reviewedTargetUtf16Sha256": "d9e2f75f686d46ec1065125c8ee271349e663754d8a9e52aa0c8f6ca43fb0d78",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:11944",
+          "english.lang:11976"
+        ],
+        "specialScenes": [],
+        "context": "Enumerated the fifteen notices with the same English deadline phrase and checked this notice's coloured consequences and whitespace against its source."
+      },
+      "target": "لم تتمكّن من إقرار قانون «كسر الإضرابات» في غضون المهلة المعلنة.\n\n|#color=d21820|ينخفض الحافز\n\nيزداد السخط"
+    },
+    {
+      "id": "english.lang:12004",
+      "decision": "accept",
+      "reason": "The deadline is the one previously announced. The affected choice keeps its specific law or facility and its source distinction between breaking a promise and failing to pass a law.",
+      "sourceUtf16Sha256": "a1d778c2ce9c8a487db5d2c1d57076978e717591678cf7fa8b042f5314a4eee7",
+      "reviewedTargetUtf16Sha256": "7eb77a443257fbb3eb0f7e9701a922373982545adc1a42103af6eaa012f3dceb",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:11944",
+          "english.lang:11976"
+        ],
+        "specialScenes": [],
+        "context": "Enumerated the fifteen notices with the same English deadline phrase and checked this notice's coloured consequences and whitespace against its source."
+      },
+      "target": "لم تتمكّن من إقرار قانون «الإرهاب» في غضون المهلة المعلنة.\n\n|#color=d21820|ينخفض الحافز\n\nيزداد السخط"
+    },
+    {
+      "id": "english.lang:12008",
+      "decision": "accept",
+      "reason": "The deadline is the one previously announced. The affected choice keeps its specific law or facility and its source distinction between breaking a promise and failing to pass a law.",
+      "sourceUtf16Sha256": "b5a2948b517d6c1f0625015a93cf2e53a0b68e9a53b1bcdf484f3d522e8a74e5",
+      "reviewedTargetUtf16Sha256": "cfaa1769c18dbe9f5e7f73bc22dd3b7a2d4d51fda0db95fca5437b0e862a7193",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:11944",
+          "english.lang:11976"
+        ],
+        "specialScenes": [],
+        "context": "Enumerated the fifteen notices with the same English deadline phrase and checked this notice's coloured consequences and whitespace against its source."
+      },
+      "target": "أخلفت وعدك بإقرار قانون «مجالس العمّال» في غضون المهلة المعلنة.\n\n|#color=d21820|ينخفض الحافز\n\nيزداد السخط"
+    },
+    {
+      "id": "english.lang:12031",
+      "decision": "revise",
+      "reason": "The quantity counts people who were wounded and consequently entered the severe-illness category. Counted people keep the same grammar at different values.",
+      "sourceUtf16Sha256": "a272e7801dd2b56e31255a9a8a273be5f6981fd33341abf40bc03a16007bb756",
+      "reviewedTargetUtf16Sha256": "5334c7be5c086684e6dfd5bc3fef97717c2c18a688cf203fa4ed8e0118ddbffe",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:10795",
+          "english.lang:12029",
+          "english.lang:12032"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Compared the severity glossary and outcome label. Read offline counts 1, 2 and 21 without changing the counted clause."
+      },
+      "target": "عدد مَن جُرحوا وأصبحوا مرضى بأمراض خطيرة: {gravelyIll}"
+    },
+    {
+      "id": "english.lang:12045",
+      "decision": "accept",
+      "reason": "The citizens' loss of concern is still developing. The completed failure to build the Care House remains separate.",
+      "sourceUtf16Sha256": "0bee9bee8efddc875f145d9aaccf49908fca26f0d82aa2247d4b02102aee6566",
+      "reviewedTargetUtf16Sha256": "f200028ad2a92028641356d4380cc19fb3d7ab26d57c850f543554199bdc3db4",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:12041",
+          "english.lang:12046"
+        ],
+        "specialScenes": [],
+        "context": "Compared the related source and Arabic messages and read the corrected outcome in its own field."
+      },
+      "target": "لم تتمكّن من بناء دار الرعاية التي وعدت بها في الوقت المحدّد. وأخذ مشهد المرضى الذين لا أمل في شفائهم يفقد أثره في نفوس المواطنين.\n\n|#color=d21820|ينخفض الحافز\n\nيزداد السخط"
+    },
+    {
+      "id": "english.lang:12061",
+      "decision": "accept",
+      "reason": "The localized effect sets Discontent to its maximum until the Factory Inspectorate exists, keeping the preceding sharp increase distinct.",
+      "sourceUtf16Sha256": "eea6063d6ad8189ef1ac52a9c68c6568b192eaf2342b691c3fb77cd8ff99c8ab",
+      "reviewedTargetUtf16Sha256": "df84e6477d811d73dfd63b9e587d5b4a58df3ef4ee5988e9b3ea5f1cbb646a57",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:12069"
+        ],
+        "specialScenes": [],
+        "context": "Compared the related source and Arabic messages and read the corrected outcome in its own field."
+      },
+      "target": "خاب أمل الناس بشدّة لأنّك لم تفِ بوعودك.\n\n|#color=d21820|ينخفض الحافز\n\nيزداد السخط زيادة حادّة\n\n|#defaultcolor|سيظلّ السخط عند حدّه الأقصى إلى أن تُبنى مفتشية المصانع."
+    },
+    {
+      "id": "english.lang:12069",
+      "decision": "accept",
+      "reason": "The localized effect sets Discontent to its maximum until the Labour Union exists, with the original newline and earlier outcomes.",
+      "sourceUtf16Sha256": "561552d1ed3768a34bcb0b26c17521ba5d7a2508872e827f8b944abd4e7815d7",
+      "reviewedTargetUtf16Sha256": "a06326b2cc9ab33a507a8ff206cab339b11dcb2a78f9e4d954d565705d506a21",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:12061"
+        ],
+        "specialScenes": [],
+        "context": "Compared the related source and Arabic messages and read the corrected outcome in its own field."
+      },
+      "target": "خاب أمل الناس بشدّة لأنّك لم تفِ بوعودك.\n\n|#color=d21820|ينخفض الحافز\n\nيزداد السخط زيادة حادّة\n\n|#defaultcolor|سيظلّ السخط عند حدّه الأقصى إلى أن تُبنى النقابة العمّالية.\n"
+    },
+    {
+      "id": "english.lang:12075",
+      "decision": "accept",
+      "reason": "The devices are usable and the encouraging words can reach more people. The separate Builders resource is Motivation.",
+      "sourceUtf16Sha256": "5e6afd2190482b0754f07da97c1951cf3cb650424ef409448d943c845fd05af9",
+      "reviewedTargetUtf16Sha256": "3daf75284e2f5fb2db1c4e6dfeae3070c3e5611245f2edab004720f9076a6504",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:12073",
+          "english.lang:12076",
+          "english.lang:12139"
+        ],
+        "specialScenes": [],
+        "context": "Compared the related source and Arabic messages and read the corrected outcome in its own field."
+      },
+      "target": "أصبحت أجهزة التحفيز الأولى جاهزة للعمل! يمكن لكلماتك المشجّعة أن تصل إلى مزيد من الناس.\n\n|#color=4ac5e8|يزداد الحافز"
+    },
+    {
+      "id": "english.lang:12135",
+      "decision": "accept",
+      "reason": "The report states that no instances of infection were detected, which leaves the kind of investigation and prevalence intact.",
+      "sourceUtf16Sha256": "b4b18f2fbcf1948988ef25f546007d795f89e18e58000318449a6d187ca6717a",
+      "reviewedTargetUtf16Sha256": "d003619d74164d1c1d8a8dd3982e4697e96cb6fd028a2bc8386777ecae116456",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:12133",
+          "english.lang:12136"
+        ],
+        "specialScenes": [],
+        "context": "Compared the related source and Arabic messages and read the corrected outcome in its own field."
+      },
+      "target": "لم تُكتشف أيّ حالة إصابة بمرض منقول جنسيًّا."
+    },
+    {
+      "id": "english.lang:12155",
+      "decision": "accept",
+      "reason": "The forecast is approximate around day 50. The required facility, eight profiles and resulting shaft structure also remain explicit.",
+      "sourceUtf16Sha256": "b9209ee4b171a278b599f8b394d828e99cbd1adc8c0a795895c7f7c6c0044ebe",
+      "reviewedTargetUtf16Sha256": "1a08cbb701372cc334a870616ab173b487832cd0714fecb13447079f9a7605d5",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:12156",
+          "english.lang:12157"
+        ],
+        "specialScenes": [],
+        "context": "Compared the related source and Arabic messages and read the corrected outcome in its own field."
+      },
+      "target": "تمكّن مهندسونا من تجميع مخطّطات المولّد من الأجزاء التي وجدناها أثناء إزالة الأنقاض. يمكننا الآن البدء ببنائه. لعلّ الهلاك لم يُكتب علينا بعد. \n\nابحث في تقنية مصنع المقاطع وابنِه، ثمّ أنتج 8 مقاطع إنشائية. سيتيح لك ذلك إقامة هيكل البئر. عليك الإسراع، فالطقس سيضطرب بشدّة قرابة اليوم 50."
+    },
+    {
+      "id": "english.lang:12180",
+      "decision": "accept",
+      "reason": "The matching Londoners branch identifies remaining in the city as the object of persuasion. This is the report that persuasion succeeded.",
+      "sourceUtf16Sha256": "d1d237594ebf9d5bd7bcffe6b86c425e6ef54b5f2dba5e0b2e9df96da4755cb4",
+      "reviewedTargetUtf16Sha256": "eb3c706e2e2189ff7926a97e4b5e4c19231e05076d993b03bd7066dd64b4abac",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:5825",
+          "english.lang:5826",
+          "english.lang:5828"
+        ],
+        "specialScenes": [],
+        "context": "Compared the related source and Arabic messages and read the corrected outcome in its own field."
+      },
+      "target": "أُبلغ عن بعض اللندنيّين وأُقنعوا بالبقاء."
+    },
+    {
+      "id": "english.lang:12184",
+      "decision": "revise",
+      "reason": "The discontented people were reported and won over. This field does not specify a later action for those people.",
+      "sourceUtf16Sha256": "921f3ab6d724167d3e7358d045897984d501ed7960fd8226ab791737095bc108",
+      "reviewedTargetUtf16Sha256": "10458f9c32e0e4ba0bb056d327b8307d6a9751ec7a522b2bcf2b0d2c4613c16f",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:5820",
+          "english.lang:5821",
+          "english.lang:5823"
+        ],
+        "specialScenes": [],
+        "context": "Compared the related source and Arabic messages and read the corrected outcome in its own field."
+      },
+      "target": "أُبلغ عن بعض الساخطين واستُميلوا."
+    },
+    {
+      "id": "english.lang:12216",
+      "decision": "accept",
+      "reason": "The outrage remains intense and relates to the failed promise to move the disinterred bodies to a new cemetery.",
+      "sourceUtf16Sha256": "eef726aa2b36dfa97b8015d36c1ba7a40225b4dfd0d4c4a8696715fa460437de",
+      "reviewedTargetUtf16Sha256": "b1265df3a17d00b58a4fccd6e449c406b1dc63294eef75ad6c5a125c15ab2b91",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:12217",
+          "english.lang:12220"
+        ],
+        "specialScenes": [],
+        "context": "Compared the related source and Arabic messages and read the corrected outcome in its own field."
+      },
+      "target": "وعدت بإخراج جثامين موتانا من قبورها ونقلها إلى مقبرة جديدة. أخلفت وعدك، واستشاط الناس غضبًا.\n\n|#color=d21820|يزداد السخط"
+    },
+    {
+      "id": "english.lang:12246",
+      "decision": "accept",
+      "reason": "The criticism concerns the purpose of the staffed stations. The support of the majority and the Hope outcome remain separate.",
+      "sourceUtf16Sha256": "44078b575dadd76465c3034880f2766b55f3afd8c580e42a569317a1b2fff880",
+      "reviewedTargetUtf16Sha256": "214f8f8c59f57040d9a785c23b31906a0f51f8d62b7ea940a1ac86f164639cdd",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:12244",
+          "english.lang:12247"
+        ],
+        "specialScenes": [],
+        "context": "Compared the related source and Arabic messages and read the corrected outcome in its own field."
+      },
+      "target": "بُنيت مراكز الحرس وعُيّن فيها من يحفظ النظام في المدينة. يشكّك بعض الناس في الغاية منها، لكنّ الغالبية تؤيّد قرارك.\n\n|#color=4ac5e8|يزداد الأمل"
+    },
+    {
+      "id": "english.lang:12250",
+      "decision": "accept",
+      "reason": "Matching the Builders prose preserves the developing indifference after failure to finish the Care House. The different Hope and Discontent outcomes stay in place.",
+      "sourceUtf16Sha256": "08119021e1d24793f99b6593ba74c12eca65369da6711c32ef7189b7a24c4115",
+      "reviewedTargetUtf16Sha256": "0b71f82c57bb653e8ec1dc30b37b4e83db500e584fab8fcc76c8fb13d400c71a",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:12045",
+          "english.lang:12251"
+        ],
+        "specialScenes": [],
+        "context": "Compared the related source and Arabic messages and read the corrected outcome in its own field."
+      },
+      "target": "لم تتمكّن من بناء دار الرعاية التي وعدت بها في الوقت المحدّد. وأخذ مشهد المرضى الذين لا أمل في شفائهم يفقد أثره في نفوس المواطنين.\n\n|#color=d21820|ينخفض الأمل\n\nيزداد السخط"
+    },
+    {
+      "id": "english.lang:12268",
+      "decision": "accept",
+      "reason": "Agitators are available for use, matching the Builders outcome, with the Default outcome increasing Hope.",
+      "sourceUtf16Sha256": "bf2a31059f3897200d9f0657aa92ef12390ea531716c93790d5750326b4d11cf",
+      "reviewedTargetUtf16Sha256": "97f119960bb263729f8e98225369476d53bd41b068cef0e736f36310ae8fa80c",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:12075",
+          "english.lang:12266",
+          "english.lang:12269"
+        ],
+        "specialScenes": [],
+        "context": "Compared the related source and Arabic messages and read the corrected outcome in its own field."
+      },
+      "target": "أصبحت أجهزة التحفيز الأولى جاهزة للعمل! يمكن لكلماتك المشجّعة أن تصل إلى مزيد من الناس.\n\n|#color=4ac5e8|يزداد الأمل"
+    }
+  ],
+  "verification": {
+    "layer": "in-memory LANG parsing and round trip",
+    "acceptedDeltaSha256": "953ae69186ee1a36bc7d63d9662d7a6dc9c4ca9a96de75a2bd7d2b219d25fd98",
+    "runtime": "not run"
+  }
+}
