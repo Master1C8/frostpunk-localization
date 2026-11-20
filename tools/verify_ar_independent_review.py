@@ -1,0 +1,153 @@
+#!/usr/bin/env python3
+"""Verify Arabic review scope and bind packet receipts to authorized model evidence."""
+import argparse
+from pathlib import Path
+
+from build_es419_draft import ROOT, encode, load, sha
+from build_zh_tw_probe import pinned
+from frostpunk_assets import parse_lang
+from prepare_ar_semantic_baseline import fingerprint
+from ru_editorial_review_sets import ids_hash
+
+REVIEWER = {'provider': 'openai', 'model': 'gpt-6.2-sol', 'reasoning': 'medium', 'forkTurns': 'none'}
+
+
+def manifest_output(manifest_ref, manifest, name):
+    expected = manifest['outputs'][name]
+    raw = pinned({'path': str(Path(manifest_ref['path']).with_name(name)), 'sha256': expected['sha256']})
+    assert len(raw) == expected['bytes'], name
+    return raw
+
+
+def preflight(manifest_ref):
+    manifest = load(pinned(manifest_ref))
+    assert manifest['locale'] == 'ar'
+    applied = load(pinned(manifest['application']))
+    assert applied['afterLang'] == manifest['target'] and applied['baseline'] == manifest['baseline']
+    source, target = [parse_lang(pinned(ref)) for ref in (applied['source'], manifest['target'])]
+    assert len(source) == len(target) == 23475
+    assert [r['key'] for r in source] == [r['key'] for r in target]
+    values = {f'english.lang:{i}': (old['value'], new['value'])
+              for i, (old, new) in enumerate(zip(source, target))}
+    native = load(pinned(applied['native']['authored']))
+    assert len(native['edits']) == 4
+    values.update({r['id']: (r['source'], r['target']) for r in native['edits']})
+    assert len(values) == 23479
+    closure = load(manifest_output(manifest_ref, manifest, 'closure.json'))
+    closure_ids = manifest_output(manifest_ref, manifest, 'closure-ids.txt').decode().splitlines()
+    changed_ids = manifest_output(manifest_ref, manifest, 'changed-ids.txt').decode().splitlines()
+    mandatory_doc = load(manifest_output(manifest_ref, manifest, 'mandatory-regressions.json'))
+    mandatory = set(mandatory_doc['ids'])
+    assert ids_hash(mandatory_doc['ids']) == mandatory_doc['idsSha256']
+    assert len(mandatory) == manifest['mandatoryRegressionUnits']
+    assert ids_hash(closure_ids) == closure['closureIdsSha256'] == manifest['closureIdsSha256']
+    assert closure_ids == closure['closureIds'] and len(set(closure_ids)) == manifest['closureUnits']
+    assert ids_hash(changed_ids) == closure['changedIdsSha256'] and changed_ids == applied['changedLang']
+    assigned = set(closure_ids)
+    assert closure_ids == [i for i in values if i in assigned]
+    assert set(changed_ids) | mandatory <= assigned
+    assert assigned == set().union(*(set(c['ids']) for c in closure['components'].values()))
+    scope = [load(line) for line in manifest_output(manifest_ref, manifest, 'review-rows.jsonl').splitlines()]
+    assert [row['id'] for row in scope] == closure_ids
+    by_id = {row['id']: row for row in scope}
+    for identity, row in by_id.items():
+        assert (row['source'], row['target']) == values[identity]
+        assert all(fingerprint(row[k]) == row[k + 'Utf16Sha256'] for k in ('source', 'target'))
+    packets = load(manifest_output(manifest_ref, manifest, 'packet-index.json'))
+    assert [p['id'] for p in packets] == list(range(1, manifest['packets'] + 1))
+    change_set = set(changed_ids)
+    seen = set()
+    for packet in packets:
+        name = f"packet-{packet['id']:03}.jsonl"
+        assert packet['path'] == name and packet['sha256'] == manifest['outputs'][name]['sha256']
+        rows = [load(line) for line in manifest_output(manifest_ref, manifest, name).splitlines()]
+        ids = [r['id'] for r in rows]
+        assert len(ids) == len(set(ids)) and not seen.intersection(ids) and ids == packet['ids']
+        assert [i for i in ids if i in mandatory] == packet['mandatoryIds']
+        for row in rows:
+            identity = row['id']
+            evidence = by_id[identity]
+            if identity not in change_set:
+                evidence = {k: v for k, v in evidence.items() if not k.startswith('baselineTarget')}
+            assert row == evidence
+        seen.update(ids)
+    assert seen == assigned
+    return manifest, packets, values
+
+
+def verify(manifest_ref, authorization, index):
+    manifest, packets, values = preflight(manifest_ref)
+    assert all(record['closureManifest'] == manifest_ref and record['locale'] == 'ar'
+               for record in (authorization, index))
+    assert authorization['ownerAuthorizationEvidence'].strip()
+    reviewer = authorization['reviewer']
+    assert all(reviewer[k] == value for k, value in REVIEWER.items())
+    assert reviewer['agentId'].strip() and reviewer['sessionId'].strip()
+    assert load(pinned(authorization['observedModel']))['reviewer'] == reviewer == index['reviewer']
+    assert index['target'] == manifest['target'] and index['closureIdsSha256'] == manifest['closureIdsSha256']
+    assert len(index['receipts']) == len(packets) and not index.get('descendants')
+    known = values.keys()
+    findings = {}
+    context_findings = {}
+    assigned = {i for packet in packets for i in packet['ids']}
+    for packet, receipt_ref in zip(packets, index['receipts']):
+        receipt = load(pinned(receipt_ref))
+        assert receipt['closureManifest'] == manifest_ref and receipt['reviewer'] == reviewer
+        assert receipt['packet'] == packet['id'] and receipt['packetInputSha256'] == packet['sha256']
+        assert receipt['reviewedIds'] == packet['ids'] and receipt['mandatoryRegressionIds'] == packet['mandatoryIds']
+        assert receipt['reviewedTargetHashes'] == {i: fingerprint(values[i][1]) for i in packet['ids']}
+        for observations, recorded, allowed in (
+            (receipt['findings'], findings, set(packet['ids'])),
+            (receipt.get('contextFindings', []), context_findings, known - assigned),
+        ):
+            for row in observations:
+                identity = row['id']
+                assert identity in allowed and identity not in recorded
+                assert row['reviewedTargetUtf16Sha256'] == fingerprint(values[identity][1])
+                assert isinstance(row['suggestedTarget'], str) and row['suggestedTarget'] != values[identity][1]
+                assert row['reason'].strip() and set(row['dependencyIds']) <= known
+                recorded[identity] = row
+    return {
+        'schemaVersion': 1, 'locale': 'ar', 'cycle': manifest['cycle'], 'closureManifest': manifest_ref,
+        'target': manifest['target'], 'closureIdsSha256': manifest['closureIdsSha256'],
+        'glossaryFingerprint': manifest['currentGlossaryFingerprint'], 'reviewer': reviewer,
+        'reviewedUnits': manifest['closureUnits'], 'mandatoryRegressionsReviewed': manifest['mandatoryRegressionUnits'],
+        'findings': list(findings.values()), 'contextFindings': list(context_findings.values()),
+        'clean': not findings and not context_findings,
+    }
+
+
+def main():
+    if not __debug__:
+        raise RuntimeError('Independent review verification requires enabled assertions')
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--manifest', type=Path, required=True)
+    parser.add_argument('--output', type=Path, required=True)
+    parser.add_argument('--authorization', type=Path)
+    parser.add_argument('--index', type=Path)
+    args = parser.parse_args()
+    manifest_path = args.manifest.resolve()
+    output = args.output.resolve()
+    assert ROOT / 'dist' in output.parents and not output.exists()
+
+    def reference(path):
+        return {'path': str(path.resolve().relative_to(ROOT)), 'sha256': sha(path.read_bytes())}
+
+    manifest_ref = reference(manifest_path)
+    if args.authorization or args.index:
+        assert args.authorization and args.index
+        auth_ref, index_ref = map(reference, (args.authorization, args.index))
+        report = verify(manifest_ref, load(pinned(auth_ref)), load(pinned(index_ref)))
+        report.update(authorization=auth_ref, index=index_ref)
+    else:
+        manifest, packets, _ = preflight(manifest_ref)
+        report = {'locale': 'ar', 'closureManifest': manifest_ref, 'target': manifest['target'],
+                  'packets': len(packets), 'units': manifest['closureUnits'],
+                  'mandatoryRegressions': manifest['mandatoryRegressionUnits'], 'semanticCoverageCredited': False}
+    with output.open('xb') as stream:
+        stream.write(encode(report))
+    print(output)
+
+
+if __name__ == '__main__':
+    main()

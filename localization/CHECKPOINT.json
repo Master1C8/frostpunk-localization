@@ -26321,8 +26321,8 @@
       "translatedReviewedUnits": 23479,
       "sourceDenominator": 23479,
       "scope": "Local Modern Standard Arabic text and fonts for Frostpunk GOG macOS x86_64 content 1.6.1.",
-      "currentStage": "editorial",
-      "status": "Arabic draft structurally verified. Coordinator semantic audit in progress on the pinned complete draft.",
+      "currentStage": "independent-editorial-review",
+      "status": "Arabic corpus and fonts statically verified. Independent editorial authorization pending.",
       "stages": {
         "scope": "passed",
         "probe": "needs-review",
@@ -26490,7 +26490,20 @@
           "sha256": "50454b5ca25acd1727a9113e3cdee14d8a8ac3e8ab5dfe43ea1aeecaa32b7f57"
         }
       },
-      "independentEditorialReview": "Not started. Separate Arabic authorization required.",
+      "independentEditorialReview": {
+        "status": "awaiting separate owner authorization",
+        "scope": {
+          "path": "dist/ar-independent-editorial-cycle-1-v2-20261120/manifest.json",
+          "sha256": "61e2bc1780a1378737fe6bfa5d24955afd377c16f2a533eb1f53fe632ee84806"
+        },
+        "proposedReviewer": {
+          "provider": "openai",
+          "model": "gpt-6.2-sol",
+          "reasoning": "medium",
+          "forkTurns": "none"
+        },
+        "agentsLaunched": 0
+      },
       "usage": {
         "cutoffUtc": "2026-11-20T15:08:34.072Z",
         "source": "Cumulative token_count from the active Codex chat",
@@ -26502,9 +26515,14 @@
           "reasoning_output_tokens": 119506,
           "total_tokens": 557852079
         },
-        "scope": "Cumulative active-chat usage through Arabic semantic packet 400. Later work and reporting are outside this cutoff."
+        "scope": "Cumulative active-chat usage through Arabic semantic packet 400. Later work and reporting are outside this cutoff.",
+        "goalCounterAtEditorialPreflight": {
+          "reportedTokens": 5233072,
+          "elapsedSeconds": 27906,
+          "boundary": "Cumulative objective counter through this preflight. Reporting tail and cache/input/output attribution are outside this measurement."
+        }
       },
-      "nextAction": "Prepare the exact independent editorial review closure and proceed with the separately authorized reviewer.",
+      "nextAction": "Dispatch the exact Arabic closure to a fresh reviewer after explicit owner authorization.",
       "configuration": {
         "path": "localization/locales/ar/translation.json",
         "sha256": "f65c3cbfea097b301b863716ca31cad62b2b7acec20635d06cd4b801329a9476"
@@ -26567,6 +26585,10 @@
         "nativeStaticVerification": {
           "path": "localization/locales/ar/native-text/static-verification.json",
           "sha256": "6f570a4e141d13a5e6777dcba6b61bf88065bdb831a7c03abefc362583af123d"
+        },
+        "corpusFonts": {
+          "path": "dist/ar-static-corpus-fonts-20261120/receipt.json",
+          "sha256": "33f3da476ec3ce4c3d7a2867325425870ce71528ae8f2393882dda63f25ae844"
         }
       },
       "semanticAudit": {
@@ -27224,7 +27246,21 @@
           }
         ],
         "proposedCorrections": 1231,
-        "correctionClosure": "pending-immutable-independent-review-scope",
+        "correctionClosure": {
+          "manifest": {
+            "path": "dist/ar-independent-editorial-cycle-1-v2-20261120/manifest.json",
+            "sha256": "61e2bc1780a1378737fe6bfa5d24955afd377c16f2a533eb1f53fe632ee84806"
+          },
+          "preflight": {
+            "path": "dist/ar-independent-editorial-cycle-1-v2-20261120/preflight.json",
+            "sha256": "a0f0f8753e1c982561be95350ac40b6acbe5b42c91acacf416ef9173d4873628"
+          },
+          "units": 10797,
+          "changedLangRecords": 1244,
+          "mandatoryRegressions": 4295,
+          "packets": 194,
+          "status": "verified static input for independent review"
+        },
         "fullReadingVerification": {
           "sourceCommit": "d9ee3b43",
           "canonicalIdsSha256": "b54730ae0f12358001f6e7c824f6e0d50afe654ffcc0722ad24c68e26a80a4d4",
