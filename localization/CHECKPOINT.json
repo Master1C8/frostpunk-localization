@@ -23561,18 +23561,18 @@
       "autonym": "Українська (VN)",
       "translatedReviewedUnits": 22609,
       "sourceDenominator": 23479,
-      "currentStage": "translate-edit",
+      "currentStage": "editorial",
       "scope": "Standard Ukrainian text and fonts for GOG macOS x86_64 content 1.6.1; local ZIP.",
-      "status": "Ukrainian semantic corrections and initial dependency closure are verified for independent review.",
+      "status": "Ukrainian review candidate ZIP and checksum verified; clean-copy install preserves the previous languages and original executable. Final approval is pending independent review.",
       "stages": {
         "scope": "passed",
         "probe": "needs-review",
         "source": "passed",
         "glossary": "passed",
-        "translate-edit": "needs-review",
-        "editorial": "not-run",
-        "resources": "not-run",
-        "package": "not-run",
+        "translate-edit": "passed",
+        "editorial": "needs-review",
+        "resources": "needs-review",
+        "package": "needs-review",
         "runtime": "not-run",
         "screenshot-upload": "not-applicable",
         "screenshot-review": "not-applicable",
@@ -23706,11 +23706,8 @@
         "runtimeStatus": "passed bounded picker, Apply and fresh activation; other paths need review",
         "ownerRiskDecision": "Owner explicitly authorized mass Ukrainian translation on 2026-11-20 with the listed font and UI checks open, and directed that they be revisited on the final exact ZIP."
       },
-      "independentEditorialReview": {
-        "status": "not-run",
-        "authorization": "pending"
-      },
-      "nextAction": "Run static and clean-copy installation verification of the Ukrainian review candidate while independent review authorization is pending.",
+      "independentEditorialReview": "authorization requested for up to three read-only gpt-6.2-sol medium reviewers; no reviewers launched",
+      "nextAction": "After explicit reviewer authorization, review the exact dependency closure and any correction deltas, then build the final ZIP and test the installed package in the authorized silent background copy.",
       "usage": {
         "scope": "Current chat cumulative preflight, probe and retries to the measured cutoff; reporting tail excluded.",
         "cutoffUtc": "2026-11-19T15:39:30.112Z",
@@ -25221,14 +25218,55 @@
         }
       },
       "currentMeasuredUsage": {
-        "scope": "Cumulative current chat through ordinary batches 323–326 to the measured cutoff. Reporting tail excluded. Overlaps earlier snapshots.",
-        "cutoffUtc": "2026-11-19T23:18:54.114Z",
-        "input_tokens": 258718372,
-        "cached_input_tokens": 256442240,
+        "scope": "Cumulative current coordinator chat through candidate package verification; overlaps earlier snapshots. Checkpoint and reporting tail excluded.",
+        "cutoffUtc": "2026-11-20T01:53:28.289Z",
+        "input_tokens": 510815475,
+        "cached_input_tokens": 506047744,
         "cache_write_input_tokens": 0,
-        "output_tokens": 696544,
-        "reasoning_output_tokens": 35645,
-        "total_tokens": 259414916
+        "output_tokens": 1005853,
+        "reasoning_output_tokens": 97392,
+        "total_tokens": 511821328
+      },
+      "reviewCandidate": {
+        "status": "verified static installation and readback; independent review and exact-package runtime pending",
+        "build": {
+          "path": "dist/uk-review-candidate-20261120/build.json",
+          "sha256": "e4858b0963e7233c3ccff407074cc5dbb18bcd3927c0ff043bbcff2efdd4dc1d"
+        },
+        "zip": {
+          "path": "dist/uk-review-candidate-20261120/frostpunk-uk-vn-1.6.1-review-candidate.zip",
+          "sha256": "ebc097fd21692081da3a8a01c606861d3c468fb2eb2d09e29260cc3e078fce79"
+        },
+        "checksum": {
+          "path": "dist/uk-review-candidate-20261120/frostpunk-uk-vn-1.6.1-review-candidate.zip.sha256",
+          "sha256": "68bb1f9b57864c159334949f11224bcb6f922c85ce136a94f27954e039518f55"
+        },
+        "sizeBytes": 154644850,
+        "packageManifestSha256": "53a79d6624d90b06faf552b696a0a144e6f28c83570b5eb7d131e3117c462381",
+        "languagePackSha256": "9a013995e71852a68a5dfd6c96b6e088735334b17c4c316dd694a826eac00203",
+        "installationReadBack": {
+          "path": "dist/uk-review-candidate-20261120/installation-test/receipt.json",
+          "sha256": "e75ad0dd8893e96313b24008701aa31ad159729206e825c599a17f21fac0fc15"
+        },
+        "target": {
+          "path": "dist/uk-semantic-corrections-verified-20261120/build/draft-479b14546fec8517.lang",
+          "sha256": "479b14546fec851724509cdbd9099bbe9d182a99850c49726a982e884b05d67a"
+        },
+        "native": {
+          "path": "localization/locales/uk/native-text/authored.json",
+          "sha256": "014ead7d92db64083e726a45abc865e91b383cb151beb8d9fcec16a6d982d9bb"
+        },
+        "fonts": {
+          "path": "dist/uk-corpus-fonts-20261120/receipt.json",
+          "sha256": "0fc2e3a1bfcf4fc02e945059f0814ffe3d25c62fd4794e85ae913bddafc21334"
+        },
+        "closure": {
+          "path": "dist/uk-editorial-closure-bound-20261120/manifest.json",
+          "sha256": "a479b84e4d522457e98479d544b6682556aa55f200dfc14687eeda86821af112"
+        },
+        "preservedEnglishBodies": 23475,
+        "preservedCustomPacks": 6,
+        "runtime": "not-run"
       }
     },
     "ar": {
