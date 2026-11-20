@@ -1,0 +1,294 @@
+{
+  "schemaVersion": 1,
+  "locale": "ar",
+  "source": {
+    "path": "localization/assets/localizations/english.lang",
+    "sha256": "de699eadec1bae4a6e538be511cc0569946c6ed29383ddbdcf6115e6095bacd2"
+  },
+  "target": {
+    "path": "dist/ar-semantic-corrections-20261120/build/draft-bba1d24f4cfecf69.lang",
+    "sha256": "bba1d24f4cfecf69291239ea92c81f2bfee58bcb1f28e31ac1a50cfab5b233fc"
+  },
+  "native": {
+    "path": "localization/locales/ar/native-text/authored.json",
+    "sha256": "cda30caf5943e5cc26c24d757e6444415d2a5db038583ed719b60815a43d07af"
+  },
+  "probeEvidence": {
+    "path": "localization/locales/ar/probe/renderer-followup-20261120.json",
+    "sha256": "50454b5ca25acd1727a9113e3cdee14d8a8ac3e8ab5dfe43ea1aeecaa32b7f57"
+  },
+  "runtimeIdentity": {
+    "name": "ArabicVN",
+    "guidHex": "9dea4028546743d89ec70efe8dd8d9fa",
+    "picker": "العربية (VN)"
+  },
+  "entryConditions": [
+    "Independent editorial acceptance on the exact shipped corpus.",
+    "Successful read-back of the exact ZIP in a clean task-owned copy.",
+    "Separate owner authorization to run that copy."
+  ],
+  "processEvidence": [
+    "Capture verified install receipt and ZIP SHA-256, app path, load-time bridge digest, process identity and isolated profile.",
+    "Use the established background/muted launch and target-PID input. Record that sound is disabled and the game remains in the background.",
+    "Use the workstation WebP preparation policy. Keep original hashes and bounded crop metadata; record ambiguous visual checks as unverified."
+  ],
+  "cases": [
+    {
+      "id": "picker-apply-restart",
+      "status": "not run",
+      "navigation": [
+        "Open the installed copy using a new, task-owned profile.",
+        "Open Settings and select the appended Arabic entry.",
+        "Click Apply and revisit Settings.",
+        "Stop the task-owned process. Relaunch the same installed copy with the same isolated profile."
+      ],
+      "acceptance": [
+        "Read the entire Arabic picker label before Apply and again after restart, including the literal VN run and both parentheses.",
+        "Verify that selecting without Apply leaves the active language unchanged.",
+        "After Apply, record the selected runtime identity, settings change and bridge event for the running process.",
+        "Verify the stored selection and active Arabic interface on a fresh process."
+      ],
+      "text": [
+        {
+          "id": "english.lang:22141",
+          "key": "UI/Menu/MainPanel/PressStart",
+          "source": "Press Any Key To Start",
+          "target": "اضغط أيّ مفتاح للبدء",
+          "targetUtf16Sha256": "78598cca43f1d38e7bbcb7bbbc3d438bfa32eb738038c963d87242a3a231c854"
+        },
+        {
+          "id": "english.lang:22148",
+          "key": "UI/Menu/MainPanel/Settings",
+          "source": "Settings",
+          "target": "الإعدادات",
+          "targetUtf16Sha256": "569edb3cacb1801915b0519591e1e73acc27281542917cd46c9e1445d795d656"
+        },
+        {
+          "id": "english.lang:22227",
+          "key": "UI/Menu/Settings/Language",
+          "source": "Language",
+          "target": "اللغة",
+          "targetUtf16Sha256": "6d8af220f03a7bff1ef575d0382c7688d1188dbbb6c8174800ce46857ab79241"
+        },
+        {
+          "id": "english.lang:22051",
+          "key": "UI/Menu/Buttons/Apply",
+          "source": "Apply",
+          "target": "تطبيق",
+          "targetUtf16Sha256": "ff7671cd2ad783ba3a17843ae64569e67909695853d24350e66e3f44b99151e8"
+        },
+        {
+          "id": "english.lang:22052",
+          "key": "UI/Menu/Buttons/Back",
+          "source": "Back",
+          "target": "رجوع",
+          "targetUtf16Sha256": "59eb2e7e68c08ce2ab9487289a3f33d4ec55dbb66afb2e423c4d2eb2768fc5c8"
+        }
+      ]
+    },
+    {
+      "id": "graphics-width-and-mixed-runs",
+      "status": "not run",
+      "navigation": [
+        "Open Graphics with ArabicVN applied.",
+        "Inspect the resolution control in a window mode that exposes it."
+      ],
+      "acceptance": [
+        "Read the Arabic labels and numeric resolution/refresh values without clipping or replaced glyphs.",
+        "Confirm number order, separator and intact Latin tokens where shown. Record viewport and selected window mode.",
+        "The prior probe did not establish Resolution behavior in borderless mode or explain the incomplete refresh-rate display."
+      ],
+      "text": [
+        {
+          "id": "english.lang:22224",
+          "key": "UI/Menu/Settings/Graphics",
+          "source": "Graphics",
+          "target": "الرسوم",
+          "targetUtf16Sha256": "11267981d00d8eb52f000751b3902d89ff3b8036489d16c0755e32a0f908502b"
+        },
+        {
+          "id": "english.lang:22225",
+          "key": "UI/Menu/Settings/Hidpi",
+          "source": "HiDPI",
+          "target": "HiDPI",
+          "targetUtf16Sha256": "1452b5facbee15c47a5c59024e594750e115c1dcc7880a6c8592f1fb4b34b844"
+        },
+        {
+          "id": "english.lang:22253",
+          "key": "UI/Menu/Settings/RenderScale",
+          "source": "Render Scale",
+          "target": "مقياس التصيير",
+          "targetUtf16Sha256": "8599922fa11c078b550b14b3bdd248644601bf84964f1c5287ac8d3c841bf5a8"
+        },
+        {
+          "id": "english.lang:22254",
+          "key": "UI/Menu/Settings/Resolution",
+          "source": "Resolution",
+          "target": "الدقّة",
+          "targetUtf16Sha256": "de10831d703836b73b8bd6bf87025093308e082b28e1136d7e4e50343542c048"
+        },
+        {
+          "id": "english.lang:22217",
+          "key": "UI/Menu/Settings/FullScreenBorderlessWindow",
+          "source": "Full screen (borderless window)",
+          "target": "ملء الشاشة (نافذة بلا حدود)",
+          "targetUtf16Sha256": "b3e8da35433b3daedf184af07fc69f75dcf291659d98f3bc2c86708c82646fe9"
+        },
+        {
+          "id": "english.lang:22218",
+          "key": "UI/Menu/Settings/FullScreenExclusive",
+          "source": "Full screen (exclusive)",
+          "target": "ملء الشاشة (وضع حصريّ)",
+          "targetUtf16Sha256": "1cfebda1853cf05da83be11cbadbe06f142ce8cea89865b8a651116e2b707721"
+        },
+        {
+          "id": "english.lang:22268",
+          "key": "UI/Menu/Settings/Windowed",
+          "source": "Windowed",
+          "target": "نافذة",
+          "targetUtf16Sha256": "39ee9bd677177d02e4ee3da5b28778e5656eec108048cd34366a154835e8004d"
+        }
+      ]
+    },
+    {
+      "id": "new-home-heading-and-body",
+      "status": "not run",
+      "navigation": [
+        "Start A New Home with the isolated profile.",
+        "After the opening transition, capture the actual city message once the heading and full body are present."
+      ],
+      "acceptance": [
+        "Check contextual joining and readable line order in the heading and body.",
+        "Check the body paragraph breaks and wrapped lines at the measured viewport.",
+        "Credit the bold role only if the observed heading is bound to that role."
+      ],
+      "text": [
+        {
+          "id": "english.lang:22138",
+          "key": "UI/Menu/MainPanel/NewGame",
+          "source": "A New Home",
+          "target": "موطن جديد",
+          "targetUtf16Sha256": "a45113c63249459ab8030c756e9bcba86020755f93b8cbebe0c29553055539f0"
+        },
+        {
+          "id": "english.lang:22201",
+          "key": "UI/Menu/ScenariosPanel/NewHome",
+          "source": "A New Home",
+          "target": "موطن جديد",
+          "targetUtf16Sha256": "a45113c63249459ab8030c756e9bcba86020755f93b8cbebe0c29553055539f0"
+        },
+        {
+          "id": "english.lang:12462",
+          "key": "Generated/MessagesConfig/Messages/Main Narrative Line/Entries/001 START/Title",
+          "source": "FIGHT THE COLD",
+          "target": "تصدَّ للبرد",
+          "targetUtf16Sha256": "cc010145b7069c59a381d339cad6e14e639fcf11a49839612a74d22442dc9309"
+        },
+        {
+          "id": "english.lang:12461",
+          "key": "Generated/MessagesConfig/Messages/Main Narrative Line/Entries/001 START/Description",
+          "source": "We need to get the Generator working. It provides heat and power to other buildings. Without it we'll freeze to death.\n\n\n\nStockpile some Coal and start the Generator.",
+          "target": "علينا تشغيل المولّد. فهو يمدّ المباني الأخرى بالحرارة والطاقة. من دونه سنتجمّد حتى الموت.\n\n\n\nخزّن بعض الفحم وشغّل المولّد.",
+          "targetUtf16Sha256": "29cb67c1ee7ceec87a27f0a3ad6783b492810d3ae3f396a889292f6f1dc68249"
+        }
+      ]
+    },
+    {
+      "id": "small-hud-and-substitutions",
+      "status": "not run",
+      "navigation": [
+        "Dismiss the opening card once its control responds. Observe the city HUD.",
+        "Reveal the population tooltip and economy readout. Inspect the gathering tooltip if available."
+      ],
+      "acceptance": [
+        "Read small Arabic labels, connected letterforms, and both lines of the sick-count tooltip.",
+        "Compare displayed counts with the same city state and check substitution boundaries, numeral order and punctuation.",
+        "Record any unavailable surface or unresolvable value as unverified."
+      ],
+      "text": [
+        {
+          "id": "english.lang:22538",
+          "key": "UI/OtherPanels/Population/SickCountTooltip",
+          "source": "{Count} sick\n({CriticalCount} gravely)",
+          "target": "المرضى: {Count}\n(الحالات الخطيرة: {CriticalCount})",
+          "targetUtf16Sha256": "0e24eb38630064347b9f33d1b0d988d83db70811bbf84c351c886410b5e128fb"
+        },
+        {
+          "id": "english.lang:22540",
+          "key": "UI/OtherPanels/Population/TotalCount",
+          "source": "/{TotalCount}",
+          "target": "/{TotalCount}",
+          "targetUtf16Sha256": "4e9f83bbab0d5cdafc194488cc47af061c5a1452b0859813cb032c7ed4c35664"
+        },
+        {
+          "id": "english.lang:22541",
+          "key": "UI/OtherPanels/Population/TotalCountSummary",
+          "source": "{Count}",
+          "target": "{Count}",
+          "targetUtf16Sha256": "ad903814e3393df2ef94c524d6a544d266f1a63212c3ee4d63f67116a0e9801f"
+        },
+        {
+          "id": "english.lang:22327",
+          "key": "UI/OtherPanels/Economy/CoalWillLastTag",
+          "source": "Coal will last for:",
+          "target": "الفحم يكفي لمدّة:",
+          "targetUtf16Sha256": "13d3084a12aefdb6db6007a5cf0002638db1fff0afecb1db150dad02abfd1bf1"
+        },
+        {
+          "id": "english.lang:22282",
+          "key": "UI/OtherPanels/ConstructionHUD/GatheringDescription",
+          "source": "Gathering: 1 worker gathers {ResourceAmountInBatch} {ResourceName} per {GatheringDuration}",
+          "target": "معدّل الجمع (عدد العمّال: 1): {ResourceAmountInBatch} من «{ResourceName}» كلّ {GatheringDuration}",
+          "targetUtf16Sha256": "a33f8651bb0b7c87eae090108f6bdc739997631326ecfc68cd9d65206de76caa"
+        }
+      ]
+    },
+    {
+      "id": "native-display",
+      "status": "not run",
+      "navigation": [
+        "Try the full-day work-rigor control if the gameplay state exposes it.",
+        "Use the native feedback fallback as an alternate local display if accessible. No submission is required."
+      ],
+      "acceptance": [
+        "Match the visible native value to the native consumer and slot; the corresponding LANG full-day display is a separate value.",
+        "For the native work-rigor control, read both digits and the Arabic unit at the actual HUD scale.",
+        "Record which candidate was reached. Runtime bridge activation alone is insufficient."
+      ],
+      "text": [
+        {
+          "id": "english.lang:13416",
+          "key": "Generated/PlaceActivityConfig/Rigors/24h/Display name",
+          "source": "24h",
+          "target": "24 ساعة",
+          "targetUtf16Sha256": "65791890db625b2477f360eeafa412962d08206d66051658e7fd706c60956bf6"
+        }
+      ],
+      "nativeCandidates": [
+        {
+          "id": "native.__ustring:20365028",
+          "source": "FEEDBACK",
+          "sourceSpan": [
+            20365028,
+            20365044
+          ],
+          "target": "ملاحظات",
+          "context": "Generic feedback fallback heading; the Arabic noun fits the eight-unit source slot.",
+          "targetUtf16Sha256": "f912ab3efa9367c3044165d74c59530e4f2d3d9042594d32a7cfa1a74bd57b95"
+        },
+        {
+          "id": "native.__ustring:20365152",
+          "source": "24h",
+          "sourceSpan": [
+            20365152,
+            20365158
+          ],
+          "target": "24س",
+          "context": "Compact full-day work-rigor display. The unit س abbreviates ساعة as used in english.lang:13416. Verify the mixed numeral and Arabic unit in the native control at runtime.",
+          "targetUtf16Sha256": "d812ecf9aecd0cf19fd624ca6c10ce9575c804c3266b7442f48760fa743b6143"
+        }
+      ]
+    }
+  ],
+  "boundary": "Expected values and capture criteria only. Runtime results must bind the actual installed ZIP. Rebind target wording after any later editorial change."
+}
