@@ -23563,7 +23563,7 @@
       "sourceDenominator": 23479,
       "currentStage": "translate-edit",
       "scope": "Standard Ukrainian text and fonts for GOG macOS x86_64 content 1.6.1; local ZIP.",
-      "status": "Ukrainian semantic reading and correction adjudication are complete. Application and dependency closure are pending.",
+      "status": "Ukrainian coordinator semantic corrections are applied and rebuilt byte-identically. Independent dependency review is pending.",
       "stages": {
         "scope": "passed",
         "probe": "needs-review",
@@ -23710,7 +23710,7 @@
         "status": "not-run",
         "authorization": "pending"
       },
-      "nextAction": "Apply the accepted decisions against the frozen baseline, rebuild and verify the exact delta, then prepare the dependency closure for independent review.",
+      "nextAction": "Build the reproducible closure for the corrected target and obtain authorization for independent read-only review before final acceptance.",
       "usage": {
         "scope": "Current chat cumulative preflight, probe and retries to the measured cutoff; reporting tail excluded.",
         "cutoffUtc": "2026-11-19T15:39:30.112Z",
@@ -23724,16 +23724,16 @@
       "draft": {
         "configuration": {
           "path": "localization/locales/uk/translation.json",
-          "sha256": "754fd5f19d23db71b0202939ab0b47b1b9cebbce10f8ab2fe62839c29c6237d5"
+          "sha256": "4d0c6d897d93f79dd955d47301188b03b264a3af659c9921fa97c7d10e6b9376"
         },
         "compiler": "python3 -B tools/build_uk_draft.py --output dist/<fresh-directory>",
         "verification": {
-          "path": "dist/uk-ordinary-105-20261120/verification.json",
-          "sha256": "48bbea43f409445c4cdae1c2c37f07ba0dcdd622918910e2aa00180c0e5d6515"
+          "path": "dist/uk-semantic-corrections-verified-20261120/build/verification.json",
+          "sha256": "5a687c5d785b8a6917f92c52dfa008e172899cc2c779fc68b3778c434252f43f"
         },
         "artifact": {
-          "path": "dist/uk-ordinary-105-20261120/draft-b731b162a6aae4c0.lang",
-          "sha256": "b731b162a6aae4c094ef401da65085c03a2495ca4e5b7e1cfd3798c5d9d9008c"
+          "path": "dist/uk-semantic-corrections-verified-20261120/build/draft-479b14546fec8517.lang",
+          "sha256": "479b14546fec851724509cdbd9099bbe9d182a99850c49726a982e884b05d67a"
         },
         "authoredLangDispositions": 23475,
         "changedLangUnits": 22609,
@@ -25112,6 +25112,20 @@
               "path": "localization/locales/uk/audit/adjudication-amendment-001-numeric-factor.json",
               "sha256": "29afde6a511535a77d7401f2363be3f218dd4d64bbcea7bd5fd531128665b180"
             }
+          },
+          "correctionCycle": {
+            "manifest": {
+              "path": "dist/uk-semantic-corrections-verified-20261120/corrections.json",
+              "sha256": "720bb3e84460f313ea9a6a0ea7f892ce5e27f4a36be60596953104867d0802f1"
+            },
+            "status": "coordinator-verified",
+            "changedLang": 984,
+            "changedNative": 1,
+            "rebuildVerification": {
+              "path": "dist/uk-semantic-corrections-verified-20261120/rebuild/verification.json",
+              "sha256": "cd359be233713e045c9d3acdf49e9750761110e7de76035384b98009f730bbbf"
+            },
+            "wholeValueLocksExact": 804
           }
         },
         "independentAudit": "not-run",
@@ -25144,7 +25158,7 @@
           "status": "passed for ordinary translation",
           "specialSceneDecisions": {
             "path": "localization/locales/uk/special-cases/decisions.json",
-            "sha256": "8925bf84f18dd9f4416bc5df819c851a0b9fd1e68895b4c4f038a835e180d091"
+            "sha256": "78c446b09d96740e8c043b16ea02f9f84708b2304f540ab35bf7303417a4f4af"
           }
         },
         "ordinaryBatchesThrough": "326",
@@ -25159,11 +25173,11 @@
         "nativeDisplayDraft": {
           "authored": {
             "path": "localization/locales/uk/native-text/authored.json",
-            "sha256": "9a4ac9e7929fd6c1815d58b307444fb46d90b2eeb318ccf2c03942b4af9c3ac5"
+            "sha256": "5b518c99cd275a40f1c1e363e48b4baf0be5d07bc897943bfbc33963271ca8d1"
           },
           "staticVerification": {
             "path": "localization/locales/uk/native-text/static-verification.json",
-            "sha256": "ec25aa74566c3717ba456a3e38c6de5e5e92108bb10f54462536fd467aaf5e84"
+            "sha256": "ea9253caa34819d82497bbf99d7ebcbea910a8aa6f5fdde174def1a08e156d33"
           },
           "signed": false,
           "installed": false,
