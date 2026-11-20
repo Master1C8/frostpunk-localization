@@ -1,0 +1,224 @@
+{
+  "schemaVersion": 1,
+  "locale": "ar",
+  "role": "coordinator exact correction reread",
+  "baseline": {
+    "path": "dist/ar-semantic-baseline-20261120/manifest.json",
+    "sha256": "a413e951aec6718ebc9d1634ce1c36e2fa9adfddf94ab42eafd3f9b0ab40d3ad"
+  },
+  "model": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "readingReceiptRange": [
+    2,
+    2
+  ],
+  "readingReceipts": [
+    {
+      "path": "localization/locales/ar/audit/semantic-002-buildings-credits-errors-and-expeditions.json",
+      "sha256": "e9b1c31fcb973b35feb74ab8a221e002bce3a0dddd08e5113f6ae6550c51e517"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "english.lang:280",
+      "decision": "revise",
+      "reason": "Describe collectable heaps without promising ease or repeating the resource in the relative clause.",
+      "sourceUtf16Sha256": "fcc3e5a1827163490d4d32374951c8dafa357e1db5ff0e3f2a58acf417c7fb44",
+      "reviewedTargetUtf16Sha256": "f4e982d7ed471aa378b0d4ae12edb545e81ab2f248e29c74d77266851cb0e9bb",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:136",
+          "english.lang:137",
+          "english.lang:281",
+          "english.lang:282"
+        ],
+        "specialScenes": [],
+        "context": "Compared ordinary and steam coal thumper capacities and build hints."
+      },
+      "target": "ابنِ دكّاك فحم بخاريًا لتكوين أكوام جديدة من الفحم على السطح يمكن جمعها."
+    },
+    {
+      "id": "english.lang:136",
+      "decision": "supplemental",
+      "reason": "The ordinary thumper hint makes the same unsupported ease claim. Use the same neutral wording without changing the building name.",
+      "sourceUtf16Sha256": "07e7efa238477be837615377f6afbcd437607dab57ac4438110de1c112ce3847",
+      "reviewedTargetUtf16Sha256": "4fb9b19fc4d27af923a322ed89d9f051179f1a0d4daed2bcebb107cc1aadd552",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:137",
+          "english.lang:280",
+          "english.lang:281"
+        ],
+        "specialScenes": [],
+        "context": "Read both descriptions and verified their intentionally different capacities and mechanisms."
+      },
+      "target": "ابنِ دكّاك فحم لتكوين أكوام جديدة من الفحم على السطح يمكن جمعها."
+    },
+    {
+      "id": "english.lang:330",
+      "decision": "revise",
+      "reason": "Assign the principal seats without guessing gender. Keep the literal second-violin digit and identify the studio that originally developed the PC game.",
+      "sourceUtf16Sha256": "3c17a99cbebcebea9b655e9bbf15b35a5f49c446b19927d389779c8e86888e32",
+      "reviewedTargetUtf16Sha256": "cee685a8b660868b37c2f7d4f58eb522ed07b59021ed48d08e79636ce6b8da54",
+      "dependencies": {
+        "relatedIds": [],
+        "specialScenes": [
+          "FP-CREDITS"
+        ],
+        "context": "Compared the five editable spans with their source lines, names and section headings. The credits adapter checks all protected spans."
+      },
+      "headingEdits": {
+        "english.lang:330/line:460/span:0": "قيادة قسم الكمان 2",
+        "english.lang:330/line:476/span:0": "قيادة قسم الفيولا",
+        "english.lang:330/line:485/span:0": "قيادة قسم التشيلّو",
+        "english.lang:330/line:493/span:0": "قيادة قسم الكونترباص",
+        "english.lang:330/line:774/span:0": "ابتكرتها أصلًا للحاسوب الشخصي شركة"
+      },
+      "target": "<NAME>\nFROSTPUNK\n<HEADER>\n© 11 BIT STUDIOS S.A. 2020\n<BR>\n<BR>\n<BR>\n<BR>\n<BR>\n<BR>\n<BR>\n<BR>\n<BR>\n<BR>\n<BR>\n\n<NAME>\n- MAC تطوير الإصدار -\n<BR>\n<HEADER>\n11 BIT STUDIOS\n<BR>\n<HEADER>\nمخرجو اللعبة\n<NAME>\nŁukasz Juszczyk\nJakub Stokalski\n<BR>\n<HEADER>\nكبير القادة التقنيين\n<NAME>\nSzymon Jabłoński\n<BR>\n<HEADER>\nكبير قادة الهندسة\n<NAME>\nAleksander Kauch\n<BR>\n<HEADER>\nالإنتاج\n<NAME>\nAlexander Dudin\nMarek Ziemak\n<BR>\n<HEADER>\nمدير الإصدار\n<NAME>\nAnna Dyrda\n<BR>\n<HEADER>\nقائد ضمان الجودة\n<NAME>\nAleksandra Wysocka\n<BR>\n<HEADER>\nضمان الجودة\n<NAME>\nDominik Ostrzechowski\nErnest Starski\nPiotr Sworobowicz\n<BR>\n<HEADER>\nمساهمات إضافية في ضمان الجودة\n<NAME>\nBorys Jóźwiak\nKonrad Lech\nMaciej Bałtowski\nPaweł Bąk\nYuri Podolsky\n<BR>\n<HEADER>\nمساهمات إضافية في فن 2D\n<NAME>\nZuzanna Szabłowska\n<BR>\n<HEADER>\nABSTRACTION\n<NAME>\nMike van Mourik\nRutger Janssen\nAdrian Zdanowicz\nTom Jansen\nAdrian Francis\nHans Kapteijns\nRalph Egas\nGijs de Jong\nMicael Dias\nSlava Gedich\nWilco Schroo\nMarc Smids\nCoen Campman\nJay Egas\nBart Vossen\nElmer Lexmond\nErik Bastianen\nKeith Russell\nGraeme Wright\nSavvas Lampoudis\nBalázs Török\nJacek Miąskiewicz\nMark Pittam\nWouter Go\nOcean Egas\nLeonardo Benaducci\nNatacha Lourosa\nTomas Lori\nKonstantin Nosov\nRichard van Beersum\nGareth Dawson\nKirsten Egas-Kapteijns\nRick Spano\nFarah Nasri\nScott Davidson\nVictor Danila\nGuillaume Lucas\nJürgen van der Cruijsen\nWouter van Dongen\nLisa Burgers\nTiberius Lazar\nMatthijs Nahon\nEric Troost\nBastien Schatt\nFederico Vojacek\nRoss Martin\nKees Buitendijk\nSimon Usiskin\nRob Day O'Connor\nOlivier Lhermite\nLorenzo La Spina\nVlad Gapchych\nDominique Morel\nDan Gafencu\n<BR>\n<HEADER>\nTESTRONIC\n<BR>\n<HEADER>\nFQA\n<HEADER>\nمدير ضمان الجودة\n<NAME>\nAdam Biwojno\n<BR>\n<HEADER>\nكبير مديري مشاريع ضمان الجودة\n<NAME>\nElżbieta Pustuł\n<BR>\n<HEADER>\nقائد مشروع ضمان الجودة\n<NAME>\nPaweł Marciniak\n<BR>\n<HEADER>\nفنّيو ضمان الجودة\n<NAME>\nDamian Sikora\nJustyna Markowska\nMichal Zadrozny\n<BR>\n<HEADER>\nCQA\n<HEADER>\nمدير القسم التقني\n<NAME>\nPaweł \"Piekarz\" Kołnierzak\n<BR>\n<HEADER>\nمساعد قائد ضمان الجودة التقني\n<NAME>\nElżbieta Czugajewska\n<BR>\n<HEADER>\nفنّي ضمان الجودة\n<NAME>\nŁukasz Łaciński\n<BR>\n\n<NAME>\nFROSTPUNK: على الحافة\n<BR>\n<BR>\n<BR>\n<HEADER>\n- قادة المشروع -\n<BR>\n<HEADER>\nالتصميم                                 برمجة اللعبة                                 الفن\n<NAME>\n  JAKUB            ALEKSANDER          ŁUKASZ\n<NAME>\n    STOKALSKI            KAUCH             JUSZCZYK   \n<BR>\n<BR>\n<HEADER>\n- قادة توسعة على الحافة -\n<BR>\n<HEADER>\nالتصميم\n<NAME>\nMACIEJ SUŁECKI\n<BR>\n<HEADER>\nبرمجة اللعبة\n<NAME>\nMARCIN OLSZEWSKI\n<BR>\n<HEADER>\nالفن\n<NAME>\nMARCIN KUS\n<BR>\n<HEADER>\nضمان الجودة\n<NAME>\nALEKSANDRA WYSOCKA\n\n<BR><BR><BR><BR><BR><BR><BR>\n<HEADER>\n- فريق التصميم - \n<BR>\n<HEADER>\nمصمّم ألعاب أوّل\n<NAME>\nBORYS ZAJĄCZKOWSKI\n<BR>\n<HEADER>\nمصمّم ألعاب\n<NAME>\nPAWEŁ SZYSZKA\n<BR>\n<HEADER>\nمصمّم ألعاب مبتدئ\n<NAME>\nYURI PORTIANKIN\n<BR>\n<HEADER>\nكاتب أوّل ومصمّم سردي\n<NAME>\nWOJCIECH SETLAK\n<BR><BR><BR><BR>\n<HEADER>\n- فريق البرمجة - \n<BR>\n<HEADER>\nبرمجة أسلوب اللعب\n<NAME>\nMARIUSZ RUMNIAK\nROBERT NOWAK\n<BR>\n<HEADER>\nمساهمات إضافية في برمجة أسلوب اللعب\n<NAME>\nHUBERT OGRODOWCZYK\nKRZYSZTOF TAPEREK\n<BR>\n<HEADER>\nمساهمات إضافية في برمجة المحرّك\n<NAME>\nSZYMON JABŁOŃSKI\n<BR><BR><BR><BR>\n<HEADER>\n- فريق الفن - \n<BR>\n<HEADER>\nفنّان أوّل في 2D و3D\n<NAME>\nBARTOSZ SOBOLEWSKI\n<BR>\n<HEADER>\nفنّان شخصيات مبتدئ\n<NAME>\nMATEUSZ MALANOWSKI\n<BR>\n<HEADER>\nفنّان 3D\n<NAME>\nPIOTR TRZEBIŃSKI\n<BR>\n<HEADER>\nفنّان 3D عامّ مبتدئ\n<NAME>\nFILIP OGRODOWCZYK\n<BR>\n<HEADER>\nفنّان بيئات\n<NAME>\nJAN BUCZNY\n<BR>\n<HEADER>\nمصمّم واجهة المستخدم\n<NAME>\nSZYMON SOBAŃSKI\n<BR>\n<HEADER>\nمصمّم إضافي لواجهة المستخدم\n<NAME>\nDANIEL JANCZEWSKI\n<BR>\n<HEADER>\nفنّان تصوّرات أوّل\n<NAME>\nZUZANNA SZABŁOWSKA\n<BR>\n<HEADER>\nفنّان تصوّرات ورسّام توضيحي\n<NAME>\nMACIEJ RUDNICKI\n<BR><BR><BR><BR>\n<HEADER>\n- فريق ضمان الجودة -\n<BR>\n<HEADER>\nاختصاصيو ضمان الجودة\n<NAME>\nERNEST STARSKI\nDOMINIK OSTRZECHOWSKI\nMICHAŁ BOCHENEK\n<BR>\n<HEADER>\nاختصاصيو ضمان الجودة المبتدئون\n<NAME>\nPAWEŁ BĄK\n<BR>\n<HEADER>\nمساهمات إضافية في ضمان الجودة\n<NAME>\nMACIEJ BAŁTOWSKI\n<BR><BR><BR><BR>\n<HEADER>\n- فريق الإنتاج - \n<BR>\n<HEADER>\nالمنتج\n<NAME>\nJACEK KUNA\n<BR>\n<HEADER>\nمساهمات إضافية في الإنتاج\n<NAME>\nBARTEK GWARDIAK\n<BR>\n<HEADER>\nمدير الإصدار\n<NAME>\nANNA DYRDA\n<BR><BR><BR><BR>\n<HEADER>\n- الصوت - \n<BR>\n<HEADER>\nالموسيقى\n<NAME>\nPIOTR MUSIAŁ\n<BR>\n<HEADER>\nتصميم الصوت\n<NAME>\nKOSMA KELM\n<BR>\n<HEADER>\nمساهمات إضافية في تصميم الصوت\n<NAME>\nPAWEŁ SZYSZKA\n<BR>\n<HEADER>\nالأداء الصوتي\n<NAME>\nJAY BRITTON\n\n<BR><BR><BR><BR>\n<HEADER>\n- شكر خاص -\n<BR>\n<HEADER>\nالمشاركون في مجموعات اختبار اللعبة\n<NAME>\nAARON WELMAN\nALEKSANDER REDWAN\nALEKSANDER WASIAK\nAMANDA BUCZNA\nANDRZEJ SUCH\nANNA SZCZYGIEŁ\nBARTŁOMIEJ PRZYGODZKI\nBARTOSZ SIKORA\nBŁAŻEJ KACZMARZYK\nEMILIA PIEKUTOWSKA\nEWA OLSZEWSKA \nGRZEGORZ KALINOWSKI\nHUBERT WIŚNIEWSKI\nIGOR WOŁOWSKI\nJAKUB KAMOLA\nJAKUB LORENC\nJAKUB SIEDLECKI\nJĘDRZEJ WĘZKA \nKACPER GAJEWSKI\nKONRAD WAWROWSKI\nKRZYSZTOF LORENC\nKRZYSZTOF MAZUREK\nKRZYSZTOF ZWIERZCHOWSKI\nMARDONIUSZ MAĆKOWIAK\nMARIA KOLASIŃSKA-KACZMARZYK\nMARIUSZ MANKIEWICZ\nMICHAŁ PRUSIK\nMICHAŁ PULIKOWSKI\nPAWEŁ RATALEWSKI\nPIOTR GAWEŁ\nTOMASZ CZERWIEC \n\n<BR>\n<BR>\n<HEADER>\nATOM STRING QUARTET\n<NAME>\nMATEUSZ SMOCZYŃSKI\nDAWID LUBOWICZ\nMICHAŁ ZABORSKI\nKRZYSZTOF LENCZOWSKI\n<BR>\n<BR>\n<HEADER>\nFOUR FOR MUSIC\n<NAME>\nBORIS RADILOV\nGEORGE STREZOV\nGEORGI ELENKOV PHD\nOGNYAN GEORGIEV\nDELYAN KOLEV\nأمين مكتبة النوتات في جلسة التسجيل \nIAVOR PACHOVSKI\n<BR>\n<HEADER>\nمنتج التسجيل\n<NAME>\nGEORGI ELENKOV PHD\n<BR>\n<HEADER>\nمهندسو الصوت\n<NAME>\nPLAMEN PENCHEV \nVLADISLAV BOYADZHIEV\nANGELIYA VIHROVA\n<BR>\n<BR>\n<HEADER>\n- SOFIA SESSION ORCHESTRA & CHOIR -\n<BR>\n<HEADER>\nقائد الأوركسترا\n<NAME>\nGEORGE STREZOV\n<BR>\n<HEADER>\nعازف الكمان الأوّل وقائد العازفين\n<NAME>\nYORDAN DIMITROV\n<BR>\n<HEADER>\nالكمان\n<NAME>\nPETYA DIMITROVA (قيادة قسم الكمان 2)\nDORA DIMITROVA\nEVGENI NOEV\nPETYA MIROLESKOVA\nGERGANA DELIYSKA\nIRINA STOYANOVA\nDOROTEYA DIMITROVA\nIVA DZHADZHEVA\nIVAN VAGLAROV\nMARIA ANEVA\nKRISTINA HINOVA\nFILIP FILIPOV\n<BR>\n<HEADER>\nالفيولا\n<NAME>\nANI SEIKOVA (قيادة قسم الفيولا)\nSTEFANIYA YANKOVA\nVIKTOR MITZEV\nILINA ILIEVA\nMICHAELA IVANOVA\n<BR>\n<HEADER>\nالتشيلّو\n<NAME>\nBORIS RADILOV (قيادة قسم التشيلّو)\nNEVENA KEHAYOVA\nSOFIA RADILOVA\nVESELA PANDINOVA\n<BR>\n<HEADER>\nالكونترباص\n<NAME>\nILINA JABLENSKA (قيادة قسم الكونترباص)\nDEYAN VELIKOV\nRUMYANA TENCHEVA\n\n<BR><BR><BR><BR>\n<HEADER>\n- FROSTPUNK: صغار فريق على الحافة -\n<NAME>\nPAWEŁ OGRODOWCZYK\nTYMON JUSZCZYK\nURSZULA SUŁECKA\n\n<BR><BR><BR><BR>\n<HEADER>\n- FROSTPUNK: حيوانات فريق على الحافة الأليفة -\n<NAME>\nATARI, BOBUŚ, CHOMCIU, CZOKO, ENDER, FAREL  \nFELKA, GROM, GRUBY, HIPIS, HORTON, IO, MELON\nNESA, PIXEL, ŚWIDEREK, TIFA\nWINSTON, HANA, PREZESOWA\n\n<BR><BR><BR><BR><BR><BR><BR><BR>\n<NAME>\nFROSTPUNK: الخريف الأخير\n<BR>\n<BR>\n<BR>\n<HEADER>\n- قادة المشروع -\n<BR>\n<HEADER>\nالتصميم                                 برمجة اللعبة                                 الفن\n<NAME>\n  JAKUB            ALEKSANDER          ŁUKASZ\n<NAME>\n    STOKALSKI            KAUCH             JUSZCZYK   \n<BR>\n<BR>\n<HEADER>\nبرمجة المحرّك\n<NAME>\nRAFAŁ PODKOWIŃSKI\n<BR><BR><BR>\n<HEADER>\n- القادة -\n<BR>\n<HEADER>\nقائد ضمان الجودة\n<NAME>\nPAWEŁ CZAPLARSKI\n<BR><BR><BR><BR><BR><BR><BR>\n<HEADER>\n- فريق التصميم -\n<BR>\n<HEADER>\nمصمّمو الألعاب الأوائل\n<NAME>\nALEXANDRE BOIRET\nPRZEMYSŁAW SOLSKI\nMACIEJ SUŁECKI\nBORYS ZAJĄCZKOWSKI\n<BR>\n<HEADER>\nمصمّم ألعاب\n<NAME>\nPAWEŁ SZYSZKA\n<BR>\n<HEADER> \nمصمّم ألعاب مبتدئ\n<NAME>\nYURI PORTIANKIN\n<BR>\n<HEADER>\nخبير تصميم الذكاء الاصطناعي\n<NAME>\nRADOSŁAW GWAREK\n<BR>\n<HEADER> \nكاتب أوّل ومصمّم سردي\n<NAME>\nWOJCIECH SETLAK\n<BR><BR><BR><BR>\n<HEADER>\n- فريق البرمجة -\n<BR>\n<HEADER>\nبرمجة أسلوب اللعب\n<NAME>\nHUBERT OGRODOWCZYK\nMARCIN OLSZEWSKI\nKRZYSZTOF TAPEREK\nTOMASZ PIECZERAK\nKRZYSZTOF GABIS\nMARIUSZ RUMNIAK\n<BR><BR><BR><BR>\n<HEADER>\n- فريق الفن -\n<BR>\n<HEADER>\nفنّان أوّل في 2D و3D\n<NAME>\nBARTOSZ SOBOLEWSKI\n<BR>\n<HEADER>\nفنّان شخصيات أوّل\n<NAME>\nOLAF POŻOGA\n<BR>\n<HEADER>\nفنّان 3D أوّل\n<NAME>\nMATEUSZ BEDNARZ\n<BR>\n<HEADER>\nفنّان 3D\n<NAME>\nPIOTR TRZEBIŃSKI\n<BR>\n<HEADER>\nفنّان مشاهد سينمائية و3D\n<NAME>\nMARCIN KUS\n<BR>\n<HEADER>\nفنّان بيئات\n<NAME>\nJAN BUCZNY\n<BR>\n<HEADER>\nفنّان المؤثّرات البصرية\n<NAME>\nTOBIASZ ŻUK\n<BR>\n<HEADER>\nمصمّمو واجهة المستخدم\n<NAME>\nSZYMON SOBAŃSKI\nDANIEL JANCZEWSKI\n<BR>\n<HEADER>\nفنّانو التصوّرات الأوائل\n<NAME>\nJAKUB KOWALCZYK\nZUZANNA SZABŁOWSKA\n<BR>\n<HEADER>\nفنّانو التصوّرات\n<NAME>\nMAGDALENA KATAŃSKA\nMACIEJ RUDNICKI\n<BR>\n<HEADER>\nمساهمات إضافية في فن 3D\n<NAME>\nYAROSLAV NYKYFORUK\n<BR>\n<HEADER>\nفنّان بيئات إضافي\n<NAME>\nJONATHAN DUCROCQ\n<BR><BR><BR><BR>\n<HEADER>\n- فريق ضمان الجودة -\n<BR>\n<HEADER>\nكبار اختصاصيي ضمان الجودة\n<NAME>\nBORYS JÓŹWIAK\nMACIEJ LEMIESZ\n<BR>\n<HEADER>\nاختصاصيو ضمان الجودة\n<NAME>\nALEKSANDRA WYSOCKA\nMACIEJ BAŁTOWSKI\nMICHAŁ BOCHENEK\nMICHAŁ MŁYNEK\n<BR>\n<HEADER>\nاختصاصي ضمان جودة مبتدئ\n<NAME>\nPAWEŁ BĄK\nDOMINIK OSTRZECHOWSKI\n<BR><BR><BR><BR>\n<HEADER>\n- فريق الإنتاج -\n<BR>\n<HEADER>\nالمنتج\n<NAME>\nANNA DYRDA\n<BR>\n<HEADER>\nمساعد منتج الفن\n<NAME>\nJACEK KUNA\n<BR>\n<HEADER>\nمساهمات إضافية في الإنتاج\n<NAME>\nBARTŁOMIEJ GWARDIAK\n<BR><BR><BR><BR><BR>\n<HEADER>\n- الصوت -\n<BR>\n<HEADER>\nالموسيقى\n<NAME>\nPIOTR MUSIAŁ\n<BR>\n<HEADER>\nتصميم الصوت\n<NAME>\nPRZEMYSŁAW MOSZCZYŃSKI\nKOSMA KELM\n<BR>\n<HEADER>\nمساهمات إضافية في تصميم الصوت\n<NAME>\nPAWEŁ SZYSZKA\n<BR>\n<HEADER>\nالأداء الصوتي\n<NAME>\nJAY BRITTON\n<BR><BR><BR><BR>\n<HEADER>\n- شكر خاص -\n<BR>\n<HEADER>\nالمتدرّبون\n<NAME>\nFILIP OGRODOWCZYK\nMICHAŁ WUCZYŃSKI\nJAN TOMCZUK\nROMAN MALIK\nROCH ZAJĄCZKOWSKI\nMARCEL MARKANICZ\n<BR>\n<HEADER>\nالمشاركون في مجموعات اختبار اللعبة\n<NAME>\nMATEUSZ GOŁKO \nKRYSTIAN JANCZEWSKI\nBŁAŻEJ KACZMARZYK\nŁUKASZ DYMEK\nMATEUSZ KAMIŃSKI\nBARTOSZ PALIMONKA\nDANIEL POTRAPELUK\nMICHAŁ PRUSIK\nWOJCIECH SUSZKO\nAARON WELMAN\nIGOR WOŁOWSKI\nKATARZYNA KALINOWSKA\nJULIA WIKTORIA KIERSKA\nKRZYSZTOF MAZUREK\nEMILIA PIEKUTOWSKA\nBARTŁOMIEJ PRZYGODZKI\nALEKSANDER REDWAN\nRAFAŁ KIERSKI\nEWA OLSZEWSKA\nBARTOSZ SIKORA\nALEKSANDER WASIAK\nPIOTR WERESZCZYŃSKI\nJĘDRZEJ WĘZKA\nMARDONIUSZ MAĆKOWIAK\nMICHAŁ ARTUR PULIKOWSKI \nPAWEŁ RATALEWSKI\nALICJA ZUZANNA SZCZYGIEŁ\nANNA SZCZYGIEŁ \nHUBERT WIŚNIEWSKI\nJAKUB SIEDLECKI\nAGNIESZKA WŁODARCZYK\nNICOLE GUŻEWSKA\nGRZEGORZ KALINOWSKI\nMARIA KOLASIŃSKA-KACZMARZYK\nPIOTR GAWEŁ\nTOMASZ BŁAJEK\nSEBASTIAN LEŚNIK\n<BR><BR><BR><BR><BR><BR><BR><BR>\n<HEADER>\nFROSTPUNK ابتكرتها أصلًا للحاسوب الشخصي شركة 11 BIT STUDIOS\n<BR>\n<BR>\n<BR>\n<HEADER>\n مدير تصميم اللعبة                                     المدير الفنّي       \n<HEADER>\n وقائد المشروع                                         وقائد المشروع\n<BR>\n<BR>\n<NAME>\n     MICHAŁ                 PRZEMYSŁAW \n<NAME>\n  DROZDOWSKI                MARSZAŁ    \n<BR>\n<BR>\n<BR>\n<BR>\n<BR>\n<BR>\n<BR>\n<BR>\n<BR>\n<BR>\n<HEADER>\n- القادة -\n<BR>\n<HEADER>\nقائد التصميم\n<NAME>\nJAKUB STOKALSKI\n<BR><BR>\n<HEADER>\nقائد البرمجة\n<NAME>\nALEKSANDER KAUCH\n<BR><BR>\n<HEADER>\nقائد الفريق الفنّي\n<NAME>\nŁUKASZ JUSZCZYK\n<BR><BR>\n<HEADER>\nالقائد التقني\n<NAME>\nRAFAŁ PODKOWIŃSKI\n<BR><BR>\n<HEADER>\nقائد ضمان الجودة\n<NAME>\nPAWEŁ CZAPLARSKI\n<BR><BR>\n<HEADER>\nالمنتج الرئيسي\n<NAME>\nBŁAŻEJ ŻYWICZYŃSKI\n<BR>\n<BR>\n<BR>\n<BR>\n<BR>\n<BR>\n<BR>\n<BR>\n<BR>\n<BR>\n<HEADER>\n- فريق التصميم -\n<BR>\n<HEADER>\nمصمّمو الألعاب الأوائل\n<NAME>\nMARTA FIJAK\nMACIEJ SUŁECKI\nPRZEMYSŁAW SOLSKI\nBORYS ZAJĄCZKOWSKI\n<BR>\n<HEADER>\nمصمّم ألعاب\n<NAME>\nPAWEŁ SZYSZKA\n<BR>\n<HEADER>\nمساهمات إضافية في التصميم\n<NAME>\nMACIEJ WASIAK\n<BR>\n<HEADER>\nمصمّم ذكاء اصطناعي أوّل\n<NAME>\nRADOSŁAW GWAREK\n<BR>\n<HEADER>\nمصمّم ذكاء اصطناعي مبتدئ\n<NAME>\nADAM WACHOWICZ\n<BR>\n<HEADER>\nالكاتب الرئيسي\n<NAME>\nWOJCIECH SETLAK\n<BR>\n<HEADER>\nمساهمات إضافية في الكتابة\n<NAME>\nJACEK REMBIŚ\n<BR><BR><BR>\n<HEADER>\n- فريق البرمجة -\n<BR>\n<HEADER>\nبرمجة أسلوب اللعب\n<NAME>\nMARCIN RYCIUK\nHUBERT OGRODOWCZYK\nMACIEJ CZERWONKA\nMICHAŁ MAJCZAK\nMATEUSZ WRÓBLEWSKI\n<BR>\n<HEADER>\nبرمجة واجهة المستخدم\n<NAME>\nKRZYSZTOF TAPEREK\nHUBERT OGRODOWCZYK\nKRZYSZTOF GABIS\n<BR>\n<HEADER>\nبرمجة الذكاء الاصطناعي\n<NAME>\nMACIEJ CZERWONKA\nMICHAŁ MAJCZAK\n<BR><BR><BR>\n<HEADER>\n- فريق الفن -\n<BR>\n<HEADER>\nمصمّم حركة 2.5D أوّل\n<NAME>\nBARTOSZ SOBOLEWSKI\n<BR>\n<HEADER>\nفنّان شخصيات أوّل\n<NAME>\nOLAF POŻOGA\n<BR>\n<HEADER>\nاختصاصي المدن بتقنية 3D\n<NAME>\nKRZYSZTOF MACHURA\n<BR>\n<HEADER>\nفنّان 3D أوّل\n<NAME>\nMATEUSZ BEDNARZ\n<BR>\n<HEADER>\nفنّان 2D و3D\n<NAME>\nJACEK KUNA\n<BR>\n<HEADER>\nاختصاصي 2D و3D\n<NAME>\nPIOTR TRZEBIŃSKI\n<BR>\n<HEADER>\nفنّان المشاهد السينمائية\n<NAME>\nMARCIN KUS\n<BR>\n<HEADER>\nفنّان 3D\n<NAME>\nEWA DUDEK\n<BR>\n<HEADER>\nخبير التحريك\n<NAME>\nPIOTR CHOMIAK\n<BR>\n<HEADER>\nفنّان إضاءة أوّل\n<NAME>\nNORBERT NAROŻNIK\n<BR>\n<HEADER>\nفنّان المؤثّرات البصرية\n<NAME>\nTOBIASZ ŻUK\n<BR>\n<HEADER>\nفنّان المؤثّرات البصرية\n<NAME>\nDOMINIK ZIELIŃSKI\n<BR>\n<HEADER>\nفنّان واجهة المستخدم الأوّل\n<NAME>\nMARCIN SZAMBELAN\n<BR>\n<HEADER>\nمصمّم واجهة المستخدم\n<NAME>\nDANIEL JANCZEWSKI\n<BR>\n<HEADER>\nمصمّم واجهة المستخدم\n<NAME>\nSZYMON SOBAŃSKI\n<BR>\n<HEADER>\nفنّان تصوّرات أوّل\n<NAME>\nJAKUB KOWALCZYK\n<BR>\n<HEADER>\nفنّان تصوّرات أوّل\n<NAME>\nADAM ŚMIETAŃSKI\n<BR>\n<HEADER>\nفنّان تصوّرات\n<NAME>\nMAGDALENA KATAŃSKA\n<BR>\n<HEADER>\nفنّان واجهة المستخدم و3D\n<NAME>\nTOMASZ KISILEWICZ\n<BR>\n<HEADER>\nفنّان بيئات إضافي\n<NAME>\nJAKUB PIOTROWSKI\n<BR><BR><BR>\n<HEADER>\n- الفريق التقني -\n<BR>\n<HEADER>\nبرمجة المحرّك\n<NAME>\nSZYMON JABŁOŃSKI\nMATEUSZ WRÓBLEWSKI\nROBERT PRZYGODA\n<BR>\n<HEADER>\nبرمجة الأدوات\n<NAME>\nROBERT PRZYGODA\nTOMASZ PIECZERAK\nSZYMON JABŁOŃSKI\n<BR>\n<HEADER>\nمساهمات إضافية في البرمجة\n<NAME>\nTRISTAN RYBAK\nDAMIAN WICIŃSKI\n<BR><BR><BR>\n<HEADER>\n- فريق ضمان الجودة -\n<BR>\n<HEADER>\nاختصاصيو ضمان الجودة\n<NAME>\nBARTŁOMIEJ GWARDIAK\nBORYS JÓŹWIAK\nYURI PORTIANKIN\nIGOR SKIBIŃSKI\nGIGA SICHINAVA\nDOMINIK OSTRZECHOWSKI\nKONRAD LECH\nTOMASZ LELEK\n<BR>\n<HEADER>\nمساهمات إضافية في ضمان الجودة\n<NAME>\nROMAN ROMANIUK\nKAMIL WYGANOWSKI\nMICHAŁ BOCHENEK\n<BR><BR><BR>\n<HEADER>\n- فريق الإنتاج -\n<BR>\n<HEADER>\nمساعد المنتج\n<NAME>\nANNA DYRDA\n<BR><BR><BR><BR><BR>\n<HEADER>\n- الصوت -\n<BR>\n<HEADER>\nالموسيقى\n<NAME>\nPIOTR MUSIAŁ\n<BR>\n<HEADER>\nتصميم الصوت\n<NAME>\nPRZEMYSŁAW MOSZCZYŃSKI\n<BR>\n<HEADER>\nمساهمات إضافية في تصميم الصوت\n<NAME>\nPAWEŁ SZYSZKA\n<BR>\n<HEADER>\nالأداء الصوتي\n<NAME>\nJAY BRITTON\nAMELIA TYLER\nDAVE PETTITT\nTHOMAS \"\"TOMSKA\"\" RIDGEWELL\n<BR>\n<HEADER>\n- شكر خاص -\n<NAME>\nFILIP CHOLEWCZYŃSKI\nMIKOŁAJ BOCHEŃSKI\nJAKUB ZYCH\nTOMASZ PIĘTEK\nMICHAŁ WILK\nKAJETAN UBYSZ\nSZYMON NOWAKOWSKI\n<BR><BR><BR>\n<HEADER>\n- 11 BIT STUDIOS -\n<BR>\n<HEADER>\nمجلس الإدارة\n<NAME>\nGRZEGORZ MIECHOWSKI \nMICHAŁ DROZDOWSKI \nPRZEMYSŁAW MARSZAŁ\n<BR>\n<HEADER>\nالمبيعات وتطوير الأعمال \n<NAME>\nPAWEŁ FELDMAN\nPIOTR BAJRASZEWSKI\n<BR>\n<HEADER>\nالعلاقات العامة والتسويق\n<NAME>\nPATRYK GRZESZCZUK\nPAWEŁ MIECHOWSKI\nKAROL ZAJĄCZKOWSKI\nKAROL RUFUS KUBICA\nKONRAD ADAMCZEWSKI\nDAWID KUROWSKI\nBARBARA GRODZICKA\n<BR>\n<HEADER>\nالمالية والمحاسبة\n<NAME>\nMARTIN BALAWAJDER\nAGNIESZKA WILK\nKAMILA BOGUTA\nANETA OLEKSA\nMONIKA RAK-FILIPKOWSKA\nBEATA BOŁOZ\n<BR>\n<HEADER>\nعلاقات المستثمرين\n<NAME>\nDARIUSZ WOLAK\n<BR>\n<HEADER>\nالدعم التقني\n<NAME>\nPIOTR MODZELEWSKI\n<BR>\n<HEADER>\nالموارد البشرية\n<NAME>\nDOMINIKA DAROWSKA\nEWA TARKOWSKA\nJUSTYNA JAMRÓZ\nRAFAŁ JEDYNAK\n<BR>\n<HEADER>\nتقنية المعلومات\n<NAME>\nPIOTR JAGUŚ\nDAMIAN KLIMEK\n<BR>\n<HEADER>\nإدارة المكتب\n<NAME>\nBEATA KOSZNIK\nKATARZYNA SZNAUCNER\n<BR>\n<HEADER>\nالدعم القانوني\n<NAME>\nAgnieszka Rabenda-Ozimek Law Office\n<BR>\n<HEADER>\nFROSTPUNK الصغار\n<NAME>\nJAGODA CZERWONKA\nANTONI FERNANDO FELDMAN\nZOFIA BARBARA KUROWSKA\nMACIEJ MIECHOWSKI\nKACPER MARSZAŁ\nGABRIELA PODKOWIŃSKA\n<BR>\n<BR>\n<BR>\n<BR>\n<HEADER>\nالتوطين\n<NAME>\nROBOTO\nAIBELL GAME LOCALIZATION\nIGOR STORK\n<BR>\n<HEADER>\nفريق CQA الخارجي\n<NAME>\nQLOC\n<BR>\n<HEADER>\nشكر خاص\n<NAME>\nDEEP BLUE\nKUBA SOBEK - RADIKAL STUDIO\nVASILIU CRISTIAN IONEL\n<BR>\n<HEADER>\nشركاء البيع بالتجزئة\n<NAME>\nMERGE GAMES\n<BR>\n<BR>\nأصدقاؤنا وعائلاتنا\n<BR>\n11 BIT STUDIOS المساهمون\nعلى الثقة والاطمئنان\n<BR><BR><BR><BR>\n<HEADER>\nمنتجات الأطراف الخارجية\n<NAME>\nLua – Scripting Language\nCopyright © 1994–2010 Lua.org, PUC-Rio. \n<BR>\nOgg – Open Container Format (libogg)\nCopyright © 2002-2011 Xiph.org Foundation\n<BR>\nOpenAL Soft – Software 3D Audio\nopenal-soft.org\n<BR>\nTheora\nOpen Video Codec (libtheora)\nCopyright © 2002-2009 Xiph.org Foundation\n<BR>\nVorbis\nGeneral-purpose Compressed Audio Format\nCopyright © 2002-2012 Xiph.org Foundation\n<BR>\nzlib General Purpose Compression Library\nCopyright © 1995-2005\nJean-loup Gailly and Mark Adler\n<BR>\n<BR>\n<BR>\n<BR>\n<BR>\n<HEADER>\nالخطوط المستخدمة\n<NAME>\nPlayfair Display Fonts\nCopyright © 24.04.2018 Claus Eggers Sørensen\nfonts.google.com/specimen/Playfair+Display\nReserved Font Name: Playfair Display Fonts\nPlayfair Display Fonts\nare open source published\nunder the SIL Open Font License, Version 1.1\nRoboto Slab font\nCopyright © 24.04.2018 Christian Robertson\nfonts.google.com/specimen/Roboto+Slab\nRoboto Slab fonts are open source published\nunder the Apache License, Version. 2.0\nNoto CJK\nCopyright © 24.04.2018 Google Inc\nwww.google.com/get/noto/help/cjk/\nReserved Font Name: Noto Sans CJK. Noto is\na trademark of Google Inc. Noto fonts are\nopen source. All Noto fonts are published\nunder the SIL Open Font License, Version 1.1\nLanguage data and some sample texts\nare from the Unicode CLDR project.\nJosefin Sans font by Santiago Orozco\nBaron font by Frank Hemmekam\nOpen Sans font by Steve Matteson\n<BR><BR><BR><BR><BR><BR>\n11 BIT STUDIOS\n2020\n<BR>\n<BR>\n<BR>\n<BR>\n<BR>"
+    },
+    {
+      "id": "english.lang:336",
+      "decision": "accept",
+      "reason": "The official apologizes after accepting collective responsibility.",
+      "sourceUtf16Sha256": "07ec0654ce1c66e8b2dfa96bd7be1ffa1dc8af483a0f547e1011e667a8f50af0",
+      "reviewedTargetUtf16Sha256": "be8897f8a98381ab5348855f26cbefed733c555421911b522eb7ade9449fedf9",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:337"
+        ],
+        "specialScenes": [],
+        "context": "Read the full dialogue and the Hope is lost title."
+      },
+      "target": "يا سيدي، فقد أهلنا كلّ أمل. لم يعودوا يؤمنون بنا ولا بإمكان النجاة. إنّهم يرحلون. لقد أخفقنا. أعتذر إليك."
+    },
+    {
+      "id": "english.lang:338",
+      "decision": "accept",
+      "reason": "The impact scattered the entire supply. The replacement leaves the vehicle type and cause open.",
+      "sourceUtf16Sha256": "ad6afc5cb28d4026dedf49af0ef855be0dc610765cd262800cbbf036ce0c4ecf",
+      "reviewedTargetUtf16Sha256": "aee0a96e169acc5e336cf2c392823f2c45bfc5efa9c8677d7f09607494bf071c",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:339"
+        ],
+        "specialScenes": [],
+        "context": "Read both paragraphs and the companion prioritization title."
+      },
+      "target": "تبعثرت كلّ إمداداتنا من الفحم في حادث الارتطام. علينا التركيز على جمع الفحم كي نستطيع تشغيل المولّد وإبقاءه عاملاً طوال الليل، وإلّا مات كثير منّا من البرد.\n\nبعد ذلك علينا التركيز على المأوى والاحتياجات الأساسية. أعاننا الله..."
+    },
+    {
+      "id": "english.lang:426",
+      "decision": "accept",
+      "reason": "The destruction warning covers one resource source as well as multiple sources.",
+      "sourceUtf16Sha256": "2b8d41c80bf5e12dfcba89db559652d3b16e0e938b440c292e23e7336e185f70",
+      "reviewedTargetUtf16Sha256": "774fa8089f64d4c30a128b00dd2bd0171a9271336cf6e54036b53b345517a172",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:425"
+        ],
+        "specialScenes": [],
+        "context": "Compared the nearby warning about blocking a placement slot."
+      },
+      "target": "البناء هنا سيدمّر مصدرًا للموارد أو أكثر!"
+    },
+    {
+      "id": "english.lang:431",
+      "decision": "accept",
+      "reason": "Both branch outputs state that the equipment was switched off.",
+      "sourceUtf16Sha256": "95c0b013905c7316b5c4b369ecd929f3b06ea3c033dba68cf9f0cd0c0c1e0bb8",
+      "reviewedTargetUtf16Sha256": "e585da7b5f553342e2dbc9d5a2357e9e3abcd8cfbdf08a164c2c12c2d28bcc71",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:172",
+          "english.lang:175",
+          "english.lang:177",
+          "english.lang:404",
+          "english.lang:430"
+        ],
+        "specialScenes": [
+          "FP-COND"
+        ],
+        "context": "Read both conditional realizations and compared nearby ongoing and completed shutdown states."
+      },
+      "target": "أُوقِف تشغيل |#if nogenerator|هذه المجمرة|#else|المولّد|#endif|"
+    },
+    {
+      "id": "english.lang:446",
+      "decision": "revise",
+      "reason": "Keep the expedition underway without implying the team is currently moving.",
+      "sourceUtf16Sha256": "70a293bfa5ef64aed99aa4eb2a0bb4f9a7499303ea8dfd59d2be7856e6d77c84",
+      "reviewedTargetUtf16Sha256": "c95d193a3847f519a50460d44e0659f51e2277a829f27c936ffb0b1b99ae5a23",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:445",
+          "english.lang:447",
+          "english.lang:597"
+        ],
+        "specialScenes": [],
+        "context": "Compared planned, departed and in-transit states."
+      },
+      "target": "ثمّة بعثة جارية بالفعل."
+    },
+    {
+      "id": "english.lang:504",
+      "decision": "accept",
+      "reason": "The people were left behind according to the arrivals. The account leaves the responsible party open.",
+      "sourceUtf16Sha256": "2cd8ab59c158f7f8e7f92e3e01dadf34cd8602b65ef866b65b57d1df8bfe955c",
+      "reviewedTargetUtf16Sha256": "b0892b66c13285615065ac9624e3af4cd74a285b42e602388aa4f7213cfd56ef",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:502",
+          "english.lang:503",
+          "english.lang:505",
+          "english.lang:506"
+        ],
+        "specialScenes": [],
+        "context": "Compared the arrival dates and varying worker, engineer and child counts in the complete parent."
+      },
+      "target": "[NOT USED] يا سيدي، وصلت إلى مدينتنا للتوّ جماعةٌ تتألّف من الفئات التالية (العمّال: 7، المهندسون: 3، الأطفال: 8). من المذهل أنّهم نجوا من هذه الرحلة. يقولون إنّ كثيرين تُركوا في الطريق. علينا مضاعفة جهودنا."
+    },
+    {
+      "id": "english.lang:583",
+      "decision": "accept",
+      "reason": "Retain the geographic distinction and describe its navigational function.",
+      "sourceUtf16Sha256": "73e672513bd0932c18151ac220c73c254ee8fdcb34e5b08c68ebc3b8668d3cdd",
+      "reviewedTargetUtf16Sha256": "447eb8fc26911a7cc5e08403a704ee8a04a0bb4c20d5086b37ff96d50ce416c1",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:582",
+          "english.lang:584",
+          "english.lang:589",
+          "english.lang:593"
+        ],
+        "specialScenes": [],
+        "context": "Read the explored and unvisited states with the label."
+      },
+      "target": "موضع بارز في الأراضي المتجمّدة. يمكننا استخدامه نقطة مرور لمواصلة الاستكشاف."
+    },
+    {
+      "id": "english.lang:582",
+      "decision": "accept",
+      "reason": "Keep the explored waypoint as a navigational reference for the scouts.",
+      "sourceUtf16Sha256": "e071ff3330c800bb1613b7e1cf6813aa1c7a40909d90fa290fb8bae2ea10c841",
+      "reviewedTargetUtf16Sha256": "6757a60d33b1ec75c77d3dba3ed8992947355dd8b3d1b1e246631755cbfb0ac5",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:583",
+          "english.lang:589",
+          "english.lang:593"
+        ],
+        "specialScenes": [],
+        "context": "Compared the generic description and the separate landmark label."
+      },
+      "target": "نقطة مرور سبق أن استكشفناها، يمكن لكشّافتنا الاهتداء بها."
+    }
+  ],
+  "verification": {
+    "layer": "in-memory LANG parsing and round trip",
+    "acceptedDeltaSha256": "ea43faffeaf9b646ae3a99d3a428e50db5a432672dfddf97a5e1e55d8024c908",
+    "runtime": "not run"
+  }
+}
