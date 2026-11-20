@@ -26313,7 +26313,7 @@
       }
     },
     "ar": {
-      "updatedAt": "2026-11-20",
+      "updatedAt": "2026-11-21",
       "runtimeLanguageId": "ArabicVN",
       "runtimeGuidHex": "9dea4028546743d89ec70efe8dd8d9fa",
       "autonym": "العربية (VN)",
@@ -26322,7 +26322,7 @@
       "sourceDenominator": 23479,
       "scope": "Local Modern Standard Arabic text and fonts for Frostpunk GOG macOS x86_64 content 1.6.1.",
       "currentStage": "independent-editorial-review",
-      "status": "Arabic corpus and fonts statically verified. Independent editorial authorization pending.",
+      "status": "Arabic corpus and fonts statically verified. Authorized independent editorial review running.",
       "stages": {
         "scope": "passed",
         "probe": "needs-review",
@@ -26491,7 +26491,7 @@
         }
       },
       "independentEditorialReview": {
-        "status": "awaiting separate owner authorization",
+        "status": "authorized reviewer running",
         "scope": {
           "path": "dist/ar-independent-editorial-cycle-1-v3-20261120/manifest.json",
           "sha256": "c75839e64a22664ce7c46da0aa51c7c0d0f0da914f65fb5954d8081322490f2a"
@@ -26502,7 +26502,19 @@
           "reasoning": "medium",
           "forkTurns": "none"
         },
-        "agentsLaunched": 0
+        "agentsLaunched": 1,
+        "reviewer": {
+          "provider": "openai",
+          "model": "gpt-6.2-sol",
+          "reasoning": "medium",
+          "forkTurns": "none",
+          "agentId": "/root/arabic_editorial",
+          "sessionId": "01a1faf6-a315-74a3-84b9-0b1a1fd62859"
+        },
+        "authorization": {
+          "path": "dist/ar-independent-editorial-authorization-20261121/authorization.json",
+          "sha256": "52ea0e958861728b403b9ce2bc0719e02cc391a4b14396bb3ad800bbecfe6a3d"
+        }
       },
       "usage": {
         "cutoffUtc": "2026-11-20T15:08:34.072Z",
@@ -26522,7 +26534,7 @@
           "boundary": "Cumulative objective counter through this preflight. Reporting tail and cache/input/output attribution are outside this measurement."
         }
       },
-      "nextAction": "Dispatch the exact Arabic closure to a fresh reviewer after explicit owner authorization.",
+      "nextAction": "Monitor the authorized reviewer, adjudicate findings, and reconcile the exact review delta.",
       "configuration": {
         "path": "localization/locales/ar/translation.json",
         "sha256": "f65c3cbfea097b301b863716ca31cad62b2b7acec20635d06cd4b801329a9476"
