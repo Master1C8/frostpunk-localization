@@ -26504,10 +26504,10 @@
         },
         "scope": "Cumulative active-chat usage through Arabic semantic packet 400. Later work and reporting are outside this cutoff."
       },
-      "nextAction": "Adjudicate the full Arabic semantic reading's next receipt (157), then apply all accepted corrections and compute the exact independent editorial closure.",
+      "nextAction": "Prepare the exact independent editorial review closure and proceed with the separately authorized reviewer.",
       "configuration": {
         "path": "localization/locales/ar/translation.json",
-        "sha256": "c39309c3c90495a6be0c638e5daab53a404f4c96658b7c05fe64f2ed06ce6e44"
+        "sha256": "f65c3cbfea097b301b863716ca31cad62b2b7acec20635d06cd4b801329a9476"
       },
       "ownerRenderingDecision": {
         "date": "2026-11-20",
@@ -26516,16 +26516,16 @@
       },
       "draft": {
         "verification": {
-          "path": "dist/ar-ordinary-verified-001-326-20261120/verification.json",
-          "sha256": "255cd353b0b4cd7c435b335e41ed5c8750e7eb1ada2cf5993326107a8b50bdc3"
+          "path": "dist/ar-semantic-corrections-20261120/build/verification.json",
+          "sha256": "96c1f21a0a185a138ba5a59b4ae9842b55b1f0bea9bc9da0f97d711d2c1fd05d"
         },
         "compiledLang": {
-          "path": "dist/ar-ordinary-verified-001-326-20261120/draft-a4ed7aaa2202c68a.lang",
-          "sha256": "a4ed7aaa2202c68af285c25d909012325c60227a4e831405b819e347305efa19"
+          "path": "dist/ar-semantic-corrections-20261120/build/draft-bba1d24f4cfecf69.lang",
+          "sha256": "bba1d24f4cfecf69291239ea92c81f2bfee58bcb1f28e31ac1a50cfab5b233fc"
         },
         "langDispositions": 23475,
-        "changedLangRecords": 22609,
-        "intentionalUnchangedLangRecords": 866,
+        "changedLangRecords": 22610,
+        "intentionalUnchangedLangRecords": 865,
         "nativeDisplayDispositions": 4,
         "timedSubtitleCues": 59,
         "batches": 326,
@@ -26542,7 +26542,7 @@
           "FP-REACTION-ALLUSIONS",
           "FP-CN-GREETINGS"
         ],
-        "editorialBoundary": "Immediate batch review and structural validation. Full semantic and independent review remain pending.",
+        "editorialBoundary": "Full coordinator semantic review and correction rereads complete. Independent review pending.",
         "creditsEditableSpans": 201,
         "specialSceneProgress": {
           "FP-DYNAMIC": {
@@ -26556,7 +26556,7 @@
         },
         "specialSceneDecisionGate": {
           "path": "localization/locales/ar/special-cases/decisions.json",
-          "sha256": "32737e30d5497da18f1f466e8bf8897a701434610fe9e097a3d53d24e98a4507"
+          "sha256": "484c1ab9b0bf02d477b9c8e251a14e7e5219fa81b7614059973a6b6ea2a4c55f"
         },
         "ordinaryBatches": 261,
         "ordinaryLangDispositions": 21192,
@@ -26570,7 +26570,7 @@
         }
       },
       "semanticAudit": {
-        "status": "full-reading-complete",
+        "status": "coordinator-corrections-rebuilt",
         "deterministicPreflight": {
           "status": "passed",
           "baseline": {
@@ -27224,7 +27224,7 @@
           }
         ],
         "proposedCorrections": 1231,
-        "correctionClosure": "pending",
+        "correctionClosure": "pending-immutable-independent-review-scope",
         "fullReadingVerification": {
           "sourceCommit": "d9ee3b43",
           "canonicalIdsSha256": "b54730ae0f12358001f6e7c824f6e0d50afe654ffcc0722ad24c68e26a80a4d4",
@@ -27241,7 +27241,7 @@
           "boundary": "Complete coordinator reading. The findings still require exact contextual adjudication. Independent editorial and compiled-output acceptance are open."
         },
         "adjudication": {
-          "status": "in-progress",
+          "status": "complete",
           "nextReadingReceipt": 157,
           "receipts": [
             {
@@ -27412,6 +27412,42 @@
             "reject": 5,
             "supplemental": 18
           }
+        },
+        "correctionApplication": {
+          "manifest": {
+            "path": "dist/ar-semantic-corrections-20261120/corrections.json",
+            "sha256": "3498cb5f76015eda5cd6d99c5d55f93fd54ad0e8fcccf62034437d0278b9abaf"
+          },
+          "correctedLangRecords": 1244,
+          "reclassifiedDisplayDispositions": {
+            "english.lang:21981": "Whole physical label or standard unit format."
+          },
+          "changedSubtitleCues": {
+            "english.lang:22048": [
+              7,
+              8
+            ],
+            "english.lang:22049": [
+              3
+            ]
+          },
+          "correctedCreditSpans": 5,
+          "changedSpecialCases": [
+            "FP-COND",
+            "FP-DYNAMIC",
+            "FP-CINEMATIC",
+            "FP-SUBTITLE",
+            "FP-FOLIO",
+            "FP-CREDITS",
+            "FP-AUNT-BERTHA",
+            "FP-PLACEHOLDER-VERSE"
+          ],
+          "rebuiltNativeChanges": 0,
+          "rebuildVerification": {
+            "path": "dist/ar-semantic-corrections-20261120/rebuild/verification.json",
+            "sha256": "f52d1cbe2e2b12d2d90fb6260ce39a46e6a67d68f71a37d2b290c803f733ac6b"
+          },
+          "boundary": "Corrected compilation and read-back pass. Independent editorial acceptance and exact-package runtime remain pending."
         }
       }
     },
