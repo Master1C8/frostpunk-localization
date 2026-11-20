@@ -1,0 +1,390 @@
+{
+  "schemaVersion": 1,
+  "locale": "uk",
+  "baseline": {
+    "path": "dist/uk-semantic-baseline-20261120/manifest.json",
+    "sha256": "4394be726515c6f1912e8484d8dcd17552475f63868f3f073a9d5c6c30d4ba4e"
+  },
+  "model": {
+    "provider": "openai",
+    "name": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "role": "coordinator correction adjudication",
+  "readingReceiptRange": [
+    22,
+    24
+  ],
+  "readingReceipts": [
+    {
+      "path": "localization/locales/uk/audit/semantic-022-builders-camp-letters-and-linked-sites.json",
+      "sha256": "03a50fdfdc0c34f82f1cee3959aa391adc6ebd46a10440f15e785265f7ae11b0"
+    },
+    {
+      "path": "localization/locales/uk/audit/semantic-023-frostland-landmarks-and-child-labour.json",
+      "sha256": "fa99b722aaf0428b42102460671858067b6364898948ae45e952f898e99fbcb5"
+    },
+    {
+      "path": "localization/locales/uk/audit/semantic-024-endless-diplomacy-arrival-and-hazards.json",
+      "sha256": "65b906d984236a360c99274092e52e58fac3d61cc80c97e872010336d06f7bc7"
+    }
+  ],
+  "sourceEvidence": [
+    {
+      "path": "localization/source/special-scenes.json",
+      "sha256": "81b1dd09a742ccd249a160cdae8a3a2b0ca982df855add0b5a0d47f5ec6b582b"
+    },
+    {
+      "path": "localization/source/consumer-coverage.json",
+      "sha256": "7f258154eb2f19db21ced75b7e4edc87fd1f574e01fd878f914cd00d8f3e22db"
+    },
+    {
+      "path": "dist/uk-semantic-baseline-20261120/glossary-uk.json",
+      "sha256": "f6bce18e0136e01435aec86c795aa57663f70a05e51ad9f59947f01ae480fa6b"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "english.lang:4253",
+      "decision": "accept",
+      "reason": "The choice leaves the people throwing stones alone. Their activity is already defined in the scene.",
+      "dependencies": [
+        "Full Camp life parent english.lang:4252–4257 and STOP THEM counterpart"
+      ],
+      "sourceUtf16Sha256": "618a4c2d084f3388166017829ff727e83caf1855b025a4f30fd77ff3f6fc6ce2",
+      "reviewedTargetUtf16Sha256": "a13dafa8772453083cc4fb0ab12f9f77ac3d0046e88ac0c4e67acf41091ce82c",
+      "target": "НЕ ЗАВАЖАТИ ЇМ"
+    },
+    {
+      "id": "english.lang:4278",
+      "decision": "accept",
+      "reason": "The wage will allow the worker to move his family out of St Giles. No particular means of travel is established.",
+      "dependencies": [
+        "Complete Sceptic scene and St Giles display name"
+      ],
+      "sourceUtf16Sha256": "98834e1dfe8a8fe3ef7df084cc00e6779c084f40013d7e6a3f884ee0797f0bfd",
+      "reviewedTargetUtf16Sha256": "92dc27977e9055c25ebd6c731524441ac8504ce0f8a165744f88e93e0d75cd47",
+      "target": "Ви чуєте, як двоє робітників сперечаються, чи справді світ холодає: «Ти й справді віриш у цю маячню про кінець світу? Я тут просто заради грошей. Як закінчимо цей божевільний задум, зможу переселити сім’ю із Сент-Джайлза». \n«Ну й дурень ти, бо ви всі помрете, як настануть морози». Він повертається до вас: «Хіба ж не так, сере?»"
+    },
+    {
+      "id": "english.lang:4306",
+      "decision": "accept",
+      "reason": "Retain the possibility of deaths as well as injury in both speeches and the additional repair concern in the unsafe-rescue branch.",
+      "dependencies": [
+        "Safe rescue and unsafe rescue parents, matching question and different outcomes"
+      ],
+      "sourceUtf16Sha256": "dfb2b836e190800fd968108fabfddd911ad92a11e63b8e087894f880b95ceae9",
+      "reviewedTargetUtf16Sha256": "0301351a92b3b510459165c00996ee8cf2d0c11ff20de0bd57ef921f59d8a631",
+      "target": "Сере, люди на будівельному майданчику припинили роботу!\n\nОдин робітник стає на перекинуту тачку й звертається до товаришів: «Ми врятували своїх, так… Цього разу! Та поки строк важливіший за нас, такі катастрофи повторюватимуться. Скільки з нас не повернуться додому цілими?»"
+    },
+    {
+      "id": "english.lang:4311",
+      "decision": "accept",
+      "reason": "Retain the possibility of deaths as well as injury in both speeches and the additional repair concern in the unsafe-rescue branch.",
+      "dependencies": [
+        "Safe rescue and unsafe rescue parents, matching question and different outcomes"
+      ],
+      "sourceUtf16Sha256": "e478b1c45ecf7ab9b9082c8cc0021bb73657cb51129cf0dbcc6b2a96388572ec",
+      "reviewedTargetUtf16Sha256": "173e133bcc38574a45e6db1142ffedb41c448067856c6852c6321fd294f2bce0",
+      "target": "Сере, люди на будівельному майданчику припинили роботу!\n\nОдин робітник стає на перекинуту тачку й гукає до товаришів: «Ми врятували своїх, так… Цього разу! Та поки строк важливіший за нас, такі катастрофи повторюватимуться. Хто тепер гаруватиме, щоб усунути пошкодження? І скільки з нас не повернуться додому цілими?»"
+    },
+    {
+      "id": "english.lang:4381",
+      "decision": "accept",
+      "reason": "The doctor's prediction concerns survival, without specifying complete recovery.",
+      "dependencies": [
+        "Father illness, return and lives branches; subsequent choices"
+      ],
+      "sourceUtf16Sha256": "2cc4848af8abf6d3365739c4dffe91e1016cdae26be47dae75c7e852e27cc185",
+      "reviewedTargetUtf16Sha256": "a3db90283401ce5763e96efcc6bd00544e4e38cee36220fee6f9f118c1474d63",
+      "target": "Сере, батько хворої дитини хоче вам подякувати. Він отримав звістку з дому.\n\n«Хай Бог вас благословить, сере, що не дали мені втратити голову. За мою платню дружина змогла оплатити лікування малої. Лікар каже, що вона виживе. А вдома я б мало чим зарадив»."
+    },
+    {
+      "id": "english.lang:4402",
+      "decision": "revise",
+      "reason": "Keep the specific card game as the other person's claim about how he won the photograph.",
+      "dependencies": [
+        "Photo II parent english.lang:4395–4403 and Photo I english.lang:4393"
+      ],
+      "sourceUtf16Sha256": "3913c811958af185765f654e7c52367de4f30476b40261c4545272c81f82aeda",
+      "reviewedTargetUtf16Sha256": "4fa5c0b9cb91932a91f5d8d3693a9c399ac67945f004adee2b703a93feea7d12",
+      "target": "Сере, двоє наших людей побилися, схоже, через непристойну світлину, що раніше надійшла поштою. Нічого надто серйозного, хоча один розтягнув зв’язки зап’ястка.\n\nТой, кому надіслали світлину, гучно вимагає повернути її. Інший наполягає, що чесно виграв її, граючи у віст. Правду з’ясувати важко, але люди, схоже, чекають, що ви розв’яжете суперечку."
+    },
+    {
+      "id": "english.lang:4443",
+      "decision": "revise",
+      "reason": "Keep institutional agreement in both the police's opinion and the ongoing search, and preserve the officers' current gratitude.",
+      "dependencies": [
+        "Manchester Constabulary and parallel Wanted II outcomes"
+      ],
+      "sourceUtf16Sha256": "1dd74227afebcf439fe23dd8d5d855c2e556eb5cec1d6bacc714ecfb1c8e03fb",
+      "reviewedTargetUtf16Sha256": "1ce74d2f4513174238723c0cacb9a66551e40ffb1306cff3eb76dc3f02786a58",
+      "target": "Сере, манчестерська поліція повідомляє в листі, що інженер, якого ми до них відправили, так і не дістався порту. Схоже, йому вдалося здолати конвой і втекти на човні. Поліція вважає це визнанням провини. Вона й далі шукатиме його і вдячна нам за співпрацю."
+    },
+    {
+      "id": "english.lang:16219",
+      "decision": "revise",
+      "reason": "The description compares the number of crates with an equivalent quantity of Steam Cores able to power the fleet. Preserve that comparison without giving the crates the powering role or claiming all crates are full.",
+      "dependencies": [
+        "EIC Steam Cores Store map parent english.lang:16216–16222 and event english.lang:3548–3561",
+        "Steam Core and Dreadnought terms"
+      ],
+      "sourceUtf16Sha256": "84bd31a18873c77584e6cd25a99ebb2ace32e82e0f0b26e9cf32cd236521d0f3",
+      "reviewedTargetUtf16Sha256": "60751906929c7189fe6d9485a3feea80eaaf6f7d237953a9b155a3040c0cdcf3",
+      "target": "Склад заставлено десятками ящиків для перевезення парових осердь. Осердь у такій кількості вистачило б на цілий флот дредноутів. Більшість ящиків порожні."
+    },
+    {
+      "id": "english.lang:16330",
+      "decision": "revise",
+      "reason": "The party follows the track previously used by the locomotive. Keep its exact name and the point where the track disappears.",
+      "dependencies": [
+        "FP-TRAIN, glossary locomotive entry and map site variants"
+      ],
+      "sourceUtf16Sha256": "ab6d0052d4150f34c7082d760e676458f102d1b55f3f18a1629e13b23aa5ca2f",
+      "reviewedTargetUtf16Sha256": "71ad14f4ac46c314fd8e4a30c7c3ac859f4d7868b4065412993b76a2687efaeb",
+      "target": "Колія, якою пройшов локомотив «Крев-неж», привела нас сюди. Тут вона зникає під кригою."
+    },
+    {
+      "id": "english.lang:16341",
+      "decision": "accept",
+      "reason": "The prior account is of the construction site. Keep the complete proper place name and the Generator as the thing constructed there.",
+      "dependencies": [
+        "Site 107 labels english.lang:16338/16340/16342 and Generator Gamma parent"
+      ],
+      "sourceUtf16Sha256": "2f2078f2f1e8864c09a9cdf97285ad1f21e051bbd3a1ed8aeff42fc5ff8f2b90",
+      "reviewedTargetUtf16Sha256": "a754fb41c0bf86f1787ee7454e3dd687a56e19ad68172cc458ab0ec972d0802c",
+      "target": "Мабуть, це той злощасний Майданчик 107, про який нам розповідали. Тут будували Генератор."
+    },
+    {
+      "id": "english.lang:16088",
+      "decision": "accept",
+      "reason": "Make the powered downward maneuver distinct from falling. Retain the hunting and diving actions.",
+      "dependencies": [
+        "Lake Full of Fish family and corresponding map text"
+      ],
+      "sourceUtf16Sha256": "b5d734ebe46cc20f0d07fe82fd868b0c3468193db30da26892a8bf37ebb8d12b",
+      "reviewedTargetUtf16Sha256": "1b28a673fd96f1dc94bc3a85d795c4e72b227da0ae79acdb79bce1d6122bc96b",
+      "target": "Озеро аж кишить рибою. Десятки птахів полюють на неї, стрімко знижуючись і пірнаючи у воду."
+    },
+    {
+      "id": "english.lang:16190",
+      "decision": "revise",
+      "reason": "Keep the angle-dependent resemblance and the upright posture in natural Ukrainian.",
+      "dependencies": [
+        "Full standing-rock landmark and display headings"
+      ],
+      "sourceUtf16Sha256": "e0c4aaa02562cc40bddc68bc02e5b66e56af8f0f6f4b4af39f51c67f6c58957e",
+      "reviewedTargetUtf16Sha256": "716f2c5d06d6002fae511b16ff4754988170a0b956c7af2be9122cd58ccbfe55",
+      "target": "Як ми й гадали, це просто висока скеля. Вітри надали їй такої форми, що з певного ракурсу вона нагадує людину, що стоїть. Утім, як орієнтир вона стане в пригоді."
+    },
+    {
+      "id": "english.lang:16211",
+      "decision": "accept",
+      "reason": "Keep the arch's height and the same wording in the map observation and the assembled exploration message.",
+      "dependencies": [
+        "Shared opening at english.lang:16211/16214; original paragraph split"
+      ],
+      "sourceUtf16Sha256": "5407a5970c088dfb13dd3aaffa57bbae1f24a0f7d5524421c57d78d42c6185cd",
+      "reviewedTargetUtf16Sha256": "54cbe93f7e0e9da7218146532e4d0a52974a490c774374fe0817b186cf03f52c",
+      "target": "Висока кам’яна арка здіймається над північними рівнинами.\n\nЦя дивовижно симетрична скеля наче створена людськими руками, але її походження цілком природне."
+    },
+    {
+      "id": "english.lang:16214",
+      "decision": "accept",
+      "reason": "Keep the arch's height and the same wording in the map observation and the assembled exploration message.",
+      "dependencies": [
+        "Shared opening at english.lang:16211/16214; original paragraph split"
+      ],
+      "sourceUtf16Sha256": "6c7d942d75195000f23481d9e685ad0a84dd6c72b6c3500614559833e1aebdde",
+      "reviewedTargetUtf16Sha256": "d00994f121706bcf3f826052fbe9689a141ba143ba6a25eae67d78648da04445",
+      "target": "Висока кам’яна арка здіймається над північними рівнинами."
+    },
+    {
+      "id": "english.lang:16274",
+      "decision": "accept",
+      "reason": "State what the explorers did not find, keeping evidence of prior use and the distinct water and ice findings.",
+      "dependencies": [
+        "Field Kitchen full map parent english.lang:16271–16280"
+      ],
+      "sourceUtf16Sha256": "85d1634615a3f44143e4666297a0b84b0078a0337ab40f8c9fd4bb6372c157d7",
+      "reviewedTargetUtf16Sha256": "db5c23b16d961fcbf25731356e7850be00144e5bf08b44b8046b9fe7dc5c2621",
+      "target": "Ми не знайшли їжі в польовій кухні, хоча нею, певно, користувалися нещодавно: у двох великих казанах іще є трохи води."
+    },
+    {
+      "id": "english.lang:16278",
+      "decision": "accept",
+      "reason": "State what the explorers did not find, keeping evidence of prior use and the distinct water and ice findings.",
+      "dependencies": [
+        "Field Kitchen full map parent english.lang:16271–16280"
+      ],
+      "sourceUtf16Sha256": "a8d19bf8e49f9cc7e9f0d4c8f44378a3b0e48567bcdec0900938d882bfe6b61d",
+      "reviewedTargetUtf16Sha256": "afb8fe73db24263515004a11dc20e131a6a81dff66801f66a13e7517df0b1428",
+      "target": "Ми не знайшли їжі в польовій кухні, хоча нею, певно, користувалися незадовго до зими: у двох великих казанах є трохи льоду."
+    },
+    {
+      "id": "english.lang:4536",
+      "decision": "accept",
+      "reason": "Keep the child as a worker and the accident location, without assigning the child work operating the machine.",
+      "dependencies": [
+        "Chronological accident and memorial cases, machine and facility roles"
+      ],
+      "sourceUtf16Sha256": "07953fc0c49a506ba1342dba4fd8092bf6c4bbfee6a9535c9f04a697fef823f9",
+      "reviewedTargetUtf16Sha256": "d74f7319ca0b9fd4e3bac23fc39f3d70ef7ed4eb273de6fc16f1f805ca08240b",
+      "target": "На робочому місці, де загинула дитина, влаштували імпровізоване місце пам’яті. Люди залишили там кілька пам’ятних дрібниць: бляшаного коника, солодку булочку, маленьку рукавичку. Хтось великими червоними літерами нашкрябав «ДІТОВБИВЦЯ» на машині, у якій загинула дитина."
+    },
+    {
+      "id": "english.lang:4552",
+      "decision": "accept",
+      "reason": "Keep the child as a worker and the accident location, without assigning the child work operating the machine.",
+      "dependencies": [
+        "Chronological accident and memorial cases, machine and facility roles"
+      ],
+      "sourceUtf16Sha256": "6017f0adef3eec73d9e782beeccb15f96e2f322642442bca5fa002a229392194",
+      "reviewedTargetUtf16Sha256": "f8a537b8546bdd4a9c0f3511f25877f10c9bbe74d7e947b2d6650a10218f415e",
+      "target": "Стався нещасний випадок! Дитина, яка була на роботі, застрягла в машині й зазнала тяжких травм. Щоб мати шанс урятувати її, треба зупинити всю споруду."
+    },
+    {
+      "id": "english.lang:4606",
+      "decision": "accept",
+      "reason": "Keep the parents' prevention objective alongside the strengthening effect.",
+      "dependencies": [
+        "Full post-accident double-ration proposal and effects"
+      ],
+      "sourceUtf16Sha256": "c067d3615a0dd89d23bf61fb84ed08a1447faad6c7b70e2a3c6d511db42178f4",
+      "reviewedTargetUtf16Sha256": "cf9bb663688f5d82477bec7a68d46e6e8de0c8a9b1a1cd496bad485aa5480d53",
+      "target": "Після недавнього нещасного випадку з дитиною на роботі батьки пропонують давати дітям, які працюють, подвійні пайки, щоб діти зміцніли й це допомогло запобігти травмам."
+    },
+    {
+      "id": "english.lang:4646",
+      "decision": "revise",
+      "reason": "The note expresses inability to work, not merely a lack of a job. Keep both stated reasons and the speaker's own words.",
+      "dependencies": [
+        "Full Radical Treatment despair parent, wording of the note and related outcomes"
+      ],
+      "sourceUtf16Sha256": "e72fa525931a48ef916047166899eee81838ab834d3c29040ead97d3abeebd5f",
+      "reviewedTargetUtf16Sha256": "234205da6e876b349b5257ec6073dc7d76582d098bca1d4a9b2b07369ac15007",
+      "target": "Чоловік, якому за вашим наказом ампутували ногу, наклав на себе руки. Він залишив записку: «Я не можу так жити: не здатен працювати, не маю мети. Не хочу бути тягарем, ще одним ротом, який треба годувати»."
+    },
+    {
+      "id": "english.lang:4676",
+      "decision": "revise",
+      "reason": "Keep the problem general and the request identical across the settlement variants. The line leaves the time the problems arose unspecified.",
+      "dependencies": [
+        "Exact settlement dialogue repeats english.lang:4676/4727/4778 and later hub variants"
+      ],
+      "sourceUtf16Sha256": "fe11133f4afbf4cbf50b69d9ecb2ea383d8a94270a260cc09755b5bbea80ef5e",
+      "reviewedTargetUtf16Sha256": "4361bb53036c0814bcaa7b36e1c7eb402dc7a388fc4f3128ac86fd8ada42aa58",
+      "target": "У нас є проблеми. Можете допомогти?"
+    },
+    {
+      "id": "english.lang:4727",
+      "decision": "revise",
+      "reason": "Keep the problem general and the request identical across the settlement variants. The line leaves the time the problems arose unspecified.",
+      "dependencies": [
+        "Exact settlement dialogue repeats english.lang:4676/4727/4778 and later hub variants"
+      ],
+      "sourceUtf16Sha256": "fe11133f4afbf4cbf50b69d9ecb2ea383d8a94270a260cc09755b5bbea80ef5e",
+      "reviewedTargetUtf16Sha256": "4361bb53036c0814bcaa7b36e1c7eb402dc7a388fc4f3128ac86fd8ada42aa58",
+      "target": "У нас є проблеми. Можете допомогти?"
+    },
+    {
+      "id": "english.lang:4778",
+      "decision": "revise",
+      "reason": "Keep the problem general and the request identical across the settlement variants. The line leaves the time the problems arose unspecified.",
+      "dependencies": [
+        "Exact settlement dialogue repeats english.lang:4676/4727/4778 and later hub variants"
+      ],
+      "sourceUtf16Sha256": "fe11133f4afbf4cbf50b69d9ecb2ea383d8a94270a260cc09755b5bbea80ef5e",
+      "reviewedTargetUtf16Sha256": "4361bb53036c0814bcaa7b36e1c7eb402dc7a388fc4f3128ac86fd8ada42aa58",
+      "target": "У нас є проблеми. Можете допомогти?"
+    },
+    {
+      "id": "english.lang:4736",
+      "decision": "accept",
+      "reason": "Use the broader meaning of cultivated land and retain the capacity, pumps and workforce conditions with the same markup.",
+      "dependencies": [
+        "Seedling Farm Quest2, related conditions and request fulfillment; colour spans"
+      ],
+      "sourceUtf16Sha256": "fc55a27081791cea10fc1bb4c911cbb666d074add9f8ad8ffcd788a470ad0c71",
+      "reviewedTargetUtf16Sha256": "4fb86b63bc27bffec63c8cb2ac268c6cda172dc2db6f1d8dcc2cc4adcfbf2ddc",
+      "target": "Тепер, коли є житло й вистачає робітників, можемо взятися за збільшення виробництва їжі. З невеликою допомогою вашого поселення ми могли б полагодити |#color=FFCD00|насоси|#defaultcolor| і |#color=FFCD00|розширити оброблювані площі|#defaultcolor|. Звісно, щоб їх обробляти, нам знадобиться |#color=FFCD00|більше людей|#defaultcolor|."
+    },
+    {
+      "id": "english.lang:4853",
+      "decision": "accept",
+      "reason": "The Generator is what the accident may have damaged. The narrator still will not know until the machine starts.",
+      "dependencies": [
+        "Emergency Finish branches and Generator outcome dependency"
+      ],
+      "sourceUtf16Sha256": "1a20f43ba0b362e58b6d652bfb1d57871e17760ff0ba2c0348f5e725e27a0482",
+      "reviewedTargetUtf16Sha256": "faee997d16660501bc145defbec2ee7102bfe5083abc2caf1c7379086cedfff8",
+      "target": "Сере, поспіх на поточному етапі будівництва коштував життя одній людині. Робітник упав з великої висоти в глибини Генератора й загинув. Часу дістати тіло не було. Падіння могло пошкодити Генератор, та напевне дізнаємося лише після його запуску."
+    },
+    {
+      "id": "english.lang:4914",
+      "decision": "accept",
+      "reason": "The crowd is curious about the finds. Keep the Archive's two stated purposes and class name.",
+      "dependencies": [
+        "Relic and Archives tutorial, Victoria-class site references"
+      ],
+      "sourceUtf16Sha256": "6fbd7919f1f078104b1287614fe8e7b84aa06df0536362429ee40fd95d9b6c7b",
+      "reviewedTargetUtf16Sha256": "9af93b613920ed5310f2c1a57b4d6c9b7177a0aaf3ef0afea2db1ce886812287",
+      "target": "Розвідники, які обстежили дредноут класу «Вікторія», повернулися зі знахідками. Довкола них збирається натовп допитливих містян. Усім кортить побачити, що ті привезли на згадку про минуле.\n\nТреба збудувати Архіви, де ці реліквії будуть у безпеці й кожен зможе їх побачити."
+    },
+    {
+      "id": "english.lang:4930",
+      "decision": "accept",
+      "reason": "The failed component is the Generator's Core, distinct from a Steam Core. Keep the matched named effect and title.",
+      "dependencies": [
+        "Complete Core failure english.lang:4928–4931, wider Core and Steam Core corpus, and stress labels"
+      ],
+      "sourceUtf16Sha256": "10192dd339165f1eb6e43f56228bc550b9d197e7c58677261ee892e00ec583a0",
+      "reviewedTargetUtf16Sha256": "b74155e32d8d3f8b1ef560521c210c8559aee5197de9aebac957502eaffbd885",
+      "target": "Несправність Ядра підвищить базовий рівень перенапруження Генератора. Якщо її не усунути, проблема з часом загостриться."
+    },
+    {
+      "id": "english.lang:4931",
+      "decision": "accept",
+      "reason": "The failed component is the Generator's Core, distinct from a Steam Core. Keep the matched named effect and title.",
+      "dependencies": [
+        "Complete Core failure english.lang:4928–4931, wider Core and Steam Core corpus, and stress labels"
+      ],
+      "sourceUtf16Sha256": "f12c56c7d1bea599b536abf819cd9501cd8ab5da0fd43a27dc69f37452d20895",
+      "reviewedTargetUtf16Sha256": "bd59d8e6cbccdad821dd5b056ec6c680a429807941497752ecc8642c1c2a5bb0",
+      "target": "Несправність Ядра"
+    },
+    {
+      "id": "english.lang:4967",
+      "decision": "accept",
+      "reason": "Describe the return to normal as a current state at the end of the modifier.",
+      "dependencies": [
+        "Hazard expiration title and associated state transitions"
+      ],
+      "sourceUtf16Sha256": "785597e058240a50b60ccc4666446c2d36651ec5adb69d22a1638badbb8c1e09",
+      "reviewedTargetUtf16Sha256": "947647ae63f14d0e39b953db7acb60b1c250c23cd215616192e0cf0e01a14098",
+      "target": "Знову в нормі"
+    },
+    {
+      "id": "english.lang:5014",
+      "decision": "accept",
+      "reason": "The slow rate persists until the calculation is checked, and the report establishes no check currently underway.",
+      "dependencies": [
+        "Slowed Research parent english.lang:5012–5015 and 50% rate"
+      ],
+      "sourceUtf16Sha256": "df03604dbe281f7caf1ff830899cb2971d1fe6a77062f019c3e4436a7a9a6086",
+      "reviewedTargetUtf16Sha256": "c4f4ba359f627d8646b1374bf63e9c9237a53760ca5c9476d38e25a054a253a6",
+      "target": "Хтось із наших інженерів стверджує, що виявив систематичну помилку в розрахунках. Доки її не перевірять, дослідження просуватимуться на 50% повільніше."
+    },
+    {
+      "id": "english.lang:5044",
+      "decision": "accept",
+      "reason": "Match scout dispatch terminology and retain uncertainty about whether the settlement is inhabited and its resources useful.",
+      "dependencies": [
+        "First settlement contact; scouting dispatch and adjacent choices"
+      ],
+      "sourceUtf16Sha256": "eb50e20bd7d549b23b1633b4507bd854fa91bbfb18eb6a44138718c3fa83bc50",
+      "reviewedTargetUtf16Sha256": "7374ce62059a05135d2ce2476d2790603a1f7185eb1b673894c6ab2624b5c116",
+      "target": "Сере, розвідники повідомляють, що виявили ще одне поселення.\n\nСлід відправити їх туди, щоб з’ясувати, чи воно заселене. Якщо там є люди, вони можуть мати доступ до потрібних нам ресурсів."
+    }
+  ]
+}
