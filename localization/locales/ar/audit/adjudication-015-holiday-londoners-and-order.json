@@ -1,0 +1,447 @@
+{
+  "schemaVersion": 1,
+  "locale": "ar",
+  "role": "coordinator exact correction reread",
+  "baseline": {
+    "path": "dist/ar-semantic-baseline-20261120/manifest.json",
+    "sha256": "a413e951aec6718ebc9d1634ce1c36e2fa9adfddf94ab42eafd3f9b0ab40d3ad"
+  },
+  "model": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "readingReceiptRange": [
+    23,
+    25
+  ],
+  "readingReceipts": [
+    {
+      "path": "localization/locales/ar/audit/semantic-023-holiday-endings-and-londoners.json",
+      "sha256": "2547b9b47fab6fde71676da6eac3db99db954f42b41292f279587e594094f5d1"
+    },
+    {
+      "path": "localization/locales/ar/audit/semantic-024-londoners-rallies-and-thefts.json",
+      "sha256": "bb2f68fc3dd5f41316f754ff9b6bee0908d5141c9e42aaeb1ef585fcea753186"
+    },
+    {
+      "path": "localization/locales/ar/audit/semantic-025-main-refugees-and-order.json",
+      "sha256": "b18ff2a4a9f64ff13e0913ae6169a3358e7e9bdc5190069c76eb31351754f2fc"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "english.lang:6733",
+      "decision": "revise",
+      "reason": "The shared conclusion matches the earlier happy-day branch. Here the children receive gifts at home and the memory later serves as their beacon.",
+      "sourceUtf16Sha256": "6a77ad53366c03d3c96cdff6b60eb20609440b79a3474e5bb5ddc84e49cf49de",
+      "reviewedTargetUtf16Sha256": "915ea0cb529c429483a60a75a625c8af3362b6c49e16c7b9b4885fa64eeb2987",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:6728",
+          "english.lang:6738"
+        ],
+        "specialScenes": [],
+        "context": "Compared the exact shared closing from 6728 and the special-day variant with their separate gift and food outcomes."
+      },
+      "target": "تتلألأ النجوم فوق المولّد فيما يعود الناس إلى بيوتهم ليتشاركوا وجبةً وفرحتهم مع الأهل والأصدقاء. ويفتح الأطفال هداياهم ويضمّونها إليهم بقوّة، ولا يكادون يصدّقون أعينهم. \n\nمهما يحدث، ستبقى معهم ذكرى هذا اليوم السعيد، لتصبح منارة أمل لهم في أحلك ساعاتهم."
+    },
+    {
+      "id": "english.lang:6738",
+      "decision": "revise",
+      "reason": "The same beacon image is retained, while the single star, modest meal and the descriptor المميّز preserve this distinct outcome.",
+      "sourceUtf16Sha256": "e2e7c72085629eefb7184c2dfe062cd7aaf36670f27a0e7f1dc6aa59e8d1e40f",
+      "reviewedTargetUtf16Sha256": "59955df536eca51523d4138a42352db8593ab01abdabcee6817baf2a811203fa",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:6728",
+          "english.lang:6733"
+        ],
+        "specialScenes": [],
+        "context": "Compared the exact shared closing from 6728 and the special-day variant with their separate gift and food outcomes."
+      },
+      "target": "يسطع نجم وحيد فوق المولّد فيما يعود الناس إلى بيوتهم ليتشاركوا وجبةً متواضعة مع الأهل والأصدقاء. ويجلس الأطفال إلى الموائد في هدوء غير مألوف. ما أبعد عيد الميلاد هذا عن حكايات آبائهم وأمّهاتهم عنه.\n\nومع ذلك، يرون الابتسامات من حولهم ويسمعون الضحكات والتحيّات الصادقة. ستبقى معهم ذكرى هذا اليوم المميّز، لتصبح منارة أمل لهم في أحلك ساعاتهم."
+    },
+    {
+      "id": "english.lang:6752",
+      "decision": "accept",
+      "reason": "The children's unusually subdued manner remains visible. The memory is a ghost of their lost world and lasts for years in this branch.",
+      "sourceUtf16Sha256": "293d4e81a1c1853c792f90e01b29d6a24f1b7d7745647ce97bf33b3c00cccdfe",
+      "reviewedTargetUtf16Sha256": "47589280e3ca2b81ab5e47c3d945dcc86bf9debe2c82b8ac97e3f20492e5b6ca",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:6738",
+          "english.lang:6753"
+        ],
+        "specialScenes": [],
+        "context": "Read the correction with the companion branch, heading or choice in both English and Arabic."
+      },
+      "target": "يضيء نجم وحيد بخفوت فوق المولّد فيما يعود الناس إلى بيوتهم ليتشاركوا وجبةً هزيلة وأحزانهم مع الأهل والأصدقاء. ويجلس الأطفال إلى الموائد وقد خيّم عليهم سكون غير مألوف. \n\nستبقى ذكرى أوّل عيد ميلاد لهم وآخره معهم سنوات، طيفاً لعالم ألطف وأدفأ زال إلى الأبد."
+    },
+    {
+      "id": "english.lang:6764",
+      "decision": "accept",
+      "reason": "The people say a chance remains and choose to stay. The report retains their stated reasons and the player's recent role.",
+      "sourceUtf16Sha256": "6a5c809aac458d1e327238cc4dd1bb176c5b73e76d49268d21ec2f12ac703f2c",
+      "reviewedTargetUtf16Sha256": "e4ca82964920c877c0e02411c8fb1dce9e31572c80d1babc4a2e62cebef7a9a1",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:6765"
+        ],
+        "specialScenes": [],
+        "context": "Read the correction with the companion branch, heading or choice in both English and Arabic."
+      },
+      "target": "يا سيدي، قرّر عدّة أشخاص ممّن أرادوا الفرار إلى لندن أن يثقوا بك ويبقوا! يقولون إنّ قراراتك الأخيرة أقنعتهم بأنّ الأمل ما زال قائماً لنا هنا."
+    },
+    {
+      "id": "english.lang:6793",
+      "decision": "revise",
+      "reason": "A high current Hope level explains why most Londoners will stay. The wording preserves the measured state of the city.",
+      "sourceUtf16Sha256": "485727cb4e3fa4fcf863f1d2459b96765ba51bc79578d25f51b7f35ca2d9fd6c",
+      "reviewedTargetUtf16Sha256": "f6663e59457bfc6b08614c51a294004d0fc843bd36eed70341f9ecfebb64e7de",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:6794",
+          "english.lang:6795"
+        ],
+        "specialScenes": [],
+        "context": "Read the correction with the companion branch, heading or choice in both English and Arabic."
+      },
+      "target": "بفضل مستوى الأمل المرتفع في المدينة، سيبقى معظم اللندنيّين."
+    },
+    {
+      "id": "english.lang:6829",
+      "decision": "accept",
+      "reason": "The speaker tries to draw people into the departure to London through fear. The greater credibility of his predictions arises from the crowd's discontent.",
+      "sourceUtf16Sha256": "e11810b00d788233549825cec372397cfd14d1a9352140a104f4ddb378378ecb",
+      "reviewedTargetUtf16Sha256": "294cdf81205508be4149527a47a519fa8b5fac96bf4d003df6cb729f578d57bf",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:6821",
+          "english.lang:6830"
+        ],
+        "specialScenes": [],
+        "context": "Read the correction with the companion branch, heading or choice in both English and Arabic."
+      },
+      "target": "يحرّض أحد اللندنيّين حشداً مضطرباً. ويخوّف الناس ليدفعهم إلى الانضمام إلى موجة النزوح إلى لندن! وسخطهم على الأوضاع في المدينة يجعل نُذُر الهلاك التي يردّدها أشدّ إقناعاً."
+    },
+    {
+      "id": "english.lang:6869",
+      "decision": "accept",
+      "reason": "The attempt to recruit matches the comparable rally. This crowd remains sceptical because it is content with the situation.",
+      "sourceUtf16Sha256": "f0dcb76937743f0a9aba98efd35426dcf8e23d3234bed84a27438ba07a7ba31e",
+      "reviewedTargetUtf16Sha256": "7e3368614ed9f741403942bf0ba6d7494d1c9dc72d4e687b1f0beec1548595ad",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:6829",
+          "english.lang:6849",
+          "english.lang:6870"
+        ],
+        "specialScenes": [],
+        "context": "Read the correction with the companion branch, heading or choice in both English and Arabic."
+      },
+      "target": "يتحدّث أحد اللندنيّين إلى حشد. يحاول إخافة أكبر عدد ممكن ليدفعهم إلى الانضمام إلى موجة النزوح إلى لندن، لكنّ نُذُر الهلاك التي يردّدها لا تبدو صادقة لمن هم راضون عن الأوضاع في مدينتنا."
+    },
+    {
+      "id": "english.lang:6873",
+      "decision": "accept",
+      "reason": "The Generator is the object from which the priest was hanged. The note gives the allegation without establishing its author.",
+      "sourceUtf16Sha256": "06e91c2b41e060fe270d05b93b413530638c02b58f6a4dc0b39942a89ef7ef77",
+      "reviewedTargetUtf16Sha256": "033fe0e5d7a5c1719008a872519e2b147635deddd0bb246e66e24ae3e76de30d",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:6872",
+          "english.lang:6877"
+        ],
+        "specialScenes": [],
+        "context": "Read the correction with the companion branch, heading or choice in both English and Arabic."
+      },
+      "target": "يا سيدي! الكاهن الذي أرسلته لمواجهة خطيب اللندنيّين... مات. شنقوه على المولّد. وعُثر على ورقة مُثبّتة على جثمانه كُتب عليها «كذّابون»."
+    },
+    {
+      "id": "english.lang:6877",
+      "decision": "accept",
+      "reason": "The hanging matches the parallel event. This victim is the guard who was sent to drive the speaker away.",
+      "sourceUtf16Sha256": "d2aede01655cd1c621b0b5d03a0700f10b9197712137a2e81fdadeeda658d4b5",
+      "reviewedTargetUtf16Sha256": "efdc3a9d0300543327cca0ca172e41b55cd8e705bbbdcaaae2adfce605cc3a26",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:6873",
+          "english.lang:6876"
+        ],
+        "specialScenes": [],
+        "context": "Read the correction with the companion branch, heading or choice in both English and Arabic."
+      },
+      "target": "يا سيدي! الحارس الذي أرسلته لطرد خطيب اللندنيّين... مات. شنقوه على المولّد. وعُثر على ورقة مُثبّتة على جثمانه كُتب عليها «كذّابون»."
+    },
+    {
+      "id": "english.lang:6939",
+      "decision": "accept",
+      "reason": "The residents explain bringing the soup because of the guards' patrol in the cold. The derisive reference to the slogans remains distinct.",
+      "sourceUtf16Sha256": "05da5430b054767b21e138886b1d94cef0b9cfff32dbb730970c7814b5e77d33",
+      "reviewedTargetUtf16Sha256": "a8d4a5eaad93141a6b339e9a865542de1adfcdc11559247e8d09bbcae856f9df",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:6938",
+          "english.lang:6940"
+        ],
+        "specialScenes": [],
+        "context": "Read the correction with the companion branch, heading or choice in both English and Arabic."
+      },
+      "target": "يا سيدي، لم تعد شعارات اللندنيّين تقلق الناس. وبدأ بعضهم يحملون حساءً ساخناً إلى الحراس الذين يجوبون الشوارع.\n\n«لم نحتمل أن نراهم يقومون بدوريّاتهم في هذا البرد. أمّا الشعارات؟ فخربشات مجنونة لجبناء، لا أكثر»."
+    },
+    {
+      "id": "english.lang:6968",
+      "decision": "accept",
+      "reason": "The named stockpile and rations counter are retained. The claim about the Londoners is explicitly attributed to other people.",
+      "sourceUtf16Sha256": "49fc2b0807b6add7c41a226909eb5d49bc485f087ebfa40f05c7924889fe3883",
+      "reviewedTargetUtf16Sha256": "d3b0deca93cd0e36954907da70c9c13ee4bfc421bbdef264ba0c1291c9de654b",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:5413",
+          "english.lang:5495",
+          "english.lang:6979"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Compared the two resource types and the hearsay and established-theft variants. Read offline values 1 and 21 in the full field."
+      },
+      "target": "سرق أحدهم حصصاً من الطعام من المخزون المركزي. عدد الحصص المسروقة: {f_rations}. يقول الناس إنّ اللندنيين هم من فعلوا ذلك ليجمعوا المؤن لرحلتهم.\n\nيبدو أنّ فكرة الرحيل إلى لندن، على سخافتها، تزداد رواجاً..."
+    },
+    {
+      "id": "english.lang:6979",
+      "decision": "accept",
+      "reason": "The formal Captain address and the stockpile wording follow the approved terms. The report directly attributes this theft to the Londoners.",
+      "sourceUtf16Sha256": "81e9a2d913ce73a22116b9adb86b065a291d60304b0ff4a2b277b81648e5e1f7",
+      "reviewedTargetUtf16Sha256": "818d19914fd06c2b0eb056bac34cd45bcc30eb096485a9d75e9d5d47dfe606f0",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:6968",
+          "english.lang:7051"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Compared the two resource types and the hearsay and established-theft variants. Read offline values 1 and 21 in the full field."
+      },
+      "target": "أيّها القائد، عاد اللندنيون إلى السرقة. عدد حصص الطعام التي أخذوها من المخزون المركزي: {f_rations}.\n\nالناس غاضبون لأنّ اللندنيين يقدّمون فكرتهم المجنونة على احتياجات المدينة."
+    },
+    {
+      "id": "english.lang:7007",
+      "decision": "accept",
+      "reason": "The named stockpile and Wood quantity remain distinct from the unconfirmed attribution.",
+      "sourceUtf16Sha256": "3a6cc5079b20a34af220550d63f8bdebfe4fbfeb29dba54455ba9223faf5a310",
+      "reviewedTargetUtf16Sha256": "956fbcf372f549e5305d5df02e3aeafcd4b695562574ec6f18d5daa5283476bf",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:6968",
+          "english.lang:7051"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Compared the two resource types and the hearsay and established-theft variants. Read offline values 1 and 21 in the full field."
+      },
+      "target": "سرق أحدهم خشباً من المخزون المركزي. الكمّية المسروقة: {wood}. يقول الناس إنّ اللندنيين هم من فعلوا ذلك ليجمعوا المؤن لرحلتهم.\n\nيبدو أنّ فكرة الرحيل إلى لندن، على سخافتها، تزداد رواجاً..."
+    },
+    {
+      "id": "english.lang:7051",
+      "decision": "accept",
+      "reason": "The formal address and stockpile wording match the parallel report, with an explicit Wood amount and direct attribution.",
+      "sourceUtf16Sha256": "711e9d84b9be55a4ed5b4e47cb259609e01c0b419801e17ef3969bee86ac63cf",
+      "reviewedTargetUtf16Sha256": "27c3d4d992db7f767c64cbe82703e09bea69aca83d99f90da888fffba9efaef5",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:6979",
+          "english.lang:7007"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Compared the two resource types and the hearsay and established-theft variants. Read offline values 1 and 21 in the full field."
+      },
+      "target": "أيّها القائد، عاد اللندنيون إلى السرقة. كمّية الخشب التي أخذوها من المخزون المركزي: {wood}.\n\nالناس غاضبون لأنّ اللندنيين يقدّمون فكرتهم المجنونة على احتياجات المدينة."
+    },
+    {
+      "id": "english.lang:7065",
+      "decision": "revise",
+      "reason": "The two recovered resources share a predicate. The fixed quantities, distinct units of meaning and prison outcome are preserved.",
+      "sourceUtf16Sha256": "7a71d67fac49e346fc54c9862f1cafb57514702a4dce75fdbee8132ae5b4c5bd",
+      "reviewedTargetUtf16Sha256": "19254f5926d49d4092961d7802b045091812d95ca2bfd25ab33141bdfa87a523",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:7066",
+          "english.lang:7069"
+        ],
+        "specialScenes": [],
+        "context": "Read the correction with the companion branch, heading or choice in both English and Arabic."
+      },
+      "target": "يا سيدي، وضعنا حدّاً للسرقات. أصبح اللصّ الوضيع أخيراً في السجن. وبفضل المعلومات التي حصلنا عليها منه، استرددنا 53 حصّة طعام وكمّيةً من الخشب مقدارها 47."
+    },
+    {
+      "id": "english.lang:7069",
+      "decision": "revise",
+      "reason": "The two resources keep the same quantitative wording as the parallel outcome. The confession and recovery at the hiding place remain particular to this branch.",
+      "sourceUtf16Sha256": "90baef5d09278c7c4c7f463767e74c23da804d5e90320c017de0bc201b9b6565",
+      "reviewedTargetUtf16Sha256": "7f4ca70318f5bcd73212f7b72173643e93a041d99e2e75ef85298449f91316fc",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:7065",
+          "english.lang:7070"
+        ],
+        "specialScenes": [],
+        "context": "Read the correction with the companion branch, heading or choice in both English and Arabic."
+      },
+      "target": "يا سيدي، وضعنا حدّاً للسرقات! تبدّل موقف اللصّ في مراسم الكفّارة العلنية. اعترف بخطاياه وطلب الصفح. وأخبرنا أيضاً بمخبأ المسروقات، فاسترددنا 53 حصّة طعام وكمّيةً من الخشب مقدارها 47."
+    },
+    {
+      "id": "english.lang:7080",
+      "decision": "revise",
+      "reason": "Naming the Generator as frozen and abandoned resolves the ambiguity with its site. The survivors' questions and uncertainty remain open.",
+      "sourceUtf16Sha256": "c62a15c0bc20edb13a9d9169d26bbfe1ce92750c4bcb093976ae8734d0153d1e",
+      "reviewedTargetUtf16Sha256": "605611ea9fe60f3eae7c61c68be87ef2ca5458cf6a2a6df73f6834929e059f4f",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:7081"
+        ],
+        "specialScenes": [],
+        "context": "Read the correction with the companion branch, heading or choice in both English and Arabic."
+      },
+      "target": "فررنا من لندن وعبرنا البحر إلى الشمال المتجمّد. وفي الطريق ضربت عاصفة ثلجية قافلتنا ففرّقتها.\n\nتمكّن نفر قليل منّا من بلوغ موقع هذا المولّد، فإذا بالمولّد مهجورٌ ومتجمّدٌ تماماً. لماذا لا أحد هنا؟ هل نجا أحد من رفاقنا من العاصفة؟ هل ثمّة آخرون في الخارج؟\n\nأيّاً يكن ما نفعله، علينا أن نتوقّع الأسوأ بعدما انهار العالم الذي عرفناه."
+    },
+    {
+      "id": "english.lang:7100",
+      "decision": "revise",
+      "reason": "The colony's presumed progress and the speaker's confidence in its help remain different levels of certainty.",
+      "sourceUtf16Sha256": "0431cfba1b15008a61c268b616c1e7a82cf30a4116f067a5ed2d375c590f3d14",
+      "reviewedTargetUtf16Sha256": "74ab37ecfc44f0e64ef32cbc5b51d50dc08edd1722849f5c412df32377374767",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:7105",
+          "english.lang:7110"
+        ],
+        "specialScenes": [],
+        "context": "Read the correction with the companion branch, heading or choice in both English and Arabic."
+      },
+      "target": "كم يثلج الصدر أن تجتمع العائلات من جديد بعد كلّ هذه المحن.\nلكن ألا يُفترض أن تكون ثمّة مستوطنات أخرى قريبة؟ غادرت البعثات الأولى لندن منذ زمن بعيد، ويُفترض أنّها رسّخت وجودها الآن. وهي بلا شكّ ستساعدنا على الوقوف على أقدامنا."
+    },
+    {
+      "id": "english.lang:7109",
+      "decision": "accept",
+      "reason": "أجوبة retains the plural answers anticipated by the reassurance and leaves their content open.",
+      "sourceUtf16Sha256": "640de4608d53d5d596db3356cba03bd6538020ff4b55702fa1f564b5ccdcbf02",
+      "reviewedTargetUtf16Sha256": "e50a6371fe9decf04bc70059b1214ce4f54f49a9c019a93f0ad49583ed03c8e0",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:7104",
+          "english.lang:7110"
+        ],
+        "specialScenes": [],
+        "context": "Read the correction with the companion branch, heading or choice in both English and Arabic."
+      },
+      "target": "سنجد الأجوبة عمّا قريب"
+    },
+    {
+      "id": "english.lang:7119",
+      "decision": "accept",
+      "reason": "The explorer instructed the refugees to evacuate. The danger remains their reported account, and their plea to enter follows it.",
+      "sourceUtf16Sha256": "a1c8385557820e55e0c59f00e8dfa975ecceae501c82ea99f966689ecf6ad6da",
+      "reviewedTargetUtf16Sha256": "596f3f491c2034594a30730981db9d27df71323f609f6b5e9a59aed1e10aa433",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:7128",
+          "english.lang:7137"
+        ],
+        "specialScenes": [],
+        "context": "Read the correction with the companion branch, heading or choice in both English and Arabic."
+      },
+      "target": "وصل حشد هائل من الناس إلى مدينتنا. كثيرون منهم مرضى. يقولون إنّ ظاهرة جوّية هائلة من نوع ما تتّجه نحونا، وإنّهم سيموتون من دون عوننا.\n\n«ما كنّا لننجو منها أبداً! من حسن حظّنا أن حذّرنا المستكشف القطبي نانسن من الكارثة وقال لنا إنّ علينا إخلاء المكان. أرجوكم، دعونا ندخل!»"
+    },
+    {
+      "id": "english.lang:7154",
+      "decision": "accept",
+      "reason": "The direct statement retains the Agitator's unavailability for the coming eight hours.",
+      "sourceUtf16Sha256": "4940a6e4486fbaf6fa8c4bb4ccf3673dd4bbd36d37415a52d8ed7eafb9920f74",
+      "reviewedTargetUtf16Sha256": "bcf96655d3d8b4ba382031ced2590244500b65f94f1390c04bfefcbbaf774b6b",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:7155",
+          "english.lang:7158"
+        ],
+        "specialScenes": [],
+        "context": "Read the correction with the companion branch, heading or choice in both English and Arabic."
+      },
+      "target": "سيبقى جهاز التحفيز معطّلاً مدّة 8 ساعات من الآن"
+    },
+    {
+      "id": "english.lang:7191",
+      "decision": "accept",
+      "reason": "The supervised work inspires the group to try arranging its own workplace. The effort remains a decision to try, followed by the present praise.",
+      "sourceUtf16Sha256": "47a5b07be53cb1cba4beb0832874391ff8851696d7cbb72b82bfa0db3136b7f9",
+      "reviewedTargetUtf16Sha256": "7d853d9dde7c976108c7f16601b8c9a71975f5feeb69f724bd4aadfcd6d5700e",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:7192"
+        ],
+        "specialScenes": [],
+        "context": "Read the correction with the companion branch, heading or choice in both English and Arabic."
+      },
+      "target": "يا سيدي، وجدت مجموعة من العاملين في عملها بإشراف رئيس العمّال ما يشحذ همّتها، فقرّر أفرادها أن يجرّبوا تنظيم موقع عملهم بأنفسهم. همّتهم وحافزهم اليوم مثال يُحتذى."
+    },
+    {
+      "id": "english.lang:7207",
+      "decision": "revise",
+      "reason": "The guards physically restrain the drunk men. Their restraint occurs before anyone is hurt.",
+      "sourceUtf16Sha256": "faf21c0712ac130842928b4e47603d17ba6431b353d83cc47b0a0303d68379fd",
+      "reviewedTargetUtf16Sha256": "bbd9e2f697c2ba7548e999ae52c2b3a12e7012e7d90cf8570ef9fd0d0290ce2f",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:7206",
+          "english.lang:7208"
+        ],
+        "specialScenes": [],
+        "context": "Read the correction with the companion branch, heading or choice in both English and Arabic."
+      },
+      "target": "يا سيدي، أخلّت جماعة من السكارى بالنظام. كانوا يتدافعون ويصيحون بالبذاءات ويتحرّشون بالنساء في الشارع. تدخّل حراسنا وأمسكوا بهم قبل أن يُصاب أحد بأذى."
+    },
+    {
+      "id": "english.lang:7216",
+      "decision": "accept",
+      "reason": "The narrator hesitates before labelling the act an accident. The guard's conduct and demand for punishment remain explicit.",
+      "sourceUtf16Sha256": "acb15626b93c4991c60d9b6d7abb3d34f633548542f9a4a087272dcb43bfdeec",
+      "reviewedTargetUtf16Sha256": "42ffeee646301927114a95ab5824fd11025776c85451659d36f3ee51f5140faa",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:7200",
+          "english.lang:7217"
+        ],
+        "specialScenes": [],
+        "context": "Read the correction with the companion branch, heading or choice in both English and Arabic."
+      },
+      "target": "يا سيدي، وقع أمر مؤسف... حادث. أهان سجين أحد حراسنا، فضربه الحارس بهراوته وأفقده وعيه. الناس غاضبون ويطالبونك بمعاقبة الحارس."
+    },
+    {
+      "id": "english.lang:7220",
+      "decision": "accept",
+      "reason": "The rescue and the neighbour's credit both identify the Neighbourhood Watch. The worse outcomes remain conditional.",
+      "sourceUtf16Sha256": "329e4c85c5dfdfd6fafa12a2955394796691292138e28d5c68e73d5a8b686e45",
+      "reviewedTargetUtf16Sha256": "ef141985fe1c23720bbdc1429ddca7a8dd156dcf3d1afe23dff55166f0379fd0",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:7218",
+          "english.lang:7221",
+          "english.lang:7240"
+        ],
+        "specialScenes": [],
+        "context": "Read the correction with the companion branch, heading or choice in both English and Arabic."
+      },
+      "target": "يا سيدي، تسلّق طفل المولّد فانزلق وسقط. ولحسن الحظّ تلقّفه أحد أفراد حراسة الأحياء أثناء دورية في الجوار.\n\nثمّ رافق الطفل إلى أمّه ووبّخهما توبيخاً شديداً. وعلّق أحد الجيران: «كان من الممكن أن ينتهي الأمر بساق مكسورة أو بما هو أسوأ لولا أفراد حراسة الأحياء. نحن محظوظون بوجودهم»."
+    }
+  ],
+  "verification": {
+    "layer": "in-memory LANG parsing and round trip",
+    "acceptedDeltaSha256": "b2abbefee7f1f8bd0a3306b68ddb2f4b0bb581370e9ffe969729e8293247702f",
+    "runtime": "not run"
+  }
+}
