@@ -26493,8 +26493,8 @@
       "independentEditorialReview": {
         "status": "awaiting separate owner authorization",
         "scope": {
-          "path": "dist/ar-independent-editorial-cycle-1-v2-20261120/manifest.json",
-          "sha256": "61e2bc1780a1378737fe6bfa5d24955afd377c16f2a533eb1f53fe632ee84806"
+          "path": "dist/ar-independent-editorial-cycle-1-v3-20261120/manifest.json",
+          "sha256": "c75839e64a22664ce7c46da0aa51c7c0d0f0da914f65fb5954d8081322490f2a"
         },
         "proposedReviewer": {
           "provider": "openai",
@@ -27248,18 +27248,26 @@
         "proposedCorrections": 1231,
         "correctionClosure": {
           "manifest": {
-            "path": "dist/ar-independent-editorial-cycle-1-v2-20261120/manifest.json",
-            "sha256": "61e2bc1780a1378737fe6bfa5d24955afd377c16f2a533eb1f53fe632ee84806"
+            "path": "dist/ar-independent-editorial-cycle-1-v3-20261120/manifest.json",
+            "sha256": "c75839e64a22664ce7c46da0aa51c7c0d0f0da914f65fb5954d8081322490f2a"
           },
           "preflight": {
-            "path": "dist/ar-independent-editorial-cycle-1-v2-20261120/preflight.json",
-            "sha256": "a0f0f8753e1c982561be95350ac40b6acbe5b42c91acacf416ef9173d4873628"
+            "path": "dist/ar-independent-editorial-cycle-1-v3-20261120/preflight.json",
+            "sha256": "f1a3d238b93d4694bfe0e6533556476bc2eaf9bef8a48634bace4d6ac30504ae"
           },
           "units": 10797,
           "changedLangRecords": 1244,
           "mandatoryRegressions": 4295,
           "packets": 194,
-          "status": "verified static input for independent review"
+          "status": "verified static input for independent review",
+          "supersedes": {
+            "path": "dist/ar-independent-editorial-cycle-1-v2-20261120/manifest.json",
+            "sha256": "61e2bc1780a1378737fe6bfa5d24955afd377c16f2a533eb1f53fe632ee84806"
+          },
+          "structuredText": {
+            "creditHeadingSpans": 201,
+            "timedSubtitleCues": 59
+          }
         },
         "fullReadingVerification": {
           "sourceCommit": "d9ee3b43",
@@ -27488,8 +27496,8 @@
       },
       "packagePreflight": {
         "bindingPlan": {
-          "path": "dist/ar-package-static-preflight-20261120/binding-plan.json",
-          "sha256": "580f9984092997b7fa99ab7852b1284582b47fea91de4b74bd13657197a5142a"
+          "path": "dist/ar-package-static-preflight-v2-20261120/binding-plan.json",
+          "sha256": "3870c779fe0aa4782bea465de32b4482fa8f16032ca30d06bd3db07c7b232338"
         },
         "recipe": "tools/build_ar_vn_package.py",
         "verifiedEnglishBodies": 23475,
@@ -27499,7 +27507,11 @@
           "sha256": "0d61cd355af60460a6bbd8e63ee6f1928c106dca9a0d33021567e951dad357b6"
         },
         "editorialGateNegativeControl": "Final mode rejected before any output while independent acceptance is absent.",
-        "boundary": "Static assembly only. Final ZIP, exact ZIP installer read-back and in-game verification are pending."
+        "boundary": "Static assembly only. Final ZIP, exact ZIP installer read-back and in-game verification are pending.",
+        "supersedes": {
+          "path": "dist/ar-package-static-preflight-20261120/binding-plan.json",
+          "sha256": "580f9984092997b7fa99ab7852b1284582b47fea91de4b74bd13657197a5142a"
+        }
       }
     },
     "cs": {

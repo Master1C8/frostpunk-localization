@@ -6,6 +6,8 @@ from pathlib import Path
 from build_es419_draft import ROOT, encode, load, sha
 from build_zh_tw_probe import pinned
 from frostpunk_assets import parse_lang
+from frostpunk_credits import DEFAULT_CONTRACT
+from prepare_ar_editorial_closure import SUBTITLE_IDS, structured_text_evidence
 from prepare_ar_semantic_baseline import fingerprint
 from ru_editorial_review_sets import ids_hash
 
@@ -53,8 +55,21 @@ def preflight(manifest_ref):
     for identity, row in by_id.items():
         assert (row['source'], row['target']) == values[identity]
         assert all(fingerprint(row[k]) == row[k + 'Utf16Sha256'] for k in ('source', 'target'))
+    build = load(pinned(applied['buildVerification']))
+    credit_owner, = [r['derived'] for r in build['batches'] if 'headingsPath' in r['derived']]
+    contract = load(pinned({'path': str(DEFAULT_CONTRACT), 'sha256': credit_owner['contractSha256']}))
+    headings = load(pinned({'path': credit_owner['headingsPath'], 'sha256': credit_owner['headingsSha256']}))
+    old = {i: {'target': by_id[i]['baselineTarget']} for i in SUBTITLE_IDS}
+    credit_rows, tracks = structured_text_evidence(by_id, old, contract, headings)
+    assert credit_rows == [load(line) for line in manifest_output(
+        manifest_ref, manifest, 'editable-credit-headings.jsonl').splitlines()]
+    assert tracks == load(manifest_output(manifest_ref, manifest, 'timed-subtitle-cues.json'))
+    assert manifest['structuredText'] == {
+        'creditHeadingSpans': len(credit_rows), 'timedSubtitleCues': sum(len(t['cues']) for t in tracks),
+    }
     packets = load(manifest_output(manifest_ref, manifest, 'packet-index.json'))
     assert [p['id'] for p in packets] == list(range(1, manifest['packets'] + 1))
+    assert SUBTITLE_IDS <= {packet['ids'][0] for packet in packets if len(packet['ids']) == 1}
     change_set = set(changed_ids)
     seen = set()
     for packet in packets:

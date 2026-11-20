@@ -7,6 +7,8 @@ import subprocess
 
 from build_es419_draft import ROOT, encode, load, sha
 from frostpunk_assets import parse_lang
+from frostpunk_credits import DEFAULT_CONTRACT, apply_authored_headings
+from frostpunk_subtitles import TRACKS, cues, frame
 from prepare_ar_semantic_baseline import pack, fingerprint
 from prepare_es419_editorial_closure import has_term, inflected, spellings, words
 from prepare_es419_review_bundle import json_lines
@@ -16,6 +18,43 @@ from ru_editorial_review_sets import build_closure, ids_hash
 
 CHECKPOINT = ROOT / 'localization/CHECKPOINT.json'
 DIST = ROOT / 'dist'
+SUBTITLE_IDS = {f'english.lang:{i}' for i in TRACKS}
+
+
+def structured_text_evidence(current, previous, credit_contract, authored_headings):
+    """Expose editable credits and timed cue text without duplicating protected context."""
+    credit_id = credit_contract['sourceId']
+    credit = current[credit_id]
+    headings = authored_headings['headingsBySource']
+    spans = credit_contract['editableSpans']
+    targets = {span['id']: headings[span['source']] for span in spans}
+    assert set(headings) == {span['source'] for span in spans}
+    assert apply_authored_headings(credit['source'], targets, credit_contract) == credit['target']
+    lines = credit['source'].splitlines()
+    credit_rows = [
+        dict(span, target=targets[span['id']], sourceLine=lines[span['lineOrdinal']])
+        for span in spans
+    ]
+    tracks = []
+    for ordinal, (name, count) in TRACKS.items():
+        identity = f'english.lang:{ordinal}'
+        row = current[identity]
+        framing = frame(row['source'])
+        assert framing == frame(row['target']) == frame(previous[identity]['target'])
+        english, arabic, baseline = (cues(value) for value in (
+            row['source'], row['target'], previous[identity]['target'],
+        ))
+        assert len(english) == len(arabic) == len(baseline) == count
+        track = []
+        for a, b, old in zip(english, arabic, baseline):
+            index = a['index']
+            assert index == b['index'] == old['index']
+            timing = framing[index - 1].strip().splitlines()[-1].strip()
+            assert ' --> ' in timing
+            track.append({'index': index, 'timing': timing, 'source': a['text'], 'target': b['text'],
+                          'changedSinceBaseline': b['text'] != old['text']})
+        tracks.append({'id': identity, 'name': name, 'cues': track})
+    return credit_rows, tracks
 
 
 def arabic_forms(label):
@@ -216,10 +255,18 @@ def main():
     assert changed <= set(closure['components']['context']['ids'])
     review = [dict(current[i], baselineTarget=previous[i]['target'],
                    baselineTargetUtf16Sha256=previous[i]['targetUtf16Sha256']) for i in closure['closureIds']]
+    build = load(pinned(applied['buildVerification']))
+    credit_owner, = [r['derived'] for r in build['batches'] if 'headingsPath' in r['derived']]
+    credit_contract = load(pin(DEFAULT_CONTRACT, credit_owner['contractSha256']))
+    authored_headings = load(pin(credit_owner['headingsPath'], credit_owner['headingsSha256']))
+    credit_rows, tracks = structured_text_evidence(current, previous, credit_contract, authored_headings)
+    assert len(credit_rows) == ar['draft']['creditsEditableSpans']
+    assert sum(len(track['cues']) for track in tracks) == ar['draft']['timedSubtitleCues']
     payloads = {
         'closure-plan.json': encode(plan), 'closure.json': encode(closure),
         'review-rows.jsonl': json_lines(review), 'glossary-ar.json': glossary_raw,
         'mandatory-regressions.json': payload('mandatory-regressions.json'),
+        'editable-credit-headings.jsonl': json_lines(credit_rows), 'timed-subtitle-cues.json': encode(tracks),
         'changed-ids.txt': ('\n'.join(closure['changedIds']) + '\n').encode(),
         'closure-ids.txt': ('\n'.join(closure['closureIds']) + '\n').encode(),
     }
@@ -227,13 +274,12 @@ def main():
     assert sha(payloads['closure-ids.txt']) == closure['closureIdsSha256']
     packet_groups = defaultdict(list)
     dedicated = set()
-    subtitle = {'english.lang:22048', 'english.lang:22049', 'english.lang:22050', 'english.lang:22051'}
     for row in review:
         identity = row['id']
         key = row.get('key')
-        grouped_id = identity if identity in subtitle else parent(key, identity)
+        grouped_id = identity if identity in SUBTITLE_IDS else parent(key, identity)
         packet_groups[grouped_id].append(row)
-        if identity in subtitle or row['ordinal'] is None or key == 'CREDITS':
+        if identity in SUBTITLE_IDS or row['ordinal'] is None or key == 'CREDITS':
             dedicated.add(grouped_id)
     packet_index = []
     mandatory_set = set(mandatory)
@@ -248,6 +294,7 @@ def main():
                              'ids': ids, 'mandatoryIds': [i for i in ids if i in mandatory_set]})
     seen = [i for packet in packet_index for i in packet['ids']]
     assert len(seen) == len(set(seen)) == len(review) and set(seen) == set(closure['closureIds'])
+    assert SUBTITLE_IDS <= {packet['ids'][0] for packet in packet_index if len(packet['ids']) == 1}
     payloads['packet-index.json'] = encode(packet_index)
     for path in (Path(__file__), 'tools/ru_editorial_review_sets.py',
                  '/Users/antonkrutov/.codex/instructions/game-localization-audit-workflow.md'):
@@ -260,6 +307,8 @@ def main():
         'imageTextScope': baseline['imageTextScope'], 'closureUnits': len(review), 'changedUnits': len(changed),
         'mandatoryRegressionUnits': len(mandatory), 'affectedGlossaryConcepts': len(term_selectors),
         'closureIdsSha256': closure['closureIdsSha256'], 'packets': len(packet_index),
+        'structuredText': {'creditHeadingSpans': len(credit_rows),
+                           'timedSubtitleCues': sum(len(track['cues']) for track in tracks)},
         'inputs': [dict(ref(p), bytes=len(raw)) for p, raw in sorted(frozen.items()) if p != CHECKPOINT],
         'outputs': {name: {'sha256': sha(raw), 'bytes': len(raw)} for name, raw in payloads.items()},
         'status': 'Authoring and static validation complete. Independent editorial acceptance pending.',
