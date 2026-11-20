@@ -8,7 +8,7 @@ import sys
 from unittest.mock import patch
 
 import build_es419_draft as builder
-from apply_uk_semantic_corrections import DIST, LOCALE, git, ref
+from apply_uk_semantic_corrections import DIST, git, ref
 from apply_zh_tw_editorial_corrections import check_edit, indexed
 from build_es419_draft import ROOT, case_values_sha256, encode, load, ordinal, sha
 from frostpunk_assets import build_lang, parse_lang
@@ -168,8 +168,9 @@ def update_native(state, edits, document, pin):
             'staticVerification': ref(state['staticVerification']['path'], encode(static))}
 
 
-def apply(spec, spec_ref, draft, closure_ref, edits, output, head, initial_status, *, preview):
+def apply(spec, spec_ref, draft, closure_ref, edits, output, head, initial_status, *, preview, locale='uk'):
     frozen, documents = {}, {}
+    locale_root = ROOT / 'localization/locales' / locale
 
     def pin(path, sha256=None):
         path = (ROOT / path).resolve()
@@ -181,7 +182,7 @@ def apply(spec, spec_ref, draft, closure_ref, edits, output, head, initial_statu
 
     def document(path, sha256=None):
         path = (ROOT / path).resolve()
-        assert path.is_relative_to(LOCALE), path
+        assert path.is_relative_to(locale_root), path
         raw = pin(path, sha256)
         if path not in documents:
             documents[path] = load(raw)
@@ -199,7 +200,11 @@ def apply(spec, spec_ref, draft, closure_ref, edits, output, head, initial_statu
     native_edits = {i: edits[i] for i in sorted(edits) if i.startswith('native.__ustring:')}
     assert set(edits) == set(changed) | native_edits.keys()
     native = draft['nativeDisplayDraft']
-    assert native['authored'] == closure['native']
+    if locale == 'ar' and 'native' not in closure:
+        expected_native = load(pin(**closure['application']))['native']['authored']
+    else:
+        expected_native = closure['native']
+    assert native['authored'] == expected_native
     previous_native_raw = pin(**native['authored'])
     if native_edits:
         native = update_native(native, native_edits, document, pin)
@@ -236,7 +241,7 @@ def apply(spec, spec_ref, draft, closure_ref, edits, output, head, initial_statu
 
     def compile_to(folder):
         with patch.object(sys, 'argv', [str(builder.__file__), '--output', str(folder)]):
-            builder.main('uk', 'translation.json')
+            builder.main(locale, 'translation.json')
         result = load((folder / 'verification.json').read_bytes())
         assert (ROOT / result['artifact']).read_bytes() == expected
         for k in ('totalRecords', 'authoredDispositions', 'wholeValueLocksChecked', 'completeDraftCases'):
@@ -245,7 +250,7 @@ def apply(spec, spec_ref, draft, closure_ref, edits, output, head, initial_statu
         return result
 
     def temporary(path):
-        return path.with_name(f'.{path.name}.uk-independent')
+        return path.with_name(f'.{path.name}.{locale}-independent')
 
     def write_one(path, raw):
         with temporary(path).open('xb') as stream:
@@ -270,7 +275,7 @@ def apply(spec, spec_ref, draft, closure_ref, edits, output, head, initial_statu
     normal, repeated = [compile_to(output / name) for name in ('build', 'rebuild')]
     assert {k: v for k, v in normal.items() if k != 'artifact'} == {k: v for k, v in repeated.items() if k != 'artifact'}
     assert all(planned[k] == normal[k] for k in planned if k != 'artifact')
-    return {'schemaVersion': 1, 'locale': 'uk', 'cycle': closure['cycle'] + 1, 'sourceCommit': head,
+    return {'schemaVersion': 1, 'locale': locale, 'cycle': closure['cycle'] + 1, 'sourceCommit': head,
             'previousClosure': closure_ref, 'independentAdjudication': spec_ref, 'beforeLang': draft['artifact'],
             'target': ref(normal['artifact']), 'changedLang': changed, 'changedNative': list(native_edits),
             'previousNativeSnapshot': ref(historical_native),
