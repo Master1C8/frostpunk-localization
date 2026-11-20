@@ -1,0 +1,442 @@
+{
+  "schemaVersion": 1,
+  "locale": "uk",
+  "baseline": {
+    "path": "dist/uk-semantic-baseline-20261120/manifest.json",
+    "sha256": "4394be726515c6f1912e8484d8dcd17552475f63868f3f073a9d5c6c30d4ba4e"
+  },
+  "model": {
+    "provider": "openai",
+    "name": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "role": "coordinator correction adjudication",
+  "readingReceiptRange": [
+    13,
+    15
+  ],
+  "readingReceipts": [
+    {
+      "path": "localization/locales/uk/audit/semantic-013-technologies-population-and-tutorials.json",
+      "sha256": "d2ebc4689ea0ae94e47eb629d91e38fba3b38500f02e437ad56619c64be05e0c"
+    },
+    {
+      "path": "localization/locales/uk/audit/semantic-014-tutorials-time-formats-and-overlays.json",
+      "sha256": "80a377717e3bd53654bf50668e9bf53e70706f6dec8b6c52f98f1fb6b86e0d75"
+    },
+    {
+      "path": "localization/locales/uk/audit/semantic-015-menu-economy-and-world-map.json",
+      "sha256": "0d58efbe82d177460a80b14b4ba8e18734804e3088114cf7449892917ec40112"
+    }
+  ],
+  "sourceEvidence": [
+    {
+      "path": "localization/source/consumer-coverage.json",
+      "sha256": "7f258154eb2f19db21ced75b7e4edc87fd1f574e01fd878f914cd00d8f3e22db"
+    },
+    {
+      "path": "dist/uk-semantic-baseline-20261120/glossary-uk.json",
+      "sha256": "f6bce18e0136e01435aec86c795aa57663f70a05e51ad9f59947f01ae480fa6b"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "english.lang:21935",
+      "decision": "accept",
+      "reason": "Use the named shelter and specify the protection during storms.",
+      "dependencies": [
+        "english.lang:325/326/21936 and the building glossary"
+      ],
+      "sourceUtf16Sha256": "a355bd0099cf063892243d91ef90645e82dfd29e08dd6d27e72283781cb6ad62",
+      "reviewedTargetUtf16Sha256": "ec940bb42a5921207e4c338e1c1ec76064460c8c568bc16d8bbcaceea2cfdef5",
+      "target": "Дає змогу зводити Укриття від бурі, щоб захищати людей під час бур."
+    },
+    {
+      "id": "english.lang:21423",
+      "decision": "accept",
+      "reason": "Use the same natural wood-harvesting verb for the heading into work and working actions.",
+      "dependencies": [
+        "GoingToPlace versus InPlace and all paired wood activity labels"
+      ],
+      "sourceUtf16Sha256": "4fb7e8b371fc103e49c496dae4cd046cf1ed17e598d882ac0675ee900f9a6cbb",
+      "reviewedTargetUtf16Sha256": "7395a725fe761862ef81ff06da2decb202f171b670883c2387c4887e0de61771",
+      "target": "Іде заготовляти деревину"
+    },
+    {
+      "id": "english.lang:21424",
+      "decision": "accept",
+      "reason": "Use the same natural wood-harvesting verb for the heading into work and working actions.",
+      "dependencies": [
+        "GoingToPlace versus InPlace and all paired wood activity labels"
+      ],
+      "sourceUtf16Sha256": "29971a0362a39d88cb0cf8e484a9c4f37697214156b895cde4329f686453de64",
+      "reviewedTargetUtf16Sha256": "dc0310f1a8dc42e1022680fa4fbc6aff8a0d78cc0317447ea51e473bab3f9332",
+      "target": "Заготовляє деревину"
+    },
+    {
+      "id": "english.lang:21449",
+      "decision": "revise",
+      "reason": "Retain exposure to severe cold and a serious chance of fatal freezing without inventing a duration.",
+      "dependencies": [
+        "Paired modern and legacy thermal states and english.lang:22432/22440",
+        "Retain the source legacy marker where present"
+      ],
+      "sourceUtf16Sha256": "f4705b0a1fba03e1a822394e598e3d9584ae11952c410892c7d72b043a8002c5",
+      "reviewedTargetUtf16Sha256": "31f141d1b2f181f81af81b286dceabf3c81c2f145822126c4ffac08caa0344ee",
+      "target": "Ця людина потерпає від лютого холоду. Існує серйозна загроза, що вона замерзне до смерті!"
+    },
+    {
+      "id": "english.lang:21583",
+      "decision": "revise",
+      "reason": "Retain exposure to severe cold and a serious chance of fatal freezing without inventing a duration.",
+      "dependencies": [
+        "Paired modern and legacy thermal states and english.lang:22432/22440",
+        "Retain the source legacy marker where present"
+      ],
+      "sourceUtf16Sha256": "11e94e51f73115478dde55ce5bbec8275cd7ae39a97b4579cbc51b092f7ff889",
+      "reviewedTargetUtf16Sha256": "db605b30c64e9dfa02fcece7e936e2bb8ab5a808565640426e8f6215a8432dfa",
+      "target": "[NOT USED] Ця людина потерпає від лютого холоду. Існує серйозна загроза, що вона замерзне до смерті!"
+    },
+    {
+      "id": "english.lang:21462",
+      "decision": "revise",
+      "reason": "The condition leaves the person unable to do anything because of exhaustion, with rest in progress. Restore explicit inability without making it a character judgement.",
+      "dependencies": [
+        "Legacy ExhaustedSleeping family and its NOT USED marker"
+      ],
+      "sourceUtf16Sha256": "156ddc1bfc1cb639c62845dffed328a3724da7c9b4faac0e05d2339cb12d8e8d",
+      "reviewedTargetUtf16Sha256": "9e8b7d8149b3785e8f5d4a9456ef80092f579fe783cc251267f377398a474f58",
+      "target": "[NOT USED] Цю людину нещодавно довели до виснаження. Зараз вона відпочиває, бо не має сил щось робити."
+    },
+    {
+      "id": "english.lang:21563",
+      "decision": "accept",
+      "reason": "Use the same nonmilitary wording across the repeated definition of the person's emotional state.",
+      "dependencies": [
+        "All five exact repeats in the Morale family and the original NOT USED markers",
+        "Neighboring state names, including the stored Optimistic-key anomaly"
+      ],
+      "sourceUtf16Sha256": "c59531db2fbc6f31fbedb25d47795317760136cba622da28754b979e6afb55ae",
+      "reviewedTargetUtf16Sha256": "d2c1621c11b10de4c8d5cc183999529e98188d2c2645b770f565041a5265dc59",
+      "target": "[NOT USED] Настрій відображає душевний стан людини. Він залежить, зокрема, від здоров’я й голоду."
+    },
+    {
+      "id": "english.lang:21565",
+      "decision": "accept",
+      "reason": "Use the same nonmilitary wording across the repeated definition of the person's emotional state.",
+      "dependencies": [
+        "All five exact repeats in the Morale family and the original NOT USED markers",
+        "Neighboring state names, including the stored Optimistic-key anomaly"
+      ],
+      "sourceUtf16Sha256": "c59531db2fbc6f31fbedb25d47795317760136cba622da28754b979e6afb55ae",
+      "reviewedTargetUtf16Sha256": "d2c1621c11b10de4c8d5cc183999529e98188d2c2645b770f565041a5265dc59",
+      "target": "[NOT USED] Настрій відображає душевний стан людини. Він залежить, зокрема, від здоров’я й голоду."
+    },
+    {
+      "id": "english.lang:21567",
+      "decision": "accept",
+      "reason": "Use the same nonmilitary wording across the repeated definition of the person's emotional state.",
+      "dependencies": [
+        "All five exact repeats in the Morale family and the original NOT USED markers",
+        "Neighboring state names, including the stored Optimistic-key anomaly"
+      ],
+      "sourceUtf16Sha256": "c59531db2fbc6f31fbedb25d47795317760136cba622da28754b979e6afb55ae",
+      "reviewedTargetUtf16Sha256": "d2c1621c11b10de4c8d5cc183999529e98188d2c2645b770f565041a5265dc59",
+      "target": "[NOT USED] Настрій відображає душевний стан людини. Він залежить, зокрема, від здоров’я й голоду."
+    },
+    {
+      "id": "english.lang:21569",
+      "decision": "accept",
+      "reason": "Use the same nonmilitary wording across the repeated definition of the person's emotional state.",
+      "dependencies": [
+        "All five exact repeats in the Morale family and the original NOT USED markers",
+        "Neighboring state names, including the stored Optimistic-key anomaly"
+      ],
+      "sourceUtf16Sha256": "c59531db2fbc6f31fbedb25d47795317760136cba622da28754b979e6afb55ae",
+      "reviewedTargetUtf16Sha256": "d2c1621c11b10de4c8d5cc183999529e98188d2c2645b770f565041a5265dc59",
+      "target": "[NOT USED] Настрій відображає душевний стан людини. Він залежить, зокрема, від здоров’я й голоду."
+    },
+    {
+      "id": "english.lang:21571",
+      "decision": "accept",
+      "reason": "Use the same nonmilitary wording across the repeated definition of the person's emotional state.",
+      "dependencies": [
+        "All five exact repeats in the Morale family and the original NOT USED markers",
+        "Neighboring state names, including the stored Optimistic-key anomaly"
+      ],
+      "sourceUtf16Sha256": "c59531db2fbc6f31fbedb25d47795317760136cba622da28754b979e6afb55ae",
+      "reviewedTargetUtf16Sha256": "d2c1621c11b10de4c8d5cc183999529e98188d2c2645b770f565041a5265dc59",
+      "target": "[NOT USED] Настрій відображає душевний стан людини. Він залежить, зокрема, від здоров’я й голоду."
+    },
+    {
+      "id": "english.lang:21953",
+      "decision": "revise",
+      "reason": "Keep the mitigation certain when staff remain at work while the Generator is capable of operation, even if it is switched off.",
+      "dependencies": [
+        "Winterhome RepairStationOn english.lang:21954, repair and operability labels",
+        "Source annotation that usable and running are distinct"
+      ],
+      "sourceUtf16Sha256": "04aa5bada7dd29686dd9521e3836691e8780c8bd37ee723aef71dafa4de96796",
+      "reviewedTargetUtf16Sha256": "5af4e9d48f65d010ec0f99da221e40222aabd20c429d1f423eb7fe96032032c1",
+      "target": "Якщо Генератор придатний до роботи, подальша робота інженерів на Ремонтній станції зменшить тяжкість наступної несправності."
+    },
+    {
+      "id": "english.lang:19157",
+      "decision": "accept",
+      "reason": "Describe the enforced reuse delay and the optional cost in natural Ukrainian.",
+      "dependencies": [
+        "Ability panel cooldown labels and law-unlock context"
+      ],
+      "sourceUtf16Sha256": "7a6b69ba8b91cbf53284693de634eabfa88fe9e0f98ccaea866bddc0fb402937",
+      "reviewedTargetUtf16Sha256": "bff890281cc3d161c154b6b2425a2d83e1e90fc689c426088b706725d493826d",
+      "target": "Підписавши закон, ви розблокували нову здібність будівлі. Здібності будівель можуть по-різному впливати на суспільство. Після застосування кожної здібності треба зачекати, перш ніж скористатися нею знову. Багато здібностей також мають свою вартість. Докладніше про конкретну здібність можна дізнатися на панелі будівлі."
+    },
+    {
+      "id": "english.lang:19162",
+      "decision": "revise",
+      "reason": "Preserve that the third cause is another kind of misfortune, and use a short distinction from the workplace accident. Keep the original colour scope and treatment name.",
+      "dependencies": [
+        "Amputation and Radical Treatment onboarding and source scopes"
+      ],
+      "sourceUtf16Sha256": "fd107a4190b9287b826e7fe17b338577ad6e763fb1f39eaba5d32799c7118dfe",
+      "reviewedTargetUtf16Sha256": "4b7648d8fd546bf3cd84de8bfc95e3387a5ae4656f0736d3625438e7c2fd6429",
+      "target": "Люди можуть втратити кінцівку й залишитися |#color=FFD000|з ампутацією|#defaultcolor| після сильного обмороження, нещасного випадку на роботі чи іншого нещастя, а також після тяжкої хвороби, якщо їх урятувало «Радикальне лікування». Люди з ампутаціями не можуть працювати, але їм досі потрібні житло та їжа. Згодом можна дослідити вдосконалення, що допоможуть розв’язати цю проблему."
+    },
+    {
+      "id": "english.lang:19166",
+      "decision": "accept",
+      "reason": "Keep both objects of discovery, the world and what happened to it, in addition to resources and survivors.",
+      "dependencies": [
+        "Both Beacon tutorials and upper-right expedition icons"
+      ],
+      "sourceUtf16Sha256": "a2baa97b298a6ac4b917ddec1cb6382fca1521b9e06ab537413d1b49578529ed",
+      "reviewedTargetUtf16Sha256": "28965e216e91ca9bef63524cd03ab9b962e348d64c82e7f02035f1de0f15ba1e",
+      "target": "Розвідники можуть подбати про себе й віддалятися від міста на великі відстані. Вони можуть знайти цінні ресурси, уцілілих і, можливо, пролити світло на цей світ і його долю.\nПеребіг розвідки показують значки у правому верхньому куті."
+    },
+    {
+      "id": "english.lang:19170",
+      "decision": "accept",
+      "reason": "The construction may keep people awake well past midnight. Keep the original schedule and scope of the highlighted numbers.",
+      "dependencies": [
+        "Day/night and shift tutorials including 06:00, 08:00, 18:00 and 10-hour shifts"
+      ],
+      "sourceUtf16Sha256": "7107f64fc9a625712d515ed074e576452a4596c0518c95f8c3e07c91104b51fd",
+      "reviewedTargetUtf16Sha256": "be67e0d97e85e950a521e37465cba77c3debb764d532684870c25df7f632200d",
+      "target": "Місто прокидається приблизно о |#color=FFD000|06:00|#defaultcolor|. До початку робочої зміни о |#color=FFD000|08:00|#defaultcolor| люди мають трохи вільного часу, якщо немає будівельних робіт. Зміна закінчується о |#color=FFD000|18:00|#defaultcolor|. Тоді люди вільні... знову допомагати з будівництвом, тож іноді вони не сплять і далеко за північ. Підписавши певні закони, можна |#color=FFD000|подовжити|#defaultcolor| 10-годинну робочу зміну."
+    },
+    {
+      "id": "english.lang:19181",
+      "decision": "accept",
+      "reason": "Use verbs that allow both building and dismantling on streets and buildings. Retain the staffing restriction.",
+      "dependencies": [
+        "Construction panel, street action labels and TutorialCustom counterparts"
+      ],
+      "sourceUtf16Sha256": "3c04ba69ef311c7a8b5dd085da93f46352dcf0daa0ce66461d30c3af4ffab452",
+      "reviewedTargetUtf16Sha256": "b0070d0a2c7bd0b869901fa8555bc37bb15c76fd314db37a9f50f81693786b8c",
+      "target": "У меню будівництва внизу екрана можна наказати будувати або демонтувати будівлі й вулиці. Будувати споруди можуть лише ті, хто зараз не на роботі."
+    },
+    {
+      "id": "english.lang:19324",
+      "decision": "accept",
+      "reason": "Retain the player building action and both opposing effects.",
+      "dependencies": [
+        "Complete Hope tutorial and building effect terminology"
+      ],
+      "sourceUtf16Sha256": "e19fd7cb266c4bb127b15649f65b3720c9ce5e7b37bcc988de8827424938b474",
+      "reviewedTargetUtf16Sha256": "02bb0ae02202178b5502ab980a32a6f1e9467d287b8e6510c76bb0f234a3d59c",
+      "target": "Звівши певні споруди, ви можете підвищити надію й знизити невдоволення"
+    },
+    {
+      "id": "english.lang:19380",
+      "decision": "accept",
+      "reason": "Keep the named Radical Treatment law in the same notation as the related onboarding message.",
+      "dependencies": [
+        "Sickness tutorial english.lang:19379/19381, law label and english.lang:19162"
+      ],
+      "sourceUtf16Sha256": "86efb6ff9bd249c7d5f19b92d34c2e286e895e61b303473286748642accfa218",
+      "reviewedTargetUtf16Sha256": "e36863cf48c6fcf765c0ebc8c062ec860109cb8ecb854f05bc41dde507a02b35",
+      "target": "ТЯЖКОХВОРІ можуть отримати «Радикальне лікування»"
+    },
+    {
+      "id": "english.lang:19396",
+      "decision": "accept",
+      "reason": "Restore the source-to-cue binding. The frozen captions for the warning, counter and objectives are rotated across three positions.",
+      "dependencies": [
+        "Complete storm tutorial english.lang:19392–19400, exact 30Storm5/30Storm6/30Storm7 order",
+        "Panel counter and objective bindings; narrow caption fit"
+      ],
+      "sourceUtf16Sha256": "02618733aabef10bff0b229507cdbc4db18c6024f5090398d810944408e015bc",
+      "reviewedTargetUtf16Sha256": "0f5fce5e6e07a1d506b20f4b27150d1c465b3a4ffa59a7d5aa2783bb4e82d0c6",
+      "target": "Буря наближається. Коли вона дістанеться міста, вам лишиться тільки перечекати її."
+    },
+    {
+      "id": "english.lang:19397",
+      "decision": "accept",
+      "reason": "Restore the source-to-cue binding. The frozen captions for the warning, counter and objectives are rotated across three positions.",
+      "dependencies": [
+        "Complete storm tutorial english.lang:19392–19400, exact 30Storm5/30Storm6/30Storm7 order",
+        "Panel counter and objective bindings; narrow caption fit"
+      ],
+      "sourceUtf16Sha256": "5674f2ddd28f056a2102d636d63e095af7b2294744a4f3330894785f02e40593",
+      "reviewedTargetUtf16Sha256": "0b9b4ef9f0dcd74aaf024073ee50b1bc33e2c804a8f6b0b0f8677d89d8375ff6",
+      "target": "Лічильник загиблих"
+    },
+    {
+      "id": "english.lang:19398",
+      "decision": "accept",
+      "reason": "Restore the source-to-cue binding. The frozen captions for the warning, counter and objectives are rotated across three positions.",
+      "dependencies": [
+        "Complete storm tutorial english.lang:19392–19400, exact 30Storm5/30Storm6/30Storm7 order",
+        "Panel counter and objective bindings; narrow caption fit"
+      ],
+      "sourceUtf16Sha256": "b3ed9c9f61e64ddae948b37a6188874f4ca4373ca27fd82af8d8c4781aa3f194",
+      "reviewedTargetUtf16Sha256": "9ceff3fab2cd3bd348fd4728b2b2917af3a34bd87aa8463daf2b0f87b7143735",
+      "target": "Основні цілі"
+    },
+    {
+      "id": "english.lang:19440",
+      "decision": "accept",
+      "reason": "Opening more options requires signing the laws. Keep both lines and the original trailing space.",
+      "dependencies": [
+        "Full strike tutorial and the associated labour-law choice gates"
+      ],
+      "sourceUtf16Sha256": "90c68712f45f71cbf999e2e587e064354f6b1e9065c04fc14d2c4c4c8bd1f6d3",
+      "reviewedTargetUtf16Sha256": "7659dc1342d2d5e9494d0bbb3b62583b9cfc17bdddfc463c300c1822f10e77eb",
+      "target": "Під час страйку всі роботи зупиняються.\nЩоб припинити страйк, домовтеся з робітниками про компроміс. Підписання певних трудових законів відкриє більше можливостей. "
+    },
+    {
+      "id": "english.lang:22011",
+      "decision": "accept",
+      "reason": "The final message reports the people left behind. It does not state that they chose to stay.",
+      "dependencies": [
+        "Complete Winterhome ending sequence english.lang:22009–22012 and evacuation outcomes"
+      ],
+      "sourceUtf16Sha256": "b2135508732d737d51d769d630b8a86dc6fd721ea928201e413cb1306a5526c4",
+      "reviewedTargetUtf16Sha256": "5fb7ddbf3700e111cd206a1b719cf14cabff5c16e7dc85b7790792a998459d5e",
+      "target": "Стількох людей залишили..."
+    },
+    {
+      "id": "english.lang:22067",
+      "decision": "accept",
+      "reason": "The character supplies technology as a role. The source does not identify the specific activity as developing it.",
+      "dependencies": [
+        "Colin title and both menu character fields"
+      ],
+      "sourceUtf16Sha256": "ef77d749760fc872e933ba7c4d8ac67ffe1d936eeb74f13e6ea3a2ea47c3928e",
+      "reviewedTargetUtf16Sha256": "e6d619ac59f0716731c3a467883ea0766cc3e35269b4c0b125e9b747e0ffaef7",
+      "target": "Забезпечує місто технологіями"
+    },
+    {
+      "id": "english.lang:22070",
+      "decision": "revise",
+      "reason": "Keep the occupational specialization in the compact parallel character card.",
+      "dependencies": [
+        "Samson occupation and next character field; compact fit"
+      ],
+      "sourceUtf16Sha256": "3d3f5bf0c2c858840f8752426ae0bd2b0a78f74f413dc91553d0679f6955f91b",
+      "reviewedTargetUtf16Sha256": "0f290b0e168007724057c572b421817f2845ca42841eaedd226685bb930e0c03",
+      "target": "Вуглекоп"
+    },
+    {
+      "id": "english.lang:22168",
+      "decision": "accept",
+      "reason": "Use the full approved names inside the parallel expansion headings.",
+      "dependencies": [
+        "The Last Autumn and On The Edge glossary names and neighboring features sections"
+      ],
+      "sourceUtf16Sha256": "2e15b70b41e67b2d9e0fe848d95098208ec9dd2e12e0b4f7487fb35f8aad0fe4",
+      "reviewedTargetUtf16Sha256": "0b9732f31dd4ae1f03c003ada80decc3fbb44101ac7954c79cd4950cab412f19",
+      "target": "Нові механіки в доповненні «Остання осінь»"
+    },
+    {
+      "id": "english.lang:22178",
+      "decision": "accept",
+      "reason": "Use the full approved names inside the parallel expansion headings.",
+      "dependencies": [
+        "The Last Autumn and On The Edge glossary names and neighboring features sections"
+      ],
+      "sourceUtf16Sha256": "7bf84893e576d944d61f9432f9e410c0a81c6c29a166ff679d40e42f9a7b29ee",
+      "reviewedTargetUtf16Sha256": "c12b89b3ff323d1ee4e61d7b9c320e76d39168c86f83a379feb28527eb851ebd",
+      "target": "Нові механіки в доповненні «На межі»"
+    },
+    {
+      "id": "english.lang:22291",
+      "decision": "accept",
+      "reason": "The action closes the pane. Keep it distinct from a command affecting construction itself.",
+      "dependencies": [
+        "Construction panel title english.lang:22292 and open control"
+      ],
+      "sourceUtf16Sha256": "93dbb91326963073ee071ca78254de55c4fc32f294b98869e514e9309b50a7d1",
+      "reviewedTargetUtf16Sha256": "5ab2893d1d3972b1a078cf114bfba09f6f45c0bf8234d087953e21dbf50351ac",
+      "target": "Закрити панель будівництва"
+    },
+    {
+      "id": "english.lang:22416",
+      "decision": "accept",
+      "reason": "Keep the explicit severity in the compact weather warning.",
+      "dependencies": [
+        "Weather alert family and corresponding warning text"
+      ],
+      "sourceUtf16Sha256": "29d270052c2b4178fb556a7ebecba1d020108defc97b09079e9337b77085d792",
+      "reviewedTargetUtf16Sha256": "7ca4631d33924af552c120e83ea1cd6d53a0ebe28b2553946d5fa4b4b04a17be",
+      "target": "Наближається сильна негода!"
+    },
+    {
+      "id": "english.lang:22455",
+      "decision": "accept",
+      "reason": "Preserve the estimate and its condition. Keep the line break and the departure confirmation.",
+      "dependencies": [
+        "Automatic hunt notification title, description and related return notices"
+      ],
+      "sourceUtf16Sha256": "bb911173918a8bacc0d49e67f2a8bf036c9459874f0aa6d1887e564d382141f5",
+      "reviewedTargetUtf16Sha256": "65db58eccdc898e14432b053214864657daf031c8f81b3d7a6b7725aa8744e55",
+      "target": "Мисливці зібрали потрібні припаси й вирушили на полювання.\nЯкщо все піде добре, вони мають повернутися за день-два."
+    },
+    {
+      "id": "english.lang:22593",
+      "decision": "accept",
+      "reason": "Express counterpart origin and destination as captions that work before an uninflected place name.",
+      "dependencies": [
+        "ShipmentFrom/ShipmentTo headers, adjacent To field, and en-route status english.lang:22587",
+        "Known short and long settlement names"
+      ],
+      "sourceUtf16Sha256": "a15a823d429010b7b81ada43d31c185b34c8a120669bc30c9cca32d4aff7db4d",
+      "reviewedTargetUtf16Sha256": "7a2867a43b4895a36dd123d34bec42bb7d600922f3c2ab5d7788bbcf1f1b175b",
+      "target": "Звідки вантаж:"
+    },
+    {
+      "id": "english.lang:22594",
+      "decision": "accept",
+      "reason": "Express counterpart origin and destination as captions that work before an uninflected place name.",
+      "dependencies": [
+        "ShipmentFrom/ShipmentTo headers, adjacent To field, and en-route status english.lang:22587",
+        "Known short and long settlement names"
+      ],
+      "sourceUtf16Sha256": "f7177d125a2b7bf2d0b96afb8a6e19533df4716618cbb24988214b847950ae07",
+      "reviewedTargetUtf16Sha256": "9739be79353e4dada8d7a7190a8fa8ea3b92bcbefb915f9491294ae2101f4bb4",
+      "target": "Куди прямує вантаж:"
+    },
+    {
+      "id": "english.lang:23431",
+      "decision": "accept",
+      "reason": "Keep the distinction between escorted arrival and the party proceeding without an escort.",
+      "dependencies": [
+        "Engineers and survivors selector options, paired exact phrases and descriptions"
+      ],
+      "sourceUtf16Sha256": "dc31f89c5ed32f5c509dde586611fb0c1537511cfcdbb9a8ca75242c2c21d00b",
+      "reviewedTargetUtf16Sha256": "da2c136e52d3fb970f0f641534c04c51827e5fef231948466f3fbee4d0ba7d2c",
+      "target": "Накажіть розвідникам супроводити інженерів до міста або відправити їх без супроводу."
+    },
+    {
+      "id": "english.lang:23458",
+      "decision": "accept",
+      "reason": "Keep the distinction between escorted arrival and the party proceeding without an escort.",
+      "dependencies": [
+        "Engineers and survivors selector options, paired exact phrases and descriptions"
+      ],
+      "sourceUtf16Sha256": "758b597ca86a1fd99a6e72049b68f60861b962ce0a493ace1a1799ed7f2eb716",
+      "reviewedTargetUtf16Sha256": "cd675f1d182138b4ce2f7ba6865a51f269a3fedaa68c1b31f7e54aa6f28d88c2",
+      "target": "Накажіть розвідникам супроводити вцілілих до міста або відправити їх без супроводу."
+    }
+  ]
+}
