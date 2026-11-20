@@ -1,0 +1,623 @@
+{
+  "schemaVersion": 1,
+  "locale": "ar",
+  "role": "coordinator exact correction reread",
+  "baseline": {
+    "path": "dist/ar-semantic-baseline-20261120/manifest.json",
+    "sha256": "a413e951aec6718ebc9d1634ce1c36e2fa9adfddf94ab42eafd3f9b0ab40d3ad"
+  },
+  "model": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "readingReceiptRange": [
+    120,
+    124
+  ],
+  "readingReceipts": [
+    {
+      "path": "localization/locales/ar/audit/semantic-120-interaction-quantities-and-core-tutorials.json",
+      "sha256": "7c71807cc4d94b5397e49682fd63bba170b0ea6bfbcf59926086042c3a0d877a"
+    },
+    {
+      "path": "localization/locales/ar/audit/semantic-121-tutorial-branches-controls-and-counts.json",
+      "sha256": "f4a9ccc5e363f4497e7dedafe3c31eee2a05a01525359cf0791d4063862bfb2a"
+    },
+    {
+      "path": "localization/locales/ar/audit/semantic-122-tutorial-illustrations-and-ui-terminology.json",
+      "sha256": "66e0ee94feaef809f89ce8b655a0cbe0b6fc9fd6e39da9653bdb69367667b71a"
+    },
+    {
+      "path": "localization/locales/ar/audit/semantic-123-expedition-notices-storm-and-city-voices.json",
+      "sha256": "f7919b5c0a8a59095cd679ce93997e8fe17cf456c1fc2fc083f53b889faf3a25"
+    },
+    {
+      "path": "localization/locales/ar/audit/semantic-124-endless-culture-and-londoners-reactions.json",
+      "sha256": "ac458c5dcaf1f2c795288f477f7763cbc37f509dabdd6c9bf209722382f04bc6"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "english.lang:19084",
+      "decision": "accept",
+      "reason": "The inhabitants are forecast to be disappointed by the refusal to interfere. The separate housing restriction remains.",
+      "sourceUtf16Sha256": "008aec2b06eea4408ebbb7553d66ddc3f8b6e95f47e3fd3ad10399a566957045",
+      "reviewedTargetUtf16Sha256": "be81eef2f43141d45b3c97560f92988ea809722cf53989b850bc330534131047",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:19085",
+          "english.lang:19086"
+        ],
+        "specialScenes": [],
+        "context": "Read the proposed correction with the related choice, tutorial, notice or voice group."
+      },
+      "target": "يحتاج السكّان إلى مزيد من المنازل، ويمكننا تزويدهم بالموادّ والمساعدة اللازمة لبنائها. لكنّنا لن نتدخّل في خلافاتهم الداخلية، مع أنّهم سيصابون بخيبة أمل هذه المرّة.\nلن يعود خيار «مساكن منفصلة» متاحًا."
+    },
+    {
+      "id": "english.lang:19096",
+      "decision": "revise",
+      "reason": "Coal powers the Generator despite the malfunction and poor efficiency, with the purpose of heating the city retained.",
+      "sourceUtf16Sha256": "fb3725cd7078bd7348cd2189ccf6ff94a580a3c2b02ec7154a67a615fcd2510c",
+      "reviewedTargetUtf16Sha256": "ef13c0549b70325f645daa630bcf4db353c6b2567763e2c410cd9c0d532017fe",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:19097"
+        ],
+        "specialScenes": [],
+        "context": "Read the proposed correction with the related choice, tutorial, notice or voice group."
+      },
+      "target": "فحم لتشغيل المولّد على ما فيه من خلل وضعف كفاءة، ولتدفئة المدينة."
+    },
+    {
+      "id": "english.lang:19125",
+      "decision": "accept",
+      "reason": "The count reports people already working, distinct from the companion count who returned to work.",
+      "sourceUtf16Sha256": "45a59bec363c9f724bcbcfcaf904bb08910c0c7696b42cfff4afa4384c676ebd",
+      "reviewedTargetUtf16Sha256": "22ecf9c32df35f098a4dbe103830fca64d498346ced7805002b2315ed0c9f56b",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:19126",
+          "english.lang:19127"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Read the proposed correction with the related choice, tutorial, notice or voice group. Read both 1 and 21 offline in the scoped status or warning, including the single employed worker context."
+      },
+      "target": "عدد مَن يعملون بالفعل: {CitizensCount}."
+    },
+    {
+      "id": "english.lang:19130",
+      "decision": "accept",
+      "reason": "The dispatch notice works with both masculine team names and feminine expedition names without inflecting the placeholder.",
+      "sourceUtf16Sha256": "3b8636f2b439f6274393f808c0ffa1463d10a33b97399e5b7a7f0f66941963f6",
+      "reviewedTargetUtf16Sha256": "da4c70ab38a420dec90047e490ec86b8291122957846ef2baa43f94f474f7425",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:18405",
+          "english.lang:18422"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Read the proposed correction with the related choice, tutorial, notice or voice group. Checked representative Arabic and Latin named groups in logical offline substitutions."
+      },
+      "target": "تمّ إرسال «{ExpeditionName}» إلى {TargetName}"
+    },
+    {
+      "id": "english.lang:19133",
+      "decision": "accept",
+      "reason": "The notice identifies the employed portion of all assigned people. The return to their jobs remains conditional on completion.",
+      "sourceUtf16Sha256": "ff83c2fd9dfba2d32c0ff95f27bad2fd5b13a7558a7f6f5a3cf4f545dbb286de",
+      "reviewedTargetUtf16Sha256": "d9c5c8c1b06415f0704f881085c510dc835ec0ad669d09985903d6cb00b1ad6d",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:19136",
+          "english.lang:19137"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Read the proposed correction with the related choice, tutorial, notice or voice group. Read both 1 and 21 offline in the scoped status or warning, including the single employed worker context."
+      },
+      "target": "[NOT USED] عدد الأشخاص المكلّفين بالعمل في موقع البناء: {CitizensCount}.\n|#color=ffff00|ملاحظة: عدد المكلّفين ممّن لديهم وظائف: {EmployedCitizensCount}. ولن يكون الرجوع إليها إلا بعد انتهاء أعمال البناء.|#defaultcolor|"
+    },
+    {
+      "id": "english.lang:19137",
+      "decision": "accept",
+      "reason": "The variable is the number with jobs and their return follows the construction work. The separate fixed singular notice remains relevant context.",
+      "sourceUtf16Sha256": "311a2a259eedf5bc0999fc6c3dfc0c4eb9f1dcd10e0445b6663dc87c418e5914",
+      "reviewedTargetUtf16Sha256": "789dea5d4c15ba8aff744071f1ac60d68050747a9798779e6e12aaa34f24ca44",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:19133",
+          "english.lang:19136"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Read the proposed correction with the related choice, tutorial, notice or voice group. Read both 1 and 21 offline in the scoped status or warning, including the single employed worker context."
+      },
+      "target": "[NOT USED] عدد مَن لديهم وظائف: {EmployedCitizensCount}. ولن يكون الرجوع إليها إلا بعد انتهاء أعمال البناء."
+    },
+    {
+      "id": "english.lang:19157",
+      "decision": "accept",
+      "reason": "The different impacts are possible capabilities, while cooldown and the possible cost remain per ability.",
+      "sourceUtf16Sha256": "7a6b69ba8b91cbf53284693de634eabfa88fe9e0f98ccaea866bddc0fb402937",
+      "reviewedTargetUtf16Sha256": "09ce1412f30f6c885e5aa0121538bc538b673131ef0caa7b51390a3b010dd311",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:19156"
+        ],
+        "specialScenes": [],
+        "context": "Read the proposed correction with the related choice, tutorial, notice or voice group."
+      },
+      "target": "فتحت قدرة جديدة للمبنى بتوقيع قانون. وقد تؤثّر قدرات المباني في المجتمع بطرق عديدة. لكلّ منها مدّة انتظار قبل إعادة الاستخدام، ولعدد كبير منها كلفة أيضاً. تجد تفاصيل كلّ قدرة في لوحة المبنى المعنيّ."
+    },
+    {
+      "id": "english.lang:19168",
+      "decision": "accept",
+      "reason": "The player presses the wheel and then moves the mouse. The Latin key names and highlighted sequences remain exact.",
+      "sourceUtf16Sha256": "fd4813578556cb7016aa679a440f4643435990a672571eaf618a380b43c0f476",
+      "reviewedTargetUtf16Sha256": "9054e40821937c9791003c5f152d0e4411ab33711fc5e952415613a64e8bbdfe",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:19175"
+        ],
+        "specialScenes": [],
+        "context": "Read the proposed correction with the related choice, tutorial, notice or voice group."
+      },
+      "target": "يمكنك تحريك الكاميرا بالفأرة مع الضغط المستمرّ على زرّها الأيمن. ويمكنك أيضاً استخدام مفاتيح |#color=FFD000|WASD|#defaultcolor| أو تحريك مؤشّر الفأرة إلى حافّة الشاشة. للتقريب والإبعاد، استخدم عجلة الفأرة.\nلتدوير الكاميرا، اضغط عجلة الفأرة وحرّك الفأرة، أو استخدم مفتاحَي |#color=FFD000|Q|#defaultcolor| و|#color=FFD000|E|#defaultcolor|. "
+    },
+    {
+      "id": "english.lang:19174",
+      "decision": "accept",
+      "reason": "The scouts collect and carry the resources until they return. A player decision and the wait for them to return remain explicit.",
+      "sourceUtf16Sha256": "9247f494032b954b4376a192f2fd17e3a6870268f8bd59d847efacd818204c9a",
+      "reviewedTargetUtf16Sha256": "9b75deaf9a79558a23a11cdf3c688735ef1cec10188716da7667a758277a7c99",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:19173",
+          "english.lang:19166"
+        ],
+        "specialScenes": [],
+        "context": "Read the proposed correction with the related choice, tutorial, notice or voice group."
+      },
+      "target": "سيحتاج الكشّافة كثيراً إلى قرارك بشأن ما يجدونه. ملاحظة: يحمل الكشّافة معهم الموارد التي يجمعونها، لذا عليك استدعاؤهم إلى المدينة وانتظار عودتهم كي تستفيد منها."
+    },
+    {
+      "id": "english.lang:19178",
+      "decision": "accept",
+      "reason": "Wood and Steel are required for building and research. Every resource retains its own marked span and its distinct role.",
+      "sourceUtf16Sha256": "4cc9255f466133cef31fff552d421103e7177a1e44edcc7fb687adb3ec24d997",
+      "reviewedTargetUtf16Sha256": "1587635b6ab55b58a0fe784cdbf9d68d5de772e4167d99075557f6f5be112340",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:19177"
+        ],
+        "specialScenes": [],
+        "context": "Read the proposed correction with the related choice, tutorial, notice or voice group."
+      },
+      "target": "يلزم |#color=FFD000|الفحم|#defaultcolor| لتشغيل |#color=FFD000|المولّد|#defaultcolor|. ويلزم |#color=FFD000|الخشب|#defaultcolor| و|#color=FFD000|الفولاذ|#defaultcolor| للبناء والبحث. ويُستخدم |#color=FFD000|الطعام النيئ|#defaultcolor| لإعداد |#color=FFD000|حصص الطعام|#defaultcolor| التي يفضّل المواطنون تناولها.\n\nوقد تظهر أنواع أخرى من الموارد لاحقاً."
+    },
+    {
+      "id": "english.lang:19185",
+      "decision": "accept",
+      "reason": "The tutorial directs the player to conduct research, preserving the schedule and the initial maximum haul.",
+      "sourceUtf16Sha256": "473afdbd767c5a5f7b1653d7c8fe51d1034ce4e808f791de18699de1703ef02c",
+      "reviewedTargetUtf16Sha256": "094d017d8ac2eb161c9ddb31653e070c641710a9ef9e79e0c7b5a32eaca14897",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:19288",
+          "english.lang:19290"
+        ],
+        "specialScenes": [],
+        "context": "Read the proposed correction with the related choice, tutorial, notice or voice group."
+      },
+      "target": "يغادر |#color=FFD000|الصيّادون|#defaultcolor| المدينة للصيد في الأراضي المتجمّدة طلباً للطعام. ويعملون من 6 مساءً إلى 6 صباحاً. في البداية يجلبون إلى المدينة ما يصل إلى 15 وحدة من الطعام النيئ في كلّ رحلة. أجرِ الأبحاث اللازمة لفتح ترقيات تزيد حصيلة الصيد بدرجة كبيرة."
+    },
+    {
+      "id": "english.lang:19190",
+      "decision": "revise",
+      "reason": "The player deploys the named team and sends it to establish a permanent outpost. Further outposts still need a separate depot.",
+      "sourceUtf16Sha256": "056081c6c6497cfdfa6a2afd7eb54a8db1e513ca5d2e7689a05aad47e2e04d93",
+      "reviewedTargetUtf16Sha256": "25076b0b071d6f42620743007a1f3784847ec819b4f0b91de7046bf7080f4afe",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:18405",
+          "english.lang:18486",
+          "english.lang:18629"
+        ],
+        "specialScenes": [],
+        "context": "Read the proposed correction with the related choice, tutorial, notice or voice group."
+      },
+      "target": "يمكنك الآن تجهيز فريق الموقع النائي وإرساله لإقامة موقع ناءٍ دائم خارج المدينة. يحافظ مركز المواقع النائية على الصلة به ويتلقّى الشحنات التي يرسلها.\n\nلإقامة موقع ناءٍ آخر، عليك بناء مركز آخر للمواقع النائية."
+    },
+    {
+      "id": "english.lang:19229",
+      "decision": "accept",
+      "reason": "The range shows where the building's effect applies. The description is not a provision about gathering.",
+      "sourceUtf16Sha256": "5c7f9fab6969c616823a0e0d7decfe7378ed68ce89a242b57da79a624578db55",
+      "reviewedTargetUtf16Sha256": "6c13c1e6c0ab594f16456c4bb29e9b65b6dbc464a3479f0cf70a0f063a31370f",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:19227",
+          "english.lang:19228"
+        ],
+        "specialScenes": [],
+        "context": "Read the proposed correction with the related choice, tutorial, notice or voice group."
+      },
+      "target": "يبيّن نطاق التأثير مدى امتداد أثر المبنى"
+    },
+    {
+      "id": "english.lang:19284",
+      "decision": "accept",
+      "reason": "The command concerns the player's scout teams, the indicated icon and the exploration panel.",
+      "sourceUtf16Sha256": "1032fa616281e53c4b5a6bb28f938f5243057c0fa9944126b7efc7b4d24dd3a8",
+      "reviewedTargetUtf16Sha256": "75e60ad39ea87fa1bd5107b736515b9f0b874d29db7afacc9078d99581a2ac8d",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:19173",
+          "english.lang:19257",
+          "english.lang:19260"
+        ],
+        "specialScenes": [],
+        "context": "Read the proposed correction with the related choice, tutorial, notice or voice group."
+      },
+      "target": "لإصدار الأوامر إلى فرق الكشّافة، انقر على الأيقونة المميّزة واستخدم لوحة الاستكشاف المعروضة إلى اليمين."
+    },
+    {
+      "id": "english.lang:19309",
+      "decision": "accept",
+      "reason": "The standard depot term carries the deictic marker naturally. The trailing space is retained.",
+      "sourceUtf16Sha256": "dc5eee42cfe1bb0376155dcf1a516f5c816d9ee8b4a794703f41a04db1013ce8",
+      "reviewedTargetUtf16Sha256": "8fa3f647ec1d6b58a211e1918ea900f52021b3675c9d7b79b178ee515e0433b0",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:19305",
+          "english.lang:19306",
+          "english.lang:19351"
+        ],
+        "specialScenes": [],
+        "context": "Read the proposed correction with the related choice, tutorial, notice or voice group."
+      },
+      "target": "عُدّل مركز المواقع النائية هذا كي تتمكّن قوّات النظام من الوصول سريعاً إلى محيط المدينة. "
+    },
+    {
+      "id": "english.lang:19332",
+      "decision": "accept",
+      "reason": "The action and its significant benefit match the standard hunter tutorial.",
+      "sourceUtf16Sha256": "fee55da16b12a9782338afcb5c86c70074b0f4db09afd2e4861535587ac5f049",
+      "reviewedTargetUtf16Sha256": "d228fb8c7ae17a70fa502bd1358e11a364d3787f9cfe2a6fa26726b1d7ca9093",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:19185",
+          "english.lang:19327",
+          "english.lang:19331"
+        ],
+        "specialScenes": [],
+        "context": "Read the proposed correction with the related choice, tutorial, notice or voice group."
+      },
+      "target": "أجرِ الأبحاث اللازمة لفتح ترقيات تزيد حصيلة الصيد بدرجة كبيرة"
+    },
+    {
+      "id": "english.lang:19357",
+      "decision": "accept",
+      "reason": "The site is described as eligible to host an outpost, consistent with the available-state caption.",
+      "sourceUtf16Sha256": "269986573dc7f392adaecc43da1a6b4921d8e9cfcb438aacd2a151ee2ebf96ec",
+      "reviewedTargetUtf16Sha256": "cc2989b54b8ee61cae9e056d3bed22623cedafb85a519c2417bb9693d3e4d9bc",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17458",
+          "english.lang:19354",
+          "english.lang:19356",
+          "english.lang:19358"
+        ],
+        "specialScenes": [],
+        "context": "Read the proposed correction with the related choice, tutorial, notice or voice group."
+      },
+      "target": "صالح لإقامة موقع ناءٍ"
+    },
+    {
+      "id": "english.lang:19403",
+      "decision": "accept",
+      "reason": "Research into the tier upgrade unlocks the technologies. The decorative hyphens retain their source positions.",
+      "sourceUtf16Sha256": "8d85fa44e06861ede5ea8dfab90ddb825c2afd9cfcd8ddd7a2acd3827b7b8da3",
+      "reviewedTargetUtf16Sha256": "585d3268390694b9be751b9e0b786f59ae1ac6e570515453b948d92af59818b9",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:19366",
+          "english.lang:19401",
+          "english.lang:19402"
+        ],
+        "specialScenes": [],
+        "context": "Read the proposed correction with the related choice, tutorial, notice or voice group."
+      },
+      "target": "- أكمل بحث ترقية المستوى لفتح هذه التقنيات -"
+    },
+    {
+      "id": "english.lang:19449",
+      "decision": "revise",
+      "reason": "The expedition's members run out of provisions and perish. The wording works for different kinds of named groups.",
+      "sourceUtf16Sha256": "258ea30600686189fdc96a839e2f17edef845ca406f3094d57f27dee225a62bf",
+      "reviewedTargetUtf16Sha256": "9943e2a49219b7bc3fc5ce1aa8bc068f2d5fee409afd4e2dfc42e09b913006cf",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:19450",
+          "english.lang:19452",
+          "english.lang:18405"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Read the proposed correction with the related choice, tutorial, notice or voice group. Checked representative Arabic and Latin named groups in logical offline substitutions."
+      },
+      "target": "نفدت مؤن أفراد «{Expedition}»، فهلكوا في البراري الجليدية."
+    },
+    {
+      "id": "english.lang:19463",
+      "decision": "accept",
+      "reason": "The speaker insists that the people must not be allowed to leave, with the coercive second sentence retaining its force.",
+      "sourceUtf16Sha256": "00d9c40e1956669a555c0559e91d11fbd9eaf089e19d67d77554f11e27cd200c",
+      "reviewedTargetUtf16Sha256": "5235134519122f6a51f4bb642447b900ef9f933cf910515f64b8be7f04bc1e5d",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:19464",
+          "english.lang:19465"
+        ],
+        "specialScenes": [],
+        "context": "Read the proposed correction with the related choice, tutorial, notice or voice group."
+      },
+      "target": "لا يجوز أن ندع هؤلاء الزنادقة الأنجاس يرحلون. سنجبرهم على البقاء مهما كلّف الأمر."
+    },
+    {
+      "id": "english.lang:19483",
+      "decision": "revise",
+      "reason": "The worker asks whether the darkening is just an impression. The question remains plainly spoken.",
+      "sourceUtf16Sha256": "2c2c2a0b3b3bb4d08c2195b3e9bfc4eb8b9794244ce77bad713efc8f23c89b75",
+      "reviewedTargetUtf16Sha256": "f58bb2168fedaf5c1aea12b49e525357e1351abce029882e826dc7f1870f3b8c",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:19485"
+        ],
+        "specialScenes": [],
+        "context": "Read the proposed correction with the related choice, tutorial, notice or voice group."
+      },
+      "target": "هل أتوهّم، أم إنّ الظلام يشتدّ؟"
+    },
+    {
+      "id": "english.lang:19494",
+      "decision": "accept",
+      "reason": "The prayer expresses readiness without selecting the speaker's gender, and retains the request to be taken to God's kingdom.",
+      "sourceUtf16Sha256": "a1ddcbfc870605cccfe8e5da81f44ed5402b15201970fa1be84d39b3b8d0e969",
+      "reviewedTargetUtf16Sha256": "f31d9f054d18c58637fa96f10551f8d1aca8fddb893426c84169f08c614a8920",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:19493",
+          "english.lang:19496"
+        ],
+        "specialScenes": [],
+        "context": "Read the proposed correction with the related choice, tutorial, notice or voice group."
+      },
+      "target": "يا ربّ، أنا على استعداد. خذني إلى ملكوتك."
+    },
+    {
+      "id": "english.lang:19503",
+      "decision": "accept",
+      "reason": "The question leaves the pursuit hypothetical without attributing a separate decision to the person.",
+      "sourceUtf16Sha256": "90b4ccfc505e3736087fb2cddd70bfe8cd633b15c0eae0d3ee094664f5607b96",
+      "reviewedTargetUtf16Sha256": "3ec0f69985bd3033c62d8ec8b374c82214d51666e69b3fefe845c8b05c880dcb",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:19501",
+          "english.lang:19504"
+        ],
+        "specialScenes": [],
+        "context": "Read the proposed correction with the related choice, tutorial, notice or voice group."
+      },
+      "target": "ماذا لو سعى آكل لحوم البشر وراء لحم طازج؟"
+    },
+    {
+      "id": "english.lang:19518",
+      "decision": "revise",
+      "reason": "The first-person idiom conveys the speaker's impatience to catch the culprit, without specifying what would follow.",
+      "sourceUtf16Sha256": "674b364e802c9222d129a1ee1379dc4b58e7ba2273aa596f7d126b58a1752ef4",
+      "reviewedTargetUtf16Sha256": "017f2d1d166c4563f6ca5f7b16408aa02e6e7bf5f722f8b4fb2c0bafb4392ace",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:19517",
+          "english.lang:19519"
+        ],
+        "specialScenes": [],
+        "context": "Read the proposed correction with the related choice, tutorial, notice or voice group."
+      },
+      "target": "لا أطيق الانتظار حتى أمسك به."
+    },
+    {
+      "id": "english.lang:19545",
+      "decision": "accept",
+      "reason": "The worker doubts that the city can challenge winter in its present predicament, without rephrasing the challenge as a different plan.",
+      "sourceUtf16Sha256": "d077b4be6000a0452dae79206be06d808da9a75245c81a178f3bd74727d225a3",
+      "reviewedTargetUtf16Sha256": "7f9250456b5b3fcbb7f9c7337d1385e27c80cc090de34905fc5573003169bdfb",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:19544",
+          "english.lang:19546"
+        ],
+        "specialScenes": [],
+        "context": "Read the proposed correction with the related choice, tutorial, notice or voice group."
+      },
+      "target": "حديقة! ألسنا في ضيق أشدّ من أن نتحدّى سطوة الشتاء هكذا؟"
+    },
+    {
+      "id": "english.lang:19551",
+      "decision": "revise",
+      "reason": "The distance north is relative to the observer. The line keeps the grateful tone and the garden accomplishment.",
+      "sourceUtf16Sha256": "0afa2379d5dd9636ebb6a49cacfef370dca8a41de73bc972261634fb58022df2",
+      "reviewedTargetUtf16Sha256": "d938de31d889c29402e23bb2105fa1deed159b10cd29024c063371cf30ee50ba",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:19550",
+          "english.lang:19552"
+        ],
+        "specialScenes": [],
+        "context": "Read the proposed correction with the related choice, tutorial, notice or voice group."
+      },
+      "target": "يا له من إنجاز! ما أعظم نعمة أن تكون لنا حديقة هنا، بعيدًا إلى هذا الحدّ في الشمال."
+    },
+    {
+      "id": "english.lang:19565",
+      "decision": "revise",
+      "reason": "The relic is the subject and this time qualifies the find. The exclamation preserves the worker's excitement.",
+      "sourceUtf16Sha256": "356e07415181ca2d6b52e3896ee8662d3784158ceed8f6fe69cfb09f51033406",
+      "reviewedTargetUtf16Sha256": "be3038af6125f47c56a8c64f0b32843d16249f42b8f4feea48c4ef7b1b66adbb",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:19566",
+          "english.lang:19567"
+        ],
+        "specialScenes": [],
+        "context": "Read the proposed correction with the related choice, tutorial, notice or voice group."
+      },
+      "target": "ما وجدناه هذه المرّة ليس مجرّد ورقة قديمة! إنّه شيء مميّز!"
+    },
+    {
+      "id": "english.lang:19588",
+      "decision": "revise",
+      "reason": "The Agora and the city square are connected by an unbroken historical link, as the speaker asserts.",
+      "sourceUtf16Sha256": "27a60468f26fea7e6ec4b845c7c6200046e0bfb9a4c12daad446bdf83b57c9ca",
+      "reviewedTargetUtf16Sha256": "1bb350a35bd534ba685458c0d8ca0795d16b4586847865e9f54f124e5b3c23c3",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:19582",
+          "english.lang:19586"
+        ],
+        "specialScenes": [],
+        "context": "Read the proposed correction with the related choice, tutorial, notice or voice group."
+      },
+      "target": "بين الأغورا وساحة مدينتنا صلةٌ لم تنقطع قطّ."
+    },
+    {
+      "id": "english.lang:19595",
+      "decision": "accept",
+      "reason": "The pigeons are familiar but the source does not single out a specific flock. The three reactions use the same rough affectionate register.",
+      "sourceUtf16Sha256": "a79e3afb04cd5f34fe89f427b89194efbd52cead5e0cad25cdf76a8b704ca32a",
+      "reviewedTargetUtf16Sha256": "2be15eeb51a0320d98b60956ed99d1429425f0921755c5b08952a634c535dcba",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:19601",
+          "english.lang:19607"
+        ],
+        "specialScenes": [],
+        "context": "Read the proposed correction with the related choice, tutorial, notice or voice group."
+      },
+      "target": "أنظر إلى هذا المصباح، أتعرف ما خطر ببالي؟ اشتقت إلى الحمام اللعين."
+    },
+    {
+      "id": "english.lang:19601",
+      "decision": "accept",
+      "reason": "This repeats the familiar pigeons and the speaker's rough affection without introducing a demonstrative.",
+      "sourceUtf16Sha256": "a79e3afb04cd5f34fe89f427b89194efbd52cead5e0cad25cdf76a8b704ca32a",
+      "reviewedTargetUtf16Sha256": "2be15eeb51a0320d98b60956ed99d1429425f0921755c5b08952a634c535dcba",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:19595",
+          "english.lang:19607"
+        ],
+        "specialScenes": [],
+        "context": "Read the proposed correction with the related choice, tutorial, notice or voice group."
+      },
+      "target": "أنظر إلى هذا المصباح، أتعرف ما خطر ببالي؟ اشتقت إلى الحمام اللعين."
+    },
+    {
+      "id": "english.lang:19607",
+      "decision": "accept",
+      "reason": "This copy matches the same reaction to the lamp and the absent pigeons.",
+      "sourceUtf16Sha256": "a79e3afb04cd5f34fe89f427b89194efbd52cead5e0cad25cdf76a8b704ca32a",
+      "reviewedTargetUtf16Sha256": "2be15eeb51a0320d98b60956ed99d1429425f0921755c5b08952a634c535dcba",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:19595",
+          "english.lang:19601"
+        ],
+        "specialScenes": [],
+        "context": "Read the proposed correction with the related choice, tutorial, notice or voice group."
+      },
+      "target": "أنظر إلى هذا المصباح، أتعرف ما خطر ببالي؟ اشتقت إلى الحمام اللعين."
+    },
+    {
+      "id": "english.lang:19613",
+      "decision": "accept",
+      "reason": "The violence is a severe beating. The line makes no claim about how many people inflicted it.",
+      "sourceUtf16Sha256": "948bfd9f8ac9f03aacb92c0149e44ff1175e91af6beaf04cb751e9f955e6f095",
+      "reviewedTargetUtf16Sha256": "596c1602c534b1396b49e4efd9d9461a90a740e98ceee281c2041a435d4d29bd",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:19614",
+          "english.lang:19617",
+          "english.lang:19621"
+        ],
+        "specialScenes": [],
+        "context": "Read the proposed correction with the related choice, tutorial, notice or voice group."
+      },
+      "target": "يا له من ضرب مبرّح."
+    },
+    {
+      "id": "english.lang:19617",
+      "decision": "accept",
+      "reason": "The colloquial exclamation makes the severity clear and does not add any weapons, attackers or mass fighting.",
+      "sourceUtf16Sha256": "e7a40fb3027c78209f6b67356b097220ada3f5d6ad2104b6b49296cea357d874",
+      "reviewedTargetUtf16Sha256": "2581100725d64e3ce6df74bedb8836473313947fe7a73b6d24b72916e9613355",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:19613",
+          "english.lang:19619",
+          "english.lang:19621"
+        ],
+        "specialScenes": [],
+        "context": "Read the proposed correction with the related choice, tutorial, notice or voice group."
+      },
+      "target": "يا لها من علقة مبرّحة!"
+    },
+    {
+      "id": "english.lang:19636",
+      "decision": "accept",
+      "reason": "The speaker's angry condemnation remains blunt with natural agreement for the image of monsters.",
+      "sourceUtf16Sha256": "1bbd55f1fa29126b2696ae9e9b28d5c5d0630965b6c18aa86b149f35c239c20b",
+      "reviewedTargetUtf16Sha256": "4038a3cb27a78421abb6695943ba48ca6b0438b804932db1e421b1e9c6cdff9b",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:19635",
+          "english.lang:19637"
+        ],
+        "specialScenes": [],
+        "context": "Read the proposed correction with the related choice, tutorial, notice or voice group."
+      },
+      "target": "كيف أمكنهم فعل ذلك؟! يا لها من وحوش لعينة."
+    },
+    {
+      "id": "english.lang:19640",
+      "decision": "accept",
+      "reason": "The speaker says the people were peaceful, which is broader than whether they inflicted a specific injury.",
+      "sourceUtf16Sha256": "6d41fbf5408c3941fe07fe45cc17a1387c80989636f8ebb3f06403d82704510e",
+      "reviewedTargetUtf16Sha256": "377367371f7719b24057e5ed996c6e0b5e5264d8ffd6a636c7c78a7a0e822aee",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:19638",
+          "english.lang:19639",
+          "english.lang:19642"
+        ],
+        "specialScenes": [],
+        "context": "Read the proposed correction with the related choice, tutorial, notice or voice group."
+      },
+      "target": "أيّها الطاغية! كان هؤلاء الناس مسالمين!"
+    }
+  ],
+  "verification": {
+    "layer": "in-memory LANG parsing and round trip",
+    "acceptedDeltaSha256": "f84d9620bbe4afaf259d871d02e549449fab0758bab0983f60950bd557e5c3c3",
+    "runtime": "not run"
+  }
+}
