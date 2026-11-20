@@ -1,0 +1,403 @@
+{
+  "schemaVersion": 1,
+  "locale": "uk",
+  "baseline": {
+    "path": "dist/uk-semantic-baseline-20261120/manifest.json",
+    "sha256": "4394be726515c6f1912e8484d8dcd17552475f63868f3f073a9d5c6c30d4ba4e"
+  },
+  "model": {
+    "provider": "openai",
+    "name": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "role": "coordinator correction adjudication",
+  "readingReceiptRange": [
+    16,
+    18
+  ],
+  "readingReceipts": [
+    {
+      "path": "localization/locales/uk/audit/semantic-016-selection-tooltips-and-food-dilemmas.json",
+      "sha256": "5823da44c52d66d0cc58dbe957f5dfd7201d5fe0f3e2352eaed42cbf2c7e7b7a"
+    },
+    {
+      "path": "localization/locales/uk/audit/semantic-017-builders-promises-accidents-and-endings.json",
+      "sha256": "2ea11f84a2db7c7e5f923ccad2dbe15e575db86011439effed7bfad54d5b94e0"
+    },
+    {
+      "path": "localization/locales/uk/audit/semantic-018-builders-medicine-labour-and-penal-colony.json",
+      "sha256": "6cba0974a957a469d85e41610e04e8a0898a4bad16d3c3cfef4b02792294a767"
+    }
+  ],
+  "sourceEvidence": [
+    {
+      "path": "localization/source/consumer-coverage.json",
+      "sha256": "7f258154eb2f19db21ced75b7e4edc87fd1f574e01fd878f914cd00d8f3e22db"
+    },
+    {
+      "path": "dist/uk-semantic-baseline-20261120/glossary-uk.json",
+      "sha256": "f6bce18e0136e01435aec86c795aa57663f70a05e51ad9f59947f01ae480fa6b"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "english.lang:23342",
+      "decision": "accept",
+      "reason": "The action is unavailable. No attempt is described as having taken place.",
+      "dependencies": [
+        "Compact and full expedition controls; english.lang:23342/22827"
+      ],
+      "sourceUtf16Sha256": "3a341a8a65561908c723aec2cf1f8571a9ecaa77696baed84a094486ceffcabb",
+      "reviewedTargetUtf16Sha256": "2c6792f33850a007e0f2b5e719cb3dcef84165803a96c571e923596c84f9ebae",
+      "target": "Неможливо відправити експедицію"
+    },
+    {
+      "id": "english.lang:22827",
+      "decision": "accept",
+      "reason": "The action is unavailable. No attempt is described as having taken place.",
+      "dependencies": [
+        "Compact and full expedition controls; english.lang:23342/22827"
+      ],
+      "sourceUtf16Sha256": "efc8409ab580f29499cabb051f76aa6860a7498b2f3303dd1677f26aa04eb6f4",
+      "reviewedTargetUtf16Sha256": "84b3d51f065de1c5f2b2388b5ab8954083ac43e29db9fe1ca9713527829661d3",
+      "target": "Неможливо відправити"
+    },
+    {
+      "id": "english.lang:23375",
+      "decision": "accept",
+      "reason": "Keep the hungry-or-worse threshold and starvation mortality without inventing a scaling penalty.",
+      "dependencies": [
+        "Hunger states, work efficiency and the full Food tooltip"
+      ],
+      "sourceUtf16Sha256": "d305b6b621ca783d920119cdd666e49e1a5411a55a8066ca50cec22efdfe9ad0",
+      "reviewedTargetUtf16Sha256": "570243ec08d4df56c5551744417eaf2a2d594e8ba601d9876c31f534fe02773e",
+      "target": "Люди, які зголодніли або вже голодують, працюють менш ефективно. Ті, хто голодує, зрештою помруть."
+    },
+    {
+      "id": "english.lang:23379",
+      "decision": "accept",
+      "reason": "Separate the common movement penalty from the additional efficiency effect at exhaustion.",
+      "dependencies": [
+        "Rest states and parallel Needs tooltips"
+      ],
+      "sourceUtf16Sha256": "7187e9d167c6cd3ef93ef6ff4adac86ed929e9487ce62ddb8c2419102d3840c1",
+      "reviewedTargetUtf16Sha256": "378073c03bdc9657561d9a4e2c991dc0abc42d2fba8c7b084a0b38251fc1e3ad",
+      "target": "Втомлені або виснажені люди ходять повільніше. Виснажені також працюють менш ефективно."
+    },
+    {
+      "id": "english.lang:23380",
+      "decision": "accept",
+      "reason": "Preserve reduced efficiency from cold through freezing and the separate fatality risk.",
+      "dependencies": [
+        "Warmth tooltip and english.lang:21449/21583/22527"
+      ],
+      "sourceUtf16Sha256": "11771b7b84abd3d1e5e42fd8840028844c2f19947b0d375256c8456cee58696f",
+      "reviewedTargetUtf16Sha256": "fb36c1bd04cc3623a7c96bcfba9f1987b812e80014073e82b1b0271ce21f71ea",
+      "target": "Люди, які мерзнуть або замерзають, працюють менш ефективно. Ті, хто замерзає, можуть померти від холоду."
+    },
+    {
+      "id": "english.lang:22729",
+      "decision": "accept",
+      "reason": "Use civilian morale in this title, consistent with the existing adjudication of the status definition.",
+      "dependencies": [
+        "english.lang:21563/21565/21567/21569/21571 and the Citizen panel labels"
+      ],
+      "sourceUtf16Sha256": "1ce29aac2f4677cc1749942c40c0848ff23a9ae643b36a19c91c8af568eb4249",
+      "reviewedTargetUtf16Sha256": "f6c4519e0f1b7ea190c9eeaba83666b10a05bb07a575ee7ecc94734902f1f218",
+      "target": "Настрій:"
+    },
+    {
+      "id": "english.lang:22823",
+      "decision": "accept",
+      "reason": "Keep the future readiness condition for automatic dispatch without selecting a particular time.",
+      "dependencies": [
+        "ExpeditionBuildingOld controls, tooltip and dispatch notification"
+      ],
+      "sourceUtf16Sha256": "7d00ec48e632a3d46148b8cb51711b8dc8045d1a0da290fb86310e3d43670c2d",
+      "reviewedTargetUtf16Sha256": "69a2d0b1fae42777492a6e5fda17246b51c29e582198a353095d475ee7691388",
+      "target": "Відправити, коли будуть готові"
+    },
+    {
+      "id": "english.lang:22846",
+      "decision": "accept",
+      "reason": "The Generator cannot yet be turned on. The upgrade increases possible rescue and survival rather than promising a particular outcome.",
+      "dependencies": [
+        "Finished Generator panel, upgrade choices, and The Last Autumn ending statements"
+      ],
+      "sourceUtf16Sha256": "2b923e9ab50d0fa362682fdf1530930e9467184a9047f58b2814423c26881cc9",
+      "reviewedTargetUtf16Sha256": "eff7bdf0fe97d1b8a77e55817b6687d3cc567d6eeb934d53253125d5e44b4427",
+      "target": "Генератор — серце майбутнього міста. Його ще не можна ввімкнути, але ми все ще можемо вдосконалити його, щоб він міг урятувати більше людей і підвищити їхні шанси на виживання."
+    },
+    {
+      "id": "english.lang:22964",
+      "decision": "accept",
+      "reason": "Use proximity without asserting that the source has to be the nearest outpost. Keep the armed guard, threshold and possible fatal consequences.",
+      "dependencies": [
+        "Penal Colony and Security Outpost descriptions and guard requirements"
+      ],
+      "sourceUtf16Sha256": "234e59e72ed118d7b71e2e4632a375127e92b1cfb04884034c2880389f495b98",
+      "reviewedTargetUtf16Sha256": "dfcaddf2d3f893fcb466ea7cf89c835d88250055ce65404ade2bf71ca61018b9",
+      "target": "Засуджених у Виправній колонії мають охороняти озброєні наглядачі з Охоронного аванпосту поблизу. Якщо засуджених буде забагато для наглядачів, спалахнуть бунти з можливими смертельними наслідками."
+    },
+    {
+      "id": "english.lang:22967",
+      "decision": "accept",
+      "reason": "Render a strong verbal criticism of policy in natural Ukrainian.",
+      "dependencies": [
+        "People's Militia temperature/work reactions and adjacent policies"
+      ],
+      "sourceUtf16Sha256": "e0d946c8b283c69ba39c434e26373af2b79d3d0dd097b392f6034d908f5cbd06",
+      "reviewedTargetUtf16Sha256": "8a88ec0400faf665b950ae83b04c9c9d6da53dcbc4e014faf5042c5467a34a4f",
+      "target": "Різко критикує політику опалення"
+    },
+    {
+      "id": "english.lang:23112",
+      "decision": "revise",
+      "reason": "Keep assigned logistical capacity broader than a list of physically consumed resources.",
+      "dependencies": [
+        "Limit caption english.lang:23107, tutorial english.lang:21949 and linked Logistics occurrences",
+        "Construction shipment panel and limit changes"
+      ],
+      "sourceUtf16Sha256": "dc69f14a804665a15d3e46f1608bb6910c4564bb15dfde5bdc3e4e9bc78d01b9",
+      "reviewedTargetUtf16Sha256": "60caeddb48ba33b6e370e7a59099e8c03c228a9a2f1bcb78b119733f2ae2d31d",
+      "target": "Цей ліміт зростає з часом. Він відображає логістичні можливості, які зараз має цей майданчик будівництва Генератора."
+    },
+    {
+      "id": "english.lang:23120",
+      "decision": "accept",
+      "reason": "Keep the recovered resources and the thieves they were retrieved from.",
+      "dependencies": [
+        "RestoredResources title and quantity/list display"
+      ],
+      "sourceUtf16Sha256": "315d6be7b1f432d8b6ba62381b190f88d3e4b33889dfed44632935667d0ddd68",
+      "reviewedTargetUtf16Sha256": "f40809c62c985db92e7c6b2efe4144fd299eb9edcd07a15197aea74f020a4848",
+      "target": "Ресурси, які відібрали в крадіїв"
+    },
+    {
+      "id": "english.lang:2415",
+      "decision": "accept",
+      "reason": "Keep the starvation distinct from the ordinary-hunger protest title.",
+      "dependencies": [
+        "Contrast english.lang:2427 and complete no-food event"
+      ],
+      "sourceUtf16Sha256": "67a74896e97bc0660458375b89a8a5db7d6242d3e98b9163817f07a2302ca972",
+      "reviewedTargetUtf16Sha256": "c6234c5812c51b2029b6181b33e02707e232312192ce7dda28ad79e782dd26e1",
+      "target": "Знемагають від голоду й лютують"
+    },
+    {
+      "id": "english.lang:2565",
+      "decision": "accept",
+      "reason": "The requirement is to set aside or provide a place, not merely to locate one.",
+      "dependencies": [
+        "Full three-day quest choice and place-for-the-dead requirements"
+      ],
+      "sourceUtf16Sha256": "98d56ba3857d5dd8831a0f425bbd0a70c091d17833b3b3fbdd8b9c99a81092f3",
+      "reviewedTargetUtf16Sha256": "d7461e91d0223d14e3ba3d3e0ff36168b739a8ef4d32c6a853dc76d723772b31",
+      "target": "Ви матимете 3 дні, щоб відвести місце для померлих"
+    },
+    {
+      "id": "english.lang:2658",
+      "decision": "accept",
+      "reason": "The seal keeps the ongoing emissions below the surface. Preserve the finished Core as what made sealing possible.",
+      "dependencies": [
+        "Complete Toxic Gases parent, Generator Core and Source referents"
+      ],
+      "sourceUtf16Sha256": "dc52813151c4cf158f81cfbf8e614031525c0ed1e6278d46fd1eb25059e385a7",
+      "reviewedTargetUtf16Sha256": "a705bd3defb5b74257660f52a53d0379ea6d43279976b934c955a0ccc495cb1d",
+      "target": "Сере, тепер, коли Ядро Генератора готове, нам вдалося герметично закрити всю конструкцію. Токсичні гази, що виходять із джерела, більше не можуть дістатися поверхні. Тепер про них можна не хвилюватися."
+    },
+    {
+      "id": "english.lang:2683",
+      "decision": "revise",
+      "reason": "The choice severely damages the Generator. The effect says it remains prone to malfunctions and loses progress on the Core; it does not say the entire Generator is irreparable.",
+      "dependencies": [
+        "Same Rescue choice effect english.lang:2682 and alternative english.lang:2684/2685",
+        "Related consequence english.lang:20595/20596"
+      ],
+      "sourceUtf16Sha256": "5d55a44dd85177a2a8001cb339b72f05e5c739efaeae68ff17818224923d692d",
+      "reviewedTargetUtf16Sha256": "2d4a49afce519bdd5f8c4f19c02a3dbd9eea52e727718f79180f144ca1dc4015",
+      "target": "Евакуювати робітників, серйозно пошкодивши Генератор"
+    },
+    {
+      "id": "english.lang:2703",
+      "decision": "accept",
+      "reason": "Report the noises and tremors through the crew. Keep the separate complaint about dizziness and the conditional evacuation.",
+      "dependencies": [
+        "Full Toxic working conditions branch, safety equipment and rescue outcomes"
+      ],
+      "sourceUtf16Sha256": "31907496a3054b255f5fb3c6cbe151365b18463104e1ab9d1e580a9e92d0ec31",
+      "reviewedTargetUtf16Sha256": "80a8d662b4ffbfced660ba01c5fa051d5223ee564a098823822e038c774c206a",
+      "target": "Сере, люди, які працюють у найглибшій частині шахти, повідомляють, що чують гуркіт і відчувають слабкі поштовхи знизу. Вони скаржаться на запаморочення від токсичних випарів, що просочуються крізь тріщини. У разі аварії, можливо, доведеться їх швидко евакуювати.\n\nДля цього знадобиться захисне спорядження і рятувальникам, і працівникам шахти. Воно також захистить робітників від випарів і підвищить безпеку праці. Почнемо його виготовляти?"
+    },
+    {
+      "id": "english.lang:2736",
+      "decision": "accept",
+      "reason": "Keep sealing the source as the purpose of applying the coolant and the lower heat and emissions as the result.",
+      "dependencies": [
+        "Full Workers are saved parent english.lang:2734–2737",
+        "Related Source, cooling, and 30–40% power consequence"
+      ],
+      "sourceUtf16Sha256": "a818f37da2a426e2accaa631d03903260485574224bc753e2d6ab9135850f8f3",
+      "reviewedTargetUtf16Sha256": "aff3c6732dd0b6295571cf7cf9b08e17bfa580cb3e5b2cc929603b06f6cdc4b2",
+      "target": "Сере, аварійна охолоджувальна рідина, яку ми залили, щоб загерметизувати джерело, подіяла: жар і викиди токсичних випарів зменшилися. Робітники вибираються із шахти, хапаючи ротом повітря. Вони безмежно вдячні: якби ви не діяли так швидко, усе могло б скінчитися зовсім інакше.\n\nТа інженери занепокоєні: «Сере, за нашими оцінками, доступна потужність зменшилася на 30–40%. Наш Генератор уже ніколи не досягне запроєктованого рівня обігріву..»"
+    },
+    {
+      "id": "english.lang:3441",
+      "decision": "revise",
+      "reason": "The narrator looking back wonders if all the work benefited only somebody else. Keep the two occurrences aligned except for their source-defined ending spaces.",
+      "dependencies": [
+        "Act II and Act III neutral evacuation variants english.lang:3441/3460",
+        "Earlier raffle and condition, surrounding paragraphs and final space"
+      ],
+      "sourceUtf16Sha256": "c438d275a9eaa3c5c5fe2aebb14a92d667d7afdec34894fcc42ab1d8b6294ee3",
+      "reviewedTargetUtf16Sha256": "f974b468e438f65ee595dc2d560db88169a0a0db84ce169ffa1e4dc90b3f8eb5",
+      "target": "Велетенський Генератор зникає з очей, малий на тлі гір, що здіймаються над ним. Незабаром і вони ховаються за обрієм. Ви перемогли всупереч усьому, та майбутнє похмуре.\n\nВ Імперії панує хаос. Люди б’ються за роботу, їжу й тепло. Представник компанії, який зустрів вас на борту, каже, що серед команди розіграють місце біля Генератора на випадок, якщо станеться найгірше.\n\nЖеребкування. Ви вдивляєтеся у втомлені, але горді обличчя своїх людей. Холодний вітер здіймає хвилі, а ви міркуєте, чи всі ці зусилля пішли на користь лише комусь іншому. "
+    },
+    {
+      "id": "english.lang:3460",
+      "decision": "revise",
+      "reason": "The narrator looking back wonders if all the work benefited only somebody else. Keep the two occurrences aligned except for their source-defined ending spaces.",
+      "dependencies": [
+        "Act II and Act III neutral evacuation variants english.lang:3441/3460",
+        "Earlier raffle and condition, surrounding paragraphs and final space"
+      ],
+      "sourceUtf16Sha256": "cf8f431305d3d541b4610d7d51de3df4855879234fe8d5a976882585af60c4a5",
+      "reviewedTargetUtf16Sha256": "d4398a284b04c5fdfee58cfeba47cd75b1698d3fdd37247d86f834c1c0d22a54",
+      "target": "Велетенський Генератор зникає з очей, малий на тлі гір, що здіймаються над ним. Незабаром і вони ховаються за обрієм. Ви перемогли всупереч усьому, та майбутнє похмуре.\n\nВ Імперії панує хаос. Люди б’ються за роботу, їжу й тепло. Представник компанії, який зустрів вас на борту, каже, що серед команди розіграють місце біля Генератора на випадок, якщо станеться найгірше.\n\nЖеребкування. Ви вдивляєтеся у втомлені, але горді обличчя своїх людей. Холодний вітер здіймає хвилі, а ви міркуєте, чи всі ці зусилля пішли на користь лише комусь іншому."
+    },
+    {
+      "id": "english.lang:3451",
+      "decision": "accept",
+      "reason": "Keep the old social order as concrete kindling and retain the speaker's political allusion in both versions.",
+      "dependencies": [
+        "Exact Act II and III Terror endings english.lang:3451/3470",
+        "Full preceding metaphor and final space"
+      ],
+      "sourceUtf16Sha256": "6ca066e44ead9d84010c8d6f07844a2b3c3ddb67cbf927ada792b17235823c7f",
+      "reviewedTargetUtf16Sha256": "83de880cf0f62ad1281022e4f3c2a28fda00368776fa4a54a9ea51451993fb71",
+      "target": "Велетенський Генератор, символ перемоги робітників, поволі зникає з очей, малий на тлі гір, що здіймаються над ним. Ви перемогли всупереч усьому й з викликом дивитеся в непевне майбутнє.\n\nНатхнені дивом, яке вони збудували, робітники палають завзяттям і рвуться донести звістку до батьківщини. Вони ніколи не забудуть, що ви їм показали: старий суспільний лад — лише хмиз для вогню. \n\nВи відчуваєте, що вони не стоятимуть осторонь, поки Імперію поглинає хаос. Розпалене вами полум’я може поширитися далеко..."
+    },
+    {
+      "id": "english.lang:3470",
+      "decision": "accept",
+      "reason": "Keep the old social order as concrete kindling and retain the speaker's political allusion in both versions.",
+      "dependencies": [
+        "Exact Act II and III Terror endings english.lang:3451/3470",
+        "Full preceding metaphor and final space"
+      ],
+      "sourceUtf16Sha256": "6ca066e44ead9d84010c8d6f07844a2b3c3ddb67cbf927ada792b17235823c7f",
+      "reviewedTargetUtf16Sha256": "83de880cf0f62ad1281022e4f3c2a28fda00368776fa4a54a9ea51451993fb71",
+      "target": "Велетенський Генератор, символ перемоги робітників, поволі зникає з очей, малий на тлі гір, що здіймаються над ним. Ви перемогли всупереч усьому й з викликом дивитеся в непевне майбутнє.\n\nНатхнені дивом, яке вони збудували, робітники палають завзяттям і рвуться донести звістку до батьківщини. Вони ніколи не забудуть, що ви їм показали: старий суспільний лад — лише хмиз для вогню. \n\nВи відчуваєте, що вони не стоятимуть осторонь, поки Імперію поглинає хаос. Розпалене вами полум’я може поширитися далеко..."
+    },
+    {
+      "id": "english.lang:3474",
+      "decision": "accept",
+      "reason": "The people who died belong generally to the player, not an identified expedition or squad.",
+      "dependencies": [
+        "Completed-Generator extinction ending and alternative Builders endings"
+      ],
+      "sourceUtf16Sha256": "aae02292f4dddcc7f5eed8b57c2395412fe9e30a8c4567df7dd52a4a1c0f7c63",
+      "reviewedTargetUtf16Sha256": "dd4d01ac88b0d5257afd93be66bd6a9c7b66b57d6d1cbcdb2ab8179335e83289",
+      "target": "Коли померла остання з ваших людей, на будівельному майданчику запала тиша. Її порушували лише голоси птахів. Криголам прибув запізно, щоб урятувати будівничих Генератора. Його капітан повідомив на батьківщину, що вони виконали завдання, але заплатили за це найвищу ціну.\n\nЇх пам’ятатимуть як героїв, що загинули, аби інші могли жити... Та їхнім сім’ям від того мало втіхи."
+    },
+    {
+      "id": "english.lang:2771",
+      "decision": "revise",
+      "reason": "Two people were needed and exactly one was hurt. The construction leaves the gender of that person unspecified.",
+      "dependencies": [
+        "Radical Treatment and Medical Repatriation choices; whole branch"
+      ],
+      "sourceUtf16Sha256": "b6a0aadf2d72560ac8a949a8c8bdebe6d7fbddba7bdc8175dbdc957e1b3be8a3",
+      "reviewedTargetUtf16Sha256": "c40335371c9c70706dcfa09a5b07bb91e5526de0740a5acc3b751e220591d270",
+      "target": "Сере, чоловік, якому за вашим наказом ампутували ногу, розлютився, коли дізнався, що його відправляють додому. Він кричав, що ви обіцяли йому повернення до роботи й можливість утримувати сім’ю.\n\nЩоб його стримати, знадобилися дві людини. У сутичці одна з них постраждала."
+    },
+    {
+      "id": "english.lang:2782",
+      "decision": "accept",
+      "reason": "Name an unstable schedule rather than measuring how long they work.",
+      "dependencies": [
+        "Complete Work rigors exploitation event and the related shift terminology"
+      ],
+      "sourceUtf16Sha256": "510d41e675114a493b6039dd9b4708e16be7f9feacae63d6f09bbc58ff993c52",
+      "reviewedTargetUtf16Sha256": "bc7b4aa4cd10c6a2a04a61a080ffab10ae8f81accefa69b288f3b068281d7ddd",
+      "target": "Несталий графік роботи"
+    },
+    {
+      "id": "english.lang:2835",
+      "decision": "revise",
+      "reason": "The explanation refers to a person he was waiting to meet. Keep that potential witness unspecified in gender.",
+      "dependencies": [
+        "Saboteur parent and unconfirmed alibi; related investigation branches"
+      ],
+      "sourceUtf16Sha256": "05c11e487a4efc81b0316d7912da1df5c7ac3c0d3b1854df792fccc00146d0b1",
+      "reviewedTargetUtf16Sha256": "841c1a3ef91d09479260bec530316b69cdbc99d2b16f4d448a20105fc57ad455",
+      "target": "Сере, група робітників стверджує, що вони впіймали чоловіка, якого бачили, як він вештався біля будівельного майданчика перед пожежею\n\nІнженер тремтячим голосом пояснює, що чекав на людину, з якою домовився про побачення, але ніхто не підтверджує його слів. Бригадир супиться, дивлячись на нього. «Погляньте правді у вічі, начальнику: інженери ненавидять зміни й саботують будівництво, щоб вас звільнили. Треба їх провчити!»"
+    },
+    {
+      "id": "english.lang:2870",
+      "decision": "accept",
+      "reason": "Keep the complainant's judgement and express the noise preventing relaxation naturally.",
+      "dependencies": [
+        "Complete Bath House parent, approved building name and trailing space before quote"
+      ],
+      "sourceUtf16Sha256": "9cb82346fc1912f12abc4f46d5982f1e3e9629e00623df7a000fe2c014a63351",
+      "reviewedTargetUtf16Sha256": "647fe75b698b52db6c18741eca0a6b1a1fcbd4ffa84ed0a0865d3d5547f00536",
+      "target": "Сере, один інженер прийшов скаржитися, що дехто використовує Лазню… для сексу. \n«Тварини! Через їхній галас годі відпочити. Ви покладете край цій розпусті?»"
+    },
+    {
+      "id": "english.lang:2899",
+      "decision": "accept",
+      "reason": "The affirmative choice names the aim of a cure. Its effect separately says they will receive treatment as gravely ill.",
+      "dependencies": [
+        "Choices english.lang:2897–2901 and approved medical-law wording"
+      ],
+      "sourceUtf16Sha256": "9ce9e5d59ac325bfcad39883f6c070d74126c1f189a47b8b2410f24a94cdaae7",
+      "reviewedTargetUtf16Sha256": "9c58368186bda73ef762283e85a782e97b8c3be546d51c398211e1a4da13085a",
+      "target": "ВИЛІКУВАТИ ІНФІКОВАНИХ"
+    },
+    {
+      "id": "english.lang:2919",
+      "decision": "accept",
+      "reason": "Keep the man's decisive role in the election fraud while preserving the reported boast and demand.",
+      "dependencies": [
+        "Labour Union election and appointment variants and relevant law names"
+      ],
+      "sourceUtf16Sha256": "76657a0558eba3d9dace8c3184073b3c17c50a8360aeac07cc72f387bb9d9299",
+      "reviewedTargetUtf16Sha256": "0c9f49a60f593b103fc66969a64a3e093708bb1b5ef9c37eb2707071c5112bac",
+      "target": "Сере, один із наших людей, який відіграв ключову роль у фальсифікації профспілкових виборів, похвалився цим у пабі. Обурені робітники вимагають пояснень. Що ви їм скажете?"
+    },
+    {
+      "id": "english.lang:2987",
+      "decision": "accept",
+      "reason": "Keep physical and verbal attacks separately explicit and attributed to the report.",
+      "dependencies": [
+        "Official Doctrine and related Engineers strike prompts"
+      ],
+      "sourceUtf16Sha256": "bc0795e42ef87a51bf015411566bc7ff565b7c5bd7088b7ae9ea78824b197e5e",
+      "reviewedTargetUtf16Sha256": "f20308a81b158bf2fad90acfac35b35a56329120f451a2aede76d56939a5e573",
+      "target": "Сере, наші джерела повідомляють, що інженери почуваються під загрозою. Робітники нападають на них дедалі частіше: і словесно, і фізично. Гірше того, інженери вважають, що ви на боці робітників. Їхнє роздратування зростає, і вони дедалі більше схиляються до страйку."
+    },
+    {
+      "id": "english.lang:2996",
+      "decision": "accept",
+      "reason": "The speaker counsels against an excessive response. Keep the option about how to act.",
+      "dependencies": [
+        "Full decision prompt and contrasting choice"
+      ],
+      "sourceUtf16Sha256": "0f06863b0b4ef29d2db5ce4f963faa26574c727e4b3618ea1fa83f999662d70e",
+      "reviewedTargetUtf16Sha256": "49109d341d7304502937030494cee275d505d423e93197940154e29f0f15fb61",
+      "target": "НЕ ТРЕБА РЕАГУВАТИ НАДТО РІЗКО"
+    },
+    {
+      "id": "english.lang:3021",
+      "decision": "accept",
+      "reason": "The warning describes the scale of the reported attack and leaves the roster of targets unspecified.",
+      "dependencies": [
+        "Complete Convicts plot warning english.lang:3019–3022 and associated Security Outpost or overseer requirements"
+      ],
+      "sourceUtf16Sha256": "39d82c9b37d71f99eb0d7dd1e6612a447df3095385713c462e6cd35fa04c0928",
+      "reviewedTargetUtf16Sha256": "8a65f8f5f0a09e807372329d0e3994a30eebb9ed530263c9795aaa3b1ba47145",
+      "target": "Сере, головний наглядач повідомляє, що засуджені готують повстання! Щоб його зупинити, потрібні додаткові наглядачі на охоронних аванпостах. \n\n«Один донощик сказав охоронцеві, що його співкамерники готують повномасштабний напад на наглядачів. Вони хочуть захопити охорону зненацька, а потім убити решту з її зброї. Відверто кажучи, сумніваюся, що зупиню їх, якщо ви не дасте мені більше наглядачів!»"
+    }
+  ]
+}
