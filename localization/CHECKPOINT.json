@@ -26322,7 +26322,7 @@
       "sourceDenominator": 23479,
       "scope": "Local Modern Standard Arabic text and fonts for Frostpunk GOG macOS x86_64 content 1.6.1.",
       "currentStage": "independent-editorial-review",
-      "status": "Arabic corpus and fonts statically verified. Authorized independent editorial review running.",
+      "status": "Independent findings applied. Rebuilt Arabic corpus in exact correction reread.",
       "stages": {
         "scope": "passed",
         "probe": "needs-review",
@@ -26491,10 +26491,10 @@
         }
       },
       "independentEditorialReview": {
-        "status": "authorized reviewer running",
+        "status": "same authorized reviewer performing exact correction reread",
         "scope": {
-          "path": "dist/ar-independent-editorial-cycle-1-v3-20261120/manifest.json",
-          "sha256": "c75839e64a22664ce7c46da0aa51c7c0d0f0da914f65fb5954d8081322490f2a"
+          "path": "dist/ar-independent-editorial-cycle-2-20261121/manifest.json",
+          "sha256": "13d28ca6fc4e4470eaa3a090574173872be23ae4f19d6b6aff979736acf0fe0a"
         },
         "proposedReviewer": {
           "provider": "openai",
@@ -26524,7 +26524,35 @@
           "sha256": "07c31feaf2439c291d57ea964bba204d6144065950272de6ec7a68c8c3918d65",
           "basePacketsWithStructuredAndNative": 97,
           "findingsAdjudicated": 115
-        }
+        },
+        "initialCycle": {
+          "scope": {
+            "path": "dist/ar-independent-editorial-cycle-1-v3-20261120/manifest.json",
+            "sha256": "c75839e64a22664ce7c46da0aa51c7c0d0f0da914f65fb5954d8081322490f2a"
+          },
+          "verification": {
+            "path": "dist/ar-independent-editorial-authorization-20261121/initial-review-verification.json",
+            "sha256": "83013f5d3974e65679edaaeaaa7d41e86475d7184ad370777fb4aa3587d638d0"
+          },
+          "adjudication": {
+            "path": "dist/ar-independent-editorial-authorization-20261121/adjudication-cycle-1.json",
+            "sha256": "6eadc25a1b9b756543d378c1ad4aa73a0c8b8f2daffbe9aa7c6313f89ca53352"
+          },
+          "appliedCorrections": {
+            "path": "dist/ar-independent-cycle-1-apply-20261121/corrections.json",
+            "sha256": "ff23addf43e7d020a7c67e5fb6906d21da62e324c1e6f0feac11ade05999e9a6"
+          },
+          "usage": {
+            "path": "dist/ar-independent-editorial-authorization-20261121/initial-review-usage.json",
+            "sha256": "261720854048a58406b2e9cb26fabdc0828561fede0a30c2593baf61a0ef0f36"
+          },
+          "findings": 227,
+          "acceptedOrRevised": 223,
+          "rejected": 4
+        },
+        "cycle": 2,
+        "deltaUnits": 717,
+        "deltaPackets": 17
       },
       "usage": {
         "cutoffUtc": "2026-11-20T15:08:34.072Z",
@@ -26542,12 +26570,16 @@
           "reportedTokens": 5233072,
           "elapsedSeconds": 27906,
           "boundary": "Cumulative objective counter through this preflight. Reporting tail and cache/input/output attribution are outside this measurement."
+        },
+        "independentInitialReview": {
+          "path": "dist/ar-independent-editorial-authorization-20261121/initial-review-usage.json",
+          "sha256": "261720854048a58406b2e9cb26fabdc0828561fede0a30c2593baf61a0ef0f36"
         }
       },
-      "nextAction": "Monitor the authorized reviewer, adjudicate findings, and reconcile the exact review delta.",
+      "nextAction": "Verify the complete independent delta and regenerate fonts and runtime witnesses for the new exact corpus.",
       "configuration": {
         "path": "localization/locales/ar/translation.json",
-        "sha256": "f65c3cbfea097b301b863716ca31cad62b2b7acec20635d06cd4b801329a9476"
+        "sha256": "14340b591383d03bc8584162faa53acc76f92a569358b864503e46f7c1da961a"
       },
       "ownerRenderingDecision": {
         "date": "2026-11-20",
@@ -26556,12 +26588,12 @@
       },
       "draft": {
         "verification": {
-          "path": "dist/ar-semantic-corrections-20261120/build/verification.json",
-          "sha256": "96c1f21a0a185a138ba5a59b4ae9842b55b1f0bea9bc9da0f97d711d2c1fd05d"
+          "path": "dist/ar-independent-cycle-1-apply-20261121/build/verification.json",
+          "sha256": "2574812f088d3781fd1cdf05966a36a6b4cec3866390867ce272217d8f21ca46"
         },
         "compiledLang": {
-          "path": "dist/ar-semantic-corrections-20261120/build/draft-bba1d24f4cfecf69.lang",
-          "sha256": "bba1d24f4cfecf69291239ea92c81f2bfee58bcb1f28e31ac1a50cfab5b233fc"
+          "path": "dist/ar-independent-cycle-1-apply-20261121/build/draft-0c146d44a17a7402.lang",
+          "sha256": "0c146d44a17a740257d67f1ec582c6c3f695db851432a7578587763723784912"
         },
         "langDispositions": 23475,
         "changedLangRecords": 22610,
@@ -26582,7 +26614,7 @@
           "FP-REACTION-ALLUSIONS",
           "FP-CN-GREETINGS"
         ],
-        "editorialBoundary": "Full coordinator semantic review and correction rereads complete. Independent review pending.",
+        "editorialBoundary": "Independent cycle 1 findings applied and rebuilt. Cycle 2 exact reread running.",
         "creditsEditableSpans": 201,
         "specialSceneProgress": {
           "FP-DYNAMIC": {
@@ -26596,7 +26628,7 @@
         },
         "specialSceneDecisionGate": {
           "path": "localization/locales/ar/special-cases/decisions.json",
-          "sha256": "484c1ab9b0bf02d477b9c8e251a14e7e5219fa81b7614059973a6b6ea2a4c55f"
+          "sha256": "4f01ae29bca385346d5308b19db9de1c2d28192a276a725aaa91270d304820a6"
         },
         "ordinaryBatches": 261,
         "ordinaryLangDispositions": 21192,
@@ -27280,26 +27312,13 @@
         "proposedCorrections": 1231,
         "correctionClosure": {
           "manifest": {
-            "path": "dist/ar-independent-editorial-cycle-1-v3-20261120/manifest.json",
-            "sha256": "c75839e64a22664ce7c46da0aa51c7c0d0f0da914f65fb5954d8081322490f2a"
+            "path": "dist/ar-independent-editorial-cycle-2-20261121/manifest.json",
+            "sha256": "13d28ca6fc4e4470eaa3a090574173872be23ae4f19d6b6aff979736acf0fe0a"
           },
-          "preflight": {
-            "path": "dist/ar-independent-editorial-cycle-1-v3-20261120/preflight.json",
-            "sha256": "f1a3d238b93d4694bfe0e6533556476bc2eaf9bef8a48634bace4d6ac30504ae"
-          },
-          "units": 10797,
-          "changedLangRecords": 1244,
-          "mandatoryRegressions": 4295,
-          "packets": 194,
-          "status": "verified static input for independent review",
-          "supersedes": {
-            "path": "dist/ar-independent-editorial-cycle-1-v2-20261120/manifest.json",
-            "sha256": "61e2bc1780a1378737fe6bfa5d24955afd377c16f2a533eb1f53fe632ee84806"
-          },
-          "structuredText": {
-            "creditHeadingSpans": 201,
-            "timedSubtitleCues": 59
-          }
+          "units": 5340,
+          "reviewUnits": 717,
+          "packets": 17,
+          "status": "Independent correction reread running."
         },
         "fullReadingVerification": {
           "sourceCommit": "d9ee3b43",
@@ -27524,6 +27543,29 @@
             "sha256": "f52d1cbe2e2b12d2d90fb6260ce39a46e6a67d68f71a37d2b290c803f733ac6b"
           },
           "boundary": "Corrected compilation and read-back pass. Independent editorial acceptance and exact-package runtime remain pending."
+        },
+        "previousCorrectionClosure": {
+          "manifest": {
+            "path": "dist/ar-independent-editorial-cycle-1-v3-20261120/manifest.json",
+            "sha256": "c75839e64a22664ce7c46da0aa51c7c0d0f0da914f65fb5954d8081322490f2a"
+          },
+          "preflight": {
+            "path": "dist/ar-independent-editorial-cycle-1-v3-20261120/preflight.json",
+            "sha256": "f1a3d238b93d4694bfe0e6533556476bc2eaf9bef8a48634bace4d6ac30504ae"
+          },
+          "units": 10797,
+          "changedLangRecords": 1244,
+          "mandatoryRegressions": 4295,
+          "packets": 194,
+          "status": "verified static input for independent review",
+          "supersedes": {
+            "path": "dist/ar-independent-editorial-cycle-1-v2-20261120/manifest.json",
+            "sha256": "61e2bc1780a1378737fe6bfa5d24955afd377c16f2a533eb1f53fe632ee84806"
+          },
+          "structuredText": {
+            "creditHeadingSpans": 201,
+            "timedSubtitleCues": 59
+          }
         }
       },
       "packagePreflight": {
