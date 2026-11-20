@@ -47,7 +47,7 @@ def collect(packet_ref, auth_ref, receipt_dir):
         counts['mandatory'] += len(receipt['mandatoryRegressionIds'])
         counts['findings'] += len(receipt['findings'])
         counts['contextObservations'] += len(receipt.get('contextOnlyEditorialObservations', []))
-    if set(receipt_dir.glob('packet-*.json')) - expected:
+    if set(receipt_dir.glob('packet-[0-9][0-9][0-9].json')) - expected:
         raise ValueError('Unrecognized reviewer packet receipt')
     index = {'schemaVersion': 1, 'locale': 'uk', 'reviewCycle': packet_manifest.get('cycle', 1), 'packetManifest': packet_ref,
              'scope': pins, 'reviewer': reviewer, 'receipts': found}
