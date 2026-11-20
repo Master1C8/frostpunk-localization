@@ -137,23 +137,14 @@ def verify(packet_ref, authorization, index):
     assert index['locale'] == authorization['locale'] == 'uk' and index['reviewCycle'] == 1
     assert authorization['packetManifest'] == index['packetManifest'] == packet_ref
     assert authorization['closure'] == closure_ref and authorization['authorizationEvidence'].strip()
-    assignments = packets['assignments']
-    authorized = authorization['assignments']
-    assert len(assignments) == len(authorized) == 3
-    reviewers = []
-    expected_packets = {}
-    for assigned, record in zip(assignments, authorized):
-        reviewer = record['reviewer']
-        assert record['packets'] == assigned['packets']
-        assert all(reviewer.get(k) == v for k, v in REVIEWER_MODEL.items())
-        assert reviewer['sessionId'].strip()
-        assert load(pinned(record['modelVerification']))['reviewer'] == reviewer
-        reviewers.append(reviewer)
-        for number in record['packets']:
-            assert number not in expected_packets
-            expected_packets[number] = reviewer
-    assert index['reviewer'] == reviewers[0]
-    assert len({r['sessionId'] for r in reviewers}) == len(reviewers)
+    packet_order = [number for group in packets['assignments'] for number in group['packets']]
+    record, = authorization['assignments']
+    reviewer = record['reviewer']
+    assert record['packets'] == packet_order
+    assert all(reviewer.get(k) == v for k, v in REVIEWER_MODEL.items())
+    assert reviewer['sessionId'].strip()
+    assert load(pinned(record['modelVerification']))['reviewer'] == reviewer
+    assert index['reviewer'] == reviewer and not index.get('reviewerContinuations')
 
     pins = {'closureManifestSha256': closure_ref['sha256'],
             'candidateLangSha256': closure['target']['sha256'],
@@ -161,15 +152,14 @@ def verify(packet_ref, authorization, index):
     assert index['scope'] == pins
 
     by_packet = {packet['id']: packet for packet in packets['packets']}
-    assert len(by_packet) == len(packets['packets']) and by_packet.keys() == expected_packets.keys()
-    packet_order = [number for group in assignments for number in group['packets']]
+    assert list(by_packet) == packet_order and len(by_packet) == len(packets['packets'])
     assert len(index['receipts']) == len(packet_order)
     context_findings = set()
     findings_seen = set()
     for number, receipt_ref in zip(packet_order, index['receipts']):
         receipt = load(pinned(receipt_ref))
         packet = by_packet[number]
-        assert receipt['reviewBatch'] == number and receipt['reviewer'] == expected_packets[number]
+        assert receipt['reviewBatch'] == number and receipt.get('reviewer', reviewer) == reviewer
         assert receipt['reviewedIds'] == packet['reviewIds']
         assert receipt['mandatoryRegressionIds'] == packet['mandatoryIds']
         assert receipt['reviewedTargetHashes'] == packet['reviewedTargetHashes']
@@ -185,11 +175,11 @@ def verify(packet_ref, authorization, index):
             assert identity not in findings_seen
             assert item['suggestedTarget'] != values[identity]
             findings_seen.add(identity)
-    findings = verify_review_batches(index, reviewers, selected, required, hashes, pins)
+    findings = verify_review_batches(index, [reviewer], selected, required, hashes, pins)
     assert findings == len(findings_seen)
     return {'schemaVersion': 1, 'locale': 'uk', 'cycle': 1, 'closure': closure_ref,
             'target': closure['target'], 'native': closure['native'], 'fontCoverage': packets['fontCoverage'],
-            'glossaryLayerSha256': closure['glossaryLayerSha256'], 'reviewers': reviewers,
+            'glossaryLayerSha256': closure['glossaryLayerSha256'], 'reviewers': [reviewer],
             'reviewedUnits': len(selected), 'currentClosureIdsSha256': closure['closureIdsSha256'],
             'mandatoryRegressionsInCurrentClosure': len(required), 'mandatoryRegressionsReviewedThisCycle': len(required),
             'findings': findings + len(context_findings), 'contextFindings': len(context_findings),
