@@ -1,0 +1,334 @@
+{
+  "schemaVersion": 1,
+  "locale": "ar",
+  "role": "coordinator exact correction reread",
+  "baseline": {
+    "path": "dist/ar-semantic-baseline-20261120/manifest.json",
+    "sha256": "a413e951aec6718ebc9d1634ce1c36e2fa9adfddf94ab42eafd3f9b0ab40d3ad"
+  },
+  "model": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "readingReceiptRange": [
+    42,
+    45
+  ],
+  "readingReceipts": [
+    {
+      "path": "localization/locales/ar/audit/semantic-042-refugees-lords-hunger-and-illness.json",
+      "sha256": "099ba1048defb0430799546ad1ad5defa8769a75eab63669ea54718c7ece908c"
+    },
+    {
+      "path": "localization/locales/ar/audit/semantic-043-refugees-craven-and-class-conflict.json",
+      "sha256": "5df1f5de5b319f1cbc40119b650114a1cb73ca6b63ba6b6766e28b01d47d5528"
+    },
+    {
+      "path": "localization/locales/ar/audit/semantic-044-refugees-neighbours-and-aid.json",
+      "sha256": "84f8a222e3d3c146f696437a63643e0c9b0ae5fb5c9a4c8624469e28beeb72fb"
+    },
+    {
+      "path": "localization/locales/ar/audit/semantic-045-refugees-endings-and-builders-discovery.json",
+      "sha256": "9900ec63347692c6b6971cc84830286a157cc1fe8ee63d4e9ab6db1be1772753"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "english.lang:9510",
+      "decision": "accept",
+      "reason": "The report gives the group's current poor health without suggesting it has recently declined.",
+      "sourceUtf16Sha256": "2db46b40d88400b192410cca9a965855a02a61e1457ba1a9883dc7aabb420dd8",
+      "reviewedTargetUtf16Sha256": "66d3b5eb6db8654e7e496afbe51f885a4f634f8c35e54c14b10d5da130b80c29",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:9514",
+          "english.lang:9518"
+        ],
+        "specialScenes": [],
+        "context": "Read the proposed correction with the relevant English and Arabic sibling, choice or report."
+      },
+      "target": "أيّها القائد، ستصل جماعة أخرى من اللوردات قريباً. ونعلم أنّهم في حال صحّية سيّئة. "
+    },
+    {
+      "id": "english.lang:9514",
+      "decision": "accept",
+      "reason": "Current poor health is known. The residents' hostile claim about spreading disease remains direct speech.",
+      "sourceUtf16Sha256": "25f2aefb39c199a3e8bd73e33054dad5f9fc7e9ec8eb51c943de2915ed4b2c9f",
+      "reviewedTargetUtf16Sha256": "c1081cea3dba95aa805df38f595f92147a89881ec67e51d2fc808435555eabb4",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:9510",
+          "english.lang:9518"
+        ],
+        "specialScenes": [],
+        "context": "Read the proposed correction with the relevant English and Arabic sibling, choice or report."
+      },
+      "target": "أيّها القائد، ستصل جماعة أخرى من اللوردات قريباً. ونعلم أنّهم في حال صحّية سيّئة. ولدى أهلنا ما يدعو إلى القلق.\n\n«كفانا ما لقيناه من متاعب مع اللوردات الذين سمحت لهم بالدخول. فلتذهب هذه الجماعة وتنشر أمراضها في مكان آخر»."
+    },
+    {
+      "id": "english.lang:9518",
+      "decision": "accept",
+      "reason": "The poor-health observation stays the same as in its siblings. Contagion remains the residents' fear.",
+      "sourceUtf16Sha256": "2856de276a8dbf3bd8ab7b744a105311cb1db198dedfc56ca0134b5c92266ca7",
+      "reviewedTargetUtf16Sha256": "e8a22458a1a728111706de8b128503c9b599ad6a1b6a9fa4ea910a2080ff107f",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:9510",
+          "english.lang:9514"
+        ],
+        "specialScenes": [],
+        "context": "Read the proposed correction with the relevant English and Arabic sibling, choice or report."
+      },
+      "target": "أيّها القائد، ستصل جماعة أخرى من اللوردات إلى هنا قريباً. ونعلم أنّهم في حال صحّية سيّئة. وأهلنا قلقون.\n\n«تمكّنّا من مساعدة اللوردات الجياع، لكنّ هذا أمر مختلف. فقد تحمل هذه الجماعة مرضاً مُعدياً!»"
+    },
+    {
+      "id": "english.lang:9535",
+      "decision": "accept",
+      "reason": "The apology concerns perceived disrespect toward the working residents. The lord describes his belief that he would be no help.",
+      "sourceUtf16Sha256": "d1bab461fb47e3d4b1c5f6c66bead6a74bddc75ed397a7560c2a006dd6428b6f",
+      "reviewedTargetUtf16Sha256": "be7bf0e0600c88ea02e0ab8e8b5d54343d2301b51dc2d67c3289a447cab92609",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:9536",
+          "english.lang:9542"
+        ],
+        "specialScenes": [],
+        "context": "Read the proposed correction with the relevant English and Arabic sibling, choice or report."
+      },
+      "target": "أيّها القائد، حضر اللورد الذي رفض العمل. يريد أن يعتذر عن تصرّفه.\n\n«لم أقصد أن أُقلّل من شأن أهل مدينتكم المجتهدين. كنت على يقين من أنّني لن أفيدهم في شيء. أفهم الآن أنّ الزمن تغيّر، وعلينا أن نتغيّر معه»."
+    },
+    {
+      "id": "english.lang:9560",
+      "decision": "accept",
+      "reason": "The response preserves the two mentions of ten rations and the demand for one hundred in the described dispute.",
+      "sourceUtf16Sha256": "a638a03ce9807dd09d24fa68187b9794dfdd3c21a1851d137e0c46dead5aeeab",
+      "reviewedTargetUtf16Sha256": "c4f62b3cf3a53869f55b9e5f155146f87c9004f82d266582ce9874ca01921dbc",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:9558",
+          "english.lang:9559",
+          "english.lang:9564"
+        ],
+        "specialScenes": [],
+        "context": "Read the proposed correction with the relevant English and Arabic sibling, choice or report."
+      },
+      "target": "أيّها القائد، استشاط بعض أهلنا غضباً لأنّك أعطيت اللوردات الجياع 10 حصص طعام.\n\n«كأنّنا عدنا إلى لندن! كدحنا لنحصل على هذا الطعام، وماذا فعلوا هم ليستحقّوه؟ لا شيء! مقابل 10 حصص طعام أعطيتها للوردات، نطالب بـ100 حصّة لنا نحن الباقين»."
+    },
+    {
+      "id": "english.lang:9564",
+      "decision": "accept",
+      "reason": "The companions are the people who beat the lord. His report of receiving a single ration remains the reason they distrusted him.",
+      "sourceUtf16Sha256": "f642f5ddaf29e91bf7101ad0485d13a7400b00202eb533e3337665d16e2de881",
+      "reviewedTargetUtf16Sha256": "0fae5a8850c912a8d6acaa86158bf24915e9bed39ff3b98a73151a26a02ae25a",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:9550",
+          "english.lang:9565"
+        ],
+        "specialScenes": [],
+        "context": "Read the proposed correction with the relevant English and Arabic sibling, choice or report."
+      },
+      "target": "أيّها القائد، تعرّض اللورد الجائع للضرب على أيدي رفاقه. لم يصدّقوه حين قال إنّك لم تعطه سوى حصّة طعام (العدد: 1). أرسلناه إلى النقطة الطبية."
+    },
+    {
+      "id": "english.lang:9603",
+      "decision": "accept",
+      "reason": "أيّام عديدة gives a natural duration for their inability to work without fixing a number. Their effect on medical facilities is still predicted.",
+      "sourceUtf16Sha256": "4608273f891792cca0c8f346e4652ffba68c2f4d5e6e092dcdf5930887d1deb7",
+      "reviewedTargetUtf16Sha256": "2c14bb7608eb3df30657d251dc0c60225e522bd983cfe9e7b89744734f4754fd",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:9599",
+          "english.lang:9601"
+        ],
+        "specialScenes": [],
+        "context": "Read the proposed correction with the relevant English and Arabic sibling, choice or report."
+      },
+      "target": "أيّها القائد، وصلت للتوّ جماعة كبيرة من اللوردات. معظمهم في حالة مرضية خطيرة. لن يتمكّنوا من العمل لأيّام عديدة، وستكتظّ بهم مرافقنا الطبية. ماذا نفعل؟"
+    },
+    {
+      "id": "english.lang:9650",
+      "decision": "revise",
+      "reason": "The Captain commits personally to contain the social unrest that admitting this group could cause.",
+      "sourceUtf16Sha256": "a8c3409ee1822c7c986c844a64d6c0a95b421970f1690388f9fd37965d9b102c",
+      "reviewedTargetUtf16Sha256": "a7e5c735fb14a0f7d66d4077da6d66d0558dd0310b5f7daef905f4ac36622d0f",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:9649",
+          "english.lang:9651"
+        ],
+        "specialScenes": [],
+        "context": "Read the proposed correction with the relevant English and Arabic sibling, choice or report."
+      },
+      "target": "دعوهم يدخلون، سأحتوي الاضطرابات الاجتماعية"
+    },
+    {
+      "id": "english.lang:9660",
+      "decision": "revise",
+      "reason": "على الدوام تقريباً retains Craven's near-universal maxim and the two predicates he applies to himself.",
+      "sourceUtf16Sha256": "e0066c3011ebdfd1a6ba8dd64a52ef77e9f7781765563c7a0be3eac183d3e40d",
+      "reviewedTargetUtf16Sha256": "a72117815dba61878bb58fef52b444e67c997a88850014f4d724ce44b0de2a35",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:9656",
+          "english.lang:9661"
+        ],
+        "specialScenes": [],
+        "context": "Read the proposed correction with the relevant English and Arabic sibling, choice or report."
+      },
+      "target": "أيّها القائد، غادر اللورد كرافن مدينتنا! وطلب منّا أن نسلّمك هذه الرسالة.\n\n«أدين لك بحياتي، وأنا ممتنّ لك على ذلك. من الواضح أنّ الأمور تغيّرت: أنت صاحب السلطة الآن، ولستُ أنا. وهذا يعني أنّك ستصير مثلي. تذكّر كلامي: السلطة تُفسد. وعظماء الرجال أشرار على الدوام تقريباً. وأنا أدرى بذلك، فقد كنت عظيماً وشرّيراً»."
+    },
+    {
+      "id": "english.lang:9691",
+      "decision": "accept",
+      "reason": "The family's nobility is the basis of the lord's claimed privilege. The allegation about the queue remains attributed to others.",
+      "sourceUtf16Sha256": "e250677d873c148ccd62a2d6e4eaba6d07fd64cee8ac3f292119932169ee4197",
+      "reviewedTargetUtf16Sha256": "c24af8f7cda192baa0c6a0dd7ea339b8beb30c567cea24de579e3b6f80470400",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:9685",
+          "english.lang:9692"
+        ],
+        "specialScenes": [],
+        "context": "Read the proposed correction with the relevant English and Arabic sibling, choice or report."
+      },
+      "target": "أيّها القائد، يتجادل لورد مع بعض أهلنا الذين يقولون إنّه حاول تجاوز الطابور. ويزعم أنّ انحداره من أسرة نبيلة يخوّله أن يُخدَم قبل غيره."
+    },
+    {
+      "id": "english.lang:9722",
+      "decision": "accept",
+      "reason": "Failure to resolve the dispute may lead to loss of law. Violence remains what the report says would follow that breakdown.",
+      "sourceUtf16Sha256": "32a8ec2d0c0687ee064abf603701c1f829db785af7cabd9610f4b0060301ab20",
+      "reviewedTargetUtf16Sha256": "3d083a39c69d3400975bcefb558467e1bf1d28db5a8aefe3410940e3f49e52f5",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:9721",
+          "english.lang:9723"
+        ],
+        "specialScenes": [],
+        "context": "Read the proposed correction with the relevant English and Arabic sibling, choice or report."
+      },
+      "target": "أيّها القائد، تجمّع حشد من أهلنا حول المولّد. وهم يتحدّثون معترضين على وجود النبلاء في مدينتنا.\n\nالتوتّر على أشدّه. وإذا لم نحلّ النزاع، فقد تنزلق المدينة إلى الفوضى ويغيب عنها القانون... وسيؤول ذلك في النهاية إلى العنف."
+    },
+    {
+      "id": "english.lang:9758",
+      "decision": "accept",
+      "reason": "The crowd's shouts are the basis for the narrator's inference. The number, both sexes and the aristocratic origin remain explicit.",
+      "sourceUtf16Sha256": "2867878e57ead4870cb131c10d6319b6b480e138cb951a2e453a872a6984765e",
+      "reviewedTargetUtf16Sha256": "ac9c48772641359e9c5eeda76064d3fa8076056643c083144735b02e31e06c73",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:9748",
+          "english.lang:9759"
+        ],
+        "specialScenes": [],
+        "context": "Read the proposed correction with the relevant English and Arabic sibling, choice or report."
+      },
+      "target": "أيّها القائد، يُساق إلى مشانق مرتجلة 20 شخصاً عارياً من الرجال والنساء، وجميعهم من عائلات نبيلة. وتوحي صيحات الحشد بأنّ هذه ليست سوى بداية حملة اضطهاد. "
+    },
+    {
+      "id": "english.lang:9761",
+      "decision": "revise",
+      "reason": "The distribution is expressed in parallel passive wording, preserving both fixed quantities and the separate rise in Discontent.",
+      "sourceUtf16Sha256": "ab1b1a339cc31534a5beca550e1c7914ef381aaa01b7db51de4d4cd53719a0cc",
+      "reviewedTargetUtf16Sha256": "6cd438252cd85a8557bbdbd4739f0e42e5de32f4d48755666b6142bbd214c785",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:9762",
+          "english.lang:9766",
+          "english.lang:9769"
+        ],
+        "specialScenes": [],
+        "context": "Read the proposed correction with the relevant English and Arabic sibling, choice or report."
+      },
+      "target": "ستُوزَّع 100 حصّة طعام وكمّية من الخشب مقدارها 100.\nسيزداد السخط."
+    },
+    {
+      "id": "english.lang:9784",
+      "decision": "accept",
+      "reason": "The building name stays distinct from the Guards themselves, with the three-day deadline and two-building total clear.",
+      "sourceUtf16Sha256": "f64ac6d067e3cc5a8841a1c5d230ba52a01c5ee894b67067a43f3cf20e2f2faf",
+      "reviewedTargetUtf16Sha256": "085ae60c2479d3d1f458947903f5f31e0525f873aeba6cf345eba31ae67892a9",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:9782",
+          "english.lang:9785"
+        ],
+        "specialScenes": [],
+        "context": "Read the proposed correction with the relevant English and Arabic sibling, choice or report."
+      },
+      "target": "أمامكم 3 أيام لبناء مراكز الحرس (العدد: 2)."
+    },
+    {
+      "id": "english.lang:9825",
+      "decision": "accept",
+      "reason": "The phrase refers to captured people in the plural. The identical English choice has a singular contextual referent in the companion event.",
+      "sourceUtf16Sha256": "838f8a23657f018c801fca579dc93ccedf8112174842bf499c5885ed06bc13a0",
+      "reviewedTargetUtf16Sha256": "75d4b22ceb2f0dad82d85c14addcf0712612a91ff2962404dd67d00dd367bdc1",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:9797",
+          "english.lang:9823",
+          "english.lang:9828"
+        ],
+        "specialScenes": [],
+        "context": "Read the proposed correction with the relevant English and Arabic sibling, choice or report."
+      },
+      "target": "نحتاج إلى مكان لأمثالهم"
+    },
+    {
+      "id": "english.lang:9840",
+      "decision": "accept",
+      "reason": "The engineer repeats the message metaphor and speaks of a possible escalation. The preceding request and perceived threat remain what the people say.",
+      "sourceUtf16Sha256": "07af58cff3b2ae9f16d39234d3c0fd337969b87c2bd2773985cb797d72e655c4",
+      "reviewedTargetUtf16Sha256": "b325de4fcd60119721e348d51bc2944003fe9bef7d17eba465092daf988935b9",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:9839",
+          "english.lang:9844"
+        ],
+        "specialScenes": [],
+        "context": "Read the proposed correction with the relevant English and Arabic sibling, choice or report."
+      },
+      "target": "أيّها القائد، يقول أهلنا إنّهم يشعرون بأنّ اللوردات يهدّدونهم. ويطلبون موارد لصنع أسلحة مرتجلة.\n\nيقول مهندس أشيب: «لعلّ استعراضاً للقوّة يكفي لإبعادهم. وإذا لم يفهموا الرسالة، فقد نضطرّ إلى تكرارها بمزيد من الشدّة»."
+    },
+    {
+      "id": "english.lang:9856",
+      "decision": "revise",
+      "reason": "The community chooses to separate, and it still cannot tell whether the lords will return or what to expect when they meet again.",
+      "sourceUtf16Sha256": "93067d0410e2896b599c3d0f712c2daa58c7664960869525b064b2509b4277fb",
+      "reviewedTargetUtf16Sha256": "f4894ff165caa702ede3829ffb152bce13d8c24356da9bdee8a7c20ef03e3e6b",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:9857",
+          "english.lang:9864"
+        ],
+        "specialScenes": [],
+        "context": "Read the proposed correction with the relevant English and Arabic sibling, choice or report."
+      },
+      "target": "اخترنا الانفصال عن اللوردات، وقد رحلوا الآن. اتّجهوا نحو الجبال بحثاً عن مكان يخصّهم. هل سيعودون؟ لا أحد يعرف يقيناً.\n\nلم نمدّ إليهم يدنا حين أُتيحت لنا الفرصة، ولا نعرف الآن ما نتوقّعه منهم. لا يسعنا إلّا أن نأمل أن نكون مستعدّين لكلّ احتمال حين يحين موعد لقائنا المقبل."
+    },
+    {
+      "id": "english.lang:9860",
+      "decision": "revise",
+      "reason": "A hard-learned judgement precedes the open retrospective question. The blame for the deaths and continuing regret stay with the speakers.",
+      "sourceUtf16Sha256": "89e2a63123a7525f6419185b94f60dd8c0dc0cb46ef157572c0bf5effb8a7483",
+      "reviewedTargetUtf16Sha256": "c51e5211c7cf29c6c5407f571ad436711974dc2db0f30070065787a111f93f70",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:9861",
+          "english.lang:9864"
+        ],
+        "specialScenes": [],
+        "context": "Read the proposed correction with the relevant English and Arabic sibling, choice or report."
+      },
+      "target": "راح كثير من الرجال والنساء والأطفال ضحيّة حكمك. ولطّخت دماء الأبرياء أساسات المدينة التي بنيناها بمشقّة بالغة.\n\nتعلّمنا درساً قاسياً: لا يستطيع الكادحون واللوردات العيش جنباً إلى جنب. ومع ذلك، لا يسعنا إلّا أن ننظر إلى الوراء ونتساءل إن كان ممكناً أن تُدار الأمور على نحو آخر... سيطاردنا هذا السؤال بقيّة حياتنا."
+    }
+  ],
+  "verification": {
+    "layer": "in-memory LANG parsing and round trip",
+    "acceptedDeltaSha256": "17656e6d81e888758c7e3cdee21ae2ad251ff5f83a96119d2e658e4568aa31c1",
+    "runtime": "not run"
+  }
+}
