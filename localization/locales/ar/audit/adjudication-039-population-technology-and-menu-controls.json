@@ -1,0 +1,900 @@
+{
+  "schemaVersion": 1,
+  "locale": "ar",
+  "role": "coordinator exact correction reread",
+  "baseline": {
+    "path": "dist/ar-semantic-baseline-20261120/manifest.json",
+    "sha256": "a413e951aec6718ebc9d1634ce1c36e2fa9adfddf94ab42eafd3f9b0ab40d3ad"
+  },
+  "model": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "readingReceiptRange": [
+    139,
+    145
+  ],
+  "readingReceipts": [
+    {
+      "path": "localization/locales/ar/audit/semantic-139-population-statuses-and-subgroup-counts.json",
+      "sha256": "7eb6214de8a69c6c68846c44d7316b4df0822157f39412a946dfe158902f40ac"
+    },
+    {
+      "path": "localization/locales/ar/audit/semantic-140-legacy-stats-and-dynamic-quest-objectives.json",
+      "sha256": "eb96213d9ae330bcc63f0e0a429a21df142ddc1cbd8beb152f437a60a21d9d8c"
+    },
+    {
+      "path": "localization/locales/ar/audit/semantic-141-resource-labels-and-technology-effects.json",
+      "sha256": "1d28b0887f903d23bc2477076b777153bcfbad0fcbfea627ecbc7c735099788c"
+    },
+    {
+      "path": "localization/locales/ar/audit/semantic-142-conditional-technologies-and-heat-upgrades.json",
+      "sha256": "8df4b27f08f12d1a08dc96597520ff926f6cc47d4e43d6fb74f668a15c6c1680"
+    },
+    {
+      "path": "localization/locales/ar/audit/semantic-143-tech-tiers-winterhome-instructions-and-controls.json",
+      "sha256": "c029afeb5b700a18190f42fe0319ace0cf254d37600da1c84e5ec495a60c108e"
+    },
+    {
+      "path": "localization/locales/ar/audit/semantic-144-duration-formats-and-menu-content.json",
+      "sha256": "799061a9b936f0822ad02c6ec3a09ea43f72ef72a9de6168c08a64428d9e108b"
+    },
+    {
+      "path": "localization/locales/ar/audit/semantic-145-patch-notes-save-menu-and-difficulty.json",
+      "sha256": "ddc7ad26ec7a22ee92593297fe9ead6805469bfdbf45f3db9be6d733321e4bae"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "english.lang:21489",
+      "decision": "accept",
+      "reason": "The label identifies a terminal illness still being treated.",
+      "sourceUtf16Sha256": "9937466837455f7483df01979af70aff84f506ade8c2238083cfe91593dd6df0",
+      "reviewedTargetUtf16Sha256": "e0d2d4a0d68650635b97f67384a3cbf6ecbaecea9fd14b4734d29d385533d707",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:21485",
+          "english.lang:21487",
+          "english.lang:21496"
+        ],
+        "specialScenes": [],
+        "context": "Reread the linked English and Arabic fields and the corrected notice, objective or control in context."
+      },
+      "target": "هذا الشخص في المرحلة النهائية من مرضه، لكنّه يتلقّى العلاج."
+    },
+    {
+      "id": "english.lang:21507",
+      "decision": "accept",
+      "reason": "The second number clearly identifies the starving subset of all hungry citizens.",
+      "sourceUtf16Sha256": "5a052dcb06bdf133075a5f1c2874a6272f76bde10da65ca4ecf9b4befe95b007",
+      "reviewedTargetUtf16Sha256": "64f62c82b1af0380483de34b776ff38076f652c200018a7706e776df03164030",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:21494",
+          "english.lang:21495"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Reread the linked English and Arabic fields and the corrected notice, objective or control in context. Tested zero, one and multiple subgroup counts offline."
+      },
+      "target": "[NOT USED] عدد الجائعين: {CitizensBelowMaxLevelCount}، وعدد مَن يتضوّرون جوعاً منهم: {CitizensOnLowestLevelCount}."
+    },
+    {
+      "id": "english.lang:21508",
+      "decision": "accept",
+      "reason": "The second number keeps the gravely ill subset distinct from all sick people.",
+      "sourceUtf16Sha256": "4251026eb51850ed319c284e9decab3ae643c85ac06abffca719263bee3bfc30",
+      "reviewedTargetUtf16Sha256": "7d1f7258612e35e36f09bdfbc4340ac8e20a2d8549adb4648022e42762fc8753",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:21469",
+          "english.lang:21479"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Reread the linked English and Arabic fields and the corrected notice, objective or control in context. Tested zero, one and multiple subgroup counts offline."
+      },
+      "target": "[NOT USED] عدد المرضى: {CitizensBelowMaxLevelCount}، وعدد مَن يعانون مرضاً خطيراً منهم: {CitizensOnLowestLevelCount}."
+    },
+    {
+      "id": "english.lang:21509",
+      "decision": "accept",
+      "reason": "The second number explicitly counts exhausted people among all who are tired.",
+      "sourceUtf16Sha256": "b6118273e46bd2bc4dcfcfb357951bfd5105645b54ca8a92ac66f33131bc9a30",
+      "reviewedTargetUtf16Sha256": "55d664d86160e2c50000ede09c7f2bce8e91c75ac78c569cb16dea979ea2374f",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:21461",
+          "english.lang:21493"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Reread the linked English and Arabic fields and the corrected notice, objective or control in context. Tested zero, one and multiple subgroup counts offline."
+      },
+      "target": "[NOT USED] عدد المتعبين: {CitizensBelowMaxLevelCount}، وعدد المنهكين منهم: {CitizensOnLowestLevelCount}."
+    },
+    {
+      "id": "english.lang:21510",
+      "decision": "accept",
+      "reason": "The second number counts those freezing rather than all cold residents.",
+      "sourceUtf16Sha256": "3dfd65443355e051e86dc175998ca8a93fb3039cc480544413ccf2bf118e1163",
+      "reviewedTargetUtf16Sha256": "2be0fc8d9441ab5c44abc1492a678ebf663a0e90c99b9fc835d739fd64353b22",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:21449",
+          "english.lang:21451",
+          "english.lang:21456"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Reread the linked English and Arabic fields and the corrected notice, objective or control in context. Tested zero, one and multiple subgroup counts offline."
+      },
+      "target": "[NOT USED] عدد من يشعرون بالبرد: {CitizensBelowMaxLevelCount}، وعدد مَن يكادون يتجمّدون منهم: {CitizensOnLowestLevelCount}."
+    },
+    {
+      "id": "english.lang:21534",
+      "decision": "accept",
+      "reason": "The convicts' work pays the debt said to be owed to society, preserving the source metaphor.",
+      "sourceUtf16Sha256": "23b24b1c0e21241b44d6313e7c9926f2f296fe91306d0b8f13f8b5f50adfd5cf",
+      "reviewedTargetUtf16Sha256": "2f8dca48662802a927974c0482c46b891c9c2fe0195dc082b33efb5e84d5fec0",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:21536",
+          "english.lang:21537"
+        ],
+        "specialScenes": [],
+        "context": "Reread the linked English and Arabic fields and the corrected notice, objective or control in context."
+      },
+      "target": "مجرمون محكومون يسدّدون دَينهم للمجتمع بالعمل"
+    },
+    {
+      "id": "english.lang:21591",
+      "decision": "accept",
+      "reason": "The number and type of additional buildings remain separate from the activation instruction.",
+      "sourceUtf16Sha256": "aeb8e1e638534e7118d64a7882c3ec8ed6d542b4dc29369d68e226c615d937d2",
+      "reviewedTargetUtf16Sha256": "5f5834036fa8126beb4bce0ecff7e9f8be4299f2710c1e1aeb1db27fa66422f4",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:21589",
+          "english.lang:21590",
+          "english.lang:21595",
+          "english.lang:21596"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Reread the linked English and Arabic fields and the corrected notice, objective or control in context. Checked representative numeric and mixed-script substitutions offline. Rendering remains unverified."
+      },
+      "target": "شغّل العدد المطلوب من المباني الإضافية ({Count}، النوع: {BuildingNames})"
+    },
+    {
+      "id": "english.lang:21592",
+      "decision": "accept",
+      "reason": "The category variant matches the other activation template without changing its placeholder names.",
+      "sourceUtf16Sha256": "aeb8e1e638534e7118d64a7882c3ec8ed6d542b4dc29369d68e226c615d937d2",
+      "reviewedTargetUtf16Sha256": "5f5834036fa8126beb4bce0ecff7e9f8be4299f2710c1e1aeb1db27fa66422f4",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:21589",
+          "english.lang:21590",
+          "english.lang:21595",
+          "english.lang:21596"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Reread the linked English and Arabic fields and the corrected notice, objective or control in context. Checked representative numeric and mixed-script substitutions offline. Rendering remains unverified."
+      },
+      "target": "شغّل العدد المطلوب من المباني الإضافية ({Count}، النوع: {BuildingNames})"
+    },
+    {
+      "id": "english.lang:21599",
+      "decision": "accept",
+      "reason": "The modifier agrees with the masculine noun, and the reason and scope remain unchanged.",
+      "sourceUtf16Sha256": "36ab33ff131de446dceb588ab4d63966628d2877fc7641ae22e47d75fdf97941",
+      "reviewedTargetUtf16Sha256": "34b7be843a8d3ad19a4c48dbcf25791fceb09357c0d65d7bda8349e24fc9ea62",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:21544",
+          "english.lang:21545",
+          "english.lang:21632"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Reread the linked English and Arabic fields and the corrected notice, objective or control in context."
+      },
+      "target": "طبّق على الجميع تعديل السخط الناتج عن «{ChangeReason}»"
+    },
+    {
+      "id": "english.lang:21600",
+      "decision": "accept",
+      "reason": "The additional population count stays distinct from the minimum conditions and the role.",
+      "sourceUtf16Sha256": "a1253ee14e3138c0347bd33645ca10d7bbd98ef088cb88cb08dcb82cbb208f3e",
+      "reviewedTargetUtf16Sha256": "4e5a7f75e8de366d3da96c4e77a4cecb24d3b3faa2751eedadccf2d262d54ddb",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:21601",
+          "english.lang:21602"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Reread the linked English and Arabic fields and the corrected notice, objective or control in context. Checked representative numeric and mixed-script substitutions offline. Rendering remains unverified."
+      },
+      "target": "كلّف العدد المطلوب من المواطنين الإضافيّين ({Count}) بمهمّة «{AssignmentRole}»، مع استيفاء {MinAssignmentConditions} من الشروط على الأقلّ"
+    },
+    {
+      "id": "english.lang:21601",
+      "decision": "accept",
+      "reason": "The total count stays distinct from the additional assignment and preserves the minimum conditions.",
+      "sourceUtf16Sha256": "2c38861bddb57ac8f2743180de9f9185f314870605d81e268d790ff131b30ae0",
+      "reviewedTargetUtf16Sha256": "9bce7ed13070edd1b5a06d1970c02971e5ded105b77b9300dc7c76aae982cc3e",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:21600",
+          "english.lang:21602"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Reread the linked English and Arabic fields and the corrected notice, objective or control in context. Checked representative numeric and mixed-script substitutions offline. Rendering remains unverified."
+      },
+      "target": "كلّف العدد المطلوب من المواطنين ({Count}) بمهمّة «{AssignmentRole}»، مع استيفاء {MinAssignmentConditions} من الشروط على الأقلّ"
+    },
+    {
+      "id": "english.lang:21607",
+      "decision": "accept",
+      "reason": "The objective calls for construction of the requested number of additional buildings of the named type.",
+      "sourceUtf16Sha256": "05fcd8fc6b8f9dcd7c984e91a4556086a76971d0d38a7dfc530103c29dbc4be7",
+      "reviewedTargetUtf16Sha256": "6f5cfd14babc3c810d9bd3af4c9c2f82e8b1f7e36fabe19b1d6ce2109a1062f4",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:21591",
+          "english.lang:21606",
+          "english.lang:21609"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Reread the linked English and Arabic fields and the corrected notice, objective or control in context. Checked representative numeric and mixed-script substitutions offline. Rendering remains unverified."
+      },
+      "target": "شيّد العدد المطلوب من المباني الإضافية ({Count}، النوع: {BuildingNames})"
+    },
+    {
+      "id": "english.lang:21630",
+      "decision": "accept",
+      "reason": "The player is instructed to reach a specified value on the named scale.",
+      "sourceUtf16Sha256": "07284540c6a6f1bb818cbe10e1b8391ff9f13de53d0948181a06b0ae4f84a3b9",
+      "reviewedTargetUtf16Sha256": "237caa8bd5dc3ae31ca8a34740e0351332fbf839e355cde10ca7378b5ccfc8be",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:21632",
+          "english.lang:21651"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Reread the linked English and Arabic fields and the corrected notice, objective or control in context. Checked representative numeric and mixed-script substitutions offline. Rendering remains unverified."
+      },
+      "target": "ابلغ القيمة {MinAlignmentValue} على مقياس «{AlignmentName}»"
+    },
+    {
+      "id": "english.lang:21633",
+      "decision": "accept",
+      "reason": "The specified labelled class is reduced by the indicated amount.",
+      "sourceUtf16Sha256": "30ee6c30eb2389a6136f78d03fade091b177b38447789ab8d6ffef8289328339",
+      "reviewedTargetUtf16Sha256": "456ee5bf23eab6e03a185de6f93ce9e917f232a5cc94499dde58f6c781b03a86",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:21598",
+          "english.lang:21634"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Reread the linked English and Arabic fields and the corrected notice, objective or control in context. Checked representative numeric and mixed-script substitutions offline. Rendering remains unverified."
+      },
+      "target": "خفّض عدد الأفراد من فئة «{AgentTypeName}» ممّن يحملون وسم «{LabelName}» بمقدار {Count}"
+    },
+    {
+      "id": "english.lang:21634",
+      "decision": "accept",
+      "reason": "The specified labelled class is reduced to the indicated target.",
+      "sourceUtf16Sha256": "e80ad05fa3936de8bbb748e17c614bad16c11cd6011320767c52c4e6d94493a3",
+      "reviewedTargetUtf16Sha256": "a3b809da2d7a1ff42ad504e7dfe9413bff100e7dd15418d9f822680d74ad2c3d",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:21598",
+          "english.lang:21633"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Reread the linked English and Arabic fields and the corrected notice, objective or control in context. Checked representative numeric and mixed-script substitutions offline. Rendering remains unverified."
+      },
+      "target": "خفّض عدد الأفراد من فئة «{AgentTypeName}» ممّن يحملون وسم «{LabelName}» إلى {Count}"
+    },
+    {
+      "id": "english.lang:21639",
+      "decision": "accept",
+      "reason": "The action retrieves the artefact from Frostland without presupposing prior ownership.",
+      "sourceUtf16Sha256": "d9e32b4f0642ade8c432ba40777175da0efa13183e1e0a77594673749d8e0040",
+      "reviewedTargetUtf16Sha256": "9038cb5750370146cf852087f128645005ecc13b54855bea9241e210e4a6b211",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:21640",
+          "english.lang:19562"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Reread the linked English and Arabic fields and the corrected notice, objective or control in context. Checked representative numeric and mixed-script substitutions offline. Rendering remains unverified."
+      },
+      "target": "اجلب «{ArtifactName}» من الأراضي المتجمّدة"
+    },
+    {
+      "id": "english.lang:21667",
+      "decision": "accept",
+      "reason": "The anthracite vein contains enough coal for the foreseeable future, and the required mine is a separate construction.",
+      "sourceUtf16Sha256": "8ef3d1482f59060fa6292f19f64372a787fd178941af33b8fcb4b9bac200647e",
+      "reviewedTargetUtf16Sha256": "79591702b0109adc81b1ae02f68a4112ee7d3a8ea294dc165c0bc3ce4b8e4b2b",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:21679",
+          "english.lang:21680",
+          "english.lang:21697"
+        ],
+        "specialScenes": [],
+        "context": "Reread the linked English and Arabic fields and the corrected notice, objective or control in context."
+      },
+      "target": "يكفينا ما في عِرق الأنثراسيت هذا من فحم للمستقبل المنظور. ما علينا سوى تصميم منجم فحم وبنائه هنا."
+    },
+    {
+      "id": "english.lang:21691",
+      "decision": "accept",
+      "reason": "The destroyed object is a vehicle for Steam Cores. The wording does not report the cores themselves destroyed.",
+      "sourceUtf16Sha256": "6e5364f599b06dfecf4c28b4900ab6e5288bee95c7a978cecb5d683f897e075f",
+      "reviewedTargetUtf16Sha256": "e81aac5e7542ea86fe9cb5e092f620eea37deab0eaf51912ea556f20535a0ccb",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:21674",
+          "english.lang:21725"
+        ],
+        "specialScenes": [],
+        "context": "Reread the linked English and Arabic fields and the corrected notice, objective or control in context."
+      },
+      "target": "مركبة مدمّرة لنقل النوى البخارية"
+    },
+    {
+      "id": "english.lang:21738",
+      "decision": "revise",
+      "reason": "One level and one hourly Coal unit are distinct effects of each running heater.",
+      "sourceUtf16Sha256": "c02e6fdd701a938154ebfa42de7e501abe1f3e4aba485ea4a596f1ac89cc4ef8",
+      "reviewedTargetUtf16Sha256": "2504568a9cbc8b2908b533bb62a95402d5fd7ec7606cef29beb55f80824febc5",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:21741",
+          "english.lang:21744",
+          "english.lang:21749"
+        ],
+        "specialScenes": [],
+        "context": "Reread the linked English and Arabic fields and the corrected notice, objective or control in context."
+      },
+      "target": "يتيح استخدام السخّانات لتدفئة أماكن العمل أثناء ساعات العمل.\nيرفع كلّ سخّان مستوى حرارة مكان العمل بمقدار 1، ويستهلك أثناء تشغيله وحدة فحم واحدة (1) في الساعة."
+    },
+    {
+      "id": "english.lang:21741",
+      "decision": "revise",
+      "reason": "Two levels and two hourly Coal units describe separate effects of each running improved heater.",
+      "sourceUtf16Sha256": "7ee61249f9377458f7933f1b32b662b5155539902dcb206a3edfad32cb7ebee2",
+      "reviewedTargetUtf16Sha256": "b9a16835dbf0117ec62211eeea89d9ea94c7281afbc2f9b367b40001f814d3b0",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:21738",
+          "english.lang:21743",
+          "english.lang:21744"
+        ],
+        "specialScenes": [],
+        "context": "Reread the linked English and Arabic fields and the corrected notice, objective or control in context."
+      },
+      "target": "ترفع السخّانات المحسّنة مستوى حرارة أماكن العمل بمقدار 2. ويستهلك كلّ سخّان أثناء تشغيله وحدتين (2) من الفحم في الساعة."
+    },
+    {
+      "id": "english.lang:21743",
+      "decision": "accept",
+      "reason": "The short improvement text gives the intended two-level effect.",
+      "sourceUtf16Sha256": "ab4323303f3f4cc145a5a769b3d9e2ae04396e5cf5aa23bd1119f4345e587d29",
+      "reviewedTargetUtf16Sha256": "6e46fff71db1436672d0f788278bff38fb53f5f4dbf3d60d4f01bc1b94dc1736",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:21741",
+          "english.lang:21746"
+        ],
+        "specialScenes": [],
+        "context": "Reread the linked English and Arabic fields and the corrected notice, objective or control in context."
+      },
+      "target": "استخدم السخّانات المحسّنة لزيادة مستوى حرارة أماكن العمل بمقدار 2."
+    },
+    {
+      "id": "english.lang:21744",
+      "decision": "revise",
+      "reason": "Three levels and three hourly Coal units describe separate effects of each running advanced heater.",
+      "sourceUtf16Sha256": "41acb315ad4c317158cea77a6d4845ba79682ddef7cad70966e2f8e4167d3c91",
+      "reviewedTargetUtf16Sha256": "1659481d36de480fe7f4486d5c77c25b0638054a1abac91ecc2dddd1e6a0a69a",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:21738",
+          "english.lang:21741",
+          "english.lang:21746"
+        ],
+        "specialScenes": [],
+        "context": "Reread the linked English and Arabic fields and the corrected notice, objective or control in context."
+      },
+      "target": "ترفع السخّانات المتقدّمة مستوى حرارة أماكن العمل بمقدار 3. ويستهلك كلّ سخّان أثناء تشغيله 3 وحدات من الفحم في الساعة."
+    },
+    {
+      "id": "english.lang:21746",
+      "decision": "accept",
+      "reason": "The short improvement text gives the intended three-level effect.",
+      "sourceUtf16Sha256": "09859fe918a89f7b9ad14874e2b02aede470564a281fd9686c42b86b21dcde74",
+      "reviewedTargetUtf16Sha256": "b247fda8e597d8ea50371a127bc70dad9e1e1711764d32d11a1ae74614f3f1c2",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:21743",
+          "english.lang:21744"
+        ],
+        "specialScenes": [],
+        "context": "Reread the linked English and Arabic fields and the corrected notice, objective or control in context."
+      },
+      "target": "استخدم السخّانات المتقدّمة لزيادة مستوى حرارة أماكن العمل بمقدار 3."
+    },
+    {
+      "id": "english.lang:21749",
+      "decision": "revise",
+      "reason": "The hourly Coal use decreases by one unit for each heater.",
+      "sourceUtf16Sha256": "3f6f4c675c6299880ed44c7dec09c52e93a804c7580fa493f8f25916af45f7d5",
+      "reviewedTargetUtf16Sha256": "8dc0fbf1896bad5a20e1490df9ff1745d89cea37fd30e527478e3ee702e011dd",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:21738",
+          "english.lang:21747",
+          "english.lang:21748"
+        ],
+        "specialScenes": [],
+        "context": "Reread the linked English and Arabic fields and the corrected notice, objective or control in context."
+      },
+      "target": "من الآن فصاعدًا، ينخفض استهلاك كلّ سخّان للفحم بمقدار وحدة فحم واحدة (1) في الساعة."
+    },
+    {
+      "id": "english.lang:21776",
+      "decision": "accept",
+      "reason": "The stated speed increase applies to both outpost teams and resource vehicles, and the two terminal newlines remain.",
+      "sourceUtf16Sha256": "c5003d2cbb99307f8cc1fefdd24f9a8153e703fb0f210facd6ae17f0d573845a",
+      "reviewedTargetUtf16Sha256": "415f628a00d06bbb4b86b5f3a35f4f1e53fc23e717190b7fb2c66cb689d548bc",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:21778",
+          "english.lang:21777"
+        ],
+        "specialScenes": [],
+        "context": "Reread the linked English and Arabic fields and the corrected notice, objective or control in context."
+      },
+      "target": "ستتحرّك فرق المواقع النائية ومركبات نقل الموارد بسرعة تزيد بنسبة 50%.\n\n"
+    },
+    {
+      "id": "english.lang:21778",
+      "decision": "accept",
+      "reason": "The short version retains the same groups, percentage and single newline.",
+      "sourceUtf16Sha256": "7aa0722c9f1ff0c599a959f51c98c6d546105e9a0abb218e9fa7ff7fef1f64af",
+      "reviewedTargetUtf16Sha256": "893f14c6f43ff6ccda50b7d29728c3527e734177c64e9845118c9a50384162db",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:21776",
+          "english.lang:21777"
+        ],
+        "specialScenes": [],
+        "context": "Reread the linked English and Arabic fields and the corrected notice, objective or control in context."
+      },
+      "target": "ستتحرّك فرق المواقع النائية ومركبات نقل الموارد بسرعة تزيد بنسبة 50%.\n"
+    },
+    {
+      "id": "english.lang:21783",
+      "decision": "accept",
+      "reason": "The enhanced detection applies to hunting game. The output cap is still per hunt.",
+      "sourceUtf16Sha256": "7865a0939fa0e751d5b33bf90a7090ba4dbfe8ee5697767bfe542ea1f415cb60",
+      "reviewedTargetUtf16Sha256": "0e9b2f994b892d7d3e352578f56f8f2adde08ebb8e095a3819da1fe2bf968d6f",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:21785",
+          "english.lang:21841"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Reread the linked English and Arabic fields and the corrected notice, objective or control in context. Checked representative numeric and mixed-script substitutions offline. Rendering remains unverified."
+      },
+      "target": "بفضل تحسين الأسلحة والقدرة على رصد الطرائد، سيعود الصيّادون المنطلقون من حظيرة الصيّادين بطعام نيئ أكثر في كلّ رحلة صيد (الحدّ الأقصى: {Count})."
+    },
+    {
+      "id": "english.lang:21795",
+      "decision": "accept",
+      "reason": "With Overdrive the technology gives all zones a two-level increase.",
+      "sourceUtf16Sha256": "3127721ae12f5b9f1e0db53610cda2197984fb1dd7a494623a7cf6b23588398e",
+      "reviewedTargetUtf16Sha256": "349596c4146dd90f0ac3d568ca2a81f679648ad9e36bd9f05e59e8bbc5b76597",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:21796",
+          "english.lang:21797"
+        ],
+        "specialScenes": [],
+        "context": "Reread the linked English and Arabic fields and the corrected notice, objective or control in context."
+      },
+      "target": "يتيح رفع مستوى الحرارة في جميع نطاقات التدفئة بمقدار 2 عند تفعيل التشغيل الفائق للمولّد."
+    },
+    {
+      "id": "english.lang:21797",
+      "decision": "accept",
+      "reason": "The short version retains the same Overdrive condition and two-level increase.",
+      "sourceUtf16Sha256": "4d6314359b8b5d87bbdfe437675295409afaddb8509172b897604d2686878058",
+      "reviewedTargetUtf16Sha256": "4804fb365b8c8a266b2d9458f51d548153e24c39ff19e4ed53ea0c27dc0da954",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:21795",
+          "english.lang:21796"
+        ],
+        "specialScenes": [],
+        "context": "Reread the linked English and Arabic fields and the corrected notice, objective or control in context."
+      },
+      "target": "عند تفعيل التشغيل الفائق للمولّد، يرتفع مستوى الحرارة في جميع نطاقات التدفئة بمقدار 2."
+    },
+    {
+      "id": "english.lang:21798",
+      "decision": "accept",
+      "reason": "With Overdrive the technology gives all zones a three-level increase.",
+      "sourceUtf16Sha256": "1c9af15f0f66d6a56446f05b3cf49456dc0a60b28fb2ef8d7a9a5ff8887ab1f0",
+      "reviewedTargetUtf16Sha256": "b5ab06ae64b9694ec98efa692e30cd663ad5cc57f6ad511082f62cb6e6e26121",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:21799",
+          "english.lang:21800"
+        ],
+        "specialScenes": [],
+        "context": "Reread the linked English and Arabic fields and the corrected notice, objective or control in context."
+      },
+      "target": "يتيح رفع مستوى الحرارة في جميع نطاقات التدفئة بمقدار 3 عند تفعيل التشغيل الفائق للمولّد."
+    },
+    {
+      "id": "english.lang:21800",
+      "decision": "accept",
+      "reason": "The short version retains the same Overdrive condition and three-level increase.",
+      "sourceUtf16Sha256": "08939cad4b3ca5de729f7dc3950e9f7624e96249ed2cf761c1b6306dc8e4615a",
+      "reviewedTargetUtf16Sha256": "c55238f507a41a39554ef51d3c192b51c5798b5e90bd8fac803184af0e606c52",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:21798",
+          "english.lang:21799"
+        ],
+        "specialScenes": [],
+        "context": "Reread the linked English and Arabic fields and the corrected notice, objective or control in context."
+      },
+      "target": "عند تفعيل التشغيل الفائق للمولّد، يرتفع مستوى الحرارة في جميع نطاقات التدفئة بمقدار 3."
+    },
+    {
+      "id": "english.lang:21844",
+      "decision": "accept",
+      "reason": "The 15 percent improvement applies to patient recovery at Infirmaries.",
+      "sourceUtf16Sha256": "c95db228eaf21cf9e03fc64e1b34c11b28a1772ec8daf447296cd78a83589c4f",
+      "reviewedTargetUtf16Sha256": "271c204ff123c35c3f3bb76aae1853ec1dbfba0334fcf091f12decfed834cb9d",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:21845",
+          "english.lang:21846"
+        ],
+        "specialScenes": [],
+        "context": "Reread the linked English and Arabic fields and the corrected notice, objective or control in context."
+      },
+      "target": "سيتعافى المرضى في المستشفيات بسرعة تزيد بنسبة 15%."
+    },
+    {
+      "id": "english.lang:21846",
+      "decision": "accept",
+      "reason": "The short text matches the main description's recovery rate and location.",
+      "sourceUtf16Sha256": "d9ef1a1b53bd345b7adf25940b2fe3d5f0648d8a564c94406e3b3ff5947e61a4",
+      "reviewedTargetUtf16Sha256": "1ecf2b239bfc203a548b3e5f8e00f72d7458bffe296cbe4c45700ce32e0ca394",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:21844",
+          "english.lang:21858"
+        ],
+        "specialScenes": [],
+        "context": "Reread the linked English and Arabic fields and the corrected notice, objective or control in context."
+      },
+      "target": "يتعافى المرضى في المستشفيات بسرعة تزيد بنسبة 15%."
+    },
+    {
+      "id": "english.lang:21869",
+      "decision": "accept",
+      "reason": "The Repair Station enables the repair of broken automatons. The last space remains.",
+      "sourceUtf16Sha256": "14313d77a3904dd471ac3b3b5f2a57b8fcb08d5821d8970f52cc64de60eed7af",
+      "reviewedTargetUtf16Sha256": "8879fba2c6d6e55c42b6be3cd45a7035722e2ecce7b4443b6e64f309b9b11661",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:21870"
+        ],
+        "specialScenes": [],
+        "context": "Reread the linked English and Arabic fields and the corrected notice, objective or control in context."
+      },
+      "target": "يتيح لنا بناء محطّة الإصلاح التي تُصلَح فيها الآلات الذاتية المعطّلة. "
+    },
+    {
+      "id": "english.lang:21958",
+      "decision": "revise",
+      "reason": "The short duration display keeps the two fixed digits and uses natural one-day grammar.",
+      "sourceUtf16Sha256": "d22d0d3964c0ff02179ec1bb553b0c92ccebeb1cd3f7f06c5244918a9c03fb5a",
+      "reviewedTargetUtf16Sha256": "bdd9888f08cc30da5ab441b83a269933f3c38a7339007448e999e8f758c96759",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:21653",
+          "english.lang:21955",
+          "english.lang:21959"
+        ],
+        "specialScenes": [],
+        "context": "Reread the linked English and Arabic fields and the corrected notice, objective or control in context."
+      },
+      "target": "المتبقّي: يوم واحد (1) و16 ساعة"
+    },
+    {
+      "id": "english.lang:21962",
+      "decision": "accept",
+      "reason": "The action displays the location of an item rather than choosing its location.",
+      "sourceUtf16Sha256": "86ef21e1e5ee656643ae184a65e07f01a31e3ada0b4535484c673827b3db8ccc",
+      "reviewedTargetUtf16Sha256": "639a3c2d33658a4ba19dd87422a460692fbbf71e1eeadb3c747780ae88f91ba2",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:21965",
+          "english.lang:21972"
+        ],
+        "specialScenes": [],
+        "context": "Reread the linked English and Arabic fields and the corrected notice, objective or control in context."
+      },
+      "target": "انقر لإظهار الموقع"
+    },
+    {
+      "id": "english.lang:21974",
+      "decision": "accept",
+      "reason": "The command places a mark on every item and remains distinct from selection.",
+      "sourceUtf16Sha256": "7471f252ff3e103ae69ec024fab7ba33988ababf77088ad8fd887b3aace84863",
+      "reviewedTargetUtf16Sha256": "b219bacc1a0509302c92106a318b504c072bff912dd8a710270455bdea4a6ae1",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:21986",
+          "english.lang:21987"
+        ],
+        "specialScenes": [],
+        "context": "Reread the linked English and Arabic fields and the corrected notice, objective or control in context."
+      },
+      "target": "وضع علامة على الكلّ"
+    },
+    {
+      "id": "english.lang:21981",
+      "decision": "accept",
+      "reason": "موافق localizes the confirmation, while the physical Enter key stays as spelled.",
+      "sourceUtf16Sha256": "0fff86057dcfb3975c8bc44459740ba5ffb43551931163538df3f39a6bb991bc",
+      "reviewedTargetUtf16Sha256": "0fff86057dcfb3975c8bc44459740ba5ffb43551931163538df3f39a6bb991bc",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:21985"
+        ],
+        "specialScenes": [],
+        "context": "Reread the linked English and Arabic fields and the corrected notice, objective or control in context."
+      },
+      "target": "موافق"
+    },
+    {
+      "id": "english.lang:22010",
+      "decision": "accept",
+      "reason": "Some people did not get away. The message does not give their later fate.",
+      "sourceUtf16Sha256": "28d7f0561581c1ffbd425bdccdcf73f805154638698cc5ec1492fbc355ebda58",
+      "reviewedTargetUtf16Sha256": "e4c7336177d96440d444ca00780b81faf428b253a7c7b0d05c70422a841c4e42",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:22009",
+          "english.lang:22011",
+          "english.lang:22012"
+        ],
+        "specialScenes": [],
+        "context": "Reread the linked English and Arabic fields and the corrected notice, objective or control in context."
+      },
+      "target": "لم يتمكّن الجميع من الفرار..."
+    },
+    {
+      "id": "english.lang:22019",
+      "decision": "accept",
+      "reason": "The command adds the outpost team named in the companion UI.",
+      "sourceUtf16Sha256": "e2d704a3c1570d4fdb89851a621c3580604566c630cbd03c01219eb861ad9dc0",
+      "reviewedTargetUtf16Sha256": "76e8960ceb50123c57db1a64861395dc377f00e5b2f12347064c0f5bd4c0c5c9",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:18405",
+          "english.lang:18629",
+          "english.lang:19354"
+        ],
+        "specialScenes": [],
+        "context": "Reread the linked English and Arabic fields and the corrected notice, objective or control in context."
+      },
+      "target": "إضافة فريق للموقع النائي"
+    },
+    {
+      "id": "english.lang:22024",
+      "decision": "accept",
+      "reason": "The membership status uses the exact team term.",
+      "sourceUtf16Sha256": "732f10f073266524aa5afc5b5e9bf22bc1e75cfc37a53b7c80b58fbc56fc1b5e",
+      "reviewedTargetUtf16Sha256": "77bc23d32bfb795dea14970b43856e003d6cc78f21023bc52457f64f04827636",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:18405",
+          "english.lang:19354",
+          "english.lang:22023"
+        ],
+        "specialScenes": [],
+        "context": "Reread the linked English and Arabic fields and the corrected notice, objective or control in context."
+      },
+      "target": "عضو في فريق الموقع النائي"
+    },
+    {
+      "id": "english.lang:22067",
+      "decision": "accept",
+      "reason": "The credit describes providing technology to the city.",
+      "sourceUtf16Sha256": "ef77d749760fc872e933ba7c4d8ac67ffe1d936eeb74f13e6ea3a2ea47c3928e",
+      "reviewedTargetUtf16Sha256": "0c4d2f8533ab997446f52f0c49811878dab7495212d720afa43ca16cb070f9e3",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:22066",
+          "english.lang:22069"
+        ],
+        "specialScenes": [],
+        "context": "Reread the linked English and Arabic fields and the corrected notice, objective or control in context."
+      },
+      "target": "يزوّد المدينة بالتقنيات"
+    },
+    {
+      "id": "english.lang:22095",
+      "decision": "accept",
+      "reason": "The scouts' purpose is to find possible survivors. The scenario leaves their existence uncertain.",
+      "sourceUtf16Sha256": "2b0dd1be127842fae4d59879344e1e51c798d2197372a6e31cc5186447d95768",
+      "reviewedTargetUtf16Sha256": "ce750dd88c0ec50a8d7e89b69308ea28a71119412f105d21b3c1454c8c380f2e",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:22096",
+          "english.lang:22097"
+        ],
+        "specialScenes": [],
+        "context": "Reread the linked English and Arabic fields and the corrected notice, objective or control in context."
+      },
+      "target": "تابع ملحمة نيو لندن بعد العاصفة العظمى، وقُد طلائع التغيير. أرسل كشّافةً للبحث عن ناجين محتملين من نهاية العالم. قرّر مصير الأراضي المتجمّدة وأرسِ أسس عصر جديد."
+    },
+    {
+      "id": "english.lang:22104",
+      "decision": "accept",
+      "reason": "The map presents a new level of challenge. The terrain, crossings and expansion remain distinct.",
+      "sourceUtf16Sha256": "ee3ba7d8ef027f6661a28c20f167b5be04aa5e624196591a1dbe16cc627cc9c9",
+      "reviewedTargetUtf16Sha256": "9aca500e0b6dd95df6d73be068e8556062c26f0156f9dc632bdb8521aca2a9c6",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:22105",
+          "english.lang:22106"
+        ],
+        "specialScenes": [],
+        "context": "Reread the linked English and Arabic fields and the corrected notice, objective or control in context."
+      },
+      "target": "واجه مستوى جديدًا من التحدّي على خريطة جديدة كليّاً للنمط اللانهائي، حيث تهدّد الأرض نفسها بقاءك. استخدم آليّة لعب جديدة لبناء جسور فوق الصدوع وبلوغ مناطق جديدة. وسّع المدينة لينجو أهلك من هلاك محقّق!"
+    },
+    {
+      "id": "english.lang:22161",
+      "decision": "accept",
+      "reason": "The historical note uses the actual map titles while retaining its line and version markers.",
+      "sourceUtf16Sha256": "cfc9389b87649757fb3f19a853b6b23f0b1932860e7fe65bc68727f9649f2607",
+      "reviewedTargetUtf16Sha256": "090796def84b16b421358b30cb4a9b6d932747de5b5bc0ecf064aa159bad04b8",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:11544",
+          "english.lang:11573",
+          "english.lang:11523",
+          "english.lang:11576",
+          "english.lang:11541"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Reread the linked English and Arabic fields and the corrected notice, objective or control in context."
+      },
+      "target": "حزمة خرائط مجانية \n|Point| خرائط جديدة للنمط اللانهائي: «الأيكة المتجمّدة» و«تراكمات الثلج» و«الصخرة المعلّقة»، مبنيّة على خرائط سيناريوهات «الفُلك» و«اللاجئون» و«سقوط وينترهوم»\nتغييرات وإصلاحات\n|Point| أُصلح خلل كان يمنع إنشاء ملفات الحفظ في النسختين الإسبانية والإيطالية \n|Point| أُصلح خلل كان يؤدّي إلى اختفاء ملفات الحفظ\n|Point| أُلغي التوافق مع ملفات الحفظ السابقة للتحديث 1.3.3\n|Point| إصلاحات طفيفة عديدة"
+    },
+    {
+      "id": "english.lang:22163",
+      "decision": "accept",
+      "reason": "All three referenced titles match their current map labels and the notes retain their separate effects.",
+      "sourceUtf16Sha256": "8986418a7c344c554f08cf6a07eca04ada8e05f0bf18af66649829111aacc04f",
+      "reviewedTargetUtf16Sha256": "b20deabcbbc67d4da024b64329f080207dd0dc7afe3cf7dec4c2eb36fde75f25",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:11544",
+          "english.lang:11573",
+          "english.lang:11523",
+          "english.lang:11576",
+          "english.lang:11532",
+          "english.lang:11564"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Reread the linked English and Arabic fields and the corrected notice, objective or control in context."
+      },
+      "target": "|Point| أُصلح تحديد المسار للآلات الذاتية على خريطة «الصدوع»، فيُفترض أن تستخدم الجسور بدلاً من التوجّه إلى مقصدها في خطّ مستقيم\n|Point| أصبح بإمكان الآلات الذاتية بناء الجسور\n|Point| تحسّن تحديد المسار للمواطنين\n|Point| أُضيفت تنويعات جديدة لخريطتَي «تراكمات الثلج» و«الأيكة المتجمّدة» في النمط اللانهائي\n|Point| أُصلحت مشكلات عدّة في لقطات التسريع الزمني\n|Point| صار وضع نقطة جمع الموارد بحيث تصل إلى مزيد من الأكوام أسهل في إحدى تنويعات خريطة «الصدوع»\n|Point| لم تعد كومة فحم تعيق وضع مثقاب الجدار في إحدى تنويعات خريطة «الجروف الصخريّة»\n|Point| يعرض مثقاب الجدار الآن الكمية الصحيحة من الخشب المتاح في النمط اللانهائي\n|Point| يمكن الآن فتح إنجاز «المنهج العلمي، الجزء 2»\n|Point| إصلاحات طفيفة أخرى\n\nقد تتطلّب بعض الإصلاحات بدء جولة جديدة. وقد تظلّ ملفات الحفظ القديمة متأثّرة بمشكلات تحديد المسار للآلات الذاتية ومواضع الموارد."
+    },
+    {
+      "id": "english.lang:22167",
+      "decision": "revise",
+      "reason": "The two chapters and fifty-one laws retain their exact numbers and read as a natural list entry.",
+      "sourceUtf16Sha256": "60c4b59ff90a4f3690d9624d9af3f48dca3973239c76f3d30f2c01a586cda647",
+      "reviewedTargetUtf16Sha256": "28d9b3f2dafd3420077672027b4037b911dcb65fb0929f76c4ed39b162bcd2fa",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:22166",
+          "english.lang:22168",
+          "english.lang:22169"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Reread the linked English and Arabic fields and the corrected notice, objective or control in context."
+      },
+      "target": "|Point| فصلان جديدان (2) في كتاب القوانين، يضمّان 51 قانوناً وعدّة آليّات لعب فريدة\n|Point| 3 أنواع جديدة من الموارد\n|Point| 31 منشأة جديدة، منها أجزاء المولّد"
+    },
+    {
+      "id": "english.lang:22181",
+      "decision": "accept",
+      "reason": "Discovering, befriending and interacting remain separate settlement actions.",
+      "sourceUtf16Sha256": "ef77fd41c7d75bd55ac6b66bb416442d40d9747fd84159df6ce844481b6240b6",
+      "reviewedTargetUtf16Sha256": "e870ac97539a4399db922f4514de9a44ce5e2950cbc56cebf50cedca91862dac",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:22179",
+          "english.lang:22180"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Reread the linked English and Arabic fields and the corrected notice, objective or control in context."
+      },
+      "target": "|Point| المستوطنات: اكتشف مستوطنات أخرى وصادقها وتفاعل معها\n|Point| أخطار جديدة: أشدّ فتكاً حين لا يكون لك أصدقاء\n|Point| الأزمات في المستوطنات: تجنّب وقوعها بنفسك أو اطلب من أصدقائك المساعدة"
+    },
+    {
+      "id": "english.lang:22202",
+      "decision": "revise",
+      "reason": "The closing asks what kind of people the survivors will become, matching the longer scenario's moral question.",
+      "sourceUtf16Sha256": "4c5c5e336f09bd3204d764431192015416d97870c245a6f135b279341a5305f0",
+      "reviewedTargetUtf16Sha256": "4f2bd91e1c8883654db59e81255d48c73f9eef8ab6dd4df809acd1a9c1880384",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:22138",
+          "english.lang:22201"
+        ],
+        "specialScenes": [],
+        "context": "Reread the linked English and Arabic fields and the corrected notice, objective or control in context."
+      },
+      "target": "في عالم تجمّد تماماً، اجتمعنا حول مولّد بخاري لنحافظ على ما تبقّى من مجتمعنا. لكن ماذا سنفعل لبناء موطن جديد؟ وأيّ أناس سنصبح؟"
+    }
+  ],
+  "verification": {
+    "layer": "in-memory LANG parsing and round trip",
+    "acceptedDeltaSha256": "1c6813bbf3ff23ebb1fe3067a2a911e669c222ca26f0838440ce91f3ac821e33",
+    "runtime": "not run"
+  }
+}
