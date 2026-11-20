@@ -76,8 +76,12 @@ def main():
         assert glyphs(path, chars) == chars and supplemental.keys().isdisjoint(chars)
         supplemental.update(dict.fromkeys(chars, entry))
 
-    forms = glyphs(primary_path, {chr(i) for i in range(0xfe70, 0xfefd)})
+    # The two built-in Arabic-script names contain Farsi yeh, whose contextual
+    # forms belong to Presentation Forms-A rather than the main Arabic block.
+    farsi_yeh_forms = {chr(i) for i in range(0xfbfc, 0xfc00)}
+    forms = glyphs(primary_path, {chr(i) for i in range(0xfe70, 0xfefd)} | farsi_yeh_forms)
     assert set(PICKER_CONTROL[5:]) <= forms
+    assert farsi_yeh_forms <= forms
     required = set(usage) | set(ASCII) | {'\N{NO-BREAK SPACE}'} | forms
     missing = required - glyphs(primary_path, required)
     assert missing <= supplemental.keys(), codes(missing - supplemental.keys())
