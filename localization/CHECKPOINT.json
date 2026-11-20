@@ -23563,7 +23563,7 @@
       "sourceDenominator": 23479,
       "currentStage": "translate-edit",
       "scope": "Standard Ukrainian text and fonts for GOG macOS x86_64 content 1.6.1; local ZIP.",
-      "status": "Ukrainian coordinator semantic corrections are applied and rebuilt byte-identically. Independent dependency review is pending.",
+      "status": "Ukrainian semantic corrections and initial dependency closure are verified for independent review.",
       "stages": {
         "scope": "passed",
         "probe": "needs-review",
@@ -23710,7 +23710,7 @@
         "status": "not-run",
         "authorization": "pending"
       },
-      "nextAction": "Build the reproducible closure for the corrected target and obtain authorization for independent read-only review before final acceptance.",
+      "nextAction": "Obtain authorization for independent closure review. Build candidate Ukrainian font assets against the corrected text and recheck after any further changes.",
       "usage": {
         "scope": "Current chat cumulative preflight, probe and retries to the measured cutoff; reporting tail excluded.",
         "cutoffUtc": "2026-11-19T15:39:30.112Z",
@@ -25130,6 +25130,22 @@
               "path": "localization/locales/uk/audit/native-exact-disposition-schema.json",
               "sha256": "5250b44dc0a40d600702be883cc5d82d38262cf9d2764b6f24d39e5a46149985"
             }
+          },
+          "dependencyClosure": {
+            "status": "prepared; independent review pending",
+            "manifest": {
+              "path": "dist/uk-editorial-closure-bound-20261120/manifest.json",
+              "sha256": "a479b84e4d522457e98479d544b6682556aa55f200dfc14687eeda86821af112"
+            },
+            "units": {
+              "semanticCoverage": 23479,
+              "changed": 985,
+              "closure": 11755,
+              "mandatoryRegressions": 4352
+            },
+            "closureIdsSha256": "1566ef31d079f8cdff31781b74045569871a7d835da59d5a0c8f4311cfdc6b68",
+            "changedIdsSha256": "f28f216e57f458c8debb7fc87c5d3aee6b63c23deddd7aab9302e6d86f00ec91",
+            "mandatoryIdsSha256": "7b678cdef3b8afa20f5124c12d3800df00ffb1412981300d096304d38d0bec84"
           }
         },
         "independentAudit": "not-run",
