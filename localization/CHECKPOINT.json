@@ -25168,6 +25168,16 @@
                 ]
               }
             }
+          },
+          "finalPackageAcceptanceGate": {
+            "status": "initial cycle replay verified with synthetic test receipts only",
+            "checks": [
+              "complete receipt set replayed against the pinned packet manifest",
+              "clean summary without underlying receipts rejected",
+              "altered replay report rejected",
+              "missing packet receipt rejected"
+            ],
+            "independentReviewCredited": false
           }
         },
         "independentAudit": "not-run",
@@ -25279,7 +25289,8 @@
         },
         "preservedEnglishBodies": 23475,
         "preservedCustomPacks": 6,
-        "runtime": "not-run"
+        "runtime": "not-run",
+        "buildRecipeCommit": "0526369895d301b33bff51a72576df25b6300195"
       }
     },
     "ar": {
