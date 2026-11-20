@@ -26321,8 +26321,8 @@
       "translatedReviewedUnits": 23479,
       "sourceDenominator": 23479,
       "scope": "Local Modern Standard Arabic text and fonts for Frostpunk GOG macOS x86_64 content 1.6.1.",
-      "currentStage": "package",
-      "status": "Arabic editorial acceptance and final corpus font coverage verified. Exact ZIP in assembly.",
+      "currentStage": "runtime",
+      "status": "Accepted Arabic ZIP built, checksum verified, and exact clean installation read back. Runtime authorization pending.",
       "stages": {
         "scope": "passed",
         "probe": "needs-review",
@@ -26331,8 +26331,8 @@
         "translate-edit": "passed",
         "editorial": "passed",
         "resources": "passed-static-corpus-font-coverage",
-        "package": "not-run",
-        "runtime": "not-run",
+        "package": "passed",
+        "runtime": "pending separate owner authorization",
         "screenshot-upload": "not-applicable",
         "screenshot-review": "not-run",
         "delivery": "not-run"
@@ -26625,7 +26625,7 @@
           "sha256": "6c57afa730b3767f80a34d741d12e807bdd35f3c21dcfaed4a8d97b85b8e19c8"
         }
       },
-      "nextAction": "Assemble the accepted ZIP, verify SHA-256, and install it in a clean task-owned copy.",
+      "nextAction": "With separate owner authorization, run the exact installed ZIP in the background muted and record observed Arabic rendering.",
       "configuration": {
         "path": "localization/locales/ar/translation.json",
         "sha256": "14340b591383d03bc8584162faa53acc76f92a569358b864503e46f7c1da961a"
@@ -27658,6 +27658,78 @@
         "restart": {
           "path": "localization/runtime/ar-exact-zip-restart-20261121/preparation.json",
           "sha256": "f09c73344e7e1d573fa80216deb8942df88369d4d658dd93077b8953bdf69a8e"
+        }
+      },
+      "finalPackage": {
+        "status": "verified local ZIP, exact clean install and read-back passed",
+        "zip": {
+          "path": "dist/ar-final-package-20261121/frostpunk-ar-vn-1.6.1.zip",
+          "sha256": "5fcf2f89301eb0102b93a9ec2204e7706c36138d097f29250d889de287819e40"
+        },
+        "checksum": {
+          "path": "dist/ar-final-package-20261121/frostpunk-ar-vn-1.6.1.zip.sha256",
+          "sha256": "12c3df0f6a13826104348bb99732d3f65e9add9088fc8c9e10750d62f3e71077"
+        },
+        "sizeBytes": 156360629,
+        "build": {
+          "path": "dist/ar-final-package-20261121/build.json",
+          "sha256": "7d56aee2db638c2838b572f466c678d0c8f0bfe16af2b1cdb76d65c644e6b1ab"
+        },
+        "installationReadBack": {
+          "path": "dist/ar-final-package-20261121/installation-test/receipt.json",
+          "sha256": "8b589622f54e648380905305a65aa9d12303e5c547599d12919bcd969018d7bb"
+        },
+        "installationApp": "dist/ar-final-package-20261121/installation-test/Frostpunk.app",
+        "runtimeIdentity": {
+          "runtimeName": "ArabicVN",
+          "displayName": "العربية (VN)",
+          "guidHex": "9dea4028546743d89ec70efe8dd8d9fa"
+        },
+        "target": {
+          "path": "dist/ar-independent-cycle-2-apply-20261121/build/draft-2677725802ded9d2.lang",
+          "sha256": "2677725802ded9d2916039af3178ee2a775c6b444485b3def5989f7d65fb9faa"
+        },
+        "native": {
+          "path": "localization/locales/ar/native-text/authored.json",
+          "sha256": "cda30caf5943e5cc26c24d757e6444415d2a5db038583ed719b60815a43d07af"
+        },
+        "fonts": {
+          "path": "dist/ar-corpus-fonts-cycle-3-20261121/receipt.json",
+          "sha256": "85dad58e5222441c99b3be58ee6e0e15086cd90295169b3d2c6a715f8e64e901"
+        },
+        "editorialAcceptance": {
+          "path": "dist/ar-independent-editorial-authorization-20261121/acceptance.json",
+          "sha256": "92537b17974abf67a5ed7bed8d0be3509da5721d7093b065c92902fbe9a45fce"
+        },
+        "closure": {
+          "path": "dist/ar-independent-editorial-cycle-3-20261121/manifest.json",
+          "sha256": "f7b840c4af5914acf4706fe52b729c3ad971ad4cd5c9df6cf2b2ae0ae783a306"
+        },
+        "packageManifestSha256": "5d950bac30c6100176764482ca240634207ed24c50d6220dc8bb1c8c1f044e3b",
+        "languagePackSha256": "163ede6d80f35bca762d40a205b4564cf18df06c2c4ce8cf50d5f902f2e4d199",
+        "preservation": {
+          "englishRecordBodiesExact": 23475,
+          "earlierVnPacksByteExact": 7,
+          "builtInLanguageSlotsReplaced": 0,
+          "originalExecutableSha256": "0d8855638bc3faff4a2cf57dffe326b58418cf7185e348623a4d8115c23a78ca",
+          "signingDerivativeSha256": "e0998be72b476dcae6c562a90a7fcb2d6b136a7723e41128dbe449b9a3ad1adb"
+        },
+        "runtime": {
+          "status": "awaiting separate owner launch authorization",
+          "scope": {
+            "path": "localization/locales/ar/qa/runtime-plan.json",
+            "sha256": "8de31a2f8156da9f82817d7f2ad834f07f16962082159a4f41111fa2ac226ca1",
+            "status": "prepared; game launch pending separate authorization"
+          },
+          "unrun": [
+            "complete picker and Apply",
+            "fresh restart persistence",
+            "Arabic contextual shaping",
+            "mixed-direction substitutions",
+            "wrapped body, heading and bold text",
+            "narrow and small HUD roles",
+            "visible native Arabic string"
+          ]
         }
       }
     },
