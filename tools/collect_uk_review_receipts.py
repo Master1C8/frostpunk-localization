@@ -5,7 +5,7 @@ from pathlib import Path
 
 from build_es419_draft import ROOT, encode, load, sha
 from build_zh_tw_probe import pinned
-from verify_uk_independent_review import verify
+from verify_uk_independent_review import supplemental_observations, verify
 from verify_vi_independent_review import reference
 
 
@@ -53,6 +53,10 @@ def collect(packet_ref, auth_ref, receipt_dir):
     index = {'schemaVersion': 1, 'locale': 'uk', 'reviewCycle': packet_manifest.get('cycle', 1), 'packetManifest': packet_ref,
              'scope': pins, 'reviewer': reviewer, 'receipts': found,
              'findingAddenda': [reference(path) for path in addenda]}
+    supplemental = sorted(receipt_dir.glob('context-*-binding.json'))
+    if supplemental:
+        index['supplementalContextReceipts'] = [reference(path) for path in supplemental]
+        counts['supplementalContextObservations'] = sum(1 for _ in supplemental_observations(index))
     return index, pending, counts
 
 

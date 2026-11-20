@@ -17,7 +17,7 @@ from frostpunk_subtitles import TRACKS, apply_authored_cues, cues
 from prepare_zh_tw_review_bundle import authoring_index
 from rebind_source_classification import write_rebind_outputs
 from validate_source import validate_target
-from verify_uk_independent_review import finding_addenda, verify as verify_independent_review
+from verify_uk_independent_review import finding_addenda, supplemental_observations, verify as verify_independent_review
 from verify_vi_independent_review import native_values
 
 
@@ -37,6 +37,8 @@ def verified_decisions(spec, closure_ref, pin):
                 amended_receipt, finding, _ = amendments[finding['id']]
                 assert amended_receipt == receipt_ref
             groups[finding['id']].append((finding, receipt_ref))
+    for finding, receipt_ref in supplemental_observations(index):
+        groups[finding['id']].append((finding, receipt_ref))
     decisions = indexed(spec['decisions'])
     assert decisions.keys() == groups.keys()
     for identity, decision in decisions.items():

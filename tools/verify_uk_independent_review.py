@@ -17,6 +17,7 @@ from verify_vi_independent_review import native_values, reference, scope_output,
 REVIEWER_MODEL = {'provider': 'openai', 'model': 'gpt-6.2-sol',
                   'reasoningEffort': 'medium', 'inheritedHistory': False}
 ADDENDUM = re.compile(r'packet-\d{3}-finding-\d+-addendum\.json')
+CONTEXT_BINDING = re.compile(r'context-[a-z0-9-]+-binding\.json')
 
 
 def finding_addenda(index, pin=pinned):
@@ -42,6 +43,31 @@ def finding_addenda(index, pin=pinned):
         assert correction['reason'].strip()
         results[identity] = (original_ref, correction, ref)
     return results
+
+
+def supplemental_observations(index, pin=pinned):
+    """Bind extra observations to the same reviewer and triggering packet findings."""
+    packets = {r['path']: r['sha256'] for r in index['receipts']}
+    for binding_ref in index.get('supplementalContextReceipts', []):
+        path = Path(binding_ref['path'])
+        assert CONTEXT_BINDING.fullmatch(path.name)
+        binding = load(pin(binding_ref))
+        assert binding['reviewer'] == index['reviewer']
+        name = path.name.removesuffix('-binding.json') + '.json'
+        context_ref = binding['observations']
+        assert Path(context_ref['path']) == path.with_name(name)
+        context = load(pin(context_ref))
+        assert context['packetManifestSha256'] == index['packetManifest']['sha256']
+        assert all(context[k] == value for k, value in index['scope'].items())
+        assert context['sourceInventorySha256'] == sha((ROOT / 'localization/source/english-occurrences.jsonl').read_bytes())
+        supporting_ids = set()
+        for parent in binding['parentReceipts']:
+            assert packets[parent['path']] == parent['sha256']
+            assert Path(parent['path']).parent == path.parent
+            supporting_ids.update(row['id'] for row in load(pin(parent))['findings'])
+        for observation in context['contextOnlyEditorialObservations']:
+            assert supporting_ids.intersection(observation['dependencyIds'])
+            yield observation, binding_ref
 
 
 def verify_packet_rows(raw, packet, scope, mandatory, rows, parents):
@@ -234,6 +260,14 @@ def verify(packet_ref, authorization, index):
             findings_seen.add(identity)
     findings = verify_review_batches(index, [reviewer], selected, required, hashes, pins)
     assert findings == len(findings_seen)
+    assigned_context = set().union(*contexts.values())
+    for item, _ in supplemental_observations(index):
+        identity = item['id']
+        assert identity not in selected and identity not in assigned_context and identity not in context_findings
+        assert item['reviewedTargetUtf16Sha256'] == hashes[identity] and item['reason'].strip()
+        assert isinstance(item['suggestedTarget'], str) and item['suggestedTarget'] != values[identity]
+        assert set(item['dependencyIds']) <= hashes.keys()
+        context_findings.add(identity)
     return {'schemaVersion': 1, 'locale': 'uk', 'cycle': cycle, 'closure': closure_ref,
             'target': closure['target'], 'native': closure['native'], 'fontCoverage': packets['fontCoverage'],
             'glossaryLayerSha256': closure['glossaryLayerSha256'], 'reviewers': [reviewer],
