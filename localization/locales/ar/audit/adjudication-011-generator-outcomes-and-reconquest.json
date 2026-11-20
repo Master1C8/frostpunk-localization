@@ -1,0 +1,326 @@
+{
+  "schemaVersion": 1,
+  "locale": "ar",
+  "role": "coordinator exact correction reread",
+  "baseline": {
+    "path": "dist/ar-semantic-baseline-20261120/manifest.json",
+    "sha256": "a413e951aec6718ebc9d1634ce1c36e2fa9adfddf94ab42eafd3f9b0ab40d3ad"
+  },
+  "model": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "readingReceiptRange": [
+    11,
+    13
+  ],
+  "readingReceipts": [
+    {
+      "path": "localization/locales/ar/audit/semantic-011-shipwreck-endless-and-archives.json",
+      "sha256": "e7429478a9a2f7bf7419cec0e4521e2296db0082eb09e1eee9f4303d43855f1e"
+    },
+    {
+      "path": "localization/locales/ar/audit/semantic-012-generator-hazards-and-reconquest.json",
+      "sha256": "3adbe0c553ea3503781731f0c8cfda36c8523a1aaf2e8c6bb0b99f4ca8414da5"
+    },
+    {
+      "path": "localization/locales/ar/audit/semantic-013-reconquest-debug-and-city-reports.json",
+      "sha256": "3c3df335c84fbcf26940fc36a57788d4dc9774a186ffd6d96603a7f3702ffe70"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "english.lang:4787",
+      "decision": "accept",
+      "reason": "The damaged cover belongs to the hatch and the hatch leads to the coal hold. The resource and heating objectives remain separately highlighted.",
+      "sourceUtf16Sha256": "c69cd7f48fe03f170b97b035367439e53b530bd1872cbbd420db2f487689c37d",
+      "reviewedTargetUtf16Sha256": "7871db3ac790f840a6b013e2c63d6f0311e98df9f3d6de2aeeb4e409f713578c",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:4786",
+          "english.lang:4788"
+        ],
+        "specialScenes": [],
+        "context": "Compared the proposed correction with the relevant companion entries in English and Arabic."
+      },
+      "target": "نحتاج إلى |#color=FFCD00|طريقة أفضل لجمع الموارد|#defaultcolor|، فلن نصمد طويلاً من دونها. ونحتاج أيضاً إلى |#color=FFCD00|مصدر للفحم|#defaultcolor| للتدفئة حتى نكفّ عن حرق الخشب. ويمكننا أن نبدأ بفتح الغطاء المهشّم والمتجمّد لكوّة تؤدّي إلى عنبر الفحم في السفينة."
+    },
+    {
+      "id": "english.lang:4796",
+      "decision": "accept",
+      "reason": "أفران الفحم النباتي is the plural of the approved building name, within the original highlighted span.",
+      "sourceUtf16Sha256": "6628675df36e4e19972373d9149edc74285a874e066e7692a1e236fca8c94492",
+      "reviewedTargetUtf16Sha256": "8f82cd3917ad89d7d2387fb324c0edd5be6a3030eab8ff67da1673b1c963d37e",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:4793",
+          "english.lang:4797"
+        ],
+        "specialScenes": [],
+        "context": "Compared the proposed correction with the relevant companion entries in English and Arabic."
+      },
+      "target": "نحن بخير، شكراً لكم. لقد فعلتم كلّ ما يلزم. لكن إن أصررتم، فنودّ أن تبنوا لنا |#color=FFCD00|أفران الفحم النباتي|#defaultcolor| لنحوّل فائض الخشب إلى فحم."
+    },
+    {
+      "id": "english.lang:4861",
+      "decision": "revise",
+      "reason": "The worker's report retains the brusque order, section identifier, likely absence of explosion and expectation of problems. It leaves delivery of the order unspecified.",
+      "sourceUtf16Sha256": "793e7b4c2e4f77dd637ef0cf5722c2f8e6dcaadd86ae22eb0e63b7e2b1d0fcb8",
+      "reviewedTargetUtf16Sha256": "482ab33c83eb46440b7f4b2007cffe25b4e54067aef5c191e8efcb147289a900",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:4862",
+          "english.lang:4865",
+          "english.lang:4869"
+        ],
+        "specialScenes": [],
+        "context": "Compared the proposed correction with the relevant companion entries in English and Arabic."
+      },
+      "target": "ما إن ينتهي العمل المتعجّل على المرحلة الأخيرة حتّى يأخذك عامل قصير مكتنز جانباً: «يا رئيس، قلت في نفسي إنّ عليك أن تعرف. كان عليّ إحكام ربط الصواميل في القسم 4C. وما إن بدأ فريقنا حتّى أمرونا بأن نغرب من هناك، لأنّ فريق التركيب داخل على عجل. هذا جنون. أعني أنّ المولّد على الأرجح لن ينفجر بسبب بضعة صواميل مرخيّة، لكن علينا توقّع مشكلات»."
+    },
+    {
+      "id": "english.lang:4873",
+      "decision": "accept",
+      "reason": "The corrected conjunction preserves the safe-stage condition and its timing relative to the storm, followed by the warning about future operation.",
+      "sourceUtf16Sha256": "fa75cc6038b754fdd316cf9b5f5525ea88cb28ec0685b1af98bb2b566c324dc4",
+      "reviewedTargetUtf16Sha256": "ef0695351cc5764a4f93282ba9c191f16b4497746334526a0550e35fddfb6ec3",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:4874",
+          "english.lang:4877"
+        ],
+        "specialScenes": [],
+        "context": "Compared the proposed correction with the relevant companion entries in English and Arabic."
+      },
+      "target": "يا سيدي، العاصفة القادمة تهدّد عملنا على المولّد! حين تضرب، سيضيع كلّ ما أحرزناه في المرحلة الحالية. لكن يمكننا تعجيل البناء لإتمام العمل سريعاً. إن فرغنا قبل العاصفة، فستبقى المرحلة المكتملة في مأمن.\n\nسيتسبّب البناء المتعجّل في مشكلات عند استخدام المولّد، لذا علينا استخدام هذه الإمكانية بحكمة."
+    },
+    {
+      "id": "english.lang:4883",
+      "decision": "accept",
+      "reason": "The ending leaves survival uncertain and distinguishes a workable Generator from a flawless one.",
+      "sourceUtf16Sha256": "93980108ae92b2bfded7b392773e656dedfadd3082223f1b8ebbe27b046b472e",
+      "reviewedTargetUtf16Sha256": "d9d889812bb1e685018a957a1e96e2b7659b877b00dc5df2eb3ab52f2c7525e6",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:4886",
+          "english.lang:4887"
+        ],
+        "specialScenes": [],
+        "context": "Read both Generator outcomes and their shared winter conclusion, including the distinction between flaws visible when running and readiness to operate."
+      },
+      "target": "تمّ الأمر. استطعنا إتمام المولّد رغم كلّ ما اعترضنا. اضطررنا إلى اختصار بعض خطوات البناء، فلم يطابق المواصفات الصارمة تماماً، وبه بعض |#color=FFCD00|العيوب|#defaultcolor| التي ستظهر عند تشغيله. لكنّه على الأقلّ قابل للتشغيل.\n\nباتت لنا الآن فرصة للصمود أمام الشتاء المدمّر المقبل. كم سنصمد؟"
+    },
+    {
+      "id": "english.lang:4886",
+      "decision": "accept",
+      "reason": "The same prospect of withstanding winter follows the completed flawless Generator in this variant.",
+      "sourceUtf16Sha256": "f3090b9b00d9f1605e5e21d8ec515ec56b76abc5b75fb347a429c4df54ab9513",
+      "reviewedTargetUtf16Sha256": "880ab3a112af0e21e3ff0b3f5edb4a6d489fbc91cd05e90beae5ce1ce5557d26",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:4883",
+          "english.lang:4884"
+        ],
+        "specialScenes": [],
+        "context": "Read both Generator outcomes and their shared winter conclusion, including the distinction between flaws visible when running and readiness to operate."
+      },
+      "target": "نجحنا! لا يُصدَّق! استطعنا إتمام المولّد رغم كلّ ما اعترضنا. بل بنيناه وفق المواصفات الصارمة تماماً. إنّه في حالة مثالية وجاهز للتشغيل.\n\nباتت لنا الآن فرصة للصمود أمام الشتاء المدمّر المقبل. كم سنصمد؟"
+    },
+    {
+      "id": "english.lang:4917",
+      "decision": "accept",
+      "reason": "Explicit الحطام identifies what the scouts ought to explore, matching the wreck indicated by the report.",
+      "sourceUtf16Sha256": "c7b55829b43fe65ade42d934efd95d7f586b0f2bc506f564c6f70131d535f397",
+      "reviewedTargetUtf16Sha256": "24ee22ba371a6c0c17d3891d5bb469f53441343b46c29274fbedbc40a5bd69a0",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:4918",
+          "english.lang:4919",
+          "english.lang:4922"
+        ],
+        "specialScenes": [],
+        "context": "Compared the proposed correction with the relevant companion entries in English and Arabic."
+      },
+      "target": "علينا استكشاف الحطام"
+    },
+    {
+      "id": "english.lang:4926",
+      "decision": "accept",
+      "reason": "تربطنا clearly expresses the artefacts' link to the past alongside their role passing on a record to future people.",
+      "sourceUtf16Sha256": "a24af16af4a2c266219e6bf3ff871a28fb5af1409eebccce22844d0c8bf4018a",
+      "reviewedTargetUtf16Sha256": "b4f8f756094ce23eb46d902d38c11ee3ae0fa1aa5f6289106eb499ba5d497ebe",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:4925",
+          "english.lang:4927"
+        ],
+        "specialScenes": [],
+        "context": "Compared the proposed correction with the relevant companion entries in English and Arabic."
+      },
+      "target": "ينتصب الأرشيف شامخاً، تراه العين بوضوح من كلّ أرجاء المدينة. يتحدّث عنه الناس بحماسة، متشوّقين لرؤية أوّل آثار تراثنا واستعادة ذكريات حياتهم الماضية.\n\nكلّما استعدنا شيئاً يستحقّ الحفظ، يمكننا إحضاره إلى المدينة وإضافته إلى المجموعة. ستربطنا هذه الآثار بالعالم الذي خلّفناه وراءنا... وستُخبر مَن يأتي بعدنا بأنّنا كنّا هنا."
+    },
+    {
+      "id": "english.lang:4962",
+      "decision": "accept",
+      "reason": "The singular imperative matches the single addressee and the increased vulnerability still applies to everyone.",
+      "sourceUtf16Sha256": "5ec8b29f0f5dd840dc3eb5be3e7ffa5fef1fe1c5bf00e41c1a79dd99e64dc311",
+      "reviewedTargetUtf16Sha256": "22b13cbac4244c7a59dfca386fd0daef5e41b5f6447bc7e2f7f64437b3523dbe",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:4961",
+          "english.lang:4963"
+        ],
+        "specialScenes": [],
+        "context": "Compared the proposed correction with the relevant companion entries in English and Arabic."
+      },
+      "target": "يا سيدي، يقول بعض أهل مدينتنا إنّهم يشعرون بالتوعّك بعد فترة قصيرة فحسب في البرد. احذر البرد! بات الجميع أكثر عرضةً للمرض بكثير."
+    },
+    {
+      "id": "english.lang:4978",
+      "decision": "revise",
+      "reason": "The same weather spell drives animals to new shelter and overwhelms hothouse controls, with reduced output across all raw food sources.",
+      "sourceUtf16Sha256": "81d19ef483483750bbebfcc5e73be4018eabf68e2a5bcbb27d147c836b433b0a",
+      "reviewedTargetUtf16Sha256": "efdc7dd82b282274d3925a7230b51a34c058fe87795e6d799385048e71f231e1",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:4979",
+          "english.lang:4994"
+        ],
+        "specialScenes": [],
+        "context": "Compared the proposed correction with the relevant companion entries in English and Arabic."
+      },
+      "target": "أجبرت موجةٌ من الطقس السيّئ، شهدت تقلّبات مفاجئة في درجات الحرارة، الطرائدَ على الاحتماء في أماكن جديدة، وفي الوقت نفسه عجزت أنظمة ضبط المناخ في دفيئاتنا عن مجاراة هذه التغيّرات. سينخفض إنتاج جميع مصادر الطعام النيئ."
+    },
+    {
+      "id": "english.lang:4994",
+      "decision": "accept",
+      "reason": "The change overwhelms the controls and leads to rot. The 10% efficiency ends when the roots regrow.",
+      "sourceUtf16Sha256": "4da6ae9b38e479506ddc33a50b7b55a8b8d850dd0835264bd05459ee8ade6ab9",
+      "reviewedTargetUtf16Sha256": "315bad177a8ea690c96e9d525d145fc97de22ac0d33bcc865901056d9f3109d2",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:4978",
+          "english.lang:4995"
+        ],
+        "specialScenes": [],
+        "context": "Compared the proposed correction with the relevant companion entries in English and Arabic."
+      },
+      "target": "عجزت أنظمة ضبط المناخ في دفيئاتنا عن مجاراة تبدّل الطقس المفاجئ، فتعفّنت جذور النباتات. وإلى أن تنمو الجذور مجدّداً، لن تعمل الدفيئات إلا بكفاءة تبلغ 10%."
+    },
+    {
+      "id": "english.lang:5006",
+      "decision": "accept",
+      "reason": "The storm first disturbs the population. Their doubts about leadership then account for the change to law-introduction timing.",
+      "sourceUtf16Sha256": "0101bb010e664ca9a805a26ffae5f318daef1f7471b3e62d87b357d03645f157",
+      "reviewedTargetUtf16Sha256": "1ac5d8c711d1d933acf26f28cf62353890ef787c975ad66035df91e1d75eb032",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:5007"
+        ],
+        "specialScenes": [],
+        "context": "Compared the proposed correction with the relevant companion entries in English and Arabic."
+      },
+      "target": "أربكت العاصفة الأخيرة الناس إلى حدّ أنّ كثيرين بدؤوا يشكّكون في قيادتك. ستضطرّ لبعض الوقت إلى الانتظار مدّة أطول بنسبة 50% قبل طرح قوانين جديدة."
+    },
+    {
+      "id": "english.lang:5014",
+      "decision": "accept",
+      "reason": "The engineer's claim and the subsequent check remain distinct. The construction leaves the verifier's identity unspecified and retains the 50% reduction.",
+      "sourceUtf16Sha256": "df03604dbe281f7caf1ff830899cb2971d1fe6a77062f019c3e4436a7a9a6086",
+      "reviewedTargetUtf16Sha256": "9c0b8b29f8ba087571b4955d3896b43db391840d0965fd1ee99c00c37306f78b",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:5015"
+        ],
+        "specialScenes": [],
+        "context": "Compared the proposed correction with the relevant companion entries in English and Arabic."
+      },
+      "target": "يقول أحد مهندسينا إنّه عثر على خطأ منهجيّ في الحسابات. وإلى أن يُتحقَّق من ذلك، ستنخفض سرعة البحث بنسبة 50%."
+    },
+    {
+      "id": "english.lang:5040",
+      "decision": "accept",
+      "reason": "The sentence keeps the settlement's chronology and the inhabitants' origin, along with the image linking the enclave to the hot springs.",
+      "sourceUtf16Sha256": "be775f265f8dd7cff9a266837a7b1476a7b33a422bff136f8961c2256bd63348",
+      "reviewedTargetUtf16Sha256": "3010e647b632382db17f6efe88492744920388927f08430f66e7d6c6488e9774",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:5034",
+          "english.lang:5041"
+        ],
+        "specialScenes": [],
+        "context": "Compared the proposed correction with the relevant companion entries in English and Arabic."
+      },
+      "target": "من المدهش أنّ هناك أناساً يعيشون هنا، يزرعون غذاءهم بأنفسهم ومستعدّون لمشاركتنا إيّاه أيضاً! بعد العاصفة العظمى، استوطن أناس من بلدة نجت بعون مدينة أخرى واحةَ الحياة هذه التي تتشبّث ببضعة ينابيع حارّة. وأقاموا هنا دفيئات وزرعوا بذورهم، كما يقولون، «لينقلوا هبة الحياة إلى غيرهم».\n\nأعطونا شيئاً من الطعام إظهاراً لحسن النيّة، وهم حريصون على مبادلتنا مزيداً منه لقاء مساعدتهم في توسيع مستوطنتهم."
+    },
+    {
+      "id": "english.lang:5058",
+      "decision": "revise",
+      "reason": "بشر preserves the motto's reference to people rather than a sex category, and the short parallel clauses keep the slogan form.",
+      "sourceUtf16Sha256": "d0d63f5d8b325621cc3b01af24391a06505026def00125742caebd2c702a8a33",
+      "reviewedTargetUtf16Sha256": "eef0817266a05dea1ed3da1263eee52eb6aa27d0a5b4b0e28ca17ffaf9b636e8",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:5057"
+        ],
+        "specialScenes": [],
+        "context": "Compared the proposed correction with the relevant companion entries in English and Arabic."
+      },
+      "target": "لا ملوك، بل بشر"
+    },
+    {
+      "id": "english.lang:5193",
+      "decision": "accept",
+      "reason": "Researching improvements reflects the technology action and preserves both the increases to efficiency and capability.",
+      "sourceUtf16Sha256": "d7dc580d59652500ec1151360fce183c4d725d6eedcd9242478f98aeb18e68a6",
+      "reviewedTargetUtf16Sha256": "77ad5a8fe224a49915af7f3da7c640636a6d276594bd92465d100bd5ba9929b5",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:5194",
+          "english.lang:5197"
+        ],
+        "specialScenes": [],
+        "context": "Compared the proposed correction with the relevant companion entries in English and Arabic."
+      },
+      "target": "آلتنا الذاتية الأولى تعمل الآن! سيعود ذلك بفائدة كبيرة على اقتصادنا.\nيمكن للآلات الذاتية أن تحلّ محلّ فرق العمل اليدوي بأكملها. وهي تعمل على مدار الساعة، ولا تتوقّف إلا فترات قصيرة للتزوّد بالوقود عند المولّد. ويمكننا بحث تحسينات ترفع كفاءتها وتعزّز قدراتها."
+    },
+    {
+      "id": "english.lang:5197",
+      "decision": "accept",
+      "reason": "The arriving automaton is in full working order and available to begin work, a separate state from being assigned a job.",
+      "sourceUtf16Sha256": "d6f088ebff42ba566e1615344b509ead2ce281f067954f28ace1ef2b8ea8a402",
+      "reviewedTargetUtf16Sha256": "c7b213b328c0d15476017a33e44a7eb4cba39e1e3c38ce63e00a8ba584b42ed7",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:5193",
+          "english.lang:5198"
+        ],
+        "specialScenes": [],
+        "context": "Compared the proposed correction with the relevant companion entries in English and Arabic."
+      },
+      "target": "يا سيدي، وصلت آلة ذاتية إلى مدينتنا. إنّها سليمة تماماً وجاهزة للعمل."
+    },
+    {
+      "id": "english.lang:5227",
+      "decision": "revise",
+      "reason": "The severe medical condition is caused by frostbite, retaining the gravely ill category in natural prose and the continuing exposure risk.",
+      "sourceUtf16Sha256": "db333d92a63a4148b5897b13ea104057160b5fd7b7633b256a8a8c7806529016",
+      "reviewedTargetUtf16Sha256": "142e0e7b59611b3881f1c8cc847b683122466daec0912b95c563a79df02df510",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:5225",
+          "english.lang:5228"
+        ],
+        "specialScenes": [],
+        "context": "Read the medical report, the available laws and the Frostbite heading. The Arabic uses a prose inflection of the approved severity concept."
+      },
+      "target": "بات أحد أهل مدينتنا في حالة مرضية خطيرة من جرّاء قضمة الصقيع. وسيتكرّر ذلك إن اضطرّ الناس إلى العمل في مثل هذا البرد."
+    }
+  ],
+  "verification": {
+    "layer": "in-memory LANG parsing and round trip",
+    "acceptedDeltaSha256": "4a5596f58f01dbfc4c85f5a4b283c28e2df44af0702e1aad3a5e96df8d1a0c88",
+    "runtime": "not run"
+  }
+}
