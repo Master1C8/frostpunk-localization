@@ -26322,7 +26322,7 @@
       "sourceDenominator": 23479,
       "scope": "Local Modern Standard Arabic text and fonts for Frostpunk GOG macOS x86_64 content 1.6.1.",
       "currentStage": "runtime",
-      "status": "Accepted Arabic ZIP built, checksum verified, and exact clean installation read back. Runtime authorization pending.",
+      "status": "Exact Arabic ZIP launch and persistence verified. Multiline defect and remaining visual checks open.",
       "stages": {
         "scope": "passed",
         "probe": "needs-review",
@@ -26332,9 +26332,9 @@
         "editorial": "passed",
         "resources": "passed-static-corpus-font-coverage",
         "package": "passed",
-        "runtime": "pending separate owner authorization",
+        "runtime": "partial; Apply and restart passed, rendering acceptance open",
         "screenshot-upload": "not-applicable",
-        "screenshot-review": "not-run",
+        "screenshot-review": "partial",
         "delivery": "not-run"
       },
       "modelGate": {
@@ -26623,9 +26623,22 @@
         "independentEditorialTotal": {
           "path": "dist/ar-independent-editorial-authorization-20261121/review-usage-summary.json",
           "sha256": "6c57afa730b3767f80a34d741d12e807bdd35f3c21dcfaed4a8d97b85b8e19c8"
+        },
+        "exactZipRuntimeCounter": {
+          "baseline": "2026-11-20T22:58:31.026Z",
+          "cutoff": "2026-11-20T23:13:32.925Z",
+          "tokens": {
+            "input_tokens": 23524892,
+            "cached_input_tokens": 23472640,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 14714,
+            "reasoning_output_tokens": 5954,
+            "total_tokens": 23539606
+          },
+          "boundary": "Runtime turn through evidence preparation. Reporting tail and platform overhead excluded."
         }
       },
-      "nextAction": "With separate owner authorization, run the exact installed ZIP in the background muted and record observed Arabic rendering.",
+      "nextAction": "Resolve the observed opening-card body omission and separately complete the remaining scoped visual checks.",
       "configuration": {
         "path": "localization/locales/ar/translation.json",
         "sha256": "14340b591383d03bc8584162faa53acc76f92a569358b864503e46f7c1da961a"
@@ -27715,20 +27728,22 @@
           "signingDerivativeSha256": "e0998be72b476dcae6c562a90a7fcb2d6b136a7723e41128dbe449b9a3ad1adb"
         },
         "runtime": {
-          "status": "awaiting separate owner launch authorization",
+          "status": "launch and locale persistence passed; visual acceptance open",
           "scope": {
             "path": "localization/locales/ar/qa/runtime-plan.json",
             "sha256": "8de31a2f8156da9f82817d7f2ad834f07f16962082159a4f41111fa2ac226ca1",
             "status": "prepared; game launch pending separate authorization"
           },
-          "unrun": [
-            "complete picker and Apply",
-            "fresh restart persistence",
-            "Arabic contextual shaping",
-            "mixed-direction substitutions",
-            "wrapped body, heading and bold text",
-            "narrow and small HUD roles",
-            "visible native Arabic string"
+          "evidence": {
+            "path": "localization/locales/ar/qa/exact-zip-runtime-20261121.json",
+            "sha256": "37822c78c2cc407a6ee55590810660f433db76586ecc6f6a79c2f7aea5c6c2aa"
+          },
+          "unverified": [
+            "full wrapped body and mirrored punctuation",
+            "narrow numeric resolution/refresh values",
+            "HUD numeric and mixed-direction substitutions",
+            "visible native Arabic label",
+            "exact Arabic font face used by the visible heading"
           ]
         }
       }
