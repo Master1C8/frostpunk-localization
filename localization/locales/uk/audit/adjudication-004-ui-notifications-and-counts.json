@@ -1,0 +1,410 @@
+{
+  "schemaVersion": 1,
+  "locale": "uk",
+  "baseline": {
+    "path": "dist/uk-semantic-baseline-20261120/manifest.json",
+    "sha256": "4394be726515c6f1912e8484d8dcd17552475f63868f3f073a9d5c6c30d4ba4e"
+  },
+  "model": {
+    "provider": "openai",
+    "name": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "role": "coordinator correction adjudication",
+  "readingReceiptRange": [
+    8,
+    9
+  ],
+  "readingReceipts": [
+    {
+      "path": "localization/locales/uk/audit/semantic-008-notifications-objectives-and-menu.json",
+      "sha256": "09f3c6ec89a3530cb81e041508ec03eac5c1b2fb93d48df39dea2f6fe28c8bb5"
+    },
+    {
+      "path": "localization/locales/uk/audit/semantic-009-tooltips-notifications-and-selection-panels.json",
+      "sha256": "4bd90727faab4de685230ceb4bb766101b47f5cdf464ba871a6f7c25693db2d0"
+    }
+  ],
+  "sourceEvidence": [
+    {
+      "path": "localization/source/special-scenes.json",
+      "sha256": "81b1dd09a742ccd249a160cdae8a3a2b0ca982df855add0b5a0d47f5ec6b582b"
+    },
+    {
+      "path": "localization/source/consumer-coverage.json",
+      "sha256": "7f258154eb2f19db21ced75b7e4edc87fd1f574e01fd878f914cd00d8f3e22db"
+    },
+    {
+      "path": "dist/uk-semantic-baseline-20261120/glossary-uk.json",
+      "sha256": "f6bce18e0136e01435aec86c795aa57663f70a05e51ad9f59947f01ae480fa6b"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "english.lang:11911",
+      "decision": "revise",
+      "reason": "Describe the team's safe return without claiming an incident-free journey.",
+      "dependencies": [
+        "Paired titles english.lang:11911/19452 and the return message bodies",
+        "ExpeditionName with short and long labels"
+      ],
+      "sourceUtf16Sha256": "baf33f02190999f60987c36e5d65cd8e811cda9639edcb99415ea6f1c9fca9d5",
+      "reviewedTargetUtf16Sha256": "71897c3ba0e5e82b73a84162ddd235d79509fc1d7b71cbd019d75e209324d65e",
+      "target": "Здобувачі харчів безпечно повернулися до міста. Загін: {ExpeditionName}"
+    },
+    {
+      "id": "english.lang:19452",
+      "decision": "revise",
+      "reason": "Describe the team's safe return without claiming an incident-free journey.",
+      "dependencies": [
+        "Paired titles english.lang:11911/19452 and the return message bodies",
+        "ExpeditionName with short and long labels"
+      ],
+      "sourceUtf16Sha256": "2f7c3a265f34d663d7a373d440f35f4b687130dfc290c8bd045c1b5a623ae869",
+      "reviewedTargetUtf16Sha256": "cac6d4fdc30d5840119c5e4c0284f0bc1850ced1d9824a46be2bf41e1a903d62",
+      "target": "Розвідники безпечно повернулися до міста. Загін: {ExpeditionName}"
+    },
+    {
+      "id": "english.lang:12127",
+      "decision": "accept",
+      "reason": "Retain the medication side effects as the cause and the approved clinic name.",
+      "dependencies": [
+        "Dispensary death and side-effect notifications",
+        "diednumber at 1 and 21"
+      ],
+      "sourceUtf16Sha256": "0c046a1dc073b54c6e5254213155329e54d594ea1a045ec7c7561e0edde0d7a5",
+      "reviewedTargetUtf16Sha256": "6d013b1660341b9ea59a6a856ef65800e328d315b423bc3e2f5e4d60924ddb06",
+      "target": "Померло від побічної дії лікування в Диспансері: {diednumber}"
+    },
+    {
+      "id": "english.lang:12414",
+      "decision": "accept",
+      "reason": "Use the approved name for the Refugees faction, matching the singular and injury notices.",
+      "dependencies": [
+        "english.lang:12413 and other faction casualty notices",
+        "frostpunk-lords"
+      ],
+      "sourceUtf16Sha256": "c9ab1a0e442e61b72ee6aea2020a84e70b96552da5af6176f8aa9f54cf39ac0d",
+      "reviewedTargetUtf16Sha256": "070640276a7d89d1cde10bdb351adfc6c1c83d5018414545d843e118d1565ffb",
+      "target": "Убито Лордів: {LossCount}"
+    },
+    {
+      "id": "english.lang:12806",
+      "decision": "revise",
+      "reason": "Count the failed machines among the city's own automatons in one sentence. The impersonal verb works with 1 and 21.",
+      "dependencies": [
+        "Gameplay and panel pair english.lang:12806/22414/22415",
+        "Retain the day and list where supplied"
+      ],
+      "sourceUtf16Sha256": "c2b727dac5183141e59baf000fae114483fe5a979846f25ed64a63d917bddc73",
+      "reviewedTargetUtf16Sha256": "039f1c96dbd9853ee83a8ff5d761ed9ff00ac6005f266b4890f61190bf3e202d",
+      "target": "Серед наших автоматонів зламалося {LossCount}!"
+    },
+    {
+      "id": "english.lang:22414",
+      "decision": "revise",
+      "reason": "Count the failed machines among the city's own automatons in one sentence. The impersonal verb works with 1 and 21.",
+      "dependencies": [
+        "Gameplay and panel pair english.lang:12806/22414/22415",
+        "Retain the day and list where supplied"
+      ],
+      "sourceUtf16Sha256": "c2b727dac5183141e59baf000fae114483fe5a979846f25ed64a63d917bddc73",
+      "reviewedTargetUtf16Sha256": "d46cffc510c10b6a60dcd89972e3fdd4fce7db28c56f819c345928faa0d65322",
+      "target": "Серед наших автоматонів зламалося {LossCount}!"
+    },
+    {
+      "id": "english.lang:22415",
+      "decision": "revise",
+      "reason": "Count the failed machines among the city's own automatons in one sentence. The impersonal verb works with 1 and 21.",
+      "dependencies": [
+        "Gameplay and panel pair english.lang:12806/22414/22415",
+        "Retain the day and list where supplied"
+      ],
+      "sourceUtf16Sha256": "0f0bd13388f2467f444128159d554e7876f74b2704c41426befbec6346597169",
+      "reviewedTargetUtf16Sha256": "40cebd6b536b55612ec9d0e98a7068ec62837c1fda28b7f6911118f82b7ce809",
+      "target": "День {Date}. Серед наших автоматонів зламалося {LossCount}. {List}"
+    },
+    {
+      "id": "english.lang:12807",
+      "decision": "revise",
+      "reason": "Keep the affected subset explicit in the same construction across both surfaces.",
+      "dependencies": [
+        "Gameplay and panel pair english.lang:12807/22418/22419",
+        "Day, list and numeric cases 1/21"
+      ],
+      "sourceUtf16Sha256": "67f7c7b329f471db11fb874bb34662f9c134405fcd4c3cab789416979793ebe7",
+      "reviewedTargetUtf16Sha256": "d4594d0494ad8a124ee8973f27d2d983de1f68f5a91f19b94e8905f330fe6e0e",
+      "target": "Загиблих серед наших людей: {LossCount}!"
+    },
+    {
+      "id": "english.lang:22418",
+      "decision": "revise",
+      "reason": "Keep the affected subset explicit in the same construction across both surfaces.",
+      "dependencies": [
+        "Gameplay and panel pair english.lang:12807/22418/22419",
+        "Day, list and numeric cases 1/21"
+      ],
+      "sourceUtf16Sha256": "67f7c7b329f471db11fb874bb34662f9c134405fcd4c3cab789416979793ebe7",
+      "reviewedTargetUtf16Sha256": "3e5510c25dbbb0262c662fa9dd5c5f8bc80487ed356a16e3daf57756c28cfe7a",
+      "target": "Загиблих серед наших людей: {LossCount}!"
+    },
+    {
+      "id": "english.lang:22419",
+      "decision": "revise",
+      "reason": "Keep the affected subset explicit in the same construction across both surfaces.",
+      "dependencies": [
+        "Gameplay and panel pair english.lang:12807/22418/22419",
+        "Day, list and numeric cases 1/21"
+      ],
+      "sourceUtf16Sha256": "55f1d87e813dd51c0142d1699de1d4ca2d83dd8d7d436ded93cb99089d0e4f85",
+      "reviewedTargetUtf16Sha256": "342ee64467bfa067bb4335f51d0fe03de16845324b4d3dcc52d7dcc77b96d997",
+      "target": "День {Date}. Загиблих серед наших людей: {LossCount}. {List}"
+    },
+    {
+      "id": "english.lang:12812",
+      "decision": "accept",
+      "reason": "Depletion ends the outpost's resource supply. The supplied name remains grammatically isolated.",
+      "dependencies": [
+        "Outpost supply statuses and remaining resource labels"
+      ],
+      "sourceUtf16Sha256": "ab1d793fb05e608e399ec445dd412ecf6b8d57226b130bd48ab0c9a850061f8e",
+      "reviewedTargetUtf16Sha256": "b50c12a632831f42e31f1a868590ce963a8dbd66f95b10c7c5c936e9ebac57ac",
+      "target": "Ресурси аванпосту «{Outpost}» вичерпано!"
+    },
+    {
+      "id": "english.lang:15667",
+      "decision": "accept",
+      "reason": "The area effects count workplaces reached by the device's words.",
+      "dependencies": [
+        "Exact pair english.lang:15667/15854 and corresponding Agitator labels",
+        "Count at 1/21"
+      ],
+      "sourceUtf16Sha256": "ef9ca1d775dc953d5050e716480873143846a890c180562c1cda53cdadf63180",
+      "reviewedTargetUtf16Sha256": "94067d5b47a65735dbc978070e4334bc6223ac4692753e9bb905287bd714f658",
+      "target": "Робочих місць, де чути слова цієї Агітаційної установки: {Count}."
+    },
+    {
+      "id": "english.lang:15854",
+      "decision": "accept",
+      "reason": "The area effects count workplaces reached by the device's words.",
+      "dependencies": [
+        "Exact pair english.lang:15667/15854 and corresponding Agitator labels",
+        "Count at 1/21"
+      ],
+      "sourceUtf16Sha256": "ef9ca1d775dc953d5050e716480873143846a890c180562c1cda53cdadf63180",
+      "reviewedTargetUtf16Sha256": "94067d5b47a65735dbc978070e4334bc6223ac4692753e9bb905287bd714f658",
+      "target": "Робочих місць, де чути слова цієї Агітаційної установки: {Count}."
+    },
+    {
+      "id": "english.lang:19133",
+      "decision": "revise",
+      "reason": "Use a number-neutral employment clause and keep the return to work certain upon completion.",
+      "dependencies": [
+        "english.lang:19137",
+        "CitizensCount and EmployedCitizensCount with unequal values, and the scoped colour marker"
+      ],
+      "sourceUtf16Sha256": "ff83c2fd9dfba2d32c0ff95f27bad2fd5b13a7558a7f6f5a3cf4f545dbb286de",
+      "reviewedTargetUtf16Sha256": "7c93ecf15a53c0af6f74b6897951949fd2f3d13eec196d0c3e34daeffab71d53",
+      "target": "[NOT USED] Призначено на будівництво: {CitizensCount} ос.\n|#color=ffff00|Увага: з них уже працевлаштовано {EmployedCitizensCount} ос. Повернення до попередньої роботи відбудеться лише після завершення будівництва.|#defaultcolor|"
+    },
+    {
+      "id": "english.lang:19137",
+      "decision": "accept",
+      "reason": "Preserve prior employment and a certain return once construction finishes.",
+      "dependencies": [
+        "english.lang:19133 and EmployedCitizensCount",
+        "Original NOT USED marker"
+      ],
+      "sourceUtf16Sha256": "311a2a259eedf5bc0999fc6c3dfc0c4eb9f1dcd10e0445b6663dc87c418e5914",
+      "reviewedTargetUtf16Sha256": "9a1e4f159f7ead8a9afa39641395ed8c1d62a2d6336d73b5f838c7a0c4cde0e5",
+      "target": "[NOT USED] Уже працевлаштовано: {EmployedCitizensCount} ос. Повернення до попередньої роботи відбудеться лише після завершення будівництва."
+    },
+    {
+      "id": "english.lang:22156",
+      "decision": "accept",
+      "reason": "The patch notes say these conditions no longer block quest completion. Keep the original list structure.",
+      "dependencies": [
+        "Complete patch-note entry and list markup"
+      ],
+      "sourceUtf16Sha256": "ba3f3d22f9f6b9a992f0bc452bbb167952a1c949050d81bb99ac0632e7d7dcfb",
+      "reviewedTargetUtf16Sha256": "3897e405ba58e8792a7efc7f02a830f237485f154c27af589ee7e3fdf13da96d",
+      "target": "НОВІ МОЖЛИВОСТІ\n|Point| Додано Нескінченний режим\n\nВИПРАВЛЕННЯ\n|Point| Людей більше не можна заарештувати, якщо всі тюремні наглядачі зайняті, наприклад будівництвом\n|Point| Тяжкохворі мають вчасніше діставатися Лікарні\n|Point| Голодні або хворі люди в загонах розвідників більше не унеможливлюють виконання деяких завдань\n|Point| Виправлено послідовність рівнів обігріву для серії Стінових бурів\n|Point| Рух камери правою кнопкою миші більше не закриває панель будівництва\n|Point| Відео більше не повинні зникати після Alt+Tab\n|Point| Виправлено помилку, через яку Автоматони-розвідники не завжди виявляли нові місця\n|Point| Панель економіки тепер показує правильну кількість вільних місць у Будинку догляду\n|Point| Виправлено помилку, через яку список збережень іноді зникав із меню збереження\n|Point| Автоматони, призначені до Вуглевипалювальних печей, тепер зараховуються до цілі завдання в «Ковчегах»\n|Point| Усунено можливість отримувати зайве вугілля, перебудовуючи аванпост у «Падінні Вінтергома»\n|Point| Оптимізовано відтворення тіней і поліпшено їхню якість\n|Point| Інші дрібні виправлення, яких забагато, щоб перелічити всі"
+    },
+    {
+      "id": "english.lang:22163",
+      "decision": "accept",
+      "reason": "Distinguish timelapse from live speed controls, and keep the possibility of needing a new campaign.",
+      "dependencies": [
+        "Complete patch-note entry, including the save caveat"
+      ],
+      "sourceUtf16Sha256": "8986418a7c344c554f08cf6a07eca04ada8e05f0bf18af66649829111aacc04f",
+      "reviewedTargetUtf16Sha256": "1f3716cbafa7d3801bd224b6deba2e2560e0ec296aa5edee58cf5c854fddee86",
+      "target": "|Point| Виправлено пошук шляху автоматонами на карті «Розломи»: тепер вони мають користуватися мостами, а не йти навпростець\n|Point| Автоматони тепер можуть будувати мости\n|Point| Поліпшено пошук шляху містянами\n|Point| Додано нові варіанти карт «Замети» й «Замерзлий гай» в Нескінченному режимі\n|Point| Кілька виправлень у таймлапсах\n|Point| В одному з варіантів «Розломів» тепер легше розмістити Пункт збору так, щоб охопити більше куп ресурсів\n|Point| В одному з варіантів карти «Скелі» купа вугілля більше не заважає встановити Стіновий бур\n|Point| Стіновий бур показує правильну кількість доступної деревини в Нескінченному режимі\n|Point| Тепер можна здобути досягнення «Науковий метод, т. 2»\n|Point| Інші дрібні виправлення\n\nДля деяких виправлень може знадобитися почати нову гру. У старих збереженнях можуть і далі виникати проблеми з пошуком шляху автоматонами й розміщенням ресурсів."
+    },
+    {
+      "id": "english.lang:22177",
+      "decision": "accept",
+      "reason": "Keep the uniqueness of each settlement story and the original categories and quantities in the other items.",
+      "dependencies": [
+        "Full feature list including Frostland and safe routes"
+      ],
+      "sourceUtf16Sha256": "4a6354de53fee98077abf2cc0d64abfe82a01717765100bf51adf032f5527e7d",
+      "reviewedTargetUtf16Sha256": "e7942abfb070090641b66a188e60e39f9f1efd7e0f9386d4ca1dd2cce6b65ffb",
+      "target": "|Point| Нові поселення в Крижаних землях, кожне зі своєю неповторною історією\n|Point| Десятки поліпшень для поселень і можливостей торгівлі\n|Point| Нові механіки Крижаних земель, зокрема прокладання безпечних маршрутів\n|Point| Три нові міські споруди й сім нових технологій"
+    },
+    {
+      "id": "english.lang:23419",
+      "decision": "accept",
+      "reason": "Use the remaining-time wording already established in arrival summaries.",
+      "dependencies": [
+        "Map panel destination and expedition status; compact fit"
+      ],
+      "sourceUtf16Sha256": "d1f6dd992321aff6a536b06a2ee2db3d77a8deaeeb8619cf0a51dce2badce22f",
+      "reviewedTargetUtf16Sha256": "f2d85696e4ada0691c13c1861dc2c08c6dfa3b4d3ed6f78416c69892ee2a3356",
+      "target": "До прибуття: {Time}"
+    },
+    {
+      "id": "english.lang:22375",
+      "decision": "accept",
+      "reason": "The tooltip counts residents of a particular thermal category.",
+      "dependencies": [
+        "Economy temperature category and its supplied display label",
+        "Test a warm and cold category"
+      ],
+      "sourceUtf16Sha256": "4f5924a67af95eb10365daa31cadbbf8af93c6f1e12d13ae31710efab3e2fb14",
+      "reviewedTargetUtf16Sha256": "0f7e4f610fe36e95d4c706cc98b93b5e426f898f3b2e0eb85d713ab8cac864bd",
+      "target": "Кількість мешканців в оселях із таким рівнем тепла: {temperature}"
+    },
+    {
+      "id": "english.lang:22380",
+      "decision": "accept",
+      "reason": "The second counter is specifically for the named Care Houses. Keep the colour scopes for both counts.",
+      "dependencies": [
+        "english.lang:22379 and both bed-count surfaces",
+        "frostpunk-care-house and separate 1/21 examples"
+      ],
+      "sourceUtf16Sha256": "cf84ccc306e19bdcf5f499fa41252564194b0fa2697504d91920645ab5a7483a",
+      "reviewedTargetUtf16Sha256": "49fd0afdd4f6bcde00a7ebcc2e43673350c6390c6391221b906cfed6f096b1f8",
+      "target": "Вільні ліжка: |#color=00AD73|{TotalCount}|#defaultcolor||#color=777777|(|#color=FFCD00|{Count}|#color=777777| у Будинках догляду)"
+    },
+    {
+      "id": "english.lang:22420",
+      "decision": "revise",
+      "reason": "Keep the escape count and leave the point of departure unspecified.",
+      "dependencies": [
+        "Paired compact/detailed english.lang:22420/22421",
+        "LossCount at 1/21 and the list where supplied"
+      ],
+      "sourceUtf16Sha256": "17aaa03b64b099bd502868a00ed6080305b70029aef1fcebf46851781a3f71a7",
+      "reviewedTargetUtf16Sha256": "9be781c16dabf379bc7a8ec0f5263afe38f4574cac802b2c6352903dc3ba3f19",
+      "target": "Серед наших людей утекло {LossCount}!"
+    },
+    {
+      "id": "english.lang:22421",
+      "decision": "revise",
+      "reason": "Keep the escape count and leave the point of departure unspecified.",
+      "dependencies": [
+        "Paired compact/detailed english.lang:22420/22421",
+        "LossCount at 1/21 and the list where supplied"
+      ],
+      "sourceUtf16Sha256": "9311c7536645b34aa0f84cc6dd784548cb80ed0d4789a9c3c4c603f4ff9c5902",
+      "reviewedTargetUtf16Sha256": "f140b203b0e3275d248c11b584977a4efcbc813aad338f70877649de8cf5c922",
+      "target": "День {Date}. Серед наших людей утекло {LossCount}. {List}"
+    },
+    {
+      "id": "english.lang:22432",
+      "decision": "revise",
+      "reason": "Keep the cause of death and use a number-neutral count with the list.",
+      "dependencies": [
+        "english.lang:22440 and the freezing-death details",
+        "LossCount and ListOfTheLost"
+      ],
+      "sourceUtf16Sha256": "6c204510b85f14401df252c273b570241d08a0f42a0277b1d856198dd6e6e533",
+      "reviewedTargetUtf16Sha256": "0e72ac0674d134eeede6edfa44a96ecc9ac3130e79b11a25ad04393ca97c7772",
+      "target": "Замерзло до смерті ({LossCount}): {ListOfTheLost}."
+    },
+    {
+      "id": "english.lang:22433",
+      "decision": "revise",
+      "reason": "The absence of treatment is causal. Use a number-neutral count and preserve the list.",
+      "dependencies": [
+        "Paired cause-specific notifications and their report wording"
+      ],
+      "sourceUtf16Sha256": "9ffe12d6a28de49f3e414afec089cabb65fc5b0542a131b7717b5c4fb9ef1457",
+      "reviewedTargetUtf16Sha256": "05bb50cf451f700976d1158b53b1cdb46a943616a8161dc85aba1c685da600a6",
+      "target": "Померло через брак лікування ({LossCount}): {ListOfTheLost}."
+    },
+    {
+      "id": "english.lang:22440",
+      "decision": "revise",
+      "reason": "Keep the category of deaths among our people, with the cause explicit.",
+      "dependencies": [
+        "english.lang:22432 and general notification english.lang:22418",
+        "DeathsCount and narrow field"
+      ],
+      "sourceUtf16Sha256": "e5cffbcb5ac7ebd562beeaedc6bbb3eff5606a4b7ee82eda4acd46789ff844d3",
+      "reviewedTargetUtf16Sha256": "2ca46741b0be2133cc9cc93b3b08b97a216f4df0872ea9524137d1ef5785f10d",
+      "target": "Замерзлих до смерті серед наших людей: {DeathsCount}"
+    },
+    {
+      "id": "english.lang:22527",
+      "decision": "accept",
+      "reason": "Use a label for the severe freezing state rather than merely feeling cold.",
+      "dependencies": [
+        "english.lang:22526 and Population thermal categories",
+        "Small HUD and numeric example"
+      ],
+      "sourceUtf16Sha256": "4c93325d31f96c7e709e9f7cb4e6775d8ea59089c6840559ea86ea53bc3643a4",
+      "reviewedTargetUtf16Sha256": "7f49785e950129b2a5b87335aee25cc982f4fbfc8465326a74cc1b5009f7ba1d",
+      "target": "Замерзають: {Count}"
+    },
+    {
+      "id": "english.lang:22549",
+      "decision": "accept",
+      "reason": "Include the since-yesterday count in the header before the cause list.",
+      "dependencies": [
+        "Full report and adjacent cause terms including english.lang:22550",
+        "Count at 1 and 21"
+      ],
+      "sourceUtf16Sha256": "ab221361a8cc59bd5391b98a7047684febe4ea3fc4d839094881fd8d7bb24b77",
+      "reviewedTargetUtf16Sha256": "b2ca95f6417fe2687d80efef93eeece6cba3153c8d23468f1fe1527a40a3ed99",
+      "target": "Від учора померло {Count} ос. із нашої громади:"
+    },
+    {
+      "id": "english.lang:22830",
+      "decision": "accept",
+      "reason": "The maximum amount is what the hunters will bring back.",
+      "dependencies": [
+        "MaxResources as an amount and an amount with a resource label",
+        "english.lang:23042 and the return notice"
+      ],
+      "sourceUtf16Sha256": "a7c7d8d6f0170ea2ea4118fec40bb277d39bb1c5122445febfb073629b20b576",
+      "reviewedTargetUtf16Sha256": "d3567539e1381867a7f86dfeeab62cd41882348e31619272a7a7aafddddd309e",
+      "target": "Мисливці принесуть до {MaxResources}."
+    },
+    {
+      "id": "english.lang:23043",
+      "decision": "accept",
+      "reason": "Use a general workforce term, allowing groups besides the named Workers class.",
+      "dependencies": [
+        "english.lang:23043/23045 and workforce category labels",
+        "Resource display tokens"
+      ],
+      "sourceUtf16Sha256": "437fb269dea5bee346e8d9de5114c299894e89b691c9b17cfa4e16f4cea97193",
+      "reviewedTargetUtf16Sha256": "db9306850388f04e69cd29c1479526b3918056feb9e8a7e638e7ad5c4e59846b",
+      "target": "Працівники видобуватимуть ресурс: {Resource}."
+    },
+    {
+      "id": "english.lang:23045",
+      "decision": "accept",
+      "reason": "Use a general workforce term, allowing groups besides the named Workers class.",
+      "dependencies": [
+        "english.lang:23043/23045 and workforce category labels",
+        "Resource display tokens"
+      ],
+      "sourceUtf16Sha256": "0deec20ae6dc0f868f1ded451f1841cca4beff11b7f934225fa334b22d299628",
+      "reviewedTargetUtf16Sha256": "679789bf6e1645374536df6654e59a1286b536a557d4b4b3f12e3ee1a185e12f",
+      "target": "Працівники збиратимуть ресурс: {Resource}."
+    }
+  ]
+}
