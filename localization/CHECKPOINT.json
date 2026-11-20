@@ -26504,7 +26504,7 @@
         },
         "scope": "Cumulative active-chat usage through Arabic semantic packet 400. Later work and reporting are outside this cutoff."
       },
-      "nextAction": "Adjudicate exact Arabic proposals against the frozen baseline by reading receipt, rebuild accepted corrections from their authored owners, and compute the immutable editorial dependency closure. Independent review requires separate Arabic owner authorization.",
+      "nextAction": "Adjudicate the full Arabic semantic reading's next receipt (002), then apply all accepted corrections and compute the exact independent editorial closure.",
       "configuration": {
         "path": "localization/locales/ar/translation.json",
         "sha256": "c39309c3c90495a6be0c638e5daab53a404f4c96658b7c05fe64f2ed06ce6e44"
@@ -27241,9 +27241,20 @@
           "boundary": "Complete coordinator reading. The findings still require exact contextual adjudication. Independent editorial and compiled-output acceptance are open."
         },
         "adjudication": {
-          "status": "pending",
-          "nextReadingReceipt": 1,
-          "receipts": []
+          "status": "in-progress",
+          "nextReadingReceipt": 2,
+          "receipts": [
+            {
+              "path": "localization/locales/ar/audit/adjudication-001-intro-cues-and-building-states.json",
+              "sha256": "1628ff036d57142bc96a471c61ef21238a653875d9ff9c454fb8e296893c297b"
+            }
+          ],
+          "findingsDecided": 8,
+          "decisionsByType": {
+            "accept": 6,
+            "revise": 2,
+            "supplemental": 1
+          }
         }
       }
     },
