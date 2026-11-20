@@ -1,0 +1,457 @@
+{
+  "schemaVersion": 1,
+  "locale": "ar",
+  "role": "coordinator exact correction reread",
+  "baseline": {
+    "path": "dist/ar-semantic-baseline-20261120/manifest.json",
+    "sha256": "a413e951aec6718ebc9d1634ce1c36e2fa9adfddf94ab42eafd3f9b0ab40d3ad"
+  },
+  "model": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "readingReceiptRange": [
+    14,
+    16
+  ],
+  "readingReceipts": [
+    {
+      "path": "localization/locales/ar/audit/semantic-014-cold-and-automaton-project.json",
+      "sha256": "e1876ecadb642e1bab52f2e9d9b02cdb72d1bda28b2c5cf1c7bb3688514046f6"
+    },
+    {
+      "path": "localization/locales/ar/audit/semantic-015-treatment-storm-and-coal-mines.json",
+      "sha256": "f6623f93c9b16b19c2a1a199bb0698f80665d0f8c325b70b5fb5c70adaffa623"
+    },
+    {
+      "path": "localization/locales/ar/audit/semantic-016-city-failures-and-faith.json",
+      "sha256": "bd876346c14d031ce95e56dd339bea4f8690d0ca2c2cb9cbc7c593b87e94af47"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "english.lang:5237",
+      "decision": "accept",
+      "reason": "The heated zone is already too cold, prompting the temporary overdrive advice alongside the stress warning.",
+      "sourceUtf16Sha256": "1924ae5b8c7af55c8ec918e7c7fcf8f3a4fbac3be922220223bff813354f0184",
+      "reviewedTargetUtf16Sha256": "4eb3537301b9682745a0d24956f5ea57c6ca5da72363d121d4cb8fb068e3beb5",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:5238",
+          "english.lang:5252"
+        ],
+        "specialScenes": [],
+        "context": "Read the English and Arabic alongside the related event, choice, heading or continuity entry."
+      },
+      "target": "منذ انخفاض الحرارة، بات البرد أشدّ ممّا يُحتمل حتّى داخل نطاق التدفئة. يمكننا تفعيل التشغيل الفائق للمولّد، لكن علينا مراقبة مؤشّر إجهاده كي لا ينفجر."
+    },
+    {
+      "id": "english.lang:5260",
+      "decision": "accept",
+      "reason": "The automaton recharges itself at one of the stated sources. The event retains the twice-daily requirement and the command to restore Generator operation.",
+      "sourceUtf16Sha256": "e70c46463a92dff13b5edb90401cf407f59d53648e612fb7a470753ef9334581",
+      "reviewedTargetUtf16Sha256": "d639ccf8d33a7c8bc2dfc6a5e43481d2472f5c8d49c999a2ab26efcf8eed2e2f",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:5259",
+          "english.lang:5261"
+        ],
+        "specialScenes": [],
+        "context": "Read the English and Arabic alongside the related event, choice, heading or continuity entry."
+      },
+      "target": "يا سيدي، توقّفت آلة ذاتية عن العمل بعدما تعذّر عليها إعادة شحن نفسها من المولّد أو من مركز بخاري. وهي تحتاج إلى ذلك مرّتين في اليوم. عليك تشغيل المولّد كي تعود إلى العمل."
+    },
+    {
+      "id": "english.lang:5267",
+      "decision": "revise",
+      "reason": "Both slower movement and greater caution are explicit comparisons. The change leaves the irreversible injury and efficiency tradeoff intact.",
+      "sourceUtf16Sha256": "9789818e743a4368187de2324859f93bf3581c42080ada0fffa7561325829c54",
+      "reviewedTargetUtf16Sha256": "1657b40024b68cc76f363c571e63228eb726fb348829252d5de3752b9ac9351a",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:5265",
+          "english.lang:5266"
+        ],
+        "specialScenes": [],
+        "context": "Read the English and Arabic alongside the related event, choice, heading or continuity entry."
+      },
+      "target": "يا سيدي، وقع حادث! داست آلة ذاتية رجلاً فسحقت ساقه وتسبّبت له في إعاقة دائمة.\n\nيرى الناس أنّ على الآلات الذاتية السير بخطًى أبطأ وبحذر أكبر، ولو على حساب كفاءتها. "
+    },
+    {
+      "id": "english.lang:5278",
+      "decision": "accept",
+      "reason": "The engineer asserts the ability to learn to improve the machines. The hypothetical inspection still concerns any given machine.",
+      "sourceUtf16Sha256": "ed88eede8fa6671a94bf5833fd94b231d2206e45ff56e6ca9fa0485ad6eb89e9",
+      "reviewedTargetUtf16Sha256": "14f99bc20a7963dab4fc821643193ae0f5a4dcd30526f4d90813c563b8674bf6",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:5276",
+          "english.lang:5279",
+          "english.lang:5285",
+          "english.lang:5292"
+        ],
+        "specialScenes": [],
+        "context": "Read the English and Arabic alongside the related event, choice, heading or continuity entry."
+      },
+      "target": "يا سيدي، يطلب أحد المهندسين إجازة يوم واحد ليدرس آلة ذاتية عن كثب. \n\n«يمكن تحسين الآلات الذاتية! قد تكون ذروة ما بلغناه من تقنية، ولكن إن كنّا قد تعلّمنا صنعها، فلا شكّ أنّ في وسعنا أن نتعلّم كيف نصنعها على نحو أفضل. إذا تفحّصت أيّ آلة عن كثب أمكنني تعديلها لتحسين أدائها. فلماذا يختلف الأمر معها؟»"
+    },
+    {
+      "id": "english.lang:5323",
+      "decision": "accept",
+      "reason": "The medical attachments permit delicate work on the human body, and the removal of unnecessary parts remains a separate finding.",
+      "sourceUtf16Sha256": "f259500dc3c9a0c565a54e333e0f5ca9959fef1b5b1b08cb98e3c0c593bb8e22",
+      "reviewedTargetUtf16Sha256": "1dbd9d21b4fdd431dcf5ed70c8b038bfbaca7cc483d8acebcba2f349bab00517",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:5318",
+          "english.lang:5321"
+        ],
+        "specialScenes": [],
+        "context": "Read the English and Arabic alongside the related event, choice, heading or continuity entry."
+      },
+      "target": "يا سيدي، اكتمل مشروع الآلة الذاتية. بات من الممكن صنع الآلات الذاتية بتكلفة أقلّ واستخدامها في المرافق الطبّية.\n\nتعلّمنا تزويدها بملحقات دقيقة تتيح لها التعامل مع أشدّ ما نعرفه هشاشةً، وهو جسم الإنسان. وتبيّن أيضاً أنّ بوسعنا الاستغناء عن بعض القطع غير الضرورية."
+    },
+    {
+      "id": "english.lang:5346",
+      "decision": "accept",
+      "reason": "The speaker's wish to be useful again remains broad. The reason for obtaining materials and the desire to return to work stay explicit elsewhere in the account.",
+      "sourceUtf16Sha256": "7c2530e028f268d7468cde2ca2d4dc85b6b31d7ff28c1840ecf0c4ec2ab651cb",
+      "reviewedTargetUtf16Sha256": "3a0843fc6642e55f038bab3b4a1971e75ca8a0bd1d4153db72c365c084a61f51",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:5344",
+          "english.lang:5345",
+          "english.lang:5347"
+        ],
+        "specialScenes": [],
+        "context": "Read the English and Arabic alongside the related event, choice, heading or continuity entry."
+      },
+      "target": "يا سيدي، ضبطنا رجلاً مبتور الطرف يسرق من المخزون المركزي. يقول إنّه يريد العودة إلى العمل وإنّه أراد صنع طرف اصطناعي لنفسه ليتمكّن من ذلك.\n\n«أعيش في دار الرعاية منذ الحادث. أردت أن أكون نافعاً من جديد، فصنعت هذا». ويريك بفخر طرفاً اصطناعياً بدائياً ثبّته مكان يده المفقودة. «أستطيع أخيراً العودة إلى العمل! آسف لأنّني أخذت المواد، لكنّ أحداً لم يصغِ إليّ حين طلبتها»."
+    },
+    {
+      "id": "english.lang:5353",
+      "decision": "revise",
+      "reason": "The man's emphatic refusal concerns accepting lodging he cannot pay for. The image of shelter beneath a roof and his pride remain in his speech.",
+      "sourceUtf16Sha256": "c38ea12aea94a2a805fca763b32632eb78c935059734652dbc7acb84a85e8fec",
+      "reviewedTargetUtf16Sha256": "51bdbbcf3500e6b6364ef1fca1e8591f8435123fb5d89dc3ace461e1e3ce7bd9",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:5350",
+          "english.lang:5354"
+        ],
+        "specialScenes": [],
+        "context": "Read the English and Arabic alongside the related event, choice, heading or continuity entry."
+      },
+      "target": "يا سيدي، يصرّ أحد رجالنا على العيش في الشارع. أحضرناه إليك لعلّك تتمكّن من إقناعه.\n\n«اسمع يا سيدي، كلّ ما امتلكته في حياتي كسبته بنفسي. ولن أقبل أبداً أن أقيم تحت سقف وأنا عاجز عن دفع أجرة السكن. وقد فقدت يدي ولا أستطيع العمل، وهذا كلّ ما في الأمر». يستدير ليغادر، لكنّه يتردّد ثمّ يتنهّد. «كانت هناك دور لأمثالي في لندن...»"
+    },
+    {
+      "id": "english.lang:5361",
+      "decision": "revise",
+      "reason": "The imperative gives the medical heading a direct call to reduce harm, which the doctor links to fewer amputations.",
+      "sourceUtf16Sha256": "5e0e373095518a275901ca2189c31321d364548edad291e3a8a6c488197acb26",
+      "reviewedTargetUtf16Sha256": "f6b4851c03b607f94e7f0f979459eb471b7c35e688d4387d2851f7c29aba7ba3",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:5360",
+          "english.lang:5374"
+        ],
+        "specialScenes": [],
+        "context": "Read the English and Arabic alongside the related event, choice, heading or continuity entry."
+      },
+      "target": "قلّل الأذى"
+    },
+    {
+      "id": "english.lang:5389",
+      "decision": "accept",
+      "reason": "The glossary term names the stockpile area. The requirement remains a neutral Wood amount, separate from the riot and the uses for the Wood.",
+      "sourceUtf16Sha256": "c9efbe8f14e34d6e2b2fd274f9d5d2f048feaf24db000728a8394beb09aa1949",
+      "reviewedTargetUtf16Sha256": "a9e0cb980a03cf27eb1c136a84abcca31e21df150591d80f66fb2d76067570c5",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:5381",
+          "english.lang:5387",
+          "english.lang:5390"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Read the English and Arabic alongside the related event, choice, heading or continuity entry. Checked sample values 1 and 21 as offline substitutions while retaining the count or icon pattern."
+      },
+      "target": "يا سيدي، اقتحم حشد مذعور منطقة المخزون المركزي وبدأ ينهب مؤننا! تمكّنّا من صدّهم، لكنّهم يطالبون بالخشب للتدفئة وتدعيم مساكنهم.\nكمّية الخشب التي نحتاجها لتلبية حاجة الجميع: {wood}."
+    },
+    {
+      "id": "english.lang:5406",
+      "decision": "accept",
+      "reason": "اجعلهم عبرة is idiomatic and preserves the instruction to use their punishment as a warning to others.",
+      "sourceUtf16Sha256": "5d28dae18efa0ed9e2812a321076136dbbfb7152f25ec02cf71e67493f942bc8",
+      "reviewedTargetUtf16Sha256": "47c5c75903de28deb29f32723d8bb0be680e7a4d8a55b722b178b968fe86b443",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:5404",
+          "english.lang:5405"
+        ],
+        "specialScenes": [],
+        "context": "Read the English and Arabic alongside the related event, choice, heading or continuity entry."
+      },
+      "target": "اجعلهم عبرةً"
+    },
+    {
+      "id": "english.lang:5438",
+      "decision": "accept",
+      "reason": "The order applies to the detention. The explanation of his motive stays attributed to the note.",
+      "sourceUtf16Sha256": "d2a658e31b518c9c02d72153ec25ebbb60ef79a22d373b9e1433cc8d85942057",
+      "reviewedTargetUtf16Sha256": "1d2286500311f25c8ea3eca192f9b1264d4acf77444a22b798cf4143ce4ce5fb",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:5428",
+          "english.lang:5439",
+          "english.lang:5446"
+        ],
+        "specialScenes": [],
+        "context": "Read the English and Arabic alongside the related event, choice, heading or continuity entry."
+      },
+      "target": "يا سيدي، احتُجز الرجل الذي أراد البحث عن ابنته في منزله امتثالاً لأمرك. واليوم وجده جيرانه مشنوقاً بعوارض السقف. ترك رسالة يقول فيها إنّ ذلك كان السبيل الوحيد ليكون مع ابنته."
+    },
+    {
+      "id": "english.lang:5442",
+      "decision": "accept",
+      "reason": "تخفّ حدّة describes an easing of the storm that permits return. The reported discovery, the separate loss of their way and their condition remain intact.",
+      "sourceUtf16Sha256": "61f6c91b97f80e5d882c8accdeb0dd3eaccb2423a927b46f6e873442acd4667b",
+      "reviewedTargetUtf16Sha256": "2dea79fb44cd266bec9a70461372977c4348c34e41c9337318b6206c8813dd4f",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:5430",
+          "english.lang:5443"
+        ],
+        "specialScenes": [],
+        "context": "Read the English and Arabic alongside the related event, choice, heading or continuity entry."
+      },
+      "target": "يا سيدي، إنّها معجزة! عاد الرجل الذي ذهب للبحث عن ابنته، وأعادها معه!\n\nيقول إنّه وجدها بعد وقت قصير من مغادرة المدينة، لكنّهما ضلّا الطريق واضطرّا إلى انتظار أن تخفّ حدّة العاصفة الثلجية قليلاً ليهتديا إلى طريق العودة. كلاهما منهك ومصاب بقضمة الصقيع، لكنّهما في غاية السعادة."
+    },
+    {
+      "id": "english.lang:5469",
+      "decision": "revise",
+      "reason": "The corrected wording distinguishes exits held closed by freezing from exits blocked by snow. The account retains its uncertainty about who heard the family's cries.",
+      "sourceUtf16Sha256": "6dced6de0238dd65abdffbc921078f1202ef5744c0c577e9591d6de4e3e7252a",
+      "reviewedTargetUtf16Sha256": "0d34369aa907db1c4051cf0ac490d590c929c7d6b964a23261b8939f8fd7eda9",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:5470",
+          "english.lang:5473"
+        ],
+        "specialScenes": [],
+        "context": "Read the English and Arabic alongside the related event, choice, heading or continuity entry."
+      },
+      "target": "يا سيدي، العائلة التي تسكن هذا البيت... ماتوا جميعاً. عُثر عليهم في سرير واحد، والأطفال متلاصقون بين الأبوين، وقد تدثّروا بكلّ ما كان لديهم من ثياب.\n\nأضرّت الريح بمنزلهم، وكانت المخارج كلّها إمّا أحكم الجليد إغلاقها وإمّا سدّتها الثلوج. ويبدو أنّ أحداً لم يسمع صراخهم وطرقهم الأبواب وسط عواء الريح."
+    },
+    {
+      "id": "english.lang:5473",
+      "decision": "accept",
+      "reason": "The report describes how some people were found dressed and leaves the cause of their state unspecified.",
+      "sourceUtf16Sha256": "0b73d74e2bef6f67296380371e53354ef73e8f35e70d310f44e99a59f947ff1a",
+      "reviewedTargetUtf16Sha256": "c808ec4ae96f06392e4a93f6d19ea0f18717c1d765c98a265ec21cfb8532848a",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:5469",
+          "english.lang:5474"
+        ],
+        "specialScenes": [],
+        "context": "Read the English and Arabic alongside the related event, choice, heading or continuity entry."
+      },
+      "target": "يا سيدي، العائلة التي تسكن هذا البيت... ماتوا جميعاً. عُثر عليهم متكوّمين في أماكن ضيّقة، تحت الأسرّة وخلف الخزائن، بعضهم إلى جوار بعض، وبعضهم لا يرتدي إلا بعض ثيابه. ماتوا جميعاً من شدّة البرد."
+    },
+    {
+      "id": "english.lang:5495",
+      "decision": "revise",
+      "reason": "The approved stockpile term and the exact icon-amount sequence remain intact. The narrator frames both selfishness and fear as possible motives.",
+      "sourceUtf16Sha256": "69eb76eebcb4aaff1456db62701f942d33f0d143fcedcc98be525514d2ec7383",
+      "reviewedTargetUtf16Sha256": "36c95c9e8b2c9a030f893ebc17dd111e3030f93c11accfc661d7c96931e49738",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:5494",
+          "english.lang:5496"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Read the English and Arabic alongside the related event, choice, heading or continuity entry. Checked sample values 1 and 21 as offline substitutions while retaining the count or icon pattern."
+      },
+      "target": "يا سيدي، سرق أحدهم من المخزون المركزي |Coal| {amount}. يبدو أنّ بعض الناس لا يصدّقون تأكيداتنا بأنّ مؤننا ستكفي. قد تدفع الأنانيّة الناس إلى مثل هذا، وقد يكون الدافع مجرّد الخوف..."
+    },
+    {
+      "id": "english.lang:5517",
+      "decision": "accept",
+      "reason": "في الوقت الراهن gives provisional scope to the restored coal supply. The cost of the successful operation and chance of survival stay explicit.",
+      "sourceUtf16Sha256": "848ac8c3d44b97ebac3b86f00579249d6cbd559d0098e4fa88a0749c46bc5439",
+      "reviewedTargetUtf16Sha256": "8ff242aa04145101f6694cacbc2522ca9b453feb4a629a8d57607f4558b24df7",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:5506",
+          "english.lang:5513",
+          "english.lang:5518"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Read the English and Arabic alongside the related event, choice, heading or continuity entry. Checked sample values 1 and 21 as offline substitutions while retaining the count or icon pattern."
+      },
+      "target": "يا سيدي، تمكّن المتطوّعون من استبدال الدعامات الحيويّة في المستويات السفلى من مناجم الفحم. إمدادات الفحم في مأمن في الوقت الراهن.\n\nلكنّ الثمن كان باهظاً. عدد من ضحّوا بحياتهم ليمنحونا فرصة للنجاة: {killedInCoalMinesCrisis}."
+    },
+    {
+      "id": "english.lang:5524",
+      "decision": "revise",
+      "reason": "انهيار تحت الأرض ties the cave-in to the mines without specifying which mine or the scale of the collapse.",
+      "sourceUtf16Sha256": "7a62b50c1ff19e961b8e5e644deb16dfd8fbc1e5d3d275d59ace76dec0dd046e",
+      "reviewedTargetUtf16Sha256": "8e17411af6e2dc20116dc972179facacb426700be319e8d7dae704ea2b5daa66",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:5522",
+          "english.lang:5528"
+        ],
+        "specialScenes": [],
+        "context": "Read the English and Arabic alongside the related event, choice, heading or continuity entry."
+      },
+      "target": "يا سيدي، لم يكفِ المتطوّعون الذين أرسلناهم لإبقاء المناجم عاملة... لقد وقع انهيار تحت الأرض!\n\nإمّا أن نرسل مزيداً من الناس لفتح الأنفاق واستبدال بقيّة الدعامات، وإمّا أن تذهب تضحية المجموعة الأولى سدىً."
+    },
+    {
+      "id": "english.lang:5540",
+      "decision": "accept",
+      "reason": "The wording retains the abandonment of jobs and the event's escalation to the entire staff at the substituted workplace.",
+      "sourceUtf16Sha256": "63085941eefbbe8f7a085f1b5bc640990a46e13d5d227efcac498b6c2b0516f8",
+      "reviewedTargetUtf16Sha256": "946636d6491ff94cc38c5a4b2b5a0c66150b2ee6a91851c4669952dedec5265a",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:5532",
+          "english.lang:5548"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Read the English and Arabic alongside the related event, choice, heading or continuity entry. Substituted an Arabic workplace and a mixed Latin numeral label offline to check the text boundary. Rendering remains open."
+      },
+      "target": "يا سيدي، تخلّى مزيد من الناس عن أماكن عملهم. وقد استبدّ بهم الرعب. فكثير منهم لا يظنّون أنّنا سننجو. وهذه المرّة رفض جميع العاملين في «{workplace}» الذهاب إلى العمل. "
+    },
+    {
+      "id": "english.lang:5562",
+      "decision": "revise",
+      "reason": "The verdict continues in the narrative present. Being spared execution and banishment remain separate outcomes following the two alternative threats.",
+      "sourceUtf16Sha256": "49ed18cfe6dde7a29b900e5b8da2b28ae4d484dac30121f5fbd17a69eb7e4341",
+      "reviewedTargetUtf16Sha256": "6fab443d418e3dfdc6cc1124b84bb18cd64d07d165f65a6390b6deacba7b92df",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:5563",
+          "english.lang:5596"
+        ],
+        "specialScenes": [
+          "FP-COND"
+        ],
+        "context": "Compared the two verdicts and expanded the Generator and no-Generator branches offline, including both threat locations where present."
+      },
+      "target": "تجرّك جماعة من الرجال عابسي الوجوه |#if nogenerator|إلى الحلقة المركزية.|#else|إلى أسفل المولّد.|#endif| ويضجّ الحشد بصيحات غاضبة. \"اشنقوا الوغد!\" \"ارموه |#if nogenerator|من الحافّة!\"|#else|في المولّد!\"|#endif|\n\nتُحاكَم على عجل وتُعفى من عقوبة الإعدام تقديراً لجهودك. وعوضاً عن ذلك تُنفى من المدينة."
+    },
+    {
+      "id": "english.lang:5584",
+      "decision": "accept",
+      "reason": "إدارة الشؤون conveys rejecting the Captain's governance. The children then separately reject his presence in the city.",
+      "sourceUtf16Sha256": "7de21a09abf909776456eaf310696de299d194127597358395048bdea8b38364",
+      "reviewedTargetUtf16Sha256": "f313a3a317e35a94565481c61c8ea1e235358d384f294425ec6abd14f7463695",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:5585"
+        ],
+        "specialScenes": [],
+        "context": "Read the English and Arabic alongside the related event, choice, heading or continuity entry."
+      },
+      "target": "بعد موت آخر البالغين، يتجمّع الأطفال كلّهم حولك. \n\n«مات آباؤنا وأمّهاتنا بسببك! لا نريدك أن تدير شؤوننا بعد الآن». ويوجّه أكبر الأطفال أسلحتهم إليك. «لا نريدك في مدينتنا»."
+    },
+    {
+      "id": "english.lang:5596",
+      "decision": "revise",
+      "reason": "The shared verdict continues in the present. The escort and silent crowd remain distinct from the hostile variant.",
+      "sourceUtf16Sha256": "481af79f3186592d0f8f5bfdeb2bcc5c59f25857db323f1a0aa6f7fd45d2b75b",
+      "reviewedTargetUtf16Sha256": "90ab2ee4d1a30e30f8a294acbcdb7057c36e5ce5e5db92c95a50ae0ed58c1f10",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:5562",
+          "english.lang:5597"
+        ],
+        "specialScenes": [
+          "FP-COND"
+        ],
+        "context": "Compared the two verdicts and expanded the Generator and no-Generator branches offline, including both threat locations where present."
+      },
+      "target": "تصحبك جماعة من الرجال عابسي الوجوه |#if nogenerator|إلى الحلقة المركزية.|#else|إلى أسفل المولّد.|#endif| الحشد المنتظر صامت. يراقبك الناس وأنت تمرّ، ووجوههم لا تنمّ عن شيء، كأنّهم يراقبون تساقط الثلج.\n\nتُحاكَم على عجل وتُعفى من عقوبة الإعدام تقديراً لجهودك. وعوضاً عن ذلك تُنفى من المدينة."
+    },
+    {
+      "id": "english.lang:5624",
+      "decision": "accept",
+      "reason": "The journal describes a currently insufficient supply, shared future peril and the narrator's closing plea.",
+      "sourceUtf16Sha256": "776c4511bd01e0bb97f102b937287967486fd239c1b609d28bba86816ab21b72",
+      "reviewedTargetUtf16Sha256": "c7e4feee9e0d6c188b5a91493f2a952433d6dd5773833e1778c5778afc89188d",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:5625",
+          "english.lang:5628"
+        ],
+        "specialScenes": [],
+        "context": "Read the English and Arabic alongside the related event, choice, heading or continuity entry."
+      },
+      "target": "يرتجف أهل مدينتنا حين تضرب العاصفة. لا تكترث بها الآلات الذاتية، لكنّ ما لدينا من مؤن لا يكفي للصمود حتّى تنقضي. لم نمت بعد، لكنّ المسألة مسألة وقت فحسب.\n\nلم نكن نتخيّل كم سيقسو علينا جحيم هذا الشتاء... وعلى غيرنا أيضاً. لم نرسل المؤن إلى نيو مانشستر، ولن تصمد أمام هذه العاصفة من دونها. سنموت جميعاً عبثاً.\n\nلم يعد لذلك أهمّية الآن. يا من يعثر على هذا السجلّ، أعانك الله. فسامحنا."
+    },
+    {
+      "id": "english.lang:5657",
+      "decision": "revise",
+      "reason": "The short paired heading preserves the service and protection motif without deciding who receives either.",
+      "sourceUtf16Sha256": "1c8c8b54b21d2ea7dd67721f81dccb98385ce450453fa733e26b3e830b3cc865",
+      "reviewedTargetUtf16Sha256": "c40b04df242b935bd905aa3f7d49facc9540c4755cdd261e365938125216d78a",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:5650",
+          "english.lang:5652",
+          "english.lang:5656"
+        ],
+        "specialScenes": [],
+        "context": "Read the English and Arabic alongside the related event, choice, heading or continuity entry."
+      },
+      "target": "للخدمة والحماية"
+    },
+    {
+      "id": "english.lang:5669",
+      "decision": "accept",
+      "reason": "The attendance is expressly the possible beginning of something special. The limited number and need for worship retain their own meanings.",
+      "sourceUtf16Sha256": "3328a48f39f45fd0e5bd54d3da924f1730f5bb0e6b123ff3671edac17e57390d",
+      "reviewedTargetUtf16Sha256": "3e0a02a81425369517a34f3799c491f1a8f235ec0d0f8f79c1cd94ddfef8760d",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:5667",
+          "english.lang:5670"
+        ],
+        "specialScenes": [],
+        "context": "Read the English and Arabic alongside the related event, choice, heading or continuity entry."
+      },
+      "target": "يا سيدي، بدأ الناس يتردّدون على دار الصلاة. ما زال عددهم قليلاً، لكن قد يكون هذا الإقبال بداية أمر مميّز. يبدو أنّهم كانوا حقّاً بحاجة إلى مكان لائق للعبادة."
+    },
+    {
+      "id": "english.lang:5696",
+      "decision": "accept",
+      "reason": "Naming the crowd's members preserves collective agency. The bystander's insult and the narrator's refusal to doubt the old man's loyalty remain separate.",
+      "sourceUtf16Sha256": "c482888286ea73060fef85ebf22e4b1c03fc1e0d5e5d410fbe870b50315c6e59",
+      "reviewedTargetUtf16Sha256": "d41fc56c88a8c196a233f0021492f4e019d8c7b7bcd549e9907b1b0b9c78b497",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:5694",
+          "english.lang:5697"
+        ],
+        "specialScenes": [],
+        "context": "Read the English and Arabic alongside the related event, choice, heading or continuity entry."
+      },
+      "target": "يا سيدي، جرّ حشد شيخاً من منزله. ويعتزم أفراد الحشد إرغامه على الخضوع للكفّارة العلنية.\n\nيصيح أحدهم: «تُبْ يا بائس! لعلّ هذا يعلّمك أن تغلق فمك القذر!» يُعرف الرجل بلسانه اللاذع، لكن لا سبب يدعونا إلى الشكّ في تقواه وولائه."
+    }
+  ],
+  "verification": {
+    "layer": "in-memory LANG parsing and round trip",
+    "acceptedDeltaSha256": "e06f9f44cf640c7dacffa245c93eac84d62044ab59c95c4a3f5271c5c80ef942",
+    "runtime": "not run"
+  }
+}
