@@ -1,0 +1,207 @@
+{
+  "schemaVersion": 1,
+  "locale": "ar",
+  "role": "coordinator exact correction reread",
+  "baseline": {
+    "path": "dist/ar-semantic-baseline-20261120/manifest.json",
+    "sha256": "a413e951aec6718ebc9d1634ce1c36e2fa9adfddf94ab42eafd3f9b0ab40d3ad"
+  },
+  "model": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "readingReceiptRange": [
+    9,
+    9
+  ],
+  "readingReceipts": [
+    {
+      "path": "localization/locales/ar/audit/semantic-009-builders-telegrams-and-consequences.json",
+      "sha256": "dace6d5a5441158f064b150d7b4013e8aca3a8fc10b50c541fcc10e4d351cc87"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "english.lang:4462",
+      "decision": "accept",
+      "reason": "The limited availability of personnel determines whether foragers can be assigned to recover materials at Site 107.",
+      "sourceUtf16Sha256": "755d295c1e1d3cbb8edf1c4203504dc6b76d80f16ce06f376fa2f4e211330929",
+      "reviewedTargetUtf16Sha256": "be91d457f856807759388a4b80838fdc3b0ebe954bdde833f09ab3d62cc35cd5",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:4463",
+          "english.lang:4466"
+        ],
+        "specialScenes": [
+          "FP-COND"
+        ],
+        "context": "Compared the telegram variants and read both tag states with offline substitutions. Preserved the named sender and site in their particular message."
+      },
+      "target": "|#if 003_ahead|نهنّئك على إتمام المرحلة الأولى في موعدها.|#endif||#if 003_behind|اكتملت مرحلتك الأولى. حاول الالتزام بالجدول.|#endif|\n\nفي غضون ذلك، أُلغي المشروع في الموقع 107 بعد تخفيض التمويل ووقوع حادث كارثي، وتقرّر إجلاء من تبقّى من عمّاله. إن أمكنك تخصيص بعض الرجال لهذه المهمة، فكلّف جامعي المؤن بتفتيش المنطقة عند هذه الإحداثيات واسترداد ما أمكن من المواد.\n\nإن وقع ما لا نتصوّره، فسيقلّ عدد المولّدات المتوفّرة كثيراً عن العدد اللازم لإجلاء الجميع. وقد أصبحت مهمّتك الآن أهمّ من ذي قبل."
+    },
+    {
+      "id": "english.lang:4466",
+      "decision": "revise",
+      "reason": "The formal request expresses gratitude conditionally and asks for personnel to check on the people at Site 120.",
+      "sourceUtf16Sha256": "f14ddfd0f0816dab14be359a67981b5fbdcf125f0b1dbc1a367957093c2772c9",
+      "reviewedTargetUtf16Sha256": "cdd654b5586ef0d4a088cfeb52bacc7a64f91463eacbbf0092ee465ef032d7da",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:4462",
+          "english.lang:4467"
+        ],
+        "specialScenes": [
+          "FP-COND"
+        ],
+        "context": "Compared the telegram variants and read both tag states with offline substitutions. Preserved the named sender and site in their particular message."
+      },
+      "target": "|#if 004_ahead|أحسنت وضع أساسات المولّد. أنت تتقدّم بوتيرة جيّدة.|#endif||#if 004_behind|نقرّ بإتمام الأساسات، لكننا لا نزال قلقين بشأن جدولك.|#endif|\n\nهنا في البلاد، دفع سوء الطقس وتلف المحاصيل أعداداً كبيرة إلى الرحيل إلى المستعمرات. وأمّا الباقون فيعلّقون آمالهم على خطّة الإجلاء التي أعلنتها الحكومة للتوّ. اتّهم سياسيّون من المعارضة شركتنا بالتكسّب. محض افتراء بالطبع.\n\nللأسف، انقطع اتّصالنا بالموقع 120. نرفق إحداثياته، وسنكون شاكرين إن أمكنك تخصيص بضعة رجال لتفقّد أحوال العاملين هناك.\n"
+    },
+    {
+      "id": "english.lang:4474",
+      "decision": "accept",
+      "reason": "The conclusion gives the reports' current cooling trend and Liverpool's conditional reliance on this site, while preserving the distinct warning about the union.",
+      "sourceUtf16Sha256": "e15878733aa6bc4978fa46d919af39dfca20348e5c824483b6aaf0c152e2ee36",
+      "reviewedTargetUtf16Sha256": "10fce1400160f38b4f45a8012c050d78e4f11a51f0c8d17dd36b73bc52e563c1",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:4470",
+          "english.lang:4478",
+          "english.lang:4482",
+          "english.lang:4486"
+        ],
+        "specialScenes": [
+          "FP-COND"
+        ],
+        "context": "Compared the telegram variants and read both tag states with offline substitutions. Preserved the named sender and site in their particular message."
+      },
+      "target": "شكراً على تفقّد الموقع 120. لقد آلمنا أن نسمع بمصيرهم.\n\nيؤسفنا بالغ الأسف أنك لم تعثر على ناجين. لن نعرف على الأرجح ما حدث أبداً، لكننا نشتبه بشدّة في مؤامرة نقابية من نوع ما.|#if union| فليكن هذا تحذيراً لك كي تراقب عن كثب تلك النقابة الصغيرة التي ارتأيت تأسيسها.|#endif|\n\nتفيد التقارير الواردة من أنحاء العالم بأنّ وتيرة انخفاض الحرارة لا تبدي أيّ علامة على التباطؤ. ومع إلغاء مشروع المولّد الآخر، أصبح موقعك أمل ليفربول الأخير إذا دعت الحاجة إلى الإجلاء."
+    },
+    {
+      "id": "english.lang:4482",
+      "decision": "accept",
+      "reason": "The conclusion uses the common wording without altering the unsuccessful search or the conditional reprimand.",
+      "sourceUtf16Sha256": "34ee2ee221fdb9645aaeb14ea90cf96b621a3113cba6a83bec9595c46fb82ff4",
+      "reviewedTargetUtf16Sha256": "f9ef1b12e8d7c3970571c5c8c247a97726ceb0cbc48c705d470c9cccbea7bc0b",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:4470",
+          "english.lang:4474",
+          "english.lang:4478",
+          "english.lang:4486"
+        ],
+        "specialScenes": [
+          "FP-COND"
+        ],
+        "context": "Compared the telegram variants and read both tag states with offline substitutions. Preserved the named sender and site in their particular message."
+      },
+      "target": "مع أنّ بحثك عن ناجين من الموقع 120 لم يُكلَّل بالنجاح، فإننا نقدّر جهدك.\n\nلن نعرف على الأرجح ما حدث أبداً، لكننا نشتبه بشدّة في مؤامرة نقابية من نوع ما.|#if union| فليكن هذا تحذيراً لك كي تراقب عن كثب تلك النقابة الصغيرة التي ارتأيت تأسيسها.|#endif|\n\nتفيد التقارير الواردة من أنحاء العالم بأنّ وتيرة انخفاض الحرارة لا تبدي أيّ علامة على التباطؤ. ومع إلغاء مشروع المولّد الآخر، أصبح موقعك أمل ليفربول الأخير إذا دعت الحاجة إلى الإجلاء."
+    },
+    {
+      "id": "english.lang:4494",
+      "decision": "accept",
+      "reason": "The Secretary expresses concern that the crisis has grown beyond forecasts. The loss of contact and recommendation to send scouts remain distinct from that concern.",
+      "sourceUtf16Sha256": "379f5f3af83a1a3328de7faf40dcc9106db0cd08926a2e418266c00f13351a63",
+      "reviewedTargetUtf16Sha256": "c01dfeb4c9d351566123037b26ddaab9eb970f23e21c114478dae4fb2f810ae1",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:4493",
+          "english.lang:4495"
+        ],
+        "specialScenes": [],
+        "context": "Compared the source and Arabic for the neighboring options or consequences referenced by the correction."
+      },
+      "target": "هذه رسالة مباشرة من الأمين العام لشركة الاستكشاف الإمبراطورية (IEC).\n\nفقدنا الاتصال بموقع بناء المولّد رقم 107، وهو قريب من الموقع الذي تعمل فيه. وفي آخر اتصال بهم أبلغونا بإمكان وقف العمل بسبب عطل جسيم في قلب المولّد.\n\nنخشى أن تكون الأزمة قد تفاقمت إلى حدّ أبعد ممّا توقّعناه. لذا نوصي بإرسال فريق الاستطلاع فوراً لتقييم الوضع."
+    },
+    {
+      "id": "english.lang:4525",
+      "decision": "accept",
+      "reason": "The ending of current shifts at every workplace is separate from the 24-hour restriction on extended shifts.",
+      "sourceUtf16Sha256": "91da84e3c161f04dfcfd17c2d0b803c9af097de0fe6bda3a86a7e44a0daffff6",
+      "reviewedTargetUtf16Sha256": "560f0a62d1ef692da998451e80120b4396b657ec7d7b898b8e1c6db987c12167",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:4524",
+          "english.lang:4527"
+        ],
+        "specialScenes": [],
+        "context": "Compared the source and Arabic for the neighboring options or consequences referenced by the correction."
+      },
+      "target": "سيزداد السخط بدرجة متوسّطة\nستتوقّف الورديّات الممتدّة في جميع مواقع العمل \nستُعطَّل الورديّات الممتدّة مدّة 24 ساعة"
+    },
+    {
+      "id": "english.lang:4536",
+      "decision": "revise",
+      "reason": "مزار تذكاري مرتجل describes the improvised tribute and its small personal items without implying a durable monument.",
+      "sourceUtf16Sha256": "07953fc0c49a506ba1342dba4fd8092bf6c4bbfee6a9535c9f04a697fef823f9",
+      "reviewedTargetUtf16Sha256": "b91a36ddfee64d1c1d824aa88ed4630ec4239fcbe73f35af496765ec610accea",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:4537",
+          "english.lang:4540"
+        ],
+        "specialScenes": [],
+        "context": "Compared the source and Arabic for the neighboring options or consequences referenced by the correction."
+      },
+      "target": "أعدّ الناس مزاراً تذكارياً مرتجلاً حيث لقي الطفل العامل حتفه. وتركوا عنده بعض التذكارات: حصاناً من الصفيح، وكعكة حلوة، وقفّازاً صغيراً. وخطّ أحدهم عبارة «قاتلة الأطفال» بحروف حمراء كبيرة على الآلة التي مات فيها الطفل."
+    },
+    {
+      "id": "english.lang:4576",
+      "decision": "accept",
+      "reason": "The probable event is clearly a heart attack suffered by this person. The report's lack of certainty remains explicit.",
+      "sourceUtf16Sha256": "3cb7cf3a8a0697362b03134a090f54e7b0d6ace9d1cb1d6825d5c320e885598e",
+      "reviewedTargetUtf16Sha256": "7cf631e1ef610c3fe32c2f90ba412aac075eface43ab61937c80e20769239027",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:4577",
+          "english.lang:4583"
+        ],
+        "specialScenes": [],
+        "context": "Compared the source and Arabic for the neighboring options or consequences referenced by the correction."
+      },
+      "target": "مات أحد أهل مدينتنا فجأةً خلال وردية طوارئ. لا نعرف ما حدث، لكن يُرجّح أنّه أصيب بنوبة قلبية."
+    },
+    {
+      "id": "english.lang:4599",
+      "decision": "revise",
+      "reason": "The thankful speaker recalls that only the wealthy escaped the need to send children to work in London.",
+      "sourceUtf16Sha256": "64784e084076d4d5db3f5edfafbf9f9b3e589a705ebfb1700ca4e5a9702162b7",
+      "reviewedTargetUtf16Sha256": "dacc6e694a627e3ef318709ce890261d07bc329fc6e90da3c143576a01559808",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:4596",
+          "english.lang:4598"
+        ],
+        "specialScenes": [],
+        "context": "Compared the source and Arabic for the neighboring options or consequences referenced by the correction."
+      },
+      "target": "أردنا فقط أن نشكرك. في لندن، كان الناس مضطرّين إلى إرسال أطفالهم إلى العمل، إلا الأغنياء. نرى أنّ الأمور ستختلف في هذا العالم الجديد الذي تبنيه."
+    },
+    {
+      "id": "english.lang:4616",
+      "decision": "accept",
+      "reason": "The generic masculine الطفل fits the injured-child parent. The explicitly identified daughter retains feminine reference in the distinct parent.",
+      "sourceUtf16Sha256": "fa4e3cce2296b315f3812a7b80b26dc10e273218f26a4a7674b468015bf95e94",
+      "reviewedTargetUtf16Sha256": "1fcc90a9dab33ae7fb37aa7bc4019769f5d82d2cddbe3f8a42e726ae15cbc23c",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:4611",
+          "english.lang:4617",
+          "english.lang:4619",
+          "english.lang:4620",
+          "english.lang:4612",
+          "english.lang:4613"
+        ],
+        "specialScenes": [],
+        "context": "Read both complete child-labour outcomes to distinguish the protective mother's daughter from the child injured at work."
+      },
+      "target": "لن يعمل هذا الطفل مدّة 24 ساعة. سيرتفع الأمل قليلاً."
+    }
+  ],
+  "verification": {
+    "layer": "in-memory LANG parsing and round trip",
+    "acceptedDeltaSha256": "f0e0b34b1ee95e8bfd8a9e92a1c906339d6ee5bbe435743c09c5f6750b3b0cad",
+    "runtime": "not run"
+  }
+}
