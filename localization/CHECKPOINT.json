@@ -26322,7 +26322,7 @@
       "sourceDenominator": 23479,
       "scope": "Local Modern Standard Arabic text and fonts for Frostpunk GOG macOS x86_64 content 1.6.1.",
       "currentStage": "independent-editorial-review",
-      "status": "Independent findings applied. Rebuilt Arabic corpus in exact correction reread.",
+      "status": "Second independent findings applied. Final editorial delta running.",
       "stages": {
         "scope": "passed",
         "probe": "needs-review",
@@ -26493,8 +26493,8 @@
       "independentEditorialReview": {
         "status": "same authorized reviewer performing exact correction reread",
         "scope": {
-          "path": "dist/ar-independent-editorial-cycle-2-20261121/manifest.json",
-          "sha256": "13d28ca6fc4e4470eaa3a090574173872be23ae4f19d6b6aff979736acf0fe0a"
+          "path": "dist/ar-independent-editorial-cycle-3-20261121/manifest.json",
+          "sha256": "f7b840c4af5914acf4706fe52b729c3ad971ad4cd5c9df6cf2b2ae0ae783a306"
         },
         "proposedReviewer": {
           "provider": "openai",
@@ -26550,9 +26550,34 @@
           "acceptedOrRevised": 223,
           "rejected": 4
         },
-        "cycle": 2,
-        "deltaUnits": 717,
-        "deltaPackets": 17
+        "cycle": 3,
+        "deltaUnits": 41,
+        "deltaPackets": 1,
+        "secondCycle": {
+          "scope": {
+            "path": "dist/ar-independent-editorial-cycle-2-20261121/manifest.json",
+            "sha256": "13d28ca6fc4e4470eaa3a090574173872be23ae4f19d6b6aff979736acf0fe0a"
+          },
+          "verification": {
+            "path": "dist/ar-independent-editorial-authorization-20261121/second-review-verification.json",
+            "sha256": "e210ef5ca2cd81d3a8d73f28352f5e079bdb8d371da8cbe4dbccb29b7bcac417"
+          },
+          "adjudication": {
+            "path": "dist/ar-independent-editorial-authorization-20261121/adjudication-cycle-2.json",
+            "sha256": "f2a56297ea13f44c3052b56cb5708cfbf63643d3f48eec18d1b99928625e3082"
+          },
+          "appliedCorrections": {
+            "path": "dist/ar-independent-cycle-2-apply-20261121/corrections.json",
+            "sha256": "a66594b56ab5fb0ad55c4fd6a29eb1f230edc64513ce7796d38e0a6a5d7a5854"
+          },
+          "usage": {
+            "path": "dist/ar-independent-editorial-authorization-20261121/second-review-usage.json",
+            "sha256": "a6d43112ec60943f66c55dd0f70add6c033071951500d39fe5187cd3e7c3da60"
+          },
+          "findings": 7,
+          "acceptedOrRevised": 7,
+          "rejected": 0
+        }
       },
       "usage": {
         "cutoffUtc": "2026-11-20T15:08:34.072Z",
@@ -26574,9 +26599,13 @@
         "independentInitialReview": {
           "path": "dist/ar-independent-editorial-authorization-20261121/initial-review-usage.json",
           "sha256": "261720854048a58406b2e9cb26fabdc0828561fede0a30c2593baf61a0ef0f36"
+        },
+        "independentSecondReview": {
+          "path": "dist/ar-independent-editorial-authorization-20261121/second-review-usage.json",
+          "sha256": "a6d43112ec60943f66c55dd0f70add6c033071951500d39fe5187cd3e7c3da60"
         }
       },
-      "nextAction": "Verify the complete independent delta and regenerate fonts and runtime witnesses for the new exact corpus.",
+      "nextAction": "Verify the exact independent delta before assembling the ZIP.",
       "configuration": {
         "path": "localization/locales/ar/translation.json",
         "sha256": "14340b591383d03bc8584162faa53acc76f92a569358b864503e46f7c1da961a"
@@ -26588,12 +26617,12 @@
       },
       "draft": {
         "verification": {
-          "path": "dist/ar-independent-cycle-1-apply-20261121/build/verification.json",
-          "sha256": "2574812f088d3781fd1cdf05966a36a6b4cec3866390867ce272217d8f21ca46"
+          "path": "dist/ar-independent-cycle-2-apply-20261121/build/verification.json",
+          "sha256": "54758156ad86e5fdb7561cc113c376d25a7c568c71980c43ed22fa247b391c3b"
         },
         "compiledLang": {
-          "path": "dist/ar-independent-cycle-1-apply-20261121/build/draft-0c146d44a17a7402.lang",
-          "sha256": "0c146d44a17a740257d67f1ec582c6c3f695db851432a7578587763723784912"
+          "path": "dist/ar-independent-cycle-2-apply-20261121/build/draft-2677725802ded9d2.lang",
+          "sha256": "2677725802ded9d2916039af3178ee2a775c6b444485b3def5989f7d65fb9faa"
         },
         "langDispositions": 23475,
         "changedLangRecords": 22610,
@@ -26614,7 +26643,7 @@
           "FP-REACTION-ALLUSIONS",
           "FP-CN-GREETINGS"
         ],
-        "editorialBoundary": "Independent cycle 1 findings applied and rebuilt. Cycle 2 exact reread running.",
+        "editorialBoundary": "Independent review cycle 2 findings applied and rebuilt. Cycle 3 exact reread running.",
         "creditsEditableSpans": 201,
         "specialSceneProgress": {
           "FP-DYNAMIC": {
@@ -27312,12 +27341,12 @@
         "proposedCorrections": 1231,
         "correctionClosure": {
           "manifest": {
-            "path": "dist/ar-independent-editorial-cycle-2-20261121/manifest.json",
-            "sha256": "13d28ca6fc4e4470eaa3a090574173872be23ae4f19d6b6aff979736acf0fe0a"
+            "path": "dist/ar-independent-editorial-cycle-3-20261121/manifest.json",
+            "sha256": "f7b840c4af5914acf4706fe52b729c3ad971ad4cd5c9df6cf2b2ae0ae783a306"
           },
-          "units": 5340,
-          "reviewUnits": 717,
-          "packets": 17,
+          "units": 4361,
+          "reviewUnits": 41,
+          "packets": 1,
           "status": "Independent correction reread running."
         },
         "fullReadingVerification": {
