@@ -1,0 +1,1625 @@
+{
+  "schemaVersion": 1,
+  "locale": "ar",
+  "role": "coordinator exact correction reread",
+  "baseline": {
+    "path": "dist/ar-semantic-baseline-20261120/manifest.json",
+    "sha256": "a413e951aec6718ebc9d1634ce1c36e2fa9adfddf94ab42eafd3f9b0ab40d3ad"
+  },
+  "model": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "readingReceiptRange": [
+    108,
+    113
+  ],
+  "readingReceipts": [
+    {
+      "path": "localization/locales/ar/audit/semantic-108-coastal-wrecks-mountain-routes-and-victoria.json",
+      "sha256": "36e40788e34db8e96734b599ff13daf0983082dc30f29ea8a5440e15e91e754d"
+    },
+    {
+      "path": "localization/locales/ar/audit/semantic-109-parallel-victoria-dreadnought-sites.json",
+      "sha256": "5934bb5d558ba08ce3cc159c50c49bd5357f69171dcec0f6b8fae0fac49cdeff"
+    },
+    {
+      "path": "localization/locales/ar/audit/semantic-110-plain-landmarks-and-resource-outposts.json",
+      "sha256": "212a3f28f058bd0ecf29532786312a61842166aead3437ea7ed1bb7a91502672"
+    },
+    {
+      "path": "localization/locales/ar/audit/semantic-111-steam-core-sites-and-supply-variants.json",
+      "sha256": "6100044dea605e91f5e478641892b3b6a559eeb2506c4b5643f40a0f9d3e3320"
+    },
+    {
+      "path": "localization/locales/ar/audit/semantic-112-shared-plains-scouting-and-salvage.json",
+      "sha256": "72327fa3291eccb2b8ce148f33f024c89f9ac6eb63cfdbb6044b6c015d5f4f44"
+    },
+    {
+      "path": "localization/locales/ar/audit/semantic-113-survivor-sites-and-sealed-shelters.json",
+      "sha256": "602364cc895235263daff67e738d630fee23f2e11257ed3daed50ad0ce38aceb"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "english.lang:17679",
+      "decision": "accept",
+      "reason": "The cabin is empty in this state and the sheltered cove remains small.",
+      "sourceUtf16Sha256": "38755f6ecf6717877ffa257303869a79f88d99c9465080c5a5b9e832dbb92632",
+      "reviewedTargetUtf16Sha256": "f7c55d3459bb07251de0c76a1cc7b4659f3073319c2a033de9df2411c2938c4f",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17685"
+        ],
+        "specialScenes": [],
+        "context": "Read the linked source and Arabic with the relevant discovery, depleted or unvisited state."
+      },
+      "target": "كوخ كبير خالٍ يطلّ على خليج صغير محميّ."
+    },
+    {
+      "id": "english.lang:17685",
+      "decision": "accept",
+      "reason": "The approach uses the same sheltered cove while keeping the initial cabin description and open punctuation.",
+      "sourceUtf16Sha256": "2fdce4505abaf68312a771750bf232f41819bd37bedc3b389efbfc8d34310d87",
+      "reviewedTargetUtf16Sha256": "4d609a92dcc1eae91b9181b8d6a2e3fcb8b840714785181384ce6eacf14d9552",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17679"
+        ],
+        "specialScenes": [],
+        "context": "Read the linked source and Arabic with the relevant discovery, depleted or unvisited state."
+      },
+      "target": "كوخ كبير يطلّ على خليج صغير محميّ"
+    },
+    {
+      "id": "english.lang:17711",
+      "decision": "accept",
+      "reason": "انتشال expresses recovering resources from the collapsed building, without suggesting prior ownership.",
+      "sourceUtf16Sha256": "62ac1372c112f19425640df94bd88565ae45cd6fd7e7429b853fe377474330ec",
+      "reviewedTargetUtf16Sha256": "749178ec161ea1915a73d96e695e27efca2e88867fc7e89631bc57f448ba627d",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17709",
+          "english.lang:17713"
+        ],
+        "specialScenes": [],
+        "context": "Read the linked source and Arabic with the relevant discovery, depleted or unvisited state."
+      },
+      "target": "دمّر انهيار ثلجيّ قويّ هذا المبنى. امتلأ داخله بالثلج، لكن يُفترض أن نتمكّن من انتشال بعض الموارد."
+    },
+    {
+      "id": "english.lang:17713",
+      "decision": "accept",
+      "reason": "The ruins rise into view at the horizon but are still partly buried by snow.",
+      "sourceUtf16Sha256": "418bd9f351988b8c16d28e7fe9121b5eb2f34115a3d921b5330b77ff4e0b004e",
+      "reviewedTargetUtf16Sha256": "5e983bd983046568cbfa5490f165c93b25c84250d99a37d300bf5648ccc956ff",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17709",
+          "english.lang:17711"
+        ],
+        "specialScenes": [],
+        "context": "Read the linked source and Arabic with the relevant discovery, depleted or unvisited state."
+      },
+      "target": "تبرز في الأفق أنقاض مبنى صناعيّ كبير طمره الثلج."
+    },
+    {
+      "id": "english.lang:17745",
+      "decision": "accept",
+      "reason": "The place is identified as a graveyard and the scouts reject returning. The text leaves when it became a graveyard unstated.",
+      "sourceUtf16Sha256": "e9a7053c2ee677cf3556f564ef540fb002293b360d1e8682c22572853236615f",
+      "reviewedTargetUtf16Sha256": "07f10e0d33077344c84865a50c889eccb72bfec6e31f64fa1fa12d11ef2e7a9b",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17747",
+          "english.lang:17749"
+        ],
+        "specialScenes": [],
+        "context": "Read the linked source and Arabic with the relevant discovery, depleted or unvisited state."
+      },
+      "target": "لا جدوى من العودة إلى هناك. فالمكان مقبرة."
+    },
+    {
+      "id": "english.lang:17751",
+      "decision": "accept",
+      "reason": "The cave is at the lower end of the glacier, matching the explored description.",
+      "sourceUtf16Sha256": "6733c46f3ef6849cebe679f71c24abbbd154c6295f4ef7355582ddc11cf7c540",
+      "reviewedTargetUtf16Sha256": "8332c09158145f3487a860867647e697273f7f2c3e216d876e650a415d8a1603",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17753",
+          "english.lang:17755"
+        ],
+        "specialScenes": [],
+        "context": "Read the linked source and Arabic with the relevant discovery, depleted or unvisited state."
+      },
+      "target": "نهر جليديّ جبليّ عند طرفه السفليّ كهف."
+    },
+    {
+      "id": "english.lang:17753",
+      "decision": "accept",
+      "reason": "The cave discovery uses the same part of the glacier and preserves only signs of past human presence.",
+      "sourceUtf16Sha256": "0ce90727c091ad391e9b8647a4a94cd6113da00074b712375cf7aa272d5e4fa8",
+      "reviewedTargetUtf16Sha256": "ad026472c3c4f15659848de9713f3d43e6abc386c3e88cb7a154fb253faee58d",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17751",
+          "english.lang:17755"
+        ],
+        "specialScenes": [],
+        "context": "Read the linked source and Arabic with the relevant discovery, depleted or unvisited state."
+      },
+      "target": "وجدنا كهفًا عند الطرف السفليّ للنهر الجليديّ. وفيه بعض آثار وجود بشريّ سابق."
+    },
+    {
+      "id": "english.lang:17765",
+      "decision": "accept",
+      "reason": "The noun-adjective sequence identifies the same buried vehicle in each map role, with the class name's masculine concord.",
+      "sourceUtf16Sha256": "8b8524eba63dffb181951ee11987157908ae28d9e35b3a6d5c2a89c820e27100",
+      "reviewedTargetUtf16Sha256": "d736925bbedc8048617db92c3acdda725699b13c6742636da6a87a6acf73b217",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17764",
+          "english.lang:17767",
+          "english.lang:17769",
+          "english.lang:17770"
+        ],
+        "specialScenes": [],
+        "context": "Enumerated forty-five exact name occurrences across fifteen sets of three states, alongside their original pointers and descriptions."
+      },
+      "target": "الدرادنوت المدفون"
+    },
+    {
+      "id": "english.lang:17767",
+      "decision": "accept",
+      "reason": "The noun-adjective sequence identifies the same buried vehicle in each map role, with the class name's masculine concord.",
+      "sourceUtf16Sha256": "8b8524eba63dffb181951ee11987157908ae28d9e35b3a6d5c2a89c820e27100",
+      "reviewedTargetUtf16Sha256": "d736925bbedc8048617db92c3acdda725699b13c6742636da6a87a6acf73b217",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17764",
+          "english.lang:17765",
+          "english.lang:17769",
+          "english.lang:17770"
+        ],
+        "specialScenes": [],
+        "context": "Enumerated forty-five exact name occurrences across fifteen sets of three states, alongside their original pointers and descriptions."
+      },
+      "target": "الدرادنوت المدفون"
+    },
+    {
+      "id": "english.lang:17769",
+      "decision": "accept",
+      "reason": "The masculine class agreement matches the burial captions; the wind uncovered the Victoria-class vehicle.",
+      "sourceUtf16Sha256": "0cb2dc217ab16807d7cf77eefc18446d2ca13dafcb9f013f2e7c064770148602",
+      "reviewedTargetUtf16Sha256": "abad591a17433703632e6baf92dc77c1fe897c698c596273e196ee5580d322ec",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17764",
+          "english.lang:17767"
+        ],
+        "specialScenes": [],
+        "context": "Compared all fifteen exact approach descriptions and distinct role IDs."
+      },
+      "target": "درادنوت هائل من طراز فيكتوريا أزاحت الرياح الثلج عنه."
+    },
+    {
+      "id": "english.lang:17770",
+      "decision": "accept",
+      "reason": "The noun-adjective sequence identifies the same buried vehicle in each map role, with the class name's masculine concord.",
+      "sourceUtf16Sha256": "8b8524eba63dffb181951ee11987157908ae28d9e35b3a6d5c2a89c820e27100",
+      "reviewedTargetUtf16Sha256": "d736925bbedc8048617db92c3acdda725699b13c6742636da6a87a6acf73b217",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17764",
+          "english.lang:17765",
+          "english.lang:17767",
+          "english.lang:17769"
+        ],
+        "specialScenes": [],
+        "context": "Enumerated forty-five exact name occurrences across fifteen sets of three states, alongside their original pointers and descriptions."
+      },
+      "target": "الدرادنوت المدفون"
+    },
+    {
+      "id": "english.lang:17773",
+      "decision": "accept",
+      "reason": "The noun-adjective sequence identifies the same buried vehicle in each map role, with the class name's masculine concord.",
+      "sourceUtf16Sha256": "8b8524eba63dffb181951ee11987157908ae28d9e35b3a6d5c2a89c820e27100",
+      "reviewedTargetUtf16Sha256": "d736925bbedc8048617db92c3acdda725699b13c6742636da6a87a6acf73b217",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17767",
+          "english.lang:17772",
+          "english.lang:17777"
+        ],
+        "specialScenes": [],
+        "context": "Enumerated forty-five exact name occurrences across fifteen sets of three states, alongside their original pointers and descriptions."
+      },
+      "target": "الدرادنوت المدفون"
+    },
+    {
+      "id": "english.lang:17775",
+      "decision": "accept",
+      "reason": "The noun-adjective sequence identifies the same buried vehicle in each map role, with the class name's masculine concord.",
+      "sourceUtf16Sha256": "8b8524eba63dffb181951ee11987157908ae28d9e35b3a6d5c2a89c820e27100",
+      "reviewedTargetUtf16Sha256": "d736925bbedc8048617db92c3acdda725699b13c6742636da6a87a6acf73b217",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17767",
+          "english.lang:17772",
+          "english.lang:17777"
+        ],
+        "specialScenes": [],
+        "context": "Enumerated forty-five exact name occurrences across fifteen sets of three states, alongside their original pointers and descriptions."
+      },
+      "target": "الدرادنوت المدفون"
+    },
+    {
+      "id": "english.lang:17777",
+      "decision": "accept",
+      "reason": "The masculine class agreement matches the burial captions; the wind uncovered the Victoria-class vehicle.",
+      "sourceUtf16Sha256": "0cb2dc217ab16807d7cf77eefc18446d2ca13dafcb9f013f2e7c064770148602",
+      "reviewedTargetUtf16Sha256": "abad591a17433703632e6baf92dc77c1fe897c698c596273e196ee5580d322ec",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17769",
+          "english.lang:17772",
+          "english.lang:17775"
+        ],
+        "specialScenes": [],
+        "context": "Compared all fifteen exact approach descriptions and distinct role IDs."
+      },
+      "target": "درادنوت هائل من طراز فيكتوريا أزاحت الرياح الثلج عنه."
+    },
+    {
+      "id": "english.lang:17778",
+      "decision": "accept",
+      "reason": "The noun-adjective sequence identifies the same buried vehicle in each map role, with the class name's masculine concord.",
+      "sourceUtf16Sha256": "8b8524eba63dffb181951ee11987157908ae28d9e35b3a6d5c2a89c820e27100",
+      "reviewedTargetUtf16Sha256": "d736925bbedc8048617db92c3acdda725699b13c6742636da6a87a6acf73b217",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17767",
+          "english.lang:17772",
+          "english.lang:17777"
+        ],
+        "specialScenes": [],
+        "context": "Enumerated forty-five exact name occurrences across fifteen sets of three states, alongside their original pointers and descriptions."
+      },
+      "target": "الدرادنوت المدفون"
+    },
+    {
+      "id": "english.lang:17781",
+      "decision": "accept",
+      "reason": "The noun-adjective sequence identifies the same buried vehicle in each map role, with the class name's masculine concord.",
+      "sourceUtf16Sha256": "8b8524eba63dffb181951ee11987157908ae28d9e35b3a6d5c2a89c820e27100",
+      "reviewedTargetUtf16Sha256": "d736925bbedc8048617db92c3acdda725699b13c6742636da6a87a6acf73b217",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17767",
+          "english.lang:17780",
+          "english.lang:17785"
+        ],
+        "specialScenes": [],
+        "context": "Enumerated forty-five exact name occurrences across fifteen sets of three states, alongside their original pointers and descriptions."
+      },
+      "target": "الدرادنوت المدفون"
+    },
+    {
+      "id": "english.lang:17783",
+      "decision": "accept",
+      "reason": "The noun-adjective sequence identifies the same buried vehicle in each map role, with the class name's masculine concord.",
+      "sourceUtf16Sha256": "8b8524eba63dffb181951ee11987157908ae28d9e35b3a6d5c2a89c820e27100",
+      "reviewedTargetUtf16Sha256": "d736925bbedc8048617db92c3acdda725699b13c6742636da6a87a6acf73b217",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17767",
+          "english.lang:17780",
+          "english.lang:17785"
+        ],
+        "specialScenes": [],
+        "context": "Enumerated forty-five exact name occurrences across fifteen sets of three states, alongside their original pointers and descriptions."
+      },
+      "target": "الدرادنوت المدفون"
+    },
+    {
+      "id": "english.lang:17785",
+      "decision": "accept",
+      "reason": "The masculine class agreement matches the burial captions; the wind uncovered the Victoria-class vehicle.",
+      "sourceUtf16Sha256": "0cb2dc217ab16807d7cf77eefc18446d2ca13dafcb9f013f2e7c064770148602",
+      "reviewedTargetUtf16Sha256": "abad591a17433703632e6baf92dc77c1fe897c698c596273e196ee5580d322ec",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17769",
+          "english.lang:17780",
+          "english.lang:17783"
+        ],
+        "specialScenes": [],
+        "context": "Compared all fifteen exact approach descriptions and distinct role IDs."
+      },
+      "target": "درادنوت هائل من طراز فيكتوريا أزاحت الرياح الثلج عنه."
+    },
+    {
+      "id": "english.lang:17786",
+      "decision": "accept",
+      "reason": "The noun-adjective sequence identifies the same buried vehicle in each map role, with the class name's masculine concord.",
+      "sourceUtf16Sha256": "8b8524eba63dffb181951ee11987157908ae28d9e35b3a6d5c2a89c820e27100",
+      "reviewedTargetUtf16Sha256": "d736925bbedc8048617db92c3acdda725699b13c6742636da6a87a6acf73b217",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17767",
+          "english.lang:17780",
+          "english.lang:17785"
+        ],
+        "specialScenes": [],
+        "context": "Enumerated forty-five exact name occurrences across fifteen sets of three states, alongside their original pointers and descriptions."
+      },
+      "target": "الدرادنوت المدفون"
+    },
+    {
+      "id": "english.lang:17789",
+      "decision": "accept",
+      "reason": "The noun-adjective sequence identifies the same buried vehicle in each map role, with the class name's masculine concord.",
+      "sourceUtf16Sha256": "8b8524eba63dffb181951ee11987157908ae28d9e35b3a6d5c2a89c820e27100",
+      "reviewedTargetUtf16Sha256": "d736925bbedc8048617db92c3acdda725699b13c6742636da6a87a6acf73b217",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17767",
+          "english.lang:17788",
+          "english.lang:17793"
+        ],
+        "specialScenes": [],
+        "context": "Enumerated forty-five exact name occurrences across fifteen sets of three states, alongside their original pointers and descriptions."
+      },
+      "target": "الدرادنوت المدفون"
+    },
+    {
+      "id": "english.lang:17791",
+      "decision": "accept",
+      "reason": "The noun-adjective sequence identifies the same buried vehicle in each map role, with the class name's masculine concord.",
+      "sourceUtf16Sha256": "8b8524eba63dffb181951ee11987157908ae28d9e35b3a6d5c2a89c820e27100",
+      "reviewedTargetUtf16Sha256": "d736925bbedc8048617db92c3acdda725699b13c6742636da6a87a6acf73b217",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17767",
+          "english.lang:17788",
+          "english.lang:17793"
+        ],
+        "specialScenes": [],
+        "context": "Enumerated forty-five exact name occurrences across fifteen sets of three states, alongside their original pointers and descriptions."
+      },
+      "target": "الدرادنوت المدفون"
+    },
+    {
+      "id": "english.lang:17793",
+      "decision": "accept",
+      "reason": "The masculine class agreement matches the burial captions; the wind uncovered the Victoria-class vehicle.",
+      "sourceUtf16Sha256": "0cb2dc217ab16807d7cf77eefc18446d2ca13dafcb9f013f2e7c064770148602",
+      "reviewedTargetUtf16Sha256": "abad591a17433703632e6baf92dc77c1fe897c698c596273e196ee5580d322ec",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17769",
+          "english.lang:17788",
+          "english.lang:17791"
+        ],
+        "specialScenes": [],
+        "context": "Compared all fifteen exact approach descriptions and distinct role IDs."
+      },
+      "target": "درادنوت هائل من طراز فيكتوريا أزاحت الرياح الثلج عنه."
+    },
+    {
+      "id": "english.lang:17794",
+      "decision": "accept",
+      "reason": "The noun-adjective sequence identifies the same buried vehicle in each map role, with the class name's masculine concord.",
+      "sourceUtf16Sha256": "8b8524eba63dffb181951ee11987157908ae28d9e35b3a6d5c2a89c820e27100",
+      "reviewedTargetUtf16Sha256": "d736925bbedc8048617db92c3acdda725699b13c6742636da6a87a6acf73b217",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17767",
+          "english.lang:17788",
+          "english.lang:17793"
+        ],
+        "specialScenes": [],
+        "context": "Enumerated forty-five exact name occurrences across fifteen sets of three states, alongside their original pointers and descriptions."
+      },
+      "target": "الدرادنوت المدفون"
+    },
+    {
+      "id": "english.lang:17797",
+      "decision": "accept",
+      "reason": "The noun-adjective sequence identifies the same buried vehicle in each map role, with the class name's masculine concord.",
+      "sourceUtf16Sha256": "8b8524eba63dffb181951ee11987157908ae28d9e35b3a6d5c2a89c820e27100",
+      "reviewedTargetUtf16Sha256": "d736925bbedc8048617db92c3acdda725699b13c6742636da6a87a6acf73b217",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17767",
+          "english.lang:17796",
+          "english.lang:17801"
+        ],
+        "specialScenes": [],
+        "context": "Enumerated forty-five exact name occurrences across fifteen sets of three states, alongside their original pointers and descriptions."
+      },
+      "target": "الدرادنوت المدفون"
+    },
+    {
+      "id": "english.lang:17799",
+      "decision": "accept",
+      "reason": "The noun-adjective sequence identifies the same buried vehicle in each map role, with the class name's masculine concord.",
+      "sourceUtf16Sha256": "8b8524eba63dffb181951ee11987157908ae28d9e35b3a6d5c2a89c820e27100",
+      "reviewedTargetUtf16Sha256": "d736925bbedc8048617db92c3acdda725699b13c6742636da6a87a6acf73b217",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17767",
+          "english.lang:17796",
+          "english.lang:17801"
+        ],
+        "specialScenes": [],
+        "context": "Enumerated forty-five exact name occurrences across fifteen sets of three states, alongside their original pointers and descriptions."
+      },
+      "target": "الدرادنوت المدفون"
+    },
+    {
+      "id": "english.lang:17801",
+      "decision": "accept",
+      "reason": "The masculine class agreement matches the burial captions; the wind uncovered the Victoria-class vehicle.",
+      "sourceUtf16Sha256": "0cb2dc217ab16807d7cf77eefc18446d2ca13dafcb9f013f2e7c064770148602",
+      "reviewedTargetUtf16Sha256": "abad591a17433703632e6baf92dc77c1fe897c698c596273e196ee5580d322ec",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17769",
+          "english.lang:17796",
+          "english.lang:17799"
+        ],
+        "specialScenes": [],
+        "context": "Compared all fifteen exact approach descriptions and distinct role IDs."
+      },
+      "target": "درادنوت هائل من طراز فيكتوريا أزاحت الرياح الثلج عنه."
+    },
+    {
+      "id": "english.lang:17802",
+      "decision": "accept",
+      "reason": "The noun-adjective sequence identifies the same buried vehicle in each map role, with the class name's masculine concord.",
+      "sourceUtf16Sha256": "8b8524eba63dffb181951ee11987157908ae28d9e35b3a6d5c2a89c820e27100",
+      "reviewedTargetUtf16Sha256": "d736925bbedc8048617db92c3acdda725699b13c6742636da6a87a6acf73b217",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17767",
+          "english.lang:17796",
+          "english.lang:17801"
+        ],
+        "specialScenes": [],
+        "context": "Enumerated forty-five exact name occurrences across fifteen sets of three states, alongside their original pointers and descriptions."
+      },
+      "target": "الدرادنوت المدفون"
+    },
+    {
+      "id": "english.lang:17805",
+      "decision": "accept",
+      "reason": "The noun-adjective sequence identifies the same buried vehicle in each map role, with the class name's masculine concord.",
+      "sourceUtf16Sha256": "8b8524eba63dffb181951ee11987157908ae28d9e35b3a6d5c2a89c820e27100",
+      "reviewedTargetUtf16Sha256": "d736925bbedc8048617db92c3acdda725699b13c6742636da6a87a6acf73b217",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17767",
+          "english.lang:17804",
+          "english.lang:17809"
+        ],
+        "specialScenes": [],
+        "context": "Enumerated forty-five exact name occurrences across fifteen sets of three states, alongside their original pointers and descriptions."
+      },
+      "target": "الدرادنوت المدفون"
+    },
+    {
+      "id": "english.lang:17807",
+      "decision": "accept",
+      "reason": "The noun-adjective sequence identifies the same buried vehicle in each map role, with the class name's masculine concord.",
+      "sourceUtf16Sha256": "8b8524eba63dffb181951ee11987157908ae28d9e35b3a6d5c2a89c820e27100",
+      "reviewedTargetUtf16Sha256": "d736925bbedc8048617db92c3acdda725699b13c6742636da6a87a6acf73b217",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17767",
+          "english.lang:17804",
+          "english.lang:17809"
+        ],
+        "specialScenes": [],
+        "context": "Enumerated forty-five exact name occurrences across fifteen sets of three states, alongside their original pointers and descriptions."
+      },
+      "target": "الدرادنوت المدفون"
+    },
+    {
+      "id": "english.lang:17809",
+      "decision": "accept",
+      "reason": "The masculine class agreement matches the burial captions; the wind uncovered the Victoria-class vehicle.",
+      "sourceUtf16Sha256": "0cb2dc217ab16807d7cf77eefc18446d2ca13dafcb9f013f2e7c064770148602",
+      "reviewedTargetUtf16Sha256": "abad591a17433703632e6baf92dc77c1fe897c698c596273e196ee5580d322ec",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17769",
+          "english.lang:17804",
+          "english.lang:17807"
+        ],
+        "specialScenes": [],
+        "context": "Compared all fifteen exact approach descriptions and distinct role IDs."
+      },
+      "target": "درادنوت هائل من طراز فيكتوريا أزاحت الرياح الثلج عنه."
+    },
+    {
+      "id": "english.lang:17810",
+      "decision": "accept",
+      "reason": "The noun-adjective sequence identifies the same buried vehicle in each map role, with the class name's masculine concord.",
+      "sourceUtf16Sha256": "8b8524eba63dffb181951ee11987157908ae28d9e35b3a6d5c2a89c820e27100",
+      "reviewedTargetUtf16Sha256": "d736925bbedc8048617db92c3acdda725699b13c6742636da6a87a6acf73b217",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17767",
+          "english.lang:17804",
+          "english.lang:17809"
+        ],
+        "specialScenes": [],
+        "context": "Enumerated forty-five exact name occurrences across fifteen sets of three states, alongside their original pointers and descriptions."
+      },
+      "target": "الدرادنوت المدفون"
+    },
+    {
+      "id": "english.lang:17813",
+      "decision": "accept",
+      "reason": "The noun-adjective sequence identifies the same buried vehicle in each map role, with the class name's masculine concord.",
+      "sourceUtf16Sha256": "8b8524eba63dffb181951ee11987157908ae28d9e35b3a6d5c2a89c820e27100",
+      "reviewedTargetUtf16Sha256": "d736925bbedc8048617db92c3acdda725699b13c6742636da6a87a6acf73b217",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17767",
+          "english.lang:17812",
+          "english.lang:17817"
+        ],
+        "specialScenes": [],
+        "context": "Enumerated forty-five exact name occurrences across fifteen sets of three states, alongside their original pointers and descriptions."
+      },
+      "target": "الدرادنوت المدفون"
+    },
+    {
+      "id": "english.lang:17815",
+      "decision": "accept",
+      "reason": "The noun-adjective sequence identifies the same buried vehicle in each map role, with the class name's masculine concord.",
+      "sourceUtf16Sha256": "8b8524eba63dffb181951ee11987157908ae28d9e35b3a6d5c2a89c820e27100",
+      "reviewedTargetUtf16Sha256": "d736925bbedc8048617db92c3acdda725699b13c6742636da6a87a6acf73b217",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17767",
+          "english.lang:17812",
+          "english.lang:17817"
+        ],
+        "specialScenes": [],
+        "context": "Enumerated forty-five exact name occurrences across fifteen sets of three states, alongside their original pointers and descriptions."
+      },
+      "target": "الدرادنوت المدفون"
+    },
+    {
+      "id": "english.lang:17817",
+      "decision": "accept",
+      "reason": "The masculine class agreement matches the burial captions; the wind uncovered the Victoria-class vehicle.",
+      "sourceUtf16Sha256": "0cb2dc217ab16807d7cf77eefc18446d2ca13dafcb9f013f2e7c064770148602",
+      "reviewedTargetUtf16Sha256": "abad591a17433703632e6baf92dc77c1fe897c698c596273e196ee5580d322ec",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17769",
+          "english.lang:17812",
+          "english.lang:17815"
+        ],
+        "specialScenes": [],
+        "context": "Compared all fifteen exact approach descriptions and distinct role IDs."
+      },
+      "target": "درادنوت هائل من طراز فيكتوريا أزاحت الرياح الثلج عنه."
+    },
+    {
+      "id": "english.lang:17818",
+      "decision": "accept",
+      "reason": "The noun-adjective sequence identifies the same buried vehicle in each map role, with the class name's masculine concord.",
+      "sourceUtf16Sha256": "8b8524eba63dffb181951ee11987157908ae28d9e35b3a6d5c2a89c820e27100",
+      "reviewedTargetUtf16Sha256": "d736925bbedc8048617db92c3acdda725699b13c6742636da6a87a6acf73b217",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17767",
+          "english.lang:17812",
+          "english.lang:17817"
+        ],
+        "specialScenes": [],
+        "context": "Enumerated forty-five exact name occurrences across fifteen sets of three states, alongside their original pointers and descriptions."
+      },
+      "target": "الدرادنوت المدفون"
+    },
+    {
+      "id": "english.lang:17821",
+      "decision": "accept",
+      "reason": "The noun-adjective sequence identifies the same buried vehicle in each map role, with the class name's masculine concord.",
+      "sourceUtf16Sha256": "8b8524eba63dffb181951ee11987157908ae28d9e35b3a6d5c2a89c820e27100",
+      "reviewedTargetUtf16Sha256": "d736925bbedc8048617db92c3acdda725699b13c6742636da6a87a6acf73b217",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17767",
+          "english.lang:17820",
+          "english.lang:17825"
+        ],
+        "specialScenes": [],
+        "context": "Enumerated forty-five exact name occurrences across fifteen sets of three states, alongside their original pointers and descriptions."
+      },
+      "target": "الدرادنوت المدفون"
+    },
+    {
+      "id": "english.lang:17823",
+      "decision": "accept",
+      "reason": "The noun-adjective sequence identifies the same buried vehicle in each map role, with the class name's masculine concord.",
+      "sourceUtf16Sha256": "8b8524eba63dffb181951ee11987157908ae28d9e35b3a6d5c2a89c820e27100",
+      "reviewedTargetUtf16Sha256": "d736925bbedc8048617db92c3acdda725699b13c6742636da6a87a6acf73b217",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17767",
+          "english.lang:17820",
+          "english.lang:17825"
+        ],
+        "specialScenes": [],
+        "context": "Enumerated forty-five exact name occurrences across fifteen sets of three states, alongside their original pointers and descriptions."
+      },
+      "target": "الدرادنوت المدفون"
+    },
+    {
+      "id": "english.lang:17825",
+      "decision": "accept",
+      "reason": "The masculine class agreement matches the burial captions; the wind uncovered the Victoria-class vehicle.",
+      "sourceUtf16Sha256": "0cb2dc217ab16807d7cf77eefc18446d2ca13dafcb9f013f2e7c064770148602",
+      "reviewedTargetUtf16Sha256": "abad591a17433703632e6baf92dc77c1fe897c698c596273e196ee5580d322ec",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17769",
+          "english.lang:17820",
+          "english.lang:17823"
+        ],
+        "specialScenes": [],
+        "context": "Compared all fifteen exact approach descriptions and distinct role IDs."
+      },
+      "target": "درادنوت هائل من طراز فيكتوريا أزاحت الرياح الثلج عنه."
+    },
+    {
+      "id": "english.lang:17826",
+      "decision": "accept",
+      "reason": "The noun-adjective sequence identifies the same buried vehicle in each map role, with the class name's masculine concord.",
+      "sourceUtf16Sha256": "8b8524eba63dffb181951ee11987157908ae28d9e35b3a6d5c2a89c820e27100",
+      "reviewedTargetUtf16Sha256": "d736925bbedc8048617db92c3acdda725699b13c6742636da6a87a6acf73b217",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17767",
+          "english.lang:17820",
+          "english.lang:17825"
+        ],
+        "specialScenes": [],
+        "context": "Enumerated forty-five exact name occurrences across fifteen sets of three states, alongside their original pointers and descriptions."
+      },
+      "target": "الدرادنوت المدفون"
+    },
+    {
+      "id": "english.lang:17829",
+      "decision": "accept",
+      "reason": "The noun-adjective sequence identifies the same buried vehicle in each map role, with the class name's masculine concord.",
+      "sourceUtf16Sha256": "8b8524eba63dffb181951ee11987157908ae28d9e35b3a6d5c2a89c820e27100",
+      "reviewedTargetUtf16Sha256": "d736925bbedc8048617db92c3acdda725699b13c6742636da6a87a6acf73b217",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17767",
+          "english.lang:17828",
+          "english.lang:17833"
+        ],
+        "specialScenes": [],
+        "context": "Enumerated forty-five exact name occurrences across fifteen sets of three states, alongside their original pointers and descriptions."
+      },
+      "target": "الدرادنوت المدفون"
+    },
+    {
+      "id": "english.lang:17831",
+      "decision": "accept",
+      "reason": "The noun-adjective sequence identifies the same buried vehicle in each map role, with the class name's masculine concord.",
+      "sourceUtf16Sha256": "8b8524eba63dffb181951ee11987157908ae28d9e35b3a6d5c2a89c820e27100",
+      "reviewedTargetUtf16Sha256": "d736925bbedc8048617db92c3acdda725699b13c6742636da6a87a6acf73b217",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17767",
+          "english.lang:17828",
+          "english.lang:17833"
+        ],
+        "specialScenes": [],
+        "context": "Enumerated forty-five exact name occurrences across fifteen sets of three states, alongside their original pointers and descriptions."
+      },
+      "target": "الدرادنوت المدفون"
+    },
+    {
+      "id": "english.lang:17833",
+      "decision": "accept",
+      "reason": "The masculine class agreement matches the burial captions; the wind uncovered the Victoria-class vehicle.",
+      "sourceUtf16Sha256": "0cb2dc217ab16807d7cf77eefc18446d2ca13dafcb9f013f2e7c064770148602",
+      "reviewedTargetUtf16Sha256": "abad591a17433703632e6baf92dc77c1fe897c698c596273e196ee5580d322ec",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17769",
+          "english.lang:17828",
+          "english.lang:17831"
+        ],
+        "specialScenes": [],
+        "context": "Compared all fifteen exact approach descriptions and distinct role IDs."
+      },
+      "target": "درادنوت هائل من طراز فيكتوريا أزاحت الرياح الثلج عنه."
+    },
+    {
+      "id": "english.lang:17834",
+      "decision": "accept",
+      "reason": "The noun-adjective sequence identifies the same buried vehicle in each map role, with the class name's masculine concord.",
+      "sourceUtf16Sha256": "8b8524eba63dffb181951ee11987157908ae28d9e35b3a6d5c2a89c820e27100",
+      "reviewedTargetUtf16Sha256": "d736925bbedc8048617db92c3acdda725699b13c6742636da6a87a6acf73b217",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17767",
+          "english.lang:17828",
+          "english.lang:17833"
+        ],
+        "specialScenes": [],
+        "context": "Enumerated forty-five exact name occurrences across fifteen sets of three states, alongside their original pointers and descriptions."
+      },
+      "target": "الدرادنوت المدفون"
+    },
+    {
+      "id": "english.lang:17837",
+      "decision": "accept",
+      "reason": "The noun-adjective sequence identifies the same buried vehicle in each map role, with the class name's masculine concord.",
+      "sourceUtf16Sha256": "8b8524eba63dffb181951ee11987157908ae28d9e35b3a6d5c2a89c820e27100",
+      "reviewedTargetUtf16Sha256": "d736925bbedc8048617db92c3acdda725699b13c6742636da6a87a6acf73b217",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17767",
+          "english.lang:17836",
+          "english.lang:17841"
+        ],
+        "specialScenes": [],
+        "context": "Enumerated forty-five exact name occurrences across fifteen sets of three states, alongside their original pointers and descriptions."
+      },
+      "target": "الدرادنوت المدفون"
+    },
+    {
+      "id": "english.lang:17839",
+      "decision": "accept",
+      "reason": "The noun-adjective sequence identifies the same buried vehicle in each map role, with the class name's masculine concord.",
+      "sourceUtf16Sha256": "8b8524eba63dffb181951ee11987157908ae28d9e35b3a6d5c2a89c820e27100",
+      "reviewedTargetUtf16Sha256": "d736925bbedc8048617db92c3acdda725699b13c6742636da6a87a6acf73b217",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17767",
+          "english.lang:17836",
+          "english.lang:17841"
+        ],
+        "specialScenes": [],
+        "context": "Enumerated forty-five exact name occurrences across fifteen sets of three states, alongside their original pointers and descriptions."
+      },
+      "target": "الدرادنوت المدفون"
+    },
+    {
+      "id": "english.lang:17841",
+      "decision": "accept",
+      "reason": "The masculine class agreement matches the burial captions; the wind uncovered the Victoria-class vehicle.",
+      "sourceUtf16Sha256": "0cb2dc217ab16807d7cf77eefc18446d2ca13dafcb9f013f2e7c064770148602",
+      "reviewedTargetUtf16Sha256": "abad591a17433703632e6baf92dc77c1fe897c698c596273e196ee5580d322ec",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17769",
+          "english.lang:17836",
+          "english.lang:17839"
+        ],
+        "specialScenes": [],
+        "context": "Compared all fifteen exact approach descriptions and distinct role IDs."
+      },
+      "target": "درادنوت هائل من طراز فيكتوريا أزاحت الرياح الثلج عنه."
+    },
+    {
+      "id": "english.lang:17842",
+      "decision": "accept",
+      "reason": "The noun-adjective sequence identifies the same buried vehicle in each map role, with the class name's masculine concord.",
+      "sourceUtf16Sha256": "8b8524eba63dffb181951ee11987157908ae28d9e35b3a6d5c2a89c820e27100",
+      "reviewedTargetUtf16Sha256": "d736925bbedc8048617db92c3acdda725699b13c6742636da6a87a6acf73b217",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17767",
+          "english.lang:17836",
+          "english.lang:17841"
+        ],
+        "specialScenes": [],
+        "context": "Enumerated forty-five exact name occurrences across fifteen sets of three states, alongside their original pointers and descriptions."
+      },
+      "target": "الدرادنوت المدفون"
+    },
+    {
+      "id": "english.lang:17845",
+      "decision": "accept",
+      "reason": "The noun-adjective sequence identifies the same buried vehicle in each map role, with the class name's masculine concord.",
+      "sourceUtf16Sha256": "8b8524eba63dffb181951ee11987157908ae28d9e35b3a6d5c2a89c820e27100",
+      "reviewedTargetUtf16Sha256": "d736925bbedc8048617db92c3acdda725699b13c6742636da6a87a6acf73b217",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17767",
+          "english.lang:17844",
+          "english.lang:17849"
+        ],
+        "specialScenes": [],
+        "context": "Enumerated forty-five exact name occurrences across fifteen sets of three states, alongside their original pointers and descriptions."
+      },
+      "target": "الدرادنوت المدفون"
+    },
+    {
+      "id": "english.lang:17847",
+      "decision": "accept",
+      "reason": "The noun-adjective sequence identifies the same buried vehicle in each map role, with the class name's masculine concord.",
+      "sourceUtf16Sha256": "8b8524eba63dffb181951ee11987157908ae28d9e35b3a6d5c2a89c820e27100",
+      "reviewedTargetUtf16Sha256": "d736925bbedc8048617db92c3acdda725699b13c6742636da6a87a6acf73b217",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17767",
+          "english.lang:17844",
+          "english.lang:17849"
+        ],
+        "specialScenes": [],
+        "context": "Enumerated forty-five exact name occurrences across fifteen sets of three states, alongside their original pointers and descriptions."
+      },
+      "target": "الدرادنوت المدفون"
+    },
+    {
+      "id": "english.lang:17849",
+      "decision": "accept",
+      "reason": "The masculine class agreement matches the burial captions; the wind uncovered the Victoria-class vehicle.",
+      "sourceUtf16Sha256": "0cb2dc217ab16807d7cf77eefc18446d2ca13dafcb9f013f2e7c064770148602",
+      "reviewedTargetUtf16Sha256": "abad591a17433703632e6baf92dc77c1fe897c698c596273e196ee5580d322ec",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17769",
+          "english.lang:17844",
+          "english.lang:17847"
+        ],
+        "specialScenes": [],
+        "context": "Compared all fifteen exact approach descriptions and distinct role IDs."
+      },
+      "target": "درادنوت هائل من طراز فيكتوريا أزاحت الرياح الثلج عنه."
+    },
+    {
+      "id": "english.lang:17850",
+      "decision": "accept",
+      "reason": "The noun-adjective sequence identifies the same buried vehicle in each map role, with the class name's masculine concord.",
+      "sourceUtf16Sha256": "8b8524eba63dffb181951ee11987157908ae28d9e35b3a6d5c2a89c820e27100",
+      "reviewedTargetUtf16Sha256": "d736925bbedc8048617db92c3acdda725699b13c6742636da6a87a6acf73b217",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17767",
+          "english.lang:17844",
+          "english.lang:17849"
+        ],
+        "specialScenes": [],
+        "context": "Enumerated forty-five exact name occurrences across fifteen sets of three states, alongside their original pointers and descriptions."
+      },
+      "target": "الدرادنوت المدفون"
+    },
+    {
+      "id": "english.lang:17853",
+      "decision": "accept",
+      "reason": "The noun-adjective sequence identifies the same buried vehicle in each map role, with the class name's masculine concord.",
+      "sourceUtf16Sha256": "8b8524eba63dffb181951ee11987157908ae28d9e35b3a6d5c2a89c820e27100",
+      "reviewedTargetUtf16Sha256": "d736925bbedc8048617db92c3acdda725699b13c6742636da6a87a6acf73b217",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17767",
+          "english.lang:17852",
+          "english.lang:17857"
+        ],
+        "specialScenes": [],
+        "context": "Enumerated forty-five exact name occurrences across fifteen sets of three states, alongside their original pointers and descriptions."
+      },
+      "target": "الدرادنوت المدفون"
+    },
+    {
+      "id": "english.lang:17855",
+      "decision": "accept",
+      "reason": "The noun-adjective sequence identifies the same buried vehicle in each map role, with the class name's masculine concord.",
+      "sourceUtf16Sha256": "8b8524eba63dffb181951ee11987157908ae28d9e35b3a6d5c2a89c820e27100",
+      "reviewedTargetUtf16Sha256": "d736925bbedc8048617db92c3acdda725699b13c6742636da6a87a6acf73b217",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17767",
+          "english.lang:17852",
+          "english.lang:17857"
+        ],
+        "specialScenes": [],
+        "context": "Enumerated forty-five exact name occurrences across fifteen sets of three states, alongside their original pointers and descriptions."
+      },
+      "target": "الدرادنوت المدفون"
+    },
+    {
+      "id": "english.lang:17857",
+      "decision": "accept",
+      "reason": "The masculine class agreement matches the burial captions; the wind uncovered the Victoria-class vehicle.",
+      "sourceUtf16Sha256": "0cb2dc217ab16807d7cf77eefc18446d2ca13dafcb9f013f2e7c064770148602",
+      "reviewedTargetUtf16Sha256": "abad591a17433703632e6baf92dc77c1fe897c698c596273e196ee5580d322ec",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17769",
+          "english.lang:17852",
+          "english.lang:17855"
+        ],
+        "specialScenes": [],
+        "context": "Compared all fifteen exact approach descriptions and distinct role IDs."
+      },
+      "target": "درادنوت هائل من طراز فيكتوريا أزاحت الرياح الثلج عنه."
+    },
+    {
+      "id": "english.lang:17858",
+      "decision": "accept",
+      "reason": "The noun-adjective sequence identifies the same buried vehicle in each map role, with the class name's masculine concord.",
+      "sourceUtf16Sha256": "8b8524eba63dffb181951ee11987157908ae28d9e35b3a6d5c2a89c820e27100",
+      "reviewedTargetUtf16Sha256": "d736925bbedc8048617db92c3acdda725699b13c6742636da6a87a6acf73b217",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17767",
+          "english.lang:17852",
+          "english.lang:17857"
+        ],
+        "specialScenes": [],
+        "context": "Enumerated forty-five exact name occurrences across fifteen sets of three states, alongside their original pointers and descriptions."
+      },
+      "target": "الدرادنوت المدفون"
+    },
+    {
+      "id": "english.lang:17861",
+      "decision": "accept",
+      "reason": "The noun-adjective sequence identifies the same buried vehicle in each map role, with the class name's masculine concord.",
+      "sourceUtf16Sha256": "8b8524eba63dffb181951ee11987157908ae28d9e35b3a6d5c2a89c820e27100",
+      "reviewedTargetUtf16Sha256": "d736925bbedc8048617db92c3acdda725699b13c6742636da6a87a6acf73b217",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17767",
+          "english.lang:17860",
+          "english.lang:17865"
+        ],
+        "specialScenes": [],
+        "context": "Enumerated forty-five exact name occurrences across fifteen sets of three states, alongside their original pointers and descriptions."
+      },
+      "target": "الدرادنوت المدفون"
+    },
+    {
+      "id": "english.lang:17863",
+      "decision": "accept",
+      "reason": "The noun-adjective sequence identifies the same buried vehicle in each map role, with the class name's masculine concord.",
+      "sourceUtf16Sha256": "8b8524eba63dffb181951ee11987157908ae28d9e35b3a6d5c2a89c820e27100",
+      "reviewedTargetUtf16Sha256": "d736925bbedc8048617db92c3acdda725699b13c6742636da6a87a6acf73b217",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17767",
+          "english.lang:17860",
+          "english.lang:17865"
+        ],
+        "specialScenes": [],
+        "context": "Enumerated forty-five exact name occurrences across fifteen sets of three states, alongside their original pointers and descriptions."
+      },
+      "target": "الدرادنوت المدفون"
+    },
+    {
+      "id": "english.lang:17865",
+      "decision": "accept",
+      "reason": "The masculine class agreement matches the burial captions; the wind uncovered the Victoria-class vehicle.",
+      "sourceUtf16Sha256": "0cb2dc217ab16807d7cf77eefc18446d2ca13dafcb9f013f2e7c064770148602",
+      "reviewedTargetUtf16Sha256": "abad591a17433703632e6baf92dc77c1fe897c698c596273e196ee5580d322ec",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17769",
+          "english.lang:17860",
+          "english.lang:17863"
+        ],
+        "specialScenes": [],
+        "context": "Compared all fifteen exact approach descriptions and distinct role IDs."
+      },
+      "target": "درادنوت هائل من طراز فيكتوريا أزاحت الرياح الثلج عنه."
+    },
+    {
+      "id": "english.lang:17866",
+      "decision": "accept",
+      "reason": "The noun-adjective sequence identifies the same buried vehicle in each map role, with the class name's masculine concord.",
+      "sourceUtf16Sha256": "8b8524eba63dffb181951ee11987157908ae28d9e35b3a6d5c2a89c820e27100",
+      "reviewedTargetUtf16Sha256": "d736925bbedc8048617db92c3acdda725699b13c6742636da6a87a6acf73b217",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17767",
+          "english.lang:17860",
+          "english.lang:17865"
+        ],
+        "specialScenes": [],
+        "context": "Enumerated forty-five exact name occurrences across fifteen sets of three states, alongside their original pointers and descriptions."
+      },
+      "target": "الدرادنوت المدفون"
+    },
+    {
+      "id": "english.lang:17869",
+      "decision": "accept",
+      "reason": "The noun-adjective sequence identifies the same buried vehicle in each map role, with the class name's masculine concord.",
+      "sourceUtf16Sha256": "8b8524eba63dffb181951ee11987157908ae28d9e35b3a6d5c2a89c820e27100",
+      "reviewedTargetUtf16Sha256": "d736925bbedc8048617db92c3acdda725699b13c6742636da6a87a6acf73b217",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17767",
+          "english.lang:17868",
+          "english.lang:17873"
+        ],
+        "specialScenes": [],
+        "context": "Enumerated forty-five exact name occurrences across fifteen sets of three states, alongside their original pointers and descriptions."
+      },
+      "target": "الدرادنوت المدفون"
+    },
+    {
+      "id": "english.lang:17871",
+      "decision": "accept",
+      "reason": "The noun-adjective sequence identifies the same buried vehicle in each map role, with the class name's masculine concord.",
+      "sourceUtf16Sha256": "8b8524eba63dffb181951ee11987157908ae28d9e35b3a6d5c2a89c820e27100",
+      "reviewedTargetUtf16Sha256": "d736925bbedc8048617db92c3acdda725699b13c6742636da6a87a6acf73b217",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17767",
+          "english.lang:17868",
+          "english.lang:17873"
+        ],
+        "specialScenes": [],
+        "context": "Enumerated forty-five exact name occurrences across fifteen sets of three states, alongside their original pointers and descriptions."
+      },
+      "target": "الدرادنوت المدفون"
+    },
+    {
+      "id": "english.lang:17873",
+      "decision": "accept",
+      "reason": "The masculine class agreement matches the burial captions; the wind uncovered the Victoria-class vehicle.",
+      "sourceUtf16Sha256": "0cb2dc217ab16807d7cf77eefc18446d2ca13dafcb9f013f2e7c064770148602",
+      "reviewedTargetUtf16Sha256": "abad591a17433703632e6baf92dc77c1fe897c698c596273e196ee5580d322ec",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17769",
+          "english.lang:17868",
+          "english.lang:17871"
+        ],
+        "specialScenes": [],
+        "context": "Compared all fifteen exact approach descriptions and distinct role IDs."
+      },
+      "target": "درادنوت هائل من طراز فيكتوريا أزاحت الرياح الثلج عنه."
+    },
+    {
+      "id": "english.lang:17874",
+      "decision": "accept",
+      "reason": "The noun-adjective sequence identifies the same buried vehicle in each map role, with the class name's masculine concord.",
+      "sourceUtf16Sha256": "8b8524eba63dffb181951ee11987157908ae28d9e35b3a6d5c2a89c820e27100",
+      "reviewedTargetUtf16Sha256": "d736925bbedc8048617db92c3acdda725699b13c6742636da6a87a6acf73b217",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17767",
+          "english.lang:17868",
+          "english.lang:17873"
+        ],
+        "specialScenes": [],
+        "context": "Enumerated forty-five exact name occurrences across fifteen sets of three states, alongside their original pointers and descriptions."
+      },
+      "target": "الدرادنوت المدفون"
+    },
+    {
+      "id": "english.lang:17877",
+      "decision": "accept",
+      "reason": "The noun-adjective sequence identifies the same buried vehicle in each map role, with the class name's masculine concord.",
+      "sourceUtf16Sha256": "8b8524eba63dffb181951ee11987157908ae28d9e35b3a6d5c2a89c820e27100",
+      "reviewedTargetUtf16Sha256": "d736925bbedc8048617db92c3acdda725699b13c6742636da6a87a6acf73b217",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17767",
+          "english.lang:17876",
+          "english.lang:17881"
+        ],
+        "specialScenes": [],
+        "context": "Enumerated forty-five exact name occurrences across fifteen sets of three states, alongside their original pointers and descriptions."
+      },
+      "target": "الدرادنوت المدفون"
+    },
+    {
+      "id": "english.lang:17879",
+      "decision": "accept",
+      "reason": "The noun-adjective sequence identifies the same buried vehicle in each map role, with the class name's masculine concord.",
+      "sourceUtf16Sha256": "8b8524eba63dffb181951ee11987157908ae28d9e35b3a6d5c2a89c820e27100",
+      "reviewedTargetUtf16Sha256": "d736925bbedc8048617db92c3acdda725699b13c6742636da6a87a6acf73b217",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17767",
+          "english.lang:17876",
+          "english.lang:17881"
+        ],
+        "specialScenes": [],
+        "context": "Enumerated forty-five exact name occurrences across fifteen sets of three states, alongside their original pointers and descriptions."
+      },
+      "target": "الدرادنوت المدفون"
+    },
+    {
+      "id": "english.lang:17881",
+      "decision": "accept",
+      "reason": "The masculine class agreement matches the burial captions; the wind uncovered the Victoria-class vehicle.",
+      "sourceUtf16Sha256": "0cb2dc217ab16807d7cf77eefc18446d2ca13dafcb9f013f2e7c064770148602",
+      "reviewedTargetUtf16Sha256": "abad591a17433703632e6baf92dc77c1fe897c698c596273e196ee5580d322ec",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17769",
+          "english.lang:17876",
+          "english.lang:17879"
+        ],
+        "specialScenes": [],
+        "context": "Compared all fifteen exact approach descriptions and distinct role IDs."
+      },
+      "target": "درادنوت هائل من طراز فيكتوريا أزاحت الرياح الثلج عنه."
+    },
+    {
+      "id": "english.lang:17882",
+      "decision": "accept",
+      "reason": "The noun-adjective sequence identifies the same buried vehicle in each map role, with the class name's masculine concord.",
+      "sourceUtf16Sha256": "8b8524eba63dffb181951ee11987157908ae28d9e35b3a6d5c2a89c820e27100",
+      "reviewedTargetUtf16Sha256": "d736925bbedc8048617db92c3acdda725699b13c6742636da6a87a6acf73b217",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17767",
+          "english.lang:17876",
+          "english.lang:17881"
+        ],
+        "specialScenes": [],
+        "context": "Enumerated forty-five exact name occurrences across fifteen sets of three states, alongside their original pointers and descriptions."
+      },
+      "target": "الدرادنوت المدفون"
+    },
+    {
+      "id": "english.lang:17922",
+      "decision": "accept",
+      "reason": "The site is an excavation location, rather than a reference to a fossil, and remains frozen.",
+      "sourceUtf16Sha256": "ca2cba6a604a7980a633e68043a20ae9c89e3660e60601f332ed71d3f01adf6f",
+      "reviewedTargetUtf16Sha256": "adb2a33d18612b2054113856631d854ff64a5bb16ed687c0ebb49f7bb5f022d2",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17923",
+          "english.lang:17924"
+        ],
+        "specialScenes": [],
+        "context": "Compared the three exact names and the nearby site description."
+      },
+      "target": "موقع حفر متجمّد"
+    },
+    {
+      "id": "english.lang:17923",
+      "decision": "accept",
+      "reason": "The site is an excavation location, rather than a reference to a fossil, and remains frozen.",
+      "sourceUtf16Sha256": "ca2cba6a604a7980a633e68043a20ae9c89e3660e60601f332ed71d3f01adf6f",
+      "reviewedTargetUtf16Sha256": "adb2a33d18612b2054113856631d854ff64a5bb16ed687c0ebb49f7bb5f022d2",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17922",
+          "english.lang:17924"
+        ],
+        "specialScenes": [],
+        "context": "Compared the three exact names and the nearby site description."
+      },
+      "target": "موقع حفر متجمّد"
+    },
+    {
+      "id": "english.lang:17924",
+      "decision": "accept",
+      "reason": "The site is an excavation location, rather than a reference to a fossil, and remains frozen.",
+      "sourceUtf16Sha256": "ca2cba6a604a7980a633e68043a20ae9c89e3660e60601f332ed71d3f01adf6f",
+      "reviewedTargetUtf16Sha256": "adb2a33d18612b2054113856631d854ff64a5bb16ed687c0ebb49f7bb5f022d2",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17922",
+          "english.lang:17923"
+        ],
+        "specialScenes": [],
+        "context": "Compared the three exact names and the nearby site description."
+      },
+      "target": "موقع حفر متجمّد"
+    },
+    {
+      "id": "english.lang:17978",
+      "decision": "accept",
+      "reason": "The forest is described as free of snow. The scouts can send the named team and use the trees for Wood.",
+      "sourceUtf16Sha256": "8eabcbf01827e55aaecaf1f3b35e29936e59f83ac7c20143529e9a2ae84d5ece",
+      "reviewedTargetUtf16Sha256": "297ae37916bc931d074cc9ae97c8fd30f59422365c9ef2e028f305fc89793488",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17981",
+          "english.lang:17984",
+          "english.lang:17987"
+        ],
+        "specialScenes": [],
+        "context": "Read the linked source and Arabic with the relevant discovery, depleted or unvisited state."
+      },
+      "target": "من اللافت أنّ الغابة خالية من الثلج. يمكننا إرسال فريق الموقع النائي إلى هنا والبدء بتحويل الأشجار إلى خشب."
+    },
+    {
+      "id": "english.lang:17981",
+      "decision": "revise",
+      "reason": "The named team could build a sawmill if sent. The trees would provide a lasting supply, not an already built outlet.",
+      "sourceUtf16Sha256": "49abdc151f9dd2360a1793d5503f4897227de597ea76bf6f038fd2555f3dbee4",
+      "reviewedTargetUtf16Sha256": "11114fb2bea72ca40e1965dcc1665bab51a5914789e2026d07f51833bb67314a",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17978",
+          "english.lang:17987"
+        ],
+        "specialScenes": [],
+        "context": "Read the linked source and Arabic with the relevant discovery, depleted or unvisited state."
+      },
+      "target": "إن أرسلنا فريق الموقع النائي إلى هنا، فسيكون بإمكانه بناء منشرة. ووفرة الأشجار ستوفّر لنا مصدرًا للخشب يدوم طويلًا."
+    },
+    {
+      "id": "english.lang:18004",
+      "decision": "accept",
+      "reason": "The description keeps the land dreadnought's remains and the class agreement used at this site.",
+      "sourceUtf16Sha256": "223619c369a794635c82fbe9c526bf7ffce2808f09397308588fdd127724c824",
+      "reviewedTargetUtf16Sha256": "fba4e43eba798888a37d3acc02365cc8ad0616abe801a1274453a0a93aefcf93",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:18006",
+          "english.lang:18008"
+        ],
+        "specialScenes": [],
+        "context": "Read the linked source and Arabic with the relevant discovery, depleted or unvisited state."
+      },
+      "target": "بقايا درادنوت برّي."
+    },
+    {
+      "id": "english.lang:18018",
+      "decision": "revise",
+      "reason": "The equipment was apparently taken out to free the trailer. The ice collapsed underneath it; the exact obstruction remains unstated.",
+      "sourceUtf16Sha256": "1a8dc42b3621673f8a1c9662076dfe9b2f1416d8527e851ab4cf7a28ac7acd8a",
+      "reviewedTargetUtf16Sha256": "8496716ed879f571c7f78ebff4a3f2266f0e377332b1da286567985e7ef4697a",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:18016",
+          "english.lang:18020"
+        ],
+        "specialScenes": [],
+        "context": "Read the linked source and Arabic with the relevant discovery, depleted or unvisited state."
+      },
+      "target": "تتناثر حول المقطورة معدّات كثيرة متنوّعة. لعلّها أُخرجت في محاولة لتخليص المقطورة بعدما انهار الجليد تحتها."
+    },
+    {
+      "id": "english.lang:18030",
+      "decision": "accept",
+      "reason": "The lorry formerly hauled heavy cargo and can now be dismantled to salvage resources.",
+      "sourceUtf16Sha256": "9cd2bc706321d60c2273b5134ea52d8236a068a4a3d6c6efb5d714bcb50b5801",
+      "reviewedTargetUtf16Sha256": "da831f92a79ae37b8cb604c5249e67ad52559d582c375ea02ab390e21e0550cf",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:18028",
+          "english.lang:18032"
+        ],
+        "specialScenes": [],
+        "context": "Read the linked source and Arabic with the relevant discovery, depleted or unvisited state."
+      },
+      "target": "كانت هذه الآلة الهائلة تنقل أطنانًا من البضائع إلى أن تعطّلت. يمكننا تفكيكها لانتشال بعض الموارد."
+    },
+    {
+      "id": "english.lang:18050",
+      "decision": "accept",
+      "reason": "The upright sled might mark a cache; the scouts do not yet identify its contents.",
+      "sourceUtf16Sha256": "89357499fe0e5005f4dcf6254121a587d81c5fbd0ebc29337facb79fdc9f8df6",
+      "reviewedTargetUtf16Sha256": "8686bcc487fef2d19a27a3331a91dcbb7f3cc1a84c4521d70f78f956639ae87f",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:18046",
+          "english.lang:18048"
+        ],
+        "specialScenes": [],
+        "context": "Read the linked source and Arabic with the relevant discovery, depleted or unvisited state."
+      },
+      "target": "يبرز شكل داكن وسط الامتداد الأبيض. إنّها زلّاجة مغروزة عموديًّا في الثلج. لعلّها تدلّ على مخبأ؟"
+    },
+    {
+      "id": "english.lang:18054",
+      "decision": "accept",
+      "reason": "A serious malfunction is inferred, and some salvage remains possible.",
+      "sourceUtf16Sha256": "fda4589ddcd353719b80232486ea24fbb2938c819be6f33704c809e3ab53fee5",
+      "reviewedTargetUtf16Sha256": "9a9c70c2453aa5b2f037e8691fe83e0b59c880e667c1e39633eb419c7a8efff2",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:18052",
+          "english.lang:18056"
+        ],
+        "specialScenes": [],
+        "context": "Read the linked source and Arabic with the relevant discovery, depleted or unvisited state."
+      },
+      "target": "يبدو أنّ الآلة الذاتية أصابها عطل خطير. لعلّنا نستطيع على الأقلّ انتشال شيء منها."
+    },
+    {
+      "id": "english.lang:18061",
+      "decision": "accept",
+      "reason": "The crates lie beneath deep snow. The scouts are certain that valuable supplies remain underneath.",
+      "sourceUtf16Sha256": "523d992914f6167ae90799a82cb7aaae1d67041199d02460e8e5ea031828ccfd",
+      "reviewedTargetUtf16Sha256": "5908383d83f95675dc8f53900ff0536f02c76d10adb0fcf92976d7eea0e46b08",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:18059",
+          "english.lang:18069",
+          "english.lang:18072"
+        ],
+        "specialScenes": [],
+        "context": "Read the linked source and Arabic with the relevant discovery, depleted or unvisited state."
+      },
+      "target": "تغمر الصناديق طبقة سميكة من الثلج، لكنّنا على يقين من أنّ مؤنًا قيّمة مدفونة هناك."
+    },
+    {
+      "id": "english.lang:18069",
+      "decision": "accept",
+      "reason": "The parallel site state matches the same depth of snow and conclusion about the supplies.",
+      "sourceUtf16Sha256": "523d992914f6167ae90799a82cb7aaae1d67041199d02460e8e5ea031828ccfd",
+      "reviewedTargetUtf16Sha256": "5908383d83f95675dc8f53900ff0536f02c76d10adb0fcf92976d7eea0e46b08",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:18059",
+          "english.lang:18061",
+          "english.lang:18072"
+        ],
+        "specialScenes": [],
+        "context": "Read the linked source and Arabic with the relevant discovery, depleted or unvisited state."
+      },
+      "target": "تغمر الصناديق طبقة سميكة من الثلج، لكنّنا على يقين من أنّ مؤنًا قيّمة مدفونة هناك."
+    },
+    {
+      "id": "english.lang:18077",
+      "decision": "accept",
+      "reason": "The contents retain some value despite the ruined state of the building, without limiting which items the report means.",
+      "sourceUtf16Sha256": "c33b8db44db4e859a5dc52687eac05135fefe861ec3009a97f2a45c3e341c1dc",
+      "reviewedTargetUtf16Sha256": "76daf95db96bab81c0a89ea3c55e669ade20dde84404f1ea5a8e364160ebef09",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:18075",
+          "english.lang:18085",
+          "english.lang:18088"
+        ],
+        "specialScenes": [],
+        "context": "Read the linked source and Arabic with the relevant discovery, depleted or unvisited state."
+      },
+      "target": "الكوخ آيل إلى التهدّم، لكنّ محتوياته ما زالت تنفعنا إلى حدّ ما."
+    },
+    {
+      "id": "english.lang:18085",
+      "decision": "accept",
+      "reason": "The parallel description keeps the contents' collective value limited but present.",
+      "sourceUtf16Sha256": "c33b8db44db4e859a5dc52687eac05135fefe861ec3009a97f2a45c3e341c1dc",
+      "reviewedTargetUtf16Sha256": "76daf95db96bab81c0a89ea3c55e669ade20dde84404f1ea5a8e364160ebef09",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:18075",
+          "english.lang:18077",
+          "english.lang:18088"
+        ],
+        "specialScenes": [],
+        "context": "Read the linked source and Arabic with the relevant discovery, depleted or unvisited state."
+      },
+      "target": "الكوخ آيل إلى التهدّم، لكنّ محتوياته ما زالت تنفعنا إلى حدّ ما."
+    },
+    {
+      "id": "english.lang:18155",
+      "decision": "accept",
+      "reason": "The remaining trunk base is a stump and the splinters are separate.",
+      "sourceUtf16Sha256": "5121c915f40ee6c2777d83ff2583f769d6dbc0beb6a5905a0f1dd345814aa591",
+      "reviewedTargetUtf16Sha256": "ec23252759b3bf096c9e5330a9c9d156663bf373d4aff91e81d6cd68392ebf83",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:18157",
+          "english.lang:18160"
+        ],
+        "specialScenes": [],
+        "context": "Read the linked source and Arabic with the relevant discovery, depleted or unvisited state."
+      },
+      "target": "لم يبقَ منها الآن سوى بقيّة جذع وبعض الشظايا الخشبية."
+    },
+    {
+      "id": "english.lang:18189",
+      "decision": "accept",
+      "reason": "The metal shows scorch marks. The explosion aboard the vehicle stays an inference.",
+      "sourceUtf16Sha256": "1a4d825b986433a622d1435205be49045c41787549bad3acfd8e1f561e00733b",
+      "reviewedTargetUtf16Sha256": "3d44531260c9ab7171408ea553b102cd34645f5be6f0577018aaecb91a0dba81",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:18187",
+          "english.lang:18192"
+        ],
+        "specialScenes": [],
+        "context": "Read the linked source and Arabic with the relevant discovery, depleted or unvisited state."
+      },
+      "target": "تنتشر حول الحطام صناديق وقطع معدنية عليها آثار احتراق. يبدو أنّ انفجارًا وقع داخل المركبة."
+    },
+    {
+      "id": "english.lang:18192",
+      "decision": "accept",
+      "reason": "The approach identifies the object as probably a cargo hauler and still calls for inspection.",
+      "sourceUtf16Sha256": "588b66e84943ee671065e4892a87dba4647dda862bcdb6d7a17c2dff3414b1b4",
+      "reviewedTargetUtf16Sha256": "368c6cdbc6b7300a4d472c5af528a565912bbb107f656b34afa0e64ea3ec6bc2",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:18187",
+          "english.lang:18189"
+        ],
+        "specialScenes": [],
+        "context": "Read the linked source and Arabic with the relevant discovery, depleted or unvisited state."
+      },
+      "target": "يبدو أنّ ما نراه إحدى ناقلات البضائع. ينبغي أن نتفقّدها."
+    },
+    {
+      "id": "english.lang:18195",
+      "decision": "accept",
+      "reason": "The landscape contains both stumps and broken trunks, and their causes remain unstated.",
+      "sourceUtf16Sha256": "0187c268e84538899e5e92a5a5796fbabd2e04e752b3536f9d4e2c30b35fa144",
+      "reviewedTargetUtf16Sha256": "793592c16c034765a4a51fec641a0148d83959e26d053f99ba0b514679bb5863",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:18155",
+          "english.lang:18197"
+        ],
+        "specialScenes": [],
+        "context": "Read the linked source and Arabic with the relevant discovery, depleted or unvisited state."
+      },
+      "target": "أرض تنتشر فيها بقايا جذوع وجذوع مكسورة."
+    },
+    {
+      "id": "english.lang:18229",
+      "decision": "accept",
+      "reason": "The scouts expect no survivors but still think they may learn something by searching the wreck.",
+      "sourceUtf16Sha256": "97fb3ec0f22be1747327c4398c0c3f52299ff3bcab29612eb94e343c712de685",
+      "reviewedTargetUtf16Sha256": "36082c2d0fb5623da6153d2e346f69e4a6d185c02865a91cbb0d90170a08d8bb",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:18227",
+          "english.lang:18232"
+        ],
+        "specialScenes": [],
+        "context": "Read the linked source and Arabic with the relevant discovery, depleted or unvisited state."
+      },
+      "target": "يبدو الحطام قديمًا. لا أمل في العثور على ناجين، لكن لعلّه يكشف لنا شيئًا."
+    },
+    {
+      "id": "english.lang:18237",
+      "decision": "revise",
+      "reason": "The endless extent belongs to the wind-shaped waves, which form a maze. The safe limit on exploration remains conditional.",
+      "sourceUtf16Sha256": "7d8524d988c0e2b0ea5ce81e94bb1e91a72cad4dbf0fdb663f54640771a6ad7c",
+      "reviewedTargetUtf16Sha256": "9bdb00c2bce77cb5a8b6bf0933beff7f5a030b89b8ccab1d289190e3ee150e23",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:18235",
+          "english.lang:18240"
+        ],
+        "specialScenes": [],
+        "context": "Read the linked source and Arabic with the relevant discovery, depleted or unvisited state."
+      },
+      "target": "تمتدّ أمواج الجليد والثلج التي نحتتها الرياح بلا نهاية، فتشكّل متاهةً بكلّ معنى الكلمة. يمكننا استكشافها ما دمنا نتذكّر ألّا نتوغّل فيها كثيرًا."
+    },
+    {
+      "id": "english.lang:18280",
+      "decision": "accept",
+      "reason": "The shelter has a distant angular, blocky outline, not a fully observed interior.",
+      "sourceUtf16Sha256": "22ee67c54d799c3a4126149647f7f8d22668a02199c6dcc8b8cfc69c17cc1888",
+      "reviewedTargetUtf16Sha256": "2032fd99a2f1004df176092364f5b06bdc0a4fa3a1f08b478fc76ce5a6a86744",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:18275",
+          "english.lang:18277"
+        ],
+        "specialScenes": [],
+        "context": "Read the linked source and Arabic with the relevant discovery, depleted or unvisited state."
+      },
+      "target": "نرى من بعيد هيئة مأوى للعواصف، يبدو ككتلة ذات زوايا واضحة."
+    },
+    {
+      "id": "english.lang:18285",
+      "decision": "accept",
+      "reason": "The scouts see people moving but do not specify where relative to the snow crawler.",
+      "sourceUtf16Sha256": "132066e43408dfd3bc6a61761feff60c2bcac5b46ed845e9c7a01545d07a3e63",
+      "reviewedTargetUtf16Sha256": "1a442b67661bdd68caf6614acd38f4b1f803c89892efd23402bcc4552e4cfeba",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:18283",
+          "english.lang:18288"
+        ],
+        "specialScenes": [],
+        "context": "Read the linked source and Arabic with the relevant discovery, depleted or unvisited state."
+      },
+      "target": "في أسفل الفوّهة مركبة ثلج مجنزرة قرب الحافّة. نرى أناسًا يتحرّكون."
+    },
+    {
+      "id": "english.lang:18325",
+      "decision": "accept",
+      "reason": "Desperation to escape the cold motivates the digging. The description preserves the final space.",
+      "sourceUtf16Sha256": "ed5bb52b13e638c0e5ba9a55c7d36911bd009643796d97e119b56e0199d04eae",
+      "reviewedTargetUtf16Sha256": "1002c16b608a964707793b687108de78aa848fa972aecad7818d4ed12f173328",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:18323",
+          "english.lang:18328"
+        ],
+        "specialScenes": [],
+        "context": "Read the linked source and Arabic with the relevant discovery, depleted or unvisited state."
+      },
+      "target": "الفتحات في الكثيب جحور حفرها أناس دفعهم اليأس إلى التماس مأوى من البرد. "
+    },
+    {
+      "id": "english.lang:18341",
+      "decision": "accept",
+      "reason": "The crawler previously pulled the sleds. The fire already reduced it to the wreck that now explains the halted supply train.",
+      "sourceUtf16Sha256": "ddf8e2ad984f570d1c8963aebf66a7e6da2a6496867743a33f18406b9722cc09",
+      "reviewedTargetUtf16Sha256": "bc5d95bd59c1c847aa08adabf51566bd98ebfdfd5b5be42f1d45c7fd5300ae15",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:18339",
+          "english.lang:18344"
+        ],
+        "specialScenes": [],
+        "context": "Read the linked source and Arabic with the relevant discovery, depleted or unvisited state."
+      },
+      "target": "نرى الآن سبب توقّف قافلة المؤن. فالمركبة المجنزرة التي كانت تجرّ الزلّاجات أتت عليها النار، ولم يبقَ منها سوى هيكل يكسوه الثلج."
+    },
+    {
+      "id": "english.lang:18380",
+      "decision": "accept",
+      "reason": "The label identifies the same storm shelter and specifies its sealed state.",
+      "sourceUtf16Sha256": "07b174ff5f5c19f5245f75a70418e00fdd4de3b082e12dccf1ba378a4b447373",
+      "reviewedTargetUtf16Sha256": "9933dfb922b02c8fe6c14a63be7ee86f2b9f5dbad7f5e0e68c9f791ff8449952",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:18379",
+          "english.lang:18382",
+          "english.lang:18388",
+          "english.lang:18391"
+        ],
+        "specialScenes": [],
+        "context": "Read the linked source and Arabic with the relevant discovery, depleted or unvisited state."
+      },
+      "target": "مأوى العاصفة المُحكَم الإغلاق"
+    },
+    {
+      "id": "english.lang:18389",
+      "decision": "accept",
+      "reason": "The matching depleted state retains the sealed storm shelter description.",
+      "sourceUtf16Sha256": "07b174ff5f5c19f5245f75a70418e00fdd4de3b082e12dccf1ba378a4b447373",
+      "reviewedTargetUtf16Sha256": "9933dfb922b02c8fe6c14a63be7ee86f2b9f5dbad7f5e0e68c9f791ff8449952",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:18379",
+          "english.lang:18382",
+          "english.lang:18388",
+          "english.lang:18391"
+        ],
+        "specialScenes": [],
+        "context": "Read the linked source and Arabic with the relevant discovery, depleted or unvisited state."
+      },
+      "target": "مأوى العاصفة المُحكَم الإغلاق"
+    },
+    {
+      "id": "english.lang:18392",
+      "decision": "accept",
+      "reason": "The explored state specifically names the opened shelter, distinct from the sealed states.",
+      "sourceUtf16Sha256": "cc9ee39117c73a087e4546786e04f4fafd4f2e3746c330abfd26206de13b4a48",
+      "reviewedTargetUtf16Sha256": "723986ade34eab03855c940709249cf4b50c4889564a548174e54392775e36b3",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:18389",
+          "english.lang:18390",
+          "english.lang:18391"
+        ],
+        "specialScenes": [],
+        "context": "Read the linked source and Arabic with the relevant discovery, depleted or unvisited state."
+      },
+      "target": "مأوى العاصفة المفتوح"
+    }
+  ],
+  "verification": {
+    "layer": "in-memory LANG parsing and round trip",
+    "acceptedDeltaSha256": "d339d69cd0248d6bfe95dd05c4f4eb3ea9a8172d81195a1e1d57d2597981172c",
+    "runtime": "not run"
+  }
+}
