@@ -17,6 +17,7 @@ from verify_vi_independent_review import native_values, reference, scope_output,
 REVIEWER_MODEL = {'provider': 'openai', 'model': 'gpt-6.2-sol',
                   'reasoningEffort': 'medium', 'inheritedHistory': False}
 ADDENDUM = re.compile(r'packet-\d{3}-finding-\d+-addendum\.json')
+ADDITIONAL_FINDINGS = re.compile(r'packet-(\d{3})-additional-[a-z0-9-]+-findings\.json')
 CONTEXT_BINDING = re.compile(r'context-[a-z0-9-]+-binding\.json')
 
 
@@ -68,6 +69,22 @@ def supplemental_observations(index, pin=pinned):
         for observation in context['contextOnlyEditorialObservations']:
             assert supporting_ids.intersection(observation['dependencyIds'])
             yield observation, binding_ref
+
+
+def additional_packet_findings(index, pin=pinned):
+    """Read later findings for rows whose original receipt already verified reading."""
+    by_path = {r['path']: r for r in index['receipts']}
+    for supplement_ref in index.get('additionalPacketFindings', []):
+        path = Path(supplement_ref['path'])
+        match = ADDITIONAL_FINDINGS.fullmatch(path.name)
+        assert match
+        original_ref = by_path[str(path.with_name(f'packet-{match[1]}.json'))]
+        supplement = load(pin(supplement_ref))
+        assert supplement['supplementsPacketSha256'] == original_ref['sha256'] and supplement['reason'].strip()
+        reviewed = load(pin(original_ref))['reviewedTargetHashes']
+        for finding in supplement['findings']:
+            assert reviewed[finding['id']] == finding['reviewedTargetUtf16Sha256']
+            yield finding, supplement_ref
 
 
 def verify_packet_rows(raw, packet, scope, mandatory, rows, parents):
@@ -260,6 +277,13 @@ def verify(packet_ref, authorization, index):
             findings_seen.add(identity)
     findings = verify_review_batches(index, [reviewer], selected, required, hashes, pins)
     assert findings == len(findings_seen)
+    for item, _ in additional_packet_findings(index):
+        identity = item['id']
+        assert identity in selected and identity not in findings_seen
+        assert item['reviewedTargetUtf16Sha256'] == hashes[identity] and item['reason'].strip()
+        assert isinstance(item['suggestedTarget'], str) and item['suggestedTarget'] != values[identity]
+        assert set(item['dependencyIds']) <= hashes.keys()
+        findings_seen.add(identity)
     assigned_context = set().union(*contexts.values())
     for item, _ in supplemental_observations(index):
         identity = item['id']
@@ -274,8 +298,8 @@ def verify(packet_ref, authorization, index):
             'reviewedUnits': len(selected), 'currentClosureIdsSha256': closure['closureIdsSha256'],
             'mandatoryRegressionsInCurrentClosure': closure['units']['mandatoryRegressions'],
             'mandatoryRegressionsReviewedThisCycle': len(required),
-            'findings': findings + len(context_findings), 'contextFindings': len(context_findings),
-            'clean': findings == 0 and not context_findings}
+            'findings': len(findings_seen) + len(context_findings), 'contextFindings': len(context_findings),
+            'clean': not findings_seen and not context_findings}
 
 
 def main():

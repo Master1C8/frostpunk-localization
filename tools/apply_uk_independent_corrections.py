@@ -2,6 +2,7 @@
 """Apply adjudicated Ukrainian findings to their canonical authoring files."""
 import argparse
 from collections import defaultdict
+from itertools import chain
 from pathlib import Path
 import sys
 from unittest.mock import patch
@@ -17,7 +18,9 @@ from frostpunk_subtitles import TRACKS, apply_authored_cues, cues
 from prepare_zh_tw_review_bundle import authoring_index
 from rebind_source_classification import write_rebind_outputs
 from validate_source import validate_target
-from verify_uk_independent_review import finding_addenda, supplemental_observations, verify as verify_independent_review
+from verify_uk_independent_review import (
+    additional_packet_findings, finding_addenda, supplemental_observations, verify as verify_independent_review,
+)
 from verify_vi_independent_review import native_values
 
 
@@ -37,7 +40,7 @@ def verified_decisions(spec, closure_ref, pin):
                 amended_receipt, finding, _ = amendments[finding['id']]
                 assert amended_receipt == receipt_ref
             groups[finding['id']].append((finding, receipt_ref))
-    for finding, receipt_ref in supplemental_observations(index):
+    for finding, receipt_ref in chain(supplemental_observations(index), additional_packet_findings(index)):
         groups[finding['id']].append((finding, receipt_ref))
     decisions = indexed(spec['decisions'])
     assert decisions.keys() == groups.keys()

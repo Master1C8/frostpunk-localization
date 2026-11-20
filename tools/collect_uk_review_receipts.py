@@ -5,7 +5,7 @@ from pathlib import Path
 
 from build_es419_draft import ROOT, encode, load, sha
 from build_zh_tw_probe import pinned
-from verify_uk_independent_review import supplemental_observations, verify
+from verify_uk_independent_review import additional_packet_findings, supplemental_observations, verify
 from verify_vi_independent_review import reference
 
 
@@ -57,6 +57,10 @@ def collect(packet_ref, auth_ref, receipt_dir):
     if supplemental:
         index['supplementalContextReceipts'] = [reference(path) for path in supplemental]
         counts['supplementalContextObservations'] = sum(1 for _ in supplemental_observations(index))
+    additional = sorted(receipt_dir.glob('packet-*-additional-*-findings.json'))
+    if additional:
+        index['additionalPacketFindings'] = [reference(path) for path in additional]
+        counts['additionalFindings'] = sum(1 for _ in additional_packet_findings(index))
     return index, pending, counts
 
 
