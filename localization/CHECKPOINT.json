@@ -26322,7 +26322,7 @@
       "sourceDenominator": 23479,
       "scope": "Local Modern Standard Arabic text and fonts for Frostpunk GOG macOS x86_64 content 1.6.1.",
       "currentStage": "probe",
-      "status": "Static intake verified. Model selection and in-game Arabic rendering remain open.",
+      "status": "ArabicVN registers and applies in the synthetic copy. Arabic rendering feasibility still needs review.",
       "stages": {
         "scope": "passed",
         "probe": "needs-review",
@@ -26338,18 +26338,18 @@
         "delivery": "not-run"
       },
       "modelGate": {
-        "status": "blocked",
-        "projectPin": {
+        "status": "passed",
+        "approved": {
           "provider": "openai",
-          "model": "gpt-6.1-sol",
-          "reasoning": "high"
+          "model": "gpt-6.2-sol",
+          "reasoning": "medium"
         },
         "observed": {
           "provider": "openai",
           "model": "gpt-6.2-sol",
           "reasoning": "medium"
         },
-        "basis": "Frostpunk AGENTS.md and localization/project.json compared with this chat’s session_meta and turn_context. The Ukrainian model approval applies to Ukrainian.",
+        "basis": "Explicit owner approval in this chat for Arabic; verified against session_meta and the active turn_context before probe authoring.",
         "newModelLaunches": 0
       },
       "processBinding": {
@@ -26477,26 +26477,30 @@
         },
         "fontEvidence": "The full OFL-1.1 Noto Sans Arabic candidate had no missing glyphs in separately shaped test runs for the picker, Arabic joining/marks and digits, and Latin identifiers/numbers. The earlier small endonym subset returned missing glyphs for the picker word. HarfBuzz results are font-only.",
         "status": "needs-review",
-        "pending": "Establish actual role mappings and shaping/bidi ownership in the picker, headings, bold/body, narrow HUD and native labels. Exercise Arabic joining, Arabic and Latin runs, numerals, punctuation, dynamic substitutions, wrapping and multiline layout before choosing transformations and fixing font mappings.",
-        "runtime": "not-run",
-        "visual": "not-run",
-        "authorization": "Separate owner authorization pending for a muted synthetic probe in an isolated copy."
+        "pending": "Resolve contextual joining, bidi ownership, exact picker readability, wrapped/body and bold surfaces, small HUD, mixed-direction substitutions and an accessible native label.",
+        "runtime": "synthetic picker and Apply exercised",
+        "visual": "Initial Arabic picker failed; repaired raster captured and pending visual acceptance.",
+        "authorization": "Owner authorized the isolated muted synthetic probe only.",
+        "runtimeEvidence": {
+          "path": "localization/locales/ar/probe/runtime-20261120.json",
+          "sha256": "f512fd49d793258ff4d173fbb24c3f907034834bb25ab8b1c2fdcfd855969574"
+        }
       },
       "independentEditorialReview": "Not started. Separate Arabic authorization required.",
       "usage": {
-        "cutoffUtc": "2026-11-20T07:01:13.542Z",
+        "cutoffUtc": "2026-11-20T07:21:37.451Z",
         "source": "Active Codex session cumulative token_count record",
         "total": {
-          "input_tokens": 3402878,
-          "cached_input_tokens": 3263232,
+          "input_tokens": 18544005,
+          "cached_input_tokens": 18318336,
           "cache_write_input_tokens": 0,
-          "output_tokens": 12335,
-          "reasoning_output_tokens": 1195,
-          "total_tokens": 3415213
+          "output_tokens": 37807,
+          "reasoning_output_tokens": 8825,
+          "total_tokens": 18581812
         },
-        "scope": "Intake and static verification, including repeated context. Later checkpoint and reporting requests are outside this cutoff."
+        "scope": "Same-chat cumulative intake and synthetic renderer work, including repeated context. This write and subsequent reporting are outside the cutoff."
       },
-      "nextAction": "Verify the approved active Arabic model and obtain probe launch authorization. Complete the renderer gate, or obtain the owner’s explicit decision if it remains open, before authoring production Arabic text."
+      "nextAction": "Await the owner’s explicit decision on the open renderer gate before mass Arabic authoring. The final ZIP needs independent editorial acceptance and separate runtime authorization."
     },
     "cs": {
       "runtimeLanguageId": null,

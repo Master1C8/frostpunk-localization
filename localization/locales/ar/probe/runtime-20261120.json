@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "locale": "ar",
+  "stage": "probe",
+  "status": "renderer gate needs review",
+  "model": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "scope": "Synthetic renderer probes only. The owner approved this model for Arabic and authorized isolated game launch with sound disabled.",
+  "fixtures": {
+    "logical": {
+      "path": "dist/ar-synthetic-logical-20261120/receipt.json",
+      "sha256": "ffa193728bf6ee8bb126c2a79726f752f1c16422e77e44a9bd01240ce8e6e97d"
+    },
+    "repaired": {
+      "path": "dist/ar-synthetic-picker-ink-20261120/receipt.json",
+      "sha256": "227725f9954f4f5b95d6f1dac6d7164d863209aa5bc2d3b1084931cc05411be2"
+    },
+    "builder": {
+      "path": "tools/build_ar_probe.py",
+      "sha256": "3b4d5036968429dafc70e117917707ef344aeddabe9174f9c24f3e47cea238de"
+    },
+    "packSha256": "1659d4834a317e28623c61da849e480cd468ec1bf31618d64f27ee01231c9a6e",
+    "postRunChangedFileHashes": "Both fixtures match all recorded installed-file hashes."
+  },
+  "runtime": {
+    "initialRoute": {
+      "process": {
+        "path": "localization/runtime/ar-synthetic-logical-20261120/process-final.json",
+        "sha256": "04ef3a45a5b4612856cca8de04b2dfeaed4980ef3d2160735d2f7cce05ffa3b5"
+      },
+      "log": {
+        "path": "localization/runtime/ar-synthetic-logical-20261120/stdout.log",
+        "sha256": "73bd4cd03f9962760d9f7636a8a68a20b971b7aed594abf6586a4750361f2438"
+      },
+      "setup": {
+        "path": "localization/runtime/ar-synthetic-logical-20261120/setup.json",
+        "sha256": "c2711b6ecc2096be93196d1439f83cc51ad284a112a50efc6dbd577b0d8e39ce"
+      },
+      "driver": {
+        "path": "localization/runtime/ar-synthetic-logical-20261120/drive.py",
+        "sha256": "1a694c5b84c97ba122c807088f87b5f405ea9df085e06cc12f2a87d4febd2fa5"
+      }
+    },
+    "logicalPicker": {
+      "process": {
+        "path": "localization/runtime/ar-synthetic-logical-picker-20261120/process-final.json",
+        "sha256": "ccda67d5449c6a2df4c739fe535477f69191df141767f922b7195090041fb17c"
+      },
+      "log": {
+        "path": "localization/runtime/ar-synthetic-logical-picker-20261120/stdout.log",
+        "sha256": "533f58dd67c1313750d16bfb4c73f942e39341edbb2b49607cee7a864d680a6c"
+      },
+      "setup": {
+        "path": "localization/runtime/ar-synthetic-logical-picker-20261120/setup.json",
+        "sha256": "c2711b6ecc2096be93196d1439f83cc51ad284a112a50efc6dbd577b0d8e39ce"
+      },
+      "driver": {
+        "path": "localization/runtime/ar-synthetic-logical-picker-20261120/drive.py",
+        "sha256": "069a67dca57658f4140ff4cd2ef27f673a79d1ba7cd567ad7f6ec13c00a18b69"
+      },
+      "apply": {
+        "path": "localization/runtime/ar-synthetic-logical-picker-20261120/phase-passed.json",
+        "sha256": "51a0a9c45ddc74af0e24a582aa3f5e1d572d3bb91160aaef9a6c24beba1bf2b3"
+      },
+      "pickerOriginal": {
+        "path": "localization/runtime/ar-synthetic-logical-picker-20261120/picker-8.png",
+        "sha256": "b02592cc88dd452756d860ff8c61a2d4d3dfaa390e1a70c768d0c91c37ececb7"
+      },
+      "pickerPreview": {
+        "path": "localization/runtime/ar-synthetic-logical-picker-20261120/previews/picker-8.webp",
+        "sha256": "3582f3f584fdc2bb9fd91c733d51922081a05b1106b9e7a788337e43db04fe2b"
+      },
+      "previewMetadata": {
+        "path": "localization/runtime/ar-synthetic-logical-picker-20261120/picker-8.preview.json",
+        "sha256": "61c6d83a54f3c4776e945e6e8841f0558e5bf6025764454c7463ed1949f7a720"
+      },
+      "window": {
+        "path": "localization/runtime/ar-synthetic-logical-picker-20261120/picker-8.window.json",
+        "sha256": "ba94fd0d532894c0faeac4474e736edb83f5ed76fbb98065c5b9efd229071097"
+      },
+      "background": {
+        "path": "localization/runtime/ar-synthetic-logical-picker-20261120/picker-8.foreground.txt",
+        "sha256": "6806d555933afae96d06312a92c1d90e0ab88481e042ef0c069e12aa0488e293"
+      }
+    },
+    "repairedTiles": {
+      "process": {
+        "path": "localization/runtime/ar-synthetic-picker-ink-20261120/process-final.json",
+        "sha256": "3c189e6fc8a32176616008e9f3a09a8c42f959a92ad8adf981d89537f51ca702"
+      },
+      "log": {
+        "path": "localization/runtime/ar-synthetic-picker-ink-20261120/stdout.log",
+        "sha256": "df45977523f7700be0977caa2a366c6bf8b540a3660ee5667c6d0b43119bd4dd"
+      },
+      "setup": {
+        "path": "localization/runtime/ar-synthetic-picker-ink-20261120/setup.json",
+        "sha256": "269c1b46ab9f2da95e9bf7a244dd33c86a734a52254b692c87a902e3b5415438"
+      },
+      "driver": {
+        "path": "localization/runtime/ar-synthetic-picker-ink-20261120/drive.py",
+        "sha256": "069a67dca57658f4140ff4cd2ef27f673a79d1ba7cd567ad7f6ec13c00a18b69"
+      },
+      "apply": {
+        "path": "localization/runtime/ar-synthetic-picker-ink-20261120/phase-passed.json",
+        "sha256": "51a0a9c45ddc74af0e24a582aa3f5e1d572d3bb91160aaef9a6c24beba1bf2b3"
+      },
+      "pickerOriginal": {
+        "path": "localization/runtime/ar-synthetic-picker-ink-20261120/picker-8.png",
+        "sha256": "5de2633f93126d27f2387e8ea7e1157447f6832d2f7d8e00584ee0c67689f1e8"
+      },
+      "pickerPreview": {
+        "path": "localization/runtime/ar-synthetic-picker-ink-20261120/previews/picker-8.webp",
+        "sha256": "b400a22683bfc0cab5fb978b8c0cf3ae94cda295bc4ae5ee4ba61ad6900aee92"
+      },
+      "previewMetadata": {
+        "path": "localization/runtime/ar-synthetic-picker-ink-20261120/picker-8.preview.json",
+        "sha256": "5751c7dee537fad20a8702998109d3e2d7b7e04c338064d0a43f8f1edee5cd7f"
+      },
+      "window": {
+        "path": "localization/runtime/ar-synthetic-picker-ink-20261120/picker-8.window.json",
+        "sha256": "9131dbbe3e1dda91fd3c3206d2ed93b3245d39439ca9df831ba2e8a30d822970"
+      },
+      "background": {
+        "path": "localization/runtime/ar-synthetic-picker-ink-20261120/picker-8.foreground.txt",
+        "sha256": "a948d249b48ec4478da98214117d24cb084a4f44791e5b11700d999e7e895f97"
+      }
+    }
+  },
+  "initialRouteFinding": "A reused picker offset selected UkrainianVN on the first attempt. That process was closed and the corrected driver started from a fresh verified profile. The loaded registry assigned ArabicVN index 16.",
+  "observedPicker": {
+    "status": "failed",
+    "visual": "Settings > Language showed seven replacement boxes followed by intact (VN). The rest of the visible English settings were legible, and the review frame had no external notification overlay.",
+    "crop": {
+      "path": "localization/runtime/ar-synthetic-logical-picker-20261120/previews/picker-8-label.webp",
+      "sha256": "07c25fde03e0b7ed8c93c3e74580b877342c97def3645f7ed9ad23c48b14a3b1"
+    },
+    "cropMetadata": {
+      "path": "localization/runtime/ar-synthetic-logical-picker-20261120/picker-8-label.preview.json",
+      "sha256": "437474ae2ae7919f03b10426941730bb2a2c65e7b4e6ebfd16442ad21da1fa47"
+    }
+  },
+  "tileRepair": {
+    "change": "Replace only the seven duplicate placeholder tiles in the shared picker atlas using the pinned OFL Noto Sans Arabic candidate. Preserve all other glyph entries and original page bytes.",
+    "matcher": {
+      "path": "dist/ar-synthetic-picker-ink-20261120/compare_picker.py",
+      "sha256": "3e2be934549b961c8f2d3a0c6a0e3ff980768495eae34d4f1287debdb6fe3f0a"
+    },
+    "comparison": {
+      "path": "localization/runtime/ar-synthetic-picker-ink-20261120/picker-raster-comparison.json",
+      "sha256": "d974d5bffaeb76ab5c516bdb386a7775198f38aa55ab67aff94f04762b88eec2"
+    },
+    "fallbackBoxesMatchedBefore": 7,
+    "fallbackBoxesMatchedAfter": 0,
+    "finding": "The known box raster stopped recurring in the same picker field. Exact rendering, contextual joining, visual direction, and readability of the repaired frame remain pending."
+  },
+  "apply": {
+    "status": "passed",
+    "runtimeName": "ArabicVN",
+    "index": 16,
+    "logEvidence": "Native text active: ArabicVN",
+    "configuration": "Apply wrote the ArabicVN name in both fresh isolated profiles. Launch with that selected setting remains untested."
+  },
+  "shapingOwnership": {
+    "fixture": "Logical Unicode. No pre-shaping and no bidi preprocessing.",
+    "engine": "Unverified. The proof of replaced box artwork does not establish shaping or bidi in the actual controls."
+  },
+  "unrun": [
+    "Fresh restart with stored ArabicVN",
+    "Heading, bold, wrapped and multiline body readings",
+    "Small HUD and mixed-direction substitutions",
+    "Visible native text label",
+    "Final corpus, editorial acceptance and release ZIP"
+  ],
+  "runtimeIsolation": "Dedicated profile per attempt, game sandbox limited writes to the attempt home and denied network, OpenAL playback suppressed. All three verified game processes exited."
+}
