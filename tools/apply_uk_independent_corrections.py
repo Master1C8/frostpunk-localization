@@ -17,7 +17,7 @@ from frostpunk_subtitles import TRACKS, apply_authored_cues, cues
 from prepare_zh_tw_review_bundle import authoring_index
 from rebind_source_classification import write_rebind_outputs
 from validate_source import validate_target
-from verify_uk_independent_review import verify as verify_initial_review
+from verify_uk_independent_review import verify as verify_independent_review
 from verify_vi_independent_review import native_values
 
 
@@ -26,7 +26,7 @@ def verified_decisions(spec, closure_ref, pin):
     assert spec['locale'] == 'uk' and spec['closure'] == verified['closure'] == closure_ref
     index = load(pin(**verified['reviewIndex']))
     authorization = load(pin(**verified['authorization']))
-    replay = verify_initial_review(verified['packetManifest'], authorization, index)
+    replay = verify_independent_review(verified['packetManifest'], authorization, index)
     assert all(verified[k] == v for k, v in replay.items()) and replay['findings'] > 0
     groups = defaultdict(list)
     for receipt_ref in index['receipts']:
@@ -187,10 +187,11 @@ def apply(spec, spec_ref, draft, closure_ref, edits, output, head, initial_statu
     assert len(source) == len(before) == build['totalRecords'] == 23475
     after, expected, changed, sub, credit, unchanged = update_lang(
         source, before, edits, spec.get('creditSpanChanges', {}), build, document, pin)
-    native_edits = {i: edit for i, edit in edits.items() if i.startswith('native.__ustring:')}
+    native_edits = {i: edits[i] for i in sorted(edits) if i.startswith('native.__ustring:')}
     assert set(edits) == set(changed) | native_edits.keys()
     native = draft['nativeDisplayDraft']
     assert native['authored'] == closure['native']
+    previous_native_raw = pin(**native['authored'])
     if native_edits:
         native = update_native(native, native_edits, document, pin)
 
@@ -249,6 +250,9 @@ def apply(spec, spec_ref, draft, closure_ref, edits, output, head, initial_statu
     assert git('rev-parse', 'HEAD').decode().strip() == head and git('status', '--porcelain') == initial_status
     if preview:
         return {'previewOnly': True, 'changedLang': changed, 'changedNative': list(native_edits), 'affected': affected}
+    historical_native = output / 'previous-native-authored.json'
+    with historical_native.open('xb') as stream:
+        stream.write(previous_native_raw)
     assert all(not temporary(path).exists() for path in writes)
     plan = {'baseCommit': head, 'beforeLang': draft['artifact'], 'compiledLangSha256': sha(expected),
             'files': [{'path': str(p.relative_to(ROOT)), 'beforeSha256': sha(frozen[p]),
@@ -260,6 +264,7 @@ def apply(spec, spec_ref, draft, closure_ref, edits, output, head, initial_statu
     return {'schemaVersion': 1, 'locale': 'uk', 'cycle': closure['cycle'] + 1, 'sourceCommit': head,
             'previousClosure': closure_ref, 'independentAdjudication': spec_ref, 'beforeLang': draft['artifact'],
             'target': ref(normal['artifact']), 'changedLang': changed, 'changedNative': list(native_edits),
+            'previousNativeSnapshot': ref(historical_native),
             'native': native, 'subtitleCueChanges': sub, 'creditSpans': credit, 'specialSceneChanges': affected,
             'configuration': ref(draft['configuration']['path']), 'specialSceneDecisions': special_ref,
             'buildVerification': ref(output / 'build/verification.json'),

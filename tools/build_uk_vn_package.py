@@ -24,7 +24,7 @@ from frostpunk_custom_locales import check_locale, custom_project_config
 from ru_vn_installer import require_closed, sha as file_sha, state, verify_signature
 from sign_ru_native_candidate import verify_signer_changes
 from validate_source import validate_target
-from verify_uk_independent_review import verify as verify_initial_review
+from verify_uk_independent_review import verify as verify_independent_review
 
 CHECKPOINT = ROOT / 'localization/CHECKPOINT.json'
 COMMON_DATA = RESOURCE + '/common.dat'
@@ -107,13 +107,11 @@ def accepted_evidence(draft, target, native, fonts, closure_ref, closure):
                 'cycle': closure['cycle'], 'findings': 0, 'contextFindings': 0, 'clean': True}
     if any(verified.get(k) != value for k, value in expected.items()):
         raise ValueError('Ukrainian independent review is not clean for the current closure')
-    if closure['cycle'] != 1:
-        raise ValueError('Ukrainian correction-delta verification is unavailable for this review cycle')
     packet_ref = draft['semanticAudit']['dependencyClosure']['reviewPackets']['manifest']
     if verified.get('packetManifest') != packet_ref or not all(k in verified for k in ('authorization', 'reviewIndex')):
         raise ValueError('Ukrainian editorial acceptance lacks the pinned independent review receipts')
     authorization, review_index = (load(pinned(verified[k])) for k in ('authorization', 'reviewIndex'))
-    replay = verify_initial_review(packet_ref, authorization, review_index)
+    replay = verify_independent_review(packet_ref, authorization, review_index)
     bindings = {k: verified[k] for k in ('packetManifest', 'authorization', 'reviewIndex')}
     if verified != {**replay, **bindings}:
         raise ValueError('Replayed Ukrainian review differs from the acceptance report')
@@ -223,7 +221,7 @@ def main():
     native = load(pinned(native_ref))
     native_static = load(pinned(draft['nativeDisplayDraft']['staticVerification']))
     assert native_static['authored'] == native_ref
-    assert len(native['edits']) == 3 and len(native['intentionalUnchanged']) == 1
+    assert len(native['edits']) + len(native['intentionalUnchanged']) == 4
     original = (base / RUNTIME_ORIGINAL).read_bytes()
     engine = (base / RUNTIME_ENGINE).read_bytes()
     assert sha(original) == old_manifest['originalExecutableSha256'] == native['sourceSha256']

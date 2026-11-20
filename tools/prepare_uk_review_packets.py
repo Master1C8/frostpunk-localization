@@ -45,19 +45,28 @@ def main():
     draft = load(CHECKPOINT.read_bytes())['locales']['uk']['draft']
     scope_ref = draft['semanticAudit']['dependencyClosure']['manifest']
     scope = load(pinned(scope_ref))
-    assert scope['cycle'] == 1 and scope['locale'] == 'uk'
+    assert scope['cycle'] >= 1 and scope['locale'] == 'uk'
     mandatory_ids = load(scope_output(scope_ref, scope, 'mandatory-regressions.json'))['ids']
-    mandatory = set(mandatory_ids)
     rows = [load(line) for line in scope_output(scope_ref, scope, 'review-rows.jsonl').splitlines()]
-    review = {r['id']: r for r in rows}
-    assert len(review) == len(rows) == scope['units']['closure'] and ids_hash(list(review)) == scope['closureIdsSha256']
-    assert len(mandatory) == len(mandatory_ids) == scope['units']['mandatoryRegressions'] and mandatory <= review.keys()
+    closure_rows = {r['id']: r for r in rows}
+    assert len(closure_rows) == len(rows) == scope['units']['closure']
+    assert ids_hash(list(closure_rows)) == scope['closureIdsSha256']
+    assert len(set(mandatory_ids)) == len(mandatory_ids) == scope['units']['mandatoryRegressions']
+    assert set(mandatory_ids) <= closure_rows.keys()
+    if scope['cycle'] == 1:
+        review = closure_rows
+    else:
+        ids = scope_output(scope_ref, scope, 'review-ids.txt').decode().splitlines()
+        assert len(ids) == len(set(ids)) == scope['units']['reviewDelta']
+        assert ids_hash(ids) == scope['reviewIdsSha256']
+        review = {i: closure_rows[i] for i in ids}
+    mandatory = set(mandatory_ids) & review.keys()
     baseline = load(pinned(scope['baseline']))
     source = parse_lang(pinned(baseline['source']))
     target = parse_lang(pinned(scope['target']))
     assert len(source) == len(target) == 23475
     groups = defaultdict(list)
-    for row in rows:
+    for row in review.values():
         groups[parent(row.get('key'), row['id'])].append(row['id'])
     members = defaultdict(list)
     for original, translated in zip(source, target):
@@ -68,7 +77,7 @@ def main():
         if group in groups:
             label = key.removeprefix(group + '/') if key != group else key.rsplit('/', 1)[-1]
             members[group].append((identity, key, label, original['value'], translated['value']))
-    for row in rows:
+    for row in review.values():
         if row['ordinal'] is None:
             identity = row['id']
             members[identity] = [(identity, '', row['consumerContext'], row['source'], row['target'])]
@@ -101,15 +110,16 @@ def main():
     assert seen == review.keys()
     assignments = []
     for packet in packet_index:
-        if not assignments or (len(assignments) < 3 and assignments[-1]['units'] >= len(review) // 3):
+        if not assignments:
             assignments.append({'packets': [], 'units': 0, 'mandatory': 0})
         group = assignments[-1]
         group['packets'].append(packet['id'])
         group['units'] += len(packet['reviewIds'])
         group['mandatory'] += len(packet['mandatoryIds'])
-    assert len(assignments) == 3 and sum(r['units'] for r in assignments) == len(review)
+    assert len(assignments) == 1 and assignments[0]['units'] == len(review)
     assert sum(r['mandatory'] for r in assignments) == len(mandatory)
-    manifest = {'schemaVersion': 1, 'locale': 'uk', 'closure': scope_ref, 'target': scope['target'],
+    manifest = {'schemaVersion': 1, 'locale': 'uk', 'cycle': scope['cycle'],
+                'closure': scope_ref, 'target': scope['target'],
                 'native': scope['native'], 'fontCoverage': draft['corpusFonts'], 'packets': packet_index,
                 'assignments': assignments, 'contextOnlyRowsCredited': False}
     output.mkdir()

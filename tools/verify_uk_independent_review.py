@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Verify the authorized Ukrainian first-cycle assignments and their receipts."""
+"""Verify the authorized Ukrainian reviewer's closure and delta receipts."""
 import argparse
 import json
 from pathlib import Path
@@ -8,6 +8,7 @@ from apply_uk_semantic_corrections import fingerprint
 from build_es419_draft import ROOT, encode, load, sha
 from build_zh_tw_probe import pinned
 from frostpunk_assets import parse_lang
+from prepare_uk_independent_delta import prepare as derive_delta
 from read_vi_editorial_packet import parent
 from ru_editorial_review_sets import ids_hash
 from verify_vi_independent_review import native_values, reference, scope_output, verify_review_batches
@@ -80,7 +81,8 @@ def preflight(packet_ref):
     packets = load(pinned(packet_ref))
     closure_ref = packets['closure']
     closure = load(pinned(closure_ref))
-    assert packets['locale'] == closure['locale'] == 'uk' and closure['cycle'] == 1
+    cycle = closure['cycle']
+    assert packets['locale'] == closure['locale'] == 'uk' and packets.get('cycle', 1) == cycle
     assert closure['target'] == packets['target'] and closure['native'] == packets['native']
     fonts = load(pinned(packets['fontCoverage']))
     assert fonts['target'] == closure['target'] and fonts['native'] == closure['native']
@@ -90,9 +92,20 @@ def preflight(packet_ref):
     assert ids_hash(mandatory) == closure['mandatoryIdsSha256']
     assert len(order) == len(set(order)) == closure['units']['closure']
     assert len(mandatory) == len(set(mandatory)) == closure['units']['mandatoryRegressions']
-    selected = set(order)
-    required = set(mandatory)
-    assert required <= selected
+    assert set(mandatory) <= set(order)
+    review_ids = order
+    if cycle > 1:
+        delta = load(scope_output(closure_ref, closure, 'delta.json'))
+        replay, outputs = derive_delta(closure['corrections'], delta['invalidationsInput'])
+        assert replay == closure
+        assert all(scope_output(closure_ref, closure, name) == raw for name, raw in outputs.items())
+        review_ids = delta['reviewIds']
+        assert len(review_ids) == len(set(review_ids)) == closure['units']['reviewDelta']
+        assert ids_hash(review_ids) == closure['reviewIdsSha256']
+        assert review_ids == scope_output(closure_ref, closure, 'review-ids.txt').decode().splitlines()
+    selected = set(review_ids)
+    assert selected <= set(order)
+    required = set(mandatory) & selected
     rows, parents, native = packet_corpus(closure)
     values = {identity: r[3] for identity, r in rows.items()} | native
     assert len(values) == closure['units']['semanticCoverage'] == 23479
@@ -102,7 +115,7 @@ def preflight(packet_ref):
     ledger_ref = load(pinned(closure['native']))['sourceRoleLedger']
     ledger = load(pinned(ledger_ref))
     native_source = {r['id']: r for r in ledger['rows'] if r['id'] in native}
-    assert native_source.keys() == native.keys() and native.keys() <= selected
+    assert native_source.keys() == native.keys() and native.keys() <= set(order)
     for row in scope_rows:
         identity = row['id']
         assert row['target'] == values[identity] and row['targetUtf16Sha256'] == hashes[identity]
@@ -134,7 +147,8 @@ def preflight(packet_ref):
 def verify(packet_ref, authorization, index):
     packets, closure, selected, required, values, hashes, contexts = preflight(packet_ref)
     closure_ref = packets['closure']
-    assert index['locale'] == authorization['locale'] == 'uk' and index['reviewCycle'] == 1
+    cycle = closure['cycle']
+    assert index['locale'] == authorization['locale'] == 'uk' and index['reviewCycle'] == cycle
     assert authorization['packetManifest'] == index['packetManifest'] == packet_ref
     assert authorization['closure'] == closure_ref and authorization['authorizationEvidence'].strip()
     packet_order = [number for group in packets['assignments'] for number in group['packets']]
@@ -145,6 +159,13 @@ def verify(packet_ref, authorization, index):
     assert reviewer['sessionId'].strip()
     assert load(pinned(record['modelVerification']))['reviewer'] == reviewer
     assert index['reviewer'] == reviewer and not index.get('reviewerContinuations')
+    if cycle > 1:
+        initial = load(pinned(authorization['initialAuthorization']))
+        first, = initial['assignments']
+        assert first['reviewer'] == reviewer and first['modelVerification'] == record['modelVerification']
+        delta = load(scope_output(closure_ref, closure, 'delta.json'))
+        previous = load(pinned(delta['previousVerification']))
+        assert previous['reviewers'] == [reviewer] and previous['cycle'] == cycle - 1
 
     pins = {'closureManifestSha256': closure_ref['sha256'],
             'candidateLangSha256': closure['target']['sha256'],
@@ -177,11 +198,12 @@ def verify(packet_ref, authorization, index):
             findings_seen.add(identity)
     findings = verify_review_batches(index, [reviewer], selected, required, hashes, pins)
     assert findings == len(findings_seen)
-    return {'schemaVersion': 1, 'locale': 'uk', 'cycle': 1, 'closure': closure_ref,
+    return {'schemaVersion': 1, 'locale': 'uk', 'cycle': cycle, 'closure': closure_ref,
             'target': closure['target'], 'native': closure['native'], 'fontCoverage': packets['fontCoverage'],
             'glossaryLayerSha256': closure['glossaryLayerSha256'], 'reviewers': [reviewer],
             'reviewedUnits': len(selected), 'currentClosureIdsSha256': closure['closureIdsSha256'],
-            'mandatoryRegressionsInCurrentClosure': len(required), 'mandatoryRegressionsReviewedThisCycle': len(required),
+            'mandatoryRegressionsInCurrentClosure': closure['units']['mandatoryRegressions'],
+            'mandatoryRegressionsReviewedThisCycle': len(required),
             'findings': findings + len(context_findings), 'contextFindings': len(context_findings),
             'clean': findings == 0 and not context_findings}
 
