@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "locale": "ar",
+  "role": "coordinator exact correction reread",
+  "baseline": {
+    "path": "dist/ar-semantic-baseline-20261120/manifest.json",
+    "sha256": "a413e951aec6718ebc9d1634ce1c36e2fa9adfddf94ab42eafd3f9b0ab40d3ad"
+  },
+  "model": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "readingReceiptRange": [
+    10,
+    10
+  ],
+  "readingReceipts": [
+    {
+      "path": "localization/locales/ar/audit/semantic-010-treatment-and-settlement-diplomacy.json",
+      "sha256": "4a00483a761ff74b8499201fb8458b8f8a4a0463417c57158caf6c1ae32d85a0"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "english.lang:4634",
+      "decision": "revise",
+      "reason": "The separate cause clause attaches gangrene to the death and leaves the refusal as the prior decision. The report retains the attempt to relieve pain and the terminal suffering.",
+      "sourceUtf16Sha256": "89db64180f9522e01bb081aa9a26c7b208e9f9ce99b8f7d1eafdbb04100bb425",
+      "reviewedTargetUtf16Sha256": "03d3fe200e8395d6c925168925cbbfde023734f7c32bce59f963cd74aa2ab036",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:4629",
+          "english.lang:4635",
+          "english.lang:4653"
+        ],
+        "specialScenes": [],
+        "context": "Compared the prognosis at 4653, the death outcome and the Radical Treatment caption. Preserved the final space."
+      },
+      "target": "توفّي للتوّ ذلك المريض الذي رفض البتر، وكانت الغرغرينا سبب وفاته. بذلنا قصارى جهدنا لتخفيف ألمه، لكنّه عانى معاناة شديدة في آخر لحظاته. "
+    },
+    {
+      "id": "english.lang:4660",
+      "decision": "accept",
+      "reason": "The Arabic retains the retrospective possibility that proper burial should have been granted. The woman and her specific loss remain in the scene.",
+      "sourceUtf16Sha256": "135362531a5a59c6b640f9c525b3b42b52eb49819aeed4ce9d098dfb342bcaa6",
+      "reviewedTargetUtf16Sha256": "d2c1da20915893e4faf87729b05298cf81461b64f16b270431ec7a92bf253684",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:4657",
+          "english.lang:4659",
+          "english.lang:4661"
+        ],
+        "specialScenes": [],
+        "context": "Read the player's first-person response and the exception to the burial policy alongside the report."
+      },
+      "target": "تجلس امرأة في حفرة الثلج، تمسك بيد زوجها الميت وتبكي بحرقة. لعلّه كان من الأجدر بك أن تتيح للناس دفن موتاهم على نحو لائق..."
+    },
+    {
+      "id": "english.lang:4736",
+      "decision": "revise",
+      "reason": "The repeated preposition makes repairing the pumps and expanding cultivation parallel. Each colour span still emphasises its original semantic unit.",
+      "sourceUtf16Sha256": "fc55a27081791cea10fc1bb4c911cbb666d074add9f8ad8ffcd788a470ad0c71",
+      "reviewedTargetUtf16Sha256": "f5b8163bfd36b9bf98f631661697ea390bcfa084c3342c81c5bb1a0c696efa94",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:4733",
+          "english.lang:4739",
+          "english.lang:4742"
+        ],
+        "specialScenes": [],
+        "context": "Compared the farm's adjacent housing, food production and pump requests. Reread all three highlighted spans separately and in the complete paragraph."
+      },
+      "target": "بعد أن حللنا مشكلتي السكن ونقص العمّال، يمكننا التركيز على زيادة إنتاج الغذاء. لو أعانتنا مستوطنتكم قليلاً، لتمكّنّا من إصلاح |#color=FFCD00|المضخّات|#defaultcolor| ومن |#color=FFCD00|توسيع المساحة المزروعة|#defaultcolor|. وسنحتاج بالطبع أيضاً إلى |#color=FFCD00|مزيد من الأشخاص|#defaultcolor| للعمل هناك."
+    }
+  ],
+  "verification": {
+    "layer": "in-memory LANG parsing and round trip",
+    "acceptedDeltaSha256": "96c716cce3b21f96f5da55b31c431d866812f4a988170b45505d067db26450c8",
+    "runtime": "not run"
+  }
+}
