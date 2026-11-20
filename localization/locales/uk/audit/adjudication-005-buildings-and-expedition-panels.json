@@ -1,0 +1,229 @@
+{
+  "schemaVersion": 1,
+  "locale": "uk",
+  "baseline": {
+    "path": "dist/uk-semantic-baseline-20261120/manifest.json",
+    "sha256": "4394be726515c6f1912e8484d8dcd17552475f63868f3f073a9d5c6c30d4ba4e"
+  },
+  "model": {
+    "provider": "openai",
+    "name": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "role": "coordinator correction adjudication",
+  "readingReceiptRange": [
+    10,
+    12
+  ],
+  "readingReceipts": [
+    {
+      "path": "localization/locales/uk/audit/semantic-010-freshwater-controls-and-early-buildings.json",
+      "sha256": "8e50317555466bf41a6e00207fd2a38801abc37d25f633f6ebc142db10b35cde"
+    },
+    {
+      "path": "localization/locales/uk/audit/semantic-011-buildings-weather-and-errors.json",
+      "sha256": "df5a8388fe5c272bac3118894828a03cd7a6ac328482fb88c3b5072b2cd1eb45"
+    },
+    {
+      "path": "localization/locales/uk/audit/semantic-012-expeditions-resources-and-quests.json",
+      "sha256": "820eec3bdd24d8d2fc7fea22e5ae85ab8c875b4e19b1792d66ae68a88bcc860a"
+    }
+  ],
+  "sourceEvidence": [
+    {
+      "path": "localization/source/consumer-coverage.json",
+      "sha256": "7f258154eb2f19db21ced75b7e4edc87fd1f574e01fd878f914cd00d8f3e22db"
+    },
+    {
+      "path": "dist/uk-semantic-baseline-20261120/glossary-uk.json",
+      "sha256": "f6bce18e0136e01435aec86c795aa57663f70a05e51ad9f59947f01ae480fa6b"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "english.lang:10560",
+      "decision": "accept",
+      "reason": "The heading precedes taking the fish, which are still swimming in the springs when the scene opens.",
+      "dependencies": [
+        "Freshwater Springs parent english.lang:10556–10560, with the Take resources action"
+      ],
+      "sourceUtf16Sha256": "26b3f90bdcf9da1f26bdffb3393670f842e3adda79bc77cf8729f0262c5880dd",
+      "reviewedTargetUtf16Sha256": "4e4299039f24ae607c7143c3f73bd3692ad6b515fbf33ea782fa8a46bcbaf1d9",
+      "target": "Несподівана знахідка"
+    },
+    {
+      "id": "english.lang:503",
+      "decision": "accept",
+      "reason": "Keep the refugees near death and the ongoing threats of starvation and freezing. The occupations and counts retain exact agreement and the legacy marker remains.",
+      "dependencies": [
+        "Survivor groups Day10, Day13 and Day16",
+        "Counts 6, 11, 3 and the dispatch urgency"
+      ],
+      "sourceUtf16Sha256": "9ef6df6ffcfcd0820105d8de7fb2976a2df7064f8f4695e32383b04944e3a8b6",
+      "reviewedTargetUtf16Sha256": "d8148c20c2fce381b11e54cfbb931f53564a7cfebe4e0cd51d2217a7476fab5f",
+      "target": "[NOT USED] Сере, до нашого міста щойно дісталися 6 робітників, 11 інженерів і 3 дитини. Вони на межі смерті: голодують, замерзають і вже виснажені. Треба якнайшвидше відправити експедицію."
+    },
+    {
+      "id": "english.lang:504",
+      "decision": "accept",
+      "reason": "The survivors report that others were left behind. Keep it attributed as a report and leave the people responsible unspecified.",
+      "dependencies": [
+        "Survivor groups Day10, Day13 and Day16",
+        "Counts 7, 3, and 8 and no change to NOT USED"
+      ],
+      "sourceUtf16Sha256": "2cd8ab59c158f7f8e7f92e3e01dadf34cd8602b65ef866b65b57d1df8bfe955c",
+      "reviewedTargetUtf16Sha256": "c59726d15ea45c376f726713eb8c51e9fb87ec71cee006b22573c07a9ca81128",
+      "target": "[NOT USED] Сере, до нашого міста щойно дісталися 7 робітників, 3 інженери й 8 дітей. Дивно, що вони пережили цю подорож. Кажуть, багатьох інших залишили позаду. Ми мусимо подвоїти зусилля."
+    },
+    {
+      "id": "english.lang:35",
+      "decision": "accept",
+      "reason": "Keep a probable death caused by freezing and the established Ukrainian cause phrase.",
+      "dependencies": [
+        "Expedition disaster title english.lang:36",
+        "Cause labels english.lang:22432/22440 and equivalent freezing phrases"
+      ],
+      "sourceUtf16Sha256": "9a1eb94523d547c03a06a2babd7250ec242d1484d2c9d2a0fc3fc9344eb54ca2",
+      "reviewedTargetUtf16Sha256": "41265548848a98f8dd2258d3694ab721d9959b856985b80a6f867fe1a6927e0e",
+      "target": "В експедиції сталося лихо. Дехто з наших розвідників не зміг вибратися із заметілі й, мабуть, замерз до смерті..."
+    },
+    {
+      "id": "english.lang:66",
+      "decision": "accept",
+      "reason": "Retain the increase in hope for people near the named building and keep the listed worship activities.",
+      "dependencies": [
+        "Building name english.lang:67 and approved glossary",
+        "Hope as a nearby-building effect"
+      ],
+      "sourceUtf16Sha256": "b377cd05c8c739cc05ad5f57529528303a47c9ad1f2f843961f33cb010d5acde",
+      "reviewedTargetUtf16Sha256": "5b95488cdac0591b984926ae136f4c93e3ffc6690e38af6ec54307053314cb39",
+      "target": "Невелике місце для богослужінь. Тут відбуваються молитви, проповіді й невеликі обряди. Люди, що живуть неподалік від Молитовних домів, матимуть більше надії."
+    },
+    {
+      "id": "english.lang:181",
+      "decision": "revise",
+      "reason": "The laboratory provides engineers with the equipment to design all three listed categories. The source leaves the designs' novelty unspecified.",
+      "dependencies": [
+        "Workshop label english.lang:182 and related research descriptions"
+      ],
+      "sourceUtf16Sha256": "5cedda7dfae95782f67b2653b258d8d59eba4456527f42ba65cadebe3baffdc4",
+      "reviewedTargetUtf16Sha256": "d2aa2a3104e8563ba379c18c673d9664e3597dd58602c94d8b19f33dbe954361",
+      "target": "Лабораторія, де інженери мають усе необхідне для розроблення проєктів різних будівель, технологій і вдосконалень."
+    },
+    {
+      "id": "english.lang:192",
+      "decision": "accept",
+      "reason": "Workers can gather from all relevant nearby piles. The source establishes proximity without ranking piles by distance.",
+      "dependencies": [
+        "Gathering Post title english.lang:193 and collection radius",
+        "Coal Piles, Wood Crates and Steel Wreckage labels"
+      ],
+      "sourceUtf16Sha256": "73258fdc0c397f85db07f0f905a5486dc01698e4779dd40ac781445444c99e96",
+      "reviewedTargetUtf16Sha256": "9991a2d54f2ffd6b03e17a56b63fc2e0013262121fa09cc0f1568b4be06e2e85",
+      "target": "Люди, які тут працюють, збирають ресурси з розташованих поблизу куп вугілля, ящиків із деревиною та сталевих уламків."
+    },
+    {
+      "id": "english.lang:214",
+      "decision": "accept",
+      "reason": "Use the exact Infirmary name and retain differences in treatment speed, staffing and hope.",
+      "dependencies": [
+        "House of Healing parent english.lang:214–217",
+        "Infirmary versus House of Healing glossary and technology labels"
+      ],
+      "sourceUtf16Sha256": "7834b2675eb9e615c48bcd33725d203d8f9fac1790b534608fa27353fd015d7c",
+      "reviewedTargetUtf16Sha256": "6fa0a4b3c0c7e204565eaa8f479070c2df9c346468e7f35aa9ceb272ea664db8",
+      "target": "Лікарня, яку утримують віряни. Тут хворих і тяжкохворих лікують трохи повільніше, ніж у Лікарні, зате інженери не потрібні. Надія пацієнтів трохи зростає."
+    },
+    {
+      "id": "english.lang:285",
+      "decision": "revise",
+      "reason": "State the dependence on Generator power and keep the named Steam Hub, the normal fuel rate and the stated operating conditions.",
+      "dependencies": [
+        "Steam Hub parent english.lang:285–287, Generator power and heat zone glossary",
+        "3 Coal per hour and related capacity tooltips"
+      ],
+      "sourceUtf16Sha256": "3c07e4231ff963645fe3fc0ebe7690edc8f12e3e7d81be22a45709e2e99ca39b",
+      "reviewedTargetUtf16Sha256": "e44e93e7d93228d12279c5b5aed350d188cc39620cdb5d9cb812314959210c94",
+      "target": "Коли ці пристрої живляться від Генератора, вони створюють довкола себе додаткові зони обігріву меншого розміру. Кожен активний Паровий вузол без модифікацій споживає 3 од. вугілля за годину."
+    },
+    {
+      "id": "english.lang:385",
+      "decision": "revise",
+      "reason": "Preserve the building as the object of disabling, using the passive construction of the neighboring errors.",
+      "dependencies": [
+        "Building damage and activation variants english.lang:384–386"
+      ],
+      "sourceUtf16Sha256": "112160a951ef88fa5865e4043f259610bc033e34a25575d8b2a67e5fada10492",
+      "reviewedTargetUtf16Sha256": "ecd82b896d8c59e9ad42b0ea023c6a04ba669a7b12ad1b700e30ed4287b5ffbf",
+      "target": "Цю будівлю вимкнено модифікаторами."
+    },
+    {
+      "id": "english.lang:427",
+      "decision": "accept",
+      "reason": "The requirement is to be in a heat zone. That can be met by a change in heat coverage as well as by placement.",
+      "dependencies": [
+        "Heat-zone building requirements and related Generator/Steam Hub labels"
+      ],
+      "sourceUtf16Sha256": "c3425534182cb400058ca8e94e0752b4fac10260ae097d4431cffaf2ba0caac4",
+      "reviewedTargetUtf16Sha256": "cc90a4b74273eb7dcea929e5967d2e0f729ab9896dc6241d85be8b4d3d503707",
+      "target": "Ця будівля має бути в зоні обігріву"
+    },
+    {
+      "id": "english.lang:487",
+      "decision": "accept",
+      "reason": "Keep direct adjacency distinct from merely having a street nearby.",
+      "dependencies": [
+        "Nearby street errors english.lang:486–488 and construction eligibility"
+      ],
+      "sourceUtf16Sha256": "7b5e76b20a3cff363956b870e7870b7e4adb20d4a72f4eb18726787f926aef6e",
+      "reviewedTargetUtf16Sha256": "d1fa6fbf29b90d51324f95d72c030b97d938553a920aac2fcbaf35df94292c40",
+      "target": "Немає прилеглої вулиці."
+    },
+    {
+      "id": "english.lang:580",
+      "decision": "accept",
+      "reason": "Use a group-composition label consistent across the site and expedition surfaces.",
+      "dependencies": [
+        "Exact label pair english.lang:580/616 and neighboring survivor composition categories",
+        "Narrow UI labels"
+      ],
+      "sourceUtf16Sha256": "c5f6d9781dff7303478ddb391f02ce4c83cc4375b0a47b097545dec3ccd3c3ca",
+      "reviewedTargetUtf16Sha256": "70ed199551a61b50bf22007ce3a197b1930be8d97adc035b2693ccfa0bef6981",
+      "target": "Змішана група вцілілих"
+    },
+    {
+      "id": "english.lang:616",
+      "decision": "accept",
+      "reason": "Use a group-composition label consistent across the site and expedition surfaces.",
+      "dependencies": [
+        "Exact label pair english.lang:580/616 and neighboring survivor composition categories",
+        "Narrow UI labels"
+      ],
+      "sourceUtf16Sha256": "c5f6d9781dff7303478ddb391f02ce4c83cc4375b0a47b097545dec3ccd3c3ca",
+      "reviewedTargetUtf16Sha256": "70ed199551a61b50bf22007ce3a197b1930be8d97adc035b2693ccfa0bef6981",
+      "target": "Змішана група вцілілих"
+    },
+    {
+      "id": "english.lang:592",
+      "decision": "accept",
+      "reason": "Keep the landmark tooltip neutral about prior activities.",
+      "dependencies": [
+        "Mark the distinction between LandmarkTooltip, outcome and available actions"
+      ],
+      "sourceUtf16Sha256": "1d0cb2b0dfae3e6fe502b958f9e87a115fa9595b884c820342f548b68e8529f3",
+      "reviewedTargetUtf16Sha256": "08328c669c77778162fb3a14455b0d594daf6ec658063fd76e8beb0acc7fdfc7",
+      "target": "Тут нічого робити."
+    },
+    {
+      "id": "english.lang:21668",
+      "decision": "revise",
+      "reason": "Retain the unspecified workforce needed to gather the stock. Avoid either assigning a large headcount or implying a single person will suffice.",
+      "dependencies": [
+        "CoalPickable against anthracite vein english.lang:21667 and other resource gathering descriptions"
+      ],
+      "sourceUtf16Sha256": "58b9369133cc4d915c6d46936ca11b1e29b4b77771b577f82df0b5d530478e10",
+      "reviewedTargetUtf16Sha256": "df27edfcaeefb4df900e37cabfb54e6e6efb084f368a01113a39a2561a4adaba",
+      "target": "Наші запаси вугілля розсипані навколо. Їх може вистачити на кілька днів, але щоб зібрати все, знадобиться група людей."
+    }
+  ]
+}
