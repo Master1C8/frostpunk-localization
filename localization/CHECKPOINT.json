@@ -23563,7 +23563,7 @@
       "sourceDenominator": 23479,
       "currentStage": "editorial",
       "scope": "Standard Ukrainian text and fonts for GOG macOS x86_64 content 1.6.1; local ZIP.",
-      "status": "Ukrainian review candidate ZIP and checksum verified; clean-copy install preserves the previous languages and original executable. Final approval is pending independent review.",
+      "status": "Independent findings applied and rebuilt. Exact delta review and final runtime checks remain.",
       "stages": {
         "scope": "passed",
         "probe": "needs-review",
@@ -23721,16 +23721,16 @@
       "draft": {
         "configuration": {
           "path": "localization/locales/uk/translation.json",
-          "sha256": "4d0c6d897d93f79dd955d47301188b03b264a3af659c9921fa97c7d10e6b9376"
+          "sha256": "359ab5e51720b748da199c3d68a239f62bdc69c326bd65da8707d08990439963"
         },
         "compiler": "python3 -B tools/build_uk_draft.py --output dist/<fresh-directory>",
         "verification": {
-          "path": "dist/uk-semantic-corrections-verified-20261120/build/verification.json",
-          "sha256": "5a687c5d785b8a6917f92c52dfa008e172899cc2c779fc68b3778c434252f43f"
+          "path": "dist/uk-independent-corrections-cycle-02-20261120/build/verification.json",
+          "sha256": "4ba164bcd1f1d8d699a0046d3f6d65aea42c0e287c3873e1d70f3a5a4af033af"
         },
         "artifact": {
-          "path": "dist/uk-semantic-corrections-verified-20261120/build/draft-479b14546fec8517.lang",
-          "sha256": "479b14546fec851724509cdbd9099bbe9d182a99850c49726a982e884b05d67a"
+          "path": "dist/uk-independent-corrections-cycle-02-20261120/build/draft-b35adeeb8971cd56.lang",
+          "sha256": "b35adeeb8971cd56c99763231926ebf990b03a7de7c230708f0449f40684f39e"
         },
         "authoredLangDispositions": 23475,
         "changedLangUnits": 22609,
@@ -25129,616 +25129,675 @@
             }
           },
           "dependencyClosure": {
-            "status": "independent review in progress",
+            "status": "Exact correction delta ready for independent review",
             "manifest": {
-              "path": "dist/uk-editorial-closure-bound-20261120/manifest.json",
-              "sha256": "a479b84e4d522457e98479d544b6682556aa55f200dfc14687eeda86821af112"
+              "path": "dist/uk-independent-delta-cycle-02-20261120/manifest.json",
+              "sha256": "10c2f54de25f071a38b7a2b4d3c5d96bb378e113866c1c14623d6968ecc4f476"
             },
             "units": {
               "semanticCoverage": 23479,
-              "changed": 985,
-              "closure": 11755,
-              "mandatoryRegressions": 4352
+              "changed": 1091,
+              "closure": 10817,
+              "mandatoryRegressions": 4352,
+              "reviewDelta": 2725
             },
-            "closureIdsSha256": "1566ef31d079f8cdff31781b74045569871a7d835da59d5a0c8f4311cfdc6b68",
-            "changedIdsSha256": "f28f216e57f458c8debb7fc87c5d3aee6b63c23deddd7aab9302e6d86f00ec91",
+            "closureIdsSha256": "b8f35fdf0974b09315b0e8b24170bcf13c5ee1bb0a52cfd6e35e16db8d963f03",
+            "changedIdsSha256": "80737eb846edc78ee4b65c09d2dc18e79caea76a65001fbe8cb034962c4d380e",
             "mandatoryIdsSha256": "7b678cdef3b8afa20f5124c12d3800df00ffb1412981300d096304d38d0bec84",
+            "reviewIdsSha256": "c8eb06b9f504fb4aca998cfdc41f6791c6115c6e9e1b30b3b0f5e4f38179acde",
+            "cycle": 2,
+            "history": [
+              {
+                "status": "Independent findings adjudicated and applied",
+                "manifest": {
+                  "path": "dist/uk-editorial-closure-bound-20261120/manifest.json",
+                  "sha256": "a479b84e4d522457e98479d544b6682556aa55f200dfc14687eeda86821af112"
+                },
+                "units": {
+                  "semanticCoverage": 23479,
+                  "changed": 985,
+                  "closure": 11755,
+                  "mandatoryRegressions": 4352
+                },
+                "closureIdsSha256": "1566ef31d079f8cdff31781b74045569871a7d835da59d5a0c8f4311cfdc6b68",
+                "changedIdsSha256": "f28f216e57f458c8debb7fc87c5d3aee6b63c23deddd7aab9302e6d86f00ec91",
+                "mandatoryIdsSha256": "7b678cdef3b8afa20f5124c12d3800df00ffb1412981300d096304d38d0bec84",
+                "reviewPackets": {
+                  "manifest": {
+                    "path": "dist/uk-independent-packets-20261120/manifest.json",
+                    "sha256": "c28d722ad3157b2ba2ec2110b15ed2de829ef6e43f16541a42adaaedb44e174a"
+                  },
+                  "packets": 292,
+                  "assignmentUnits": [
+                    3932,
+                    3950,
+                    3873
+                  ],
+                  "preflight": {
+                    "path": "dist/uk-independent-packets-20261120/preflight.json",
+                    "sha256": "17382a0374cc5e2e902df497b030111b9c02c502abb3c01e0e551d9dd74e3379"
+                  },
+                  "inputReconciliation": {
+                    "verifiedContextRows": 5380,
+                    "legacyContextKey": "english.lang:673",
+                    "negativeControls": [
+                      "changed English value",
+                      "context row receiving review credit",
+                      "missing complete-parent member"
+                    ]
+                  }
+                },
+                "reviewAuthorization": {
+                  "path": "dist/uk-independent-review-authorization-20261120/authorization.json",
+                  "sha256": "04dc6dfebfe0d7314851bd2c91d31335015fbf534b77c0d17d2362f02ec2292f"
+                },
+                "observedReviewProgress": {
+                  "receipts": 292,
+                  "nextMissingPacket": null,
+                  "directory": "dist/uk-independent-review-single-20261120",
+                  "units": 11755,
+                  "mandatory": 4352,
+                  "findings": 1044,
+                  "contextObservations": 38,
+                  "supplementalContextObservations": 6,
+                  "additionalFindings": 3
+                },
+                "coordinatorAdjudicationInProgress": {
+                  "decisions": 1091,
+                  "throughPacket": 292,
+                  "receipts": [
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-001.json",
+                      "sha256": "1d75f5b042696db3017f74d04b8f172077f3b26f59462b22e8006811c7da8cb8"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-002-credits.json",
+                      "sha256": "9ac9270b756a91b1cd50337838af43ca1cce7cdba626b72e6c2cde2d76ebf456"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-003-abilities-and-tutorials.json",
+                      "sha256": "7aaac5e710dc22495691d3d5bde918accbf017c4fd4be9a39891a7dd846d6688"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-004-dlc3-endings.json",
+                      "sha256": "ee6209991c48a3dbea0345437627a2957611eb7522dba7fdd740ca797e515c6c"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-005-faith-order-and-neutral-endings.json",
+                      "sha256": "32cd9b4f1ad15a671b4bef97fb7f85732af46b45f82303d7657d04988ca9601a"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-006-neutral-cinematic-variants.json",
+                      "sha256": "562a26c99ef562106f7fbb022dd266a65092118e5b7891a25dca5d0c6202756a"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-007-order-refugees-arks-and-winterhome.json",
+                      "sha256": "e880e170ecb0204ec1d3a01db6ecfd8decc7411c54a9d4792e041f9234d74285"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-008-opening-dilemmas.json",
+                      "sha256": "0bc0d4c7269c0a5b5f5af84e3d3836f8d2cc2170c1c32a7cfb6165928541b6c9"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-009-builders-dilemmas-and-accidents.json",
+                      "sha256": "7d8098946283824a9d594a981c0a38db354a3b0802c2186fbcb08956b53dc843"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-010-builders-militia-and-workers-council.json",
+                      "sha256": "88a5fa50d0c37592f9f96c31fcdb8acc870c589d300041b467a9eb428056f8d4"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-011-builders-endings-and-expeditions.json",
+                      "sha256": "85ca6f86cce1484dd07aee882cc8d5a294259e439e0d7059cf9fd7d81b11e608"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-012-builders-introduction-and-strike.json",
+                      "sha256": "010ace4e8d0886f30a440b934548e9335ed0948b8e40d903b6d43b37f73fa412"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-013-builders-milestones-and-strikes.json",
+                      "sha256": "eb950ec64e8424c746d2a4d366e31569c0f40ea07d77370bdc04ae0d09edb571"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-014-builders-cold-and-anonymous-voices.json",
+                      "sha256": "5efdf205feb6954765e5614303c954f4ae0acb41986c1f3adf1494ccff106a3c"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-015-builders-private-and-company-letters.json",
+                      "sha256": "20f02b8a36ff2365158d8c2dee27114263913d7498071033308ad6817244010a"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-016-letters-child-labour-and-construction.json",
+                      "sha256": "2afcb979a964af5c7c6fbe777d31dd3cb6f03e204153d2b8e30d87f0bebe8b3c"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-017-final-construction-and-settlements.json",
+                      "sha256": "5c807f51dfdf75affa3337fa054486692df4d65dd526c0e57c3a70614baa23c3"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-018-survivor-arrival.json",
+                      "sha256": "09d3e50824ac0aebc76cadc9ee3474bd531d6c742cf20ef6d0723e889a2ab021"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-019-projects-and-storm-warning.json",
+                      "sha256": "cf78bc8d37eeb01123aed752f246d95b59769c969f420c11dd56febb979caca5"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-020-storm-failure-and-faith.json",
+                      "sha256": "eb62d718082d691301e42997e7e290f04b2c8d7d8dde3cc3762feeb550ea5b80"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-021-faith-and-frostland-rescue.json",
+                      "sha256": "b3c89479d555b9f4d988dd8cafa41c8ec1f0ab2acf84975ca91b1d7e2bbd68fa"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-022-frostland-shelters-and-search.json",
+                      "sha256": "8e151a4241ad61a6b9f47a0c46718615d520d588617d547165d1fe70fdb66126"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-023-wreckage-hulls-and-survival-supplies.json",
+                      "sha256": "1481080b054347956436f6b484232ea0980593f002284b556ddbd9e3bb591d1a"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-024-settlements-celebration-and-faith.json",
+                      "sha256": "15a694e3a953cc6b16886f307754882d406dca00b6726d771a0e5cffeddeebb3"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-025-londoner-actions-and-thefts.json",
+                      "sha256": "31b3c32df77785d85b948bc7991ffdd43abc26ba9b1c536a2987c1edd0268b09"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-026-city-prologue-refugees-and-guards.json",
+                      "sha256": "daad2b23bcf20302b4543f03ec38fdc3d28c7ce716c901187c593dea8b91aaf6"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-027-order-and-settlement-disputes.json",
+                      "sha256": "b5e8f5996664e998c00ee0d52199bcb7de1f00d53a7693139a9768341972126d"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-028-mine-and-shipwreck-voices.json",
+                      "sha256": "7e745f5e5a0a9521167789cc22c79468c9f5ad5f10706ebace5fd0274657c2e3"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-029-frostland-settlement-deals-and-contact.json",
+                      "sha256": "ea700a4eb0bd683f7f4031eb68f9118cd509ca5a10e4ee9c14c1b121af9d9e24"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-030-safe-routes-and-mine-care.json",
+                      "sha256": "075ae7f4e02b51be0b117d8f763756495563a6d0f2763ac484cde21b0103d9cf"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-031-settlement-relations-and-outpost-orders.json",
+                      "sha256": "c662f4eb99c88a4b3c03e49e5c7a1becbcaaca9610fe1ce694edfa180d937b21"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-032-diplomacy-and-settlement-infrastructure.json",
+                      "sha256": "a8c604d6ea460c1fe7c8f2b92cb2f58fab9fec0038263ac2f32f408a0b8e7b1c"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-033-outpost-and-new-london-decisions.json",
+                      "sha256": "19c0071d8a47ffd07febd8d1e9df1b819c9dbf40abd066b7ede343c66d8a922f"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-034-outpost-orders-and-frostland-relics.json",
+                      "sha256": "184bf3581789cdbc8abe3b0b738825c39219e8a1003cb5bd301d20c5b8ba05f5"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-035-frostland-legacy-and-beacon.json",
+                      "sha256": "497b98fd8fe9560c25cbbe1c70f5dbcf4fe1509f08ba5b2d43a9284d8206261f"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-036-refugees-and-craven-admissions.json",
+                      "sha256": "7da4cc93ac07d702749d111701ad30e171df3a518de480e6d18ecf5d7951ffba"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-037-refugees-consequences-and-storm-healthcare.json",
+                      "sha256": "2077e2d45cdbea1c0c0b71316f47295ba0eab8e43ce05d64f0c4f1f5faf7cdfe"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-038-storm-promises-and-heating.json",
+                      "sha256": "8a857b56ad55a9e87fcaa5ef9523bd2a6237db62cc26d512aca69e0ec32c60e5"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-039-arks-mission-and-winterhome-evacuation.json",
+                      "sha256": "28206cc60760f63f8e0bb29565dc7d216e47980efdd6b4cfe0cd668a58c5edce"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-040-winterhome-repairs.json",
+                      "sha256": "fb2f40861fc7acbe2c74e212a9b4deee3ac237ddc31ccb58236a5db73809ce9a"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-041-evacuation.json",
+                      "sha256": "b6c1673a12c70e3f59e871ef5e91518ddb4b8d0f0228e4c172e5eb9ddfb1f4af"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-042-dreadnought.json",
+                      "sha256": "7146ac3872870523cefd8a75081a5c1e586b923d6aafb6df56054f5f6535873a"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-043-evacuation-dialogue.json",
+                      "sha256": "cc420f331718410b3a70598ccdc391de3da35daa9364827aa079cfe89b59572e"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-044-evacuation-secrecy.json",
+                      "sha256": "9759715e824def0230cb53b0cac6214aa02024ed953c10c48596e2b828d71be9"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-045-endless-maps.json",
+                      "sha256": "65ac016c40b7eccba9fc7034fb4aa7f052eeb496bdb1fd05b17cf8894fba4a06"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-046-controls-overdrive.json",
+                      "sha256": "b0c81bf51675a910c94ccc53953b41ac0729ec86ed88cc64806fa9c889852738"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-047-notifications-feedback.json",
+                      "sha256": "10bc6ba4b2877854bf0fd898ca022a66324388e8f528aeaff5b65451fd296894"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-048-construction-message-effects.json",
+                      "sha256": "a393da71b2bd1dc25e44f47b2c3cab396da52cedf2299b25e0c6f39a08bd74a6"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-049-archives-morgue.json",
+                      "sha256": "d81efc66a6e49bfe17a1d43f013dfb52d6ce6b69e7bfa8810435b01a670c1ae8"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-050-londoners-watchtowers.json",
+                      "sha256": "273efaca28cb26051c7d5d194a98c341cf3042a315f0d496485625b98b794d4c"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-051-lord-treatment.json",
+                      "sha256": "d7450cd1a218a32b00a96b84d5353547ba1c6172e983cd7e003e0443826b74eb"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-052-tutorial.json",
+                      "sha256": "a50217ca37d4bf02a5af2377c8cb7929c12248582881766927ef4b30a6d4929e"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-053-shipments-and-repairs.json",
+                      "sha256": "2ecd102f5bd7e7eff7e76060bfac34087493fe2d6b82cd504e2e6e28b6fe77e4"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-054-resource-notices.json",
+                      "sha256": "0c67abb6d2a038509d7f8c33735c78a4fbd258277df47f0567afba5556c4e012"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-055-loss-notices-and-depot.json",
+                      "sha256": "049bc0f89eee279844efe5457992aa08d2e2e25444156a1a31cc12ca11b6f8f2"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-056-staffed-quest-buildings.json",
+                      "sha256": "7eb2e62e07354539a6b1c4f916da609c1089852b40e6707048f5c9112cdf3843"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-057-trading-depot-quests.json",
+                      "sha256": "069d411274a004b6313339cc193dc9f1fffa09a4dcae0a8b6e8313850545cf6d"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-058-staffing-dreadnought-quests.json",
+                      "sha256": "ae49fa4ce9178265d828e7066914eac47048c9887ee5cb0d0fcbe1cde7b01cde"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-059-laws-and-depot-context.json",
+                      "sha256": "112e578e9096776adbb2738e58015ce9f9dabd095d07b6985b2c2222a0832eea"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-060-law-effect-phrasing.json",
+                      "sha256": "978db7ae534440f990d9ae1090beaaad35c320f1edbe93dd444ab07f4d4287eb"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-061-construction-repair-technology.json",
+                      "sha256": "c9755dffefc62996c5f8ad4dd416cc84bfa08fa2ef19883c5740e379c4db6f2a"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-062-generator-structure.json",
+                      "sha256": "e172b95988036243426c172fcf31381e1304de42e54d8455606f72abe7b7838e"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-063-building-mechanics.json",
+                      "sha256": "f2c71565799ad044bbf8b6f1e00316e3c54fc088bf9485da3c76e28f2a9ec16d"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-064-overseers-public-order.json",
+                      "sha256": "f3b2d3ea19415f90152cf29aef1718705295ee17b84cc9e5235dd56a55ebc5e8"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-065-wreck-salvage.json",
+                      "sha256": "abafef141a15596fdbfe388c528d082c39f96a5310890f7792973162ae9151ac"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-066-survivor-landmarks.json",
+                      "sha256": "ff801f13ad1434bb1938be89c94f1aeea3c903b5554b6f0bffd4c7f3380cda9e"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-067-frostland-discoveries.json",
+                      "sha256": "24c92373049d21776a83a7a1b32cb2dc47a97d993965c2e13ea7dbbbf615b9d9"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-068-landmarks-and-cities.json",
+                      "sha256": "03bf56f379730a3e5620da56a6979c5b3905444d01bfcbe049ae238fe0893ce5"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-069-outposts-endings.json",
+                      "sha256": "9580e3a64b6b1fd6817ea724c06956c868bf5d6d9d56868a499ca192ac0c82d3"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-070-winterhome-remains.json",
+                      "sha256": "1531b17e23d9c3ac3a0164dc1ac47a3561de2b4c8ba4f97ab1f7d3f821543aa3"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-071-frostland-structures.json",
+                      "sha256": "128790d06a151a298d78ebfe494849626436477a48e2457692fcbdc6eed78755"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-072-expedition-return.json",
+                      "sha256": "8931ed8b0db9bbdcd903c1532920cff7103509b87660126a8276e508cfe12dc3"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-073-revisited-sites-and-trail.json",
+                      "sha256": "c0a7623d10a533ab4dc5caf3ba7f8d7bdf81130dbbff547f997c0f39e3d91380"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-074-wreck-labels.json",
+                      "sha256": "94ec0be243427f2459f2179292ea8d6765a76cf761e3edac92489cc71fa966cf"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-075-outpost-site-states.json",
+                      "sha256": "eab67010db195ddb43154557b09bd27995e5237fe684c438f3d4df422da9757f"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-076-storm-shelter-and-difficulty.json",
+                      "sha256": "da474359dad61be6cf410e3b74c83444ac20e4d223b546dc4da2afe66228e9ec"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-077-archive-diary-voices.json",
+                      "sha256": "82e464f2a6e5873f3722280122f4333a51a2fba1f2424b5c5be8002bcb2a0c09"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-078-archive-and-settlement-text.json",
+                      "sha256": "0977308f6bc8d802075710357aabdf403bed661261aa582ba202bec3849ec57e"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-079-settlement-care-and-trade.json",
+                      "sha256": "24fc75ccae1afbe62124e942afefd2974101ee2530f9fd50087e9dc44e554924"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-080-tutorial-actions.json",
+                      "sha256": "23ddecc99b82f5101d379c5a5f64cd341746e4e9880386aa55eb1b443b308fb7"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-081-hud-tutorial-terms.json",
+                      "sha256": "78d8c1b83ff9a15fd6f265248ba0662017a851c34d315ea5656911a95541412d"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-082-tutorial-requirements.json",
+                      "sha256": "605bf2973502399a5483443f2d517e523b04fe21861410515cb5f41eed4b49fc"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-083-scout-and-site-notifications.json",
+                      "sha256": "3406962bfcc1f05d7a2213ab02c6386b7c704b3580396d487320d5442f6bebfc"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-084-oneliners-and-depot-variant.json",
+                      "sha256": "84773dce1785cc7054ac55d970b0cf75c10d30155718d694bf6b5f2a6f1ba87f"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-085-oneliners-allegiances.json",
+                      "sha256": "f3bbead163c3284c53288b13f1e2692d685b6fe71fdb61ed65704f68a3f74db3"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-086-anonymous-voices.json",
+                      "sha256": "6e4fb86b9ff32a82d2a01b921636bed700e1e99ab948902d6e116bec5504635e"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-087-faith-and-doubt-voices.json",
+                      "sha256": "977812fc410e0fe34d14cf1e87c1cc7e39568ba2544a0db31ed4ca9e6a71b5ec"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-088-morale-voice-variants.json",
+                      "sha256": "29270eda986a359ad9f2be8418b68b7c497757f7e6c13e24d5d22a27bf8ec1c2"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-089-civic-and-fatigue-lines.json",
+                      "sha256": "4458ff5e4c7281ec70adedf3c44c46c4014bb8ef3c6b727394f5f043fb9c265e"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-090-faith-and-work-voices.json",
+                      "sha256": "5ac871424bcd9a4e7a59c95bbb5a45239aca459e56261cde12a516fdf7317bba"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-091-workers-voices.json",
+                      "sha256": "166e2466e5198d3df2c984245d647a7a5e9d56005293495e4a734aaac9519563"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-092-rescue-and-safety-voices.json",
+                      "sha256": "2f059763af63ed74210c6b8832ac6509f68a625cd582ee66520cc7d50f609e29"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-093-expedition-and-building-voices.json",
+                      "sha256": "d8b9adb799a85c1a31fcfa7ff284a0e726d64095d6be822acc161a3094c70550"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-094-institutions-and-care-voices.json",
+                      "sha256": "ef8ce04ce1fc061e6b7c9205d491d75d90efd7ce2fb8a8cb5d363b8837eb8349"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-095-winterhome-and-labor-voices.json",
+                      "sha256": "645c4f3b5db2bf0778814ff9336c9167fe5bf6aea85ead150c349f7d4a816119"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-096-evacuation-voices.json",
+                      "sha256": "f47bcc1a6f17dab4282f871c1984bae408e37bbe6e61c836040d7c10c9fc1ffe"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-097-starvation-terminology.json",
+                      "sha256": "1cc41fe8062d0427dc03810dc7466deb4ed73195518ebe543124a654022e3855"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-098-starvation-legend-revision.json",
+                      "sha256": "b59bb81b4117c30ea4238f0f33608b870afcb634d66964645176366513e00ddb"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-099-dynamic-objectives.json",
+                      "sha256": "f8a71a419717b7dc5fc06b380ae55fdea6c00535ba4b7b47f13df011cbabb765"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-100-materials-and-insulation.json",
+                      "sha256": "ed731883c12df9671dcba3df6de36945e47a53faa443b52c8de627846e0b4c4c"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-101-technology-selection.json",
+                      "sha256": "106ba9ba707a293ca89250220a7eaabc9f8510fe271200b1d4db0dff47770a2e"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-102-ui-actions.json",
+                      "sha256": "634642fd0286fb502358978a73e11f9f4fdb7db1c89d3005d486e5033f43a004"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-103-intro-subtitles.json",
+                      "sha256": "9e0505bd24cdef216d6b4040275ed2866ec0380afe4494a54ae89205e12483a1"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-104-mode-and-dlc-descriptions.json",
+                      "sha256": "ea3410bf7805bde6490162acf8262ea459e9e96ea4ca4c87254fa7aef65d05a1"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-105-version-notes.json",
+                      "sha256": "2fd3535064fd3c8d454cf8f007488cf751721ca9f23c8c7deeeef40f2f8651c2"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-106-settlement-patch-notes.json",
+                      "sha256": "3d6e518b72b4540c6f3ea707ff88aa12151fa5f301483cc655e72b40dd4fc9d3"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-107-winterhome-and-building-costs.json",
+                      "sha256": "e283f05b6d68d190c81acc32b705639091aa463ad3f961bcb2f66aad21175a87"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-108-economy-and-expedition-ui.json",
+                      "sha256": "dd0420ed3989b67e27d47e579e5a0380356206bf640f1cb8c5c1073e602feab3"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-109-notification-counts.json",
+                      "sha256": "11882c9d121234d72e0e18ab105569f71efe099849f161f1162acfed7b5145fb"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-110-population-hud.json",
+                      "sha256": "0c4db6b9cba488e065e62b5d08ad4a7d02b9afbde1016bf226baa5afdabfdae6"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-111-settlement-and-law-hud.json",
+                      "sha256": "be1166e1a1e6014bc01958993422daa96781544cecc54105c5bacd59bb889772"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-112-selection-panel-status.json",
+                      "sha256": "588395d6b8d82ed847987d079d38301067a7b6112bea9cee517e9ae6eb96b374"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-113-dreadnought-controls.json",
+                      "sha256": "159f0899e6840e62edc36b70c859e593abe319695d3dd24117132686e0a0488e"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-114-expedition-selection-controls.json",
+                      "sha256": "ab10ebd0b63e14e6c37192f119dd26fed0100f5d946022695399e1fb379c611b"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-115-generator-indicators.json",
+                      "sha256": "9de045ceb292d288a49a33041e33350430365a6315856a9e196fb0e45cea5f9b"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-116-child-shelter-controls.json",
+                      "sha256": "ed47744e6db20ff2e4972b5702a877ee82aa4ee48fabc69083f278e193cb4777"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-117-employment-controls.json",
+                      "sha256": "8670b5edcd895ac97b445d5fba40d2148528b28fc6ecd66dffdd338f4753c9c0"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-118-production-output-controls.json",
+                      "sha256": "1116d022e6e290818da61f109f0238bde77098585eb897b44001ad7fe02c2b37"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-119-logistics-and-consumption.json",
+                      "sha256": "9abd9af6e1ca2febf5699738aa9bdb0873d1847f1d90cc81b67072dc86f5a6e8"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-120-recruitment-and-time-controls.json",
+                      "sha256": "441a0811d33cf70a244ed419c1427453fa983b21b0165b0735a33901984cc973"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-121-workplace-efficiency.json",
+                      "sha256": "84a230da56e95069b3f6c016fa3dea07e278440b177bdeb068981ee2e83fd1c7"
+                    },
+                    {
+                      "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-122-world-map-and-native-fallback.json",
+                      "sha256": "342a9d8c5ad69ff92c88cd5a57c03f645e6f2a44ab27036892750732176e403c"
+                    }
+                  ],
+                  "appliedToLocale": true
+                },
+                "reviewDeltaPreflight": {
+                  "status": "passed correction and exact reread fixtures against the current candidate",
+                  "verifiedReadIdsInFixture": 13,
+                  "fixturesCountedAsEditorialEvidence": false,
+                  "syntheticCleanDeltaReplaysAtFinalGate": true,
+                  "coordinatorPreviewThroughPacket42": {
+                    "path": "dist/uk-independent-coordinator-preview-through-042-20261120/preview.json",
+                    "sha256": "b80b2bf13fa863bbdb4b0ac8234a56a233a0dde23ad13720c5cf68d7002a5880"
+                  },
+                  "coordinatorPreviewThroughPacket90": {
+                    "path": "dist/uk-independent-coordinator-preview-through-090-20261120/preview.json",
+                    "sha256": "972179a1509dce9ae28658cca0cdf14b0f7f46493c10230423cd51c94a32798a"
+                  },
+                  "dynamicReadingsThroughPacket110": {
+                    "path": "dist/uk-independent-review-authorization-20261120/dynamic-correction-readings-through-110.json",
+                    "sha256": "2ebe10884872e541024613dc447d68dab96bdef990e07dbdc5c46d4433d27077"
+                  },
+                  "coordinatorPreviewThroughPacket125": {
+                    "path": "dist/uk-independent-coordinator-preview-through-125-20261120/preview.json",
+                    "sha256": "1df2801c4ad9f9af2258580f9427b9c95e9173712aff88c62941cb4ed113899f"
+                  },
+                  "coordinatorPreviewThroughPacket150": {
+                    "path": "dist/uk-independent-coordinator-preview-through-150-20261120/preview.json",
+                    "sha256": "90b33a2ac6564c3360f93c589413cfc95817493268b1e4ab65add8d362f974a0"
+                  },
+                  "coordinatorPreviewThroughPacket180": {
+                    "path": "dist/uk-independent-coordinator-preview-through-180-20261120/preview.json",
+                    "sha256": "e46e3ad98f811c2ec6ad3e7ba3b47554bc86c3660df0fb66370d875b0bcb44b6"
+                  },
+                  "dynamicReadingsThroughPacket212": {
+                    "path": "dist/uk-independent-review-authorization-20261120/dynamic-correction-readings-through-212-v2.json",
+                    "sha256": "a4d1a72ac95a74da6fe827a2b3ced1431e1f89f3738f3504c1723751d4790f75"
+                  },
+                  "coordinatorPreviewThroughPacket220": {
+                    "path": "dist/uk-independent-coordinator-preview-through-220-20261120/preview.json",
+                    "sha256": "6abc9cfa5d60d596b8c770e7e580915c1c1f1041d3ef1e1ff7b3adb09c3a14d2"
+                  },
+                  "coordinatorPreviewThroughPacket258": {
+                    "path": "dist/uk-independent-coordinator-preview-through-258-20261120/preview.json",
+                    "sha256": "df88c4201bea40dec4290dc2009b3e46c0cf27776f98a1e480d5162dbd9c14e3"
+                  },
+                  "coordinatorPreviewThroughPacket264": {
+                    "path": "dist/uk-independent-coordinator-preview-through-264-20261120/preview.json",
+                    "sha256": "2cf09d4b85ad625577e93eaa99a11d851763e656ecef88d9c5ea723f81ae6eab"
+                  },
+                  "coordinatorPreviewThroughPacket266": {
+                    "path": "dist/uk-independent-coordinator-preview-through-266-20261120/preview.json",
+                    "sha256": "6a73ab344e15dc0be86dc3c130beb39dea494a504e0c586e8525f53f7173fab5"
+                  },
+                  "subtitleReadinessThroughPacket266": {
+                    "path": "dist/uk-independent-review-authorization-20261120/subtitle-cue-readiness-through-266.json",
+                    "sha256": "96b7f5e3cf2de0a7b4c6a286cfd6c64e9bf8bfbe35ef9693a8f98d51ddaac552"
+                  },
+                  "coordinatorPreviewThroughPacket292": {
+                    "path": "dist/uk-independent-coordinator-preview-through-292-20261120/preview.json",
+                    "sha256": "2bac8298b8dcec7fca64308da09fdcc516fb2410b7e513aeff920b4c15dce067"
+                  }
+                },
+                "verifiedInitialReview": {
+                  "path": "dist/uk-independent-review-authorization-20261120/initial-review-verification.json",
+                  "sha256": "ddddd62b61803fc4282597345da6fa07d7eca052086d74bb5e441d6d54ebe976"
+                },
+                "completedReview": {
+                  "path": "dist/uk-independent-review-authorization-20261120/initial-review-verification.json",
+                  "sha256": "ddddd62b61803fc4282597345da6fa07d7eca052086d74bb5e441d6d54ebe976"
+                },
+                "appliedCorrections": {
+                  "path": "dist/uk-independent-corrections-cycle-02-20261120/corrections.json",
+                  "sha256": "fceb796648634e93f84feda6768804b5638cda1793d8b16ee4e24cd895e09edc"
+                },
+                "measuredUsage": {
+                  "path": "dist/uk-independent-review-authorization-20261120/initial-review-usage.json",
+                  "sha256": "2bd1d840c5afcb5f1da2a19928c87db574a463050e29fafca60dffe2e26e3240"
+                },
+                "sourceRuntimeQuestions": {
+                  "path": "dist/uk-independent-review-authorization-20261120/source-runtime-questions.json",
+                  "sha256": "f1ef5ce19e6f7fc8f1359f0eb2f652caf962856a3341926a532de5677ac13cfd"
+                },
+                "reviewerCompletion": {
+                  "path": "dist/uk-independent-review-single-20261120/review-completion.json",
+                  "sha256": "dba45131633235843acb556c2a611c84fa6e8dcd9d276a68aab4d8ef0edff7f3"
+                }
+              }
+            ],
+            "reviewAuthorization": {
+              "path": "dist/uk-independent-packets-cycle-02-20261120/authorization.json",
+              "sha256": "2209dcf83abc78a7e5fe29be3d966db46da1b7d5412453806e620c8a890360d7"
+            },
             "reviewPackets": {
               "manifest": {
-                "path": "dist/uk-independent-packets-20261120/manifest.json",
-                "sha256": "c28d722ad3157b2ba2ec2110b15ed2de829ef6e43f16541a42adaaedb44e174a"
+                "path": "dist/uk-independent-packets-cycle-02-20261120/manifest.json",
+                "sha256": "b577afa455973548b060d5e55e965890ed58e934fe901ff0683b438eb7f1c9bc"
               },
-              "packets": 292,
-              "assignmentUnits": [
-                3932,
-                3950,
-                3873
-              ],
-              "preflight": {
-                "path": "dist/uk-independent-packets-20261120/preflight.json",
-                "sha256": "17382a0374cc5e2e902df497b030111b9c02c502abb3c01e0e551d9dd74e3379"
-              },
-              "inputReconciliation": {
-                "verifiedContextRows": 5380,
-                "legacyContextKey": "english.lang:673",
-                "negativeControls": [
-                  "changed English value",
-                  "context row receiving review credit",
-                  "missing complete-parent member"
-                ]
-              }
-            },
-            "reviewAuthorization": {
-              "path": "dist/uk-independent-review-authorization-20261120/authorization.json",
-              "sha256": "04dc6dfebfe0d7314851bd2c91d31335015fbf534b77c0d17d2362f02ec2292f"
+              "packets": 132,
+              "reviewUnits": 2725,
+              "mandatory": 427
             },
             "observedReviewProgress": {
-              "receipts": 292,
-              "nextMissingPacket": null,
-              "directory": "dist/uk-independent-review-single-20261120",
-              "units": 11755,
-              "mandatory": 4352,
-              "findings": 1044,
-              "contextObservations": 38,
-              "supplementalContextObservations": 6,
-              "additionalFindings": 3
-            },
-            "coordinatorAdjudicationInProgress": {
-              "decisions": 1091,
-              "throughPacket": 292,
-              "receipts": [
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-001.json",
-                  "sha256": "1d75f5b042696db3017f74d04b8f172077f3b26f59462b22e8006811c7da8cb8"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-002-credits.json",
-                  "sha256": "9ac9270b756a91b1cd50337838af43ca1cce7cdba626b72e6c2cde2d76ebf456"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-003-abilities-and-tutorials.json",
-                  "sha256": "7aaac5e710dc22495691d3d5bde918accbf017c4fd4be9a39891a7dd846d6688"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-004-dlc3-endings.json",
-                  "sha256": "ee6209991c48a3dbea0345437627a2957611eb7522dba7fdd740ca797e515c6c"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-005-faith-order-and-neutral-endings.json",
-                  "sha256": "32cd9b4f1ad15a671b4bef97fb7f85732af46b45f82303d7657d04988ca9601a"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-006-neutral-cinematic-variants.json",
-                  "sha256": "562a26c99ef562106f7fbb022dd266a65092118e5b7891a25dca5d0c6202756a"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-007-order-refugees-arks-and-winterhome.json",
-                  "sha256": "e880e170ecb0204ec1d3a01db6ecfd8decc7411c54a9d4792e041f9234d74285"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-008-opening-dilemmas.json",
-                  "sha256": "0bc0d4c7269c0a5b5f5af84e3d3836f8d2cc2170c1c32a7cfb6165928541b6c9"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-009-builders-dilemmas-and-accidents.json",
-                  "sha256": "7d8098946283824a9d594a981c0a38db354a3b0802c2186fbcb08956b53dc843"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-010-builders-militia-and-workers-council.json",
-                  "sha256": "88a5fa50d0c37592f9f96c31fcdb8acc870c589d300041b467a9eb428056f8d4"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-011-builders-endings-and-expeditions.json",
-                  "sha256": "85ca6f86cce1484dd07aee882cc8d5a294259e439e0d7059cf9fd7d81b11e608"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-012-builders-introduction-and-strike.json",
-                  "sha256": "010ace4e8d0886f30a440b934548e9335ed0948b8e40d903b6d43b37f73fa412"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-013-builders-milestones-and-strikes.json",
-                  "sha256": "eb950ec64e8424c746d2a4d366e31569c0f40ea07d77370bdc04ae0d09edb571"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-014-builders-cold-and-anonymous-voices.json",
-                  "sha256": "5efdf205feb6954765e5614303c954f4ae0acb41986c1f3adf1494ccff106a3c"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-015-builders-private-and-company-letters.json",
-                  "sha256": "20f02b8a36ff2365158d8c2dee27114263913d7498071033308ad6817244010a"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-016-letters-child-labour-and-construction.json",
-                  "sha256": "2afcb979a964af5c7c6fbe777d31dd3cb6f03e204153d2b8e30d87f0bebe8b3c"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-017-final-construction-and-settlements.json",
-                  "sha256": "5c807f51dfdf75affa3337fa054486692df4d65dd526c0e57c3a70614baa23c3"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-018-survivor-arrival.json",
-                  "sha256": "09d3e50824ac0aebc76cadc9ee3474bd531d6c742cf20ef6d0723e889a2ab021"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-019-projects-and-storm-warning.json",
-                  "sha256": "cf78bc8d37eeb01123aed752f246d95b59769c969f420c11dd56febb979caca5"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-020-storm-failure-and-faith.json",
-                  "sha256": "eb62d718082d691301e42997e7e290f04b2c8d7d8dde3cc3762feeb550ea5b80"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-021-faith-and-frostland-rescue.json",
-                  "sha256": "b3c89479d555b9f4d988dd8cafa41c8ec1f0ab2acf84975ca91b1d7e2bbd68fa"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-022-frostland-shelters-and-search.json",
-                  "sha256": "8e151a4241ad61a6b9f47a0c46718615d520d588617d547165d1fe70fdb66126"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-023-wreckage-hulls-and-survival-supplies.json",
-                  "sha256": "1481080b054347956436f6b484232ea0980593f002284b556ddbd9e3bb591d1a"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-024-settlements-celebration-and-faith.json",
-                  "sha256": "15a694e3a953cc6b16886f307754882d406dca00b6726d771a0e5cffeddeebb3"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-025-londoner-actions-and-thefts.json",
-                  "sha256": "31b3c32df77785d85b948bc7991ffdd43abc26ba9b1c536a2987c1edd0268b09"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-026-city-prologue-refugees-and-guards.json",
-                  "sha256": "daad2b23bcf20302b4543f03ec38fdc3d28c7ce716c901187c593dea8b91aaf6"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-027-order-and-settlement-disputes.json",
-                  "sha256": "b5e8f5996664e998c00ee0d52199bcb7de1f00d53a7693139a9768341972126d"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-028-mine-and-shipwreck-voices.json",
-                  "sha256": "7e745f5e5a0a9521167789cc22c79468c9f5ad5f10706ebace5fd0274657c2e3"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-029-frostland-settlement-deals-and-contact.json",
-                  "sha256": "ea700a4eb0bd683f7f4031eb68f9118cd509ca5a10e4ee9c14c1b121af9d9e24"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-030-safe-routes-and-mine-care.json",
-                  "sha256": "075ae7f4e02b51be0b117d8f763756495563a6d0f2763ac484cde21b0103d9cf"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-031-settlement-relations-and-outpost-orders.json",
-                  "sha256": "c662f4eb99c88a4b3c03e49e5c7a1becbcaaca9610fe1ce694edfa180d937b21"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-032-diplomacy-and-settlement-infrastructure.json",
-                  "sha256": "a8c604d6ea460c1fe7c8f2b92cb2f58fab9fec0038263ac2f32f408a0b8e7b1c"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-033-outpost-and-new-london-decisions.json",
-                  "sha256": "19c0071d8a47ffd07febd8d1e9df1b819c9dbf40abd066b7ede343c66d8a922f"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-034-outpost-orders-and-frostland-relics.json",
-                  "sha256": "184bf3581789cdbc8abe3b0b738825c39219e8a1003cb5bd301d20c5b8ba05f5"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-035-frostland-legacy-and-beacon.json",
-                  "sha256": "497b98fd8fe9560c25cbbe1c70f5dbcf4fe1509f08ba5b2d43a9284d8206261f"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-036-refugees-and-craven-admissions.json",
-                  "sha256": "7da4cc93ac07d702749d111701ad30e171df3a518de480e6d18ecf5d7951ffba"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-037-refugees-consequences-and-storm-healthcare.json",
-                  "sha256": "2077e2d45cdbea1c0c0b71316f47295ba0eab8e43ce05d64f0c4f1f5faf7cdfe"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-038-storm-promises-and-heating.json",
-                  "sha256": "8a857b56ad55a9e87fcaa5ef9523bd2a6237db62cc26d512aca69e0ec32c60e5"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-039-arks-mission-and-winterhome-evacuation.json",
-                  "sha256": "28206cc60760f63f8e0bb29565dc7d216e47980efdd6b4cfe0cd668a58c5edce"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-040-winterhome-repairs.json",
-                  "sha256": "fb2f40861fc7acbe2c74e212a9b4deee3ac237ddc31ccb58236a5db73809ce9a"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-041-evacuation.json",
-                  "sha256": "b6c1673a12c70e3f59e871ef5e91518ddb4b8d0f0228e4c172e5eb9ddfb1f4af"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-042-dreadnought.json",
-                  "sha256": "7146ac3872870523cefd8a75081a5c1e586b923d6aafb6df56054f5f6535873a"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-043-evacuation-dialogue.json",
-                  "sha256": "cc420f331718410b3a70598ccdc391de3da35daa9364827aa079cfe89b59572e"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-044-evacuation-secrecy.json",
-                  "sha256": "9759715e824def0230cb53b0cac6214aa02024ed953c10c48596e2b828d71be9"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-045-endless-maps.json",
-                  "sha256": "65ac016c40b7eccba9fc7034fb4aa7f052eeb496bdb1fd05b17cf8894fba4a06"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-046-controls-overdrive.json",
-                  "sha256": "b0c81bf51675a910c94ccc53953b41ac0729ec86ed88cc64806fa9c889852738"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-047-notifications-feedback.json",
-                  "sha256": "10bc6ba4b2877854bf0fd898ca022a66324388e8f528aeaff5b65451fd296894"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-048-construction-message-effects.json",
-                  "sha256": "a393da71b2bd1dc25e44f47b2c3cab396da52cedf2299b25e0c6f39a08bd74a6"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-049-archives-morgue.json",
-                  "sha256": "d81efc66a6e49bfe17a1d43f013dfb52d6ce6b69e7bfa8810435b01a670c1ae8"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-050-londoners-watchtowers.json",
-                  "sha256": "273efaca28cb26051c7d5d194a98c341cf3042a315f0d496485625b98b794d4c"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-051-lord-treatment.json",
-                  "sha256": "d7450cd1a218a32b00a96b84d5353547ba1c6172e983cd7e003e0443826b74eb"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-052-tutorial.json",
-                  "sha256": "a50217ca37d4bf02a5af2377c8cb7929c12248582881766927ef4b30a6d4929e"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-053-shipments-and-repairs.json",
-                  "sha256": "2ecd102f5bd7e7eff7e76060bfac34087493fe2d6b82cd504e2e6e28b6fe77e4"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-054-resource-notices.json",
-                  "sha256": "0c67abb6d2a038509d7f8c33735c78a4fbd258277df47f0567afba5556c4e012"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-055-loss-notices-and-depot.json",
-                  "sha256": "049bc0f89eee279844efe5457992aa08d2e2e25444156a1a31cc12ca11b6f8f2"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-056-staffed-quest-buildings.json",
-                  "sha256": "7eb2e62e07354539a6b1c4f916da609c1089852b40e6707048f5c9112cdf3843"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-057-trading-depot-quests.json",
-                  "sha256": "069d411274a004b6313339cc193dc9f1fffa09a4dcae0a8b6e8313850545cf6d"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-058-staffing-dreadnought-quests.json",
-                  "sha256": "ae49fa4ce9178265d828e7066914eac47048c9887ee5cb0d0fcbe1cde7b01cde"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-059-laws-and-depot-context.json",
-                  "sha256": "112e578e9096776adbb2738e58015ce9f9dabd095d07b6985b2c2222a0832eea"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-060-law-effect-phrasing.json",
-                  "sha256": "978db7ae534440f990d9ae1090beaaad35c320f1edbe93dd444ab07f4d4287eb"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-061-construction-repair-technology.json",
-                  "sha256": "c9755dffefc62996c5f8ad4dd416cc84bfa08fa2ef19883c5740e379c4db6f2a"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-062-generator-structure.json",
-                  "sha256": "e172b95988036243426c172fcf31381e1304de42e54d8455606f72abe7b7838e"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-063-building-mechanics.json",
-                  "sha256": "f2c71565799ad044bbf8b6f1e00316e3c54fc088bf9485da3c76e28f2a9ec16d"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-064-overseers-public-order.json",
-                  "sha256": "f3b2d3ea19415f90152cf29aef1718705295ee17b84cc9e5235dd56a55ebc5e8"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-065-wreck-salvage.json",
-                  "sha256": "abafef141a15596fdbfe388c528d082c39f96a5310890f7792973162ae9151ac"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-066-survivor-landmarks.json",
-                  "sha256": "ff801f13ad1434bb1938be89c94f1aeea3c903b5554b6f0bffd4c7f3380cda9e"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-067-frostland-discoveries.json",
-                  "sha256": "24c92373049d21776a83a7a1b32cb2dc47a97d993965c2e13ea7dbbbf615b9d9"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-068-landmarks-and-cities.json",
-                  "sha256": "03bf56f379730a3e5620da56a6979c5b3905444d01bfcbe049ae238fe0893ce5"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-069-outposts-endings.json",
-                  "sha256": "9580e3a64b6b1fd6817ea724c06956c868bf5d6d9d56868a499ca192ac0c82d3"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-070-winterhome-remains.json",
-                  "sha256": "1531b17e23d9c3ac3a0164dc1ac47a3561de2b4c8ba4f97ab1f7d3f821543aa3"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-071-frostland-structures.json",
-                  "sha256": "128790d06a151a298d78ebfe494849626436477a48e2457692fcbdc6eed78755"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-072-expedition-return.json",
-                  "sha256": "8931ed8b0db9bbdcd903c1532920cff7103509b87660126a8276e508cfe12dc3"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-073-revisited-sites-and-trail.json",
-                  "sha256": "c0a7623d10a533ab4dc5caf3ba7f8d7bdf81130dbbff547f997c0f39e3d91380"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-074-wreck-labels.json",
-                  "sha256": "94ec0be243427f2459f2179292ea8d6765a76cf761e3edac92489cc71fa966cf"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-075-outpost-site-states.json",
-                  "sha256": "eab67010db195ddb43154557b09bd27995e5237fe684c438f3d4df422da9757f"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-076-storm-shelter-and-difficulty.json",
-                  "sha256": "da474359dad61be6cf410e3b74c83444ac20e4d223b546dc4da2afe66228e9ec"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-077-archive-diary-voices.json",
-                  "sha256": "82e464f2a6e5873f3722280122f4333a51a2fba1f2424b5c5be8002bcb2a0c09"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-078-archive-and-settlement-text.json",
-                  "sha256": "0977308f6bc8d802075710357aabdf403bed661261aa582ba202bec3849ec57e"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-079-settlement-care-and-trade.json",
-                  "sha256": "24fc75ccae1afbe62124e942afefd2974101ee2530f9fd50087e9dc44e554924"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-080-tutorial-actions.json",
-                  "sha256": "23ddecc99b82f5101d379c5a5f64cd341746e4e9880386aa55eb1b443b308fb7"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-081-hud-tutorial-terms.json",
-                  "sha256": "78d8c1b83ff9a15fd6f265248ba0662017a851c34d315ea5656911a95541412d"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-082-tutorial-requirements.json",
-                  "sha256": "605bf2973502399a5483443f2d517e523b04fe21861410515cb5f41eed4b49fc"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-083-scout-and-site-notifications.json",
-                  "sha256": "3406962bfcc1f05d7a2213ab02c6386b7c704b3580396d487320d5442f6bebfc"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-084-oneliners-and-depot-variant.json",
-                  "sha256": "84773dce1785cc7054ac55d970b0cf75c10d30155718d694bf6b5f2a6f1ba87f"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-085-oneliners-allegiances.json",
-                  "sha256": "f3bbead163c3284c53288b13f1e2692d685b6fe71fdb61ed65704f68a3f74db3"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-086-anonymous-voices.json",
-                  "sha256": "6e4fb86b9ff32a82d2a01b921636bed700e1e99ab948902d6e116bec5504635e"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-087-faith-and-doubt-voices.json",
-                  "sha256": "977812fc410e0fe34d14cf1e87c1cc7e39568ba2544a0db31ed4ca9e6a71b5ec"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-088-morale-voice-variants.json",
-                  "sha256": "29270eda986a359ad9f2be8418b68b7c497757f7e6c13e24d5d22a27bf8ec1c2"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-089-civic-and-fatigue-lines.json",
-                  "sha256": "4458ff5e4c7281ec70adedf3c44c46c4014bb8ef3c6b727394f5f043fb9c265e"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-090-faith-and-work-voices.json",
-                  "sha256": "5ac871424bcd9a4e7a59c95bbb5a45239aca459e56261cde12a516fdf7317bba"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-091-workers-voices.json",
-                  "sha256": "166e2466e5198d3df2c984245d647a7a5e9d56005293495e4a734aaac9519563"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-092-rescue-and-safety-voices.json",
-                  "sha256": "2f059763af63ed74210c6b8832ac6509f68a625cd582ee66520cc7d50f609e29"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-093-expedition-and-building-voices.json",
-                  "sha256": "d8b9adb799a85c1a31fcfa7ff284a0e726d64095d6be822acc161a3094c70550"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-094-institutions-and-care-voices.json",
-                  "sha256": "ef8ce04ce1fc061e6b7c9205d491d75d90efd7ce2fb8a8cb5d363b8837eb8349"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-095-winterhome-and-labor-voices.json",
-                  "sha256": "645c4f3b5db2bf0778814ff9336c9167fe5bf6aea85ead150c349f7d4a816119"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-096-evacuation-voices.json",
-                  "sha256": "f47bcc1a6f17dab4282f871c1984bae408e37bbe6e61c836040d7c10c9fc1ffe"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-097-starvation-terminology.json",
-                  "sha256": "1cc41fe8062d0427dc03810dc7466deb4ed73195518ebe543124a654022e3855"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-098-starvation-legend-revision.json",
-                  "sha256": "b59bb81b4117c30ea4238f0f33608b870afcb634d66964645176366513e00ddb"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-099-dynamic-objectives.json",
-                  "sha256": "f8a71a419717b7dc5fc06b380ae55fdea6c00535ba4b7b47f13df011cbabb765"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-100-materials-and-insulation.json",
-                  "sha256": "ed731883c12df9671dcba3df6de36945e47a53faa443b52c8de627846e0b4c4c"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-101-technology-selection.json",
-                  "sha256": "106ba9ba707a293ca89250220a7eaabc9f8510fe271200b1d4db0dff47770a2e"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-102-ui-actions.json",
-                  "sha256": "634642fd0286fb502358978a73e11f9f4fdb7db1c89d3005d486e5033f43a004"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-103-intro-subtitles.json",
-                  "sha256": "9e0505bd24cdef216d6b4040275ed2866ec0380afe4494a54ae89205e12483a1"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-104-mode-and-dlc-descriptions.json",
-                  "sha256": "ea3410bf7805bde6490162acf8262ea459e9e96ea4ca4c87254fa7aef65d05a1"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-105-version-notes.json",
-                  "sha256": "2fd3535064fd3c8d454cf8f007488cf751721ca9f23c8c7deeeef40f2f8651c2"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-106-settlement-patch-notes.json",
-                  "sha256": "3d6e518b72b4540c6f3ea707ff88aa12151fa5f301483cc655e72b40dd4fc9d3"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-107-winterhome-and-building-costs.json",
-                  "sha256": "e283f05b6d68d190c81acc32b705639091aa463ad3f961bcb2f66aad21175a87"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-108-economy-and-expedition-ui.json",
-                  "sha256": "dd0420ed3989b67e27d47e579e5a0380356206bf640f1cb8c5c1073e602feab3"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-109-notification-counts.json",
-                  "sha256": "11882c9d121234d72e0e18ab105569f71efe099849f161f1162acfed7b5145fb"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-110-population-hud.json",
-                  "sha256": "0c4db6b9cba488e065e62b5d08ad4a7d02b9afbde1016bf226baa5afdabfdae6"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-111-settlement-and-law-hud.json",
-                  "sha256": "be1166e1a1e6014bc01958993422daa96781544cecc54105c5bacd59bb889772"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-112-selection-panel-status.json",
-                  "sha256": "588395d6b8d82ed847987d079d38301067a7b6112bea9cee517e9ae6eb96b374"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-113-dreadnought-controls.json",
-                  "sha256": "159f0899e6840e62edc36b70c859e593abe319695d3dd24117132686e0a0488e"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-114-expedition-selection-controls.json",
-                  "sha256": "ab10ebd0b63e14e6c37192f119dd26fed0100f5d946022695399e1fb379c611b"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-115-generator-indicators.json",
-                  "sha256": "9de045ceb292d288a49a33041e33350430365a6315856a9e196fb0e45cea5f9b"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-116-child-shelter-controls.json",
-                  "sha256": "ed47744e6db20ff2e4972b5702a877ee82aa4ee48fabc69083f278e193cb4777"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-117-employment-controls.json",
-                  "sha256": "8670b5edcd895ac97b445d5fba40d2148528b28fc6ecd66dffdd338f4753c9c0"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-118-production-output-controls.json",
-                  "sha256": "1116d022e6e290818da61f109f0238bde77098585eb897b44001ad7fe02c2b37"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-119-logistics-and-consumption.json",
-                  "sha256": "9abd9af6e1ca2febf5699738aa9bdb0873d1847f1d90cc81b67072dc86f5a6e8"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-120-recruitment-and-time-controls.json",
-                  "sha256": "441a0811d33cf70a244ed419c1427453fa983b21b0165b0735a33901984cc973"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-121-workplace-efficiency.json",
-                  "sha256": "84a230da56e95069b3f6c016fa3dea07e278440b177bdeb068981ee2e83fd1c7"
-                },
-                {
-                  "path": "dist/uk-independent-review-authorization-20261120/early-adjudication-122-world-map-and-native-fallback.json",
-                  "sha256": "342a9d8c5ad69ff92c88cd5a57c03f645e6f2a44ab27036892750732176e403c"
-                }
-              ],
-              "appliedToLocale": false
-            },
-            "reviewDeltaPreflight": {
-              "status": "passed correction and exact reread fixtures against the current candidate",
-              "verifiedReadIdsInFixture": 13,
-              "fixturesCountedAsEditorialEvidence": false,
-              "syntheticCleanDeltaReplaysAtFinalGate": true,
-              "coordinatorPreviewThroughPacket42": {
-                "path": "dist/uk-independent-coordinator-preview-through-042-20261120/preview.json",
-                "sha256": "b80b2bf13fa863bbdb4b0ac8234a56a233a0dde23ad13720c5cf68d7002a5880"
-              },
-              "coordinatorPreviewThroughPacket90": {
-                "path": "dist/uk-independent-coordinator-preview-through-090-20261120/preview.json",
-                "sha256": "972179a1509dce9ae28658cca0cdf14b0f7f46493c10230423cd51c94a32798a"
-              },
-              "dynamicReadingsThroughPacket110": {
-                "path": "dist/uk-independent-review-authorization-20261120/dynamic-correction-readings-through-110.json",
-                "sha256": "2ebe10884872e541024613dc447d68dab96bdef990e07dbdc5c46d4433d27077"
-              },
-              "coordinatorPreviewThroughPacket125": {
-                "path": "dist/uk-independent-coordinator-preview-through-125-20261120/preview.json",
-                "sha256": "1df2801c4ad9f9af2258580f9427b9c95e9173712aff88c62941cb4ed113899f"
-              },
-              "coordinatorPreviewThroughPacket150": {
-                "path": "dist/uk-independent-coordinator-preview-through-150-20261120/preview.json",
-                "sha256": "90b33a2ac6564c3360f93c589413cfc95817493268b1e4ab65add8d362f974a0"
-              },
-              "coordinatorPreviewThroughPacket180": {
-                "path": "dist/uk-independent-coordinator-preview-through-180-20261120/preview.json",
-                "sha256": "e46e3ad98f811c2ec6ad3e7ba3b47554bc86c3660df0fb66370d875b0bcb44b6"
-              },
-              "dynamicReadingsThroughPacket212": {
-                "path": "dist/uk-independent-review-authorization-20261120/dynamic-correction-readings-through-212-v2.json",
-                "sha256": "a4d1a72ac95a74da6fe827a2b3ced1431e1f89f3738f3504c1723751d4790f75"
-              },
-              "coordinatorPreviewThroughPacket220": {
-                "path": "dist/uk-independent-coordinator-preview-through-220-20261120/preview.json",
-                "sha256": "6abc9cfa5d60d596b8c770e7e580915c1c1f1041d3ef1e1ff7b3adb09c3a14d2"
-              },
-              "coordinatorPreviewThroughPacket258": {
-                "path": "dist/uk-independent-coordinator-preview-through-258-20261120/preview.json",
-                "sha256": "df88c4201bea40dec4290dc2009b3e46c0cf27776f98a1e480d5162dbd9c14e3"
-              },
-              "coordinatorPreviewThroughPacket264": {
-                "path": "dist/uk-independent-coordinator-preview-through-264-20261120/preview.json",
-                "sha256": "2cf09d4b85ad625577e93eaa99a11d851763e656ecef88d9c5ea723f81ae6eab"
-              },
-              "coordinatorPreviewThroughPacket266": {
-                "path": "dist/uk-independent-coordinator-preview-through-266-20261120/preview.json",
-                "sha256": "6a73ab344e15dc0be86dc3c130beb39dea494a504e0c586e8525f53f7173fab5"
-              },
-              "subtitleReadinessThroughPacket266": {
-                "path": "dist/uk-independent-review-authorization-20261120/subtitle-cue-readiness-through-266.json",
-                "sha256": "96b7f5e3cf2de0a7b4c6a286cfd6c64e9bf8bfbe35ef9693a8f98d51ddaac552"
-              },
-              "coordinatorPreviewThroughPacket292": {
-                "path": "dist/uk-independent-coordinator-preview-through-292-20261120/preview.json",
-                "sha256": "2bac8298b8dcec7fca64308da09fdcc516fb2410b7e513aeff920b4c15dce067"
-              }
-            },
-            "verifiedInitialReview": {
-              "path": "dist/uk-independent-review-authorization-20261120/initial-review-verification.json",
-              "sha256": "ddddd62b61803fc4282597345da6fa07d7eca052086d74bb5e441d6d54ebe976"
+              "directory": "dist/uk-independent-review-cycle-02-20261120",
+              "receipts": 0,
+              "nextMissingPacket": 1
             }
           },
           "finalPackageAcceptanceGate": {
@@ -25752,7 +25811,7 @@
             "independentReviewCredited": false
           }
         },
-        "independentAudit": "not-run",
+        "independentAudit": "In progress. Exact correction delta prepared for the same reviewer.",
         "exactPackageRuntime": "not-run",
         "authoredTextConvention": "Use NFC for newly authored Ukrainian wording and U+2019 as literary apostrophe. Keep all protected source fragments exact.",
         "conditionalFieldsDrafted": 99,
@@ -25782,7 +25841,7 @@
           "status": "passed for ordinary translation",
           "specialSceneDecisions": {
             "path": "localization/locales/uk/special-cases/decisions.json",
-            "sha256": "78c446b09d96740e8c043b16ea02f9f84708b2304f540ab35bf7303417a4f4af"
+            "sha256": "464bc36a718d5b22187fa634c7f9b0ff182b161bf576791838d12126fda2fbc9"
           }
         },
         "ordinaryBatchesThrough": "326",
@@ -25797,19 +25856,19 @@
         "nativeDisplayDraft": {
           "authored": {
             "path": "localization/locales/uk/native-text/authored.json",
-            "sha256": "014ead7d92db64083e726a45abc865e91b383cb151beb8d9fcec16a6d982d9bb"
+            "sha256": "033418dbe6f91b21089ff0bc47e5d2387008157c6c0950a8b76684a58e3c6d26"
           },
           "staticVerification": {
             "path": "localization/locales/uk/native-text/static-verification.json",
-            "sha256": "46edf365199944d7665e64bec178de56d3c6baf89e9bd9ec1b631fc2b4da55fd"
+            "sha256": "25ce9b5be9722552eb158540a3b7b3a11d6f180c7d821b3d119ac766343310db"
           },
           "signed": false,
           "installed": false,
           "runtime": "not-run"
         },
         "corpusFonts": {
-          "path": "dist/uk-corpus-fonts-20261120/receipt.json",
-          "sha256": "0fc2e3a1bfcf4fc02e945059f0814ffe3d25c62fd4794e85ae913bddafc21334"
+          "path": "dist/uk-corpus-fonts-cycle-02-20261120/receipt.json",
+          "sha256": "ab5c5beb7b24d4606a4393ce85d252ce0afdfed275fc5c0fde5877f97f222d93"
         },
         "runtimePreflight": {
           "status": "static route verified; no candidate runtime credited",
