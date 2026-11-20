@@ -1,0 +1,309 @@
+{
+  "schemaVersion": 1,
+  "locale": "ar",
+  "role": "coordinator exact correction reread",
+  "baseline": {
+    "path": "dist/ar-semantic-baseline-20261120/manifest.json",
+    "sha256": "a413e951aec6718ebc9d1634ce1c36e2fa9adfddf94ab42eafd3f9b0ab40d3ad"
+  },
+  "model": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "readingReceiptRange": [
+    8,
+    8
+  ],
+  "readingReceipts": [
+    {
+      "path": "localization/locales/ar/audit/semantic-008-builders-final-days-and-letters.json",
+      "sha256": "32c3d9570dccd993b3aeb89bed88b30dfd1a3b49c7d2a940d6fe540f2c2e720a"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "english.lang:4150",
+      "decision": "revise",
+      "reason": "دعونا makes the option a shared exhortation and preserves the decision to avoid further risk to lives.",
+      "sourceUtf16Sha256": "bcec345233596639cec98c777cb4590c2771f285e295c4bfe85e809283b1e02b",
+      "reviewedTargetUtf16Sha256": "d9484d9095c258277892700fde6f589e46a5e99a024855a1bae0f66f983665f2",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:4149",
+          "english.lang:4152"
+        ],
+        "specialScenes": [],
+        "context": "Read the correction in the linked event or choice, including its stated objective, requirement or outcome."
+      },
+      "target": "دعونا لا نعرّض مزيداً من الأرواح للخطر"
+    },
+    {
+      "id": "english.lang:4153",
+      "decision": "revise",
+      "reason": "The ship's arrival remains conditional and expected tomorrow, while the idiom conveys the crew's urgency to leave. The missing person's fate stays unknown.",
+      "sourceUtf16Sha256": "2f49d4b3f41d0536623eb0f9eeb7f88a6ae610461a7d579513c3e5c68d6b151c",
+      "reviewedTargetUtf16Sha256": "cb4b5d26ed45cc24449ebdd39177d0e210323b66a732b3115a02fcd32b8be969",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:4151",
+          "english.lang:4154",
+          "english.lang:3455",
+          "english.lang:3474",
+          "english.lang:3799"
+        ],
+        "specialScenes": [],
+        "context": "Read the missing-lookout introduction and the rescue choice, and aligned the icebreaker with the attested evacuation wording."
+      },
+      "target": "يا سيدي، إذا سار كلّ شيء كما خُطّط له، يُفترض أن تصل كاسحة الجليد غداً. وما أحوجنا إلى وصولها، فالجميع يتلهّف إلى مغادرة هذا المكان. \n\nخرج أحد أفراد طاقمنا إلى الجليد يترقّب السفينة، ومرّ بعض الوقت ولم يعد بعد. يخشى رفاقه أن يكون قد أصابه مكروه."
+    },
+    {
+      "id": "english.lang:4170",
+      "decision": "accept",
+      "reason": "The two separate authorities fit after أنّ and remain the agents of taking control of distribution and favouring themselves. The passage still presents the acts as complaints.",
+      "sourceUtf16Sha256": "c795dc23bc009070e35ade494e24ae962b88bba93addf7ec9faddb624226748f",
+      "reviewedTargetUtf16Sha256": "600e544467768b3f3f647820d67298017b6e79b7742949b36de01a5e3f3fbab0",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:4162",
+          "english.lang:4165",
+          "english.lang:4167",
+          "english.lang:4169"
+        ],
+        "specialScenes": [
+          "FP-COND"
+        ],
+        "context": "Reread the event and both tagged paths with offline substitutions, preserving the condition names and branch boundaries."
+      },
+      "target": "يا سيدي، مع حلول البرد بدأ الناس يقلقون من نقص الطعام. ويشكو الناس من أنّ |#if militia|أفراد الميليشيا|#endif||#if overseers|المشرفين|#endif| يستغلّون سلطتهم للتحكّم في توزيع حصص الطعام، فيقدّمون أنفسهم على سائر الناس."
+    },
+    {
+      "id": "english.lang:4174",
+      "decision": "accept",
+      "reason": "The quotation marks identify the law named by the option and match the adjacent presentation.",
+      "sourceUtf16Sha256": "685de3ca67c6430434455f09bfcf071be22b08a7e0ec1d22f3096b3d858ec253",
+      "reviewedTargetUtf16Sha256": "87383d2630aae6828362cc99b0887792f6ebc78e0be8332e88b9526e671a6eef",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:4190",
+          "english.lang:4423"
+        ],
+        "specialScenes": [
+          "FP-PLACEHOLDER-VERSE"
+        ],
+        "context": "Read the correction in the linked event or choice, including its stated objective, requirement or outcome."
+      },
+      "target": "يتطلّب «حملات الاعتقال»"
+    },
+    {
+      "id": "english.lang:4177",
+      "decision": "accept",
+      "reason": "The heading points to the number of sick people and avoids a claim about the spread of disease.",
+      "sourceUtf16Sha256": "fd6957b37da67b12297bd2d03f56847f6df735725fd1bf434d76373e0019e4a7",
+      "reviewedTargetUtf16Sha256": "1daab34fb220ae0baa9e4c9c5465fad91663b71a20132445515736b46958e1d2",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:4173",
+          "english.lang:4176"
+        ],
+        "specialScenes": [
+          "FP-PLACEHOLDER-VERSE"
+        ],
+        "context": "Read the correction in the linked event or choice, including its stated objective, requirement or outcome."
+      },
+      "target": "كثرة المرضى"
+    },
+    {
+      "id": "english.lang:4194",
+      "decision": "revise",
+      "reason": "تالياً preserves the next position in the execution sequence with a direct result statement.",
+      "sourceUtf16Sha256": "b4ccf873dd8461f33f36c2479692bf3273baf6e888086ca1ab46be3b178adfa8",
+      "reviewedTargetUtf16Sha256": "e0aa7435bc23147035a87cb0d1a77072890639f2dca82b02be05b77d65b8331f",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:4192",
+          "english.lang:4196"
+        ],
+        "specialScenes": [],
+        "context": "Read the correction in the linked event or choice, including its stated objective, requirement or outcome."
+      },
+      "target": "سيُعدم آكل لحوم البشر تالياً"
+    },
+    {
+      "id": "english.lang:4218",
+      "decision": "accept",
+      "reason": "The introduction states the cold's ongoing effect while the witness describes a past incident. The single final newline stays in place.",
+      "sourceUtf16Sha256": "264bc5c9b89025a8e7cbb01768325a1bd0ab0d1b5f2491770cedd8c915074b03",
+      "reviewedTargetUtf16Sha256": "7f37b3a56b3e8c506971c846a5f23bfb5d5902081ef55ffeb5e442e83ea8111b",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:4219"
+        ],
+        "specialScenes": [],
+        "context": "Read the correction in the linked event or choice, including its stated objective, requirement or outcome."
+      },
+      "target": "يا سيدي، يتسبّب البرد الرهيب في إصابة بعض الناس بمرض خطير. وشهادة أحد المصابين تبعث على القلق:\n\n«كنّا نرتجف فحسب في البداية. ثمّ توقّف الارتجاف. ظننت أنّنا اعتدنا البرد، لكنّ هنري أخذ يهذي ويحدّق أمامه كأنّه يرى شيئاً. ثمّ أغمي عليه فجأةً. ووجدنا جيمس يركض هنا وهناك بلا قميص وهو في غاية الارتباك. كان الأمر مخيفاً. يحسن بنا أن نفكّر مليّاً قبل إرسال الناس إلى الخارج».\n"
+    },
+    {
+      "id": "english.lang:4222",
+      "decision": "revise",
+      "reason": "The camp label follows this late construction sequence. The no-sawmill branch explicitly attaches construction to sawmills after researching the technology.",
+      "sourceUtf16Sha256": "157695d8798cc77b9cd84d689a2c054f1c1cec1b374bd079d1c8f4360e01db99",
+      "reviewedTargetUtf16Sha256": "ef669cbd8238a7815089dbb5e7e97cd98ed1f9be9bac50487ad00d23029db9fd",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:4214",
+          "english.lang:4223"
+        ],
+        "specialScenes": [
+          "FP-COND"
+        ],
+        "context": "Reread the event and both tagged paths with offline substitutions, preserving the condition names and branch boundaries."
+      },
+      "target": "يا سيدي، مخزون الخشب منخفض. علينا تكثيف قطع الأشجار.\n\nلحسن الحظ، تكثر الأشجار في المنطقة المحيطة بالمعسكر. يمكننا |#if sawmill|بناء مزيد من المناشر|#else|بحث تقنيّة المناشر ثمّ بناء مناشر|#endif| وقطع هذه الأشجار كلها."
+    },
+    {
+      "id": "english.lang:4238",
+      "decision": "accept",
+      "reason": "The worker predicts doom rather than describing it as completed. The separately marked daily Motivation consequence remains intact.",
+      "sourceUtf16Sha256": "a4f406eb4e5f36e403ef8ef1d8c52a51ca7293b4914d16bbc08ccb5b31b98eb9",
+      "reviewedTargetUtf16Sha256": "c6823ff11ac2c7fb500f7e0fa85fc5c05a568425bf5659a4714bbbf1c92d32e2",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:4237",
+          "english.lang:4239"
+        ],
+        "specialScenes": [],
+        "context": "Read the correction in the linked event or choice, including its stated objective, requirement or outcome."
+      },
+      "target": "يهبّ الناس في المعسكر كلّه من نومهم على صرخات غاضبة. عشرات الطيور الضخمة تحوم فوق موقع البناء. ينوح العمّال المذعورون: «عاد البوم! إنّها علامة! السماء تحذّرنا. ما كان ينبغي أن نكون هنا. الهلاك ينتظرنا!»\n\nبعد حين تختفي الطيور فوق الخليج، وقد تركت أفراد طاقمنا في اضطراب شديد.\n\n|#color=FFCD00|سينخفض الحافز أكثر كلّ صباح."
+    },
+    {
+      "id": "english.lang:4263",
+      "decision": "revise",
+      "reason": "The engineer softens his stated prejudice and politely requests a move. The awkward hesitation about smell is retained in the dialogue.",
+      "sourceUtf16Sha256": "298b1132ee4b82838f3e02b9ba6764f6e3419a6b4bbd8c1194670d8153721c3c",
+      "reviewedTargetUtf16Sha256": "a0a0ca2ea6c37b7ea9e039de26bad928a5d0b45f85a69fb89cb6a5f0ffeeb69f",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:4259",
+          "english.lang:4261",
+          "english.lang:4264"
+        ],
+        "specialScenes": [],
+        "context": "Read the correction in the linked event or choice, including its stated objective, requirement or outcome."
+      },
+      "target": "يشكو إليك أحد المهندسين: «يا سيدي، يبدو أنّني أُسكنت عن طريق الخطأ في خيمة مليئة بالعمّال. أعني، ليس لديّ شيء ضدّ العمّال، لكنّهم صاخبون، ولهم... رائحة، إن جاز القول. هل يمكنك أن تحرص على نقلي إلى خيمة للمهندسين؟»"
+    },
+    {
+      "id": "english.lang:4287",
+      "decision": "accept",
+      "reason": "The common predicate gives both sources of pressure increasing weight while the cause and instigator of the fight remain uncertain.",
+      "sourceUtf16Sha256": "37cf9ef3a17a8c43ad203393e103feacd4a23fc699a87c6fa610e49fd80812dc",
+      "reviewedTargetUtf16Sha256": "6a40d7f0aab1b971ad3516114095cc7edb44289a7134e31b9e698f31ba85454a",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:4282",
+          "english.lang:4286",
+          "english.lang:4402"
+        ],
+        "specialScenes": [],
+        "context": "Read the correction in the linked event or choice, including its stated objective, requirement or outcome."
+      },
+      "target": "يثقل الحنين إلى الوطن وقلّة الخصوصية في المعسكر كاهل أفراد طاقمنا يوماً بعد يوم. تشاجر اليوم مهندسان بالأيدي، على ما يبدو بسبب صورة زوجة أحدهما. لم يكن الشجار خطيراً، وإن التوى رسغ أحدهما.\n\nيصعب معرفة من بدأ الشجار، لكنّ الناس يتوقّعون منك حسمه"
+    },
+    {
+      "id": "english.lang:4299",
+      "decision": "revise",
+      "reason": "The direct result keeps the magnitude, the Work Safety terminology and the existing trailing space.",
+      "sourceUtf16Sha256": "1a7a2fa96470e613eb7cf9941c50486b485cfd41336eda750d5f67715f99e893",
+      "reviewedTargetUtf16Sha256": "5d0339988abae83625bd9cedc92673f4741f6d1d9f1193da3865e0e05547a353",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:4298",
+          "english.lang:4301"
+        ],
+        "specialScenes": [],
+        "context": "Read the correction in the linked event or choice, including its stated objective, requirement or outcome."
+      },
+      "target": "ستنخفض درجة سلامة العمل بمقدار 1 "
+    },
+    {
+      "id": "english.lang:4393",
+      "decision": "accept",
+      "reason": "The report identifies the recipient within the same crew referenced by the longer introduction. Both entry paths lead into the same account and question.",
+      "sourceUtf16Sha256": "d6f4eca29257359eba400c06af352b55321c631e9fd7b6981606ef216845dfd5",
+      "reviewedTargetUtf16Sha256": "73c74c9ed13f2e5ac331783bb2e3a034b8fe72bb043c8947895a9d426480c868",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:4392",
+          "english.lang:4402"
+        ],
+        "specialScenes": [
+          "FP-COND"
+        ],
+        "context": "Reread the event and both tagged paths with offline substitutions, preserving the condition names and branch boundaries."
+      },
+      "target": "|#if lettersintrodone|يا سيدي، |#else|يا سيدي، تجلب سفن الإمداد بين حين وآخر بريداً للطاقم. ولأسباب أمنية تُفتَح جميع الرسائل وتُقرَأ، لكننا قد نطلب منك تعليمات في بعض الأحيان.\n\nفي هذه الحالة، |#endif|تلقّى أحد أفراد طاقمنا رسالة غرامية من صديقة له، ومعها صورة… جريئة جدّاً. أنسمح بهذا الفجور السافر؟"
+    },
+    {
+      "id": "english.lang:4417",
+      "decision": "accept",
+      "reason": "The quotation marks distinguish the named law in the same requirement pattern.",
+      "sourceUtf16Sha256": "55234a66de4b861335dc9163f9fa04450c100844ee228ad96811d2fadfefc516",
+      "reviewedTargetUtf16Sha256": "c0bfb3bea424e06c16c3330d5de6d0df0ea73972e86e8a5cc4a13bbcadd7f771",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:4161",
+          "english.lang:4195",
+          "english.lang:4418"
+        ],
+        "specialScenes": [
+          "FP-AUNT-BERTHA"
+        ],
+        "context": "Read the correction in the linked event or choice, including its stated objective, requirement or outcome."
+      },
+      "target": "يتطلّب «الإرهاب»"
+    },
+    {
+      "id": "english.lang:4418",
+      "decision": "accept",
+      "reason": "The explicit removal of content follows the same censorship choice in the companion letters.",
+      "sourceUtf16Sha256": "4e49e8888d5851681595b6ca4a6147959637b4540dc966b1019766d8d3739f65",
+      "reviewedTargetUtf16Sha256": "95aa94dd0ab50b888609053739eb260b6713b63758f0fd3a979971c34b191997",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:4361",
+          "english.lang:4405",
+          "english.lang:4446"
+        ],
+        "specialScenes": [
+          "FP-AUNT-BERTHA"
+        ],
+        "context": "Read the correction in the linked event or choice, including its stated objective, requirement or outcome."
+      },
+      "target": "احجب ما يلزم من الرسالة"
+    },
+    {
+      "id": "english.lang:4443",
+      "decision": "accept",
+      "reason": "The escort's number remains open, the report still treats the account as apparent, and the police retain their interpretation.",
+      "sourceUtf16Sha256": "1dd74227afebcf439fe23dd8d5d855c2e556eb5cec1d6bacc714ecfb1c8e03fb",
+      "reviewedTargetUtf16Sha256": "45131586ff2a5b574503d5bdc3168142a8304cb5c9ce5550431bcce9e9da1113",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:4429",
+          "english.lang:4444"
+        ],
+        "specialScenes": [],
+        "context": "Read the correction in the linked event or choice, including its stated objective, requirement or outcome."
+      },
+      "target": "يا سيدي، أبلغتنا شرطة مانشستر في رسالة بأنّ المهندس الذي أرسلناه إليها لم يصل إلى الميناء قطّ. ويبدو أنّه تمكّن من التغلّب على مَن كان يحرسه والفرار في قارب. وترى الشرطة في ذلك إقراراً بالذنب. وستواصل البحث عنه، وهي ممتنّة لتعاوننا."
+    }
+  ],
+  "verification": {
+    "layer": "in-memory LANG parsing and round trip",
+    "acceptedDeltaSha256": "f5ddc85ab8303eed8d8dd0472dfecdcf262f9fda40679bc4cff6f7e2436995be",
+    "runtime": "not run"
+  }
+}
