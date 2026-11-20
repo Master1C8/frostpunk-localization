@@ -175,23 +175,34 @@ def verify(manifest_ref, authorization, index):
     context_findings = {}
     assigned = {i for packet in packets for i in packet['ids']}
     structured = verify_structured(manifest_ref, manifest, index, values, assigned)
+
+    def add_findings(observations, recorded, allowed):
+        for row in observations:
+            identity = row['id']
+            assert identity in allowed and identity not in recorded
+            assert row['reviewedTargetUtf16Sha256'] == fingerprint(values[identity][1])
+            assert isinstance(row['suggestedTarget'], str) and row['suggestedTarget'] != values[identity][1]
+            assert row['reason'].strip() and set(row['dependencyIds']) <= known
+            recorded[identity] = row
+
     for packet, receipt_ref in zip(packets, index['receipts']):
         receipt = load(pinned(receipt_ref))
         assert receipt['closureManifest'] == manifest_ref and receipt['reviewer'] == reviewer
         assert receipt['packet'] == packet['id'] and receipt['packetInputSha256'] == packet['sha256']
         assert receipt['reviewedIds'] == packet['ids'] and receipt['mandatoryRegressionIds'] == packet['mandatoryIds']
         assert receipt['reviewedTargetHashes'] == {i: fingerprint(values[i][1]) for i in packet['ids']}
-        for observations, recorded, allowed in (
-            (receipt['findings'], findings, set(packet['ids'])),
-            (receipt.get('contextFindings', []), context_findings, known - assigned),
-        ):
-            for row in observations:
-                identity = row['id']
-                assert identity in allowed and identity not in recorded
-                assert row['reviewedTargetUtf16Sha256'] == fingerprint(values[identity][1])
-                assert isinstance(row['suggestedTarget'], str) and row['suggestedTarget'] != values[identity][1]
-                assert row['reason'].strip() and set(row['dependencyIds']) <= known
-                recorded[identity] = row
+        add_findings(receipt['findings'], findings, set(packet['ids']))
+        add_findings(receipt.get('contextFindings', []), context_findings, known - assigned)
+    for receipt_ref in index.get('findingAddenda', []):
+        addendum = load(pinned(receipt_ref))
+        assert addendum['closureManifest'] == manifest_ref and addendum['reviewer'] == reviewer
+        number = addendum['packet']
+        assert isinstance(number, int) and 1 <= number <= len(packets)
+        sealed = index['receipts'][number - 1]
+        assert addendum['sealedReceipt'] == sealed
+        assert Path(receipt_ref['path']).parent == Path(sealed['path']).parent
+        assert addendum['findings']
+        add_findings(addendum['findings'], findings, set(packets[number - 1]['ids']))
     return {
         'schemaVersion': 1, 'locale': 'ar', 'cycle': manifest['cycle'], 'closureManifest': manifest_ref,
         'target': manifest['target'], 'closureIdsSha256': manifest['closureIdsSha256'],
