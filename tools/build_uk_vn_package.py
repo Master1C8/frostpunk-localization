@@ -122,8 +122,9 @@ def accepted_evidence(draft, target, native, fonts, closure_ref, closure):
 def write_zip(path, payload, manifest, licenses):
     status = {'editorial-review-candidate': 'Independent editorial review is pending.',
               'editorial-accepted': 'Independent editorial review passed.'}[manifest['packageStatus']]
+    display_name = manifest['displayName']
     readme = f"""Frostpunk GOG macOS x86_64, content 1.6.1
-Adds Українська (VN) as a separate language.
+Adds {display_name} as a separate language.
 {status}
 Runtime evidence for this precise ZIP is recorded separately.
 
@@ -131,7 +132,7 @@ Extract the ZIP and close Frostpunk. Use an unmodified copy of this exact GOG bu
 Check:   python3 install.py "/path/to/Frostpunk.app"
 Install: python3 install.py --apply "/path/to/Frostpunk.app"
 
-Select Українська (VN) in Settings and click Apply.
+Select {display_name} in Settings and click Apply.
 The installer preserves the original executable and creates a verified sibling backup.
 The mod uses a local ad-hoc signature. Font notices are in licenses/.
 

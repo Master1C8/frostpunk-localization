@@ -39,7 +39,7 @@ def ref(path):
     return {'path': str(path.relative_to(ROOT)), 'sha256': file_sha(path)}
 
 
-def archive_proof(stock, archive, english, translated, locales, preserved):
+def archive_proof(stock, archive, english, translated, locales, preserved, *, fallback_autonym=None):
     original = archive_records(stock, 'localizations')
     rows = records_from_bytes(archive, 'localizations')
     identities = [row['identity'] for row in rows]
@@ -55,7 +55,10 @@ def archive_proof(stock, archive, english, translated, locales, preserved):
             assert row['compressionFlag'] == actual['compressionFlag']
             old, new = read_payload(vendor, row), read_payload(installed, actual)
             if name == 'english.lang':
-                assert old == english and new == add_autonyms(english, locales)
+                fallback_locales = locales if fallback_autonym is None else [
+                    *locales[:-1], dict(locales[-1], nativeName=fallback_autonym),
+                ]
+                assert old == english and new == add_autonyms(english, fallback_locales)
                 assert new[8:len(english)] == english[8:]
             elif name == 'fonts.config':
                 assert sha(new) == preserved[name]
