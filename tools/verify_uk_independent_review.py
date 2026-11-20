@@ -3,6 +3,7 @@
 import argparse
 import json
 from pathlib import Path
+import re
 
 from apply_uk_semantic_corrections import fingerprint
 from build_es419_draft import ROOT, encode, load, sha
@@ -15,6 +16,32 @@ from verify_vi_independent_review import native_values, reference, scope_output,
 
 REVIEWER_MODEL = {'provider': 'openai', 'model': 'gpt-6.2-sol',
                   'reasoningEffort': 'medium', 'inheritedHistory': False}
+ADDENDUM = re.compile(r'packet-\d{3}-finding-\d+-addendum\.json')
+
+
+def finding_addenda(index, pin=pinned):
+    """Read traceable amendments to findings without rewriting packet receipts."""
+    by_path = {r['path']: r for r in index['receipts']}
+    results = {}
+    for ref in index.get('findingAddenda', []):
+        path = Path(ref['path'])
+        if not ADDENDUM.fullmatch(path.name):
+            raise ValueError('Unexpected Ukrainian review addendum path')
+        _, packet_num, _, finding_id, _ = path.stem.split('-')
+        original_path = str(path.with_name(f'packet-{packet_num}.json'))
+        original_ref = by_path[original_path]
+        record = load(pin(ref))
+        assert record['supersedesFindingInPacketSha256'] == original_ref['sha256']
+        assert record['reason'].strip()
+        correction = record['finding']
+        identity = f'english.lang:{finding_id}'
+        assert correction['id'] == identity and identity not in results
+        doc = load(pin(original_ref))
+        original, = [r for r in doc['findings'] + doc.get('contextOnlyEditorialObservations', []) if r['id'] == identity]
+        assert correction['reviewedTargetUtf16Sha256'] == original['reviewedTargetUtf16Sha256']
+        assert correction['reason'].strip()
+        results[identity] = (original_ref, correction, ref)
+    return results
 
 
 def verify_packet_rows(raw, packet, scope, mandatory, rows, parents):
@@ -171,6 +198,7 @@ def verify(packet_ref, authorization, index):
             'candidateLangSha256': closure['target']['sha256'],
             'candidateNativeSha256': closure['native']['sha256']}
     assert index['scope'] == pins
+    amendments = finding_addenda(index)
 
     by_packet = {packet['id']: packet for packet in packets['packets']}
     assert list(by_packet) == packet_order and len(by_packet) == len(packets['packets'])
@@ -187,14 +215,22 @@ def verify(packet_ref, authorization, index):
         context_ids = contexts[number]
         for item in receipt.get('contextOnlyEditorialObservations', []):
             identity = item['id']
+            if identity in amendments:
+                amended_receipt, item, _ = amendments[identity]
+                assert amended_receipt == receipt_ref
             assert identity in context_ids and identity not in selected
             assert item['reviewedTargetUtf16Sha256'] == hashes[identity] and item['reason'].strip()
+            assert item['suggestedTarget'] != values[identity]
             assert set(item.get('dependencyIds', ())) <= hashes.keys()
             context_findings.add(identity)
         for item in receipt['findings']:
             identity = item['id']
+            if identity in amendments:
+                amended_receipt, item, _ = amendments[identity]
+                assert amended_receipt == receipt_ref
             assert identity not in findings_seen
             assert item['suggestedTarget'] != values[identity]
+            assert set(item.get('dependencyIds', ())) <= hashes.keys()
             findings_seen.add(identity)
     findings = verify_review_batches(index, [reviewer], selected, required, hashes, pins)
     assert findings == len(findings_seen)

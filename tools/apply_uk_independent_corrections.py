@@ -17,7 +17,7 @@ from frostpunk_subtitles import TRACKS, apply_authored_cues, cues
 from prepare_zh_tw_review_bundle import authoring_index
 from rebind_source_classification import write_rebind_outputs
 from validate_source import validate_target
-from verify_uk_independent_review import verify as verify_independent_review
+from verify_uk_independent_review import finding_addenda, verify as verify_independent_review
 from verify_vi_independent_review import native_values
 
 
@@ -28,10 +28,14 @@ def verified_decisions(spec, closure_ref, pin):
     authorization = load(pin(**verified['authorization']))
     replay = verify_independent_review(verified['packetManifest'], authorization, index)
     assert all(verified[k] == v for k, v in replay.items()) and replay['findings'] > 0
+    amendments = finding_addenda(index)
     groups = defaultdict(list)
     for receipt_ref in index['receipts']:
         receipt = load(pin(**{k: receipt_ref[k] for k in ('path', 'sha256')}))
         for finding in receipt['findings'] + receipt.get('contextOnlyEditorialObservations', []):
+            if finding['id'] in amendments:
+                amended_receipt, finding, _ = amendments[finding['id']]
+                assert amended_receipt == receipt_ref
             groups[finding['id']].append((finding, receipt_ref))
     decisions = indexed(spec['decisions'])
     assert decisions.keys() == groups.keys()
