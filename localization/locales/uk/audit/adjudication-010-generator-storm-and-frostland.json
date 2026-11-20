@@ -1,0 +1,363 @@
+{
+  "schemaVersion": 1,
+  "locale": "uk",
+  "baseline": {
+    "path": "dist/uk-semantic-baseline-20261120/manifest.json",
+    "sha256": "4394be726515c6f1912e8484d8dcd17552475f63868f3f073a9d5c6c30d4ba4e"
+  },
+  "model": {
+    "provider": "openai",
+    "name": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "role": "coordinator correction adjudication",
+  "readingReceiptRange": [
+    25,
+    27
+  ],
+  "readingReceipts": [
+    {
+      "path": "localization/locales/uk/audit/semantic-025-city-advice-automatons-storm-and-debug-locks.json",
+      "sha256": "aee4f545bb5b486f42eb3bd76991a62b48d00b9d3899df1677599a1e9318ba48"
+    },
+    {
+      "path": "localization/locales/uk/audit/semantic-026-storm-coal-crisis-endings-and-faith.json",
+      "sha256": "3db0b50f89654a8ff1ac9ad3b5b00fa439c27a47c03501a35f6a4d199227a681"
+    },
+    {
+      "path": "localization/locales/uk/audit/semantic-027-faith-and-frostland-tesla-sites.json",
+      "sha256": "1feb6d7c616c42cb52687b6aa9136932f2e5dcc5657039d6c1d708c544d3a75b"
+    }
+  ],
+  "sourceEvidence": [
+    {
+      "path": "localization/source/consumer-coverage.json",
+      "sha256": "7f258154eb2f19db21ced75b7e4edc87fd1f574e01fd878f914cd00d8f3e22db"
+    },
+    {
+      "path": "dist/uk-semantic-baseline-20261120/glossary-uk.json",
+      "sha256": "f6bce18e0136e01435aec86c795aa57663f70a05e51ad9f59947f01ae480fa6b"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "english.lang:5221",
+      "decision": "revise",
+      "reason": "Make the feared fatality explicit, using the same Ukrainian phrasing as the freezing-death notices.",
+      "dependencies": [
+        "Generator-is-off parent and cause-of-death notifications english.lang:22432/22440"
+      ],
+      "sourceUtf16Sha256": "0de986df38dd1b26cc6d6e7a1e03e8e78095eada99d928831db01326e4fd3b3c",
+      "reviewedTargetUtf16Sha256": "7212252ac892d166241e1f21de12d4a2206f2db1f312c4fb61b02d86514fa380",
+      "target": "Генератор вимкнений! Люди бояться замерзнути до смерті уві сні, якщо ви не ввімкнете його хоча б на ніч."
+    },
+    {
+      "id": "english.lang:5233",
+      "decision": "accept",
+      "reason": "The worker had to undergo the operation. Keep the severe frostbite, workplace and absence of another option.",
+      "dependencies": [
+        "Amputation, frostbite and ordinary exposure variants"
+      ],
+      "sourceUtf16Sha256": "d8e55577315add3f0e9845237b751227be15c0e36e866435ec9aa0e81f7ac2c2",
+      "reviewedTargetUtf16Sha256": "82dc333683526d58c3b80f2ea87dca145143d71ba98b811aa2c41a7cd152cb79",
+      "target": "Одному з наших людей довелося перенести ампутацію. На роботі через лютий холод він зазнав такого тяжкого обмороження, що іншого виходу не було."
+    },
+    {
+      "id": "english.lang:5260",
+      "decision": "accept",
+      "reason": "Match the refuelling terminology used in the automaton onboarding text. Keep the two refuelling locations and frequency in the description.",
+      "dependencies": [
+        "Complete title and description pair english.lang:5260/5261; english.lang:5193 and Steam Hub glossary"
+      ],
+      "sourceUtf16Sha256": "e70c46463a92dff13b5edb90401cf407f59d53648e612fb7a470753ef9334581",
+      "reviewedTargetUtf16Sha256": "75710e44c72e0458c9491c9e4d43d0ceb36af664cfa00f398dd1e2de17439008",
+      "target": "Сере, автоматон зупинився, бо не зміг заправитися біля Генератора чи Парового вузла. Заправлятися йому потрібно двічі на добу. Щоб автоматон знову запрацював, треба ввімкнути Генератор."
+    },
+    {
+      "id": "english.lang:5261",
+      "decision": "accept",
+      "reason": "Match the refuelling terminology used in the automaton onboarding text. Keep the two refuelling locations and frequency in the description.",
+      "dependencies": [
+        "Complete title and description pair english.lang:5260/5261; english.lang:5193 and Steam Hub glossary"
+      ],
+      "sourceUtf16Sha256": "96eede88f432e404a5cbbc788f9af54d48966216ce20946d5b1733d7e6eaedd3",
+      "reviewedTargetUtf16Sha256": "12e11711da52dea17280dcf0665a2783ac9c874e3543bb821d1d2b85d1e38280",
+      "target": "Автоматон не може заправитися"
+    },
+    {
+      "id": "english.lang:5369",
+      "decision": "accept",
+      "reason": "Retain the conditional proposal to make simple wooden prostheses and the resulting ability to work in the Cookhouse.",
+      "dependencies": [
+        "Complete Still able parent and related prostheses/Cookhouse terms"
+      ],
+      "sourceUtf16Sha256": "d69f95b5a5ebbbe57d34181d64f0f70c62ff89b9b65ba6ffc311fa83d5bcc154",
+      "reviewedTargetUtf16Sha256": "83536c2287f5c7be99182ce730266f6822f4a2504bea56ed219a9fc1734be357",
+      "target": "Сере, до вас прийшла група людей з ампутаціями. Вони хочуть допомагати на Кухні.\n\n«Не хочемо цілими днями сидіти на дупі й тішитися, що нас іще тримають при житті. Важкої роботи вже не подужаємо, але якщо змайструємо прості дерев’яні протези, то зможемо допомагати на Кухні та заробляти собі на життя»."
+    },
+    {
+      "id": "english.lang:5377",
+      "decision": "accept",
+      "reason": "Describe a dangerous social situation after the fight rather than individual tension.",
+      "dependencies": [
+        "Wood Riots lead-in and actual subsequent branches"
+      ],
+      "sourceUtf16Sha256": "95e2d7739111685475277706e652118acb33ffffaf2d3bcda9671cca66df5fd9",
+      "reviewedTargetUtf16Sha256": "88f3791b537325b12d65fa635ef7a533649dc97404b72b737d88bce0e3ba10ac",
+      "target": "Сере, минулої ночі між робітниками спалахнула сварка. Дехто хотів отримати частину ресурсів, які виробляє їхнє підприємство, щоб підготуватися до бурі. Дійшло до бійки. Серйозно ніхто не постраждав, але обстановка лишається напруженою."
+    },
+    {
+      "id": "english.lang:5397",
+      "decision": "revise",
+      "reason": "Keep the conciliatory description of current intentions and the approved title in direct address.",
+      "dependencies": [
+        "Full ration appeal and title/vocative use; two separate rations"
+      ],
+      "sourceUtf16Sha256": "5b34c73a75197589f6a37c28e3d0213aa4c5f251057005a1dfd68b5304bb1b29",
+      "reviewedTargetUtf16Sha256": "a496d1fec3553d310d53e1dcc33fd03f177d6446f3b6f4a816c930570c92c571",
+      "target": "Сере, до вас прийшла жінка з проханням. Вона хоче ще Харчових пайків, але кухарі кажуть, що свою норму вона вже отримала.\n\n«Благаю вас, Капітане, — каже жінка тремтячим голосом, — ваші люди хочуть як краще, та, мабуть, помилилися. Мені потрібно два пайки: один для мене, другий для моєї хворої дитини! Будь ласка!»"
+    },
+    {
+      "id": "english.lang:5417",
+      "decision": "accept",
+      "reason": "Preserve the sound of the gale, the human reaction and the three distinct effects on food availability.",
+      "dependencies": [
+        "Complete Storm Begins parent and storm onset messages"
+      ],
+      "sourceUtf16Sha256": "a8be18a6e9d39770abba1a47374c4cc2c990fa0685e8b1e68e9b6bb82429fe54",
+      "reviewedTargetUtf16Sha256": "52d769a9576bac363045d70822376ff74e8c52d7e02a45ef08cdc4dc76a0f293",
+      "target": "На місто з виттям налітає буревій, і Генератор рипить та стогне під натиском вітру. Бліді обличчя повертаються до деренчливих вікон, тремтячі губи шепочуть молитви.\n\nМороз буде нещадний. Полювати неможливо. Ґрунт у Теплицях замерзне. Доведеться обходитися запасами їжі."
+    },
+    {
+      "id": "english.lang:5446",
+      "decision": "revise",
+      "reason": "Put the severe hunger first as in the report and keep exhaustion and frostbite together. The narrator still infers the return journey.",
+      "dependencies": [
+        "Return of the daughter and other branches of the father-and-daughter arc"
+      ],
+      "sourceUtf16Sha256": "7ff3d75fc3918847e38eba76506e3fbd93c46642682ba318b65623767faa5bcb",
+      "reviewedTargetUtf16Sha256": "ac8025c0095e2dac975c2ba87ea71dd25667cff569b89055cc7b54e7396d40a8",
+      "target": "Сере, дівчина, яка втекла, повернулася! Її знайшли біля самого Генератора, де вона згорнулася клубочком у теплому місці. Вона знемагає від голоду, виснажена й обморожена.\n\nГадаємо, вона повернула назад невдовзі після того, як покинула місто, хоча вже диво, що взагалі вижила. Тепер питає про батька. Комусь доведеться сказати їй, що він помер."
+    },
+    {
+      "id": "english.lang:5473",
+      "decision": "revise",
+      "reason": "Keep the grouping at discovery and match the fatal-freezing wording in the rest of the locale.",
+      "dependencies": [
+        "Terminal burrowing parent and other freezing results"
+      ],
+      "sourceUtf16Sha256": "0b73d74e2bef6f67296380371e53354ef73e8f35e70d310f44e99a59f947ff1a",
+      "reviewedTargetUtf16Sha256": "a3cf8b4eaad70dffa880107cdcf401fcdbba2a3160a1bd94d68cef4b95b50dd1",
+      "target": "Сере, сім’я, що жила в цьому будинку… Усі загинули. Їх знайшли в тісних закутках під ліжками й за шафами. Вони тулилися одне до одного. Дехто був напівроздягнений. Усі замерзли до смерті."
+    },
+    {
+      "id": "english.lang:5489",
+      "decision": "accept",
+      "reason": "The title reports a distinctly uplifted mood, beyond the absence of demoralization.",
+      "dependencies": [
+        "Emergency shift success parent and motivation value"
+      ],
+      "sourceUtf16Sha256": "87e40c311ca3da106c466e01f4aa650f01216b62b9804ad69c79018de7094b98",
+      "reviewedTargetUtf16Sha256": "2d30507298ffaf2eb74ef4486148d3c3d1483fc8ef68f744f918544660de43d6",
+      "target": "Люди в піднесеному настрої"
+    },
+    {
+      "id": "english.lang:5506",
+      "decision": "accept",
+      "reason": "Preserve the supports' structural function and distinguish the warning from active failure.",
+      "dependencies": [
+        "Coal crisis warning and failure english.lang:5506/5513, plus success english.lang:5517"
+      ],
+      "sourceUtf16Sha256": "3585f9fa86aeae0773f9f6a6207720cf2a304cc03a04acf4f437a456d9c36fb8",
+      "reviewedTargetUtf16Sha256": "4fa0663d1216d5e9662710a7a39dc78230d8cfba481af63080452f626694d092",
+      "target": "Сере, один із наших інженерів хоче з вами поговорити. Його непокоїть загроза, яку холод становить для шахт.\n\n«Ми робимо все можливе, щоб обігріти шахти, та повітря, яке нагнітаємо в стволи, тепер таке крижане, що гідравлічні опори покрівлі починають замерзати. Коли вони замерзнуть, тунелі почнуть обвалюватися»."
+    },
+    {
+      "id": "english.lang:5513",
+      "decision": "accept",
+      "reason": "Preserve the supports' structural function and distinguish the warning from active failure.",
+      "dependencies": [
+        "Coal crisis warning and failure english.lang:5506/5513, plus success english.lang:5517"
+      ],
+      "sourceUtf16Sha256": "207fb181b17d85a0e0c653c6184fd624c121fe2b0c47fc6f04403ca08bf86a4d",
+      "reviewedTargetUtf16Sha256": "03441f392a0fb71a2ad8ef4c855cbcdd9429fa92a6ff95241099b384751f8292",
+      "target": "Сере, так холодно, що в наших вугільних шахтах відмовляють гідравлічні опори покрівлі. Якщо тунелі обваляться, доступ до нижніх ярусів буде відрізано.\n\nТреба або покинути нижні яруси, або надіслати добровольців, щоб замінити опори. Та це вкрай небезпечно."
+    },
+    {
+      "id": "english.lang:5552",
+      "decision": "accept",
+      "reason": "Each formal verdict addresses one Captain. Keep the distinct accusations and escorts in the Faith and Order branches.",
+      "dependencies": [
+        "Faith and Order execution variants english.lang:5552/5557, rank and formal address"
+      ],
+      "sourceUtf16Sha256": "0f68971b784d2ddccb79a0f4e629f92fd732ce27a2e341c791f35eb435004dff",
+      "reviewedTargetUtf16Sha256": "c0b8752d4571befae63b124bb5df11c36259da81d888964452240290ec02244c",
+      "target": "Вартові віри ведуть вас до Помосту для страт крізь натовп, що оточив Генератор. Хтось із них зачитує вирок. «Вас визнано винним у злочинах проти нашої Віри. Кара за це — смерть». Натовп стихає.\n«Хочете щось сказати наостанок?»"
+    },
+    {
+      "id": "english.lang:5557",
+      "decision": "accept",
+      "reason": "Each formal verdict addresses one Captain. Keep the distinct accusations and escorts in the Faith and Order branches.",
+      "dependencies": [
+        "Faith and Order execution variants english.lang:5552/5557, rank and formal address"
+      ],
+      "sourceUtf16Sha256": "eb02ac1199ba349009eaec5a3da80bca32d5586d32c04cd872214114136271e5",
+      "reviewedTargetUtf16Sha256": "6925ce58b4051b87db3a325315388b3dcc8fe0122237170155b4c06e12603d67",
+      "target": "Загін варти веде вас до Помосту для страт крізь натовп, що зібрався навколо Генератора. Хтось із вартових зачитує вирок. «Вас визнано винним у злочинах проти нашого міста та його людей. Кара за це — смерть». Натовп стихає.\n«Хочете щось сказати наостанок?»"
+    },
+    {
+      "id": "english.lang:5592",
+      "decision": "revise",
+      "reason": "Use the distributive phrasing for people and keep the idiom consistent with the parallel fatal-freezing notices.",
+      "dependencies": [
+        "Fatal Generator eruption scene and other extinction outcomes"
+      ],
+      "sourceUtf16Sha256": "ae0c1599a148880709c7f2363b2ce082c6ce4ef0023b0392c3be85397f9965a6",
+      "reviewedTargetUtf16Sha256": "d9758629ed3ade6c36f08d03a60488aaa281d457e08c78abd88d7231d312025e",
+      "target": "Без тепла й пари від Генератора міська інфраструктура швидко завмирає. Якийсь час люди ще тримаються, але невдовзі їм уже нема чого спалити, щоб зігрітися. Усі один за одним замерзають до смерті."
+    },
+    {
+      "id": "english.lang:5636",
+      "decision": "accept",
+      "reason": "The player endorses the Keepers' view. The option does not state that they already decided the outcome.",
+      "dependencies": [
+        "Complete Faith Keepers choice and food distribution variants"
+      ],
+      "sourceUtf16Sha256": "29c84e5fda1ebb9a33fc095832e352b15f64378c0119f65806ba5cf9280768ec",
+      "reviewedTargetUtf16Sha256": "24b05e859ced59700614d751e0305df50f325d29c2088d7806a5386431d168ea",
+      "target": "ВАРТОВІ МАЮТЬ РАЦІЮ"
+    },
+    {
+      "id": "english.lang:5665",
+      "decision": "accept",
+      "reason": "Use the ordinary language of dignity at death and retain the letter's separate peace and gratitude.",
+      "dependencies": [
+        "House of Healing letter, approved institution name and speaker's register"
+      ],
+      "sourceUtf16Sha256": "87c0c2832f4c6db507b75752b821e7290919ed6072587750801500c732b7280f",
+      "reviewedTargetUtf16Sha256": "41fe4fad97c287730566db18b0904f417b7aa1b0dd0b06c4b3d327fadad522f0",
+      "target": "Сере, з Дому зцілення вам написав старий, який доживає останні дні.\n\n«Я помру гідно, коли настане мій час, без мук від хвороби чи холоду. Помру з миром, знаючи, що наше місто в добрих руках. Ви розумієте, що людям ще більше, ніж їжа й дах над головою, потрібне щось, що живитиме душу.\nЗа це вам дякую»."
+    },
+    {
+      "id": "english.lang:5676",
+      "decision": "revise",
+      "reason": "The questioning followed the night-time delivery of the Captain's words. Keep the temporal order and trailing space before the new line.",
+      "dependencies": [
+        "Protector of Truth parent and reporting of the Captain's speech"
+      ],
+      "sourceUtf16Sha256": "489d606eede47d46843f873e9c12ffde2b19896a83fe8fb594a35bc07be2a1c1",
+      "reviewedTargetUtf16Sha256": "93836811d8be34bb8f17798805ab0c863670ca958ff9a317767e51d8025bbf98",
+      "target": "Капітане, до нас прийшли віряни. Вони привели чоловіка, який наважився ставити запитання, після того, як минулої ночі вірянам переказали ваші слова. У слово Капітана вони вірять беззастережно! \nЩо з ним робити?"
+    },
+    {
+      "id": "english.lang:5744",
+      "decision": "accept",
+      "reason": "The English indefinite a future for us expresses the presence of a future, not a prediction of its particular form. Preserve the death of the speaker's wife and daughters, past doubt, and willingness to face the future.",
+      "dependencies": [
+        "Complete Temple change-of-heart and speaker evidence"
+      ],
+      "sourceUtf16Sha256": "d309f3e5a2c37786e325f1879e55705ccee12533387f65e16b74dba5057aa804",
+      "reviewedTargetUtf16Sha256": "936b0b8d76cc520e878d088b6aab5e3678adce024d05f3bd5e00ea784368ba95",
+      "target": "Сере, у Храмі знайшли чоловіка, який мовчки плакав. Ми підійшли спитати, чи не потрібна йому допомога. Він сказав, що хоче побачити вас.\n\n«Я думав, що моя віра давно померла, сере, разом із дружиною й доньками в Лондоні. Я не бачив сенсу в нашому новому житті, у боротьбі за виживання. Але сьогодні увійшов до Храму й побачив, що в нас є майбутнє. Тепер я готовий його зустріти»."
+    },
+    {
+      "id": "english.lang:5762",
+      "decision": "accept",
+      "reason": "The choice directs people to keep him under observation.",
+      "dependencies": [
+        "Complete choice and alternative response"
+      ],
+      "sourceUtf16Sha256": "98f051d1a07b013380fcf75a753f2b099cd6edcce512d017f14e39997469041e",
+      "reviewedTargetUtf16Sha256": "97e5181558bdb95eaefbbfbe6a9e9f001a773ea885796d715c6d3ccf7facae45",
+      "target": "СТЕЖТЕ ЗА НИМ"
+    },
+    {
+      "id": "english.lang:5807",
+      "decision": "accept",
+      "reason": "The mark's shape is an X. Keep the narrator's report of the family being shunned.",
+      "dependencies": [
+        "Branded parent, religious context and red X glyph"
+      ],
+      "sourceUtf16Sha256": "5ce8c4f46fb7e32a940ae6fe97cddf9705283ac1f9f6cea6e805114f45098cd8",
+      "reviewedTargetUtf16Sha256": "1398bbc215731d39f992d37c940b11cf40aaebb5f4dd7f41c7a1d19580b859e9",
+      "target": "Сере, до вас прийшов чоловік із родини, якій за вашим наказом дозволили залишити реліквії. Каже, спершу їх не чіпали, але згодом хтось намалював на дверях червоний знак у вигляді X.\n\nТепер на вулиці ніхто не відповідає на їхнє вітання, у черзі перед ними пхаються вперед, а колишні друзі цураються їхніх дітей. Він просить вас щось із цим зробити."
+    },
+    {
+      "id": "english.lang:5850",
+      "decision": "accept",
+      "reason": "The people were about to start experiencing starvation, rather than beginning to die of it. The statement stays counterfactual after rescue.",
+      "dependencies": [
+        "Full Lost Expedition scene and rescue choice alternatives"
+      ],
+      "sourceUtf16Sha256": "f77e7887f0363269dddacebbb43763efa0bb057e0bd01d01c1df127e0a161c53",
+      "reviewedTargetUtf16Sha256": "d82809207f82646cc16c829d60955320492e95c23dda3b7b6c5890b74f9cf8ea",
+      "target": "Ми виходимо із завіси снігу й заходимо до табору. Нас зустрічає хор схвильованих голосів: «Слава Богу, ви нас знайшли! Ми блукали кілька днів, доки вже не могли йти далі. Скоро ми почали б голодувати». Діти й дорослі обступають нас. Речі зібрано, усі готові рушати."
+    },
+    {
+      "id": "english.lang:5875",
+      "decision": "accept",
+      "reason": "Use a natural phrase for supplies kept against emergencies, leaving the sign, exact distances and original trailing lines intact.",
+      "dependencies": [
+        "Full Storm Shelter parent and place text; 1934 and 27 miles"
+      ],
+      "sourceUtf16Sha256": "edb6ab956104c440783bf745ef4574c7991a66800584cac1411e25e6feff9ccb",
+      "reviewedTargetUtf16Sha256": "a46ddb11ee7906190544ed26e185203f2e72df15673e19c14dceab2900aeb815",
+      "target": "В укритті зручно й повно припасів на випадок лиха. На важких круглих дверях висить оголошення: «До уваги всіх науковців. Якщо скористалися припасами, не забудьте повідомити інтенданта після повернення до міста». Отже, десь там є інше місто!\n\nВказівник біля стежки показує два напрямки: «Лондон: 1934 милі, додому: 27 миль».\n\n"
+    },
+    {
+      "id": "english.lang:5963",
+      "decision": "accept",
+      "reason": "Avoid implying that the vehicle convoy was following the beacon on foot.",
+      "dependencies": [
+        "Full Workers Convoy scene and explicit fuel dependence"
+      ],
+      "sourceUtf16Sha256": "87a07c77e48c3f8c88bb2690df850af9fc29302d3c5fd01004309e086f1ac0c4",
+      "reviewedTargetUtf16Sha256": "80b8bb181c276a95a026a0e8872c897e6d747377d7d98f81e886c36f9bcf6176",
+      "target": "Робітники з цього обозу розповіли, що прямували до Вінтергома. «Ми мали прямувати на сигнал маяка, та не змогли його вловити, — кажуть вони. — Спробували шукати за схемою, але в нас скінчилося паливо».\n\n"
+    },
+    {
+      "id": "english.lang:6004",
+      "decision": "revise",
+      "reason": "Keep the attempt to talk the group around and persuade them to join. The source does not promise negotiated terms.",
+      "dependencies": [
+        "Inventors End diplomacy alongside english.lang:5997/6002 and the other branch"
+      ],
+      "sourceUtf16Sha256": "c75d267e88c22d1408bbb34a2263c86d807b25987edcdc1f7709cb7e1e07baab",
+      "reviewedTargetUtf16Sha256": "adb8ad0dce94b5585f26dc56fdbf96a1182e60d6d5c1a37b2415cde5d3cb7081",
+      "target": "Розвідники спробують поговорити з американцями й переконати їх приєднатися до нас."
+    },
+    {
+      "id": "english.lang:6020",
+      "decision": "accept",
+      "reason": "The letter calls Tesla mad without naming a change. Preserve the accusation as the letter author's voice.",
+      "dependencies": [
+        "Fishermen Village letter, Tesla City and related site records"
+      ],
+      "sourceUtf16Sha256": "0b2583e0f0bce0c0e607d6c3500d68b5fe9d300141e128331b8212bdc1bd9789",
+      "reviewedTargetUtf16Sha256": "83e376eefadd182bfa64b6ce77554928359ccce34ad3c1a4a93552167c7b32ce",
+      "target": "Це рибальське село постачало їжу до Міста Тесли. Під час обшуку ми знайшли листа: «Майку, не повертайся до міста. Тесла — божевільний. Вигнав усіх людей з ампутаціями, усіх хворих. Серед них батьки Джеррі й стара Бет. Кров точно проллється, і скоро».\n\nСело покинули в доброму стані. Можна послати сюди загін, щоб почати ловити рибу."
+    },
+    {
+      "id": "english.lang:6030",
+      "decision": "revise",
+      "reason": "Keep the interrupted observation, subsequent argument about volcanic ash and speculative asteroid question. Dimming indicates less brightness without asserting that the Sun is going out.",
+      "dependencies": [
+        "Full Tesla audio-diary text, setting and 1887 date"
+      ],
+      "sourceUtf16Sha256": "2f053b1be60c8add675d40552a0d8cca3c2106b3bdd4a3904fbb24930c9de105",
+      "reviewedTargetUtf16Sha256": "5905615449640ce5a1537ff29aa340901484f0eff43d944e3946f0f05d636150",
+      "target": "У розгромленій станції ми знайшли звуковий щоденник Тесли. Чути голос: «…усі зміни, які ми спостерігали, як-от зменшення яскравості Сонця… Вулканічний попіл не міг спричинити такого похолодання. А якщо великий землетрус 1887 року в Патагонії був наслідком падіння астероїда…?» Далі крики, гуркіт, а тоді тиша.\n\nВід дверей у бік гір тягнуться численні сліди."
+    },
+    {
+      "id": "english.lang:6067",
+      "decision": "accept",
+      "reason": "The diary describes the captain seizing absolute power. Keep the later opposition by most of the people who stayed.",
+      "dependencies": [
+        "Snow Cliff diary, Winterhome regime and rebellion reports"
+      ],
+      "sourceUtf16Sha256": "c4ec36730bebf85f5d95e4c6ed99ec6140ff74b6767d895f792b2e7c547e7e10",
+      "reviewedTargetUtf16Sha256": "487cb5a0d4335d1d87dca20dfdcd8a1e94a7d183fe5304bde5b9cd53a5896d3d",
+      "target": "Чоловіка, якого ми бачили здалеку, ніде не було. Обшукавши його нору, ми знайшли щоденник науковця, що втік із Вінтергома. Коли голодне місто поринуло в безлад, його очільник, армійський капітан, проголосив себе правителем із необмеженою владою. Він намагався навести лад силою. Багато невдоволених покинули місто, а більшість тих, хто залишився, повстала проти нього."
+    }
+  ]
+}
