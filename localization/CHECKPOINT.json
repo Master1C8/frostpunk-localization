@@ -26322,14 +26322,14 @@
       "sourceDenominator": 23479,
       "scope": "Local Modern Standard Arabic text and fonts for Frostpunk GOG macOS x86_64 content 1.6.1.",
       "currentStage": "editorial",
-      "status": "Complete Arabic draft with immediate batch editing and static LANG and native readback. Full semantic audit, separately authorized independent editorial review and final in-game verification remain pending.",
+      "status": "Arabic draft structurally verified. Coordinator semantic audit in progress on the pinned complete draft.",
       "stages": {
         "scope": "passed",
         "probe": "needs-review",
         "source": "passed",
         "glossary": "passed",
         "translate-edit": "passed",
-        "editorial": "not-run",
+        "editorial": "in-progress",
         "resources": "not-run",
         "package": "not-run",
         "runtime": "not-run",
@@ -26492,19 +26492,19 @@
       },
       "independentEditorialReview": "Not started. Separate Arabic authorization required.",
       "usage": {
-        "cutoffUtc": "2026-11-20T12:51:48.074Z",
+        "cutoffUtc": "2026-11-20T12:56:42.840Z",
         "source": "Cumulative token_count from the active Codex chat",
         "total": {
-          "input_tokens": 307961408,
-          "cached_input_tokens": 305819392,
+          "input_tokens": 314024547,
+          "cached_input_tokens": 311827200,
           "cache_write_input_tokens": 0,
-          "output_tokens": 699880,
-          "reasoning_output_tokens": 74558,
-          "total_tokens": 308661288
+          "output_tokens": 710338,
+          "reasoning_output_tokens": 75806,
+          "total_tokens": 314734885
         },
-        "scope": "Cumulative active-chat usage through Arabic batch 326 and native verification. Later work and reporting are outside this cutoff."
+        "scope": "Cumulative active-chat usage through Arabic semantic packets 001–013. Later work and reporting are outside this cutoff."
       },
-      "nextAction": "Start the universal semantic audit with deterministic preflight, freeze the exact complete Arabic corpus, and read every source-to-target unit in contextual groups. The native count prefix and compact hours label require in-game bidi checks.",
+      "nextAction": "Resume the universal semantic audit at packet 014. Keep exact Arabic review receipts and adjudicate findings after the full pass. Independent review requires separate owner authorization.",
       "configuration": {
         "path": "localization/locales/ar/translation.json",
         "sha256": "c39309c3c90495a6be0c638e5daab53a404f4c96658b7c05fe64f2ed06ce6e44"
@@ -26568,6 +26568,43 @@
           "path": "localization/locales/ar/native-text/static-verification.json",
           "sha256": "6f570a4e141d13a5e6777dcba6b61bf88065bdb831a7c03abefc362583af123d"
         }
+      },
+      "semanticAudit": {
+        "status": "in-progress",
+        "deterministicPreflight": {
+          "status": "passed",
+          "baseline": {
+            "path": "dist/ar-semantic-baseline-20261120/manifest.json",
+            "sha256": "a413e951aec6718ebc9d1634ce1c36e2fa9adfddf94ab42eafd3f9b0ab40d3ad"
+          },
+          "sourcePreservation": {
+            "path": "dist/ar-semantic-rebuild-20261120/source-preservation.json",
+            "sha256": "6b04f5ee2e6e681395bed3aa865e2032f08369bdc4cdb6c3e10cdcf1fa895b8e"
+          },
+          "extractedLangTablesByteExact": 16,
+          "rebuiltLangByteExact": true,
+          "sourceRestoration": "Restored only 15 missing source LANG files from the verified UkrainianVN installation. Each verified against the original extracted payload hash before use."
+        },
+        "plan": {
+          "units": 23479,
+          "packets": 400,
+          "mandatoryRegressions": 4295
+        },
+        "coverage": {
+          "units": 264,
+          "packets": 13,
+          "mandatoryRegressions": 24,
+          "timedSubtitleCues": 59,
+          "nativeDisplayUnits": 4
+        },
+        "receipts": [
+          {
+            "path": "localization/locales/ar/audit/semantic-001-intros-native-and-building-states.json",
+            "sha256": "9de243bd52a8fc86f3bd58d46de704247e34a5e3255dd4903d92a2ce9907090e"
+          }
+        ],
+        "proposedCorrections": 8,
+        "correctionClosure": "pending"
       }
     },
     "cs": {
