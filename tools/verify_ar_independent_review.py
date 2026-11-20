@@ -114,6 +114,43 @@ def preflight(manifest_ref):
     return manifest, packets, values
 
 
+def verify_structured(manifest_ref, manifest, index, values, assigned):
+    references = index.get('structuredEvidence', [])
+    by_name = {Path(item['path']).name: item for item in references}
+    assert len(by_name) == len(references)
+    credits_id = load(DEFAULT_CONTRACT.read_bytes())['sourceId']
+    expected_tracks = SUBTITLE_IDS & assigned
+    checked = {'creditHeadingSpans': 0, 'timedSubtitleCues': 0}
+
+    def evidence(receipt_name, input_name):
+        review = load(pinned(by_name.pop(receipt_name)))
+        assert review['closureManifest'] == manifest_ref and review['reviewer'] == index['reviewer']
+        raw = manifest_output(manifest_ref, manifest, input_name)
+        assert review['input'] == {'path': str(Path(manifest_ref['path']).with_name(input_name)),
+                                   'sha256': sha(raw)}
+        return review, raw
+
+    if credits_id in assigned:
+        review, raw = evidence('credit-spans-reviewed.json', 'editable-credit-headings.jsonl')
+        spans = [load(line) for line in raw.splitlines()]
+        assert review['parentId'] == credits_id
+        assert review['reviewedSpans'] == [span['id'] for span in spans]
+        assert set(review['findingLines']) <= {span['lineOrdinal'] for span in spans}
+        assert tuple(review[k] for k in ('sourceUtf16Sha256', 'targetUtf16Sha256')) == tuple(
+            fingerprint(value) for value in values[credits_id])
+        checked['creditHeadingSpans'] = len(spans)
+    if expected_tracks:
+        review, raw = evidence('subtitle-cues-reviewed.json', 'timed-subtitle-cues.json')
+        tracks = [track for track in load(raw) if track['id'] in expected_tracks]
+        assert [track['id'] for track in review['tracks']] == [track['id'] for track in tracks]
+        for receipt, track in zip(review['tracks'], tracks):
+            assert receipt['targetUtf16Sha256'] == fingerprint(values[track['id']][1])
+            assert receipt['reviewedCues'] == [{k: r[k] for k in ('index', 'timing')} for r in track['cues']]
+            checked['timedSubtitleCues'] += len(track['cues'])
+    assert not by_name
+    return checked
+
+
 def verify(manifest_ref, authorization, index):
     manifest, packets, values = preflight(manifest_ref)
     assert index['closureManifest'] == manifest_ref and index['locale'] == authorization['locale'] == 'ar'
@@ -137,6 +174,7 @@ def verify(manifest_ref, authorization, index):
     findings = {}
     context_findings = {}
     assigned = {i for packet in packets for i in packet['ids']}
+    structured = verify_structured(manifest_ref, manifest, index, values, assigned)
     for packet, receipt_ref in zip(packets, index['receipts']):
         receipt = load(pinned(receipt_ref))
         assert receipt['closureManifest'] == manifest_ref and receipt['reviewer'] == reviewer
@@ -159,6 +197,7 @@ def verify(manifest_ref, authorization, index):
         'target': manifest['target'], 'closureIdsSha256': manifest['closureIdsSha256'],
         'glossaryFingerprint': manifest['currentGlossaryFingerprint'], 'reviewer': reviewer,
         'reviewedUnits': len(assigned), 'mandatoryRegressionsReviewed': sum(len(p['mandatoryIds']) for p in packets),
+        'structuredReview': structured,
         'findings': list(findings.values()), 'contextFindings': list(context_findings.values()),
         'clean': not findings and not context_findings,
     }
