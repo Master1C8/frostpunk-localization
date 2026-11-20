@@ -23561,9 +23561,9 @@
       "autonym": "Українська (VN)",
       "translatedReviewedUnits": 22609,
       "sourceDenominator": 23479,
-      "currentStage": "package",
+      "currentStage": "delivery",
       "scope": "Standard Ukrainian text and fonts for GOG macOS x86_64 content 1.6.1; local ZIP.",
-      "status": "Independent review complete. Exact ZIP and runtime checks pending.",
+      "status": "Ukrainian text and fonts delivered locally. Scoped runtime checks passed with a user-entered NFD rendering defect recorded.",
       "stages": {
         "scope": "passed",
         "probe": "needs-review",
@@ -23572,11 +23572,11 @@
         "translate-edit": "passed",
         "editorial": "passed",
         "resources": "passed",
-        "package": "needs-review",
-        "runtime": "not-run",
+        "package": "passed",
+        "runtime": "needs-review",
         "screenshot-upload": "not-applicable",
         "screenshot-review": "not-applicable",
-        "delivery": "not-run"
+        "delivery": "passed"
       },
       "modelGate": {
         "approved": {
@@ -23706,8 +23706,8 @@
         "runtimeStatus": "passed bounded picker, Apply and fresh activation; other paths need review",
         "ownerRiskDecision": "Owner explicitly authorized mass Ukrainian translation on 2026-11-20 with the listed font and UI checks open, and directed that they be revisited on the final exact ZIP."
       },
-      "independentEditorialReview": "One owner-authorized independent reviewer is reading all initial closure packets in this chat.",
-      "nextAction": "Reconcile the single independent reviewer’s exact review receipts, apply and verify any correction deltas, then build and run the final ZIP.",
+      "independentEditorialReview": "One authorized reviewer verified four cycles. The last exact correction delta was clean.",
+      "nextAction": "Local delivery complete. Runtime evidence records the NFD input defect and remaining unrun surfaces.",
       "usage": {
         "scope": "Current chat cumulative preflight, probe and retries to the measured cutoff; reporting tail excluded.",
         "cutoffUtc": "2026-11-19T15:39:30.112Z",
@@ -26096,7 +26096,10 @@
           }
         },
         "independentAudit": "passed",
-        "exactPackageRuntime": "not-run",
+        "exactPackageRuntime": {
+          "path": "localization/locales/uk/audit/final-zip-runtime-20261120.json",
+          "sha256": "06c81c0b4a8e50bd5bce878e149f8237e9ea4ad99bab1929fabd0f2156381a66"
+        },
         "authoredTextConvention": "Use NFC for newly authored Ukrainian wording and U+2019 as literary apostrophe. Keep all protected source fragments exact.",
         "conditionalFieldsDrafted": 99,
         "cinematicBasketsDrafted": [
@@ -26194,14 +26197,8 @@
         }
       },
       "currentMeasuredUsage": {
-        "scope": "Cumulative current coordinator chat through candidate package verification; overlaps earlier snapshots. Checkpoint and reporting tail excluded.",
-        "cutoffUtc": "2026-11-20T01:53:28.289Z",
-        "input_tokens": 510815475,
-        "cached_input_tokens": 506047744,
-        "cache_write_input_tokens": 0,
-        "output_tokens": 1005853,
-        "reasoning_output_tokens": 97392,
-        "total_tokens": 511821328
+        "path": "dist/uk-final-package-20261120/runtime-usage.json",
+        "sha256": "a299f11750b2244f5f1b76ba1ab90a6fe0a92455ac3bde022c3f87f251433a30"
       },
       "reviewCandidate": {
         "status": "verified static installation and readback; independent review and exact-package runtime pending",
@@ -26244,6 +26241,75 @@
         "preservedCustomPacks": 6,
         "runtime": "not-run",
         "buildRecipeCommit": "0526369895d301b33bff51a72576df25b6300195"
+      },
+      "finalPackage": {
+        "status": "Local final ZIP built, installed and verified in scoped runtime checks.",
+        "build": {
+          "path": "dist/uk-final-package-20261120/build.json",
+          "sha256": "5bd0c9159d9137204219170e2a6aebf6f705145ab88876139727836a696add40"
+        },
+        "zip": {
+          "path": "dist/uk-final-package-20261120/frostpunk-uk-vn-1.6.1.zip",
+          "sha256": "f01ba99f588561c37b1f966d3f800872c1df57fbea80330a54b34f7c6d633aba"
+        },
+        "checksum": {
+          "path": "dist/uk-final-package-20261120/frostpunk-uk-vn-1.6.1.zip.sha256",
+          "sha256": "9375060c2ba6a0c1dbf3560227708de06c0fcb0476cc4d0aa11a22d07b62448a"
+        },
+        "sizeBytes": 154646831,
+        "packageManifestSha256": "e2692e58eccacd19ecbc2c89df9aa9656868132ab1b60e482512534fbb8efce0",
+        "installationReadBack": {
+          "path": "dist/uk-final-package-20261120/installation-test/receipt.json",
+          "sha256": "7d066593f39ee617ff986662a7f27df1155e7073e98b33a87f1f916732c38ead"
+        },
+        "installationApp": "dist/uk-final-package-20261120/installation-test/Frostpunk.app",
+        "languagePackSha256": "c3ef3f3a209fe0a1abb39830674292db7cab3411372bb426a1f8e17a321c31a2",
+        "runtimeIdentity": {
+          "runtimeName": "UkrainianVN",
+          "displayName": "Українська (VN)",
+          "guidHex": "d8d52ac920734fe38141a899c456e31d"
+        },
+        "target": {
+          "path": "dist/uk-independent-corrections-cycle-04-20261120/build/draft-71ff12a9452dc491.lang",
+          "sha256": "71ff12a9452dc491c50a6f945cf3089d2d50028a8cddd976ba85255ba6be9209"
+        },
+        "native": {
+          "path": "localization/locales/uk/native-text/authored.json",
+          "sha256": "033418dbe6f91b21089ff0bc47e5d2387008157c6c0950a8b76684a58e3c6d26"
+        },
+        "fonts": {
+          "path": "dist/uk-corpus-fonts-cycle-04-20261120/receipt.json",
+          "sha256": "c818930f34cbce78a8f6110786934f2be537594ed720c91483eb867dd1a3c7d8"
+        },
+        "closure": {
+          "path": "dist/uk-independent-delta-cycle-04-20261120/manifest.json",
+          "sha256": "8a0566c764e69ae26fc1e3665b6f02e226a946c80dedd386d64ed3ad06809c4d"
+        },
+        "editorialAcceptance": {
+          "acceptance": {
+            "path": "localization/locales/uk/audit/independent-editorial-acceptance-20261120.json",
+            "sha256": "1251118ca0eaf7a27415cb374c5730160dd65aee23f9d02a9df810c1aafe5dc2"
+          },
+          "verification": {
+            "path": "dist/uk-independent-packets-cycle-04-20261120/review-verification.json",
+            "sha256": "5837d67fcaa0fa5c426b73fc4521a6bc4feee2bc8769cfe057b312aeb417eb8f"
+          },
+          "closureIdsSha256": "e39021e62b826004c18a673fa54d34f0859e4529e0352b1d1a6bebceec4bf1b1"
+        },
+        "preservation": {
+          "builtInSlotsReplaced": 0,
+          "previousCustomPacksByteExact": 6,
+          "originalEnglishBodiesExact": 23475,
+          "originalExecutableSha256": "0d8855638bc3faff4a2cf57dffe326b58418cf7185e348623a4d8115c23a78ca"
+        },
+        "supersedes": {
+          "path": "dist/uk-review-candidate-20261120/frostpunk-uk-vn-1.6.1-review-candidate.zip",
+          "sha256": "ebc097fd21692081da3a8a01c606861d3c468fb2eb2d09e29260cc3e078fce79"
+        },
+        "runtime": {
+          "path": "localization/locales/uk/audit/final-zip-runtime-20261120.json",
+          "sha256": "06c81c0b4a8e50bd5bce878e149f8237e9ea4ad99bab1929fabd0f2156381a66"
+        }
       }
     },
     "ar": {
