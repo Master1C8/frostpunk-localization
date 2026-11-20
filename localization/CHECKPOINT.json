@@ -23561,17 +23561,17 @@
       "autonym": "Українська (VN)",
       "translatedReviewedUnits": 22609,
       "sourceDenominator": 23479,
-      "currentStage": "editorial",
+      "currentStage": "package",
       "scope": "Standard Ukrainian text and fonts for GOG macOS x86_64 content 1.6.1; local ZIP.",
-      "status": "Independent findings applied and rebuilt. Exact delta review and final runtime checks remain.",
+      "status": "Independent review complete. Exact ZIP and runtime checks pending.",
       "stages": {
         "scope": "passed",
         "probe": "needs-review",
         "source": "passed",
         "glossary": "passed",
         "translate-edit": "passed",
-        "editorial": "needs-review",
-        "resources": "needs-review",
+        "editorial": "passed",
+        "resources": "passed",
         "package": "needs-review",
         "runtime": "not-run",
         "screenshot-upload": "not-applicable",
@@ -25129,7 +25129,7 @@
             }
           },
           "dependencyClosure": {
-            "status": "Exact correction delta ready for independent review",
+            "status": "Exact correction delta independently reviewed and clean",
             "manifest": {
               "path": "dist/uk-independent-delta-cycle-04-20261120/manifest.json",
               "sha256": "8a0566c764e69ae26fc1e3665b6f02e226a946c80dedd386d64ed3ad06809c4d"
@@ -26049,8 +26049,35 @@
             },
             "observedReviewProgress": {
               "directory": "dist/uk-independent-review-cycle-04-20261120",
-              "receipts": 0,
-              "nextMissingPacket": 1
+              "receipts": 1,
+              "nextMissingPacket": null,
+              "units": 5,
+              "mandatory": 1,
+              "findings": 0,
+              "contextObservations": 0
+            },
+            "coordinatorAdjudicationInProgress": {
+              "decisions": 0,
+              "throughPacket": 1,
+              "receipts": [],
+              "appliedToLocale": false,
+              "outcomes": {}
+            },
+            "followupModelVerification": {
+              "path": "dist/uk-independent-packets-cycle-04-20261120/followup-model-verification.json",
+              "sha256": "3f3647b3e3af226d1b0b7c515814e94604ea7acfce06c0d4d40b7d3373bf8814"
+            },
+            "completedReview": {
+              "path": "dist/uk-independent-packets-cycle-04-20261120/review-verification.json",
+              "sha256": "5837d67fcaa0fa5c426b73fc4521a6bc4feee2bc8769cfe057b312aeb417eb8f"
+            },
+            "reviewerCompletion": {
+              "path": "dist/uk-independent-review-cycle-04-20261120/review-completion.json",
+              "sha256": "3f5948e3fc45a48670573ec1fd514cc5d3151b1e24a1361be8f0451f620203d3"
+            },
+            "measuredUsage": {
+              "path": "dist/uk-independent-packets-cycle-04-20261120/review-usage.json",
+              "sha256": "a5f6b5d9491706defe48fc61f90056b1246394b154fac8f64020667da2cf530e"
             }
           },
           "finalPackageAcceptanceGate": {
@@ -26062,9 +26089,13 @@
               "missing packet receipt rejected"
             ],
             "independentReviewCredited": false
+          },
+          "independentEditorialAcceptance": {
+            "path": "localization/locales/uk/audit/independent-editorial-acceptance-20261120.json",
+            "sha256": "1251118ca0eaf7a27415cb374c5730160dd65aee23f9d02a9df810c1aafe5dc2"
           }
         },
-        "independentAudit": "In progress. Exact correction delta prepared for the same reviewer.",
+        "independentAudit": "passed",
         "exactPackageRuntime": "not-run",
         "authoredTextConvention": "Use NFC for newly authored Ukrainian wording and U+2019 as literary apostrophe. Keep all protected source fragments exact.",
         "conditionalFieldsDrafted": 99,
