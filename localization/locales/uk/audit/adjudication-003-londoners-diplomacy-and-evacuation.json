@@ -1,0 +1,388 @@
+{
+  "schemaVersion": 1,
+  "locale": "uk",
+  "baseline": {
+    "path": "dist/uk-semantic-baseline-20261120/manifest.json",
+    "sha256": "4394be726515c6f1912e8484d8dcd17552475f63868f3f073a9d5c6c30d4ba4e"
+  },
+  "model": {
+    "provider": "openai",
+    "name": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "role": "coordinator correction adjudication",
+  "readingReceiptRange": [
+    7,
+    7
+  ],
+  "readingReceipts": [
+    {
+      "path": "localization/locales/uk/audit/semantic-007-shared-frostland-and-evacuation.json",
+      "sha256": "c3514af5cee65491146a3b2cdca058590e33f0e671baaf3de9bc84d3d003be6e"
+    }
+  ],
+  "sourceEvidence": [
+    {
+      "path": "localization/source/special-scenes.json",
+      "sha256": "81b1dd09a742ccd249a160cdae8a3a2b0ca982df855add0b5a0d47f5ec6b582b"
+    },
+    {
+      "path": "localization/source/consumer-coverage.json",
+      "sha256": "7f258154eb2f19db21ced75b7e4edc87fd1f574e01fd878f914cd00d8f3e22db"
+    },
+    {
+      "path": "dist/uk-semantic-baseline-20261120/glossary-uk.json",
+      "sha256": "f6bce18e0136e01435aec86c795aa57663f70a05e51ad9f59947f01ae480fa6b"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "english.lang:6805",
+      "decision": "accept",
+      "reason": "Use the named faction in all three mentions and the locative for animals already in a cage. Keep the different player-selected actors and the distinction between injured and dead people.",
+      "dependencies": [
+        "Complete Faith and Order farewell parents english.lang:6803–6810",
+        "frostpunk-londoners; numeric casualty examples and existing scoped colour"
+      ],
+      "sourceUtf16Sha256": "d828bb6f6355e9e2f1024983131ba1fbccd8d1102a1ef2e4acd647cfb9e85024",
+      "reviewedTargetUtf16Sha256": "3913ba7a2138e5d4b3b21f7da3232f937f43ec2ee4b8ac842387ef8222e754f8",
+      "target": "Ви наказали Вартовим віри за будь-яку ціну зупинити Лондонців усупереч їхній волі. Загнані в пастку, мов тварини в клітці, вони до останнього боролися за право самим вирішувати свою долю. Та програли.\n\nЗа цю перемогу ми дорого заплатили. Декого з Лондонців жорстоко побили. Дехто загинув. Важливо, що вони залишилися. Тепер вони знову наші люди, всі до одного.\n\n|#color=3A9FB1|Поранено Лондонців: {count_sick}. Загинуло з-поміж них: {count_died}."
+    },
+    {
+      "id": "english.lang:6809",
+      "decision": "accept",
+      "reason": "Use the named faction in all three mentions and the locative for animals already in a cage. Keep the different player-selected actors and the distinction between injured and dead people.",
+      "dependencies": [
+        "Complete Faith and Order farewell parents english.lang:6803–6810",
+        "frostpunk-londoners; numeric casualty examples and existing scoped colour"
+      ],
+      "sourceUtf16Sha256": "3550c03fad9ffa70d1dcb979aa0be9fc3537efebf7bea88587e41dd5ad5767d5",
+      "reviewedTargetUtf16Sha256": "03931d65497c89fbcbaabfad726cb0d48ac60cbc971ed081fedaaf022e1537aa",
+      "target": "Ви наказали вартовим за будь-яку ціну зупинити Лондонців усупереч їхній волі. Загнані в пастку, мов тварини в клітці, вони до останнього боролися за право самим вирішувати свою долю. Та програли.\n\nЗа цю перемогу ми дорого заплатили. Декого з Лондонців жорстоко побили. Дехто загинув. Важливо, що вони залишилися. Тепер вони знову наші люди, всі до одного.\n\n|#color=3A9FB1|Поранено Лондонців: {count_sick}. Загинуло з-поміж них: {count_died}."
+    },
+    {
+      "id": "english.lang:6815",
+      "decision": "accept",
+      "reason": "Use the approved faction name across each agitator branch. Preserve the exact amount token, the direction of change and whether its magnitude is small.",
+      "dependencies": [
+        "Agitator Big, Medium and Small parent alternatives english.lang:6811–6870",
+        "frostpunk-londoners and count-format contracts"
+      ],
+      "sourceUtf16Sha256": "a250f9edc5618d72a296384b9100a314d2e1dba67be040e9b3587c06981a87b5",
+      "reviewedTargetUtf16Sha256": "1dcdec3976fcdd7fc904913810fcec8db61fe7daaa3e5ccfc860856ae8f57fc0",
+      "target": "Кількість Лондонців трохи зросте (+{londoners_count_smaller})"
+    },
+    {
+      "id": "english.lang:6835",
+      "decision": "accept",
+      "reason": "Use the approved faction name across each agitator branch. Preserve the exact amount token, the direction of change and whether its magnitude is small.",
+      "dependencies": [
+        "Agitator Big, Medium and Small parent alternatives english.lang:6811–6870",
+        "frostpunk-londoners and count-format contracts"
+      ],
+      "sourceUtf16Sha256": "a250f9edc5618d72a296384b9100a314d2e1dba67be040e9b3587c06981a87b5",
+      "reviewedTargetUtf16Sha256": "1dcdec3976fcdd7fc904913810fcec8db61fe7daaa3e5ccfc860856ae8f57fc0",
+      "target": "Кількість Лондонців трохи зросте (+{londoners_count_smaller})"
+    },
+    {
+      "id": "english.lang:6855",
+      "decision": "accept",
+      "reason": "Use the approved faction name across each agitator branch. Preserve the exact amount token, the direction of change and whether its magnitude is small.",
+      "dependencies": [
+        "Agitator Big, Medium and Small parent alternatives english.lang:6811–6870",
+        "frostpunk-londoners and count-format contracts"
+      ],
+      "sourceUtf16Sha256": "a250f9edc5618d72a296384b9100a314d2e1dba67be040e9b3587c06981a87b5",
+      "reviewedTargetUtf16Sha256": "1dcdec3976fcdd7fc904913810fcec8db61fe7daaa3e5ccfc860856ae8f57fc0",
+      "target": "Кількість Лондонців трохи зросте (+{londoners_count_smaller})"
+    },
+    {
+      "id": "english.lang:6818",
+      "decision": "accept",
+      "reason": "Use the approved faction name across each agitator branch. Preserve the exact amount token, the direction of change and whether its magnitude is small.",
+      "dependencies": [
+        "Agitator Big, Medium and Small parent alternatives english.lang:6811–6870",
+        "frostpunk-londoners and count-format contracts"
+      ],
+      "sourceUtf16Sha256": "535d0f6e2b449946406f98c306de84eb724bd0bb902b58e27a655935694291ce",
+      "reviewedTargetUtf16Sha256": "c962514efead30f1257067221849842fcd46d207323ad4e39dceb056a2a52925",
+      "target": "Кількість Лондонців зросте (+{londoners_count})"
+    },
+    {
+      "id": "english.lang:6822",
+      "decision": "accept",
+      "reason": "Use the approved faction name across each agitator branch. Preserve the exact amount token, the direction of change and whether its magnitude is small.",
+      "dependencies": [
+        "Agitator Big, Medium and Small parent alternatives english.lang:6811–6870",
+        "frostpunk-londoners and count-format contracts"
+      ],
+      "sourceUtf16Sha256": "535d0f6e2b449946406f98c306de84eb724bd0bb902b58e27a655935694291ce",
+      "reviewedTargetUtf16Sha256": "c962514efead30f1257067221849842fcd46d207323ad4e39dceb056a2a52925",
+      "target": "Кількість Лондонців зросте (+{londoners_count})"
+    },
+    {
+      "id": "english.lang:6838",
+      "decision": "accept",
+      "reason": "Use the approved faction name across each agitator branch. Preserve the exact amount token, the direction of change and whether its magnitude is small.",
+      "dependencies": [
+        "Agitator Big, Medium and Small parent alternatives english.lang:6811–6870",
+        "frostpunk-londoners and count-format contracts"
+      ],
+      "sourceUtf16Sha256": "535d0f6e2b449946406f98c306de84eb724bd0bb902b58e27a655935694291ce",
+      "reviewedTargetUtf16Sha256": "c962514efead30f1257067221849842fcd46d207323ad4e39dceb056a2a52925",
+      "target": "Кількість Лондонців зросте (+{londoners_count})"
+    },
+    {
+      "id": "english.lang:6842",
+      "decision": "accept",
+      "reason": "Use the approved faction name across each agitator branch. Preserve the exact amount token, the direction of change and whether its magnitude is small.",
+      "dependencies": [
+        "Agitator Big, Medium and Small parent alternatives english.lang:6811–6870",
+        "frostpunk-londoners and count-format contracts"
+      ],
+      "sourceUtf16Sha256": "535d0f6e2b449946406f98c306de84eb724bd0bb902b58e27a655935694291ce",
+      "reviewedTargetUtf16Sha256": "c962514efead30f1257067221849842fcd46d207323ad4e39dceb056a2a52925",
+      "target": "Кількість Лондонців зросте (+{londoners_count})"
+    },
+    {
+      "id": "english.lang:6858",
+      "decision": "accept",
+      "reason": "Use the approved faction name across each agitator branch. Preserve the exact amount token, the direction of change and whether its magnitude is small.",
+      "dependencies": [
+        "Agitator Big, Medium and Small parent alternatives english.lang:6811–6870",
+        "frostpunk-londoners and count-format contracts"
+      ],
+      "sourceUtf16Sha256": "535d0f6e2b449946406f98c306de84eb724bd0bb902b58e27a655935694291ce",
+      "reviewedTargetUtf16Sha256": "c962514efead30f1257067221849842fcd46d207323ad4e39dceb056a2a52925",
+      "target": "Кількість Лондонців зросте (+{londoners_count})"
+    },
+    {
+      "id": "english.lang:6862",
+      "decision": "accept",
+      "reason": "Use the approved faction name across each agitator branch. Preserve the exact amount token, the direction of change and whether its magnitude is small.",
+      "dependencies": [
+        "Agitator Big, Medium and Small parent alternatives english.lang:6811–6870",
+        "frostpunk-londoners and count-format contracts"
+      ],
+      "sourceUtf16Sha256": "535d0f6e2b449946406f98c306de84eb724bd0bb902b58e27a655935694291ce",
+      "reviewedTargetUtf16Sha256": "c962514efead30f1257067221849842fcd46d207323ad4e39dceb056a2a52925",
+      "target": "Кількість Лондонців зросте (+{londoners_count})"
+    },
+    {
+      "id": "english.lang:6820",
+      "decision": "accept",
+      "reason": "Use the approved faction name across each agitator branch. Preserve the exact amount token, the direction of change and whether its magnitude is small.",
+      "dependencies": [
+        "Agitator Big, Medium and Small parent alternatives english.lang:6811–6870",
+        "frostpunk-londoners and count-format contracts"
+      ],
+      "sourceUtf16Sha256": "86cf4478b46fc98006f001d6812d11e2e1b47ab563c12513ba684480c26db25e",
+      "reviewedTargetUtf16Sha256": "f7e5861cda6502f501818d9fd8993a3a2339db43866e01ec701cd22addbc0ce4",
+      "target": "Кількість Лондонців зменшиться (-{londoners_converted_back})"
+    },
+    {
+      "id": "english.lang:6840",
+      "decision": "accept",
+      "reason": "Use the approved faction name across each agitator branch. Preserve the exact amount token, the direction of change and whether its magnitude is small.",
+      "dependencies": [
+        "Agitator Big, Medium and Small parent alternatives english.lang:6811–6870",
+        "frostpunk-londoners and count-format contracts"
+      ],
+      "sourceUtf16Sha256": "86cf4478b46fc98006f001d6812d11e2e1b47ab563c12513ba684480c26db25e",
+      "reviewedTargetUtf16Sha256": "f7e5861cda6502f501818d9fd8993a3a2339db43866e01ec701cd22addbc0ce4",
+      "target": "Кількість Лондонців зменшиться (-{londoners_converted_back})"
+    },
+    {
+      "id": "english.lang:6860",
+      "decision": "accept",
+      "reason": "Use the approved faction name across each agitator branch. Preserve the exact amount token, the direction of change and whether its magnitude is small.",
+      "dependencies": [
+        "Agitator Big, Medium and Small parent alternatives english.lang:6811–6870",
+        "frostpunk-londoners and count-format contracts"
+      ],
+      "sourceUtf16Sha256": "86cf4478b46fc98006f001d6812d11e2e1b47ab563c12513ba684480c26db25e",
+      "reviewedTargetUtf16Sha256": "f7e5861cda6502f501818d9fd8993a3a2339db43866e01ec701cd22addbc0ce4",
+      "target": "Кількість Лондонців зменшиться (-{londoners_converted_back})"
+    },
+    {
+      "id": "english.lang:6824",
+      "decision": "accept",
+      "reason": "Use the approved faction name across each agitator branch. Preserve the exact amount token, the direction of change and whether its magnitude is small.",
+      "dependencies": [
+        "Agitator Big, Medium and Small parent alternatives english.lang:6811–6870",
+        "frostpunk-londoners and count-format contracts"
+      ],
+      "sourceUtf16Sha256": "0adef30d93a36085d83b0e1556a93778d7802ebddd8c3dd2d554bbcbdb929130",
+      "reviewedTargetUtf16Sha256": "224a190293bcad24af1fdeb9fe0ef0908921a445a598e3dcf281c596842766f3",
+      "target": "Кількість Лондонців трохи зросте (+{londoners_count_smaller})."
+    },
+    {
+      "id": "english.lang:6844",
+      "decision": "accept",
+      "reason": "Use the approved faction name across each agitator branch. Preserve the exact amount token, the direction of change and whether its magnitude is small.",
+      "dependencies": [
+        "Agitator Big, Medium and Small parent alternatives english.lang:6811–6870",
+        "frostpunk-londoners and count-format contracts"
+      ],
+      "sourceUtf16Sha256": "0adef30d93a36085d83b0e1556a93778d7802ebddd8c3dd2d554bbcbdb929130",
+      "reviewedTargetUtf16Sha256": "224a190293bcad24af1fdeb9fe0ef0908921a445a598e3dcf281c596842766f3",
+      "target": "Кількість Лондонців трохи зросте (+{londoners_count_smaller})."
+    },
+    {
+      "id": "english.lang:6864",
+      "decision": "accept",
+      "reason": "Use the approved faction name across each agitator branch. Preserve the exact amount token, the direction of change and whether its magnitude is small.",
+      "dependencies": [
+        "Agitator Big, Medium and Small parent alternatives english.lang:6811–6870",
+        "frostpunk-londoners and count-format contracts"
+      ],
+      "sourceUtf16Sha256": "0adef30d93a36085d83b0e1556a93778d7802ebddd8c3dd2d554bbcbdb929130",
+      "reviewedTargetUtf16Sha256": "224a190293bcad24af1fdeb9fe0ef0908921a445a598e3dcf281c596842766f3",
+      "target": "Кількість Лондонців трохи зросте (+{londoners_count_smaller})."
+    },
+    {
+      "id": "english.lang:6968",
+      "decision": "accept",
+      "reason": "Keep the named faction across these first and repeated theft notices. Distinguish the first reports as attributed rumour, and retain the distinct Food Rations and Wood quantities.",
+      "dependencies": [
+        "First theft and recurring theft parents english.lang:6959–6980, english.lang:6998–7008 and english.lang:7042–7052",
+        "frostpunk-londoners and applicable resource-unit format"
+      ],
+      "sourceUtf16Sha256": "49fc2b0807b6add7c41a226909eb5d49bc485f087ebfa40f05c7924889fe3883",
+      "reviewedTargetUtf16Sha256": "1e584957b79e4ff219568165ee19eda77e966cb871527d60fafaa44f72786144",
+      "target": "Хтось украв із запасів харчові пайки. Кількість: {f_rations}. Кажуть, це Лондонці збирають припаси в дорогу.\n\nСхоже, ця безглузда ідея піти до Лондона набирає прихильників…"
+    },
+    {
+      "id": "english.lang:7007",
+      "decision": "accept",
+      "reason": "Keep the named faction across these first and repeated theft notices. Distinguish the first reports as attributed rumour, and retain the distinct Food Rations and Wood quantities.",
+      "dependencies": [
+        "First theft and recurring theft parents english.lang:6959–6980, english.lang:6998–7008 and english.lang:7042–7052",
+        "frostpunk-londoners and applicable resource-unit format"
+      ],
+      "sourceUtf16Sha256": "3a6cc5079b20a34af220550d63f8bdebfe4fbfeb29dba54455ba9223faf5a310",
+      "reviewedTargetUtf16Sha256": "1f9d970a6f974341c1484605cf11fea9bdd81806828e4db213b7d227b7d553ae",
+      "target": "Хтось украв із запасів {wood} од. деревини. Кажуть, це Лондонці збирають припаси в дорогу.\n\nСхоже, ця безглузда ідея піти до Лондона набирає прихильників…"
+    },
+    {
+      "id": "english.lang:6979",
+      "decision": "accept",
+      "reason": "Keep the named faction across these first and repeated theft notices. Distinguish the first reports as attributed rumour, and retain the distinct Food Rations and Wood quantities.",
+      "dependencies": [
+        "First theft and recurring theft parents english.lang:6959–6980, english.lang:6998–7008 and english.lang:7042–7052",
+        "frostpunk-londoners and applicable resource-unit format"
+      ],
+      "sourceUtf16Sha256": "81e9a2d913ce73a22116b9adb86b065a291d60304b0ff4a2b277b81648e5e1f7",
+      "reviewedTargetUtf16Sha256": "eb2b675b9c9d906aaaccbe5bf9ed6259a9fe051c9e50aff867d2a7788fbb465a",
+      "target": "Капітане, Лондонці знову крадуть. Вони забрали із запасів харчові пайки. Кількість: {f_rations}.\n\nЛюди обурені, що Лондонці ставлять свою шалену ідею вище за потреби міста."
+    },
+    {
+      "id": "english.lang:7051",
+      "decision": "accept",
+      "reason": "Keep the named faction across these first and repeated theft notices. Distinguish the first reports as attributed rumour, and retain the distinct Food Rations and Wood quantities.",
+      "dependencies": [
+        "First theft and recurring theft parents english.lang:6959–6980, english.lang:6998–7008 and english.lang:7042–7052",
+        "frostpunk-londoners and applicable resource-unit format"
+      ],
+      "sourceUtf16Sha256": "711e9d84b9be55a4ed5b4e47cb259609e01c0b419801e17ef3969bee86ac63cf",
+      "reviewedTargetUtf16Sha256": "84d65cc1b2d44e5bfaa647b933a7408de9a083cb624e137e87ff89b9c1cf410c",
+      "target": "Капітане, Лондонці знову крадуть. Вони забрали із запасів {wood} од. деревини.\n\nЛюди обурені, що Лондонці ставлять свою шалену ідею вище за потреби міста."
+    },
+    {
+      "id": "english.lang:8365",
+      "decision": "accept",
+      "reason": "Distinguish the addressed city from the settlement sending the message. Retain the style of each settlement's greeting and the equivalent repeat.",
+      "dependencies": [
+        "Corresponding diplomatic greeting english.lang:4679",
+        "FP-DYNAMIC {CITY_NAME}, full applicable settlement hub and expected city-name binding"
+      ],
+      "sourceUtf16Sha256": "8ab250893c8d6403f616c85e79e434ac24aec6255caf08292589f78e34483871",
+      "reviewedTargetUtf16Sha256": "82d946a98b6167cf9c993ca95a4031b5e8c3c48d44e526f4bf53e19195acc23d",
+      "target": "Раді чути вас із міста «{CITY_NAME}». У чому справа?"
+    },
+    {
+      "id": "english.lang:8488",
+      "decision": "accept",
+      "reason": "Distinguish the addressed city from the settlement sending the message. Retain the style of each settlement's greeting and the equivalent repeat.",
+      "dependencies": [
+        "Corresponding diplomatic greeting english.lang:4730",
+        "FP-DYNAMIC {CITY_NAME}, full applicable settlement hub and expected city-name binding"
+      ],
+      "sourceUtf16Sha256": "12c022cdbe2298bdb31a51d8ab4773ecf165f66d155976437835cedf8706e23f",
+      "reviewedTargetUtf16Sha256": "61983fdcaaaa28166d0555fd222ad681f0fce185445505513e44dbee7cae38de",
+      "target": "Вітаємо вас, місто «{CITY_NAME}». Про що ви хотіли поговорити?"
+    },
+    {
+      "id": "english.lang:8538",
+      "decision": "accept",
+      "reason": "Distinguish the addressed city from the settlement sending the message. Retain the style of each settlement's greeting and the equivalent repeat.",
+      "dependencies": [
+        "Corresponding diplomatic greeting english.lang:4781",
+        "FP-DYNAMIC {CITY_NAME}, full applicable settlement hub and expected city-name binding"
+      ],
+      "sourceUtf16Sha256": "62948e40427f68ef32db82e04d30db64748c096bc2f8da77263c1d52e112e0b3",
+      "reviewedTargetUtf16Sha256": "cbb667307f306e888b45be5a978b119d6f04177fab3f00a502d19c35e971a704",
+      "target": "Ну що, місто «{CITY_NAME}»? Кажіть, що у вас на думці."
+    },
+    {
+      "id": "english.lang:9502",
+      "decision": "revise",
+      "reason": "Keep the two-day deadline and express the two numerically independent tasks as separate count labels. Both read cleanly with 1 or 21, including mismatched counts.",
+      "dependencies": [
+        "FP-DYNAMIC {count} and {count1}; probe 1/21 and 21/1",
+        "Full Lords01 Hunger parent english.lang:9499–9507 and related welcome outcomes"
+      ],
+      "sourceUtf16Sha256": "ef247f03bb649be7fba522b8131167b6693a62ed522bc10842e1e8a3ac883fef",
+      "reviewedTargetUtf16Sha256": "f88ce0b234a429f49417b3ee5108e18ec3a2192630d358df04478845bddd875a",
+      "target": "Ви матимете 2 дні на обидва завдання. Надати прихисток: {count} ос. Нагодувати: {count1} ос. Надія впаде."
+    },
+    {
+      "id": "english.lang:9077",
+      "decision": "revise",
+      "reason": "Keep the correct refugee-group designation and the consistent wording for wild terrain established in 5893 and 5945.",
+      "dependencies": [
+        "Exact refugee outcomes english.lang:9077/9190/9224 and related survivor outcomes english.lang:5893/5945",
+        "White Pass, Black Spire and Trail Bands choices"
+      ],
+      "sourceUtf16Sha256": "c28cb5605df97b7d621e784e5298b6771f084690bdd8232c9fdfe4946585e19f",
+      "reviewedTargetUtf16Sha256": "b7f5d84474f77cd805497d7ce43c7e9e3531b8713eabb04afbe74a1164f27565",
+      "target": "Біженці ({survivors}) загинули в дикій місцевості, намагаючись знайти наше місто."
+    },
+    {
+      "id": "english.lang:9190",
+      "decision": "revise",
+      "reason": "Keep the correct refugee-group designation and the consistent wording for wild terrain established in 5893 and 5945.",
+      "dependencies": [
+        "Exact refugee outcomes english.lang:9077/9190/9224 and related survivor outcomes english.lang:5893/5945",
+        "White Pass, Black Spire and Trail Bands choices"
+      ],
+      "sourceUtf16Sha256": "c28cb5605df97b7d621e784e5298b6771f084690bdd8232c9fdfe4946585e19f",
+      "reviewedTargetUtf16Sha256": "b7f5d84474f77cd805497d7ce43c7e9e3531b8713eabb04afbe74a1164f27565",
+      "target": "Біженці ({survivors}) загинули в дикій місцевості, намагаючись знайти наше місто."
+    },
+    {
+      "id": "english.lang:9224",
+      "decision": "revise",
+      "reason": "Keep the correct refugee-group designation and the consistent wording for wild terrain established in 5893 and 5945.",
+      "dependencies": [
+        "Exact refugee outcomes english.lang:9077/9190/9224 and related survivor outcomes english.lang:5893/5945",
+        "White Pass, Black Spire and Trail Bands choices"
+      ],
+      "sourceUtf16Sha256": "c28cb5605df97b7d621e784e5298b6771f084690bdd8232c9fdfe4946585e19f",
+      "reviewedTargetUtf16Sha256": "b7f5d84474f77cd805497d7ce43c7e9e3531b8713eabb04afbe74a1164f27565",
+      "target": "Біженці ({survivors}) загинули в дикій місцевості, намагаючись знайти наше місто."
+    },
+    {
+      "id": "english.lang:10955",
+      "decision": "accept",
+      "reason": "Keep the contrasting voluntary flight of the raiders and the simple fact that the others are still in Winterhome. Retain the distinct stolen resources and the Dreadnought's shrinking capacity.",
+      "dependencies": [
+        "FP-DYNAMIC {f_rations} and {wood}",
+        "Desperate escape parent english.lang:10949–10956 and linked transport/evacuation cases"
+      ],
+      "sourceUtf16Sha256": "31b795e354a307e5cd72090d62bd085e757bd11580e7b5d76e59f5e8910be06b",
+      "reviewedTargetUtf16Sha256": "b5bb762fb54d7677a74d0633ac0263b0b325386046cfb36639d92eeaaa7f6706",
+      "target": "Сере, група людей збирається самотужки дістатися до Дредноута! Вони пограбували склади, щоб спорядитися в дорогу. Викрадено харчових пайків: {f_rations}. Деревини: {wood} од.\n\nМісць на борту Дредноута дедалі менше, тож люди, які досі у Вінтергомі, щодня впадають у дедалі більший відчай…"
+    }
+  ]
+}
