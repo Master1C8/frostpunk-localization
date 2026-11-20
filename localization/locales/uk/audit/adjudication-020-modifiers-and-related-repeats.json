@@ -1,0 +1,300 @@
+{
+  "schemaVersion": 1,
+  "locale": "uk",
+  "baseline": {
+    "path": "dist/uk-semantic-baseline-20261120/manifest.json",
+    "sha256": "4394be726515c6f1912e8484d8dcd17552475f63868f3f073a9d5c6c30d4ba4e"
+  },
+  "model": {
+    "provider": "openai",
+    "name": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "role": "coordinator correction adjudication",
+  "readingReceiptRange": [
+    51,
+    53
+  ],
+  "readingReceipts": [
+    {
+      "path": "localization/locales/uk/audit/semantic-051-winterhome-scout-reports-and-confirmations.json",
+      "sha256": "cb09f561af88959d342525016c3655e0418ad8352b24fbb2cdf14b5b0c26f417"
+    },
+    {
+      "path": "localization/locales/uk/audit/semantic-052-city-modifiers-coverage-and-technology.json",
+      "sha256": "18e1608e5e53527cce54d983aa90dc4c7c20b8e8145bbdffa0762ae1fbfd922b"
+    },
+    {
+      "path": "localization/locales/uk/audit/semantic-053-builders-modifiers-labour-and-safety.json",
+      "sha256": "38cd954ec2acb8c7100b5c2677fda1bbdd42f243202d59b7fd7a69d170a02d73"
+    }
+  ],
+  "sourceEvidence": [
+    {
+      "path": "localization/source/consumer-coverage.json",
+      "sha256": "7f258154eb2f19db21ced75b7e4edc87fd1f574e01fd878f914cd00d8f3e22db"
+    },
+    {
+      "path": "dist/uk-semantic-baseline-20261120/glossary-uk.json",
+      "sha256": "f6bce18e0136e01435aec86c795aa57663f70a05e51ad9f59947f01ae480fa6b"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "english.lang:12677",
+      "decision": "accept",
+      "reason": "Use an instruction broad enough to cover restoring the city's condition and spirits as well as rebuilding.",
+      "dependencies": [
+        "Restore Hope objective title and full requirements"
+      ],
+      "sourceUtf16Sha256": "a5819656cd8effc6e0ed51e8ae0310972ae596428af5445d11d6ec82c8479a1d",
+      "reviewedTargetUtf16Sha256": "dd9cf2f0e842d2449beff1460e0de2630b8946308574b84c7758f654efc16228",
+      "target": "Відновіть місто"
+    },
+    {
+      "id": "english.lang:12686",
+      "decision": "accept",
+      "reason": "Each malfunction starts a new increase in stress. Keep that onset separate from permanent failure and the subsequent explosion.",
+      "dependencies": [
+        "Complete Generator investigation result and the staged repairs"
+      ],
+      "sourceUtf16Sha256": "0cc3579ec641cf5c3cb771f81504823e0fa478c3a878781eb554c533c898f971",
+      "reviewedTargetUtf16Sha256": "a366b44bd17171443a4b7ccec55410f223461d1a3a998035b81aaed8658cadcc",
+      "target": "Наші інженери завершили обстеження Генератора. У ньому катастрофічна вада!\n\nВін і далі ламатиметься, і після кожної поломки перенапруження всередині починатиме зростати. На Ремонтній станції зможемо полагодити його, та надовго такого ремонту не вистачить. Зрештою Генератор остаточно зламається й вибухне від зростання перенапруження.\n\nВінтергом приречений."
+    },
+    {
+      "id": "english.lang:12747",
+      "decision": "reject",
+      "reason": "The existing відправити already matches the departure button and ordinary confirmation. Запустити would blur that action with the fuel and startup labels.",
+      "dependencies": [
+        "Launch choice and ordinary confirmation english.lang:10990/11039, departure objective english.lang:14210/14216, fuel labels english.lang:22771/22792"
+      ],
+      "sourceUtf16Sha256": "c40f40928f6d7e4916cd6182da1812b26ddbbd66e677306826c2d1c20ddc47b5",
+      "reviewedTargetUtf16Sha256": "a94d30f1d2d7225193f0588ac7c9c75047359994b2bb50051cd92d391311324b"
+    },
+    {
+      "id": "english.lang:12764",
+      "decision": "accept",
+      "reason": "The title identifies deaths as killings during the intervention and leaves the agent unstated.",
+      "dependencies": [
+        "Winterhome casualty notification and alternate intervention outcomes"
+      ],
+      "sourceUtf16Sha256": "cec0e0528596f87aedadc527f794959bd3befb6d57c1a5fabca6a83c55b6cf24",
+      "reviewedTargetUtf16Sha256": "cdbf924ff9dabca04665720768fa91aee1b0ec5daaaa3160cc5933e8be0ceeb4",
+      "target": "Під час втручання декого було вбито"
+    },
+    {
+      "id": "english.lang:12832",
+      "decision": "accept",
+      "reason": "The modifier blocks the operation of the facility without claiming physical damage. Use the same wording in both roles.",
+      "dependencies": [
+        "Exact description and caption; related wording english.lang:385"
+      ],
+      "sourceUtf16Sha256": "3911ce9b032e0dbe3d9555f7f335682b709a57fe67f5c5ff755c2c930604f39e",
+      "reviewedTargetUtf16Sha256": "e8e9df36255854f183ac553b2ddd00f8cd12a400b73799904c097f3a85d19313",
+      "target": "Роботу цієї споруди заблоковано"
+    },
+    {
+      "id": "english.lang:12833",
+      "decision": "accept",
+      "reason": "The modifier blocks the operation of the facility without claiming physical damage. Use the same wording in both roles.",
+      "dependencies": [
+        "Exact description and caption; related wording english.lang:385"
+      ],
+      "sourceUtf16Sha256": "3911ce9b032e0dbe3d9555f7f335682b709a57fe67f5c5ff755c2c930604f39e",
+      "reviewedTargetUtf16Sha256": "e8e9df36255854f183ac553b2ddd00f8cd12a400b73799904c097f3a85d19313",
+      "target": "Роботу цієї споруди заблоковано"
+    },
+    {
+      "id": "english.lang:12849",
+      "decision": "accept",
+      "reason": "Match the same named modifier in both existing event displays.",
+      "dependencies": [
+        "english.lang:4991/13680 and ResourceCapacity modifier"
+      ],
+      "sourceUtf16Sha256": "5fdc1416f1a2975699b2280d0bb801a218bdb76a088e0dd4a68465dd62b97066",
+      "reviewedTargetUtf16Sha256": "b355911940147e38933655dfb5ad847f1f48bdd4a5a54e05ad4dbe46544a5ffc",
+      "target": "Логістичний кошмар"
+    },
+    {
+      "id": "english.lang:12928",
+      "decision": "accept",
+      "reason": "Match the name of the linked plant selection technology.",
+      "dependencies": [
+        "Research tree english.lang:21864 and plantation effects"
+      ],
+      "sourceUtf16Sha256": "d38b91193eddb1da3153294eac3fe2996b82b9464cc40f5d8c355da3b902568c",
+      "reviewedTargetUtf16Sha256": "42c67ec3dc449c12b6daa2c1b78f1c67c99b92cd0e449f6c455196d32016b23e",
+      "target": "Теплична селекція"
+    },
+    {
+      "id": "english.lang:12930",
+      "decision": "accept",
+      "reason": "Match the displayed name of the linked insulation technology.",
+      "dependencies": [
+        "Research tree english.lang:21754 and Cookhouse heat effects"
+      ],
+      "sourceUtf16Sha256": "fea356a4fc85ace7b0de419cab3e99d5142ae94b6727258486bfa2e18bc6e225",
+      "reviewedTargetUtf16Sha256": "5550ac66925523d67316803b800b1ee7f369a11cf8e624f4854730f273cb4024",
+      "target": "Утеплення кухонь"
+    },
+    {
+      "id": "english.lang:12964",
+      "decision": "revise",
+      "reason": "Match the already adjudicated ability and reason labels. The inspection is carried out by overseers at the workplaces.",
+      "dependencies": [
+        "english.lang:839/840/991 and law disclosure english.lang:14871",
+        "All four local/global strike-risk role fields"
+      ],
+      "sourceUtf16Sha256": "e20b5d6943b827833f1cf7336f1360eb37200c5d527f2aa6f0cd36b4f062cf4d",
+      "reviewedTargetUtf16Sha256": "c843ff03f0f2e28b715f8e8f3dacbc977ed2f1f58651eca21f6c08de48a75b67",
+      "target": "Обхід наглядачів"
+    },
+    {
+      "id": "english.lang:12965",
+      "decision": "revise",
+      "reason": "Match the already adjudicated ability and reason labels. The inspection is carried out by overseers at the workplaces.",
+      "dependencies": [
+        "english.lang:839/840/991 and law disclosure english.lang:14871",
+        "All four local/global strike-risk role fields"
+      ],
+      "sourceUtf16Sha256": "e20b5d6943b827833f1cf7336f1360eb37200c5d527f2aa6f0cd36b4f062cf4d",
+      "reviewedTargetUtf16Sha256": "c843ff03f0f2e28b715f8e8f3dacbc977ed2f1f58651eca21f6c08de48a75b67",
+      "target": "Обхід наглядачів"
+    },
+    {
+      "id": "english.lang:12966",
+      "decision": "revise",
+      "reason": "Match the already adjudicated ability and reason labels. The inspection is carried out by overseers at the workplaces.",
+      "dependencies": [
+        "english.lang:839/840/991 and law disclosure english.lang:14871",
+        "All four local/global strike-risk role fields"
+      ],
+      "sourceUtf16Sha256": "e20b5d6943b827833f1cf7336f1360eb37200c5d527f2aa6f0cd36b4f062cf4d",
+      "reviewedTargetUtf16Sha256": "c843ff03f0f2e28b715f8e8f3dacbc977ed2f1f58651eca21f6c08de48a75b67",
+      "target": "Обхід наглядачів"
+    },
+    {
+      "id": "english.lang:12967",
+      "decision": "revise",
+      "reason": "Match the already adjudicated ability and reason labels. The inspection is carried out by overseers at the workplaces.",
+      "dependencies": [
+        "english.lang:839/840/991 and law disclosure english.lang:14871",
+        "All four local/global strike-risk role fields"
+      ],
+      "sourceUtf16Sha256": "e20b5d6943b827833f1cf7336f1360eb37200c5d527f2aa6f0cd36b4f062cf4d",
+      "reviewedTargetUtf16Sha256": "c843ff03f0f2e28b715f8e8f3dacbc977ed2f1f58651eca21f6c08de48a75b67",
+      "target": "Обхід наглядачів"
+    },
+    {
+      "id": "english.lang:12995",
+      "decision": "accept",
+      "reason": "The affected site lies outside coverage from any Security Outpost. Match the corresponding condition and its coverage tutorial.",
+      "dependencies": [
+        "Convict efficiency and Penal Colony modifiers, full local/global cases and inverse condition"
+      ],
+      "sourceUtf16Sha256": "8cececf459ac751fa644d0464ccfe386ca7adc083513dbda24eda7f070b1c893",
+      "reviewedTargetUtf16Sha256": "38ab879c02751f3cb750bf02bb3440a19de6435a03727e0e2b23be30ba0477d5",
+      "target": "Поза зоною дії Охоронних аванпостів"
+    },
+    {
+      "id": "english.lang:13027",
+      "decision": "accept",
+      "reason": "The affected site lies outside coverage from any Security Outpost. Match the corresponding condition and its coverage tutorial.",
+      "dependencies": [
+        "Convict efficiency and Penal Colony modifiers, full local/global cases and inverse condition"
+      ],
+      "sourceUtf16Sha256": "8cececf459ac751fa644d0464ccfe386ca7adc083513dbda24eda7f070b1c893",
+      "reviewedTargetUtf16Sha256": "38ab879c02751f3cb750bf02bb3440a19de6435a03727e0e2b23be30ba0477d5",
+      "target": "Поза зоною дії Охоронних аванпостів"
+    },
+    {
+      "id": "english.lang:13029",
+      "decision": "accept",
+      "reason": "The affected site lies outside coverage from any Security Outpost. Match the corresponding condition and its coverage tutorial.",
+      "dependencies": [
+        "Convict efficiency and Penal Colony modifiers, full local/global cases and inverse condition"
+      ],
+      "sourceUtf16Sha256": "8cececf459ac751fa644d0464ccfe386ca7adc083513dbda24eda7f070b1c893",
+      "reviewedTargetUtf16Sha256": "38ab879c02751f3cb750bf02bb3440a19de6435a03727e0e2b23be30ba0477d5",
+      "target": "Поза зоною дії Охоронних аванпостів"
+    },
+    {
+      "id": "english.lang:9963",
+      "decision": "supplemental",
+      "reason": "The heading describes severe hunger rather than an ordinary lack of food. Keep wording consistent with the exact repeat, without assigning the two protests the same outcome.",
+      "dependencies": [
+        "Exact repeat english.lang:2415 and the Londoners plus general protest parent descriptions english.lang:9962/9974"
+      ],
+      "sourceUtf16Sha256": "67a74896e97bc0660458375b89a8a5db7d6242d3e98b9163817f07a2302ca972",
+      "reviewedTargetUtf16Sha256": "c6234c5812c51b2029b6181b33e02707e232312192ce7dda28ad79e782dd26e1",
+      "target": "Знемагають від голоду й лютують"
+    },
+    {
+      "id": "english.lang:9975",
+      "decision": "supplemental",
+      "reason": "The heading describes severe hunger rather than an ordinary lack of food. Keep wording consistent with the exact repeat, without assigning the two protests the same outcome.",
+      "dependencies": [
+        "Exact repeat english.lang:2415 and the Londoners plus general protest parent descriptions english.lang:9962/9974"
+      ],
+      "sourceUtf16Sha256": "67a74896e97bc0660458375b89a8a5db7d6242d3e98b9163817f07a2302ca972",
+      "reviewedTargetUtf16Sha256": "c6234c5812c51b2029b6181b33e02707e232312192ce7dda28ad79e782dd26e1",
+      "target": "Знемагають від голоду й лютують"
+    },
+    {
+      "id": "english.lang:3723",
+      "decision": "supplemental",
+      "reason": "The title reports that the strikers have reached their limit. Use the same idiom as the exact repeat from the Independence event.",
+      "dependencies": [
+        "General Strike description english.lang:3722 and exact title english.lang:8812"
+      ],
+      "sourceUtf16Sha256": "dd0a6935b0e985db933dd3ec4a35160ed695e61b807d2b52ba47a1c9c6879a43",
+      "reviewedTargetUtf16Sha256": "49003af00ebaaf8c38b857d47c656da2347887d8949598068cf0508cbc7a7f4f",
+      "target": "Людям урвався терпець"
+    },
+    {
+      "id": "english.lang:8361",
+      "decision": "supplemental",
+      "reason": "The diplomatic reply is a general first-person request for help, in parallel with the established source-identical lines.",
+      "dependencies": [
+        "Exact repeats english.lang:4676/4727/4778 and each independent hub choice"
+      ],
+      "sourceUtf16Sha256": "fe11133f4afbf4cbf50b69d9ecb2ea383d8a94270a260cc09755b5bbea80ef5e",
+      "reviewedTargetUtf16Sha256": "4361bb53036c0814bcaa7b36e1c7eb402dc7a388fc4f3128ac86fd8ada42aa58",
+      "target": "У нас є проблеми. Можете допомогти?"
+    },
+    {
+      "id": "english.lang:8409",
+      "decision": "supplemental",
+      "reason": "The diplomatic reply is a general first-person request for help, in parallel with the established source-identical lines.",
+      "dependencies": [
+        "Exact repeats english.lang:4676/4727/4778 and each independent hub choice"
+      ],
+      "sourceUtf16Sha256": "fe11133f4afbf4cbf50b69d9ecb2ea383d8a94270a260cc09755b5bbea80ef5e",
+      "reviewedTargetUtf16Sha256": "4361bb53036c0814bcaa7b36e1c7eb402dc7a388fc4f3128ac86fd8ada42aa58",
+      "target": "У нас є проблеми. Можете допомогти?"
+    },
+    {
+      "id": "english.lang:8484",
+      "decision": "supplemental",
+      "reason": "The diplomatic reply is a general first-person request for help, in parallel with the established source-identical lines.",
+      "dependencies": [
+        "Exact repeats english.lang:4676/4727/4778 and each independent hub choice"
+      ],
+      "sourceUtf16Sha256": "fe11133f4afbf4cbf50b69d9ecb2ea383d8a94270a260cc09755b5bbea80ef5e",
+      "reviewedTargetUtf16Sha256": "4361bb53036c0814bcaa7b36e1c7eb402dc7a388fc4f3128ac86fd8ada42aa58",
+      "target": "У нас є проблеми. Можете допомогти?"
+    },
+    {
+      "id": "english.lang:8534",
+      "decision": "supplemental",
+      "reason": "The diplomatic reply is a general first-person request for help, in parallel with the established source-identical lines.",
+      "dependencies": [
+        "Exact repeats english.lang:4676/4727/4778 and each independent hub choice"
+      ],
+      "sourceUtf16Sha256": "fe11133f4afbf4cbf50b69d9ecb2ea383d8a94270a260cc09755b5bbea80ef5e",
+      "reviewedTargetUtf16Sha256": "4361bb53036c0814bcaa7b36e1c7eb402dc7a388fc4f3128ac86fd8ada42aa58",
+      "target": "У нас є проблеми. Можете допомогти?"
+    }
+  ]
+}
