@@ -1,0 +1,472 @@
+{
+  "schemaVersion": 1,
+  "locale": "uk",
+  "baseline": {
+    "path": "dist/uk-semantic-baseline-20261120/manifest.json",
+    "sha256": "4394be726515c6f1912e8484d8dcd17552475f63868f3f073a9d5c6c30d4ba4e"
+  },
+  "model": {
+    "provider": "openai",
+    "name": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "role": "coordinator correction adjudication",
+  "readingReceiptRange": [
+    1,
+    5
+  ],
+  "readingReceipts": [
+    {
+      "path": "localization/locales/uk/audit/semantic-001-special-scenes-and-native.json",
+      "sha256": "7cd5c09d2430fd514224960855e50cc3dbb3128044b4b0c1367f4c3c0cfffc59"
+    },
+    {
+      "path": "localization/locales/uk/audit/semantic-002-dates-place-names-subtitles-and-conditions.json",
+      "sha256": "031b74412ccf585ba758b41672d5c3057a6b07f652c4099b45da50aa0d9c5891"
+    },
+    {
+      "path": "localization/locales/uk/audit/semantic-003-credits-and-remaining-conditional-text.json",
+      "sha256": "6eeb42a4457734ce9af8cc8a111d53a1d30b686b9b26be369efc1b02dc8917ec"
+    },
+    {
+      "path": "localization/locales/uk/audit/semantic-004-cinematic-city-arks-and-winterhome.json",
+      "sha256": "479935092e9d2c5f0759f5ad6e58eccc8f452679ce46a01c733a90c8875b6f66"
+    },
+    {
+      "path": "localization/locales/uk/audit/semantic-005-remaining-cinematics-and-dynamic-ui.json",
+      "sha256": "3906d44d8c353e378981b6f17b875d1778c0419eb3039aae2f4d4d7e927ac61b"
+    }
+  ],
+  "sourceEvidence": [
+    {
+      "path": "localization/source/special-scenes.json",
+      "sha256": "81b1dd09a742ccd249a160cdae8a3a2b0ca982df855add0b5a0d47f5ec6b582b"
+    },
+    {
+      "path": "localization/source/cinematic-structure.json",
+      "sha256": "ec5f8980678666f92e089d04803a870e9af94ab1bce50299d89d6c7db5d4c02b"
+    },
+    {
+      "path": "localization/source/consumer-coverage.json",
+      "sha256": "7f258154eb2f19db21ced75b7e4edc87fd1f574e01fd878f914cd00d8f3e22db"
+    },
+    {
+      "path": "localization/locales/uk/subtitles/intro-cues.json",
+      "sha256": "2a1f177a9abb8c0216ad4952279c9af2f4c428dfac5925bea3fc2684f441e8fc"
+    },
+    {
+      "path": "dist/uk-semantic-baseline-20261120/glossary-uk.json",
+      "sha256": "f6bce18e0136e01435aec86c795aa57663f70a05e51ad9f59947f01ae480fa6b"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "english.lang:4176",
+      "decision": "accept",
+      "reason": "The two-line replacement keeps intentional doggerel, repeated missing text and the narrator's own inability to say it aloud. The separate death-count outcome still belongs to the event choice.",
+      "dependencies": [
+        "FP-PLACEHOLDER-VERSE, membership english.lang:4172–4177",
+        "Rhyming two-line layout and adjoining Roundups gate"
+      ],
+      "sourceUtf16Sha256": "d78571cc5b30dcaa223b481bcbed444404f0522b7b63be9ba0e8d9365fefbc60",
+      "reviewedTargetUtf16Sha256": "76fa26284b23af4d3164fc03b97068ae9a5e2833b4ff37057b7f4aa30f03e09f",
+      "target": "ТЕКСТУ НЕМА, ТЕКСТУ НЕМА — НІДЕ ЙОГО НЕ ВІДШУКАТИ\nОЙ ЯК ВЕСЕЛО ПИСАТИ ТЕ, ЧОГО НЕ МОЖУ ВГОЛОС СКАЗАТИ"
+    },
+    {
+      "id": "english.lang:22049",
+      "decision": "revise",
+      "reason": "Make the uncertain addressee explicit in a dedication suitable for the oral recording. The first line remains shorter than the baseline, and the other five cues, frame and timing stay exact.",
+      "dependencies": [
+        "FP-SUBTITLE, Winterhome cue 1, 00:00:07,400–00:00:13,000",
+        "Adjacent cues and runtime subtitle fit"
+      ],
+      "sourceUtf16Sha256": "1c2f6614157b380c456d69d862505a1f85280ff180c06d55477ebda4cc50147e",
+      "reviewedTargetUtf16Sha256": "6ad3e1940bfffb17fee0b9446cc7306427949f54589a1af0d64ef03f728ab747",
+      "target": "1\n00:00:07,400 --> 00:00:13,000\nДо всіх, хто там. Якщо там хтось є...\n\n2\n00:00:15,000 --> 00:00:21,300\nЗнайте: ми були тут. І зробили все, що могли.\n\n3\n00:00:23,500 --> 00:00:30,500\nМи, вцілілі, приречені через власні помилки…\n\n4\n00:00:32,000 --> 00:00:36,500\nЗнаючи ризики й ціну, яку доведеться заплатити…\n\n5\n00:00:39,000 --> 00:00:42,000\nМи скористалися останнім шансом.\n\n6\n00:00:48,000 --> 00:00:51,000\nІ зазнали невдачі.",
+      "changedCues": [
+        1
+      ]
+    },
+    {
+      "id": "english.lang:2588",
+      "decision": "accept",
+      "reason": "Use the glossary's separate lower-quality meal, with and without the strike-risk sentence.",
+      "dependencies": [
+        "FP-COND and strike predicate",
+        "Full Decent food protest english.lang:2581–2589",
+        "frostpunk-gruel and the matching statute and reaction"
+      ],
+      "sourceUtf16Sha256": "f39a4fb611c03ff766aa0fd312a6332aff3b46b28841acc7cce45f2973010429",
+      "reviewedTargetUtf16Sha256": "856a5a8f407a591e3d7ddf99100da77333f0fab76087d34a79da7ccf7724d85c",
+      "target": "Сере, люди скаржаться на якість їжі. Вони розраховують, що за важку працю їх годуватимуть як слід, і багатьох злить, коли натомість дають рідку кашу.|#if strike| Якщо ви їх проігноруєте, вони можуть застрайкувати.|#endif|"
+    },
+    {
+      "id": "english.lang:2581",
+      "decision": "supplemental",
+      "reason": "The parent caption says Thin gruel and names the same approved meal as the corrected description in this protest. Align it with the applicable law while preserving the distinct base Soup label.",
+      "dependencies": [
+        "english.lang:2588 and the whole protest",
+        "frostpunk-gruel"
+      ],
+      "sourceUtf16Sha256": "57c1ef60ce0e8425d08e4fca3512066ca3bfcba5f79e562db8e61b39c29231a7",
+      "reviewedTargetUtf16Sha256": "bb24cfadf39494421eb5eb554439e8e0045bb40672f572b822d45a44b4ffb606",
+      "target": "Рідка каша"
+    },
+    {
+      "id": "english.lang:2600",
+      "decision": "accept",
+      "reason": "The action is already being used by the player. Both outcomes still describe the resulting response and retain the optional strike warning.",
+      "dependencies": [
+        "FP-COND and strike predicate",
+        "Complete Double Shift protest english.lang:2590–2601",
+        "Approved Дві зміни ability"
+      ],
+      "sourceUtf16Sha256": "7259a90c714a99fe3edcefade8a55c6047238c3ceca564125dabd9a8e97e54d9",
+      "reviewedTargetUtf16Sha256": "9638f023c2b43c87f44076db251a6f92223ca9b9f384a18fea30bbd6a5ffb6be",
+      "target": "Сере, люди ставлять під сумнів те, як ви застосовуєте режим «Дві зміни». Вони розуміють, що наш графік вимагає важкої праці, але вважають, що їм доводиться надолужувати згаяне через помилки керівництва.|#if strike| Якщо ви їх проігноруєте, вони можуть застрайкувати.|#endif|"
+    },
+    {
+      "id": "english.lang:4393",
+      "decision": "revise",
+      "reason": "Put the anonymous recipient at the start of the main clause and use приятелька for the woman who wrote. Read both introduction variants through the resumed clause to check that the same recipient and both items survive.",
+      "dependencies": [
+        "FP-COND and lettersintrodone predicate",
+        "Complete [Letters] Photo I and connected letters"
+      ],
+      "sourceUtf16Sha256": "d6f4eca29257359eba400c06af352b55321c631e9fd7b6981606ef216845dfd5",
+      "reviewedTargetUtf16Sha256": "49c87b06c9544890b6666af368f70628e028bfc2c9f70c6a1940639df2fbbac2",
+      "target": "|#if lettersintrodone|Сере, |#else|Сере, постачальні судна час від часу привозять пошту для команди. З міркувань безпеки всі листи розкривають і читають, але іноді ми можемо звернутися до вас по вказівки.\n\nЦього разу |#endif|хтось із наших людей отримав пристрасного листа від приятельки, а з ним і… вельми відверту світлину. Невже ми дозволимо таку безсоромну розпусту?"
+    },
+    {
+      "id": "english.lang:4490",
+      "decision": "accept",
+      "reason": "Both ahead and behind openings preserve the status of the local project. The common paragraph reports an expected lack of readiness elsewhere, the rumour about the lottery and authorities preparing for riots.",
+      "dependencies": [
+        "FP-COND and 005_ahead/005_behind predicates",
+        "Complete telegram english.lang:4488–4491",
+        "Linked telegrams and Generator readiness semantics, with Winterhome operation/reparability kept distinct"
+      ],
+      "sourceUtf16Sha256": "9a13883c5775e06d4a20772ed789513ef9e5c8b77663e52421a3193edf36a8b8",
+      "reviewedTargetUtf16Sha256": "664f1cd770cd9b8dc5e7fe657e692c7f14057bbde2fb7eabe5af2b433db6d447",
+      "target": "|#if 005_ahead|Тепер, коли серце Генератора готове, проєкт упевнено просувається до завершення. Чудова робота.|#endif||#if 005_behind|Серце Генератора готове, проєкт нарешті добігає кінця, слава Богу!|#endif|\n\nНа тлі політичних потрясінь удома стало відомо, що більшість генераторів не будуть готові до роботи вчасно. Це спричинило загальну паніку. Тимчасовий уряд запровадив лотерею, але люди стверджують, що її підлаштовано. Ситуація напружена, і влада готується до заворушень.\n\nКраїна занурюється в хаос."
+    },
+    {
+      "id": "english.lang:11807",
+      "decision": "accept",
+      "reason": "The two coordinated feelings remain distinct and every present or absent strike-effect branch retains its own consequence.",
+      "dependencies": [
+        "FP-COND and strike predicate",
+        "Failure title english.lang:11808 and success pair english.lang:11809–11810"
+      ],
+      "sourceUtf16Sha256": "1c1b7cd41e60c312e90240019efa003e310666aecb7efe25060a3086bc072de1",
+      "reviewedTargetUtf16Sha256": "80cbc9ff2d88d5fa1da2ce159d7b8e5d322bd6c51890014d1cf01acd29fbeb53",
+      "target": "«Йому байдуже до хворих. Його хвилюють самі строки», — бурмочуть деякі робітники. Вони почуваються ошуканими й пригніченими.\n\n|#color=d21820|Мотивація знижується\n\nНевдоволення зростає\n\n|#if strike|Ризик страйку зростає|#endif|"
+    },
+    {
+      "id": "english.lang:15041",
+      "decision": "accept",
+      "reason": "The default branch refers to the scenario faction Лондонці. The approved glossary distinguishes it from ordinary London residents.",
+      "dependencies": [
+        "FP-COND default branch and intact alternative if present",
+        "frostpunk-londoners, including inflected faction mentions and contrasting generic demonyms",
+        "Full law template, binding and effects"
+      ],
+      "sourceUtf16Sha256": "2ddf5290294207f8dc209b251afe28182ed401bf08f94fabdc481434309d30a5",
+      "reviewedTargetUtf16Sha256": "26690e9d1b973cff802bd3f23dd6d4586c4655620b0c8d5dbb16791445c50d0d",
+      "target": "|#if default|кожне застосування підвищує надію й дає невеликий шанс переконати когось із Лондонців залишитися|#else|кожне застосування підвищує надію та знижує невдоволення|#endif|"
+    },
+    {
+      "id": "english.lang:15055",
+      "decision": "accept",
+      "reason": "The default branch refers to the scenario faction Лондонці. The approved glossary distinguishes it from ordinary London residents.",
+      "dependencies": [
+        "FP-COND default branch and intact alternative if present",
+        "frostpunk-londoners, including inflected faction mentions and contrasting generic demonyms",
+        "Full law template, binding and effects"
+      ],
+      "sourceUtf16Sha256": "95ba5f3ccfd71ef61da3f75f7b37bce0555bbd24abae47ece0faf9e1704fdfcb",
+      "reviewedTargetUtf16Sha256": "ff9751e6729923be1aba3d095aa6b9f0b70d0d27d700666398e62a75a05fb1cd",
+      "target": "|#if default|Лондонці час від часу можуть виправитися|#endif|"
+    },
+    {
+      "id": "english.lang:15089",
+      "decision": "accept",
+      "reason": "The default branch refers to the scenario faction Лондонці. The approved glossary distinguishes it from ordinary London residents.",
+      "dependencies": [
+        "FP-COND default branch and intact alternative if present",
+        "frostpunk-londoners, including inflected faction mentions and contrasting generic demonyms",
+        "Full law template, binding and effects"
+      ],
+      "sourceUtf16Sha256": "c17c1cdeb27cee21e39721113178c94922d576afc6f6fdfa79bc83116f0414c8",
+      "reviewedTargetUtf16Sha256": "abc2bbdb6b9d29ef9f41911cacf6a9864400512dd5be445a5345c8d73360243d",
+      "target": "|#if default|час від часу люди цілими групами покидатимуть Лондонців|#else|час від часу знижується невдоволення|#endif|"
+    },
+    {
+      "id": "english.lang:15096",
+      "decision": "accept",
+      "reason": "The default branch refers to the scenario faction Лондонці. The approved glossary distinguishes it from ordinary London residents.",
+      "dependencies": [
+        "FP-COND default branch and intact alternative if present",
+        "frostpunk-londoners, including inflected faction mentions and contrasting generic demonyms",
+        "Full law template, binding and effects"
+      ],
+      "sourceUtf16Sha256": "8c6ab0a161a0554e271cc9607fdfdefa5560f042b28f28e058c7d2d04f776eab",
+      "reviewedTargetUtf16Sha256": "47c40465cf0b7bb21d9aa0b0158f140aa47d3bcb99b7728a90b37f9197cc1685",
+      "target": "|#if default|з кожним застосуванням частина людей покидає Лондонців|#endif|"
+    },
+    {
+      "id": "english.lang:15103",
+      "decision": "accept",
+      "reason": "The default branch refers to the scenario faction Лондонці. The approved glossary distinguishes it from ordinary London residents.",
+      "dependencies": [
+        "FP-COND default branch and intact alternative if present",
+        "frostpunk-londoners, including inflected faction mentions and contrasting generic demonyms",
+        "Full law template, binding and effects"
+      ],
+      "sourceUtf16Sha256": "ee00565e0748fa8bad2494b27c5d06aebdd34d515fbc846e47159af384fe4e89",
+      "reviewedTargetUtf16Sha256": "8971da1d878c643b48c624a837c34f513771253c08613ebf9685002284a9e768",
+      "target": "|#if default|Дехто з Лондонців загине.|#else|Дехто з єретиків загине.|#endif|"
+    },
+    {
+      "id": "english.lang:15177",
+      "decision": "accept",
+      "reason": "The default branch refers to the scenario faction Лондонці. The approved glossary distinguishes it from ordinary London residents.",
+      "dependencies": [
+        "FP-COND default branch and intact alternative if present",
+        "frostpunk-londoners, including inflected faction mentions and contrasting generic demonyms",
+        "Full law template, binding and effects"
+      ],
+      "sourceUtf16Sha256": "2283406baae527fb9b2d20857cd65d346c0c23cd4243a31cc3957fdef7051462",
+      "reviewedTargetUtf16Sha256": "1cd418ee550aa27786936fcc641bc679bcb808b66bc3d9063956912211c61ae5",
+      "target": "|#if default|Декого з Лондонців уб’ють.|#else|Декого з ворогів народу вб’ють.|#endif|"
+    },
+    {
+      "id": "english.lang:1461",
+      "decision": "accept",
+      "reason": "The serialized part first reports sickness and then the decision to stand by each person. Keep the distributive refusal and align the identical variants.",
+      "dependencies": [
+        "FP-CINEMATIC, all four Basket 3 treatment variants",
+        "Exact occurrences english.lang:1461/1529/1599/1752 and their preceding clauses"
+      ],
+      "sourceUtf16Sha256": "53a7fd5b94f7d4998877eb3ac511b1e3da09232dd6ef87605ac0ba4fd88dd043",
+      "reviewedTargetUtf16Sha256": "0fcaad252c310cff818da4ff6f05c11f107d41191a0e44a87fcd50fe1e8d7950",
+      "target": "Ми відмовилися покинути бодай когось напризволяще"
+    },
+    {
+      "id": "english.lang:1529",
+      "decision": "accept",
+      "reason": "The serialized part first reports sickness and then the decision to stand by each person. Keep the distributive refusal and align the identical variants.",
+      "dependencies": [
+        "FP-CINEMATIC, all four Basket 3 treatment variants",
+        "Exact occurrences english.lang:1461/1529/1599/1752 and their preceding clauses"
+      ],
+      "sourceUtf16Sha256": "53a7fd5b94f7d4998877eb3ac511b1e3da09232dd6ef87605ac0ba4fd88dd043",
+      "reviewedTargetUtf16Sha256": "0fcaad252c310cff818da4ff6f05c11f107d41191a0e44a87fcd50fe1e8d7950",
+      "target": "Ми відмовилися покинути бодай когось напризволяще"
+    },
+    {
+      "id": "english.lang:1599",
+      "decision": "accept",
+      "reason": "The serialized part first reports sickness and then the decision to stand by each person. Keep the distributive refusal and align the identical variants.",
+      "dependencies": [
+        "FP-CINEMATIC, all four Basket 3 treatment variants",
+        "Exact occurrences english.lang:1461/1529/1599/1752 and their preceding clauses"
+      ],
+      "sourceUtf16Sha256": "53a7fd5b94f7d4998877eb3ac511b1e3da09232dd6ef87605ac0ba4fd88dd043",
+      "reviewedTargetUtf16Sha256": "0fcaad252c310cff818da4ff6f05c11f107d41191a0e44a87fcd50fe1e8d7950",
+      "target": "Ми відмовилися покинути бодай когось напризволяще"
+    },
+    {
+      "id": "english.lang:1752",
+      "decision": "accept",
+      "reason": "The serialized part first reports sickness and then the decision to stand by each person. Keep the distributive refusal and align the identical variants.",
+      "dependencies": [
+        "FP-CINEMATIC, all four Basket 3 treatment variants",
+        "Exact occurrences english.lang:1461/1529/1599/1752 and their preceding clauses"
+      ],
+      "sourceUtf16Sha256": "53a7fd5b94f7d4998877eb3ac511b1e3da09232dd6ef87605ac0ba4fd88dd043",
+      "reviewedTargetUtf16Sha256": "0fcaad252c310cff818da4ff6f05c11f107d41191a0e44a87fcd50fe1e8d7950",
+      "target": "Ми відмовилися покинути бодай когось напризволяще"
+    },
+    {
+      "id": "english.lang:1641",
+      "decision": "accept",
+      "reason": "In both serialized parts, the question follows Та чи виживемо ми. The new dependent clause names the shortage of people rather than presenting the community as an instrument.",
+      "dependencies": [
+        "FP-CINEMATIC, NeutralSmallCommunity and TinyCommunityNeutral",
+        "english.lang:1642/1993 and the parallel small-community continuations"
+      ],
+      "sourceUtf16Sha256": "173bc80e699e974dbd8ae60d57345d84fb16d8bfb79e542932d79a5545d070bc",
+      "reviewedTargetUtf16Sha256": "d78aa77ca72a273b81c9099b329a4400c3cd47548a9302a9f7919263b03d3a09",
+      "target": "Коли в нашій громаді так мало людей?"
+    },
+    {
+      "id": "english.lang:1992",
+      "decision": "accept",
+      "reason": "In both serialized parts, the question follows Та чи виживемо ми. The new dependent clause names the shortage of people rather than presenting the community as an instrument.",
+      "dependencies": [
+        "FP-CINEMATIC, NeutralSmallCommunity and TinyCommunityNeutral",
+        "english.lang:1642/1993 and the parallel small-community continuations"
+      ],
+      "sourceUtf16Sha256": "173bc80e699e974dbd8ae60d57345d84fb16d8bfb79e542932d79a5545d070bc",
+      "reviewedTargetUtf16Sha256": "d78aa77ca72a273b81c9099b329a4400c3cd47548a9302a9f7919263b03d3a09",
+      "target": "Коли в нашій громаді так мало людей?"
+    },
+    {
+      "id": "english.lang:1944",
+      "decision": "accept",
+      "reason": "The narrator chose to forgo the risk and the next fragment still gives its purpose. It does not attribute the choice to a lack of courage.",
+      "dependencies": [
+        "FP-CINEMATIC TechHaven Basket 7, serialized english.lang:1944/1945",
+        "Other endings in the basket and New Manchester choice context"
+      ],
+      "sourceUtf16Sha256": "a954529189177dfdad2e661a05c48080e6638ae6ea9b0d9b4c834ecc021d382c",
+      "reviewedTargetUtf16Sha256": "4455ff13a2e03ba7bc0a6a97a83d94347d3e47f864412f0119212b501a4df632",
+      "target": "Ми не стали ризикувати"
+    },
+    {
+      "id": "english.lang:2042",
+      "decision": "accept",
+      "reason": "The conditional destruction is followed by the actual cohesion attributed to hope.",
+      "dependencies": [
+        "FP-CINEMATIC Winterhome Basket 4, serialized english.lang:2042/2043",
+        "Neighboring panic and enforced Order branches"
+      ],
+      "sourceUtf16Sha256": "63234617295f1f119b66ab6b15429a092254bc7a97bb53c7adf977248465201d",
+      "reviewedTargetUtf16Sha256": "a46024d575f3105dd6eeb1be27b5612a9f7a2cad183f5a1863b530147c998d0c",
+      "target": "Хаос згубив би нас"
+    },
+    {
+      "id": "english.lang:2046",
+      "decision": "accept",
+      "reason": "Keep the group's state of preparedness separate from blame. The next line independently names the relevant shortage.",
+      "dependencies": [
+        "FP-CINEMATIC Winterhome Basket 5, serialized english.lang:2046/2047 and english.lang:2051/2050",
+        "Related departing variant english.lang:2045/2044"
+      ],
+      "sourceUtf16Sha256": "e1ec96f855e4909a30cedf32dce1528ad7001e1e3e58e888aecee80bb57cec2d",
+      "reviewedTargetUtf16Sha256": "f6fc830c6fd318c35473ed76be7347b5eb1d2dae8cd226bb315534661fa34038",
+      "target": "Ми були погано підготовлені"
+    },
+    {
+      "id": "english.lang:2051",
+      "decision": "accept",
+      "reason": "Keep the group's state of preparedness separate from blame. The next line independently names the relevant shortage.",
+      "dependencies": [
+        "FP-CINEMATIC Winterhome Basket 5, serialized english.lang:2046/2047 and english.lang:2051/2050",
+        "Related departing variant english.lang:2045/2044"
+      ],
+      "sourceUtf16Sha256": "e1ec96f855e4909a30cedf32dce1528ad7001e1e3e58e888aecee80bb57cec2d",
+      "reviewedTargetUtf16Sha256": "f6fc830c6fd318c35473ed76be7347b5eb1d2dae8cd226bb315534661fa34038",
+      "target": "Ми були погано підготовлені"
+    },
+    {
+      "id": "english.lang:1268",
+      "decision": "accept",
+      "reason": "In the stored two-line question the life itself is what has moral value. The proposed comparison carries no monetary implication.",
+      "dependencies": [
+        "FP-CINEMATIC Builders - neutral, B4, serialized english.lang:1267/1268",
+        "Narrow timed captions and protected frame"
+      ],
+      "sourceUtf16Sha256": "6910abc5ed08406b7ccaf2a905289f8055007faba89c2a7e7200500335c13b14",
+      "reviewedTargetUtf16Sha256": "7b7bf110b4b96b9a4f8a18f6abb591a05fcc7a201bbb04d4c0ff8177c6e620fb",
+      "target": "Мати більшу цінність, ніж інше?"
+    },
+    {
+      "id": "english.lang:1855",
+      "decision": "accept",
+      "reason": "The serialized Refugees parts concern the same named aristocratic faction. Use the glossary casing while retaining each original action and continuation.",
+      "dependencies": [
+        "FP-CINEMATIC Refugees baskets 3 and 5, english.lang:1854–1859 and english.lang:1877–1886",
+        "frostpunk-lords and relevant faction labels and reactions"
+      ],
+      "sourceUtf16Sha256": "82f3f3b905cc90d9924de629600d0e3e5fad090c5a6e8dd95a10cf272517427f",
+      "reviewedTargetUtf16Sha256": "5a769e073b1e92bd3348db642091baa355470748800b47d63f7fc3851fddc73d",
+      "target": "Тоді прибули Лорди"
+    },
+    {
+      "id": "english.lang:1857",
+      "decision": "accept",
+      "reason": "The serialized Refugees parts concern the same named aristocratic faction. Use the glossary casing while retaining each original action and continuation.",
+      "dependencies": [
+        "FP-CINEMATIC Refugees baskets 3 and 5, english.lang:1854–1859 and english.lang:1877–1886",
+        "frostpunk-lords and relevant faction labels and reactions"
+      ],
+      "sourceUtf16Sha256": "82f3f3b905cc90d9924de629600d0e3e5fad090c5a6e8dd95a10cf272517427f",
+      "reviewedTargetUtf16Sha256": "5a769e073b1e92bd3348db642091baa355470748800b47d63f7fc3851fddc73d",
+      "target": "Тоді прибули Лорди"
+    },
+    {
+      "id": "english.lang:1858",
+      "decision": "accept",
+      "reason": "The serialized Refugees parts concern the same named aristocratic faction. Use the glossary casing while retaining each original action and continuation.",
+      "dependencies": [
+        "FP-CINEMATIC Refugees baskets 3 and 5, english.lang:1854–1859 and english.lang:1877–1886",
+        "frostpunk-lords and relevant faction labels and reactions"
+      ],
+      "sourceUtf16Sha256": "82f3f3b905cc90d9924de629600d0e3e5fad090c5a6e8dd95a10cf272517427f",
+      "reviewedTargetUtf16Sha256": "5a769e073b1e92bd3348db642091baa355470748800b47d63f7fc3851fddc73d",
+      "target": "Тоді прибули Лорди"
+    },
+    {
+      "id": "english.lang:1879",
+      "decision": "accept",
+      "reason": "The serialized Refugees parts concern the same named aristocratic faction. Use the glossary casing while retaining each original action and continuation.",
+      "dependencies": [
+        "FP-CINEMATIC Refugees baskets 3 and 5, english.lang:1854–1859 and english.lang:1877–1886",
+        "frostpunk-lords and relevant faction labels and reactions"
+      ],
+      "sourceUtf16Sha256": "306c2518f4738560144b1c745b1903d0fc9748ba9be4f13d98af2dc827754fea",
+      "reviewedTargetUtf16Sha256": "6b966b19d72c1f918109913e3613b9f485298da192de11beaa228114738162b4",
+      "target": "Коли нам загрожували Лорди"
+    },
+    {
+      "id": "english.lang:1882",
+      "decision": "accept",
+      "reason": "The serialized Refugees parts concern the same named aristocratic faction. Use the glossary casing while retaining each original action and continuation.",
+      "dependencies": [
+        "FP-CINEMATIC Refugees baskets 3 and 5, english.lang:1854–1859 and english.lang:1877–1886",
+        "frostpunk-lords and relevant faction labels and reactions"
+      ],
+      "sourceUtf16Sha256": "306c2518f4738560144b1c745b1903d0fc9748ba9be4f13d98af2dc827754fea",
+      "reviewedTargetUtf16Sha256": "6b966b19d72c1f918109913e3613b9f485298da192de11beaa228114738162b4",
+      "target": "Коли нам загрожували Лорди"
+    },
+    {
+      "id": "english.lang:618",
+      "decision": "supplemental",
+      "reason": "The explicit Refugees scenario group label names the same faction as the corrected cinematic lines.",
+      "dependencies": [
+        "frostpunk-lords and the moving-group world-map label",
+        "Refugees arrivals and exact group-name uses"
+      ],
+      "sourceUtf16Sha256": "65a416ee3aed920ab1519588a569b97fcf6d2d30506a689d18afa7c072b97d9b",
+      "reviewedTargetUtf16Sha256": "065fbc4e8e03cd0d1293d67d34cd10ade936f1eb8a650f078ae8161b73876ed4",
+      "target": "Група Лордів"
+    },
+    {
+      "id": "english.lang:496",
+      "decision": "accept",
+      "reason": "This is the missing prerequisite error. Read with both a short inflected-looking label and a multiword unlock name without requiring the inserted text to inflect.",
+      "dependencies": [
+        "FP-DYNAMIC MissingRequiredUnlock and branch-safe UnlockName",
+        "Bound unlock catalog and representative unavailable controls"
+      ],
+      "sourceUtf16Sha256": "83e56d7803e3187bf5ebc8f1ad4d7908589371b8a34db9b1c88a9e7687a310d7",
+      "reviewedTargetUtf16Sha256": "65b85d273f9640e2f9353bceb6f2e9d476edcded6a3db8bb9b7a2e53dd0ff9ea",
+      "target": "Ще не розблоковано: {UnlockName}."
+    },
+    {
+      "id": "english.lang:609",
+      "decision": "accept",
+      "reason": "The label explicitly identifies the deaths among this group. Counts 1 and 21 fit the impersonal загинуло pattern, and the adjacent time-to-arrival and rescue hint stay separate.",
+      "dependencies": [
+        "FP-DYNAMIC, english.lang:608/610/611 and DeadSurvivorCount",
+        "World-map survivor group summary and numeric probes"
+      ],
+      "sourceUtf16Sha256": "61d0507f76b0ede1175c3fda7ffa1e088a503146ebc09c08ae7dc04614ad932d",
+      "reviewedTargetUtf16Sha256": "9d239a98d9317adbc93dc2fa91568174e69b75c9269ebe1aa3a00f17df9e9f5d",
+      "target": "Із них у дорозі вже загинуло: {DeadSurvivorCount}."
+    }
+  ]
+}

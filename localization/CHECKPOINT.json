@@ -23563,7 +23563,7 @@
       "sourceDenominator": 23479,
       "currentStage": "translate-edit",
       "scope": "Standard Ukrainian text and fonts for GOG macOS x86_64 content 1.6.1; local ZIP.",
-      "status": "Ukrainian first-pass semantic reading is complete. Proposed corrections await adjudication and full dependency checks.",
+      "status": "Ukrainian first-pass semantic reading is complete. Correction adjudication is in progress.",
       "stages": {
         "scope": "passed",
         "probe": "needs-review",
@@ -23710,7 +23710,7 @@
         "status": "not-run",
         "authorization": "pending"
       },
-      "nextAction": "Verify the complete first-pass receipt union, adjudicate the findings against the frozen baseline, and derive the full dependency closure.",
+      "nextAction": "Adjudicate proposals from semantic reading receipt 6 and later receipts. Rebuild with all accepted changes, then derive and independently check the dependency closure.",
       "usage": {
         "scope": "Current chat cumulative preflight, probe and retries to the measured cutoff; reporting tail excluded.",
         "cutoffUtc": "2026-11-19T15:39:30.112Z",
@@ -24624,7 +24624,7 @@
         "creditsHeadings": 201,
         "wholeValueLocksExact": 804,
         "semanticAudit": {
-          "status": "in-progress",
+          "status": "complete",
           "reviewed": 23479,
           "total": 23479,
           "findings": 960,
@@ -24984,7 +24984,19 @@
               "sha256": "dc7a7fe9b7d651541ebe93fea0aae926d868ae8d1c1595a904cd0c604de0b8de"
             }
           ],
-          "nextPacket": null
+          "nextPacket": null,
+          "adjudication": {
+            "status": "in-progress",
+            "receipts": [
+              {
+                "path": "localization/locales/uk/audit/adjudication-001-special-scenes-and-opening.json",
+                "sha256": "54af0e5c51b5c1c5dde0505b8c310712365002a160858da38a094ea2c964745c"
+              }
+            ],
+            "findingsDecided": 31,
+            "supplementalChanges": 2,
+            "nextReadingReceipt": 6
+          }
         },
         "independentAudit": "not-run",
         "exactPackageRuntime": "not-run",
