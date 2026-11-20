@@ -6,8 +6,8 @@
     "sha256": "de699eadec1bae4a6e538be511cc0569946c6ed29383ddbdcf6115e6095bacd2"
   },
   "target": {
-    "path": "dist/ar-semantic-corrections-20261120/build/draft-bba1d24f4cfecf69.lang",
-    "sha256": "bba1d24f4cfecf69291239ea92c81f2bfee58bcb1f28e31ac1a50cfab5b233fc"
+    "path": "dist/ar-independent-cycle-1-apply-20261121/build/draft-0c146d44a17a7402.lang",
+    "sha256": "0c146d44a17a740257d67f1ec582c6c3f695db851432a7578587763723784912"
   },
   "native": {
     "path": "localization/locales/ar/native-text/authored.json",
@@ -203,7 +203,8 @@
       "acceptance": [
         "Read small Arabic labels, connected letterforms, and both lines of the sick-count tooltip.",
         "Compare displayed counts with the same city state and check substitution boundaries, numeral order and punctuation.",
-        "Record any unavailable surface or unresolvable value as unverified."
+        "Record any unavailable surface or unresolvable value as unverified.",
+        "When accessible, inspect the protected citizen-count/social-class and amount/resource runs in their actual consumers. Reconcile any agreement or bidi defect without crediting the static template."
       ],
       "text": [
         {
@@ -240,6 +241,20 @@
           "source": "Gathering: 1 worker gathers {ResourceAmountInBatch} {ResourceName} per {GatheringDuration}",
           "target": "معدّل الجمع (عدد العمّال: 1): {ResourceAmountInBatch} من «{ResourceName}» كلّ {GatheringDuration}",
           "targetUtf16Sha256": "a33f8651bb0b7c87eae090108f6bdc739997631326ecfc68cd9d65206de76caa"
+        },
+        {
+          "id": "english.lang:23005",
+          "key": "UI/SelectionPanel/Controls/PlaceForCitizens/EmployementManager/Employees/CitizensOfClass",
+          "source": "{CitizensCount} {SocialClass}",
+          "target": "{CitizensCount} {SocialClass}",
+          "targetUtf16Sha256": "3123eb1319ca4ee3b29313ff68aa70a4fe56e7bc7c81f2c8a57729774825017a"
+        },
+        {
+          "id": "english.lang:23447",
+          "key": "UI/WorldMapSelectionPanel/ExpeditionSite/ResourceNameAmount",
+          "source": "{Amount} {Resource},",
+          "target": "{Amount} {Resource},",
+          "targetUtf16Sha256": "b8605de6a40d8a9ad93a099b8612fecd3bf8f6fb00d51aa29c80a683a3a70788"
         }
       ]
     },
@@ -290,5 +305,9 @@
       ]
     }
   ],
-  "boundary": "Expected values and capture criteria only. Runtime results must bind the actual installed ZIP. Rebind target wording after any later editorial change."
+  "boundary": "Expected values and capture criteria only. Runtime results must bind the actual installed ZIP. Rebind target wording after any later editorial change.",
+  "previousTarget": {
+    "path": "dist/ar-independent-editorial-authorization-20261121/initial-review-verification.json",
+    "sha256": "83013f5d3974e65679edaaeaaa7d41e86475d7184ad370777fb4aa3587d638d0"
+  }
 }
