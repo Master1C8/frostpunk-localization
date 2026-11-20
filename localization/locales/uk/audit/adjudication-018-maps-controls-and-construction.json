@@ -1,0 +1,482 @@
+{
+  "schemaVersion": 1,
+  "locale": "uk",
+  "baseline": {
+    "path": "dist/uk-semantic-baseline-20261120/manifest.json",
+    "sha256": "4394be726515c6f1912e8484d8dcd17552475f63868f3f073a9d5c6c30d4ba4e"
+  },
+  "model": {
+    "provider": "openai",
+    "name": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "role": "coordinator correction adjudication",
+  "readingReceiptRange": [
+    45,
+    47
+  ],
+  "readingReceipts": [
+    {
+      "path": "localization/locales/uk/audit/semantic-045-activities-blueprints-and-city-status.json",
+      "sha256": "f082df597d1c0e881a1106d888f85bf13953aa1de0c1515f9e16bd2baacf2c01"
+    },
+    {
+      "path": "localization/locales/uk/audit/semantic-046-diaries-endless-maps-and-gameplay-errors.json",
+      "sha256": "240c8c2ad2998062c0bbfc2d14343e41ad58d6c55b27b966c4b2c84207f0130e"
+    },
+    {
+      "path": "localization/locales/uk/audit/semantic-047-loading-hints-controls-and-construction-notifications.json",
+      "sha256": "523b10672d7d655104bd9f629fbb6b3d8a936eacc9ef06edb335f82b7740d6d8"
+    }
+  ],
+  "sourceEvidence": [
+    {
+      "path": "localization/source/consumer-coverage.json",
+      "sha256": "7f258154eb2f19db21ced75b7e4edc87fd1f574e01fd878f914cd00d8f3e22db"
+    },
+    {
+      "path": "dist/uk-semantic-baseline-20261120/glossary-uk.json",
+      "sha256": "f6bce18e0136e01435aec86c795aa57663f70a05e51ad9f59947f01ae480fa6b"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "english.lang:1084",
+      "decision": "accept",
+      "reason": "The activity reports present intoxication, with no assertion of habitual drinking.",
+      "dependencies": [
+        "Citizen activity label and context; related drinking notices"
+      ],
+      "sourceUtf16Sha256": "fecbc0d95cae305429c0f4eb3e25af74c704c290a7d1a0b63d1cd1d95539da48",
+      "reviewedTargetUtf16Sha256": "c7f8bc8ab8761d10a306d5d1410e09cefb17dbca78899697a14dd76694ebd69d",
+      "target": "У стані сп’яніння"
+    },
+    {
+      "id": "english.lang:1159",
+      "decision": "revise",
+      "reason": "Tie the Motivation increase explicitly to the people who eat the better meal, while retaining the meal's quality and size.",
+      "dependencies": [
+        "frostpunk-motivation, meal blueprint and statistic reason english.lang:982"
+      ],
+      "sourceUtf16Sha256": "2a5bb1818ff4ef0704fada83e21589430638d1cb0de771e5f609d689863efba4",
+      "reviewedTargetUtf16Sha256": "edf5c097920bac7fa93f6af8be5d3d633c0a4ae7fae21a91423a910f6fb9495b",
+      "target": "Старанно приготовані, більші й смачніші порції — справжня розкіш у цьому світі. Така їжа підвищить Мотивацію тих, хто її їсть."
+    },
+    {
+      "id": "english.lang:2185",
+      "decision": "accept",
+      "reason": "Name drinking as the workplace act that caused this modifier.",
+      "dependencies": [
+        "Related workshop and legacy statistics english.lang:13134"
+      ],
+      "sourceUtf16Sha256": "8670ecf56a69c524fb1b08bb7de8778e05a8f3c95cf5ab36e354d9af01ae27d5",
+      "reviewedTargetUtf16Sha256": "23a5b94a2e84bb55cf90de232cfbaf648d3c202988452bc14ef48cc0ec03be83",
+      "target": "Вживання алкоголю на роботі"
+    },
+    {
+      "id": "english.lang:2190",
+      "decision": "accept",
+      "reason": "Use the exact named militia institution established in the Builders scenario.",
+      "dependencies": [
+        "People's Militia law, building labels and associated statistic reasons"
+      ],
+      "sourceUtf16Sha256": "7dbc214fc5790fd4c35b2a1506e8e462dd8833060addfd7ddacb6dd30d8f3170",
+      "reviewedTargetUtf16Sha256": "6dd19cb8a898b3c48d525b2c217c88bbad875833ff1106b8ccbea0b25badb8bd",
+      "target": "Створено Народну міліцію"
+    },
+    {
+      "id": "english.lang:2222",
+      "decision": "revise",
+      "reason": "Make explicit that the people are trapped, not merely present under the ruins.",
+      "dependencies": [
+        "Matching overlay heading and rescue events"
+      ],
+      "sourceUtf16Sha256": "9a7df84c4853c0da84640927727199e0ee3e2e6c59a233cad48eebf019e937f9",
+      "reviewedTargetUtf16Sha256": "c6034401872e9d3b77d986a60f7bc612e2432f6f765c09fc11e98f95d47d29bf",
+      "target": "Люди в пастці під завалами."
+    },
+    {
+      "id": "english.lang:2240",
+      "decision": "reject",
+      "reason": "The original товариші по роботі already expresses coworkers and fits the diarist's register. The proposed synonym does not repair meaning.",
+      "dependencies": [
+        "Diary informants entries and original co-worker relationship"
+      ],
+      "sourceUtf16Sha256": "0b0cb76d3489f89ceac8b14fb8d67f3be82519b066eb830253a3c700f1b6f5d8",
+      "reviewedTargetUtf16Sha256": "c2c778235b655d6b8fb8782a2ed8dfab2b7248398922abfc522efe45273d17d6"
+    },
+    {
+      "id": "english.lang:2265",
+      "decision": "reject",
+      "reason": "The existing request to play in the tournament already asks for participation and preserves the game of Aunt Sally.",
+      "dependencies": [
+        "frostpunk-aunt-sally and the corresponding diary tournament entries"
+      ],
+      "sourceUtf16Sha256": "a660c46a16b247e99ef543b4287a702b1b30eec19a88524f70f473315885ebe4",
+      "reviewedTargetUtf16Sha256": "e31e58f5ddab2af042c92ca0b55ccbc4685186d6d54c0390cea7448c1fa017cb"
+    },
+    {
+      "id": "english.lang:11480",
+      "decision": "accept",
+      "reason": "Keep the declared scale, development possibilities and uncertainty about the resources' distance.",
+      "dependencies": [
+        "Three map variants, paired short summaries and map display constraints"
+      ],
+      "sourceUtf16Sha256": "f356f5d7e1e2280773c1f80d4de79304ebff156920c57d066eaf7b5fdae361f9",
+      "reviewedTargetUtf16Sha256": "2c0f9c6197fab145fa31ee7760e70f4857c981bbb9d01399db2a8083f5338548",
+      "target": "Будівельний майданчик оточує дуже велика рівнина, придатна для розбудови міста. Припаси розкидані по всій місцевості. Відстань до ресурсів може стати проблемою."
+    },
+    {
+      "id": "english.lang:11528",
+      "decision": "accept",
+      "reason": "Keep the declared scale, development possibilities and uncertainty about the resources' distance.",
+      "dependencies": [
+        "Three map variants, paired short summaries and map display constraints"
+      ],
+      "sourceUtf16Sha256": "e49b1721a78b4d18a75e3c7fce262c386095845e2412b539315e0eddc8d9ce75",
+      "reviewedTargetUtf16Sha256": "aeaf23f6c5f01fb083accb513364b35f5b08943016627ed9dd9249a4e0e53ad7",
+      "target": "Генератор оточує дуже велика рівнина, придатна для розбудови міста. Припаси розкидані по всій місцевості. Відстань до ресурсів може стати проблемою."
+    },
+    {
+      "id": "english.lang:11578",
+      "decision": "accept",
+      "reason": "Keep the declared scale, development possibilities and uncertainty about the resources' distance.",
+      "dependencies": [
+        "Three map variants, paired short summaries and map display constraints"
+      ],
+      "sourceUtf16Sha256": "e49b1721a78b4d18a75e3c7fce262c386095845e2412b539315e0eddc8d9ce75",
+      "reviewedTargetUtf16Sha256": "aeaf23f6c5f01fb083accb513364b35f5b08943016627ed9dd9249a4e0e53ad7",
+      "target": "Генератор оточує дуже велика рівнина, придатна для розбудови міста. Припаси розкидані по всій місцевості. Відстань до ресурсів може стати проблемою."
+    },
+    {
+      "id": "english.lang:11486",
+      "decision": "accept",
+      "reason": "The terrain forces construction to be planned around Steam Hubs as well as the central heat zone.",
+      "dependencies": [
+        "Generator 358 map variants and names; build and existing-Generator versions"
+      ],
+      "sourceUtf16Sha256": "ef43487ec6b2c2bd52ee0850016ed76795208e26a0b470c8fc1b8a7166965075",
+      "reviewedTargetUtf16Sha256": "11ccba439045342c98ef25abeddf12cbec5ea44a0c5dde2627389a4dacf2d7b9",
+      "target": "Майданчик для Генератора 358 розташований у великій ущелині. Вона захищає від пронизливого вітру, але обмежує площу забудови. Місто доведеться планувати навколо Парових вузлів, а не лише навколо центральної зони обігріву."
+    },
+    {
+      "id": "english.lang:11525",
+      "decision": "accept",
+      "reason": "The terrain forces construction to be planned around Steam Hubs as well as the central heat zone.",
+      "dependencies": [
+        "Generator 358 map variants and names; build and existing-Generator versions"
+      ],
+      "sourceUtf16Sha256": "6d6f60c911edc42043213c2e2434d47b214c1ab874f98e3485bd98f23e9bf322",
+      "reviewedTargetUtf16Sha256": "f91812cc913a4cda0e5731155858e4dd7970567ede49452274c0754ce7eacf93",
+      "target": "Генератор 358 збудували у великій ущелині, що захищає від пронизливого вітру. Однак місця для забудови обмаль. Місто доведеться планувати навколо Парових вузлів, а не лише навколо центральної зони обігріву."
+    },
+    {
+      "id": "english.lang:11566",
+      "decision": "accept",
+      "reason": "The terrain forces construction to be planned around Steam Hubs as well as the central heat zone.",
+      "dependencies": [
+        "Generator 358 map variants and names; build and existing-Generator versions"
+      ],
+      "sourceUtf16Sha256": "6d6f60c911edc42043213c2e2434d47b214c1ab874f98e3485bd98f23e9bf322",
+      "reviewedTargetUtf16Sha256": "f91812cc913a4cda0e5731155858e4dd7970567ede49452274c0754ce7eacf93",
+      "target": "Генератор 358 збудували у великій ущелині, що захищає від пронизливого вітру. Однак місця для забудови обмаль. Місто доведеться планувати навколо Парових вузлів, а не лише навколо центральної зони обігріву."
+    },
+    {
+      "id": "english.lang:11485",
+      "decision": "accept",
+      "reason": "Preserve the full Refugees scenario name, exact colour span and following map features.",
+      "dependencies": [
+        "All three Refugees map attributions; frostpunk-refugees-scenario"
+      ],
+      "sourceUtf16Sha256": "c741a46a4df19eb73201c3cb5d3e75612b23578751e4ffa086264cf740a81e92",
+      "reviewedTargetUtf16Sha256": "6b84dc9761b73ce77e59085aeb41553f14fe68758279e8692442918e1100d38b",
+      "target": "|#color=FFD778|На основі мапи сценарію «Біженці»|#defaultcolor|\nМала територія\nПотрібне ретельне планування"
+    },
+    {
+      "id": "english.lang:11524",
+      "decision": "accept",
+      "reason": "Preserve the full Refugees scenario name, exact colour span and following map features.",
+      "dependencies": [
+        "All three Refugees map attributions; frostpunk-refugees-scenario"
+      ],
+      "sourceUtf16Sha256": "c741a46a4df19eb73201c3cb5d3e75612b23578751e4ffa086264cf740a81e92",
+      "reviewedTargetUtf16Sha256": "6b84dc9761b73ce77e59085aeb41553f14fe68758279e8692442918e1100d38b",
+      "target": "|#color=FFD778|На основі мапи сценарію «Біженці»|#defaultcolor|\nМала територія\nПотрібне ретельне планування"
+    },
+    {
+      "id": "english.lang:11577",
+      "decision": "accept",
+      "reason": "Preserve the full Refugees scenario name, exact colour span and following map features.",
+      "dependencies": [
+        "All three Refugees map attributions; frostpunk-refugees-scenario"
+      ],
+      "sourceUtf16Sha256": "c741a46a4df19eb73201c3cb5d3e75612b23578751e4ffa086264cf740a81e92",
+      "reviewedTargetUtf16Sha256": "6b84dc9761b73ce77e59085aeb41553f14fe68758279e8692442918e1100d38b",
+      "target": "|#color=FFD778|На основі мапи сценарію «Біженці»|#defaultcolor|\nМала територія\nПотрібне ретельне планування"
+    },
+    {
+      "id": "english.lang:11494",
+      "decision": "accept",
+      "reason": "Preserve the full Arks scenario name and match the three instances, including the source article variation.",
+      "dependencies": [
+        "All three Arks map attributions and the exact scenario name"
+      ],
+      "sourceUtf16Sha256": "4c4a001f16aef7dcf5b42e8695de66ab287f412fc325ebaef75da89428f21142",
+      "reviewedTargetUtf16Sha256": "18170e31f67754dd4cb1e9ea72e7c45b3221f6d69c248aa7dbfb688d3447c137",
+      "target": "|#color=FFD778|На основі мапи сценарію «Ковчеги»|#defaultcolor|\nСередня територія\nПромерзлі дерева заважають розбудові"
+    },
+    {
+      "id": "english.lang:11545",
+      "decision": "accept",
+      "reason": "Preserve the full Arks scenario name and match the three instances, including the source article variation.",
+      "dependencies": [
+        "All three Arks map attributions and the exact scenario name"
+      ],
+      "sourceUtf16Sha256": "a5bdacafb3a3fba7cc04d29c771d07cc2c581eeacd648bdee031bdf93f8caeeb",
+      "reviewedTargetUtf16Sha256": "18170e31f67754dd4cb1e9ea72e7c45b3221f6d69c248aa7dbfb688d3447c137",
+      "target": "|#color=FFD778|На основі мапи сценарію «Ковчеги»|#defaultcolor|\nСередня територія\nПромерзлі дерева заважають розбудові"
+    },
+    {
+      "id": "english.lang:11574",
+      "decision": "accept",
+      "reason": "Preserve the full Arks scenario name and match the three instances, including the source article variation.",
+      "dependencies": [
+        "All three Arks map attributions and the exact scenario name"
+      ],
+      "sourceUtf16Sha256": "4c4a001f16aef7dcf5b42e8695de66ab287f412fc325ebaef75da89428f21142",
+      "reviewedTargetUtf16Sha256": "18170e31f67754dd4cb1e9ea72e7c45b3221f6d69c248aa7dbfb688d3447c137",
+      "target": "|#color=FFD778|На основі мапи сценарію «Ковчеги»|#defaultcolor|\nСередня територія\nПромерзлі дерева заважають розбудові"
+    },
+    {
+      "id": "english.lang:11495",
+      "decision": "accept",
+      "reason": "Use the same naturally expressed rock formation in the display title and the descriptive text throughout the variants.",
+      "dependencies": [
+        "All three Hanging Rock map parents and linked descriptions"
+      ],
+      "sourceUtf16Sha256": "b6ac2ea7b32af272b5825ec43c995893a2c64277753123984cd7bbaead40b7ea",
+      "reviewedTargetUtf16Sha256": "cb27883a03a4315dcbc89a77d8aed746717092b1f0acea2e75a0c098405cbbdb",
+      "target": "Нависла скеля захищає будівельний майданчик Генератора 157 від панівних вітрів, а пологий вхід дає змогу легко дістатися Крижаних земель."
+    },
+    {
+      "id": "english.lang:11496",
+      "decision": "accept",
+      "reason": "Use the same naturally expressed rock formation in the display title and the descriptive text throughout the variants.",
+      "dependencies": [
+        "All three Hanging Rock map parents and linked descriptions"
+      ],
+      "sourceUtf16Sha256": "18c4018e51f9eebaa747fceb3bd6e5e1a9b839182d6a1b83d6ceecb8354bc340",
+      "reviewedTargetUtf16Sha256": "8ec1f5d804ddb8cf586c0cbb7cc8c8e5e5fed4f79d37c78bad91c41a81ec53d1",
+      "target": "Нависла скеля"
+    },
+    {
+      "id": "english.lang:11540",
+      "decision": "accept",
+      "reason": "Use the same naturally expressed rock formation in the display title and the descriptive text throughout the variants.",
+      "dependencies": [
+        "All three Hanging Rock map parents and linked descriptions"
+      ],
+      "sourceUtf16Sha256": "bf2402a98a022b5b6b9cc4c790690589e30ad68406444ada0577b932a8456d68",
+      "reviewedTargetUtf16Sha256": "db3173fa03bb732d5e5211694bf0debea8a2c156918e44ce4b3cbe21079f821a",
+      "target": "Нависла скеля захищає місце розташування Генератора 157 від панівних вітрів, а пологий вхід дає змогу легко дістатися Крижаних земель."
+    },
+    {
+      "id": "english.lang:11541",
+      "decision": "accept",
+      "reason": "Use the same naturally expressed rock formation in the display title and the descriptive text throughout the variants.",
+      "dependencies": [
+        "All three Hanging Rock map parents and linked descriptions"
+      ],
+      "sourceUtf16Sha256": "18c4018e51f9eebaa747fceb3bd6e5e1a9b839182d6a1b83d6ceecb8354bc340",
+      "reviewedTargetUtf16Sha256": "8ec1f5d804ddb8cf586c0cbb7cc8c8e5e5fed4f79d37c78bad91c41a81ec53d1",
+      "target": "Нависла скеля"
+    },
+    {
+      "id": "english.lang:11581",
+      "decision": "accept",
+      "reason": "Use the same naturally expressed rock formation in the display title and the descriptive text throughout the variants.",
+      "dependencies": [
+        "All three Hanging Rock map parents and linked descriptions"
+      ],
+      "sourceUtf16Sha256": "bf2402a98a022b5b6b9cc4c790690589e30ad68406444ada0577b932a8456d68",
+      "reviewedTargetUtf16Sha256": "db3173fa03bb732d5e5211694bf0debea8a2c156918e44ce4b3cbe21079f821a",
+      "target": "Нависла скеля захищає місце розташування Генератора 157 від панівних вітрів, а пологий вхід дає змогу легко дістатися Крижаних земель."
+    },
+    {
+      "id": "english.lang:11582",
+      "decision": "accept",
+      "reason": "Use the same naturally expressed rock formation in the display title and the descriptive text throughout the variants.",
+      "dependencies": [
+        "All three Hanging Rock map parents and linked descriptions"
+      ],
+      "sourceUtf16Sha256": "18c4018e51f9eebaa747fceb3bd6e5e1a9b839182d6a1b83d6ceecb8354bc340",
+      "reviewedTargetUtf16Sha256": "8ec1f5d804ddb8cf586c0cbb7cc8c8e5e5fed4f79d37c78bad91c41a81ec53d1",
+      "target": "Нависла скеля"
+    },
+    {
+      "id": "english.lang:11588",
+      "decision": "accept",
+      "reason": "Use a natural storm verb and retain the explicitly current day.",
+      "dependencies": [
+        "Storm today tooltip and adjacent warning variants"
+      ],
+      "sourceUtf16Sha256": "827590d56ca59bc394127ac4dd27a54a7e5ff470ee803e4bd5f2472b2ef3eb03",
+      "reviewedTargetUtf16Sha256": "bf1a301bf5a1a4be8e510b63f818894468f1f0ba37162e9ea004d3f9e8295bc3",
+      "target": "Буря налетить сьогодні!"
+    },
+    {
+      "id": "english.lang:11616",
+      "decision": "accept",
+      "reason": "The hazard disables the building but no physical damage is stated.",
+      "dependencies": [
+        "Building status and disabled-by-storm errors"
+      ],
+      "sourceUtf16Sha256": "f24b654ef397a408becd51097b6e6a4099d5e62384f3506603b5997d474f831b",
+      "reviewedTargetUtf16Sha256": "ef8b979d948ad7c801abfd023a9d3b3d299f880b1985df49d53151f15b597afa",
+      "target": "Споруда не працює через бурю"
+    },
+    {
+      "id": "english.lang:11619",
+      "decision": "accept",
+      "reason": "Make clear that the frozen state is why the structure cannot be dismantled.",
+      "dependencies": [
+        "Endgame deconstruction error and normal dismantle rules"
+      ],
+      "sourceUtf16Sha256": "5e76bf041bfcd0974dccaf757f2ef80e0bdfd3983361e13e596362edf67850c4",
+      "reviewedTargetUtf16Sha256": "cdaf46e476a0af090b7140011fdc1515488eaaa0b464f35f0ce5d6e7214b771e",
+      "target": "Споруда промерзла наскрізь, тож її неможливо розібрати."
+    },
+    {
+      "id": "english.lang:11706",
+      "decision": "accept",
+      "reason": "Retain the extra mistake as sufficient for a fatal result, and keep both the player and people at risk.",
+      "dependencies": [
+        "Loading hints and corresponding crisis language"
+      ],
+      "sourceUtf16Sha256": "a0a4f0f0f4348b2c6f50acf66323420fff94a908a41643aff45537db68d94f4d",
+      "reviewedTargetUtf16Sha256": "7f0ebba3ea9808aeee045aa9471b03407bde438af279dbbb1122f8ec56cdd099",
+      "target": "Плануйте наперед. Якщо лише реагувати на кризи, досить однієї зайвої помилки, щоб загинули ви або ваші люди."
+    },
+    {
+      "id": "english.lang:11763",
+      "decision": "accept",
+      "reason": "Keep both directions of the keybinding toggle explicit.",
+      "dependencies": [
+        "World map open/close actions and keybinding label"
+      ],
+      "sourceUtf16Sha256": "4865cdaff335b2593fa40226a1aa14fcaeb07293f63eb56c0b135f9f0a1dfa55",
+      "reviewedTargetUtf16Sha256": "9da7d8ebf04e09ef04651eb9ff8e9b8268b3874a70d7426cbf95358cdc8b7d5b",
+      "target": "Показати або сховати мапу світу"
+    },
+    {
+      "id": "english.lang:11774",
+      "decision": "accept",
+      "reason": "Use the exact label from both overlay controls.",
+      "dependencies": [
+        "english.lang:22653/22910 and compact keybinding list"
+      ],
+      "sourceUtf16Sha256": "7e5ab001da738e89fe612e4b98a6b5bfe5f45b7316e6274cbed3abc867c013ba",
+      "reviewedTargetUtf16Sha256": "f9c8df5a1f37e26d37085ca327a4108e3f1c2ee2b70b1ea89c1656201bb5d6dc",
+      "target": "Теплова карта"
+    },
+    {
+      "id": "english.lang:11782",
+      "decision": "accept",
+      "reason": "The action returns to ordinary speed, consistent with its named keybinding.",
+      "dependencies": [
+        "Normal speed versus pause and accelerated speed controls"
+      ],
+      "sourceUtf16Sha256": "86eb7d3d2156d96e3d72772f035635ba4a8756624966e45c329e4ab5972a8c5a",
+      "reviewedTargetUtf16Sha256": "2f7a69f3fef98eb1d1ec8d247c1b869aa9102d4e149e11dea5cce7a61ddd2104",
+      "target": "Повернути звичайну швидкість"
+    },
+    {
+      "id": "english.lang:11787",
+      "decision": "accept",
+      "reason": "The timely action prevented an explosion from stress. Keep the named operating mode.",
+      "dependencies": [
+        "Overdrive notification and other Generator stress events; frostpunk-overdrive"
+      ],
+      "sourceUtf16Sha256": "f52fe19a6e62e732d594374df499f99fd683304b00c061ee6fc598b8ee36bfcc",
+      "reviewedTargetUtf16Sha256": "edda95222f9f455fdca5a3d0bc7fa954c0a8f49f24bf01100d2648a546826be3",
+      "target": "Ми вчасно вимкнули Форсований режим і не дали Генератору вибухнути від перенапруження."
+    },
+    {
+      "id": "english.lang:11847",
+      "decision": "revise",
+      "reason": "Use the same class capitalization and conversion action as the ability. Keep the name and description identical.",
+      "dependencies": [
+        "Internal promotion notice english.lang:11847/11848 and ability english.lang:822"
+      ],
+      "sourceUtf16Sha256": "62676575fe8d03b778743f1edf82c9b114f34fa342e24d61ad72d29c3e430f3e",
+      "reviewedTargetUtf16Sha256": "0df423859e52458f10bb8e13478cc99763ef561eccd5ad2534617ed9d0fd6a59",
+      "target": "5 наших Робітників переведено в Інженери"
+    },
+    {
+      "id": "english.lang:11848",
+      "decision": "revise",
+      "reason": "Use the same class capitalization and conversion action as the ability. Keep the name and description identical.",
+      "dependencies": [
+        "Internal promotion notice english.lang:11847/11848 and ability english.lang:822"
+      ],
+      "sourceUtf16Sha256": "62676575fe8d03b778743f1edf82c9b114f34fa342e24d61ad72d29c3e430f3e",
+      "reviewedTargetUtf16Sha256": "0df423859e52458f10bb8e13478cc99763ef561eccd5ad2534617ed9d0fd6a59",
+      "target": "5 наших Робітників переведено в Інженери"
+    },
+    {
+      "id": "english.lang:11867",
+      "decision": "accept",
+      "reason": "Use the distinct Generator component name in both exact introduction variants. Preserve the two physical Support Frames.",
+      "dependencies": [
+        "Exact component introductions, later Builder stages and Winterhome damage; separate Steam Core resource"
+      ],
+      "sourceUtf16Sha256": "40c30ee4529bcb10338320f9bfe41987286ab55add623125a1d4a2fd8c0b99d0",
+      "reviewedTargetUtf16Sha256": "0f7fe2cca522e4b3abc14c57ec7dc2f0e5dcd8d3b1eacde6603a6c4d80f8b861",
+      "target": "Тепер, коли фундамент готовий, час звести вогняне серце Генератора — Ядро. Його треба оточити двома Опорними каркасами, які також триматимуть зовнішні частини Генератора."
+    },
+    {
+      "id": "english.lang:11869",
+      "decision": "accept",
+      "reason": "Use the distinct Generator component name in both exact introduction variants. Preserve the two physical Support Frames.",
+      "dependencies": [
+        "Exact component introductions, later Builder stages and Winterhome damage; separate Steam Core resource"
+      ],
+      "sourceUtf16Sha256": "40c30ee4529bcb10338320f9bfe41987286ab55add623125a1d4a2fd8c0b99d0",
+      "reviewedTargetUtf16Sha256": "0f7fe2cca522e4b3abc14c57ec7dc2f0e5dcd8d3b1eacde6603a6c4d80f8b861",
+      "target": "Тепер, коли фундамент готовий, час звести вогняне серце Генератора — Ядро. Його треба оточити двома Опорними каркасами, які також триматимуть зовнішні частини Генератора."
+    },
+    {
+      "id": "english.lang:11881",
+      "decision": "accept",
+      "reason": "The player installs the named system upgrade. Keep the complete list and the original distinction between resources and labour.",
+      "dependencies": [
+        "Exact Overdrive System ability english.lang:827 and matching title english.lang:11915"
+      ],
+      "sourceUtf16Sha256": "b7421b615f0c6d80949cbd40c5dd41c74a906dc5eb5e33938f48e6031e026b98",
+      "reviewedTargetUtf16Sha256": "8e2693f00132b32d3fd16f356c4e58b32d701d54a3bed65627d0ccb5fce63b61",
+      "target": "Щоб Генератор міг захистити більше населення міста, треба встановити три вдосконалення: Систему стояків, Систему форсованого режиму й Теплові відводи.\n\nДля кожного знадобиться багато ресурсів і праці."
+    },
+    {
+      "id": "english.lang:11895",
+      "decision": "accept",
+      "reason": "Restore a clear cause and effect and the explicitly collective benefit.",
+      "dependencies": [
+        "Sermon table and the separate motivation ability, with glossary term"
+      ],
+      "sourceUtf16Sha256": "04299f7f77845a305f61633fb67480559fd0a29d6ead9bf187bceed456a3bf24",
+      "reviewedTargetUtf16Sha256": "32e5adc2a042d38639590b9895a0223f956396e3676bd0ae6c4194242db814d3",
+      "target": "Люди слухають духовних наставників, і в усіх зростає Мотивація."
+    },
+    {
+      "id": "english.lang:11915",
+      "decision": "accept",
+      "reason": "Identify the system whose installation is complete, distinct from the mode being enabled.",
+      "dependencies": [
+        "english.lang:827/11881 and other finished upgrade titles"
+      ],
+      "sourceUtf16Sha256": "a5d9cf491f93e827fdef79b671e105dbdebc2205fe2df1f218f930ddc418f675",
+      "reviewedTargetUtf16Sha256": "c1ca14c2de40b684e5ae55e9c975c2e7904aaa30c64fd9426ad325368a4de33b",
+      "target": "Систему форсованого режиму встановлено"
+    }
+  ]
+}
