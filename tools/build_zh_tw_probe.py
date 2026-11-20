@@ -61,7 +61,7 @@ def synthetic_lang(english):
     return compiled
 
 
-def adapt_archive(resources, english, compiled, previous, locale):
+def adapt_archive(resources, english, compiled, previous, locale, *, fallback_autonym=None):
     files = {f'{ARCHIVE}.{ext}': (resources/f'{ARCHIVE}.{ext}').read_bytes()
              for ext in ('dat','idx','str')}
     before = {row['name']:row for row in records_from_bytes(files, ARCHIVE)}
@@ -73,7 +73,8 @@ def adapt_archive(resources, english, compiled, previous, locale):
         for existing in previous:
             pack = parse_pack(read_payload(old, before[existing['filename']]))
             assert (pack['name'],pack['guid']) == (existing['name'],existing['guidHex'])
-    new_fallback = add_autonyms(fallback, [locale])
+    fallback_locale = locale if fallback_autonym is None else dict(locale, nativeName=fallback_autonym)
+    new_fallback = add_autonyms(fallback, [fallback_locale])
     archive = append_overrides(files, ARCHIVE, {'english.lang':new_fallback})
     embedded = add_autonyms(compiled, previous+[locale])
     raw = build_pack(embedded, guid=check_locale(locale), name=locale['name'], native_name=locale['nativeName'])

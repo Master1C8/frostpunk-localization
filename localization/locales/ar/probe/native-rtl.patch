@@ -1,0 +1,119 @@
+diff --git a/native/locale-bridge/locale_bridge.mm b/native/locale-bridge/locale_bridge.mm
+index 123768e9..60f1aed8 100644
+--- a/native/locale-bridge/locale_bridge.mm
++++ b/native/locale-bridge/locale_bridge.mm
+@@ -3,6 +3,7 @@
+ #include <mach-o/dyld.h>
+ #include <dlfcn.h>
+ #include <unistd.h>
++#include <atomic>
+ #include <cstdio>
+ #include <cstring>
+ #include <fstream>
+@@ -30,11 +31,16 @@
+ using NameToGuid=const unsigned char *(*)(const uintptr_t *);
+ using GuidToInfo=const LanguageInfo *(*)(const unsigned char *);
+ using IndexSetter=void (*)(void *,unsigned);
++using RTLCheck=bool (*)(void *);
+ static NameToGuid originalNameToGuid;
+ static GuidToInfo originalGuidToInfo;
+ static IndexSetter originalIndexSetter;
++static RTLCheck originalRTLCheck;
+ static intptr_t slide;
+ static NSDictionary *descriptors;
++static bool nativeArabicLayout;
++static std::atomic<uintptr_t> arabicName{0};
++static std::atomic<bool> reportedArabicLayout{false};
+
+ static void *address(uintptr_t fileAddress) { return (void *)(fileAddress+slide); }
+ static void fatal(const char *message) {
+@@ -45,6 +51,21 @@ static void fatal(const char *message) {
+ static std::recursive_mutex &lock() { static auto *m=new std::recursive_mutex;return *m; }
+ static auto &cache() { static auto *m=new std::map<std::string,std::unique_ptr<CustomInfo>>;return *m; }
+
++static uintptr_t activeLanguageName() {
++    const auto core=*(const unsigned char **)address(0x102a87c00+0x150);
++    return core ? *(const uintptr_t *)(core+0x38) : 0;
++}
++
++static bool useNativeRTL(void *manager) {
++    const uintptr_t arabic=arabicName.load(std::memory_order_acquire);
++    if (arabic && activeLanguageName()==arabic) {
++        if (!reportedArabicLayout.exchange(true,std::memory_order_relaxed))
++            fprintf(stderr,"[VN language bridge] Native RTL renderer activated for ArabicVN\n");
++        return true;
++    }
++    return originalRTLCheck(manager);
++}
++
+ struct NativeText {
+     uintptr_t address;
+     std::vector<unsigned char> source;
+@@ -90,9 +111,9 @@ static void prepareNativeTexts() {
+ static void syncNativeTexts() {
+     std::lock_guard<std::recursive_mutex> guard(lock());
+     if (nativeTexts().empty() || cache().empty()) return;
+-    auto core=*(unsigned char **)address(0x102a87c00+0x150);
+-    if (!core) return;
+-    uintptr_t selected=*(uintptr_t *)(core+0x38);std::string wanted;
++    const uintptr_t selected=activeLanguageName();
++    if (!selected) return;
++    std::string wanted;
+     for (auto &item:cache()) if (item.second->value.name==selected) wanted=item.first;
+     if (wanted==nativeTextLanguage()) return;
+     // Preflight the complete update. Any later OS failure exits this process;
+@@ -170,6 +191,8 @@ static void syncNativeTexts() {
+             destroyName(&reference);
+             auto result=&item->value;
+             cache().emplace(name,std::move(item));
++            if (nativeArabicLayout && !strcmp(name,"ArabicVN"))
++                arabicName.store(result->name,std::memory_order_release);
+             fprintf(stderr,"[VN language bridge] Metadata ready: %s, index %u\n",name,index);
+             return result;
+         }
+@@ -250,30 +273,41 @@ static bool originalExecutable() {
+         NSDictionary *document=[NSJSONSerialization JSONObjectWithData:data options:0 error:&error];
+         if (error || ![document[@"languages"] isKindOfClass:[NSDictionary class]]) fatal("Missing or invalid locale descriptors");
+         descriptors=document[@"languages"];
++        const id rtl=descriptors[@"ArabicVN"][@"nativeRTLProbe"];
++        if (rtl) {
++            if (CFGetTypeID((__bridge CFTypeRef)rtl)!=CFBooleanGetTypeID() || ![rtl boolValue] ||
++                ![descriptors[@"ArabicVN"][@"guidHex"] isEqualToString:@"9dea4028546743d89ec70efe8dd8d9fa"])
++                fatal("Unexpected Arabic renderer probe identity");
++            nativeArabicLayout=true;
++        }
+         prepareNativeTexts();
+     }
+     static const unsigned char indexBytes[]={0x55,0x48,0x89,0xe5,0x83,0xfe,0x10,0xb8,0x10,0,0,0,0x0f,0x42,0xc6};
+     static const unsigned char nameBytes[]={0x55,0x48,0x89,0xe5,0x48,0x8b,0x0f,0x48,0x3b,0x0d,0x1a,0x23,0xcf,0x01};
+     static const unsigned char infoBytes[]={0x55,0x48,0x89,0xe5,0x41,0x56,0x53,0x49,0x89,0xfe,0x48,0x8d,0x35,0x87,0x21,0xcf,0x01};
++    static const unsigned char rtlBytes[]={0x55,0x48,0x89,0xe5,0x41,0x57,0x41,0x56,0x53,0x48,0x83,0xec,0x18,0x49,0x89,0xff};
+     VNHook hooks[]={
+         {address(0x100bcc880),(void *)setLanguage,indexBytes,sizeof(indexBytes),-1,0,nullptr},
+         {address(0x100e59400),(void *)nameToGuid,nameBytes,sizeof(nameBytes),10,14,nullptr},
+         {address(0x100e59580),(void *)guidToInfo,infoBytes,sizeof(infoBytes),13,17,nullptr},
++        {address(0x100e2d2d0),(void *)useNativeRTL,rtlBytes,sizeof(rtlBytes),-1,0,nullptr},
+     };
+     char error[256];
+-    for (auto &hook:hooks) if (!vn_prepare_hook(&hook,error,sizeof(error))) fatal(error);
++    const size_t hookCount=nativeArabicLayout ? 4 : 3;
++    for (size_t i=0;i<hookCount;i++) if (!vn_prepare_hook(&hooks[i],error,sizeof(error))) fatal(error);
+     originalIndexSetter=(IndexSetter)hooks[0].original;
+     originalNameToGuid=(NameToGuid)hooks[1].original;
+     originalGuidToInfo=(GuidToInfo)hooks[2].original;
++    if (nativeArabicLayout) originalRTLCheck=(RTLCheck)hooks[3].original;
+     const char *probe=getenv("VN_BRIDGE_PROBE_EXIT");
+     if (probe && !strcmp(probe,"prepare")) {
+-        fprintf(stderr,"[VN language bridge] PASS: original executable, descriptors, three exact prologues and trampolines\n");
++        fprintf(stderr,"[VN language bridge] PASS: original executable, descriptors, %zu exact prologues and trampolines\n",hookCount);
+         fflush(stderr);_exit(0);
+     }
+-    for (auto &hook:hooks) if (!vn_install_hook(&hook,error,sizeof(error))) fatal(error);
++    for (size_t i=0;i<hookCount;i++) if (!vn_install_hook(&hooks[i],error,sizeof(error))) fatal(error);
+     fprintf(stderr,"[VN language bridge] Dynamic selector and name/GUID conversion installed; original file unchanged\n");
+     if (probe) {
+-        fprintf(stderr,"[VN language bridge] PASS: three private code redirects installed before game initialization\n");
++        fprintf(stderr,"[VN language bridge] PASS: %zu private code redirects installed before game initialization\n",hookCount);
+         fflush(stderr);_exit(0);
+     }
+ }

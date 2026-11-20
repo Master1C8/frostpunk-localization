@@ -26322,7 +26322,7 @@
       "sourceDenominator": 23479,
       "scope": "Local Modern Standard Arabic text and fonts for Frostpunk GOG macOS x86_64 content 1.6.1.",
       "currentStage": "probe",
-      "status": "ArabicVN registers and applies in the synthetic copy. Arabic rendering feasibility still needs review.",
+      "status": "The native Arabic renderer activates after Apply and on fresh restart. Picker fallback and synthetic opening probes progressed, with visual and dynamic coverage still pending.",
       "stages": {
         "scope": "passed",
         "probe": "needs-review",
@@ -26478,29 +26478,33 @@
         "fontEvidence": "The full OFL-1.1 Noto Sans Arabic candidate had no missing glyphs in separately shaped test runs for the picker, Arabic joining/marks and digits, and Latin identifiers/numbers. The earlier small endonym subset returned missing glyphs for the picker word. HarfBuzz results are font-only.",
         "status": "needs-review",
         "pending": "Resolve contextual joining, bidi ownership, exact picker readability, wrapped/body and bold surfaces, small HUD, mixed-direction substitutions and an accessible native label.",
-        "runtime": "synthetic picker and Apply exercised",
-        "visual": "Initial Arabic picker failed; repaired raster captured and pending visual acceptance.",
+        "runtime": "Native renderer activation, persistence and guarded screen transitions exercised in isolated fixtures.",
+        "visual": "Two additional approved native previews inspected. Graphics did not expose the Resolution sample in borderless mode. The scenario preview showed an incomplete sample.",
         "authorization": "Owner authorized the isolated muted synthetic probe only.",
         "runtimeEvidence": {
           "path": "localization/locales/ar/probe/runtime-20261120.json",
           "sha256": "f512fd49d793258ff4d173fbb24c3f907034834bb25ab8b1c2fdcfd855969574"
+        },
+        "followupEvidence": {
+          "path": "localization/locales/ar/probe/renderer-followup-20261120.json",
+          "sha256": "50454b5ca25acd1727a9113e3cdee14d8a8ac3e8ab5dfe43ea1aeecaa32b7f57"
         }
       },
       "independentEditorialReview": "Not started. Separate Arabic authorization required.",
       "usage": {
-        "cutoffUtc": "2026-11-20T07:21:37.451Z",
-        "source": "Active Codex session cumulative token_count record",
+        "cutoffUtc": "2026-11-20T08:17:40.197Z",
+        "source": "Cumulative token_count from the active Codex chat",
         "total": {
-          "input_tokens": 18544005,
-          "cached_input_tokens": 18318336,
+          "input_tokens": 74238693,
+          "cached_input_tokens": 73795200,
           "cache_write_input_tokens": 0,
-          "output_tokens": 37807,
-          "reasoning_output_tokens": 8825,
-          "total_tokens": 18581812
+          "output_tokens": 113157,
+          "reasoning_output_tokens": 42847,
+          "total_tokens": 74351850
         },
-        "scope": "Same-chat cumulative intake and synthetic renderer work, including repeated context. This write and subsequent reporting are outside the cutoff."
+        "scope": "Same-chat Arabic technical work through the renderer follow-up, including repeated context. Later work is outside this cutoff."
       },
-      "nextAction": "Await the owner’s explicit decision on the open renderer gate before mass Arabic authoring. The final ZIP needs independent editorial acceptance and separate runtime authorization."
+      "nextAction": "Review the exact city message capture if present. Bound mixed-run behavior, mark positioning, clipping and dynamic substitutions. Complete the active and pre-Apply picker checks, narrow UI, small HUD, headings/bold and a visible native label before mass translation."
     },
     "cs": {
       "runtimeLanguageId": null,

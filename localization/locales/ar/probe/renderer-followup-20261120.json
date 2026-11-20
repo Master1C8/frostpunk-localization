@@ -1,0 +1,421 @@
+{
+  "schemaVersion": 1,
+  "locale": "ar",
+  "stage": "probe",
+  "status": "renderer gate needs review",
+  "prior": {
+    "path": "localization/locales/ar/probe/runtime-20261120.json",
+    "sha256": "f512fd49d793258ff4d173fbb24c3f907034834bb25ab8b1c2fdcfd855969574"
+  },
+  "identity": {
+    "name": "ArabicVN",
+    "guidHex": "9dea4028546743d89ec70efe8dd8d9fa",
+    "logicalAutonym": "العربية (VN)"
+  },
+  "model": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "decisions": [
+    "Continue renderer feasibility first.",
+    "Same chat only for visual review.",
+    "Owner authorized one additional packet of up to two prepared WebP previews."
+  ],
+  "nativePath": {
+    "binarySha256": "0d8855638bc3faff4a2cf57dffe326b58418cf7185e348623a4d8115c23a78ca",
+    "layoutPredicate": "0x100e2d2d0 resolves the selected name to a GUID and returns true for the original Farsi or Arabic GUID.",
+    "renderCallSites": [
+      "0x100e7e596",
+      "0x100e807a3",
+      "0x100e81741"
+    ],
+    "arabicForms": "Native initializer at 0x100dc27e0 builds Arabic letter data with Unicode presentation forms. Its renderer consumers are separate from the language picker’s key selection.",
+    "loader": "The packaged launcher loads Contents/Frameworks/VNFrostpunkLanguages.dylib. Installed bytes and runtime activation were both verified.",
+    "bridgeExperiment": {
+      "path": "localization/locales/ar/probe/native-rtl.patch",
+      "sha256": "a8ce81588b72505414031acdbc74c62087097143cf8ead4683ff73b6b77dfd36"
+    },
+    "bridgeBuild": {
+      "path": "dist/ar-native-layout-bridge-v3-20261120/build.json",
+      "sha256": "0d61cd355af60460a6bbd8e63ee6f1928c106dca9a0d33021567e951dad357b6"
+    },
+    "scope": "Opt-in descriptor with exact ArabicVN GUID. The canonical bridge source is unchanged. The experiment delegates other active names to the original predicate.",
+    "negativeControl": {
+      "path": "dist/ar-rtl-layout-control-20261120/unpatched-rejection.log",
+      "sha256": "5380ca225a60e9fff91542591f16a77967165be8dd3436b4bed4dd13cfae85a9"
+    }
+  },
+  "singleLineControl": {
+    "reference": {
+      "path": "dist/ar-rtl-layout-control-20261120/icu-control.json",
+      "sha256": "2902c0f0fe9a7e8b4adce65e8aba0a5c1f4ae3b7c7485462e2d2e4ce2b0f127e"
+    },
+    "x86SystemICUFixture": {
+      "path": "dist/ar-rtl-layout-control-20261120/system-icu.cpp",
+      "sha256": "d5ab3ba1657d005fe893a9822c5cc367b6803feee3dcbaff460bf7915fb73357"
+    },
+    "result": "Rosetta x86_64 linked to macOS system ICU and passed fixed tests for the picker, Latin/numeric values and two chosen line boundaries.",
+    "suffixComparison": {
+      "path": "dist/ar-rtl-layout-control-20261120/picker-suffix.json",
+      "sha256": "3fd0b12820683e36b440e381a76abdc72bbc459098bf161c00e1a3a3bdbc044c"
+    },
+    "fallbackReadBack": {
+      "path": "dist/ar-synthetic-native-rtl-fallback-20261120/fallback-binding.json",
+      "sha256": "360c13332583d127b1cc39b67c8b74aa22a4a889ff6c165398f110f9886168f5"
+    },
+    "resultInGame": "The English fallback with presentation forms moved the recognizable (VN) raster to the left compared with logical text under the inactive RTL path. After Apply, the native formatter was active when revisiting Settings. The Arabic pack stays logical in this combined probe.",
+    "combinedProbeSuffixMeasurement": {
+      "templateBounds": [
+        910,
+        719,
+        43,
+        24
+      ],
+      "original": {
+        "x": 910,
+        "y": 719,
+        "iou": 1.0,
+        "sourceSha256": "b02592cc88dd452756d860ff8c61a2d4d3dfaa390e1a70c768d0c91c37ececb7"
+      },
+      "logical": {
+        "x": 888,
+        "y": 719,
+        "iou": 0.9804560260586319,
+        "sourceSha256": "5de2633f93126d27f2387e8ea7e1157447f6832d2f7d8e00584ee0c67689f1e8"
+      },
+      "appendedEnglishFallback": {
+        "x": 787,
+        "y": 719,
+        "iou": 0.9490445859872612,
+        "sourceSha256": "deb4578264aaac3b65148d1ada5599987d5b14da9183ce0c57121bc3e77f9a5b"
+      }
+    }
+  },
+  "fixtures": {
+    "ar-synthetic-picker-visual-order-20261120": {
+      "path": "dist/ar-synthetic-picker-visual-order-20261120/receipt.json",
+      "sha256": "323b123547520a477f589ca466823506d8c5c0ecbf4adc2c15749d9efba4ddab"
+    },
+    "ar-synthetic-native-rtl-loaded-20261120": {
+      "path": "dist/ar-synthetic-native-rtl-loaded-20261120/receipt.json",
+      "sha256": "ea0965a7bd7a70f6f071f27ace1bc7b1a9ba9dc48447d455fe7c34a9126a9936"
+    },
+    "ar-synthetic-native-rtl-opening-20261120": {
+      "path": "dist/ar-synthetic-native-rtl-opening-20261120/receipt.json",
+      "sha256": "62355d5a33d7daba48a0f28364852cce75de2db274fbcdd365b1f6d0ec7da926"
+    }
+  },
+  "runs": {
+    "firstFreshRestart": {
+      "process": {
+        "path": "localization/runtime/ar-synthetic-restart-renderer-20261120/process-final.json",
+        "sha256": "f2fd4ffc8f86c914763015244d6224f699def9b6dcf2306e513fda7691cca9b5"
+      },
+      "log": {
+        "path": "localization/runtime/ar-synthetic-restart-renderer-20261120/stdout.log",
+        "sha256": "2aebbcc771840fa20500ff5a62b437cf643b541a0671f92aa973ab3ef738ac00"
+      },
+      "driver": {
+        "path": "localization/runtime/ar-synthetic-restart-renderer-20261120/drive.py",
+        "sha256": "f14bbd3cf642d50de84bce71736ea08af1baa66a996589b082e182ee4ba7d18b"
+      },
+      "setup": {
+        "path": "localization/runtime/ar-synthetic-restart-renderer-20261120/setup.json",
+        "sha256": "ca2929085dcc06c153a13ef6c8f482f86f0d2998d289f18a3d9759a107fafcfb"
+      },
+      "pid": 71584
+    },
+    "pickerVisualControl": {
+      "process": {
+        "path": "localization/runtime/ar-synthetic-picker-visual-order-20261120/process-final.json",
+        "sha256": "5b16b24997743c2923e687d64d817412b03e79cfa26c9b26124b75e5e5f399e6"
+      },
+      "log": {
+        "path": "localization/runtime/ar-synthetic-picker-visual-order-20261120/stdout.log",
+        "sha256": "cf7fa6999e961864658c03eee6dd91212e7b9f8065322e6d7b2e26a1a3ecc75f"
+      },
+      "driver": {
+        "path": "localization/runtime/ar-synthetic-picker-visual-order-20261120/drive.py",
+        "sha256": "069a67dca57658f4140ff4cd2ef27f673a79d1ba7cd567ad7f6ec13c00a18b69"
+      },
+      "setup": {
+        "path": "localization/runtime/ar-synthetic-picker-visual-order-20261120/setup.json",
+        "sha256": "0a73c92714d44b69feeaf3e14ae856b27525de609d1432d34ba95532fb9ca382"
+      },
+      "pid": 75741,
+      "apply": {
+        "path": "localization/runtime/ar-synthetic-picker-visual-order-20261120/phase-passed.json",
+        "sha256": "51a0a9c45ddc74af0e24a582aa3f5e1d572d3bb91160aaef9a6c24beba1bf2b3"
+      },
+      "picker-8-label": {
+        "frame": {
+          "path": "localization/runtime/ar-synthetic-picker-visual-order-20261120/picker-8.png",
+          "sha256": "4c7b3db4cada571f5798bf39e78ec11281b34e2eb1118cf857c970f2ba0e5da2"
+        },
+        "preview": {
+          "path": "localization/runtime/ar-synthetic-picker-visual-order-20261120/previews/picker-8-label.webp",
+          "sha256": "bfe714bc85841e290eb83364a0a95ada8927da93e9e31d3de506fa4e640c76cb"
+        },
+        "transfer": {
+          "path": "localization/runtime/ar-synthetic-picker-visual-order-20261120/picker-8-label.preview.json",
+          "sha256": "10ff8fb269ffe011a8e41aa5aafe8d3236a76d6dd6edbd2fcc8599bb2059747c"
+        }
+      }
+    },
+    "misplacedBridge": {
+      "process": {
+        "path": "localization/runtime/ar-synthetic-native-rtl-20261120/process-final.json",
+        "sha256": "14d59ec4b8e09ae3a33688424ecb25029244c0914b9c72141e7d37d2487e9ede"
+      },
+      "log": {
+        "path": "localization/runtime/ar-synthetic-native-rtl-20261120/stdout.log",
+        "sha256": "e532fc711a068bff077dc53471784305aa543bd4ba93e8eb0746ba3f565031ed"
+      },
+      "driver": {
+        "path": "localization/runtime/ar-synthetic-native-rtl-20261120/drive.py",
+        "sha256": "2936ecd36477cc7ee2fc4ed1264aba1e9272b3720093e38293592ac4ff29aaa1"
+      },
+      "setup": {
+        "path": "localization/runtime/ar-synthetic-native-rtl-20261120/setup.json",
+        "sha256": "f3e940aa1f4a9ad726d6fb1cd423af4af84c8fb7c813b4a1556a0b7dc6a033da"
+      },
+      "pid": 82414,
+      "apply": {
+        "path": "localization/runtime/ar-synthetic-native-rtl-20261120/phase-passed.json",
+        "sha256": "51a0a9c45ddc74af0e24a582aa3f5e1d572d3bb91160aaef9a6c24beba1bf2b3"
+      }
+    },
+    "correctlyInstalledBridge": {
+      "process": {
+        "path": "localization/runtime/ar-synthetic-native-rtl-loaded-20261120/process-final.json",
+        "sha256": "b63c4c8c6261214ca4167820e03c3360e971a3c2545bda54a1628b0d91720b9e"
+      },
+      "log": {
+        "path": "localization/runtime/ar-synthetic-native-rtl-loaded-20261120/stdout.log",
+        "sha256": "54bf51f4913709e9f5974daad2fa6965edfbd3d8651769b495bef1362b1c5b2e"
+      },
+      "driver": {
+        "path": "localization/runtime/ar-synthetic-native-rtl-loaded-20261120/drive.py",
+        "sha256": "2936ecd36477cc7ee2fc4ed1264aba1e9272b3720093e38293592ac4ff29aaa1"
+      },
+      "setup": {
+        "path": "localization/runtime/ar-synthetic-native-rtl-loaded-20261120/setup.json",
+        "sha256": "f3c7da27a563307d208fd877936995049baacc636fcda1864deacbeb357c0148"
+      },
+      "pid": 85527,
+      "apply": {
+        "path": "localization/runtime/ar-synthetic-native-rtl-loaded-20261120/phase-passed.json",
+        "sha256": "51a0a9c45ddc74af0e24a582aa3f5e1d572d3bb91160aaef9a6c24beba1bf2b3"
+      },
+      "after-activation": {
+        "frame": {
+          "path": "localization/runtime/ar-synthetic-native-rtl-loaded-20261120/after-activation.png",
+          "sha256": "3f68fa1af1fe664c09c2e5a3dc81534107e5aeced57b155824f3abd88fbdf2bd"
+        },
+        "preview": {
+          "path": "localization/runtime/ar-synthetic-native-rtl-loaded-20261120/previews/after-activation.webp",
+          "sha256": "c04ecf65b32994a8840d86bb09ca6da1dd4e2a8bd28fe3dca91822150b134c8a"
+        },
+        "transfer": {
+          "path": "localization/runtime/ar-synthetic-native-rtl-loaded-20261120/after-activation.preview.json",
+          "sha256": "896dc1750947da30743040837f24470f9db759c6eeb6d2fb6569639511677806"
+        }
+      }
+    },
+    "rendererRestartAndGraphics": {
+      "process": {
+        "path": "localization/runtime/ar-synthetic-native-rtl-restart-20261120/process-final.json",
+        "sha256": "87419c2800bc1cda656561057896d683ab4f303b9a3785252456c37e4ae2378c"
+      },
+      "log": {
+        "path": "localization/runtime/ar-synthetic-native-rtl-restart-20261120/stdout.log",
+        "sha256": "0a558ddcf1d5df7828535c1cf1e7ef1fecd9148abc066f0b63de4d50ebc82964"
+      },
+      "driver": {
+        "path": "localization/runtime/ar-synthetic-native-rtl-restart-20261120/drive.py",
+        "sha256": "1bf1345a7f78d7059dd364548b685832c630d7814b3537c034884f6f32412b4a"
+      },
+      "setup": {
+        "path": "localization/runtime/ar-synthetic-native-rtl-restart-20261120/setup.json",
+        "sha256": "6edae65a0dea401b83905c166c634d95613bba1f056ef95ed858793248af0eaa"
+      },
+      "pid": 85915,
+      "title-rtl": {
+        "frame": {
+          "path": "localization/runtime/ar-synthetic-native-rtl-restart-20261120/title-rtl-03.png",
+          "sha256": "a674d19432a69cc7b8ab89ebeaab5e359285654c254e53ea2dec9378c59baa67"
+        },
+        "preview": {
+          "path": "localization/runtime/ar-synthetic-native-rtl-restart-20261120/previews/title-rtl-03.webp",
+          "sha256": "71b628caf4c44cec38df6a0b07735cdcdc270614aee491e5dabde5c4432a582c"
+        },
+        "transfer": {
+          "path": "localization/runtime/ar-synthetic-native-rtl-restart-20261120/title-rtl.preview.json",
+          "sha256": "11c9be3c8e278de7f39edac5cc145ac7ca015e4439317211eeab5d67ce207d74"
+        }
+      },
+      "menu-rtl": {
+        "frame": {
+          "path": "localization/runtime/ar-synthetic-native-rtl-restart-20261120/menu-rtl-02.png",
+          "sha256": "8ef96b83acd6a2adf5637b809b403380afc797f9b256c0c43c7567ea8e42578d"
+        },
+        "preview": {
+          "path": "localization/runtime/ar-synthetic-native-rtl-restart-20261120/previews/menu-rtl-02.webp",
+          "sha256": "73c44dcaa1822cd3b68bc56abc12b253b5514abd23aeda7ea8467a00676d8190"
+        },
+        "transfer": {
+          "path": "localization/runtime/ar-synthetic-native-rtl-restart-20261120/menu-rtl.preview.json",
+          "sha256": "10fdfc7f7f6c5a0888b3de0b39ef19aece6fefda894a259b2eadcd9c7a612b37"
+        }
+      },
+      "settings-rtl": {
+        "frame": {
+          "path": "localization/runtime/ar-synthetic-native-rtl-restart-20261120/settings-rtl-02.png",
+          "sha256": "3ca177bd6d652a682c1a36643900e98875ad72bdab92407a4c2fa84e372b98d9"
+        },
+        "preview": {
+          "path": "localization/runtime/ar-synthetic-native-rtl-restart-20261120/previews/settings-rtl-02.webp",
+          "sha256": "20f293c59b6ddf644fa65c43ad8055d5130b1cc03411beb1c9fd0d8c62e42014"
+        },
+        "transfer": {
+          "path": "localization/runtime/ar-synthetic-native-rtl-restart-20261120/settings-rtl.preview.json",
+          "sha256": "6fa582d2ae598cb0a07ad84df3eaed3f309c95f335f0ba46ef0059127bdf14b2"
+        }
+      },
+      "graphics-rtl-full": {
+        "frame": {
+          "path": "localization/runtime/ar-synthetic-native-rtl-restart-20261120/graphics-rtl-01.png",
+          "sha256": "94f5583b33f71c913513eb2b3ad45cfd4d24211a0e5996bd91543ad40b9d15b6"
+        },
+        "preview": {
+          "path": "localization/runtime/ar-synthetic-native-rtl-restart-20261120/previews/graphics-rtl-full.webp",
+          "sha256": "d1b9eee0870a57ad8706d75c427ac5cbc2ed0c215df55111eee6adc1e924088c"
+        },
+        "transfer": {
+          "path": "localization/runtime/ar-synthetic-native-rtl-restart-20261120/graphics-rtl-full.preview.json",
+          "sha256": "d203229bf4054e1538efb1172999ca2903ea160b3e34d98b01513b65e26c8f17"
+        }
+      }
+    },
+    "combinedOpeningProbe": {
+      "process": {
+        "path": "localization/runtime/ar-synthetic-native-rtl-opening-fixture-20261120/process-final.json",
+        "sha256": "0b2e30fe54017429e3b7db33a265e521486a3bf59960aab662605730ab3e3edc"
+      },
+      "log": {
+        "path": "localization/runtime/ar-synthetic-native-rtl-opening-fixture-20261120/stdout.log",
+        "sha256": "a804716442f832d1c65f044cf910dd4614e993f4e4068bdf163580ffa8494e03"
+      },
+      "driver": {
+        "path": "localization/runtime/ar-synthetic-native-rtl-opening-fixture-20261120/drive.py",
+        "sha256": "b91d947a0bef309cf6f5eafd682b765820eb1c5e446da5f0f1bd0755fb7361af"
+      },
+      "setup": {
+        "path": "localization/runtime/ar-synthetic-native-rtl-opening-fixture-20261120/setup.json",
+        "sha256": "ad877b7f9076cf2b54b447eb623c2a9ea61df02d42c4989b19186731b60a9c65"
+      },
+      "pid": 93637,
+      "apply": {
+        "path": "localization/runtime/ar-synthetic-native-rtl-opening-fixture-20261120/phase-passed.json",
+        "sha256": "51a0a9c45ddc74af0e24a582aa3f5e1d572d3bb91160aaef9a6c24beba1bf2b3"
+      },
+      "active-picker": {
+        "frame": {
+          "path": "localization/runtime/ar-synthetic-native-rtl-opening-fixture-20261120/active-picker-02.png",
+          "sha256": "873e8e71650c4faa481df2bbf775f1df2f17289a545383ff35200889091b776d"
+        },
+        "preview": {
+          "path": "localization/runtime/ar-synthetic-native-rtl-opening-fixture-20261120/previews/active-picker-02.webp",
+          "sha256": "e962652f1e71a331841f9846d0d3cd4e8fab076475f649ab2509deb0325b3b94"
+        },
+        "transfer": {
+          "path": "localization/runtime/ar-synthetic-native-rtl-opening-fixture-20261120/active-picker.preview.json",
+          "sha256": "218b00c4087931410827f61875aa552550d43a6260bdbb270718105145510430"
+        }
+      },
+      "opening-body-full": {
+        "frame": {
+          "path": "localization/runtime/ar-synthetic-native-rtl-opening-fixture-20261120/opening-body-01.png",
+          "sha256": "d572ad66e25974e077db0892d79bc98827638eaad4542ee39bdcf24d843a06f3"
+        },
+        "preview": {
+          "path": "localization/runtime/ar-synthetic-native-rtl-opening-fixture-20261120/previews/opening-body-full.webp",
+          "sha256": "732a5c733eee3d03f816327a92f98cacb729d63b078e95e9b8d89a95085170a6"
+        },
+        "transfer": {
+          "path": "localization/runtime/ar-synthetic-native-rtl-opening-fixture-20261120/opening-body-full.preview.json",
+          "sha256": "3b239a075de05bb5a0c7413f4aea2397110ac8d81230f692f625852dcde4f97e"
+        }
+      }
+    },
+    "cityMessageGuard": {
+      "process": {
+        "path": "localization/runtime/ar-synthetic-native-rtl-city-message-20261120/process-final.json",
+        "sha256": "d988013a17f267642e66a6f941043ecc1de278fcdf2ab3c3334fec4fd40e5f06"
+      },
+      "log": {
+        "path": "localization/runtime/ar-synthetic-native-rtl-city-message-20261120/stdout.log",
+        "sha256": "8edb031999d88719d382923568ee1d08a721179e0741d7932df294acc2eee87c"
+      },
+      "driver": {
+        "path": "localization/runtime/ar-synthetic-native-rtl-city-message-20261120/drive.py",
+        "sha256": "219a6dac24db860ff2ad747176af1b6a160512372e90d8d372f77fe646f8643b"
+      },
+      "setup": {
+        "path": "localization/runtime/ar-synthetic-native-rtl-city-message-20261120/setup.json",
+        "sha256": "23da1dc6ef33778a3c656f0c007bffa7200a768d87d1ae14fc77c5ade5648ac0"
+      },
+      "pid": 96179,
+      "city-message": {
+        "frame": {
+          "path": "localization/runtime/ar-synthetic-native-rtl-city-message-20261120/city-message-05.png",
+          "sha256": "e420ba0c428c1f631db9ccae044968d8b1a10fe6affb644a124a5011fa3742e3"
+        },
+        "preview": {
+          "path": "localization/runtime/ar-synthetic-native-rtl-city-message-20261120/previews/city-message-05.webp",
+          "sha256": "461951d317390358e3247e129c975e26c18cc02882ad2d428c4e7a8b2db452e9"
+        },
+        "transfer": {
+          "path": "localization/runtime/ar-synthetic-native-rtl-city-message-20261120/city-message.preview.json",
+          "sha256": "f4d73a1a4d948c984dc816da9e936c862e1516bc64450381cf56c3b559873972"
+        }
+      },
+      "ocr": {
+        "path": "localization/runtime/ar-synthetic-native-rtl-city-message-20261120/city-message.ocr.json",
+        "sha256": "df744cb2e538aaaa33f0abc5610ca15ba9ce81c4fdb57ba9accc313bf9e1d8d1"
+      },
+      "fullPreparedPreview": {
+        "path": "localization/runtime/ar-synthetic-native-rtl-city-message-20261120/previews/city-message-full.webp",
+        "sha256": "7726158caf90701c16348dd0d09d6280a6a40db33f0e221ebc6652ce86d75f63"
+      },
+      "fullPreparedMetadata": {
+        "path": "localization/runtime/ar-synthetic-native-rtl-city-message-20261120/city-message-full.preview.json",
+        "sha256": "5f91a8fb30d4a98650312f4ecb668de873220983c263ea75173b1da91d692aee"
+      },
+      "ocrArabic": {
+        "path": "localization/runtime/ar-synthetic-native-rtl-city-message-20261120/city-message.ocr-ar.json",
+        "sha256": "d144e1348e54f069345d64491cb86b88a83f6fe67b0e50c3b1dfea21b0e99446"
+      }
+    }
+  },
+  "observations": [
+    "The first fresh launch restored ArabicVN, but the title OCR call timed out.",
+    "The first instrumented build put the experimental dylib in Resources. The launcher loaded the stock Frameworks library, so Apply worked without experimental RTL activation. The builder now verifies the exact Frameworks manifest entry.",
+    "The corrected branch activated after Apply and after a fresh restart with the persisted ArabicVN selection.",
+    "The approved Graphics preview showed a readable menu. The Resolution sample was unavailable in the borderless mode. The visible refresh-rate value looked incomplete, and its cause is unverified.",
+    "The approved scenario preview showed only a small fragment of the multiline sample before the transition completed. The frame does not demonstrate line wrapping or mixed-run correctness. The city-message control binds exact occurrence IDs 12461 and 12462."
+  ],
+  "cityMessage": "The center-screen capture’s Arabic OCR recognized the complete heading, العربية (VN), at confidence 0.5. The best body result remained a short mixed-direction fragment with low confidence. The complete paragraphs and exact Latin/numeric runs remain unverified.",
+  "unrunOrUnverified": [
+    "Full-font manual review of the repaired picker",
+    "Arabic heading and bold visual acceptance",
+    "Full multiline and mixed-direction rendering",
+    "Narrow Resolution field in a mode with an enabled row",
+    "Small HUD with substitutions",
+    "Visible native Arabic label",
+    "Editorial acceptance and final ZIP"
+  ],
+  "boundary": "Synthetic fixtures only. Earlier English records, the seven previous VN payloads and original executable were preserved. Technical activation is evidenced in the game logs. Full RTL visual acceptance remains open.",
+  "fixtureCompatibility": "Default adapter archive bytes match its previous HEAD implementation for the seven-VN base. The five language-pack unit tests and the x86_64 bridge fixture passed. Separate archive reads verified logical ArabicVN text and unchanged earlier English bodies."
+}

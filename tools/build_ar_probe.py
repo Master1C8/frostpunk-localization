@@ -6,6 +6,7 @@ import json
 from pathlib import Path
 import struct
 import subprocess
+import unicodedata
 from zipfile import ZipFile
 
 from PIL import ImageFont
@@ -27,6 +28,14 @@ from verify_id_corpus_fonts import GLYPH, bitmap, measure
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'dist/ar-synthetic-logical-20261120'
 REPAIRED = ROOT / 'dist/ar-synthetic-picker-ink-20261120'
+VISUAL_CONTROL = ROOT / 'dist/ar-synthetic-picker-visual-order-20261120'
+NATIVE_CONTROL = ROOT / 'dist/ar-synthetic-native-rtl-loaded-20261120'
+NATIVE_FALLBACK_CONTROL = ROOT / 'dist/ar-synthetic-native-rtl-fallback-20261120'
+OPENING_CONTROL = ROOT / 'dist/ar-synthetic-native-rtl-opening-20261120'
+NATIVE_BRIDGE = 'Contents/Frameworks/VNFrostpunkLanguages.dylib'
+# Fixed physical left-to-right glyph stream from the ICU reference control.
+# This deliberately pre-shaped string belongs only to the diagnostic copy.
+PICKER_CONTROL = '(VN) \ufe94\ufef4\ufe91\ufeae\ufecc\ufedf\ufe8d'
 SAMPLES = {
     7080: 'بِسْمِ اللَّهِ، العربية (VN) ١٢٣؟\n\n'
           'اختبار النص: Frostpunk 123/45، −40°C. اتصال الحروف مع الأرقام والرموز. '
@@ -83,9 +92,30 @@ def replace_picker_ink(stock, font_path, letters):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--repair-picker-ink', action='store_true')
+    variants = parser.add_mutually_exclusive_group()
+    variants.add_argument('--repair-picker-ink', action='store_true')
+    variants.add_argument('--visual-order-control', action='store_true')
+    variants.add_argument('--native-rtl-bridge', type=Path,
+                          help='Verified experimental bridge build directory')
+    parser.add_argument('--fallback-picker-control', action='store_true',
+                        help='Pre-shape the appended English fallback label in the native RTL probe')
+    parser.add_argument('--opening-field-control', action='store_true',
+                        help='Also bind the Arabic sample to the first visible New Home message')
     options = parser.parse_args()
-    out = REPAIRED if options.repair_picker_ink else OUT
+    if options.fallback_picker_control and not options.native_rtl_bridge:
+        parser.error('--fallback-picker-control requires --native-rtl-bridge')
+    if options.opening_field_control and not options.fallback_picker_control:
+        parser.error('--opening-field-control requires --fallback-picker-control')
+    repair_picker = bool(options.repair_picker_ink or options.visual_order_control or options.native_rtl_bridge)
+    out = REPAIRED if repair_picker else OUT
+    if options.visual_order_control:
+        out = VISUAL_CONTROL
+    if options.native_rtl_bridge:
+        out = NATIVE_CONTROL
+    if options.fallback_picker_control:
+        out = NATIVE_FALLBACK_CONTROL
+    if options.opening_field_control:
+        out = OPENING_CONTROL
     assert __debug__ and not out.exists()
     config = read_json(ROOT / 'localization/CHECKPOINT.json')['locales']['ar']
     base = ROOT / json.loads(pinned(config['probe']['baseInstallationReadBack']))['app']
@@ -107,18 +137,32 @@ def main():
         'robotoslab-regular.ttf': 'NotoSansARRegular.ttf',
         'robotoslab-bold.ttf': 'NotoSansARBold.ttf',
     }
-    locale = dict(name=config['runtimeLanguageId'], nativeName=config['autonym'],
+    logical_label = config['autonym']
+    picker_label = logical_label
+    if options.visual_order_control or options.fallback_picker_control:
+        assert logical_label.endswith(' (VN)')
+        assert unicodedata.normalize('NFKC', PICKER_CONTROL[5:])[::-1] == logical_label[:-5]
+    if options.visual_order_control:
+        picker_label = PICKER_CONTROL
+    locale = dict(name=config['runtimeLanguageId'], nativeName=picker_label,
                   guidHex=config['runtimeGuidHex'], filename='arabic-vn.lngp',
                   referenceLanguage='English', fontReferenceLanguage='Russian',
                   fontFaceOverrides=roles, isoCode='ar')
     inputs = {Path(ref['path']).name: ref for ref in config['sourceBinding']['inputs']}
     english, project = (pinned(inputs[name]) for name in ('english.lang', 'project.configbin'))
     rows = parse_lang(english)
-    synthetic = build_lang([dict(row, value=SAMPLES.get(row['ordinal'], row['value'])) for row in rows])
+    samples = dict(SAMPLES)
+    if options.opening_field_control:
+        assert rows[12461]['key'] == 'Generated/MessagesConfig/Messages/Main Narrative Line/Entries/001 START/Description'
+        assert rows[12462]['key'] == 'Generated/MessagesConfig/Messages/Main Narrative Line/Entries/001 START/Title'
+        samples.update({12461: SAMPLES[7080], 12462: logical_label})
+    synthetic = build_lang([dict(row, value=samples.get(row['ordinal'], row['value'])) for row in rows])
     validate_target(rows, parse_lang(synthetic))
-    assert all(rows[i]['value'].count('\n') == text.count('\n') for i, text in SAMPLES.items())
+    assert all(rows[i]['value'].count('\n') == text.count('\n') for i, text in samples.items())
     resources = base / RESOURCE
-    archive, pack_hash, preserved = adapt_archive(resources, english, synthetic, previous, locale)
+    fallback_label = PICKER_CONTROL if options.fallback_picker_control else None
+    archive, pack_hash, preserved = adapt_archive(resources, english, synthetic, previous, locale,
+                                                   fallback_autonym=fallback_label)
 
     original = (base / RUNTIME_ORIGINAL).read_bytes()
     native = read_json(ROOT / 'localization/locales/uk/native-text/authored.json')
@@ -131,16 +175,35 @@ def main():
     native['edits'] = [row for row in native['edits'] if row['source'] == 'FEEDBACK']
     descriptor_bytes, _ = adapt_descriptor(original, descriptor, native, locale,
                                             previous_names=tuple(row['name'] for row in previous))
+    bridge_bytes = None
+    if options.native_rtl_bridge:
+        assert file_digest(base / NATIVE_BRIDGE) == manifest['files'][NATIVE_BRIDGE]['target']
+        bridge = options.native_rtl_bridge.resolve(strict=True)
+        assert bridge.is_relative_to(ROOT / 'dist')
+        compiled = read_json(bridge / 'build.json')
+        bridge_path = bridge / Path(NATIVE_BRIDGE).name
+        assert file_digest(bridge_path) == compiled['artifacts'][bridge_path.name]
+        variant_source = bridge / 'source/locale_bridge.mm'
+        assert file_digest(variant_source) == compiled['sourceSha256']['locale_bridge.mm']
+        bridge_bytes = bridge_path.read_bytes()
+        marker = b'Native RTL renderer activated for ArabicVN'
+        assert marker in variant_source.read_bytes() and marker in bridge_bytes, 'Missing experimental RTL branch'
+        parsed_descriptor = json.loads(descriptor_bytes)
+        parsed_descriptor['languages'][locale['name']]['nativeRTLProbe'] = True
+        descriptor_bytes = (json.dumps(parsed_descriptor, indent=2, ensure_ascii=False) + '\n').encode()
 
     pinned(config['probe']['fontCandidate'])
     pinned(config['probe']['fontLicense'])
     font_path = str(ROOT / config['probe']['fontCandidate']['path'])
     groups = {
-        'samples': set(''.join(SAMPLES.values()).replace('\n', '')),
+        'samples': set(''.join(samples.values()).replace('\n', '')),
         'latin': {chr(cp) for cp in range(32, 127)},
     }
     alphabet = set.union(*groups.values())
     assert glyphs(font_path, alphabet) == alphabet
+    if options.native_rtl_bridge:
+        forms = {chr(code) for code in range(0xfe70, 0xfefd)}
+        alphabet |= glyphs(font_path, forms)
     fonts = {}
     face_names = dict.fromkeys(roles.values())
     for name, weight in zip(face_names, (400, 700)):
@@ -158,8 +221,10 @@ def main():
     assert not picker['coverage']['picker']['missing']
     target_project = custom_project_config(project, [*previous, locale])
     _, index, names, tail = common_updates(resources, target_project, fonts)
-    if options.repair_picker_ink:
+    if repair_picker:
         letters = {ord(char) for char in locale['nativeName'] if ord(char) >= 0x0600}
+        if options.native_rtl_bridge:
+            letters |= {ord(char) for char in PICKER_CONTROL[5:]}
         fixed_picker = replace_picker_ink(stock_picker, font_path, letters)
         del stock_picker
         packed = engine_gzip(fixed_picker)
@@ -177,6 +242,8 @@ def main():
     require_closed(app)
     changes = {f'{RESOURCE}/{name}': data for name, data in archive.items()}
     changes.update({DESC: descriptor_bytes, RESOURCE + '/common.idx': index, RESOURCE + '/common.str': names})
+    if bridge_bytes is not None:
+        changes[NATIVE_BRIDGE] = bridge_bytes
     for name, data in changes.items():
         (app / name).write_bytes(data)
     with (app / RESOURCE / 'common.dat').open('ab') as stream:
@@ -190,25 +257,33 @@ def main():
     for name, data in changes.items():
         assert (app / name).read_bytes() == data
     actual = {row['name']: row for row in archive_records(app / RESOURCE, 'common')}
-    changed_common = {'project.configbin', PICKER} if options.repair_picker_ink else {'project.configbin'}
+    changed_common = {'project.configbin', PICKER} if repair_picker else {'project.configbin'}
     for name in old.keys() - changed_common:
         assert {k: v for k, v in actual[name].items() if k != 'ordinal'} == {
             k: v for k, v in old[name].items() if k != 'ordinal'}
     with (app / RESOURCE / 'common.dat').open('rb') as stream:
         for name, data in {'project.configbin': target_project, **fonts}.items():
             assert read_payload(stream, actual[name]) == data
-        if options.repair_picker_ink:
+        if repair_picker:
             assert read_payload(stream, actual[PICKER]) == fixed_picker
+    transform = 'Logical Unicode. No shaping or bidi preprocessing.'
+    if options.visual_order_control:
+        transform = 'Only the picker receives fixed contextual forms in physical left-to-right order.'
+    if fallback_label is not None:
+        transform = 'Only the appended English fallback label is pre-shaped. ArabicVN text remains logical.'
     receipt = {
         'app': str(app.relative_to(ROOT)), 'identity': locale, 'model': config['modelGate']['observed'],
-        'samples': SAMPLES, 'packSha256': pack_hash, 'preservedPayloads': {
+        'samples': samples, 'packSha256': pack_hash, 'preservedPayloads': {
             k: v for k, v in preserved.items() if k != 'fonts.config'},
         'changedFiles': {name: file_digest(app / name) for name in
                          (*changes, RESOURCE + '/common.dat', 'Contents/MacOS/Frostpunk',
                           'Contents/_CodeSignature/CodeResources')},
         'signerProof': signer, 'picker': picker['coverage'],
-        'repairedPickerInk': options.repair_picker_ink,
-        'transform': 'Logical Unicode code points. The probe applies neither Arabic shaping nor bidi reordering.',
+        'repairedPickerInk': repair_picker,
+        'logicalAutonym': logical_label,
+        'englishFallbackAutonym': fallback_label if fallback_label is not None else picker_label,
+        'nativeRTLProbeBridge': file_digest(bridge_path) if bridge_bytes is not None else None,
+        'transform': transform,
         'status': 'static fixture verified',
     }
     (out / 'receipt.json').write_text(json.dumps(receipt, ensure_ascii=False, indent=2) + '\n')
