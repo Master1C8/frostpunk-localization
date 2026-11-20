@@ -8,6 +8,7 @@ from build_zh_tw_probe import pinned
 from frostpunk_assets import parse_lang
 from frostpunk_credits import DEFAULT_CONTRACT
 from prepare_ar_editorial_closure import SUBTITLE_IDS, structured_text_evidence
+from prepare_ar_independent_delta import prepare as derive_delta
 from prepare_ar_semantic_baseline import fingerprint
 from ru_editorial_review_sets import ids_hash
 
@@ -24,16 +25,32 @@ def manifest_output(manifest_ref, manifest, name):
 def preflight(manifest_ref):
     manifest = load(pinned(manifest_ref))
     assert manifest['locale'] == 'ar'
-    applied = load(pinned(manifest['application']))
-    assert applied['afterLang'] == manifest['target'] and applied['baseline'] == manifest['baseline']
-    source, target = [parse_lang(pinned(ref)) for ref in (applied['source'], manifest['target'])]
+    baseline = load(pinned(manifest['baseline']))
+    cycle = manifest['cycle']
+    delta = None
+    if cycle == 1:
+        applied = load(pinned(manifest['application']))
+        assert applied['afterLang'] == manifest['target'] and applied['baseline'] == manifest['baseline']
+        assert applied['source'] == baseline['source']
+        changed = applied['changedLang']
+        native = load(pinned(applied['native']['authored']))
+    else:
+        applied = load(pinned(manifest['correction']))
+        assert applied['target'] == manifest['target'] and applied['cycle'] == cycle
+        delta = load(manifest_output(manifest_ref, manifest, 'delta.json'))
+        replay, output, _ = derive_delta(manifest['correction'], delta['invalidationsInput'])
+        assert replay == manifest
+        assert all(manifest_output(manifest_ref, manifest, name) == raw for name, raw in output.items())
+        changed = applied['changedLang'] + applied['changedNative']
+        native = load(manifest_output(manifest_ref, manifest, 'native-authored.json'))
+    source, target = [parse_lang(pinned(ref)) for ref in (baseline['source'], manifest['target'])]
     assert len(source) == len(target) == 23475
     assert [r['key'] for r in source] == [r['key'] for r in target]
     values = {f'english.lang:{i}': (old['value'], new['value'])
               for i, (old, new) in enumerate(zip(source, target))}
-    native = load(pinned(applied['native']['authored']))
-    assert len(native['edits']) == 4
     values.update({r['id']: (r['source'], r['target']) for r in native['edits']})
+    values.update({identity: (entry['value'], entry['value'])
+                   for identity, entry in native['intentionalUnchanged'].items()})
     assert len(values) == 23479
     closure = load(manifest_output(manifest_ref, manifest, 'closure.json'))
     closure_ids = manifest_output(manifest_ref, manifest, 'closure-ids.txt').decode().splitlines()
@@ -44,7 +61,7 @@ def preflight(manifest_ref):
     assert len(mandatory) == manifest['mandatoryRegressionUnits']
     assert ids_hash(closure_ids) == closure['closureIdsSha256'] == manifest['closureIdsSha256']
     assert closure_ids == closure['closureIds'] and len(set(closure_ids)) == manifest['closureUnits']
-    assert ids_hash(changed_ids) == closure['changedIdsSha256'] and changed_ids == applied['changedLang']
+    assert ids_hash(changed_ids) == closure['changedIdsSha256'] and changed_ids == changed
     assigned = set(closure_ids)
     assert closure_ids == [i for i in values if i in assigned]
     assert set(changed_ids) | mandatory <= assigned
@@ -55,21 +72,28 @@ def preflight(manifest_ref):
     for identity, row in by_id.items():
         assert (row['source'], row['target']) == values[identity]
         assert all(fingerprint(row[k]) == row[k + 'Utf16Sha256'] for k in ('source', 'target'))
-    build = load(pinned(applied['buildVerification']))
-    credit_owner, = [r['derived'] for r in build['batches'] if 'headingsPath' in r['derived']]
-    contract = load(pinned({'path': str(DEFAULT_CONTRACT), 'sha256': credit_owner['contractSha256']}))
-    headings = load(pinned({'path': credit_owner['headingsPath'], 'sha256': credit_owner['headingsSha256']}))
-    old = {i: {'target': by_id[i]['baselineTarget']} for i in SUBTITLE_IDS}
-    credit_rows, tracks = structured_text_evidence(by_id, old, contract, headings)
-    assert credit_rows == [load(line) for line in manifest_output(
-        manifest_ref, manifest, 'editable-credit-headings.jsonl').splitlines()]
-    assert tracks == load(manifest_output(manifest_ref, manifest, 'timed-subtitle-cues.json'))
-    assert manifest['structuredText'] == {
-        'creditHeadingSpans': len(credit_rows), 'timedSubtitleCues': sum(len(t['cues']) for t in tracks),
-    }
+    if cycle == 1:
+        build = load(pinned(applied['buildVerification']))
+        credit_owner, = [r['derived'] for r in build['batches'] if 'headingsPath' in r['derived']]
+        contract = load(pinned({'path': str(DEFAULT_CONTRACT), 'sha256': credit_owner['contractSha256']}))
+        headings = load(pinned({'path': credit_owner['headingsPath'], 'sha256': credit_owner['headingsSha256']}))
+        old = {i: {'target': by_id[i]['baselineTarget']} for i in SUBTITLE_IDS}
+        credit_rows, tracks = structured_text_evidence(by_id, old, contract, headings)
+        assert credit_rows == [load(line) for line in manifest_output(
+            manifest_ref, manifest, 'editable-credit-headings.jsonl').splitlines()]
+        assert tracks == load(manifest_output(manifest_ref, manifest, 'timed-subtitle-cues.json'))
+        assert manifest['structuredText'] == {
+            'creditHeadingSpans': len(credit_rows), 'timedSubtitleCues': sum(len(t['cues']) for t in tracks),
+        }
+    if delta:
+        review_ids = manifest_output(manifest_ref, manifest, 'review-ids.txt').decode().splitlines()
+        assert review_ids == delta['reviewIds']
+        assert ids_hash(review_ids) == manifest['reviewIdsSha256'] == delta['reviewIdsSha256']
+        assert len(review_ids) == len(set(review_ids)) == manifest['reviewUnits']
+        assigned = set(review_ids)
     packets = load(manifest_output(manifest_ref, manifest, 'packet-index.json'))
     assert [p['id'] for p in packets] == list(range(1, manifest['packets'] + 1))
-    assert SUBTITLE_IDS <= {packet['ids'][0] for packet in packets if len(packet['ids']) == 1}
+    assert SUBTITLE_IDS & assigned <= {packet['ids'][0] for packet in packets if len(packet['ids']) == 1}
     change_set = set(changed_ids)
     seen = set()
     for packet in packets:
@@ -92,13 +116,21 @@ def preflight(manifest_ref):
 
 def verify(manifest_ref, authorization, index):
     manifest, packets, values = preflight(manifest_ref)
-    assert all(record['closureManifest'] == manifest_ref and record['locale'] == 'ar'
-               for record in (authorization, index))
+    assert index['closureManifest'] == manifest_ref and index['locale'] == authorization['locale'] == 'ar'
+    if manifest['cycle'] == 1:
+        assert authorization['closureManifest'] == manifest_ref
+    else:
+        previous = load(pinned(manifest['previousVerification']))
+        assert previous['cycle'] + 1 == manifest['cycle']
+        assert previous['closureManifest'] == manifest['previousClosure']
+        assert load(pinned(previous['authorization'])) == authorization
     assert authorization['ownerAuthorizationEvidence'].strip()
     reviewer = authorization['reviewer']
     assert all(reviewer[k] == value for k, value in REVIEWER.items())
     assert reviewer['agentId'].strip() and reviewer['sessionId'].strip()
     assert load(pinned(authorization['observedModel']))['reviewer'] == reviewer == index['reviewer']
+    if manifest['cycle'] > 1:
+        assert previous['reviewer'] == reviewer
     assert index['target'] == manifest['target'] and index['closureIdsSha256'] == manifest['closureIdsSha256']
     assert len(index['receipts']) == len(packets) and not index.get('descendants')
     known = values.keys()
@@ -126,7 +158,7 @@ def verify(manifest_ref, authorization, index):
         'schemaVersion': 1, 'locale': 'ar', 'cycle': manifest['cycle'], 'closureManifest': manifest_ref,
         'target': manifest['target'], 'closureIdsSha256': manifest['closureIdsSha256'],
         'glossaryFingerprint': manifest['currentGlossaryFingerprint'], 'reviewer': reviewer,
-        'reviewedUnits': manifest['closureUnits'], 'mandatoryRegressionsReviewed': manifest['mandatoryRegressionUnits'],
+        'reviewedUnits': len(assigned), 'mandatoryRegressionsReviewed': sum(len(p['mandatoryIds']) for p in packets),
         'findings': list(findings.values()), 'contextFindings': list(context_findings.values()),
         'clean': not findings and not context_findings,
     }
