@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "locale": "ar",
+  "exactZip": {
+    "path": "dist/ar-multiline-package-20261121/frostpunk-ar-vn-1.6.1.zip",
+    "sha256": "ecbd4f055dd68d9a77894d929dbab7a8301380d812c4e772e229580ad2d874b4"
+  },
+  "probeInput": {
+    "control": {
+      "path": "dist/ar-multiline-styled-rtl-trace-20261121/camera-19168-visual.utf16le",
+      "sha256": "775d28af1bca69ce8de7e19ecb4b1108c46a19faca7030561b7fafa8b72b5e0a"
+    },
+    "changed": {
+      "path": "dist/ar-styled-combining-order-20261121/camera-generic-visual.utf16le",
+      "sha256": "a306d4413c732253f63f6c6f0352e0477415b3775dada1422e146ee37b98d07b"
+    },
+    "bodyOccurrence": "english.lang:19168",
+    "lengthUtf16": 338,
+    "exchangedPairs": 7,
+    "markupDelimitersIdentical": true
+  },
+  "probe": {
+    "build": {
+      "path": "dist/ar-styled-combining-order-20261121/build/build.json",
+      "sha256": "b4819e9378bb4af27bd16a76bb50f8d0fdb7d67681b7e90d447e8cc8a6d32792"
+    },
+    "setup": {
+      "path": "localization/runtime/ar-styled-combining-order-runtime-20261121/setup.json",
+      "sha256": "a0c96c4775afcafae854842e58b3b35f3010d0bdff94e72b796d48e4ee836a2d"
+    },
+    "process": {
+      "path": "localization/runtime/ar-styled-combining-order-runtime-20261121/process-final.json",
+      "sha256": "ad098ee02cc6fcd81ee0a755c27cfa8fc6865c049954447f3e322f57a3ed2f03"
+    },
+    "log": {
+      "path": "localization/runtime/ar-styled-combining-order-runtime-20261121/stdout.log",
+      "sha256": "033d27fd44956fd9a2f42f6ed00f80c5fa24a6a7e0e13ee3e5c6accf45e6d798"
+    }
+  },
+  "comparison": {
+    "sourcePixelBounds": [
+      1155,
+      355,
+      1410,
+      445
+    ],
+    "titleHighPassCorrelations": {
+      "fixture/exactZip": 0.999939,
+      "fixture/combiningControl": 0.289291,
+      "fixture/generic": 0.28932,
+      "combiningControl/generic": 0.999834
+    },
+    "frames": {
+      "fixture": {
+        "path": "localization/runtime/ar-multiline-styled-visual-runtime-20261121/camera-opened.png",
+        "sha256": "62abaff4baf28655d99eb089fedb5ebdb973a10511817a9a79ae579e68551c6e"
+      },
+      "combiningControl": {
+        "path": "localization/runtime/ar-styled-combining-order-runtime-20261121/camera-opened.png",
+        "sha256": "b24c18a14a76f3968734c91379a1869be1d4c276cf85d099e155308a6a6f40b7"
+      },
+      "generic": {
+        "path": "localization/runtime/ar-styled-color-span-runtime-20261121/camera-opened.png",
+        "sha256": "a4e0260d92b290325841b9ae3b61f5b5cdbf5c135b185c6607cf467b2cd8e947"
+      },
+      "exactZip": {
+        "path": "localization/runtime/ar-multiline-exact-styled-settle-20261121/camera-opened.png",
+        "sha256": "1abc9ac84575262d18d1751f0cd8a61c09143df462d6b3f84b458ebf246d5e04"
+      }
+    },
+    "expectedFieldObservedInBaselineFixture": true,
+    "expectedFieldObservedInCombiningControl": false
+  },
+  "assessment": "The generic renderer and isolated combining-order variant displayed the same distinct panel heading. The two matched Camera Controls reference frames displayed a different heading. The combining-order variant never entered its exact Camera hook. Therefore these frame differences cannot establish a failure or acceptance for the generic renderer on that Camera field.",
+  "nextDiagnostic": "Measure the accepted occurrence hash at draw entry and require title or field identity before comparing in-game glyph colors. Inline color coverage remains open in the exact ZIP."
+}
