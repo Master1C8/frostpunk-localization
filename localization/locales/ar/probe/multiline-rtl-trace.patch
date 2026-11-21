@@ -1,0 +1,55 @@
+--- a/native/locale-bridge/locale_bridge.mm
++++ b/native/locale-bridge/locale_bridge.mm
+@@ -41,6 +41,28 @@
+ static bool nativeArabicLayout;
+ static std::atomic<uintptr_t> arabicName{0};
+ static std::atomic<bool> reportedArabicLayout{false};
++
++using ShapeCharacter=uint16_t (*)(void *,int,const uint16_t *,int);
++static ShapeCharacter originalShapeCharacter;
++static std::atomic<bool> loggedOpeningIndices[330];
++
++static uint16_t traceShapeCharacter(void *renderer,int index,const uint16_t *units,int length) {
++    const auto result=originalShapeCharacter(renderer,index,units,length);
++    const auto caller=(uintptr_t)__builtin_return_address(0)-slide;
++    if (caller!=0x100e7e676 || length!=330 || index<0 || index>=length ||
++        units[0]!=0x0641 || units[93]!=0x000a || units[254]!=0x000a) return result;
++    uint64_t hash=0xcbf29ce484222325;
++    for (int i=0;i<length;i++) {
++        hash=(hash^(units[i]&0xff))*0x100000001b3;
++        hash=(hash^(units[i]>>8))*0x100000001b3;
++    }
++    if (hash==0xe44db1aa921f61fe && !loggedOpeningIndices[index].exchange(true,std::memory_order_relaxed)) {
++        const auto sourceIndex=length-1-index;
++        fprintf(stderr,"[Arabic opening RTL trace] len=%d iteration=%d logical=%d input=U+%04X output=U+%04X\n",
++                length,index,sourceIndex,(unsigned)units[sourceIndex],(unsigned)result);
++    }
++    return result;
++}
+
+ static void *address(uintptr_t fileAddress) { return (void *)(fileAddress+slide); }
+ static void fatal(const char *message) {
+@@ -286,19 +308,22 @@
+     static const unsigned char nameBytes[]={0x55,0x48,0x89,0xe5,0x48,0x8b,0x0f,0x48,0x3b,0x0d,0x1a,0x23,0xcf,0x01};
+     static const unsigned char infoBytes[]={0x55,0x48,0x89,0xe5,0x41,0x56,0x53,0x49,0x89,0xfe,0x48,0x8d,0x35,0x87,0x21,0xcf,0x01};
+     static const unsigned char rtlBytes[]={0x55,0x48,0x89,0xe5,0x41,0x57,0x41,0x56,0x53,0x48,0x83,0xec,0x18,0x49,0x89,0xff};
++    static const unsigned char shapeBytes[]={0x55,0x48,0x89,0xe5,0x41,0x57,0x41,0x56,0x41,0x55,0x41,0x54,0x53,0x48,0x83,0xec,0x38};
+     VNHook hooks[]={
+         {address(0x100bcc880),(void *)setLanguage,indexBytes,sizeof(indexBytes),-1,0,nullptr},
+         {address(0x100e59400),(void *)nameToGuid,nameBytes,sizeof(nameBytes),10,14,nullptr},
+         {address(0x100e59580),(void *)guidToInfo,infoBytes,sizeof(infoBytes),13,17,nullptr},
+         {address(0x100e2d2d0),(void *)useNativeRTL,rtlBytes,sizeof(rtlBytes),-1,0,nullptr},
++        {address(0x100dc5430),(void *)traceShapeCharacter,shapeBytes,sizeof(shapeBytes),-1,0,nullptr},
+     };
+     char error[256];
+-    const size_t hookCount=nativeArabicLayout ? 4 : 3;
++    const size_t hookCount=nativeArabicLayout ? 5 : 3;
+     for (size_t i=0;i<hookCount;i++) if (!vn_prepare_hook(&hooks[i],error,sizeof(error))) fatal(error);
+     originalIndexSetter=(IndexSetter)hooks[0].original;
+     originalNameToGuid=(NameToGuid)hooks[1].original;
+     originalGuidToInfo=(GuidToInfo)hooks[2].original;
+     if (nativeArabicLayout) originalRTLCheck=(RTLCheck)hooks[3].original;
++    if (nativeArabicLayout) originalShapeCharacter=(ShapeCharacter)hooks[4].original;
+     const char *probe=getenv("VN_BRIDGE_PROBE_EXIT");
+     if (probe && !strcmp(probe,"prepare")) {
+         fprintf(stderr,"[VN language bridge] PASS: original executable, descriptors, %zu exact prologues and trampolines\n",hookCount);
