@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "locale": "ar",
+  "occurrence": "english.lang:19168",
+  "exactZip": {
+    "path": "dist/ar-multiline-package-20261121/frostpunk-ar-vn-1.6.1.zip",
+    "sha256": "ecbd4f055dd68d9a77894d929dbab7a8301380d812c4e772e229580ad2d874b4"
+  },
+  "traceEvidence": {
+    "path": "localization/locales/ar/qa/multiline-styled-native-trace-20261121.json",
+    "sha256": "3286b39834e3f8abcba756f45679ab4ac0780fd73214e73d6c8ac5bf3d50b616"
+  },
+  "fixture": {
+    "patch": {
+      "path": "localization/locales/ar/probe/multiline-styled-visual-fixture.patch",
+      "sha256": "9e52411e7a8c4470c92bc73ad41be99cf56034507ce0483743abbd9f734da0cc"
+    },
+    "build": {
+      "path": "dist/ar-multiline-styled-visual-fixture-20261121/build/build.json",
+      "sha256": "337a30d81c8386b01785e583aeb79b7fea2d38556e98124aabe62eb5d9ebce28"
+    },
+    "setup": {
+      "path": "localization/runtime/ar-multiline-styled-visual-runtime-20261121/setup.json",
+      "sha256": "fa0cfefc9adc285d3f550551b26ae18e5d787c6128de8aac89808dca53007e80"
+    },
+    "process": {
+      "path": "localization/runtime/ar-multiline-styled-visual-runtime-20261121/process-final.json",
+      "sha256": "dd714dd2bad87c2e4a4a04ea79a4b1b501a2634b706194adf6fcc77341f4ae8b"
+    },
+    "log": {
+      "path": "localization/runtime/ar-multiline-styled-visual-runtime-20261121/stdout.log",
+      "sha256": "0d06c1dd7891886e538ed3526cd6bcf15ab798c161346f101d5946cd4fb15bf3"
+    },
+    "previewMetadata": {
+      "path": "localization/runtime/ar-multiline-styled-visual-runtime-20261121/camera-opened.preview.json",
+      "sha256": "1b62711c1af935795427db5d13a257e80d32b713e1d51fc8782be914d5b8cb3d"
+    },
+    "lease": "A single script-transformed tutorial buffer selected by ArabicVN, UTF-16 length and full source fingerprint."
+  },
+  "observed": {
+    "baseline": {
+      "capture": {
+        "path": "localization/runtime/ar-multiline-exact-styled-settle-20261121/camera-opened.png",
+        "sha256": "1abc9ac84575262d18d1751f0cd8a61c09143df462d6b3f84b458ebf246d5e04"
+      },
+      "warmPixels": 0,
+      "bounds": null
+    },
+    "fixture": {
+      "capture": {
+        "path": "localization/runtime/ar-multiline-styled-visual-runtime-20261121/camera-opened.png",
+        "sha256": "62abaff4baf28655d99eb089fedb5ebdb973a10511817a9a79ae579e68551c6e"
+      },
+      "warmPixels": 248,
+      "bounds": [
+        656,
+        490,
+        1135,
+        529
+      ]
+    },
+    "sameDialogBorderSourcePixels": [
+      1040,
+      390,
+      1800,
+      408
+    ],
+    "sameDialogBorderCorrelation": 0.9999422779124494,
+    "warmMask": "R>75, G>55, R-G>5, G-B>25 on native source pixels."
+  },
+  "finding": "The original forward parser produced visible color in the bound Arabic Camera Controls dialog when fed a shaped visual-order fixture. The same dialog was monochrome on the exact ZIP.",
+  "sourceScope": {
+    "styledMultilineRows": 336,
+    "onlyColorCommands": 280,
+    "conditionalTokens": 37,
+    "pointOrMixedTokens": 19,
+    "colorRowsWithSubstitutions": 9,
+    "colorBoundariesBetweenAdjacentArabicLetters": [
+      "english.lang:4301",
+      "english.lang:19178"
+    ],
+    "classification": "Counts from accepted source values with Arabic block code points, LF and pipe controls. Runtime input can differ after substitution or preprocessing."
+  },
+  "boundary": "Fixture applies only to the exact text hash. Glyph legibility, all mixed run orientations, irregular wraps, substitution cases and other inline controls still need runtime checks. The fixture has not been added to the ZIP. No screenshot entered the chat."
+}
