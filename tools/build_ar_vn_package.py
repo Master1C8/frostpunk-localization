@@ -45,12 +45,37 @@ def accepted_evidence(ar, closure_ref, target, fonts_ref):
     return approval
 
 
+def multiline_renderer(ar, original_sha):
+    runtime = ar['finalPackage']['runtime']
+    refs = {name: {key: runtime[field][key] for key in ('path', 'sha256')}
+            for name, field in (('opening', 'rtlGeneralOpeningDiagnostic'), ('city', 'rtlGeneralCityDiagnostic'))}
+    opening, city = (load(pinned(refs[case])) for case in ('opening', 'city'))
+    if (opening['locale'] != 'ar' or city['locale'] != 'ar' or city['openingDiagnostic'] != refs['opening']
+            or opening['occurrence'] != 'english.lang:7080'
+            or city['occurrences'] != ['english.lang:12461', 'english.lang:12462']
+            or city['exactZip'] != opening['untouchedZip']):
+        raise ValueError('Arabic renderer receipts do not bind the two required game controls')
+    bridge_build = opening['diagnostic']['build']
+    if city['diagnostic']['build'] != bridge_build:
+        raise ValueError('Arabic renderer receipts cover different builds')
+    bridge_sha = load(pinned(bridge_build))['artifacts'][Path(NATIVE_BRIDGE).name]
+    for receipt in (opening, city):
+        setup = load(pinned(receipt['diagnostic']['setup']))
+        run = load(pinned(receipt['diagnostic']['process']))
+        if (setup['authoringSha256'] != original_sha or setup['changedFiles'][NATIVE_BRIDGE] != bridge_sha
+                or run['exitCode'] != 0 or Path(run['executable']) != Path(setup['app']) / 'Contents/MacOS/Frostpunk'):
+            raise ValueError('Arabic renderer receipt differs from the tested installation')
+    return bridge_build, refs
+
+
 def main():
     if not __debug__:
         raise RuntimeError('Package assembly requires enabled assertions')
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--output', required=True, type=Path)
     parser.add_argument('--preflight', action='store_true', help='Verify binding, without writing an application or ZIP')
+    parser.add_argument('--multiline-renderer', action='store_true',
+                        help='Use the Arabic bridge verified on the opening card and the initial city message')
     args = parser.parse_args()
     output = args.output.resolve()
     assert not output.exists() and ROOT / 'dist' in output.parents
@@ -112,6 +137,9 @@ def main():
 
     evidence = load(pinned(ar['probe']['followupEvidence']))
     bridge_build_ref = evidence['nativePath']['bridgeBuild']
+    renderer_refs = None
+    if args.multiline_renderer:
+        bridge_build_ref, renderer_refs = multiline_renderer(ar, sha(original))
     bridge_build = load(pinned(bridge_build_ref))
     bridge_file = Path(bridge_build_ref['path']).with_name(Path(NATIVE_BRIDGE).name)
     bridge = pinned({'path': str(bridge_file), 'sha256': bridge_build['artifacts'][bridge_file.name]})
@@ -162,6 +190,8 @@ def main():
         'englishFallbackAutonymRepresentation': PICKER_CONTROL,
         'runtime': 'pending on installed exact ZIP',
     }
+    if renderer_refs is not None:
+        plan['rendererEvidence'] = renderer_refs
     output.mkdir()
     plan_file = output / 'binding-plan.json'
     plan_file.write_bytes(encode(plan))
@@ -178,6 +208,8 @@ def main():
                     fontLicenses={k: sha(v) for k, v in licenses.items()})
     manifest['customLocales'].append({'runtimeName': locale['name'], 'displayName': locale['nativeName'],
                                       'guidHex': locale['guidHex']})
+    if renderer_refs is not None:
+        manifest['arabicRendererEvidence'] = renderer_refs
     app = output / 'Frostpunk.app'
     subprocess.run(['/bin/cp', '-cRP', str(base), str(app)], check=True)
     require_closed(app)
