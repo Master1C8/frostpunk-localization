@@ -28006,9 +28006,9 @@
       }
     },
     "cs": {
-      "updatedAt": "2026-11-22T02:13:38+07:00",
+      "updatedAt": "2026-11-22T02:20:59+07:00",
       "scope": "Local Czech text and fonts, GOG macOS x86_64 content 1.6.1.",
-      "status": "Czech special-scene translation started; ordinary translation gate still pending",
+      "status": "Ordinary Czech text translation and contextual editing in progress.",
       "currentStage": "translate-edit",
       "runtimeLanguageId": "CzechVN",
       "autonym": "Čeština (VN)",
@@ -28030,7 +28030,7 @@
         }
       },
       "sourceDenominator": 23479,
-      "translatedReviewedUnits": 1907,
+      "translatedReviewedUnits": 2384,
       "processBinding": {
         "/Users/antonkrutov/.codex/instructions/sitefor-mods.md": "3ef8d75a62dd323cfa1bb536ee30a9c5e75ca3800af55729440e1f3a12894ebf",
         "/Users/antonkrutov/.codex/instructions/game-localization-prompt.md": "d32a7f54b3a0634fb31b1c510249eb219e101076cd41cef140636b435e3bae4e",
@@ -28438,22 +28438,22 @@
       "usage": {
         "sessionId": "01a1ff3a-cb72-7141-b675-5f6906ccc083",
         "scope": "Coordinator cumulative preflight, runtime and early authoring; after-cutoff tail excluded.",
-        "cutoffUtc": "2026-11-21T19:13:12.984Z",
+        "cutoffUtc": "2026-11-21T19:20:58.978Z",
         "lastRequest": {
-          "input_tokens": 411110,
-          "cached_input_tokens": 409728,
+          "input_tokens": 443296,
+          "cached_input_tokens": 442496,
           "cache_write_input_tokens": 0,
-          "output_tokens": 257,
-          "reasoning_output_tokens": 47,
-          "total_tokens": 411367
+          "output_tokens": 1380,
+          "reasoning_output_tokens": 38,
+          "total_tokens": 444676
         },
         "cumulative": {
-          "input_tokens": 69608945,
-          "cached_input_tokens": 69169152,
+          "input_tokens": 79028087,
+          "cached_input_tokens": 78552576,
           "cache_write_input_tokens": 0,
-          "output_tokens": 147832,
-          "reasoning_output_tokens": 22658,
-          "total_tokens": 69756777
+          "output_tokens": 167115,
+          "reasoning_output_tokens": 26188,
+          "total_tokens": 79195202
         },
         "boundedContinuation": "Last observed request exceeds the 80,000-input planning ceiling. Resume from this packet boundary in the same chat after supported context compaction.",
         "independentVisualReview": {
@@ -28461,31 +28461,33 @@
           "sha256": "ee7625676a01711f3dec0260be67452504cdeb01d483bc7a4251a1e235a4fcb2"
         }
       },
-      "nextAction": "Complete FP-CINEMATIC in TechHaven, Winterhome, Refugees, Builders - neutral and DLC3 baskets. Inspect whole authored sequences and the remaining dynamic IDs before the eleven Czech locale decisions and ordinary translation.",
+      "nextAction": "Continue ordinary translation from General formats and key bindings, then building mines and basic services. Keep known map and achievement aliases consistent with the patch notes. The full semantic audit, independent editorial closure, native units, final font coverage, release and separately authorized game QA remain pending.",
       "configuration": {
         "path": "localization/locales/cs/translation.json",
-        "sha256": "76b06ef2f2e32167fed1b5f5faa99c7bbec098716895e7807f479d855f032e44"
+        "sha256": "322cd82b77ff8c28e7b59bbe95b1c51e797ebf3b5c2d1e86ecbaf92308ee0510"
       },
       "draft": {
         "config": {
           "path": "localization/locales/cs/translation.json",
-          "sha256": "76b06ef2f2e32167fed1b5f5faa99c7bbec098716895e7807f479d855f032e44"
+          "sha256": "322cd82b77ff8c28e7b59bbe95b1c51e797ebf3b5c2d1e86ecbaf92308ee0510"
         },
         "verification": {
-          "path": "dist/cs-special-scenes-034-20261122/verification.json",
-          "sha256": "6f2d4aeb3dda552df3e071f3e60540d2e9c72d648004ba554076db6debcd8a3b"
+          "path": "dist/cs-ordinary-003-20261122/verification.json",
+          "sha256": "1890e39580c7a1b274adabfec0eb054d0d8c82e3b9077f55a50549e18e71f960"
         },
         "compiledLang": {
-          "path": "dist/cs-special-scenes-034-20261122/draft-d49c43a974765687.lang",
-          "sha256": "d49c43a974765687b3be6742e2051716cd8bde25ddadce77273916907e20e521"
+          "path": "dist/cs-ordinary-003-20261122/draft-b680e6cdcf668c09.lang",
+          "sha256": "b680e6cdcf668c09ce1c250415fb64d76f9774d218e0e388c8bdf45639706912"
         },
-        "translatedAndImmediatelyEditedLangRecords": 1614,
-        "intentionalUnchangedLangRecords": 293,
-        "completedDispositions": 1907,
+        "translatedAndImmediatelyEditedLangRecords": 2076,
+        "intentionalUnchangedLangRecords": 308,
+        "completedDispositions": 2384,
         "nativeDispositions": 0,
         "wholeValueLocksVerified": 804,
         "completedSpecialSceneDrafts": [
           "FP-COND",
+          "FP-DYNAMIC",
+          "FP-CINEMATIC",
           "FP-SUBTITLE",
           "FP-FOLIO",
           "FP-TRAIN",
@@ -28807,6 +28809,31 @@
             "path": "localization/locales/cs/batches/062-cinematic-faith-and-order-mixed.json",
             "sha256": "d04c29b4f45f91eb0ec6f7ec1d62fb5823a9d40d7c8bdb450f0760a679f04ed4",
             "dispositions": 95
+          },
+          {
+            "path": "localization/locales/cs/batches/063-cinematic-arks-and-winterhome.json",
+            "sha256": "e006c930524f0d9b9ea1e012c48c1f561fdc7ffa9be2b4d284e65d0ca2ac964d",
+            "dispositions": 119
+          },
+          {
+            "path": "localization/locales/cs/batches/064-cinematic-refugees-and-builders.json",
+            "sha256": "75d729cb0447b0440031d5ddb8bb68e23236100f614a46f735b94fa1ec516b70",
+            "dispositions": 152
+          },
+          {
+            "path": "localization/locales/cs/batches/065-cinematic-on-the-edge.json",
+            "sha256": "9873993406bb52b658adc29c7563c1b30533ef587b8e382940a4757b86a43797",
+            "dispositions": 105
+          },
+          {
+            "path": "localization/locales/cs/batches/066-freshwater-springs-and-winterhome-escapes.json",
+            "sha256": "66b368d3bbf55a4e420499143b3dd2af9cdf492e39097c672af4e36b2ef4d756",
+            "dispositions": 64
+          },
+          {
+            "path": "localization/locales/cs/batches/067-blueprints-survivors-and-city-actions.json",
+            "sha256": "7dc1dfd0ee0e672da6364f0dfb718d06b04e460ae6a6f68e5d65bf5af86e20c3",
+            "dispositions": 37
           }
         ],
         "editorialBoundary": "Immediate contextual editing only; universal semantic audit and final independent editorial acceptance have not started.",
@@ -28816,31 +28843,14 @@
         "completedConditionalRecords": 99,
         "totalConditionalRecords": 99,
         "completedDynamicPacketRecords": 1316,
-        "completedRegisteredDynamicRecords": 1335,
+        "completedRegisteredDynamicRecords": 1351,
         "totalRegisteredDynamicRecords": 1351,
         "completedDynamicDependencyGroups": [
           "dateMonthDependencyGroup",
           "cityRenameDependencyGroup",
           "prototypeIntroDependencyGroup"
         ],
-        "remainingDynamicRecordsInCinematics": [
-          "english.lang:1279",
-          "english.lang:1280",
-          "english.lang:1281",
-          "english.lang:1308",
-          "english.lang:1381",
-          "english.lang:1383",
-          "english.lang:1385",
-          "english.lang:1387",
-          "english.lang:1389",
-          "english.lang:1392",
-          "english.lang:1396",
-          "english.lang:1401",
-          "english.lang:1402",
-          "english.lang:2070",
-          "english.lang:2072",
-          "english.lang:2075"
-        ],
+        "remainingDynamicRecordsInCinematics": [],
         "placeNameFollowup": {
           "source": "Freshwater Springs",
           "czech": "Sladkovodní prameny",
@@ -28859,9 +28869,9 @@
             "english.lang:11283",
             "english.lang:11294"
           ],
-          "status": "Exact labels enumerated; author them and reconcile references during ordinary translation."
+          "status": "All nine exact labels matched Sladkovodní prameny and the adversarial escape references were checked in their complete ordinary scene group."
         },
-        "completedRegisteredCinematicRecords": 464,
+        "completedRegisteredCinematicRecords": 840,
         "totalRegisteredCinematicRecords": 840,
         "completedCinematicBaskets": [
           "General",
@@ -28875,7 +28885,29 @@
           "NeutralSmallCommunity",
           "TinyCommunityNeutral",
           "FaithMixed",
-          "OrderMixed"
+          "OrderMixed",
+          "TechHaven",
+          "Winterhome",
+          "Refugees",
+          "Builders - neutral",
+          "DLC3"
+        ],
+        "specialSceneDecisionGate": {
+          "path": "localization/locales/cs/special-cases/decisions.json",
+          "sha256": "d0ea28857b8f96ea60abdb2c5412d40886f1417f2dc621a17ebd98e58ce708b0"
+        },
+        "ordinaryDispositions": 101,
+        "ordinaryBatches": [
+          {
+            "path": "localization/locales/cs/batches/066-freshwater-springs-and-winterhome-escapes.json",
+            "sha256": "66b368d3bbf55a4e420499143b3dd2af9cdf492e39097c672af4e36b2ef4d756",
+            "dispositions": 64
+          },
+          {
+            "path": "localization/locales/cs/batches/067-blueprints-survivors-and-city-actions.json",
+            "sha256": "7dc1dfd0ee0e672da6364f0dfb718d06b04e460ae6a6f68e5d65bf5af86e20c3",
+            "dispositions": 37
+          }
         ]
       }
     },
