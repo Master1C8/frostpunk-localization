@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "locale": "ar",
+  "occurrence": "english.lang:7080",
+  "untouchedZip": {
+    "path": "dist/ar-final-package-20261121/frostpunk-ar-vn-1.6.1.zip",
+    "sha256": "5fcf2f89301eb0102b93a9ec2204e7706c36138d097f29250d889de287819e40"
+  },
+  "paragraphOrderDiagnostic": {
+    "path": "localization/locales/ar/qa/multiline-rtl-paragraph-order-20261121.json",
+    "sha256": "b15ec13f01736c2644d0d14ef7b92f732c6791fc772c92ee0043fbf3cd200591"
+  },
+  "passiveTrace": {
+    "setup": {
+      "path": "localization/runtime/ar-multiline-rtl-wrap-trace-20261121/setup.json",
+      "sha256": "d9e7f9b95e5cb2879770594276014219cd7800ee4e398178c0bdb007ce564f0c"
+    },
+    "build": {
+      "path": "dist/ar-multiline-rtl-wrap-trace-20261121/build/build.json",
+      "sha256": "07f492650f11cf34cfbf754b553f0d175de3be7e7b70d4358ce1cf3eb8ff17fc"
+    },
+    "patch": {
+      "path": "localization/locales/ar/probe/multiline-rtl-wrap-trace.patch",
+      "sha256": "1ec204f5973cfcde19d08ea3b1993410aef9fea74599358022365b167bfc5cec"
+    },
+    "process": {
+      "path": "localization/runtime/ar-multiline-rtl-wrap-trace-20261121/process-final.json",
+      "sha256": "6f21e2b413087a0bda93bd98b21a25f5db9b0a949bc02a58416cc1ff5e3d94b7"
+    },
+    "log": {
+      "path": "localization/runtime/ar-multiline-rtl-wrap-trace-20261121/stdout.log",
+      "sha256": "56d82f77ddb172ec8881bdaf87284bf6658d83e68a2e8c5f1fa057c7c86aacda"
+    },
+    "heldFrame": {
+      "path": "localization/runtime/ar-multiline-rtl-wrap-trace-20261121/opening-held.png",
+      "sha256": "990af42acefc509c8546d9e84405a5c7066e191c7829cbe074a29b5766a75c9d"
+    },
+    "previewMetadata": {
+      "path": "localization/runtime/ar-multiline-rtl-wrap-trace-20261121/opening-held.preview.json",
+      "sha256": "f434f53bd9381134b0e543e6ade9e7c9479b7613c4cbec835fb0629535872302"
+    }
+  },
+  "runtimeLayout": {
+    "wordRunCount": 69,
+    "renderedRowCountIncludingBlankRows": 6,
+    "blankRowIndices": [
+      1,
+      4
+    ],
+    "middleParagraphUpperRow": {
+      "rowIndex": 2,
+      "wordIndicesInclusive": [
+        17,
+        44
+      ],
+      "visualInputInclusive": [
+        95,
+        220
+      ],
+      "sourceUnitsInclusive": [
+        128,
+        253
+      ]
+    },
+    "middleParagraphLowerRow": {
+      "rowIndex": 3,
+      "wordIndicesInclusive": [
+        45,
+        53
+      ],
+      "visualInputInclusive": [
+        222,
+        253
+      ],
+      "sourceUnitsInclusive": [
+        95,
+        126
+      ]
+    },
+    "layoutBuilder": "0x100e7fd50",
+    "layoutBuilderReturnInCaller": "0x100e81248",
+    "rendererRowPlacement": "0x100e801c0",
+    "rowYFloatByteOffset": 16
+  },
+  "finding": "The game wraps the middle paragraph from its logical end. It assigns source units 128–253 to the upper row and units 95–126 to the lower row, separated at source space 127. Two explicit blank lines and the other paragraphs stay distinct.",
+  "nextDiagnostic": "Preserve the original word and row traversal so style and glyph references keep their ordering. Exchange only the vertical baselines of the confirmed middle paragraph rows in a separate task-owned diagnostic at this viewport.",
+  "screenshotInput": "Offline source-pixel measurements and renderer telemetry. No additional screenshot viewed in chat."
+}
