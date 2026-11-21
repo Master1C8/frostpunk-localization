@@ -45,6 +45,22 @@ def accepted_evidence(ar, closure_ref, target, fonts_ref):
     return approval
 
 
+def tested_renderer(report, original_sha):
+    diagnostic = report['diagnostic']
+    setup = load(pinned(diagnostic['setup']))
+    run = load(pinned(diagnostic['process']))
+    installed = load(pinned(diagnostic['postRunInstalled']))
+    build = load(pinned(diagnostic['build']))
+    bridge_sha = build['artifacts'][Path(NATIVE_BRIDGE).name]
+    if (report['locale'] != 'ar' or report['exactZip'] != setup['zip'] or report['exactZip'] != installed['baselineZip']
+            or installed['originalExecutableSha256'] != original_sha
+            or bridge_sha != setup['changedFiles'][NATIVE_BRIDGE]
+            or bridge_sha != installed['bridgeSha256'] or installed['status'] != 'passed'
+            or run['exitCode'] != 0 or Path(run['executable']) != Path(setup['app']) / 'Contents/MacOS/Frostpunk'):
+        raise ValueError('Arabic renderer receipt differs from the tested installation')
+    return diagnostic['build']
+
+
 def multiline_renderer(ar, original_sha):
     runtime = ar['finalPackage']['runtime']
     refs = {name: {key: runtime[field][key] for key in ('path', 'sha256')}
@@ -65,6 +81,29 @@ def multiline_renderer(ar, original_sha):
         if (setup['authoringSha256'] != original_sha or setup['changedFiles'][NATIVE_BRIDGE] != bridge_sha
                 or run['exitCode'] != 0 or Path(run['executable']) != Path(setup['app']) / 'Contents/MacOS/Frostpunk'):
             raise ValueError('Arabic renderer receipt differs from the tested installation')
+    mixed = runtime.get('plainMixedArabicDiagnostic')
+    if mixed is not None:
+        refs['plainMixed'] = {key: mixed[key] for key in ('path', 'sha256')}
+        report = load(pinned(refs['plainMixed']))
+        if (report['retainedMultilineEvidence'] != {k: refs[k] for k in ('opening', 'city')}
+                or report['verifiedNative']['id'] != 'native.__ustring:20365152'
+                or report['verifiedNative']['value'] != '24س' or report['verifiedNative']['digits'] != '24'
+                or not report['openingAndCityControlsPassed']):
+            raise ValueError('Arabic mixed renderer receipt does not bind the tested controls and native label')
+        bridge_build = tested_renderer(report, original_sha)
+    combined = runtime.get('combinedColorDiagnostic')
+    if combined is not None:
+        refs['color'] = {key: combined[key] for key in ('path', 'sha256')}
+        report = load(pinned(refs['color']))
+        corpus = load(pinned(report['corpus']))
+        if (report['plainMixedEvidence'] != refs.get('plainMixed')
+                or report['camera']['occurrence'] != 'english.lang:19168'
+                or not report['camera']['referenceHighlightMaskMatched']
+                or report['camera']['highlightDiceOverlap'] <= 0.995
+                or not corpus['plainOutputMatchesPriorRendererExactly']
+                or not corpus['asciiTokensAndLineBreaksPreserved']):
+            raise ValueError('Arabic color renderer receipt does not preserve the tested mixed and styled controls')
+        bridge_build = tested_renderer(report, original_sha)
     return bridge_build, refs
 
 

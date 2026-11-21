@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "locale": "ar",
+  "exactZip": {
+    "path": "dist/ar-multiline-package-20261121/frostpunk-ar-vn-1.6.1.zip",
+    "sha256": "ecbd4f055dd68d9a77894d929dbab7a8301380d812c4e772e229580ad2d874b4"
+  },
+  "retainedMultilineEvidence": {
+    "opening": {
+      "path": "localization/locales/ar/qa/multiline-rtl-general-opening-20261121.json",
+      "sha256": "ad3dd4a83b435610f658c6f1be8b11d57e262e420ba227bbc2520ba7e7412900"
+    },
+    "city": {
+      "path": "localization/locales/ar/qa/multiline-rtl-general-city-20261121.json",
+      "sha256": "974c35670691c0ec857c2eee9caf10efa210eaa39e9b3c4c0aa3f0a328cbb688"
+    }
+  },
+  "forwardControl": {
+    "path": "localization/locales/ar/qa/native-working-hours-forward-control-20261121.json",
+    "sha256": "852a1abf5cba174180f1350d34923dc06cf5b8704bc06fd73850c57db360c661"
+  },
+  "implementationPatch": {
+    "path": "localization/locales/ar/probe/plain-mixed-renderer.patch",
+    "sha256": "9fa4edfaf6e1544339616e18ebbf48fe99d11dad8c98997b1b963e2c5035d8e4"
+  },
+  "diagnostic": {
+    "build": {
+      "path": "dist/ar-plain-mixed-runtime-20261121/clean-build/build.json",
+      "sha256": "35bb4d2c3defd16825b8cb2c2eb9152deb7c0879d802455e5b3b4c807f9d36c1"
+    },
+    "setup": {
+      "path": "localization/runtime/ar-plain-mixed-schedule-20261121/setup.json",
+      "sha256": "2e7aed9049649501f4407b2808f636b2b3ce42518e6c588dd5549c9df824cf80"
+    },
+    "process": {
+      "path": "localization/runtime/ar-plain-mixed-schedule-20261121/process-final.json",
+      "sha256": "06df9dd1c0ea374c62d8c451cbde44b567e92cd836f9947554e2367eb3b3b635"
+    },
+    "log": {
+      "path": "localization/runtime/ar-plain-mixed-schedule-20261121/stdout.log",
+      "sha256": "b5c5f1e1fb0bc7c04308403c9b0dfa32c8daa5bc50a6b9b6cf0bfd30b5949613"
+    },
+    "postRunInstalled": {
+      "path": "localization/runtime/ar-plain-mixed-schedule-20261121/post-run-installed.json",
+      "sha256": "5d9ede8eecea406a95a87766247fb351cd3a301cd635fd310d45e24ca5956c07"
+    },
+    "route": {
+      "path": "localization/runtime/ar-plain-mixed-schedule-20261121/schedule-route.json",
+      "sha256": "a39b14ac39ff79b6be827b4fd840f25d127853420202fa9714f7fc50eaa1ee0f"
+    }
+  },
+  "corpus": {
+    "path": "dist/ar-plain-mixed-runtime-20261121/corpus-coverage.json",
+    "sha256": "5af6ae104419e1b0eaaf03c32c2b1be8b026930ae6e7b9b3a29317b8cc646e49"
+  },
+  "corpusMethod": "Used the actual preparation functions in a Rosetta x86_64 harness. Compared ASCII tokens within each explicit line. Verified all output glyphs against the three shipped atlases. Twelve source rows have a non-Arabic paragraph and pass through the prior renderer.",
+  "openingAndCityControlsPassed": true,
+  "openingAndCityRowCorrelations": {
+    "openingParagraphOne": 0.9995767632064267,
+    "openingParagraphTwoFirstLine": 0.9994659895731128,
+    "openingParagraphTwoLastLine": 0.9996292770751097,
+    "openingParagraphThree": 0.9994523475622661,
+    "cityTitle": 0.999973733047509,
+    "cityFirstParagraph": 0.9993885692155481,
+    "cityLastParagraph": 0.9997541727332414
+  },
+  "verifiedNative": {
+    "id": "native.__ustring:20365152",
+    "value": "24س",
+    "digits": "24",
+    "ocr": [
+      {
+        "confidence": 0.5,
+        "x": 0.12394366197183099,
+        "text": "tw24",
+        "y": 0.7212121212121212,
+        "width": 0.03661971830985916,
+        "height": 0.033333333333333326
+      }
+    ],
+    "tileBounds": [
+      1763,
+      506,
+      1799,
+      526
+    ],
+    "positiveCorrelation": 0.9998664621240041,
+    "oldExactZipCorrelation": 0.04994671396254097,
+    "sourceFrame": {
+      "path": "localization/runtime/ar-plain-mixed-schedule-20261121/emergency-schedule.png",
+      "sha256": "64320e1c81ae1008e8c9847a1fcac6dad2a2cc561a8778feff48dde3eb54859f"
+    },
+    "positiveControlFrame": {
+      "path": "localization/runtime/ar-native-mixed-schedule-control-runtime-20261121/emergency-schedule.png",
+      "sha256": "a54f21610f74802481e54af613f5e17c9943c3f1d15045f9375301b346f1b60f"
+    },
+    "transferredFrame": {
+      "path": "localization/runtime/ar-plain-mixed-schedule-20261121/native-working-hours.preview.json",
+      "sha256": "a2c06edd7bec25e35eb18c62e5752a811afedc191dd7b0c412b4ef95a810309e"
+    },
+    "method": "Source-pixel comparison to the positive native control and matched the regular-font sequence in the same in-game tile. Vision recognized 24 as the suffix of a mixed-script result in the expected tile."
+  },
+  "remaining": "Styled or mixed-script rows outside the documented gate keep their prior renderer. The separately authorized exact-final install and runtime verification remain required for a new package."
+}
