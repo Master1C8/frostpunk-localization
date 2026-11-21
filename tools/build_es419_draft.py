@@ -220,7 +220,7 @@ def main(locale='es-419', configuration='config.json'):
     if output == dist or not output.is_relative_to(dist) or output.exists():
         raise ValueError('Use a new output directory under project dist/')
 
-    if locale not in ('es-419', 'zh-TW', 'th', 'vi', 'id', 'uk', 'ar'):
+    if locale not in ('es-419', 'zh-TW', 'th', 'vi', 'id', 'uk', 'ar', 'cs'):
         raise ValueError('Unsupported draft locale: ' + locale)
     locale_root = LOCALE.parent / locale
     config = load((locale_root / configuration).read_bytes())

@@ -459,7 +459,13 @@ must not be credited as a normal visible launch.
 - Bitmap-font table presence is not coverage. Page 255 is a non-rendering sentinel;
   require a valid page and nonempty ink rectangle before reporting a drawable glyph.
   Regression: Belgrad has over 40,000 codepoint records but only 59 drawable glyphs.
-  Even drawable records do not prove glyph identity, shaping, bidi or readability.
+  Compare actual atlas tiles when the picker shows placeholder boxes. In the
+  Arabic-compatible base, U+010C and U+0161 have valid bounds but share the
+  placeholder tile with other unsupported characters. The Czech picker repair
+  replaces those two records with distinct licensed ink, anchored to C and s.
+  Verify all prior pixels and unrelated records exactly, and check the full
+  autonym at runtime. Drawable records alone do not prove glyph identity,
+  shaping, bidi or readability.
 - Never apply historical texture square-dimension guesses. The current sample converter
   accepts only byte-accounted single-mip DXT5 layouts and refuses all other layouts.
 

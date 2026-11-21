@@ -28006,10 +28006,10 @@
       }
     },
     "cs": {
-      "updatedAt": "2026-11-22T00:56:01+07:00",
+      "updatedAt": "2026-11-22T01:33:20+07:00",
       "scope": "Local Czech text and fonts, GOG macOS x86_64 content 1.6.1.",
-      "status": "preflight passed; Czech model and early isolated runtime authorization pending",
-      "currentStage": "probe",
+      "status": "Czech special-scene translation started; ordinary translation gate still pending",
+      "currentStage": "translate-edit",
       "runtimeLanguageId": "CzechVN",
       "autonym": "Čeština (VN)",
       "runtimeGuidHex": "596d1380807440598cdd4d999fa2b392",
@@ -28030,7 +28030,7 @@
         }
       },
       "sourceDenominator": 23479,
-      "translatedReviewedUnits": 0,
+      "translatedReviewedUnits": 33,
       "processBinding": {
         "/Users/antonkrutov/.codex/instructions/sitefor-mods.md": "3ef8d75a62dd323cfa1bb536ee30a9c5e75ca3800af55729440e1f3a12894ebf",
         "/Users/antonkrutov/.codex/instructions/game-localization-prompt.md": "d32a7f54b3a0634fb31b1c510249eb219e101076cd41cef140636b435e3bae4e",
@@ -28044,10 +28044,10 @@
       },
       "stages": {
         "scope": "passed",
-        "probe": "needs-review",
+        "probe": "scoped technical checks passed; owner approved translation with remaining visual checks open",
         "source": "passed",
         "glossary": "passed retained local reviews",
-        "translate-edit": "not-run",
+        "translate-edit": "partial",
         "editorial": "not-run",
         "resources": "not-run",
         "package": "not-run",
@@ -28057,14 +28057,19 @@
         "delivery": "not-run"
       },
       "modelGate": {
-        "status": "awaiting Czech-specific owner approval",
+        "status": "passed",
         "observed": {
           "provider": "openai",
           "model": "gpt-6.2-sol",
           "reasoning": "medium"
         },
-        "basis": "Active session_meta and turn_context. Project default is openai/gpt-6.1-sol/high. Historical locale approvals are inapplicable.",
-        "newModelLaunches": 0
+        "basis": "Owner approved the exact OpenAI gpt-6.2-sol / medium configuration for Czech in this chat. Active session and turn metadata matched on the authorized probe turn.",
+        "newModelLaunches": 0,
+        "approved": {
+          "provider": "openai",
+          "model": "gpt-6.2-sol",
+          "reasoning": "medium"
+        }
       },
       "sourceBinding": {
         "inputs": [
@@ -28320,33 +28325,216 @@
           "projectOverlayOnly": true
         },
         "archiveBoundary": "In-memory append and read-back via build_zh_tw_probe.adapt_archive, using the actual Arabic fallback representation. All 27 non-English payloads match the base bytes, including all eight VN packs. Synthetic only.",
-        "runtime": "not-run; owner authorization pending",
-        "visual": "not-run",
+        "runtime": {
+          "status": "Scoped muted isolated picker Apply, fresh restart and gameplay passed; native schedule unrun.",
+          "apply": {
+            "process": {
+              "path": "localization/runtime/cs-synthetic-picker-repair-20261122/process-final.json",
+              "sha256": "c989efb190cb07edd6c16d06cd07f60183ed4d1c6f2a70a813230ddeb903905d"
+            },
+            "receipt": {
+              "path": "localization/runtime/cs-synthetic-picker-repair-20261122/phase-passed.json",
+              "sha256": "26e3fb3b8e7519a43d0ae73d0ee95dc05afb5560a016fb8d6176f7a5176ab8c4"
+            },
+            "log": {
+              "path": "localization/runtime/cs-synthetic-picker-repair-20261122/stdout.log",
+              "sha256": "84877b91e0a0560e8bb6c1e36b704840919ab4dac61da01a6bbeb9cc7d98efc7"
+            }
+          },
+          "restartAndCity": {
+            "process": {
+              "path": "localization/runtime/cs-synthetic-gameplay-scaled-20261122/process-final.json",
+              "sha256": "62efc1a7e36bc827d7c6148583474c2efebb81639c8b58bb85721411ffaaa9d2"
+            },
+            "receipt": {
+              "path": "localization/runtime/cs-synthetic-gameplay-scaled-20261122/restart-passed.json",
+              "sha256": "c2febeca4e6c253a0bc986760bda783559a68565ef30850251c752971da80d47"
+            },
+            "log": {
+              "path": "localization/runtime/cs-synthetic-gameplay-scaled-20261122/stdout.log",
+              "sha256": "788c93c36e5bf5db689e57eda4f75711cce141da69a16649fe79f428295bdc68"
+            }
+          },
+          "smallHud": {
+            "status": "captured after city message; exact small text and marks unverified",
+            "process": {
+              "path": "localization/runtime/cs-synthetic-hud-native-ocr-20261122/process-final.json",
+              "sha256": "56f3bcee011699ac2530baad668a55e9f61ca8097c616894fcac74dacfb7298e"
+            },
+            "source": {
+              "path": "localization/runtime/cs-synthetic-hud-native-ocr-20261122/hud.png",
+              "sha256": "7520bb47735744a37d874675242a840882a111c0b5b82c079318aca315c830fd"
+            },
+            "prepared": {
+              "path": "localization/runtime/cs-synthetic-hud-native-ocr-20261122/previews/hud-time.webp",
+              "sha256": "26ef0f10f089a7ca490ed832fcce2a1e67a7ecfb35765bb12f6cae7b48f6f0d5"
+            },
+            "cropProvenance": {
+              "path": "localization/runtime/cs-synthetic-hud-native-ocr-20261122/hud-time.preview.json",
+              "sha256": "1702307b7811d13dc24c76a068e4ad567e4efddb4832c67120aeedcbbae5c1a4"
+            },
+            "ocr": {
+              "path": "localization/runtime/cs-synthetic-hud-native-ocr-20261122/hud-time.ocr.json",
+              "sha256": "f1292d5265b7e4b7beb08a404dcc0d062fcdf300534dd2f0b2d2665ff324901b"
+            }
+          },
+          "nativeSchedule": "The Adaptation tree guard stopped at 0.660 against 0.80. The emergency shift native label was not reached.",
+          "processCleanup": "All task-owned processes exited with code 0. Each attempt used a separate home, denied external writes and network, and used the dummy audio and silent OpenAL paths."
+        },
+        "visual": {
+          "status": "scoped picker and city glyphs, heading/body and paragraph layout accepted; exact minus needs review",
+          "independentReview": {
+            "path": "localization/locales/cs/probe/visual-20261122.json",
+            "sha256": "ee7625676a01711f3dec0260be67452504cdeb01d483bc7a4251a1e235a4fcb2"
+          }
+        },
         "pending": [
-          "Guarded fixture install and runtime route",
-          "Picker label and actual font routing",
-          "Heading, bold and body readability",
-          "Narrow/multiline UI, small HUD, native label and diacritics",
-          "Apply and fresh restart",
-          "Owner risk decision before mass work if feasibility remains open"
-        ]
+          "Exact U+2212 rendered shape in city message",
+          "Small HUD glyphs and diacritics",
+          "Reach and inspect the native working-hours label",
+          "Final Czech corpus font coverage and runtime QA"
+        ],
+        "authorization": "Owner explicitly authorized the early task-owned isolated Czech font probe, in the background with sound disabled.",
+        "fixture": {
+          "path": "dist/cs-synthetic-probe-20261122/fixture.json",
+          "sha256": "80e3e8d500bcf0d76cb21bdf3fe061d456eb41f6b9a087266a3e8ecb25cdc56e"
+        },
+        "failedPicker": {
+          "status": "observed a placeholder box at Č and š; Apply was not submitted",
+          "selectionPositionFromDefaultWithLeftArrow": 8,
+          "preparedCrop": {
+            "path": "localization/runtime/cs-synthetic-apply-20261122/previews/picker-8-diagnostic.webp",
+            "sha256": "c09cdb2f08177d18cb4ee5d2803c36d507fbb8a69c802c555ebef6018b22d4cc"
+          },
+          "cropProvenance": {
+            "path": "localization/runtime/cs-synthetic-apply-20261122/picker-8-diagnostic.preview.json",
+            "sha256": "5e715f3fecfe3de0a43743ccd14dbbac62f76dbe031b6e1e3d492e7aebedc17c"
+          },
+          "process": {
+            "path": "localization/runtime/cs-synthetic-apply-20261122/process-final.json",
+            "sha256": "9f4e657351b19d23e409f0af38bcee9d3f7c3f790ed5f73e309e2fbd33410fbb"
+          },
+          "diagnostic": "Both U+010C and U+0161 pointed to the same rendered placeholder tile despite valid drawable dimensions. The following selection was ArabicVN."
+        },
+        "pickerRepair": {
+          "status": "passed scoped exact visual label and runtime Apply",
+          "receipt": {
+            "path": "dist/cs-synthetic-probe-20261122/picker-repair.json",
+            "sha256": "4d774c817da60754e2c5fefb04d221ba11f0d359fe7d20f7a3f6232553a35249"
+          },
+          "recipe": {
+            "path": "tools/frostpunk_cs_picker_font.py",
+            "sha256": "29372fd4ab91b8a4612214eb9819c32ca448266ff2cd845ca9d0d8a9cfbf0285"
+          },
+          "retainedProof": "Prior pixel pages and all other glyph records are byte-exact; no existing fallback picker label uses either changed code point. The bridge and prior packages remain pinned.",
+          "priorStoredLanguageValuesUsingReplacedCodepoints": 0
+        },
+        "ownerRiskDecision": "Owner explicitly authorized Czech game-text translation while the remaining early feasibility checks are open."
       },
       "independentEditorialReview": {
         "status": "not-run",
         "authorization": "separate owner authorization required before launch"
       },
       "usage": {
-        "scope": "mixed coordinator preflight through sampled cutoff; subsequent tail excluded",
         "sessionId": "01a1ff3a-cb72-7141-b675-5f6906ccc083",
-        "cutoffUtc": "2026-11-21T17:55:19.475Z",
-        "input_tokens": 3014324,
-        "cached_input_tokens": 2900608,
-        "cache_write_input_tokens": 0,
-        "output_tokens": 10469,
-        "reasoning_output_tokens": 577,
-        "total_tokens": 3024793
+        "scope": "Coordinator cumulative preflight, runtime and early authoring; after-cutoff tail excluded.",
+        "cutoffUtc": "2026-11-21T18:32:37.752Z",
+        "lastRequest": {
+          "input_tokens": 242725,
+          "cached_input_tokens": 242304,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 267,
+          "reasoning_output_tokens": 47,
+          "total_tokens": 242992
+        },
+        "cumulative": {
+          "input_tokens": 32578782,
+          "cached_input_tokens": 32323712,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 59250,
+          "reasoning_output_tokens": 13910,
+          "total_tokens": 32638032
+        },
+        "boundedContinuation": "Last observed request exceeds the 80,000-input planning ceiling. Resume from this packet boundary in the same chat after supported context compaction.",
+        "independentVisualReview": {
+          "path": "localization/locales/cs/probe/visual-20261122.json",
+          "sha256": "ee7625676a01711f3dec0260be67452504cdeb01d483bc7a4251a1e235a4fcb2"
+        }
       },
-      "nextAction": "Confirm the model for Czech and authorization for the isolated muted probe. Verify the probe, settle any residual feasibility questions, then prepare Czech special-scene decisions before ordinary translation."
+      "nextAction": "Resume at the next complete special-scene packet. Four cases remain: conditional branches, dynamic text, cinematics and credits. Close all eleven locale decisions before ordinary translation. The authorized early risk decision carries the unverified small HUD, native working-hours label and exact U+2212 shape into follow-up checks.",
+      "configuration": {
+        "path": "localization/locales/cs/translation.json",
+        "sha256": "76b06ef2f2e32167fed1b5f5faa99c7bbec098716895e7807f479d855f032e44"
+      },
+      "draft": {
+        "config": {
+          "path": "localization/locales/cs/translation.json",
+          "sha256": "76b06ef2f2e32167fed1b5f5faa99c7bbec098716895e7807f479d855f032e44"
+        },
+        "verification": {
+          "path": "dist/cs-special-scenes-003-20261122/verification.json",
+          "sha256": "076a8d9c095e1b58cae9b65e019bbbddf2012873c1c126cd022858bafdfe93ce"
+        },
+        "compiledLang": {
+          "path": "dist/cs-special-scenes-003-20261122/draft-5f10c390a25e6002.lang",
+          "sha256": "5f10c390a25e6002d1947ad8b24a024764ab97c3686a8316a357b992cd0a6e4d"
+        },
+        "translatedAndImmediatelyEditedLangRecords": 32,
+        "intentionalUnchangedLangRecords": 1,
+        "completedDispositions": 33,
+        "nativeDispositions": 0,
+        "wholeValueLocksVerified": 804,
+        "completedSpecialSceneDrafts": [
+          "FP-SUBTITLE",
+          "FP-FOLIO",
+          "FP-TRAIN",
+          "FP-AUNT-BERTHA",
+          "FP-PLACEHOLDER-VERSE",
+          "FP-REACTION-ALLUSIONS",
+          "FP-CN-GREETINGS"
+        ],
+        "timedSubtitleCues": 59,
+      "reproducibility": "The independent invocation of the shared compiler produced identical LANG bytes.",
+        "batches": [
+          {
+            "path": "localization/locales/cs/batches/001-creve-neige.json",
+            "sha256": "923b0f423c22c068b8eeb577715581f35c310e1da5a710d9f8758c42c4538815",
+            "dispositions": 5
+          },
+          {
+            "path": "localization/locales/cs/batches/002-photo-mode-studio-greetings.json",
+            "sha256": "d223710ffad12f777f83a2d70c9010a5fa9fba80d12a44ea4e646cc84becfb54",
+            "dispositions": 2
+          },
+          {
+            "path": "localization/locales/cs/batches/003-first-folio.json",
+            "sha256": "7a50508e0197e0cba0f70f6326e04b39c4107b695baeec443701895f0ab51349",
+            "dispositions": 3
+          },
+          {
+            "path": "localization/locales/cs/batches/004-placeholder-verse.json",
+            "sha256": "740293b2908c181fb48d079f8213a4b9d8751de35668b275172ae5bf1d441ab6",
+            "dispositions": 6
+          },
+          {
+            "path": "localization/locales/cs/batches/005-reaction-allusions.json",
+            "sha256": "b47c594087c99550d4ee754e678cf66e22b32318a6ef20c46f854a3b33d005cb",
+            "dispositions": 5
+          },
+          {
+            "path": "localization/locales/cs/batches/006-aunt-bertha.json",
+            "sha256": "05e2222a3be448c7a2381b35c74101cb5c2c701797c297823f630cfa7033a42e",
+            "dispositions": 8
+          },
+          {
+            "path": "localization/locales/cs/batches/007-intro-subtitles.json",
+            "sha256": "d562b91ad236cc25221dede98bbd573f2728d2946586d8677a405833b5f1bc76",
+            "dispositions": 4
+          }
+        ],
+        "editorialBoundary": "Immediate contextual editing only; universal semantic audit and final independent editorial acceptance have not started.",
+        "command": "PYTHONPATH=tools python3 -B -c \"from build_es419_draft import main; main('cs', 'translation.json')\" --output <fresh-dist-directory>"
+      }
     },
     "hu": {
       "runtimeLanguageId": null,
