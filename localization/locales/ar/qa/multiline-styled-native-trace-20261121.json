@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "locale": "ar",
+  "occurrence": "english.lang:19168",
+  "exactZip": {
+    "path": "dist/ar-multiline-package-20261121/frostpunk-ar-vn-1.6.1.zip",
+    "sha256": "ecbd4f055dd68d9a77894d929dbab7a8301380d812c4e772e229580ad2d874b4"
+  },
+  "contrast": {
+    "path": "localization/locales/ar/qa/multiline-styled-rtl-control-20261121.json",
+    "sha256": "106c47a86ec47c17c8bdd2885d89ad57059605fb651db8004134e78858597a77"
+  },
+  "trace": {
+    "setup": {
+      "path": "localization/runtime/ar-multiline-exact-styled-rtl-trace-20261121/setup.json",
+      "sha256": "f7bd8937d6de5a61296e46220be3fd1bbb02ea49d3f333d9c223fea44263a53a"
+    },
+    "patch": {
+      "path": "localization/locales/ar/probe/multiline-styled-native-trace.patch",
+      "sha256": "95142a9e2ed0fc8f0dc1144b1a3c840b62f0b45a41c820d0909eb6d524745fcc"
+    },
+    "build": {
+      "path": "dist/ar-multiline-styled-rtl-trace-20261121/build/build.json",
+      "sha256": "6bdfa9a3cc47598c6e9e3465570b53a82d4ea2714a91d907cb37203161457fc7"
+    },
+    "process": {
+      "path": "localization/runtime/ar-multiline-exact-styled-rtl-trace-20261121/process-final.json",
+      "sha256": "fef5bc0ce1cc2dab45c63bd53c15ca6b2400899f3dc45b7001540ee3c6eb295e"
+    },
+    "log": {
+      "path": "localization/runtime/ar-multiline-exact-styled-rtl-trace-20261121/stdout.log",
+      "sha256": "628b1f5cbe1d554aceab5aa8bf7c13326be202eb01b082ea05c6c284ee57e6a9"
+    },
+    "frame": {
+      "path": "localization/runtime/ar-multiline-exact-styled-rtl-trace-20261121/camera-opened.png",
+      "sha256": "01d3a868f3238c1c18fef8d04ae2edd0e7ab975f1c5f602f0cfdfa4ff940f0e1"
+    },
+    "previewMetadata": {
+      "path": "localization/runtime/ar-multiline-exact-styled-rtl-trace-20261121/camera-opened.preview.json",
+      "sha256": "264d635f8730463bbe2cd1613458d9c27cd7de4d58d97cfda12cd14b9e97c861"
+    },
+    "expectedSourceFNV1a64Utf16Le": "eeb09e28d16a5c65",
+    "matchedEvents": 15,
+    "iterationCounts": {
+      "0": 1,
+      "1": 1,
+      "2": 13
+    },
+    "firstFive": [
+      [
+        0,
+        0,
+        337,
+        32,
+        32
+      ],
+      [
+        1,
+        1,
+        336,
+        46,
+        46
+      ],
+      [
+        2,
+        2,
+        335,
+        124,
+        124
+      ],
+      [
+        3,
+        2,
+        335,
+        124,
+        124
+      ],
+      [
+        4,
+        2,
+        335,
+        124,
+        124
+      ]
+    ]
+  },
+  "firstDivergence": "The native shaper selects source units 337, 336 and 335, then repeatedly returns source unit 335 (U+007C). The independent forward cursor drives inline delimiter parsing. The accepted source has its first opening color command at unit 93 and the repeated delimiter closes the final default-color command.",
+  "offlineControl": {
+    "fixture": {
+      "path": "dist/ar-multiline-styled-rtl-trace-20261121/camera-19168.utf16le",
+      "sha256": "6652c3f53950ecbdb235ec1cee043bb2b31ce5d4a2fe6e555887813cbd52f430"
+    },
+    "visualTransformTestSource": {
+      "path": "dist/ar-multiline-styled-rtl-trace-20261121/verify-color-shaping.cpp",
+      "sha256": "01746c247c8e2dbbd590663c76f91691c138d294eadb60fe6bd4e80844983f3f"
+    },
+    "visualTestOutput": {
+      "path": "dist/ar-multiline-styled-rtl-trace-20261121/camera-19168-visual.utf16le",
+      "sha256": "775d28af1bca69ce8de7e19ecb4b1108c46a19faca7030561b7fafa8b72b5e0a"
+    },
+    "result": "The x86_64 macOS ICU test applied contextual shaping and retained WASD, Q and E with their intended color scopes. Both installed Arabic atlases contain every non-whitespace visual glyph in the sample."
+  },
+  "boundary": "The trace confirms the current runtime defect on one bound field. The ICU result is an offline single-field diagnostic; it does not establish in-game wrapping, punctuation placement, legibility or full markup compatibility."
+}

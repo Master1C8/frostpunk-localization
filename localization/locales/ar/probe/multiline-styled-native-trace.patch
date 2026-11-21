@@ -1,0 +1,26 @@
+--- a/native/locale-bridge/locale_bridge.mm
++++ b/native/locale-bridge/locale_bridge.mm
+@@ -134,7 +134,22 @@
+     }
+     if (units==layout.units && length==layout.length && index>=0 && index<length)
+         index=length-1-layout.sourcePositions[index];
+-    return originalShapeCharacter(renderer,index,units,length);
++    const auto result=originalShapeCharacter(renderer,index,units,length);
++    if (length==338 && index>=0 && index<length && units[205]==0x000a && units[335]==0x007c) {
++        uint64_t hash=0xcbf29ce484222325;
++        for (int i=0;i<length;i++) {
++            hash=(hash^(units[i]&0xff))*0x100000001b3;
++            hash=(hash^(units[i]>>8))*0x100000001b3;
++        }
++        if (hash==0xeeb09e28d16a5c65) {
++            static std::atomic<unsigned> events{0};
++            const unsigned event=events.fetch_add(1,std::memory_order_relaxed);
++            if (event<1024)
++                fprintf(stderr,"[Arabic camera shape trace] event=%u iteration=%d logical=%d input=U+%04X output=U+%04X\n",
++                        event,index,length-1-index,(unsigned)units[length-1-index],(unsigned)result);
++        }
++    }
++    return result;
+ }
+
+ static int32_t readLayoutInt(const unsigned char *at) {
