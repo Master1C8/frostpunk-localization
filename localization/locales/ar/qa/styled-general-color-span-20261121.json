@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "locale": "ar",
+  "exactZip": {
+    "path": "dist/ar-multiline-package-20261121/frostpunk-ar-vn-1.6.1.zip",
+    "sha256": "ecbd4f055dd68d9a77894d929dbab7a8301380d812c4e772e229580ad2d874b4"
+  },
+  "artifact": {
+    "build": {
+      "path": "dist/ar-styled-color-span-20261121/build/build.json",
+      "sha256": "d9781c3ecc4c9605ac3ce50608f7387403eaadc4ee44157a708fedab2a91138f"
+    },
+    "patch": {
+      "path": "localization/locales/ar/probe/styled-general-color-span.patch",
+      "sha256": "717142a0ad6995d1ee62f3c300e0b041ff01ef1a76526265a643cce9f2510e0a"
+    },
+    "process": {
+      "path": "localization/runtime/ar-styled-color-span-runtime-20261121/process-final.json",
+      "sha256": "5a10cf3b5ee84d37bebae7856d3fdbba30771e9c55052e610bdcb044bc841031"
+    },
+    "setup": {
+      "path": "localization/runtime/ar-styled-color-span-runtime-20261121/setup.json",
+      "sha256": "c5358ea51a4bdb873829dc0f6eda2121985daf8bb7634357d63b81345db89857"
+    },
+    "log": {
+      "path": "localization/runtime/ar-styled-color-span-runtime-20261121/stdout.log",
+      "sha256": "dab5a46ba3cc47cf78065ac098c287e3cd8e8644a2dc30a619c547f1d7094fb3"
+    },
+    "previewMetadata": {
+      "path": "localization/runtime/ar-styled-color-span-runtime-20261121/camera-opened.preview.json",
+      "sha256": "141adc814f864734e6620f6ceb28f80cdda3e192019b9685956f181df5acf8db"
+    }
+  },
+  "offline": {
+    "fixtureSource": {
+      "path": "dist/ar-styled-color-span-20261121/test-color-span.cpp",
+      "sha256": "f444c102ef4d3aeae8e51e03afdc02c7820116b8c01d2477b6bd5c8dc44cf364"
+    },
+    "input": {
+      "path": "dist/ar-styled-color-span-20261121/accepted-color-all.bin",
+      "sha256": "c7cfadd4b0505e71e956836f3ea3e0a397067c3b08aa4e472fa0a1c1dd3f33d6"
+    },
+    "output": {
+      "path": "dist/ar-styled-color-span-20261121/accepted-color-all-visual.bin",
+      "sha256": "1c155dafcdbe87ceeaa3110016fb4d283a719d75db67022faf5310b6a0dba7a6"
+    },
+    "ids": {
+      "path": "dist/ar-styled-color-span-20261121/accepted-color-all-ids.json",
+      "sha256": "96061aeda529e26973bd036c12b64a88fee336b929419bf8c7a8c46861f00015"
+    },
+    "singleLine": 127,
+    "multiLine": 280,
+    "expandedBuffers": 272,
+    "atlasCoverage": {
+      "regular": {
+        "path": "dist/ar-corpus-fonts-cycle-3-20261121/notosansarregular.ttf.binfont",
+        "sha256": "d6b3ae6712d1fb2df7d0cc22104851c1fe5879952d5f504ffa4639894852012a"
+      },
+      "bold": {
+        "path": "dist/ar-corpus-fonts-cycle-3-20261121/notosansarbold.ttf.binfont",
+        "sha256": "f3a9fa9134f22b7b615d99844e8904e30dff024a780977b444aeb1f1435c3873"
+      }
+    },
+    "preserved": "All explicit line-feed counts; synthetic continued color through a blank line, WASD and numeric runs."
+  },
+  "camera": {
+    "earlierFixture": {
+      "path": "localization/runtime/ar-multiline-styled-visual-runtime-20261121/camera-opened.png",
+      "sha256": "62abaff4baf28655d99eb089fedb5ebdb973a10511817a9a79ae579e68551c6e"
+    },
+    "genericCandidate": {
+      "path": "localization/runtime/ar-styled-color-span-runtime-20261121/camera-opened.png",
+      "sha256": "a4e0260d92b290325841b9ae3b61f5b5cdbf5c135b185c6607cf467b2cd8e947"
+    },
+    "fixtureWarmPixels": 248,
+    "candidateWarmPixels": 3415,
+    "fixtureVisualUnits": 338,
+    "genericVisualUnits": 338,
+    "offlineDelimiterPositionsEqual": true,
+    "genericFixtureDifference": "Seven base/combining-order exchanges. Actual runtime input/output hashes are not measured in this build.",
+    "fixtureReferenceInput": {
+      "path": "dist/ar-multiline-styled-rtl-trace-20261121/camera-19168-visual.utf16le",
+      "sha256": "775d28af1bca69ce8de7e19ecb4b1108c46a19faca7030561b7fafa8b72b5e0a"
+    }
+  },
+  "assessment": "The generic candidate restored color but did not reproduce the localized color regions of the single-field fixture. It did not pass styled runtime acceptance and was not packaged. The approved LANG is unchanged.",
+  "nextDiagnostic": "Trace the exact Camera source and transformed buffer at renderer entry, including the 0x88 UTF-16 cap. Check Point tokens separately from evaluated conditionals."
+}

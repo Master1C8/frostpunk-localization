@@ -1,0 +1,223 @@
+--- a/native/locale-bridge/locale_bridge.mm
++++ b/native/locale-bridge/locale_bridge.mm
+@@ -12,6 +12,7 @@
+ #include <memory>
+ #include <mutex>
+ #include <string>
++#include <string_view>
+ #include <utility>
+ #include <vector>
+ #include "runtime_hook.h"
+@@ -92,9 +93,167 @@
+ static thread_local ArabicLayout layout;
+ static std::atomic<bool> reportedRows{false};
+
++using DrawText=void (*)(const uint16_t *,void *,void *,void *);
++static DrawText originalDrawText;
++static thread_local bool styledArabicActive=false;
++
+ static bool activeArabic() {
+     const uintptr_t arabic=arabicName.load(std::memory_order_acquire);
+     return arabic && activeLanguageName()==arabic;
++}
++
++struct ArabicIcu {
++    int32_t (*shape)(const char16_t *,int32_t,char16_t *,int32_t,uint32_t,int32_t *)=nullptr;
++    void *(*open)()=nullptr;
++    void (*close)(void *)=nullptr;
++    void (*paragraph)(void *,const char16_t *,int32_t,uint8_t,uint8_t *,int32_t *)=nullptr;
++    void (*visualMap)(void *,int32_t *,int32_t *)=nullptr;
++    uint8_t (*level)(const void *,int32_t)=nullptr;
++    int32_t (*mirror)(int32_t)=nullptr;
++    int8_t (*category)(int32_t)=nullptr;
++
++    ArabicIcu() {
++        void *library=dlopen("/usr/lib/libicucore.A.dylib",RTLD_LOCAL|RTLD_LAZY);
++        if (!library) return;
++        shape=reinterpret_cast<decltype(shape)>(dlsym(library,"u_shapeArabic"));
++        open=reinterpret_cast<decltype(open)>(dlsym(library,"ubidi_open"));
++        close=reinterpret_cast<decltype(close)>(dlsym(library,"ubidi_close"));
++        paragraph=reinterpret_cast<decltype(paragraph)>(dlsym(library,"ubidi_setPara"));
++        visualMap=reinterpret_cast<decltype(visualMap)>(dlsym(library,"ubidi_getVisualMap"));
++        level=reinterpret_cast<decltype(level)>(dlsym(library,"ubidi_getLevelAt"));
++        mirror=reinterpret_cast<decltype(mirror)>(dlsym(library,"u_charMirror"));
++        category=reinterpret_cast<decltype(category)>(dlsym(library,"u_charType"));
++    }
++
++    explicit operator bool() const {
++        return shape && open && close && paragraph && visualMap && level && mirror && category;
++    }
++};
++
++static bool supportedArabicLetter(char16_t unit) {
++    return (unit>=0x0621 && unit<=0x064a) || (unit>=0x066e && unit<=0x06d3);
++}
++
++static bool hexColorDigit(char16_t unit) {
++    return (unit>='0' && unit<='9') || (unit>='A' && unit<='F') || (unit>='a' && unit<='f');
++}
++
++static bool appendStyledLine(const ArabicIcu &icu,const std::u16string &logical,
++        const std::vector<std::u16string> &colors,std::u16string &visual) {
++    if (logical.empty()) return true;
++    const auto size=static_cast<int32_t>(logical.size());
++    std::u16string shaped(size,0);
++    int32_t error=0;
++    constexpr uint32_t shapeWithFixedLength=8|1;
++    if (icu.shape(logical.data(),size,shaped.data(),size,shapeWithFixedLength,&error)!=size || error>0)
++        return false;
++    std::vector<int32_t> cluster(size);
++    std::vector<int32_t> clusterEnds(size);
++    int32_t head=0;
++    for (int32_t i=0;i<size;i++) {
++        const auto category=icu.category(logical[i]);
++        const bool mark=category>=6 && category<=8;
++        if (!mark || i==0) head=i;
++        // Preserve the order of combining marks within each displayed base cluster.
++        if (colors[head]!=colors[i]) return false;
++        if (i>0 && colors[i-1]!=colors[i] && logical[i-1]==u'ل' &&
++            (logical[i]==u'ا' || logical[i]==u'أ' || logical[i]==u'إ' || logical[i]==u'آ')) return false;
++        cluster[i]=head;
++        clusterEnds[head]=i+1;
++    }
++    std::vector<int32_t> order(size,-1);
++    std::unique_ptr<void,void (*)(void *)> bidi(icu.open(),icu.close);
++    if (!bidi) return false;
++    constexpr uint8_t rightToLeft=1;
++    icu.paragraph(bidi.get(),logical.data(),size,rightToLeft,nullptr,&error);
++    if (error>0) return false;
++    icu.visualMap(bidi.get(),order.data(),&error);
++    if (error>0) return false;
++    constexpr std::u16string_view reset=u"|#defaultcolor|";
++    std::u16string shownColor;
++    std::vector<bool> emitted(size,false);
++    for (const auto index:order) {
++        if (index<0 || index>=size) return false;
++        const int32_t start=cluster[index];
++        if (emitted[start]) continue;
++        emitted[start]=true;
++        if (colors[start]!=shownColor) {
++            shownColor=colors[start];
++            if (shownColor.empty()) visual.append(reset);
++            else visual.append(shownColor);
++        }
++        for (int32_t i=start;i<clusterEnds[start];i++) {
++            const char16_t unit=shaped[i];
++            visual.push_back(icu.level(bidi.get(),i)%2 ? static_cast<char16_t>(icu.mirror(unit)) : unit);
++        }
++    }
++    if (!shownColor.empty()) visual.append(reset);
++    return true;
++}
++
++static bool prepareStyledArabic(std::u16string_view input,std::u16string &visual) {
++    if (input.size()>0xffff || input.find(u'|')==input.npos) return false;
++    bool arabic=false;
++    for (const char16_t unit:input) {
++        if ((unit<0x20 && unit!=u'\n') || (unit>=0xd800 && unit<=0xdfff)) return false;
++        arabic|=supportedArabicLetter(unit);
++    }
++    if (!arabic) return false;
++    static const ArabicIcu icu;
++    if (!icu) return false;
++    constexpr std::u16string_view colorPrefix=u"|#color=";
++    constexpr std::u16string_view reset=u"|#defaultcolor|";
++    std::u16string color,logical;
++    std::vector<std::u16string> colors;
++    for (size_t i=0;i<input.size();) {
++        if (input[i]==u'|') {
++            auto tail=input.substr(i);
++            if (tail.substr(0,reset.size())==reset) {
++                color.clear();
++                i+=reset.size();
++            } else {
++                const size_t end=colorPrefix.size()+6;
++                if (tail.size()<=end || tail.substr(0,colorPrefix.size())!=colorPrefix || tail[end]!=u'|')
++                    return false;
++                for (size_t n=colorPrefix.size();n<end;n++) if (!hexColorDigit(tail[n])) return false;
++                color=std::u16string(tail.substr(0,end+1));
++                i+=end+1;
++            }
++        } else if (input[i]==u'\n') {
++            if (!appendStyledLine(icu,logical,colors,visual)) return false;
++            visual.push_back(u'\n');
++            logical.clear();
++            colors.clear();
++            ++i;
++        } else {
++            logical.push_back(input[i++]);
++            colors.push_back(color);
++        }
++    }
++    return appendStyledLine(icu,logical,colors,visual) && !visual.empty();
++}
++
++static void drawStyledArabic(const uint16_t *text,void *settings,void *result,void *remaining) {
++    if (text && activeArabic() && !styledArabicActive) {
++        std::u16string visual;
++        const auto *input=reinterpret_cast<const char16_t *>(text);
++        size_t length=0;
++        while (length<=0xffff && text[length]) ++length;
++        if (length<=0xffff && prepareStyledArabic({input,length},visual)) {
++            struct ScopedVisual {
++                ScopedVisual() { styledArabicActive=true; }
++                ~ScopedVisual() { styledArabicActive=false; }
++            } visualScope;
++            layout.units=nullptr;
++            layout.lines=nullptr;
++            static std::atomic<bool> reported{false};
++            if (!reported.exchange(true,std::memory_order_relaxed))
++                fprintf(stderr,"[VN language bridge] Arabic color-span renderer selected\n");
++            originalDrawText(reinterpret_cast<const uint16_t *>(visual.c_str()),settings,result,remaining);
++            return;
++        }
++    }
++    originalDrawText(text,settings,result,remaining);
+ }
+
+ static bool prepareLogicalPositions(const uint16_t *units,int length,std::vector<int> &positions) {
+@@ -179,7 +338,7 @@
+
+ static void buildArabicLines(const LayoutVector *words,const void *settings,LayoutVector *lines,float spacing) {
+     const auto caller=(uintptr_t)__builtin_return_address(0)-slide;
+-    const bool arabicPass=caller==0x100e81248 && layout.units && activeArabic();
++    const bool arabicPass=caller==0x100e81248 && (layout.units || styledArabicActive) && activeArabic();
+     if (arabicPass) layout.units=nullptr;
+     originalBuildLines(words,settings,lines,spacing);
+     if (arabicPass && collectWrappedGroups(words,lines) && !layout.wrappedGroups.empty()) layout.lines=lines;
+@@ -235,6 +394,7 @@
+ }
+
+ static bool useNativeRTL(void *manager) {
++    if (styledArabicActive) return false;
+     const uintptr_t arabic=arabicName.load(std::memory_order_acquire);
+     if (arabic && activeLanguageName()==arabic) {
+         if (!reportedArabicLayout.exchange(true,std::memory_order_relaxed))
+@@ -468,6 +628,7 @@
+     static const unsigned char lineBytes[]={0x31,0xc0,0x48,0x89,0x85,0x88,0xfd,0xff,0xff,0xe9,0x88,0x0d,0x00,0x00};
+     static const unsigned char wrapBytes[]={0x55,0x48,0x89,0xe5,0x41,0x57,0x41,0x56,0x41,0x55,0x41,0x54,0x53,0x48,0x83,0xec,0x18};
+     static const unsigned char placementBytes[]={0x55,0x48,0x89,0xe5,0x44,0x0f,0x28,0xc0,0xf3,0x0f,0x10,0x5a,0x5c,0x0f,0x57,0xc0};
++    static const unsigned char styledBytes[]={0x55,0x48,0x89,0xe5,0x41,0x57,0x41,0x56,0x41,0x55,0x41,0x54,0x53,0x48,0x81,0xec,0xd8,0x24,0,0};
+     VNHook hooks[]={
+         {address(0x100bcc880),(void *)setLanguage,indexBytes,sizeof(indexBytes),-1,0,nullptr},
+         {address(0x100e59400),(void *)nameToGuid,nameBytes,sizeof(nameBytes),10,14,nullptr},
+@@ -477,9 +638,10 @@
+         {address(0x100e7e79a),(void *)advanceArabicLineFeed,lineBytes,sizeof(lineBytes),10,14,nullptr},
+         {address(0x100e7fd50),(void *)buildArabicLines,wrapBytes,sizeof(wrapBytes),-1,0,nullptr},
+         {address(0x100e801c0),(void *)placeArabicLines,placementBytes,sizeof(placementBytes),-1,0,nullptr},
++        {address(0x100e80d20),(void *)drawStyledArabic,styledBytes,sizeof(styledBytes),-1,0,nullptr},
+     };
+     char error[256];
+-    const size_t hookCount=nativeArabicLayout ? 8 : 3;
++    const size_t hookCount=nativeArabicLayout ? 9 : 3;
+     for (size_t i=0;i<hookCount;i++) if (!vn_prepare_hook(&hooks[i],error,sizeof(error))) fatal(error);
+     originalIndexSetter=(IndexSetter)hooks[0].original;
+     originalNameToGuid=(NameToGuid)hooks[1].original;
+@@ -495,6 +657,7 @@
+         originalBuildLines=(BuildLines)hooks[6].original;
+         originalPlaceLines=(PlaceLines)hooks[7].original;
+     }
++    if (nativeArabicLayout) originalDrawText=(DrawText)hooks[8].original;
+     const char *probe=getenv("VN_BRIDGE_PROBE_EXIT");
+     if (probe && !strcmp(probe,"prepare")) {
+         fprintf(stderr,"[VN language bridge] PASS: original executable, descriptors, %zu exact prologues and trampolines\n",hookCount);
