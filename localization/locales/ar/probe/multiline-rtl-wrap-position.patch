@@ -1,0 +1,88 @@
+--- a/native/locale-bridge/locale_bridge.mm
++++ b/native/locale-bridge/locale_bridge.mm
+@@ -4,6 +4,7 @@
+ #include <dlfcn.h>
+ #include <unistd.h>
+ #include <atomic>
++#include <cmath>
+ #include <cstdio>
+ #include <cstring>
+ #include <fstream>
+@@ -100,6 +101,10 @@
+ using BuildLines=void (*)(const LayoutVector *,const void *,const LayoutVector *,float);
+ static BuildLines originalBuildLines;
+ static thread_local bool openingLayout=false;
++using PlaceLines=float (*)(const LayoutVector *,LayoutVector *,const void *,float);
++static PlaceLines originalPlaceLines;
++static thread_local const LayoutVector *openingLines=nullptr;
++static std::atomic<bool> loggedOpeningPlacement{false};
+ static std::atomic<bool> loggedOpeningLines{false};
+
+ static void traceOpeningLines(const LayoutVector *words,const void *settings,const LayoutVector *lines,float spacing) {
+@@ -107,6 +112,7 @@
+     const bool matching=caller==0x100e81248 && openingLayout;
+     if (matching) openingLayout=false;
+     originalBuildLines(words,settings,lines,spacing);
++    if (matching) openingLines=lines;
+     if (!matching || loggedOpeningLines.exchange(true,std::memory_order_relaxed)) return;
+     if (!words->data || !lines->data || words->count<1 || words->count>100 ||
+         lines->count<1 || lines->count>20 || words->count>words->capacity || lines->count>lines->capacity) return;
+@@ -122,6 +128,30 @@
+         fprintf(stderr,"[Arabic opening row trace] i=%d %08X %08X %08X %08X %08X %08X %08X %08X\n",
+                 i,fields[0],fields[1],fields[2],fields[3],fields[4],fields[5],fields[6],fields[7]);
+     }
++}
++
++static float placeOpeningLines(const LayoutVector *words,LayoutVector *lines,const void *settings,float scale) {
++    const auto caller=(uintptr_t)__builtin_return_address(0)-slide;
++    const float height=originalPlaceLines(words,lines,settings,scale);
++    if (caller!=0x100e81272 || lines!=openingLines) return height;
++    openingLines=nullptr;
++    if (!lines->data || lines->count!=6 || lines->capacity<lines->count) return height;
++    auto *upper=const_cast<unsigned char *>(lines->data)+2*32;
++    auto *lower=const_cast<unsigned char *>(lines->data)+3*32;
++    int32_t topWords[2],bottomWords[2];
++    memcpy(topWords,upper,sizeof(topWords));
++    memcpy(bottomWords,lower,sizeof(bottomWords));
++    if (topWords[0]!=17 || topWords[1]!=44 ||
++        bottomWords[0]!=45 || bottomWords[1]!=53) return height;
++    float upperY,lowerY;
++    memcpy(&upperY,upper+16,sizeof(upperY));
++    memcpy(&lowerY,lower+16,sizeof(lowerY));
++    if (!std::isfinite(upperY) || !std::isfinite(lowerY) || upperY>=lowerY) return height;
++    memcpy(upper+16,&lowerY,sizeof(lowerY));
++    memcpy(lower+16,&upperY,sizeof(upperY));
++    if (!loggedOpeningPlacement.exchange(true,std::memory_order_relaxed))
++        fprintf(stderr,"[Arabic opening wrap placement] moved rows 2 and 3 from %f and %f\n",(double)upperY,(double)lowerY);
++    return height;
+ }
+
+ static uint16_t traceShapeCharacter(void *renderer,int index,const uint16_t *units,int length) {
+@@ -392,6 +422,7 @@
+     static const unsigned char shapeBytes[]={0x55,0x48,0x89,0xe5,0x41,0x57,0x41,0x56,0x41,0x55,0x41,0x54,0x53,0x48,0x83,0xec,0x38};
+     static const unsigned char lineBytes[]={0x31,0xc0,0x48,0x89,0x85,0x88,0xfd,0xff,0xff,0xe9,0x88,0x0d,0x00,0x00};
+     static const unsigned char wrapBytes[]={0x55,0x48,0x89,0xe5,0x41,0x57,0x41,0x56,0x41,0x55,0x41,0x54,0x53,0x48,0x83,0xec,0x18};
++    static const unsigned char placementBytes[]={0x55,0x48,0x89,0xe5,0x44,0x0f,0x28,0xc0,0xf3,0x0f,0x10,0x5a,0x5c,0x0f,0x57,0xc0};
+     VNHook hooks[]={
+         {address(0x100bcc880),(void *)setLanguage,indexBytes,sizeof(indexBytes),-1,0,nullptr},
+         {address(0x100e59400),(void *)nameToGuid,nameBytes,sizeof(nameBytes),10,14,nullptr},
+@@ -400,9 +431,10 @@
+         {address(0x100dc5430),(void *)traceShapeCharacter,shapeBytes,sizeof(shapeBytes),-1,0,nullptr},
+         {address(0x100e7e79a),(void *)advanceArabicLineFeed,lineBytes,sizeof(lineBytes),10,14,nullptr},
+         {address(0x100e7fd50),(void *)traceOpeningLines,wrapBytes,sizeof(wrapBytes),-1,0,nullptr},
++        {address(0x100e801c0),(void *)placeOpeningLines,placementBytes,sizeof(placementBytes),-1,0,nullptr},
+     };
+     char error[256];
+-    const size_t hookCount=nativeArabicLayout ? 7 : 3;
++    const size_t hookCount=nativeArabicLayout ? 8 : 3;
+     for (size_t i=0;i<hookCount;i++) if (!vn_prepare_hook(&hooks[i],error,sizeof(error))) fatal(error);
+     originalIndexSetter=(IndexSetter)hooks[0].original;
+     originalNameToGuid=(NameToGuid)hooks[1].original;
+@@ -415,6 +447,7 @@
+         lineAdvance=(uintptr_t)address(0x100e7f52a);
+     }
+     if (nativeArabicLayout) originalBuildLines=(BuildLines)hooks[6].original;
++    if (nativeArabicLayout) originalPlaceLines=(PlaceLines)hooks[7].original;
+     const char *probe=getenv("VN_BRIDGE_PROBE_EXIT");
+     if (probe && !strcmp(probe,"prepare")) {
+         fprintf(stderr,"[VN language bridge] PASS: original executable, descriptors, %zu exact prologues and trampolines\n",hookCount);
