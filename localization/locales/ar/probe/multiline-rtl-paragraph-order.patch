@@ -1,0 +1,48 @@
+--- a/native/locale-bridge/locale_bridge.mm
++++ b/native/locale-bridge/locale_bridge.mm
+@@ -71,18 +71,41 @@
+ static ShapeCharacter originalShapeCharacter;
+ static std::atomic<bool> loggedOpeningIndices[330];
+
++static constexpr int indexWithinWrittenLines(const uint16_t *units,int length,int index) {
++    int lineStart=0;
++    for (int lineEnd=0;lineEnd<length;lineEnd++) {
++        if (units[lineEnd] != '\n') continue;
++        if (index < lineEnd) return lineStart+lineEnd-1-index;
++        if (index == lineEnd) return index;
++        lineStart=lineEnd+1;
++    }
++    return lineStart+length-1-index;
++}
++
++constexpr uint16_t lineFixture[]={'a','b','\n','\n','c','\n','d','e'};
++static_assert(indexWithinWrittenLines(lineFixture,8,0)==1);
++static_assert(indexWithinWrittenLines(lineFixture,8,1)==0);
++static_assert(indexWithinWrittenLines(lineFixture,8,2)==2);
++static_assert(indexWithinWrittenLines(lineFixture,8,3)==3);
++static_assert(indexWithinWrittenLines(lineFixture,8,4)==4);
++static_assert(indexWithinWrittenLines(lineFixture,8,5)==5);
++static_assert(indexWithinWrittenLines(lineFixture,8,6)==7);
++static_assert(indexWithinWrittenLines(lineFixture,8,7)==6);
++
+ static uint16_t traceShapeCharacter(void *renderer,int index,const uint16_t *units,int length) {
+-    const auto result=originalShapeCharacter(renderer,index,units,length);
+     const auto caller=(uintptr_t)__builtin_return_address(0)-slide;
+     if (caller!=0x100e7e676 || length!=330 || index<0 || index>=length ||
+-        units[0]!=0x0641 || units[93]!=0x000a || units[254]!=0x000a) return result;
++        units[0]!=0x0641 || units[93]!=0x000a || units[254]!=0x000a)
++        return originalShapeCharacter(renderer,index,units,length);
+     uint64_t hash=0xcbf29ce484222325;
+     for (int i=0;i<length;i++) {
+         hash=(hash^(units[i]&0xff))*0x100000001b3;
+         hash=(hash^(units[i]>>8))*0x100000001b3;
+     }
+-    if (hash==0xe44db1aa921f61fe && !loggedOpeningIndices[index].exchange(true,std::memory_order_relaxed)) {
+-        const auto sourceIndex=length-1-index;
++    if (hash!=0xe44db1aa921f61fe) return originalShapeCharacter(renderer,index,units,length);
++    const auto sourceIndex=indexWithinWrittenLines(units,length,index);
++    const auto result=originalShapeCharacter(renderer,length-1-sourceIndex,units,length);
++    if (!loggedOpeningIndices[index].exchange(true,std::memory_order_relaxed)) {
+         fprintf(stderr,"[Arabic opening RTL trace] len=%d iteration=%d logical=%d input=U+%04X output=U+%04X\n",
+                 length,index,sourceIndex,(unsigned)units[sourceIndex],(unsigned)result);
+     }
