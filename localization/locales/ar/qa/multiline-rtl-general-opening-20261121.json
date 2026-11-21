@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "locale": "ar",
+  "occurrence": "english.lang:7080",
+  "untouchedZip": {
+    "path": "dist/ar-final-package-20261121/frostpunk-ar-vn-1.6.1.zip",
+    "sha256": "5fcf2f89301eb0102b93a9ec2204e7706c36138d097f29250d889de287819e40"
+  },
+  "specificRepair": {
+    "path": "localization/locales/ar/qa/multiline-rtl-wrap-position-20261121.json",
+    "sha256": "138518f4400ffc6ee49b3754a04aa51c09b497b3939479bfa80e2a465c12eb43"
+  },
+  "diagnostic": {
+    "setup": {
+      "path": "localization/runtime/ar-multiline-rtl-general-20261121/setup.json",
+      "sha256": "68636d4659d529f67e55395361173516db7df824028744d1cdbe59c078d16bec"
+    },
+    "build": {
+      "path": "dist/ar-multiline-rtl-general-20261121/build/build.json",
+      "sha256": "bb4e5c4b08197fb0e63c2245d7a674be5937c34b059602a9bd901a445f04cabd"
+    },
+    "patch": {
+      "path": "localization/locales/ar/probe/multiline-rtl-general.patch",
+      "sha256": "14a4ebb1d69644dceba04de152f557d268325f28616aeb26783c163e703729b2"
+    },
+    "process": {
+      "path": "localization/runtime/ar-multiline-rtl-general-20261121/process-final.json",
+      "sha256": "1573957cfcff503577954145ade2cab79f61a7d4f4f2ffbb91c1124c819215b6"
+    },
+    "log": {
+      "path": "localization/runtime/ar-multiline-rtl-general-20261121/stdout.log",
+      "sha256": "f42041c42048b25de4eba58ef906fd735a84cee8bc1c571c8530d5785d9660aa"
+    },
+    "heldOpenSeconds": 17.8908634185791
+  },
+  "tests": {
+    "fixture": {
+      "path": "dist/ar-multiline-rtl-general-20261121/test-general-layout.cpp",
+      "sha256": "755fc38caccc92f0d5b4ca2b61be47c6892f46c633b39d25dd551aae062ec2df"
+    },
+    "result": "PASS: source positions, independent blank lines, untouched markup and UTF-16 pairs, and guarded row groups"
+  },
+  "screenComparison": {
+    "particularRepairFrame": {
+      "path": "localization/runtime/ar-multiline-rtl-wrap-position-20261121/opening-held.png",
+      "sha256": "697fab94dc750b82bfea246855e091e012d29d0cb634c8c309ef13afcf02aed3"
+    },
+    "generalRepairFrame": {
+      "path": "localization/runtime/ar-multiline-rtl-general-20261121/opening-held.png",
+      "sha256": "594cc7aa38e719f0fdc77985fdf4697f73a4ecec9204452037ac4fbaf1f04c23"
+    },
+    "previewMetadata": {
+      "path": "localization/runtime/ar-multiline-rtl-general-20261121/opening-held.preview.json",
+      "sha256": "8cd2348f4f632fa017ff076084609cda65659300e6901323ad8243c87e1269ff"
+    },
+    "rows": [
+      {
+        "sourceBounds": [
+          516,
+          648,
+          999,
+          689
+        ],
+        "newOrigin": [
+          516,
+          648
+        ],
+        "diceOverlap": 1.0
+      },
+      {
+        "sourceBounds": [
+          675,
+          692,
+          843,
+          724
+        ],
+        "newOrigin": [
+          675,
+          692
+        ],
+        "diceOverlap": 1.0
+      },
+      {
+        "sourceBounds": [
+          430,
+          725,
+          1096,
+          753
+        ],
+        "newOrigin": [
+          430,
+          725
+        ],
+        "diceOverlap": 1.0
+      },
+      {
+        "sourceBounds": [
+          588,
+          763,
+          923,
+          806
+        ],
+        "newOrigin": [
+          588,
+          763
+        ],
+        "diceOverlap": 0.99872
+      }
+    ]
+  },
+  "mechanism": "Native glyph selection still performs contextual shaping and mixed-run processing. For admissible Arabic buffers, the bridge maps the selector within each LF-delimited source part, advances its cursor past LF, and corrects the vertical order of uniformly spaced auto-wrapped rows without moving stock word/glyph/style ranges.",
+  "finding": "The original opening card produced the same four corrected body rasters and row origins without a field identity or text fingerprint condition. All rows achieved Dice overlap above 0.99.",
+  "corpusGate": {
+    "arabicBlockLangRowsWithLF": 1627,
+    "plainInputGateMatches": 1291,
+    "excludedByInlineControlGate": 336,
+    "qualification": "Source-input counts only. Runtime eligibility also depends on the actual control, its formatted input and the validated line layout."
+  },
+  "boundaries": [
+    "The 336 detected inline-control rows still follow the stock native tokenizer. Their ordering and controls require independent runtime evidence before crediting the repair for them.",
+    "The first attempt used the center of the card and stayed on the opening card. The subsequently corrected left-button input reached the transition, after which the remaining capture window did not prove the stable city message. A read-back-bound second run uses the verified button from the start.",
+    "No revised archive was built; the exact installed package remains intact."
+  ],
+  "screenshotInput": "Local raster measurements only. No new frames entered the chat."
+}

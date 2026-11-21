@@ -1,0 +1,243 @@
+--- a/native/locale-bridge/locale_bridge.mm
++++ b/native/locale-bridge/locale_bridge.mm
+@@ -4,6 +4,7 @@
+ #include <dlfcn.h>
+ #include <unistd.h>
+ #include <atomic>
++#include <cmath>
+ #include <cstdio>
+ #include <cstring>
+ #include <fstream>
+@@ -11,6 +12,7 @@
+ #include <memory>
+ #include <mutex>
+ #include <string>
++#include <utility>
+ #include <vector>
+ #include "runtime_hook.h"
+
+@@ -39,8 +41,184 @@
+ static intptr_t slide;
+ static NSDictionary *descriptors;
+ static bool nativeArabicLayout;
+-static std::atomic<uintptr_t> arabicName{0};
++extern "C" {
++    __attribute__((used)) static std::atomic<uintptr_t> arabicName __asm__("_VNArabicLineName"){0};
++    __attribute__((used)) static uintptr_t lineCoreAddress __asm__("_VNArabicLineCore");
++    __attribute__((used)) static uintptr_t lineOriginal __asm__("_VNArabicLineOriginal");
++    __attribute__((used)) static uintptr_t lineAdvance __asm__("_VNArabicLineAdvance");
++}
++
++__attribute__((naked)) static void advanceArabicLineFeed() {
++    __asm__(
++        "cmpb $0, -0x26b(%rbp)\n"
++        "jne 1f\n"
++        "movq _VNArabicLineCore(%rip), %rax\n"
++        "movq (%rax), %rax\n"
++        "testq %rax, %rax\n"
++        "je 1f\n"
++        "movq 0x38(%rax), %rax\n"
++        "testq %rax, %rax\n"
++        "je 1f\n"
++        "cmpq _VNArabicLineName(%rip), %rax\n"
++        "jne 1f\n"
++        "xor %eax, %eax\n"
++        "movq %rax, -0x278(%rbp)\n"
++        "jmpq *_VNArabicLineAdvance(%rip)\n"
++        "1: jmpq *_VNArabicLineOriginal(%rip)\n"
++    );
++}
+ static std::atomic<bool> reportedArabicLayout{false};
++
++using ShapeCharacter=uint16_t (*)(void *,int,const uint16_t *,int);
++static ShapeCharacter originalShapeCharacter;
++struct LayoutVector {
++    unsigned char *data;
++    int32_t count;
++    int32_t capacity;
++};
++using BuildLines=void (*)(const LayoutVector *,const void *,LayoutVector *,float);
++using PlaceLines=float (*)(const LayoutVector *,LayoutVector *,const void *,float);
++static BuildLines originalBuildLines;
++static PlaceLines originalPlaceLines;
++static uintptr_t activeLanguageName();
++
++struct ArabicLayout {
++    const uint16_t *units=nullptr;
++    int length=0;
++    std::vector<int> sourcePositions;
++    const LayoutVector *lines=nullptr;
++    std::vector<std::pair<int,int>> wrappedGroups;
++};
++static thread_local ArabicLayout layout;
++static std::atomic<bool> reportedRows{false};
++
++static bool activeArabic() {
++    const uintptr_t arabic=arabicName.load(std::memory_order_acquire);
++    return arabic && activeLanguageName()==arabic;
++}
++
++static bool prepareLogicalPositions(const uint16_t *units,int length,std::vector<int> &positions) {
++    if (!units || length<=0 || length>0xffff) return false;
++    bool arabic=false;
++    for (int i=0;i<length;i++) {
++        const uint16_t code=units[i];
++        // The native tokenizer handles inline controls in its original index order.
++        if (code=='|' || (code<0x20 && code!='\n') || (code>=0xd800 && code<=0xdfff))
++            return false;
++        arabic=arabic || (code>=0x0600 && code<=0x06ff) || (code>=0x0750 && code<=0x077f) ||
++                (code>=0x08a0 && code<=0x08ff);
++    }
++    if (!arabic) return false;
++    positions.resize(length);
++    int lineStart=0;
++    for (int end=0;end<=length;end++) {
++        if (end<length && units[end]!='\n') continue;
++        for (int i=lineStart;i<end;i++) positions[i]=end-1-(i-lineStart);
++        if (end<length) positions[end]=end;
++        lineStart=end+1;
++    }
++    return true;
++}
++
++static uint16_t shapeArabicLines(void *renderer,int index,const uint16_t *units,int length) {
++    const auto caller=(uintptr_t)__builtin_return_address(0)-slide;
++    if (caller!=0x100e7e676 || !activeArabic())
++        return originalShapeCharacter(renderer,index,units,length);
++    if (index==0) {
++        layout.units=nullptr;
++        layout.lines=nullptr;
++        if (prepareLogicalPositions(units,length,layout.sourcePositions)) {
++            layout.units=units;
++            layout.length=length;
++        }
++    }
++    if (units==layout.units && length==layout.length && index>=0 && index<length)
++        index=length-1-layout.sourcePositions[index];
++    return originalShapeCharacter(renderer,index,units,length);
++}
++
++static int32_t readLayoutInt(const unsigned char *at) {
++    int32_t value;
++    memcpy(&value,at,sizeof(value));
++    return value;
++}
++static float readLayoutFloat(const unsigned char *at) {
++    float value;
++    memcpy(&value,at,sizeof(value));
++    return value;
++}
++
++static bool collectWrappedGroups(const LayoutVector *words,const LayoutVector *lines) {
++    layout.wrappedGroups.clear();
++    if (!words->data || !lines->data || words->count<=0 || lines->count<=0 ||
++        words->count>words->capacity || lines->count>lines->capacity ||
++        words->count>0xffff || lines->count>0xffff) return false;
++    int groupStart=0;
++    int previousWord=-1;
++    for (int row=0;row<lines->count;row++) {
++        const auto *record=lines->data+row*32;
++        const int first=readLayoutInt(record);
++        const int last=readLayoutInt(record+4);
++        if (first==-1 && last==-1) {
++            // A standalone blank row must follow a closed group.
++            if (groupStart!=row) return false;
++            groupStart=row+1;
++            continue;
++        }
++        if (first!=previousWord+1 || last<first || last>=words->count) return false;
++        previousWord=last;
++        const int hardBreaks=readLayoutInt(words->data+last*20+12);
++        if (hardBreaks<0) return false;
++        if (hardBreaks || row+1==lines->count) {
++            if (row>groupStart) layout.wrappedGroups.emplace_back(groupStart,row);
++            groupStart=row+1;
++        }
++    }
++    return previousWord+1==words->count && groupStart==lines->count;
++}
++
++static void buildArabicLines(const LayoutVector *words,const void *settings,LayoutVector *lines,float spacing) {
++    const auto caller=(uintptr_t)__builtin_return_address(0)-slide;
++    const bool arabicPass=caller==0x100e81248 && layout.units && activeArabic();
++    if (arabicPass) layout.units=nullptr;
++    originalBuildLines(words,settings,lines,spacing);
++    if (arabicPass && collectWrappedGroups(words,lines) && !layout.wrappedGroups.empty()) layout.lines=lines;
++}
++
++static bool uniformGroup(const LayoutVector *lines,int first,int last) {
++    const float height=readLayoutFloat(lines->data+first*32+28);
++    float previous=readLayoutFloat(lines->data+first*32+16);
++    if (!std::isfinite(height) || height<=0 || !std::isfinite(previous)) return false;
++    for (int i=first+1;i<=last;i++) {
++        const auto *record=lines->data+i*32;
++        const float y=readLayoutFloat(record+16);
++        if (!std::isfinite(y) || y<=previous || readLayoutFloat(record+28)!=height) return false;
++        previous=y;
++    }
++    return true;
++}
++
++static float placeArabicLines(const LayoutVector *words,LayoutVector *lines,const void *settings,float scale) {
++    const auto caller=(uintptr_t)__builtin_return_address(0)-slide;
++    const float height=originalPlaceLines(words,lines,settings,scale);
++    if (caller!=0x100e81272 || lines!=layout.lines) return height;
++    layout.lines=nullptr;
++    if (!activeArabic() || !lines->data || lines->count>lines->capacity) return height;
++    for (const auto &group:layout.wrappedGroups) {
++        int first=group.first,last=group.second;
++        if (last>=lines->count || !uniformGroup(lines,first,last)) continue;
++        while (first<last) {
++            auto *top=lines->data+first++*32+16;
++            auto *bottom=lines->data+last--*32+16;
++            const float oldTop=readLayoutFloat(top);
++            memcpy(top,bottom,sizeof(oldTop));
++            memcpy(bottom,&oldTop,sizeof(oldTop));
++        }
++        if (!reportedRows.exchange(true,std::memory_order_relaxed))
++            fprintf(stderr,"[VN language bridge] Arabic wrapped row order applied\n");
++    }
++    return height;
++}
+
+ static void *address(uintptr_t fileAddress) { return (void *)(fileAddress+slide); }
+ static void fatal(const char *message) {
+@@ -286,19 +464,37 @@
+     static const unsigned char nameBytes[]={0x55,0x48,0x89,0xe5,0x48,0x8b,0x0f,0x48,0x3b,0x0d,0x1a,0x23,0xcf,0x01};
+     static const unsigned char infoBytes[]={0x55,0x48,0x89,0xe5,0x41,0x56,0x53,0x49,0x89,0xfe,0x48,0x8d,0x35,0x87,0x21,0xcf,0x01};
+     static const unsigned char rtlBytes[]={0x55,0x48,0x89,0xe5,0x41,0x57,0x41,0x56,0x53,0x48,0x83,0xec,0x18,0x49,0x89,0xff};
++    static const unsigned char shapeBytes[]={0x55,0x48,0x89,0xe5,0x41,0x57,0x41,0x56,0x41,0x55,0x41,0x54,0x53,0x48,0x83,0xec,0x38};
++    static const unsigned char lineBytes[]={0x31,0xc0,0x48,0x89,0x85,0x88,0xfd,0xff,0xff,0xe9,0x88,0x0d,0x00,0x00};
++    static const unsigned char wrapBytes[]={0x55,0x48,0x89,0xe5,0x41,0x57,0x41,0x56,0x41,0x55,0x41,0x54,0x53,0x48,0x83,0xec,0x18};
++    static const unsigned char placementBytes[]={0x55,0x48,0x89,0xe5,0x44,0x0f,0x28,0xc0,0xf3,0x0f,0x10,0x5a,0x5c,0x0f,0x57,0xc0};
+     VNHook hooks[]={
+         {address(0x100bcc880),(void *)setLanguage,indexBytes,sizeof(indexBytes),-1,0,nullptr},
+         {address(0x100e59400),(void *)nameToGuid,nameBytes,sizeof(nameBytes),10,14,nullptr},
+         {address(0x100e59580),(void *)guidToInfo,infoBytes,sizeof(infoBytes),13,17,nullptr},
+         {address(0x100e2d2d0),(void *)useNativeRTL,rtlBytes,sizeof(rtlBytes),-1,0,nullptr},
++        {address(0x100dc5430),(void *)shapeArabicLines,shapeBytes,sizeof(shapeBytes),-1,0,nullptr},
++        {address(0x100e7e79a),(void *)advanceArabicLineFeed,lineBytes,sizeof(lineBytes),10,14,nullptr},
++        {address(0x100e7fd50),(void *)buildArabicLines,wrapBytes,sizeof(wrapBytes),-1,0,nullptr},
++        {address(0x100e801c0),(void *)placeArabicLines,placementBytes,sizeof(placementBytes),-1,0,nullptr},
+     };
+     char error[256];
+-    const size_t hookCount=nativeArabicLayout ? 4 : 3;
++    const size_t hookCount=nativeArabicLayout ? 8 : 3;
+     for (size_t i=0;i<hookCount;i++) if (!vn_prepare_hook(&hooks[i],error,sizeof(error))) fatal(error);
+     originalIndexSetter=(IndexSetter)hooks[0].original;
+     originalNameToGuid=(NameToGuid)hooks[1].original;
+     originalGuidToInfo=(GuidToInfo)hooks[2].original;
+     if (nativeArabicLayout) originalRTLCheck=(RTLCheck)hooks[3].original;
++    if (nativeArabicLayout) originalShapeCharacter=(ShapeCharacter)hooks[4].original;
++    if (nativeArabicLayout) {
++        lineOriginal=(uintptr_t)hooks[5].original;
++        lineCoreAddress=(uintptr_t)address(0x102a87c00+0x150);
++        lineAdvance=(uintptr_t)address(0x100e7f52a);
++    }
++    if (nativeArabicLayout) {
++        originalBuildLines=(BuildLines)hooks[6].original;
++        originalPlaceLines=(PlaceLines)hooks[7].original;
++    }
+     const char *probe=getenv("VN_BRIDGE_PROBE_EXIT");
+     if (probe && !strcmp(probe,"prepare")) {
+         fprintf(stderr,"[VN language bridge] PASS: original executable, descriptors, %zu exact prologues and trampolines\n",hookCount);
