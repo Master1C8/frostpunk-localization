@@ -19,6 +19,56 @@ from rebind_source_classification import write_rebind_outputs
 from ru_editorial_review_sets import build_closure, ids_hash
 
 
+# The source-side selector also detects a Hungarian case ending as a change in
+# phrase membership. These triggers have a bounded effect on their parent or
+# a narrower named sync rule below. Keep the exact trigger set under review.
+LOCAL_TERM_TRIGGERS = {
+    'frostpunk-workers': ((13933, 14701), 'The two edits change replacement and leadership, not the job class.'),
+    'frostpunk-scouts': ((19284,), 'The edit changes the tutorial instruction syntax, not the unit name.'),
+    'frostpunk-faith-keepers': ((14159,), 'The edit specifies which building is staffed for the same group.'),
+    'frostpunk-hot-springs': ((17519,), 'The edit matches a repeated description of the settlement.'),
+    'frostpunk-shipwreck-camp': ((19072,), 'The edit describes local healthcare access for the same settlement.'),
+    'frostpunk-liverpool': ((1288,), 'The ending title changes the agent of omission, not the city name.'),
+    'frostpunk-refugees-scenario': ((9383, 12475), 'Both source values describe people, not the scenario title.'),
+    'frostpunk-generator': ((12421, 13776, 13777), 'The opening destination and the named third power upgrade have distinct scope.'),
+    'frostpunk-steam-core': ((16219,), 'The edit resolves crate quantity and capacity at one discovery site.'),
+    'frostpunk-coal': ((22156,), 'The edit clarifies a specific patch-note fix; the material label is unchanged.'),
+    'frostpunk-wood': ((13730, 16714, 17978), 'The edits distinguish a supply objective and timber output from trees.'),
+    'frostpunk-hope': ((12347, 15188), 'The affected effects concern threshold wording and a permanent bonus.'),
+    'frostpunk-efficiency': ((22716, 23306), 'Only the compound for base efficiency changed.'),
+    'frostpunk-strike': ((20534,), 'The edit changes what the speaker proposes discussing, not strike terminology.'),
+    'frostpunk-overdrive': ((13774, 13775), 'The edits bind one named Overdrive upgrade.'),
+    'frostpunk-starving': ((12676,), 'The wording assigns hunger to residents instead of the city in one tutorial.'),
+    'frostpunk-sick': ((8582,), 'The edit restores children as the patients in an exact choice pair.'),
+    'frostpunk-dreadnought': ((6370,), 'The single candidate changes the fire damage and inflection, not the vessel name.'),
+    'frostpunk-purpose': ((4646,), 'This scene uses ordinary purpose, outside the Purpose mechanic.'),
+    'frostpunk-order': ((2147,), 'The edit scopes a building to the Order faction rather than policing.'),
+    'frostpunk-beacon': ((10225, 22681), 'The two edits specify when the same named Beacon is usable.'),
+    'frostpunk-guard-station': ((7403,), 'Only the register of one prerequisite changed.'),
+    'frostpunk-medical-post': ((18874,), 'Only the staffing grammar of one settlement improvement changed.'),
+    'frostpunk-hothouse': ((4694,), 'Only the unspecified quantity changed in one settlement request.'),
+    'frostpunk-factory': ((17340,), 'Only the syntax of the existing Factory plan reference changed.'),
+    'frostpunk-foragers-quarters': ((22681,), 'Branch grammar changes operational requirements without redefining the facility.'),
+    'frostpunk-emergency-shift': ((4573, 4580), 'Only the paired suspension action changed.'),
+    'frostpunk-overseers': ((20564,), 'The complaint changes the number of the actors, not their role label.'),
+    'frostpunk-roundups': ((3156,), 'The edits clarify one reversal in the policy, not its name.'),
+    'frostpunk-shipment': ((7474,), 'The edit distinguishes the coal shipment from the food in one dispute.'),
+}
+
+NARROW_CONCEPTS = (
+    ('generator-power-third-upgrade', (r'\bGenerator Power Upgrade III\b',),
+     (13776, 13777, 21809, 21810, 21811), 'The same third power upgrade is referenced by its actual research title.'),
+    ('overdrive-couplings', (r'\bOverdrive Couplings\b',),
+     (13774, 13775, 21795, 21796, 21797), 'The objective uses the displayed upgrade label, including its effect.'),
+    ('victoria-vessel-class', (r'\bVictoria[- ]class\b',),
+     (4914, 17764), 'All occurrences of the same class include both spaced and hyphenated English labels.'),
+    ('hope-threshold-and-permanent-bonus', (r'\b(?:high|low) hope\b|\bpermanent hope bonus\b',),
+     (12345, 12347, 15174, 15188), 'Compare paired Hope thresholds and the two permanent bonus sources.'),
+    ('base-efficiency', (r'\bbase efficiency\b',),
+     (22716, 23306), 'The changed compound applies to the base-efficiency label.'),
+)
+
+
 def main():
     if not __debug__:
         raise RuntimeError('Closure preparation requires validation assertions')
@@ -112,11 +162,25 @@ def main():
                      if item['path'].endswith('/frostpunk/glossary.json'))
     terms = load(pin(**glossary_ref))
     assert [item['id'] for item in terms] == list(glossary) and len(terms) == 328
-    term_selectors = list(affected_terms(terms, glossary, before, current, changed))
-    for item in term_selectors:
-        item['reason'] = ('The displayed label changed or the edit changed use of a pinned Hungarian form '
-                          'in a source occurrence of the same concept.')
+    term_selectors = []
+    contextual_term_matches = []
+    for item in affected_terms(terms, glossary, before, current, changed):
+        if item['id'] in LOCAL_TERM_TRIGGERS:
+            expected, reason = LOCAL_TERM_TRIGGERS[item['id']]
+            assert set(item['triggerIds']) == {f'english.lang:{i}' for i in expected}, item['id']
+            assert set(item['triggerIds']) <= context
+            contextual_term_matches.append({
+                'id': item['id'], 'triggerIds': item['triggerIds'], 'reason': reason,
+            })
+        else:
+            item['reason'] = ('The displayed label changed or the edit changed use of a pinned Hungarian form '
+                              'in a source occurrence of the same concept.')
+            term_selectors.append(item)
+    assert {item['id'] for item in contextual_term_matches} == LOCAL_TERM_TRIGGERS.keys()
     selectors.extend(term_selectors)
+    for identity, patterns, ids, reason in NARROW_CONCEPTS:
+        selectors.append({'id': identity, 'sourceRegex': list(patterns),
+                          'sourceIds': [f'english.lang:{i}' for i in ids], 'reason': reason})
 
     scenes = load(pin(**baseline['specialScenes']))['cases']
     runtime = {identity for case in scenes if case['id'] in applied['specialSceneChanges']
@@ -150,6 +214,7 @@ def main():
         'standaloneReasons': {identity: 'The complete source parent is recorded in selectedParents.'
                               for identity in applied['changedLang']},
         'cycleCorrectedIds': applied['changedLang'], 'selectors': selectors,
+        'contextualGlossaryMatches': contextual_term_matches,
         'contextFiles': [dict(ref(path), reason=reason) for path, reason in files.items()],
     }
     closure = build_closure(original, current_rows, plan, mandatory)
