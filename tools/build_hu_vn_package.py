@@ -16,6 +16,7 @@ from record_hu_editorial_packets import verify_review
 from ru_vn_installer import require_closed, sha as file_sha, state, verify_signature
 from verify_cs_semantic_adjudication import pinned
 from verify_hu_corpus_fonts import verify as verify_fonts
+from verify_hu_independent_delta import verify as verify_delta
 
 
 def accepted_evidence(locale):
@@ -42,9 +43,10 @@ def accepted_evidence(locale):
     assert closure_proof == verify_review(independent_input['manifest'], closure_proof['reviewReceipts'])
     if closure_proof['findings'] or closure_proof['reviewedTarget'] != draft['compiledLang']:
         delta = load(pinned(acceptance['deltaVerification']))
-        assert delta['status'] == 'clean' and delta['target'] == draft['compiledLang']
-        assert delta['native'] == draft['nativeAuthored'] and delta['closureVerification'] == acceptance['closureVerification']
-        assert delta['reviewerSessionId'] == expected['reviewerSessionId']
+        assert delta == verify_delta(delta['closureManifest'], delta['reviewReceipts'])
+        assert delta['status'] == 'clean' and delta['reviewedTarget'] == draft['compiledLang']
+        assert delta['native'] == draft['nativeAuthored']
+        assert delta['previousVerification'] == acceptance['closureVerification']
     return acceptance_ref, acceptance
 
 
