@@ -121,9 +121,8 @@ def wait_ocr(name, bounds, anchors, target, timeout):
                 continue
             items=json.loads(result)
             combined=' '.join(re.sub('[^A-Z0-9 ]','',item['text'].upper()).strip() for item in items)
-            matching=[item for item in items if target in item['text'].upper()]''': '''            attempts = [('recognize-fast', 'cs-CZ'), ('recognize-fast', 'en-US')]
-            if name == 'opening':
-                attempts += [('recognize', 'cs-CZ'), ('recognize', 'en-US')]
+            matching=[item for item in items if target in item['text'].upper()]''': '''            attempts = [(method, language) for method in ('recognize-fast', 'recognize')
+                        for language in ('cs-CZ', 'en-US')]
             for recognition, language in attempts:
                 try:
                     result = subprocess.check_output([str(r/recognition), str(crop), language],
@@ -139,6 +138,8 @@ def wait_ocr(name, bounds, anchors, target, timeout):
                 shutil.copy2(frame, r/f'{name}-last.png')
                 time.sleep(2)
                 continue''',
+        "result=subprocess.check_output([str(r/'recognize-fast'),str(path),'en-US'],timeout=35)":
+            "result=subprocess.check_output([str(r/'recognize'),str(path),'en-US'],timeout=35)",
         "    assert pid!=setup['previousProcess']": """    assert pid!=setup['previousProcess']
     anchors = {name: item['target'] for name, item in setup['expectedAnchors'].items()}""",
         "['PRESS ANY KEY TO'],'PRESS ANY KEY TO',165": "[anchors['title']],anchors['title'],165",
