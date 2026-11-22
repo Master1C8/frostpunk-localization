@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "locale": "cs",
+  "role": "coordinator semantic adjudication",
+  "baseline": {
+    "path": "dist/cs-semantic-baseline-20261122/manifest.json",
+    "sha256": "68f32b77d5291d268effdf628e73832c31cdbe8ee45b629a3e8a1b52272dbb5f"
+  },
+  "target": {
+    "path": "dist/cs-ordinary-210-20261122/draft-b1117982363d185d.lang",
+    "sha256": "b1117982363d185defcd577e9dbb9366a9188fb34f28485a90831aa6007b3565"
+  },
+  "model": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "glossarySha256": "0521027bd04b55bfbe724bd3a7f5b6a783c87bdb8fb0cccf56172a97081bce02",
+  "readingReceiptRange": [
+    28,
+    28
+  ],
+  "readingReceipts": [
+    {
+      "path": "localization/locales/cs/audit/semantic-149-150-safe-route-settlement-aid-and-consequences.json",
+      "sha256": "957edda1c924c5cde664b48b894df9808f23dd0dc09d7f177641b7cb315e9aab",
+      "firstPacket": 149,
+      "lastPacket": 150,
+      "units": 120,
+      "findings": 7,
+      "regressionUnits": 7
+    }
+  ],
+  "decisions": [
+    {
+      "id": "english.lang:8127",
+      "decision": "revise",
+      "reason": "The Mine expresses dismay, promises enough Coal and leaves the remaining needs to the player.",
+      "sourceUtf16Sha256": "a2fac543721dd9f5ace33770ecf9d6ec031be0a8a97e02b9dfcaa3f9fdfcc94b",
+      "reviewedTargetUtf16Sha256": "4e91ffb4aaf77499f1887dd98be0a853749b19397194020fb065c28758c67598",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:8124",
+          "english.lang:8126",
+          "english.lang:8128",
+          "english.lang:8130",
+          "english.lang:8139"
+        ],
+        "specialScenes": [],
+        "context": "Read the opposite decision and aid from the other settlements. Preserve the line break and the division of responsibility."
+      },
+      "target": "Vaše rozhodnutí opustit Nový Londýn v nouzi nás hluboce zklamalo. Jeho lidi ale prosím neopouštějte!\nNasadíme dvojnásobné úsilí a pomůžeme vám připravit místo pro uprchlíky. Dostanete od nás všechno uhlí, které na to potřebujete. Vy se postarejte o jejich další potřeby."
+    },
+    {
+      "id": "english.lang:8130",
+      "decision": "accept",
+      "reason": "The Springs believe they can supply New London's food if they exert themselves; the remaining tasks are the recipient's responsibility.",
+      "sourceUtf16Sha256": "83778668402eece178e935030ed91e54419a48fc89ac20c6692c71658398506b",
+      "reviewedTargetUtf16Sha256": "229e614667eb28762b7bdd23f47ab0d3e792b327c9a5b9747bff99903d013c11",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:8127",
+          "english.lang:8129",
+          "english.lang:8131",
+          "english.lang:8133"
+        ],
+        "specialScenes": [],
+        "context": "Compare both Springs choices and the offers of the other settlements."
+      },
+      "target": "Vaše rozhodnutí zachovat větší a vyspělejší společnost ovlivní nás všechny. Jestli v dobrém, nebo ve zlém, ukáže až čas.\nVěříme, že když se přičiníme, dokážeme zajistit zásilku jídla pro Nový Londýn. Ostatní úkoly jsou ve vašich rukou."
+    },
+    {
+      "id": "english.lang:8139",
+      "decision": "accept",
+      "reason": "The camp approves the approach to the survivors, while their eventual treatment is left open.",
+      "sourceUtf16Sha256": "f7c4f083850caf3cc96114af806e93a4ddd783c7699cfdeccb3733baa1f50e44",
+      "reviewedTargetUtf16Sha256": "b9d70e83b01eb9e55d4d506eebc4bd5476accb7f2fc13441c57912712a0945ac",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:8127",
+          "english.lang:8138",
+          "english.lang:8140"
+        ],
+        "specialScenes": [],
+        "context": "Read this offer beside the Mine's different response and preserve the camp's Wood obligation."
+      },
+      "target": "Slyšeli jsme, že jste se rozhodli nechat Nový Londýn padnout a převzít ho, až vyřešíte, co s přeživšími. Dobrá volba, tak k vám dorazí jen ti nejsilnější!\nSplníme svůj závazek a pošleme vám všechno dřevo, které potřebujete k přípravě na vlnu přeživších. Svým lidem můžete dát práci na dalších úkolech."
+    },
+    {
+      "id": "english.lang:8148",
+      "decision": "accept",
+      "reason": "Poslední pocta is idiomatic for the funeral context and repeats in both linked events.",
+      "sourceUtf16Sha256": "2f4e30a023d4ed8c807f96b6aa86aac06996252ccd8410db5059e72e380c1493",
+      "reviewedTargetUtf16Sha256": "1ce972f4d25b580838c87f1e6a39c5ecb1c55e8b50f9386ef964039bfc2d0fda",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:8142",
+          "english.lang:8147",
+          "english.lang:8184",
+          "english.lang:8185"
+        ],
+        "specialScenes": [],
+        "context": "Read the two disputes over treatment of the dead and the associated choices."
+      },
+      "target": "Poslední pocta"
+    },
+    {
+      "id": "english.lang:8173",
+      "decision": "accept",
+      "reason": "The hypothetical if-clause now matches the conditional necessity of stealing.",
+      "sourceUtf16Sha256": "5f40fb33b92ebcd612c12facf80883e7a71874b65101ef0b0e26543ef784f737",
+      "reviewedTargetUtf16Sha256": "93bae9ae0960dee8826568112ad323e74748e2df7c57c2ccd8ed840dc767a535",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:8172",
+          "english.lang:8174",
+          "english.lang:8673"
+        ],
+        "specialScenes": [],
+        "context": "Read the request for permission and the separate use of moss as a mild sedative."
+      },
+      "target": "Pane, naši zdravotníci v Horkých pramenech hlásí, že místní používají jakýsi mech jako mírný uklidňující prostředek. Doporučují ho na úzkosti, kterými naši lidé trpí. Jenže místní se o něj nechtějí podělit. Kdybychom ho chtěli získat, museli bychom ho ukrást. Dáte nám k tomu svolení?"
+    },
+    {
+      "id": "english.lang:8185",
+      "decision": "accept",
+      "reason": "Use the same funeral title in the second dispute without carrying over facts from the cemetery branch.",
+      "sourceUtf16Sha256": "2f4e30a023d4ed8c807f96b6aa86aac06996252ccd8410db5059e72e380c1493",
+      "reviewedTargetUtf16Sha256": "1ce972f4d25b580838c87f1e6a39c5ecb1c55e8b50f9386ef964039bfc2d0fda",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:8147",
+          "english.lang:8148",
+          "english.lang:8184"
+        ],
+        "specialScenes": [],
+        "context": "Compare both events and their exact repeated caption."
+      },
+      "target": "Poslední pocta"
+    },
+    {
+      "id": "english.lang:8191",
+      "decision": "accept",
+      "reason": "The threat and waiting strategy are possible approaches. The locals' asserted cause and herbal proposal remain attributed.",
+      "sourceUtf16Sha256": "b5825d35ffd36da247d05640e37d83e4e8f5635837651594a5909b0fa5b766a9",
+      "reviewedTargetUtf16Sha256": "eb0de2fa62d50453c0e83a3c23411b8ff97af044269b259281250fdbc8592def",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:8189",
+          "english.lang:8190",
+          "english.lang:8192"
+        ],
+        "specialScenes": [],
+        "context": "Read both approaches and compare the reported certainty of each statement."
+      },
+      "target": "Pane, mezi našimi lidmi v Horkých pramenech se šíří horečka, ale místní je odmítají léčit v ošetřovnách! Tvrdí, že horečka je jen důsledkem našeho „nepřirozeného způsobu života“, a nabízejí nějaké bylinky. Mohli bychom těm bláznům pohrozit, aby dostali rozum, nebo doufat, že horečka sama odezní."
+    }
+  ]
+}
