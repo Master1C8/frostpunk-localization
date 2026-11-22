@@ -1,0 +1,252 @@
+{
+  "schemaVersion": 1,
+  "locale": "cs",
+  "role": "coordinator semantic adjudication",
+  "baseline": {
+    "path": "dist/cs-semantic-baseline-20261122/manifest.json",
+    "sha256": "68f32b77d5291d268effdf628e73832c31cdbe8ee45b629a3e8a1b52272dbb5f"
+  },
+  "target": {
+    "path": "dist/cs-ordinary-210-20261122/draft-b1117982363d185d.lang",
+    "sha256": "b1117982363d185defcd577e9dbb9366a9188fb34f28485a90831aa6007b3565"
+  },
+  "model": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "glossarySha256": "0521027bd04b55bfbe724bd3a7f5b6a783c87bdb8fb0cccf56172a97081bce02",
+  "readingReceiptRange": [
+    88,
+    88
+  ],
+  "readingReceipts": [
+    {
+      "path": "localization/locales/cs/audit/semantic-381-384-hud-economy-durations-and-alerts.json",
+      "sha256": "3b9e949b27340d6e0785e707fe1f61acea76c0b452a3d26127957158a966fd70",
+      "firstPacket": 381,
+      "lastPacket": 384,
+      "units": 183,
+      "findings": 11,
+      "regressionUnits": 183
+    }
+  ],
+  "decisions": [
+    {
+      "id": "english.lang:22321",
+      "decision": "accept",
+      "reason": "The label refers to residents who actually recovered yesterday.",
+      "sourceUtf16Sha256": "1cd78d3cd456c62782d11a1953ae7e7b3224570ebde468d60c086cb660c6469c",
+      "reviewedTargetUtf16Sha256": "b55bc5d06d0885ab1a407d2b587f2547a7f3a8633be2f00d9eaa43b3248526a2",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:22320",
+          "english.lang:22322"
+        ],
+        "specialScenes": [],
+        "context": "Compare the linked fields and preserve the specific occurrence's display contract."
+      },
+      "target": "Včera vyléčení obyvatelé"
+    },
+    {
+      "id": "english.lang:22380",
+      "decision": "accept",
+      "reason": "Use natural case for Care Houses in the phrase and preserve both count/markup spans.",
+      "sourceUtf16Sha256": "cf84ccc306e19bdcf5f499fa41252564194b0fa2697504d91920645ab5a7483a",
+      "reviewedTargetUtf16Sha256": "836caa313d08614be321db45e520430171ec6b288c76fb79a8f9ef64da4064d2",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:19171",
+          "english.lang:22379",
+          "english.lang:22381"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Compare the linked fields and preserve the specific occurrence's display contract."
+      },
+      "target": "Volná lůžka: |#color=00AD73|{TotalCount}|#defaultcolor||#color=777777|(|#color=FFCD00|{Count}|#color=777777| v pečovatelských domech)"
+    },
+    {
+      "id": "english.lang:22365",
+      "decision": "accept",
+      "reason": "Use natural casing for Coal while keeping the plus sign directly attached to its amount.",
+      "sourceUtf16Sha256": "e902a3f9e52a42ae97a5a3c71f58c900806ba00aed1b31b4f4c048bcac2c3871",
+      "reviewedTargetUtf16Sha256": "27b63e040d64c05e61840fb70158fa5b28a74b62486f758944baeb1b912d54fb",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:22364",
+          "english.lang:22366",
+          "english.lang:22367"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Compare the linked fields and preserve the specific occurrence's display contract."
+      },
+      "target": "|Coal| Přírůstek uhlí +{Resource}/den"
+    },
+    {
+      "id": "english.lang:22366",
+      "decision": "accept",
+      "reason": "Keep the original ASCII minus sign adjacent to the injected amount and the Coal icon.",
+      "sourceUtf16Sha256": "e50e986363cf4668115763abf0e0405c2149f90ab00248670d6bb9d847ac8b0e",
+      "reviewedTargetUtf16Sha256": "0b07ce20fcb02756f7de99d71a6254370adc6e315721db3970939348fa4af30b",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:22364",
+          "english.lang:22365",
+          "english.lang:22367"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Compare coal and food gain/use labels with their exact sign and font QA constraints."
+      },
+      "target": "|Coal| Spotřeba uhlí -{Resource}/den"
+    },
+    {
+      "id": "english.lang:22367",
+      "decision": "accept",
+      "reason": "Use natural casing for Food Rations in the prose label while keeping the food icon, amount and rate.",
+      "sourceUtf16Sha256": "1b1f71e7e299c468b04ca6348cfd6b7de780ba45337f147cd0610749a7405bb0",
+      "reviewedTargetUtf16Sha256": "c1dd5dbccb0382b03919776489047383204a8621adfea2432f0c4224150959bd",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:22365",
+          "english.lang:22366",
+          "english.lang:22368"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Compare the linked fields and preserve the specific occurrence's display contract."
+      },
+      "target": "|FoodRations| Přírůstek přídělů jídla +{Resource}/den"
+    },
+    {
+      "id": "english.lang:22393",
+      "decision": "accept",
+      "reason": "Distinguish distance to destination from the related return warning.",
+      "sourceUtf16Sha256": "ed105c1e79d32d2da023da0f60c6ea39586d01551c3159ff86426bf2db5ff845",
+      "reviewedTargetUtf16Sha256": "46294d12d3d8d89f8c44a3d1e09ae24db0227ad2a77a4632861c79c993645795",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:22392",
+          "english.lang:22394"
+        ],
+        "specialScenes": [],
+        "context": "Compare the linked fields and preserve the specific occurrence's display contract."
+      },
+      "target": "Cíl je příliš daleko"
+    },
+    {
+      "id": "english.lang:22414",
+      "decision": "accept",
+      "reason": "Use the same casing in the short count alert and the dated detail.",
+      "sourceUtf16Sha256": "c2b727dac5183141e59baf000fae114483fe5a979846f25ed64a63d917bddc73",
+      "reviewedTargetUtf16Sha256": "5fc9d9732c8f68ae08094b80579e5025cd7069173185c615f3758d2fcc7fcd59",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:12806",
+          "english.lang:22413",
+          "english.lang:22415"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Compare the linked fields and preserve the specific occurrence's display contract."
+      },
+      "target": "Počet porouchaných automatů: {LossCount}!"
+    },
+    {
+      "id": "english.lang:22415",
+      "decision": "accept",
+      "reason": "The dated detail repeats the case of the short alert and still names the affected Automatons.",
+      "sourceUtf16Sha256": "0f0bd13388f2467f444128159d554e7876f74b2704c41426befbec6346597169",
+      "reviewedTargetUtf16Sha256": "8037e57a0bbaf4cfd9737703b84c48659453a6bc1fc5c68ab1ed5067c89e3297",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:12806",
+          "english.lang:22414",
+          "english.lang:22416"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Compare the linked fields and preserve the specific occurrence's display contract."
+      },
+      "target": "Den {Date} – počet porouchaných automatů: {LossCount}. {List}"
+    },
+    {
+      "id": "english.lang:22441",
+      "decision": "revise",
+      "reason": "Retain illness as the cause in a case-independent death count.",
+      "sourceUtf16Sha256": "497bdd10501b00d9570f72a785b9b9ff319dede5d95e357a6452ac826483adcb",
+      "reviewedTargetUtf16Sha256": "238ef8e283fe721f33ea84d9e1402d2210f02f0038a5fa0062883d381aba5ee7",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:22440",
+          "english.lang:22442"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Compare the linked fields and preserve the specific occurrence's display contract."
+      },
+      "target": "Úmrtí našich lidí v důsledku nemoci: {DeathsCount}"
+    },
+    {
+      "id": "english.lang:22460",
+      "decision": "accept",
+      "reason": "Retain suspended operations for resource-dependent buildings and a separate prohibition on new construction.",
+      "sourceUtf16Sha256": "ecf0a7a034b7335fdb5988b328198a3e9f5cbeb477bdeb4002e663974a63b7f8",
+      "reviewedTargetUtf16Sha256": "7833c07c2671f3eefe8adda2e787f706543f579b8f663a2c872d0d351da6c417",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:22459",
+          "english.lang:22461"
+        ],
+        "specialScenes": [],
+        "context": "Compare the linked fields and preserve the specific occurrence's display contract."
+      },
+      "target": "Provoz všech budov, které ke svému chodu potřebují suroviny, byl pozastaven.\nNelze zahájit žádnou novou stavbu."
+    },
+    {
+      "id": "english.lang:22467",
+      "decision": "accept",
+      "reason": "The injected resource name can stand without declension and the second sentence gives the purpose of adding storage.",
+      "sourceUtf16Sha256": "b96ac72f9a9b8cb03b920ab7f4c9bc9831149487332660bbe9131478f99a4189",
+      "reviewedTargetUtf16Sha256": "29bc63c7786d422e62b315520928028ba62bfa04e978ee3fc519fd6db2dfbd15",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:22466",
+          "english.lang:22468"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Compare the linked fields and preserve the specific occurrence's display contract."
+      },
+      "target": "Pro surovinu {ResourceName} už není místo ve skladu! Postavte sklad surovin a zvětšete skladovací kapacitu."
+    },
+    {
+      "id": "english.lang:12806",
+      "decision": "supplemental",
+      "reason": "The exact repeated short notice must match the HUD notice.",
+      "sourceUtf16Sha256": "c2b727dac5183141e59baf000fae114483fe5a979846f25ed64a63d917bddc73",
+      "reviewedTargetUtf16Sha256": "5fc9d9732c8f68ae08094b80579e5025cd7069173185c615f3758d2fcc7fcd59",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:22414",
+          "english.lang:22415"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Compare both actual occurrences and keep the count label."
+      },
+      "target": "Počet porouchaných automatů: {LossCount}!"
+    }
+  ]
+}

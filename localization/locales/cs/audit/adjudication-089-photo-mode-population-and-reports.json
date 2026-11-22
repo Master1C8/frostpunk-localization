@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 1,
+  "locale": "cs",
+  "role": "coordinator semantic adjudication",
+  "baseline": {
+    "path": "dist/cs-semantic-baseline-20261122/manifest.json",
+    "sha256": "68f32b77d5291d268effdf628e73832c31cdbe8ee45b629a3e8a1b52272dbb5f"
+  },
+  "target": {
+    "path": "dist/cs-ordinary-210-20261122/draft-b1117982363d185d.lang",
+    "sha256": "b1117982363d185defcd577e9dbb9366a9188fb34f28485a90831aa6007b3565"
+  },
+  "model": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "glossarySha256": "0521027bd04b55bfbe724bd3a7f5b6a783c87bdb8fb0cccf56172a97081bce02",
+  "readingReceiptRange": [
+    89,
+    89
+  ],
+  "readingReceipts": [
+    {
+      "path": "localization/locales/cs/audit/semantic-385-386-photo-mode-population-and-daily-reports.json",
+      "sha256": "5c915619779bb8bd39d1d8149a357375514744adea05ab9fcb352ab768399133",
+      "firstPacket": 385,
+      "lastPacket": 386,
+      "units": 96,
+      "findings": 6,
+      "regressionUnits": 96
+    }
+  ],
+  "decisions": [
+    {
+      "id": "english.lang:22455",
+      "decision": "accept",
+      "reason": "The hunters gathered supplies in preparation and departed; return depends on events going well.",
+      "sourceUtf16Sha256": "bb911173918a8bacc0d49e67f2a8bf036c9459874f0aa6d1887e564d382141f5",
+      "reviewedTargetUtf16Sha256": "30832b4513084406c33fa39f3778ded9baa7a591ef176dd22894b3ef0773268c",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:22454",
+          "english.lang:22456"
+        ],
+        "specialScenes": [],
+        "context": "Compare the linked fields and preserve the specific occurrence's display contract."
+      },
+      "target": "Lovci si obstarali potřebné zásoby a vyrazili na lov.\nPokud vše půjde dobře, měli by se vrátit za den nebo dva."
+    },
+    {
+      "id": "english.lang:22508",
+      "decision": "reject",
+      "reason": "The proposed wording is byte-identical to the baseline. The baseline already names the same controls and uses natural phrasing.",
+      "sourceUtf16Sha256": "208df758f9b9e09baad7e805809a8f9f642a027a34e8bc66a0be255c26d48ef7",
+      "reviewedTargetUtf16Sha256": "30ea5b747f1e9cb090c27cf009ebbd69b5af00d520ee2e3b7095f8c5a6c81ead",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:22506",
+          "english.lang:22507",
+          "english.lang:22509"
+        ],
+        "specialScenes": [],
+        "context": "Compare the linked fields and preserve the specific occurrence's display contract."
+      }
+    },
+    {
+      "id": "english.lang:22514",
+      "decision": "accept",
+      "reason": "Use common-noun case in this dynamic count label.",
+      "sourceUtf16Sha256": "46e329fc28600b12b59f9a83dd714f95182d3b6e95c4cd52caf0c32514a989c3",
+      "reviewedTargetUtf16Sha256": "3c257ccfbbff999232f4ea0b39041524167c70c313bc781b47e2a866727f3306",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:22414",
+          "english.lang:22415",
+          "english.lang:22513",
+          "english.lang:22515"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Compare the linked fields and preserve the specific occurrence's display contract."
+      },
+      "target": "Poškozené automaty: {Count}"
+    },
+    {
+      "id": "english.lang:22545",
+      "decision": "accept",
+      "reason": "Keep people off duty separate from unemployed people who are currently idle, preserving the time and count tokens.",
+      "sourceUtf16Sha256": "f1a83920f7d80536f383fa7dcd7a6dcc8701d9e49d67d0d179507528136ce46d",
+      "reviewedTargetUtf16Sha256": "97210a7eceb9d0a32f77682ba3d1eb01d60b96ff1d6cf76a2d7099cfd329a413",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:22544",
+          "english.lang:22546"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Compare the linked fields and preserve the specific occurrence's display contract."
+      },
+      "target": "Je {Time}\nLidé, kteří mají volno: {IdleCount}\nNezaměstnaní, kteří právě nic nedělají: {UnemployedCount}"
+    },
+    {
+      "id": "english.lang:22548",
+      "decision": "accept",
+      "reason": "The labels distinguish Coal gathered, burned and stored with the exact percentage and all four variables.",
+      "sourceUtf16Sha256": "af578833f7b4375231d69df37d42f14f57ff7386a6d998a10dd0ed709646e32c",
+      "reviewedTargetUtf16Sha256": "b9642b4f43ce3417aff57a8b550a526d391736d88f87d388253f6f0f3f39f272",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:22547",
+          "english.lang:22549",
+          "english.lang:22558"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Compare the linked fields and preserve the specific occurrence's display contract."
+      },
+      "target": "Uhlí – nasbíráno: {Gathered}, spáleno: {Upkeep}, uloženo: {Current} ({Goal} % cíle)."
+    },
+    {
+      "id": "english.lang:22558",
+      "decision": "accept",
+      "reason": "Use the closely matching report pattern while keeping Food production distinct from Coal collection.",
+      "sourceUtf16Sha256": "496e1b7027b9a0f5bfc85748b9b0a1f187251d2d1847119261fc7d02c0732b59",
+      "reviewedTargetUtf16Sha256": "7094d8de36c2115309d32939edb1eec6d05dea89379d943638c50307cf5f3407",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:22548",
+          "english.lang:22557",
+          "english.lang:22559"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Compare the linked fields and preserve the specific occurrence's display contract."
+      },
+      "target": "Jídlo – vyrobeno: {Gathered}, spotřebováno: {Upkeep}, uloženo: {Current} ({Goal} % cíle)."
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "locale": "cs",
+  "role": "coordinator semantic adjudication",
+  "baseline": {
+    "path": "dist/cs-semantic-baseline-20261122/manifest.json",
+    "sha256": "68f32b77d5291d268effdf628e73832c31cdbe8ee45b629a3e8a1b52272dbb5f"
+  },
+  "target": {
+    "path": "dist/cs-ordinary-210-20261122/draft-b1117982363d185d.lang",
+    "sha256": "b1117982363d185defcd577e9dbb9366a9188fb34f28485a90831aa6007b3565"
+  },
+  "model": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "glossarySha256": "0521027bd04b55bfbe724bd3a7f5b6a783c87bdb8fb0cccf56172a97081bce02",
+  "readingReceiptRange": [
+    87,
+    87
+  ],
+  "readingReceipts": [
+    {
+      "path": "localization/locales/cs/audit/semantic-379-380-scenario-menu-settings-and-construction.json",
+      "sha256": "a084d2ef9f054ef2c0fc98d4d861f8ef41b53afe61bd2b04350ae96b40647a4b",
+      "firstPacket": 379,
+      "lastPacket": 380,
+      "units": 116,
+      "findings": 5,
+      "regressionUnits": 116
+    }
+  ],
+  "decisions": [
+    {
+      "id": "english.lang:22179",
+      "decision": "accept",
+      "reason": "The construction teams establish Obchodní depa, consistent with named facilities and units elsewhere.",
+      "sourceUtf16Sha256": "ecee9a57bb6a55bc2e4601e0ddfab552d371ba82fe3256823e5deaee08e3ceb6",
+      "reviewedTargetUtf16Sha256": "70d3b2eee2d9186b194535df2180f512985ec04a38ee4743c06a70dc926a2913",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:12663",
+          "english.lang:19442",
+          "english.lang:22178",
+          "english.lang:22180"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Compare all ten complete bullets, their separate terms and original point markers."
+      },
+      "target": "|Point| OSADY: navazujte vztahy s dalšími komunitami v Mrazivých pustinách\n|Point| OBCHOD: vyměňujte přebytky za suroviny, které vám chybějí\n|Point| VYLEPŠENÍ: pomáhejte osadám růst a získejte jejich přízeň\n|Point| PŘÍZEŇ: když se dostanete do potíží, požádejte osady o pomoc\n|Point| VZTAHY: vaše jednání s ostatními osadami ovlivňuje jejich postoj k vám\n|Point| STAVEBNÍ TÝMY: budují v osadách obchodní depa a v Mrazivých pustinách bezpečné trasy\n|Point| BEZPEČNÉ TRASY: budujte rychlá a bezpečná spojení s ostatními osadami\n|Point| DOPRAVNÍ DEPO: centrum vaší logistiky, jímž procházejí všechny zásilky\n|Point| SPRÁVA PŘEDSUNUTÉHO STANOVIŠTĚ: vaše spojení se světem, odkud můžete jednat s ostatními osadami\n|Point| ARMÁDNÍ SKLAD: tajemný trezor s obrovskými zásobami cenných surovin"
+    },
+    {
+      "id": "english.lang:22181",
+      "decision": "accept",
+      "reason": "Keep discovering, befriending and interacting as parallel opportunities.",
+      "sourceUtf16Sha256": "ef77fd41c7d75bd55ac6b66bb416442d40d9747fd84159df6ce844481b6240b6",
+      "reviewedTargetUtf16Sha256": "69afeedf9f1d19449bfbb0ba8dfbc297d596fb761b69dc7784dc0d451d1a16ad",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:22179",
+          "english.lang:22180",
+          "english.lang:22182"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Compare the linked fields and preserve the specific occurrence's display contract."
+      },
+      "target": "|Point| OSADY: objevujte další osady, navazujte s nimi přátelství a jednejte s nimi\n|Point| NOVÁ NEBEZPEČÍ: tím smrtelnější, když nemáte přátele\n|Point| KRIZE V OSADÁCH: odvracejte je sami nebo požádejte přátele o pomoc"
+    },
+    {
+      "id": "english.lang:22282",
+      "decision": "accept",
+      "reason": "Label the duration, yield and resource independently while retaining the one-worker base.",
+      "sourceUtf16Sha256": "96452faa3e5835bea14be640017a344c36228e1ffa5b2861b2f73df5a9a2681e",
+      "reviewedTargetUtf16Sha256": "7963a33face7b35674f7926e59a851a2ece944a640149f74fc2f52c77b6f76b9",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:22281",
+          "english.lang:22283"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Read the display with different injected resources and duration forms; verify actual width in game."
+      },
+      "target": "Sběr za {GatheringDuration}: {ResourceAmountInBatch} (surovina: {ResourceName}, 1 dělník)"
+    },
+    {
+      "id": "english.lang:22284",
+      "decision": "accept",
+      "reason": "The label specifies the maximum resident count, matching the neighboring capacity.",
+      "sourceUtf16Sha256": "9e124819647d45526873a965f76c4417b732d9b083fd61b245c52367565b2c10",
+      "reviewedTargetUtf16Sha256": "d948ee6eb8a3dd161fcc0e75f7edaedeb69e5822ed53df0139cd4101ce3abdca",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:22283",
+          "english.lang:22285"
+        ],
+        "specialScenes": [],
+        "context": "Compare the linked fields and preserve the specific occurrence's display contract."
+      },
+      "target": "Max. počet obyvatel"
+    },
+    {
+      "id": "english.lang:22285",
+      "decision": "accept",
+      "reason": "The label specifies the maximum worker count, distinct from residents.",
+      "sourceUtf16Sha256": "3337c016898d8b0db1bf563da4dcf34a9eac2967c32c13bcf81b82f728d1a926",
+      "reviewedTargetUtf16Sha256": "0694d17a1fe4b66caed91b14533766b01b228f0895565b6ce8232acba5cee0f5",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:22284",
+          "english.lang:22286"
+        ],
+        "specialScenes": [],
+        "context": "Compare the linked fields and preserve the specific occurrence's display contract."
+      },
+      "target": "Max. počet pracovníků"
+    }
+  ]
+}
