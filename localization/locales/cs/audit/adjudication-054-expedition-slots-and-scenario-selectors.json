@@ -1,0 +1,202 @@
+{
+  "schemaVersion": 1,
+  "locale": "cs",
+  "role": "coordinator semantic adjudication",
+  "baseline": {
+    "path": "dist/cs-semantic-baseline-20261122/manifest.json",
+    "sha256": "68f32b77d5291d268effdf628e73832c31cdbe8ee45b629a3e8a1b52272dbb5f"
+  },
+  "target": {
+    "path": "dist/cs-ordinary-210-20261122/draft-b1117982363d185d.lang",
+    "sha256": "b1117982363d185defcd577e9dbb9366a9188fb34f28485a90831aa6007b3565"
+  },
+  "model": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "glossarySha256": "0521027bd04b55bfbe724bd3a7f5b6a783c87bdb8fb0cccf56172a97081bce02",
+  "readingReceiptRange": [
+    54,
+    54
+  ],
+  "readingReceipts": [
+    {
+      "path": "localization/locales/cs/audit/semantic-247-250-evacuation-and-scenario-selection-text.json",
+      "sha256": "6f1f6056d52ec5b721fb92c4f918612a98733f3e81b176f5170333eb1844db22",
+      "firstPacket": 247,
+      "lastPacket": 250,
+      "units": 253,
+      "findings": 9,
+      "regressionUnits": 6
+    }
+  ],
+  "decisions": [
+    {
+      "id": "english.lang:14187",
+      "decision": "accept",
+      "reason": "The requirement sends the named Zásobovací výprava and retains the resource and Automaton counts.",
+      "sourceUtf16Sha256": "9b2ecce5df0bb82f2cdbc403d6c5598082c2498b39134440b995f3cd0c12e33d",
+      "reviewedTargetUtf16Sha256": "edf8ed4839410da391df0259b1b74fd2da7814d9b098fd0322f01d9742620004",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:14186",
+          "english.lang:14189",
+          "english.lang:14191",
+          "english.lang:18419",
+          "english.lang:18420",
+          "english.lang:19335"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Read all three named deliveries and the repeated relief unit display name. Preserve the final space."
+      },
+      "target": "Shromážděte {ExpeditionCost}, připravte Automaty (počet: {RequiredAgentCount}) a vyšlete Zásobovací výpravu "
+    },
+    {
+      "id": "english.lang:14189",
+      "decision": "accept",
+      "reason": "The requirement sends the named Zásobovací výprava and retains the resource and Automaton counts.",
+      "sourceUtf16Sha256": "9b2ecce5df0bb82f2cdbc403d6c5598082c2498b39134440b995f3cd0c12e33d",
+      "reviewedTargetUtf16Sha256": "edf8ed4839410da391df0259b1b74fd2da7814d9b098fd0322f01d9742620004",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:14187",
+          "english.lang:14188",
+          "english.lang:14191",
+          "english.lang:18419",
+          "english.lang:18420",
+          "english.lang:19335"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Read all three named deliveries and the repeated relief unit display name. Preserve the final space."
+      },
+      "target": "Shromážděte {ExpeditionCost}, připravte Automaty (počet: {RequiredAgentCount}) a vyšlete Zásobovací výpravu "
+    },
+    {
+      "id": "english.lang:14191",
+      "decision": "accept",
+      "reason": "The requirement sends the named Zásobovací výprava and retains the resource and Automaton counts.",
+      "sourceUtf16Sha256": "9b2ecce5df0bb82f2cdbc403d6c5598082c2498b39134440b995f3cd0c12e33d",
+      "reviewedTargetUtf16Sha256": "edf8ed4839410da391df0259b1b74fd2da7814d9b098fd0322f01d9742620004",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:14187",
+          "english.lang:14189",
+          "english.lang:14190",
+          "english.lang:18419",
+          "english.lang:18420",
+          "english.lang:19335"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Read all three named deliveries and the repeated relief unit display name. Preserve the final space."
+      },
+      "target": "Shromážděte {ExpeditionCost}, připravte Automaty (počet: {RequiredAgentCount}) a vyšlete Zásobovací výpravu "
+    },
+    {
+      "id": "english.lang:14360",
+      "decision": "accept",
+      "reason": "The Beacon forms a scouting party. New Scout represents the team here.",
+      "sourceUtf16Sha256": "45cfcd35f86fd3a68ecceb91076ec0ba002790ebbb676892729c243ae62c816d",
+      "reviewedTargetUtf16Sha256": "f6447aa12c8be76a1af7f240e653a9103aae82b0cd8daee372ff12566f64ce19",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:12421",
+          "english.lang:14359",
+          "english.lang:14361"
+        ],
+        "specialScenes": [],
+        "context": "Read the companion team-creation command and the requirement to send out a team."
+      },
+      "target": "Sestavit nový průzkumný tým"
+    },
+    {
+      "id": "english.lang:14394",
+      "decision": "accept",
+      "reason": "Keep the inclusive brightest-minds characterization and the question of keeping the Seedling Arks safe.",
+      "sourceUtf16Sha256": "152a1b86f14f8ae094eae901f46600fd3bbc85c4162502fa3a775674a3d66b1f",
+      "reviewedTargetUtf16Sha256": "bb8631bb94b4946faeac2fda1d70d91a0aaa08720edd9dadd4811eb50c3b6fda",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:12421",
+          "english.lang:14393",
+          "english.lang:14395"
+        ],
+        "specialScenes": [],
+        "context": "Compare the scenario description with the objective and keep Oxford and Cambridge distinct."
+      },
+      "target": "Jsme nejbystřejší hlavy Oxfordu a Cambridge. Vyslali nás, abychom před věčnou zimou zachránili nedocenitelné vzorky semen a rostlin. Dokážeme ochránit Archy sazenic?"
+    },
+    {
+      "id": "english.lang:14405",
+      "decision": "accept",
+      "reason": "The selector concerns the starting population mix.",
+      "sourceUtf16Sha256": "798495935663acd31982da060378c7719abf16ddef9aaea10804c6cfd55ee558",
+      "reviewedTargetUtf16Sha256": "1c14d1caff77366452a0c7a8dad202592dc4266f275e5533e26f1b5cc47d1a8c",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:14404",
+          "english.lang:14406",
+          "english.lang:14407"
+        ],
+        "specialScenes": [],
+        "context": "Compare both repeated setup descriptions and the fields that select population."
+      },
+      "target": "Vyvážené složení obyvatelstva"
+    },
+    {
+      "id": "english.lang:14407",
+      "decision": "accept",
+      "reason": "Use the same population-mix label for the exact repeated source.",
+      "sourceUtf16Sha256": "798495935663acd31982da060378c7719abf16ddef9aaea10804c6cfd55ee558",
+      "reviewedTargetUtf16Sha256": "1c14d1caff77366452a0c7a8dad202592dc4266f275e5533e26f1b5cc47d1a8c",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:14405",
+          "english.lang:14406",
+          "english.lang:14408"
+        ],
+        "specialScenes": [],
+        "context": "Compare both selector positions."
+      },
+      "target": "Vyvážené složení obyvatelstva"
+    },
+    {
+      "id": "english.lang:14427",
+      "decision": "accept",
+      "reason": "Identify world-map variant A without specifying random weather.",
+      "sourceUtf16Sha256": "88d6317495e5b0756e7be61afa60c091dfc915bf2414c903286f6c0073048bfe",
+      "reviewedTargetUtf16Sha256": "a96541ba2787f6f4df63334ed0ef3e4689b310d3e1c28345bc3a7ff298b49aeb",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:14426",
+          "english.lang:14428"
+        ],
+        "specialScenes": [],
+        "context": "Compare variant A, B and adjacent map labels."
+      },
+      "target": "Stavitelé – náhodná varianta A"
+    },
+    {
+      "id": "english.lang:14428",
+      "decision": "accept",
+      "reason": "Keep variant B distinct and use the same map wording.",
+      "sourceUtf16Sha256": "a03c5c21810e06f448ebcf3dadcb29bb97f7673ebf8fdb85755254cf4f68b133",
+      "reviewedTargetUtf16Sha256": "79bf9957667ae14a3ee25730a9826ae1188820637e4d64bdce1779bb00762822",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:14427",
+          "english.lang:14429"
+        ],
+        "specialScenes": [],
+        "context": "Read both map options together."
+      },
+      "target": "Stavitelé – náhodná varianta B"
+    }
+  ]
+}

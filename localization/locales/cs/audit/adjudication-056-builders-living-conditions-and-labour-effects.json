@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "locale": "cs",
+  "role": "coordinator semantic adjudication",
+  "baseline": {
+    "path": "dist/cs-semantic-baseline-20261122/manifest.json",
+    "sha256": "68f32b77d5291d268effdf628e73832c31cdbe8ee45b629a3e8a1b52272dbb5f"
+  },
+  "target": {
+    "path": "dist/cs-ordinary-210-20261122/draft-b1117982363d185d.lang",
+    "sha256": "b1117982363d185defcd577e9dbb9366a9188fb34f28485a90831aa6007b3565"
+  },
+  "model": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "glossarySha256": "0521027bd04b55bfbe724bd3a7f5b6a783c87bdb8fb0cccf56172a97081bce02",
+  "readingReceiptRange": [
+    56,
+    56
+  ],
+  "readingReceipts": [
+    {
+      "path": "localization/locales/cs/audit/semantic-255-258-builders-social-and-living-conditions-laws.json",
+      "sha256": "50b91919b99151a2dbb32bc149c25a30b8a1cb35f925aa1d58aef079e0343252",
+      "firstPacket": 255,
+      "lastPacket": 258,
+      "units": 252,
+      "findings": 7,
+      "regressionUnits": 1
+    }
+  ],
+  "decisions": [
+    {
+      "id": "english.lang:14744",
+      "decision": "accept",
+      "reason": "The people live nearby, and gathering to pray raises Motivation.",
+      "sourceUtf16Sha256": "6377973b4215b0ada0f9d4c2afd5db33aa7908b4ac23e211c14af9f4a4aaf24c",
+      "reviewedTargetUtf16Sha256": "6e7a36986dc96e5cc3a5ea03cbe89cb05ef27e145d560e200ab91294b4766cf7",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:14743",
+          "english.lang:14745",
+          "english.lang:15035"
+        ],
+        "specialScenes": [],
+        "context": "Compare the Chapel effect and the counterpart with its different area statistic."
+      },
+      "target": "lidé žijící poblíž se budou scházet k modlitbě, což zvýší jejich Motivaci"
+    },
+    {
+      "id": "english.lang:14791",
+      "decision": "accept",
+      "reason": "The purpose of ceremonial funerals is to inspire those still alive. Keep service to the Empire as the reason for the honor.",
+      "sourceUtf16Sha256": "af48db0211ba163895aba492bb6439a2bfbd9f477153d394c11f28ae3a6b9bc3",
+      "reviewedTargetUtf16Sha256": "848b328ddabdec970816463b206ad9e9641c01a20917837a5f0b1739b576cc3b",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:14792",
+          "english.lang:14842",
+          "english.lang:14974"
+        ],
+        "specialScenes": [],
+        "context": "Compare the empire and city versions and other burial arrangements."
+      },
+      "target": "Ti, kdo položili život ve službách říše, si zaslouží nejvyšší pocty. Své mrtvé slavnostně pohřbíme, abychom povzbudili živé."
+    },
+    {
+      "id": "english.lang:14795",
+      "decision": "revise",
+      "reason": "The law promises low-cost care at these facilities and leaves the direct provider unspecified.",
+      "sourceUtf16Sha256": "7e2354729abbe4c3b9e58a6952612cc708072effb82b4be982f935d6be173b76",
+      "reviewedTargetUtf16Sha256": "8943085e2cb1d72ba27ed1e1dcc58fb92afc523607bcd80341c39e689261b700",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:14796",
+          "english.lang:14978"
+        ],
+        "specialScenes": [],
+        "context": "Compare the two exact laws, their building label and both eligible groups."
+      },
+      "target": "Ve zvláštních pečovatelských domech se za nízké náklady zajistí péče o vážně nemocné a lidi po amputaci."
+    },
+    {
+      "id": "english.lang:14843",
+      "decision": "accept",
+      "reason": "The sending of bodies to London increases Motivation more, with no unsupported magnitude.",
+      "sourceUtf16Sha256": "a40509d6721cd0ac464b0a12966e427fc0ff3cb855b3e11c1cc2cf83f6176d9c",
+      "reviewedTargetUtf16Sha256": "3bdf6d8af752d74d2ea1d0bd50f4d2d86298afb90260790e6ddba8f8f48408df",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:14842",
+          "english.lang:14844"
+        ],
+        "specialScenes": [],
+        "context": "Read the coffin policy and its comparative effect beside the neighboring law."
+      },
+      "target": "odeslání těl do Londýna zvýší motivaci ještě víc"
+    },
+    {
+      "id": "english.lang:14871",
+      "decision": "accept",
+      "reason": "Use the actual inspection ability's name, with the Overseers acting as inspectors.",
+      "sourceUtf16Sha256": "b1fdb3e11482d5cfb98ce4a003e5293510774c77c7a40ea876c747a6c8e32aee",
+      "reviewedTargetUtf16Sha256": "c2f7c7669df2ebff306b20b6ae7b912bf6019e2c7f9f23c19940fbd250d3e2bc",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:840",
+          "english.lang:14870",
+          "english.lang:14872"
+        ],
+        "specialScenes": [],
+        "context": "Compare the ability and station labels, and retain distinct Motivation and strike effects."
+      },
+      "target": "NOVÁ SCHOPNOST: Dozorci na inspekci; zvyšuje motivaci, ale také riziko stávky"
+    },
+    {
+      "id": "english.lang:14895",
+      "decision": "revise",
+      "reason": "Guards can be sent to suppress any strike within a Security Outpost's range.",
+      "sourceUtf16Sha256": "ab27d44208e40ae17e888431c87cf9d8defbbbbff5ad264a34ff7e96f51331de",
+      "reviewedTargetUtf16Sha256": "d9fe4e81590a6b60f80a658a488c2b88acc1dda9952a01950a0ddf2beda1a090",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:12977",
+          "english.lang:13219",
+          "english.lang:14894",
+          "english.lang:14896"
+        ],
+        "specialScenes": [],
+        "context": "Read the ability label, target and injury effect together."
+      },
+      "target": "Stráže lze vyslat k potlačení kterékoli stávky v dosahu bezpečnostních stanovišť."
+    },
+    {
+      "id": "english.lang:14914",
+      "decision": "revise",
+      "reason": "Roundup turns up to 15 Workers into the Convict population class.",
+      "sourceUtf16Sha256": "bca92ac8cad3df3147f1dbd2924dd02d5037083561dcdcce6c212a107e099426",
+      "reviewedTargetUtf16Sha256": "b6589acc1ffa16099aa9639c96f229176c606515c5312c0d9f2686fbb0d1345d",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:857",
+          "english.lang:14913",
+          "english.lang:14915"
+        ],
+        "specialScenes": [],
+        "context": "Compare the ability name, explicit population change and exact numerical cap."
+      },
+      "target": "Zátahem lze proměnit až 15 Dělníků v Trestance."
+    }
+  ]
+}

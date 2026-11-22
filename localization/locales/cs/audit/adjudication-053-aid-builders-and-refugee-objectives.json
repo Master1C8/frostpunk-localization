@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "locale": "cs",
+  "role": "coordinator semantic adjudication",
+  "baseline": {
+    "path": "dist/cs-semantic-baseline-20261122/manifest.json",
+    "sha256": "68f32b77d5291d268effdf628e73832c31cdbe8ee45b629a3e8a1b52272dbb5f"
+  },
+  "target": {
+    "path": "dist/cs-ordinary-210-20261122/draft-b1117982363d185d.lang",
+    "sha256": "b1117982363d185defcd577e9dbb9366a9188fb34f28485a90831aa6007b3565"
+  },
+  "model": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "glossarySha256": "0521027bd04b55bfbe724bd3a7f5b6a783c87bdb8fb0cccf56172a97081bce02",
+  "readingReceiptRange": [
+    53,
+    53
+  ],
+  "readingReceipts": [
+    {
+      "path": "localization/locales/cs/audit/semantic-243-246-on-the-edge-builders-and-refugees-quests.json",
+      "sha256": "712a3179a87e6353bf13a93edd1fe55d49a48a57696e68896a54290ff406f5d9",
+      "firstPacket": 243,
+      "lastPacket": 246,
+      "units": 250,
+      "findings": 4,
+      "regressionUnits": 2
+    }
+  ],
+  "decisions": [
+    {
+      "id": "english.lang:13953",
+      "decision": "accept",
+      "reason": "Use the Worker class name for this population aid contribution.",
+      "sourceUtf16Sha256": "921144dc322868cad9c079e53a13bb9cea1bb62df5e4c82dd6f526922b217f26",
+      "reviewedTargetUtf16Sha256": "58901bb98c00d7f1bbf55cb46c523f62573fe4896b934e3437e9f652f7596793",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:13952",
+          "english.lang:13954"
+        ],
+        "specialScenes": [],
+        "context": "Read the personnel objective with the separate Coal and building-material shipments."
+      },
+      "target": "Poslat Dělníky"
+    },
+    {
+      "id": "english.lang:14038",
+      "decision": "accept",
+      "reason": "Připlutí is idiomatic for the arrival of the icebreaker ships.",
+      "sourceUtf16Sha256": "e248dff6e7d3bf9cc7515ba307010bdadd9ee74902f6942e7f7c5e8d843ffca1",
+      "reviewedTargetUtf16Sha256": "378fde5bd158f3f10ccb835cc49454dcc1521eee3b0b1ae7022f41fe4829a1ad",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:14037",
+          "english.lang:14039"
+        ],
+        "specialScenes": [],
+        "context": "Read the survival objective next to the rescue and optional Generator upgrade."
+      },
+      "target": "Přežít do připlutí ledoborců"
+    },
+    {
+      "id": "english.lang:14053",
+      "decision": "revise",
+      "reason": "Use a complete Czech purpose clause and preserve the selected Site 120 name.",
+      "sourceUtf16Sha256": "76ca2f0ba6c318dd66b31bcf20272ef40f3ff345afcba9ac9cf586ab61aabeff",
+      "reviewedTargetUtf16Sha256": "a03d639d56f53a16c653411830b24eb7d147e48a800409ea000340ad8370bfcd",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:4467",
+          "english.lang:14052",
+          "english.lang:14054"
+        ],
+        "specialScenes": [],
+        "context": "Compare the scouting objective and map location label."
+      },
+      "target": "Vyslat Sběrače potravy, aby zjistili, co se stalo na Staveništi 120"
+    },
+    {
+      "id": "english.lang:14141",
+      "decision": "accept",
+      "reason": "The objective is to deal with the arrival; it leaves any treatment of the lords to the player.",
+      "sourceUtf16Sha256": "9184a44f6490eecdc369b6fcbdda325a1636a61822e4e6e0cda1ff7ea6944c10",
+      "reviewedTargetUtf16Sha256": "de1307d52e02406653be6dc569c8aa8ed0b563141997fdf9cac4a838a2f8967e",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:14140",
+          "english.lang:14142"
+        ],
+        "specialScenes": [],
+        "context": "Read it with the related objective headings and distinguish basic needs from the decision."
+      },
+      "target": "Vypořádat se s příchodem skupin Lordů"
+    }
+  ]
+}
