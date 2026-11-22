@@ -33548,7 +33548,7 @@
           "scope": "Current chat cumulative localization usage through this measurement. Later verification and reporting are outside the cutoff."
         }
       },
-      "nextAction": "Use the separately authorized independent read-only reviewer on this immutable corrected closure.",
+      "nextAction": "Resume independent editorial review at packet 014 in the same authorized reviewer session after supported context compaction.",
       "updatedAt": "2026-11-23",
       "configuration": {
         "path": "localization/locales/hu/translation.json",
@@ -42534,7 +42534,19 @@
         "reasoningEffort": "medium",
         "inheritChatHistory": false,
         "entryGate": "Corrected draft and verified independent dependency closure",
-        "execution": "not started"
+        "execution": "paused at packet boundary; supported same-session compaction under investigation",
+        "sessionId": "01a20588-6202-7ee0-a2d3-cc70699cf209",
+        "agent": "/root/hu_editorial",
+        "verifiedTurnId": "01a20588-623a-7150-abfb-baba2dc06ad8",
+        "coordinatorPreDispatchUsage": {
+          "timestamp": "2026-11-22T23:12:15.771Z",
+          "input": 530434230,
+          "cachedInput": 526255488,
+          "output": 1005601,
+          "reasoningOutput": 82781,
+          "total": 531439831
+        },
+        "receiptDirectory": "dist/hu-independent-review-01-20261123"
       },
       "semanticCorrectionApplication": {
         "manifest": {
@@ -42567,6 +42579,69 @@
           "timedSubtitleCues": 59
         },
         "structureAndPacketVerification": "Checked source and current LANG/native values, all packet IDs/hashes, and replayed 201 credit spans and 59 subtitle cues."
+      },
+      "independentEditorialReview": {
+        "status": "partial; no acceptance",
+        "reviewerSessionId": "01a20588-6202-7ee0-a2d3-cc70699cf209",
+        "reviewReceipts": [
+          {
+            "path": "dist/hu-independent-review-01-20261123/review-001.json",
+            "sha256": "27e17ba2807c54ca68d6b0bb32c13b589522e148016e8aff482e59ef02976b07"
+          },
+          {
+            "path": "dist/hu-independent-review-01-20261123/review-005.json",
+            "sha256": "957b449eac6aa49789a3ccc8e358ec628f8e5a85510969ae73e2a7840cf63836"
+          },
+          {
+            "path": "dist/hu-independent-review-01-20261123/review-006.json",
+            "sha256": "c0485f68f89592abb3b8ee3e9a74fbf5558c28effe3b7ec61c3607150f8b47e0"
+          },
+          {
+            "path": "dist/hu-independent-review-01-20261123/review-008.json",
+            "sha256": "b61cda56f4f4a59b368450ba073beb42f15aec38f181d2b83b0977ef05f81ba6"
+          },
+          {
+            "path": "dist/hu-independent-review-01-20261123/review-010.json",
+            "sha256": "736bb758205b6f1ba95f5e7aa6c5a56e4e757e4721a749d0a877935c5621182c"
+          },
+          {
+            "path": "dist/hu-independent-review-01-20261123/review-012.json",
+            "sha256": "809722ed03ff2dcfb69b6d12cd777d08cd8ed68ba30611e6680143116ce79ebe"
+          }
+        ],
+        "reviewedPackets": 13,
+        "nextPacket": 14,
+        "reviewedUnits": 582,
+        "mandatoryRegressionsReviewed": 302,
+        "editableCreditHeadingSpansReviewed": 201,
+        "findingRows": 8,
+        "reviewerUsage": {
+          "timestamp": "2026-11-22T23:16:47.500Z",
+          "input": 3392724,
+          "cachedInput": 3290496,
+          "output": 9110,
+          "reasoningOutput": 2437,
+          "total": 3401834
+        },
+        "coordinatorMixedUsage": {
+          "timestamp": "2026-11-22T23:16:58.499Z",
+          "input": 1772739,
+          "cachedInput": 1694976,
+          "output": 10970,
+          "reasoningOutput": 359,
+          "total": 1783709,
+          "scope": "Includes reviewer dispatch, monitoring, and unrelated package and runtime helper preparation. Orchestration-only attribution unavailable."
+        }
+      },
+      "releaseBindingPreflight": {
+        "receipt": {
+          "path": "dist/hu-release-binding-20261123/initial.json",
+          "sha256": "b18a39d7adf01a32224afe77819d024d66e17b3c1051d102b31558febba29583"
+        },
+        "status": "Current pre-editorial target passed in-memory verification against the exact Czech base. Recheck if editorial review changes the text.",
+        "originalEnglishBodiesExact": 23475,
+        "previousCustomPacksByteExact": 9,
+        "arabicDescriptorExact": true
       }
     },
     "nl": {

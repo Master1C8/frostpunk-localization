@@ -6,6 +6,7 @@ from pathlib import Path
 from build_es419_draft import ROOT, encode, load, sha
 from frostpunk_assets import archive_records, parse_lang, read_payload
 from frostpunk_custom_locales import custom_project_config, project_font_rules
+from frostpunk_language_pack import parse_pack
 from verify_cs_semantic_adjudication import pinned
 from verify_id_corpus_fonts import PICKER_FONT, PICKER_PREFIX, alphabet, measure
 
@@ -15,9 +16,19 @@ def main():
         raise RuntimeError('Run with validation assertions enabled')
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--output', type=Path, required=True)
-    output = parser.parse_args().output.resolve()
+    parser.add_argument('--app', type=Path, help='Verify the installed Hungarian payload and bitmap files')
+    args = parser.parse_args()
+    output = args.output.resolve()
     assert output.is_relative_to(ROOT / 'dist') and not output.exists()
     locales = load((ROOT / 'localization/CHECKPOINT.json').read_bytes())['locales']
+    report = verify(locales, args.app)
+    with output.open('xb') as stream:
+        stream.write(encode(report))
+    print(f"{report['langUnits']} LANG records, {report['nativeUnits']} native units, "
+          f"{len(report['fontRoleMappings'])} game faces and Hungarian picker.")
+
+
+def verify(locales, installed_app=None):
     state = locales['hu']
     draft, identity, probe = state['draft'], state['runtimeIdentity'], state['probe']
     lang_ref, native_ref = draft['compiledLang'], draft['nativeAuthored']
@@ -33,7 +44,14 @@ def main():
                           if fields[0] == identity['fontReferenceLanguage']}
     fixture = load(pinned({key: probe['fixture'][key] for key in ('path', 'sha256')}))
     assert fixture['runtimeIdentity'] == identity
-    descriptor = load(pinned(fixture['descriptor']))
+    if installed_app is None:
+        resources = ROOT / probe['fixture']['app'] / 'Contents/Resources'
+        descriptor = load(pinned(fixture['descriptor']))
+        bitmap_source = probe['fixture']
+    else:
+        resources = installed_app.resolve(strict=True) / 'Contents/Resources'
+        descriptor = load((resources / 'VNLocalizations/locales.json').read_bytes())
+        bitmap_source = {'installedApp': str(resources.parent.parent.relative_to(ROOT))}
     locale_root = ROOT / 'localization/locales'
     thai = load((locale_root / 'th/config.json').read_bytes())
     previous = [*thai['probe']['previousLocales'], thai['runtimeIdentity']]
@@ -41,11 +59,17 @@ def main():
         previous.append(load((locale_root / (path + '.json')).read_bytes())['runtimeIdentity'])
     identities = [*previous, locales['cs']['runtimeIdentity'], identity]
     assert list(descriptor['languages']) == [entry['name'] for entry in identities]
-    resources = ROOT / probe['fixture']['app'] / 'Contents/Resources'
     archive = {r['name']: r for r in archive_records(resources, 'common')}
     lang_archive = {r['name']: r for r in archive_records(resources, 'localizations')}
     with (resources / 'localizations.dat').open('rb') as stream:
         english = parse_lang(read_payload(stream, lang_archive['english.lang']))
+        if installed_app is not None:
+            pack = parse_pack(read_payload(stream, lang_archive[identity['filename']]))
+            assert (pack['name'], pack['guid'], pack['nativeName']) == (
+                identity['name'], identity['guidHex'], identity['nativeName'])
+            installed_rows = parse_lang(pack['lang'])
+            assert [(row['key'], row['value']) for row in installed_rows[:len(rows)]] == [
+                (row['key'], row['value']) for row in rows]
     groups = {
         'gameText': alphabet(r['value'] for r in rows if not r['key'].startswith((PICKER_PREFIX, 'CREDITS'))),
         'credits': alphabet(r['value'] for r in rows if r['key'].startswith('CREDITS')),
@@ -71,17 +95,14 @@ def main():
         assert all(not group['missing'] for group in reports[f'fonts/{face}.binfont']['coverage'].values())
     picker = reports[PICKER_FONT]['coverage']
     assert not picker['hungarianAutonym']['missing'] and not picker['originalPickerRows']['missing']
-    report = {
+    return {
         'schemaVersion': 1, 'locale': 'hu', 'target': lang_ref, 'native': native_ref,
         'langUnits': len(rows), 'nativeUnits': len(native_values),
-        'bitmapSource': probe['fixture'], 'projectConfigSha256': sha(project),
+        'bitmapSource': bitmap_source, 'projectConfigSha256': sha(project),
         'fontRoleMappings': mapped, 'faces': reports,
         'scope': 'Static bitmap coverage for the current Hungarian draft and Hungarian picker label. '
                  'Inherited picker gaps are recorded separately. Game rendering and fit remain open.',
     }
-    with output.open('xb') as stream:
-        stream.write(encode(report))
-    print(f'{len(rows)} LANG records, {len(native_values)} native units, {len(mapped)} game faces and Hungarian picker.')
 
 
 if __name__ == '__main__':
