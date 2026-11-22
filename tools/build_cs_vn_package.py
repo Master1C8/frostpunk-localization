@@ -14,7 +14,8 @@ from build_uk_vn_package import COMMON_DATA, ref, replace_tail, verify_common, w
 from build_vi_vn_package import install_check
 from prepare_cs_package import CHECKPOINT, prepare
 from ru_vn_installer import require_closed, sha as file_sha, state, verify_signature
-from verify_cs_independent_review import verify
+import verify_cs_independent_delta
+import verify_cs_independent_review
 from verify_cs_semantic_adjudication import pinned
 
 
@@ -34,7 +35,10 @@ def accepted_evidence(locale):
         raise ValueError('Czech acceptance bindings differ from the package inputs')
     verification = load(pinned(acceptance['verification']))
     bindings = {key: verification[key] for key in ('authorization', 'index')}
-    replay = verify(expected['closureManifest'], *(load(pinned(bindings[k])) for k in ('authorization', 'index')))
+    closure = expected['closureManifest']
+    checker = (verify_cs_independent_review if load(pinned(closure))['cycle'] == 1
+               else verify_cs_independent_delta)
+    replay = checker.verify(closure, *(load(pinned(bindings[k])) for k in ('authorization', 'index')))
     if verification != {**replay, **bindings} or not replay['clean']:
         raise ValueError('Replayed Czech independent review must be clean')
     return acceptance_ref, acceptance

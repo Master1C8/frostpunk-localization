@@ -6,7 +6,8 @@ from pathlib import Path
 from apply_uk_independent_corrections import apply, git, ref
 from build_es419_draft import ROOT, encode, load
 from prepare_cs_semantic_baseline import fingerprint
-from verify_cs_independent_review import preflight, verify
+import verify_cs_independent_delta
+import verify_cs_independent_review
 from verify_cs_semantic_adjudication import pinned
 
 CHECKPOINT = ROOT / 'localization/CHECKPOINT.json'
@@ -17,9 +18,11 @@ def verified_decisions(spec, closure, authorization):
     verification = load(pinned(spec['verification']))
     assert verification['closureManifest'] == closure and verification['authorization'] == authorization
     bindings = {name: verification[name] for name in ('authorization', 'index')}
-    checked = verify(closure, *(load(pinned(bindings[name])) for name in bindings))
+    checker = (verify_cs_independent_review if load(pinned(closure))['cycle'] == 1
+               else verify_cs_independent_delta)
+    checked = checker.verify(closure, *(load(pinned(bindings[name])) for name in bindings))
     assert verification == {**checked, **bindings} and not checked['clean']
-    _, _, values = preflight(closure)
+    _, _, values = checker.preflight(closure)
     findings = {item['id']: item for item in checked['findings'] + checked['contextFindings']}
     decisions = {item['id']: item for item in spec['decisions']}
     assert len(decisions) == len(spec['decisions']) and decisions.keys() == findings.keys()
