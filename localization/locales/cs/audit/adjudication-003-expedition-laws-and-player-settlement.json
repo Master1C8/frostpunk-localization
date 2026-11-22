@@ -1,0 +1,239 @@
+{
+  "schemaVersion": 1,
+  "locale": "cs",
+  "role": "coordinator semantic adjudication",
+  "baseline": {
+    "path": "dist/cs-semantic-baseline-20261122/manifest.json",
+    "sha256": "68f32b77d5291d268effdf628e73832c31cdbe8ee45b629a3e8a1b52272dbb5f"
+  },
+  "target": {
+    "path": "dist/cs-ordinary-210-20261122/draft-b1117982363d185d.lang",
+    "sha256": "b1117982363d185defcd577e9dbb9366a9188fb34f28485a90831aa6007b3565"
+  },
+  "model": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "glossarySha256": "0521027bd04b55bfbe724bd3a7f5b6a783c87bdb8fb0cccf56172a97081bce02",
+  "readingReceiptRange": [
+    3,
+    3
+  ],
+  "readingReceipts": [
+    {
+      "path": "localization/locales/cs/audit/semantic-019-024-expeditions-survivors-input-and-abilities.json",
+      "sha256": "5566194c0015454b37c1457b873d0031733f4d87e4c958262e860de321910a53",
+      "firstPacket": 19,
+      "lastPacket": 24,
+      "units": 317,
+      "findings": 11,
+      "regressionUnits": 95
+    }
+  ],
+  "decisions": [
+    {
+      "id": "english.lang:448",
+      "decision": "accept",
+      "reason": "Use Výprava for the same unsupported expedition and keep the current capacity placeholder.",
+      "sourceUtf16Sha256": "d7f0f67a5b05cd848d078beff9b780bb5e9e60f2e63aceec3f8ef4bba9524e9a",
+      "reviewedTargetUtf16Sha256": "c0ca13322b1ed354bfd4b41ca6600b569d81db2f159f0dfea7a3f63d302d116c",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:446",
+          "english.lang:449",
+          "english.lang:450"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Compared planned, prepared and underway states; the limit is displayed parenthetically."
+      },
+      "target": "Tato budova nemůže zajistit další výpravu (aktuální limit: {Limit})."
+    },
+    {
+      "id": "english.lang:478",
+      "decision": "accept",
+      "reason": "The action made unavailable by the timer is signing a new law. The duration stays in its own display slot.",
+      "sourceUtf16Sha256": "630ad309c3b39d100d88412eaa7645d446e3d9991b3cbcf73b137bdb7c58f1a2",
+      "reviewedTargetUtf16Sha256": "c28cd4ff64ec3b4bfa6341839ef2fab7da75e7447dd7c08ead7acbaf1a68256d",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:479",
+          "english.lang:480",
+          "english.lang:481"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Check the full wait message with the neighboring sign-law restrictions and the {Time} value."
+      },
+      "target": "Další zákon lze podepsat až po uplynutí této doby: {Time}."
+    },
+    {
+      "id": "english.lang:490",
+      "decision": "accept",
+      "reason": "Research into another technology is already underway in this building. The locative preserves the actual gameplay restriction.",
+      "sourceUtf16Sha256": "bed547a555782f3f7263cf258b34093b505a5387f0e46401f91a5177b3a997b5",
+      "reviewedTargetUtf16Sha256": "954dbf18533e4f241016ab205e76e74498f1955b1dc0699f602a4d9e08e040c4",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:491"
+        ],
+        "specialScenes": [],
+        "context": "Compare existing occupied capacity with the absence of ready buildings."
+      },
+      "target": "V této budově už probíhá výzkum jiné technologie."
+    },
+    {
+      "id": "english.lang:504",
+      "decision": "accept",
+      "reason": "The call is to double the effort. Keep the exact numbers and uncertain survivor report in the archived event.",
+      "sourceUtf16Sha256": "2cd8ab59c158f7f8e7f92e3e01dadf34cd8602b65ef866b65b57d1df8bfe955c",
+      "reviewedTargetUtf16Sha256": "d8db6cebed91f80018076a20c827896f4024f9475c7117de20a3fe530abcf26d",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:503",
+          "english.lang:505"
+        ],
+        "specialScenes": [],
+        "context": "Compare nearby archived survivor notices for register and preserve the status prefix."
+      },
+      "target": "[NOT USED] Pane, do našeho města právě dorazila skupina: 7 dělníků, 3 inženýři a 8 dětí. Je neuvěřitelné, že cestu přežili. Říkají, že mnoho dalších zůstalo pozadu. Musíme zdvojnásobit úsilí."
+    },
+    {
+      "id": "english.lang:536",
+      "decision": "accept",
+      "reason": "The scouts lack any way to help the self-sufficient Automatons. Nemohou preserves the stated inability.",
+      "sourceUtf16Sha256": "f67bd62ba2770412a7f156e4c27704784eca12392042c5273367b8f5e562d209",
+      "reviewedTargetUtf16Sha256": "832db6b75656c9a244e6431167061c38f55322b9e031dff10ae312a578637d97",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:537"
+        ],
+        "specialScenes": [],
+        "context": "Read against the Automaton label and preserve the parentheses around this hint."
+      },
+      "target": "(Automaty jsou dost odolné, aby přežily samy. Průzkumníci jim nemohou nijak pomoci.)"
+    },
+    {
+      "id": "english.lang:542",
+      "decision": "accept",
+      "reason": "The departure point is the player's outpost in On the Edge. Keep the origin, destination, cargo and time distinct.",
+      "sourceUtf16Sha256": "048d22ecb3d5c11cd5b5f406d96908b0b42e49a8a75e9535e7c58238bef03ff4",
+      "reviewedTargetUtf16Sha256": "b5d5854ae054d607b78ba5d9f2d73d63d7cc8e6c0d7f5a32a6d0385ca10e0b4a",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:26",
+          "english.lang:233",
+          "english.lang:541",
+          "english.lang:543",
+          "english.lang:544",
+          "english.lang:16045"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Compare the three freight directions/states with the scenario-specific Beacon destination and map label."
+      },
+      "target": "Náklad {Cargo} je na cestě z našeho předsunutého stanoviště. Cíl: {Target}.\n\nČas do příjezdu: {ETA}."
+    },
+    {
+      "id": "english.lang:543",
+      "decision": "accept",
+      "reason": "The destination is the player's outpost in On the Edge. Preserve the displayed origin and arrival estimate.",
+      "sourceUtf16Sha256": "85bd82bbb0fe74bf07d915c45d05f97601e2a412dcb601f356d773a18cf5b84e",
+      "reviewedTargetUtf16Sha256": "d353243b65b1c7214c2569e67a16b28d55423a4702a50a831709436ec9e35f2c",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:26",
+          "english.lang:541",
+          "english.lang:542",
+          "english.lang:544",
+          "english.lang:16045"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Recheck the incoming and stopped versions together with the displayed settlement label."
+      },
+      "target": "Náklad {Cargo} je na cestě na naše předsunuté stanoviště. Výchozí místo: {Home}.\n\nČas do příjezdu: {ETA}."
+    },
+    {
+      "id": "english.lang:544",
+      "decision": "revise",
+      "reason": "Keep the approved settlement identity and the original empty separator line. The storage clause remains the reason for stopping.",
+      "sourceUtf16Sha256": "8e92e14c0f6046271549f7929dc623e732332412e747fb19d791fbc06a656e3c",
+      "reviewedTargetUtf16Sha256": "858038234896fa31831c5c517b17329afe5734c3b817b3be85836a0ad80c6933",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:26",
+          "english.lang:541",
+          "english.lang:542",
+          "english.lang:543",
+          "english.lang:16045"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Compare the incoming freight states. Preserve the line and terminal whitespace framing."
+      },
+      "target": "Náklad {Cargo} míří na naše předsunuté stanoviště. Výchozí místo: {Home}.\n\nPřeprava zastavena – sklad je plný"
+    },
+    {
+      "id": "english.lang:584",
+      "decision": "revise",
+      "reason": "Use visual salience for the only place that stands out, preserving the understated scouting register.",
+      "sourceUtf16Sha256": "e3e066b31e5e124817d7d4bdef5370a0a66cb9ddb02e8ccd343458cb7fa3f1fe",
+      "reviewedTargetUtf16Sha256": "16e98b0dfc60dc95fcf0511a7c5c926214b9edd0bd3a5e4f70f23f072d901286",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:583"
+        ],
+        "specialScenes": [],
+        "context": "Compare unvisited sighting with the separate usable-waypoint description."
+      },
+      "target": "Jediné místo, které v nekonečné bílé pustině upoutá pozornost."
+    },
+    {
+      "id": "english.lang:734",
+      "decision": "accept",
+      "reason": "The broad worship venue is expressed naturally and remains compatible with varied places of worship. Keep the discontent and hope outcomes.",
+      "sourceUtf16Sha256": "89805c75692e8fdec385ae9b44f74c2fefba15423276bfb72b0920b0fa84c927",
+      "reviewedTargetUtf16Sha256": "8b74ccc91d3d4d39cf2718c10e84c091226d1a909c77494cd37a77adc26a13f1",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:735",
+          "english.lang:736",
+          "english.lang:737",
+          "english.lang:787",
+          "english.lang:789",
+          "english.lang:814"
+        ],
+        "specialScenes": [],
+        "context": "Read the prayer and sermon variants together, preserving separate effects and markup."
+      },
+      "target": "V prostorách určených k modlitbě se bude konat večerní bohoslužba. Lidé se sejdou, aby si promluvili a pomodlili se. Mezi účastníky se rozdá jídlo.\n|#color=4ac5e8|\nNaděje vzroste\nNespokojenost mírně klesne"
+    },
+    {
+      "id": "english.lang:736",
+      "decision": "accept",
+      "reason": "Use the same worship-venue wording. The Londoners' response remains a possibility.",
+      "sourceUtf16Sha256": "52fba40a730f00ce19f40cd7afeb5b2091391cef6cc64a85a53533452afd12bf",
+      "reviewedTargetUtf16Sha256": "dfdc6a919c9849e4ec232920b96dc77c4e93cf22af2c4d62c69d4bbdd568da04",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:734",
+          "english.lang:735",
+          "english.lang:737",
+          "english.lang:787",
+          "english.lang:789",
+          "english.lang:814"
+        ],
+        "specialScenes": [],
+        "context": "Read each complete variant and its button label; the outcome retains možná."
+      },
+      "target": "V prostorách určených k modlitbě se bude konat večerní bohoslužba. Lidé se sejdou, aby si promluvili a pomodlili se. Mezi účastníky se rozdá jídlo.\n|#color=4ac5e8|\nNaděje vzroste\nNěkteří Londýňané možná napraví své chování"
+    }
+  ]
+}

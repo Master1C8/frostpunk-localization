@@ -1,0 +1,384 @@
+{
+  "schemaVersion": 1,
+  "locale": "cs",
+  "role": "coordinator semantic adjudication",
+  "baseline": {
+    "path": "dist/cs-semantic-baseline-20261122/manifest.json",
+    "sha256": "68f32b77d5291d268effdf628e73832c31cdbe8ee45b629a3e8a1b52272dbb5f"
+  },
+  "target": {
+    "path": "dist/cs-ordinary-210-20261122/draft-b1117982363d185d.lang",
+    "sha256": "b1117982363d185defcd577e9dbb9366a9188fb34f28485a90831aa6007b3565"
+  },
+  "model": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "glossarySha256": "0521027bd04b55bfbe724bd3a7f5b6a783c87bdb8fb0cccf56172a97081bce02",
+  "readingReceiptRange": [
+    5,
+    5
+  ],
+  "readingReceipts": [
+    {
+      "path": "localization/locales/cs/audit/semantic-029-034-activity-blueprints-and-cinematic-branches.json",
+      "sha256": "64d0762bf92b7adda86126de9cbf5d0701988a7897f05ed19154833468727422",
+      "firstPacket": 29,
+      "lastPacket": 34,
+      "units": 363,
+      "findings": 18,
+      "regressionUnits": 146
+    }
+  ],
+  "decisions": [
+    {
+      "id": "english.lang:1017",
+      "decision": "revise",
+      "reason": "Zmrzla conveys the completed failure of an Ark from freezing, without suggesting a frozen control or software.",
+      "sourceUtf16Sha256": "70eeede1a6062c3523b1ef1fa935ea140afd1de278146e34c8966540e73c4578",
+      "reviewedTargetUtf16Sha256": "4bd66fa3e945ce21dc80b521d8befc0e1d8596f99a95989dbe79ca1ce4ca93ca",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:1016",
+          "english.lang:1018"
+        ],
+        "specialScenes": [],
+        "context": "Compare the adjacent success and loss reasons and preserve the named Ark."
+      },
+      "target": "× Archa zmrzla"
+    },
+    {
+      "id": "english.lang:1055",
+      "decision": "accept",
+      "reason": "Míří na demontáž is a natural destination label before the separate in-place process.",
+      "sourceUtf16Sha256": "2644a8ef6b03a7def22ac7dc65d0413ea855cfec84fd84a83f9db36884cbc057",
+      "reviewedTargetUtf16Sha256": "56f9abaa3ea41f39d184447c10026dd029ea65b575fe229ce3e4f39ce727c95c",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:1056"
+        ],
+        "specialScenes": [],
+        "context": "Read the complete before/after activity labels together."
+      },
+      "target": "Míří na demontáž"
+    },
+    {
+      "id": "english.lang:1076",
+      "decision": "accept",
+      "reason": "The mourner is crying over the dead body from the preceding activity, with the person's sex unspecified.",
+      "sourceUtf16Sha256": "6da34d982d93939e68862dcb3bd0688f52328bdf8775cc6cad32cd55b4bace6b",
+      "reviewedTargetUtf16Sha256": "8eedc1a4c4b2c50f163cec89a21c61da93660a25cab5059d80804a587b20525c",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:1075",
+          "english.lang:1077"
+        ],
+        "specialScenes": [],
+        "context": "Check the approaching and in-place labels, keeping the held technical record outside the change."
+      },
+      "target": "Pláče nad mrtvým tělem"
+    },
+    {
+      "id": "english.lang:1102",
+      "decision": "accept",
+      "reason": "Jde na lynčování expresses motion to the event and stays distinct from taking part.",
+      "sourceUtf16Sha256": "fbe121912b243c5ba0acf5d346d76813ef0ed5d2f802f2c5ed26ab215ba4f0bf",
+      "reviewedTargetUtf16Sha256": "a256095d33a324ba4bc9cc9c1cf52c29de91e62cf90be1ba558b5d5dc2572bb4",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:1103"
+        ],
+        "specialScenes": [],
+        "context": "Compare the two complete activity labels."
+      },
+      "target": "Jde na lynčování"
+    },
+    {
+      "id": "english.lang:1169",
+      "decision": "accept",
+      "reason": "The caption explains the production process and retains Uhlí as the resource identity.",
+      "sourceUtf16Sha256": "ae17d488e9ee29e3aa5c34dbfb7e028c8607174d4b3faf4ec32e642ad82c3012",
+      "reviewedTargetUtf16Sha256": "3d2d8462b2a7ebec985297ec261dd544612c94c0c13f3f6b548a05897a302cd4",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:1170",
+          "english.lang:1171",
+          "english.lang:1172",
+          "english.lang:1173",
+          "english.lang:1174"
+        ],
+        "specialScenes": [],
+        "context": "Read the three matching recipes together with their Charcoal names."
+      },
+      "target": "Uhlí vyrobené zuhelnatěním dřeva"
+    },
+    {
+      "id": "english.lang:1171",
+      "decision": "accept",
+      "reason": "Use the same production description for the exact repeated source.",
+      "sourceUtf16Sha256": "ae17d488e9ee29e3aa5c34dbfb7e028c8607174d4b3faf4ec32e642ad82c3012",
+      "reviewedTargetUtf16Sha256": "3d2d8462b2a7ebec985297ec261dd544612c94c0c13f3f6b548a05897a302cd4",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:1169",
+          "english.lang:1170",
+          "english.lang:1172",
+          "english.lang:1173",
+          "english.lang:1174"
+        ],
+        "specialScenes": [],
+        "context": "Compare all recipe variants and preserve Dřevěné uhlí as the display name."
+      },
+      "target": "Uhlí vyrobené zuhelnatěním dřeva"
+    },
+    {
+      "id": "english.lang:1173",
+      "decision": "accept",
+      "reason": "The third recipe has the same process and resource. Preserve the repeated description.",
+      "sourceUtf16Sha256": "ae17d488e9ee29e3aa5c34dbfb7e028c8607174d4b3faf4ec32e642ad82c3012",
+      "reviewedTargetUtf16Sha256": "3d2d8462b2a7ebec985297ec261dd544612c94c0c13f3f6b548a05897a302cd4",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:1169",
+          "english.lang:1170",
+          "english.lang:1171",
+          "english.lang:1172",
+          "english.lang:1174"
+        ],
+        "specialScenes": [],
+        "context": "Compare all recipe variants and paired display names."
+      },
+      "target": "Uhlí vyrobené zuhelnatěním dřeva"
+    },
+    {
+      "id": "english.lang:1183",
+      "decision": "accept",
+      "reason": "Preserve the crops as the input and cooked meals as the output.",
+      "sourceUtf16Sha256": "bc583b998b419c5f826e3866a3a680473cd403baf737a2b01a516af00317c1d3",
+      "reviewedTargetUtf16Sha256": "f13dac583b5f8bcf566d3106f41896c576fd4c2bdec04851a9320d183ce080fe",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:189",
+          "english.lang:1184",
+          "english.lang:1189",
+          "english.lang:1190",
+          "english.lang:1199",
+          "english.lang:1200"
+        ],
+        "specialScenes": [],
+        "context": "Compare the crop pair against each distinct fish variant and the Cookhouse name."
+      },
+      "target": "Plodiny, z nichž Kuchyně připraví jídlo"
+    },
+    {
+      "id": "english.lang:1184",
+      "decision": "accept",
+      "reason": "The steam variant repeats the crop recipe exactly. Preserve the same Czech.",
+      "sourceUtf16Sha256": "bc583b998b419c5f826e3866a3a680473cd403baf737a2b01a516af00317c1d3",
+      "reviewedTargetUtf16Sha256": "f13dac583b5f8bcf566d3106f41896c576fd4c2bdec04851a9320d183ce080fe",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:189",
+          "english.lang:1183",
+          "english.lang:1189"
+        ],
+        "specialScenes": [],
+        "context": "Compare the regular plantation, steam plantation and fishing captions."
+      },
+      "target": "Plodiny, z nichž Kuchyně připraví jídlo"
+    },
+    {
+      "id": "english.lang:1189",
+      "decision": "accept",
+      "reason": "The cooked output and the named Cookhouse both remain explicit, with fish as input.",
+      "sourceUtf16Sha256": "163ec985c56e8dc882355cd0ee0dc280fb7a4a164087e31791e26b013dbc6b2c",
+      "reviewedTargetUtf16Sha256": "25a04f324730a7edf5eeee7ad875dac5b092048785916023fb464affdca318a1",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:189",
+          "english.lang:1183",
+          "english.lang:1190",
+          "english.lang:1199",
+          "english.lang:1200"
+        ],
+        "specialScenes": [],
+        "context": "Compare the dock and harbour variants with the otherwise similar crops."
+      },
+      "target": "Ryby, z nichž Kuchyně připraví jídlo"
+    },
+    {
+      "id": "english.lang:1190",
+      "decision": "accept",
+      "reason": "The second dock variant has the exact same source and resource conversion.",
+      "sourceUtf16Sha256": "163ec985c56e8dc882355cd0ee0dc280fb7a4a164087e31791e26b013dbc6b2c",
+      "reviewedTargetUtf16Sha256": "25a04f324730a7edf5eeee7ad875dac5b092048785916023fb464affdca318a1",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:189",
+          "english.lang:1189",
+          "english.lang:1199",
+          "english.lang:1200"
+        ],
+        "specialScenes": [],
+        "context": "Verify shared wording for the four fishing recipes."
+      },
+      "target": "Ryby, z nichž Kuchyně připraví jídlo"
+    },
+    {
+      "id": "english.lang:1199",
+      "decision": "accept",
+      "reason": "The harbour recipe repeats the dock's meal description.",
+      "sourceUtf16Sha256": "163ec985c56e8dc882355cd0ee0dc280fb7a4a164087e31791e26b013dbc6b2c",
+      "reviewedTargetUtf16Sha256": "25a04f324730a7edf5eeee7ad875dac5b092048785916023fb464affdca318a1",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:189",
+          "english.lang:1189",
+          "english.lang:1190",
+          "english.lang:1200"
+        ],
+        "specialScenes": [],
+        "context": "Preserve the fish input and Cookhouse output in each recipe."
+      },
+      "target": "Ryby, z nichž Kuchyně připraví jídlo"
+    },
+    {
+      "id": "english.lang:1200",
+      "decision": "accept",
+      "reason": "Use the exact matching Czech across the otherwise distinct fish recipes.",
+      "sourceUtf16Sha256": "163ec985c56e8dc882355cd0ee0dc280fb7a4a164087e31791e26b013dbc6b2c",
+      "reviewedTargetUtf16Sha256": "25a04f324730a7edf5eeee7ad875dac5b092048785916023fb464affdca318a1",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:189",
+          "english.lang:1189",
+          "english.lang:1190",
+          "english.lang:1199"
+        ],
+        "specialScenes": [],
+        "context": "Compare all four authored descriptions and the Cookhouse entry."
+      },
+      "target": "Ryby, z nichž Kuchyně připraví jídlo"
+    },
+    {
+      "id": "english.lang:1239",
+      "decision": "accept",
+      "reason": "Mění pohled na věci expresses the change in perspective in the complete Konec světa sentence.",
+      "sourceUtf16Sha256": "b7019962d2e382dd6e7aa8e05e2015e05e634bd231903898d1c80b1070e97474",
+      "reviewedTargetUtf16Sha256": "9b628e5e138098a66e9f2961a6eede00b7bc34d99c733555c6a3b23002dbfd0b",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:1236",
+          "english.lang:1237",
+          "english.lang:1238"
+        ],
+        "specialScenes": [
+          "FP-CINEMATIC"
+        ],
+        "context": "Read the paired short lines of the same cinematic entry in their recorded order."
+      },
+      "target": "mění pohled na věci."
+    },
+    {
+      "id": "english.lang:1276",
+      "decision": "accept",
+      "reason": "The preceding line supplies Liverpool and the chance. Mé machinace keeps the speaker's responsibility and the stated result without adding a gender marker.",
+      "sourceUtf16Sha256": "2a5e6e5c2ec86ea5be3ae7c13239d86538f074a7e70125d4f10b177a30e4c13e",
+      "reviewedTargetUtf16Sha256": "4c6ad8d3afb13aa9ca6855625bbf14b9c7515702def497bfddd9a65fb3ea86fb",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:1271",
+          "english.lang:1272",
+          "english.lang:1273",
+          "english.lang:1274",
+          "english.lang:1275"
+        ],
+        "specialScenes": [
+          "FP-CINEMATIC"
+        ],
+        "context": "Reread the entire basket with its other outcome branches and compare collective and singular responsibility."
+      },
+      "target": "Tu šanci mu zajistily mé machinace."
+    },
+    {
+      "id": "english.lang:1328",
+      "decision": "accept",
+      "reason": "Ujali jsme se jejich vedení conveys taking charge and joins naturally with the potential consequences or aims.",
+      "sourceUtf16Sha256": "f93c17b9f8fefee29904fe7a466814562813e61f128dad43e8163ba31c9960ec",
+      "reviewedTargetUtf16Sha256": "6383b557d95941b0c550068a7f617a6c22307d99b53d9f2030363b00ef16a1d2",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:1325",
+          "english.lang:1326",
+          "english.lang:1327",
+          "english.lang:1329",
+          "english.lang:1330",
+          "english.lang:1331",
+          "english.lang:1332",
+          "english.lang:1333",
+          "english.lang:1334",
+          "english.lang:1335",
+          "english.lang:1336",
+          "english.lang:1337",
+          "english.lang:1338"
+        ],
+        "specialScenes": [
+          "FP-CINEMATIC"
+        ],
+        "context": "Review all three repeated openers across their canonical basket sequences."
+      },
+      "target": "Ujali jsme se jejich vedení"
+    },
+    {
+      "id": "english.lang:1336",
+      "decision": "accept",
+      "reason": "Repeat the wording for the same leadership action in the alternative sequence.",
+      "sourceUtf16Sha256": "f93c17b9f8fefee29904fe7a466814562813e61f128dad43e8163ba31c9960ec",
+      "reviewedTargetUtf16Sha256": "6383b557d95941b0c550068a7f617a6c22307d99b53d9f2030363b00ef16a1d2",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:1326",
+          "english.lang:1327",
+          "english.lang:1328",
+          "english.lang:1330",
+          "english.lang:1332",
+          "english.lang:1334",
+          "english.lang:1335",
+          "english.lang:1337",
+          "english.lang:1338"
+        ],
+        "specialScenes": [
+          "FP-CINEMATIC"
+        ],
+        "context": "Check the dependence on the same settlement referent and the possible sentence tails."
+      },
+      "target": "Ujali jsme se jejich vedení"
+    },
+    {
+      "id": "english.lang:1337",
+      "decision": "accept",
+      "reason": "Use the same opener for the exact repeated source. Preserve the distinctions in the following outcomes.",
+      "sourceUtf16Sha256": "f93c17b9f8fefee29904fe7a466814562813e61f128dad43e8163ba31c9960ec",
+      "reviewedTargetUtf16Sha256": "6383b557d95941b0c550068a7f617a6c22307d99b53d9f2030363b00ef16a1d2",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:1326",
+          "english.lang:1327",
+          "english.lang:1328",
+          "english.lang:1330",
+          "english.lang:1332",
+          "english.lang:1334",
+          "english.lang:1335",
+          "english.lang:1336",
+          "english.lang:1338"
+        ],
+        "specialScenes": [
+          "FP-CINEMATIC"
+        ],
+        "context": "Read each complete assembled variant under the shared cinematic evidence."
+      },
+      "target": "Ujali jsme se jejich vedení"
+    }
+  ]
+}
