@@ -28006,7 +28006,7 @@
       }
     },
     "cs": {
-      "updatedAt": "2026-11-22T07:16:10+07:00",
+      "updatedAt": "2026-11-22T07:19:06+07:00",
       "scope": "Local Czech text and fonts, GOG macOS x86_64 content 1.6.1.",
       "status": "Ordinary Czech text translation and contextual editing in progress.",
       "currentStage": "semantic-audit",
@@ -28055,7 +28055,7 @@
         "screenshot-upload": "not-applicable",
         "screenshot-review": "not-run",
         "delivery": "not-run",
-        "semantic-audit": "deterministic preflight passed; source-to-target reads pending"
+        "semantic-audit": "in progress; findings retained for adjudication"
       },
       "modelGate": {
         "status": "passed",
@@ -28439,22 +28439,22 @@
       "usage": {
         "sessionId": "01a1ff3a-cb72-7141-b675-5f6906ccc083",
         "scope": "Coordinator cumulative session usage through the current checkpoint update. Reporting tail excluded.",
-        "cutoffUtc": "2026-11-22T00:15:54.289Z",
+        "cutoffUtc": "2026-11-22T00:18:05.557Z",
         "lastRequest": {
-          "input_tokens": 402125,
-          "cached_input_tokens": 400512,
+          "input_tokens": 427064,
+          "cached_input_tokens": 424576,
           "cache_write_input_tokens": 0,
-          "output_tokens": 97,
-          "reasoning_output_tokens": 14,
-          "total_tokens": 402222
+          "output_tokens": 169,
+          "reasoning_output_tokens": 101,
+          "total_tokens": 427233
         },
         "cumulative": {
-          "input_tokens": 313034654,
-          "cached_input_tokens": 310578304,
+          "input_tokens": 318819096,
+          "cached_input_tokens": 316336256,
           "cache_write_input_tokens": 0,
-          "output_tokens": 898362,
-          "reasoning_output_tokens": 66766,
-          "total_tokens": 313933016
+          "output_tokens": 903045,
+          "reasoning_output_tokens": 67666,
+          "total_tokens": 319722141
         },
         "boundedContinuation": "The last request exceeded the 80,000-input planning ceiling. Resume after supported context compaction at the semantic audit packet boundary in the same chat.",
         "independentVisualReview": {
@@ -28462,7 +28462,7 @@
           "sha256": "ee7625676a01711f3dec0260be67452504cdeb01d483bc7a4251a1e235a4fcb2"
         }
       },
-      "nextAction": "Read semantic audit packets 001–008 (four timed intro tracks, then four native labels) and continue all contextual packets with review receipts. Apply only adjudicated full-target corrections and reread their dependency closure. Independent editorial review and final runtime require separate owner approval.",
+      "nextAction": "Read semantic audit packet 013 and continue across the pinned corpus. Adjudicate each finding, apply confirmed full-target corrections, rebuild and reread the affected dependency closure. Independent review and final runtime require separate authorization.",
       "configuration": {
         "path": "localization/locales/cs/translation.json",
         "sha256": "322cd82b77ff8c28e7b59bbe95b1c51e797ebf3b5c2d1e86ecbaf92308ee0510"
@@ -31529,9 +31529,22 @@
         "records": 23479,
         "packets": 402,
         "regressionUnits": 4351,
-        "reviewedPackets": 0,
-        "reviewedUnits": 0,
-        "command": "python3 -B tools/prepare_cs_semantic_baseline.py --rebuild dist/cs-semantic-rebuild-20261122/verification.json --output dist/cs-semantic-baseline-20261122"
+        "reviewedPackets": 12,
+        "reviewedUnits": 202,
+        "command": "python3 -B tools/prepare_cs_semantic_baseline.py --rebuild dist/cs-semantic-rebuild-20261122/verification.json --output dist/cs-semantic-baseline-20261122",
+        "receipts": [
+          {
+            "path": "localization/locales/cs/audit/semantic-001-012-intros-native-and-building-states.json",
+            "sha256": "57a3d46978edbaf7042d688645638bcef8a605e64526821b4488e9b10c500f27",
+            "firstPacket": 1,
+            "lastPacket": 12,
+            "units": 202,
+            "findings": 8,
+            "regressionUnits": 18
+          }
+        ],
+        "pendingFindings": 8,
+        "reviewedRegressionUnits": 18
       }
     },
     "hu": {

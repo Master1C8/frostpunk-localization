@@ -1,0 +1,638 @@
+{
+  "schemaVersion": 1,
+  "locale": "cs",
+  "role": "coordinator semantic review",
+  "baseline": {
+    "path": "dist/cs-semantic-baseline-20261122/manifest.json",
+    "sha256": "68f32b77d5291d268effdf628e73832c31cdbe8ee45b629a3e8a1b52272dbb5f"
+  },
+  "target": {
+    "path": "dist/cs-ordinary-210-20261122/draft-b1117982363d185d.lang",
+    "sha256": "b1117982363d185defcd577e9dbb9366a9188fb34f28485a90831aa6007b3565"
+  },
+  "model": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "packets": [
+    {
+      "id": 1,
+      "inputSha256": "97fe0a7836374cbf93517f61e14d6b19964138a13d0d34d4a52e9b7aad4e2ccf",
+      "reviewedIds": [
+        "english.lang:22046"
+      ],
+      "mandatoryRegressionIds": [
+        "english.lang:22046"
+      ],
+      "targetUtf16Sha256": {
+        "english.lang:22046": "3ce83a2195988829024eb9c48f392d1bc66565a0ab250d7d91a96a86f86aee83"
+      },
+      "context": "Read all 17 Last Autumn cues in timing order. Compared the diary attribution, IEC register, elapsed five weeks, completed deaths and fear for Effie's own future. Checked the precaution and inevitability across cue boundaries.",
+      "findings": []
+    },
+    {
+      "id": 2,
+      "inputSha256": "76702817470577335c12911386790e7c3ac9ecfc2331834d80132be429bba057",
+      "reviewedIds": [
+        "english.lang:22047"
+      ],
+      "mandatoryRegressionIds": [
+        "english.lang:22047"
+      ],
+      "targetUtf16Sha256": {
+        "english.lang:22047": "60d200624c0a2a5b1493fa1bf47590f15799bf0a672e3fd61c8d37866392c0ce"
+      },
+      "context": "Read all 15 On the Edge cues in timing order. Compared the snow metaphor, storm loss and return, uncertainty about the supplies, and the irony in the agreement callback.",
+      "findings": [
+        {
+          "id": "english.lang:22047",
+          "reason": "The formal narrator's finite clause omits the first-person auxiliary. Restore it and make the contrast with the opening statement explicit.",
+          "proposedCueEdits": {
+            "2": "My jsme se ale přesvědčili o opaku."
+          },
+          "proposedTarget": "1\n00:00:04,500 --> 00:00:07,000 \nŘíká se, že sníh je mrtvý.\n\n2\n00:00:08,000 --> 00:00:10,500\nMy jsme se ale přesvědčili o opaku.\n\n3\n00:00:11,500 --> 00:00:15,500\nSníh se neustále mění… \n\n4\n00:00:16,000 --> 00:00:18,500\nJe nestálý… \n\n5\n00:00:19,000 --> 00:00:23,000\nNeklidný.\n\n6\n00:00:23,500 --> 00:00:27,500\nPřežili jsme Velkou bouři.\n\n7\n00:00:29,500 --> 00:00:34,000\nHodně nám vzala.\n\n8\n00:00:37,000 --> 00:00:41,000\nPřece nám ale něco dala na oplátku.\n\n9\n00:00:45,000 --> 00:00:49,500\nZuřivé větry vynesly na světlo relikvie minulosti.\n\n10\n00:00:50,000 --> 00:00:53,000\nRelikvie, které mohou přinést naději do budoucna.\n\n11\n00:00:53,500 --> 00:01:02,500\nÚkol byl prostý. Dorazit na místo, vybudovat spolehlivý tábor a zajistit stálé zásobování.\n\n12\n00:01:03,000 --> 00:01:07,000\nNa oplátku bychom dostali jídlo a vše potřebné.\n\n13\n00:01:09,000 --> 00:01:12,000\nFérová dohoda.\n\n14\n00:01:13,000 --> 00:01:18,000\nJenže… dohody mají jednu zvláštní vlastnost.\n\n15\n00:01:19,000 --> 00:01:26,000\nStejně jako sníh se rády mění.\n\n"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "inputSha256": "90eb15c2abbd73fdccde018086173d18345d60f4d3159878efff7b18d0229c73",
+      "reviewedIds": [
+        "english.lang:22048"
+      ],
+      "mandatoryRegressionIds": [
+        "english.lang:22048"
+      ],
+      "targetUtf16Sha256": {
+        "english.lang:22048": "84906ae3db8555681239fd7cf48be6eb507152d94c41cd509b6b6ddf93457016"
+      },
+      "context": "Read all 21 A New Home cues in timing order. Checked loss of status across classes, the collective agency, duration uncertainty, and the cost, hope and final-call continuations.",
+      "findings": [
+        {
+          "id": "english.lang:22048",
+          "reason": "The intransitive cue 13 weakens the travelers' action of leaving things behind and is needlessly abstract. In cues 20–21 preserve the Czech infinitive complement over the boundary rather than splitting it into a detached fragment.",
+          "proposedCueEdits": {
+            "13": "Nechávali jsme za sebou vše, o čem jsme kdysi věřili, že nás formovalo.",
+            "20": "Konečně… nastal čas",
+            "21": "vybudovat poslední město na Zemi."
+          },
+          "proposedTarget": "1\n00:00:03,000 --> 00:00:09,000\nPutujeme nehybným, chladným světem. Obzor v nedohlednu.\n\n2\n00:00:11,000 --> 00:00:17,000\nNěkdejší vládci. Zbavení hrdosti i slávy.\n\n3\n00:00:20,000 --> 00:00:24,000\nJako bychom ještě včera roztáčeli kola pokroku.\n\n4\n00:00:26,000 --> 00:00:29,000\nDokud mráz… všechno nezastavil.\n\n5\n00:00:30,000 --> 00:00:33,000\nNáhle. Bez varování.\n\n6\n00:00:36,000 --> 00:00:41,000\nKdyž se karta obrátila… obrátila se pro nás všechny…\n\n7\n00:00:41,000 --> 00:00:44,000\n…bez ohledu na jmění či třídu.\n\n8\n00:00:45,000 --> 00:00:53,000\nPod sněhem zmizel náš svět a s ním i poslední stopy…\n\n9\n00:00:54,000 --> 00:00:56,000\n…lidskosti.\n\n10\n00:01:10,000 --> 00:01:18,000\nRozloučili jsme se s hojností. Kdo zůstal, musel se přizpůsobit.\n\n11\n00:01:19,000 --> 00:01:23,000\nRozhodli jsme se opustit domovy a vydat se na sever.\n\n12\n00:01:26,000 --> 00:01:30,000\nPutovali jsme celé týdny… Možná měsíce…\n\n13\n00:01:31,000 --> 00:01:36,000\nNechávali jsme za sebou vše, o čem jsme kdysi věřili, že nás formovalo.\n\n14\n00:01:38,000 --> 00:01:40,000\nByla to naděje…\n\n15\n00:01:40,000 --> 00:01:42,000\n…co nás hnala dál.\n\n16\n00:01:44,000 --> 00:01:49,000\nPomalu. Krok za krokem.\n\n17\n00:01:51,000 --> 00:01:54,000\nVěděli jsme, co nás cesta bude stát.\n\n18\n00:01:55,000 --> 00:01:58,000\nA tu cenu jsme zaplatili.\n\n19\n00:01:58,000 --> 00:02:00,000\nStokrát.\n\n20\n00:02:02,000 --> 00:02:06,000\nKonečně… nastal čas\n\n21\n00:02:07,000 --> 00:02:12,000\nvybudovat poslední město na Zemi."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "inputSha256": "c3dd6004af5faa294b06412d115341d9443506a2e5db745129cae50438fe5b71",
+      "reviewedIds": [
+        "english.lang:22049"
+      ],
+      "mandatoryRegressionIds": [
+        "english.lang:22049"
+      ],
+      "targetUtf16Sha256": {
+        "english.lang:22049": "4aa05f53badb6a8050ec0ddfb69d129fa47f8931dcf1982e6cd74af833481af3"
+      },
+      "context": "Read all six Winterhome cues in timing order. Checked the addressee's possible absence, survivor responsibility, known risks and costs, past last chance, and admission of failure.",
+      "findings": []
+    },
+    {
+      "id": 5,
+      "inputSha256": "c7f4d12b5d4a485c857f1b1ef86e75ac9d07192d95d60b8e7a3f92c03c169619",
+      "reviewedIds": [
+        "native.__ustring:20364802"
+      ],
+      "mandatoryRegressionIds": [
+        "native.__ustring:20364802"
+      ],
+      "targetUtf16Sha256": {
+        "native.__ustring:20364802": "19db2310396b218dc0085f48646d1905b3d3ed33ba9c92ae6ec1a904a3211f8b"
+      },
+      "context": "Read native revealed-sites prefix with the recorded positive-count consumer. Checked Czech display text as Odhaleno míst: 1, 2, 5 and 21, retaining the colon, trailing space and fixed slot. Runtime exposure pending.",
+      "findings": []
+    },
+    {
+      "id": 6,
+      "inputSha256": "0d4cc2dcc7a54396c13a1dd286cede5296338a92bf7b8dd2a8a2a69e0999beca",
+      "reviewedIds": [
+        "native.__ustring:20365028"
+      ],
+      "mandatoryRegressionIds": [
+        "native.__ustring:20365028"
+      ],
+      "targetUtf16Sha256": {
+        "native.__ustring:20365028": "1ef4d7978b31ff1ef51e583876a6d619701883430cad573fae4a2725fd8be5e8"
+      },
+      "context": "Read the native fallback for empty feedback input. Czech ODEZVA retains the category and uppercase without assigning a more specific message type.",
+      "findings": []
+    },
+    {
+      "id": 7,
+      "inputSha256": "aaa3e825cd884374ee6d103e8840eae1135c3ba17bca070914b5f01b312c4d36",
+      "reviewedIds": [
+        "native.__ustring:20365152"
+      ],
+      "mandatoryRegressionIds": [
+        "native.__ustring:20365152"
+      ],
+      "targetUtf16Sha256": {
+        "native.__ustring:20365152": "6c57ee520f978526178eaeff8cf7e1869c3a3e76db1d69bff94df027ed3e5189"
+      },
+      "context": "Read the exact native full-day duration label. Czech 24h remains intelligible within the three-unit slot and uses the same hour symbol as other labels. Runtime exposure pending.",
+      "findings": []
+    },
+    {
+      "id": 8,
+      "inputSha256": "0580ddc57e52fce144a275af3d22562451ac8ee83f17a27019b5241122d2cb9f",
+      "reviewedIds": [
+        "native.__ustring:20365682"
+      ],
+      "mandatoryRegressionIds": [
+        "native.__ustring:20365682"
+      ],
+      "targetUtf16Sha256": {
+        "native.__ustring:20365682": "47f261ebf772980f9c738a7a4a2e0995f7f92e3693ba144ee5a977bd8fe663f0"
+      },
+      "context": "Read the native invalid-value fallback with entity, settlement, route and resource examples. The compact parenthesized abbreviation avoids assigning gender to any unresolved referent and stays within the fixed slot.",
+      "findings": []
+    },
+    {
+      "id": 9,
+      "inputSha256": "ec417f5928c16976a5a76ba32f43c1a25ee9b674b70e8e2a320acd6691125b13",
+      "reviewedIds": [
+        "english.lang:0",
+        "english.lang:1",
+        "english.lang:2",
+        "english.lang:3",
+        "english.lang:4",
+        "english.lang:5",
+        "english.lang:6",
+        "english.lang:7",
+        "english.lang:8",
+        "english.lang:9",
+        "english.lang:10",
+        "english.lang:11",
+        "english.lang:12",
+        "english.lang:13",
+        "english.lang:14",
+        "english.lang:15",
+        "english.lang:16",
+        "english.lang:17",
+        "english.lang:18",
+        "english.lang:19",
+        "english.lang:20",
+        "english.lang:21",
+        "english.lang:22",
+        "english.lang:23",
+        "english.lang:24",
+        "english.lang:25",
+        "english.lang:26",
+        "english.lang:27",
+        "english.lang:48",
+        "english.lang:49",
+        "english.lang:28",
+        "english.lang:29",
+        "english.lang:30",
+        "english.lang:31",
+        "english.lang:32",
+        "english.lang:33",
+        "english.lang:34",
+        "english.lang:39",
+        "english.lang:35",
+        "english.lang:36",
+        "english.lang:37",
+        "english.lang:38",
+        "english.lang:40",
+        "english.lang:45",
+        "english.lang:41",
+        "english.lang:42",
+        "english.lang:43",
+        "english.lang:44",
+        "english.lang:46",
+        "english.lang:47",
+        "english.lang:50",
+        "english.lang:51",
+        "english.lang:52",
+        "english.lang:53",
+        "english.lang:54",
+        "english.lang:55",
+        "english.lang:56",
+        "english.lang:57",
+        "english.lang:58",
+        "english.lang:59",
+        "english.lang:60",
+        "english.lang:61"
+      ],
+      "mandatoryRegressionIds": [
+        "english.lang:13",
+        "english.lang:16",
+        "english.lang:20",
+        "english.lang:26",
+        "english.lang:43",
+        "english.lang:46"
+      ],
+      "targetUtf16Sha256": {
+        "english.lang:0": "1cb64d1e42e1168a83faec83906be6cf5220ebb979cd4106b46cbce068031804",
+        "english.lang:1": "331fff0f0b16007f46e84724270554fbd9975008b2f45683089eb28f95ef577b",
+        "english.lang:2": "e3465a5291a4dcb68b8bf0bf68753cbadb714c7d2ee1b9311d2d7f00e3d7d166",
+        "english.lang:3": "d4f2e50078b5881109de6d1e60dfea5ed8e29ccfb14eefb7bf1e34d3583bb6d2",
+        "english.lang:4": "389b252aa4214f0686b5b4c109e6810872ed1c0fcd6c5a12d9c2991ebfdb684c",
+        "english.lang:5": "d404b428f15ef96f480e4bd7ca30f16da69c3e17618dcfd988ed782ca1b54f2b",
+        "english.lang:6": "116241d1375f28cd3815c11a2d6fe38391173293888906f9d0b4ca908817e5df",
+        "english.lang:7": "d404b428f15ef96f480e4bd7ca30f16da69c3e17618dcfd988ed782ca1b54f2b",
+        "english.lang:8": "116241d1375f28cd3815c11a2d6fe38391173293888906f9d0b4ca908817e5df",
+        "english.lang:9": "31c6ea77598c1b2d74e595865fd53d29a7f45563f363c172c2bbee2b88c4ef8c",
+        "english.lang:10": "d404b428f15ef96f480e4bd7ca30f16da69c3e17618dcfd988ed782ca1b54f2b",
+        "english.lang:11": "74226e26ebc630b18464ad79413cc38acfe9d4d99a12f575a1d1901a39756fbc",
+        "english.lang:12": "9ee26b8ba8f96ab8704b18591c0f8e948aa59c54bc2079110c04ac48f147c9d6",
+        "english.lang:13": "b9d4b7e6e4fedb0bc38a76888dfeb2c09e80bfe07a5a892f42481c3cdd4d03ca",
+        "english.lang:14": "5b700f1abb370dc0fb86836bf59f3dd408e04c36698d614b0f6ae97cd58a4f9e",
+        "english.lang:15": "bc2c9fc4dfb2614eac76fbfc0c71f61acb91b39e7429c41bbac2d2fd0c70eb83",
+        "english.lang:16": "5d5279f58830fc21eba90ff1fc81335b589b195e88eef3e767b0ce933309c215",
+        "english.lang:17": "304e1a61cb0a479a76891e4ec968a339b9ac70b7ebe25915bad955ba04550f52",
+        "english.lang:18": "47b199fa47a490d30090c9136f1483144cfcad06e66e8e8d5057d327e4556ec9",
+        "english.lang:19": "9e3cbae798cfeb2442eebf060d64d30c70bfe612c611c1d664e8052d8d7c9adc",
+        "english.lang:20": "c779bc1ee03ea4ee6f2f1aa45ccd3627aebc73e6ce9320942968f4d6ddc16460",
+        "english.lang:21": "60b339eed38646a55246ccfe684f0861822e194c2a94f7269d35bf686bf54e41",
+        "english.lang:22": "a2361872926f1887353fa3e9cc2dfa0b354d78887d5914ed08eaed9ae418f1f6",
+        "english.lang:23": "2e6de89c6f7114b217fb4dad2b2794914aedfcc7ca57dcaa5f61fce78b17d6fa",
+        "english.lang:24": "16acaef6c5541b5abab40145c3f9babd7f8119a139f21273a0d3403b3273c02a",
+        "english.lang:25": "6752c880eabf87a7eaf42e312f8bfbeb6d3b091a060d01fc24c03b48d4cf0cf7",
+        "english.lang:26": "9861c406c4452317a09c56e267bae4e68489fc15caf7fe8c5a75a50e33c2f98c",
+        "english.lang:27": "a5fb136d8d0294aedfd6b62baefc3ea174c6d4514a184ae0038d70c9faf616fe",
+        "english.lang:48": "e90a596f2172e6b653cb17f357b19123862d61a76b75c96464a4ad610556dcbc",
+        "english.lang:49": "65746ed230e4337e516cb7292e48985400b6966d86738319ae763eb5cddb2a3c",
+        "english.lang:28": "1f2eca0ef0a03f88b8887db91bb310b9033d764f49b28ef56ad8d34bec536ec5",
+        "english.lang:29": "9961f7d43e8946bfe64dcf773ab0d067132e2abf5c08208f1f2e08246adcc228",
+        "english.lang:30": "336208d422cd0f33a30c2d95a0c612fe479c62c30cf7d37691df5dd0454ff321",
+        "english.lang:31": "f67b67f1fde6b4a885bc546c4c7e5e4db5f6b6aa85ae7ccd45c96c273976b600",
+        "english.lang:32": "17615914b00b5673ccd13afdf6c7d4a0e932b9f4a2450377c181780266edac25",
+        "english.lang:33": "fa311a905dc10e67f334be43edc58884758e5857bcbc86a88273164a4ef45412",
+        "english.lang:34": "02ce41d38d15c11287f020956d7c3a30e1afb2343b2f2e91c0dc5180bf4b8beb",
+        "english.lang:39": "62638af6039839ba10d0b148e5f7331b6f1cca1e73f7e6124d3bffbc3478b0ce",
+        "english.lang:35": "efab612dfe100cae8e1470b5d661d725ceda07106a33bf13ace06b05789645ab",
+        "english.lang:36": "a1880422e065230fdf8c0d26bc5545c0ddb13bb26b6d37d01c4369a2ec078f87",
+        "english.lang:37": "22c1a7ca7df9c17d7949d00f7bac4b6273fb8d8950e760ac853f5244b0b20da4",
+        "english.lang:38": "fa311a905dc10e67f334be43edc58884758e5857bcbc86a88273164a4ef45412",
+        "english.lang:40": "88f77cfab40d1a4d2708e84ffb3b925ee96df4c3b9ef095afffbe39b5b9ba98a",
+        "english.lang:45": "1076225c8e332b6fcaa8d7c9ae311949ea1cadc492fc979cd210af0439f3b525",
+        "english.lang:41": "0b3ecc250da425de48cda1f958475df200434f69bdd23ce063b5771f887d3207",
+        "english.lang:42": "a1880422e065230fdf8c0d26bc5545c0ddb13bb26b6d37d01c4369a2ec078f87",
+        "english.lang:43": "b40132637252fd7360ce4156f4dd64a7f7823ad2022a45279713160311cda42f",
+        "english.lang:44": "fa311a905dc10e67f334be43edc58884758e5857bcbc86a88273164a4ef45412",
+        "english.lang:46": "b40132637252fd7360ce4156f4dd64a7f7823ad2022a45279713160311cda42f",
+        "english.lang:47": "fa311a905dc10e67f334be43edc58884758e5857bcbc86a88273164a4ef45412",
+        "english.lang:50": "f832a0a706bfe3697c82457f812ec3dedab4a7968cda19bbd577452a927e6349",
+        "english.lang:51": "b1c8a5f16a36bc60d467b652cde4ae9178441c7aeb219563d16f3242a456cdda",
+        "english.lang:52": "11542f33b1a07ab3df4c2caabec74532f1688b827aeb2dd6c08cf5a9d32be2b8",
+        "english.lang:53": "33990699c8bac1f18df5abeed9c437f6b09b4f6ae8ab1609e9441351306b6122",
+        "english.lang:54": "1d368369c83669c0b9ed22b2edd34a89de6a863f97ae57cc36f798317aa014f3",
+        "english.lang:55": "5968c4bd977504c817044bf90e86e2525cdad248a9d9801fb237c8ade736cab7",
+        "english.lang:56": "eff23fa995a1797802d9a8ecba98fe7b0e722c2fc4661391b2d4a41aead40efd",
+        "english.lang:57": "7676635718f42258058dae235c86405b82ae05a1c2026c59ad2398cc091795d0",
+        "english.lang:58": "80f82f7276c36c6e3b94623fc0a31b43ebb69e4de3d884c55b8f5bf56d543647",
+        "english.lang:59": "55d55bb73e6c039cf88215d0c9ae2f0ad3f0b6afca10fe9b2709e4562c745c07",
+        "english.lang:60": "b17f117fce2d1a007a809032854301f4b4aa819a7f504c6e8c378c59cf4f57e1",
+        "english.lang:61": "b1056c028cbb9a7488eb7b3e5f7f8abad103a25ef490ca1dd3adfd1bbb9c24ac"
+      },
+      "context": "Read 62 blueprint and building units by owner, including the entire Beacon group and separate outcomes. Compared all resource quantities, branch-owned prepositions and destinations, tentative versus actual loss, building limits and care effects.",
+      "findings": [
+        {
+          "id": "english.lang:26",
+          "reason": "The Reconquest destination uses a different name from the approved Czech Outpost Depot and the referenced home outpost. Use the established feminine term and agree the possessive accordingly, leaving the other branches distinct.",
+          "proposedTarget": "Umožňuje vysílat průzkumníky do divočiny, aby hledali zásoby a přeživší a vraceli se s nimi |#if ScenarioReconquest|na naši předsunutou základnu|#endif||#if ScenarioBuilders|do našeho tábora|#endif||#if ScenarioBasic|do našeho města|#endif|. Hlídky si také všimnou přicházejících skupin lidí."
+        },
+        {
+          "id": "english.lang:28",
+          "reason": "The English expired observation can be a sighting of people or objects. Czech nález reads as an actual discovery and leaves the loss of tracking ambiguous.",
+          "proposedTarget": "Hlídka u majáku ztratila z dohledu to, co naposledy zahlédla. Začala oblast znovu prohledávat."
+        },
+        {
+          "id": "english.lang:29",
+          "reason": "The title describes an expired sighting rather than a physical find abandoned by the Beacon. Align with the full expired-event description.",
+          "proposedTarget": "Pozorování z majáku už není aktuální"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "inputSha256": "48b2e88546a5e0fa41e4c3460373cb4a6f40f3e5e2482f9f5396b3d39ee4bfde",
+      "reviewedIds": [
+        "english.lang:62",
+        "english.lang:63",
+        "english.lang:64",
+        "english.lang:65",
+        "english.lang:66",
+        "english.lang:67",
+        "english.lang:68",
+        "english.lang:69",
+        "english.lang:70"
+      ],
+      "mandatoryRegressionIds": [
+        "english.lang:69"
+      ],
+      "targetUtf16Sha256": {
+        "english.lang:62": "c916e47277af9a3bf3357cb5f84d3fe08a9f6dd07fb6c94280d8ffd558882ce2",
+        "english.lang:63": "6853805e7bf30bce281f39a691a264e0bd0d7fc57d405b0bbf3a60debe8d78ca",
+        "english.lang:64": "360ada83b4b3faddb92f79b97a8f73cb4b4d96b65624ced0006e78d243e47a96",
+        "english.lang:65": "6b414a75b1e30ea87cd6187f2982df71377425054d540687e532e70e9ac62010",
+        "english.lang:66": "0694c1a11d256c6c127056108c262a5bf3512e60e4b4a5a3d931b89ee9fd14f8",
+        "english.lang:67": "e715094015c58a03f2fb7582b30ecff951fdd2e410f09c0eaf2728f5339685d6",
+        "english.lang:68": "57969297c85ba0b1c7b0f9bce06a5090cec5623e1f64679e9a947c95609a5801",
+        "english.lang:69": "e7d5e8ebcd41b70434b675037ecab27d62b2d824b41035ae1eeb57b35c395608",
+        "english.lang:70": "f36a8c0999c3acd2a3d2f878f59ca0454e002f3a521d5a94ab1df835cc79c588"
+      },
+      "context": "Read all nine entries for the propaganda centre, prayer house and charcoal kiln. Compared the building and ability forms, city limit, audience, the two distinct information flows and up-to production with explicit units.",
+      "findings": []
+    },
+    {
+      "id": 11,
+      "inputSha256": "460c2d8ae421ab2a8aa236c791773c8f55b2f2247e0e58407aaf00ed7c7e088c",
+      "reviewedIds": [
+        "english.lang:71",
+        "english.lang:72",
+        "english.lang:73",
+        "english.lang:74",
+        "english.lang:75",
+        "english.lang:76",
+        "english.lang:77",
+        "english.lang:78",
+        "english.lang:79",
+        "english.lang:80",
+        "english.lang:81",
+        "english.lang:82",
+        "english.lang:83",
+        "english.lang:84",
+        "english.lang:85",
+        "english.lang:86",
+        "english.lang:87",
+        "english.lang:88",
+        "english.lang:89",
+        "english.lang:90",
+        "english.lang:91",
+        "english.lang:92",
+        "english.lang:93",
+        "english.lang:94",
+        "english.lang:95",
+        "english.lang:96",
+        "english.lang:97",
+        "english.lang:98",
+        "english.lang:99",
+        "english.lang:100",
+        "english.lang:101",
+        "english.lang:102",
+        "english.lang:103",
+        "english.lang:104",
+        "english.lang:105",
+        "english.lang:106",
+        "english.lang:107",
+        "english.lang:108",
+        "english.lang:109",
+        "english.lang:110",
+        "english.lang:111",
+        "english.lang:112",
+        "english.lang:113",
+        "english.lang:114",
+        "english.lang:115",
+        "english.lang:116",
+        "english.lang:117",
+        "english.lang:118",
+        "english.lang:119",
+        "english.lang:120",
+        "english.lang:121",
+        "english.lang:122",
+        "english.lang:123",
+        "english.lang:124",
+        "english.lang:125",
+        "english.lang:126",
+        "english.lang:127",
+        "english.lang:128",
+        "english.lang:129",
+        "english.lang:130",
+        "english.lang:131",
+        "english.lang:132"
+      ],
+      "mandatoryRegressionIds": [],
+      "targetUtf16Sha256": {
+        "english.lang:71": "e31a4275ef270f4bd0e2d294c311dc42a3fb03d437919ed2bb8b7b2ab7cb4ea1",
+        "english.lang:72": "ad996cf5db702714ce321e5380b605bdd22aa3eb52d834568b8552a10b3397fa",
+        "english.lang:73": "2a293a8b8650cac454b6c84754741d4c6ed5fd0945b3de5aa4f3ec75f2488a65",
+        "english.lang:74": "46baec0253ed0cabc5f5977d7abc41c2e194ea30128eb786692659e58f5a0a4f",
+        "english.lang:75": "173dcc17d0abce9f49f1d10255d2336339e5c4f514957805cc420f5f2e53f6d5",
+        "english.lang:76": "76d427dd751167e6830c397d5eceafd0b254cb7b46123cc0fc12c96702b8e8fb",
+        "english.lang:77": "f8a76e94e7cca20b6376f6f3444b6337f1f49da81cdf3efec1c8bdaebb09115b",
+        "english.lang:78": "630ed09366858509859a8fa2a768e00d3a76c62a4efd35d35c87040ae7eb25f4",
+        "english.lang:79": "7c4e2cb77d35ff0bf8934fda3ec26a53fa96b09a31e3f06ea10ed147f08eea24",
+        "english.lang:80": "143cd4c3023c90d082c7a593be008655d51e4108c2348c8df2c67e6ba81f9512",
+        "english.lang:81": "673c0f4c1fced5ccf34bc61297e97589f25bd2f8b777165defcc113d9ac59c56",
+        "english.lang:82": "9203cf1535494651600dfd4b58cff35843f921a37dd6344c1cd446073bc13394",
+        "english.lang:83": "e835b13388bec0b28ec8b99ad92cf9234b7314dcffc0ac363c1dc8e32f1c0c9d",
+        "english.lang:84": "5d93d108a0714ba5ebe5a892fdf644ccc38574ed534d95d0cba2dbef271a4801",
+        "english.lang:85": "5d1f5aa0e92fa0c2b498207aef4df87f2342aa71b57445b49897ccddc1806b62",
+        "english.lang:86": "3bbbea4f90ca59b7d0f8fbd84ff46c846a0ea91dfacc21a47b88c5bb9e00bfac",
+        "english.lang:87": "8c4f35ced054b0a59f4ade0beca22abcedcc59415047e665fb64e0eb47a235af",
+        "english.lang:88": "91a26a0d29567c1c80e0e659af11ac37b2309e06143aaa78b4f738da0ad40854",
+        "english.lang:89": "2e72ae8ba435138946aca3ecb26954cf49bb0eb1b039be296dbb584b726fbe5e",
+        "english.lang:90": "a7710731f10daf372f13f5a2c00fcfead096e8c0fab6bd1dce46fab7e1893d44",
+        "english.lang:91": "8d7814c39d067674b5641e6f4880e9fb149df8fb8dcf4f4fd797a98d0f4aea67",
+        "english.lang:92": "bd60477d1af55dff8532575de33774b76b7e632b05b21a7fcd6762d51d28fcf2",
+        "english.lang:93": "7b1272388eed4920da22f1834086f8e9b9fab76ad5f8b4f32945ca690fa67415",
+        "english.lang:94": "dc3b61cb07026711a52aee8fce5d2ebfe0fd7dc88de2bb509941b9e3b931710a",
+        "english.lang:95": "ce04c3ebd329d0440641e3a76b77eb19c2c0b3a22d4f798a0c5a3453e23aca57",
+        "english.lang:96": "4769b12285a1cd07cf6330552581478dda8e134781ca94cfbf803b6e2849281b",
+        "english.lang:97": "8edbd34c95b32c5b5281636fcd13ff777ffcab9da6cc3f953327d2448f77c4a8",
+        "english.lang:98": "92c5fcc680fba553355c904dd2f1c27a77db154f0c21e8bb388873712def9018",
+        "english.lang:99": "b02f82e6cf89e9588c7a49589a5f834815b64a9d6404bb1af4287ceb04bcc678",
+        "english.lang:100": "f4c2af83d8402a62e9d9d2590fc352547eed42be5f0e7d8edce6ba7e75e94378",
+        "english.lang:101": "33b1adaadd018def88e9ac6ba2c6e392ae49bfeb25fe42715a3653e44b06402b",
+        "english.lang:102": "55ef5952eb2e7fc7ff93b8e6ab28f161f4dd2986a33b278468536ea8b7d060eb",
+        "english.lang:103": "f12452fd830212bc870f345dcf382c2482720137bf94f6c776d9a97f40413257",
+        "english.lang:104": "9220d8ef65b3db77e0f822fa7504e8f313c3b036c3de2bb55e648093c2fff87f",
+        "english.lang:105": "ef0c64b85eccb814c4529d025b4dddab93f97e59dfac2322ed1879ce7252ef55",
+        "english.lang:106": "cf8fe1f43f7d17856f2336dd63621a5c3e83e4df0a3e521c58786055e6c7acc1",
+        "english.lang:107": "f1789fe28394ae81e438f9701010960ec68dfdfb1b2a893fb849d6ef69fd8150",
+        "english.lang:108": "87e549f39e4347c2e6f1ee36777d525cc6e6899f1df181edbf17c64416b1ea51",
+        "english.lang:109": "a2a234f69fe3532897b3adbfe1ead72cf46df0cf0ba697b10472629918b3c3f7",
+        "english.lang:110": "f2130dd78fd09dfd73dce1bf6885a1d8a65cd01fa40ce3b648e34cf52285f04b",
+        "english.lang:111": "349a959b35eb4219e8cc0e5103017573362af2cc66b5aa45d28cf8dccd65c3da",
+        "english.lang:112": "5f7e7928e31c968e7a3ba3205c4003c0058aece853eba8afb667a1290172118a",
+        "english.lang:113": "b23f75f126619ee23fc39c4fb21e389cfafb20b264c9a511a41c9697ed43fc74",
+        "english.lang:114": "93227c889c947c94017708ea960da62e618cb02cf0c7245760b2ee0cbfa2b80e",
+        "english.lang:115": "7d87fff13eaa4f6012cfd5d2642b7fe288ce5afc700cee705bfb255c63564f73",
+        "english.lang:116": "cbdb10f77bfe49d53e66f0ba34811a177c25a47c3fc18523caa6768d963a3d6e",
+        "english.lang:117": "c5acc1713b4553a3868c3fd7161b64365f6555f8d79763a2584ea190e85464fc",
+        "english.lang:118": "117a40e7a5d7443f49d613b4a090b5c8435351c7158e2390652c0a88c3accc18",
+        "english.lang:119": "10d5eaf65e76fa02e8396844d7bd30d986d4d9d60a3e9c3c28e5155b6d82c133",
+        "english.lang:120": "d186c266f2122479895465acc5c69f1e9878099743661984e60144c4ca596911",
+        "english.lang:121": "272382f666ca2d23bf9f1c30af9d20c45b6742f3c39af8296c1d0ede624be2bb",
+        "english.lang:122": "757b655403ad11e2a9920f6642ede10484ca6adbcfb8f7a87176f0316b913ada",
+        "english.lang:123": "379614a0e37f0631d13b2d011dfbb4b18217be215832694c916e3a3494ab6f05",
+        "english.lang:124": "e89b737798591556637131c9a3858f4f128947b9aa88cc8bb9ff115744c47122",
+        "english.lang:125": "af9906fdf0ce7ce5373eeef7ecf8582440bc1b1fd112b4bfd334c57a38258948",
+        "english.lang:126": "5e6cfe262bc88359f8602d4715f89b1c1dfd626067e8d5b316fc0cff6568d3db",
+        "english.lang:127": "e3524703791754c4060eef05ae25db4a9e4b3453d60c69ee65c5bbdc75856665",
+        "english.lang:128": "fac3522c64b25e1f745b2d3e761e2ea0ad70ba19169282c88ed3a379f5711259",
+        "english.lang:129": "b24e4363e15bdc931f2919b468b1cb32e0c3dca48a40be4602fa18685871982c",
+        "english.lang:130": "2c62b0c2151841a723255d33a59e73e13e6d8c6c0fedaf22e86f38ca21dcff8f",
+        "english.lang:131": "03191ae34182e0b2b4c9ce7484cff8534282bd2e0093d1f77a320bcd107ff893",
+        "english.lang:132": "c45df09d4056f2cbdb57365465d286c39ec0e8df862b1a28c8f38b84acf2ef92"
+      },
+      "context": "Read 62 entries including every square name and coal hub states. Compared proper-name variants, apostrophes, internal double spaces and nearby name distinctions without speculating about ambiguous names.",
+      "findings": [
+        {
+          "id": "english.lang:106",
+          "reason": "The adjective drops the k from the proper name York.",
+          "proposedTarget": "Yorkské náměstí"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "inputSha256": "4bc11cd559ab15c0e6db7b27d83721585bd0a874ef393b7cc910923499b849b4",
+      "reviewedIds": [
+        "english.lang:133",
+        "english.lang:134",
+        "english.lang:135",
+        "english.lang:136",
+        "english.lang:137",
+        "english.lang:138",
+        "english.lang:139",
+        "english.lang:140",
+        "english.lang:141",
+        "english.lang:142",
+        "english.lang:143",
+        "english.lang:144",
+        "english.lang:145",
+        "english.lang:146",
+        "english.lang:147",
+        "english.lang:148",
+        "english.lang:149",
+        "english.lang:150",
+        "english.lang:151",
+        "english.lang:152",
+        "english.lang:153",
+        "english.lang:154",
+        "english.lang:155",
+        "english.lang:156",
+        "english.lang:157",
+        "english.lang:158",
+        "english.lang:159",
+        "english.lang:160",
+        "english.lang:161",
+        "english.lang:162",
+        "english.lang:163",
+        "english.lang:164",
+        "english.lang:165",
+        "english.lang:166",
+        "english.lang:167",
+        "english.lang:168",
+        "english.lang:169",
+        "english.lang:170",
+        "english.lang:171",
+        "english.lang:172",
+        "english.lang:173",
+        "english.lang:174",
+        "english.lang:175",
+        "english.lang:176",
+        "english.lang:177",
+        "english.lang:178",
+        "english.lang:179",
+        "english.lang:180",
+        "english.lang:181",
+        "english.lang:182",
+        "english.lang:183",
+        "english.lang:184",
+        "english.lang:185",
+        "english.lang:186",
+        "english.lang:187",
+        "english.lang:188",
+        "english.lang:189",
+        "english.lang:190",
+        "english.lang:191",
+        "english.lang:192",
+        "english.lang:193"
+      ],
+      "mandatoryRegressionIds": [
+        "english.lang:133",
+        "english.lang:137",
+        "english.lang:185"
+      ],
+      "targetUtf16Sha256": {
+        "english.lang:133": "cec6123c99a567a25962e5e09b5ad449cf9ec7fc80d3f96f656a238ad74081ae",
+        "english.lang:134": "03e05b57cbeaa38a64ad332affe8f4e664bf5f7f1cf013e6d0fa62b8e0f41e08",
+        "english.lang:135": "f9f37a4ea894e9b95b83e3116bda36eeb574c42b1cface26632dcf45ea854df4",
+        "english.lang:136": "b1efddd2abe2ab057557613d9bd2241654715a536661a8d114b6dd6a9b736d9b",
+        "english.lang:137": "3da7c646c9057e1dc50df56749d10bcba8c9e2c0caf6545dfb8ce38d6d5e724a",
+        "english.lang:138": "c4b8cf3d3145fc44045ee6f66b081efea2e635f2716b300358df91a34ad2d5ef",
+        "english.lang:139": "a0b099fcdcd908b01ad001cf5a8cdbb380332bbce612bf456ae38ce13d890b11",
+        "english.lang:140": "8599e93397eeb4230cae684e51209ad91656623a7243ee0bcdc03404ac920ac3",
+        "english.lang:141": "437e712cb6377bdfad640bce1875d20ec09db25500a2ca8aed2fcc07756589c4",
+        "english.lang:142": "59887fee817c314525257c90388d7c56678e765284ef66ea65881b983a9238ab",
+        "english.lang:143": "13775eff0bca80a06a384330bad6225dafc052cda4ea114c1433567fdf262a90",
+        "english.lang:144": "186775515db5df87fbd193c4ea289dea75c79f1f3a9ff970778a41ab734f9ac9",
+        "english.lang:145": "a382409a40feae82f6b36311cec478ee6d9028039124b7d3abc9d3685c4f87eb",
+        "english.lang:146": "a80bd4dc7c3ab0af9737421ce3e9c1a7f9be22dad79eb29169d3498d73e4cfe0",
+        "english.lang:147": "6c82b870b1bd791807272048ed2a3c3ab0230a2a0abd8ac7debe3ecaed569c60",
+        "english.lang:148": "2812e87cf1fc89cb68967ef014b9328a5ceaf35ce404fe70f364917472c0ac65",
+        "english.lang:149": "b12eaaa11dc05b0c9564ef8eea257678383f1e2e535c83ffe7537caef96fa4eb",
+        "english.lang:150": "2ec256c8d2fd233a5b2af0e762ef27915138715f675620b50da6aa60b100df92",
+        "english.lang:151": "1d9523c6ec0b46ab75a74984cd58e0fb8bcb5da3b1edc4dff9b4c1ee86b32480",
+        "english.lang:152": "7ddc02d6940d006901dc5542a2808eca16aba1f4ca0ade0644d6ef730516fc50",
+        "english.lang:153": "7ddc02d6940d006901dc5542a2808eca16aba1f4ca0ade0644d6ef730516fc50",
+        "english.lang:154": "67e2cf12489b003d75ddcfc40e4085a3e70cfd776820cd01795721bd9138289b",
+        "english.lang:155": "3115848d7aad7066bf80b92033fbddbe87151a994b8bf32bd423935b2dc6c5d5",
+        "english.lang:156": "b39c72cd0183ae4e08263628f5e473917c369093d3283e4d026a42f6fb0eaae5",
+        "english.lang:157": "4256a25b32e79295568b7cd37e817e165f501d11aaa15fd3f4c94042898315c4",
+        "english.lang:158": "c3c0610d477d0d404aef71113c7a3516946edeb875a57fd7d720f188e365cb06",
+        "english.lang:159": "d9e24fe5c41b846658f092043fd31eaf4b6c2baf347a045bdbffad3fc483e83c",
+        "english.lang:160": "675d7f706d8563aaf7234346e17ae97be39d1ad8967611a0620af75aedcacbbe",
+        "english.lang:161": "83208d22788c50db6a2b67f58e75e6759bcd31654772d585f0df5f291675c5cc",
+        "english.lang:162": "2b08db9706aa0d2f8941a12abe681c4a073bc5ad103418d3d56d8a68488539e4",
+        "english.lang:163": "00d8f53ab516fef46ceefd89968404073253e715a8ec7fb7b0648834a6e31128",
+        "english.lang:164": "2eb7f9f74bb55c4a614e7401297e31a5292f0ee64a95493567eec478b820979c",
+        "english.lang:165": "8696d3d34d06308859e8eb338a978c0076cd4f16c1aec9abd32ea85d2384dd69",
+        "english.lang:166": "9c4f368498000582c3bc15267cf9aacd387a87546a67971de43c4a73242ed4a7",
+        "english.lang:167": "7ef74d619bddffcd27f9c34b5c50f67609e04f80fc819f086133ef24e443fa12",
+        "english.lang:168": "2432784bf4b44bbdab509f92cfaa6c21acce5f0df24cbd2de99a4b42a04fa96b",
+        "english.lang:169": "9e14994c4a0927afaa7b0bcea97c0d1562f70e44fdc6c349b6b363d57176022d",
+        "english.lang:170": "fb1da339ff05a9d76944e1fb7f6fa9f486d11428c816a22ae75fe6cee168df9e",
+        "english.lang:171": "fca652784242a483a50ccb5b01376dec2dc956cb78b8e624aa9efaabe6dd732e",
+        "english.lang:172": "4a8cd7f57826a8e01d1d16ace32ae1d45780e9c24ffa49dfb056c7518adf0011",
+        "english.lang:173": "f1fb5700bbd137c55bb4cf50bb5abc51fdcf82410616211858de9f9f59c4838c",
+        "english.lang:174": "eef410821c2b3d11bf791015fe8d5d130456853fa1f07dc2990009b04f0e938c",
+        "english.lang:175": "d16af4dd118dcab9e90803f9c612bf136522e023b7e3b6d6ecb6ed315c4cdbf9",
+        "english.lang:176": "d2835efa7c6e3c5db2847dde70575770c26a3f8c657b1d08c08ade721744a59f",
+        "english.lang:177": "1362aaad4692784801114ee5ceef5ac892737f3def902f06c2bf15ba73cf9f85",
+        "english.lang:178": "6263475a1780cde44f0221d299bb20e892076898335f73763e5777ce54b9a387",
+        "english.lang:179": "490167ca42644651cfc4d4fbba6926fe1ee134258d11a517b9e5deadea737b71",
+        "english.lang:180": "9825bb8efa2a435dd34b7c1593de3c5ffeef570323931fb73160e2f1ff5bf40a",
+        "english.lang:181": "81085da2a9905250ff2ad668fa6591f11d63947e22b07efa83e3bb847ce63eac",
+        "english.lang:182": "13a627ccd484c61cfedf55d0435c5010f5dceb90d4e6d95bc6008043e1d3d7f3",
+        "english.lang:183": "fc4072537a78beb00c1bccad72d68b1498eb908a33c0f43f0aba108e90453415",
+        "english.lang:184": "315304d51c662ca15402debc49db69beeb1f05c192086aefe73ce815a3c0a260",
+        "english.lang:185": "131e2b70369019898f464260a59beb0049cf696b18055c167b258b97a184f37b",
+        "english.lang:186": "ca777dc1a20354c1d3d8c4fd7f0369b62480df77516559c1d90438ac9478b014",
+        "english.lang:187": "3d62148f6fa69a8af98cdd450cf996bc048f17d69e455d1142c61b73fd7dde41",
+        "english.lang:188": "c08cb558a773d8f5b1d1fb7dfcdb16001ebe4be698a9a2f503e5de4e1971b81f",
+        "english.lang:189": "ee30d856c90662403b49c5889d80fd73f929abf39bd7e6b5cf6f877d83b4b4b6",
+        "english.lang:190": "2b061cd38066d2cf9ae81b54d3a36211bf3dfd909418ae4e06c8cf67ece715c6",
+        "english.lang:191": "adb5fe91918b2f4ff584ea2954f86f4884dafe881f0104bb7b0c6d54156ff6d0",
+        "english.lang:192": "263a2e58348a11a86e8e9e71b2ff065ae050a64dfa9129852441999ee4b83d89",
+        "english.lang:193": "92c5d0ba4012d08bd5205b859e5ac95883f5100a6a9a0af2996c48d8949af652"
+      },
+      "context": "Read 61 building and status entries. Compared coal capacities, closed kitchen variants, pressure levels, hunters and scouts at each stage, shutdown and absence, safer healthcare references and resource types.",
+      "findings": [
+        {
+          "id": "english.lang:185",
+          "reason": "Track their prey refers to following prey traces, while vyhlížejí means look out for prey. Preserve tracking and the aerial vantage point.",
+          "proposedTarget": "Lovci odtud každou noc vyrážejí za město a ze vzduchu stopují kořist. Za den dodají až {Count} jedn. Syrových potravin."
+        },
+        {
+          "id": "english.lang:190",
+          "reason": "The second cause concerns the Cookhouse's inability to produce the specified Food Rations fast enough. Its Czech clause switches to generic food.",
+          "proposedTarget": "Zásoba přídělů v kuchyni dochází! Buď je na přípravu přídělů málo syrových potravin, nebo je kuchyně nestíhá připravovat dost rychle pro všechny."
+        }
+      ]
+    }
+  ]
+}
