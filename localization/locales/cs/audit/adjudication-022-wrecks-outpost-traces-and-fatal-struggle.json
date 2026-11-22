@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "locale": "cs",
+  "role": "coordinator semantic adjudication",
+  "baseline": {
+    "path": "dist/cs-semantic-baseline-20261122/manifest.json",
+    "sha256": "68f32b77d5291d268effdf628e73832c31cdbe8ee45b629a3e8a1b52272dbb5f"
+  },
+  "target": {
+    "path": "dist/cs-ordinary-210-20261122/draft-b1117982363d185d.lang",
+    "sha256": "b1117982363d185defcd577e9dbb9366a9188fb34f28485a90831aa6007b3565"
+  },
+  "model": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "glossarySha256": "0521027bd04b55bfbe724bd3a7f5b6a783c87bdb8fb0cccf56172a97081bce02",
+  "readingReceiptRange": [
+    22,
+    22
+  ],
+  "readingReceipts": [
+    {
+      "path": "localization/locales/cs/audit/semantic-119-122-plains-wrecks-caches-and-survivor-routes.json",
+      "sha256": "fd2c14fd14ecce7f44428c7f37171cb59e87ee1be384573a3c0366edce5434ec",
+      "firstPacket": 119,
+      "lastPacket": 122,
+      "units": 233,
+      "findings": 3,
+      "regressionUnits": 76
+    }
+  ],
+  "decisions": [
+    {
+      "id": "english.lang:6353",
+      "decision": "accept",
+      "reason": "The damaged vessel is singular, and the fuel account applies to it. Keep the unexplored route hazards and the safety condition.",
+      "sourceUtf16Sha256": "967f4e242fbbb2a8e4b53b9e04311d107026d9fba9e31d8796e161a4dc462a7f",
+      "reviewedTargetUtf16Sha256": "eca74fb0058ef065a75823f7990c8c781c14c357f6c2724a977785c87281eec4",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:6350",
+          "english.lang:6351",
+          "english.lang:6352",
+          "english.lang:6354"
+        ],
+        "specialScenes": [],
+        "context": "Compare the specific wreck, gamble and outcome branches. Preserve the space before the paragraph break."
+      },
+      "target": "Temné bludiště chodeb uvnitř vraku je plné příslibů… i smrtelného nebezpečí. \n\nTenhle dreadnought třídy Victoria používal v pomocném pohonu vysoce jedovaté palivo, díky němuž se dokázal nějakou dobu pohybovat i po zasypání lavinou. Průzkum vraku bude nebezpečný, pokud nevynaložíme část surovin na bezpečné přístupové cesty a odvětrávání."
+    },
+    {
+      "id": "english.lang:6406",
+      "decision": "revise",
+      "reason": "The scouting account describes a probable outpost, without specifying either a resource function or an Outpost Depot building. Apply neuter agreement to the generic settlement label.",
+      "sourceUtf16Sha256": "f97c9e625a75a7babeff21cf270785bda24dc627f2614290f179875ffa3fbafa",
+      "reviewedTargetUtf16Sha256": "fc61e5329d3eaef1e82a1222822a4c0f43e3fbd1ac208d3223139a4415b0f79b",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:232",
+          "english.lang:233",
+          "english.lang:234",
+          "english.lang:6405",
+          "english.lang:6407"
+        ],
+        "specialScenes": [],
+        "context": "Read the sawmill report with the adjacent resource choice and compare the distinct Depot and fixed resource-network usage."
+      },
+      "target": "Před lety tu nejspíš bývalo předsunuté stanoviště. Dnes z něj zbyla jen tahle zamrzlá pila."
+    },
+    {
+      "id": "english.lang:6436",
+      "decision": "revise",
+      "reason": "Keep people as the participants caught in the fighting when they died. The supplies and wind power are part of the separate tableau.",
+      "sourceUtf16Sha256": "02cf9aad9784d36fdf9f88b0ce482dcf83fd8ddecb9f305917942e1732184cf2",
+      "reviewedTargetUtf16Sha256": "e6dddfc28ca5c3ef2fc26688f70d5e88933c0c8ecebdc6b61bc48beb07ef5653",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:6435",
+          "english.lang:6437"
+        ],
+        "specialScenes": [],
+        "context": "Read the acquisition option and Fight to the Death heading with the whole scouting report."
+      },
+      "target": "Většina obětí zemřela násilnou smrtí. Někteří přitom zůstali zaklesnutí do sebe v zápase na život a na smrt. Zásoby jsou nedotčené a světlo napájí větrný generátor. Tihle lidé byli očividně dobře připravení. Je to doopravdy podivné."
+    }
+  ]
+}

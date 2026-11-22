@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "locale": "cs",
+  "role": "coordinator semantic adjudication",
+  "baseline": {
+    "path": "dist/cs-semantic-baseline-20261122/manifest.json",
+    "sha256": "68f32b77d5291d268effdf628e73832c31cdbe8ee45b629a3e8a1b52272dbb5f"
+  },
+  "target": {
+    "path": "dist/cs-ordinary-210-20261122/draft-b1117982363d185d.lang",
+    "sha256": "b1117982363d185defcd577e9dbb9366a9188fb34f28485a90831aa6007b3565"
+  },
+  "model": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "glossarySha256": "0521027bd04b55bfbe724bd3a7f5b6a783c87bdb8fb0cccf56172a97081bce02",
+  "readingReceiptRange": [
+    19,
+    19
+  ],
+  "readingReceipts": [
+    {
+      "path": "localization/locales/cs/audit/semantic-107-110-extinction-arks-and-faith-events.json",
+      "sha256": "f0914d6ed7a8bc60723a505e5663dac3ec025c975104d4484f18da8495de0210",
+      "firstPacket": 107,
+      "lastPacket": 110,
+      "units": 243,
+      "findings": 3,
+      "regressionUnits": 10
+    }
+  ],
+  "decisions": [
+    {
+      "id": "english.lang:5620",
+      "decision": "revise",
+      "reason": "Zradit expresses the ethical failure. The clause presents trust placed in the group without guessing who placed it.",
+      "sourceUtf16Sha256": "7650db7beaee48578c5d533f18f46c8d7865ba08af76d814486618b4fbb053bb",
+      "reviewedTargetUtf16Sha256": "5cabce333f75aca0e0d257a4f70f30640069b325f98aba2ac6b0a6afeb5d6546",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:5619",
+          "english.lang:5621"
+        ],
+        "specialScenes": [],
+        "context": "Reread the Arks failure dialogue with its distinct inventory loss and permanent outcome."
+      },
+      "target": "Kapitáne, přišli jsme o naše sbírky semen, výtrusů a sazenic. Víme, že jsme pro jejich ochranu mohli udělat víc.\nJak jsme mohli zradit důvěru těch, kdo se na nás spolehli?\n\nZemě zůstane navždy mrtvá."
+    },
+    {
+      "id": "english.lang:5632",
+      "decision": "accept",
+      "reason": "The personal observation remains in the first person, with an unnamed speaker, and the coming together remains collective.",
+      "sourceUtf16Sha256": "ef11c31d1a3e9f0ce2900f1ed57d49f359e64a5ace826abf2bdfb852633c9050",
+      "reviewedTargetUtf16Sha256": "05a44749423732f8bb4e6393a8887697f9b133371b3755624f4601403f38a970",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:734",
+          "english.lang:736",
+          "english.lang:5630",
+          "english.lang:5631",
+          "english.lang:5633"
+        ],
+        "specialScenes": [],
+        "context": "Compare the event and blessing-free description with the distinct prayer ability effects."
+      },
+      "target": "Pane, dnes odpoledne pořádáme večerní modlitby. Přišla spousta lidí. Modlí se, ale také si povídají a smějí se. Už dlouho mě v našem městě nic tak nepovzbudilo.\n\nOpravdu nás to stmelilo."
+    },
+    {
+      "id": "english.lang:5800",
+      "decision": "accept",
+      "reason": "The youths want to get rid of the symbols. The actual method remains open, and the family has its own explanation.",
+      "sourceUtf16Sha256": "f2e5e70677765037b9ea3e64af0eeb44c54d73b0ef330d40361ee130a9a6f2ed",
+      "reviewedTargetUtf16Sha256": "fea71365f2cd9738852acbdd27ce106522dc29326197edf7b10e104367905cfb",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:5798",
+          "english.lang:5799",
+          "english.lang:5801",
+          "english.lang:5803"
+        ],
+        "specialScenes": [],
+        "context": "Read the confiscation choice with the family's and youths' positions; do not conflate it with later marking."
+      },
+      "target": "Pane, kolem jednoho domu se shromáždila skupina mladíků. Tvrdí, že rodina, která tam bydlí, ukrývá symboly starého náboženství. Chtějí se těch symbolů zbavit, aby město očistili.\n\nRodina vysvětluje, že jsou to relikvie nedozírné ceny z doby před katastrofou. Chtějí je uchovat."
+    }
+  ]
+}

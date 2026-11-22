@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "locale": "cs",
+  "role": "coordinator semantic adjudication",
+  "baseline": {
+    "path": "dist/cs-semantic-baseline-20261122/manifest.json",
+    "sha256": "68f32b77d5291d268effdf628e73832c31cdbe8ee45b629a3e8a1b52272dbb5f"
+  },
+  "target": {
+    "path": "dist/cs-ordinary-210-20261122/draft-b1117982363d185d.lang",
+    "sha256": "b1117982363d185defcd577e9dbb9366a9188fb34f28485a90831aa6007b3565"
+  },
+  "model": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "glossarySha256": "0521027bd04b55bfbe724bd3a7f5b6a783c87bdb8fb0cccf56172a97081bce02",
+  "readingReceiptRange": [
+    21,
+    21
+  ],
+  "readingReceipts": [
+    {
+      "path": "localization/locales/cs/audit/semantic-115-118-scientific-expeditions-and-salvage.json",
+      "sha256": "1aa349df8188b0727a1cb055f86835f689245991a2221631d33b6fa931e427ad",
+      "firstPacket": 115,
+      "lastPacket": 118,
+      "units": 243,
+      "findings": 5,
+      "regressionUnits": 74
+    }
+  ],
+  "decisions": [
+    {
+      "id": "english.lang:6211",
+      "decision": "accept",
+      "reason": "The explorers infer that unspecified people were present, based on the abandoned crates and bags and despite finding no bodies.",
+      "sourceUtf16Sha256": "ff1e29974acca23e6228c103737cbd3504322d3d5c8dd2698fc4b905029e84fc",
+      "reviewedTargetUtf16Sha256": "e3d82b28bb46c47a3618cdaa8bb9e49e4def4155d0e2f1942152040932e729ac",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:6210",
+          "english.lang:6212"
+        ],
+        "specialScenes": [],
+        "context": "Read the acquisition option and the Abandoned Supplies result without assigning a group size."
+      },
+      "target": "Nenašli jsme žádná těla, ale nějací lidé tu být museli. Nechali po sobě bedny a pytle s cennými zásobami."
+    },
+    {
+      "id": "english.lang:6236",
+      "decision": "accept",
+      "reason": "They did not see the fall of the Empire. Retain the uncertain inference about their assignment and avoid dating the avalanche.",
+      "sourceUtf16Sha256": "3290d68b7c9f78b8d6443a3dd2c70d0d7602bb27cf030b84f74a29a1747586b7",
+      "reviewedTargetUtf16Sha256": "574fb293d72a96552ae722e80180d61addc5b903bc00ee041ca3f34f879a60a4",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:6235",
+          "english.lang:6237"
+        ],
+        "specialScenes": [],
+        "context": "Compare the caption and explicit casualties with the qualified suggestion in the second paragraph."
+      },
+      "target": "Když se prohrabáváme sněhem, nacházíme spoustu surovin. To bohužel není všechno. Lavina zabila všechny, kdo tu pracovali. Jejich těla jsou zmrzlá na kost.\n\nPodle poměrně lehkého oděvu a odznaků Prospektorského sboru Jejího Veličenstva to zřejmě byli průzkumníci, které na počátku velké zimy vyslali na sever hledat vhodná místa pro generátory. Možná je dobře, že pád impéria na vlastní oči neviděli."
+    },
+    {
+      "id": "english.lang:6256",
+      "decision": "accept",
+      "reason": "The abandoned equipment and rubble support the suggestion that scientists left before the station fell into disrepair.",
+      "sourceUtf16Sha256": "0f776ac53b3fe5158bec6bb7be2d49d45c655880ba3e0b06dd5dfd43c5eadb77",
+      "reviewedTargetUtf16Sha256": "652a35c93431f3c2389cc5fe8bb8689e075f7f8265b2c6feb5d3e19150ce35d3",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:6255",
+          "english.lang:6257"
+        ],
+        "specialScenes": [],
+        "context": "Read the recollection with its evacuation heading and avoid treating the heading as proof of residence."
+      },
+      "target": "Uvnitř jsme našli jen sutiny a rozbité vybavení. Zdá se, že vědci stanici opustili dřív, než zpustla."
+    },
+    {
+      "id": "english.lang:6281",
+      "decision": "reject",
+      "reason": "The current neocenitelných surovin faithfully conveys priceless resources. The proposal adds an explicit limitation to the resources' value to the scouts alone.",
+      "sourceUtf16Sha256": "ba65ec18f0cb56e6c6b3501151e620b05bf6ec66e54bddc54864211d6096e8ac",
+      "reviewedTargetUtf16Sha256": "5f0ea1b9949d1c6f77c6224ffe0b862bc8e660db86ec621154c8d60d61875bc8",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:6280",
+          "english.lang:6282"
+        ],
+        "specialScenes": [],
+        "context": "Compare the recovered resources and vehicle title within the same sighting."
+      }
+    },
+    {
+      "id": "english.lang:6306",
+      "decision": "accept",
+      "reason": "Naložená na saních keeps the cores on the sleds without a stray plural subject that might be read as the animals.",
+      "sourceUtf16Sha256": "6254aef0a4fdb7116bdfd1a49700143e9cf38157582de7ffe9665c0c349ea445",
+      "reviewedTargetUtf16Sha256": "073d00e654737909eeb7d7c7851c081dfb5496ebc696fb7014b9cdd98620fd4d",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:6305",
+          "english.lang:6307"
+        ],
+        "specialScenes": [],
+        "context": "Read the full attack inference and material recovery before checking the next branch."
+      },
+      "target": "Podle poškozených saní soudíme, že tuhle výpravu napadli lední medvědi. Většina těl je roztrhaná. Na kostech jsou hluboké stopy po kousnutí a okusu. Pro nás je štěstí, že zvířata neměla zájem o parní jádra naložená na saních."
+    }
+  ]
+}
