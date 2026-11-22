@@ -6,8 +6,13 @@ from collections import Counter
 import hashlib
 import json
 from pathlib import Path
+import re
 
-from frostpunk_subtitles import apply_authored_cues, cues
+from build_es419_draft import apply_values
+from frostpunk_assets import parse_lang
+from frostpunk_credits import DEFAULT_CONTRACT
+from frostpunk_subtitles import TRACKS, apply_authored_cues, cues
+from validate_source import validate_target
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -70,6 +75,13 @@ def verify(locale, adjudications=None):
     assert len(all_findings) == audit["pendingFindings"]
 
     scenes = json.loads(pinned(baseline["specialScenes"]))["cases"]
+    source = parse_lang(pinned(baseline["source"]))
+    target_before = parse_lang(pinned(baseline["target"]))
+    target_after = [row.copy() for row in target_before]
+    protection = json.loads(pinned(baseline["protection"]))
+    locks = {row["id"]: row["value"] for row in protection["wholeValueLocks"]}
+    spans = {row["id"]: row["spans"] for row in protection["spans"]}
+    credit_id = json.loads(DEFAULT_CONTRACT.read_bytes())["sourceId"]
     adjudication = audit.get("adjudication", {})
     receipts = adjudication.get("receipts", []) if adjudications is None else adjudications
     decided, counts = set(), Counter()
@@ -104,12 +116,23 @@ def verify(locale, adjudications=None):
                 assert target != row["target"]
                 if mode in {"accept", "revise"}:
                     assert (target == all_findings[identity]["proposedTarget"]) == (mode == "accept")
-                if "cueEdits" in decision:
+                assert identity.startswith("english.lang:"), identity
+                i = row["ordinal"]
+                assert row["source"] == source[i]["value"] and row["target"] == target_before[i]["value"]
+                assert identity not in locks, identity
+                if i in TRACKS:
                     old = {str(cue["index"]): cue["text"] for cue in cues(row["target"])}
                     edits = decision["cueEdits"]
                     assert set(edits) <= old.keys() and all(old[k] != v for k, v in edits.items())
                     assert target == apply_authored_cues(row["source"], old | edits)
                     assert decision["changedCues"] == sorted(map(int, edits))
+                    target_after[i]["value"] = target
+                elif identity == credit_id:
+                    assert decision["headingEdits"]
+                    target_after[i]["value"] = target
+                else:
+                    assert re.findall(r"[ \t]*\n", target) == re.findall(r"[ \t]*\n", row["target"]), identity
+                    apply_values({identity: target}, {}, source, target_after, spans, locks)
             counts[mode] += 1
             decided.add(identity)
             observed.add(identity)
@@ -121,6 +144,7 @@ def verify(locale, adjudications=None):
     }
     if adjudications is None and receipts:
         assert all(adjudication[key] == value for key, value in results.items())
+    validate_target(source, target_after)
     return results
 
 
