@@ -1,0 +1,247 @@
+{
+  "schemaVersion": 1,
+  "locale": "cs",
+  "role": "coordinator semantic adjudication",
+  "baseline": {
+    "path": "dist/cs-semantic-baseline-20261122/manifest.json",
+    "sha256": "68f32b77d5291d268effdf628e73832c31cdbe8ee45b629a3e8a1b52272dbb5f"
+  },
+  "target": {
+    "path": "dist/cs-ordinary-210-20261122/draft-b1117982363d185d.lang",
+    "sha256": "b1117982363d185defcd577e9dbb9366a9188fb34f28485a90831aa6007b3565"
+  },
+  "model": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "glossarySha256": "0521027bd04b55bfbe724bd3a7f5b6a783c87bdb8fb0cccf56172a97081bce02",
+  "readingReceiptRange": [
+    40,
+    40
+  ],
+  "readingReceipts": [
+    {
+      "path": "localization/locales/cs/audit/semantic-191-194-winterhome-breakdowns-and-rescues.json",
+      "sha256": "94fd7e5c33503cb42b181a9c2f220f7f275207c295cf37480cfec4259422b302",
+      "firstPacket": 191,
+      "lastPacket": 194,
+      "units": 247,
+      "findings": 12,
+      "regressionUnits": 27
+    }
+  ],
+  "decisions": [
+    {
+      "id": "english.lang:10715",
+      "decision": "accept",
+      "reason": "Great effort was required to restore order. Keep the diagnosis, prior understaffing and delay even with extra engineers.",
+      "sourceUtf16Sha256": "7742bd8d24a21ae050aacfe1b2e4c7cacbba62e3b128455f0ace8a8e1e4ae765",
+      "reviewedTargetUtf16Sha256": "3ca92e4f66db14c8e2ff5535599c578c8fcbb796f25ac5efbb0d10d501528f36",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:10640",
+          "english.lang:10714",
+          "english.lang:10716",
+          "english.lang:10720"
+        ],
+        "specialScenes": [],
+        "context": "Compare the prior staffing and the later core-damage reports without collapsing their different delays."
+      },
+      "target": "Pane, museli jsme Generátor vypnout, protože jeho namáhání znovu stoupalo. Bylo to o vlásek, protože je Jádro vážně poškozené. Naše lidi zachvátila panika. Stálo nás hodně úsilí obnovit pořádek, ale podařilo se to – alespoň prozatím.\n\nNaši Inženýři najdou způsob, jak Jádro provizorně opravit, ale v Opravárenské stanici bylo málo lidí. Potrvá to dlouho, i když zaměstnáme více Inženýrů."
+    },
+    {
+      "id": "english.lang:10720",
+      "decision": "accept",
+      "reason": "Use the same restoration wording but retain absent staff, worse damage, greater delay and the explicit all-engineers condition.",
+      "sourceUtf16Sha256": "cbfbf307c1fafb71403831b17995e6259e57d3fb5a24080c68395fc398ec4b4f",
+      "reviewedTargetUtf16Sha256": "304a98a40ff2417b7686dc6a07064805562f13f00b6b72aa07afad31c7b20ce1",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:10645",
+          "english.lang:10715",
+          "english.lang:10719",
+          "english.lang:10721"
+        ],
+        "specialScenes": [],
+        "context": "Reread the under- and unstaffed parallels and keep the confirmed damage distinct."
+      },
+      "target": "Pane, museli jsme Generátor vypnout, protože jeho namáhání znovu stoupalo. Bylo to o vlásek, protože je Jádro vážně poškozené. Naše lidi zachvátila panika. Stálo nás hodně úsilí obnovit pořádek, ale podařilo se to – alespoň prozatím.\n\nV Opravárenské stanici nikdo nebyl, takže poškození je o to vážnější. Provizorní oprava potrvá ještě déle, i kdybychom do ní zapojili všechny naše Inženýry."
+    },
+    {
+      "id": "english.lang:10730",
+      "decision": "accept",
+      "reason": "The engineer describes one repaired spot and two new pressure leaks elsewhere. The overall failure is imminent.",
+      "sourceUtf16Sha256": "8be1b3a2d3f05ff960d441adb3ea79ece1b209db070fe6492df3d798694fb5b5",
+      "reviewedTargetUtf16Sha256": "6df4465bdd907a77e982ba0622eaae69f106fde34f0a6863d38a2332bf6e813a",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:10729",
+          "english.lang:10731"
+        ],
+        "specialScenes": [],
+        "context": "Read the warned-of final failure and the separate quoted explanation."
+      },
+      "target": "Pane, Inženýři, kteří sledují Generátor, varují, že se brzy porouchá nadobro.\n\n„Jeho nejdůležitější systémy jsou poškozené na tolika místech, že sotva opravíme jedno netěsné místo v tlakovém systému, jinde se objeví dvě další. Víc už udělat nemůžeme.“"
+    },
+    {
+      "id": "english.lang:10741",
+      "decision": "accept",
+      "reason": "The Guard Station must be in operation. Faith Keepers are the alternative prerequisite.",
+      "sourceUtf16Sha256": "1476dab4c82051340ccc061f5fcdd0580dc8524ee352ce6d19fab2594785f2e0",
+      "reviewedTargetUtf16Sha256": "35cafbc4d28efa1d96e00c4bf83e6816ad48e0115e9cfaf35130ec2f9371be6c",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:9889",
+          "english.lang:10740",
+          "english.lang:10742"
+        ],
+        "specialScenes": [],
+        "context": "Read the local effect and choice; include the complete prerequisite family in correction closure."
+      },
+      "target": "Vyžaduje strážnici v provozu nebo Strážce víry"
+    },
+    {
+      "id": "english.lang:10742",
+      "decision": "accept",
+      "reason": "Uklidnit dav keeps calming the crowd distinct from dispersing it.",
+      "sourceUtf16Sha256": "785b9383aac993e1f1480250ba0501b9dd0d6143ba74346119c8496790c4efba",
+      "reviewedTargetUtf16Sha256": "47899db5ee9aead73bd23369fc72b8cfa39e868f5bf2f30321feae04f53405d2",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:10741",
+          "english.lang:10743",
+          "english.lang:10750",
+          "english.lang:10758"
+        ],
+        "specialScenes": [],
+        "context": "Compare the three stages of panic with their different choices and injury forecasts."
+      },
+      "target": "Uklidnit dav"
+    },
+    {
+      "id": "english.lang:10749",
+      "decision": "accept",
+      "reason": "The Guard Station must be in operation. Faith Keepers are the alternative prerequisite.",
+      "sourceUtf16Sha256": "1476dab4c82051340ccc061f5fcdd0580dc8524ee352ce6d19fab2594785f2e0",
+      "reviewedTargetUtf16Sha256": "35cafbc4d28efa1d96e00c4bf83e6816ad48e0115e9cfaf35130ec2f9371be6c",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:9889",
+          "english.lang:10748",
+          "english.lang:10750"
+        ],
+        "specialScenes": [],
+        "context": "Read the local effect and choice; include the complete prerequisite family in correction closure."
+      },
+      "target": "Vyžaduje strážnici v provozu nebo Strážce víry"
+    },
+    {
+      "id": "english.lang:10750",
+      "decision": "accept",
+      "reason": "Use the infinitive for dispersal, as in the shared choice family.",
+      "sourceUtf16Sha256": "f70f1f248a33c767ac621d1fb7921c5a93ac71494ebb58f0dcb367f2c39edefc",
+      "reviewedTargetUtf16Sha256": "ecdce085facab3c8707fcbc324e947a0057c18187e4bb3eafe143796e4467d62",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:9890",
+          "english.lang:10749",
+          "english.lang:10751",
+          "english.lang:10758"
+        ],
+        "specialScenes": [],
+        "context": "Compare with the later dispersal and the earlier calming action."
+      },
+      "target": "Rozehnat dav"
+    },
+    {
+      "id": "english.lang:10757",
+      "decision": "accept",
+      "reason": "The Guard Station must be in operation. Faith Keepers are the alternative prerequisite.",
+      "sourceUtf16Sha256": "1476dab4c82051340ccc061f5fcdd0580dc8524ee352ce6d19fab2594785f2e0",
+      "reviewedTargetUtf16Sha256": "35cafbc4d28efa1d96e00c4bf83e6816ad48e0115e9cfaf35130ec2f9371be6c",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:9889",
+          "english.lang:10756",
+          "english.lang:10758"
+        ],
+        "specialScenes": [],
+        "context": "Read the local effect and choice; include the complete prerequisite family in correction closure."
+      },
+      "target": "Vyžaduje strážnici v provozu nebo Strážce víry"
+    },
+    {
+      "id": "english.lang:10758",
+      "decision": "accept",
+      "reason": "Use the same dispersal choice while retaining its higher-stakes consequence.",
+      "sourceUtf16Sha256": "f70f1f248a33c767ac621d1fb7921c5a93ac71494ebb58f0dcb367f2c39edefc",
+      "reviewedTargetUtf16Sha256": "ecdce085facab3c8707fcbc324e947a0057c18187e4bb3eafe143796e4467d62",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:10742",
+          "english.lang:10750",
+          "english.lang:10757",
+          "english.lang:10759"
+        ],
+        "specialScenes": [],
+        "context": "Read the last panic stage, its guard prerequisite and the report."
+      },
+      "target": "Rozehnat dav"
+    },
+    {
+      "id": "english.lang:10792",
+      "decision": "accept",
+      "reason": "His father identifies the child as male. The wording retains the boy's burns and both deaths.",
+      "sourceUtf16Sha256": "a01ac16ad795389d11d3f63e704421be213786db06edb44adcacbfec7d8a58aa",
+      "reviewedTargetUtf16Sha256": "f74fc8e39cf3ec74198fe7e3b4e7d14358b28453f2c8530918c020d1f0240d5e",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:10791",
+          "english.lang:10793",
+          "english.lang:10806",
+          "english.lang:10811"
+        ],
+        "specialScenes": [],
+        "context": "Read the failed rescue and alternate outcomes without carrying a death or treatment result across branches."
+      },
+      "target": "Pane, naši lidé odklidili suť, ale přišli pozdě. Našli tělo těžce popáleného chlapce v náručí mrtvého otce."
+    },
+    {
+      "id": "english.lang:10806",
+      "decision": "revise",
+      "reason": "Keep the identified boy and the explicit complication of gangrene, and retain the exact amputation location.",
+      "sourceUtf16Sha256": "998ad3e439d62e5f34531cc6233c1cdff0dacad73c824072b0154c69d2106dd9",
+      "reviewedTargetUtf16Sha256": "dce6d353f70c66aff4e5ba3607794c4c95162b8eb03a3cc1dcbf98bf67a8fd94",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:10792",
+          "english.lang:10805",
+          "english.lang:10807",
+          "english.lang:10811"
+        ],
+        "specialScenes": [],
+        "context": "Read the injury outcome beside the other outcomes and keep this treatment result distinct."
+      },
+      "target": "Pane, zachránili jsme popálenému chlapci život, ale ruku měl zraněnou tak vážně, že se v ní začala rozvíjet gangréna. Zdravotníci se ji ze všech sil snažili zachránit, ale museli ji amputovat nad loktem."
+    },
+    {
+      "id": "english.lang:10852",
+      "decision": "accept",
+      "reason": "The Winterhome alternative requires the operational Guard Station alone.",
+      "sourceUtf16Sha256": "01af942c80347e6f6079cf5b6e603e39755fe6d8c1c9d48d05086ce212e61027",
+      "reviewedTargetUtf16Sha256": "22faec3c88e7b36db2680d7a6ba081d6cc83d0a07fb97c90c65cf640911fb6c1",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:5570",
+          "english.lang:5606",
+          "english.lang:10851",
+          "english.lang:10853"
+        ],
+        "specialScenes": [],
+        "context": "Compare the narrow requirement with the standard two-path case and keep suppression distinct from dispersal."
+      },
+      "target": "Vyžaduje strážnici v provozu"
+    }
+  ]
+}

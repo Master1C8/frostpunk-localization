@@ -1,0 +1,349 @@
+{
+  "schemaVersion": 1,
+  "locale": "cs",
+  "role": "coordinator semantic adjudication",
+  "baseline": {
+    "path": "dist/cs-semantic-baseline-20261122/manifest.json",
+    "sha256": "68f32b77d5291d268effdf628e73832c31cdbe8ee45b629a3e8a1b52272dbb5f"
+  },
+  "target": {
+    "path": "dist/cs-ordinary-210-20261122/draft-b1117982363d185d.lang",
+    "sha256": "b1117982363d185defcd577e9dbb9366a9188fb34f28485a90831aa6007b3565"
+  },
+  "model": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "glossarySha256": "0521027bd04b55bfbe724bd3a7f5b6a783c87bdb8fb0cccf56172a97081bce02",
+  "readingReceiptRange": [
+    41,
+    41
+  ],
+  "readingReceipts": [
+    {
+      "path": "localization/locales/cs/audit/semantic-195-198-winterhome-evacuation-decisions.json",
+      "sha256": "4a0a0cb6737f7008e5b96dd4ccb994f5f42bcf06943f94b123025ae25dc5192b",
+      "firstPacket": 195,
+      "lastPacket": 198,
+      "units": 245,
+      "findings": 18,
+      "regressionUnits": 30
+    }
+  ],
+  "decisions": [
+    {
+      "id": "english.lang:10953",
+      "decision": "accept",
+      "reason": "The Guard Station must be in operation. Faith Keepers are the alternative prerequisite.",
+      "sourceUtf16Sha256": "1476dab4c82051340ccc061f5fcdd0580dc8524ee352ce6d19fab2594785f2e0",
+      "reviewedTargetUtf16Sha256": "35cafbc4d28efa1d96e00c4bf83e6816ad48e0115e9cfaf35130ec2f9371be6c",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:9889",
+          "english.lang:10952",
+          "english.lang:10954"
+        ],
+        "specialScenes": [],
+        "context": "Read the local effect and choice; include the complete prerequisite family in correction closure."
+      },
+      "target": "Vyžaduje strážnici v provozu nebo Strážce víry"
+    },
+    {
+      "id": "english.lang:10961",
+      "decision": "accept",
+      "reason": "The Guard Station must be in operation. Faith Keepers are the alternative prerequisite.",
+      "sourceUtf16Sha256": "1476dab4c82051340ccc061f5fcdd0580dc8524ee352ce6d19fab2594785f2e0",
+      "reviewedTargetUtf16Sha256": "35cafbc4d28efa1d96e00c4bf83e6816ad48e0115e9cfaf35130ec2f9371be6c",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:9889",
+          "english.lang:10960",
+          "english.lang:10962"
+        ],
+        "specialScenes": [],
+        "context": "Read the local effect and choice; include the complete prerequisite family in correction closure."
+      },
+      "target": "Vyžaduje strážnici v provozu nebo Strážce víry"
+    },
+    {
+      "id": "english.lang:10964",
+      "decision": "accept",
+      "reason": "The Guard Station must be in operation. Faith Keepers are the alternative prerequisite.",
+      "sourceUtf16Sha256": "1476dab4c82051340ccc061f5fcdd0580dc8524ee352ce6d19fab2594785f2e0",
+      "reviewedTargetUtf16Sha256": "35cafbc4d28efa1d96e00c4bf83e6816ad48e0115e9cfaf35130ec2f9371be6c",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:9889",
+          "english.lang:10963",
+          "english.lang:10965"
+        ],
+        "specialScenes": [],
+        "context": "Read the local effect and choice; include the complete prerequisite family in correction closure."
+      },
+      "target": "Vyžaduje strážnici v provozu nebo Strážce víry"
+    },
+    {
+      "id": "english.lang:10955",
+      "decision": "revise",
+      "reason": "Keep the raid and approximate loss of available places without implying that the entire stockpile was plundered. State the exact resource counts.",
+      "sourceUtf16Sha256": "31b795e354a307e5cd72090d62bd085e757bd11580e7b5d76e59f5e8910be06b",
+      "reviewedTargetUtf16Sha256": "ad3af2651af0d0ca39727fb90f45040e9db7d92b5374c9df916191a23e95ee6d",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:10954",
+          "english.lang:10956",
+          "english.lang:10966",
+          "english.lang:11378"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Compare both desperate-escape reports and the separate assault on the Evacuation Centre. Check numbers through 21."
+      },
+      "target": "Pane, skupina lidí se chystá vydat k Dreadnoughtu na vlastní pěst! Přepadli sklady a na cestu si nakradli příděly jídla v počtu {f_rations} a {wood} jedn. dřeva.\n\nNa palubě Dreadnoughtu zbývá čím dál míň míst a lidé ve Winterhome jsou den ode dne zoufalejší…"
+    },
+    {
+      "id": "english.lang:10966",
+      "decision": "revise",
+      "reason": "Preserve the assault in progress, its purpose and all three stolen quantities. Use singular dav and a separate subject for the people's intention.",
+      "sourceUtf16Sha256": "6459b6b3a5ed6dfc607623ba5e116d68034c029c55f92908f25d6c10a9abc7d6",
+      "reviewedTargetUtf16Sha256": "e34a3e7926c0cb22ee35f3017d574c3ffa8ac1343b2817165bea42e272931707",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:10961",
+          "english.lang:10964",
+          "english.lang:10965",
+          "english.lang:10967",
+          "english.lang:11283",
+          "english.lang:11394"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Compare the in-progress and completed attacks, keeping the action phase and quantities distinct."
+      },
+      "target": "Pane, zoufalý dav se dere do Evakuačního centra. Lidé chtějí vyrazit k Dreadnoughtu na vlastní pěst! Na cestu si uloupili příděly jídla v počtu {f_rations}, {wood} jedn. dřeva a {steel} jedn. oceli.\n\nSituace se vymyká kontrole!"
+    },
+    {
+      "id": "english.lang:10972",
+      "decision": "accept",
+      "reason": "The Guard Station must be in operation. Faith Keepers are the alternative prerequisite.",
+      "sourceUtf16Sha256": "1476dab4c82051340ccc061f5fcdd0580dc8524ee352ce6d19fab2594785f2e0",
+      "reviewedTargetUtf16Sha256": "35cafbc4d28efa1d96e00c4bf83e6816ad48e0115e9cfaf35130ec2f9371be6c",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:9889",
+          "english.lang:10971",
+          "english.lang:10973"
+        ],
+        "specialScenes": [],
+        "context": "Read the local effect and choice; include the complete prerequisite family in correction closure."
+      },
+      "target": "Vyžaduje strážnici v provozu nebo Strážce víry"
+    },
+    {
+      "id": "english.lang:10983",
+      "decision": "accept",
+      "reason": "The Guard Station must be in operation. Faith Keepers are the alternative prerequisite.",
+      "sourceUtf16Sha256": "1476dab4c82051340ccc061f5fcdd0580dc8524ee352ce6d19fab2594785f2e0",
+      "reviewedTargetUtf16Sha256": "35cafbc4d28efa1d96e00c4bf83e6816ad48e0115e9cfaf35130ec2f9371be6c",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:9889",
+          "english.lang:10982",
+          "english.lang:10984"
+        ],
+        "specialScenes": [],
+        "context": "Read the local effect and choice; include the complete prerequisite family in correction closure."
+      },
+      "target": "Vyžaduje strážnici v provozu nebo Strážce víry"
+    },
+    {
+      "id": "english.lang:11004",
+      "decision": "accept",
+      "reason": "The Guard Station must be in operation. Faith Keepers are the alternative prerequisite.",
+      "sourceUtf16Sha256": "1476dab4c82051340ccc061f5fcdd0580dc8524ee352ce6d19fab2594785f2e0",
+      "reviewedTargetUtf16Sha256": "35cafbc4d28efa1d96e00c4bf83e6816ad48e0115e9cfaf35130ec2f9371be6c",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:9889",
+          "english.lang:11003",
+          "english.lang:11005"
+        ],
+        "specialScenes": [],
+        "context": "Read the local effect and choice; include the complete prerequisite family in correction closure."
+      },
+      "target": "Vyžaduje strážnici v provozu nebo Strážce víry"
+    },
+    {
+      "id": "english.lang:11010",
+      "decision": "accept",
+      "reason": "The Guard Station must be in operation. Faith Keepers are the alternative prerequisite.",
+      "sourceUtf16Sha256": "1476dab4c82051340ccc061f5fcdd0580dc8524ee352ce6d19fab2594785f2e0",
+      "reviewedTargetUtf16Sha256": "35cafbc4d28efa1d96e00c4bf83e6816ad48e0115e9cfaf35130ec2f9371be6c",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:9889",
+          "english.lang:11009",
+          "english.lang:11011"
+        ],
+        "specialScenes": [],
+        "context": "Read the local effect and choice; include the complete prerequisite family in correction closure."
+      },
+      "target": "Vyžaduje strážnici v provozu nebo Strážce víry"
+    },
+    {
+      "id": "english.lang:11023",
+      "decision": "accept",
+      "reason": "The Guard Station must be in operation. Faith Keepers are the alternative prerequisite.",
+      "sourceUtf16Sha256": "1476dab4c82051340ccc061f5fcdd0580dc8524ee352ce6d19fab2594785f2e0",
+      "reviewedTargetUtf16Sha256": "35cafbc4d28efa1d96e00c4bf83e6816ad48e0115e9cfaf35130ec2f9371be6c",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:9889",
+          "english.lang:11022",
+          "english.lang:11024"
+        ],
+        "specialScenes": [],
+        "context": "Read the local effect and choice; include the complete prerequisite family in correction closure."
+      },
+      "target": "Vyžaduje strážnici v provozu nebo Strážce víry"
+    },
+    {
+      "id": "english.lang:11006",
+      "decision": "accept",
+      "reason": "Inability to repair follows the possible breakdown. Without action, the workers flee and the explosion comes shortly thereafter.",
+      "sourceUtf16Sha256": "f0dce66ce0ce9899a81198e3bb7ef26734bf94f4ee7e438067f0fe60b9cfbb3e",
+      "reviewedTargetUtf16Sha256": "24782c933ddc82afd72acd70baea8247cbd1e6a17719a55aa4bd4d9e7347de6b",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:11005",
+          "english.lang:11007",
+          "english.lang:11016"
+        ],
+        "specialScenes": [],
+        "context": "Read both shared terminal-failure forecasts and their distinct conditional responses."
+      },
+      "target": "Pane, Generátor je v kritickém stavu. Může se kdykoli porouchat a pak už ho nedokážeme opravit. Namáhání začne stoupat, dokud Generátor nevybuchne.\n\nLidé, kteří ještě zůstávají ve městě, začínají panikařit. Pokud nezasáhneme, opustí stanoviště a dají se na útěk, aby si zachránili život. Krátce nato Generátor vybuchne."
+    },
+    {
+      "id": "english.lang:11016",
+      "decision": "accept",
+      "reason": "Repeat the terminal-failure forecast. The engineers are ready to stay and the 24 extra hours depend on that sacrifice.",
+      "sourceUtf16Sha256": "017c12ef1f38aa8e2abf7dd82abd8ccd9c28c631ac0e4418a159223a7263a7f9",
+      "reviewedTargetUtf16Sha256": "f7e9fb2a54c396526af7380204bf1b4e0ef7892a2eb0a126b98e97058bbd39e7",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:11006",
+          "english.lang:11015",
+          "english.lang:11017",
+          "english.lang:11383"
+        ],
+        "specialScenes": [],
+        "context": "Reread the failure forecast and the two volunteering scenes; preserve the conditional and preparedness."
+      },
+      "target": "Pane, Generátor je v kritickém stavu. Může se kdykoli porouchat a pak už ho nedokážeme opravit. Namáhání začne stoupat, dokud Generátor nevybuchne.\n\nVe Winterhome už zbývá jen hrstka lidí, ale naši Inženýři jsou připraveni zůstat až do konce, aby vypravili co nejvíc evakuačních transportů. Svou obětí by nám získali dalších 24 hodin."
+    },
+    {
+      "id": "english.lang:11031",
+      "decision": "accept",
+      "reason": "The Guard Station must be in operation. Faith Keepers are the alternative prerequisite.",
+      "sourceUtf16Sha256": "1476dab4c82051340ccc061f5fcdd0580dc8524ee352ce6d19fab2594785f2e0",
+      "reviewedTargetUtf16Sha256": "35cafbc4d28efa1d96e00c4bf83e6816ad48e0115e9cfaf35130ec2f9371be6c",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:9889",
+          "english.lang:11030",
+          "english.lang:11032"
+        ],
+        "specialScenes": [],
+        "context": "Read the local effect and choice; include the complete prerequisite family in correction closure."
+      },
+      "target": "Vyžaduje strážnici v provozu nebo Strážce víry"
+    },
+    {
+      "id": "english.lang:11053",
+      "decision": "accept",
+      "reason": "Rubáš restores the explicit shroud image across the identical outcomes.",
+      "sourceUtf16Sha256": "783c718b9034563efa2198d20bcb888bb458682baca023d6599496c884b64913",
+      "reviewedTargetUtf16Sha256": "8aa3d18c2b1fb759b6ae56b7a37e89857e7bd51d167521ecb41bb3906a872a84",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:11052",
+          "english.lang:11054",
+          "english.lang:11057"
+        ],
+        "specialScenes": [],
+        "context": "Compare the two triggers and each complete explosion ending."
+      },
+      "target": "Generátor vybuchl a město zachvátil požár. Rozprchli jsme se na všechny strany v marné snaze najít úkryt. V troskách našich domovů i po celých Mrazivých pustinách leží naši mrtví pod bílým rubášem sněhu.\n\nTohle je konec Winterhome."
+    },
+    {
+      "id": "english.lang:11057",
+      "decision": "accept",
+      "reason": "Use the same snow-shroud image in the alternative trigger.",
+      "sourceUtf16Sha256": "783c718b9034563efa2198d20bcb888bb458682baca023d6599496c884b64913",
+      "reviewedTargetUtf16Sha256": "8aa3d18c2b1fb759b6ae56b7a37e89857e7bd51d167521ecb41bb3906a872a84",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:11053",
+          "english.lang:11056",
+          "english.lang:11058"
+        ],
+        "specialScenes": [],
+        "context": "Reread the two exact duplicates with the original scene memberships and punctuation."
+      },
+      "target": "Generátor vybuchl a město zachvátil požár. Rozprchli jsme se na všechny strany v marné snaze najít úkryt. V troskách našich domovů i po celých Mrazivých pustinách leží naši mrtví pod bílým rubášem sněhu.\n\nTohle je konec Winterhome."
+    },
+    {
+      "id": "english.lang:11078",
+      "decision": "accept",
+      "reason": "Lost determination fits the predicted loss of heart expressed by the work-efficiency consequence.",
+      "sourceUtf16Sha256": "a2e5ef86d04fcba358fd8a04e2c8aea646f51ca2ff84ef95a82d96af1da58ba2",
+      "reviewedTargetUtf16Sha256": "6898f66c11166d4da09565f229320d6abc712d302af59c9de89d4dad9e1d9981",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:11077",
+          "english.lang:11079"
+        ],
+        "specialScenes": [],
+        "context": "Read the alternative replies with the exact 10% drop and keep the conditional consequence distinct."
+      },
+      "target": "Lidé ztratí odhodlání – Efektivita práce klesne o 10%."
+    },
+    {
+      "id": "english.lang:11122",
+      "decision": "accept",
+      "reason": "The Guard Station must be in operation. Faith Keepers are the alternative prerequisite.",
+      "sourceUtf16Sha256": "1476dab4c82051340ccc061f5fcdd0580dc8524ee352ce6d19fab2594785f2e0",
+      "reviewedTargetUtf16Sha256": "35cafbc4d28efa1d96e00c4bf83e6816ad48e0115e9cfaf35130ec2f9371be6c",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:9889",
+          "english.lang:11121",
+          "english.lang:11123"
+        ],
+        "specialScenes": [],
+        "context": "Read the local effect and choice; include the complete prerequisite family in correction closure."
+      },
+      "target": "Vyžaduje strážnici v provozu nebo Strážce víry"
+    },
+    {
+      "id": "english.lang:11123",
+      "decision": "accept",
+      "reason": "Use the common infinitive choice form and keep the same object of the action.",
+      "sourceUtf16Sha256": "314fc8ce1b89d77f2b5d28df4a24e54d6917f748fe0e4da7abde20e236532f10",
+      "reviewedTargetUtf16Sha256": "2ae4f696db66070ea486a9a4245db4134da5f1ea17d32276372b3920d0bd505d",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:11122",
+          "english.lang:11124"
+        ],
+        "specialScenes": [],
+        "context": "Read the displayed option in its parent and compare the singular and group choices."
+      },
+      "target": "Zastavit je"
+    }
+  ]
+}
