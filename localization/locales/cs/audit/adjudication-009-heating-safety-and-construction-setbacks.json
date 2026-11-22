@@ -1,0 +1,291 @@
+{
+  "schemaVersion": 1,
+  "locale": "cs",
+  "role": "coordinator semantic adjudication",
+  "baseline": {
+    "path": "dist/cs-semantic-baseline-20261122/manifest.json",
+    "sha256": "68f32b77d5291d268effdf628e73832c31cdbe8ee45b629a3e8a1b52272dbb5f"
+  },
+  "target": {
+    "path": "dist/cs-ordinary-210-20261122/draft-b1117982363d185d.lang",
+    "sha256": "b1117982363d185defcd577e9dbb9366a9188fb34f28485a90831aa6007b3565"
+  },
+  "model": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "glossarySha256": "0521027bd04b55bfbe724bd3a7f5b6a783c87bdb8fb0cccf56172a97081bce02",
+  "readingReceiptRange": [
+    9,
+    9
+  ],
+  "readingReceipts": [
+    {
+      "path": "localization/locales/cs/audit/semantic-053-060-city-promises-industrial-accidents-and-labor.json",
+      "sha256": "a4724307db219e39801c853b0a01872b050f0827cac8612bae554d3461fe5ac5",
+      "firstPacket": 53,
+      "lastPacket": 60,
+      "units": 467,
+      "findings": 13,
+      "regressionUnits": 53
+    }
+  ],
+  "decisions": [
+    {
+      "id": "english.lang:2478",
+      "decision": "accept",
+      "reason": "Restore the delegation's arrival, worsening injury scale and conditional strike. The trailing space remains exact.",
+      "sourceUtf16Sha256": "330dc3a334278dae26a1df9e62fa599bdf7b3b72ff2684bf7146e339719c7b8e",
+      "reviewedTargetUtf16Sha256": "6dc10b24d150e4aea4e6b6085f10d7be4cf44744f1632d75112e95b6bd94a0f0",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:2475",
+          "english.lang:2476",
+          "english.lang:2477",
+          "english.lang:2479"
+        ],
+        "specialScenes": [
+          "FP-COND"
+        ],
+        "context": "Read the full safety complaint with and without the strike clause and the two scope choices."
+      },
+      "target": "Pane, někteří z našich lidí si s vámi přišli promluvit o nebezpečí při práci. Už celé dny mají obavy o bezpečnost. Bojí se, že dřív nebo později někdo přijde o prst nebo dokonce o celou končetinu. Chtějí, abyste něco udělal|#if strike|, a pokud problém přehlédnete, možná vstoupí do stávky|#endif|. "
+    },
+    {
+      "id": "english.lang:2517",
+      "decision": "accept",
+      "reason": "The player must heat the given count of qualifying cold homes; the source establishes no earlier selection.",
+      "sourceUtf16Sha256": "b6f3f43f2d7cf52b23c1ddbb887d1726d2ba3398abc9d503125b245226ee6611",
+      "reviewedTargetUtf16Sha256": "2472b5907ec97c9d0aba532c580490a5987e6a1fd6596ab7798b6c02e988224d",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:2515",
+          "english.lang:2516",
+          "english.lang:2518",
+          "english.lang:2519"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Compare the distinct all-homes and partial targets; model number insertion and the successive 2-day intervals."
+      },
+      "target": "Do 2 dnů musíte začít vytápět chladné domy (počet: {count}) a pak udržet vytápění další 2 dny."
+    },
+    {
+      "id": "english.lang:2558",
+      "decision": "accept",
+      "reason": "The delegation has arrived. Preserve accustomed cold, temperatures recently becoming unbearable, and the possible strike.",
+      "sourceUtf16Sha256": "a2e55dc87f104ed51862b5f20d8417dbac553e049fbf34e08909d5c62434f6cd",
+      "reviewedTargetUtf16Sha256": "47e54cdd5061ed8cc2a5add82a8965d2855617b0abc6ec949c575e13210488eb",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:2555",
+          "english.lang:2556",
+          "english.lang:2557",
+          "english.lang:2559"
+        ],
+        "specialScenes": [
+          "FP-COND"
+        ],
+        "context": "Reread the source and Czech with the conditional clause removed and retained."
+      },
+      "target": "Pane, někteří z našich lidí si s vámi přišli promluvit. Na práci v chladu jsou zvyklí, ale v poslední době teplota na pracovištích klesla tak nízko, že se to už nedá vydržet.|#if strike| Pokud jim nepomůžete, možná vstoupí do stávky.|#endif|"
+    },
+    {
+      "id": "english.lang:2567",
+      "decision": "accept",
+      "reason": "The city lacks a way to deal with the bodies. This explains the adjacent promise to provide a place.",
+      "sourceUtf16Sha256": "6217e8eb2fd01bfe0a4cb6255f33a8d12566ff9c6d893a348f00a8015ee92547",
+      "reviewedTargetUtf16Sha256": "68832734826aa0edc85cc1b0bb1ac81776f3c7209e2d690579f66282f386e9fc",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:2564",
+          "english.lang:2565",
+          "english.lang:2566",
+          "english.lang:2568"
+        ],
+        "specialScenes": [
+          "FP-COND"
+        ],
+        "context": "Compare the acceptance and refusal responses and both strike states."
+      },
+      "target": "Pane, mrtvá těla ponechaná na ulicích ohrožují zdraví a svědčí o neúctě k zesnulým. Lidi znepokojuje, že se nemáme jak postarat o mrtvá těla|#if strike|, a pokud problém přehlédnete, možná vstoupí do stávky|#endif|."
+    },
+    {
+      "id": "english.lang:2579",
+      "decision": "accept",
+      "reason": "The demand is for increased workplace safety, with coercion and rising anger still explicit.",
+      "sourceUtf16Sha256": "589f2307a04c074c12ce9f2ef51d2ece3c8751726fb7c57dbdbc28b3aa62d273",
+      "reviewedTargetUtf16Sha256": "d5dea69e69499b962e7bdf0a85edcb168d9b5ac8db8440941615d6fd5ab8918b",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:2576",
+          "english.lang:2577",
+          "english.lang:2578",
+          "english.lang:2580"
+        ],
+        "specialScenes": [],
+        "context": "Compare the protested conditions against the separate safety threshold in the commitment."
+      },
+      "target": "Pane, někteří naši lidé musejí pracovat v hrozně nebezpečných podmínkách. Jsou vyčerpaní, mají strach a čím dál víc je to zlobí. Požadují, aby se zvýšila bezpečnost práce."
+    },
+    {
+      "id": "english.lang:2600",
+      "decision": "accept",
+      "reason": "Questioning existing use of the shift system is distinct from questioning its introduction.",
+      "sourceUtf16Sha256": "7259a90c714a99fe3edcefade8a55c6047238c3ceca564125dabd9a8e97e54d9",
+      "reviewedTargetUtf16Sha256": "742463426e3005e9da86f058abc99fa8f1fb3c7d240f523001598d41ce8ceec3",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:2597",
+          "english.lang:2598",
+          "english.lang:2599",
+          "english.lang:2601"
+        ],
+        "specialScenes": [
+          "FP-COND"
+        ],
+        "context": "The requirement names Dvě směny directly. The report uses the same two-shift system in inflected prose."
+      },
+      "target": "Pane, lidé se ptají, proč nařizujete práci na dvě směny. Chápou, že termíny od nás vyžadují tvrdou práci, ale mají pocit, že musejí napravovat chyby vedení.|#if strike| Pokud je budete přehlížet, možná vstoupí do stávky.|#endif|"
+    },
+    {
+      "id": "english.lang:2736",
+      "decision": "accept",
+      "reason": "The source is the object of sealing and the coolant succeeds. Preserve reduced fumes and heat, the power estimate and the designed heating level.",
+      "sourceUtf16Sha256": "a818f37da2a426e2accaa631d03903260485574224bc753e2d6ab9135850f8f3",
+      "reviewedTargetUtf16Sha256": "7c339e2b96182f527b32bd3f2b099c07502bf87aa702c574a7855e44097b1578",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:2734",
+          "english.lang:2735",
+          "english.lang:2737"
+        ],
+        "specialScenes": [],
+        "context": "Read the complete report following the pump/coolant alternatives. Preserve quoted punctuation and percentages."
+      },
+      "target": "Pane, nouzové chladivo, kterým jsme zalili zdroj, abychom ho utěsnili, zabralo. Žár i únik toxických výparů zeslábly. Dělníci vycházejí ze šachty a lapají po dechu. Jsou vám nepopsatelně vděční – nebýt vašeho rychlého zásahu, mohlo to dopadnout úplně jinak.\n\nInženýři však mají obavy: „Pane, odhadujeme, že dostupný výkon klesl o 30-40 %. Náš generátor nikdy nedosáhne plánovaného topného výkonu..“"
+    },
+    {
+      "id": "english.lang:2751",
+      "decision": "accept",
+      "reason": "Some medics suggest a tentative alternative. Možná restores the explicit qualification.",
+      "sourceUtf16Sha256": "5ce3c9c1f8c16939f1e4178da79abcf63f10316722a1012597a5f5919608b143",
+      "reviewedTargetUtf16Sha256": "c85fa6b5dfc649aeb46ab3b2bf6d0a7816daa0e645b11bda8d9bd7b7b0f00805",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:2748",
+          "english.lang:2749",
+          "english.lang:2750",
+          "english.lang:2752"
+        ],
+        "specialScenes": [],
+        "context": "Read the report and both responses; distinguish initial appearance from recommendation."
+      },
+      "target": "Pane, podle hlášení několik lidí v práci omdlelo nebo dostalo nebezpečnou horečku. Zdá se, že léky podávané ve výdejně léčiv na ně už nezabírají. Někteří zdravotníci si myslí, že by možná bylo rozumné léčit je tradičním způsobem. Co říkáte?"
+    },
+    {
+      "id": "english.lang:2813",
+      "decision": "accept",
+      "reason": "A substantial amount of construction already completed was lost. Keep the ten injuries and fire debris.",
+      "sourceUtf16Sha256": "ff958f5b5b02823ae179187be343db0bb28b89e1d370ec02dd59fe403f090365",
+      "reviewedTargetUtf16Sha256": "b23be3f0d909efb73320fbfbc771525e4ea8ea3fa219eb473d109f60895e9047",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:2810",
+          "english.lang:2811",
+          "english.lang:2812",
+          "english.lang:2814",
+          "english.lang:2821",
+          "english.lang:2842",
+          "english.lang:2849"
+        ],
+        "specialScenes": [],
+        "context": "Compare the two later fire branches and the two earlier reports with a lesser setback."
+      },
+      "target": "Staveništěm se prohnal další požár. Tentokrát žhář udeřil uprostřed směny. Díky bezpečnostnímu nácviku se všichni včas evakuovali, ale 10 našich lidí utrpělo těžké popáleniny. Dělníci se zlobí: „Šéf musí se žhářstvím něco udělat! Potřebujeme milice!“\n\nZ dosavadní práce na stavbě přišlo hodně vniveč a staveniště je plné trosek po požáru. Čemu dáte přednost?"
+    },
+    {
+      "id": "english.lang:2821",
+      "decision": "accept",
+      "reason": "Match the substantial construction setback and retain ten deaths and the workers' distinct demands.",
+      "sourceUtf16Sha256": "734e4ea8a266bfb41d0595d44caea7f0c2565cc72817c33303363d18648c575a",
+      "reviewedTargetUtf16Sha256": "f865403c35a1df218fef57762b72b4cbd4e67cffd060dcb88fc6dc0617d1f5d7",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:2813",
+          "english.lang:2818",
+          "english.lang:2819",
+          "english.lang:2820",
+          "english.lang:2822",
+          "english.lang:2842",
+          "english.lang:2849"
+        ],
+        "specialScenes": [],
+        "context": "Read the casualty branches as separate event outcomes, with the same setback."
+      },
+      "target": "Žhář znovu udeřil na staveništi, tentokrát v pracovní době. Lidé před plameny prchali naslepo a 10 jich v ohni zahynulo. Dělníci zuří: „Šéf má jejich krev na rukou! Potřebujeme milice, které nás ochrání před žháři, a lepší bezpečnost, aby nikdo další nepřišel k úhoně!“\n\nZ dosavadní práce na stavbě přišlo hodně vniveč a staveniště je plné trosek po požáru. Čemu dáte přednost?"
+    },
+    {
+      "id": "english.lang:2842",
+      "decision": "accept",
+      "reason": "The early fire undoes a small amount of work. Keep the lack of casualties and the uncertain arson attribution.",
+      "sourceUtf16Sha256": "cf77e939509bea4623b8920e4273356d2312b57736484009b4c36fc481fd130d",
+      "reviewedTargetUtf16Sha256": "ba35ed2151ccad5f1dee113f3212e21105799710cfe950850e88f8e97e231fd6",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:2813",
+          "english.lang:2821",
+          "english.lang:2839",
+          "english.lang:2840",
+          "english.lang:2841",
+          "english.lang:2843",
+          "english.lang:2849"
+        ],
+        "specialScenes": [],
+        "context": "Check the modest-versus-substantial effect and the exact internal space before the paragraph break."
+      },
+      "target": "Požár zpustošil staveniště. Naštěstí vypukl po pracovní době, takže si nevyžádal žádné oběti. Podle toho, jak rychle se rozšířil, mohlo jít o žhářství. Lidé hlásí, že krátce před požárem viděli někoho potloukat se kolem staveniště. \n\nMalá část dosavadní práce přišla vniveč a na staveništi leží trosky po požáru. Čemu dáte přednost?"
+    },
+    {
+      "id": "english.lang:2849",
+      "decision": "accept",
+      "reason": "Retain the smaller progress loss and distinguish the injuries from the other early-fire outcome.",
+      "sourceUtf16Sha256": "5048dab589227e9552570a0cc63120ac17685d67a58b0cc35f8e39b169adf1ec",
+      "reviewedTargetUtf16Sha256": "0b7e8699f6ee752ff1ed73667481979cf1fd38518714297c0669c2729a27bba4",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:2813",
+          "english.lang:2821",
+          "english.lang:2842",
+          "english.lang:2846",
+          "english.lang:2847",
+          "english.lang:2848",
+          "english.lang:2850"
+        ],
+        "specialScenes": [],
+        "context": "Read the early-fire variants with the same final dilemma and different casualty reports."
+      },
+      "target": "Požár zpustošil staveniště a několik dělníků utrpělo zranění. Podle toho, jak rychle se rozšířil, mohlo jít o žhářství. Lidé hlásí, že krátce před požárem viděli někoho potloukat se kolem staveniště. \n\nMalá část dosavadní práce přišla vniveč a na staveništi leží trosky po požáru. Čemu dáte přednost?"
+    },
+    {
+      "id": "english.lang:2884",
+      "decision": "accept",
+      "reason": "The inspectors present constant supervision as necessary. Preserve attribution and the predicted changes in Motivation and Efficiency.",
+      "sourceUtf16Sha256": "0e873e9ae2eb8ba31ef1abf84f4ae51c7bc24957ed9f595fc6b0a8b80c35c5a0",
+      "reviewedTargetUtf16Sha256": "d122b67fe32c9e243abcb0e0a91a214425cef2ae23fe4ae3ea5970c1c8fcf61c",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:2881",
+          "english.lang:2882",
+          "english.lang:2883",
+          "english.lang:2885"
+        ],
+        "specialScenes": [],
+        "context": "Compare the two responses and the inspectors' own dialogue."
+      },
+      "target": "Pane, tovární inspektoři hlásí, že k urychlení práce musíme zavést stálý dohled.\n\n„Dosavadní postupy nestačí. Viděli jsme už dost případů plýtvání a neefektivity, abychom věděli, že všem zaměstnancům prospěje přímý dohled inženýrů. Když nám svěříte vedení, stoupne motivace a s ní i efektivita.“"
+    }
+  ]
+}

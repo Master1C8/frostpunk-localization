@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "locale": "cs",
+  "role": "coordinator semantic adjudication",
+  "baseline": {
+    "path": "dist/cs-semantic-baseline-20261122/manifest.json",
+    "sha256": "68f32b77d5291d268effdf628e73832c31cdbe8ee45b629a3e8a1b52272dbb5f"
+  },
+  "target": {
+    "path": "dist/cs-ordinary-210-20261122/draft-b1117982363d185d.lang",
+    "sha256": "b1117982363d185defcd577e9dbb9366a9188fb34f28485a90831aa6007b3565"
+  },
+  "model": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "glossarySha256": "0521027bd04b55bfbe724bd3a7f5b6a783c87bdb8fb0cccf56172a97081bce02",
+  "readingReceiptRange": [
+    10,
+    10
+  ],
+  "readingReceipts": [
+    {
+      "path": "localization/locales/cs/audit/semantic-061-064-unions-repatriation-and-militia.json",
+      "sha256": "671e5b5004efe9a6cb3266449f1950a5c35b569f65b8e69fd5e117fdb7bb76a5",
+      "firstPacket": 61,
+      "lastPacket": 64,
+      "units": 244,
+      "findings": 4,
+      "regressionUnits": 8
+    }
+  ],
+  "decisions": [
+    {
+      "id": "english.lang:2933",
+      "decision": "accept",
+      "reason": "The speaker calls a damaged worker a broken machine. Repeat the same Czech verb and close this direct-speech quotation.",
+      "sourceUtf16Sha256": "1867786b127800544af169426b3105a08498075456532427e81a50f866a77e66",
+      "reviewedTargetUtf16Sha256": "b7d81a2d018f106d35d5de1731dd8026a680726fb9815a433b3d1b4c834327b7",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:2929",
+          "english.lang:2930",
+          "english.lang:2931",
+          "english.lang:2932",
+          "english.lang:2934"
+        ],
+        "specialScenes": [],
+        "context": "Read the parents' repatriation outcome with the broken promise, threatened hunger and warning."
+      },
+      "target": "Když lidi po amputaci odvádějí do doků, odkud je odvezou zpět do Londýna, muž, který vás kdysi prosil, abyste je neposílal pryč, křičí na přihlížející:\n\n„Šéf nám řekl, že smíme zůstat, ale jeho slovo nemá žádnou cenu! Teď budou naše rodiny hladovět! Stroj, který se porouchá, spraví. Dělníka, který se porouchá, vymění! Pamatujte si to, příště jste na řadě vy!“"
+    },
+    {
+      "id": "english.lang:2966",
+      "decision": "revise",
+      "reason": "A defeatist attitude merits the proposed punishment in the choice. The source does not have to establish active spreading.",
+      "sourceUtf16Sha256": "c311f85686ef45c7253ce2f72ef1fe11414fdb28be40f3304fd77161191cbf9f",
+      "reviewedTargetUtf16Sha256": "a67cb3306377a9160ce2a2412cb732566037ff354499883f19b6974bb9d36385",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:2964",
+          "english.lang:2965",
+          "english.lang:2967",
+          "english.lang:2968"
+        ],
+        "specialScenes": [],
+        "context": "Compared the accusation and the option to let him vent. Preserve uppercase and the terminal space."
+      },
+      "target": "POTRESTE TOHO, KDO PROPADÁ PORAŽENECTVÍ "
+    },
+    {
+      "id": "english.lang:3025",
+      "decision": "accept",
+      "reason": "Vybouřit se retains the venting choice and repairs the missing reflexive.",
+      "sourceUtf16Sha256": "6250451370bd6d91d43b8d06580e2b63dac914dd10f8b10b4177bd2bc81518a9",
+      "reviewedTargetUtf16Sha256": "82935abcda352ecd7c63ce6074d7af3232e8b5ef59b29bac7d80163e71c292d2",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:3023",
+          "english.lang:3024",
+          "english.lang:3026",
+          "english.lang:3027"
+        ],
+        "specialScenes": [],
+        "context": "Read the choice with its effect and the separate option to disperse workers."
+      },
+      "target": "NECHTE JE, AŤ SE VYBOUŘÍ"
+    },
+    {
+      "id": "english.lang:3109",
+      "decision": "accept",
+      "reason": "The loyalty is one possible explanation, attributed to the engineers. The intervention stays tentative.",
+      "sourceUtf16Sha256": "813865c2226f197913e90d1ddf349d7cd59cabe6dbb19a442432240ad1621a26",
+      "reviewedTargetUtf16Sha256": "6d0165be045b7f9e66793531f569ad3985be8176d773870e202ed4e72f1081b0",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:3106",
+          "english.lang:3107",
+          "english.lang:3108",
+          "english.lang:3110"
+        ],
+        "specialScenes": [],
+        "context": "Check the militia roles and contrasting choices. Preserve the trailing space."
+      },
+      "target": "Pane, podle hlášení slouží v milicích malá klika inženýrů, kteří se ke svým bývalým kolegům chovají obzvlášť surově. Ať už se mstí za staré urážky, nebo chtějí prokázat svou oddanost věci, možná byste měl zasáhnout. "
+    }
+  ]
+}
