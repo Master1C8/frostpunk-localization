@@ -28006,10 +28006,10 @@
       }
     },
     "cs": {
-      "updatedAt": "2026-11-22T07:12:39+07:00",
+      "updatedAt": "2026-11-22T07:16:10+07:00",
       "scope": "Local Czech text and fonts, GOG macOS x86_64 content 1.6.1.",
       "status": "Ordinary Czech text translation and contextual editing in progress.",
-      "currentStage": "translate-edit",
+      "currentStage": "semantic-audit-preflight",
       "runtimeLanguageId": "CzechVN",
       "autonym": "Čeština (VN)",
       "runtimeGuidHex": "596d1380807440598cdd4d999fa2b392",
@@ -28030,7 +28030,7 @@
         }
       },
       "sourceDenominator": 23479,
-      "translatedReviewedUnits": 23283,
+      "translatedReviewedUnits": 23479,
       "processBinding": {
         "/Users/antonkrutov/.codex/instructions/sitefor-mods.md": "3ef8d75a62dd323cfa1bb536ee30a9c5e75ca3800af55729440e1f3a12894ebf",
         "/Users/antonkrutov/.codex/instructions/game-localization-prompt.md": "d32a7f54b3a0634fb31b1c510249eb219e101076cd41cef140636b435e3bae4e",
@@ -28047,7 +28047,7 @@
         "probe": "scoped technical checks passed; owner approved translation with remaining visual checks open",
         "source": "passed",
         "glossary": "passed retained local reviews",
-        "translate-edit": "partial",
+        "translate-edit": "complete draft; complete semantic audit pending",
         "editorial": "not-run",
         "resources": "not-run",
         "package": "not-run",
@@ -28438,30 +28438,30 @@
       "usage": {
         "sessionId": "01a1ff3a-cb72-7141-b675-5f6906ccc083",
         "scope": "Coordinator cumulative session usage through the current checkpoint update. Reporting tail excluded.",
-        "cutoffUtc": "2026-11-22T00:12:31.886Z",
+        "cutoffUtc": "2026-11-22T00:15:54.289Z",
         "lastRequest": {
-          "input_tokens": 379046,
-          "cached_input_tokens": 375424,
+          "input_tokens": 402125,
+          "cached_input_tokens": 400512,
           "cache_write_input_tokens": 0,
-          "output_tokens": 81,
-          "reasoning_output_tokens": 40,
-          "total_tokens": 379127
+          "output_tokens": 97,
+          "reasoning_output_tokens": 14,
+          "total_tokens": 402222
         },
         "cumulative": {
-          "input_tokens": 307556631,
-          "cached_input_tokens": 305125248,
+          "input_tokens": 313034654,
+          "cached_input_tokens": 310578304,
           "cache_write_input_tokens": 0,
-          "output_tokens": 890379,
-          "reasoning_output_tokens": 66507,
-          "total_tokens": 308447010
+          "output_tokens": 898362,
+          "reasoning_output_tokens": 66766,
+          "total_tokens": 313933016
         },
-        "boundedContinuation": "The last request exceeded the 80,000-input planning ceiling. Resume after supported context compaction at the next ordinary batch in the same chat.",
+        "boundedContinuation": "The last request exceeded the 80,000-input planning ceiling. Resume after supported context compaction at the semantic audit packet boundary in the same chat.",
         "independentVisualReview": {
           "path": "localization/locales/cs/probe/visual-20261122.json",
           "sha256": "ee7625676a01711f3dec0260be67452504cdeb01d483bc7a4251a1e235a4fcb2"
         }
       },
-      "nextAction": "Continue with batch 324, temperature drops and Winterhome morning dialogue. In semantic audit compare actual better feeding at 21042, the first-person former occupation at 21046, pub-name differences 20403/21135, and distinct healing and leniency outcomes across earlier groups. Keep previously recorded dependencies and scoped runtime limitations. The full semantic audit, independently authorized editorial acceptance, native units, final font coverage, release and authorized game QA remain pending.",
+      "nextAction": "Prepare a fresh deterministic Czech semantic audit baseline, then read every paired unit with its full scoped context. Review the recorded Winterhome generator usability, abandonment, leniency, evacuation priority and destination dependencies and all earlier receipt follow-ups. Native draft fixed-slot read-back passed; live native exposure remains unverified. The full semantic audit, independently authorized editorial acceptance, final font coverage, release and authorized game QA remain pending.",
       "configuration": {
         "path": "localization/locales/cs/translation.json",
         "sha256": "322cd82b77ff8c28e7b59bbe95b1c51e797ebf3b5c2d1e86ecbaf92308ee0510"
@@ -28472,17 +28472,17 @@
           "sha256": "322cd82b77ff8c28e7b59bbe95b1c51e797ebf3b5c2d1e86ecbaf92308ee0510"
         },
         "verification": {
-          "path": "dist/cs-ordinary-209-20261122/verification.json",
-          "sha256": "78438fa455c680fbd6f45efdd8861bed69a118d3cbf66b8a0ec71d55915962bd"
+          "path": "dist/cs-ordinary-210-20261122/verification.json",
+          "sha256": "79f6c93d17fca08758f3f616c322ceb4db00b21867db3ce3f45f4328d7512e19"
         },
         "compiledLang": {
-          "path": "dist/cs-ordinary-209-20261122/draft-03950499f52eb8a2.lang",
-          "sha256": "03950499f52eb8a2ef90b0296b1254195e2a213f12ec9ac57e7fe835f2be3607"
+          "path": "dist/cs-ordinary-210-20261122/draft-b1117982363d185d.lang",
+          "sha256": "b1117982363d185defcd577e9dbb9366a9188fb34f28485a90831aa6007b3565"
         },
-        "translatedAndImmediatelyEditedLangRecords": 22350,
+        "translatedAndImmediatelyEditedLangRecords": 22542,
         "intentionalUnchangedLangRecords": 933,
-        "completedDispositions": 23283,
-        "nativeDispositions": 0,
+        "completedDispositions": 23475,
+        "nativeDispositions": 4,
         "wholeValueLocksVerified": 804,
         "completedSpecialSceneDrafts": [
           "FP-COND",
@@ -30114,6 +30114,21 @@
             "path": "localization/locales/cs/batches/323-law-reactions-patrol-prison-public-houses-and-medical-choices.json",
             "sha256": "e2d20272c7e57fc76e5fafd05d2f31a7f9c0cb5d64b8ca16e7f8c4541f907df8",
             "dispositions": 64
+          },
+          {
+            "path": "localization/locales/cs/batches/324-temperature-drops-and-winterhome-morning-reactions.json",
+            "sha256": "4c3727b30f6a0e6100d38a921e9ec10c0d799babdc8a4a62ad0e3201f7f7816f",
+            "dispositions": 52
+          },
+          {
+            "path": "localization/locales/cs/batches/325-winterhome-generator-failures-children-and-family-decisions.json",
+            "sha256": "07e5200191782a78302800022aa3ee5ae12aed2e7faa52502a9e81169aaa635e",
+            "dispositions": 71
+          },
+          {
+            "path": "localization/locales/cs/batches/326-winterhome-evacuation-priorities-and-final-reactions.json",
+            "sha256": "b04a73fe7dc57e72c3eb8bb5aa04f9cdc1d54cdfcf4d61edb4e8c18ff2607dce",
+            "dispositions": 69
           }
         ],
         "editorialBoundary": "Immediate contextual editing only; universal semantic audit and final independent editorial acceptance have not started.",
@@ -30176,7 +30191,7 @@
           "path": "localization/locales/cs/special-cases/decisions.json",
           "sha256": "d0ea28857b8f96ea60abdb2c5412d40886f1417f2dc621a17ebd98e58ce708b0"
         },
-        "ordinaryDispositions": 21000,
+        "ordinaryDispositions": 21192,
         "ordinaryBatches": [
           {
             "path": "localization/locales/cs/batches/066-freshwater-springs-and-winterhome-escapes.json",
@@ -31467,8 +31482,31 @@
             "path": "localization/locales/cs/batches/323-law-reactions-patrol-prison-public-houses-and-medical-choices.json",
             "sha256": "e2d20272c7e57fc76e5fafd05d2f31a7f9c0cb5d64b8ca16e7f8c4541f907df8",
             "dispositions": 64
+          },
+          {
+            "path": "localization/locales/cs/batches/324-temperature-drops-and-winterhome-morning-reactions.json",
+            "sha256": "4c3727b30f6a0e6100d38a921e9ec10c0d799babdc8a4a62ad0e3201f7f7816f",
+            "dispositions": 52
+          },
+          {
+            "path": "localization/locales/cs/batches/325-winterhome-generator-failures-children-and-family-decisions.json",
+            "sha256": "07e5200191782a78302800022aa3ee5ae12aed2e7faa52502a9e81169aaa635e",
+            "dispositions": 71
+          },
+          {
+            "path": "localization/locales/cs/batches/326-winterhome-evacuation-priorities-and-final-reactions.json",
+            "sha256": "b04a73fe7dc57e72c3eb8bb5aa04f9cdc1d54cdfcf4d61edb4e8c18ff2607dce",
+            "dispositions": 69
           }
-        ]
+        ],
+        "nativeAuthored": {
+          "path": "localization/locales/cs/native-text/authored.json",
+          "sha256": "57e56ab8116a09addd0a7e0d79e2d4f0ff162d56e6b0287ecf316aab25a1d67d"
+        },
+        "nativeVerification": {
+          "path": "localization/locales/cs/native-text/static-verification.json",
+          "sha256": "62b0caedd113087cb5a4a59a3a5d726cf7ea231a0b827b56a4e3b8e077fcc5aa"
+        }
       }
     },
     "hu": {
