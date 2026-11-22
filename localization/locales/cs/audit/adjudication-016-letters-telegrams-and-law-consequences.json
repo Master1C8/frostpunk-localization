@@ -1,0 +1,304 @@
+{
+  "schemaVersion": 1,
+  "locale": "cs",
+  "role": "coordinator semantic adjudication",
+  "baseline": {
+    "path": "dist/cs-semantic-baseline-20261122/manifest.json",
+    "sha256": "68f32b77d5291d268effdf628e73832c31cdbe8ee45b629a3e8a1b52272dbb5f"
+  },
+  "target": {
+    "path": "dist/cs-ordinary-210-20261122/draft-b1117982363d185d.lang",
+    "sha256": "b1117982363d185defcd577e9dbb9366a9188fb34f28485a90831aa6007b3565"
+  },
+  "model": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "glossarySha256": "0521027bd04b55bfbe724bd3a7f5b6a783c87bdb8fb0cccf56172a97081bce02",
+  "readingReceiptRange": [
+    16,
+    16
+  ],
+  "readingReceipts": [
+    {
+      "path": "localization/locales/cs/audit/semantic-087-094-letters-telegrams-consequences-and-settlement-aid.json",
+      "sha256": "88b9e6929640d1de3d3cba700b2037bc27a3b1677b96cc9e03edff6e8a88c7cd",
+      "firstPacket": 87,
+      "lastPacket": 94,
+      "units": 474,
+      "findings": 14,
+      "regressionUnits": 59
+    }
+  ],
+  "decisions": [
+    {
+      "id": "english.lang:4401",
+      "decision": "accept",
+      "reason": "Potreste je oba is the brief imperative directed to the person choosing the punishment.",
+      "sourceUtf16Sha256": "7bb3031b99c13eb5ee25d0a521023eb8d4498e07e4ecba09ae7f257f54a876f1",
+      "reviewedTargetUtf16Sha256": "4fe573d87189aa55080da19b6270b93318e005d3fe1c1e4f64583dbdc0288bb1",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:4399",
+          "english.lang:4400",
+          "english.lang:4402"
+        ],
+        "specialScenes": [],
+        "context": "Read the fistfight setup and compare the response that leaves them alone."
+      },
+      "target": "Potreste je oba"
+    },
+    {
+      "id": "english.lang:4443",
+      "decision": "accept",
+      "reason": "The referring pronoun agrees in the singular with the Czech institution. Keep the alleged escape and judgment attributed.",
+      "sourceUtf16Sha256": "1dd74227afebcf439fe23dd8d5d855c2e556eb5cec1d6bacc714ecfb1c8e03fb",
+      "reviewedTargetUtf16Sha256": "9531f386bf1a7edda7a735047483ba5b82e7671d062f98fb5674d8e185c5e915",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:4442",
+          "english.lang:4444"
+        ],
+        "specialScenes": [],
+        "context": "Read the complete Constabulary reply with the onlooker's response and event title."
+      },
+      "target": "Pane, manchesterská policie nás dopisem informuje, že inženýr, kterého jsme jí poslali, do přístavu vůbec nedorazil. Zřejmě se mu podařilo přemoci doprovod a uprchnout na člunu. Policie to pokládá za přiznání viny. Bude po něm pátrat dál a děkuje nám za spolupráci."
+    },
+    {
+      "id": "english.lang:4466",
+      "decision": "accept",
+      "reason": "The ahead-of-schedule greeting praises laying the foundations, while the behind-schedule greeting acknowledges completion with concern.",
+      "sourceUtf16Sha256": "f14ddfd0f0816dab14be359a67981b5fbdcf125f0b1dbc1a367957093c2772c9",
+      "reviewedTargetUtf16Sha256": "20a65f97766d2c95eef0b709e4ad8101595a15fd3dc5d6b24ae73daf6a7eb025",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:4463",
+          "english.lang:4464",
+          "english.lang:4465",
+          "english.lang:4467"
+        ],
+        "specialScenes": [
+          "FP-COND"
+        ],
+        "context": "Reread both branches with the full telegram, exact site reference, and final newline."
+      },
+      "target": "|#if 004_ahead|Základy Generátoru jste položil výborně. Postupujete dobrým tempem.|#endif||#if 004_behind|Bereme na vědomí, že základy jsou dokončené, ale váš harmonogram nám stále dělá starosti.|#endif|\n\nTady špatné počasí a neúroda vyvolaly hromadný odchod do kolonií. Ti, kteří zůstávají, vkládají naděje do právě zveřejněného vládního plánu evakuace. Opoziční politici naši společnost obvinili, že se na situaci snažíme vydělat. Pochopitelně ryzí pomluva.\n\nBohužel jsme ztratili spojení se staveništěm 120. Přikládáme jeho souřadnice a ocenili bychom, kdybyste mohl uvolnit pár lidí, aby zjistili, co se tam děje.\n"
+    },
+    {
+      "id": "english.lang:4524",
+      "decision": "accept",
+      "reason": "The glossary policy name is unchanged across this incident and the catalog's display name.",
+      "sourceUtf16Sha256": "2ed721885026f0bdca56142118cfe4c6a6631ce3edee84c73c3da4e980964bf3",
+      "reviewedTargetUtf16Sha256": "299e108999a9b45acadcfa43753fb0d87ce9943bfe1d7dd91f6ffc9298a885bd",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:4525",
+          "english.lang:14619"
+        ],
+        "specialScenes": [],
+        "context": "Read the policy title with the consequence and include the other catalog occurrence."
+      },
+      "target": "Kompenzace za prodloužené směny"
+    },
+    {
+      "id": "english.lang:4525",
+      "decision": "accept",
+      "reason": "Existing extended shifts stop everywhere. The separate 24-hour limit modifies the ban.",
+      "sourceUtf16Sha256": "91da84e3c161f04dfcfd17c2d0b803c9af097de0fe6bda3a86a7e44a0daffff6",
+      "reviewedTargetUtf16Sha256": "edda88bcec0cb3dfd89791b4df05b225fe15b414a95d85e793ea02ec71e31590",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:4524",
+          "english.lang:4526",
+          "english.lang:14619"
+        ],
+        "specialScenes": [],
+        "context": "Check all three lines, their timing and the space before the final separator."
+      },
+      "target": "Nespokojenost znatelně vzroste\nNa všech pracovištích skončí práce na prodloužené směny \nProdloužené směny budou zablokované na 24 hodin"
+    },
+    {
+      "id": "english.lang:4589",
+      "decision": "revise",
+      "reason": "Restore the reflexive rest expression and keep the source's uppercase choice presentation.",
+      "sourceUtf16Sha256": "a157b45c9f14f878e62cfd92639d72dba6aeb404d2e1952a7ec2315c71e45db9",
+      "reviewedTargetUtf16Sha256": "dfab3e8d5cd4d5260a24824b8bfefc823f1782028e1f544dc2a529aee559f468",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:4588",
+          "english.lang:4590"
+        ],
+        "specialScenes": [],
+        "context": "Read the choice with the 24-hour outcome and worker's reported reason."
+      },
+      "target": "NECHTE HO ODPOČINOUT SI"
+    },
+    {
+      "id": "english.lang:4657",
+      "decision": "revise",
+      "reason": "An impersonal past phrase keeps the completed action and asserted necessity while leaving speaker gender open.",
+      "sourceUtf16Sha256": "ecd2da732300f13af405a520df84ab9cb0283f7eb979e1ce4b79855eb33505a1",
+      "reviewedTargetUtf16Sha256": "43140ebbe4e5464e7b39fa70835025bb11a67ebccb571b21574e2fc7ecfa3aa0",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:4656",
+          "english.lang:4658",
+          "english.lang:4660",
+          "english.lang:11313"
+        ],
+        "specialScenes": [],
+        "context": "Reread the choice against the woman's visit and the exact occurrence in the other SnowPits event."
+      },
+      "target": "NEZBYLO MI NIC JINÉHO NEŽ TO UDĚLAT"
+    },
+    {
+      "id": "english.lang:4730",
+      "decision": "accept",
+      "reason": "The greeting addresses the counterpart directly while preserving the whole dynamic city identity.",
+      "sourceUtf16Sha256": "12c022cdbe2298bdb31a51d8ab4773ecf165f66d155976437835cedf8706e23f",
+      "reviewedTargetUtf16Sha256": "d25bab25e5afe8833bb11efd21361a8791eb14a49b831b46aa36f892bff10f69",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:4729",
+          "english.lang:4731",
+          "english.lang:8488"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Read both exact Hub variants and use the city token without forcing inflection on its value."
+      },
+      "target": "Zdravíme vás, město {CITY_NAME}. O čem jste chtěli mluvit?"
+    },
+    {
+      "id": "english.lang:4781",
+      "decision": "accept",
+      "reason": "Tak co introduces a familiar exchange without specifically soliciting news. The direct invitation stays intact.",
+      "sourceUtf16Sha256": "62948e40427f68ef32db82e04d30db64748c096bc2f8da77263c1d52e112e0b3",
+      "reviewedTargetUtf16Sha256": "68767fb9f5df86a02a4da90025c472eb902fbb59546ef97737bd05e1af99763f",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:4780",
+          "english.lang:4782",
+          "english.lang:8538"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Compare the two exact Shipwreck Camp appearances and keep the formal-plural Czech address to the counterpart."
+      },
+      "target": "Tak co, město {CITY_NAME}? Mluvte na rovinu."
+    },
+    {
+      "id": "english.lang:4857",
+      "decision": "accept",
+      "reason": "The actor is unassigned in the report. The missing materials and tools apparently remained behind.",
+      "sourceUtf16Sha256": "e4aa74661febab89c5906290e130ae919f24416f3ba35b7e1cfc5e7b4a1d7c4b",
+      "reviewedTargetUtf16Sha256": "830e87cf411c3c09d7f8d3e45ea97ecb9e526f3362e0285926e3715d1dfcd074",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:4855",
+          "english.lang:4856",
+          "english.lang:4858",
+          "english.lang:4873"
+        ],
+        "specialScenes": [],
+        "context": "Read the full report and separate Forgotten Tools title; preserve remaining uncertainty after startup."
+      },
+      "target": "Pane, po uspěchaném dokončení poslední etapy předáci přepočítali nářadí a materiál používané na staveništi. Ukázalo se, že spousta věcí chybí. Zřejmě tam v tom zmatku zůstaly. Nezbývá než doufat, že po spuštění generátoru nezpůsobí poruchy."
+    },
+    {
+      "id": "english.lang:4847",
+      "decision": "accept",
+      "reason": "Urychlená výstavba identifies the same defined construction ability and its related event.",
+      "sourceUtf16Sha256": "5a3bc5ea9511869a25efc467e0e9bf03f60ca0ac19af01b3b2aceb9f5cafd012",
+      "reviewedTargetUtf16Sha256": "ffd4e9a9b2fb89ef22bdfbe58ecdc3e31f866ef3cd47dc8d2b200fa883557d01",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:798",
+          "english.lang:4849",
+          "english.lang:4851",
+          "english.lang:4855",
+          "english.lang:4859",
+          "english.lang:4863",
+          "english.lang:4867",
+          "english.lang:4871",
+          "english.lang:4875"
+        ],
+        "specialScenes": [],
+        "context": "Compare the ability name and all eight repeated event labels, keeping each linked event occurrence."
+      },
+      "target": "Urychlená výstavba"
+    },
+    {
+      "id": "english.lang:4851",
+      "decision": "accept",
+      "reason": "Urychlená výstavba identifies the same defined construction ability and its related event.",
+      "sourceUtf16Sha256": "5a3bc5ea9511869a25efc467e0e9bf03f60ca0ac19af01b3b2aceb9f5cafd012",
+      "reviewedTargetUtf16Sha256": "ffd4e9a9b2fb89ef22bdfbe58ecdc3e31f866ef3cd47dc8d2b200fa883557d01",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:798",
+          "english.lang:4847",
+          "english.lang:4853",
+          "english.lang:4855",
+          "english.lang:4859",
+          "english.lang:4863",
+          "english.lang:4867",
+          "english.lang:4871",
+          "english.lang:4875"
+        ],
+        "specialScenes": [],
+        "context": "Compare the ability name and all eight repeated event labels, keeping each linked event occurrence."
+      },
+      "target": "Urychlená výstavba"
+    },
+    {
+      "id": "english.lang:4855",
+      "decision": "accept",
+      "reason": "Urychlená výstavba identifies the same defined construction ability and its related event.",
+      "sourceUtf16Sha256": "5a3bc5ea9511869a25efc467e0e9bf03f60ca0ac19af01b3b2aceb9f5cafd012",
+      "reviewedTargetUtf16Sha256": "ffd4e9a9b2fb89ef22bdfbe58ecdc3e31f866ef3cd47dc8d2b200fa883557d01",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:798",
+          "english.lang:4847",
+          "english.lang:4851",
+          "english.lang:4857",
+          "english.lang:4859",
+          "english.lang:4863",
+          "english.lang:4867",
+          "english.lang:4871",
+          "english.lang:4875"
+        ],
+        "specialScenes": [],
+        "context": "Compare the ability name and all eight repeated event labels, keeping each linked event occurrence."
+      },
+      "target": "Urychlená výstavba"
+    },
+    {
+      "id": "english.lang:4859",
+      "decision": "accept",
+      "reason": "Urychlená výstavba identifies the same defined construction ability and its related event.",
+      "sourceUtf16Sha256": "5a3bc5ea9511869a25efc467e0e9bf03f60ca0ac19af01b3b2aceb9f5cafd012",
+      "reviewedTargetUtf16Sha256": "ffd4e9a9b2fb89ef22bdfbe58ecdc3e31f866ef3cd47dc8d2b200fa883557d01",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:798",
+          "english.lang:4847",
+          "english.lang:4851",
+          "english.lang:4855",
+          "english.lang:4861",
+          "english.lang:4863",
+          "english.lang:4867",
+          "english.lang:4871",
+          "english.lang:4875"
+        ],
+        "specialScenes": [],
+        "context": "Compare the ability name and all eight repeated event labels, keeping each linked event occurrence."
+      },
+      "target": "Urychlená výstavba"
+    }
+  ]
+}

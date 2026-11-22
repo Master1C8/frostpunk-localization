@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "locale": "cs",
+  "role": "coordinator semantic adjudication",
+  "baseline": {
+    "path": "dist/cs-semantic-baseline-20261122/manifest.json",
+    "sha256": "68f32b77d5291d268effdf628e73832c31cdbe8ee45b629a3e8a1b52272dbb5f"
+  },
+  "target": {
+    "path": "dist/cs-ordinary-210-20261122/draft-b1117982363d185d.lang",
+    "sha256": "b1117982363d185defcd577e9dbb9366a9188fb34f28485a90831aa6007b3565"
+  },
+  "model": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "glossarySha256": "0521027bd04b55bfbe724bd3a7f5b6a783c87bdb8fb0cccf56172a97081bce02",
+  "readingReceiptRange": [
+    15,
+    15
+  ],
+  "readingReceipts": [
+    {
+      "path": "localization/locales/cs/audit/semantic-083-086-winter-camp-crises-and-censored-letters.json",
+      "sha256": "0b575b039b2508c8c44e12f7e86e2f6eb57296cf265d542d62a4e87746b35df2",
+      "firstPacket": 83,
+      "lastPacket": 86,
+      "units": 241,
+      "findings": 7,
+      "regressionUnits": 16
+    }
+  ],
+  "decisions": [
+    {
+      "id": "english.lang:4170",
+      "decision": "revise",
+      "reason": "Prioritizing their own access is attributed to complaints about powers abused to control ration distribution. The common clause uses grammatically neutral verb forms after either group.",
+      "sourceUtf16Sha256": "c795dc23bc009070e35ade494e24ae962b88bba93addf7ec9faddb624226748f",
+      "reviewedTargetUtf16Sha256": "35b392d3642799ba34360e3ff039c0ba1a4076311fb3657cc412dda2e035331c",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:4168",
+          "english.lang:4169",
+          "english.lang:4171"
+        ],
+        "specialScenes": [
+          "FP-COND"
+        ],
+        "context": "Read the Militia and Overseers alternatives separately and compare the two responses."
+      },
+      "target": "Pane, s příchodem chladu se lidé začínají bát nedostatku jídla. Stěžují si, že |#if militia|Lidové milice|#endif||#if overseers|Dozorci|#endif| zneužívají své pravomoci k ovládání výdeje přídělů a upřednostňují přitom vlastní potřeby na úkor ostatních."
+    },
+    {
+      "id": "english.lang:4210",
+      "decision": "accept",
+      "reason": "Use topidla for individual workplaces, with installation performed only in the second branch.",
+      "sourceUtf16Sha256": "ef229dd20d1194dd360088a2c06a919a6aa10af773ebc3daae2ea57d7bbef94f",
+      "reviewedTargetUtf16Sha256": "05ffcf28bb2c05762a0df436ba090dedb56e7c0d266df9ec935df1742c28b708",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:4209",
+          "english.lang:4211"
+        ],
+        "specialScenes": [
+          "FP-COND"
+        ],
+        "context": "Read both exact branch expansions and the response caption."
+      },
+      "target": "Pane, lidé pracující na staveništi si stěžují na nesnesitelný chlad. Zdvořile žádají, zda byste mohl u jejich pracovišť |#if heater|zapnout|#else|nainstalovat a zapnout|#endif| topidla."
+    },
+    {
+      "id": "english.lang:4218",
+      "decision": "accept",
+      "reason": "The unnamed witness uses a gender-neutral first person. The final warning reads naturally while retaining the single terminal newline.",
+      "sourceUtf16Sha256": "264bc5c9b89025a8e7cbb01768325a1bd0ab0d1b5f2491770cedd8c915074b03",
+      "reviewedTargetUtf16Sha256": "20a2f0170a39ad208736090696d15075c4b826dd5bb39965b6fa6b28aee6aec4",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:4217",
+          "english.lang:4219"
+        ],
+        "specialScenes": [],
+        "context": "Reread the quote from the shivering to the two named cases and the final warning."
+      },
+      "target": "Pane, kvůli strašnému mrazu někteří lidé vážně onemocněli. Výpověď jednoho z postižených je dost znepokojivá:\n\n„Zpočátku jsme se jen třásli. Pak to přestalo. Přišlo mi, že jsme si na chlad zvykli, jenže Henry začal blábolit nesmysly a zíral před sebe, jako by něco viděl. Pak najednou omdlel. Přistihli jsme Jamese, jak pobíhá bez košile, úplně zmatený. Bylo to děsivé. Příště bychom si měli dobře rozmyslet, jestli pošleme lidi ven.“\n"
+    },
+    {
+      "id": "english.lang:4296",
+      "decision": "accept",
+      "reason": "Read the engineer as speaking for himself and his concerned colleagues, with bewilderment stronger than the original concern.",
+      "sourceUtf16Sha256": "66e1acf49bc3fd22bd05bdf69e5ffe17b9268d13e96c47ef9fbc4d0142b6c8bb",
+      "reviewedTargetUtf16Sha256": "2dccf64385036132b95605249485c1893a5b218cd41eda67a4ea5a403a7573fc",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:4294",
+          "english.lang:4295",
+          "english.lang:4297"
+        ],
+        "specialScenes": [],
+        "context": "Compare the direct question to the two separate coal responses and preserve apparent commitment."
+      },
+      "target": "Přichází za vámi znepokojený inženýr:\n\n„Pane, vaše zjevná posedlost uhlím nám s kolegy dělá starosti, ba nás přímo mate. Máme zpoždění, a přesto jako bychom se soustředili na hromadění uhlí. Má to nějaký zvláštní důvod?“"
+    },
+    {
+      "id": "english.lang:4316",
+      "decision": "accept",
+      "reason": "The worker is addressing other workers. A third-person question preserves the boss as the subject of their criticism.",
+      "sourceUtf16Sha256": "c84af41cef493936a87ce5bcac2ee1084668809b2e110844a07472735cdf0c74",
+      "reviewedTargetUtf16Sha256": "758336c6b3e2d990912d34efc7de2db46a72d8b33d448c9b911b522e00a4c021",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:4314",
+          "english.lang:4315",
+          "english.lang:4317"
+        ],
+        "specialScenes": [],
+        "context": "Reread the strike report and the speaker's full quote, retaining the alleged causal chain and question."
+      },
+      "target": "Pane, na staveništi se přestalo pracovat!\n\nJeden dělník vyleze na převrácené kolečko a křičí na ostatní: „Naše kamarády to pohřbilo zaživa. Celé hodiny trpěli a čekali na pomoc, která nikdy nepřišla, protože nám šéf poručil pracovat dál! Koho z nás příště obětují, aby stihli termín?!“"
+    },
+    {
+      "id": "english.lang:4354",
+      "decision": "accept",
+      "reason": "The next order is the last one that can arrive before the temperature drop.",
+      "sourceUtf16Sha256": "44f32c03954ce66acf97aead28c3196a75ea6bbefda5b9df6e6c67f168bfb253",
+      "reviewedTargetUtf16Sha256": "911d99df831beeb85fc528e2a9e3217f1a75d3c0f111c0cd3e8b0d8897236034",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:4352",
+          "english.lang:4353",
+          "english.lang:4355"
+        ],
+        "specialScenes": [],
+        "context": "Read the two order choices and distinguish the time window from the shipment's expected arrival."
+      },
+      "target": "Pane, plavba se brzy přeruší. Tohle je naše poslední příležitost objednat suroviny přes telegrafní stanici.\n\nPotom už zásilka nestihne dorazit před poklesem teploty."
+    },
+    {
+      "id": "english.lang:4381",
+      "decision": "revise",
+      "reason": "The father credits the interlocutor for making him keep his head. Preserve the invoked blessing and colloquial voice.",
+      "sourceUtf16Sha256": "2cc4848af8abf6d3365739c4dffe91e1016cdae26be47dae75c7e852e27cc185",
+      "reviewedTargetUtf16Sha256": "b507752a24827b54fbf452b9583a72baceca2e25c1986bde58b02fcd40642324",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:4380",
+          "english.lang:4382"
+        ],
+        "specialScenes": [],
+        "context": "Read the whole testimonial, keeping the wages, wife and doctor's forecast distinct."
+      },
+      "target": "Pane, otec nemocného dítěte vám chce poděkovat. Dostal zprávu z domova.\n\n„Bůh vám žehnej, pane, že jste mě přiměl zachovat chladnou hlavu. Z mojí výplaty mohla žena zaplatit léčení pro malou. Doktor říká, že to zvládne. Doma bych toho stejně moc nezmohl.“"
+    }
+  ]
+}
