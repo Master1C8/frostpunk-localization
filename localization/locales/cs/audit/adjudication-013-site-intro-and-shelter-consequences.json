@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "locale": "cs",
+  "role": "coordinator semantic adjudication",
+  "baseline": {
+    "path": "dist/cs-semantic-baseline-20261122/manifest.json",
+    "sha256": "68f32b77d5291d268effdf628e73832c31cdbe8ee45b629a3e8a1b52272dbb5f"
+  },
+  "target": {
+    "path": "dist/cs-ordinary-210-20261122/draft-b1117982363d185d.lang",
+    "sha256": "b1117982363d185defcd577e9dbb9366a9188fb34f28485a90831aa6007b3565"
+  },
+  "model": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "glossarySha256": "0521027bd04b55bfbe724bd3a7f5b6a783c87bdb8fb0cccf56172a97081bce02",
+  "readingReceiptRange": [
+    13,
+    13
+  ],
+  "readingReceipts": [
+    {
+      "path": "localization/locales/cs/audit/semantic-073-074-convoy-builder-arrival-and-general-strike.json",
+      "sha256": "3e84f5889205314c203e96cff5c19cf9a9c4667b47070a68515d19cfe318348e",
+      "firstPacket": 73,
+      "lastPacket": 74,
+      "units": 123,
+      "findings": 2,
+      "regressionUnits": 16
+    }
+  ],
+  "decisions": [
+    {
+      "id": "english.lang:3686",
+      "decision": "accept",
+      "reason": "The crew was drawn by secure employment and wanted to leave unrest and queues behind. Its later surprise remains separate.",
+      "sourceUtf16Sha256": "119c9f38ca5ac9ce07f6cd4d50a089ca34edb0e430860bb19d7c661c904f21b4",
+      "reviewedTargetUtf16Sha256": "4d9c91883d6c067e21ae60eb72e43856165df5703917e6830b74b07a38d7fb00",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:3685",
+          "english.lang:3687"
+        ],
+        "specialScenes": [],
+        "context": "Reread the three paragraphs with the intro title and verify the site number and cause, preserving the return constraint."
+      },
+      "target": "Překonali jsme rozbouřená severní moře, abychom dorazili na Staveniště 113. Máme tu vybudovat největší zázrak techniky: generátor.\n\nVaše posádka se nechala zlákat příslibem stálé práce a chtěla nechat za sebou dělnické bouře i fronty na chléb. Pustá krajina kolem staveniště ji přesto trochu zaskočila. Dostala pokyn, aby se neptala na podrobnosti... a teď už není cesty zpět.\n\nNikdo se neshodne, proč má tahle zakázka tak vysokou prioritu, když se situace v říši zhoršuje. Vaši nadřízení ale mluví jasně: je to nejdůležitější úkol vašeho života."
+    },
+    {
+      "id": "english.lang:3748",
+      "decision": "accept",
+      "reason": "Lack of shelter is the stated concern after the colds. The Efficiency effect remains tentative over time.",
+      "sourceUtf16Sha256": "e41d44eea56000393158a753d1253acb45f9510aa9c5e8d840617dda23348825",
+      "reviewedTargetUtf16Sha256": "219caa8f9a4d062255ca5c12ec9e3ed9c5df263a197c3fd717142a90fa7b7ba6",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:3746",
+          "english.lang:3747",
+          "english.lang:3749"
+        ],
+        "specialScenes": [],
+        "context": "Compare the affected people and separate shelter deadline, keeping time and scope in their own fields."
+      },
+      "target": "Pane, několik našich lidí se nachladilo, protože spali na zemi. Měli bychom jim zajistit nějaké ubytování. Jinak by se to časem mohlo projevit na naší efektivitě."
+    }
+  ]
+}
