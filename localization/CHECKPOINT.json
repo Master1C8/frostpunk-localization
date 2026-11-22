@@ -28009,7 +28009,7 @@
       "updatedAt": "2026-11-22",
       "scope": "Local Czech text and fonts, GOG macOS x86_64 content 1.6.1.",
       "status": "Czech text is complete. Coordinator corrections were rebuilt; independent editorial review and release verification are pending.",
-      "currentStage": "editorial-closure-ready",
+      "currentStage": "independent-editorial-review",
       "corpusFontPreflight": {
         "status": "All corrected corpus characters covered by the verified bitmap assets. Check again against the exact eventual installed ZIP.",
         "path": "dist/cs-prereview-corrected-20261122/corpus-font-preflight.json",
@@ -28109,7 +28109,7 @@
         "source": "passed",
         "glossary": "passed retained local reviews",
         "translate-edit": "complete with compiled coverage of 23,479 dispositions",
-        "editorial": "frozen candidate; separate owner authorization pending",
+        "editorial": "owner-authorized independent review in progress",
         "resources": "final-to-date candidate passed complete bitmap coverage and guard preflights",
         "package": "assembly guarded by clean independent editorial acceptance",
         "runtime": "exact release ZIP unbuilt; separately authorized game launch pending",
@@ -28501,8 +28501,32 @@
         "ownerRiskDecision": "Owner explicitly authorized Czech game-text translation while the remaining early feasibility checks are open."
       },
       "independentEditorialReview": {
-        "status": "not-run",
-        "authorization": "separate owner authorization required before launch"
+        "status": "in-progress",
+        "reviewer": {
+          "provider": "openai",
+          "model": "gpt-6.2-sol",
+          "reasoning": "medium",
+          "forkTurns": "none",
+          "agentId": "/root/cs_editorial",
+          "sessionId": "01a2032e-9a7e-71a3-a1f7-e122ac6bfc16"
+        },
+        "authorization": {
+          "path": "dist/cs-independent-editorial-20261122/reviewer-authorization.json",
+          "sha256": "0f3ebd0e0d0f4e203247f00c699dbef42e0cdedb987356eef40d02126af27e9c"
+        },
+        "observedModel": {
+          "path": "dist/cs-independent-editorial-20261122/reviewer-model-verification.json",
+          "sha256": "0b69fd91ae37efe7b07c697804eacc7adead796856e8b9c34c8da7bf8013b1ef"
+        },
+        "coordinatorLaunchBaseline": {
+          "path": "dist/cs-independent-editorial-20261122/coordinator-launch-baseline.json",
+          "sha256": "ee24d7e667cfd2870eb9e4fd7a8501c139e57a8991e1fd302f813b16977e4b07"
+        },
+        "input": {
+          "path": "dist/cs-editorial-prereview-20261122/manifest.json",
+          "sha256": "ad03a799d9298e8c8c9e9718b28138cfba35470ee445647af0c7a9912216067d"
+        },
+        "outputDirectory": "dist/cs-independent-editorial-20261122"
       },
       "usage": {
         "sessionId": "01a1ff3a-cb72-7141-b675-5f6906ccc083",
@@ -28530,7 +28554,7 @@
           "sha256": "ee7625676a01711f3dec0260be67452504cdeb01d483bc7a4251a1e235a4fcb2"
         }
       },
-      "nextAction": "Await separate owner authorization for the Czech independent editorial reviewer. Use the frozen current closure and pin OpenAI gpt-6.2-sol / medium with no inherited history. Reconcile findings and exact dependency deltas before ZIP assembly. Obtain a separate owner decision for the final muted runtime test.",
+      "nextAction": "Observe the existing Czech reviewer and reconcile exact per-packet evidence. Apply any accepted findings to authored inputs, rebuild and verify all affected dependencies, and obtain clean independent acceptance before building the ZIP.",
       "configuration": {
         "path": "localization/locales/cs/translation.json",
         "sha256": "c6570b9539def809e86668f14a9c20b3af5318f198d9dba4bceedd848d1f93b6"
