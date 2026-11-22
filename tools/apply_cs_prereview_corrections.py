@@ -80,6 +80,10 @@ def apply(output, decisions_path):
     assert validate_target(source, target)
     expected = build_lang(target)
     assert ids == [f'english.lang:{i}' for i, (a, b) in enumerate(zip(previous, target)) if a != b]
+    assert [r['key'] for r in initial] == [r['key'] for r in source]
+    total = [f'english.lang:{i}' for i, (a, b) in enumerate(zip(initial, target)) if a['value'] != b['value']]
+    restored = [identity for identity in ids if identity not in total]
+    assert set(total) == (set(application['changedLang']) | set(ids)) - set(restored)
 
     config_path = ROOT / draft['config']['path']
     config = document(config_path)
@@ -143,11 +147,9 @@ def apply(output, decisions_path):
     write_rebind_outputs(writes, frozen, receipt, encode(plan), write_one)
     assert compile_at(output / 'build') == compile_at(output / 'rebuild') == proposed
     verification = output / 'build/verification.json'
-    total = [f'english.lang:{i}' for i, (a, b) in enumerate(zip(initial, target)) if a != b]
-    assert set(total) == set(application['changedLang']) | set(ids)
     report = dict(
         application, sourceCommit=head, previousApplication=original_application_ref,
-        prereviewDecisions=decision_ref, prereviewChangedLang=ids, changedLang=total,
+        prereviewDecisions=decision_ref, prereviewChangedLang=ids, restoredBaselineLang=restored, changedLang=total,
         configuration=evidence(config_path), specialSceneDecisions=fresh_special, specialSceneChanges=cases,
         afterLang=evidence(load(verification.read_bytes())['artifact']),
         buildVerification=evidence(verification), rebuildVerification=evidence(output / 'rebuild/verification.json'),

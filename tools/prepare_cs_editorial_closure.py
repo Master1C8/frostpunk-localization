@@ -105,7 +105,7 @@ def main():
     locale = load(raw)['locales']['cs']
     audit = locale['semanticAudit']
     baseline_ref = audit['baseline']
-    application_ref = locale['semanticCorrectionApplication']['manifest']
+    application_ref = locale.get('preReviewCorrectionApplication', locale['semanticCorrectionApplication'])['manifest']
     baseline, applied = (load(pin(**ref)) for ref in (baseline_ref, application_ref))
     assert applied['completeAdjudication'] and applied['applied'] and applied['baseline'] == baseline_ref
     assert applied['beforeLang'] == baseline['target'] and applied['afterLang'] == locale['draft']['compiledLang']
@@ -156,7 +156,20 @@ def main():
                 related.update(links)
                 selectors.append({'id': identity, 'sourceIds': [identity, *links],
                                   'reason': decision['dependencies']['context']})
-    selected_groups = {group_by_id[i] for i in changed}
+    prereview_ids = set()
+    if 'prereviewDecisions' in applied:
+        prereview = load(pin(**applied['prereviewDecisions']))
+        assert prereview['beforeLang'] == load(pin(**applied['previousApplication']))['afterLang']
+        assert [r['id'] for r in prereview['changes']] == applied['prereviewChangedLang']
+        for item in prereview['changes']:
+            identity = item['id']
+            assert current[identity]['target'] == item['target']
+            assert current[identity]['sourceUtf16Sha256'] == item['sourceUtf16Sha256']
+            prereview_ids.add(identity)
+            related.update(item['dependencyIds'])
+            selectors.append({'id': identity, 'sourceIds': [identity, *item['dependencyIds']],
+                              'reason': item['reason']})
+    selected_groups = {group_by_id[i] for i in changed | prereview_ids}
     context = related | {i for group in selected_groups for i in groups[group]}
     glossary_raw = baseline_output('glossary-cs.json')
     glossary = load(glossary_raw)
