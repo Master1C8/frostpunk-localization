@@ -220,6 +220,7 @@ def apply(spec, spec_ref, draft, closure_ref, edits, output, head, initial_statu
     special = load(pin(**special_ref))
     cases = load(pin('localization/source/special-scenes.json', build['registrySha256']))['cases']
     affected = {}
+    rebound_wording = False
     for case in cases:
         row = special['cases'][case['id']]
         old, new = (case_values_sha256(case, lang) for lang in (before, after))
@@ -229,7 +230,13 @@ def apply(spec, spec_ref, draft, closure_ref, edits, output, head, initial_statu
         if touched:
             affected[case['id']] = touched
             row['targetValuesSha256'] = new
-    if affected:
+        for batch in row.get('wordingBatches', []):
+            path = (ROOT / batch['path']).resolve()
+            if path in documents:
+                pin(**batch)
+                batch['sha256'] = sha(encode(documents[path]))
+                rebound_wording = True
+    if affected or rebound_wording:
         special['independentEditorialRebinding'] = {
             'previousDecision': previous_special, 'review': closure_ref, 'adjudication': spec_ref,
             'compiledLangSha256': sha(expected), 'changedCases': list(affected)}

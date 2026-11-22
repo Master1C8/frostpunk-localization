@@ -11,11 +11,11 @@ from verify_ar_independent_review import REVIEWER, manifest_output, verify_struc
 from verify_cs_semantic_adjudication import pinned
 
 
-def preflight(reference):
+def preflight(reference, locale='cs'):
     manifest = load(pinned(reference))
-    assert manifest['locale'] == 'cs' and manifest['cycle'] >= 2
-    replay, outputs, _ = prepare(manifest['correction'])
-    assert replay == manifest, 'Czech editorial delta does not match the correction inputs'
+    assert manifest['locale'] == locale and manifest['cycle'] >= 2
+    replay, outputs, _ = prepare(manifest['correction'], locale)
+    assert replay == manifest, 'Editorial delta does not match the correction inputs'
     for name, raw in outputs.items():
         assert manifest_output(reference, manifest, name) == raw
     packets = load(outputs['packet-index.json'])

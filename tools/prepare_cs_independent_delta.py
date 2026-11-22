@@ -33,7 +33,7 @@ CONTEXT_LOCAL_TERMS = {
 }
 
 
-def prepare(correction_ref):
+def prepare(correction_ref, locale='cs'):
     frozen = {}
 
     def pin(ref):
@@ -57,10 +57,14 @@ def prepare(correction_ref):
     verification_ref = decisions['verification']
     verified = load(pin(verification_ref))
     cycle = correction['cycle']
-    assert correction['locale'] == prior['locale'] == verified['locale'] == decisions['locale'] == 'cs'
-    assert cycle == prior['cycle'] + 1 and correction['beforeLang'] == prior['target'] == verified['target']
-    assert prior_ref == verified['closureManifest'] == decisions['closureManifest'] and not verified['clean']
-    assert prior['closureIdsSha256'] == verified['closureIdsSha256']
+    assert correction['locale'] == prior['locale'] == decisions['locale'] == locale
+    assert cycle == prior['cycle'] + 1 and correction['beforeLang'] == prior['target']
+    assert prior_ref == verified['closureManifest'] == decisions['closureManifest']
+    if locale == 'cs':
+        assert verified['locale'] == locale and verified['target'] == prior['target'] and not verified['clean']
+        assert prior['closureIdsSha256'] == verified['closureIdsSha256']
+    else:
+        assert locale == 'hu' and verified['reviewedTarget'] == prior['target'] and verified['findings']
     assert verified['reviewedUnits'] == prior.get('reviewUnits', prior['closureUnits'])
 
     baseline_ref = prior['baseline']
@@ -108,7 +112,8 @@ def prepare(correction_ref):
     mandatory_raw = output(prior_ref, prior, 'mandatory-regressions.json')
     mandatory = load(mandatory_raw)['ids']
     assert len(mandatory) == prior['mandatoryRegressionUnits']
-    glossary_raw = output(prior_ref, prior, 'glossary-cs.json')
+    glossary_filename = f'glossary-{locale}.json'
+    glossary_raw = output(prior_ref, prior, glossary_filename)
     glossary = load(glossary_raw)
     canonical_ref, = [ref for ref in baseline['frozenInputs'] if ref['path'].endswith('/frostpunk/glossary.json')]
     terms = load(pin(canonical_ref))
@@ -118,9 +123,12 @@ def prepare(correction_ref):
     owner = {row['id']: parent(row.get('key'), row['id']) for row in after}
     for i in order:
         groups[owner[i]].append(i)
-    context = {member for i in changed for member in groups[owner[i]]}
-    scenes = load(pin(baseline['specialScenes']))['cases']
     links = {i for entry in edits.values() for i in entry['dependencyIds']}
+    context_scope = set(changed)
+    if locale == 'hu':
+        context_scope.update(links)
+    context = {member for i in context_scope for member in groups[owner[i]]}
+    scenes = load(pin(baseline['specialScenes']))['cases']
     runtime = set()
     for scene in scenes:
         name = scene['id']
@@ -146,12 +154,12 @@ def prepare(correction_ref):
     for item in affected_terms(terms, glossary, past, current, set(changed)):
         identifier = item['id']
         triggers = {int(i.rsplit(':', 1)[1]) for i in item['triggerIds']}
-        local = CONTEXT_LOCAL_TERMS.get(identifier)
+        local = CONTEXT_LOCAL_TERMS.get(identifier) if locale == 'cs' else None
         if local is not None and triggers <= local[0]:
             assert set(item['triggerIds']) <= context
             excluded_matches.append({'id': identifier, 'triggerIds': item['triggerIds'], 'reason': local[1]})
             continue
-        if identifier == 'frostpunk-citizens' and triggers <= {21441, 21443, 21444}:
+        if locale == 'cs' and identifier == 'frostpunk-citizens' and triggers <= {21441, 21443, 21444}:
             typed = ('Population/AgentTypes/', 'Population/SocialClasses/')
             item['sourceIds'] = [i for i in item['sourceIds'] if current[i]['key'].startswith(typed)]
             assert set(item['triggerIds']) <= set(item['sourceIds'])
@@ -189,14 +197,14 @@ def prepare(correction_ref):
         'changed-ids.txt': ('\n'.join(changed) + '\n').encode(),
         'closure-ids.txt': ('\n'.join(closure['closureIds']) + '\n').encode(),
         'review-ids.txt': ('\n'.join(delta['reviewIds']) + '\n').encode(),
-        'mandatory-regressions.json': mandatory_raw, 'glossary-cs.json': glossary_raw,
+        'mandatory-regressions.json': mandatory_raw, glossary_filename: glossary_raw,
         'review-rows.jsonl': json_lines(review), 'native-authored.json': native,
         'editable-credit-headings.jsonl': json_lines(credits), 'timed-subtitle-cues.json': encode(tracks), **packets,
     }
     assert sha(outputs['review-ids.txt']) == ids_hash(delta['reviewIds'])
     reviewed = set(delta['reviewIds'])
     manifest = {
-        'schemaVersion': 1, 'locale': 'cs', 'cycle': cycle, 'baseline': baseline_ref, 'correction': correction_ref,
+        'schemaVersion': 1, 'locale': locale, 'cycle': cycle, 'baseline': baseline_ref, 'correction': correction_ref,
         'previousClosure': prior_ref, 'previousVerification': verification_ref, 'target': correction['target'],
         'native': native_ref, 'currentGlossaryFingerprint': prior['currentGlossaryFingerprint'],
         'imageTextScope': prior['imageTextScope'], 'closureUnits': len(review), 'changedUnits': len(changed),
@@ -209,6 +217,8 @@ def prepare(correction_ref):
         },
         'outputs': {name: {'sha256': sha(data), 'bytes': len(data)} for name, data in outputs.items()},
     }
+    if locale == 'hu':
+        manifest['model'] = prior['model']
     return manifest, outputs, frozen
 
 
@@ -218,16 +228,17 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--correction', type=Path, required=True)
     parser.add_argument('--output', type=Path, required=True)
+    parser.add_argument('--locale', choices=('cs', 'hu'), default='cs')
     args = parser.parse_args()
     output = args.output.resolve()
     correction = args.correction.resolve()
     assert (ROOT / 'dist') in output.parents and not output.exists()
     reference = {'path': str(correction.relative_to(ROOT)), 'sha256': sha(correction.read_bytes())}
-    manifest, files, frozen = prepare(reference)
+    manifest, files, frozen = prepare(reference, args.locale)
     output.mkdir()
     write_rebind_outputs({output / name: data for name, data in files.items()}, frozen,
                          output / 'manifest.json', encode(manifest))
-    print(f"{manifest['reviewUnits']} independent Czech delta units in {manifest['packets']} packets")
+    print(f"{manifest['reviewUnits']} independent {args.locale} delta units in {manifest['packets']} packets")
 
 
 if __name__ == '__main__':
