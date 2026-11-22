@@ -28009,7 +28009,18 @@
       "updatedAt": "2026-11-22T08:40:53+07:00",
       "scope": "Local Czech text and fonts, GOG macOS x86_64 content 1.6.1.",
       "status": "Ordinary Czech text translation and contextual editing in progress.",
-      "currentStage": "semantic-corrections-ready",
+      "currentStage": "semantic-corrections-applied",
+      "semanticCorrectionApplication": {
+        "manifest": {
+          "path": "dist/cs-semantic-corrected-20261122/corrections.json",
+          "sha256": "6b75e6e3a3a26672d854714de348536c92c687262fc78267a3f21cd02a986c4e"
+        },
+        "changedLang": 1009,
+        "changedSubtitleCues": 4,
+        "changedCreditSpans": 5,
+        "sourceFilesUpdated": 271,
+        "rebuiltWithoutDifferences": true
+      },
       "semanticCorrectionPreview": {
         "status": "overlay compiled; authoring sources unchanged",
         "findingsDecided": 529,
@@ -28471,7 +28482,7 @@
           "sha256": "ee7625676a01711f3dec0260be67452504cdeb01d483bc7a4251a1e235a4fcb2"
         }
       },
-      "nextAction": "Apply the fully adjudicated Czech corrections through tools/apply_cs_semantic_corrections.py. Rebuild and reread the exact affected dependency closure. Obtain separate owner authorization for independent editorial review and the final game launch.",
+      "nextAction": "Freeze exact correction dependencies and reread them, then obtain separate owner authorization for independent editorial review. The final game launch needs separate authorization.",
       "configuration": {
         "path": "localization/locales/cs/translation.json",
         "sha256": "322cd82b77ff8c28e7b59bbe95b1c51e797ebf3b5c2d1e86ecbaf92308ee0510"
@@ -28479,15 +28490,15 @@
       "draft": {
         "config": {
           "path": "localization/locales/cs/translation.json",
-          "sha256": "322cd82b77ff8c28e7b59bbe95b1c51e797ebf3b5c2d1e86ecbaf92308ee0510"
+          "sha256": "c6570b9539def809e86668f14a9c20b3af5318f198d9dba4bceedd848d1f93b6"
         },
         "verification": {
-          "path": "dist/cs-ordinary-210-20261122/verification.json",
-          "sha256": "79f6c93d17fca08758f3f616c322ceb4db00b21867db3ce3f45f4328d7512e19"
+          "path": "dist/cs-semantic-corrected-20261122/build/verification.json",
+          "sha256": "0ae17b8186256a771cb307d989a64d6d876cb489c1f80a84b7f3290b378ac09d"
         },
         "compiledLang": {
-          "path": "dist/cs-ordinary-210-20261122/draft-b1117982363d185d.lang",
-          "sha256": "b1117982363d185defcd577e9dbb9366a9188fb34f28485a90831aa6007b3565"
+          "path": "dist/cs-semantic-corrected-20261122/build/draft-0bdf88cf61624a23.lang",
+          "sha256": "0bdf88cf61624a23a6d62a1b2ad2bea51dab9ddebb9496ec1f824a20425385a4"
         },
         "translatedAndImmediatelyEditedLangRecords": 22542,
         "intentionalUnchangedLangRecords": 933,
@@ -28508,7 +28519,7 @@
           "FP-CN-GREETINGS"
         ],
         "timedSubtitleCues": 59,
-        "reproducibility": "Current draft passed compiler read-back, whole-value lock comparison and batch fingerprint verification.",
+        "reproducibility": "The complete coordinator correction set passed the overlay compiler, normal build, and a second normal build with the same LANG bytes.",
         "batches": [
           {
             "path": "localization/locales/cs/batches/001-creve-neige.json",
@@ -28532,7 +28543,7 @@
           },
           {
             "path": "localization/locales/cs/batches/005-reaction-allusions.json",
-            "sha256": "b47c594087c99550d4ee754e678cf66e22b32318a6ef20c46f854a3b33d005cb",
+            "sha256": "c11cbde36316a273497ec5f834dd1c556d0dca5680304c838946b5a184828bc9",
             "dispositions": 5
           },
           {
@@ -28557,17 +28568,17 @@
           },
           {
             "path": "localization/locales/cs/batches/010-conditional-health-food-shelter.json",
-            "sha256": "e7054d72ed983754ca1ea1fa9f88951d4f0e765a4e8952880080387f308b755e",
+            "sha256": "335481b8f654ef3cb7be97603278bf2592b070b608b31d72077ca51dd8eb3142",
             "dispositions": 8
           },
           {
             "path": "localization/locales/cs/batches/011-conditional-safety-and-heating.json",
-            "sha256": "d693b010fefc4accde52240c7b42226850eba3fd190343a3921af8124af59dd4",
+            "sha256": "824a18c5a39fc9402e6afde8e350abf952e2446aee434e926a171406c515d39b",
             "dispositions": 7
           },
           {
             "path": "localization/locales/cs/batches/012-conditional-mini-snops.json",
-            "sha256": "83e28f05961174b6fa2bfb26e3202bb2d30c4124465a93eb930340063972c0a5",
+            "sha256": "24486f7bfee3c77a27f8206bb92ed6cc06837fb811b0bd6a36832a8dc5628cb3",
             "dispositions": 5
           },
           {
@@ -28577,7 +28588,7 @@
           },
           {
             "path": "localization/locales/cs/batches/014-conditional-builders-act-three.json",
-            "sha256": "0c8eb21cc8dd60812d6de60b3cc476ae920fe0e63f0672fab45f3ea33265a6a5",
+            "sha256": "d37c475c9f426db04e6ab110f109341c319bea7f428888f2ecb037350356d1b0",
             "dispositions": 6
           },
           {
@@ -28587,32 +28598,32 @@
           },
           {
             "path": "localization/locales/cs/batches/016-conditional-builders-telegrams.json",
-            "sha256": "10a052453b390e0e10d5398a24380be663336b07c0c538933b9082f3b8df782f",
+            "sha256": "f3e290447ce26b3256f6172bc0fecea7e1d2c4b8b0c7d3742866f5b9fdbb55b5",
             "dispositions": 5
           },
           {
             "path": "localization/locales/cs/batches/017-conditional-failures-diplomacy-and-advice.json",
-            "sha256": "f83ad2385fff35029a05754601b15a5d7adc3acbb30a0155108816ce4331437a",
+            "sha256": "35ea892e6e3344e38fc70abc0127acc2625569523ca63ad2dd61c4f455633882",
             "dispositions": 8
           },
           {
             "path": "localization/locales/cs/batches/018-conditional-promise-failures.json",
-            "sha256": "2b8b4f112919b3a59339f402010cb16ab072fef50b854156c1c332620c57667b",
+            "sha256": "fb7ee3c123dfe40009a58c452db1f6bf921fd4bf39296d765d41b99079812465",
             "dispositions": 18
           },
           {
             "path": "localization/locales/cs/batches/019-conditional-faith-and-order.json",
-            "sha256": "4ae9ed6097bcff6a76bdd2a2a65326fa8a71b10b00871d9f3a716db25dee869b",
+            "sha256": "edec65547c4257b4d6d53cd5fea1ac3d47679491c657a6ec06763abd5c094c0d",
             "dispositions": 9
           },
           {
             "path": "localization/locales/cs/batches/020-conditional-tutorial-and-technology.json",
-            "sha256": "f313a06868b848f7f1b5391d29e70a17d6b86f1a29258b4832179f14ce213ca5",
+            "sha256": "4c3eb129905c0f215e981f6b46b5db45b95d574a32b35a7b9c5b0f64714fb50a",
             "dispositions": 9
           },
           {
             "path": "localization/locales/cs/batches/021-conditional-economy-and-expedition-ui.json",
-            "sha256": "5bd707bfbf534d80c87ab31653801c998efe8e69964e36461f2c524a57ba2bf2",
+            "sha256": "892464bbca634f0ffd97c59408254a91ed87d9eb2975d81cf320197da0bc53b5",
             "dispositions": 11
           },
           {
@@ -28632,17 +28643,17 @@
           },
           {
             "path": "localization/locales/cs/batches/025-dynamic-buildings-and-expeditions.json",
-            "sha256": "cc6283fd2c9f771f14b5b8f089d3516c7efdb7e6f72be1b08a3bf72969fe84eb",
+            "sha256": "b148e768a08de8eacda33efefb1112c2513f5450cf35368bafebeac44bed9160",
             "dispositions": 22
           },
           {
             "path": "localization/locales/cs/batches/026-dynamic-frostland-storm-and-errors.json",
-            "sha256": "a2f17b3bded94a05ade9e62f95287a62ac395ef7f03078de0fe04c036f21acb7",
+            "sha256": "229cccd8c0b9c2c565ebc3b55e696bd61dc316f764ada72e446c671b48b6766b",
             "dispositions": 26
           },
           {
             "path": "localization/locales/cs/batches/027-dynamic-expedition-status.json",
-            "sha256": "3204731be07d08a0d6382c55ffc58d3b4833c7eedf7bea0d2b46532dfd214243",
+            "sha256": "98ff9f2353e9300f7b0a16c108a157e7975b4bb614c58ad0b569448b05591f42",
             "dispositions": 26
           },
           {
@@ -28652,7 +28663,7 @@
           },
           {
             "path": "localization/locales/cs/batches/029-dynamic-cannibalism-and-snops-quests.json",
-            "sha256": "8c94c7863821f1a95b19c13de484ad0f6157fc0c9f0ed307a988cf13a3868572",
+            "sha256": "304a0b88e89ef3fc3d44448697dce09d071c7396ebf01fa6ac33275dad6176f6",
             "dispositions": 26
           },
           {
@@ -28667,22 +28678,22 @@
           },
           {
             "path": "localization/locales/cs/batches/032-dynamic-builders-supplies-and-negotiations.json",
-            "sha256": "69c635617d088671f3919eb36c5b352997aeb33c9ec99b00220675a69ac49156",
+            "sha256": "1035a2f48252fe0100de149275ebf022ba0dad2d2f49b1186e832615764e7f8b",
             "dispositions": 22
           },
           {
             "path": "localization/locales/cs/batches/033-dynamic-custom-diplomacy-and-faith.json",
-            "sha256": "416dad0bb4dd0d179b3d202ee4077c9fec29660c612250f0e6356656b37b84a6",
+            "sha256": "2a93fd818b4119aad329757295e9a8861453f73d1f055b35c5ce3e78379c8e43",
             "dispositions": 11
           },
           {
             "path": "localization/locales/cs/batches/034-dynamic-storm-and-frostland-outcomes.json",
-            "sha256": "e54b1af43ff1a3003408fc2089406f07491415533695de7a68cab9f3520fe87b",
+            "sha256": "99eb29bb43aefd64821a44ecdc70767bc81057fbe262d8ea93144a6f790b8cff",
             "dispositions": 29
           },
           {
             "path": "localization/locales/cs/batches/035-dynamic-frostland-story.json",
-            "sha256": "a405e109c80ae3baa99447170e68157369854bcdf87ce741ef78944e6d6dde95",
+            "sha256": "60c3a6eaa98963f4f6e137fab52a75ba874460acdd67833e5b23d20731947282",
             "dispositions": 55
           },
           {
@@ -28692,12 +28703,12 @@
           },
           {
             "path": "localization/locales/cs/batches/037-dynamic-londoners-and-new-order.json",
-            "sha256": "e118b4f495fffa037f30b12d4f8e83f31ad724960a466dc24a0e1cff11975ce3",
+            "sha256": "f1e33878986eac2ba63c9ac49b1f61e6bd57770d3ee2fd15eeeebe2e485f2592",
             "dispositions": 24
           },
           {
             "path": "localization/locales/cs/batches/038-dynamic-diplomatic-greetings-and-refugee-promises.json",
-            "sha256": "152c11b5bb6afe0c086a12d7f664c096c5fd9f68bb6b62742f8412f2e9364ba7",
+            "sha256": "f639a48702f7cb9e2c5e1e59d8c3b47dc1a9e4d38844c13dc612e06b2c9cae26",
             "dispositions": 8
           },
           {
@@ -28717,7 +28728,7 @@
           },
           {
             "path": "localization/locales/cs/batches/042-dynamic-simple-version-snops.json",
-            "sha256": "86596b98c696bb8489038c8b22f043e73bb8e447d775510d5dc3c5ba791cedfb",
+            "sha256": "00cbf4a73043468ba696e95700bbd262daf191320f43882f968abd764a07a4f8",
             "dispositions": 27
           },
           {
@@ -28727,122 +28738,122 @@
           },
           {
             "path": "localization/locales/cs/batches/044-dynamic-winterhome-evacuation.json",
-            "sha256": "63ad160e6103ea102534c3192d721c5c6808e545884a56025d90e357cd4100f4",
+            "sha256": "2d734596c290911d9f1d811b020f6c756ccfea4b78f085477996d4161933b66a",
             "dispositions": 9
           },
           {
             "path": "localization/locales/cs/batches/045-dynamic-weather-and-errors.json",
-            "sha256": "69182b321d3acc568bdda244e4c7d7e47c82f14110fd853ca57fb90da4ecdaa6",
+            "sha256": "9ed82f3b83185e2e59df91e2ea27dcd3cbf8d158f26822256ed972e42eefa61e",
             "dispositions": 24
           },
           {
             "path": "localization/locales/cs/batches/046-dynamic-gameplay-notifications.json",
-            "sha256": "c7cfdcf6be2fa1eba904f57423707e434ba336b436008947964f845829b9a4b6",
+            "sha256": "8dfd8a8950d54e1e522eefe351dd2eb3473dbf5191ef3bb19f3d83502f4030dd",
             "dispositions": 28
           },
           {
             "path": "localization/locales/cs/batches/047-dynamic-population-loss.json",
-            "sha256": "7e38e6e382507784dd69c9b60d31eee2919d4f5bb4330dfd30a2d620f4887777",
+            "sha256": "bc9e2901b35a2ddbb843ed96526daacf0e8f2f638b9095d463d1b9e380cbdaa7",
             "dispositions": 34
           },
           {
             "path": "localization/locales/cs/batches/048-dynamic-quest-formats.json",
-            "sha256": "fc7acec5e2e3d0f34970cfb4171b5aabc0c6bd4f7e68c52eea14bc0f2d3fb457",
+            "sha256": "16b4df0caa1e4a33cc554f512dbe0368537d4eaeb24c554517a48fae55f81213",
             "dispositions": 6
           },
           {
             "path": "localization/locales/cs/batches/049-dynamic-building-effects-and-ui.json",
-            "sha256": "276632b2cda198ab72cdc47ac44140171385362c9ee4a8fa40034cce45693f1a",
+            "sha256": "fb9a463fb6751636bacc656074b9530d7c24df3c50910a145ddae6dcd7c4a68b",
             "dispositions": 14
           },
           {
             "path": "localization/locales/cs/batches/050-dynamic-assignments-and-world-map.json",
-            "sha256": "a6d401af32147b5518e44e2143f6b92b24bf6051c3b38df76233a5c40ee13bad",
+            "sha256": "f039a76681e7e63aa15d13044b2f8efd03bf334b51d3331704ae4bef74ff2505",
             "dispositions": 18
           },
           {
             "path": "localization/locales/cs/batches/051-dynamic-objective-templates.json",
-            "sha256": "e0db354fa69e5abb74367cd4e8441540fe76c2cd3f7793fca09d7f722599c3d4",
+            "sha256": "6e777dfebee67164e01576d682f79567098d6f9c8c15fa64f9f9efd942efda98",
             "dispositions": 63
           },
           {
             "path": "localization/locales/cs/batches/052-dynamic-population-resources-and-hunting.json",
-            "sha256": "8a67296b956e095706c399193a40572b1aa5a115928e26bd7f7fa6bdaf2806b6",
+            "sha256": "55be8e24dd7b6e32ec5ae180d19fa0b8ef18f0c1201774d011bbbfdd99e9062f",
             "dispositions": 18
           },
           {
             "path": "localization/locales/cs/batches/053-dynamic-menu-and-patch-notes.json",
-            "sha256": "43b2fbc1c221038437bb689857dc9764063c4bec6efc0d69ff72f1721379dc4c",
+            "sha256": "097e21e3822f945d5e0c0f765c46073cc780c68cde3055d6f3d265faef9d7f0c",
             "dispositions": 22
           },
           {
             "path": "localization/locales/cs/batches/054-dynamic-tooltips-schedule-and-map.json",
-            "sha256": "2521b3e85492a08226c162666e82fc5de12e6584fc56a1275cf954fcf3eb296d",
+            "sha256": "83594aa237c1e5e96ff7dde6cc33da73526e530e151b261e8ad0161ca78fa4cc",
             "dispositions": 45
           },
           {
             "path": "localization/locales/cs/batches/055-dynamic-construction-and-economy-panels.json",
-            "sha256": "3e3efa78b5fae942026a683d6546edd37f9ed54c521e961b8c061b28a100c3bb",
+            "sha256": "8f3e494812e9e8d6471fcf333795e4ba044a641b899644395417c434341a4766",
             "dispositions": 38
           },
           {
             "path": "localization/locales/cs/batches/056-dynamic-notifications-panel.json",
-            "sha256": "9c14b4b0ee5a8b05fa00adb35d2b2a0d512ff33a93fdb6e9b32ef7173a41b708",
+            "sha256": "a15b2c34fff411bafe63729c2d06cb3adf1f976e545894ceedcff0d4b304f4fe",
             "dispositions": 38
           },
           {
             "path": "localization/locales/cs/batches/057-dynamic-population-report-and-research.json",
-            "sha256": "d884dc55c442a25963d95948c71854668ace3eb5e1ed3ec203aa4fdd8995e20f",
+            "sha256": "ad463bb1eab69eb950556fc9779f7baa3331b123c0e0cbcd541181b6923ecb0a",
             "dispositions": 64
           },
           {
             "path": "localization/locales/cs/batches/058-dynamic-selection-panel.json",
-            "sha256": "503b9a01a208b204ae1fe610e42537d198e5ce2cfbd5563618476b825f903eb2",
+            "sha256": "4d16c00ba47095bbcbbed4524678be2588b65c4f908188282b128f43a6ef2c3c",
             "dispositions": 125
           },
           {
             "path": "localization/locales/cs/batches/059-cinematic-general-variants.json",
-            "sha256": "1c8899ed0fb0e836a9d9502f163aee96b28f54986b50e2ffd531ab16c11e5431",
+            "sha256": "a810b9260aebab436e921d5189f66de88fa49c550db023bff21cf3a36aa51ed0",
             "dispositions": 72
           },
           {
             "path": "localization/locales/cs/batches/060-cinematic-faith-and-order.json",
-            "sha256": "b4fe5c8fd1ccc438b6a0c76670a537c6c98eea9bceebd9400cdc3b10abdb5f24",
+            "sha256": "1c176e3da3124f58b2e86bfe899d85dd58dfee314cd9a2a6e30763521c9eac83",
             "dispositions": 99
           },
           {
             "path": "localization/locales/cs/batches/061-cinematic-neutral-variants.json",
-            "sha256": "de8a5c9b8e81317fe35d7f749bf5032490ba0596d8707465357d40f686d694eb",
+            "sha256": "d2bebf8d98ceb87524653f37793d27760f87d018e606452ee4acfc9207603435",
             "dispositions": 192
           },
           {
             "path": "localization/locales/cs/batches/062-cinematic-faith-and-order-mixed.json",
-            "sha256": "d04c29b4f45f91eb0ec6f7ec1d62fb5823a9d40d7c8bdb450f0760a679f04ed4",
+            "sha256": "6e91badbf238d6d466fbd7dbd228d5a123ee14b18c552e66303a0f94f86eadbd",
             "dispositions": 95
           },
           {
             "path": "localization/locales/cs/batches/063-cinematic-arks-and-winterhome.json",
-            "sha256": "e006c930524f0d9b9ea1e012c48c1f561fdc7ffa9be2b4d284e65d0ca2ac964d",
+            "sha256": "3f9c4736cc21a8229a6f9c7ddf3befdc49d7804c1110625047cfc28ffe83af40",
             "dispositions": 119
           },
           {
             "path": "localization/locales/cs/batches/064-cinematic-refugees-and-builders.json",
-            "sha256": "75d729cb0447b0440031d5ddb8bb68e23236100f614a46f735b94fa1ec516b70",
+            "sha256": "5741e6a8defb19a502cd0a0c65cd903bf2a9efa3710aef41d6fa4889c7fe2fbd",
             "dispositions": 152
           },
           {
             "path": "localization/locales/cs/batches/065-cinematic-on-the-edge.json",
-            "sha256": "9873993406bb52b658adc29c7563c1b30533ef587b8e382940a4757b86a43797",
+            "sha256": "4749ba342c7683cd4ed816e2e5359892b656f0b6108f7a31f75ee9613be35278",
             "dispositions": 105
           },
           {
             "path": "localization/locales/cs/batches/066-freshwater-springs-and-winterhome-escapes.json",
-            "sha256": "66b368d3bbf55a4e420499143b3dd2af9cdf492e39097c672af4e36b2ef4d756",
+            "sha256": "977a8c2030c7209d5a8727cd7bdfc2178fe36945777a8a0c66858209e54c8e77",
             "dispositions": 64
           },
           {
             "path": "localization/locales/cs/batches/067-blueprints-survivors-and-city-actions.json",
-            "sha256": "7dc1dfd0ee0e672da6364f0dfb718d06b04e460ae6a6f68e5d65bf5af86e20c3",
+            "sha256": "ee3d4ef2113d7c884825283755291904d8dd8325acece4288dc7cebb204fe6e5",
             "dispositions": 37
           },
           {
@@ -28852,57 +28863,57 @@
           },
           {
             "path": "localization/locales/cs/batches/069-buildings-mines-and-basic-services.json",
-            "sha256": "47e75cfbca5432d2958164914dfb002d4dee341928f534499fd1a6c070e495bb",
+            "sha256": "87cb62a0a41bdb745a84c892d8407ec06884c845d3e364ea1aed9997786318a8",
             "dispositions": 51
           },
           {
             "path": "localization/locales/cs/batches/070-building-city-square-names.json",
-            "sha256": "9804571413efe13844fc501e1e133c7b5d8907dcd4074c33f7ecc1ecf1af6c86",
+            "sha256": "32ede3edfc11cb5fc15862d757a73adb0d70ac03c0d19ece0e76639464ace87a",
             "dispositions": 60
           },
           {
             "path": "localization/locales/cs/batches/071-buildings-coal-food-and-generator-states.json",
-            "sha256": "2135013938990b3970c81f2441506f987f6db39752b30a17943719c65dbd30c0",
+            "sha256": "60e8806152522a31e8658a25ab5a6e5c50b01368182cf9f6e55e9e6a09fab889",
             "dispositions": 74
           },
           {
             "path": "localization/locales/cs/batches/072-buildings-housing-treatment-and-laws.json",
-            "sha256": "87c34afabc02ec6006e36ecefa0a371fb8fad400df076d5be3e8f1f9862a78b2",
+            "sha256": "f2c06b4970f16df3aa2ef11d8616ab5b1e1882cf0d8b30b952a6bb57cb8b2beb",
             "dispositions": 50
           },
           {
             "path": "localization/locales/cs/batches/073-buildings-resource-heat-and-shelter.json",
-            "sha256": "3841aa085ae776e6846035923784142e42fce1e61a488ed61b99c6bac9fffc77",
+            "sha256": "3afdd2ab3c52df23575422d92b57d19c94da8e91a74aa8b07b65a78339776d58",
             "dispositions": 58
           },
           {
             "path": "localization/locales/cs/batches/074-environment-weather-and-temperature.json",
-            "sha256": "7a2b7039ba2be2aa61830d4c4593ad587da6552ce1b4c24ec3c1de14edf90ae5",
+            "sha256": "12ab6f000563c81fb70090e5cd843bfbcbe198b043e251b95b9bbd153dd5a291",
             "dispositions": 31
           },
           {
             "path": "localization/locales/cs/batches/075-ability-construction-and-expedition-errors.json",
-            "sha256": "72707de15007567e6d40cd0a661efd8824dcb31f25f4d5d9425523ea2c7e5db9",
+            "sha256": "fc89c81a7d4146764645cab13a65db3ccdbda1f7138f9536cdc19accef661e41",
             "dispositions": 94
           },
           {
             "path": "localization/locales/cs/batches/076-expedition-activities-and-site-display.json",
-            "sha256": "74f66dba580b94edaa7ad836b3dbbf39a479aac61c1b8f75c6c809dfbe3558dc",
+            "sha256": "1a94d3c0d57330c25233c98d72ac7cd539a0404d380f43ed23f9d7d380fcd96c",
             "dispositions": 88
           },
           {
             "path": "localization/locales/cs/batches/077-resources-stockpiles-and-gathering.json",
-            "sha256": "31ce78d1fe573cbd5acc55f3f1c4b3a00758164c60d001bea42a7ec5f35a7887",
+            "sha256": "f97237aa446883bfbb854d89db52c02b012d8e5f1bcb1a9aac8b509467cd0466",
             "dispositions": 32
           },
           {
             "path": "localization/locales/cs/batches/078-quest-actions-endings-and-legacy-upgrades.json",
-            "sha256": "5ad4a1ffe77c14aaa16f1cfeee400b10902d0ec479390814e5924a15574420d9",
+            "sha256": "7ce4639b3e5505ab333c98152cb8eef91a09ccda96c430b7eee84558975a2e79",
             "dispositions": 36
           },
           {
             "path": "localization/locales/cs/batches/079-technologies-automatons-heaters-and-coal.json",
-            "sha256": "b2b40a056c94f6df49a196d9a765a9a92ee158d513dfc3309b5bd22af95a8dbb",
+            "sha256": "eb7e4c6396c83a5adf83dc257e273fd56cf8d9305381b0d3637a81eff71a2f27",
             "dispositions": 83
           },
           {
@@ -28912,42 +28923,42 @@
           },
           {
             "path": "localization/locales/cs/batches/081-technologies-medicine-scouts-industry-and-research.json",
-            "sha256": "68e63309dc19f70c71918d1efe1dbad1c1e085668b2c98109f0c8c0a6c6aa3b2",
+            "sha256": "ff1c95ab82f46b622e6ff200773e5a471c4b3aadf576ce85be888be80a5100ce",
             "dispositions": 94
           },
           {
             "path": "localization/locales/cs/batches/082-population-activities-and-roles.json",
-            "sha256": "784771477608a26ec973ae8d924c735907cb78db66ab3ef764122f383b5d1e88",
+            "sha256": "dd25568bb1f5cbc7869dda9a11a5574aeea58a94849d33fd1d5fe181d378f732",
             "dispositions": 114
           },
           {
             "path": "localization/locales/cs/batches/083-population-health-hunger-and-shelter.json",
-            "sha256": "9f8c4685d3c1368ffb43f77e5f4d4c219e9d44672ebf2ba6f67a37980606d1b3",
+            "sha256": "e861ddb37ff1887610dfbc18334767e7589a60460f3e6904909b233786aa28b3",
             "dispositions": 68
           },
           {
             "path": "localization/locales/cs/batches/084-population-statistics-and-legacy-morale.json",
-            "sha256": "ebbdb6dd25f21e4c6aba32a67359be7e69de8299eea9afee92c43c65bc8da397",
+            "sha256": "ca20718d051213d7023f99481323ed13071877ea693142f22f7906fbf7225ab6",
             "dispositions": 45
           },
           {
             "path": "localization/locales/cs/batches/085-tutorial-gathering-docks-and-repairs.json",
-            "sha256": "e1d66e6d59781ff4caef0b706d6b7337f8f1327db733d430c979fa6deb1d9acb",
+            "sha256": "8c49ca67e97796f1dfe61215e744133c9c144389b95ecbf8ceddc55a3d8078c8",
             "dispositions": 23
           },
           {
             "path": "localization/locales/cs/batches/086-tutorial-main-scenario-messages.json",
-            "sha256": "502749d5ddaa6adf92faa171e86b82dc6bb41e20a12073fcaeed1dee190c9e80",
+            "sha256": "066c516c57c6c6fbaed6a7c0becdc30ded9d70d796da68f46ef3cceccec48d9d",
             "dispositions": 45
           },
           {
             "path": "localization/locales/cs/batches/087-messages-tutorial-captions-heat-and-buildings.json",
-            "sha256": "0f2683c78c697edc4b5d4e5a35e5b3431c6fd43203f8291d8b24e1963b94e3ae",
+            "sha256": "2bda57d59d06ad3ee505fc8af208beaa3ddf9dfe92fc484acc468ad9b35c8adb",
             "dispositions": 133
           },
           {
             "path": "localization/locales/cs/batches/088-messages-tutorial-captions-research-and-survival.json",
-            "sha256": "285d6594cefaa664981a6760e9e8cad651c5b6eaca80b8df0d41c1df4cb9c3eb",
+            "sha256": "800ce18a0475f4332905f277147aba7894ebd4f379b2c64da7a786782f9ec549",
             "dispositions": 101
           },
           {
@@ -28957,7 +28968,7 @@
           },
           {
             "path": "localization/locales/cs/batches/090-ui-buttons-endings-and-time-formats.json",
-            "sha256": "8969e945bacc941359d7e5f2b42e463f8aedfb54564b3bf4942809a074c3fd45",
+            "sha256": "c4b214be7d0cf2f7736af0595af1ea5984fd47796f7ff3b249c6aeffee3fb359",
             "dispositions": 80
           },
           {
@@ -28967,102 +28978,102 @@
           },
           {
             "path": "localization/locales/cs/batches/092-ui-main-menu-language-and-settings.json",
-            "sha256": "f5725820cc82a6dce68c50c5e0c4cb10863042c0b1672fc616dd78b569b0ef32",
+            "sha256": "d83f252285b337bab1cebc0255143a9a4945b3f2409cd3a5ac0343826a990835",
             "dispositions": 204
           },
           {
             "path": "localization/locales/cs/batches/093-ui-construction-economy-and-notifications.json",
-            "sha256": "a570bf4adc699a5464e35c550c131e708493b391cb67c6d43c57c50acde78cee",
+            "sha256": "14e75316a0936a62cae8aada21750af074c92bba39cdcfd7df3c103c7ff47631",
             "dispositions": 154
           },
           {
             "path": "localization/locales/cs/batches/094-ui-population-research-laws-and-weather.json",
-            "sha256": "a20fc352b163ea6dc5d3132ee83774d2f7d3d4a9f044857c94afa6f0d9c4f1a2",
+            "sha256": "aa3dfb50884ce9840aa7134702faf3887d61ddda0b2ee5bbec637cb8315ab2b2",
             "dispositions": 78
           },
           {
             "path": "localization/locales/cs/batches/095-ui-tables-trackers-and-world-map.json",
-            "sha256": "6d7b22fa58dacb1263c78740ae0e750eeb753ca18f77f93055b138d708561970",
+            "sha256": "3236e8188bffa4e35144dae45f78cf186003f59b1140e71c6753ddc451b96f69",
             "dispositions": 76
           },
           {
             "path": "localization/locales/cs/batches/096-ui-building-expedition-and-status-tooltips.json",
-            "sha256": "9f35fb8fff7ce866f30d79f11248ec21ec464db38098390cecad22320a826443",
+            "sha256": "b5eff4ffde44f64c24b405ff5e88a32b48d77c2ca8d07138b2be9a867f5c2133",
             "dispositions": 126
           },
           {
             "path": "localization/locales/cs/batches/097-ui-selection-buildings-evacuation-and-expeditions.json",
-            "sha256": "ce6955764200642710140650e2c02ca960c12a74e944309272c03104b96fb249",
+            "sha256": "dca66b0e146e20a11d1d6f10a1e3c5dd6d76d6e8b74f126a67c4486c6eaa3e7c",
             "dispositions": 145
           },
           {
             "path": "localization/locales/cs/batches/098-ui-selection-generator-labour-and-repair.json",
-            "sha256": "18e5026c17c642d1eacacdabcd545f8796d62d97de079253e5ca60afecd6a2b1",
+            "sha256": "4ba4227da04c2d7672e80bdad95bc5ec404e1691e755f48f718fdc5ce96de02f",
             "dispositions": 149
           },
           {
             "path": "localization/locales/cs/batches/099-ui-selection-housing-production-and-status.json",
-            "sha256": "591c138dc3f832167be671247de8d74efedcbd8f6254913985cf740aa9a1a01c",
+            "sha256": "8f507a944f236700f946782a74993b8a9ca7db86a284baeee6dff1f4163983c3",
             "dispositions": 125
           },
           {
             "path": "localization/locales/cs/batches/100-dilemma-categories-and-alternative-food.json",
-            "sha256": "ee239fdc17e75688af7a64d9e89064952a501d1f99474376e1037898f89aff32",
+            "sha256": "438c575969a5ad6baddad3ffd2238b190b878e0ed2989db1ff6699b3852c01ee",
             "dispositions": 41
           },
           {
             "path": "localization/locales/cs/batches/101-builders-demands-and-protests.json",
-            "sha256": "acbe38832f7bcd905b7de2328e7e1eb2c6ecad693f70e4f521e0b03ec1baeff1",
+            "sha256": "af31b7deb718cc87a589ec8da0e21f14fd1e7afffca7135da19cc9f8a9950f99",
             "dispositions": 224
           },
           {
             "path": "localization/locales/cs/batches/102-builders-accidents-fire-and-toxic-gases.json",
-            "sha256": "39110ffcd15b6ef962ae766d3b83c2ec618827b75caf9c88bc6d474b4a4e29d9",
+            "sha256": "9bf0fe840183802359e52664403e0725fc67faf11ed7df44823941de52bcc052",
             "dispositions": 106
           },
           {
             "path": "localization/locales/cs/batches/103-builders-endings-failures-and-legacy.json",
-            "sha256": "6ef9b123cb94c7222d586824f4e6fc6551365f9f23d1a981ace0146e1a77b84c",
+            "sha256": "350194d713a44779b3e97b21d2ec7b8f99c12da7207cd25a1df2496fa2d2cc38",
             "dispositions": 72
           },
           {
             "path": "localization/locales/cs/batches/104-builders-medicine-safety-and-privileges.json",
-            "sha256": "4dbefaefe494bc036f2d5132af4a85a2ab7b955eb9266e815fb195f03731e7e1",
+            "sha256": "0f62a12fb673b8d8bc8f913af85f53e85a95af0d5f6d6b28e9fc431da1934e83",
             "dispositions": 144
           },
           {
             "path": "localization/locales/cs/batches/105-builders-union-and-overseers.json",
-            "sha256": "75d9544f3548384aec4f55b57d570ba17fa6bb9401110947729ab59b32abd17d",
+            "sha256": "3ccd957664a24f428fb4a3d3af31dea27500f3f12744536e91dbbe5ff7df7c80",
             "dispositions": 175
           },
           {
             "path": "localization/locales/cs/batches/106-builders-penal-colony-militia-and-surveillance.json",
-            "sha256": "994cd9273c12dcdee72dcd3be56abaff2f572528e629e58a632f87b4dc31f191",
+            "sha256": "1cac8bb6c793024763ece0b78f5bc7871fe1581d0b1fefd2d2e0f5a0847741ab",
             "dispositions": 157
           },
           {
             "path": "localization/locales/cs/batches/107-builders-servitude-strikebreaking-and-terror.json",
-            "sha256": "4b44d2e9227e489279e93b337f499855b9bc219a77e3c9ac96fd1bfb31951b79",
+            "sha256": "34037a95a64880226ff68a053dde4e3d34c2c9764a93bd30801c98ebda7b86fe",
             "dispositions": 122
           },
           {
             "path": "localization/locales/cs/batches/108-builders-workers-councils.json",
-            "sha256": "c71ec17835be94178be3f556e134b2c26429d440ccdaa9afc18f0ace1ae6f09a",
+            "sha256": "cb093837ece2d3b9ade010e3797bb45ab078810d740a02968e496db975604ef2",
             "dispositions": 94
           },
           {
             "path": "localization/locales/cs/batches/109-builders-frostland-stores-and-creve-neige.json",
-            "sha256": "d6aa09a658fea2796e0e50f747768c5eb3efca69000b3af91f70e1a391aaf0ab",
+            "sha256": "debe2f1a30c114c4350e1141cfa76a75288858f11d27523729a0b94b144f1af7",
             "dispositions": 82
           },
           {
             "path": "localization/locales/cs/batches/110-builders-frostland-convoy-and-survivors.json",
-            "sha256": "9e9499df4d9ea819e09e1f51f13da9992bfca380ad5040097e33c2f41d95a77e",
+            "sha256": "cb0f8a7cc8d9cabd0195286b4e061e9de0f1a4990ab7f9ce5991ac5632f5880e",
             "dispositions": 63
           },
           {
             "path": "localization/locales/cs/batches/111-builders-opening-strikes-and-construction.json",
-            "sha256": "1d85226c439cfcb2c6ed127d10292feb20639f5a5e38b57276e03cedede4865c",
+            "sha256": "abfc8d704d96bb892f4d6c32e562ec12c139a21522cd03839e741d22bb880dc0",
             "dispositions": 150
           },
           {
@@ -29072,37 +29083,37 @@
           },
           {
             "path": "localization/locales/cs/batches/113-builders-shipments-and-strike-negotiations.json",
-            "sha256": "2fab39258fa60f4e1578ec1a323e3bfd882c346f8302a41b9ee5731fd2cd0bd9",
+            "sha256": "503adb12c33a849521dbbfe56474c9a5e52f88257cc869b759658e6364725af6",
             "dispositions": 143
           },
           {
             "path": "localization/locales/cs/batches/114-builders-cold-weather-and-the-owls.json",
-            "sha256": "453f9c45b3a951ae0ec8c3b05475a26870367886555cea5bffa61754b37852be",
+            "sha256": "0276220c0cdf4fbfa6842de2bd62f2ec8e3c827160bfdf355ab8ac30cba01572",
             "dispositions": 132
           },
           {
             "path": "localization/locales/cs/batches/115-builders-camp-life-construction-strikes-and-cutoff.json",
-            "sha256": "05b4063e3815db5f3b37d945ec5acc8787bd53b74b8e0b153711b5c2de9e0c60",
+            "sha256": "b1ffc2f50fb19deb10a9294b9c9b255c552e279a03e710c6c981aa7cb1143db9",
             "dispositions": 111
           },
           {
             "path": "localization/locales/cs/batches/116-builders-letters-home-and-company-telegrams.json",
-            "sha256": "6d0a9accb8363b4add21ccfb67a47ce88cf5b62676da5fc88eb0ed2385fd368b",
+            "sha256": "a7cd4377a075e8ff238543dcf97ac4833094cb67511b7db5eec70f849254ace8",
             "dispositions": 136
           },
           {
             "path": "localization/locales/cs/batches/117-builders-expedition-map-states.json",
-            "sha256": "aa693f30ae7063742c5918b69cf69b20c7cd2f6e95dd3f75862f3d0ac668d0fd",
+            "sha256": "056885615066e6a94b44dfd07e5ee89f3322b9f79a7895d60fb97658ba453cbc",
             "dispositions": 80
           },
           {
             "path": "localization/locales/cs/batches/118-builders-remaining-expedition-sites.json",
-            "sha256": "d05596cb2f7a9ff862edeaafd63410dcfe9164a493f7a82f7d32384a7bfb890c",
+            "sha256": "8b41acf5af623d2f6e7ec231d6a6a34d7cb721347791e47fa465d4f1c36d205a",
             "dispositions": 220
           },
           {
             "path": "localization/locales/cs/batches/119-consequences-of-labour-and-care-laws.json",
-            "sha256": "005c210ed837ea0107f0550aa08804fc0e926c9ae4b5ad92d3303bb7acfbabe5",
+            "sha256": "cd383926d582e521bb27699988fae66238519dadcde50fff732bb6c2563dc04a",
             "dispositions": 137
           },
           {
@@ -29112,12 +29123,12 @@
           },
           {
             "path": "localization/locales/cs/batches/121-endless-storms-builders-and-archives.json",
-            "sha256": "bbc1b6ae859a71805dcfb50bcf8b729128bb25986bdd7cec2f1538126145c4c7",
+            "sha256": "4a5e646d3d069790c821cd065c0d474399b1dcbc268c354e9af231129ca39aab",
             "dispositions": 106
           },
           {
             "path": "localization/locales/cs/batches/122-endless-hazards-and-settlement-first-contact.json",
-            "sha256": "7911298514b23913f97050e3fed73089107a489a5add9d474f3332c49dacc5fe",
+            "sha256": "af17ce28e5c656834916de6dfda090471e2950a0c5a271c5b5be06754f58a327",
             "dispositions": 125
           },
           {
@@ -29127,12 +29138,12 @@
           },
           {
             "path": "localization/locales/cs/batches/124-city-advice-prisons-and-generator-stress.json",
-            "sha256": "674c510fd843a74d812e2f944b34d7379e989483ab395aceb8fe1e05d2d6474a",
+            "sha256": "6a4bce9bae407b7502f5cf1fe5d76e21523ca20b9b9cd9b33c29e56cfc07cf5f",
             "dispositions": 82
           },
           {
             "path": "localization/locales/cs/batches/125-automaton-project-and-amputee-petitions.json",
-            "sha256": "d9d074e97e51075621b155831374ed0cb033f6ac2fe94d18760e8ee6b20ec0c9",
+            "sha256": "fb342a2ef35283b56c51615310190659be90a5d47b5f1aff2e36a053dcfab58d",
             "dispositions": 116
           },
           {
@@ -29142,27 +29153,27 @@
           },
           {
             "path": "localization/locales/cs/batches/127-great-storm-family-and-coal-mine-crisis.json",
-            "sha256": "564f0d73995e9987bbd3a4aa13b21eced88361057cb47b210cf8e2b954d1b80f",
+            "sha256": "79a438a71c669e27099f32a0604a246be72e23716cb9215b40ee181d52cb7ad1",
             "dispositions": 111
           },
           {
             "path": "localization/locales/cs/batches/128-city-extinction-and-arks-failure.json",
-            "sha256": "28d6536628a7dd8e178d01d92cf94a1fee0a25c71ac235c089fed5151dbd9530",
+            "sha256": "ecf62c91a437e44a65370851be7b7a2b173138fe2a98f9a651e34df6411b9bbf",
             "dispositions": 77
           },
           {
             "path": "localization/locales/cs/batches/129-faith-keepers-penance-and-the-temple.json",
-            "sha256": "75516a6f67ff3bb422c4790f87262ed745f1425a7b76a08f43f95aff8c135832",
+            "sha256": "8a64340b33d85adbe21b025b91fd16fb0300ff66df7d39563a5155439ed2fb61",
             "dispositions": 116
           },
           {
             "path": "localization/locales/cs/batches/130-new-faith-dissident-and-relics.json",
-            "sha256": "ca0179e2cf3ec535b4699d6287268ebd697b4460fbaabe2aaed79c6778d231bf",
+            "sha256": "a9354b0d4cc74cceaae80c48b5cbb58b2d31fefe249b1cf64c76f3221aa49fb3",
             "dispositions": 70
           },
           {
             "path": "localization/locales/cs/batches/131-new-faith-final-decision-and-informants.json",
-            "sha256": "26e66ce45beca1709352aa4db2902061ae9e3832586fcfd2f9c6e45d83742359",
+            "sha256": "0d1cfea8368be2b867744db29039976f7d7947a1f8dc9fdb1665cbd9e7b95d23",
             "dispositions": 26
           },
           {
@@ -29172,12 +29183,12 @@
           },
           {
             "path": "localization/locales/cs/batches/133-frostland-observatory-tesla-city-and-caves.json",
-            "sha256": "f2d97d15207d2aeb4317fe45bddffe82bd7a75ad27ef35dfecc67542a9ddb5a2",
+            "sha256": "68129faf1f718dc1964a96a03c2d45dbc30cf87cc8242ead8edf15ac1c74bae5",
             "dispositions": 74
           },
           {
             "path": "localization/locales/cs/batches/134-frostland-fishermen-exiles-and-ice-crevasse.json",
-            "sha256": "a4998944c4ca72e5a84c1ea094494d4f1543d1057e7bf3f5ad902a89a5bb02a7",
+            "sha256": "1a3b9548a357a7aa5febeff8368899b9d3799605568157ff8db518590dd88bb7",
             "dispositions": 66
           },
           {
@@ -29187,17 +29198,17 @@
           },
           {
             "path": "localization/locales/cs/batches/136-frostland-coastal-and-mountain-resources.json",
-            "sha256": "5f4e81293be179699f95f61db6a68922c987d5b31d898ee1f33e5378b8ef450a",
+            "sha256": "ff780c32e8af19874c131c50713fd36c09d33f0bd9d6bab7000066bdcefdb40b",
             "dispositions": 66
           },
           {
             "path": "localization/locales/cs/batches/137-frostland-steam-cores-and-dreadnought-relics.json",
-            "sha256": "883ba0b7a7740a9dfa43f5470812d384461002379d9277edd814eff2e91a2ed2",
+            "sha256": "2f68e45621c5195dd1d1d2e507f79328839ac47dd59e21be6396b083b131fa15",
             "dispositions": 80
           },
           {
             "path": "localization/locales/cs/batches/138-frostland-plains-resource-finds.json",
-            "sha256": "9b190c7d700bb80f4c991671dc389bd4b62c726cd9a681c12df957b2f0ca0ec1",
+            "sha256": "14b21ef72628cd397e0180bc183f6b9f76b197af7f99388d91f5df5ffd14dc43",
             "dispositions": 33
           },
           {
@@ -29207,7 +29218,7 @@
           },
           {
             "path": "localization/locales/cs/batches/140-frostland-plains-survivors-and-volunteers.json",
-            "sha256": "752b9823d38bc9d64a48cf4bfb3324b07eb19a16e3e05855aff3861ce8d2b1d8",
+            "sha256": "5a9a05f639a385bd7f3eb6c17ce4d68510f0133ef5c47ae4125cc2f04afe6079",
             "dispositions": 113
           },
           {
@@ -29217,17 +29228,17 @@
           },
           {
             "path": "localization/locales/cs/batches/142-christmas-petitions-and-seven-endings.json",
-            "sha256": "84b94f73fc7e4cdd3d2ff58f82a21f2825597ec156a6af8b6cc039d9642c6fbe",
+            "sha256": "3a37077d5577b006d2167150dca37130cbfd8648627d30aaa816dca30c554a86",
             "dispositions": 60
           },
           {
             "path": "localization/locales/cs/batches/143-londoners-victory-departure-and-agitators.json",
-            "sha256": "135322bf30eb86211b5090f114332188bdf5e5fff7906b3210b40cbb9303d29f",
+            "sha256": "5dbc8dc6bf2136e574b6843c9649c30c1b4877f5689e787703b066cbb52a5626",
             "dispositions": 98
           },
           {
             "path": "localization/locales/cs/batches/144-londoners-graffiti-and-retaliation.json",
-            "sha256": "5f176404c4eff47ae3a95c775bc4e926e2c8cfcd107226175706e5a9b5095fdc",
+            "sha256": "851a40755640e535e13e28f28a699f88b8d37d6e30d4f17cd5ecc34f4feb14cc",
             "dispositions": 88
           },
           {
@@ -29237,12 +29248,12 @@
           },
           {
             "path": "localization/locales/cs/batches/146-new-home-family-search-and-refugee-arrivals.json",
-            "sha256": "c58b0b57e60d15a1f0642b92d13a7b8fb9f50b91c039eda9446de41b465f2150",
+            "sha256": "00a0bb8ff9bd506f39ea10095571bf427f911f8257162fb87dcd0bae6310196d",
             "dispositions": 68
           },
           {
             "path": "localization/locales/cs/batches/147-order-guard-stations-patrol-and-loyalty.json",
-            "sha256": "a44326028ff60bae570348d2f257d69f54159ee0fb8c753dfdf5f544a44ef0de",
+            "sha256": "4f2dbbe630c08d5480a7ce6e8b2f3cd8787793ebf6f0781e9198541b31eeb193",
             "dispositions": 112
           },
           {
@@ -29262,7 +29273,7 @@
           },
           {
             "path": "localization/locales/cs/batches/151-settlement-disputes-over-shipments-and-cores.json",
-            "sha256": "6095aef81645d4c3c8c39afe9b511c4020623b4032bbed92529d644537f58ed9",
+            "sha256": "6c08e1a66f870d9df8e8944beff3be5bd7dfb5ff6486a38dc79fd79d1e74f89e",
             "dispositions": 80
           },
           {
@@ -29272,157 +29283,157 @@
           },
           {
             "path": "localization/locales/cs/batches/153-settlement-brawls-customs-and-work-disputes.json",
-            "sha256": "909b5219e415902416520fb2172f29c4d1a3bcf6066d7060f5933e9623625106",
+            "sha256": "869fd7656758030de1a404d03008cc6b2f05b5e817e3e76d819ba7d79999b689",
             "dispositions": 105
           },
           {
             "path": "localization/locales/cs/batches/154-settlement-improvements-and-crew-relations.json",
-            "sha256": "b8867c0e6a411041dd3c4580881204f52d9ec62b36d8624b0f291a23bdd6138a",
+            "sha256": "80bb6f0a3e2261bb7413bf43a067ec0ec487cbfc8e5ff4667c46b3c8a34b4afc",
             "dispositions": 121
           },
           {
             "path": "localization/locales/cs/batches/155-on-the-edge-expeditions-and-settlement-discoveries.json",
-            "sha256": "e2e6afc5f0abfc4ac502c6b5cc726d3c3c35f7e6bf677fbcf04cf231c5786c8d",
+            "sha256": "367290a1afa233002db4aee56515c11ba804b4620e2ea0ae3f91138141f6af98",
             "dispositions": 86
           },
           {
             "path": "localization/locales/cs/batches/156-on-the-edge-ruins-and-lost-children.json",
-            "sha256": "c42bb364412cfd325c3be9c0995047b2ba0ec3bcc631cf349e71728a9d0b067d",
+            "sha256": "a4ab69153a839c0d32eedf6ed12e38745eebf4835515dad3938880c02a13d924",
             "dispositions": 36
           },
           {
             "path": "localization/locales/cs/batches/157-on-the-edge-bridge-ghost-ship-and-springs.json",
-            "sha256": "d1bd6837316b856d679b5191d505ec2d7c4b6f7d3e399787292c12e788c3db40",
+            "sha256": "522ae57af4a4cf4c9721c2cef24b20381f0c0a94013c1b037fd9cf1ebdfed20a",
             "dispositions": 56
           },
           {
             "path": "localization/locales/cs/batches/158-on-the-edge-lost-scouts-and-safe-route.json",
-            "sha256": "9f74fbc0826065044be616f8f40e485ad904cea91927532a666b97f0412b8291",
+            "sha256": "35737cb9b5b919d9dfd09fdbab9b636d49d0ad5e9c9ba30bbbfeb56ae6a1cfdd",
             "dispositions": 59
           },
           {
             "path": "localization/locales/cs/batches/159-aid-branches-and-hot-springs-consequences.json",
-            "sha256": "c2770230a2d039d71d9d0372a45695a6b2c92ee39ddc110cf0365aacd74ca2a9",
+            "sha256": "ee3e59a11e819f305ac9329f28ca7551deb8d2b90f3b884a5e950f9f3aeb48b3",
             "dispositions": 84
           },
           {
             "path": "localization/locales/cs/batches/160-childrens-mine-returnees-and-care-decisions.json",
-            "sha256": "14f59dc693eceebf4651c9abff86e0371bfd7f36ca115c518c58aa199af50f47",
+            "sha256": "c1b8c0450b645268ab9c5edd25a23d26178500a1952f11b6958586d261939195",
             "dispositions": 62
           },
           {
             "path": "localization/locales/cs/batches/161-shipwreck-camp-health-trade-and-relations.json",
-            "sha256": "2f6f3cc61135de606cde135ec38350854366e02eaa6554b44686b7cbb53cfdf0",
+            "sha256": "95ac5e9b0409bd09b26ba2af7bc962c3d47692af739c03364a7f9176e40631c0",
             "dispositions": 88
           },
           {
             "path": "localization/locales/cs/batches/162-childrens-mine-diplomacy-and-development.json",
-            "sha256": "6506c53232200f1f03b3d2ac5fbe89d9f06f7b0b233bdfaac8a94ee9924b265d",
+            "sha256": "100e20e8dfa52c30fd5e03af2b3f91a3877416b826ac7d15fb92e7d936bca0e4",
             "dispositions": 46
           },
           {
             "path": "localization/locales/cs/batches/163-new-london-communications-and-final-appeal.json",
-            "sha256": "b25f3fc09246bd2aa42ca165d50acffe011215a41f6eeeefec3debfa3d429fe4",
+            "sha256": "ee3f15fc091032c34d85e66c692680a3a16a0029e5aad69a8e2937d485cbd6d8",
             "dispositions": 51
           },
           {
             "path": "localization/locales/cs/batches/164-hot-springs-campaign-diplomacy-and-development.json",
-            "sha256": "646a1ed3d9be40b9d3fbc89721a919109a1a04c5245a5bb24841f83f689703f9",
+            "sha256": "94fbeade4e5a93449f83d7d83f9021dfcb8575b7d38a45675a19fb0e12be2581",
             "dispositions": 60
           },
           {
             "path": "localization/locales/cs/batches/165-shipwreck-camp-campaign-diplomacy-and-development.json",
-            "sha256": "d2df152308d98c350c25faa329d596152d1772ebe998d4f0f97dc37688637252",
+            "sha256": "33652eb4313f2bcacf377a4e897130d284c55b4ebbc0deaa53f3d59900fbf054",
             "dispositions": 50
           },
           {
             "path": "localization/locales/cs/batches/166-childrens-mine-campaign-rescue-and-trade.json",
-            "sha256": "96ae0b0759f0b1ed389e540928740dbb9fb47f0eb84923e5375ea95b4c7e767a",
+            "sha256": "a6534628cbd63be91e80ae8507f01b50631926b5dc66a346baea7ffaee9b2e78",
             "dispositions": 62
           },
           {
             "path": "localization/locales/cs/batches/167-hot-springs-eruption-recovery-and-safe-route.json",
-            "sha256": "091c8385555730ca4b6128f72c0e9c82b93e46455975e319916b64090f78492e",
+            "sha256": "d928c72d816b2d4fe90539aef6faec784a34456a76dafa60cd420c7ccb57ad4c",
             "dispositions": 66
           },
           {
             "path": "localization/locales/cs/batches/168-shipwreck-camp-ledger-rebuilding-and-safe-route.json",
-            "sha256": "1aa260e97bf9d446010c840fa8663d91fb52dd4d0e49e108b19a514acb06c867",
+            "sha256": "7a629ec132a4012cfe03e7c93ff2ef3eba4c16f5569bf640daa893639e86dad3",
             "dispositions": 75
           },
           {
             "path": "localization/locales/cs/batches/169-on-the-edge-independence-and-campaign-endings.json",
-            "sha256": "6e0b4178dfbabdeedba1152da0ab521c8105d5fe7d3eb2bcf6e03dc01b9bb4af",
+            "sha256": "c4c2092ac4402cab288d33e11faf2e2ee79493a7f02129a0b7112534db863360",
             "dispositions": 70
           },
           {
             "path": "localization/locales/cs/batches/170-new-london-edicts-and-first-trading-depot.json",
-            "sha256": "b3bfe0c52197230e713d241d217253bef256df6eeb56075c282f54839f1a1768",
+            "sha256": "7bef50f3226fb7177e93af7aab721c27f6118769ff10681f1ebd3774671b8cdd",
             "dispositions": 70
           },
           {
             "path": "localization/locales/cs/batches/171-on-the-edge-advice-and-new-london-dispatches.json",
-            "sha256": "221de0e0bb087fa8aa0234592e6ecfc6fad48d0d286c829eb99d3fc34f677f34",
+            "sha256": "08ef6c67e860135936a4ffd8ad73ea89ed5f082af344da6c97e27b377e5f2877",
             "dispositions": 56
           },
           {
             "path": "localization/locales/cs/batches/172-new-london-shipment-receipts-warnings-and-ultimatums.json",
-            "sha256": "d57e8ffd53cb899092d01e5ae07524d1a1ccc56aec485c3b40df3a5023318aaf",
+            "sha256": "57f6ffd560f006b9885b573795fa815f87b7bb897db57fe95cc77b67023ab589",
             "dispositions": 66
           },
           {
             "path": "localization/locales/cs/batches/173-refugees-frostland-white-pass-and-lords-camps.json",
-            "sha256": "88d295def00acaf35533be374de63be22543fd224b77f70c7c3bec063f48ee06",
+            "sha256": "7680d34599322e7e9fc8a923fbfff26211ea377d170bc30a31947b78f9709e7b",
             "dispositions": 55
           },
           {
             "path": "localization/locales/cs/batches/174-refugees-historical-records-and-outpost-sites.json",
-            "sha256": "c46db9bc9c52617eef42664c370880e6a6b3199d91f04520304e63560b08a808",
+            "sha256": "03268e49be4fa77bc2eec91fe3bbf65a60423f42dc46be3d87478127a3cfdcab",
             "dispositions": 49
           },
           {
             "path": "localization/locales/cs/batches/175-refugees-survivor-sites-and-the-ocean-liner.json",
-            "sha256": "646f20fdb6e929e38273ceb7e617cad8f94ff9ab2ed2d3488b750b0f8bd00ec1",
+            "sha256": "3728c40977a305eabe44edbc7e5d384faabf229e37f83ecdb3019bfa1f7f6ad4",
             "dispositions": 41
           },
           {
             "path": "localization/locales/cs/batches/176-refugees-deprecated-lords-and-survivor-branches.json",
-            "sha256": "d30fc26ef029816b7b4cd0b43e47fc0bba71df04803608f33f9964dc3c8e28bd",
+            "sha256": "f5638e845815dc5a3f55138cd97032486eadbc2567dc004c620f23609c802ba0",
             "dispositions": 98
           },
           {
             "path": "localization/locales/cs/batches/177-refugees-opening-and-rescue-outcomes.json",
-            "sha256": "f086c29c0847a4e3a3dedf457146c85d29b89648c8c6452cc21c51b164e43b0c",
+            "sha256": "df0e14c342fc5de3ab0ded2eebd7341c4c5836d7f65a22f5ff8610d19212d011",
             "dispositions": 60
           },
           {
             "path": "localization/locales/cs/batches/178-refugees-arrival-waves-and-beacon-branches.json",
-            "sha256": "2fa82df15b5553ee6d17307024eae7fb340b428cb4b65183e8c173c8ba5b5a63",
+            "sha256": "a9e80abab491c4c2c18f71b4d82ace045ebb02447a6617a1f44432be4275719c",
             "dispositions": 72
           },
           {
             "path": "localization/locales/cs/batches/179-refugees-approaching-lords-and-first-admissions.json",
-            "sha256": "15c61152613e1f6188bcceae9288341bed20519efdb20c81654ffb2d174bc0dc",
+            "sha256": "1512a8b85511f006415d10826b71fc41b6e00edbe479e54d3dd63cbe9b79a5ca",
             "dispositions": 60
           },
           {
             "path": "localization/locales/cs/batches/180-refugees-old-habits-and-starving-lord.json",
-            "sha256": "e84cefee29986585b2272579a5a0f0145211e282a3197170efe00b7152cfad2b",
+            "sha256": "abf77063a53cd294f174684b399dde5e301483f4cb3b93d6492a8f1e41e1855d",
             "dispositions": 59
           },
           {
             "path": "localization/locales/cs/batches/181-refugees-sick-lords-and-craven-outcomes.json",
-            "sha256": "596f1a0c62acad630103ab8c411f319488b589c8109f7397a008e45b3ad29722",
+            "sha256": "7dc6da3fb3cc110bf7853d2b0351baecf16d4658b5aa796beda496422f66f908",
             "dispositions": 94
           },
           {
             "path": "localization/locales/cs/batches/182-refugees-class-conflict-and-city-violence.json",
-            "sha256": "06f4c65c5d70b63ec460bdefb7ff28fd0afbcaa1eb652d4757806e44ae870874",
+            "sha256": "307baaed39e04276cc4d6f6b7ee3146febab983426764b130981af9212b95144",
             "dispositions": 77
           },
           {
             "path": "localization/locales/cs/batches/183-refugees-outside-camps-and-five-endings.json",
-            "sha256": "2da55408d6d65c468e8aee008b79bc1edb56fa99db0dc326f62bcc76ea5d0764",
+            "sha256": "454ee52496d7b24577e587fc2460b4a8339de7be0a215166de25cb0c9938d954",
             "dispositions": 106
           },
           {
@@ -29432,37 +29443,37 @@
           },
           {
             "path": "localization/locales/cs/batches/185-city-healthcare-and-food-protests.json",
-            "sha256": "89bf46ea4768403d3bd7d1f21ac8e10eb6fb2db877389ec3f231d606288d3e4b",
+            "sha256": "7ef0107f36f0008b38ceb25d623283403087a6abae6c70e797b124fcc58648a7",
             "dispositions": 89
           },
           {
             "path": "localization/locales/cs/batches/186-city-housing-and-home-heating-protests.json",
-            "sha256": "22586ff96d060d59e000fa125c54fd0453e889d1a4b97c0bfcb2ce1f9a18cad3",
+            "sha256": "369010e5ca65ce74381704f8c04bc53b850364d8184a6ec7d5e596d93cf46e9b",
             "dispositions": 79
           },
           {
             "path": "localization/locales/cs/batches/187-city-workplace-heating-protests.json",
-            "sha256": "c496b4cc8a9532c7bc65b175bd0787dd7085ee4ec13fe7b5763c9c4e43bb37fb",
+            "sha256": "86f8b3669263107890b5d73af08e84eec28a33afa03a749dbfeb937bd21e8cc4",
             "dispositions": 37
           },
           {
             "path": "localization/locales/cs/batches/188-sociotech-law-and-treatment-hints.json",
-            "sha256": "66d124126830e63aeba9851b1c4039610d1ecafa4e43fab9cdb384dd24180953",
+            "sha256": "c6422dbf19f43f4006d142365d79824acd1f0991ab496f405e6f69f4574cca7e",
             "dispositions": 73
           },
           {
             "path": "localization/locales/cs/batches/189-arks-opening-temperature-and-expeditions.json",
-            "sha256": "ade48d87f00ebf229d891f95548673658dfb402e63f9c46306bed2a837171742",
+            "sha256": "174131d2d5c55daf2dab2464cbabf8482ed58d82de1f2171783ab5025bc8cc2b",
             "dispositions": 68
           },
           {
             "path": "localization/locales/cs/batches/190-arks-new-manchester-discovery-and-aid.json",
-            "sha256": "eea69abe9e7b0e09b746c31be4553c642fa19281797f1a4abf60f90a00eb2b9f",
+            "sha256": "995160f605ab8db4833c82dba4c7082eb89d29a32b155759ffb9283a2c53c9fe",
             "dispositions": 55
           },
           {
             "path": "localization/locales/cs/batches/191-arks-messenger-treatment-and-aid-decisions.json",
-            "sha256": "e27b8a29875b3467919448fefa93f9df613b510c9f1f3c6dd214cfb4e64f3c08",
+            "sha256": "a1e9176aa84045e31b74c953878f78e266287eb68b98a531c4d9bda76220889d",
             "dispositions": 63
           },
           {
@@ -29472,37 +29483,37 @@
           },
           {
             "path": "localization/locales/cs/batches/193-winterhome-seven-evacuation-endings.json",
-            "sha256": "7b3dc34b3b0b2650b7f0b6e88e1e0ec5975f7a62f6ac5cceb4fe0cd50f4594af",
+            "sha256": "a744d1747e0c4a7357b6a06c5a438978ec007ef166eb342d86868f968c9f1c9f",
             "dispositions": 28
           },
           {
             "path": "localization/locales/cs/batches/194-winterhome-expeditions-and-specialist-recall.json",
-            "sha256": "01cbb4bb5aa8a21f319a3766e11f85d3a8ca2104d53d1e450841f41b70105985",
+            "sha256": "e6e0c41c11416e6d8b9b358e5c6b4437d86bae593bcf382c9b7e742591ca2655",
             "dispositions": 55
           },
           {
             "path": "localization/locales/cs/batches/195-winterhome-third-dreadnought-and-iron-deposit.json",
-            "sha256": "4e4484969403375d0f42360775e4883f503758e174fedb42bbf21a091bae4005",
+            "sha256": "f438b5748f064d1b420552eb4523b13de2d3405307e7f826b35e1e77ba844ab2",
             "dispositions": 28
           },
           {
             "path": "localization/locales/cs/batches/196-winterhome-generator-failures-and-emergency-evacuation.json",
-            "sha256": "0d5291a23eef910ad333719a8400cdfc60d9d2ed7e767babd1d75dda68305ddf",
+            "sha256": "332d29a2c0fd7d14492aa1e82212b2c6bc1903ce5ac92420d58915c23d25524c",
             "dispositions": 70
           },
           {
             "path": "localization/locales/cs/batches/197-winterhome-later-generator-failures-and-evacuation.json",
-            "sha256": "f74a92af9bd17904dbb2c98163292180e0626085c92be135d7df3a64698693a9",
+            "sha256": "ff40ffc258eb2b550cb531588cb7c3d72d1f2a7819c05c0fb1887304f5482602",
             "dispositions": 65
           },
           {
             "path": "localization/locales/cs/batches/198-winterhome-repair-protests-and-missing-children.json",
-            "sha256": "57a6a3fabece161b55dc42a950993053fcc3887fe308de975bf0fec83ab30b3b",
+            "sha256": "da024628a6f030bf12bf5141327f5127a52d380435ce7504b8d854eca9d60e97",
             "dispositions": 48
           },
           {
             "path": "localization/locales/cs/batches/199-winterhome-rescue-and-final-warning.json",
-            "sha256": "828756bb31eb77b12d344bd7d24f8117076556e26b9493aa934a51680d0deb6e",
+            "sha256": "d1adf7428adc01661947f00849200358789867a55e18e32a8173fd084f111320",
             "dispositions": 75
           },
           {
@@ -29517,52 +29528,52 @@
           },
           {
             "path": "localization/locales/cs/batches/202-winterhome-evacuation-and-unrest.json",
-            "sha256": "b66817004db2d16cfc637316d9a1cc90e7afd0a47c5c9b266182b92d7718513e",
+            "sha256": "347aa56049acb0759b4787c9bb4f3246c2faf264dd4efef818db584c3fac047a",
             "dispositions": 84
           },
           {
             "path": "localization/locales/cs/batches/203-winterhome-endings-and-last-hope.json",
-            "sha256": "b96839a3b70701d6f8969aa2982f08980be1833cf0bc974790a027f6f20d8aac",
+            "sha256": "4fb30b87f139868cf6e302f8c46143bbf5b9f285dbb7765ab1f6f18344500179",
             "dispositions": 47
           },
           {
             "path": "localization/locales/cs/batches/204-winterhome-child-evacuation-and-dreadnought-crew.json",
-            "sha256": "e1774cae844db49dc175d0a7dc71b0e12dc0c937f4e901316d36d2054435ede8",
+            "sha256": "34b6642f6a84157687825859ad2de079409626ba96dee8d4433ac78564f5a6f7",
             "dispositions": 65
           },
           {
             "path": "localization/locales/cs/batches/205-winterhome-evacuation-promises-and-capacity.json",
-            "sha256": "b7c7b0e4c0152b41faa40f84d99f9c913f8ac8514b59bbf399372bbe7a726347",
+            "sha256": "70a3aab64d9846eabdb512f3c622e69593652c62cecfcdecb52b08cdae0e5ee4",
             "dispositions": 79
           },
           {
             "path": "localization/locales/cs/batches/206-winterhome-generator-warnings-and-engineers.json",
-            "sha256": "e4d175f89a417323a0874cce19d7ed9c092f1b3e91f9eebc83811a3e71519d8b",
+            "sha256": "b07195bee16c35c49784549856540c3101a04cda81ea23de7337af6b2d5d835e",
             "dispositions": 51
           },
           {
             "path": "localization/locales/cs/batches/207-winterhome-final-hours-and-lie-branches.json",
-            "sha256": "ff998d36372ea12ab248639f1efdeba4a9cc424b5b5a9ba31b8889ab1b9ec426",
+            "sha256": "1530d883437ff3148d777d42ff5fce87c5453dfc5abc0f9f485ae2246ce62ea6",
             "dispositions": 52
           },
           {
             "path": "localization/locales/cs/batches/208-winterhome-panic-and-volunteer-engineers.json",
-            "sha256": "84d9d18a43e14b65c12f3aa381bcb621047772084a27c2828fd93a8780c7694f",
+            "sha256": "9c8dff692613a89cc721d22a79c5afc23d47f05abd833aec9fa4aed2ee784868",
             "dispositions": 59
           },
           {
             "path": "localization/locales/cs/batches/209-winterhome-burial-food-and-shift-protests.json",
-            "sha256": "1d6ebd7076c167f2f9f50a451681df169f82c73fe8f4b7e462dfd05d3a33abdb",
+            "sha256": "f1f847790085d9fd42715338b1f40d7d2b865065c7755390f564c8fe8feb4ba1",
             "dispositions": 31
           },
           {
             "path": "localization/locales/cs/batches/210-abilities-faith-order-heating-and-treatment.json",
-            "sha256": "b2b61b31fc700905e30fa17243c8ff01f01968d4c2a145350e9e3fdf8c0afb09",
+            "sha256": "517b7b4bfe48cd3c8d8dca20324cdb450d042fcd8d76396a19e3f06ca3f46f45",
             "dispositions": 69
           },
           {
             "path": "localization/locales/cs/batches/211-abilities-builders-construction-labour-and-safety.json",
-            "sha256": "9605b7bab83908003577ac8c5ebad4afa625c6c581ceddad0e60da3fe951b418",
+            "sha256": "e973f763a7313d842e67ed2f8701b46cbca1d47c3d6a2c572e0f3329bd61973e",
             "dispositions": 72
           },
           {
@@ -29572,17 +29583,17 @@
           },
           {
             "path": "localization/locales/cs/batches/213-statistics-hope-motivation-fuel-and-maintenance.json",
-            "sha256": "b2a42faef8fcf42dc7f74b32b647b0a7f6820cd575ed0485bcf33611ca1e4e76",
+            "sha256": "77c7613445314f0872cf60bd578d3992c62b670038c80a0a5c371fe0760feaef",
             "dispositions": 124
           },
           {
             "path": "localization/locales/cs/batches/214-behaviour-activities-and-action-roles.json",
-            "sha256": "20be345ee3df01591b49f1ec6306f8b0e60560609abf7b238443596dbabe396c",
+            "sha256": "d441ed9828dc98fdab60ca38749efeeb4226bfaa4daf942c42c41f4212ad932b",
             "dispositions": 72
           },
           {
             "path": "localization/locales/cs/batches/215-blueprints-extraction-and-production.json",
-            "sha256": "bbb202c6707f4f735bb82e09fcb859f1bf86bf19bee156b367d1380374dbba06",
+            "sha256": "d4ce7b6cec4dbf06b45e310027e3deacf9bdf9c3d809435b7c4689470470d83d",
             "dispositions": 97
           },
           {
@@ -29592,7 +29603,7 @@
           },
           {
             "path": "localization/locales/cs/batches/217-citizen-needs-and-discontent-effects.json",
-            "sha256": "fa06d46a60713aea21e70b0732b051c8b2f12e88f54fa1e6759e8f6e05290fb5",
+            "sha256": "912ba82b8c9bc55689d8b5d7e6285f0a1922252d6f4436f72e5fcfce14c880c3",
             "dispositions": 132
           },
           {
@@ -29602,7 +29613,7 @@
           },
           {
             "path": "localization/locales/cs/batches/219-diary-informants-and-workers-ideas.json",
-            "sha256": "11573c9cd1c9f3f1404ace89fa06edcf292458e21d816346524c388edc6b6267",
+            "sha256": "72c977d29f4388606427f141f449c6a02a323af31023cccae877c65bc5541937",
             "dispositions": 81
           },
           {
@@ -29612,22 +29623,22 @@
           },
           {
             "path": "localization/locales/cs/batches/221-endless-mode-difficulty-and-maps.json",
-            "sha256": "72188b6ed1276602ac50d26f9c39ff80f02650b4533cce25d1cf4df41c436059",
+            "sha256": "058d586021bb6214ff1f8bf8db08940b30c6585366258610b35364ad6aad19ae",
             "dispositions": 129
           },
           {
             "path": "localization/locales/cs/batches/222-storm-tooltip-and-expansion-listing.json",
-            "sha256": "d0e0e0a648a4f148a77a50ee4308b1fb68a9d800d40c572fc08161c3ba185c86",
+            "sha256": "fedb62f48e6e077d0e3b6fadad2f6180605bc1cb5b2c6d9f24ec53ebc1e57d3b",
             "dispositions": 6
           },
           {
             "path": "localization/locales/cs/batches/223-game-errors-and-unavailable-actions.json",
-            "sha256": "e16d3aa6ceb984b9ebaece52cd56cad1308c2906d6ec832052929a7ca5b919b6",
+            "sha256": "8785e028a512faacc4ae59828c6b454ba6419f7834b6ea7aa0d05c99592e9c1a",
             "dispositions": 51
           },
           {
             "path": "localization/locales/cs/batches/224-gameplay-and-world-hints.json",
-            "sha256": "b1343600d51269e5d607522a32b620d48f0a089328792762011a0cb61c31e6be",
+            "sha256": "2bf5e1876bd646f286176fd52f719eec1ea1d31fed16ca94e3537aad98b1e73c",
             "dispositions": 86
           },
           {
@@ -29637,52 +29648,52 @@
           },
           {
             "path": "localization/locales/cs/batches/226-ability-notifications-and-builders-promises.json",
-            "sha256": "25c29fcbfd2e5bffd4220024eb32e6afdfec87165dd9497faca95fb5b9e9ff78",
+            "sha256": "377bd4c2113007eb1100173e0220bca9600edfae2159a962cf879cdf697b459b",
             "dispositions": 49
           },
           {
             "path": "localization/locales/cs/batches/227-builders-construction-outcomes-and-upgrades.json",
-            "sha256": "95b50c1cfe3bb6adb6b33b61c67dd3680efba2a465887713eb1ac698ff646e35",
+            "sha256": "ead4196c8ac59652a381dc497925f70e2f4a44d67e5c036fb59603ec9f4cf2cd",
             "dispositions": 66
           },
           {
             "path": "localization/locales/cs/batches/228-builders-law-promises-and-worksite-alerts.json",
-            "sha256": "48ed2c554f3487a59fbfccfb2540744dedfb58431324c064b872e6f0be137498",
+            "sha256": "74c2f6dca14c494faf99a5292e85f8d21da05a32b4f5571460ea2a5bfe316a43",
             "dispositions": 110
           },
           {
             "path": "localization/locales/cs/batches/229-builders-city-institutions-and-law-effects.json",
-            "sha256": "a10831af9fd5ebb9eebbe43fc88345b9f5949041611982cac4e1b9b93be5962c",
+            "sha256": "a04a802c0342ae1adb44be873207f9e9bdaf3b536c017282a684df3ba9275f2f",
             "dispositions": 100
           },
           {
             "path": "localization/locales/cs/batches/230-city-archive-events-and-ability-effects.json",
-            "sha256": "da300b7740f29330b2761979853a4dbce256bd3330afb0d3f9e1a3e27778a1c8",
+            "sha256": "3818c4fcca12b985e602f36cbcbe1454241b6d4eed438127c9a2c1ba59e13b33",
             "dispositions": 77
           },
           {
             "path": "localization/locales/cs/batches/231-city-burials-housing-and-institution-promises.json",
-            "sha256": "4ca5d2decbab1e8551977d025cf3d96009133a37758c60a061e62303bcf25a6e",
+            "sha256": "57d828ea8e85d967179cdf9430ceeacd31dfb731ec9b88930f5cac83dcb8e615",
             "dispositions": 54
           },
           {
             "path": "localization/locales/cs/batches/232-city-watchtower-prison-and-public-promises.json",
-            "sha256": "4347b4355e3c8a2be7ba1e6a46104d981adfdbb0dc9ee642045fc2cd17542eda",
+            "sha256": "af7985090f13e8907a2a13c431fc1f11d410971ab38994e5b7ac0f3652556c6f",
             "dispositions": 79
           },
           {
             "path": "localization/locales/cs/batches/233-refugees-lords-and-londoner-alerts.json",
-            "sha256": "bb68ea1aba7a5954daa9e5d99841e5e01cd46f2a4f87730311895c93e2af8225",
+            "sha256": "4d9cc5ef25a8d495fa0267b812935eed37c343c04ac6127f18fc357dc6ce1fa1",
             "dispositions": 69
           },
           {
             "path": "localization/locales/cs/batches/234-arks-and-new-manchester-notifications.json",
-            "sha256": "266e46a4eb58f12a1eafd20aabd3ee1b127f0703aa61936715869ffebd8057d3",
+            "sha256": "63fed64453d7bb6a2775795a70ff8316cb1c1d2f0cf72d5637c70e410f38c657",
             "dispositions": 40
           },
           {
             "path": "localization/locales/cs/batches/235-new-home-opening-and-great-storm.json",
-            "sha256": "9fd639a87a8a1948e1a45ce127521b9d41a9e690b3aada2c09e2f25c7a6830bc",
+            "sha256": "cfce5be034b876a1906b0ecd082a6aacbe40b6738203eeb123b2a8f0fb2d5027",
             "dispositions": 48
           },
           {
@@ -29697,42 +29708,42 @@
           },
           {
             "path": "localization/locales/cs/batches/238-tutorial-city-basics-and-seedling-arks.json",
-            "sha256": "f47794101d7330c68c6e48b4049e43cc5d7d9daa6345e4309992fab05c2f3df4",
+            "sha256": "f381b87f7ba4806f8f847b9ac1ba52c58bd73fd52cff3ad326edcfd74cdedfd8",
             "dispositions": 35
           },
           {
             "path": "localization/locales/cs/batches/239-tutorial-construction-repairs-and-evacuation.json",
-            "sha256": "d66cb375ea11002dcf855b544927547f3caad454b20e4995807a59a8969e582a",
+            "sha256": "81eba6ea350b6c40d3bb73647110ab0e69b6ab2a8f4cce42680fa3c41251f725",
             "dispositions": 26
           },
           {
             "path": "localization/locales/cs/batches/240-tutorial-builders-and-settlement-logistics.json",
-            "sha256": "4d06cde65aec9eb966dd5b606106398d2ce9eb1a25e6c4f9b4173bc163572c1f",
+            "sha256": "d5f8cc6d8091abf5887bf598523a08e8e468cb870ce760b9f76f1ae76f6a876f",
             "dispositions": 47
           },
           {
             "path": "localization/locales/cs/batches/241-winterhome-goals-repairs-and-evacuation-notices.json",
-            "sha256": "31341ee3a39992d142f38ff287f389243af020d70d9e23d73a45ff7b16d7441f",
+            "sha256": "47b19a0c67f04c5c864cb8b68ea67fce465568d6426e18e295a66984c1734385",
             "dispositions": 90
           },
           {
             "path": "localization/locales/cs/batches/242-map-reveals-confirmations-and-notifications.json",
-            "sha256": "1dd1fc1fcbeefadf509ac92f279333a78d3888e0085c50d3364bbfc4c9cd9317",
+            "sha256": "bfcff9552c9684c56f1815520a040c423eaa7c75b47d085aefcf3b8df7dd85a7",
             "dispositions": 45
           },
           {
             "path": "localization/locales/cs/batches/243-modifiers-coverage-research-and-building-effects.json",
-            "sha256": "b762782d1cdb1e8245313f0664ab8ac88c817bc21c06e4312f736191743fbef0",
+            "sha256": "c162ca353a6a8e03a78741d7dfcf82cd8f0efd383daf097b24dce14880a58dca",
             "dispositions": 122
           },
           {
             "path": "localization/locales/cs/batches/244-builders-modifiers-coverage-and-workplace-effects.json",
-            "sha256": "c7352cce2d34473c62752829663be11eb759a3544b9c727bbc54f12a9ed3ebca",
+            "sha256": "d50c923e32b93ddb00f733ca7da71b11ae7bda3ce044a43498b3925d2b9bde8e",
             "dispositions": 174
           },
           {
             "path": "localization/locales/cs/batches/245-builders-modifiers-strikes-crises-and-safety.json",
-            "sha256": "50c6196dfc54d9d728b9d513e550e731039caff32da3c47b13d99596a4501f02",
+            "sha256": "8695a9d7c17c1aa9be966c435068bc8b1aaa05dcfa87f66f12c32b0f7c5ed2c7",
             "dispositions": 131
           },
           {
@@ -29747,17 +29758,17 @@
           },
           {
             "path": "localization/locales/cs/batches/248-population-loss-reasons-and-administration.json",
-            "sha256": "04ebae81b3cfb8ab31433c5164ee4ce6cf70c0a525926fbb0861d9f307f1e77d",
+            "sha256": "5575242bac43960559f1bb6442ec2ac514e1f789493eb8261ecf5075cdab3f80",
             "dispositions": 44
           },
           {
             "path": "localization/locales/cs/batches/249-quest-schedules-endless-construction-and-settlements.json",
-            "sha256": "74ad4417e962b134601eeaf05ebee67876cdd736c1d9c7acbed64c4f4f728bf5",
+            "sha256": "dc55e7923b85bd1e1733bc9d7fd1c5029c7a363a8adab252e001f89021f6c88f",
             "dispositions": 232
           },
           {
             "path": "localization/locales/cs/batches/250-default-survival-and-city-objectives.json",
-            "sha256": "f8b52b106feab2c616a9352b5b02a0ed4daaeb357263b4ef0f4e9030d2967868",
+            "sha256": "a6e22631bbae62cfcf982cd919bcade89cd25c466a72074c92da79f90f86e3cc",
             "dispositions": 114
           },
           {
@@ -29767,17 +29778,17 @@
           },
           {
             "path": "localization/locales/cs/batches/252-on-the-edge-settlement-and-shipment-objectives.json",
-            "sha256": "4fb2ab66ba34a65609b75c03ef21a2edbf9b743f3f98820cf6035326066e5eb4",
+            "sha256": "ec11655578afa7f922b5d037b3b99b348bf37d6c021f11ca066f64db604f3cba",
             "dispositions": 112
           },
           {
             "path": "localization/locales/cs/batches/253-builders-construction-laws-and-workplace-objectives.json",
-            "sha256": "b565f99ee9a1ac126d420c8ce5e34b8e30507d47203d240c72c8aab708e07206",
+            "sha256": "0a753ef600d81dabf24a671abc3fab8003302d863b92044797839e8002720b5b",
             "dispositions": 132
           },
           {
             "path": "localization/locales/cs/batches/254-refugees-arks-and-winterhome-objectives.json",
-            "sha256": "ab8eb54b3e7c9a05b1e4604541a2c1a57f8598ca912f6e7f172b1dc24e49f578",
+            "sha256": "71b872fce71801c11c1b1ca2e3dd2371b4838fda3cb6280a199b68283679e068",
             "dispositions": 107
           },
           {
@@ -29787,7 +29798,7 @@
           },
           {
             "path": "localization/locales/cs/batches/256-scenario-maps-parameters-and-starting-conditions.json",
-            "sha256": "205397183e4d0d68dd7260c578d940b284e2605981d8cf38e2cce406d77e7c3b",
+            "sha256": "63851fd0d254e6ad95bfbee52ef70a1bfe38627ac8ef9a3919473189ebbb1af7",
             "dispositions": 175
           },
           {
@@ -29797,52 +29808,52 @@
           },
           {
             "path": "localization/locales/cs/batches/258-faction-thresholds-and-law-categories.json",
-            "sha256": "ce8c5390ee33921d0d6d7b2f584d675505792c63240c6da59c34e16585642704",
+            "sha256": "ee7832165ef54a0f048158a7cc501c237e70b2474f686e3891253c988a710d00",
             "dispositions": 35
           },
           {
             "path": "localization/locales/cs/batches/259-builders-laws-shifts-safety-and-union.json",
-            "sha256": "82b61244163fce88ac895d61ef08733b491cba435e1b8b02117e713ecdc9f587",
+            "sha256": "4cc7023f2b171a5039a9aa040e4a5a14b11ad96f820da5a6a68ae709f395dbd7",
             "dispositions": 110
           },
           {
             "path": "localization/locales/cs/batches/260-builders-laws-authority-food-and-burials.json",
-            "sha256": "27216f0b009dad52b2a3ea6317fe2b1bc58af719f5a5edc33201a56454ee84f7",
+            "sha256": "52f271da89483ec90b5286af53bae39ec7099b28772e33b247f1e8717f82693a",
             "dispositions": 112
           },
           {
             "path": "localization/locales/cs/batches/261-builders-laws-living-conditions-and-company-oversight.json",
-            "sha256": "ca87d8ea3b8543e937c01e3f5382f150e65c6238b75dfd7c902050f4889f6d2a",
+            "sha256": "5edec98eb5ce56b5c40fcc3dcbd4998ffac004354617beae6d5460f44973e1c0",
             "dispositions": 131
           },
           {
             "path": "localization/locales/cs/batches/262-servitude-and-adaptation-laws.json",
-            "sha256": "7d41be7d5b3ec3e048e7c368a5db1ffdd11236c736c9d243adc6b8ad86e67613",
+            "sha256": "64bbc3c1b9cd086e3904babbd3abc2507294ed2d15541e5916681ca50a2ce881",
             "dispositions": 78
           },
           {
             "path": "localization/locales/cs/batches/263-adaptation-and-faith-laws-care-and-worship.json",
-            "sha256": "580bcf33bb56262b93d2358274e31f786a0bcc89841185be439aa8fd18d494c9",
+            "sha256": "255237947f13681cfa78219f8921572d8f1d95242b0a36c4734378ae042e8133",
             "dispositions": 82
           },
           {
             "path": "localization/locales/cs/batches/264-faith-and-order-laws-authority-and-guarding.json",
-            "sha256": "2f40bc526e966cc5d40ccda6c52f1951237412d9eabee9fc63924ec433c91048",
+            "sha256": "da9666d3d066fe542f7f8a38d3d6cd8f666e52bd205e5526b3e1430c181f2847",
             "dispositions": 85
           },
           {
             "path": "localization/locales/cs/batches/265-order-loyalty-child-welfare-and-adaptation-laws.json",
-            "sha256": "f93b0023b8ab96528b12881918b710255ee7e635c4b9add23c776e4f8764896b",
+            "sha256": "be51e1810c42deae4e404b392c2af182ae86b9fe04dc028b5de5e507f1fa3a20",
             "dispositions": 76
           },
           {
             "path": "localization/locales/cs/batches/266-technologies-automation-insulation-and-builders.json",
-            "sha256": "96e623f8b0fbc03d48f30186faf2028a43ace79c10bcd488f0f3f31b25fdce18",
+            "sha256": "6c81bbe5d132258651b6acd57cd968e77812635ee2187615f69a40ea409a0376",
             "dispositions": 84
           },
           {
             "path": "localization/locales/cs/batches/267-technologies-builders-warehouses-and-winterhome.json",
-            "sha256": "cda56cc3c52bbdf4187a17c681c77a230be2c716b1fcc7650c9b871060dbf792",
+            "sha256": "e95da96bfe8ea094e6d70678dedc1c0f6cf85adfe6a1463596cca27887e619f8",
             "dispositions": 159
           },
           {
@@ -29852,87 +29863,87 @@
           },
           {
             "path": "localization/locales/cs/batches/269-building-templates-construction-and-docks.json",
-            "sha256": "3099b44e0811045ea0836c9581bb39c1648f464de0d61e25f5ef152e7037144a",
+            "sha256": "890f8773510b2931194f9fd08fe2d93959570b056bb06df1de9e51d6bf4bac4f",
             "dispositions": 144
           },
           {
             "path": "localization/locales/cs/batches/270-building-templates-builders-housing-and-institutions.json",
-            "sha256": "64f3de406d0925785cfee2d611f77a05514268512209c380b3cf54554e79d356",
+            "sha256": "232939c6f3e2b008473b4eb77cffeb6fb08d328df584c768565705fd91a72158",
             "dispositions": 97
           },
           {
             "path": "localization/locales/cs/batches/271-building-templates-civic-trade-and-survival.json",
-            "sha256": "3ce14b8ea2d3e0c4356623eb90265d916bfecc7c7cb8e1439eb8934590782b64",
+            "sha256": "c647c5d200ab6057dd9f91827cdc0d6eab53c82606f3ac7e04285512a093a437",
             "dispositions": 120
           },
           {
             "path": "localization/locales/cs/batches/272-resource-templates-and-city-map-labels.json",
-            "sha256": "ad6b665ec0a1b4bb9d63f8894ea6a870cb551f7d7a4ca3458fc410dcfb5cc0e4",
+            "sha256": "b2adf3ad5fe4fd074754cc3814a30f24b2e0514217947abd3debdd608b0c4540",
             "dispositions": 184
           },
           {
             "path": "localization/locales/cs/batches/273-on-the-edge-world-map-site-descriptions.json",
-            "sha256": "3e1f2c9b8b47215d74b0bd7f2170f740fc8efb26da90b40c5e026c6e8f2b55de",
+            "sha256": "b4bb5b29bdb5d9aa9641ba0f6ccf391932eda1aff5d10aada2f594f441beb1f3",
             "dispositions": 98
           },
           {
             "path": "localization/locales/cs/batches/274-on-the-edge-shipwreck-mine-and-winterhome-sites.json",
-            "sha256": "2bb31c1fb0dc384909d44ec4a3e372aa6e12edd5ecd73e6075bec14d55bfbe34",
+            "sha256": "62cfe7535e4ae2b1b385c78999ea92817a5ac761579bf3f9f728a6113b29779e",
             "dispositions": 78
           },
           {
             "path": "localization/locales/cs/batches/275-on-the-edge-remaining-sites-and-safe-routes.json",
-            "sha256": "c8fe3dca9f41033fbe99a4f5b9295129785a4da65e4aff4f7b2eb0ddc7299107",
+            "sha256": "61038a01f661460172454da98d560fdf3998de8dd68dd3cb4e9befb4ccd2d38b",
             "dispositions": 130
           },
           {
             "path": "localization/locales/cs/batches/276-refugees-lord-camps-and-expedition-sites.json",
-            "sha256": "7716703eda69e205ea0755f1fb010b3c872e64b1a1cf2f614fe6d8f611710846",
+            "sha256": "b76fee8337a1452cfc1c79736af7bbb8fa6636158abc604e19589dc75a39c869",
             "dispositions": 126
           },
           {
             "path": "localization/locales/cs/batches/277-refugees-rescue-and-salvage-map-sites.json",
-            "sha256": "64d2745b5da7f062bbd23e4f4ab8cc61cc5b034036c5d5c237684013ecd402b2",
+            "sha256": "3883086667ddd2c1193e1b1e89f92e2d783309aaf1a541bcc2b166f4a1e3fe7b",
             "dispositions": 126
           },
           {
             "path": "localization/locales/cs/batches/278-new-home-convoy-winterhome-and-tesla-map-sites.json",
-            "sha256": "654003bb436f59e7ffc7d0b695c0d286f833c1314040ac5484a7f883e2a38a63",
+            "sha256": "2f740a52d7f1bf3620095e24e635bc7b0bc2ecc08cc99d5843bcf0ce52295485",
             "dispositions": 150
           },
           {
             "path": "localization/locales/cs/batches/279-new-home-tesla-nansen-and-survivor-sites.json",
-            "sha256": "e831aa07f06cb637f14c298c62c634a6a7938644bd57a1d69dfb5369051a86f6",
+            "sha256": "72320df8e00179df03d2e1c69ff2af82efcab57b79909c8cbca2ba456b98db5a",
             "dispositions": 189
           },
           {
             "path": "localization/locales/cs/batches/280-arks-and-new-manchester-map-sites.json",
-            "sha256": "faddcd431783f5e660ca405d99e911fe7e3353bb497aea7856282033a024fef4",
+            "sha256": "7a02318852191de9d89d89b1d782838f06b53c7fa633bab7de2d57237793086b",
             "dispositions": 95
           },
           {
             "path": "localization/locales/cs/batches/281-winterhome-expedition-and-outpost-map-sites.json",
-            "sha256": "c5225e551d2b7209a1c31fe9b49d91eafdc33abec7994e6bb57ecf4cd418d332",
+            "sha256": "7207faf7610531572f1dd0ab00577071d5705dfaa2ebb3a6b1c2f492e1342233",
             "dispositions": 140
           },
           {
             "path": "localization/locales/cs/batches/282-shared-settlements-coastal-and-mountain-sites.json",
-            "sha256": "41a9ac7eb5519af2109f7c321af4558146873bd28f1c3cb7bad4bcae1389aa28",
+            "sha256": "1dcf895f4e20db47ea0a4f3f2888e30c6e96d8545503fbf6be65e1d1fd9bc233",
             "dispositions": 245
           },
           {
             "path": "localization/locales/cs/batches/283-shared-relic-sites-landmarks-and-outposts.json",
-            "sha256": "d7aef01f4667a08ac8db492b44c37b1d2de85bfa827e924e1a59829db9219a71",
+            "sha256": "c45878bb484f910f2c939f3204e76d7c6b08c74a62ee826b595ef1e516d17224",
             "dispositions": 241
           },
           {
             "path": "localization/locales/cs/batches/284-shared-steam-core-and-resource-site-variants.json",
-            "sha256": "5715d1575e50e077ddca1b0ff1c22c17f24e8506a7baedbe7b3aab2dbecb1019",
+            "sha256": "2c29137d61db5771cec08ebf381ca1c17fd36e77f6e2d9b7e748c0e0a531fa72",
             "dispositions": 166
           },
           {
             "path": "localization/locales/cs/batches/285-shared-resource-survivor-and-storm-shelter-sites.json",
-            "sha256": "6fa8cc33682516a30dd9c15d4a9267a3e5ffe44dc4f0da17ea4e27d741c146bb",
+            "sha256": "6b6403132d83935691ac187af680db481805958bab28b667423367ae28b69e2e",
             "dispositions": 226
           },
           {
@@ -29947,27 +29958,27 @@
           },
           {
             "path": "localization/locales/cs/batches/288-general-ui-difficulty-resources-and-unlock-labels.json",
-            "sha256": "8580445eaf165a90af4bef2de5799b12fa6c91b9e4f188ea4e7253a5c1854698",
+            "sha256": "e10e9477ec21657f9bf667ebfc3fe63cf558240c5318f2568f1b1087e995a9a1",
             "dispositions": 95
           },
           {
             "path": "localization/locales/cs/batches/289-archive-relics-engineering-expeditions-and-inventions.json",
-            "sha256": "4b462e8996714fb89855addd9feaeb8f0c79ca47811a8df0e63ccef4cec0c5f5",
+            "sha256": "f5fbd240525bd49cbc40bc5e1ef569632eea21a3587b2eeacbaa2f38bd5cdba1",
             "dispositions": 24
           },
           {
             "path": "localization/locales/cs/batches/290-archive-relics-designs-letters-and-state-records.json",
-            "sha256": "a783fba021fa3e9a28912d03372f251e2c30a459a7f56c238af48327d3c3f6b1",
+            "sha256": "6a55270f7aee063fb737b09a4da71c554b630f87dcebcc98492a0e0836427232",
             "dispositions": 24
           },
           {
             "path": "localization/locales/cs/batches/291-world-map-actions-settlement-status-and-quantity-fragments.json",
-            "sha256": "0eb9679c061b7459a964af90c27544352e6d29ef191ba811ba97dacee34f4479",
+            "sha256": "d860b52c34a1f45ba5272b26e5e046391efebf61829f7a60c84eef1d2d194627",
             "dispositions": 55
           },
           {
             "path": "localization/locales/cs/batches/292-settlement-improvements-hot-springs-and-childrens-mine.json",
-            "sha256": "f14b0a0af0cba73951ffd4e7cf06a0ae0fdb8ad17f5ada13222a91a20ebf26e4",
+            "sha256": "798543f6ed52455b0b16c000ba2c25fb76402305a95d6530d8d4c7ed38461e9f",
             "dispositions": 82
           },
           {
@@ -29977,17 +29988,17 @@
           },
           {
             "path": "localization/locales/cs/batches/294-endless-hot-springs-improvements-and-recovery.json",
-            "sha256": "f931e4d24d067dd3cc439c3f1b248d2f012ca24b6dda758b03ca7f874bf29c68",
+            "sha256": "68a19ad8d4b7bb9e255cf50b626617a75e00b0991665840fdbcedadfcf7e5df0",
             "dispositions": 48
           },
           {
             "path": "localization/locales/cs/batches/295-endless-childrens-mine-improvements-and-relief.json",
-            "sha256": "9819a7a72ae58d9849da3806f41da0141c9c7f6be80246c6e555de1d4feef6c3",
+            "sha256": "0c18d83afa795ac0d2f84c3fa1e4d33ae40750eb22685b4870061ed3ff783d4c",
             "dispositions": 48
           },
           {
             "path": "localization/locales/cs/batches/296-endless-shipwreck-camp-improvements-and-relief.json",
-            "sha256": "ae29815dbbd6036ade302835649ab1423cdf933e09483ea6a22d0e405bfc225f",
+            "sha256": "fb4a72977e969aeee4040c18926293207eba90e69ac78575aafd7333d648d535",
             "dispositions": 48
           },
           {
@@ -29997,151 +30008,151 @@
           },
           {
             "path": "localization/locales/cs/batches/298-act-three-and-cannibalism-one-liners.json",
-            "sha256": "d74631331d44d8b93c7ce03c87eff4b08278aefb40e183744913a09835702088",
+            "sha256": "1c0c560345360e207f3d75a9428e53a3ec9e8294066e07c5c84033e4c69b7fdb",
             "dispositions": 68
           },
           {
             "path": "localization/locales/cs/batches/299-winterhome-ruins-endless-city-and-assault-dialogue.json",
-            "sha256": "2b893095e8fdcbec0543b31b8cbcca376dbe7c4774a43c0bd45c04d14eb8a825",
+            "sha256": "33f5920d95b373404b658379f52382145d14fa2eb83b45bf8b7b54b403c7fe6f",
             "dispositions": 94
           },
           {
             "path": "localization/locales/cs/batches/300-londoner-agitator-protests-and-false-prophet.json",
-            "sha256": "cf99ef69200d953e1fd190d5367ef2e15eb2e2041614d9e5959b178e73833066",
+            "sha256": "54e84eed3f674782b7956d49cc983965fd9412218c533e544670ee4f23b691ab",
             "dispositions": 57
           },
           {
             "path": "localization/locales/cs/batches/301-graffiti-theft-faith-order-and-storm-reactions.json",
-            "sha256": "1ec9f92b128523d3114c3f0f65d839896428a26c1ae4e0856c4a86abe4509982",
+            "sha256": "86c001c5ae8fe14ba03027ecc3d8d578f36ae431ccd3b00404fbe25d36ec03ca",
             "dispositions": 85
           },
           {
             "path": "localization/locales/cs/batches/302-failure-endings-automatons-and-londoners-reactions.json",
-            "sha256": "39d3417c7f7b928c9b6a368a14129effadb6d9ad02002024cef016be70cfbceb",
+            "sha256": "706d2f748f6ea802e01c069ad0bf3b8c4a4fd281ea2fb2093d9f88aaa333d179",
             "dispositions": 76
           },
           {
             "path": "localization/locales/cs/batches/303-medical-care-protest-and-unrest-responses.json",
-            "sha256": "ee342d83eccd3bf89c6de6e979d16217b8cad0363e1907ee41ab8d40410ee44c",
+            "sha256": "51fe3e65ecb9294249134350065abab00b1f6ad2160e1f9a36ec5869bb86d202",
             "dispositions": 32
           },
           {
             "path": "localization/locales/cs/batches/304-morning-faith-light-across-hope-and-discontent-levels.json",
-            "sha256": "f26a244f972d30cfadeadd214657ba5e8754e158c8d0a27a8e333c0d588e9901",
+            "sha256": "70c34803b12b0ffaef94a78a7275b3781375ae26159646b43265bd5220afe7f7",
             "dispositions": 81
           },
           {
             "path": "localization/locales/cs/batches/305-morning-high-discontent-and-light-faith.json",
-            "sha256": "e6007081b3caa3479bdb97f773f7b2732c923adc11d3db6cb55bdcdb23e7eb21",
+            "sha256": "faab45d2b6c58c5cf49133c253642ebbd613fd8c53669ca51415397c1e9efc8a",
             "dispositions": 81
           },
           {
             "path": "localization/locales/cs/batches/306-morning-dialogue-across-six-hope-and-discontent-groups.json",
-            "sha256": "58b69a848a30df8f245ac2c3194b19aea773a421a2c8904ca83ff4f4e25da911",
+            "sha256": "d1a971847fc5021513684a07c8d09a6e1ce6dbd17b6b7b5edaba9c5bf9503cc6",
             "dispositions": 54
           },
           {
             "path": "localization/locales/cs/batches/307-morning-order-light-across-hope-and-discontent-levels.json",
-            "sha256": "1e6d17572e5b38597afe2a6febf7aeac7342ee28ddd432b7081768186f6647c2",
+            "sha256": "be8a43b9a979a839cb4d35bcd8f2b1318555539e076243d7c642b21b54c7729d",
             "dispositions": 81
           },
           {
             "path": "localization/locales/cs/batches/308-post-breakpoint-and-storm-morning-dialogue.json",
-            "sha256": "791380d176e48b0e87cbdbb6865a40c546e4b62da963eca525207925f56656c7",
+            "sha256": "62abf6db035ced546fcaa28fd214ba43f61f7c7cb00f67ca4d2d9b5ad3836db6",
             "dispositions": 57
           },
           {
             "path": "localization/locales/cs/batches/309-refugees-and-last-autumn-crisis-dialogue.json",
-            "sha256": "2592f87a39012458ce4d44eef768b230836623f2771bd6d45afdecc1d3b1ec4c",
+            "sha256": "e549d89caf3b490cc2ad6df8e09b1585dccc91978c29f75b62df5996986e95d7",
             "dispositions": 58
           },
           {
             "path": "localization/locales/cs/batches/310-last-autumn-law-reactions-from-privileges-to-shifts.json",
-            "sha256": "7dc0ac600f7422a747f275aa949a4efb5a5e570b073d67a6c01426246610f7a1",
+            "sha256": "7aa2daa827e4cbc69dc2766d2ddaab33f92164660bf1d8a4d081f17107dcf0b6",
             "dispositions": 60
           },
           {
             "path": "localization/locales/cs/batches/311-last-autumn-law-reactions-from-overtime-to-prostitution.json",
-            "sha256": "f8f4187c680ba09c95254a37a0491ad21b10a38c83a7d1b9353d80526048ed22",
+            "sha256": "57a230ec786e16369e5a38ca866422272029122de5e2a5308fdf58abb75c1468",
             "dispositions": 52
           },
           {
             "path": "localization/locales/cs/batches/312-last-autumn-law-reactions-from-public-house-to-workers-councils.json",
-            "sha256": "9bdb1e0df04b1daea76d798d1203429dab17615b09083b66f9cdd645f22e11e3",
+            "sha256": "9551b08dcdf33f9daefdf3fa5956ea0409783cde2bbea742e3e3d80783cf7431",
             "dispositions": 50
           },
           {
             "path": "localization/locales/cs/batches/313-last-autumn-clinic-convicts-explosion-and-inspectorate-consequences.json",
-            "sha256": "cfdcd96bd6fc71634d49da2bdf01bba83c08d923d3c8d44a833547d3a0b847ce",
+            "sha256": "629fefec4f1a899f4ddbba8a04e0923ef928da78929fe89eab6045774bb0a603",
             "dispositions": 60
           },
           {
             "path": "localization/locales/cs/batches/314-last-autumn-union-doctrine-roundups-and-security-consequences.json",
-            "sha256": "778b1ea6b3bef6efb1727c1138c5b16f53ca41b3a6922f98b8c0b43ad9e6089f",
+            "sha256": "80302ffe45c2e0cbf057c5e96911cbc659daa583d301c54ce8fc0c573a705895",
             "dispositions": 57
           },
           {
             "path": "localization/locales/cs/batches/315-last-autumn-surveillance-and-disaster-consequences.json",
-            "sha256": "7268495420112715d8158eedbd7aaddb157f7b1f69c093d728ec609966d4910a",
+            "sha256": "84bd6d35172e7925ed70dc2f8fb5fcdcb5aa34581605eb2aa74cda24400ad54b",
             "dispositions": 51
           },
           {
             "path": "localization/locales/cs/batches/316-last-autumn-prisoners-endings-and-motivation.json",
-            "sha256": "2b93e9026414fc710b6922589e10fa47148a3c816d30a19e2f32c1e665c804cc",
+            "sha256": "b27bacfcdb8a88b658a981633e1ada43074a6a3c14917dcec7f2dec97baab8f9",
             "dispositions": 66
           },
           {
             "path": "localization/locales/cs/batches/317-last-autumn-prison-safety-strikes-and-terror.json",
-            "sha256": "518ad871a40679388274f5d5649ec879e70aee96930b8ce6942c798e318b5f72",
+            "sha256": "d60feb45d420dad2107990910b78fd2a66d447b7fb63e684ec2a7e1fada7573a",
             "dispositions": 60
           },
           {
             "path": "localization/locales/cs/batches/318-on-the-edge-and-refugees-social-reactions.json",
-            "sha256": "3e7f78654c5b51c460f2d4e64a30b7faa90c5d589efcd8c2f1339765eb17810d",
+            "sha256": "e3920eb3d4f0db8c5c9db2cdedd252ff80b9ecdba6102015dc1edc5fa66cae6e",
             "dispositions": 55
           },
           {
             "path": "localization/locales/cs/batches/319-refugee-arrivals-missing-children-and-lords-conflict.json",
-            "sha256": "4c99098ba06bf680f3b9ddf58263ad64213099c9a9fa88033c0284e0d10bc234",
+            "sha256": "80725215bc26f9d9847e412dd9b9702190b92b9ced699f0f77142294330d11b3",
             "dispositions": 79
           },
           {
             "path": "localization/locales/cs/batches/320-arks-aid-and-faith-order-sequence-reactions.json",
-            "sha256": "087eb246c47a1afe8b58a6b3c9288b529ac14abb657aa78e962ad546377edc03",
+            "sha256": "b962e88c905245bade01c592528616d64eb25460b6a3cba079bf9343ddbba92a",
             "dispositions": 88
           },
           {
             "path": "localization/locales/cs/batches/321-law-reactions-food-medical-care-faith-and-emergency-work.json",
-            "sha256": "c4adca4a92b9160ffa4670ef956fda8a7dcefc184289a1753f6f6c7b564c9d25",
+            "sha256": "cab1700d494380d444f760bd9f18e4a05d85f1766dff86de6ada5c2e5442ab06",
             "dispositions": 64
           },
           {
             "path": "localization/locales/cs/batches/322-law-reactions-faith-labour-children-and-order.json",
-            "sha256": "48ee0b5b6bd8be82393471416a6975aa06b207fc31b5f0bfe959c9f04df251f5",
+            "sha256": "47d3c6e311965c42a5c433ce50ff7f2a74da38c021de360d2a5967cae8ba5996",
             "dispositions": 70
           },
           {
             "path": "localization/locales/cs/batches/323-law-reactions-patrol-prison-public-houses-and-medical-choices.json",
-            "sha256": "e2d20272c7e57fc76e5fafd05d2f31a7f9c0cb5d64b8ca16e7f8c4541f907df8",
+            "sha256": "932f83f109c20030a3acfcd53761d5f3a3f2e0857eca43053f7a2be1449d3b0e",
             "dispositions": 64
           },
           {
             "path": "localization/locales/cs/batches/324-temperature-drops-and-winterhome-morning-reactions.json",
-            "sha256": "4c3727b30f6a0e6100d38a921e9ec10c0d799babdc8a4a62ad0e3201f7f7816f",
+            "sha256": "e82badaa081be4ca6e9f3537d1aad0ff62c22f2455877a7d3415c2c3c38ebeaa",
             "dispositions": 52
           },
           {
             "path": "localization/locales/cs/batches/325-winterhome-generator-failures-children-and-family-decisions.json",
-            "sha256": "07e5200191782a78302800022aa3ee5ae12aed2e7faa52502a9e81169aaa635e",
+            "sha256": "29278c410409f9e6be3543929472327e3d73f0a7a22f8bae656a06bdc83b5445",
             "dispositions": 71
           },
           {
             "path": "localization/locales/cs/batches/326-winterhome-evacuation-priorities-and-final-reactions.json",
-            "sha256": "b04a73fe7dc57e72c3eb8bb5aa04f9cdc1d54cdfcf4d61edb4e8c18ff2607dce",
+            "sha256": "3887f60c58a43134690f1e949b2f5de49dba9bd85c9117f878bf91489da9da2b",
             "dispositions": 69
           }
         ],
-        "editorialBoundary": "Immediate contextual editing only; universal semantic audit and final independent editorial acceptance have not started.",
+        "editorialBoundary": "Full semantic audit and adjudication complete; corrected dependency reread and independent editorial review pending.",
         "command": "PYTHONPATH=tools python3 -B -c \"from build_es419_draft import main; main('cs', 'translation.json')\" --output <fresh-dist-directory>",
         "completeCreditSpans": 201,
         "distinctCreditLabels": 139,
@@ -30199,7 +30210,7 @@
         ],
         "specialSceneDecisionGate": {
           "path": "localization/locales/cs/special-cases/decisions.json",
-          "sha256": "d0ea28857b8f96ea60abdb2c5412d40886f1417f2dc621a17ebd98e58ce708b0"
+          "sha256": "0dc5cdae32addf3b2a5406ab547b217a8c85046c5976b5e6d84628ce6fb6bafe"
         },
         "ordinaryDispositions": 21192,
         "ordinaryBatches": [
