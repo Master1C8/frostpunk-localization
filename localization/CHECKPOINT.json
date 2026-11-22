@@ -22053,8 +22053,16 @@
       "currentStage": "delivery",
       "scope": "Indonesian text and fonts, local ZIP for GOG macOS x86_64 content 1.6.1. Requested runtime name IndonesianVN and autonym Bahasa Indonesia (VN).",
       "modelGate": {
-        "approved": {"provider": "openai", "model": "gpt-6.2-sol", "reasoning": "medium"},
-        "observed": {"provider": "openai", "model": "gpt-6.2-sol", "reasoning": "medium"},
+        "approved": {
+          "provider": "openai",
+          "model": "gpt-6.2-sol",
+          "reasoning": "medium"
+        },
+        "observed": {
+          "provider": "openai",
+          "model": "gpt-6.2-sol",
+          "reasoning": "medium"
+        },
         "status": "owner explicitly approved the observed settings for this Indonesian task in this chat",
         "translationOrEditorialModelWorkStarted": true
       },
@@ -22101,7 +22109,10 @@
         "fullPhysicalExtractionRehash": "not-run: compact storage copies were not recreated"
       },
       "glossary": {
-        "cli": ["./vnrevival glossary guide", "./vnrevival glossary work frostpunk id"],
+        "cli": [
+          "./vnrevival glossary guide",
+          "./vnrevival glossary work frostpunk id"
+        ],
         "canonicalParityEntries": 328,
         "baselineEntries": 316,
         "extensionEntries": 12,
@@ -33303,7 +33314,7 @@
       "runtimeLanguageId": "HungarianVN",
       "translatedReviewedUnits": 22541,
       "sourceDenominator": 23479,
-      "status": "semantic audit underway",
+      "status": "baseline semantic reading complete; correction adjudication pending",
       "scope": "Local standard Hungarian text and fonts for Frostpunk GOG macOS x86_64, content 1.6.1.",
       "currentStage": "semantic-audit",
       "sourceBinding": {
@@ -33514,7 +33525,7 @@
         "glossary": "passed with retained evidence",
         "probe": "scoped runtime checks passed; owner authorized translation with remaining visual and native checks open",
         "translate-edit": "complete contextual translation and immediate editing for all 23475 LANG occurrences and four native units; eleven special-scene drafts verified",
-        "semantic-audit": "in progress, 23479 of 23479 units read on the pinned baseline",
+        "semantic-audit": "Verified exact reading coverage on the pinned baseline. Adjudication, application and affected dependency rereads are pending.",
         "editorial": "not-run",
         "resources": "static draft bitmap coverage passed; corrected text and game QA still pending",
         "package": "not-run",
@@ -33548,7 +33559,7 @@
           "scope": "Current chat cumulative localization usage through this measurement. Later verification and reporting are outside the cutoff."
         }
       },
-      "nextAction": "Continue semantic audit at packet 403 of the pinned Hungarian baseline. Apply adjudicated corrections and derive the independent dependency closure before editorial review.",
+      "nextAction": "Adjudicate all pinned Hungarian semantic findings and supplemental dependencies, apply the complete verified set, rebuild, and derive the independent editorial closure.",
       "updatedAt": "2026-11-23",
       "configuration": {
         "path": "localization/locales/hu/translation.json",
@@ -42410,7 +42421,27 @@
             "path": "localization/locales/hu/audit/semantic-157-world-map-and-legacy-upgrades.json",
             "sha256": "d2d54bfbaa5efec37f5c4edf222b6cfcd733f7488008556cefc5f86b44f8fd0c"
           }
-        ]
+        ],
+        "readingCoverage": {
+          "baseline": {
+            "path": "dist/hu-semantic-baseline-20261123/manifest.json",
+            "sha256": "d4d364e04b3297c9523e2ee96e7644140e37035462dc15396e0e376571974532"
+          },
+          "langUnits": 23475,
+          "nativeUnits": 4,
+          "packets": 402,
+          "readingReceipts": 157,
+          "mandatoryRegressionUnits": 4352,
+          "proposals": 1279,
+          "proposalUnits": 1276,
+          "duplicateProposalUnits": {
+            "english.lang:330": 4
+          },
+          "canonicalIdsSha256": "b54730ae0f12358001f6e7c824f6e0d50afe654ffcc0722ad24c68e26a80a4d4",
+          "reviewedPacketOrderIdsSha256": "8031315773871545ac59e627b7a10271fe56ae77ae528f882a76af71ea961224",
+          "mandatoryIdsSha256": "41b4ca0a20003b9e0c74dc81b6c99d9b969833d2795e3b6a53ff31805e2f7018",
+          "receiptRefsSha256": "9372141cd2ee653837b9378fd1d9b439a4e304c9c331d4ae0400e31564da1eda"
+        }
       },
       "fontCorpusCoverage": {
         "receipt": {
