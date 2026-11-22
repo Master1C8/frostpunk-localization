@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "locale": "cs",
+  "role": "coordinator semantic adjudication",
+  "baseline": {
+    "path": "dist/cs-semantic-baseline-20261122/manifest.json",
+    "sha256": "68f32b77d5291d268effdf628e73832c31cdbe8ee45b629a3e8a1b52272dbb5f"
+  },
+  "target": {
+    "path": "dist/cs-ordinary-210-20261122/draft-b1117982363d185d.lang",
+    "sha256": "b1117982363d185defcd577e9dbb9366a9188fb34f28485a90831aa6007b3565"
+  },
+  "model": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "glossarySha256": "0521027bd04b55bfbe724bd3a7f5b6a783c87bdb8fb0cccf56172a97081bce02",
+  "readingReceiptRange": [
+    51,
+    51
+  ],
+  "readingReceipts": [
+    {
+      "path": "localization/locales/cs/audit/semantic-235-238-population-reports-and-endless-conditions.json",
+      "sha256": "b2b9d5edcc307fb9406938ffe3e7982a876e0d65345eda7f2dbccfdb39a97471",
+      "firstPacket": 235,
+      "lastPacket": 238,
+      "units": 254,
+      "findings": 4,
+      "regressionUnits": 36
+    }
+  ],
+  "decisions": [
+    {
+      "id": "english.lang:13443",
+      "decision": "accept",
+      "reason": "Zatvrzelá expresses the unwillingness to repent within the moral accusation.",
+      "sourceUtf16Sha256": "54c894f770f5a42d5862705c8d34f310db2bcd51edc3ae6a51730c3038bb7695",
+      "reviewedTargetUtf16Sha256": "723277b628652e22b63cbda1eba8bf854a6209c20163702d79abcf18980eb256",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:13442",
+          "english.lang:13444"
+        ],
+        "specialScenes": [],
+        "context": "Read the compact allegation alongside treason and plotting. Preserve each charge's separate meaning."
+      },
+      "target": "zatvrzelá zkaženost"
+    },
+    {
+      "id": "english.lang:13486",
+      "decision": "accept",
+      "reason": "Vyhnání names the act recorded by the population log.",
+      "sourceUtf16Sha256": "3690d627981c829ef0d95c9d032aaf8d446f7d7ee897624545eaefa78b240fb1",
+      "reviewedTargetUtf16Sha256": "5f07b4f660613617c724bad374c122b981840f0f96fc237e8bc8f2fc32a8ccb2",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:13485",
+          "english.lang:13487",
+          "english.lang:13497"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Read at 1, 2, 5 and 21 and compare the separate escape and medication-side-effect labels."
+      },
+      "target": "Vyhnání (počet: {LossCount}): {ListOfTheLost}."
+    },
+    {
+      "id": "english.lang:13497",
+      "decision": "accept",
+      "reason": "A nominal dispatch label supports one person regardless of gender and a list of multiple people.",
+      "sourceUtf16Sha256": "65285fdde90f0b86c3f9151aee2067ace4c4540165e89593704edd842c5921ca",
+      "reviewedTargetUtf16Sha256": "61d8e64712251c6fac312a377c7dcf2fdb58a24da94f43b51ffbef345326dd9d",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:13496",
+          "english.lang:13498",
+          "english.lang:13501"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Compare the English singular and plural messages and their same count/name slots."
+      },
+      "target": "Odeslání domů (počet: {LossCount}): {ListOfTheLost}."
+    },
+    {
+      "id": "english.lang:13501",
+      "decision": "accept",
+      "reason": "Use the same gender- and number-neutral label for the corresponding plural notification.",
+      "sourceUtf16Sha256": "b9ec0c58072dba99c48b14e653eba8f5e06a3f283e757c001207529b41852aab",
+      "reviewedTargetUtf16Sha256": "61d8e64712251c6fac312a377c7dcf2fdb58a24da94f43b51ffbef345326dd9d",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:13497",
+          "english.lang:13500",
+          "english.lang:13502"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Reread both complete fields at 1, 2, 5 and 21 while preserving both markers."
+      },
+      "target": "Odeslání domů (počet: {LossCount}): {ListOfTheLost}."
+    }
+  ]
+}
