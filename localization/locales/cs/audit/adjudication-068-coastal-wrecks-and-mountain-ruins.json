@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "locale": "cs",
+  "role": "coordinator semantic adjudication",
+  "baseline": {
+    "path": "dist/cs-semantic-baseline-20261122/manifest.json",
+    "sha256": "68f32b77d5291d268effdf628e73832c31cdbe8ee45b629a3e8a1b52272dbb5f"
+  },
+  "target": {
+    "path": "dist/cs-ordinary-210-20261122/draft-b1117982363d185d.lang",
+    "sha256": "b1117982363d185defcd577e9dbb9366a9188fb34f28485a90831aa6007b3565"
+  },
+  "model": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "glossarySha256": "0521027bd04b55bfbe724bd3a7f5b6a783c87bdb8fb0cccf56172a97081bce02",
+  "readingReceiptRange": [
+    68,
+    68
+  ],
+  "readingReceipts": [
+    {
+      "path": "localization/locales/cs/audit/semantic-303-306-shared-coastal-mountain-and-cultural-sites.json",
+      "sha256": "64c40db00c73312cc14f83688aa4e3b92fe3fcff9685fd4d7b022911df90a1a9",
+      "firstPacket": 303,
+      "lastPacket": 306,
+      "units": 244,
+      "findings": 6,
+      "regressionUnits": 5
+    }
+  ],
+  "decisions": [
+    {
+      "id": "english.lang:17631",
+      "decision": "revise",
+      "reason": "The scouts infer that the sled fell from the cliff top. The body under it is frozen and badly crushed.",
+      "sourceUtf16Sha256": "c14eb92babacdb715272c63b3bb1f8db4a6d505bc7a11312ee6d7bc4b6f1fca1",
+      "reviewedTargetUtf16Sha256": "df15495830d8caa434c3777979c504d2c45584f3e05b448759587f73416b457f",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17630",
+          "english.lang:17632",
+          "english.lang:17635"
+        ],
+        "specialScenes": [],
+        "context": "Read the cliff-path discovery and ambiguous initial sighting."
+      },
+      "target": "Po stezce na srázu jsme vyšplhali k rozbitým saním. Musely spadnout z vrcholu útesu. Pod nimi leží těžce rozdrcené zmrzlé tělo."
+    },
+    {
+      "id": "english.lang:17635",
+      "decision": "accept",
+      "reason": "The path has something dark on it; its posture is unspecified.",
+      "sourceUtf16Sha256": "8f817e5fd07671998878039abc4b58391a4dae54c076409b569e5d90b07f8742",
+      "reviewedTargetUtf16Sha256": "d430bd1258a1965e027e518cf8fc6f69bc03df62366afcd632d1fa827dc8840c",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17631",
+          "english.lang:17634",
+          "english.lang:17636"
+        ],
+        "specialScenes": [],
+        "context": "Read the initial observation without importing the later wreck report."
+      },
+      "target": "Stezka se vine po úbočí srázu. Po jedné straně je kolmý sráz, po druhé skalní stěna. Na stezce je něco tmavého."
+    },
+    {
+      "id": "english.lang:17659",
+      "decision": "accept",
+      "reason": "The crew dismantled the wreck to get raw materials.",
+      "sourceUtf16Sha256": "75fb618199d2af3f3d061a3a0ec306d1b591981ce205e183e28a838549edf42e",
+      "reviewedTargetUtf16Sha256": "ec24d75fe8b05208b3cb9e23e49306d4ab3430b0676dff1ab20fdda1f216fe27",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17658",
+          "english.lang:17660",
+          "english.lang:17661"
+        ],
+        "specialScenes": [],
+        "context": "Compare the ice-boat salvage and the initial wreck description."
+      },
+      "target": "Tady jsme našli vrak lední plachetnice a rozebrali ho, abychom získali suroviny."
+    },
+    {
+      "id": "english.lang:17661",
+      "decision": "accept",
+      "reason": "The same boat was fitted with skates and hit the rocks.",
+      "sourceUtf16Sha256": "785f7a23e3b84606d6a0b98b500f568da85655f0b898540a7bbd3f970c985506",
+      "reviewedTargetUtf16Sha256": "8ad286b34d78000eb97ed96310a38f18689e78e5bc56af49a6322aa064a9f4d0",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17659",
+          "english.lang:17660",
+          "english.lang:17662"
+        ],
+        "specialScenes": [],
+        "context": "Compare the conversion and subsequent salvage, retaining the terminal space."
+      },
+      "target": "Tenhle vrak vůbec není starý. Člun opatřili bruslemi, aby mohl klouzat po ledu, ale rozbil se o skály. "
+    },
+    {
+      "id": "english.lang:17711",
+      "decision": "accept",
+      "reason": "Snow fills the ruined building, but recovery of some supplies is still expected.",
+      "sourceUtf16Sha256": "62ac1372c112f19425640df94bd88565ae45cd6fd7e7429b853fe377474330ec",
+      "reviewedTargetUtf16Sha256": "f9794cfc97c271b38dc8ef6c6d49c7bb9fd3294ab660efd0a72242c5d9334c5f",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17710",
+          "english.lang:17712"
+        ],
+        "specialScenes": [],
+        "context": "Compare the material prospect with the separate site name."
+      },
+      "target": "Budovu zničila mohutná lavina. Vnitřek je plný sněhu, ale nějaké suroviny bychom z ní ještě měli dokázat získat."
+    },
+    {
+      "id": "english.lang:17735",
+      "decision": "accept",
+      "reason": "Only part is in ruins. Finding materials inside remains possible.",
+      "sourceUtf16Sha256": "875eec82b930dd96fe21769be73b664b580ffd9bbd50e68b1d79f9ab9ea20ebd",
+      "reviewedTargetUtf16Sha256": "7d8554e8aed7ff6c6ac45ce9681870b4df34b1695c398a16d270c01b3332703c",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17734",
+          "english.lang:17736"
+        ],
+        "specialScenes": [],
+        "context": "Read the Research Station label and abandoned condition."
+      },
+      "target": "Stanice je opuštěná a zčásti v troskách, ale uvnitř bychom ještě mohli najít něco užitečného."
+    }
+  ]
+}

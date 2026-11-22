@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "locale": "cs",
+  "role": "coordinator semantic adjudication",
+  "baseline": {
+    "path": "dist/cs-semantic-baseline-20261122/manifest.json",
+    "sha256": "68f32b77d5291d268effdf628e73832c31cdbe8ee45b629a3e8a1b52272dbb5f"
+  },
+  "target": {
+    "path": "dist/cs-ordinary-210-20261122/draft-b1117982363d185d.lang",
+    "sha256": "b1117982363d185defcd577e9dbb9366a9188fb34f28485a90831aa6007b3565"
+  },
+  "model": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "glossarySha256": "0521027bd04b55bfbe724bd3a7f5b6a783c87bdb8fb0cccf56172a97081bce02",
+  "readingReceiptRange": [
+    71,
+    71
+  ],
+  "readingReceipts": [
+    {
+      "path": "localization/locales/cs/audit/semantic-315-318-last-expedition-states-and-dock-variants.json",
+      "sha256": "9d043e6ec01d73abb57f89780c68cd0277c629886e85cc0d3203f6ee03fcb53a",
+      "firstPacket": 315,
+      "lastPacket": 318,
+      "units": 255,
+      "findings": 3,
+      "regressionUnits": 13
+    }
+  ],
+  "decisions": [
+    {
+      "id": "english.lang:18357",
+      "decision": "accept",
+      "reason": "The children look malnourished, but a little less so than the adults.",
+      "sourceUtf16Sha256": "8ce567fca9f869ee99d5c2003947cfba7d17bbe4c2afb51337386e07e2860594",
+      "reviewedTargetUtf16Sha256": "9bbe81c406acb9cb822ee2699be951f9f26683e4561febac71a5da5a2747054a",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:18356",
+          "english.lang:18358"
+        ],
+        "specialScenes": [],
+        "context": "Reread the tent report and voice description with the comparative qualifier."
+      },
+      "target": "Když se blížíme ke stanu, vítají nás slabé hlasy. Jsou tu děti. Vypadají podvyživeně, jen o něco méně než dospělí."
+    },
+    {
+      "id": "english.lang:18381",
+      "decision": "revise",
+      "reason": "The people are occupied with preparations before they seal the shelter for the storm. Their exact position is unstated.",
+      "sourceUtf16Sha256": "41dadd5ad3c509a74156552a01bef02d65595984eefee76294213976e83feedc",
+      "reviewedTargetUtf16Sha256": "1cab2d18bdb96c2bfacb02a6ae4e73fc93009552f6dcc86f51f204b58ff59460",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:18380",
+          "english.lang:18382",
+          "english.lang:18390"
+        ],
+        "specialScenes": [],
+        "context": "Read the open and sealed states with the group variant."
+      },
+      "target": "Vchod do úkrytu před bouří je otevřený. Někteří lidé mají plné ruce práce s přípravami, než úkryt na dobu bouře utěsní."
+    },
+    {
+      "id": "english.lang:18390",
+      "decision": "revise",
+      "reason": "The larger shelter has several groups preparing, without specifying how close they are to finishing.",
+      "sourceUtf16Sha256": "c75a7d4f1e27cc51edd6e452ed659517f6422e53b219e7eb76a2ea579871a7bc",
+      "reviewedTargetUtf16Sha256": "c5803446e8886119a2f312acf75151b9801f455e0613fbec7bda2bb8cb9a0cc2",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:18381",
+          "english.lang:18389",
+          "english.lang:18391"
+        ],
+        "specialScenes": [],
+        "context": "Compare the two shelter reports and their later sealed state."
+      },
+      "target": "Vchod do velkého úkrytu před bouří je otevřený. Skupiny lidí mají plné ruce práce s přípravami, než úkryt na dobu bouře utěsní."
+    }
+  ]
+}

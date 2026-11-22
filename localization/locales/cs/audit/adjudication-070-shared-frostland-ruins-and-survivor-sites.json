@@ -1,0 +1,231 @@
+{
+  "schemaVersion": 1,
+  "locale": "cs",
+  "role": "coordinator semantic adjudication",
+  "baseline": {
+    "path": "dist/cs-semantic-baseline-20261122/manifest.json",
+    "sha256": "68f32b77d5291d268effdf628e73832c31cdbe8ee45b629a3e8a1b52272dbb5f"
+  },
+  "target": {
+    "path": "dist/cs-ordinary-210-20261122/draft-b1117982363d185d.lang",
+    "sha256": "b1117982363d185defcd577e9dbb9366a9188fb34f28485a90831aa6007b3565"
+  },
+  "model": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "glossarySha256": "0521027bd04b55bfbe724bd3a7f5b6a783c87bdb8fb0cccf56172a97081bce02",
+  "readingReceiptRange": [
+    70,
+    70
+  ],
+  "readingReceipts": [
+    {
+      "path": "localization/locales/cs/audit/semantic-311-314-shared-plain-sites-and-survivors.json",
+      "sha256": "f8d3c964821fd3c4da24d6f87779eb11a97cf001e849d36c73565fe1ac432f31",
+      "firstPacket": 311,
+      "lastPacket": 314,
+      "units": 256,
+      "findings": 12,
+      "regressionUnits": 0
+    }
+  ],
+  "decisions": [
+    {
+      "id": "english.lang:18112",
+      "decision": "accept",
+      "reason": "The possible sawmill is a visible site, apparently abandoned, without proven operation.",
+      "sourceUtf16Sha256": "c5fe59892a1d914f0740e93317640eaf96e1f4ce75c109d1c790bf0b2dc6db7c",
+      "reviewedTargetUtf16Sha256": "ed5e90000d63e4555b428d55edc5789a7f79ab1923f119143e1ef98ddef97558",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:18111",
+          "english.lang:18113",
+          "english.lang:18120"
+        ],
+        "specialScenes": [],
+        "context": "Compare both exact sawmill sightings."
+      },
+      "target": "Vidíme jakýsi areál, možná pilu. Vypadá opuštěně."
+    },
+    {
+      "id": "english.lang:18120",
+      "decision": "accept",
+      "reason": "Use the same uncertain sawmill identification in the repeated visual report.",
+      "sourceUtf16Sha256": "c5fe59892a1d914f0740e93317640eaf96e1f4ce75c109d1c790bf0b2dc6db7c",
+      "reviewedTargetUtf16Sha256": "ed5e90000d63e4555b428d55edc5789a7f79ab1923f119143e1ef98ddef97558",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:18112",
+          "english.lang:18119",
+          "english.lang:18121"
+        ],
+        "specialScenes": [],
+        "context": "Read both exact reports with their site labels."
+      },
+      "target": "Vidíme jakýsi areál, možná pilu. Vypadá opuštěně."
+    },
+    {
+      "id": "english.lang:18125",
+      "decision": "revise",
+      "reason": "Keep a small cache covered by snow as the object protected by the walls.",
+      "sourceUtf16Sha256": "6bb901a1270dc91daee86adeba3c1b849ce636d828a3d8171c06925025c8f37d",
+      "reviewedTargetUtf16Sha256": "827715fab74312a6ecf5c98c339f12cf2e3309b7343c8d1ac0bf6aff19b072c2",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:18124",
+          "english.lang:18126",
+          "english.lang:18133"
+        ],
+        "specialScenes": [],
+        "context": "Compare both exact ruined-warehouse descriptions and the four-wall count."
+      },
+      "target": "Tři ze čtyř stěn ještě stojí a chrání malou zásobu přikrytou sněhem."
+    },
+    {
+      "id": "english.lang:18133",
+      "decision": "revise",
+      "reason": "Keep a small cache covered by snow as the object protected by the walls.",
+      "sourceUtf16Sha256": "6bb901a1270dc91daee86adeba3c1b849ce636d828a3d8171c06925025c8f37d",
+      "reviewedTargetUtf16Sha256": "827715fab74312a6ecf5c98c339f12cf2e3309b7343c8d1ac0bf6aff19b072c2",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:18125",
+          "english.lang:18132",
+          "english.lang:18134"
+        ],
+        "specialScenes": [],
+        "context": "Compare both exact ruined-warehouse descriptions and the four-wall count."
+      },
+      "target": "Tři ze čtyř stěn ještě stojí a chrání malou zásobu přikrytou sněhem."
+    },
+    {
+      "id": "english.lang:18165",
+      "decision": "revise",
+      "reason": "The tents are concealed in the pit. Preserve the question about who might have made the camp.",
+      "sourceUtf16Sha256": "64a5684e3bdfff6ea7582ae2b33ad95d5b00714c2c149c696c6e83324e2f054c",
+      "reviewedTargetUtf16Sha256": "824ab767f89be132ea77affc9bc83a0ad2c0b6c13cf4f6f0a6a85ec6b3104051",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:18164",
+          "english.lang:18166"
+        ],
+        "specialScenes": [],
+        "context": "Compare the observed tents and the large-pit label."
+      },
+      "target": "V jámě je schovaných několik stanů. Kdo si tu mohl postavit tábor?"
+    },
+    {
+      "id": "english.lang:18213",
+      "decision": "reject",
+      "reason": "Zvětralá already conveys being weathered. Sešlá is less specific and the description keeps the crates unopened.",
+      "sourceUtf16Sha256": "59d93d501defea0b67032d777b10ad392e645713685a86ac31ea6c8e18028741",
+      "reviewedTargetUtf16Sha256": "6e8c8e1a361a1d2e24a3c0a4128329674662ed74dec2dafaee441043dc111b3b",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:18212",
+          "english.lang:18214"
+        ],
+        "specialScenes": [],
+        "context": "Read the conditions of the structure and the crates alongside the location label."
+      }
+    },
+    {
+      "id": "english.lang:18229",
+      "decision": "revise",
+      "reason": "The wreck appears old, leaving no hope of survivors but an open possibility of learning something.",
+      "sourceUtf16Sha256": "97fb3ec0f22be1747327c4398c0c3f52299ff3bcab29612eb94e343c712de685",
+      "reviewedTargetUtf16Sha256": "a774791c4f573b669f0a8e9dbebff2719fe182d49e5b95bb5b344e12cea93ae2",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:18228",
+          "english.lang:18230"
+        ],
+        "specialScenes": [],
+        "context": "Compare the find and the location label with the scouts' separate inference."
+      },
+      "target": "Vrak vypadá, že tu leží už dlouho. Není naděje, že najdeme někoho živého, ale možná se něco dozvíme."
+    },
+    {
+      "id": "english.lang:18237",
+      "decision": "accept",
+      "reason": "Keep the double image of wind-shaped waves and a maze, with a limit on depth of exploration.",
+      "sourceUtf16Sha256": "7d8524d988c0e2b0ea5ce81e94bb1e91a72cad4dbf0fdb663f54640771a6ad7c",
+      "reviewedTargetUtf16Sha256": "fa3c91ebe335721b5bfffb30a8524cbe1f63d6d540b37e35c457d1e28c45c3bf",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:18236",
+          "english.lang:18238"
+        ],
+        "specialScenes": [],
+        "context": "Read both sentences and retain the condition for exploring."
+      },
+      "target": "Nekonečné vlny ledu a sněhu vytvarované větrem tvoří opravdový labyrint. Můžeme ho prozkoumat, jen si musíme dát pozor, abychom nezašli příliš daleko."
+    },
+    {
+      "id": "english.lang:18285",
+      "decision": "accept",
+      "reason": "The crawler is visible near the edge of the crater, and people are seen moving.",
+      "sourceUtf16Sha256": "132066e43408dfd3bc6a61761feff60c2bcac5b46ed845e9c7a01545d07a3e63",
+      "reviewedTargetUtf16Sha256": "e25c3b702c5fe8fb52ba722674480bc2f089fa4f4536fe62ffa266196f63f050",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:18284",
+          "english.lang:18286"
+        ],
+        "specialScenes": [],
+        "context": "Read the observation without assuming how the vehicle is positioned."
+      },
+      "target": "Dole v kráteru, poblíž okraje, je sněžné pásové vozidlo. Vidíme, jak se tam pohybují lidé."
+    },
+    {
+      "id": "english.lang:18293",
+      "decision": "accept",
+      "reason": "The apparent exhaustion applies to the people inside the circle.",
+      "sourceUtf16Sha256": "14abafff068d2971f7a1027e82c26d3e0a89d859b2f1422c5764fb07f2d72520",
+      "reviewedTargetUtf16Sha256": "43488d296d150fbc9344e9318bf126d7956807917a76dfec4372f5ad3ef39f6b",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:18292",
+          "english.lang:18294"
+        ],
+        "specialScenes": [],
+        "context": "Read the camp description and keep the assessment observational."
+      },
+      "target": "Uvnitř kamenného kruhu se utábořila velká skupina lidí. Podle všeho jsou vyčerpaní."
+    },
+    {
+      "id": "english.lang:18325",
+      "decision": "accept",
+      "reason": "The holes themselves are dug shelters. Preserve the reason for digging them and the exact final space.",
+      "sourceUtf16Sha256": "ed5bb52b13e638c0e5ba9a55c7d36911bd009643796d97e119b56e0199d04eae",
+      "reviewedTargetUtf16Sha256": "f8c1a4ee0e3ccfc39bdedc85666b354dbc8f80264f4c16ac5a5120a668351886",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:18324",
+          "english.lang:18326"
+        ],
+        "specialScenes": [],
+        "context": "Read the site geometry and people's need for shelter."
+      },
+      "target": "Díry v duně jsou nory, které tu vyhrabali lidé zoufale hledající úkryt před mrazem. "
+    },
+    {
+      "id": "english.lang:18352",
+      "decision": "accept",
+      "reason": "The faint shape of smoke is visible over the already caved-in shed.",
+      "sourceUtf16Sha256": "ccfaaf215f0063861d6bc0c925641a13c39333855f0febb98a1d4bcdf054bf3c",
+      "reviewedTargetUtf16Sha256": "f250b430592bd80b371d5c20893ab60a3406f47d86648afa7137136e093f2949",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:18351",
+          "english.lang:18353"
+        ],
+        "specialScenes": [],
+        "context": "Read the initial sighting with its later warehouse name."
+      },
+      "target": "Velká, zčásti propadlá kůlna. Nad ní je vidět nezřetelný obláček kouře."
+    }
+  ]
+}

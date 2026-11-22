@@ -1,0 +1,242 @@
+{
+  "schemaVersion": 1,
+  "locale": "cs",
+  "role": "coordinator semantic adjudication",
+  "baseline": {
+    "path": "dist/cs-semantic-baseline-20261122/manifest.json",
+    "sha256": "68f32b77d5291d268effdf628e73832c31cdbe8ee45b629a3e8a1b52272dbb5f"
+  },
+  "target": {
+    "path": "dist/cs-ordinary-210-20261122/draft-b1117982363d185d.lang",
+    "sha256": "b1117982363d185defcd577e9dbb9366a9188fb34f28485a90831aa6007b3565"
+  },
+  "model": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "glossarySha256": "0521027bd04b55bfbe724bd3a7f5b6a783c87bdb8fb0cccf56172a97081bce02",
+  "readingReceiptRange": [
+    69,
+    69
+  ],
+  "readingReceipts": [
+    {
+      "path": "localization/locales/cs/audit/semantic-307-310-shared-map-landmarks-and-supply-states.json",
+      "sha256": "65ef40b5227be720c841fe18f41879f7c9ec223ced752c7bdc3c0bf6db2ccba2",
+      "firstPacket": 307,
+      "lastPacket": 310,
+      "units": 247,
+      "findings": 11,
+      "regressionUnits": 0
+    }
+  ],
+  "decisions": [
+    {
+      "id": "english.lang:17978",
+      "decision": "revise",
+      "reason": "Match the exact World Map counterpart's prospective Wood extraction.",
+      "sourceUtf16Sha256": "8eabcbf01827e55aaecaf1f3b35e29936e59f83ac7c20143529e9a2ae84d5ece",
+      "reviewedTargetUtf16Sha256": "81c0a6329354003683a9462bbac6d6ec97bf1995b95b98b35953ed36cdd9118a",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:16714",
+          "english.lang:17977",
+          "english.lang:17979",
+          "english.lang:17981"
+        ],
+        "specialScenes": [],
+        "context": "Read both identical initial reports and the possible Sawmill outcome."
+      },
+      "target": "V lese je pozoruhodně málo sněhu. Mohli bychom sem vyslat předsunutý tým a začít z místních stromů získávat dřevo."
+    },
+    {
+      "id": "english.lang:17980",
+      "decision": "accept",
+      "reason": "Use the established remote supply-site term in this candidate state.",
+      "sourceUtf16Sha256": "269986573dc7f392adaecc43da1a6b4921d8e9cfcb438aacd2a151ee2ebf96ec",
+      "reviewedTargetUtf16Sha256": "2d3cee63a984417a8a9aa3e0ce066d13741e1bc513426c2677ae88bb95889cd8",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:232",
+          "english.lang:234",
+          "english.lang:12594",
+          "english.lang:16674",
+          "english.lang:16680",
+          "english.lang:17979",
+          "english.lang:17981"
+        ],
+        "specialScenes": [],
+        "context": "Read the local resource site with its other states and the full tutorial."
+      },
+      "target": "Místo pro zásobovací stanoviště"
+    },
+    {
+      "id": "english.lang:17981",
+      "decision": "accept",
+      "reason": "The trees would sustain a long-term Wood supply if the team establishes a Sawmill.",
+      "sourceUtf16Sha256": "49abdc151f9dd2360a1793d5503f4897227de597ea76bf6f038fd2555f3dbee4",
+      "reviewedTargetUtf16Sha256": "92d7f5b5451dbe870993d98ad37c560a52c24054fb6f45326239ea320be7e2b6",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:16717",
+          "english.lang:17978",
+          "english.lang:17980",
+          "english.lang:17982"
+        ],
+        "specialScenes": [],
+        "context": "Read both exact potential-site reports."
+      },
+      "target": "Kdybychom sem vyslali předsunutý tým, mohl by tu postavit pilu. Díky množství stromů bychom měli na dlouhou dobu zajištěný přísun dřeva."
+    },
+    {
+      "id": "english.lang:17986",
+      "decision": "accept",
+      "reason": "Use the established remote supply-site term in this active state.",
+      "sourceUtf16Sha256": "31f7b66065237c0eca183ec404f45412fbdc170c580eb07f69c99d35237dc3cb",
+      "reviewedTargetUtf16Sha256": "d943eb301823c93be2ca5441ed63aa707ab117d43147f3086b09b7d072566c87",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:232",
+          "english.lang:234",
+          "english.lang:12594",
+          "english.lang:16674",
+          "english.lang:16680",
+          "english.lang:17985",
+          "english.lang:17987"
+        ],
+        "specialScenes": [],
+        "context": "Read the local resource site with its other states and the full tutorial."
+      },
+      "target": "Fungující zásobovací stanoviště"
+    },
+    {
+      "id": "english.lang:17991",
+      "decision": "accept",
+      "reason": "The automated mine cannot be restarted after dismantling for resources.",
+      "sourceUtf16Sha256": "54a4ec3fe1b64fcc9fe5c7a808c871dc29e7a4db2fcbdfa8e1c85d2ad8e35b81",
+      "reviewedTargetUtf16Sha256": "73338b022cb20c69cbcb9e8835e964134b807ec8d428d5b91fe512320c20bc79",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17051",
+          "english.lang:17990",
+          "english.lang:17992",
+          "english.lang:17996"
+        ],
+        "specialScenes": [],
+        "context": "Match the exact equivalent and contrast the viable state."
+      },
+      "target": "Pozůstatky automatizovaného uhelného dolu. Rozebrali jsme jeho stroje, abychom získali suroviny, a důl už znovu do provozu nevrátíme."
+    },
+    {
+      "id": "english.lang:17993",
+      "decision": "accept",
+      "reason": "Preserve pressurized machinery, halted mining and snow without tracks.",
+      "sourceUtf16Sha256": "4de47b113eb9fded0d8716b37c11a2d54eb59fc0442a79aa9ddd2ae6277ec30f",
+      "reviewedTargetUtf16Sha256": "84675307e1013aaec25a2a4ad678c3a6efe6982b37086ae8ce989ae40bb7fc7e",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17053",
+          "english.lang:17992",
+          "english.lang:17994",
+          "english.lang:17996"
+        ],
+        "specialScenes": [],
+        "context": "Compare the exact abandoned-mine duplicate and the viable alternative."
+      },
+      "target": "Uhelný důl je automatizovaný. Jeho motor je pod tlakem, ale těžba ustala. Sníh kolem je nepošlapaný a všude panuje zlověstné ticho."
+    },
+    {
+      "id": "english.lang:17995",
+      "decision": "accept",
+      "reason": "Use the established remote supply-site term in this candidate state.",
+      "sourceUtf16Sha256": "269986573dc7f392adaecc43da1a6b4921d8e9cfcb438aacd2a151ee2ebf96ec",
+      "reviewedTargetUtf16Sha256": "2d3cee63a984417a8a9aa3e0ce066d13741e1bc513426c2677ae88bb95889cd8",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:232",
+          "english.lang:234",
+          "english.lang:12594",
+          "english.lang:16674",
+          "english.lang:16680",
+          "english.lang:17994",
+          "english.lang:17996"
+        ],
+        "specialScenes": [],
+        "context": "Read the local resource site with its other states and the full tutorial."
+      },
+      "target": "Místo pro zásobovací stanoviště"
+    },
+    {
+      "id": "english.lang:17996",
+      "decision": "accept",
+      "reason": "Match the remote supply-site term in the exact automated-mine description.",
+      "sourceUtf16Sha256": "601b04db288a2ba4c453e01073c9aa7271d8e9f366239741856e7c872cfcdb32",
+      "reviewedTargetUtf16Sha256": "120555f657362b51214e764756bbcaf929fbb40735132d636ef7167b66d9b9cc",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17056",
+          "english.lang:17993",
+          "english.lang:17995",
+          "english.lang:17997"
+        ],
+        "specialScenes": [],
+        "context": "Verify the candidate and stopped-mine readings beside the source duplicate."
+      },
+      "target": "Tohle je automatizovaný uhelný důl, div efektivity. Jeho motor je pod tlakem, ale těžba ustala. Můžeme tu zřídit zásobovací stanoviště."
+    },
+    {
+      "id": "english.lang:18018",
+      "decision": "accept",
+      "reason": "The ice collapsed first. Unloading may have happened during an attempt to free the trailer.",
+      "sourceUtf16Sha256": "1a8dc42b3621673f8a1c9662076dfe9b2f1416d8527e851ab4cf7a28ac7acd8a",
+      "reviewedTargetUtf16Sha256": "ced85dd1a2d5e7d7fdb330542225082b7d2fc692ddd9d9b31135e9cfb0bfbde6",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:18017",
+          "english.lang:18019"
+        ],
+        "specialScenes": [],
+        "context": "Read the visual evidence and preserve uncertainty about the purpose."
+      },
+      "target": "Kolem přívěsu leží spousta rozházené výbavy. Nejspíš ji vyložili ve snaze přívěs vyprostit poté, co se pod ním prolomil led."
+    },
+    {
+      "id": "english.lang:18001",
+      "decision": "accept",
+      "reason": "Use the established remote supply-site term in this active state.",
+      "sourceUtf16Sha256": "31f7b66065237c0eca183ec404f45412fbdc170c580eb07f69c99d35237dc3cb",
+      "reviewedTargetUtf16Sha256": "d943eb301823c93be2ca5441ed63aa707ab117d43147f3086b09b7d072566c87",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:232",
+          "english.lang:234",
+          "english.lang:12594",
+          "english.lang:16674",
+          "english.lang:16680",
+          "english.lang:18000",
+          "english.lang:18002"
+        ],
+        "specialScenes": [],
+        "context": "Read the local resource site with its other states and the full tutorial."
+      },
+      "target": "Fungující zásobovací stanoviště"
+    },
+    {
+      "id": "english.lang:18046",
+      "decision": "accept",
+      "reason": "The sled serves as evidence of where the cargo column fell into the fissure.",
+      "sourceUtf16Sha256": "3312d7f3b72989c25a18ecbb65b5cca7322fc7990f1202ef4ea3e762d69a8860",
+      "reviewedTargetUtf16Sha256": "5bacd5c558ddb65d8494003071e086e493611e43d7f86f763156456ded465df8",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:18045",
+          "english.lang:18047"
+        ],
+        "specialScenes": [],
+        "context": "Read the two location captions and retain the terminal space."
+      },
+      "target": "Podle saní lze poznat, kde se nákladní kolona zřítila do trhliny. "
+    }
+  ]
+}
