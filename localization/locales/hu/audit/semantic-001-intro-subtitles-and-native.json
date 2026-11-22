@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "locale": "hu",
+  "baseline": {
+    "path": "dist/hu-semantic-baseline-20261123/manifest.json",
+    "sha256": "d4d364e04b3297c9523e2ee96e7644140e37035462dc15396e0e376571974532"
+  },
+  "reviewedTarget": {
+    "path": "dist/hu-ordinary-342-20261123/draft-b70b04d872d88460.lang",
+    "sha256": "b70b04d872d8846064a0820d1975fb0013d723d028ee5cf0853ba08ca1ab3320"
+  },
+  "reviewedNative": {
+    "path": "localization/locales/hu/native-text/authored.json",
+    "sha256": "4e95123618caa76eb52208bc0ba111aad2c9cf731d7cd44c5eb423a73c8463ef"
+  },
+  "reviewer": "coordinator",
+  "model": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "packets": [
+    {
+      "id": 1,
+      "packet": {
+        "path": "dist/hu-semantic-baseline-20261123/packet-001.jsonl",
+        "sha256": "438f36b8214d2b2c55423c4b04b4fb99fc0ba4aff34732c0debea4b58e0ff749"
+      },
+      "ids": [
+        "english.lang:22046"
+      ],
+      "observation": "Reviewed the personal diary, first-person uncertainty, exact death count, company euphemism and the uncertain weather conclusion in cue order.",
+      "findings": []
+    },
+    {
+      "id": 2,
+      "packet": {
+        "path": "dist/hu-semantic-baseline-20261123/packet-002.jsonl",
+        "sha256": "12940be466373ed38bf2d0eac04debd6ec808f491933d07331da1b4ab38b6ab3"
+      },
+      "ids": [
+        "english.lang:22047"
+      ],
+      "observation": "Reviewed the prospective supply assignment and snow callback.",
+      "findings": [
+        {
+          "stableId": "english.lang:22047",
+          "cue": 10,
+          "reason": "The complement of reményt ad obscures the connection to a hopeful future.",
+          "proposedWording": "Olyanokat, amelyek reményt adhatnak a jövőt illetően."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "packet": {
+        "path": "dist/hu-semantic-baseline-20261123/packet-003.jsonl",
+        "sha256": "9547375d5a1c5524b5e8d63d1ec925886d68ce2b049b23eb873e76092bb04d90"
+      },
+      "ids": [
+        "english.lang:22048"
+      ],
+      "observation": "Reviewed all 21 cues with attention to the collective narrator, chronology, cross-cue continuations and concluding purpose.",
+      "findings": [
+        {
+          "stableId": "english.lang:22048",
+          "cues": [
+            8,
+            9
+          ],
+          "reason": "The split genitive momentarily attaches the traces to the lost world.",
+          "proposedWording": [
+            "A hó elnyelte a világunkat, és vele együtt...",
+            "...emberségünk utolsó nyomait is."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "packet": {
+        "path": "dist/hu-semantic-baseline-20261123/packet-004.jsonl",
+        "sha256": "52a5ef7f34f790f723b32023576381f4dd621b93971c9cf703e7dbdd81737d2b"
+      },
+      "ids": [
+        "english.lang:22049"
+      ],
+      "observation": "Reviewed the address to an unknown survivor, the last chance and the completed failure.",
+      "findings": [
+        {
+          "stableId": "english.lang:22049",
+          "cue": 3,
+          "reason": "First-person plural owns the mistakes. Third-person hibáik weakens the collective admission.",
+          "proposedWording": "Mi, túlélők, akiket a saját hibáink ítéltek pusztulásra,"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "packet": {
+        "path": "dist/hu-semantic-baseline-20261123/packet-005.jsonl",
+        "sha256": "23b4b6dd05b1ab9110a454ccf1c77fb7b273f78070910c68bce2fd42ab366951"
+      },
+      "ids": [
+        "native.__ustring:20364802"
+      ],
+      "observation": "Map label retains the separator and preceding plural category with sample engine quantities 1 and 21.",
+      "findings": []
+    },
+    {
+      "id": 6,
+      "packet": {
+        "path": "dist/hu-semantic-baseline-20261123/packet-006.jsonl",
+        "sha256": "5dc429ab3b38bdc72346ba9720bcca255ea483d5f766d1ca818bae61a6ea5531"
+      },
+      "ids": [
+        "native.__ustring:20365028"
+      ],
+      "observation": "Uppercase feedback heading retains the requested sense in the eight-unit UTF-16 slot.",
+      "findings": []
+    },
+    {
+      "id": 7,
+      "packet": {
+        "path": "dist/hu-semantic-baseline-20261123/packet-007.jsonl",
+        "sha256": "eb5bb2dc6777ba4fb297e9973cbd574e43bfffa0cce3b491f48354c0ef38b394"
+      },
+      "ids": [
+        "native.__ustring:20365152"
+      ],
+      "observation": "Compact 24-hour label fits the three-unit slot. Runtime visibility remains open.",
+      "findings": []
+    },
+    {
+      "id": 8,
+      "packet": {
+        "path": "dist/hu-semantic-baseline-20261123/packet-008.jsonl",
+        "sha256": "d9cb703a32f1b5bf42c791fe5b119ada084827fb1488beb4870448f1a2ed293c"
+      },
+      "ids": [
+        "native.__ustring:20365682"
+      ],
+      "observation": "Parenthesized fallback retains the invalid state in the fixed slot.",
+      "findings": []
+    }
+  ],
+  "reviewedUnits": 8,
+  "reviewedSubtitleCues": 59,
+  "status": "partial semantic audit; proposals pending adjudication and correction"
+}
