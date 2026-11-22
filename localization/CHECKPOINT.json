@@ -28009,7 +28009,7 @@
       "updatedAt": "2026-11-22T07:16:10+07:00",
       "scope": "Local Czech text and fonts, GOG macOS x86_64 content 1.6.1.",
       "status": "Ordinary Czech text translation and contextual editing in progress.",
-      "currentStage": "semantic-audit-preflight",
+      "currentStage": "semantic-audit",
       "runtimeLanguageId": "CzechVN",
       "autonym": "Čeština (VN)",
       "runtimeGuidHex": "596d1380807440598cdd4d999fa2b392",
@@ -28054,7 +28054,8 @@
         "runtime": "not-run",
         "screenshot-upload": "not-applicable",
         "screenshot-review": "not-run",
-        "delivery": "not-run"
+        "delivery": "not-run",
+        "semantic-audit": "deterministic preflight passed; source-to-target reads pending"
       },
       "modelGate": {
         "status": "passed",
@@ -28461,7 +28462,7 @@
           "sha256": "ee7625676a01711f3dec0260be67452504cdeb01d483bc7a4251a1e235a4fcb2"
         }
       },
-      "nextAction": "Prepare a fresh deterministic Czech semantic audit baseline, then read every paired unit with its full scoped context. Review the recorded Winterhome generator usability, abandonment, leniency, evacuation priority and destination dependencies and all earlier receipt follow-ups. Native draft fixed-slot read-back passed; live native exposure remains unverified. The full semantic audit, independently authorized editorial acceptance, final font coverage, release and authorized game QA remain pending.",
+      "nextAction": "Read semantic audit packets 001–008 (four timed intro tracks, then four native labels) and continue all contextual packets with review receipts. Apply only adjudicated full-target corrections and reread their dependency closure. Independent editorial review and final runtime require separate owner approval.",
       "configuration": {
         "path": "localization/locales/cs/translation.json",
         "sha256": "322cd82b77ff8c28e7b59bbe95b1c51e797ebf3b5c2d1e86ecbaf92308ee0510"
@@ -31507,6 +31508,30 @@
           "path": "localization/locales/cs/native-text/static-verification.json",
           "sha256": "62b0caedd113087cb5a4a59a3a5d726cf7ea231a0b827b56a4e3b8e077fcc5aa"
         }
+      },
+      "semanticAudit": {
+        "baseline": {
+          "path": "dist/cs-semantic-baseline-20261122/manifest.json",
+          "sha256": "68f32b77d5291d268effdf628e73832c31cdbe8ee45b629a3e8a1b52272dbb5f"
+        },
+        "rebuild": {
+          "path": "dist/cs-semantic-rebuild-20261122/verification.json",
+          "sha256": "57b3a9e108362f8f3c5060be2e0edc7ec03a40c34410c27ccbc33a70af8d8467"
+        },
+        "packetIndex": {
+          "path": "dist/cs-semantic-baseline-20261122/packet-index.json",
+          "sha256": "bdfaf3c6e1cf46474cede5df3739a06f032a783ad1b60f6463e504b118b58fd5"
+        },
+        "pairedCorpus": {
+          "path": "dist/cs-semantic-baseline-20261122/paired-corpus.jsonl",
+          "sha256": "01fe80b00e13325699264efbcf067b786e4ea53ca979b435b4f614dac8ed6b5d"
+        },
+        "records": 23479,
+        "packets": 402,
+        "regressionUnits": 4351,
+        "reviewedPackets": 0,
+        "reviewedUnits": 0,
+        "command": "python3 -B tools/prepare_cs_semantic_baseline.py --rebuild dist/cs-semantic-rebuild-20261122/verification.json --output dist/cs-semantic-baseline-20261122"
       }
     },
     "hu": {
