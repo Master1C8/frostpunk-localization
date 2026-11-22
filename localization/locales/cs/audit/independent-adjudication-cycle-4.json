@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "locale": "cs",
+  "closureManifest": {
+    "path": "dist/cs-independent-cycle4-exact-20261122/manifest.json",
+    "sha256": "cf8d78a1308566fb9070894517bb93037ffce73f2eaf052de4688e69e2d321c1"
+  },
+  "target": {
+    "path": "dist/cs-independent-cycle4-corrections-20261122/build/draft-f7bc86e51cdc0a42.lang",
+    "sha256": "f7bc86e51cdc0a428224fec40164cc5cd9b5a54ce93fc9fbfe7517c0b31ad105"
+  },
+  "verification": {
+    "path": "dist/cs-independent-cycle4-review-20261122/coordinator-verification.json",
+    "sha256": "1bce4415b2034618cdb07eec7226a1ba85b59db842df45de170bac2c46d035b4"
+  },
+  "decisions": [
+    {
+      "id": "english.lang:7115",
+      "decision": "accept",
+      "reason": "Use the same count-neutral caption across the exact healthy-only admission variants. Keep both small changes to Discontent and Hope.",
+      "reviewReceipt": {
+        "path": "dist/cs-independent-cycle4-review-20261122/packet-002.json",
+        "sha256": "a50180617068728d76035a949044ada025d7df4d6d864db584fedb58cf086ffb"
+      },
+      "sourceUtf16Sha256": "2ae19e361c1435120d0824dff545131eb1c3eed492913a57db4ea244a73419fd",
+      "reviewedTargetUtf16Sha256": "20401ef849608635dfd63990e27b1e6bac95a4f4aa44141428ea48226ca5c40b",
+      "dependencyIds": [
+        "english.lang:7116",
+        "english.lang:7119",
+        "english.lang:7124",
+        "english.lang:7133",
+        "english.lang:7117"
+      ],
+      "value": "Počet příchozích do našeho města: {SurvivorsHealthy}.\nNespokojenost mírně vzroste. Naděje mírně klesne."
+    },
+    {
+      "id": "english.lang:7124",
+      "decision": "accept",
+      "reason": "The healthy subset can have a count of one even if the full crowd is larger. Keep this count separate from the all-entrant branches.",
+      "reviewReceipt": {
+        "path": "dist/cs-independent-cycle4-review-20261122/packet-002.json",
+        "sha256": "a50180617068728d76035a949044ada025d7df4d6d864db584fedb58cf086ffb"
+      },
+      "sourceUtf16Sha256": "2ae19e361c1435120d0824dff545131eb1c3eed492913a57db4ea244a73419fd",
+      "reviewedTargetUtf16Sha256": "20401ef849608635dfd63990e27b1e6bac95a4f4aa44141428ea48226ca5c40b",
+      "dependencyIds": [
+        "english.lang:7115",
+        "english.lang:7125",
+        "english.lang:7126",
+        "english.lang:7128",
+        "english.lang:7133",
+        "english.lang:7117"
+      ],
+      "value": "Počet příchozích do našeho města: {SurvivorsHealthy}.\nNespokojenost mírně vzroste. Naděje mírně klesne."
+    },
+    {
+      "id": "english.lang:7133",
+      "decision": "accept",
+      "reason": "Use the common singular-safe label while retaining this variant’s unqualified Hope decline.",
+      "reviewReceipt": {
+        "path": "dist/cs-independent-cycle4-review-20261122/packet-002.json",
+        "sha256": "a50180617068728d76035a949044ada025d7df4d6d864db584fedb58cf086ffb"
+      },
+      "sourceUtf16Sha256": "4a71666d4972edd709433b58b4768c3f2de6918017342363d7e8400bf1f064fc",
+      "reviewedTargetUtf16Sha256": "86e24d8e430ec33547cb67e8c45f10a12e92febf01b290ceb778d42f480571b6",
+      "dependencyIds": [
+        "english.lang:7115",
+        "english.lang:7124",
+        "english.lang:7134",
+        "english.lang:7135",
+        "english.lang:7137",
+        "english.lang:7117"
+      ],
+      "value": "Počet příchozích do našeho města: {SurvivorsHealthy}.\nNespokojenost mírně vzroste. Naděje klesne."
+    }
+  ],
+  "supplementalCorrections": [
+    {
+      "id": "english.lang:7117",
+      "decision": "revise",
+      "reason": "The first-wave all-entrants option shares the admission caption and is the only remaining variant with a plural subject and side-label total. Make the caption count-neutral, keeping its sick subtotal and both gains.",
+      "sourceUtf16Sha256": "c6f66bd9ed3d65784f9bbf56e5d9eb7404740d94e8ef659915ee135e877db432",
+      "reviewedTargetUtf16Sha256": "75f3ac2f3a30766e8f27891daa1a5d69be28ad658671ee71b25f1cdb7523c4ea",
+      "value": "Počet příchozích do našeho města: {SurvivorsTotal} (z toho nemocní: {SurvivorsIll}).\nNespokojenost vzroste. Naděje vzroste.",
+      "becauseOf": [
+        "english.lang:7115",
+        "english.lang:7124",
+        "english.lang:7133"
+      ],
+      "dependencyIds": [
+        "english.lang:7115",
+        "english.lang:7124",
+        "english.lang:7133",
+        "english.lang:7126",
+        "english.lang:7135"
+      ]
+    }
+  ],
+  "workingAdjudicationReceipts": [
+    {
+      "path": "dist/cs-independent-cycle4-review-20261122/coordinator-adjudication-working-001.json",
+      "sha256": "812fb6f4d3ac6587f1c3f40a2d0a7b80415c28f684305c83a0e5428fb595bd4b"
+    },
+    {
+      "path": "dist/cs-independent-cycle4-review-20261122/coordinator-supplemental-working-001.json",
+      "sha256": "3f95f332a199d3915061e8917c5a42d02c26acea791f3ba433d89cbc7938d9e8"
+    }
+  ]
+}
