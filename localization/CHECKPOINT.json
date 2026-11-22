@@ -28109,7 +28109,7 @@
         "source": "passed",
         "glossary": "passed retained local reviews",
         "translate-edit": "complete with compiled coverage of 23,479 dispositions",
-        "editorial": "full first independent pass verified; adjudicated corrections and exact delta acceptance pending",
+        "editorial": "first cycle findings resolved in authored text; same-reviewer correction reread pending",
         "resources": "final-to-date candidate passed complete bitmap coverage and guard preflights",
         "package": "assembly guarded by clean independent editorial acceptance",
         "runtime": "owner authorized final isolated launch after acceptance, exact ZIP installation and read-back",
@@ -28501,7 +28501,7 @@
         "ownerRiskDecision": "Owner explicitly authorized Czech game-text translation while the remaining early feasibility checks are open."
       },
       "independentEditorialReview": {
-        "status": "first cycle verified; corrections adjudicated",
+        "status": "first cycle verified; corrected corpus rebuilt",
         "reviewer": {
           "provider": "openai",
           "model": "gpt-6.2-sol",
@@ -28561,7 +28561,38 @@
           "revise": 67,
           "reject": 0
         },
-        "supplementalCorrections": 5
+        "supplementalCorrections": 5,
+        "finalCycle1Usage": {
+          "path": "dist/cs-independent-editorial-20261122/cycle-1-final-usage.json",
+          "sha256": "76a2df4903c07260e436ab4365634c399c151aa9a2c36e8654480bbc9f2b44e3"
+        },
+        "correctionApplication": {
+          "path": "dist/cs-independent-cycle2-corrections-20261122/corrections.json",
+          "sha256": "22927ff17e1ca79514b3509eda384c5b196bf9665fba92e283255a247d5478da"
+        },
+        "coordinatorReadBack": {
+          "path": "dist/cs-independent-cycle2-corrections-20261122/coordinator-correction-readback.json",
+          "sha256": "a73cbd6026d171b3b460901a27592d522c25862fd6dadaa26931b67b4d2c8bdc"
+        },
+        "firstCycleClosure": {
+          "cycle": 1,
+          "closureUnits": 9570,
+          "closureIdsSha256": "ea4f810bd54cc3814712a42505d46ecef0b7be036f512aad35f88626ab826b54",
+          "changedUnits": 1016,
+          "mandatoryRegressionUnits": 4351,
+          "packets": 172,
+          "target": {
+            "path": "dist/cs-prereview-corrected-20261122/build/draft-b75b6462ce1c02f1.lang",
+            "sha256": "b75b6462ce1c02f1d22f9014dcb4e2c3b8e2ca61a4082a86bab04b1ffdc11e31"
+          },
+          "affectedGlossaryConcepts": 14,
+          "manifest": {
+            "path": "dist/cs-editorial-prereview-20261122/manifest.json",
+            "sha256": "ad03a799d9298e8c8c9e9718b28138cfba35470ee445647af0c7a9912216067d"
+          },
+          "verification": "All input, output, source and target fingerprints passed the reproducible packet verification.",
+          "status": "Frozen after the pre-review fixes. Independent editorial review and runtime pending."
+        }
       },
       "usage": {
         "sessionId": "01a1ff3a-cb72-7141-b675-5f6906ccc083",
@@ -28589,7 +28620,7 @@
           "sha256": "ee7625676a01711f3dec0260be67452504cdeb01d483bc7a4251a1e235a4fcb2"
         }
       },
-      "nextAction": "Apply the adjudicated findings and five affected dependencies with the guarded Czech correction tool. Rebuild, freeze the exact review delta and have the same authorized reviewer reread it.",
+      "nextAction": "Freeze the exact correction dependency delta, replay package and font preflights, and send the verified delta to the same independent reviewer.",
       "configuration": {
         "path": "localization/locales/cs/translation.json",
         "sha256": "c6570b9539def809e86668f14a9c20b3af5318f198d9dba4bceedd848d1f93b6"
@@ -28597,15 +28628,15 @@
       "draft": {
         "config": {
           "path": "localization/locales/cs/translation.json",
-          "sha256": "972af0008ab72e2403ce459b26343b314ce9a5355dc228c4426869eed59d81e0"
+          "sha256": "74be0ab11183430abda526b04d5a24afad6b78cb0a5cec13cbd0113e16c9c168"
         },
         "verification": {
-          "path": "dist/cs-prereview-corrected-20261122/build/verification.json",
-          "sha256": "0282006cf730b2a16b36e891023bb562299acc9055cabf8b9505906f4735b7ad"
+          "path": "dist/cs-independent-cycle2-corrections-20261122/build/verification.json",
+          "sha256": "526bbaf1d9bce08d74186e45b134a3100679327ddea39f6c0f313c9a0869d64a"
         },
         "compiledLang": {
-          "path": "dist/cs-prereview-corrected-20261122/build/draft-b75b6462ce1c02f1.lang",
-          "sha256": "b75b6462ce1c02f1d22f9014dcb4e2c3b8e2ca61a4082a86bab04b1ffdc11e31"
+          "path": "dist/cs-independent-cycle2-corrections-20261122/build/draft-d2c1f11c891902d1.lang",
+          "sha256": "d2c1f11c891902d1289ac5287e010ac78da9edf017b76d3ad9857a9db1b0cae2"
         },
         "translatedAndImmediatelyEditedLangRecords": 22542,
         "intentionalUnchangedLangRecords": 933,
@@ -30317,7 +30348,7 @@
         ],
         "specialSceneDecisionGate": {
           "path": "localization/locales/cs/special-cases/decisions.json",
-          "sha256": "e6ed43890c8bbb82aea466520d72eebf11d2505e4b1ceb9d3c4f4658dcf86404"
+          "sha256": "3ddc94044eb6efea98b97c938d8b2e942fbbcba91a68200f3da7a48c01405692"
         },
         "ordinaryDispositions": 21192,
         "ordinaryBatches": [
