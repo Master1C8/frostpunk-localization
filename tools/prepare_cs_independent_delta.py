@@ -17,6 +17,8 @@ from rebind_source_classification import write_rebind_outputs
 from ru_editorial_review_sets import build_closure, delta_review, ids_hash
 from validate_source import validate_target
 
+COMPOSITE_CASES = {'FP-COND', 'FP-DYNAMIC', 'FP-CINEMATIC', 'FP-SUBTITLE'}
+
 
 def prepare(correction_ref):
     frozen = {}
@@ -105,7 +107,17 @@ def prepare(correction_ref):
         groups[owner[i]].append(i)
     context = {member for i in changed for member in groups[owner[i]]}
     scenes = load(pin(baseline['specialScenes']))['cases']
-    runtime = {i for scene in scenes if scene['id'] in correction['specialSceneChanges'] for i in scene['sourceIds']}
+    links = {i for entry in edits.values() for i in entry['dependencyIds']}
+    runtime = set()
+    for scene in scenes:
+        name = scene['id']
+        if name not in correction['specialSceneChanges']:
+            continue
+        members = set(scene['sourceIds'])
+        assert set(correction['specialSceneChanges'][name]) == members & set(changed)
+        # Composite registry entries cover multiple independent consumers.
+        # Complete parents and adjudicated links identify the affected ones.
+        runtime.update(members & (context | links) if name in COMPOSITE_CASES else members)
     native_proof = correction['native']['staticVerification']
     replacements = {ref['path']: ref['sha256'] for ref in (correction['specialSceneDecisions'], native_proof)}
     context_files = [dict(r, sha256=replacements.get(r['path'], r['sha256'])) for r in prior_closure['nonUnitContext']]
