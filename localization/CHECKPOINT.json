@@ -33548,7 +33548,7 @@
           "scope": "Current chat cumulative localization usage through this measurement. Later verification and reporting are outside the cutoff."
         }
       },
-      "nextAction": "Continue independent review from saved packet 025, then adjudicate all findings and independently reread the corrected delta.",
+      "nextAction": "Continue exact independent review from packet 032.",
       "updatedAt": "2026-11-23",
       "configuration": {
         "path": "localization/locales/hu/translation.json",
@@ -42534,7 +42534,7 @@
         "reasoningEffort": "medium",
         "inheritChatHistory": false,
         "entryGate": "Corrected draft and verified independent dependency closure",
-        "execution": "independent review in fresh context at packet 025",
+        "execution": "Independent review is active at packet 032.",
         "sessionId": "01a20588-6202-7ee0-a2d3-cc70699cf209",
         "agent": "/root/hu_editorial",
         "verifiedTurnId": "01a20588-623a-7150-abfb-baba2dc06ad8",
@@ -42550,24 +42550,25 @@
         "continuationAuthorization": {
           "ownerResponse": "давай уже",
           "scope": "Sequential independent read-only contexts under the prior OpenAI gpt-6.2-sol medium approval, with no inherited history. Includes independent rereads of corrections.",
-          "liveAssignment": "/root/hu_editorial_03",
-          "firstPacket": 25,
-          "sessionId": "01a205a5-5178-7533-b9d7-8eeca64695dc",
+          "liveAssignment": "/root/hu_editorial_04",
+          "firstPacket": 32,
+          "sessionId": "01a205a9-59fb-7c33-8cd0-4fc01c6c0aa2",
           "model": "gpt-6.2-sol",
           "provider": "openai",
           "reasoningEffort": "medium",
           "inheritChatHistory": false,
           "coordinatorPreDispatchUsage": {
-            "timestamp": "2026-11-22T23:43:37.721Z",
+            "timestamp": "2026-11-22T23:48:07.371Z",
             "usage": {
-              "input_tokens": 542124283,
-              "cached_input_tokens": 537773312,
+              "input_tokens": 545193260,
+              "cached_input_tokens": 540829568,
               "cache_write_input_tokens": 0,
-              "output_tokens": 1038995,
-              "reasoning_output_tokens": 89141,
-              "total_tokens": 543163278
+              "output_tokens": 1044996,
+              "reasoning_output_tokens": 91236,
+              "total_tokens": 546238256
             }
-          }
+          },
+          "verifiedTurnId": "01a205a9-5a2f-7fc1-9cb6-560b94575660"
         },
         "completedAssignments": [
           {
@@ -42629,20 +42630,8 @@
           },
           {
             "agent": "/root/hu_editorial_02",
-            "session": "01a205a0-f676-7e33-ba40-756e3540dc3b",
-            "turn": "01a205a0-f6ab-7092-9192-1bdf712770b7",
             "provider": "openai",
             "model": "gpt-6.2-sol",
-            "effort": "medium",
-            "timestamp": "2026-11-22T23:43:33.756Z",
-            "usage": {
-              "input_tokens": 3009856,
-              "cached_input_tokens": 2905856,
-              "cache_write_input_tokens": 0,
-              "output_tokens": 9008,
-              "reasoning_output_tokens": 1647,
-              "total_tokens": 3018864
-            },
             "firstPacket": 14,
             "lastPacket": 24,
             "reviewReceipts": [
@@ -42676,6 +42665,64 @@
                 "output_tokens": 9019,
                 "reasoning_output_tokens": 2627,
                 "total_tokens": 4474535
+              }
+            },
+            "reasoningEffort": "medium",
+            "sessionId": "01a205a0-f676-7e33-ba40-756e3540dc3b",
+            "verifiedTurnId": "01a205a0-f6ab-7092-9192-1bdf712770b7",
+            "inheritChatHistory": false,
+            "reviewerUsage": {
+              "timestamp": "2026-11-22T23:43:33.756Z",
+              "input_tokens": 3009856,
+              "cached_input_tokens": 2905856,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 9008,
+              "reasoning_output_tokens": 1647,
+              "total_tokens": 3018864
+            }
+          },
+          {
+            "agent": "/root/hu_editorial_03",
+            "sessionId": "01a205a5-5178-7533-b9d7-8eeca64695dc",
+            "verifiedTurnId": "01a205a5-51b5-7270-a9a4-a566c16330ba",
+            "provider": "openai",
+            "model": "gpt-6.2-sol",
+            "reasoningEffort": "medium",
+            "inheritChatHistory": false,
+            "firstPacket": 25,
+            "lastPacket": 31,
+            "reviewReceipts": [
+              {
+                "path": "dist/hu-independent-review-01-20261123/review-025.json",
+                "sha256": "ba1ee54238d120bbcf60c18c5e4d0ceac61299da16b4a2d0041daec926f6dd92"
+              },
+              {
+                "path": "dist/hu-independent-review-01-20261123/review-029.json",
+                "sha256": "490be389c95f74e4afac6be058b4b4b1a33c63301140d3328fbbc045759aa309"
+              }
+            ],
+            "units": 439,
+            "mandatory": 146,
+            "findings": 17,
+            "reviewerUsage": {
+              "timestamp": "2026-11-22T23:47:56.737Z",
+              "input_tokens": 1638653,
+              "cached_input_tokens": 1555456,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 9043,
+              "reasoning_output_tokens": 2664,
+              "total_tokens": 1647696
+            },
+            "coordinatorMixedUsage": {
+              "start": "2026-11-22T23:43:37.721Z",
+              "end": "2026-11-22T23:47:56.709Z",
+              "usage": {
+                "input_tokens": 2700501,
+                "cached_input_tokens": 2689152,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 5742,
+                "reasoning_output_tokens": 2025,
+                "total_tokens": 2706243
               }
             }
           }
@@ -42756,14 +42803,22 @@
           {
             "path": "dist/hu-independent-review-01-20261123/review-024.json",
             "sha256": "22aa79b5296f62ffe4fd5d1bd77250d0523da2ee2b82bce8af4a685d0b0f22d9"
+          },
+          {
+            "path": "dist/hu-independent-review-01-20261123/review-025.json",
+            "sha256": "ba1ee54238d120bbcf60c18c5e4d0ceac61299da16b4a2d0041daec926f6dd92"
+          },
+          {
+            "path": "dist/hu-independent-review-01-20261123/review-029.json",
+            "sha256": "490be389c95f74e4afac6be058b4b4b1a33c63301140d3328fbbc045759aa309"
           }
         ],
-        "reviewedPackets": 24,
-        "nextPacket": 25,
-        "reviewedUnits": 1202,
-        "mandatoryRegressionsReviewed": 922,
+        "reviewedPackets": 31,
+        "nextPacket": 32,
+        "reviewedUnits": 1641,
+        "mandatoryRegressionsReviewed": 1068,
         "editableCreditHeadingSpansReviewed": 201,
-        "findingRows": 19,
+        "findingRows": 36,
         "reviewerUsage": {
           "timestamp": "2026-11-22T23:16:47.500Z",
           "input": 3392724,

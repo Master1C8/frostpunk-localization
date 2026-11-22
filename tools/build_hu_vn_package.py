@@ -19,6 +19,29 @@ from verify_hu_corpus_fonts import verify as verify_fonts
 from verify_hu_independent_delta import verify as verify_delta
 
 
+def verify_assignments(assignments, receipts, packet_count):
+    next_packet = 1
+    bound_receipts = []
+    sessions = set()
+    for assignment in assignments:
+        assert (assignment['provider'], assignment['model'], assignment['reasoningEffort']) == (
+            'openai', 'gpt-6.2-sol', 'medium')
+        assert assignment['inheritChatHistory'] is False
+        assert assignment['sessionId'] not in sessions and assignment['verifiedTurnId'].strip()
+        sessions.add(assignment['sessionId'])
+        assert assignment['firstPacket'] == next_packet
+        current = assignment['reviewReceipts']
+        notes = [packet for ref in current for packet in load(pinned(ref))['packets']]
+        assert notes and [packet['packet'] for packet in notes] == list(
+            range(next_packet, assignment['lastPacket'] + 1))
+        assert len({identity for packet in notes for identity in packet['reviewedIds']}) == assignment['units']
+        assert sum(len(packet['mandatoryRegressionIds']) for packet in notes) == assignment['mandatory']
+        assert sum(len(packet['findings']) for packet in notes) == assignment['findings']
+        next_packet = assignment['lastPacket'] + 1
+        bound_receipts.extend(current)
+    assert next_packet == packet_count + 1 and bound_receipts == receipts
+
+
 def accepted_evidence(locale):
     editorial = locale.get('independentEditorialReview', {})
     acceptance_ref = editorial.get('acceptance')
@@ -41,12 +64,20 @@ def accepted_evidence(locale):
     assert closure_proof['reviewedUnits'] == independent_input['closureUnits']
     assert closure_proof['mandatoryRegressionsReviewed'] == independent_input['mandatoryRegressionUnits']
     assert closure_proof == verify_review(independent_input['manifest'], closure_proof['reviewReceipts'])
+    authority = locale['editorialAuthorization']
+    continuation = authority.get('continuationAuthorization')
+    assignments = authority['completedAssignments']
+    assert assignments[0]['sessionId'] == expected['reviewerSessionId']
+    assert len(assignments) == 1 or continuation['ownerResponse'].strip()
+    verify_assignments(assignments, closure_proof['reviewReceipts'], independent_input['packets'])
     if closure_proof['findings'] or closure_proof['reviewedTarget'] != draft['compiledLang']:
         delta = load(pinned(acceptance['deltaVerification']))
         assert delta == verify_delta(delta['closureManifest'], delta['reviewReceipts'])
         assert delta['status'] == 'clean' and delta['reviewedTarget'] == draft['compiledLang']
         assert delta['native'] == draft['nativeAuthored']
         assert delta['previousVerification'] == acceptance['closureVerification']
+        delta_manifest = load(pinned(delta['closureManifest']))
+        verify_assignments(editorial['deltaAssignments'], delta['reviewReceipts'], delta_manifest['packets'])
     return acceptance_ref, acceptance
 
 
