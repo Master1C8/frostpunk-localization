@@ -1,0 +1,326 @@
+{
+  "schemaVersion": 1,
+  "locale": "cs",
+  "role": "coordinator semantic adjudication",
+  "baseline": {
+    "path": "dist/cs-semantic-baseline-20261122/manifest.json",
+    "sha256": "68f32b77d5291d268effdf628e73832c31cdbe8ee45b629a3e8a1b52272dbb5f"
+  },
+  "target": {
+    "path": "dist/cs-ordinary-210-20261122/draft-b1117982363d185d.lang",
+    "sha256": "b1117982363d185defcd577e9dbb9366a9188fb34f28485a90831aa6007b3565"
+  },
+  "model": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "glossarySha256": "0521027bd04b55bfbe724bd3a7f5b6a783c87bdb8fb0cccf56172a97081bce02",
+  "readingReceiptRange": [
+    93,
+    93
+  ],
+  "readingReceipts": [
+    {
+      "path": "localization/locales/cs/audit/semantic-399-402-final-tooltips-map-and-upgrades.json",
+      "sha256": "7b7ca1eb20e699e9245c64c7768245baf4e22acf93cfa289697559d3014afb34",
+      "firstPacket": 399,
+      "lastPacket": 402,
+      "units": 191,
+      "findings": 15,
+      "regressionUnits": 183
+    }
+  ],
+  "decisions": [
+    {
+      "id": "english.lang:23307",
+      "decision": "accept",
+      "reason": "Use natural casing and keep the high-Motivation reason distinct from the low one.",
+      "sourceUtf16Sha256": "abb3f9f452cd6877ef99ea183b7cd1fe3ebfbd6fa2c2c3611b03f20242726f56",
+      "reviewedTargetUtf16Sha256": "786b83c9c30078cbcc4a40e3b172e9c238e45341c103bc9fd1eb23959578bc04",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:23306",
+          "english.lang:23308"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Read the full field alongside the linked display context; retain the protected variables and endings."
+      },
+      "target": "{BonusValue} díky vysoké motivaci."
+    },
+    {
+      "id": "english.lang:23308",
+      "decision": "accept",
+      "reason": "Use matching casing in the low-Motivation reason.",
+      "sourceUtf16Sha256": "996f77a8de17a7d1756c2a55c4e0f472e8720e8759b8b066db62cf6a3b66d23e",
+      "reviewedTargetUtf16Sha256": "df417a5e54fead29f7c638ad97f86836a9997922c1642d146ab09206262688cf",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:23307",
+          "english.lang:23309"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Read the full field alongside the linked display context; retain the protected variables and endings."
+      },
+      "target": "{BonusValue} kvůli nízké motivaci."
+    },
+    {
+      "id": "english.lang:23310",
+      "decision": "accept",
+      "reason": "Keep a single inanimate Automaton as the yield subject.",
+      "sourceUtf16Sha256": "c1d8e61a4797788e7603d7d8c69f2e88fdd4f5bc4d73814e916f6f53610a5c08",
+      "reviewedTargetUtf16Sha256": "6f32b79d1a5f356f825ecb317e27d9c5ed5d37c77696b0f8e144179d0fdded84",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:23309",
+          "english.lang:23311",
+          "english.lang:23312"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Read the full field alongside the linked display context; retain the protected variables and endings."
+      },
+      "target": "Jeden automat dodá: {Count}"
+    },
+    {
+      "id": "english.lang:23312",
+      "decision": "accept",
+      "reason": "Keep a single convict as the yield subject.",
+      "sourceUtf16Sha256": "7ef076b39db716ab1c548c37bfcd7f723c87b412a1472496d5259aef700ec22c",
+      "reviewedTargetUtf16Sha256": "aa48e3258ec293fe6c69659e22f16646c6a6223e571febc7e6981802b89a9377",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:23310",
+          "english.lang:23311",
+          "english.lang:23313"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Read the full field alongside the linked display context; retain the protected variables and endings."
+      },
+      "target": "Jeden trestanec dodá: {Count}"
+    },
+    {
+      "id": "english.lang:23317",
+      "decision": "accept",
+      "reason": "Use ordinary Czech for a workplace with no employees available.",
+      "sourceUtf16Sha256": "4a7a71bf9fac4cffd795e39f5d9579a958a01c76c61d2222344278c20db363a2",
+      "reviewedTargetUtf16Sha256": "5a64baf89f24a5543587e7e208288dfe742e329e5edc0d24e014981ac946ed11",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:23316",
+          "english.lang:23318"
+        ],
+        "specialScenes": [],
+        "context": "Read the full field alongside the linked display context; retain the protected variables and endings."
+      },
+      "target": "Nejsou k dispozici žádní pracovníci"
+    },
+    {
+      "id": "english.lang:23344",
+      "decision": "accept",
+      "reason": "Retain the promised completion of Generator repairs and exact injected waiting time.",
+      "sourceUtf16Sha256": "8a18716231cb691ebd39bcdd561241bfed8ace8419491602470296a8ffa37ca0",
+      "reviewedTargetUtf16Sha256": "684615210b291c01eb82d7bd88ea37bf6a123b17d0dfab74b8e0eb1c68bf99e2",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:23343",
+          "english.lang:23345"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Read the full field alongside the linked display context; retain the protected variables and endings."
+      },
+      "target": "Oprava generátoru bude hotová za {Time}"
+    },
+    {
+      "id": "english.lang:23380",
+      "decision": "accept",
+      "reason": "Cold or worse reduces Efficiency; people who are freezing may freeze to death.",
+      "sourceUtf16Sha256": "11771b7b84abd3d1e5e42fd8840028844c2f19947b0d375256c8456cee58696f",
+      "reviewedTargetUtf16Sha256": "4692eddd1df72bdb812153984af5f3ed3d01fbd0248d08e7638bffd2dcf6cab5",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:21449",
+          "english.lang:23379",
+          "english.lang:23381"
+        ],
+        "specialScenes": [],
+        "context": "Read the full field alongside the linked display context; retain the protected variables and endings."
+      },
+      "target": "Lidé pracují méně efektivně, když je jim zima nebo jsou na tom ještě hůř. Kdo promrzá, může umrznout."
+    },
+    {
+      "id": "english.lang:23421",
+      "decision": "accept",
+      "reason": "Use the established remote supply-site identity. Keep camp branches, team labels, and shipment amounts tied to their original scope.",
+      "sourceUtf16Sha256": "2c8bb54d5023552b27de37f7b7dfe114995fc8d7bfb76f674b26b72f3bb5872e",
+      "reviewedTargetUtf16Sha256": "fa4d2e3e4b00d648282bdaef877d79ac0e09892c907ba01cec759dde286bc980",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:12594",
+          "english.lang:18794",
+          "english.lang:19190",
+          "english.lang:23420",
+          "english.lang:23422",
+          "english.lang:23424",
+          "english.lang:23436"
+        ],
+        "specialScenes": [
+          "FP-COND"
+        ],
+        "context": "Read each complete display state and its related map labels. Expand each branch with exact tokens and keep the base and TLA cases distinct."
+      },
+      "target": "|#if TLA|Zřídit tábor|#else|Postavit zásobovací stanoviště|#endif|"
+    },
+    {
+      "id": "english.lang:23424",
+      "decision": "accept",
+      "reason": "Use the established remote supply-site identity. Keep camp branches, team labels, and shipment amounts tied to their original scope.",
+      "sourceUtf16Sha256": "1829eca16a1e2b521203b90051adb80b4e4a3af9d61f3c37bbc6bb4968a676be",
+      "reviewedTargetUtf16Sha256": "7dfa429073945f625e6f762a37e1f07acbbfed3512ec6908a2f612eae1ff423d",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:12594",
+          "english.lang:19190",
+          "english.lang:23421",
+          "english.lang:23423",
+          "english.lang:23425",
+          "english.lang:23443"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Read each complete display state and its related map labels. Expand each branch with exact tokens and keep the base and TLA cases distinct."
+      },
+      "target": "Zde lze zřídit zásobovací stanoviště. Odhad nákladu: {Cargo}, interval dodávky: {Interval}."
+    },
+    {
+      "id": "english.lang:23436",
+      "decision": "accept",
+      "reason": "Use the established remote supply-site identity. Keep camp branches, team labels, and shipment amounts tied to their original scope.",
+      "sourceUtf16Sha256": "e730633d3a1670b8fc157c8ab00fe04a01a3b730ceffd519fdfbf3f6e2da7c30",
+      "reviewedTargetUtf16Sha256": "f952a58d97bcae900b88a9e3717c9d837da4497f8cae12e61f4b5df8b4379127",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:12594",
+          "english.lang:19190",
+          "english.lang:23421",
+          "english.lang:23435",
+          "english.lang:23437",
+          "english.lang:23443"
+        ],
+        "specialScenes": [
+          "FP-COND"
+        ],
+        "context": "Read each complete display state and its related map labels. Expand each branch with exact tokens and keep the base and TLA cases distinct."
+      },
+      "target": "|#if TLA|Opustit tábor|#else|Rozebrat zásobovací stanoviště|#endif|"
+    },
+    {
+      "id": "english.lang:23443",
+      "decision": "accept",
+      "reason": "Use the established remote supply-site identity. Keep camp branches, team labels, and shipment amounts tied to their original scope.",
+      "sourceUtf16Sha256": "eb181493ec81d6589fad48aa20b4e2539a8a3991f710f8247f54378f95d50aa0",
+      "reviewedTargetUtf16Sha256": "e0fc9565a0e1ff69889976765a5f947aad47a62253cbc7ef4bf6682f789c27c0",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:12594",
+          "english.lang:19190",
+          "english.lang:23421",
+          "english.lang:23442",
+          "english.lang:23444",
+          "english.lang:23462"
+        ],
+        "specialScenes": [
+          "FP-COND",
+          "FP-DYNAMIC"
+        ],
+        "context": "Read each complete display state and its related map labels. Expand each branch with exact tokens and keep the base and TLA cases distinct."
+      },
+      "target": "|#if TLA|Tábor|#else|Zásobovací stanoviště|#endif| bude dodávat {Cargo} v tomto intervalu: {Interval}|#if TLA| – celkem {Resources} za následující období: {Time}|#else||#endif|."
+    },
+    {
+      "id": "english.lang:23444",
+      "decision": "accept",
+      "reason": "Use the established remote supply-site identity. Keep camp branches, team labels, and shipment amounts tied to their original scope.",
+      "sourceUtf16Sha256": "f2b979b0455f73140700c8c6bb599721f4f4a6555157996311f8ef9f00feef91",
+      "reviewedTargetUtf16Sha256": "1c9a40a90b7d28c7ab766b8c1bf1be510af04ab71ed4696ad4799de4704f20c7",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:12594",
+          "english.lang:19190",
+          "english.lang:23443",
+          "english.lang:23445"
+        ],
+        "specialScenes": [],
+        "context": "Read each complete display state and its related map labels. Expand each branch with exact tokens and keep the base and TLA cases distinct."
+      },
+      "target": "Vyšlete sem předsunutý tým, aby vybudoval zásobovací stanoviště"
+    },
+    {
+      "id": "english.lang:23447",
+      "decision": "reject",
+      "reason": "The whole list fragment is source-locked; the order and comma are part of an external assembly contract. Alternate Czech syntax needs consumer evidence.",
+      "sourceUtf16Sha256": "b8605de6a40d8a9ad93a099b8612fecd3bf8f6fb00d51aa29c80a683a3a70788",
+      "reviewedTargetUtf16Sha256": "b8605de6a40d8a9ad93a099b8612fecd3bf8f6fb00d51aa29c80a683a3a70788",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:23446",
+          "english.lang:23448"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Compare the adjacent resource caption and retain the count–resource join exactly."
+      }
+    },
+    {
+      "id": "english.lang:23462",
+      "decision": "accept",
+      "reason": "Use the established remote supply-site identity. Keep camp branches, team labels, and shipment amounts tied to their original scope.",
+      "sourceUtf16Sha256": "29cd7a9096c46153d26f4a5bc0739ef991f88c1bb5ed7eba2827f56a36820184",
+      "reviewedTargetUtf16Sha256": "519bec9bca9f1321fbcc81e930c6398bc07a6ff581aaa47e9c6378685f44a183",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:12594",
+          "english.lang:19190",
+          "english.lang:23443",
+          "english.lang:23461",
+          "english.lang:23463"
+        ],
+        "specialScenes": [
+          "FP-COND",
+          "FP-DYNAMIC"
+        ],
+        "context": "Read each complete display state and its related map labels. Expand each branch with exact tokens and keep the base and TLA cases distinct."
+      },
+      "target": "|#if TLA|Tábor|#else|Zásobovací stanoviště|#endif| bude fungovat po dobu {Time} a dodávat {Cargo} v tomto intervalu: {Interval}."
+    },
+    {
+      "id": "english.lang:23463",
+      "decision": "accept",
+      "reason": "Match departure terminology and keep the continuing fuel requirement distinct.",
+      "sourceUtf16Sha256": "120f0abf2acb4d83aff9035f5dc1764866d2e5f959132dc1e401d7d51eca823e",
+      "reviewedTargetUtf16Sha256": "e510b350b8021d9dbe23c65b0546364883e1ce06f430d4347640041f0d53d24c",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:22771",
+          "english.lang:22792",
+          "english.lang:23462",
+          "english.lang:23464"
+        ],
+        "specialScenes": [],
+        "context": "Read the full field alongside the linked display context; retain the protected variables and endings."
+      },
+      "target": "k odjezdu Dreadnoughtu a udržení jeho provozu"
+    }
+  ]
+}

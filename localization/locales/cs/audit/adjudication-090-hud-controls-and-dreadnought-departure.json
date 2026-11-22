@@ -1,0 +1,251 @@
+{
+  "schemaVersion": 1,
+  "locale": "cs",
+  "role": "coordinator semantic adjudication",
+  "baseline": {
+    "path": "dist/cs-semantic-baseline-20261122/manifest.json",
+    "sha256": "68f32b77d5291d268effdf628e73832c31cdbe8ee45b629a3e8a1b52272dbb5f"
+  },
+  "target": {
+    "path": "dist/cs-ordinary-210-20261122/draft-b1117982363d185d.lang",
+    "sha256": "b1117982363d185defcd577e9dbb9366a9188fb34f28485a90831aa6007b3565"
+  },
+  "model": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "glossarySha256": "0521027bd04b55bfbe724bd3a7f5b6a783c87bdb8fb0cccf56172a97081bce02",
+  "readingReceiptRange": [
+    90,
+    90
+  ],
+  "readingReceipts": [
+    {
+      "path": "localization/locales/cs/audit/semantic-387-390-hud-controls-and-evacuation.json",
+      "sha256": "3b4e7431220ec6deee570ec91f00e0bf892f66261d64ec783cb4d550c0dfb17d",
+      "firstPacket": 387,
+      "lastPacket": 390,
+      "units": 241,
+      "findings": 12,
+      "regressionUnits": 241
+    }
+  ],
+  "decisions": [
+    {
+      "id": "english.lang:22575",
+      "decision": "accept",
+      "reason": "Use the ordinary compact search status when no matches exist.",
+      "sourceUtf16Sha256": "812e083fc63ea8c2586cd1e91a78b726784dcf20045970d38f54e005df5ba95e",
+      "reviewedTargetUtf16Sha256": "e1149c4cacee32de7f5cb9e2f14e3906aaf65a98db045d022d081805b9fc8447",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:22574",
+          "english.lang:22576"
+        ],
+        "specialScenes": [],
+        "context": "Read the full field alongside the linked display context; retain the protected variables and endings."
+      },
+      "target": "Žádné výsledky"
+    },
+    {
+      "id": "english.lang:22605",
+      "decision": "accept",
+      "reason": "Use natural inflection and casing of Discontent while keeping the exact cost substitution.",
+      "sourceUtf16Sha256": "5e62af0d2918fbb666e0f0797b6cc103d497ea59d56a58873d66151861c6ec07",
+      "reviewedTargetUtf16Sha256": "956a2836b6dc3289a40a0032019e41f5ab7890b9d77ca3d776bc663a2f3b9973",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:22604",
+          "english.lang:22606"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Read the full field alongside the linked display context; retain the protected variables and endings."
+      },
+      "target": "Vyvolaná nespokojenost: {FrustrationCost}"
+    },
+    {
+      "id": "english.lang:22619",
+      "decision": "accept",
+      "reason": "The tree requires a staffed Workshop. The explanation treats staffing as a necessary condition.",
+      "sourceUtf16Sha256": "035535dfa4c0e7af63d949b406fd549bb689b1695b2b1012d46b3d4f6973ba1c",
+      "reviewedTargetUtf16Sha256": "e632ef5560c6f9584fb36aaa82e5e314f8ab8919f7b4bd2836faa3f08b3f6981",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:22618",
+          "english.lang:22620"
+        ],
+        "specialScenes": [],
+        "context": "Read the full field alongside the linked display context; retain the protected variables and endings."
+      },
+      "target": "Strom technologií otevřete, jen pokud máte dílnu s personálem."
+    },
+    {
+      "id": "english.lang:22658",
+      "decision": "accept",
+      "reason": "Match the exact dynamic resource-duration notice in the other panel.",
+      "sourceUtf16Sha256": "65478975faf4c7a3c5f7969152eabdeaaf56c350d1eb64e1cf6709201194b79d",
+      "reviewedTargetUtf16Sha256": "594f2c0226be83dca66bc67d16135275d06ea10ffe95186f8b99ea4deea7a1eb",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:21701",
+          "english.lang:22657",
+          "english.lang:22659"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Read the full field alongside the linked display context; retain the protected variables and endings."
+      },
+      "target": "Zásoba ({Resource}) vystačí na {Time}"
+    },
+    {
+      "id": "english.lang:22674",
+      "decision": "accept",
+      "reason": "Use safety levels as the source and result of the improvement, regardless of whether the substitutions are nominal or numeric.",
+      "sourceUtf16Sha256": "0f9f220fe2a5bbd3ca2974e613d8938fb9b0006f3db889685dad69ce7ea2b95a",
+      "reviewedTargetUtf16Sha256": "c129dff15dd80ef776e81b6fe529d1035bf791242dba7c984e54de57e063bfad",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:22673",
+          "english.lang:22675"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Read the full field alongside the linked display context; retain the protected variables and endings."
+      },
+      "target": "{BuildingName} zvyšuje bezpečnost práce z úrovně {SafetyLevelBefore} na {SafetyLevelAfter}."
+    },
+    {
+      "id": "english.lang:22684",
+      "decision": "accept",
+      "reason": "The label measures this Brazier's Coal use per day. Use a quantity-independent unit abbreviation.",
+      "sourceUtf16Sha256": "199c2f02e4303e4ff5b891d66eeb199506ee5236542bb12a515df48e64404027",
+      "reviewedTargetUtf16Sha256": "fc677383aef83b8ec76cfddf236546b2510275316a2aa2fdfcfa555451a6039d",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:15495",
+          "english.lang:22683",
+          "english.lang:22685"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Read the full field alongside the linked display context; retain the protected variables and endings."
+      },
+      "target": "Denní spotřeba topeniště: {Count} jedn. uhlí"
+    },
+    {
+      "id": "english.lang:22744",
+      "decision": "accept",
+      "reason": "The workplace label accepts the injected workplace name without imposing a prepositional case.",
+      "sourceUtf16Sha256": "d5b0bbd5604cb3e76ce98728e95f446ba1ff58209909b5f53e813590bbb5e884",
+      "reviewedTargetUtf16Sha256": "fc141b35edd31fac73be0ae70199da0ef686a6fc5b781700dd9f852e14d311b1",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:22743",
+          "english.lang:22745"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Read the full field alongside the linked display context; retain the protected variables and endings."
+      },
+      "target": "Pracoviště: {Workplace}"
+    },
+    {
+      "id": "english.lang:22748",
+      "decision": "revise",
+      "reason": "Do not imply that encouragement resulted in reform, and express any number without requiring case agreement.",
+      "sourceUtf16Sha256": "2a00d7d4ddfb9c8c640a5f0ce68211042f72e4bd7649a93df0bac6e358f3d790",
+      "reviewedTargetUtf16Sha256": "f5cd4a1d60cfcf1745a580806b12cab510cf3843b07da4484f2842dc529bc958",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:22747",
+          "english.lang:22749"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Read with no-results notice and check substitutions at 1, 2, 5 and 21."
+      },
+      "target": "K nápravě se podařilo povzbudit |#color=4ac5e8|tento počet přestupníků: {Count}|#defaultcolor|."
+    },
+    {
+      "id": "english.lang:22752",
+      "decision": "accept",
+      "reason": "The count specifically identifies how many people are waiting for a place.",
+      "sourceUtf16Sha256": "5ad83fff1b338f8ea8e46b63af65a9e8b2fdb7ddfdffdbc11a1f07323ae9e3ac",
+      "reviewedTargetUtf16Sha256": "1541aa6c0565c11d2c6b6ada2c3cb61364201406022880c23e77d62b27a3bc7f",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:22751",
+          "english.lang:22753"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Read the full field alongside the linked display context; retain the protected variables and endings."
+      },
+      "target": "Lidé čekající na umístění: {Count}"
+    },
+    {
+      "id": "english.lang:22771",
+      "decision": "accept",
+      "reason": "The fuel is required for departure, not necessarily in storage yet.",
+      "sourceUtf16Sha256": "f6c3e6ae802f341f4c6e6f474e5e360de664af36ff81124baecfdb369ae81a28",
+      "reviewedTargetUtf16Sha256": "78e14feffcd230033af6246619ead93373e6febe19b8943fc4a52c8d6d2a4ef8",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:22770",
+          "english.lang:22772",
+          "english.lang:22791",
+          "english.lang:22792",
+          "english.lang:23463"
+        ],
+        "specialScenes": [],
+        "context": "Read the full field alongside the linked display context; retain the protected variables and endings."
+      },
+      "target": "Uhlí potřebné k odjezdu Dreadnoughtu:"
+    },
+    {
+      "id": "english.lang:22776",
+      "decision": "accept",
+      "reason": "Both cabins and food are for the people sent aboard for the journey.",
+      "sourceUtf16Sha256": "2b4ccd0052c938a3a7b16548932e7e30c85a5040ec1643c51ae685571faef997",
+      "reviewedTargetUtf16Sha256": "c442639225747cfad1b8542c9d2bdbf1435419bfe27e4eebf5a868715736ed2f",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:22771",
+          "english.lang:22775",
+          "english.lang:22777",
+          "english.lang:22792"
+        ],
+        "specialScenes": [],
+        "context": "Read the full field alongside the linked display context; retain the protected variables and endings."
+      },
+      "target": "Všem vyslaným na Dreadnought musíme zajistit dost kajut a jídla na cestu"
+    },
+    {
+      "id": "english.lang:22792",
+      "decision": "accept",
+      "reason": "Use the same departure term in the amount label and preserve the separate continuing requirement.",
+      "sourceUtf16Sha256": "5f2671d26d988fda36aadbcc366a0b21f88494d7b7ef085f94abbfc30e4fabbc",
+      "reviewedTargetUtf16Sha256": "d0354bf7f488c5466b737d0c02e7e13b582f6c3443cf29482026c590bd8080ea",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:22771",
+          "english.lang:22791",
+          "english.lang:22793",
+          "english.lang:23463"
+        ],
+        "specialScenes": [],
+        "context": "Read the full field alongside the linked display context; retain the protected variables and endings."
+      },
+      "target": "Množství uhlí potřebné k odjezdu Dreadnoughtu:"
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "schemaVersion": 1,
+  "locale": "cs",
+  "role": "coordinator semantic adjudication",
+  "baseline": {
+    "path": "dist/cs-semantic-baseline-20261122/manifest.json",
+    "sha256": "68f32b77d5291d268effdf628e73832c31cdbe8ee45b629a3e8a1b52272dbb5f"
+  },
+  "target": {
+    "path": "dist/cs-ordinary-210-20261122/draft-b1117982363d185d.lang",
+    "sha256": "b1117982363d185defcd577e9dbb9366a9188fb34f28485a90831aa6007b3565"
+  },
+  "model": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "glossarySha256": "0521027bd04b55bfbe724bd3a7f5b6a783c87bdb8fb0cccf56172a97081bce02",
+  "readingReceiptRange": [
+    92,
+    92
+  ],
+  "readingReceipts": [
+    {
+      "path": "localization/locales/cs/audit/semantic-395-398-production-repair-and-building-tooltips.json",
+      "sha256": "71c409131dfecc02672e3d31b44c662afa647d759b8d195e51bab340cff79db4",
+      "firstPacket": 395,
+      "lastPacket": 398,
+      "units": 245,
+      "findings": 9,
+      "regressionUnits": 245
+    }
+  ],
+  "decisions": [
+    {
+      "id": "english.lang:23047",
+      "decision": "accept",
+      "reason": "Use natural case for the inflected House of Pleasure name and retain the customer count.",
+      "sourceUtf16Sha256": "3b030c3544c875e8083609058f0daea846dd23406e2601852a9a5c575034dea1",
+      "reviewedTargetUtf16Sha256": "b0b14ca5eac4a3aa867f9477587039b21196f20af511105c1899144d572cff2e",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:23046",
+          "english.lang:23048"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Read the full field alongside the linked display context; retain the protected variables and endings."
+      },
+      "target": "Zákazníci domu rozkoše: {Count}"
+    },
+    {
+      "id": "english.lang:23048",
+      "decision": "accept",
+      "reason": "Use matching casing for Public House patrons and keep the distinct facility.",
+      "sourceUtf16Sha256": "02376946cd80d8adb0b16c4f64a820697f612e493c668dd9b3a2a61cf15a051b",
+      "reviewedTargetUtf16Sha256": "4abb644652bfa080ac590e3ee8f15bf1acf5417a220fe54fc2508c392cf27ba8",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:23047",
+          "english.lang:23049"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Read the full field alongside the linked display context; retain the protected variables and endings."
+      },
+      "target": "Hosté hospody: {Count}"
+    },
+    {
+      "id": "english.lang:23049",
+      "decision": "accept",
+      "reason": "Use the same compact staffing term as the full state but retain the minimal level.",
+      "sourceUtf16Sha256": "29a439fb7d752aca48e4d857b9b6d1b1197af2e42425881f31ade9b3b52f5704",
+      "reviewedTargetUtf16Sha256": "68c4222eb6b74f3ab745d219d0535f8035e5aa246f2bd3a28ae34e996225ee43",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:23048",
+          "english.lang:23050",
+          "english.lang:23051"
+        ],
+        "specialScenes": [],
+        "context": "Read the full field alongside the linked display context; retain the protected variables and endings."
+      },
+      "target": "Minimální obsazení"
+    },
+    {
+      "id": "english.lang:23051",
+      "decision": "accept",
+      "reason": "Match the exact tutorial caption meaning a fully staffed station.",
+      "sourceUtf16Sha256": "717b81b0807376aa6f70bdaff519f45679f7c03e31e20d4516a874ebb7e4f475",
+      "reviewedTargetUtf16Sha256": "b4eb5fdff28eb508f756d1af3ca642ecc50a68af132a8b000876c6b1258d8ff8",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:21956",
+          "english.lang:23049",
+          "english.lang:23050",
+          "english.lang:23052"
+        ],
+        "specialScenes": [],
+        "context": "Read the full field alongside the linked display context; retain the protected variables and endings."
+      },
+      "target": "Plné obsazení"
+    },
+    {
+      "id": "english.lang:23097",
+      "decision": "accept",
+      "reason": "The location's resources have run out; use a natural empty-state label.",
+      "sourceUtf16Sha256": "42fb13ac8482ffd1153327dcc167a63f0491656310fb54d28c32892d88da2ff5",
+      "reviewedTargetUtf16Sha256": "c4ddc44f6867677a79919fc2a8bf97a550d288e8e20f90bd19320e60cbe4096f",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:23096",
+          "english.lang:23098"
+        ],
+        "specialScenes": [],
+        "context": "Read the full field alongside the linked display context; retain the protected variables and endings."
+      },
+      "target": "Žádné suroviny nezbývají"
+    },
+    {
+      "id": "english.lang:23119",
+      "decision": "accept",
+      "reason": "Use a case-independent count and a separate injected resource label.",
+      "sourceUtf16Sha256": "fb8047217cc98aefbbe3529147cc9d3524409dbdf201a1d75eebdaf82c01e7b3",
+      "reviewedTargetUtf16Sha256": "2abb4cef2ff0ec82d02c85c7b4f27dc7999d50dae6ebb1e76e55df67c18fea36",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:23118",
+          "english.lang:23120"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Read the full field alongside the linked display context; retain the protected variables and endings."
+      },
+      "target": "Získáno: {Count} jedn. (surovina: {Resource})"
+    },
+    {
+      "id": "english.lang:23128",
+      "decision": "accept",
+      "reason": "Use a neutral HUD register for the description of residents' concerns.",
+      "sourceUtf16Sha256": "54f74cb667c338a8acb12b9f6c838a22756c12e7e67d00cc7b9f4cbc44900e30",
+      "reviewedTargetUtf16Sha256": "d56525d02ec79f7012144c5e1f381e523dcdb677721885796ba3121b94529709",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:23127",
+          "english.lang:23129"
+        ],
+        "specialScenes": [],
+        "context": "Read the full field alongside the linked display context; retain the protected variables and endings."
+      },
+      "target": "Obyvatele trápí následující problémy:"
+    },
+    {
+      "id": "english.lang:23168",
+      "decision": "accept",
+      "reason": "Use conventional Czech casing and retain the color framing and both totals.",
+      "sourceUtf16Sha256": "23a80b23d8cb7565ae43392d06bd559b4e0e1b5179edfd653c89900d41cf4ccc",
+      "reviewedTargetUtf16Sha256": "2a7de88365efee9fe91ea762d6e4980f177eb72f2a11f75621ed83f8f1451c7d",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:23167",
+          "english.lang:23169"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Read the full field alongside the linked display context; retain the protected variables and endings."
+      },
+      "target": "Denní spotřeba: {ResourceCount}. Počet ventilačních zařízení: |#color=FFCD00|{VentilationPlantsCount}|#defaultcolor|"
+    },
+    {
+      "id": "english.lang:23275",
+      "decision": "accept",
+      "reason": "Use natural case for the convict with the actual workplace held in its original parentheses.",
+      "sourceUtf16Sha256": "6c26b9e9cab420d7c5c7da35c7a1b1d9d76d8c7e19b70bf7669523189dde525f",
+      "reviewedTargetUtf16Sha256": "993d486ec01c254b9d4ba6f55afe4e5bed55765dbb66564f8bf9793df41bd7e7",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:23274",
+          "english.lang:23276"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Read the full field alongside the linked display context; retain the protected variables and endings."
+      },
+      "target": "Efektivita pracoviště trestance ({BuildingName})"
+    }
+  ]
+}

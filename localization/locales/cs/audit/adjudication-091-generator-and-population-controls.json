@@ -1,0 +1,352 @@
+{
+  "schemaVersion": 1,
+  "locale": "cs",
+  "role": "coordinator semantic adjudication",
+  "baseline": {
+    "path": "dist/cs-semantic-baseline-20261122/manifest.json",
+    "sha256": "68f32b77d5291d268effdf628e73832c31cdbe8ee45b629a3e8a1b52272dbb5f"
+  },
+  "target": {
+    "path": "dist/cs-ordinary-210-20261122/draft-b1117982363d185d.lang",
+    "sha256": "b1117982363d185defcd577e9dbb9366a9188fb34f28485a90831aa6007b3565"
+  },
+  "model": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "glossarySha256": "0521027bd04b55bfbe724bd3a7f5b6a783c87bdb8fb0cccf56172a97081bce02",
+  "readingReceiptRange": [
+    91,
+    91
+  ],
+  "readingReceipts": [
+    {
+      "path": "localization/locales/cs/audit/semantic-391-394-expedition-generator-and-population-controls.json",
+      "sha256": "816943310db206ed8f77a0f06daf11285d2a702b3884e038a36909aef4748d3d",
+      "firstPacket": 391,
+      "lastPacket": 394,
+      "units": 224,
+      "findings": 17,
+      "regressionUnits": 224
+    }
+  ],
+  "decisions": [
+    {
+      "id": "english.lang:22818",
+      "decision": "accept",
+      "reason": "The city depot manages the named outpost's shipments. The two dynamic fields label cargo and interval.",
+      "sourceUtf16Sha256": "33795d22dd2593b7b4eb290465c2d9b051d63dbd167d696d950d80406a2ed204",
+      "reviewedTargetUtf16Sha256": "7a5294b7acdf2c7e56c196515652485f044a8bcae8308351ba6b97ba298a88c7",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:19190",
+          "english.lang:22817",
+          "english.lang:22819",
+          "english.lang:23443"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Read the full field alongside the linked display context; retain the protected variables and endings."
+      },
+      "target": "Tato předsunutá základna zajišťuje dopravu ze stanoviště {Outpost}.\n\nNáklad: {Cargo}. Interval dodávek: {Interval}."
+    },
+    {
+      "id": "english.lang:22857",
+      "decision": "accept",
+      "reason": "Use Postup for construction progress and Czech percent spacing.",
+      "sourceUtf16Sha256": "07b978028594412710e578a5f05b39b4cd8fb0a9295462e08cbbf21c3f264bee",
+      "reviewedTargetUtf16Sha256": "a41017404420a492585fa5adcb9948323a2572d4982e2ef0af4671e3c1e4f3a3",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:22856",
+          "english.lang:22858"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Read the full field alongside the linked display context; retain the protected variables and endings."
+      },
+      "target": "Postup: {Progress} %"
+    },
+    {
+      "id": "english.lang:22858",
+      "decision": "accept",
+      "reason": "Use Postup and retain the separate countdown and original variables.",
+      "sourceUtf16Sha256": "d492dd1a9d5877cc1ea5caa3d70e1e47d208792b72a2a44a9608d258137cb662",
+      "reviewedTargetUtf16Sha256": "7dd645546e7e134991ad919dd50b2d664f1049c922ea023a85d6f4c7861e3ff3",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:22857",
+          "english.lang:22859"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Read the full field alongside the linked display context; retain the protected variables and endings."
+      },
+      "target": "Postup: {Progress} %, do dokončení: {RemainingTime}"
+    },
+    {
+      "id": "english.lang:22859",
+      "decision": "accept",
+      "reason": "The player selects this steam level. Coal remains a daily resource and the quantity remains exact.",
+      "sourceUtf16Sha256": "ceba0455d64987a5df5c18b5e5962b2355c2888d0474e6ab3208acf303373dd8",
+      "reviewedTargetUtf16Sha256": "18911ca35c4d3f9cb06fe140ba49d47acaa0d0226efff1caf495cc4e4d454955",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:22858",
+          "english.lang:22860"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Read the full field alongside the linked display context; retain the protected variables and endings."
+      },
+      "target": "K nastavení této úrovně páry potřebujete {Count} jedn. uhlí"
+    },
+    {
+      "id": "english.lang:22862",
+      "decision": "accept",
+      "reason": "Match the ordinary gain label for Coal and retain the daily amount.",
+      "sourceUtf16Sha256": "807618e5023e9ce014195139d9648e9adc55a0e2279323b051d4ee6480a600e1",
+      "reviewedTargetUtf16Sha256": "0790d024c308ea2c71c0ceb9729716e87d596dc4d914c5bb4ac9be6c363681eb",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:22365",
+          "english.lang:22861",
+          "english.lang:22863"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Read the full field alongside the linked display context; retain the protected variables and endings."
+      },
+      "target": "Přírůstek uhlí: {Resource} jedn. za den"
+    },
+    {
+      "id": "english.lang:22863",
+      "decision": "accept",
+      "reason": "Match the ordinary consumed-resource label and daily amount.",
+      "sourceUtf16Sha256": "31e3bda9a017a3856825f2a64b1581f1e689d5a78d96688afe28453066955193",
+      "reviewedTargetUtf16Sha256": "766bc67b45c8456ccae68860d6f8735ccd8e743aef97895192e5a7bc387b0490",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:22366",
+          "english.lang:22862",
+          "english.lang:22864",
+          "english.lang:22869",
+          "english.lang:22909"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Read the full field alongside the linked display context; retain the protected variables and endings."
+      },
+      "target": "Spotřeba uhlí: {Resource} jedn. za den"
+    },
+    {
+      "id": "english.lang:22869",
+      "decision": "accept",
+      "reason": "Match the Coal use label while retaining this hourly variant's internal line break.",
+      "sourceUtf16Sha256": "ed2e376e766d858d4a6a9902d9d582009c07a3ae659492d9866dbfbdd7a94223",
+      "reviewedTargetUtf16Sha256": "33505bc11f125fcff18a64e2415a322a52d52e113b1deefd17acdc20528e4c9e",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:22366",
+          "english.lang:22863",
+          "english.lang:22868",
+          "english.lang:22870",
+          "english.lang:22909"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Read the full field alongside the linked display context; retain the protected variables and endings."
+      },
+      "target": "Spotřeba uhlí:\n{Value} za hodinu"
+    },
+    {
+      "id": "english.lang:22905",
+      "decision": "accept",
+      "reason": "Use conventional casing for the object being turned on and retain the complete activation-cost substitution.",
+      "sourceUtf16Sha256": "579d731c2ccbdc220f2faa5d43879d3974af0c9b3c8af63e1ce857d599256dd5",
+      "reviewedTargetUtf16Sha256": "cdc2df5163a06b2c1e168150c1a77914c7411b7b5c8f82f7abca6b96c39803bf",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:22904",
+          "english.lang:22906"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Read the full field alongside the linked display context; retain the protected variables and endings."
+      },
+      "target": "K zapnutí generátoru potřebujete: {ActivationCost}"
+    },
+    {
+      "id": "english.lang:22908",
+      "decision": "accept",
+      "reason": "Retain the heat zone scope and signed formatter result.",
+      "sourceUtf16Sha256": "0d3674d29eb6bf8cec99ca61cb2cf4d9ccebbb16930d8a0054ac5a0e1e01c543",
+      "reviewedTargetUtf16Sha256": "af2ebfa01b05a3008e568fe723bb35633109b75fc5b9de5a906f516845558a6b",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:22907",
+          "english.lang:22909",
+          "english.lang:22912"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Read the full field alongside the linked display context; retain the protected variables and endings."
+      },
+      "target": "Změna teploty ve všech tepelných zónách: {Modifier}"
+    },
+    {
+      "id": "english.lang:22909",
+      "decision": "accept",
+      "reason": "Match prior Coal consumption labels without editing the complete inserted value.",
+      "sourceUtf16Sha256": "3a55a607825c298be4b1639b5fe67b526234471a4523d400c7c72df3b24e3215",
+      "reviewedTargetUtf16Sha256": "b4cdf17dc5e899e6cb9496ef55e1c98def3110fda3933adf874351b9b8e49572",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:22863",
+          "english.lang:22869",
+          "english.lang:22908",
+          "english.lang:22910"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Read the full field alongside the linked display context; retain the protected variables and endings."
+      },
+      "target": "Spotřeba uhlí: {Consumption}"
+    },
+    {
+      "id": "english.lang:22912",
+      "decision": "accept",
+      "reason": "Use noun-label order and keep the original explicit plus sign directly before the value.",
+      "sourceUtf16Sha256": "84c2c1f4c27fd5fb1d98418740693c5e62c528491e2b9c8ece493be85633918f",
+      "reviewedTargetUtf16Sha256": "41f22c5e65fba2112d540b7a252d55c7ee240338c64f802ced008ddbdf21d18c",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:22908",
+          "english.lang:22911",
+          "english.lang:22913"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Read the full field alongside the linked display context; retain the protected variables and endings."
+      },
+      "target": "Teplota ve všech tepelných zónách: +{Value}"
+    },
+    {
+      "id": "english.lang:22917",
+      "decision": "accept",
+      "reason": "Keep the range and named heat zone independent of the emitted level.",
+      "sourceUtf16Sha256": "6abe2f575b0516363721eaeefa78eecd06da2402af273adc8a07cce34f08eacc",
+      "reviewedTargetUtf16Sha256": "614637a984345adc05d46caaa206b52686df7c4594753e4240375492fb8b9c7a",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:22916",
+          "english.lang:22918"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Read the full field alongside the linked display context; retain the protected variables and endings."
+      },
+      "target": "Dosah tepelné zóny – úroveň {Value}"
+    },
+    {
+      "id": "english.lang:22934",
+      "decision": "accept",
+      "reason": "Use natural casing for Child Shelters and count only the children outside them.",
+      "sourceUtf16Sha256": "e44add93e883961937652a003ba32bcb1918cddd3143e0b99f21a3827715bcf7",
+      "reviewedTargetUtf16Sha256": "095fb054ef3fbafb25f38e1d63ee4b7fd95add79e973503fdee670d8003852c3",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:22933",
+          "english.lang:22935"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Read the full field alongside the linked display context; retain the protected variables and endings."
+      },
+      "target": "Děti mimo dětské útulky: {Count}"
+    },
+    {
+      "id": "english.lang:22957",
+      "decision": "accept",
+      "reason": "The benefit is reduced construction time for all construction.",
+      "sourceUtf16Sha256": "0209225b4ab7db8e43155467c6142d128bba0469104046bca17b2f92b8340469",
+      "reviewedTargetUtf16Sha256": "647088a2fe2ad5377921c3525163b09de9688ce659b115b60f2aead40c8d2c78",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:22956",
+          "english.lang:22958"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Read the full field alongside the linked display context; retain the protected variables and endings."
+      },
+      "target": "Všechny stavební práce zaberou o {Percentage} méně času."
+    },
+    {
+      "id": "english.lang:22958",
+      "decision": "accept",
+      "reason": "The operating reduction applies to all buildings and to the named resource. Preserve both substitutions.",
+      "sourceUtf16Sha256": "5cef4874afdb7e2f4c85ef69a457d200504a9eaf55162ecf2af3c5533713b812",
+      "reviewedTargetUtf16Sha256": "55c6de09ef8bc71dea0425fb2ab79b05ee6e214081894d7400dd2e770831f027",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:22957",
+          "english.lang:22959"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Read the full field alongside the linked display context; retain the protected variables and endings."
+      },
+      "target": "Spotřeba všech budov klesne o {Percentage} (surovina: {ResourceName})."
+    },
+    {
+      "id": "english.lang:23005",
+      "decision": "reject",
+      "reason": "The whole format is source-locked. Reordering the count and class is unverified against its actual formatter and display consumer.",
+      "sourceUtf16Sha256": "3123eb1319ca4ee3b29313ff68aa70a4fe56e7bc7c81f2c8a57729774825017a",
+      "reviewedTargetUtf16Sha256": "3123eb1319ca4ee3b29313ff68aa70a4fe56e7bc7c81f2c8a57729774825017a",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:23004",
+          "english.lang:23006"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Retain both tokens and the exact space; verify their in-game join if reachable."
+      }
+    },
+    {
+      "id": "english.lang:23020",
+      "decision": "accept",
+      "reason": "The list is a possible workforce composition at full staffing.",
+      "sourceUtf16Sha256": "37da625772b708f4e4a55128ca0cd978473b4f458ec91a5df89be8fc936401ff",
+      "reviewedTargetUtf16Sha256": "1cf7c73318242e543c8e2e23c31b0f893774bea7e3ddb7e61b5234166ddd2299",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:23019",
+          "english.lang:23021"
+        ],
+        "specialScenes": [],
+        "context": "Read the full field alongside the linked display context; retain the protected variables and endings."
+      },
+      "target": "Při plném obsazení tu mohou pracovat:"
+    }
+  ]
+}
