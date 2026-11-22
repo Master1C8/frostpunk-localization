@@ -1,0 +1,364 @@
+{
+  "schemaVersion": 1,
+  "locale": "cs",
+  "role": "coordinator semantic adjudication",
+  "baseline": {
+    "path": "dist/cs-semantic-baseline-20261122/manifest.json",
+    "sha256": "68f32b77d5291d268effdf628e73832c31cdbe8ee45b629a3e8a1b52272dbb5f"
+  },
+  "target": {
+    "path": "dist/cs-ordinary-210-20261122/draft-b1117982363d185d.lang",
+    "sha256": "b1117982363d185defcd577e9dbb9366a9188fb34f28485a90831aa6007b3565"
+  },
+  "model": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "glossarySha256": "0521027bd04b55bfbe724bd3a7f5b6a783c87bdb8fb0cccf56172a97081bce02",
+  "readingReceiptRange": [
+    2,
+    2
+  ],
+  "readingReceipts": [
+    {
+      "path": "localization/locales/cs/audit/semantic-013-018-buildings-credits-weather-and-errors.json",
+      "sha256": "9bf451f01065e369a401dac2eaf6e3d8bc84f60d9723a1d0f05c5b2ee441456a",
+      "firstPacket": 13,
+      "lastPacket": 18,
+      "units": 251,
+      "findings": 18,
+      "regressionUnits": 36
+    }
+  ],
+  "decisions": [
+    {
+      "id": "english.lang:239",
+      "decision": "accept",
+      "reason": "Align the effect with the efficiency vocabulary and retain the link between speeches, effort and efficiency.",
+      "sourceUtf16Sha256": "142e8e2863d9b36aeba2f678e3949336b6dbeb05902f06149ef16564cb20b0db",
+      "reviewedTargetUtf16Sha256": "45e27558b3dbfa545d6de560ae2f778852294d4289b5498e549e3f978a0621bf",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:240",
+          "english.lang:241",
+          "english.lang:242"
+        ],
+        "specialScenes": [],
+        "context": "Reread the description, popup and tech tree together."
+      },
+      "target": "Agitátory přehrávají krátké nahrané projevy, které povzbuzují lidi na okolních pracovištích k většímu úsilí. Zvyšuje se tak efektivita práce."
+    },
+    {
+      "id": "english.lang:241",
+      "decision": "accept",
+      "reason": "Use efektivita for the same named effect and keep the immediate vicinity qualifier.",
+      "sourceUtf16Sha256": "72de78d361fe2503b87744d27987ca6fae82fb60054ba21f2e991dcad1bd9a7a",
+      "reviewedTargetUtf16Sha256": "69f7df5efb11a96cbe01dde1d19ba86afdbd3a3f69745ea15bc157f60a403a3a",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:239",
+          "english.lang:240",
+          "english.lang:242"
+        ],
+        "specialScenes": [],
+        "context": "Reread the Agitator's three descriptions together."
+      },
+      "target": "Postavte agitátory a zvýšíte efektivitu práce v jejich bezprostředním okolí."
+    },
+    {
+      "id": "english.lang:242",
+      "decision": "accept",
+      "reason": "The tech tree expresses the same efficiency effect in the vicinity.",
+      "sourceUtf16Sha256": "1d9a71aa6521e602a206f04f410809584531ef7d0d51b3b29b951b19a1720b8b",
+      "reviewedTargetUtf16Sha256": "eeba7144402c175f73ef350ba8559e3322610e47fbe15aaf1b820bab7771d188",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:239",
+          "english.lang:240",
+          "english.lang:241"
+        ],
+        "specialScenes": [],
+        "context": "Check that the effect matches the building description and popup."
+      },
+      "target": "Agitátor přehrává krátké projevy, které povzbuzují naše lidi a zvyšují tak efektivitu práce v okolí."
+    },
+    {
+      "id": "english.lang:254",
+      "decision": "accept",
+      "reason": "Odreagovat se is natural for letting off steam; the single-building limit and color markup are preserved.",
+      "sourceUtf16Sha256": "e497f30ee5063294270d8949494624b01a3faceea94865a8e55db6df23f6a910",
+      "reviewedTargetUtf16Sha256": "ffaf7b69eef7367952b777e18a9007f297a2b3b49ca902e81658a676a9b0dd42",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:255"
+        ],
+        "specialScenes": [],
+        "context": "Compare the title and description of the Hospoda, and retain the authored line framing."
+      },
+      "target": "Místo, kde se lidé mohou sejít u sklenky a odreagovat se. Snižuje nespokojenost.\n|#color=4ac5e8|\nVE MĚSTĚ MŮŽE BÝT JEN JEDNA HOSPODA"
+    },
+    {
+      "id": "english.lang:269",
+      "decision": "accept",
+      "reason": "Opřít se o svou víru conveys trust in faith and keeps hope and work efficiency distinct.",
+      "sourceUtf16Sha256": "837a7f016f2342340a39e565f68be0aefc1f04ec7f1c8f8185e10183847b3567",
+      "reviewedTargetUtf16Sha256": "18b0d62b6923d22acefebeaeee536389c26f5c725853a209ff967c97b6fb835e",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:270",
+          "english.lang:271",
+          "english.lang:15856"
+        ],
+        "specialScenes": [],
+        "context": "Read the label, description, tech tree and matching generated selection-panel description together."
+      },
+      "target": "Malá svatyně, kde se kolemjdoucí mohou pomodlit, opřít se o svou víru a načerpat naději. Lidé v okolí si připomenou, proč se lopotí, a pracují efektivněji."
+    },
+    {
+      "id": "english.lang:271",
+      "decision": "accept",
+      "reason": "This tech tree value is an exact English repeat of the building description; preserve the same Czech wording.",
+      "sourceUtf16Sha256": "837a7f016f2342340a39e565f68be0aefc1f04ec7f1c8f8185e10183847b3567",
+      "reviewedTargetUtf16Sha256": "18b0d62b6923d22acefebeaeee536389c26f5c725853a209ff967c97b6fb835e",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:269",
+          "english.lang:270",
+          "english.lang:15856"
+        ],
+        "specialScenes": [],
+        "context": "Compare the three descriptions and the Svatyně label."
+      },
+      "target": "Malá svatyně, kde se kolemjdoucí mohou pomodlit, opřít se o svou víru a načerpat naději. Lidé v okolí si připomenou, proč se lopotí, a pracují efektivněji."
+    },
+    {
+      "id": "english.lang:285",
+      "decision": "accept",
+      "reason": "The heat zone is conditional on the Generator supplying power. The hourly Coal cost still applies to every active, unmodified Steam Hub.",
+      "sourceUtf16Sha256": "3c07e4231ff963645fe3fc0ebe7690edc8f12e3e7d81be22a45709e2e99ca39b",
+      "reviewedTargetUtf16Sha256": "86e4d237cf4ee13c73bd8971a244a8f42c6420a728b55fe50717ef1a2aa49f29",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:284",
+          "english.lang:286"
+        ],
+        "specialScenes": [],
+        "context": "Check both named building identities and the hourly cost formulation."
+      },
+      "target": "Když je napájí generátor, vytvářejí tato zařízení kolem sebe další menší tepelné zóny. Každý zapnutý parní uzel bez úprav spotřebuje 3 jedn. uhlí za hodinu."
+    },
+    {
+      "id": "english.lang:291",
+      "decision": "accept",
+      "reason": "The revision keeps steam as the means of extraction and faster processing, with the same ore, yield limit and period.",
+      "sourceUtf16Sha256": "ffa1243f06d11c357a4a8c27e8ac6ebac0f301e9adb40169b9d282d68141aa78",
+      "reviewedTargetUtf16Sha256": "151cda90e4c09ac221aa23163176c48fbd82865c5b9753090f5b860590bcd825",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:301"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Compare the steam building descriptions and retain the {Count} token, resource and standard workday."
+      },
+      "target": "Parní pohon slouží k těžbě železné rudy z hlubinných ložisek i k jejímu rychlejšímu zpracování. Za běžný pracovní den dodá až {Count} jedn. Oceli."
+    },
+    {
+      "id": "english.lang:301",
+      "decision": "accept",
+      "reason": "Vytavuje expresses the explicit melting mechanism and the rest keeps the buried forest and capped yield.",
+      "sourceUtf16Sha256": "b037b5191a17852ee01b00f2dedd390558b57ad6b661c080e9c50b6dbc95680b",
+      "reviewedTargetUtf16Sha256": "9d2169d4c39d3ac4f33b8d6f63cbc689fbb3c0596a404746621a5400075dca36",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:291",
+          "english.lang:300",
+          "english.lang:302"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Read the upgrade and label with the description. The numerical token and resource are unchanged."
+      },
+      "target": "Párou vytavuje chodby v ledových stěnách kráteru a odkrývá stromy z lesa, který kdysi pohltil led. Dodá až {Count} jedn. Dřeva za běžný pracovní den."
+    },
+    {
+      "id": "english.lang:310",
+      "decision": "accept",
+      "reason": "The building tab is the Order path. Řád matches the glossary and scenario setting.",
+      "sourceUtf16Sha256": "0c72f3e2837f292e68474853a7850b73e1d5f08dbd0459d2ba8d56b314f67d30",
+      "reviewedTargetUtf16Sha256": "8b7865772fd0c2bbe6e5b5e4d362cf4f8adc4f875a40844c3a4993853a4cf182",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:309",
+          "english.lang:311",
+          "english.lang:14382"
+        ],
+        "specialScenes": [],
+        "context": "Compare the surrounding category tabs and the scenario selection."
+      },
+      "target": "Řád"
+    },
+    {
+      "id": "english.lang:330",
+      "decision": "revise",
+      "reason": "Keep brand names in the protected positions and use a neutral role heading for the credited senior lead.",
+      "sourceUtf16Sha256": "3c17a99cbebcebea9b655e9bbf15b35a5f49c446b19927d389779c8e86888e32",
+      "reviewedTargetUtf16Sha256": "f0ef2591321df89d97ec1a04a2327796798897da23bab17e06bad58577e29476",
+      "dependencies": {
+        "relatedIds": [],
+        "specialScenes": [
+          "FP-CREDITS"
+        ],
+        "context": "Compared the five complete rendered source/target headings. The shared renderer checks every protected line and span. Credits fit remains untested."
+      },
+      "headingEdits": {
+        "english.lang:330/line:17/span:0": "– VÝVOJ VERZE",
+        "english.lang:330/line:34/span:0": "SENIORNÍ VEDOUCÍ TECHNICKÉHO TÝMU",
+        "english.lang:330/line:774/span:0": "PRO PC PŮVODNĚ VYTVOŘILO STUDIO",
+        "english.lang:330/line:1172/span:0": "– MIMINKA TÝMU",
+        "english.lang:330/line:1211/span:0": "– AKCIONÁŘI"
+      },
+      "target": "<NAME>\nFROSTPUNK\n<HEADER>\n© 11 BIT STUDIOS S.A. 2020\n<BR>\n<BR>\n<BR>\n<BR>\n<BR>\n<BR>\n<BR>\n<BR>\n<BR>\n<BR>\n<BR>\n\n<NAME>\n- MAC – VÝVOJ VERZE -\n<BR>\n<HEADER>\n11 BIT STUDIOS\n<BR>\n<HEADER>\nREŽIE HRY\n<NAME>\nŁukasz Juszczyk\nJakub Stokalski\n<BR>\n<HEADER>\nSENIORNÍ VEDENÍ TECHNOLOGIÍ\n<NAME>\nSzymon Jabłoński\n<BR>\n<HEADER>\nSENIORNÍ VEDOUCÍ TECHNICKÉHO TÝMU\n<NAME>\nAleksander Kauch\n<BR>\n<HEADER>\nPRODUKCE\n<NAME>\nAlexander Dudin\nMarek Ziemak\n<BR>\n<HEADER>\nMANAŽER VYDÁNÍ\n<NAME>\nAnna Dyrda\n<BR>\n<HEADER>\nVEDENÍ ZAJIŠTĚNÍ KVALITY\n<NAME>\nAleksandra Wysocka\n<BR>\n<HEADER>\nZAJIŠTĚNÍ KVALITY\n<NAME>\nDominik Ostrzechowski\nErnest Starski\nPiotr Sworobowicz\n<BR>\n<HEADER>\nDALŠÍ ZAJIŠTĚNÍ KVALITY\n<NAME>\nBorys Jóźwiak\nKonrad Lech\nMaciej Bałtowski\nPaweł Bąk\nYuri Podolsky\n<BR>\n<HEADER>\nDALŠÍ 2D GRAFIKA\n<NAME>\nZuzanna Szabłowska\n<BR>\n<HEADER>\nABSTRACTION\n<NAME>\nMike van Mourik\nRutger Janssen\nAdrian Zdanowicz\nTom Jansen\nAdrian Francis\nHans Kapteijns\nRalph Egas\nGijs de Jong\nMicael Dias\nSlava Gedich\nWilco Schroo\nMarc Smids\nCoen Campman\nJay Egas\nBart Vossen\nElmer Lexmond\nErik Bastianen\nKeith Russell\nGraeme Wright\nSavvas Lampoudis\nBalázs Török\nJacek Miąskiewicz\nMark Pittam\nWouter Go\nOcean Egas\nLeonardo Benaducci\nNatacha Lourosa\nTomas Lori\nKonstantin Nosov\nRichard van Beersum\nGareth Dawson\nKirsten Egas-Kapteijns\nRick Spano\nFarah Nasri\nScott Davidson\nVictor Danila\nGuillaume Lucas\nJürgen van der Cruijsen\nWouter van Dongen\nLisa Burgers\nTiberius Lazar\nMatthijs Nahon\nEric Troost\nBastien Schatt\nFederico Vojacek\nRoss Martin\nKees Buitendijk\nSimon Usiskin\nRob Day O'Connor\nOlivier Lhermite\nLorenzo La Spina\nVlad Gapchych\nDominique Morel\nDan Gafencu\n<BR>\n<HEADER>\nTESTRONIC\n<BR>\n<HEADER>\nFQA\n<HEADER>\nMANAŽER QA\n<NAME>\nAdam Biwojno\n<BR>\n<HEADER>\nSENIORNÍ MANAŽER PROJEKTU QA\n<NAME>\nElżbieta Pustuł\n<BR>\n<HEADER>\nVEDOUCÍ PROJEKTU QA\n<NAME>\nPaweł Marciniak\n<BR>\n<HEADER>\nTECHNICI QA\n<NAME>\nDamian Sikora\nJustyna Markowska\nMichal Zadrozny\n<BR>\n<HEADER>\nCQA\n<HEADER>\nMANAŽER TECHNICKÉHO ODDĚLENÍ\n<NAME>\nPaweł \"Piekarz\" Kołnierzak\n<BR>\n<HEADER>\nZÁSTUPCE VEDENÍ TECHNICKÉHO QA\n<NAME>\nElżbieta Czugajewska\n<BR>\n<HEADER>\nTechnik QA\n<NAME>\nŁukasz Łaciński\n<BR>\n\n<NAME>\nFROSTPUNK: NA HRANĚ\n<BR>\n<BR>\n<BR>\n<HEADER>\n- VEDENÍ PROJEKTU -\n<BR>\n<HEADER>\nDESIGN                                 PROGRAMOVÁNÍ HRY                                 VÝTVARNÁ STRÁNKA\n<NAME>\n  JAKUB            ALEKSANDER          ŁUKASZ\n<NAME>\n    STOKALSKI            KAUCH             JUSZCZYK   \n<BR>\n<BR>\n<HEADER>\n- VEDOUCÍ TÝMŮ ROZŠÍŘENÍ NA HRANĚ -\n<BR>\n<HEADER>\nDESIGN\n<NAME>\nMACIEJ SUŁECKI\n<BR>\n<HEADER>\nPROGRAMOVÁNÍ HRY\n<NAME>\nMARCIN OLSZEWSKI\n<BR>\n<HEADER>\nVÝTVARNÁ STRÁNKA\n<NAME>\nMARCIN KUS\n<BR>\n<HEADER>\nZAJIŠTĚNÍ KVALITY\n<NAME>\nALEKSANDRA WYSOCKA\n\n<BR><BR><BR><BR><BR><BR><BR>\n<HEADER>\n- DESIGNÉRSKÝ TÝM - \n<BR>\n<HEADER>\nSENIORNÍ HERNÍ DESIGN\n<NAME>\nBORYS ZAJĄCZKOWSKI\n<BR>\n<HEADER>\nHERNÍ DESIGN\n<NAME>\nPAWEŁ SZYSZKA\n<BR>\n<HEADER>\nJUNIORNÍ HERNÍ DESIGN\n<NAME>\nYURI PORTIANKIN\n<BR>\n<HEADER>\nSENIORNÍ SCENÁŘ A NARATIVNÍ DESIGN\n<NAME>\nWOJCIECH SETLAK\n<BR><BR><BR><BR>\n<HEADER>\n- PROGRAMÁTORSKÝ TÝM - \n<BR>\n<HEADER>\nPROGRAMOVÁNÍ HERNÍCH MECHANIK\n<NAME>\nMARIUSZ RUMNIAK\nROBERT NOWAK\n<BR>\n<HEADER>\nDALŠÍ PROGRAMOVÁNÍ HERNÍCH MECHANIK\n<NAME>\nHUBERT OGRODOWCZYK\nKRZYSZTOF TAPEREK\n<BR>\n<HEADER>\nDALŠÍ PROGRAMOVÁNÍ ENGINU\n<NAME>\nSZYMON JABŁOŃSKI\n<BR><BR><BR><BR>\n<HEADER>\n- VÝTVARNÝ TÝM - \n<BR>\n<HEADER>\nSENIORNÍ 2D/3D GRAFIKA\n<NAME>\nBARTOSZ SOBOLEWSKI\n<BR>\n<HEADER>\nJUNIORNÍ GRAFIKA POSTAV\n<NAME>\nMATEUSZ MALANOWSKI\n<BR>\n<HEADER>\n3D GRAFIKA\n<NAME>\nPIOTR TRZEBIŃSKI\n<BR>\n<HEADER>\nJUNIORNÍ VŠESTRANNÁ 3D GRAFIKA\n<NAME>\nFILIP OGRODOWCZYK\n<BR>\n<HEADER>\nGRAFIKA PROSTŘEDÍ\n<NAME>\nJAN BUCZNY\n<BR>\n<HEADER>\nNÁVRH UŽIVATELSKÉHO ROZHRANÍ\n<NAME>\nSZYMON SOBAŃSKI\n<BR>\n<HEADER>\nDALŠÍ NÁVRH UŽIVATELSKÉHO ROZHRANÍ\n<NAME>\nDANIEL JANCZEWSKI\n<BR>\n<HEADER>\nSENIORNÍ KONCEPČNÍ GRAFIKA\n<NAME>\nZUZANNA SZABŁOWSKA\n<BR>\n<HEADER>\nKONCEPČNÍ GRAFIKA A ILUSTRACE\n<NAME>\nMACIEJ RUDNICKI\n<BR><BR><BR><BR>\n<HEADER>\n- TÝM ZAJIŠTĚNÍ KVALITY -\n<BR>\n<HEADER>\nSPECIALISTÉ QA\n<NAME>\nERNEST STARSKI\nDOMINIK OSTRZECHOWSKI\nMICHAŁ BOCHENEK\n<BR>\n<HEADER>\nJUNIORNÍ SPECIALISTÉ QA\n<NAME>\nPAWEŁ BĄK\n<BR>\n<HEADER>\nDALŠÍ ZAJIŠTĚNÍ KVALITY\n<NAME>\nMACIEJ BAŁTOWSKI\n<BR><BR><BR><BR>\n<HEADER>\n- PRODUKČNÍ TÝM - \n<BR>\n<HEADER>\nPRODUCENT\n<NAME>\nJACEK KUNA\n<BR>\n<HEADER>\nDALŠÍ PRODUKCE\n<NAME>\nBARTEK GWARDIAK\n<BR>\n<HEADER>\nMANAŽER VYDÁNÍ\n<NAME>\nANNA DYRDA\n<BR><BR><BR><BR>\n<HEADER>\n- ZVUK - \n<BR>\n<HEADER>\nHUDBA\n<NAME>\nPIOTR MUSIAŁ\n<BR>\n<HEADER>\nZVUKOVÝ DESIGN\n<NAME>\nKOSMA KELM\n<BR>\n<HEADER>\nDALŠÍ ZVUKOVÝ DESIGN\n<NAME>\nPAWEŁ SZYSZKA\n<BR>\n<HEADER>\nDABING\n<NAME>\nJAY BRITTON\n\n<BR><BR><BR><BR>\n<HEADER>\n- ZVLÁŠTNÍ PODĚKOVÁNÍ -\n<BR>\n<HEADER>\nÚČASTNÍCI SKUPINOVÝCH TESTŮ\n<NAME>\nAARON WELMAN\nALEKSANDER REDWAN\nALEKSANDER WASIAK\nAMANDA BUCZNA\nANDRZEJ SUCH\nANNA SZCZYGIEŁ\nBARTŁOMIEJ PRZYGODZKI\nBARTOSZ SIKORA\nBŁAŻEJ KACZMARZYK\nEMILIA PIEKUTOWSKA\nEWA OLSZEWSKA \nGRZEGORZ KALINOWSKI\nHUBERT WIŚNIEWSKI\nIGOR WOŁOWSKI\nJAKUB KAMOLA\nJAKUB LORENC\nJAKUB SIEDLECKI\nJĘDRZEJ WĘZKA \nKACPER GAJEWSKI\nKONRAD WAWROWSKI\nKRZYSZTOF LORENC\nKRZYSZTOF MAZUREK\nKRZYSZTOF ZWIERZCHOWSKI\nMARDONIUSZ MAĆKOWIAK\nMARIA KOLASIŃSKA-KACZMARZYK\nMARIUSZ MANKIEWICZ\nMICHAŁ PRUSIK\nMICHAŁ PULIKOWSKI\nPAWEŁ RATALEWSKI\nPIOTR GAWEŁ\nTOMASZ CZERWIEC \n\n<BR>\n<BR>\n<HEADER>\nATOM STRING QUARTET\n<NAME>\nMATEUSZ SMOCZYŃSKI\nDAWID LUBOWICZ\nMICHAŁ ZABORSKI\nKRZYSZTOF LENCZOWSKI\n<BR>\n<BR>\n<HEADER>\nFOUR FOR MUSIC\n<NAME>\nBORIS RADILOV\nGEORGE STREZOV\nGEORGI ELENKOV PHD\nOGNYAN GEORGIEV\nDELYAN KOLEV\nSPRÁVA NOTOVÝCH MATERIÁLŮ \nIAVOR PACHOVSKI\n<BR>\n<HEADER>\nPRODUCENT NAHRÁVKY\n<NAME>\nGEORGI ELENKOV PHD\n<BR>\n<HEADER>\nZVUKOVÍ TECHNICI\n<NAME>\nPLAMEN PENCHEV \nVLADISLAV BOYADZHIEV\nANGELIYA VIHROVA\n<BR>\n<BR>\n<HEADER>\n- SOFIA SESSION ORCHESTRA & CHOIR -\n<BR>\n<HEADER>\nDIRIGENT\n<NAME>\nGEORGE STREZOV\n<BR>\n<HEADER>\nKONCERTNÍ MISTR\n<NAME>\nYORDAN DIMITROV\n<BR>\n<HEADER>\nHOUSLE\n<NAME>\nPETYA DIMITROVA (VEDOUCÍ 2. HOUSLÍ)\nDORA DIMITROVA\nEVGENI NOEV\nPETYA MIROLESKOVA\nGERGANA DELIYSKA\nIRINA STOYANOVA\nDOROTEYA DIMITROVA\nIVA DZHADZHEVA\nIVAN VAGLAROV\nMARIA ANEVA\nKRISTINA HINOVA\nFILIP FILIPOV\n<BR>\n<HEADER>\nVIOLA\n<NAME>\nANI SEIKOVA (VEDOUCÍ VIOL)\nSTEFANIYA YANKOVA\nVIKTOR MITZEV\nILINA ILIEVA\nMICHAELA IVANOVA\n<BR>\n<HEADER>\nVIOLONCELLO\n<NAME>\nBORIS RADILOV (VEDOUCÍ VIOLONCELL)\nNEVENA KEHAYOVA\nSOFIA RADILOVA\nVESELA PANDINOVA\n<BR>\n<HEADER>\nKONTRABAS\n<NAME>\nILINA JABLENSKA (VEDOUCÍ KONTRABASŮ)\nDEYAN VELIKOV\nRUMYANA TENCHEVA\n\n<BR><BR><BR><BR>\n<HEADER>\n- FROSTPUNK: MIMINKA ROZŠÍŘENÍ NA HRANĚ -\n<NAME>\nPAWEŁ OGRODOWCZYK\nTYMON JUSZCZYK\nURSZULA SUŁECKA\n\n<BR><BR><BR><BR>\n<HEADER>\n- FROSTPUNK: MAZLÍČCI ROZŠÍŘENÍ NA HRANĚ -\n<NAME>\nATARI, BOBUŚ, CHOMCIU, CZOKO, ENDER, FAREL  \nFELKA, GROM, GRUBY, HIPIS, HORTON, IO, MELON\nNESA, PIXEL, ŚWIDEREK, TIFA\nWINSTON, HANA, PREZESOWA\n\n<BR><BR><BR><BR><BR><BR><BR><BR>\n<NAME>\nFROSTPUNK: POSLEDNÍ PODZIM\n<BR>\n<BR>\n<BR>\n<HEADER>\n- VEDENÍ PROJEKTU -\n<BR>\n<HEADER>\nDESIGN                                 PROGRAMOVÁNÍ HRY                                 VÝTVARNÁ STRÁNKA\n<NAME>\n  JAKUB            ALEKSANDER          ŁUKASZ\n<NAME>\n    STOKALSKI            KAUCH             JUSZCZYK   \n<BR>\n<BR>\n<HEADER>\nPROGRAMOVÁNÍ ENGINU\n<NAME>\nRAFAŁ PODKOWIŃSKI\n<BR><BR><BR>\n<HEADER>\n- VEDOUCÍ TÝMŮ -\n<BR>\n<HEADER>\nVEDOUCÍ TÝMU QA\n<NAME>\nPAWEŁ CZAPLARSKI\n<BR><BR><BR><BR><BR><BR><BR>\n<HEADER>\n- DESIGNÉRSKÝ TÝM -\n<BR>\n<HEADER>\nTÝM SENIORNÍHO HERNÍHO DESIGNU\n<NAME>\nALEXANDRE BOIRET\nPRZEMYSŁAW SOLSKI\nMACIEJ SUŁECKI\nBORYS ZAJĄCZKOWSKI\n<BR>\n<HEADER>\nHERNÍ DESIGN\n<NAME>\nPAWEŁ SZYSZKA\n<BR>\n<HEADER> \nJUNIORNÍ HERNÍ DESIGN\n<NAME>\nYURI PORTIANKIN\n<BR>\n<HEADER>\nEXPERTNÍ NÁVRH AI\n<NAME>\nRADOSŁAW GWAREK\n<BR>\n<HEADER> \nSENIORNÍ SCENÁŘ A NARATIVNÍ DESIGN\n<NAME>\nWOJCIECH SETLAK\n<BR><BR><BR><BR>\n<HEADER>\n- PROGRAMÁTORSKÝ TÝM -\n<BR>\n<HEADER>\nPROGRAMOVÁNÍ HERNÍCH MECHANIK\n<NAME>\nHUBERT OGRODOWCZYK\nMARCIN OLSZEWSKI\nKRZYSZTOF TAPEREK\nTOMASZ PIECZERAK\nKRZYSZTOF GABIS\nMARIUSZ RUMNIAK\n<BR><BR><BR><BR>\n<HEADER>\n- VÝTVARNÝ TÝM -\n<BR>\n<HEADER>\nSENIORNÍ 2D/3D GRAFIKA\n<NAME>\nBARTOSZ SOBOLEWSKI\n<BR>\n<HEADER>\nSENIORNÍ GRAFIKA POSTAV\n<NAME>\nOLAF POŻOGA\n<BR>\n<HEADER>\nSENIORNÍ 3D GRAFIKA\n<NAME>\nMATEUSZ BEDNARZ\n<BR>\n<HEADER>\n3D GRAFIKA\n<NAME>\nPIOTR TRZEBIŃSKI\n<BR>\n<HEADER>\nFILMOVÁ A 3D GRAFIKA\n<NAME>\nMARCIN KUS\n<BR>\n<HEADER>\nGRAFIKA PROSTŘEDÍ\n<NAME>\nJAN BUCZNY\n<BR>\n<HEADER>\nVIZUÁLNÍ EFEKTY\n<NAME>\nTOBIASZ ŻUK\n<BR>\n<HEADER>\nTÝM NÁVRHU UŽIVATELSKÉHO ROZHRANÍ\n<NAME>\nSZYMON SOBAŃSKI\nDANIEL JANCZEWSKI\n<BR>\n<HEADER>\nTÝM SENIORNÍ KONCEPČNÍ GRAFIKY\n<NAME>\nJAKUB KOWALCZYK\nZUZANNA SZABŁOWSKA\n<BR>\n<HEADER>\nTÝM KONCEPČNÍ GRAFIKY\n<NAME>\nMAGDALENA KATAŃSKA\nMACIEJ RUDNICKI\n<BR>\n<HEADER>\nDALŠÍ 3D GRAFIKA\n<NAME>\nYAROSLAV NYKYFORUK\n<BR>\n<HEADER>\nDALŠÍ GRAFIKA PROSTŘEDÍ\n<NAME>\nJONATHAN DUCROCQ\n<BR><BR><BR><BR>\n<HEADER>\n- TÝM ZAJIŠTĚNÍ KVALITY -\n<BR>\n<HEADER>\nSENIORNÍ SPECIALISTÉ QA\n<NAME>\nBORYS JÓŹWIAK\nMACIEJ LEMIESZ\n<BR>\n<HEADER>\nSPECIALISTÉ QA\n<NAME>\nALEKSANDRA WYSOCKA\nMACIEJ BAŁTOWSKI\nMICHAŁ BOCHENEK\nMICHAŁ MŁYNEK\n<BR>\n<HEADER>\nJUNIORNÍ SPECIALISTA QA\n<NAME>\nPAWEŁ BĄK\nDOMINIK OSTRZECHOWSKI\n<BR><BR><BR><BR>\n<HEADER>\n- PRODUKČNÍ TÝM -\n<BR>\n<HEADER>\nPRODUCENT\n<NAME>\nANNA DYRDA\n<BR>\n<HEADER>\nASISTENT VÝTVARNÉ PRODUKCE\n<NAME>\nJACEK KUNA\n<BR>\n<HEADER>\nDALŠÍ PRODUKCE\n<NAME>\nBARTŁOMIEJ GWARDIAK\n<BR><BR><BR><BR><BR>\n<HEADER>\n- ZVUK -\n<BR>\n<HEADER>\nHUDBA\n<NAME>\nPIOTR MUSIAŁ\n<BR>\n<HEADER>\nZVUKOVÝ DESIGN\n<NAME>\nPRZEMYSŁAW MOSZCZYŃSKI\nKOSMA KELM\n<BR>\n<HEADER>\nDALŠÍ ZVUKOVÝ DESIGN\n<NAME>\nPAWEŁ SZYSZKA\n<BR>\n<HEADER>\nDABING\n<NAME>\nJAY BRITTON\n<BR><BR><BR><BR>\n<HEADER>\n- ZVLÁŠTNÍ PODĚKOVÁNÍ -\n<BR>\n<HEADER>\nSTÁŽISTÉ\n<NAME>\nFILIP OGRODOWCZYK\nMICHAŁ WUCZYŃSKI\nJAN TOMCZUK\nROMAN MALIK\nROCH ZAJĄCZKOWSKI\nMARCEL MARKANICZ\n<BR>\n<HEADER>\nÚČASTNÍCI SKUPINOVÝCH TESTŮ\n<NAME>\nMATEUSZ GOŁKO \nKRYSTIAN JANCZEWSKI\nBŁAŻEJ KACZMARZYK\nŁUKASZ DYMEK\nMATEUSZ KAMIŃSKI\nBARTOSZ PALIMONKA\nDANIEL POTRAPELUK\nMICHAŁ PRUSIK\nWOJCIECH SUSZKO\nAARON WELMAN\nIGOR WOŁOWSKI\nKATARZYNA KALINOWSKA\nJULIA WIKTORIA KIERSKA\nKRZYSZTOF MAZUREK\nEMILIA PIEKUTOWSKA\nBARTŁOMIEJ PRZYGODZKI\nALEKSANDER REDWAN\nRAFAŁ KIERSKI\nEWA OLSZEWSKA\nBARTOSZ SIKORA\nALEKSANDER WASIAK\nPIOTR WERESZCZYŃSKI\nJĘDRZEJ WĘZKA\nMARDONIUSZ MAĆKOWIAK\nMICHAŁ ARTUR PULIKOWSKI \nPAWEŁ RATALEWSKI\nALICJA ZUZANNA SZCZYGIEŁ\nANNA SZCZYGIEŁ \nHUBERT WIŚNIEWSKI\nJAKUB SIEDLECKI\nAGNIESZKA WŁODARCZYK\nNICOLE GUŻEWSKA\nGRZEGORZ KALINOWSKI\nMARIA KOLASIŃSKA-KACZMARZYK\nPIOTR GAWEŁ\nTOMASZ BŁAJEK\nSEBASTIAN LEŚNIK\n<BR><BR><BR><BR><BR><BR><BR><BR>\n<HEADER>\nFROSTPUNK PRO PC PŮVODNĚ VYTVOŘILO STUDIO 11 BIT STUDIOS\n<BR>\n<BR>\n<BR>\n<HEADER>\n VEDENÍ HERNÍHO DESIGNU                                     VÝTVARNÉ VEDENÍ       \n<HEADER>\n A VEDENÍ PROJEKTU                                         A VEDENÍ PROJEKTU\n<BR>\n<BR>\n<NAME>\n     MICHAŁ                 PRZEMYSŁAW \n<NAME>\n  DROZDOWSKI                MARSZAŁ    \n<BR>\n<BR>\n<BR>\n<BR>\n<BR>\n<BR>\n<BR>\n<BR>\n<BR>\n<BR>\n<HEADER>\n- VEDOUCÍ TÝMŮ -\n<BR>\n<HEADER>\nVEDOUCÍ DESIGNÉR\n<NAME>\nJAKUB STOKALSKI\n<BR><BR>\n<HEADER>\nVEDOUCÍ PROGRAMÁTOR\n<NAME>\nALEKSANDER KAUCH\n<BR><BR>\n<HEADER>\nVEDOUCÍ VÝTVARNÍK\n<NAME>\nŁUKASZ JUSZCZYK\n<BR><BR>\n<HEADER>\nTECHNICKÉ VEDENÍ\n<NAME>\nRAFAŁ PODKOWIŃSKI\n<BR><BR>\n<HEADER>\nVEDOUCÍ TÝMU QA\n<NAME>\nPAWEŁ CZAPLARSKI\n<BR><BR>\n<HEADER>\nVEDOUCÍ PRODUKCE\n<NAME>\nBŁAŻEJ ŻYWICZYŃSKI\n<BR>\n<BR>\n<BR>\n<BR>\n<BR>\n<BR>\n<BR>\n<BR>\n<BR>\n<BR>\n<HEADER>\n- DESIGNÉRSKÝ TÝM -\n<BR>\n<HEADER>\nTÝM SENIORNÍHO HERNÍHO DESIGNU\n<NAME>\nMARTA FIJAK\nMACIEJ SUŁECKI\nPRZEMYSŁAW SOLSKI\nBORYS ZAJĄCZKOWSKI\n<BR>\n<HEADER>\nHERNÍ DESIGN\n<NAME>\nPAWEŁ SZYSZKA\n<BR>\n<HEADER>\nDALŠÍ DESIGN\n<NAME>\nMACIEJ WASIAK\n<BR>\n<HEADER>\nSENIORNÍ NÁVRH AI\n<NAME>\nRADOSŁAW GWAREK\n<BR>\n<HEADER>\nJUNIORNÍ NÁVRH AI\n<NAME>\nADAM WACHOWICZ\n<BR>\n<HEADER>\nVEDOUCÍ SCENÁRISTA\n<NAME>\nWOJCIECH SETLAK\n<BR>\n<HEADER>\nDALŠÍ AUTORSKÁ PRÁCE\n<NAME>\nJACEK REMBIŚ\n<BR><BR><BR>\n<HEADER>\n- PROGRAMÁTORSKÝ TÝM -\n<BR>\n<HEADER>\nPROGRAMOVÁNÍ HERNÍCH MECHANIK\n<NAME>\nMARCIN RYCIUK\nHUBERT OGRODOWCZYK\nMACIEJ CZERWONKA\nMICHAŁ MAJCZAK\nMATEUSZ WRÓBLEWSKI\n<BR>\n<HEADER>\nPROGRAMOVÁNÍ UŽIVATELSKÉHO ROZHRANÍ\n<NAME>\nKRZYSZTOF TAPEREK\nHUBERT OGRODOWCZYK\nKRZYSZTOF GABIS\n<BR>\n<HEADER>\nPROGRAMOVÁNÍ AI\n<NAME>\nMACIEJ CZERWONKA\nMICHAŁ MAJCZAK\n<BR><BR><BR>\n<HEADER>\n- VÝTVARNÝ TÝM -\n<BR>\n<HEADER>\nSENIORNÍ DESIGN POHYBLIVÉ 2.5D GRAFIKY\n<NAME>\nBARTOSZ SOBOLEWSKI\n<BR>\n<HEADER>\nSENIORNÍ GRAFIKA POSTAV\n<NAME>\nOLAF POŻOGA\n<BR>\n<HEADER>\nSPECIALIZACE NA 3D MODELY MĚSTA\n<NAME>\nKRZYSZTOF MACHURA\n<BR>\n<HEADER>\nSENIORNÍ 3D GRAFIKA\n<NAME>\nMATEUSZ BEDNARZ\n<BR>\n<HEADER>\n2D A 3D GRAFIKA\n<NAME>\nJACEK KUNA\n<BR>\n<HEADER>\nSPECIALIZACE NA 2D A 3D\n<NAME>\nPIOTR TRZEBIŃSKI\n<BR>\n<HEADER>\nFILMOVÁ GRAFIKA\n<NAME>\nMARCIN KUS\n<BR>\n<HEADER>\n3D GRAFIKA\n<NAME>\nEWA DUDEK\n<BR>\n<HEADER>\nEXPERTNÍ ANIMACE\n<NAME>\nPIOTR CHOMIAK\n<BR>\n<HEADER>\nSENIORNÍ NÁVRH OSVĚTLENÍ\n<NAME>\nNORBERT NAROŻNIK\n<BR>\n<HEADER>\nVIZUÁLNÍ EFEKTY\n<NAME>\nTOBIASZ ŻUK\n<BR>\n<HEADER>\nVIZUÁLNÍ EFEKTY\n<NAME>\nDOMINIK ZIELIŃSKI\n<BR>\n<HEADER>\nSENIORNÍ GRAFIKA UŽIVATELSKÉHO ROZHRANÍ\n<NAME>\nMARCIN SZAMBELAN\n<BR>\n<HEADER>\nNÁVRH UŽIVATELSKÉHO ROZHRANÍ\n<NAME>\nDANIEL JANCZEWSKI\n<BR>\n<HEADER>\nNÁVRH UŽIVATELSKÉHO ROZHRANÍ\n<NAME>\nSZYMON SOBAŃSKI\n<BR>\n<HEADER>\nSENIORNÍ KONCEPČNÍ GRAFIKA\n<NAME>\nJAKUB KOWALCZYK\n<BR>\n<HEADER>\nSENIORNÍ KONCEPČNÍ GRAFIKA\n<NAME>\nADAM ŚMIETAŃSKI\n<BR>\n<HEADER>\nKONCEPČNÍ GRAFIKA\n<NAME>\nMAGDALENA KATAŃSKA\n<BR>\n<HEADER>\nGRAFIKA UŽIVATELSKÉHO ROZHRANÍ A 3D GRAFIKA\n<NAME>\nTOMASZ KISILEWICZ\n<BR>\n<HEADER>\nDALŠÍ GRAFIKA PROSTŘEDÍ\n<NAME>\nJAKUB PIOTROWSKI\n<BR><BR><BR>\n<HEADER>\n- TECHNICKÝ TÝM -\n<BR>\n<HEADER>\nPROGRAMOVÁNÍ ENGINU\n<NAME>\nSZYMON JABŁOŃSKI\nMATEUSZ WRÓBLEWSKI\nROBERT PRZYGODA\n<BR>\n<HEADER>\nPROGRAMOVÁNÍ NÁSTROJŮ\n<NAME>\nROBERT PRZYGODA\nTOMASZ PIECZERAK\nSZYMON JABŁOŃSKI\n<BR>\n<HEADER>\nDALŠÍ PROGRAMOVÁNÍ\n<NAME>\nTRISTAN RYBAK\nDAMIAN WICIŃSKI\n<BR><BR><BR>\n<HEADER>\n- TÝM ZAJIŠTĚNÍ KVALITY -\n<BR>\n<HEADER>\nSPECIALISTÉ QA\n<NAME>\nBARTŁOMIEJ GWARDIAK\nBORYS JÓŹWIAK\nYURI PORTIANKIN\nIGOR SKIBIŃSKI\nGIGA SICHINAVA\nDOMINIK OSTRZECHOWSKI\nKONRAD LECH\nTOMASZ LELEK\n<BR>\n<HEADER>\nDALŠÍ ZAJIŠTĚNÍ KVALITY\n<NAME>\nROMAN ROMANIUK\nKAMIL WYGANOWSKI\nMICHAŁ BOCHENEK\n<BR><BR><BR>\n<HEADER>\n- PRODUKČNÍ TÝM -\n<BR>\n<HEADER>\nASISTENT PRODUKCE\n<NAME>\nANNA DYRDA\n<BR><BR><BR><BR><BR>\n<HEADER>\n- ZVUK -\n<BR>\n<HEADER>\nHUDBA\n<NAME>\nPIOTR MUSIAŁ\n<BR>\n<HEADER>\nZVUKOVÝ DESIGN\n<NAME>\nPRZEMYSŁAW MOSZCZYŃSKI\n<BR>\n<HEADER>\nDALŠÍ ZVUKOVÝ DESIGN\n<NAME>\nPAWEŁ SZYSZKA\n<BR>\n<HEADER>\nDABING\n<NAME>\nJAY BRITTON\nAMELIA TYLER\nDAVE PETTITT\nTHOMAS \"\"TOMSKA\"\" RIDGEWELL\n<BR>\n<HEADER>\n- ZVLÁŠTNÍ PODĚKOVÁNÍ -\n<NAME>\nFILIP CHOLEWCZYŃSKI\nMIKOŁAJ BOCHEŃSKI\nJAKUB ZYCH\nTOMASZ PIĘTEK\nMICHAŁ WILK\nKAJETAN UBYSZ\nSZYMON NOWAKOWSKI\n<BR><BR><BR>\n<HEADER>\n- 11 BIT STUDIOS -\n<BR>\n<HEADER>\nPŘEDSTAVENSTVO\n<NAME>\nGRZEGORZ MIECHOWSKI \nMICHAŁ DROZDOWSKI \nPRZEMYSŁAW MARSZAŁ\n<BR>\n<HEADER>\nPRODEJ A ROZVOJ OBCHODU \n<NAME>\nPAWEŁ FELDMAN\nPIOTR BAJRASZEWSKI\n<BR>\n<HEADER>\nPR A MARKETING\n<NAME>\nPATRYK GRZESZCZUK\nPAWEŁ MIECHOWSKI\nKAROL ZAJĄCZKOWSKI\nKAROL RUFUS KUBICA\nKONRAD ADAMCZEWSKI\nDAWID KUROWSKI\nBARBARA GRODZICKA\n<BR>\n<HEADER>\nFINANCE A ÚČETNICTVÍ\n<NAME>\nMARTIN BALAWAJDER\nAGNIESZKA WILK\nKAMILA BOGUTA\nANETA OLEKSA\nMONIKA RAK-FILIPKOWSKA\nBEATA BOŁOZ\n<BR>\n<HEADER>\nVZTAHY S INVESTORY\n<NAME>\nDARIUSZ WOLAK\n<BR>\n<HEADER>\nTECHNICKÁ PODPORA\n<NAME>\nPIOTR MODZELEWSKI\n<BR>\n<HEADER>\nPERSONÁLNÍ ODDĚLENÍ\n<NAME>\nDOMINIKA DAROWSKA\nEWA TARKOWSKA\nJUSTYNA JAMRÓZ\nRAFAŁ JEDYNAK\n<BR>\n<HEADER>\nIT\n<NAME>\nPIOTR JAGUŚ\nDAMIAN KLIMEK\n<BR>\n<HEADER>\nSPRÁVA KANCELÁŘE\n<NAME>\nBEATA KOSZNIK\nKATARZYNA SZNAUCNER\n<BR>\n<HEADER>\nPRÁVNÍ PODPORA\n<NAME>\nAgnieszka Rabenda-Ozimek Law Office\n<BR>\n<HEADER>\nFROSTPUNK – MIMINKA TÝMU\n<NAME>\nJAGODA CZERWONKA\nANTONI FERNANDO FELDMAN\nZOFIA BARBARA KUROWSKA\nMACIEJ MIECHOWSKI\nKACPER MARSZAŁ\nGABRIELA PODKOWIŃSKA\n<BR>\n<BR>\n<BR>\n<BR>\n<HEADER>\nLOKALIZACE\n<NAME>\nROBOTO\nAIBELL GAME LOCALIZATION\nIGOR STORK\n<BR>\n<HEADER>\nEXTERNÍ TÝM CQA\n<NAME>\nQLOC\n<BR>\n<HEADER>\nZVLÁŠTNÍ PODĚKOVÁNÍ\n<NAME>\nDEEP BLUE\nKUBA SOBEK - RADIKAL STUDIO\nVASILIU CRISTIAN IONEL\n<BR>\n<HEADER>\nMALOOBCHODNÍ PARTNEŘI\n<NAME>\nMERGE GAMES\n<BR>\n<BR>\nNAŠI PŘÁTELÉ A RODINY\n<BR>\n11 BIT STUDIOS – AKCIONÁŘI\nZA DŮVĚRU\n<BR><BR><BR><BR>\n<HEADER>\nPRODUKTY TŘETÍCH STRAN\n<NAME>\nLua – Scripting Language\nCopyright © 1994–2010 Lua.org, PUC-Rio. \n<BR>\nOgg – Open Container Format (libogg)\nCopyright © 2002-2011 Xiph.org Foundation\n<BR>\nOpenAL Soft – Software 3D Audio\nopenal-soft.org\n<BR>\nTheora\nOpen Video Codec (libtheora)\nCopyright © 2002-2009 Xiph.org Foundation\n<BR>\nVorbis\nGeneral-purpose Compressed Audio Format\nCopyright © 2002-2012 Xiph.org Foundation\n<BR>\nzlib General Purpose Compression Library\nCopyright © 1995-2005\nJean-loup Gailly and Mark Adler\n<BR>\n<BR>\n<BR>\n<BR>\n<BR>\n<HEADER>\nPOUŽITÁ PÍSMA\n<NAME>\nPlayfair Display Fonts\nCopyright © 24.04.2018 Claus Eggers Sørensen\nfonts.google.com/specimen/Playfair+Display\nReserved Font Name: Playfair Display Fonts\nPlayfair Display Fonts\nare open source published\nunder the SIL Open Font License, Version 1.1\nRoboto Slab font\nCopyright © 24.04.2018 Christian Robertson\nfonts.google.com/specimen/Roboto+Slab\nRoboto Slab fonts are open source published\nunder the Apache License, Version. 2.0\nNoto CJK\nCopyright © 24.04.2018 Google Inc\nwww.google.com/get/noto/help/cjk/\nReserved Font Name: Noto Sans CJK. Noto is\na trademark of Google Inc. Noto fonts are\nopen source. All Noto fonts are published\nunder the SIL Open Font License, Version 1.1\nLanguage data and some sample texts\nare from the Unicode CLDR project.\nJosefin Sans font by Santiago Orozco\nBaron font by Frank Hemmekam\nOpen Sans font by Steve Matteson\n<BR><BR><BR><BR><BR><BR>\n11 BIT STUDIOS\n2020\n<BR>\n<BR>\n<BR>\n<BR>\n<BR>"
+    },
+    {
+      "id": "english.lang:331",
+      "decision": "accept",
+      "reason": "The Frostland result reports resources collected by the expedition. Získané correctly frames them from the recipient's viewpoint.",
+      "sourceUtf16Sha256": "9511fbd721e87a10dbe63030b24b8aa30b5cec62620a9c5b5157c4d33f7cbb03",
+      "reviewedTargetUtf16Sha256": "156413dcf456cc740b9e1d4a6e22cf8f3ebc68360f98117fc0e1bf8cabed373f",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:332",
+          "english.lang:333"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Check the adjacent resource and technology choice messages. The substitution is a display list."
+      },
+      "target": "Získané suroviny: {resources}."
+    },
+    {
+      "id": "english.lang:333",
+      "decision": "accept",
+      "reason": "Převezmete expresses acquiring the resources in a choice preview and matches the direct address of the neighboring technology choice.",
+      "sourceUtf16Sha256": "8768d20f40f2434204e07d1341bee7f98e67b3260bae26f93fe7cd788d6d856f",
+      "reviewedTargetUtf16Sha256": "0427cee02440049fcc96f4cc3a87d735d4fdcf3a1bfdb8db9d99c605de522464",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:331",
+          "english.lang:332"
+        ],
+        "specialScenes": [],
+        "context": "Include generic choice consumers in the runtime dependency reread."
+      },
+      "target": "Suroviny převezmete."
+    },
+    {
+      "id": "english.lang:373",
+      "decision": "accept",
+      "reason": "The archived status description repeats Cold and contrasts it with rapidly losing heat. Use the recurring Zima label while preserving the held prefix.",
+      "sourceUtf16Sha256": "ec49243c8a14ed549a3f37b83bb490f4b41c5d54f185fd86da0183f1bc97133b",
+      "reviewedTargetUtf16Sha256": "e709d429527149e6f7e4aa596eb60d1a185d5ffb71887c046c0072986691f65c",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:374"
+        ],
+        "specialScenes": [],
+        "context": "Check the archived temperature label, the zone threshold and the distinction between tents and bunkhouses."
+      },
+      "target": "[NOT USED] Je zima. Lidem v tepelné zóně bude jen zima, mimo ni budou prochládat mnohem rychleji. V noci bude lidem ve stanech zima, v barácích však bude příjemně."
+    },
+    {
+      "id": "english.lang:425",
+      "decision": "accept",
+      "reason": "The description specifies that space will be blocked for a facility. The revision removes the unproven reservation status.",
+      "sourceUtf16Sha256": "d70c221540382ccddcc8766a535acc8d38c1c087791cfb2b6d52963c3ee5c687",
+      "reviewedTargetUtf16Sha256": "87f0904fa48795d708d42df15b6445d9df767d33e1f0c2347fdf9cee37fd8dd2",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:426"
+        ],
+        "specialScenes": [],
+        "context": "Compare the neighboring resource-source placement warning. Preserve the future consequence."
+      },
+      "target": "Stavba na tomto místě zablokuje místo pro důležité zařízení."
+    },
+    {
+      "id": "english.lang:440",
+      "decision": "accept",
+      "reason": "Zaneprázdněni covers any current occupation and matches the nonassignable selection.",
+      "sourceUtf16Sha256": "edd11debb6854cf9c662b27f55645d38fb473d09a21af74be505166f2bbdf5d5",
+      "reviewedTargetUtf16Sha256": "3b7a9523f6da203e32d812701d3a182423c5a249c7f125d6e3427def33040ecf",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:439",
+          "english.lang:441",
+          "english.lang:442"
+        ],
+        "specialScenes": [],
+        "context": "Read it against other assignment failures and keep a completed assignment separate from temporary unavailability."
+      },
+      "target": "Všichni obyvatelé jsou zaneprázdněni."
+    },
+    {
+      "id": "english.lang:441",
+      "decision": "accept",
+      "reason": "The parenthetic label keeps {EntityName} intact while leaving the referent's form untouched.",
+      "sourceUtf16Sha256": "3459117de531c4f057dfa03e52d29ae306e1c7914871075be8554c29d81b0415",
+      "reviewedTargetUtf16Sha256": "aefbc405e30112916303c910663019f4fc770108e01ab3d70ffc2e80bf42f12b",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:440",
+          "english.lang:442",
+          "english.lang:443",
+          "english.lang:444"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Compare with the generic restriction and the capacity messages. Literal parenthetical fit remains untested."
+      },
+      "target": "Sem ({EntityName}) nelze nikoho přidělit."
+    },
+    {
+      "id": "english.lang:443",
+      "decision": "accept",
+      "reason": "Keep the generic assignment restriction with the same parenthetical target label, using the imperfective verb.",
+      "sourceUtf16Sha256": "5bdd7ea7b7b494ff1fa2b238f3f868d133d08225a819a0d856d8129dcd7c32ab",
+      "reviewedTargetUtf16Sha256": "d6ae11a536e656eba597069fc6c0b9864870f7964236fcaba1dc1c7ca176a632",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:441",
+          "english.lang:442",
+          "english.lang:444"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Read with the specific current failure and capacity messages."
+      },
+      "target": "Sem ({EntityName}) nelze přidělovat lidi."
+    },
+    {
+      "id": "english.lang:15856",
+      "decision": "supplemental",
+      "reason": "The exact repeated description omits the act of entrusting oneself to faith in the generated selection panel. Use the same wording as the building and tech tree.",
+      "sourceUtf16Sha256": "837a7f016f2342340a39e565f68be0aefc1f04ec7f1c8f8185e10183847b3567",
+      "reviewedTargetUtf16Sha256": "b82779fb94fa9a3d2a1ab1f8ff3e6fbabc407dedd5f25631721bceb67a521d52",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:269",
+          "english.lang:270",
+          "english.lang:271"
+        ],
+        "specialScenes": [],
+        "context": "The complete source wording is identical across all three descriptions and the glossary identity is shared."
+      },
+      "target": "Malá svatyně, kde se kolemjdoucí mohou pomodlit, opřít se o svou víru a načerpat naději. Lidé v okolí si připomenou, proč se lopotí, a pracují efektivněji."
+    }
+  ]
+}
