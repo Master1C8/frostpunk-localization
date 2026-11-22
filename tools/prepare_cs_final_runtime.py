@@ -14,6 +14,7 @@ from verify_cs_semantic_adjudication import pinned
 
 RUNTIME = ROOT / 'localization/runtime'
 HELPER_SOURCE = RUNTIME / 'cs-synthetic-hud-native-ocr-20261122'
+APPLY_SOURCE = RUNTIME / 'cs-synthetic-picker-repair-20261122'
 HELPERS = {
     'background-input': '89fa7739b856fd10cd8cbac69ac2beabf6121197020c6a17df1f9bef4f4c3be6',
     'native-probe': '2a35d7fee5079981f50ef4de90a35648b70071ed4a65f5af0c36f31b997b8137',
@@ -30,10 +31,13 @@ ANCHORS = {
     'apply': (22051, 'UI/Menu/Buttons/Apply'),
     'newHome': (22138, 'UI/Menu/MainPanel/NewGame'),
     'openingChoice': (7079, 'Generated/DilemmasConfig/Dilemmas/Main Scenario + GAME ENDING EVENTS/Entries/Intro/Choices/And so it begins/Text'),
+    'cityHeading': (12462, 'Generated/MessagesConfig/Messages/Main Narrative Line/Entries/001 START/Title'),
     'ok': (21981, 'UI/Buttons/Ok'),
     'bookOfLaws': (22611, 'UI/OtherPanels/Sociotech/Title'),
     'signLaw': (22608, 'UI/OtherPanels/Sociotech/Sign'),
     'workingHours': (22765, 'UI/SelectionPanel/Controls/EmploymentManagement/WorkRigor/WorkingHours'),
+    'hudDay': (22640, 'UI/OtherPanels/Time/DayNumber'),
+    'idleEngineers': (22539, 'UI/OtherPanels/Population/SpecialistCountTooltip'),
 }
 
 
@@ -90,6 +94,68 @@ def expected_anchors(target_ref):
     return result
 
 
+def runtime_driver(phase):
+    """Keep the proven background interaction and bind the restart to Czech labels."""
+    if phase == 'apply':
+        template = {'path': str(APPLY_SOURCE / 'drive-apply.py'),
+                    'sha256': 'e94f633544285f722f0b697625d0fce3ac779a983c8359ccb76552296ce0fe60'}
+        return pinned(template)
+    assert phase == 'restart'
+    template = {'path': str(HELPER_SOURCE / 'drive-restart.py'),
+                'sha256': '0f725d87fd04a385014049cbd580afd3b38423a608bb9b1d01ab738839fd5023'}
+    driver = pinned(template).decode('utf-8')
+    edits = {
+        'import numpy as np': 'from verify_cs_adaptation_frame import measure as match_adaptation\nimport numpy as np',
+        'def wait_ocr(name, bounds, anchors, target, timeout):': '''
+def normal(value):
+    decomposed = unicodedata.normalize('NFKD', value).upper()
+    return ' '.join(re.sub('[^A-Z0-9 ]', '', decomposed).split())
+
+
+def wait_ocr(name, bounds, anchors, target, timeout):
+    anchors = [normal(value) for value in anchors]
+    target = normal(target)'''.lstrip(),
+        '''            try:
+                result=subprocess.check_output([str(r/'recognize-fast'),str(crop),'en-US'],timeout=12)
+            except (subprocess.TimeoutExpired,subprocess.CalledProcessError):
+                continue
+            items=json.loads(result)
+            combined=' '.join(re.sub('[^A-Z0-9 ]','',item['text'].upper()).strip() for item in items)
+            matching=[item for item in items if target in item['text'].upper()]''': '''            for language in ('cs-CZ', 'en-US'):
+                try:
+                    result = subprocess.check_output([str(r/'recognize-fast'), str(crop), language],
+                                                     stderr=subprocess.DEVNULL, timeout=12)
+                except (subprocess.TimeoutExpired, subprocess.CalledProcessError):
+                    continue
+                items = json.loads(result)
+                combined = ' '.join(normal(item['text']) for item in items)
+                matching = [item for item in items if target == normal(item['text'])]
+                if len(matching) == 1 and all(anchor in combined for anchor in anchors):
+                    break
+            else:
+                shutil.copy2(frame, r/f'{name}-last.png')
+                time.sleep(2)
+                continue''',
+        "    assert pid!=setup['previousProcess']": """    assert pid!=setup['previousProcess']
+    anchors = {name: item['target'] for name, item in setup['expectedAnchors'].items()}""",
+        "['PRESS ANY KEY TO'],'PRESS ANY KEY TO',165": "[anchors['title']],anchors['title'],165",
+        "['A NEW HOME','SETTINGS'],'A NEW HOME',50": "[anchors['newHome'],anchors['settings']],anchors['newHome'],50",
+        "['WE HAVE TO SURVIVE'],'WE HAVE TO SURVIVE',95": "[anchors['openingChoice']],anchors['openingChoice'],95",
+        "['FP42','OK'],'OK',95": "[anchors['cityHeading'],anchors['ok']],anchors['ok'],95",
+        "    guard(similarity(tree,ar/'adaptation-exact-settled.png',(1190,361,1360,515)),.80,'Adaptation tree')": """    tree_receipt = read(r/'setup.json')['adaptationLayoutGate']
+    anchor = Path(tree_receipt['reference'])
+    assert hashlib.sha256(anchor.read_bytes()).hexdigest() == tree_receipt['referenceSha256']
+    tree_check = match_adaptation(anchor, tree)
+    (r/'adaptation-match.json').write_text(json.dumps(tree_check)+'\\n')
+    assert tree_check['matched'], 'Adaptation tree did not match the approved frame guard'""",
+    }
+    for before, after in edits.items():
+        assert driver.count(before) == 1, before
+        driver = driver.replace(before, after, 1)
+    compile(driver, 'drive-restart.py', 'exec')
+    return driver.encode('utf-8')
+
+
 def prepare(build_path, output, from_apply):
     assert output.parent == RUNTIME and not output.exists()
     assert (ROOT / 'dist') in build_path.parents and build_path.name == 'build.json'
@@ -99,6 +165,11 @@ def prepare(build_path, output, from_apply):
     assert all(file_sha(HELPER_SOURCE / name) == digest for name, digest in HELPERS.items())
     profile, prior = (None, {}) if from_apply is None else previous_apply(from_apply, report['package'], app)
     phase = 'apply' if profile is None else 'restart'
+    driver = runtime_driver(phase)
+    layout = load(pinned(checkpoint['probe']['runtime']['adaptationLayoutGate']['evidence']))
+    layout_guard = pinned(layout['recipe'])
+    anchor = (ROOT / layout['reference']['path']).resolve(strict=True)
+    assert file_sha(anchor) == layout['reference']['sha256']
     home = output / 'home'
     sandbox = (
         '(version 1)\n(allow default)\n(deny file-write*)\n'
@@ -110,6 +181,9 @@ def prepare(build_path, output, from_apply):
     for name, digest in HELPERS.items():
         target = shutil.copy2(HELPER_SOURCE / name, output / name)
         assert file_sha(Path(target)) == digest
+    driver_path = output / f'drive-{phase}.py'
+    driver_path.write_bytes(driver)
+    (output / 'verify_cs_adaptation_frame.py').write_bytes(layout_guard)
     if profile is not None:
         config = output / CONFIG
         config.parent.mkdir(parents=True)
@@ -121,6 +195,9 @@ def prepare(build_path, output, from_apply):
         'schemaVersion': 1, 'locale': 'cs', 'phase': phase, 'app': str(app), 'package': report['package'],
         'installationReadBack': report['installationReadBack'], 'authorization': checkpoint['runtimeAuthorization'],
         'launcher': ref(output / 'run_isolated_probe.py'), 'sandbox': ref(profile_path), 'helpers': HELPERS.copy(),
+        'driver': ref(driver_path),
+        'adaptationLayoutGate': {'reference': str(anchor), 'referenceSha256': layout['reference']['sha256'],
+                                 'recipe': ref(output / 'verify_cs_adaptation_frame.py')},
         'expectedAnchors': anchors,
         'boundary': 'Prepared only. No game process started.', **prior,
     }
