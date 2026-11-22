@@ -8,6 +8,7 @@ from zipfile import ZipFile
 
 from build_es419_draft import ROOT, encode, load, sha
 from build_uk_vn_package import ref
+from frostpunk_assets import parse_lang
 from ru_vn_installer import require_closed, sha as file_sha, state, verify_signature
 from verify_cs_semantic_adjudication import pinned
 
@@ -23,6 +24,17 @@ HELPERS = {
     'run_isolated_probe.py': 'fb2f8aebf6c0a5f766be2b9f83328f2679b61b53f94b9297bf5742074c2eacdd',
 }
 CONFIG = Path('home/Library/Application Support/11bitstudios/Frostpunk/config.bin')
+ANCHORS = {
+    'title': (22141, 'UI/Menu/MainPanel/PressStart'),
+    'settings': (22148, 'UI/Menu/MainPanel/Settings'),
+    'apply': (22051, 'UI/Menu/Buttons/Apply'),
+    'newHome': (22138, 'UI/Menu/MainPanel/NewGame'),
+    'openingChoice': (7079, 'Generated/DilemmasConfig/Dilemmas/Main Scenario + GAME ENDING EVENTS/Entries/Intro/Choices/And so it begins/Text'),
+    'ok': (21981, 'UI/Buttons/Ok'),
+    'bookOfLaws': (22611, 'UI/OtherPanels/Sociotech/Title'),
+    'signLaw': (22608, 'UI/OtherPanels/Sociotech/Sign'),
+    'workingHours': (22765, 'UI/SelectionPanel/Controls/EmploymentManagement/WorkRigor/WorkingHours'),
+}
 
 
 def validate_install(checkpoint, build_path):
@@ -68,11 +80,22 @@ def previous_apply(folder, package_ref, app):
                      'previousApply': ref(folder / 'phase-passed.json')}
 
 
+def expected_anchors(target_ref):
+    rows = parse_lang(pinned(target_ref))
+    result = {}
+    for name, (ordinal, key) in ANCHORS.items():
+        row = rows[ordinal]
+        assert row['ordinal'] == ordinal and row['key'] == key and row['value'].strip()
+        result[name] = {'id': f'english.lang:{ordinal}', 'target': row['value']}
+    return result
+
+
 def prepare(build_path, output, from_apply):
     assert output.parent == RUNTIME and not output.exists()
     assert (ROOT / 'dist') in build_path.parents and build_path.name == 'build.json'
     checkpoint = load((ROOT / 'localization/CHECKPOINT.json').read_bytes())['locales']['cs']
     report, _, app = validate_install(checkpoint, build_path)
+    anchors = expected_anchors(report['target'])
     assert all(file_sha(HELPER_SOURCE / name) == digest for name, digest in HELPERS.items())
     profile, prior = (None, {}) if from_apply is None else previous_apply(from_apply, report['package'], app)
     phase = 'apply' if profile is None else 'restart'
@@ -98,6 +121,7 @@ def prepare(build_path, output, from_apply):
         'schemaVersion': 1, 'locale': 'cs', 'phase': phase, 'app': str(app), 'package': report['package'],
         'installationReadBack': report['installationReadBack'], 'authorization': checkpoint['runtimeAuthorization'],
         'launcher': ref(output / 'run_isolated_probe.py'), 'sandbox': ref(profile_path), 'helpers': HELPERS.copy(),
+        'expectedAnchors': anchors,
         'boundary': 'Prepared only. No game process started.', **prior,
     }
     with (output / 'setup.json').open('xb') as stream:
