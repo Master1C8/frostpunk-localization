@@ -28109,7 +28109,7 @@
         "source": "passed",
         "glossary": "passed retained local reviews",
         "translate-edit": "complete with compiled coverage of 23,479 dispositions",
-        "editorial": "owner-authorized independent review in progress",
+        "editorial": "full first independent pass verified; adjudicated corrections and exact delta acceptance pending",
         "resources": "final-to-date candidate passed complete bitmap coverage and guard preflights",
         "package": "assembly guarded by clean independent editorial acceptance",
         "runtime": "owner authorized final isolated launch after acceptance, exact ZIP installation and read-back",
@@ -28501,7 +28501,7 @@
         "ownerRiskDecision": "Owner explicitly authorized Czech game-text translation while the remaining early feasibility checks are open."
       },
       "independentEditorialReview": {
-        "status": "in-progress",
+        "status": "first cycle verified; corrections adjudicated",
         "reviewer": {
           "provider": "openai",
           "model": "gpt-6.2-sol",
@@ -28530,7 +28530,38 @@
         "coordinatorProgress": {
           "path": "dist/cs-independent-editorial-20261122/coordinator-progress-001.json",
           "sha256": "aec63c166aeaa2265c7b53c64b207467e5de58280f13ed0b6ce387d2e37d5538"
-        }
+        },
+        "cycle": 1,
+        "verification": {
+          "path": "dist/cs-independent-editorial-20261122/coordinator-verification.json",
+          "sha256": "64b6fa876fd757ad626a7c1ba7bd837d1aa4c21296542df379300b83b747b097"
+        },
+        "reviewerIndex": {
+          "path": "dist/cs-independent-editorial-20261122/review-index.json",
+          "sha256": "883ab71f0a5eb34080d758c9299d2b4580acc4362827776491053e1565410984"
+        },
+        "usage": {
+          "path": "dist/cs-independent-editorial-20261122/cycle-1-usage.json",
+          "sha256": "db0a608a2d6aa4fd572776fb551ef1ed914b37aa9a4c646d80150a0061055ad6"
+        },
+        "adjudication": {
+          "path": "localization/locales/cs/audit/independent-adjudication-cycle-1.json",
+          "sha256": "7d3d4d4d2c6199d4c096dbc8f788f66e7b117a3b6ddbf93c353b7a3786f907c2"
+        },
+        "reviewedUnits": 9570,
+        "mandatoryRegressionsReviewed": 4351,
+        "structuredReview": {
+          "creditHeadingSpans": 201,
+          "timedSubtitleCues": 59
+        },
+        "findings": 360,
+        "contextFindings": 13,
+        "decisions": {
+          "accept": 306,
+          "revise": 67,
+          "reject": 0
+        },
+        "supplementalCorrections": 5
       },
       "usage": {
         "sessionId": "01a1ff3a-cb72-7141-b675-5f6906ccc083",
@@ -28558,7 +28589,7 @@
           "sha256": "ee7625676a01711f3dec0260be67452504cdeb01d483bc7a4251a1e235a4fcb2"
         }
       },
-      "nextAction": "Observe the existing Czech reviewer and reconcile exact per-packet evidence. Apply any accepted findings to authored inputs, rebuild and verify all affected dependencies, and obtain clean independent acceptance before building the ZIP.",
+      "nextAction": "Apply the adjudicated findings and five affected dependencies with the guarded Czech correction tool. Rebuild, freeze the exact review delta and have the same authorized reviewer reread it.",
       "configuration": {
         "path": "localization/locales/cs/translation.json",
         "sha256": "c6570b9539def809e86668f14a9c20b3af5318f198d9dba4bceedd848d1f93b6"
