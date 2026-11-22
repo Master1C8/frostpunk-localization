@@ -1,0 +1,322 @@
+{
+  "schemaVersion": 1,
+  "locale": "cs",
+  "role": "coordinator semantic adjudication",
+  "baseline": {
+    "path": "dist/cs-semantic-baseline-20261122/manifest.json",
+    "sha256": "68f32b77d5291d268effdf628e73832c31cdbe8ee45b629a3e8a1b52272dbb5f"
+  },
+  "target": {
+    "path": "dist/cs-ordinary-210-20261122/draft-b1117982363d185d.lang",
+    "sha256": "b1117982363d185defcd577e9dbb9366a9188fb34f28485a90831aa6007b3565"
+  },
+  "model": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "glossarySha256": "0521027bd04b55bfbe724bd3a7f5b6a783c87bdb8fb0cccf56172a97081bce02",
+  "readingReceiptRange": [
+    62,
+    62
+  ],
+  "readingReceipts": [
+    {
+      "path": "localization/locales/cs/audit/semantic-279-282-builders-rail-and-reconquest-discoveries.json",
+      "sha256": "e0881daac6a28aa609c8069c3900e1b284f9459c5e8bf2984fafbfe5362913e5",
+      "firstPacket": 279,
+      "lastPacket": 282,
+      "units": 242,
+      "findings": 17,
+      "regressionUnits": 9
+    }
+  ],
+  "decisions": [
+    {
+      "id": "english.lang:16172",
+      "decision": "accept",
+      "reason": "Keep each name exact as the identifying inscription.",
+      "sourceUtf16Sha256": "3f4075c8efe5149aaeb0c06996de46c415f76c5e2b4b14437246fbd2ec4b9c93",
+      "reviewedTargetUtf16Sha256": "fb078654c0d1b0b6d7cdcfe686f62e5f45d15fa702e49b7e746ca8cbfe40b5b0",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:16171",
+          "english.lang:16173"
+        ],
+        "specialScenes": [],
+        "context": "Compare both grave descriptions with the display title."
+      },
+      "target": "Hroby se jmény Lob, Proloff a Belleau."
+    },
+    {
+      "id": "english.lang:16174",
+      "decision": "revise",
+      "reason": "Use idiomatic language for the grave discovery and the rhetorical question about their lives.",
+      "sourceUtf16Sha256": "08f8f7de479633352297f6b1b807c946f300df9c89df9a4dcc95e15a85e76a32",
+      "reviewedTargetUtf16Sha256": "1b3ce0fd352bc29fbde4e087ec861bb25f91d1e4efc02a9dfca100a393de63e2",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:16172",
+          "english.lang:16176",
+          "english.lang:16178",
+          "english.lang:16192",
+          "english.lang:16276"
+        ],
+        "specialScenes": [],
+        "context": "Compare the standalone and all three combined readings."
+      },
+      "target": "Z těch teček se vyklubaly hroby. Na náhrobcích stojí: Lob, Proloff a Belleau. Co to bylo za lidi? Proč je pohřbili na tak odlehlém místě? To se nikdy nedozvíme."
+    },
+    {
+      "id": "english.lang:16176",
+      "decision": "revise",
+      "reason": "Match the wording of the grave discovery wherever the original full description repeats.",
+      "sourceUtf16Sha256": "d701a485219854a952ea8d1e5c519826b24db99d82f003a76d8cf1e9493a934f",
+      "reviewedTargetUtf16Sha256": "5e62f471bcffddd66a7e73bcb4c8775530ea295f03dc2a0e74df2194c9510f32",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:16174",
+          "english.lang:16178",
+          "english.lang:16192",
+          "english.lang:16276"
+        ],
+        "specialScenes": [],
+        "context": "Compare all three identical English fields and keep each associated map identity."
+      },
+      "target": "Na prázdné pláni, která se táhne až k obzoru, vystupují tři tečky.\n\nZ těch teček se vyklubaly hroby. Na náhrobcích stojí: Lob, Proloff a Belleau. Co to bylo za lidi? Proč je pohřbili na tak odlehlém místě? To se nikdy nedozvíme."
+    },
+    {
+      "id": "english.lang:16178",
+      "decision": "accept",
+      "reason": "Use the same visible tečky before identification while preserving the plural plains.",
+      "sourceUtf16Sha256": "70ff645df06a22da9f7e27008113afdf0a347bdd1b2b78575baa878808a53ba5",
+      "reviewedTargetUtf16Sha256": "6c0433dfff1aa7ab2e4297cc88725ba2b91af483fed5ac7c122c60f2dda73e36",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:16174",
+          "english.lang:16176",
+          "english.lang:16177",
+          "english.lang:16179"
+        ],
+        "specialScenes": [],
+        "context": "Compare all combined and standalone observations."
+      },
+      "target": "Na pláních, které se táhnou až k obzoru, vystupují tři tečky."
+    },
+    {
+      "id": "english.lang:16185",
+      "decision": "accept",
+      "reason": "Sotva věříme preserves their near-disbelief and recognizes the roadside tavern.",
+      "sourceUtf16Sha256": "bc5c586948f445ba5b117083688070d0ba4ca036ce2fce98b11a7235fb5d1c60",
+      "reviewedTargetUtf16Sha256": "855839aa25dbfff04802edd08397590ffb1897f3e3451d701ce514c2fe189343",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:16184",
+          "english.lang:16186"
+        ],
+        "specialScenes": [],
+        "context": "Read the pre-discovery description and site caption."
+      },
+      "target": "Sotva věříme vlastním očím, ale vypadá to jako obyčejná zájezdní hospoda."
+    },
+    {
+      "id": "english.lang:16192",
+      "decision": "revise",
+      "reason": "Match the wording of the grave discovery wherever the original full description repeats.",
+      "sourceUtf16Sha256": "d701a485219854a952ea8d1e5c519826b24db99d82f003a76d8cf1e9493a934f",
+      "reviewedTargetUtf16Sha256": "5e62f471bcffddd66a7e73bcb4c8775530ea295f03dc2a0e74df2194c9510f32",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:16174",
+          "english.lang:16176",
+          "english.lang:16178",
+          "english.lang:16276"
+        ],
+        "specialScenes": [],
+        "context": "Compare all three identical English fields and keep each associated map identity."
+      },
+      "target": "Na prázdné pláni, která se táhne až k obzoru, vystupují tři tečky.\n\nZ těch teček se vyklubaly hroby. Na náhrobcích stojí: Lob, Proloff a Belleau. Co to bylo za lidi? Proč je pohřbili na tak odlehlém místě? To se nikdy nedozvíme."
+    },
+    {
+      "id": "english.lang:16217",
+      "decision": "accept",
+      "reason": "Use idiomatic negative coordination in the emptied-store report.",
+      "sourceUtf16Sha256": "70d1018e89084298121200f5f2a0eea58d56fc8ac7fb61fe5a43ff5b52d19518",
+      "reviewedTargetUtf16Sha256": "3df946dcd821e87d0a601a2666568a800a222a94696f41025572328b07b859a5",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:16216",
+          "english.lang:16218"
+        ],
+        "specialScenes": [],
+        "context": "Read the report next to its closed and unoccupied state."
+      },
+      "target": "Sklad je prázdný a zamčený. Nezůstal tu nikdo ani nic."
+    },
+    {
+      "id": "english.lang:16258",
+      "decision": "accept",
+      "reason": "The largest locomotive reached its final destination in this frozen setting. Feminine agreement follows lokomotiva.",
+      "sourceUtf16Sha256": "28771e0f7b719760f4063eb800f4fdeb7379c0e95c3025385a45a06c6da8e65b",
+      "reviewedTargetUtf16Sha256": "1eededb63348d02269bc08a96fdd12e8e096c49d93cda1559d1b20169bfe53ef",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:16257",
+          "english.lang:16259",
+          "english.lang:16262"
+        ],
+        "specialScenes": [],
+        "context": "Compare both named train appearances and preserve its proper name."
+      },
+      "target": "Crève-neige, největší lokomotiva, jakou jsme kdy viděli, dojela na svou poslední zastávku v tomto odlehlém mrazivém kraji."
+    },
+    {
+      "id": "english.lang:16262",
+      "decision": "accept",
+      "reason": "Retain the silhouette visible when looking down the tracks.",
+      "sourceUtf16Sha256": "611abd3e9db9c0819870f9fab6e6bf272a6d67e19f9ec7810d2f7a372f07a905",
+      "reviewedTargetUtf16Sha256": "2ccb1e965df2e0f61e0917440ead1729efe8365da8a3db7797d0701f79580eca",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:16258",
+          "english.lang:16261",
+          "english.lang:16263"
+        ],
+        "specialScenes": [],
+        "context": "Compare the initial sighting to the named, depleted train field."
+      },
+      "target": "Pohlédneme podél trati a spatříme obrovskou siluetu."
+    },
+    {
+      "id": "english.lang:16276",
+      "decision": "revise",
+      "reason": "Match the wording of the grave discovery wherever the original full description repeats.",
+      "sourceUtf16Sha256": "d701a485219854a952ea8d1e5c519826b24db99d82f003a76d8cf1e9493a934f",
+      "reviewedTargetUtf16Sha256": "5e62f471bcffddd66a7e73bcb4c8775530ea295f03dc2a0e74df2194c9510f32",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:16174",
+          "english.lang:16176",
+          "english.lang:16178",
+          "english.lang:16192"
+        ],
+        "specialScenes": [],
+        "context": "Compare all three identical English fields and keep each associated map identity."
+      },
+      "target": "Na prázdné pláni, která se táhne až k obzoru, vystupují tři tečky.\n\nZ těch teček se vyklubaly hroby. Na náhrobcích stojí: Lob, Proloff a Belleau. Co to bylo za lidi? Proč je pohřbili na tak odlehlém místě? To se nikdy nedozvíme."
+    },
+    {
+      "id": "english.lang:16300",
+      "decision": "accept",
+      "reason": "High piles of snow are visible. Whether the reindeer are underneath remains uncertain.",
+      "sourceUtf16Sha256": "9a1833b131dccc7f941d81006c63afeb02a4f6f9f8d47e8bbd46891413351720",
+      "reviewedTargetUtf16Sha256": "f3e5b6ae9c88f79f7b5735022c9791172349e7f534efa6f07776679e747ef77e",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:16299",
+          "english.lang:16301"
+        ],
+        "specialScenes": [],
+        "context": "Compare the unvisited sighting to the map name."
+      },
+      "target": "Na úpatí hory se kupí vysoké hromady sněhu. Sobi pod ním možná leží zasypaní."
+    },
+    {
+      "id": "english.lang:16316",
+      "decision": "revise",
+      "reason": "The prominent stencil is used without specifying the technique. The signs warn against dropping the crates.",
+      "sourceUtf16Sha256": "52b7e4b30e7ef700f9613a652a70d3d1f99295159549d7c16838dd349d8b51ab",
+      "reviewedTargetUtf16Sha256": "f05de00312a41175d6ef92c268711df45d9926fc568cfbd4ac1876c6e67545e5",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:16315",
+          "english.lang:16317"
+        ],
+        "specialScenes": [],
+        "context": "Read both sentences and the lost-crates title."
+      },
+      "target": "V těchto těžkých dřevěných bednách se převáží cenné nebo křehké zboží. Výrazné značky nanesené přes šablonu varují před upuštěním beden."
+    },
+    {
+      "id": "english.lang:16324",
+      "decision": "accept",
+      "reason": "The drivers form a circle and appear troubled.",
+      "sourceUtf16Sha256": "8c4740394b7384b491b17db5ca1eca0b3ef98a0bc5d8fa4c7618b28d4c53fdea",
+      "reviewedTargetUtf16Sha256": "16f0c92c88fbe402f1c6dfe878a99684c93642aba664aaa61aeb4100e98b0727",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:16323",
+          "english.lang:16325"
+        ],
+        "specialScenes": [],
+        "context": "Read the activity and separate contour of their reaction."
+      },
+      "target": "Řidiči vystoupili z tahačů a postavili se do kruhu. Vypadají ustaraně."
+    },
+    {
+      "id": "english.lang:16341",
+      "decision": "revise",
+      "reason": "The narrator recognizes the reported ill-fated construction site by inference, keeping its exact number.",
+      "sourceUtf16Sha256": "2f2078f2f1e8864c09a9cdf97285ad1f21e051bbd3a1ed8aeff42fc5ff8f2b90",
+      "reviewedTargetUtf16Sha256": "fce6a67e3eb832dda271db1ea9c000a0385ac55c04bc7575b3f714ca825a8dab",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:16340",
+          "english.lang:16342"
+        ],
+        "specialScenes": [],
+        "context": "Check the description against both linked Site 107 labels."
+      },
+      "target": "Tohle musí být staveniště generátoru číslo 107. To, o kterém nám vyprávěli, že ho postihlo neštěstí."
+    },
+    {
+      "id": "english.lang:16365",
+      "decision": "revise",
+      "reason": "Make the bones the victims' and the bear the one found dead. The wording leaves the cubs' condition open.",
+      "sourceUtf16Sha256": "6a53217690dcffcb3c0efaaa438ec25b87944315edefa1ccbfd73a3e89a3fbc5",
+      "reviewedTargetUtf16Sha256": "a8bcc058f5b0c26d621e6cefa61e79f8b26c0137ab4b11a3017e19735489e8f6",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:7826",
+          "english.lang:16364",
+          "english.lang:16366"
+        ],
+        "specialScenes": [],
+        "context": "Compare the site and related bear encounter without importing the other report's outcome."
+      },
+      "target": "V téhle jeskyni jsme našli mrtvou medvědici s mláďaty mezi spoustou kostí jejích obětí."
+    },
+    {
+      "id": "english.lang:16388",
+      "decision": "accept",
+      "reason": "The wall-like formation crosses their path and almost appears manmade.",
+      "sourceUtf16Sha256": "3c854643b745f8dc846d2cd2fa8e2d0ee6154a2d3bada58f6af7e2df11e9528f",
+      "reviewedTargetUtf16Sha256": "770c587dc5e0f7c227fdb23e0a29e097765a9c9ea111c097755ee609a7bf0dcb",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:16387",
+          "english.lang:16389"
+        ],
+        "specialScenes": [],
+        "context": "Compare the visual report and site name."
+      },
+      "target": "Cestu nám přetíná skalní útvar podobný zdi. Vypadá skoro jako dílo lidských rukou."
+    },
+    {
+      "id": "english.lang:16397",
+      "decision": "accept",
+      "reason": "The scouts think there is a substantial gap in the mountain range.",
+      "sourceUtf16Sha256": "13d5fc1e06259eef7efc73ac150e9db65897b0982ef6449e2ec1d894b47b73fd",
+      "reviewedTargetUtf16Sha256": "e1ea03a68946fbba56b69797d22d897fc409a2f777f2eaecd8d6109f67f871fe",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:16396",
+          "english.lang:16398"
+        ],
+        "specialScenes": [],
+        "context": "Keep it a visual inference alongside the High Pass label."
+      },
+      "target": "Vypadá to, že se v hradbě hor před námi rýsuje pořádná průrva."
+    }
+  ]
+}

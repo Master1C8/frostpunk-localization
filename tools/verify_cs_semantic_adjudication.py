@@ -131,6 +131,7 @@ def verify(locale, adjudications=None):
                     assert decision["headingEdits"]
                     target_after[i]["value"] = target
                 else:
+                    assert re.match(r"[ \t]*", target)[0] == re.match(r"[ \t]*", row["target"])[0], identity
                     assert re.findall(r"[ \t]*\n", target) == re.findall(r"[ \t]*\n", row["target"]), identity
                     apply_values({identity: target}, {}, source, target_after, spans, locks)
             counts[mode] += 1

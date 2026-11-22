@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "locale": "cs",
+  "role": "coordinator semantic adjudication",
+  "baseline": {
+    "path": "dist/cs-semantic-baseline-20261122/manifest.json",
+    "sha256": "68f32b77d5291d268effdf628e73832c31cdbe8ee45b629a3e8a1b52272dbb5f"
+  },
+  "target": {
+    "path": "dist/cs-ordinary-210-20261122/draft-b1117982363d185d.lang",
+    "sha256": "b1117982363d185defcd577e9dbb9366a9188fb34f28485a90831aa6007b3565"
+  },
+  "model": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "glossarySha256": "0521027bd04b55bfbe724bd3a7f5b6a783c87bdb8fb0cccf56172a97081bce02",
+  "readingReceiptRange": [
+    61,
+    61
+  ],
+  "readingReceipts": [
+    {
+      "path": "localization/locales/cs/audit/semantic-275-278-ore-ruins-and-forager-trails.json",
+      "sha256": "6d7d44e19c919ee65c83c32c2da4df0507c324ce1f20753909b057d20fc4bb89",
+      "firstPacket": 275,
+      "lastPacket": 278,
+      "units": 230,
+      "findings": 10,
+      "regressionUnits": 9
+    }
+  ],
+  "decisions": [
+    {
+      "id": "english.lang:16044",
+      "decision": "accept",
+      "reason": "This is the player's On the Edge outpost, not the city Outpost Depot.",
+      "sourceUtf16Sha256": "aabcf6aa1ba14c18aee40944b3ef6a62ff66320401002a6d1bb29ff7735bc4ab",
+      "reviewedTargetUtf16Sha256": "cb110c22f6bf7bc5a6656f80573038cda0b03c41799a7b67c59e3f85b8e0ed7c",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:26",
+          "english.lang:233",
+          "english.lang:542",
+          "english.lang:543",
+          "english.lang:544",
+          "english.lang:16043",
+          "english.lang:16045"
+        ],
+        "specialScenes": [],
+        "context": "Read the local map name, origin and mission alongside the narration."
+      },
+      "target": "Naše předsunuté stanoviště. Poslali nás sem z Nového Londýna pro suroviny ze starého armádního skladu."
+    },
+    {
+      "id": "english.lang:16045",
+      "decision": "accept",
+      "reason": "Use the approved name Předsunuté stanoviště 11 in the map label.",
+      "sourceUtf16Sha256": "68cec5bc7f8cf450e7a4512a1ad6b2b654b5daddef63be5317d11ffdc853b738",
+      "reviewedTargetUtf16Sha256": "f4fa0dff65f84c3de9bcb7f1e6a672d8f3e3f8c99c6ea9d8eab460c811744a69",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:26",
+          "english.lang:542",
+          "english.lang:8965",
+          "english.lang:16044",
+          "english.lang:16046"
+        ],
+        "specialScenes": [],
+        "context": "Read against the history, freight and New London address."
+      },
+      "target": "Předsunuté stanoviště 11"
+    },
+    {
+      "id": "english.lang:16048",
+      "decision": "accept",
+      "reason": "The city's survival and the community's hopes stand or fall together.",
+      "sourceUtf16Sha256": "b67e58736202b3e4d7535485aa0fdc2c66f77e827ccb93c0a4720833322641be",
+      "reviewedTargetUtf16Sha256": "c11dc46ca40748cc2f3713e64b7f8b9e7c7ad39e7b1f54b341107ad6ab263911",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:16047",
+          "english.lang:16049"
+        ],
+        "specialScenes": [],
+        "context": "Check both map captions and preserve the shelter imagery."
+      },
+      "target": "Náš domov, jediný úkryt před smrtícím mrazem. S ním stojí a padá veškerá naše naděje."
+    },
+    {
+      "id": "english.lang:16080",
+      "decision": "accept",
+      "reason": "Scouting uses a natural term for a solitary rocky projection.",
+      "sourceUtf16Sha256": "0a523f1badea1e305ea89f0d6260f0c1b9e6a62e29fbc185d9ff7afd468c9306",
+      "reviewedTargetUtf16Sha256": "b3b772f58a35463b7905703d2fdede624d9c4f929c8de825bbc4b50afd59f439",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:16079",
+          "english.lang:16081",
+          "english.lang:16083"
+        ],
+        "specialScenes": [],
+        "context": "Read the complete sighting and the shorter first-sighting field."
+      },
+      "target": "Nad osamělým skalním výběžkem daleko před námi krouží desítky ptáků.\n\nNa této nepřístupné skále hnízdí spousta ptáků. Na zemi kolem skály se povalují zbytky ryb."
+    },
+    {
+      "id": "english.lang:16083",
+      "decision": "accept",
+      "reason": "Repeat the rocky-outcrop wording in the standalone initial sighting.",
+      "sourceUtf16Sha256": "4490b0197a22acf462be54a732674f6f9d50b6073d49709e8986213c428c5830",
+      "reviewedTargetUtf16Sha256": "f5f361b0d124ece2daf294c334c533bd0aa27344a0ed8af1c89a66a513a1a138",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:16080",
+          "english.lang:16082",
+          "english.lang:16084"
+        ],
+        "specialScenes": [],
+        "context": "Compare the combined text and the nesting-site caption."
+      },
+      "target": "Nad osamělým skalním výběžkem daleko před námi krouží desítky ptáků."
+    },
+    {
+      "id": "english.lang:16088",
+      "decision": "accept",
+      "reason": "Retain birds swooping and going underwater to hunt fish.",
+      "sourceUtf16Sha256": "b5d734ebe46cc20f0d07fe82fd868b0c3468193db30da26892a8bf37ebb8d12b",
+      "reviewedTargetUtf16Sha256": "2697bed58a6b9d719d33cdc8aef5df4f719148bc295f15c8db17f7b752d94476",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:16087",
+          "english.lang:16089"
+        ],
+        "specialScenes": [],
+        "context": "Reread the complete lake report and site label."
+      },
+      "target": "Jezero se hemží rybami. Loví je desítky ptáků, kteří se vrhají k hladině a mizí pod vodou."
+    },
+    {
+      "id": "english.lang:16149",
+      "decision": "accept",
+      "reason": "The scouting party has already taken the usable materials.",
+      "sourceUtf16Sha256": "ba8c77a449692740bec8b4e3a627cb2fb2922944fe70a0c84cf4f6a0bcad4fba",
+      "reviewedTargetUtf16Sha256": "e2c7b9301d9bb718d5a720801baaf5741c61e49839a043215cfeeeb46cb6bb94",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:16148",
+          "english.lang:16150",
+          "english.lang:16151"
+        ],
+        "specialScenes": [],
+        "context": "Distinguish depleted, intact and salvageable locations around Site 120."
+      },
+      "target": "Zcela zničené staveniště generátoru 120. Už jsme odtud vzali všechno, co se nám mohlo hodit."
+    },
+    {
+      "id": "english.lang:16151",
+      "decision": "accept",
+      "reason": "The camp was destroyed by a fire and unrest. Near completion is only the narrator's assessment.",
+      "sourceUtf16Sha256": "14d5db605f05b9a2f7ca50da7eaba27436595fdf312094fad092a85e1604dedf",
+      "reviewedTargetUtf16Sha256": "67e8bee3b2d9cd11f4ab43ce48f576facb5d4b09d99f734b817fcd229302af76",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:16149",
+          "english.lang:16150",
+          "english.lang:16152"
+        ],
+        "specialScenes": [],
+        "context": "Read the original site ID and destruction report with the depleted description."
+      },
+      "target": "Tohle místo až děsivě připomíná náš vlastní tábor, jenže ho zničil požár a nepokoje. Zdá se, že jejich generátor byl před výbuchem skoro hotový."
+    },
+    {
+      "id": "english.lang:16158",
+      "decision": "accept",
+      "reason": "People were evacuated after the collapse; their fate is not given.",
+      "sourceUtf16Sha256": "f0a46d3b887aad0510aaad22695dfeaa09ed38a4e117c5eca3bdae3d08255d9e",
+      "reviewedTargetUtf16Sha256": "8b3f483c7cc5daef5702e5c0d395c7404a0f428e8be1a0167814c4c85b6b8dfb",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:16157",
+          "english.lang:16159",
+          "english.lang:16160"
+        ],
+        "specialScenes": [],
+        "context": "Align the standalone and combined findings."
+      },
+      "target": "Je to uhelný důl, odkud po závalu evakuovali lidi."
+    },
+    {
+      "id": "english.lang:16160",
+      "decision": "accept",
+      "reason": "Repeat the evacuation report and keep the preceding observed absence of activity.",
+      "sourceUtf16Sha256": "a9463282fe4769515a808ed874eb5b091079fdf5fdd4e5be856a3cae525ea500",
+      "reviewedTargetUtf16Sha256": "f175195584c9466f1075a2bb0e57c42325a4f0d87d7b411543523e6be96025ed",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:16158",
+          "english.lang:16159",
+          "english.lang:16161"
+        ],
+        "specialScenes": [],
+        "context": "Compare the two reports and preserve original paragraph breaks."
+      },
+      "target": "Vidíme tam několik průmyslových budov. Žádný kouř ani jiné známky činnosti.\n\nJe to uhelný důl, odkud po závalu evakuovali lidi."
+    }
+  ]
+}

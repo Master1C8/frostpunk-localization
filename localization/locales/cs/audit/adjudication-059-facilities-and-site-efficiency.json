@@ -1,0 +1,211 @@
+{
+  "schemaVersion": 1,
+  "locale": "cs",
+  "role": "coordinator semantic adjudication",
+  "baseline": {
+    "path": "dist/cs-semantic-baseline-20261122/manifest.json",
+    "sha256": "68f32b77d5291d268effdf628e73832c31cdbe8ee45b629a3e8a1b52272dbb5f"
+  },
+  "target": {
+    "path": "dist/cs-ordinary-210-20261122/draft-b1117982363d185d.lang",
+    "sha256": "b1117982363d185defcd577e9dbb9366a9188fb34f28485a90831aa6007b3565"
+  },
+  "model": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "glossarySha256": "0521027bd04b55bfbe724bd3a7f5b6a783c87bdb8fb0cccf56172a97081bce02",
+  "readingReceiptRange": [
+    59,
+    59
+  ],
+  "readingReceipts": [
+    {
+      "path": "localization/locales/cs/audit/semantic-267-270-winterhome-builders-facilities.json",
+      "sha256": "4807c7e9e16fa029f0d152fabefb530cf30c409d3e60b2849821ae9b6094964d",
+      "firstPacket": 267,
+      "lastPacket": 270,
+      "units": 251,
+      "findings": 10,
+      "regressionUnits": 7
+    }
+  ],
+  "decisions": [
+    {
+      "id": "english.lang:15463",
+      "decision": "accept",
+      "reason": "The recurring inspections are more thorough and can predict malfunctions.",
+      "sourceUtf16Sha256": "dd9549983c51ab98c517d63c378bc5736f798c9db94fea7ed77663d2738cd367",
+      "reviewedTargetUtf16Sha256": "f0b19074bb70e2576c93d4481cf293b5591678663586016f31c66151a6ce8b4f",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:15462",
+          "english.lang:15464"
+        ],
+        "specialScenes": [],
+        "context": "Compare the Repair Station unlock and related forecast label."
+      },
+      "target": "Důkladnější pravidelné prohlídky nám umožní předvídat poruchy."
+    },
+    {
+      "id": "english.lang:15495",
+      "decision": "accept",
+      "reason": "Keep per-hour Coal use, the unmodified qualifier and the emitted value.",
+      "sourceUtf16Sha256": "d1ef792e20f99806dd5c059dcb9516d36cd00384150f4f6b322e7072939d075f",
+      "reviewedTargetUtf16Sha256": "d93cbded7d849f4ef10bf6124c614c549d5318b71316ab99b3f2f22f634fa80c",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:15494",
+          "english.lang:15496"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Check the Brazier entry in full and read the amount at 1, 2, 5 and 21."
+      },
+      "target": "Vytváří kolem sebe malou vytápěnou oblast. Spotřeba bez úprav: {TotalUpkeepValue} jedn. uhlí za hodinu."
+    },
+    {
+      "id": "english.lang:15503",
+      "decision": "accept",
+      "reason": "Use common-noun case for Coal in this sentence and keep the exact suffix boundary.",
+      "sourceUtf16Sha256": "3cd45df647f7c96e1cc45e8e431a5589ef9d9694bb1bc028ed5bcb087465d032",
+      "reviewedTargetUtf16Sha256": "e746b7e00f6c482a6a2e072d58072fed5967dc4833822fc82288f82747c74358",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:15502",
+          "english.lang:15504"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Read each permissible plant-limit suffix with the full description."
+      },
+      "target": "Tato budova přivádí na celé staveniště čerstvý vzduch a zvyšuje bezpečnost na všech pracovištích (spotřeba: 25 jedn. uhlí za hodinu).{CustomParameter}"
+    },
+    {
+      "id": "english.lang:15529",
+      "decision": "accept",
+      "reason": "The improved bait and equipment can produce a substantially larger catch.",
+      "sourceUtf16Sha256": "dca8ddfbc33761f42f4bd76ad4b74397e49448d085954440917d77e0c742b9da",
+      "reviewedTargetUtf16Sha256": "b6f631de6b383a558b64d5fa98f3334aabe5ab1aa8859be728ce3222ea54110e",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:15528",
+          "english.lang:15530",
+          "english.lang:15531",
+          "english.lang:15532"
+        ],
+        "specialScenes": [],
+        "context": "Compare both Advanced Fishing Harbour descriptions and their linked Raw Food claim."
+      },
+      "target": "S lepšími návnadami a výstrojí mohou rybáři ulovit podstatně víc ryb."
+    },
+    {
+      "id": "english.lang:15532",
+      "decision": "accept",
+      "reason": "Match the potential catch increase in the corresponding technology description.",
+      "sourceUtf16Sha256": "dca8ddfbc33761f42f4bd76ad4b74397e49448d085954440917d77e0c742b9da",
+      "reviewedTargetUtf16Sha256": "b6f631de6b383a558b64d5fa98f3334aabe5ab1aa8859be728ce3222ea54110e",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:15529",
+          "english.lang:15530",
+          "english.lang:15531",
+          "english.lang:15533"
+        ],
+        "specialScenes": [],
+        "context": "Compare both repeated descriptions."
+      },
+      "target": "S lepšími návnadami a výstrojí mohou rybáři ulovit podstatně víc ryb."
+    },
+    {
+      "id": "english.lang:15592",
+      "decision": "accept",
+      "reason": "The Foragers search for supplies and establish camps; the latter are the source of the Raw Food.",
+      "sourceUtf16Sha256": "c4cc31ddc6cd1af3c4058dfbe1d07c01c966f0d73e70147c130ed2be57605792",
+      "reviewedTargetUtf16Sha256": "168e9a5251bd2349417152b2b8bbaef10eb6a72a0adf44e5b2b92a7ff8a717e9",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:15591",
+          "english.lang:15593"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Read the exact suffix and distinguish the Foragers' Camps from the construction-site destination."
+      },
+      "target": "Umožňuje vysílat sběrače potravy do pustiny, kde hledají zásoby a zřizují tábory sběračů. Odtud pak posílají syrové potraviny do našeho tábora.{CustomParameter}"
+    },
+    {
+      "id": "english.lang:15654",
+      "decision": "revise",
+      "reason": "Powered tools and advanced work organization allow rapid transfer from the docks to stockpiles.",
+      "sourceUtf16Sha256": "fdf6f6130a117ef0bb68f94a4f44181abcfa892d9cf5b03e13f325c13bd0661d",
+      "reviewedTargetUtf16Sha256": "8b2034ed292d9f65e52f5e677747f1b8a35a49d41894df6ae4f09055caaaf70b",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:15653",
+          "english.lang:15655"
+        ],
+        "specialScenes": [],
+        "context": "Compare the basic and advanced Reloading Stations and where the large volume goes."
+      },
+      "target": "Díky strojnímu nářadí a propracované organizaci práce tu pracovníci rychle sbírají celé hory surovin nahromaděných v docích a odvážejí je na místa, kde je skladujeme."
+    },
+    {
+      "id": "english.lang:15662",
+      "decision": "accept",
+      "reason": "Name germ theory in ordinary Czech and keep the claimed historical discovery sequence and coal requirement.",
+      "sourceUtf16Sha256": "fb09dd3fc3d23ef18972ff9801b3cc6e78ac015b18defada1030fb3421cbf9ec",
+      "reviewedTargetUtf16Sha256": "d576eb4a815ff6386789fc8be4b84a486165e5db58ca4f4f754991025b35353e",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:15661",
+          "english.lang:15663"
+        ],
+        "specialScenes": [],
+        "context": "Read the historical note and the separate Bath House effect."
+      },
+      "target": "Léčivé a preventivní účinky koupelí lidé znají už tisíce let, dávno předtím, než teorie choroboplodných zárodků spojila hygienu se zdravím. Aby si naši lidé v tomto drsném podnebí mohli dopřát horké koupele, potřebujeme spoustu uhlí. Účinky koupelí jsou ovšem nesporné."
+    },
+    {
+      "id": "english.lang:15667",
+      "decision": "revise",
+      "reason": "The message is a count of workplaces where this particular Agitator is heard.",
+      "sourceUtf16Sha256": "ef9ca1d775dc953d5050e716480873143846a890c180562c1cda53cdadf63180",
+      "reviewedTargetUtf16Sha256": "296d237ae72adced5dba163e4b017239c427b49b0306ce06890999469d8b1e3f",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:15666",
+          "english.lang:15668",
+          "english.lang:15854"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Compare both exact displays, and check that the field works at 1, 2, 5 and 21."
+      },
+      "target": "Počet pracovišť v doslechu tohoto agitátoru: {Count}."
+    },
+    {
+      "id": "english.lang:15676",
+      "decision": "accept",
+      "reason": "The institution uses an official justice euphemism and presents the treatment of dissenters as motivation for others.",
+      "sourceUtf16Sha256": "46761bbe203dddad1a6f07824a57d6c0637f882b0b65e04505ded8042b229545",
+      "reviewedTargetUtf16Sha256": "d53cad6c9438fcafd158316c9a1c5e522af7ad7a4ebeb9a968bf5505f33235db",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:15675",
+          "english.lang:15677",
+          "english.lang:15851",
+          "english.lang:15852"
+        ],
+        "specialScenes": [],
+        "context": "Compare the three execution building descriptions and keep their distinct scope."
+      },
+      "target": "Ti, kdo by se vám postavili, ohrožují dokončení generátoru. Budou vydáni spravedlnosti, aby to ostatní povzbudilo k práci."
+    }
+  ]
+}

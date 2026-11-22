@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "locale": "cs",
+  "role": "coordinator semantic adjudication",
+  "baseline": {
+    "path": "dist/cs-semantic-baseline-20261122/manifest.json",
+    "sha256": "68f32b77d5291d268effdf628e73832c31cdbe8ee45b629a3e8a1b52272dbb5f"
+  },
+  "target": {
+    "path": "dist/cs-ordinary-210-20261122/draft-b1117982363d185d.lang",
+    "sha256": "b1117982363d185defcd577e9dbb9366a9188fb34f28485a90831aa6007b3565"
+  },
+  "model": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "glossarySha256": "0521027bd04b55bfbe724bd3a7f5b6a783c87bdb8fb0cccf56172a97081bce02",
+  "readingReceiptRange": [
+    63,
+    63
+  ],
+  "readingReceipts": [
+    {
+      "path": "localization/locales/cs/audit/semantic-283-286-reconquest-survey-and-routes.json",
+      "sha256": "7b0807daa9c22ca3604eaafc640b309bc8062848fbe677bbc7ac552577ddf438",
+      "firstPacket": 283,
+      "lastPacket": 286,
+      "units": 241,
+      "findings": 8,
+      "regressionUnits": 5
+    }
+  ],
+  "decisions": [
+    {
+      "id": "english.lang:16418",
+      "decision": "accept",
+      "reason": "Keep the dark oval and the question of a settlement at the bottom.",
+      "sourceUtf16Sha256": "c0ced1c15a301c4dca6badefcc8e26415df270a504dca461d9659ba3a2dd269c",
+      "reviewedTargetUtf16Sha256": "7937de620cf78e980e9886632e9d643064cd9f63248a9a5c855d907cf5d48445",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:16417",
+          "english.lang:16419"
+        ],
+        "specialScenes": [],
+        "context": "Read the complete observation and retain the site identity."
+      },
+      "target": "V rozlehlé bílé pláni nás zaujme tmavý ovál. Je to díra ve sněhu. Kdo ví, třeba je na jejím dně osada?"
+    },
+    {
+      "id": "english.lang:16444",
+      "decision": "reject",
+      "reason": "Osada vyhnanců is the specific named location identified by the narrator. Its proper-name capital should stay.",
+      "sourceUtf16Sha256": "ce0a50ebcaadd5e0b8894fe85cf54fe85c5d6e3c006a6ed3d013e893fcc8238d",
+      "reviewedTargetUtf16Sha256": "207f5583cf3c09dfa8564ef3fcea14ba403878c254da590709a3ce3c47793e5b",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:6038",
+          "english.lang:6043",
+          "english.lang:16443",
+          "english.lang:16445"
+        ],
+        "specialScenes": [],
+        "context": "Read the independent use of the name and the inference about new inhabitants."
+      }
+    },
+    {
+      "id": "english.lang:16456",
+      "decision": "accept",
+      "reason": "The location of the former sea is an inference. The inhabitants receive the scouting party with distrust or outright hostility.",
+      "sourceUtf16Sha256": "606df2193d365b2b96507ab0bd7da683df07f1cf90739eb6ace4a5a8a9bb0c40",
+      "reviewedTargetUtf16Sha256": "73966e8bde2392142a980fafdd014e49d63bf42313d925f4c80fb451157298b4",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:16455",
+          "english.lang:16457",
+          "english.lang:17526"
+        ],
+        "specialScenes": [],
+        "context": "Reread the full exchange and its exact shipwreck counterpart."
+      },
+      "target": "Dorazili jsme do osady postavené kolem vraku. Soudíme, že před příchodem mrazu tu muselo být moře. V osadě žije hodně lidí, ale vítají nás s nedůvěrou, ba až nepřátelsky."
+    },
+    {
+      "id": "english.lang:16488",
+      "decision": "accept",
+      "reason": "The smoke is observed; both repair and habitation are inferences.",
+      "sourceUtf16Sha256": "bbca29a0ee0d8687b9f326658f7242af590e3ba2d908bc1885d1ce1ac56df1d2",
+      "reviewedTargetUtf16Sha256": "5777a8baf69b29694a85359758eae369ef754bbcf354c3cb7ec54e9a16829161",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:16487",
+          "english.lang:16489"
+        ],
+        "specialScenes": [],
+        "context": "Compare the brief observation and name of the site."
+      },
+      "target": "Vidíme dlouhou budovu a nad její střechou stoupá kouř. Vypadá to, že ji nedávno opravili a někdo v ní bydlí."
+    },
+    {
+      "id": "english.lang:16515",
+      "decision": "accept",
+      "reason": "Preserve the selfish leader's misrule and the separate terminal effect of damage and bad operation.",
+      "sourceUtf16Sha256": "056fec95d7ecdff4f205bed241fd03012f4af31204c17a18457d0dca0234c5ee",
+      "reviewedTargetUtf16Sha256": "c73f955baae8aaf5d050890776053a3636dd3f7608f0676d93f43044043a493d",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:7977",
+          "english.lang:16514",
+          "english.lang:16516"
+        ],
+        "specialScenes": [],
+        "context": "Compare with the nearby abandoned Winterhome description."
+      },
+      "target": "Trosky města, které přivedlo k pádu špatné vedení sobeckého a neschopného vůdce. Nakonec ho zničil výbuch špatně obsluhovaného a neopravitelně poškozeného generátoru. Nemysleli jsme si, že se sem ještě někdy vrátíme."
+    },
+    {
+      "id": "english.lang:16538",
+      "decision": "accept",
+      "reason": "The route opens out and leads to the terrace.",
+      "sourceUtf16Sha256": "4d102561b729006ad3859ddc6d5c13a5cafb85ef5c51907eab7aac8ee367cc49",
+      "reviewedTargetUtf16Sha256": "38a22505cf1c17f30ad2a53a8754a2ebd845cd2b65fa9397a928a8efbdb30a06",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:16537",
+          "english.lang:16539"
+        ],
+        "specialScenes": [],
+        "context": "Compare the terrain caption and named destination."
+      },
+      "target": "Cesta před námi se rozšiřuje a vede k horské terase."
+    },
+    {
+      "id": "english.lang:16545",
+      "decision": "revise",
+      "reason": "Zdá se retains the scouts' visual impression and introduces the original sea comparison directly.",
+      "sourceUtf16Sha256": "33741efc512fcb4780c3d022978039ef400ae4c62d7c6f9977df25e16b1e1213",
+      "reviewedTargetUtf16Sha256": "9eb740ee1d4932b9ed1b24a5d7451fb5bdd5c6a82df5145b5327c21af1cb59c9",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:16544",
+          "english.lang:16546"
+        ],
+        "specialScenes": [],
+        "context": "Read alongside the Frozen Sea heading."
+      },
+      "target": "Zdá se, že se terén před námi vlní jako rozbouřené moře."
+    },
+    {
+      "id": "english.lang:16583",
+      "decision": "accept",
+      "reason": "The abandoned rover contains a dead body.",
+      "sourceUtf16Sha256": "b81411cb150d5ed75261294bf0347bce1c31e03f775536da433a3a0719136f9e",
+      "reviewedTargetUtf16Sha256": "465d39d1122e6c27f21054fbc651efd470e1a10de84c883c224356aab13cc352",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:16582",
+          "english.lang:16584"
+        ],
+        "specialScenes": [],
+        "context": "Compare the depleted state with the snow-rover name."
+      },
+      "target": "Opuštěné sněžné vozidlo s mrtvolou uvnitř."
+    }
+  ]
+}

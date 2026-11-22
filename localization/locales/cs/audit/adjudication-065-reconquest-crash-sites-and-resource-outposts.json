@@ -1,0 +1,426 @@
+{
+  "schemaVersion": 1,
+  "locale": "cs",
+  "role": "coordinator semantic adjudication",
+  "baseline": {
+    "path": "dist/cs-semantic-baseline-20261122/manifest.json",
+    "sha256": "68f32b77d5291d268effdf628e73832c31cdbe8ee45b629a3e8a1b52272dbb5f"
+  },
+  "target": {
+    "path": "dist/cs-ordinary-210-20261122/draft-b1117982363d185d.lang",
+    "sha256": "b1117982363d185defcd577e9dbb9366a9188fb34f28485a90831aa6007b3565"
+  },
+  "model": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "glossarySha256": "0521027bd04b55bfbe724bd3a7f5b6a783c87bdb8fb0cccf56172a97081bce02",
+  "readingReceiptRange": [
+    65,
+    65
+  ],
+  "readingReceipts": [
+    {
+      "path": "localization/locales/cs/audit/semantic-291-294-refugees-crash-sites-and-story-outposts.json",
+      "sha256": "072fbee140a5f58461b3aa3c81de861159b73d30c4cb98385705f94d04ea609e",
+      "firstPacket": 291,
+      "lastPacket": 294,
+      "units": 231,
+      "findings": 19,
+      "regressionUnits": 5
+    }
+  ],
+  "decisions": [
+    {
+      "id": "english.lang:16915",
+      "decision": "accept",
+      "reason": "Darkness and a whiteout are separate possible explanations for hitting the ice.",
+      "sourceUtf16Sha256": "78c3a02af9c0635b12c555636c6ddefe05ec082497c725a07d2954d605220b75",
+      "reviewedTargetUtf16Sha256": "9e418ce3d0c01397b1f31e6763f90f7b5882639f13d835abd7514e68a2c62416",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:16914",
+          "english.lang:16916"
+        ],
+        "specialScenes": [],
+        "context": "Compare the observed wreck with the inferred speed and unknown conditions."
+      },
+      "target": "Z rolby je vrak. Když narazila do bloku ledu, musela jet nesmírně rychle. Možná se to stalo za tmy nebo ve vánici, kdy nebylo vidět na krok."
+    },
+    {
+      "id": "english.lang:16924",
+      "decision": "revise",
+      "reason": "The rest of our people made camp because they could not continue. The escort is a proposal.",
+      "sourceUtf16Sha256": "59beb4dcbfcb861aea06f1e03f72c68a2410f8c086cce40800205a30e1e8a119",
+      "reviewedTargetUtf16Sha256": "88c16180ca7087dea1b4f7675cacf96ab5918dc5a88a4f51efbf4b860dd5ee69",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:16923",
+          "english.lang:16925"
+        ],
+        "specialScenes": [],
+        "context": "Retain the reported exhaustion and keep the proposed action separate."
+      },
+      "target": "Ostatní z našich lidí už byli příliš vyčerpaní, než aby pokračovali, a tak se tu utábořili. Měli bychom je doprovodit do města."
+    },
+    {
+      "id": "english.lang:16977",
+      "decision": "accept",
+      "reason": "Use the established supply-site term in the candidate state.",
+      "sourceUtf16Sha256": "269986573dc7f392adaecc43da1a6b4921d8e9cfcb438aacd2a151ee2ebf96ec",
+      "reviewedTargetUtf16Sha256": "2d3cee63a984417a8a9aa3e0ce066d13741e1bc513426c2677ae88bb95889cd8",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:232",
+          "english.lang:234",
+          "english.lang:12594",
+          "english.lang:12595",
+          "english.lang:16674",
+          "english.lang:16680",
+          "english.lang:16976",
+          "english.lang:16978"
+        ],
+        "specialScenes": [],
+        "context": "Compare each actual site label and local description with the resource-outpost tutorial and exact-label repeats."
+      },
+      "target": "Místo pro zásobovací stanoviště"
+    },
+    {
+      "id": "english.lang:16978",
+      "decision": "accept",
+      "reason": "This location is a remote supply site, distinct from the city Outpost Depot.",
+      "sourceUtf16Sha256": "62f682275bfa382b16e3bbd1d207e7fc0981efeb8355ce7db1bd79decedda2f0",
+      "reviewedTargetUtf16Sha256": "4803b9e070720ad85c10c8f139be4056590698e3ba1d94faa135e4876820dfd0",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:232",
+          "english.lang:234",
+          "english.lang:12594",
+          "english.lang:16977",
+          "english.lang:16979",
+          "english.lang:16983"
+        ],
+        "specialScenes": [],
+        "context": "Read the ruined site and limited handling of the dead before establishment."
+      },
+      "target": "Sníh pokrývá trosky i plášť generátoru. Všechny mrtvé pohřbít nedokážeme, ale můžeme aspoň odnést těla z dohledu. Teď tu můžeme zřídit zásobovací stanoviště."
+    },
+    {
+      "id": "english.lang:16983",
+      "decision": "accept",
+      "reason": "Use the established supply-site term in the active state.",
+      "sourceUtf16Sha256": "31f7b66065237c0eca183ec404f45412fbdc170c580eb07f69c99d35237dc3cb",
+      "reviewedTargetUtf16Sha256": "d943eb301823c93be2ca5441ed63aa707ab117d43147f3086b09b7d072566c87",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:232",
+          "english.lang:234",
+          "english.lang:12594",
+          "english.lang:12595",
+          "english.lang:16674",
+          "english.lang:16680",
+          "english.lang:16982",
+          "english.lang:16984"
+        ],
+        "specialScenes": [],
+        "context": "Compare each actual site label and local description with the resource-outpost tutorial and exact-label repeats."
+      },
+      "target": "Fungující zásobovací stanoviště"
+    },
+    {
+      "id": "english.lang:17051",
+      "decision": "accept",
+      "reason": "The automated mine is permanently unusable after salvaging its machinery.",
+      "sourceUtf16Sha256": "54a4ec3fe1b64fcc9fe5c7a808c871dc29e7a4db2fcbdfa8e1c85d2ad8e35b81",
+      "reviewedTargetUtf16Sha256": "73338b022cb20c69cbcb9e8835e964134b807ec8d428d5b91fe512320c20bc79",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:16670",
+          "english.lang:17050",
+          "english.lang:17052",
+          "english.lang:17991"
+        ],
+        "specialScenes": [],
+        "context": "Compare both automated mines and the non-automated equivalent."
+      },
+      "target": "Pozůstatky automatizovaného uhelného dolu. Rozebrali jsme jeho stroje, abychom získali suroviny, a důl už znovu do provozu nevrátíme."
+    },
+    {
+      "id": "english.lang:17053",
+      "decision": "accept",
+      "reason": "The engine is pressurized despite interrupted mining, with no footprints in the snow.",
+      "sourceUtf16Sha256": "4de47b113eb9fded0d8716b37c11a2d54eb59fc0442a79aa9ddd2ae6277ec30f",
+      "reviewedTargetUtf16Sha256": "84675307e1013aaec25a2a4ad678c3a6efe6982b37086ae8ce989ae40bb7fc7e",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:17052",
+          "english.lang:17054",
+          "english.lang:17056",
+          "english.lang:17993"
+        ],
+        "specialScenes": [],
+        "context": "Compare the exact other mine report and separately unlocked state."
+      },
+      "target": "Uhelný důl je automatizovaný. Jeho motor je pod tlakem, ale těžba ustala. Sníh kolem je nepošlapaný a všude panuje zlověstné ticho."
+    },
+    {
+      "id": "english.lang:17055",
+      "decision": "accept",
+      "reason": "Use the established supply-site term in the candidate state.",
+      "sourceUtf16Sha256": "269986573dc7f392adaecc43da1a6b4921d8e9cfcb438aacd2a151ee2ebf96ec",
+      "reviewedTargetUtf16Sha256": "2d3cee63a984417a8a9aa3e0ce066d13741e1bc513426c2677ae88bb95889cd8",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:232",
+          "english.lang:234",
+          "english.lang:12594",
+          "english.lang:12595",
+          "english.lang:16674",
+          "english.lang:16680",
+          "english.lang:17054",
+          "english.lang:17056"
+        ],
+        "specialScenes": [],
+        "context": "Compare each actual site label and local description with the resource-outpost tutorial and exact-label repeats."
+      },
+      "target": "Místo pro zásobovací stanoviště"
+    },
+    {
+      "id": "english.lang:17056",
+      "decision": "accept",
+      "reason": "This location is a remote supply site, distinct from the city Outpost Depot.",
+      "sourceUtf16Sha256": "601b04db288a2ba4c453e01073c9aa7271d8e9f366239741856e7c872cfcdb32",
+      "reviewedTargetUtf16Sha256": "120555f657362b51214e764756bbcaf929fbb40735132d636ef7167b66d9b9cc",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:232",
+          "english.lang:234",
+          "english.lang:12594",
+          "english.lang:17053",
+          "english.lang:17055",
+          "english.lang:17057",
+          "english.lang:17996"
+        ],
+        "specialScenes": [],
+        "context": "Compare the pressurized but stopped mine descriptions and the exact second case."
+      },
+      "target": "Tohle je automatizovaný uhelný důl, div efektivity. Jeho motor je pod tlakem, ale těžba ustala. Můžeme tu zřídit zásobovací stanoviště."
+    },
+    {
+      "id": "english.lang:17061",
+      "decision": "accept",
+      "reason": "Use the established supply-site term in the active state.",
+      "sourceUtf16Sha256": "31f7b66065237c0eca183ec404f45412fbdc170c580eb07f69c99d35237dc3cb",
+      "reviewedTargetUtf16Sha256": "d943eb301823c93be2ca5441ed63aa707ab117d43147f3086b09b7d072566c87",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:232",
+          "english.lang:234",
+          "english.lang:12594",
+          "english.lang:12595",
+          "english.lang:16674",
+          "english.lang:16680",
+          "english.lang:17060",
+          "english.lang:17062"
+        ],
+        "specialScenes": [],
+        "context": "Compare each actual site label and local description with the resource-outpost tutorial and exact-label repeats."
+      },
+      "target": "Fungující zásobovací stanoviště"
+    },
+    {
+      "id": "english.lang:17070",
+      "decision": "accept",
+      "reason": "Use the established supply-site term in the candidate state.",
+      "sourceUtf16Sha256": "269986573dc7f392adaecc43da1a6b4921d8e9cfcb438aacd2a151ee2ebf96ec",
+      "reviewedTargetUtf16Sha256": "2d3cee63a984417a8a9aa3e0ce066d13741e1bc513426c2677ae88bb95889cd8",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:232",
+          "english.lang:234",
+          "english.lang:12594",
+          "english.lang:12595",
+          "english.lang:16674",
+          "english.lang:16680",
+          "english.lang:17069",
+          "english.lang:17071"
+        ],
+        "specialScenes": [],
+        "context": "Compare each actual site label and local description with the resource-outpost tutorial and exact-label repeats."
+      },
+      "target": "Místo pro zásobovací stanoviště"
+    },
+    {
+      "id": "english.lang:17071",
+      "decision": "revise",
+      "reason": "The city's machinery has been shut off, allowing a supply site. Retain exactly one leading ASCII space.",
+      "sourceUtf16Sha256": "faad5b6c59895256b2bc574aefc181aa5a0b6467d865fb50fd9ddd9be59fdceb",
+      "reviewedTargetUtf16Sha256": "c6bb582ee6615ac1de0c209d30c3759f1d0ef219b653224d65c961ee2b27c737",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:5990",
+          "english.lang:17070",
+          "english.lang:17072",
+          "english.lang:17076"
+        ],
+        "specialScenes": [],
+        "context": "Compare the same action and terminology with the earlier Tesla City outcome."
+      },
+      "target": " Město je moderní a pečlivě vystavěné. Teď, když se nám podařilo vypnout smrtící zařízení, tu můžeme zřídit zásobovací stanoviště."
+    },
+    {
+      "id": "english.lang:17076",
+      "decision": "accept",
+      "reason": "Use the established supply-site term in the active state.",
+      "sourceUtf16Sha256": "31f7b66065237c0eca183ec404f45412fbdc170c580eb07f69c99d35237dc3cb",
+      "reviewedTargetUtf16Sha256": "d943eb301823c93be2ca5441ed63aa707ab117d43147f3086b09b7d072566c87",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:232",
+          "english.lang:234",
+          "english.lang:12594",
+          "english.lang:12595",
+          "english.lang:16674",
+          "english.lang:16680",
+          "english.lang:17075",
+          "english.lang:17077"
+        ],
+        "specialScenes": [],
+        "context": "Compare each actual site label and local description with the resource-outpost tutorial and exact-label repeats."
+      },
+      "target": "Fungující zásobovací stanoviště"
+    },
+    {
+      "id": "english.lang:17089",
+      "decision": "accept",
+      "reason": "Use the established supply-site term in the candidate state.",
+      "sourceUtf16Sha256": "269986573dc7f392adaecc43da1a6b4921d8e9cfcb438aacd2a151ee2ebf96ec",
+      "reviewedTargetUtf16Sha256": "2d3cee63a984417a8a9aa3e0ce066d13741e1bc513426c2677ae88bb95889cd8",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:232",
+          "english.lang:234",
+          "english.lang:12594",
+          "english.lang:12595",
+          "english.lang:16674",
+          "english.lang:16680",
+          "english.lang:17088",
+          "english.lang:17090"
+        ],
+        "specialScenes": [],
+        "context": "Compare each actual site label and local description with the resource-outpost tutorial and exact-label repeats."
+      },
+      "target": "Místo pro zásobovací stanoviště"
+    },
+    {
+      "id": "english.lang:17095",
+      "decision": "accept",
+      "reason": "This location is a remote supply site, distinct from the city Outpost Depot.",
+      "sourceUtf16Sha256": "a78b9237877c1682e7da3aa8f9b0a4b7d1d5bf4e60e44b6e2ba8e9f80878c567",
+      "reviewedTargetUtf16Sha256": "7038176880708364f9cbd06be3066e3c52b8b515a845150dcdbee36ce22701a2",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:232",
+          "english.lang:234",
+          "english.lang:12594",
+          "english.lang:17089",
+          "english.lang:17094",
+          "english.lang:17096",
+          "english.lang:17100"
+        ],
+        "specialScenes": [],
+        "context": "Read the former settlement, its warm water and the subsequent viable site."
+      },
+      "target": "Nepatrný kousek moře tu díky horkému prameni nezamrzá. Američané tu proto založili rybářskou vesnici, teď je však opuštěná. Můžeme tu postavit zásobovací stanoviště."
+    },
+    {
+      "id": "english.lang:17100",
+      "decision": "accept",
+      "reason": "Use the established supply-site term in the active state.",
+      "sourceUtf16Sha256": "31f7b66065237c0eca183ec404f45412fbdc170c580eb07f69c99d35237dc3cb",
+      "reviewedTargetUtf16Sha256": "d943eb301823c93be2ca5441ed63aa707ab117d43147f3086b09b7d072566c87",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:232",
+          "english.lang:234",
+          "english.lang:12594",
+          "english.lang:12595",
+          "english.lang:16674",
+          "english.lang:16680",
+          "english.lang:17099",
+          "english.lang:17101"
+        ],
+        "specialScenes": [],
+        "context": "Compare each actual site label and local description with the resource-outpost tutorial and exact-label repeats."
+      },
+      "target": "Fungující zásobovací stanoviště"
+    },
+    {
+      "id": "english.lang:17106",
+      "decision": "accept",
+      "reason": "Use the established supply-site term in the candidate state.",
+      "sourceUtf16Sha256": "269986573dc7f392adaecc43da1a6b4921d8e9cfcb438aacd2a151ee2ebf96ec",
+      "reviewedTargetUtf16Sha256": "2d3cee63a984417a8a9aa3e0ce066d13741e1bc513426c2677ae88bb95889cd8",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:232",
+          "english.lang:234",
+          "english.lang:12594",
+          "english.lang:12595",
+          "english.lang:16674",
+          "english.lang:16680",
+          "english.lang:17105",
+          "english.lang:17107"
+        ],
+        "specialScenes": [],
+        "context": "Compare each actual site label and local description with the resource-outpost tutorial and exact-label repeats."
+      },
+      "target": "Místo pro zásobovací stanoviště"
+    },
+    {
+      "id": "english.lang:17107",
+      "decision": "accept",
+      "reason": "This location is a remote supply site, distinct from the city Outpost Depot.",
+      "sourceUtf16Sha256": "443615eaa506a0c5d5bab5554b6d727c9f3de259c96e2395bc8fceb89533a690",
+      "reviewedTargetUtf16Sha256": "23f8f1ee832d07b317669323858b8f251bba4a0af07d77b25be3f0f3c0d1dae2",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:232",
+          "english.lang:234",
+          "english.lang:12594",
+          "english.lang:17106",
+          "english.lang:17108",
+          "english.lang:17112",
+          "english.lang:17113",
+          "english.lang:17579"
+        ],
+        "specialScenes": [],
+        "context": "Compare the USS Prométheus site and the named resource, and check the repeated shipwreck description."
+      },
+      "target": "Vrak mohutného dreadnoughtu USS Prométheus, v němž je ještě spousta použitelné oceli. Můžeme tu zřídit zásobovací stanoviště."
+    },
+    {
+      "id": "english.lang:17112",
+      "decision": "accept",
+      "reason": "Use the established supply-site term in the active state.",
+      "sourceUtf16Sha256": "31f7b66065237c0eca183ec404f45412fbdc170c580eb07f69c99d35237dc3cb",
+      "reviewedTargetUtf16Sha256": "d943eb301823c93be2ca5441ed63aa707ab117d43147f3086b09b7d072566c87",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:232",
+          "english.lang:234",
+          "english.lang:12594",
+          "english.lang:12595",
+          "english.lang:16674",
+          "english.lang:16680",
+          "english.lang:17111",
+          "english.lang:17113"
+        ],
+        "specialScenes": [],
+        "context": "Compare each actual site label and local description with the resource-outpost tutorial and exact-label repeats."
+      },
+      "target": "Fungující zásobovací stanoviště"
+    }
+  ]
+}

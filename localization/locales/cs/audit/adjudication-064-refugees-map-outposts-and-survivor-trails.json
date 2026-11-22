@@ -1,0 +1,339 @@
+{
+  "schemaVersion": 1,
+  "locale": "cs",
+  "role": "coordinator semantic adjudication",
+  "baseline": {
+    "path": "dist/cs-semantic-baseline-20261122/manifest.json",
+    "sha256": "68f32b77d5291d268effdf628e73832c31cdbe8ee45b629a3e8a1b52272dbb5f"
+  },
+  "target": {
+    "path": "dist/cs-ordinary-210-20261122/draft-b1117982363d185d.lang",
+    "sha256": "b1117982363d185defcd577e9dbb9366a9188fb34f28485a90831aa6007b3565"
+  },
+  "model": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "glossarySha256": "0521027bd04b55bfbe724bd3a7f5b6a783c87bdb8fb0cccf56172a97081bce02",
+  "readingReceiptRange": [
+    64,
+    64
+  ],
+  "readingReceipts": [
+    {
+      "path": "localization/locales/cs/audit/semantic-287-290-refugees-supply-and-survivor-trails.json",
+      "sha256": "1d705781cfe493a15a2db987446eb910b11b8d73b5d5b00149005517c77f714d",
+      "firstPacket": 287,
+      "lastPacket": 290,
+      "units": 239,
+      "findings": 16,
+      "regressionUnits": 0
+    }
+  ],
+  "decisions": [
+    {
+      "id": "english.lang:16670",
+      "decision": "accept",
+      "reason": "Salvaging materials by dismantling the machinery permanently prevents reopening the mine.",
+      "sourceUtf16Sha256": "71138061d773a15220a5ae3b4e77f986f29f9265afc993045da639eaa7805b09",
+      "reviewedTargetUtf16Sha256": "ae0de275b9024cc953a2695a28923c6e0104eb0691476b31a22d63a397364b81",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:16669",
+          "english.lang:16671",
+          "english.lang:16675",
+          "english.lang:17051"
+        ],
+        "specialScenes": [],
+        "context": "Compare the depleted and viable mine alternatives."
+      },
+      "target": "Pozůstatky uhelného dolu. Rozebrali jsme jeho stroje, abychom získali suroviny, a důl už znovu do provozu nevrátíme."
+    },
+    {
+      "id": "english.lang:16672",
+      "decision": "accept",
+      "reason": "The snow is untracked and the eerie silence persists over the abandoned mine.",
+      "sourceUtf16Sha256": "33002ff77cacf3aa11b7b3ce92a2658c7e3d0469e6c899877a2ce3cc6717c623",
+      "reviewedTargetUtf16Sha256": "126324915ec51b581ee30f8b260c247bdb198dfb866481c37ca688ca368cca4d",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:16671",
+          "english.lang:16673",
+          "english.lang:16675"
+        ],
+        "specialScenes": [],
+        "context": "Compare the visible observations with the viable-site description."
+      },
+      "target": "Je to opuštěný uhelný důl. Sníh kolem je nepošlapaný a nad celým místem se rozhostilo zlověstné ticho."
+    },
+    {
+      "id": "english.lang:16674",
+      "decision": "accept",
+      "reason": "Use the established supply-site term in the candidate state.",
+      "sourceUtf16Sha256": "269986573dc7f392adaecc43da1a6b4921d8e9cfcb438aacd2a151ee2ebf96ec",
+      "reviewedTargetUtf16Sha256": "2d3cee63a984417a8a9aa3e0ce066d13741e1bc513426c2677ae88bb95889cd8",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:232",
+          "english.lang:234",
+          "english.lang:12594",
+          "english.lang:12595",
+          "english.lang:16673",
+          "english.lang:16675",
+          "english.lang:16680"
+        ],
+        "specialScenes": [],
+        "context": "Compare each actual site label and local description with the resource-outpost tutorial and exact-label repeats."
+      },
+      "target": "Místo pro zásobovací stanoviště"
+    },
+    {
+      "id": "english.lang:16675",
+      "decision": "accept",
+      "reason": "This location is a remote supply site, distinct from the city Outpost Depot.",
+      "sourceUtf16Sha256": "eb4fe9dd704f21106ceebe4a837e3f868b24400801d677f099a7ef2e0086eb21",
+      "reviewedTargetUtf16Sha256": "025cd878dea702a3bc80ba900b697f8d57bf5915e57e0c59d74e410b28506946",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:232",
+          "english.lang:234",
+          "english.lang:12594",
+          "english.lang:16670",
+          "english.lang:16674",
+          "english.lang:16676"
+        ],
+        "specialScenes": [],
+        "context": "Read the abandoned mine and the option to reopen it for resources."
+      },
+      "target": "Je to opuštěný uhelný důl. Můžeme tu zřídit zásobovací stanoviště."
+    },
+    {
+      "id": "english.lang:16680",
+      "decision": "accept",
+      "reason": "Use the established supply-site term in the active state.",
+      "sourceUtf16Sha256": "31f7b66065237c0eca183ec404f45412fbdc170c580eb07f69c99d35237dc3cb",
+      "reviewedTargetUtf16Sha256": "d943eb301823c93be2ca5441ed63aa707ab117d43147f3086b09b7d072566c87",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:232",
+          "english.lang:234",
+          "english.lang:12594",
+          "english.lang:12595",
+          "english.lang:16674",
+          "english.lang:16679",
+          "english.lang:16681"
+        ],
+        "specialScenes": [],
+        "context": "Compare each actual site label and local description with the resource-outpost tutorial and exact-label repeats."
+      },
+      "target": "Fungující zásobovací stanoviště"
+    },
+    {
+      "id": "english.lang:16714",
+      "decision": "revise",
+      "reason": "The team could be sent to start obtaining Wood from the trees.",
+      "sourceUtf16Sha256": "8eabcbf01827e55aaecaf1f3b35e29936e59f83ac7c20143529e9a2ae84d5ece",
+      "reviewedTargetUtf16Sha256": "81c0a6329354003683a9462bbac6d6ec97bf1995b95b98b35953ed36cdd9118a",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:16713",
+          "english.lang:16715",
+          "english.lang:16717",
+          "english.lang:17978"
+        ],
+        "specialScenes": [],
+        "context": "Read the two exact Forest reports and the distinct Sawmill outcome."
+      },
+      "target": "V lese je pozoruhodně málo sněhu. Mohli bychom sem vyslat předsunutý tým a začít z místních stromů získávat dřevo."
+    },
+    {
+      "id": "english.lang:16716",
+      "decision": "accept",
+      "reason": "Use the established supply-site term in the candidate state.",
+      "sourceUtf16Sha256": "269986573dc7f392adaecc43da1a6b4921d8e9cfcb438aacd2a151ee2ebf96ec",
+      "reviewedTargetUtf16Sha256": "2d3cee63a984417a8a9aa3e0ce066d13741e1bc513426c2677ae88bb95889cd8",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:232",
+          "english.lang:234",
+          "english.lang:12594",
+          "english.lang:12595",
+          "english.lang:16674",
+          "english.lang:16680",
+          "english.lang:16715",
+          "english.lang:16717"
+        ],
+        "specialScenes": [],
+        "context": "Compare each actual site label and local description with the resource-outpost tutorial and exact-label repeats."
+      },
+      "target": "Místo pro zásobovací stanoviště"
+    },
+    {
+      "id": "english.lang:16717",
+      "decision": "accept",
+      "reason": "The trees offer a sustained supply after hypothetical construction.",
+      "sourceUtf16Sha256": "49abdc151f9dd2360a1793d5503f4897227de597ea76bf6f038fd2555f3dbee4",
+      "reviewedTargetUtf16Sha256": "92d7f5b5451dbe870993d98ad37c560a52c24054fb6f45326239ea320be7e2b6",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:16714",
+          "english.lang:16716",
+          "english.lang:16718",
+          "english.lang:16723",
+          "english.lang:17981"
+        ],
+        "specialScenes": [],
+        "context": "Reread the conditional team dispatch and the actual shipment description."
+      },
+      "target": "Kdybychom sem vyslali předsunutý tým, mohl by tu postavit pilu. Díky množství stromů bychom měli na dlouhou dobu zajištěný přísun dřeva."
+    },
+    {
+      "id": "english.lang:16722",
+      "decision": "accept",
+      "reason": "Use the established supply-site term in the active state.",
+      "sourceUtf16Sha256": "31f7b66065237c0eca183ec404f45412fbdc170c580eb07f69c99d35237dc3cb",
+      "reviewedTargetUtf16Sha256": "d943eb301823c93be2ca5441ed63aa707ab117d43147f3086b09b7d072566c87",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:232",
+          "english.lang:234",
+          "english.lang:12594",
+          "english.lang:12595",
+          "english.lang:16674",
+          "english.lang:16680",
+          "english.lang:16721",
+          "english.lang:16723"
+        ],
+        "specialScenes": [],
+        "context": "Compare each actual site label and local description with the resource-outpost tutorial and exact-label repeats."
+      },
+      "target": "Fungující zásobovací stanoviště"
+    },
+    {
+      "id": "english.lang:16731",
+      "decision": "accept",
+      "reason": "Use the established supply-site term in the candidate state.",
+      "sourceUtf16Sha256": "269986573dc7f392adaecc43da1a6b4921d8e9cfcb438aacd2a151ee2ebf96ec",
+      "reviewedTargetUtf16Sha256": "2d3cee63a984417a8a9aa3e0ce066d13741e1bc513426c2677ae88bb95889cd8",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:232",
+          "english.lang:234",
+          "english.lang:12594",
+          "english.lang:12595",
+          "english.lang:16674",
+          "english.lang:16680",
+          "english.lang:16730",
+          "english.lang:16732"
+        ],
+        "specialScenes": [],
+        "context": "Compare each actual site label and local description with the resource-outpost tutorial and exact-label repeats."
+      },
+      "target": "Místo pro zásobovací stanoviště"
+    },
+    {
+      "id": "english.lang:16737",
+      "decision": "accept",
+      "reason": "Use the established supply-site term in the active state.",
+      "sourceUtf16Sha256": "31f7b66065237c0eca183ec404f45412fbdc170c580eb07f69c99d35237dc3cb",
+      "reviewedTargetUtf16Sha256": "d943eb301823c93be2ca5441ed63aa707ab117d43147f3086b09b7d072566c87",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:232",
+          "english.lang:234",
+          "english.lang:12594",
+          "english.lang:12595",
+          "english.lang:16674",
+          "english.lang:16680",
+          "english.lang:16736",
+          "english.lang:16738"
+        ],
+        "specialScenes": [],
+        "context": "Compare each actual site label and local description with the resource-outpost tutorial and exact-label repeats."
+      },
+      "target": "Fungující zásobovací stanoviště"
+    },
+    {
+      "id": "english.lang:16774",
+      "decision": "accept",
+      "reason": "The ships made for shelter in this spot; no port infrastructure is stated.",
+      "sourceUtf16Sha256": "5c4b03cb389c249543426ca1a2ceecf385e762126f93e737772d137cc661240f",
+      "reviewedTargetUtf16Sha256": "b3583cf3701eccddac89fc3619207932dcdb89723d0c469d64adca585a0dd4fb",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:16773",
+          "english.lang:16775"
+        ],
+        "specialScenes": [],
+        "context": "Read the coastal recollection and the Landing Site label."
+      },
+      "target": "Tady jsme vystoupili na břeh. Sem do bezpečí mířily všechny lodě připlouvající z Británie. Teď je oceán zamrzlý, kam až oko dohlédne."
+    },
+    {
+      "id": "english.lang:16825",
+      "decision": "accept",
+      "reason": "Use a past interval without a crossing and retain the near invisibility of the trail.",
+      "sourceUtf16Sha256": "8507db2937bc426a32262015e23e084c6b45ad2c43b8341b4ef18aa73714e481",
+      "reviewedTargetUtf16Sha256": "d3782d41fc8ab491dc562f3ce03030ad057f6c6353a029272cab9d6b7e7fdf8d",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:16824",
+          "english.lang:16826"
+        ],
+        "specialScenes": [],
+        "context": "Compare the White Pass report with its site names."
+      },
+      "target": "Vítr se žene úzkou roklí mezi skalními stěnami a šlehá nás ostrými krystalky ledu. Stezku sotva vidíme. Už nějakou dobu tudy nikdo neprošel."
+    },
+    {
+      "id": "english.lang:16843",
+      "decision": "revise",
+      "reason": "The vessels are already crushed and stripped except for securely bolted items.",
+      "sourceUtf16Sha256": "1006e72bedef8d34cfef4eaa64b7706080c5a383d66601b8241f23b83b859df9",
+      "reviewedTargetUtf16Sha256": "f4915416d2f09b4363ee94122d4ee3157f7cd2fd3c4460f9abb5675cccca83e8",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:16842",
+          "english.lang:16844"
+        ],
+        "specialScenes": [],
+        "context": "Retain the narrator's theft from the lords and the completed damage."
+      },
+      "target": "Lodě, které jsme ukradli lordům. Rozdrtil je led a zmizelo z nich všechno, co nebylo pevně přišroubované."
+    },
+    {
+      "id": "english.lang:16861",
+      "decision": "accept",
+      "reason": "The snow covers only part of the boat and consists of thick layers.",
+      "sourceUtf16Sha256": "ffac3544f78f711a3945be05ca249238df320e512f89f7df45930577e11c7e0d",
+      "reviewedTargetUtf16Sha256": "43e042e9d8a5d9dd6ae2a353c8f45ecc99169636d7f481efdcbf9bc3b61e7287",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:16860",
+          "english.lang:16862",
+          "english.lang:17554"
+        ],
+        "specialScenes": [],
+        "context": "Compare the exact counterpart and Fishing Boat label."
+      },
+      "target": "Je to velká rybářská loď. Zčásti ji zakrývají silné vrstvy sněhu."
+    },
+    {
+      "id": "english.lang:16891",
+      "decision": "accept",
+      "reason": "The body hangs from the tree at the top of a low hill. No manner of death is stated.",
+      "sourceUtf16Sha256": "233b3063bec667ac6cdd14515ff3d94e3cc524ea837f1030938f3829752427bd",
+      "reviewedTargetUtf16Sha256": "9caef2286663773f3563ecda84055d3724bba5241f18c4975449c275fdc73a77",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:16890",
+          "english.lang:16892"
+        ],
+        "specialScenes": [],
+        "context": "Read the visual report and subsequent label as separate fields."
+      },
+      "target": "Uprostřed nekonečné bílé pláně se zvedá malý kopec. Na jeho vrcholku visí ze zmrzlého stromu mrtvé tělo."
+    }
+  ]
+}
