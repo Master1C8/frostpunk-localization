@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "locale": "hu",
+  "baseline": {
+    "path": "dist/hu-semantic-baseline-20261123/manifest.json",
+    "sha256": "d4d364e04b3297c9523e2ee96e7644140e37035462dc15396e0e376571974532"
+  },
+  "reviewedTarget": {
+    "path": "dist/hu-ordinary-342-20261123/draft-b70b04d872d88460.lang",
+    "sha256": "b70b04d872d8846064a0820d1975fb0013d723d028ee5cf0853ba08ca1ab3320"
+  },
+  "reviewer": "coordinator",
+  "model": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "packets": [
+    {
+      "id": 15,
+      "observation": "Read the full final baseline-building groups. Verified drilling output, the watchmen's neighborhood role, underground shelter purpose, the 10-person bunkhouse and the nighttime cold benefit.",
+      "findings": [],
+      "packet": {
+        "path": "dist/hu-semantic-baseline-20261123/packet-015.jsonl",
+        "sha256": "418d11847371478b803741a892ff4e70ab332ee5442c3c093ba5dbde8396be91"
+      },
+      "ids": [
+        "english.lang:319",
+        "english.lang:320",
+        "english.lang:321",
+        "english.lang:322",
+        "english.lang:323",
+        "english.lang:324",
+        "english.lang:325",
+        "english.lang:326",
+        "english.lang:327",
+        "english.lang:328",
+        "english.lang:329"
+      ]
+    },
+    {
+      "id": 16,
+      "observation": "Read all 139 distinct credits labels in their compiled contexts. Reconstructed all 201 editable spans against the ordered credits contract and verified the complete compiled credits string, including protected names, markers, padding and legal notices.",
+      "findings": [
+        {
+          "stableId": "english.lang:330",
+          "label": "- ON THE EDGE DLC LEADS -",
+          "reason": "The existing heading produces the ungrammatical double article AZ A PEREMEN outside the standalone title.",
+          "proposedWording": "- A PEREMEN DLC VEZETŐI -"
+        },
+        {
+          "stableId": "english.lang:330",
+          "label": "ON THE EDGE BABIES",
+          "reason": "The existing heading introduces a double article after the Frostpunk prefix.",
+          "proposedWording": "A PEREMEN BABÁI"
+        },
+        {
+          "stableId": "english.lang:330",
+          "label": "ON THE EDGE PETS",
+          "reason": "The existing heading introduces a double article after the Frostpunk prefix.",
+          "proposedWording": "A PEREMEN HÁZI KEDVENCEI"
+        },
+        {
+          "stableId": "english.lang:330",
+          "label": "ORIGINALLY CREATED FOR PC BY",
+          "reason": "The assembled Hungarian sentence leaves Frostpunk unmarked as the object of készítette.",
+          "proposedWording": "CÍMŰ JÁTÉKOT EREDETILEG PC-RE KÉSZÍTETTE A"
+        }
+      ],
+      "packet": {
+        "path": "dist/hu-semantic-baseline-20261123/packet-016.jsonl",
+        "sha256": "0f497c594df50a4d875df4a31f9b713ecb367e475f41fca1c1ddd1db9acbf74b"
+      },
+      "ids": [
+        "english.lang:330"
+      ]
+    }
+  ],
+  "reviewedUnits": 12,
+  "status": "partial semantic audit; proposals pending adjudication and correction"
+}
