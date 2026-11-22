@@ -33303,9 +33303,9 @@
       "runtimeLanguageId": "HungarianVN",
       "translatedReviewedUnits": 22541,
       "sourceDenominator": 23479,
-      "status": "corrected Hungarian draft rebuilt; exact dependency closure pending",
+      "status": "corrected draft and independent review closure verified",
       "scope": "Local standard Hungarian text and fonts for Frostpunk GOG macOS x86_64, content 1.6.1.",
-      "currentStage": "semantic-audit",
+      "currentStage": "editorial",
       "sourceBinding": {
         "inputs": [
           {
@@ -33514,9 +33514,9 @@
         "glossary": "passed with retained evidence",
         "probe": "scoped runtime checks passed; owner authorized translation with remaining visual and native checks open",
         "translate-edit": "complete contextual translation and immediate editing for all 23475 LANG occurrences and four native units; eleven special-scene drafts verified",
-        "semantic-audit": "Baseline reading and adjudication complete. Applied corrections and verified identical normal builds. Exact dependency rereads pending.",
+        "semantic-audit": "Baseline read and corrections complete; exact rebuilt dependency closure verified and sent to the independent stage.",
         "editorial": "not-run",
-        "resources": "static draft bitmap coverage passed; corrected text and game QA still pending",
+        "resources": "Corrected draft passed static bitmap coverage. Runtime glyph and layout checks remain open.",
         "package": "not-run",
         "runtime": "not-run",
         "screenshot-upload": "not-applicable to local delivery",
@@ -33537,18 +33537,18 @@
           "scope": "Current chat cumulative preparatory usage. Cached input is included in input. Reasoning is included in output. Later verification and reporting are outside the cutoff."
         },
         "chatThroughLatestMeasurementCutoff": {
-          "cutoffUtc": "2026-11-22T22:49:18.872Z",
+          "cutoffUtc": "2026-11-22T23:10:51.284Z",
           "cumulativeTokens": {
-            "input_tokens": 492277867,
-            "cached_input_tokens": 488382336,
-            "output_tokens": 955714,
-            "reasoning_output_tokens": 71632,
-            "total_tokens": 493233581
+            "input_tokens": 529761224,
+            "cached_input_tokens": 525588480,
+            "output_tokens": 1004314,
+            "reasoning_output_tokens": 82743,
+            "total_tokens": 530765538
           },
           "scope": "Current chat cumulative localization usage through this measurement. Later verification and reporting are outside the cutoff."
         }
       },
-      "nextAction": "Freeze the corrected text dependency closure with mandatory regressions, prepare independent review, and verify current font coverage.",
+      "nextAction": "Use the separately authorized independent read-only reviewer on this immutable corrected closure.",
       "updatedAt": "2026-11-23",
       "configuration": {
         "path": "localization/locales/hu/translation.json",
@@ -42515,11 +42515,15 @@
       },
       "fontCorpusCoverage": {
         "receipt": {
+          "path": "dist/hu-semantic-corrections-20261123/font-coverage.json",
+          "sha256": "813978a427ffa2c353db268fed0ab68dce7a10bf34983be8caaec3f079e872b1"
+        },
+        "status": "Corrected Hungarian draft passed bitmap coverage for four mapped game faces and the Hungarian picker. Recheck after later wording changes.",
+        "inheritedPickerNote": "Six Thai characters in inherited picker rows lack drawable records in this atlas. The Hungarian picker and original stored language names have complete static coverage.",
+        "previousDraftReceipt": {
           "path": "dist/hu-semantic-baseline-20261123/font-coverage.json",
           "sha256": "2a09872f7ea6b8fbb6a0b36548e8db5054532c0fc97ffe2822ff95ad9be0e33a"
-        },
-        "status": "Hungarian draft bitmap coverage passed for four game faces and the Hungarian picker. Recheck after semantic corrections.",
-        "inheritedPickerNote": "Six Thai characters in inherited picker rows lack drawable records in this atlas. The Hungarian picker and original stored language names have complete static coverage."
+        }
       },
       "editorialAuthorization": {
         "status": "approved for one independent read-only reviewer",
@@ -42543,6 +42547,26 @@
           "path": "dist/hu-semantic-corrections-20261123/rebuild/verification.json",
           "sha256": "f0c06f9bc5e781683065d6e7f5a7a152d99a51eeb660754bb7f3bc4b89117b25"
         }
+      },
+      "independentReviewInput": {
+        "manifest": {
+          "path": "dist/hu-editorial-closure-01-refined-20261123/manifest.json",
+          "sha256": "b4a11d76d9a8ff8d5171ab3002ab4059e4454f88ec39ec8687ea766ac8a5bee8"
+        },
+        "target": {
+          "path": "dist/hu-semantic-corrections-20261123/build/draft-49e672713fc92ec7.lang",
+          "sha256": "49e672713fc92ec71b456fd3de45d3d169452d78297f9f6eeb33118175275e5e"
+        },
+        "closureUnits": 10247,
+        "changedUnits": 1286,
+        "mandatoryRegressionUnits": 4352,
+        "packets": 183,
+        "closureIdsSha256": "378ecd802cb35bc2b10d7e4c7858a2925449bdfec0a27d5d6d4841afe8ed1871",
+        "structuredText": {
+          "creditHeadingSpans": 201,
+          "timedSubtitleCues": 59
+        },
+        "structureAndPacketVerification": "Checked source and current LANG/native values, all packet IDs/hashes, and replayed 201 credit spans and 59 subtitle cues."
       }
     },
     "nl": {

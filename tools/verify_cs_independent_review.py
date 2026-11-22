@@ -13,9 +13,9 @@ from verify_ar_independent_review import REVIEWER, manifest_output, verify_struc
 from verify_cs_semantic_adjudication import pinned
 
 
-def preflight(reference):
+def preflight(reference, locale='cs'):
     manifest = load(pinned(reference))
-    assert manifest['locale'] == 'cs' and manifest['cycle'] == 1
+    assert manifest['locale'] == locale and manifest['cycle'] == 1
     applied = load(pinned(manifest['application']))
     baseline = load(pinned(manifest['baseline']))
     assert applied['baseline'] == manifest['baseline'] and applied['afterLang'] == manifest['target']
@@ -63,7 +63,7 @@ def preflight(reference):
     # Replay the structured worksheets from the exact compiled text.
     build = load(pinned(applied['buildVerification']))
     assert build['compiledLangSha256'] == manifest['target']['sha256']
-    glossary = output('glossary-cs.json')
+    glossary = output(f'glossary-{locale}.json')
     assert sha(glossary) == build['targetGlossaryLayerSha256'] and len(load(glossary)) == 328
     derived, = [r['derived'] for r in build['batches'] if 'headingsPath' in r['derived']]
     contract = load(pinned({'path': str(DEFAULT_CONTRACT), 'sha256': derived['contractSha256']}))
