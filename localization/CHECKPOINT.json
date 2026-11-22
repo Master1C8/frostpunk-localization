@@ -33301,11 +33301,11 @@
     },
     "hu": {
       "runtimeLanguageId": "HungarianVN",
-      "translatedReviewedUnits": 32,
+      "translatedReviewedUnits": 293,
       "sourceDenominator": 23479,
       "status": "needs-review",
       "scope": "Local standard Hungarian text and fonts for Frostpunk GOG macOS x86_64, content 1.6.1.",
-      "currentStage": "probe",
+      "currentStage": "translate-edit",
       "sourceBinding": {
         "inputs": [
           {
@@ -33505,14 +33505,15 @@
         "runtime": {
           "path": "localization/locales/hu/probe/synthetic-runtime-20261122.json",
           "sha256": "a77e7aa75b070e03fb113352c94d83fb331c83db09a8666e52937b646cf5aaad"
-        }
+        },
+        "ownerRiskDecision": "Owner explicitly answered Proceed with translation and keep QA open for the remaining Hungarian early runtime and visual checks."
       },
       "stages": {
         "scope": "passed",
         "source": "passed for declared shared static scope",
         "glossary": "passed with retained evidence",
-        "probe": "needs-review for remaining visual and native checks",
-        "translate-edit": "seven bounded special-scene drafts with immediate editing; ordinary translation pending",
+        "probe": "scoped runtime checks passed; owner authorized translation with remaining visual and native checks open",
+        "translate-edit": "nine complete special-scene drafts and two in progress; ordinary translation pending",
         "semantic-audit": "not-run",
         "editorial": "not-run",
         "resources": "not-run on final corpus",
@@ -33536,35 +33537,37 @@
           "scope": "Current chat cumulative preparatory usage. Cached input is included in input. Reasoning is included in output. Later verification and reporting are outside the cutoff."
         },
         "chatThroughLatestMeasurementCutoff": {
-          "cutoffUtc": "2026-11-22T15:44:52.193Z",
+          "cutoffUtc": "2026-11-22T16:10:52.935Z",
           "cumulativeTokens": {
-            "input_tokens": 30813175,
-            "cached_input_tokens": 30568576,
-            "output_tokens": 50329,
-            "reasoning_output_tokens": 12047,
-            "total_tokens": 30863504
+            "input_tokens": 39975353,
+            "cached_input_tokens": 39674240,
+            "output_tokens": 77415,
+            "reasoning_output_tokens": 15223,
+            "total_tokens": 40052768
           },
-          "scope": "Current chat cumulative setup, runtime and bounded drafting usage. It includes the earlier setup subtotal. Later verification and reporting are outside the cutoff."
+          "scope": "Current chat cumulative setup, runtime and bounded drafting usage through this measurement. Later verification and reporting are outside the cutoff."
         }
       },
-      "nextAction": "Resolve the owner decision on remaining early feasibility checks. Complete the four other special-scene drafts and close all eleven adaptation decisions before ordinary batches.",
+      "nextAction": "Resume missing FP-DYNAMIC and FP-CINEMATIC units by complete contextual group, bind all eleven special-scene decisions, and continue ordinary translation with runtime and visual QA still open.",
       "updatedAt": "2026-11-22",
       "configuration": {
         "path": "localization/locales/hu/translation.json",
-        "sha256": "e8d01572bb63e1f397e058ac55df9f6a8e8d9e622f10d060cbcde01d79e1be49"
+        "sha256": "8e9087e9fc8fa5b17989bddfbe233e2b3836ef4e98cb2335c86ccbb172b97bf8"
       },
       "draft": {
         "status": "bounded special-scene preparation in progress",
-        "dispositions": 33,
-        "translatedAndImmediatelyEditedLangRecords": 32,
-        "intentionalUnchangedLangRecords": 1,
+        "dispositions": 296,
+        "translatedAndImmediatelyEditedLangRecords": 293,
+        "intentionalUnchangedLangRecords": 3,
         "nativeDispositions": 0,
         "ordinaryDispositions": 0,
         "totalSpecialScenes": 11,
         "completeSpecialSceneDrafts": [
+          "FP-COND",
           "FP-SUBTITLE",
           "FP-FOLIO",
           "FP-TRAIN",
+          "FP-CREDITS",
           "FP-AUNT-BERTHA",
           "FP-PLACEHOLDER-VERSE",
           "FP-REACTION-ALLUSIONS",
@@ -33638,15 +33641,220 @@
               "cueSha256": "4deb4e045d2097dcd74118af4570a731d634af131e53481bc619873ef94b9854",
               "cues": 59
             }
+          },
+          {
+            "path": "localization/locales/hu/batches/008-credits.json",
+            "sha256": "100698b24811f36011012fcba93df4b301159721e17290425eae92a6108590da",
+            "caseGroups": {
+              "FP-CREDITS": []
+            },
+            "dispositions": 1,
+            "derived": {
+              "headingsPath": "localization/locales/hu/credits/headings.json",
+              "headingsSha256": "9243fd951d911d3ef020a7a2d058ec912930559e53f27a39105eb67271cbe330",
+              "contractSha256": "1de01b6345f8f1c6533b02e6bbb731d8df49087b0f9441ecfa372636a377ca2f",
+              "headings": 201
+            }
+          },
+          {
+            "path": "localization/locales/hu/batches/009-conditional-buildings-and-strikes.json",
+            "sha256": "9fef884796798cbe5bf950208b9f3fe3a9a47c2515dc5ad72f88273a0fa8ec75",
+            "caseGroups": {
+              "FP-COND": [
+                "Buildings/Beacon/",
+                "Buildings/PrefabFractory/",
+                "Errors/Buildings/",
+                "Errors/Streets/",
+                "Generated/DilemmasConfig/Dilemmas/Builders - Simple Version Snops/Entries/[Health] E: Protest/",
+                "Generated/DilemmasConfig/Dilemmas/Builders - Simple Version Snops/Entries/[Health] S: Assembly/",
+                "Generated/DilemmasConfig/Dilemmas/Builders - Simple Version Snops/Entries/[Health] S: CTA/",
+                "Generated/DilemmasConfig/Dilemmas/Builders - Simple Version Snops/Entries/[No food] E: Protest/",
+                "Generated/DilemmasConfig/Dilemmas/Builders - Simple Version Snops/Entries/[No food] S: CTA/",
+                "Generated/DilemmasConfig/Dilemmas/Builders - Simple Version Snops/Entries/[No shelter] E: Protest/",
+                "Generated/DilemmasConfig/Dilemmas/Builders - Simple Version Snops/Entries/[No shelter] S: Assembly/",
+                "Generated/DilemmasConfig/Dilemmas/Builders - Simple Version Snops/Entries/[No shelter] S: CTA/",
+                "Generated/DilemmasConfig/Dilemmas/Builders - Simple Version Snops/Entries/[Safety] S: CTA/",
+                "Generated/DilemmasConfig/Dilemmas/Builders - Simple Version Snops/Entries/[Temperature - Home] E: Protest/",
+                "Generated/DilemmasConfig/Dilemmas/Builders - Simple Version Snops/Entries/[Temperature - Home] S: Assembly/",
+                "Generated/DilemmasConfig/Dilemmas/Builders - Simple Version Snops/Entries/[Temperature - Home] S: CTA/"
+              ]
+            },
+            "dispositions": 16,
+            "derived": {}
+          },
+          {
+            "path": "localization/locales/hu/batches/010-conditional-protests-and-evacuation.json",
+            "sha256": "68ea1aa7533cc66ea6fc5e48b0a6b3a3c54b041b858656e6318e39cde890e675",
+            "caseGroups": {
+              "FP-COND": [
+                "Generated/DilemmasConfig/Dilemmas/Builders - Simple Version Snops/Entries/[Temperature - work] E: Protest/",
+                "Generated/DilemmasConfig/Dilemmas/Builders - Simple Version Snops/Entries/[Temperature - work] S: Assembly/",
+                "Generated/DilemmasConfig/Dilemmas/Builders - Simple Version Snops/Entries/[Temperature - work] S: CTA/",
+                "Generated/DilemmasConfig/Dilemmas/Builders - Simple Version Snops/Entries/[miniSNOPS] S: Corpse disposal (protest)/",
+                "Generated/DilemmasConfig/Dilemmas/Builders - Simple Version Snops/Entries/[miniSNOPS] S: Decent food (protest)/",
+                "Generated/DilemmasConfig/Dilemmas/Builders - Simple Version Snops/Entries/[miniSNOPS] S: Double Shift (protest)/",
+                "Generated/DilemmasConfig/Dilemmas/Builders - Simple Version Snops/Entries/[miniSNOPS] S: Emergency shift (protest)/",
+                "Generated/DilemmasConfig/Dilemmas/Builders - Simple Version Snops/Entries/[miniSNOPS] S: Work rigors (protest)/",
+                "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]E: [Cut-off] 4 - Last delivery (Plea-Agreed)/",
+                "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]E: [Cut-off] 4 - Last delivery (Plea-Convinced)/",
+                "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]E: [Cut-off] 4 - Last delivery (Plea-Refused)/",
+                "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]E: [Cut-off] 4 - Last delivery (Sedition-NoPatrol)/",
+                "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]E: [Cut-off] 4 - Last delivery (Sedition-Patrol)/",
+                "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Act III] Best served cold/",
+                "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Act III] Coal resources/",
+                "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Act III] No way out/"
+              ]
+            },
+            "dispositions": 16,
+            "derived": {}
+          },
+          {
+            "path": "localization/locales/hu/batches/011-conditional-letters-telegrams-and-outcomes.json",
+            "sha256": "66676d5795ca7df4a847929433ecfd1b87a476f1afcda29a95e3ac05d5e5faa3",
+            "caseGroups": {
+              "FP-COND": [
+                "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Act III] Power hungry/",
+                "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Act III] Too damned cold/",
+                "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Act III] Wood resources/",
+                "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Letters] Father I/",
+                "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Letters] Photo I/",
+                "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Letters] Raj/",
+                "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Letters] War/",
+                "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Telegram] 2 - Political crisis NEW/",
+                "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Telegram] 3a - Lost contact/",
+                "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Telegram] 3b - Last resort (no workers)/",
+                "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Telegram] 3c - Workers fate (no workers)/",
+                "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Telegram] 4 - Chaos rising/",
+                "Generated/DilemmasConfig/Dilemmas/Default/Entries/[Economy Hints]S: First steam core building/",
+                "Generated/DilemmasConfig/Dilemmas/Fails/Entries/[Discontent Related Events]M: Let The World Burn (unrest)/",
+                "Generated/DilemmasConfig/Dilemmas/Fails/Entries/[Extinction]M: All citizen died/",
+                "Generated/DilemmasConfig/Dilemmas/Fails/Entries/[Hope Related Event]M: Hope fail/",
+                "Generated/DilemmasConfig/Dilemmas/Reconquest Scenario - Diplomacy/Entries/[Diplomacy] New London 00 -Hub/",
+                "Generated/DilemmasConfig/Dilemmas/Reconquest Scenario - Diplomacy/Entries/[Diplomacy] New London 01a -Quest/"
+              ]
+            },
+            "dispositions": 18,
+            "derived": {}
+          },
+          {
+            "path": "localization/locales/hu/batches/012-conditional-quests-effects-and-ui.json",
+            "sha256": "f06ebcb1ad921442a520941f565dd840eacac0ddc46edce3561364659772f4fc",
+            "caseGroups": {
+              "FP-COND": [
+                "Generated/DilemmasConfig/Dilemmas/Reconquest Scenario - Diplomacy/Entries/[Diplomacy] Seedling Farm 0 - initialisation/",
+                "Generated/GameErrorsConfig/Errors/Policies and Sociotechs/Entries/SociotechActivationHopeTooLow/",
+                "Generated/MessagesConfig/Messages/Builders - SNOPS/Entries/[Quest] Food FAIL/",
+                "Generated/MessagesConfig/Messages/Builders - SNOPS/Entries/[Quest] Improve medical care FAIL/",
+                "Generated/MessagesConfig/Messages/Builders - SNOPS/Entries/[Quest] Provide shelter FAIL/",
+                "Generated/MessagesConfig/Messages/Builders - SNOPS/Entries/[Quest] Temprature FAIL/",
+                "Generated/MessagesConfig/Messages/Builders - SNOPS/Entries/[Quest] Work Safety FAIL/",
+                "Generated/MessagesConfig/Messages/Builders - SNOPS/Entries/[_Quest] miniSNOPs Better Food FAIL/",
+                "Generated/MessagesConfig/Messages/Builders - SNOPS/Entries/[_Quest] miniSNOPs Corpse Disposal FAIL/",
+                "Generated/MessagesConfig/Messages/Builders - SNOPS/Entries/[_Quest] miniSNOPs Decent Food FAIL/",
+                "Generated/MessagesConfig/Messages/Builders - SNOPS/Entries/[_Quest] miniSNOPs Emergency Shifts FAIL/",
+                "Generated/MessagesConfig/Messages/Builders - SNOPS/Entries/[_Quest] miniSNOPs Short Shift FAIL/",
+                "Generated/MessagesConfig/Messages/Builders - SNOPS/Entries/[_Quest] miniSNOPs Work Rigors FAIL/",
+                "Generated/MessagesConfig/Messages/Builders Scenario/Entries/[Builders] Pass Bath House FAIL/",
+                "Generated/MessagesConfig/Messages/Builders Scenario/Entries/[Builders] Pass Care House FAIL/",
+                "Generated/MessagesConfig/Messages/Builders Scenario/Entries/[Builders] Pass Comfortable Quaters FAIL/",
+                "Generated/MessagesConfig/Messages/Builders Scenario/Entries/[Builders] Pass Hearty Meals FAIL/",
+                "Generated/MessagesConfig/Messages/Builders Scenario/Entries/[Builders] Pass Public House FAIL/",
+                "Generated/MessagesConfig/Messages/Builders Scenario/Entries/[Builders] Pass Safety Procedures FAIL/",
+                "Generated/MessagesConfig/Messages/Builders Scenario/Entries/[Builders] Pass Short Shift FAIL/",
+                "Generated/SocietyConfig/Sociotechs/[Faith - level 2] Evening of Prayers/Positive effect descriptions/",
+                "Generated/SocietyConfig/Sociotechs/[Faith - level 2] Temple/Positive effect descriptions/",
+                "Generated/SocietyConfig/Sociotechs/[Faith - level 4] Righteous Denunciation/Positive effect descriptions/",
+                "Generated/SocietyConfig/Sociotechs/[Faith - level 5] Public conversion/Positive effect descriptions/",
+                "Generated/SocietyConfig/Sociotechs/[Faith - level 6] FANATIZM/Negative effect descriptions/",
+                "Generated/SocietyConfig/Sociotechs/[Faith - level 6] FANATIZM/Positive effect descriptions/",
+                "Generated/SocietyConfig/Sociotechs/[Order- level 5] DESPOTIZM/Negative effect descriptions/",
+                "Generated/SocietyConfig/Sociotechs/[Order- level 5] DESPOTIZM/Positive effect descriptions/",
+                "Generated/UIConfig/Food quality names/",
+                "Generated/WorldMapConfig/Expedition task button texts/",
+                "Messages/Tutorial/",
+                "Technologies/GatheringUpgrade/",
+                "Technologies/GatheringUpgrade2/",
+                "Technologies/HealthcareUpgrade/",
+                "Technologies/HealthcareUpgrade2/",
+                "UI/OtherPanels/Economy/",
+                "UI/OtherPanels/Messages/",
+                "UI/SelectionPanel/Controls/Beacon/",
+                "UI/SelectionPanel/Controls/ExecutionPlace/",
+                "UI/Tooltips/Expedition/",
+                "UI/WorldMapSelectionPanel/ExpeditionSite/"
+              ]
+            },
+            "dispositions": 49,
+            "derived": {}
+          },
+          {
+            "path": "localization/locales/hu/batches/013-date-and-month-dependencies.json",
+            "sha256": "e285730d910aae1047629a360bccb4ddda20a450cf167fd07c0497cf26f64fd1",
+            "caseGroups": {
+              "FP-DYNAMIC": [
+                "dateMonthDependencyGroup"
+              ]
+            },
+            "dispositions": 26,
+            "derived": {}
+          },
+          {
+            "path": "localization/locales/hu/batches/014-new-london-name-dependencies.json",
+            "sha256": "236ed3da702380473251b4f14a1a2f30ae5a93c4de3d2c1962bc3e443bc38fed",
+            "caseGroups": {
+              "FP-DYNAMIC": [
+                "cityRenameDependencyGroup"
+              ]
+            },
+            "dispositions": 40,
+            "derived": {}
+          },
+          {
+            "path": "localization/locales/hu/batches/015-prototype-intro.json",
+            "sha256": "1bc25f188e7f32a16320ed0af49997d36a6a36a8ea348d8cd5bfa8888c5f8940",
+            "caseGroups": {
+              "FP-DYNAMIC": [
+                "prototypeIntroDependencyGroup"
+              ]
+            },
+            "dispositions": 3,
+            "derived": {}
+          },
+          {
+            "path": "localization/locales/hu/batches/016-dynamic-building-and-expedition-yields.json",
+            "sha256": "e3931c8e2110e8392e0c7a3bdaf70e2c420793faa2280c978601ce84bceebd8a",
+            "caseGroups": {
+              "FP-DYNAMIC": [
+                "Buildings/"
+              ]
+            },
+            "dispositions": 22,
+            "derived": {}
+          },
+          {
+            "path": "localization/locales/hu/batches/017-cinematic-general-variants.json",
+            "sha256": "fcb42563180c0cc7680f9210122d5a451d41c91c2ddb6f47548da939d8812d22",
+            "caseGroups": {
+              "FP-CINEMATIC": [
+                "General",
+                "FaithGeneral",
+                "OrderGeneral",
+                "NeutralGeneral"
+              ]
+            },
+            "dispositions": 72,
+            "derived": {
+              "cinematicConfigSha256": "d823f326e91148ea66cd7389f1cbd5ad78ac77032fd4b9dfc4ccc05bafb4b935"
+            }
           }
         ],
         "compilation": {
-          "path": "dist/hu-special-cases-07-reviewed-20261122/verification.json",
-          "sha256": "51d19de59c86a9c4cbe971ca76950686be86754486fa8e215f5282495c4e00a4"
+          "path": "dist/hu-special-cases-17-20261122/verification.json",
+          "sha256": "8f423a459bfd4c6cc315971d3430bc8c340c898a2e9a6d248be5654123d6949d"
         },
         "compiledLang": {
-          "path": "dist/hu-special-cases-07-reviewed-20261122/draft-52330d9acada44c2.lang",
-          "sha256": "52330d9acada44c29df98ceb7c846bd4fe078554d856d1bc5a012e81259882d1"
+          "path": "dist/hu-special-cases-17-20261122/draft-22741da8ab8e136e.lang",
+          "sha256": "22741da8ab8e136e04c8efa7f9fb6fa81d99fb0c11fa056e9087391fe87cc0b2"
         },
         "sourceOnlyCompilerControl": {
           "path": "dist/hu-source-baseline-20261122/verification.json",
@@ -33657,7 +33865,14 @@
           "cueIndexTimingPairsExact": 59,
           "maxCharactersPerSecond": 15.6,
           "runtimeFit": "not-run"
-        }
+        },
+        "registeredCaseDraftCoverage": {
+          "FP-COND": 99,
+          "FP-DYNAMIC": 97,
+          "FP-CINEMATIC": 78
+        },
+        "creditSpans": 201,
+        "distinctCreditLabels": 139
       }
     },
     "nl": {
