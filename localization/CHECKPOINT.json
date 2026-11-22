@@ -33301,7 +33301,7 @@
     },
     "hu": {
       "runtimeLanguageId": "HungarianVN",
-      "translatedReviewedUnits": 0,
+      "translatedReviewedUnits": 32,
       "sourceDenominator": 23479,
       "status": "needs-review",
       "scope": "Local standard Hungarian text and fonts for Frostpunk GOG macOS x86_64, content 1.6.1.",
@@ -33441,17 +33441,25 @@
         "verification": "ZIP SHA-256 rechecked. Installed descriptor and common.str agree with the ZIP, common.idx and all five relevant bitmap payload hashes agree with Czech evidence."
       },
       "modelGate": {
-        "status": "pending explicit Hungarian owner approval",
+        "status": "passed",
         "observed": {
           "provider": "openai",
           "model": "gpt-6.2-sol",
           "reasoning": "medium"
         },
-        "basis": "Active thread provider/model/reasoning and current turn model/reasoning agree. No Hungarian model-backed authoring or editorial review started."
+        "basis": "The owner answered Approve for Hungarian for this exact configuration. Current active thread and latest turn metadata agree.",
+        "approved": {
+          "provider": "openai",
+          "model": "gpt-6.2-sol",
+          "reasoning": "medium"
+        }
       },
-      "runtimeAuthorization": "pending explicit owner approval for an early muted isolated probe",
+      "runtimeAuthorization": {
+        "earlyProbe": "Owner answered Authorize the isolated probe for the task-owned copy in the background with sound disabled.",
+        "finalExactZip": "pending a separate owner launch authorization"
+      },
       "probe": {
-        "status": "static sample coverage passed; runtime and visual checks not run",
+        "status": "picker, Apply, persistence and scoped city appearance verified; fine visual and native checks open",
         "gameFontSample": "ÁÉÍÓÖŐÚÜŰáéíóöőúüű ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyzFP-42, 12,5 °C — „”!?…− \n{Count}/{TotalCount}",
         "pickerSample": "Magyar (VN)",
         "assets": {
@@ -33483,22 +33491,28 @@
           }
         },
         "pending": [
-          "Verify picker, headings, bold, body, narrow and multiline fields, native labels and small HUD in the authorized isolated game.",
-          "Validate all final corpus code points after editorial acceptance."
+          "Exact body accents and punctuation at source pixel scale",
+          "Representative narrow-field wrapping and small HUD sample coverage",
+          "Accessible native working-hours label in the running game",
+          "Final corpus coverage and final exact-ZIP runtime/visual verification"
         ],
         "fixture": {
           "path": "dist/hu-synthetic-probe-20261122/fixture.json",
           "sha256": "775f6402e64714fbf3ced00dc68c82f7f104eef503716e73e992b37488889ea2",
           "app": "dist/hu-synthetic-probe-20261122/Frostpunk.app",
           "verification": "Primary signatures and installed archive read-back passed. Preserved the original executable, signing derivative, bridge, Czech common.dat prefix, Arabic descriptor, all nine previous VN packs and 23,475 English record bodies."
+        },
+        "runtime": {
+          "path": "localization/locales/hu/probe/synthetic-runtime-20261122.json",
+          "sha256": "a77e7aa75b070e03fb113352c94d83fb331c83db09a8666e52937b646cf5aaad"
         }
       },
       "stages": {
         "scope": "passed",
         "source": "passed for declared shared static scope",
         "glossary": "passed with retained evidence",
-        "probe": "needs-review",
-        "translate-edit": "not-run",
+        "probe": "needs-review for remaining visual and native checks",
+        "translate-edit": "seven bounded special-scene drafts with immediate editing; ordinary translation pending",
         "semantic-audit": "not-run",
         "editorial": "not-run",
         "resources": "not-run on final corpus",
@@ -33509,7 +33523,6 @@
         "delivery": "not-run"
       },
       "usage": {
-        "hungarianModelBackedLocalization": "not started",
         "additionalModelLaunches": 0,
         "setupChatThroughMeasurementCutoff": {
           "cutoffUtc": "2026-11-22T15:11:49.456Z",
@@ -33521,10 +33534,131 @@
             "total_tokens": 4902429
           },
           "scope": "Current chat cumulative preparatory usage. Cached input is included in input. Reasoning is included in output. Later verification and reporting are outside the cutoff."
+        },
+        "chatThroughLatestMeasurementCutoff": {
+          "cutoffUtc": "2026-11-22T15:44:52.193Z",
+          "cumulativeTokens": {
+            "input_tokens": 30813175,
+            "cached_input_tokens": 30568576,
+            "output_tokens": 50329,
+            "reasoning_output_tokens": 12047,
+            "total_tokens": 30863504
+          },
+          "scope": "Current chat cumulative setup, runtime and bounded drafting usage. It includes the earlier setup subtotal. Later verification and reporting are outside the cutoff."
         }
       },
-      "nextAction": "Obtain Hungarian model approval and isolated launch authorization, then run the muted picker and font probe. Obtain a separate owner decision before mass translation if probe gaps remain.",
-      "updatedAt": "2026-11-22"
+      "nextAction": "Resolve the owner decision on remaining early feasibility checks. Complete the four other special-scene drafts and close all eleven adaptation decisions before ordinary batches.",
+      "updatedAt": "2026-11-22",
+      "configuration": {
+        "path": "localization/locales/hu/translation.json",
+        "sha256": "e8d01572bb63e1f397e058ac55df9f6a8e8d9e622f10d060cbcde01d79e1be49"
+      },
+      "draft": {
+        "status": "bounded special-scene preparation in progress",
+        "dispositions": 33,
+        "translatedAndImmediatelyEditedLangRecords": 32,
+        "intentionalUnchangedLangRecords": 1,
+        "nativeDispositions": 0,
+        "ordinaryDispositions": 0,
+        "totalSpecialScenes": 11,
+        "completeSpecialSceneDrafts": [
+          "FP-SUBTITLE",
+          "FP-FOLIO",
+          "FP-TRAIN",
+          "FP-AUNT-BERTHA",
+          "FP-PLACEHOLDER-VERSE",
+          "FP-REACTION-ALLUSIONS",
+          "FP-CN-GREETINGS"
+        ],
+        "wholeValueLocksVerified": 804,
+        "batches": [
+          {
+            "path": "localization/locales/hu/batches/001-reaction-allusions.json",
+            "sha256": "980e4307b5a53c88dfafd3f85c5a973b0f5754cfd6d4558e95fb4e0902295888",
+            "caseGroups": {
+              "FP-REACTION-ALLUSIONS": []
+            },
+            "dispositions": 5,
+            "derived": {}
+          },
+          {
+            "path": "localization/locales/hu/batches/002-creve-neige-station.json",
+            "sha256": "4d8980c9da34d633080009d29f583056fd402d26af32c45758291ad0a69a10ba",
+            "caseGroups": {
+              "FP-TRAIN": []
+            },
+            "dispositions": 5,
+            "derived": {}
+          },
+          {
+            "path": "localization/locales/hu/batches/003-placeholder-verse.json",
+            "sha256": "df1927d967297eb9c8967bae02d025d646100f10a341ac3137ebc53b30c5dd06",
+            "caseGroups": {
+              "FP-PLACEHOLDER-VERSE": []
+            },
+            "dispositions": 6,
+            "derived": {}
+          },
+          {
+            "path": "localization/locales/hu/batches/004-first-folio.json",
+            "sha256": "8945ec7d23593fb6204a72de050cc399a11e0b3b8dff6f47373a9038ea5959aa",
+            "caseGroups": {
+              "FP-FOLIO": []
+            },
+            "dispositions": 3,
+            "derived": {}
+          },
+          {
+            "path": "localization/locales/hu/batches/005-aunt-bertha.json",
+            "sha256": "f8a46033969bf84142e6436a48e95516fee36a4204b88d1cfeb7c0f9f37e6363",
+            "caseGroups": {
+              "FP-AUNT-BERTHA": []
+            },
+            "dispositions": 8,
+            "derived": {}
+          },
+          {
+            "path": "localization/locales/hu/batches/006-photo-mode-studio-greetings.json",
+            "sha256": "dca1e5d14d72e88d657f169bd0e8b750b5ffc69f1496b7ada779542f82238fd2",
+            "caseGroups": {
+              "FP-CN-GREETINGS": []
+            },
+            "dispositions": 2,
+            "derived": {}
+          },
+          {
+            "path": "localization/locales/hu/batches/007-intro-subtitles.json",
+            "sha256": "4eba1bfa3b6ddae650f18e95a7126085cca1712f8731b642791781d7b7e8f51a",
+            "caseGroups": {
+              "FP-SUBTITLE": []
+            },
+            "dispositions": 4,
+            "derived": {
+              "cuePath": "localization/locales/hu/subtitles/intro-cues.json",
+              "cueSha256": "4deb4e045d2097dcd74118af4570a731d634af131e53481bc619873ef94b9854",
+              "cues": 59
+            }
+          }
+        ],
+        "compilation": {
+          "path": "dist/hu-special-cases-07-reviewed-20261122/verification.json",
+          "sha256": "51d19de59c86a9c4cbe971ca76950686be86754486fa8e215f5282495c4e00a4"
+        },
+        "compiledLang": {
+          "path": "dist/hu-special-cases-07-reviewed-20261122/draft-52330d9acada44c2.lang",
+          "sha256": "52330d9acada44c29df98ceb7c846bd4fe078554d856d1bc5a012e81259882d1"
+        },
+        "sourceOnlyCompilerControl": {
+          "path": "dist/hu-source-baseline-20261122/verification.json",
+          "sha256": "573fd133def6f325a65eadcbcefc274e827b20d146cbbb2a5d178017e33ba242"
+        },
+        "compilerCommand": "PYTHONPATH=tools python3 -B -c \"from build_es419_draft import main; main('hu', 'translation.json')\" --output <fresh-dist-directory>",
+        "subtitleCheck": {
+          "cueIndexTimingPairsExact": 59,
+          "maxCharactersPerSecond": 15.6,
+          "runtimeFit": "not-run"
+        }
+      }
     },
     "nl": {
       "runtimeLanguageId": null,
