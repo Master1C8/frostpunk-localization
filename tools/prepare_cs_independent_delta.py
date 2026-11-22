@@ -27,6 +27,9 @@ CONTEXT_LOCAL_TERMS = {
     'frostpunk-prison': ({5189}, 'The change specifies a custodial sentence and preserves both Prison references.'),
     'frostpunk-foreman': ({3270, 21046}, 'The changes concern the speaker and prior employment within their scenes.'),
     'frostpunk-shipment': ({9015, 9037, 9044}, 'The telegrams concern dispatch status and preserve the shipment identity.'),
+    'frostpunk-workers': ({3304}, 'The strike report corrects causality and retains the worker class in the genitive.'),
+    'frostpunk-bridge': ({6053}, 'The dismantling outcome changes how snow settles and retains the same bridge.'),
+    'frostpunk-outpost-team': ({12593}, 'The tutorial inflects the existing team name for the assignment instruction.'),
 }
 
 
