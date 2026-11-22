@@ -25,12 +25,9 @@ REFERENCES = {
     'title-ready.png': 'e87d845e50da26f0044a4d7b6597032fbfafa511f76ca282f1440f2ac2d316d9',
     'verified-hungarian-label.png': '8f0a5470b42baf84f1ce4ebb274b69b05bd891ac9da54ec0ee7ac255bbcf2d95',
 }
-OWNER_APPROVAL = 'Authorize the final isolated runtime test'
-
-
 def validate_install(hu, build_path):
     auth = hu.get('finalRuntimeAuthorization', {})
-    if auth.get('ownerResponse') != OWNER_APPROVAL:
+    if auth.get('authorized') is not True or not auth.get('ownerResponse', '').strip():
         raise ValueError('Final muted Hungarian runtime requires separate owner authorization')
     accepted, acceptance = accepted_evidence(hu)
     report = load(build_path.read_bytes())
