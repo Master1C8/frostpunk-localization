@@ -135,7 +135,10 @@ def update_native(state, edits, document, pin):
     previous_values = native_values({'native': state['authored']})
     native_rows = {r['id']: r for r in ledger['rows'] if r['id'] in previous_values}
     assert len(native_rows) == 4 and edits.keys() <= native_rows.keys()
-    original = pin(**static['original'])
+    original_ref = static.get('original')
+    if original_ref is None:
+        original_ref = {'path': static['originalInput'], 'sha256': static['sourceSha256']}
+    original = pin(**original_ref)
     _, proof = patch_literal_data(original, authored)
     assert proof['targetSha256'] == static['targetSha256']
     updates = indexed(authored['edits'])
@@ -162,6 +165,8 @@ def update_native(state, edits, document, pin):
         value = updates[identity]['target'] if identity in updates else exact[identity]['value']
         assert candidate[a:b].decode('utf-16le').rstrip('\0') == value
     static.update(proof, authored=ref(state['authored']['path'], encode(authored)), intentionalUnchanged=exact)
+    if 'intentionalUnchangedIds' in static:
+        static['intentionalUnchangedIds'] = list(exact)
     if static.get('negativeControl', {}).get('sourceId') not in updates:
         static.pop('negativeControl', None)
     return {**state, 'authored': static['authored'],
@@ -200,7 +205,7 @@ def apply(spec, spec_ref, draft, closure_ref, edits, output, head, initial_statu
     native_edits = {i: edits[i] for i in sorted(edits) if i.startswith('native.__ustring:')}
     assert set(edits) == set(changed) | native_edits.keys()
     native = draft['nativeDisplayDraft']
-    if locale == 'ar' and 'native' not in closure:
+    if 'native' not in closure:
         expected_native = load(pin(**closure['application']))['native']['authored']
     else:
         expected_native = closure['native']
