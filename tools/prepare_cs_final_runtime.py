@@ -121,9 +121,12 @@ def wait_ocr(name, bounds, anchors, target, timeout):
                 continue
             items=json.loads(result)
             combined=' '.join(re.sub('[^A-Z0-9 ]','',item['text'].upper()).strip() for item in items)
-            matching=[item for item in items if target in item['text'].upper()]''': '''            for language in ('cs-CZ', 'en-US'):
+            matching=[item for item in items if target in item['text'].upper()]''': '''            attempts = [('recognize-fast', 'cs-CZ'), ('recognize-fast', 'en-US')]
+            if name == 'opening':
+                attempts += [('recognize', 'cs-CZ'), ('recognize', 'en-US')]
+            for recognition, language in attempts:
                 try:
-                    result = subprocess.check_output([str(r/'recognize-fast'), str(crop), language],
+                    result = subprocess.check_output([str(r/recognition), str(crop), language],
                                                      stderr=subprocess.DEVNULL, timeout=12)
                 except (subprocess.TimeoutExpired, subprocess.CalledProcessError):
                     continue
@@ -140,7 +143,8 @@ def wait_ocr(name, bounds, anchors, target, timeout):
     anchors = {name: item['target'] for name, item in setup['expectedAnchors'].items()}""",
         "['PRESS ANY KEY TO'],'PRESS ANY KEY TO',165": "[anchors['title']],anchors['title'],165",
         "['A NEW HOME','SETTINGS'],'A NEW HOME',50": "[anchors['newHome'],anchors['settings']],anchors['newHome'],50",
-        "['WE HAVE TO SURVIVE'],'WE HAVE TO SURVIVE',95": "[anchors['openingChoice']],anchors['openingChoice'],95",
+        "wait_ocr('opening',(490,950,1050,187),['WE HAVE TO SURVIVE'],'WE HAVE TO SURVIVE',95)":
+            "wait_ocr('opening',(661,1015,211,97),[anchors['openingChoice']],anchors['openingChoice'],95)",
         "['FP42','OK'],'OK',95": "[anchors['cityHeading'],anchors['ok']],anchors['ok'],95",
         "    guard(similarity(tree,ar/'adaptation-exact-settled.png',(1190,361,1360,515)),.80,'Adaptation tree')": """    tree_receipt = read(r/'setup.json')['adaptationLayoutGate']
     anchor = Path(tree_receipt['reference'])
