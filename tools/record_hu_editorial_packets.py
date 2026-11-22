@@ -3,6 +3,8 @@
 
 import argparse
 from pathlib import Path
+import re
+import subprocess
 import sys
 
 from build_es419_draft import ROOT, encode, load, sha
@@ -50,6 +52,69 @@ def receipt(dossier, manifest, packet, observation, findings, structured):
     }
 
 
+def read_notes(dossier, manifest, references):
+    next_packet = 1
+    notes = []
+    for ref in references:
+        path = Path(ref['path'])
+        group = load(pinned(ref))
+        assert group['closureManifest'] == dossier
+        assert group['reviewedTarget'] == manifest['target']
+        assert group['firstPacket'] == next_packet and path.stem == f'review-{next_packet:03d}'
+        for prior in group['packets']:
+            assert prior['packet'] == next_packet
+            notes.append(prior)
+            next_packet += 1
+    return notes
+
+
+def historical_reader(commit):
+    assert re.fullmatch(r'[0-9a-f]{40}', commit)
+
+    def read(ref):
+        path = (ROOT / ref['path']).resolve()
+        if not path.is_relative_to(ROOT) or path.is_relative_to(ROOT / 'dist'):
+            return pinned(ref)
+        if path.is_file():
+            data = path.read_bytes()
+            if sha(data) == ref['sha256']:
+                return data
+        relative = path.relative_to(ROOT)
+        data = subprocess.check_output(['git', 'show', f'{commit}:{relative}'], cwd=ROOT)
+        assert sha(data) == ref['sha256'], relative
+        return data
+
+    return read
+
+
+def verify_review(dossier, references):
+    manifest = load(pinned(dossier))
+    _, packets, values = preflight(dossier, 'hu', historical_reader(manifest['headAtPreparation']))
+    notes = read_notes(dossier, manifest, references)
+    closure = load(manifest_output(dossier, manifest, 'closure.json'))
+    for group in closure['components'].values():
+        assert len(group['ids']) == len(set(group['ids'])) == group['count']
+        assert ids_hash(group['ids']) == group['idsSha256']
+    assert len(notes) == len(packets), 'Independent review is incomplete'
+    for packet, note in zip(packets, notes):
+        sheet = note['reviewedWorksheet']
+        assert note == receipt(dossier, manifest, packet, note['observation'], note['findings'],
+                               sheet['path'] if sheet else None)
+        for item in note['findings']:
+            assert set(item['dependencyIds']) <= values.keys()
+    reviewed = {i for note in notes for i in note['reviewedIds']}
+    regressions = {i for note in notes for i in note['mandatoryRegressionIds']}
+    assert len(reviewed) == manifest['closureUnits'] and len(regressions) == manifest['mandatoryRegressionUnits']
+    return {
+        'closureManifest': dossier,
+        'reviewedTarget': manifest['target'],
+        'reviewedUnits': len(reviewed),
+        'mandatoryRegressionsReviewed': len(regressions),
+        'findings': [item for note in notes for item in note['findings']],
+        'reviewReceipts': references,
+    }
+
+
 def main():
     if not __debug__:
         raise RuntimeError('Independent review binding requires validation assertions')
@@ -67,47 +132,15 @@ def main():
     packets = load(manifest_output(dossier, manifest, 'packet-index.json'))
     folder = args.directory.resolve()
     assert (ROOT / 'dist') in folder.parents and folder != args.manifest.resolve().parent
-    existing = sorted(folder.glob('review-*.json'))
-    next_packet = 1
-    notes = []
-    for path in existing:
-        group = load(path.read_bytes())
-        assert group['closureManifest'] == dossier
-        assert group['reviewedTarget'] == manifest['target']
-        assert group['firstPacket'] == next_packet and path.stem == f'review-{next_packet:03d}'
-        for prior in group['packets']:
-            assert prior['packet'] == next_packet
-            notes.append(prior)
-            next_packet += 1
+    references = [reference(path) for path in sorted(folder.glob('review-*.json'))]
     if args.verify:
-        _, verified_packets, values = preflight(dossier, 'hu')
-        assert verified_packets == packets
-        closure = load(manifest_output(dossier, manifest, 'closure.json'))
-        for group in closure['components'].values():
-            assert len(group['ids']) == len(set(group['ids'])) == group['count']
-            assert ids_hash(group['ids']) == group['idsSha256']
-        assert len(notes) == len(packets)
-        for packet, note in zip(packets, notes):
-            sheet = note['reviewedWorksheet']
-            assert note == receipt(dossier, manifest, packet, note['observation'], note['findings'],
-                                   sheet['path'] if sheet else None)
-            for item in note['findings']:
-                assert set(item['dependencyIds']) <= values.keys()
-        reviewed = {i for note in notes for i in note['reviewedIds']}
-        regressions = {i for note in notes for i in note['mandatoryRegressionIds']}
-        assert len(reviewed) == manifest['closureUnits'] and len(regressions) == manifest['mandatoryRegressionUnits']
-        report = {
-            'closureManifest': dossier,
-            'reviewedTarget': manifest['target'],
-            'reviewedUnits': len(reviewed),
-            'mandatoryRegressionsReviewed': len(regressions),
-            'findings': [item for note in notes for item in note['findings']],
-            'reviewReceipts': [reference(path) for path in existing],
-        }
+        report = verify_review(dossier, references)
         with (folder / 'verification.json').open('xb') as stream:
             stream.write(encode(report))
-        print(f"Verified {len(reviewed)} reviewed units and {len(report['findings'])} findings.")
+        print(f"Verified {report['reviewedUnits']} reviewed units and {len(report['findings'])} findings.")
         return
+
+    next_packet = len(read_notes(dossier, manifest, references)) + 1
 
     new = load(sys.stdin.buffer.read())
     assert new and [item['packet'] for item in new] == list(range(next_packet, next_packet + len(new)))

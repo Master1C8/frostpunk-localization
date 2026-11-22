@@ -12,6 +12,7 @@ from build_id_vn_package import RESOURCE
 from build_uk_vn_package import COMMON_DATA, ref, replace_tail, verify_common, write_zip
 from build_vi_vn_package import install_check
 from prepare_hu_package import CHECKPOINT, prepare
+from record_hu_editorial_packets import verify_review
 from ru_vn_installer import require_closed, sha as file_sha, state, verify_signature
 from verify_cs_semantic_adjudication import pinned
 from verify_hu_corpus_fonts import verify as verify_fonts
@@ -38,8 +39,7 @@ def accepted_evidence(locale):
     assert closure_proof['reviewedTarget'] == independent_input['target']
     assert closure_proof['reviewedUnits'] == independent_input['closureUnits']
     assert closure_proof['mandatoryRegressionsReviewed'] == independent_input['mandatoryRegressionUnits']
-    for receipt in closure_proof['reviewReceipts']:
-        pinned(receipt)
+    assert closure_proof == verify_review(independent_input['manifest'], closure_proof['reviewReceipts'])
     if closure_proof['findings'] or closure_proof['reviewedTarget'] != draft['compiledLang']:
         delta = load(pinned(acceptance['deltaVerification']))
         assert delta['status'] == 'clean' and delta['target'] == draft['compiledLang']

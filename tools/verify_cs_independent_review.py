@@ -13,15 +13,15 @@ from verify_ar_independent_review import REVIEWER, manifest_output, verify_struc
 from verify_cs_semantic_adjudication import pinned
 
 
-def preflight(reference, locale='cs'):
-    manifest = load(pinned(reference))
+def preflight(reference, locale='cs', read_ref=pinned):
+    manifest = load(read_ref(reference))
     assert manifest['locale'] == locale and manifest['cycle'] == 1
-    applied = load(pinned(manifest['application']))
-    baseline = load(pinned(manifest['baseline']))
+    applied = load(read_ref(manifest['application']))
+    baseline = load(read_ref(manifest['baseline']))
     assert applied['baseline'] == manifest['baseline'] and applied['afterLang'] == manifest['target']
     assert applied['source'] == baseline['source']
     for entry in manifest['inputs']:
-        assert len(pinned({k: entry[k] for k in ('path', 'sha256')})) == entry['bytes']
+        assert len(read_ref({k: entry[k] for k in ('path', 'sha256')})) == entry['bytes']
 
     def output(name):
         return manifest_output(reference, manifest, name)
@@ -41,12 +41,12 @@ def preflight(reference, locale='cs'):
     assert ids_hash(changed) == closure['changedIdsSha256']
     assert set(changed) | mandatory <= set(scope)
     assert set(scope) == set().union(*(set(item['ids']) for item in closure['components'].values()))
-    source, target = (parse_lang(pinned(ref)) for ref in (baseline['source'], manifest['target']))
+    source, target = (parse_lang(read_ref(ref)) for ref in (baseline['source'], manifest['target']))
     assert len(source) == len(target) == 23475
     assert [r['key'] for r in source] == [r['key'] for r in target]
     values = {f'english.lang:{i}': (a['value'], b['value'])
               for i, (a, b) in enumerate(zip(source, target))}
-    native = load(pinned(applied['native']['authored']))
+    native = load(read_ref(applied['native']['authored']))
     native_values = {e['id']: (e['source'], e['target']) for e in native['edits']}
     native_values.update({i: (e['value'], e['value']) for i, e in native['intentionalUnchanged'].items()})
     values.update(sorted(native_values.items(), key=lambda item: int(item[0].rsplit(':', 1)[1])))
@@ -61,14 +61,14 @@ def preflight(reference, locale='cs'):
             assert fingerprint(row[field]) == row[field + 'Utf16Sha256']
 
     # Replay the structured worksheets from the exact compiled text.
-    build = load(pinned(applied['buildVerification']))
+    build = load(read_ref(applied['buildVerification']))
     assert build['compiledLangSha256'] == manifest['target']['sha256']
     glossary = output(f'glossary-{locale}.json')
     assert sha(glossary) == build['targetGlossaryLayerSha256'] and len(load(glossary)) == 328
     derived, = [r['derived'] for r in build['batches'] if 'headingsPath' in r['derived']]
-    contract = load(pinned({'path': str(DEFAULT_CONTRACT), 'sha256': derived['contractSha256']}))
-    headings = load(pinned({'path': derived['headingsPath'], 'sha256': derived['headingsSha256']}))
-    original_target = parse_lang(pinned(baseline['target']))
+    contract = load(read_ref({'path': str(DEFAULT_CONTRACT), 'sha256': derived['contractSha256']}))
+    headings = load(read_ref({'path': derived['headingsPath'], 'sha256': derived['headingsSha256']}))
+    original_target = parse_lang(read_ref(baseline['target']))
     assert [r['key'] for r in original_target] == [r['key'] for r in source]
     assert changed == [f'english.lang:{i}' for i, (a, b) in enumerate(zip(original_target, target))
                        if a['value'] != b['value']]
