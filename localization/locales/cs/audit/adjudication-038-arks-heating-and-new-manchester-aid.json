@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 1,
+  "locale": "cs",
+  "role": "coordinator semantic adjudication",
+  "baseline": {
+    "path": "dist/cs-semantic-baseline-20261122/manifest.json",
+    "sha256": "68f32b77d5291d268effdf628e73832c31cdbe8ee45b629a3e8a1b52272dbb5f"
+  },
+  "target": {
+    "path": "dist/cs-ordinary-210-20261122/draft-b1117982363d185d.lang",
+    "sha256": "b1117982363d185defcd577e9dbb9366a9188fb34f28485a90831aa6007b3565"
+  },
+  "model": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "glossarySha256": "0521027bd04b55bfbe724bd3a7f5b6a783c87bdb8fb0cccf56172a97081bce02",
+  "readingReceiptRange": [
+    38,
+    38
+  ],
+  "readingReceipts": [
+    {
+      "path": "localization/locales/cs/audit/semantic-183-186-arks-and-new-manchester-aid.json",
+      "sha256": "97e6f8f690c0991bbcc6dd0d8cafc44fdd7be7d83dc4048e4806e35ce9a488b0",
+      "firstPacket": 183,
+      "lastPacket": 186,
+      "units": 252,
+      "findings": 8,
+      "regressionUnits": 38
+    }
+  ],
+  "decisions": [
+    {
+      "id": "english.lang:10174",
+      "decision": "accept",
+      "reason": "The workers themselves are motivated by faith and volunteer. The law remains the condition for building and treating.",
+      "sourceUtf16Sha256": "2bce4d65aa4f854add884cd5533fdd2fdc562eb7f9ca18ff363da7551acda33a",
+      "reviewedTargetUtf16Sha256": "3a3b60d6c5bd2e60058f5fdde7110bfa4b96510bd31d9905cf51f3495bbb7fdd",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:1003",
+          "english.lang:10173",
+          "english.lang:10175"
+        ],
+        "specialScenes": [],
+        "context": "Compare the facility's name in status and law contexts and preserve the gravely ill as an included group."
+      },
+      "target": "Pane, některé z našich dělníků vedla víra k tomu, že se nabídli pečovat o nemocné, i o ty ve vážném stavu. Pokud schválíte potřebný zákon, mohli bychom postavit Dům léčení a svěřit jim tam péči o nemocné."
+    },
+    {
+      "id": "english.lang:10225",
+      "decision": "accept",
+      "reason": "The heating infrastructure needs to be in operation before the storm hits.",
+      "sourceUtf16Sha256": "a11c46f4ce4655a41a4e053f74e56e154daf466979f66cc9da3ee5928d1f0a90",
+      "reviewedTargetUtf16Sha256": "1c242c3280fe0556ef27955f3a2e98515b4b8f893f503da24e43805c6554ef7d",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:10224",
+          "english.lang:10226"
+        ],
+        "specialScenes": [],
+        "context": "Read the approach and unspecified distance, keeping the Beacon and Arks identities distinct."
+      },
+      "target": "Kapitáne, teď, když je Maják v provozu, jasně vidíme, jak se od jihu blíží bouře.\n\nJeště je od nás kus cesty. Měli bychom ji ale pozorně sledovat a do jejího příchodu zprovoznit vše, co je potřeba k vytápění Arch."
+    },
+    {
+      "id": "english.lang:10233",
+      "decision": "accept",
+      "reason": "The machine noun is inanimate. Keep both completed actions and the movement to the city.",
+      "sourceUtf16Sha256": "62fc7c8c069ca1b410d7b07cd37ac0f2843457065209e700b750881c89e7ea6d",
+      "reviewedTargetUtf16Sha256": "70482aa81f1201a90a579bf209037405d19153eea6b5e35bbd77c4c1fe2189e1",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:10234",
+          "english.lang:10235",
+          "english.lang:10236"
+        ],
+        "specialScenes": [],
+        "context": "Compare the repaired and send-to-city states for the same machine."
+      },
+      "target": "Poškozený Automat jsme opravili a poslali do města."
+    },
+    {
+      "id": "english.lang:10236",
+      "decision": "accept",
+      "reason": "Match the machine's inanimate agreement and preserve fully operational as the resolved state.",
+      "sourceUtf16Sha256": "0c80396ff039d7afe2e4097b0c84a00ce00d6101112000d66be4af5964762ef1",
+      "reviewedTargetUtf16Sha256": "38730a49dfd16fd533e5b1ae040edf4afbcf826734d1dfac3d1a1aeee8a31f6d",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:10233",
+          "english.lang:10234",
+          "english.lang:10235",
+          "english.lang:10237"
+        ],
+        "specialScenes": [],
+        "context": "Read the before/after state and the result of the repairs."
+      },
+      "target": "Tento Automat nechali na místě, kde se porouchal. Naštěstí se nám ho podařilo vyhrabat a opravit. Teď je plně funkční a můžeme ho poslat do města."
+    },
+    {
+      "id": "english.lang:10260",
+      "decision": "accept",
+      "reason": "The smoke indicates that inhabitants remain, and they are the people the scouts need to reach.",
+      "sourceUtf16Sha256": "7c012c236da3d97a3e0fe4a3d05fb94b46d8b4b60459f37fe4a07d594bf03278",
+      "reviewedTargetUtf16Sha256": "7744c4c96b2e2a9162402408d8d724f86e51bccae29a1a7f12875e5e7a37595c",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:10259",
+          "english.lang:10261"
+        ],
+        "specialScenes": [],
+        "context": "Read the sighting and compare the site title and independent resource option."
+      },
+      "target": "Vidíme Nový Manchester! Stoupá z něj spousta pramínků kouře, takže je pořád obydlený. Musíme se k jeho obyvatelům dostat co nejdřív."
+    },
+    {
+      "id": "english.lang:10296",
+      "decision": "accept",
+      "reason": "The messenger says an organized scouting group was dispatched. He alone survived.",
+      "sourceUtf16Sha256": "6f91175d9bdca97ae11b0d1a2c63e07a9faab6bb4907df48107380fe1718f02a",
+      "reviewedTargetUtf16Sha256": "23643ac00acdca19779324663826e13bdd27d09deb579b15647b6b15bb6e04b0",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:10295",
+          "english.lang:10297"
+        ],
+        "specialScenes": [],
+        "context": "Reread the report and reply, retaining the town, families, and reason for seeking aid."
+      },
+      "target": "Pane, do města právě dorazil vyčerpaný muž s těžkými omrzlinami. Vypráví děsivý příběh.\n\nŘíká, že přišel z nedalekého města jménem Nový Manchester. Žijí v něm hlavně dělníci s rodinami, ale docházejí jim zásoby a jsou v nesnázích. V obavách z blížící se bouře vyslali průzkumnou skupinu hledat pomoc. Přežil jako jediný. Prosí nás o pomoc pro své lidi."
+    },
+    {
+      "id": "english.lang:10305",
+      "decision": "accept",
+      "reason": "The visible figure might be someone who survived. The possibility attaches directly to the observed dot.",
+      "sourceUtf16Sha256": "90fb7a0c04bba54a24e5cf9ab98273c30b74f41928af40c0ef7ba8ebbe276d6e",
+      "reviewedTargetUtf16Sha256": "0eba5cb7131cd75efdf5c5eb5209c4fdcaffde9bb3d4eb0d465ba186b1ad9516",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:10304",
+          "english.lang:10306"
+        ],
+        "specialScenes": [],
+        "context": "Read and distinguish the observational report and the separate wait choice."
+      },
+      "target": "Pane, v dálce jsme si něčeho všimli. Bílou pustinou se k nám pomalu blíží malá černá tečka.\n\nMožná je to někdo, kdo přežil."
+    },
+    {
+      "id": "english.lang:10353",
+      "decision": "accept",
+      "reason": "The decision causes all New Manchester quests to fail, directly stating their outcome.",
+      "sourceUtf16Sha256": "e0a7dd4dad1bb3efa6baa095810b748c7a6c400450b9bb83733ef722d04c1387",
+      "reviewedTargetUtf16Sha256": "3aa296bd263df2dcc5abb4e89f6f59bd9adf3c8e60ab254cd53d006d6212c4dc",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:10352",
+          "english.lang:10354"
+        ],
+        "specialScenes": [],
+        "context": "Read the affected settlement and the stop-aid action with the result."
+      },
+      "target": "Všechny úkoly týkající se Nového Manchesteru skončí neúspěchem"
+    }
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "schemaVersion": 1,
+  "locale": "cs",
+  "role": "coordinator semantic adjudication",
+  "baseline": {
+    "path": "dist/cs-semantic-baseline-20261122/manifest.json",
+    "sha256": "68f32b77d5291d268effdf628e73832c31cdbe8ee45b629a3e8a1b52272dbb5f"
+  },
+  "target": {
+    "path": "dist/cs-ordinary-210-20261122/draft-b1117982363d185d.lang",
+    "sha256": "b1117982363d185defcd577e9dbb9366a9188fb34f28485a90831aa6007b3565"
+  },
+  "model": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "glossarySha256": "0521027bd04b55bfbe724bd3a7f5b6a783c87bdb8fb0cccf56172a97081bce02",
+  "readingReceiptRange": [
+    39,
+    39
+  ],
+  "readingReceipts": [
+    {
+      "path": "localization/locales/cs/audit/semantic-187-190-winterhome-endings-and-generator-staffing.json",
+      "sha256": "45f58b0a507a2273a0c9e81e3f51a7df686a352031e25c4c2f2beab7f81d9049",
+      "firstPacket": 187,
+      "lastPacket": 190,
+      "units": 246,
+      "findings": 10,
+      "regressionUnits": 96
+    }
+  ],
+  "decisions": [
+    {
+      "id": "english.lang:10444",
+      "decision": "accept",
+      "reason": "The explicit deaths in the explosion branch apply to every person left behind. Czech uses singular agreement with každý.",
+      "sourceUtf16Sha256": "1531f2b13f9ba65cace9734794a0aa1c8ee3b3b58f185673e7653449fd874d40",
+      "reviewedTargetUtf16Sha256": "bb3a91d016dc4e99d20f28d68ec87c304e7c4943f452ddcfd8f06bcbd5042a32",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:10443",
+          "english.lang:10445",
+          "english.lang:10460"
+        ],
+        "specialScenes": [],
+        "context": "Compare the complete ending with the separate waiting-for-the-end branch and preserve this source's trailing space."
+      },
+      "target": "Nejprve jsme na obzoru spatřili stoupající sloup ohně a kouře. Když se nám pod nohama s duněním zachvěla země, pochopili jsme, že Generátor je zničený a že zahynul každý, koho jsme ve Winterhome nechali. Na pomoc už bylo pozdě.\n\nAčkoli nás tížila vina, že jsme přežili na úkor tolika jiných, vyrazili jsme na Dreadnoughtu do bílé prázdnoty. Vzali jsme s sebou, co zbylo z našeho společenství, a nechali domov za sebou. Neohlédli jsme se.\n\nOsud Winterhome jsme už znali. "
+    },
+    {
+      "id": "english.lang:10467",
+      "decision": "accept",
+      "reason": "Use stezka for the route to follow and distinguish the team reporting it from the scouts who will be sent.",
+      "sourceUtf16Sha256": "8c6d76bc35d6494b9c8821e0bfe9f9c39c83c382a94154b18524571b4cacc487",
+      "reviewedTargetUtf16Sha256": "06161d5ddbbe50307d0eed7296c0845ddae94d15b33cfd3de5bf367621644567",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:10466",
+          "english.lang:10468"
+        ],
+        "specialScenes": [],
+        "context": "Read the southbound trail report with its title and response."
+      },
+      "target": "Náš průzkumný tým v Úkrytu před bouří hlásí, že objevil stezku vedoucí na jih. Navrhuje ihned vyslat Průzkumníky, aby nález prověřili."
+    },
+    {
+      "id": "english.lang:10483",
+      "decision": "accept",
+      "reason": "The builders may have been given too little time, distinct from the alternative of poor materials.",
+      "sourceUtf16Sha256": "e6298a16532702f58c5a9d439d4661bb36141e5e8db8d8845a6b68a531c9ec1c",
+      "reviewedTargetUtf16Sha256": "863c1f6f748c0cc17f86177edb5b09ce4ccc6bb1746fb7fd399f78be02af4a12",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:10482",
+          "english.lang:10484"
+        ],
+        "specialScenes": [],
+        "context": "Read the failure chain and the speculative explanation alongside the salvage decision."
+      },
+      "target": "Zdá se, že po výbuchu jednoho z Parních kotlů zvýšili v ostatních tlak, aby udrželi výkon motorů. Kvůli tomu kotle jeden po druhém vypověděly službu. Možná měli stavitelé Dreadnoughtu na práci příliš málo času nebo použili nekvalitní materiály."
+    },
+    {
+      "id": "english.lang:10514",
+      "decision": "accept",
+      "reason": "The bridge supports remote supply sites and the sent-away Automaton causes their loss.",
+      "sourceUtf16Sha256": "c5a33e07652900ef379e5b0c00dba7541d1031f585c04e3369a1d9b9c8983031",
+      "reviewedTargetUtf16Sha256": "83611ff67963ad5eb15f36f8d0874279a9787acf0d793542386966815792f76c",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:232",
+          "english.lang:234",
+          "english.lang:10513",
+          "english.lang:10515",
+          "english.lang:10518",
+          "english.lang:10600"
+        ],
+        "specialScenes": [],
+        "context": "Compare each bridge choice with the warning and local resource site."
+      },
+      "target": "Přeprogramovali jsme Automat a vyslali ho směrem k městu. Tím jsme odřízli všechna zásobovací stanoviště dál na této trase."
+    },
+    {
+      "id": "english.lang:10515",
+      "decision": "accept",
+      "reason": "The limit on setting up a supply outpost is specific to sites farther down this route.",
+      "sourceUtf16Sha256": "5c777bc1aaf97cb7783a66f6735bf4b4a65d7bded2ea7ab1cd47650fa62ec2e1",
+      "reviewedTargetUtf16Sha256": "e36e2b3dbebca13367225df381df478777345b1e48004cf7308117fab4fb37a7",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:232",
+          "english.lang:234",
+          "english.lang:10514",
+          "english.lang:10516",
+          "english.lang:10518",
+          "english.lang:10600"
+        ],
+        "specialScenes": [],
+        "context": "Reread the warning alongside the completed action."
+      },
+      "target": "Dál na této trase už nebudeme moci zřídit zásobovací stanoviště."
+    },
+    {
+      "id": "english.lang:10518",
+      "decision": "accept",
+      "reason": "The Automaton keeps the bridge passable for cargo. Scouts can still cross on their own in the alternative.",
+      "sourceUtf16Sha256": "40fab9e6cd52974664fdd835b9889faec859ef9dde31276c62b25fb3fff7d53f",
+      "reviewedTargetUtf16Sha256": "880c8e2403bca078a50f848308e62f0af06c0b6e50cdc40eb06ea8d0c4b5067c",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:10513",
+          "english.lang:10514",
+          "english.lang:10515",
+          "english.lang:10517",
+          "english.lang:10519"
+        ],
+        "specialScenes": [],
+        "context": "Read both branches, separating shipping access from physical access for scouts."
+      },
+      "target": "Automat neúnavně odklízí sníh z mostu, aby po něm mohla projíždět doprava se surovinami. Kdybychom ho poslali do města, odřízli bychom zásobovací stanoviště dál na této trase. Průzkumníci by po mostě mohli přecházet i nadále."
+    },
+    {
+      "id": "english.lang:10586",
+      "decision": "accept",
+      "reason": "The group abandoned the trailer when the bridge cracked under its weight.",
+      "sourceUtf16Sha256": "7108597bc32c7a2e69e195fee93c3e3e7ed90a2971e51dae686014498e5a21a1",
+      "reviewedTargetUtf16Sha256": "fa83d34b1a433e01d52c783378992c3a20d98eb4817a0fb199a2f0178deedbb0",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:10584",
+          "english.lang:10585",
+          "english.lang:10587"
+        ],
+        "specialScenes": [],
+        "context": "Read the trailer description with each risk and the consequence of salvaging supplies."
+      },
+      "target": "Tohle je jeden z obrovských nákladních přívěsů určených pro Dreadnoughty. Tyto přívěsy vozily všelijaký náklad, od stavebního materiálu přes Uhlí a Příděly jídla až po průzkumnické saně a Parní jádra.\n\nPřívěs nebezpečně balancuje na okraji hluboké rokle. Nechali ho tu, když pod jeho vahou praskl ledový most. Můžeme vzít zásoby, k nimž se dostaneme bezpečně, nebo riskovat vstup do přívěsu a vynést jich víc."
+    },
+    {
+      "id": "english.lang:10600",
+      "decision": "accept",
+      "reason": "The proposal establishes a remote supply site that will process the ore and ship Steel.",
+      "sourceUtf16Sha256": "9c85883ff2b3b5518f70165421e39d9d24cd0b483b5ffceb925915cd4a03776c",
+      "reviewedTargetUtf16Sha256": "bfec749c7ba3a984687e639c53d2deaef0b9b4b15efc0897f2f89c114137ed60",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:232",
+          "english.lang:234",
+          "english.lang:10514",
+          "english.lang:10515",
+          "english.lang:10518",
+          "english.lang:10598",
+          "english.lang:10599",
+          "english.lang:10601"
+        ],
+        "specialScenes": [],
+        "context": "Compare the iron site and bridge access with the named resource network."
+      },
+      "target": "Ložisko železné rudy je bohaté a snadno přístupné. Mohli bychom tu zřídit zásobovací stanoviště, zpracovávat rudu a posílat do města Ocel."
+    },
+    {
+      "id": "english.lang:10608",
+      "decision": "accept",
+      "reason": "The people who activate emergency pressure release will die. Preserve the approximate one-day delay.",
+      "sourceUtf16Sha256": "02d1a1449e304ce8a890cbe052720b4b3bfd296922d02b3185cf249bd8b515fa",
+      "reviewedTargetUtf16Sha256": "869addab656b43f8740246929343f157707ed008289ecc8fda44f4f99a321700",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:10605",
+          "english.lang:10606",
+          "english.lang:10607",
+          "english.lang:10609",
+          "english.lang:10615"
+        ],
+        "specialScenes": [],
+        "context": "Read both available and unavailable evacuation states and distinguish this mechanism from the Steam Core response."
+      },
+      "target": "Generátor každou chvíli vybuchne! Musíme se okamžitě evakuovat! Nouzovým uvolněním tlaku můžeme výbuch oddálit asi o den. Lidé, kteří nouzové uvolnění tlaku spustí, ale zemřou."
+    },
+    {
+      "id": "english.lang:10615",
+      "decision": "accept",
+      "reason": "The same emergency pressure action has the same consequences in the branch with the Dreadnought still unready.",
+      "sourceUtf16Sha256": "d1bd1eac9efab284eeb4a529b0e75805de497d2a5e8c28c35de9f2faf2019471",
+      "reviewedTargetUtf16Sha256": "fc7d239b97cbfc9f44c12a91902d9adee391d4c97f5fb3a8807c3d41efaa5b28",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:10608",
+          "english.lang:10613",
+          "english.lang:10614",
+          "english.lang:10616"
+        ],
+        "specialScenes": [],
+        "context": "Reread both variants, including scope of the delay and the quoted urgency."
+      },
+      "target": "Dreadnought ještě není připravený a Generátor každou chvíli vybuchne! Jestli tomu nezabráníme, všechna naše práce a všechny naše oběti přijdou vniveč! Nouzovým uvolněním tlaku můžeme výbuch oddálit asi o den. Lidé, kteří nouzové uvolnění tlaku spustí, ale zemřou."
+    }
+  ]
+}
