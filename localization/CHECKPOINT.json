@@ -28006,7 +28006,7 @@
       }
     },
     "cs": {
-      "updatedAt": "2026-11-22T08:28:26+07:00",
+      "updatedAt": "2026-11-22T08:29:21+07:00",
       "scope": "Local Czech text and fonts, GOG macOS x86_64 content 1.6.1.",
       "status": "Ordinary Czech text translation and contextual editing in progress.",
       "currentStage": "semantic-audit",
@@ -28439,22 +28439,22 @@
       "usage": {
         "sessionId": "01a1ff3a-cb72-7141-b675-5f6906ccc083",
         "scope": "Coordinator cumulative session usage through the current checkpoint update. Reporting tail excluded.",
-        "cutoffUtc": "2026-11-22T01:27:55.328Z",
+        "cutoffUtc": "2026-11-22T01:29:00.059Z",
         "lastRequest": {
-          "input_tokens": 237960,
-          "cached_input_tokens": 228992,
+          "input_tokens": 254312,
+          "cached_input_tokens": 254080,
           "cache_write_input_tokens": 0,
-          "output_tokens": 43,
+          "output_tokens": 104,
           "reasoning_output_tokens": 0,
-          "total_tokens": 238003
+          "total_tokens": 254416
         },
         "cumulative": {
-          "input_tokens": 399374791,
-          "cached_input_tokens": 395753856,
+          "input_tokens": 401354030,
+          "cached_input_tokens": 397715328,
           "cache_write_input_tokens": 0,
-          "output_tokens": 1066048,
-          "reasoning_output_tokens": 92742,
-          "total_tokens": 400440839
+          "output_tokens": 1068258,
+          "reasoning_output_tokens": 92835,
+          "total_tokens": 402422288
         },
         "boundedContinuation": "The last request exceeded the 80,000-input planning ceiling. Resume after supported context compaction at the semantic audit packet boundary in the same chat.",
         "independentVisualReview": {
@@ -28462,7 +28462,7 @@
           "sha256": "ee7625676a01711f3dec0260be67452504cdeb01d483bc7a4251a1e235a4fcb2"
         }
       },
-      "nextAction": "Read semantic audit packet 331 and continue across the pinned corpus. Adjudicate each finding, apply confirmed full-target corrections, rebuild and reread the affected dependency closure. Independent review and final runtime require separate authorization.",
+      "nextAction": "Read semantic audit packet 335 and continue across the pinned corpus. Adjudicate each finding, apply confirmed full-target corrections, rebuild and reread the affected dependency closure. Independent review and final runtime require separate authorization.",
       "configuration": {
         "path": "localization/locales/cs/translation.json",
         "sha256": "322cd82b77ff8c28e7b59bbe95b1c51e797ebf3b5c2d1e86ecbaf92308ee0510"
@@ -31529,8 +31529,8 @@
         "records": 23479,
         "packets": 402,
         "regressionUnits": 4351,
-        "reviewedPackets": 330,
-        "reviewedUnits": 19295,
+        "reviewedPackets": 334,
+        "reviewedUnits": 19541,
         "command": "python3 -B tools/prepare_cs_semantic_baseline.py --rebuild dist/cs-semantic-rebuild-20261122/verification.json --output dist/cs-semantic-baseline-20261122",
         "receipts": [
           {
@@ -32198,10 +32198,19 @@
             "units": 237,
             "findings": 10,
             "regressionUnits": 25
+          },
+          {
+            "path": "localization/locales/cs/audit/semantic-331-334-tutorial-diagrams-and-first-oneliners.json",
+            "sha256": "e3c61663dc55d16286d390c89234facfc229bad271ea1ba98f9e7530ace726d6",
+            "firstPacket": 331,
+            "lastPacket": 334,
+            "units": 246,
+            "findings": 13,
+            "regressionUnits": 14
           }
         ],
-        "pendingFindings": 780,
-        "reviewedRegressionUnits": 2586
+        "pendingFindings": 793,
+        "reviewedRegressionUnits": 2600
       }
     },
     "hu": {
