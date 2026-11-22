@@ -18,6 +18,16 @@ from ru_editorial_review_sets import build_closure, delta_review, ids_hash
 from validate_source import validate_target
 
 COMPOSITE_CASES = {'FP-COND', 'FP-DYNAMIC', 'FP-CINEMATIC', 'FP-SUBTITLE'}
+CONTEXT_LOCAL_TERMS = {
+    'frostpunk-convicts': ({22964}, 'The change concerns guarding and keeps the convict class.'),
+    'frostpunk-lords': ({9488}, 'The change concerns the escort and keeps the lords as the target group.'),
+    'frostpunk-hungry': ({23375}, 'The change widens the set of worse conditions and keeps the Hungry threshold.'),
+    'frostpunk-cookhouse': ({1183, 1184, 1189, 1190, 1199, 1200},
+                           'The product captions restore readiness while preserving the Cookhouse identity.'),
+    'frostpunk-prison': ({5189}, 'The change specifies a custodial sentence and preserves both Prison references.'),
+    'frostpunk-foreman': ({3270, 21046}, 'The changes concern the speaker and prior employment within their scenes.'),
+    'frostpunk-shipment': ({9015, 9037, 9044}, 'The telegrams concern dispatch status and preserve the shipment identity.'),
+}
 
 
 def prepare(correction_ref):
@@ -129,12 +139,26 @@ def prepare(correction_ref):
         {'id': i, 'sourceIds': [i, *entry['dependencyIds']], 'reason': entry['reason']}
         for i, entry in edits.items() if entry['dependencyIds']
     ]
-    selectors.extend(affected_terms(terms, glossary, past, current, set(changed)))
+    excluded_matches = []
+    for item in affected_terms(terms, glossary, past, current, set(changed)):
+        identifier = item['id']
+        triggers = {int(i.rsplit(':', 1)[1]) for i in item['triggerIds']}
+        local = CONTEXT_LOCAL_TERMS.get(identifier)
+        if local is not None and triggers <= local[0]:
+            assert set(item['triggerIds']) <= context
+            excluded_matches.append({'id': identifier, 'triggerIds': item['triggerIds'], 'reason': local[1]})
+            continue
+        if identifier == 'frostpunk-citizens' and triggers <= {21441, 21443, 21444}:
+            typed = ('Population/AgentTypes/', 'Population/SocialClasses/')
+            item['sourceIds'] = [i for i in item['sourceIds'] if current[i]['key'].startswith(typed)]
+            assert set(item['triggerIds']) <= set(item['sourceIds'])
+            item['reason'] = 'This change corrects the typed Citizen filters and class names. Keep their exact label consumers and the explicitly linked quest templates.'
+        selectors.append(item)
     plan = {
         'schemaVersion': 1, 'cycle': cycle, 'contextIds': [i for i in order if i in context],
         'standaloneReasons': {i: 'The full source parent is in contextIds.' for i in correction['changedLang']},
         'runtimeIds': [i for i in order if i in runtime], 'cycleCorrectedIds': changed,
-        'selectors': selectors, 'contextFiles': context_files,
+        'selectors': selectors, 'contextLocalTermMatches': excluded_matches, 'contextFiles': context_files,
         'nativeContext': {i: {'files': [native_proof['path']], 'unitIds': [i]} for i in correction['changedNative']},
     }
     initial = build_closure(before, after, plan, mandatory)
