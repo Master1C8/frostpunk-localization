@@ -167,8 +167,8 @@ def main():
             assert current[identity]['sourceUtf16Sha256'] == item['sourceUtf16Sha256']
             prereview_ids.add(identity)
             related.update(item['dependencyIds'])
-            selectors.append({'id': identity, 'sourceIds': [identity, *item['dependencyIds']],
-                              'reason': item['reason']})
+            selectors.append({'id': 'pre-review/' + identity,
+                              'sourceIds': [identity, *item['dependencyIds']], 'reason': item['reason']})
     selected_groups = {group_by_id[i] for i in changed | prereview_ids}
     context = related | {i for group in selected_groups for i in groups[group]}
     glossary_raw = baseline_output('glossary-cs.json')
