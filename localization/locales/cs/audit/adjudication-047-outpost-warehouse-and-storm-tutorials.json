@@ -1,0 +1,187 @@
+{
+  "schemaVersion": 1,
+  "locale": "cs",
+  "role": "coordinator semantic adjudication",
+  "baseline": {
+    "path": "dist/cs-semantic-baseline-20261122/manifest.json",
+    "sha256": "68f32b77d5291d268effdf628e73832c31cdbe8ee45b629a3e8a1b52272dbb5f"
+  },
+  "target": {
+    "path": "dist/cs-ordinary-210-20261122/draft-b1117982363d185d.lang",
+    "sha256": "b1117982363d185defcd577e9dbb9366a9188fb34f28485a90831aa6007b3565"
+  },
+  "model": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "glossarySha256": "0521027bd04b55bfbe724bd3a7f5b6a783c87bdb8fb0cccf56172a97081bce02",
+  "readingReceiptRange": [
+    47,
+    47
+  ],
+  "readingReceipts": [
+    {
+      "path": "localization/locales/cs/audit/semantic-219-222-scenario-objectives-and-core-tutorials.json",
+      "sha256": "2cd74dca2a9a118999e601c1a4d4d3d0b1fec1ddd99164162eca230df9b122c7",
+      "firstPacket": 219,
+      "lastPacket": 222,
+      "units": 247,
+      "findings": 9,
+      "regressionUnits": 8
+    }
+  ],
+  "decisions": [
+    {
+      "id": "english.lang:12421",
+      "decision": "accept",
+      "reason": "Deploying Automatons was meant to let the city run on its own regardless of weather.",
+      "sourceUtf16Sha256": "8863e08b75aab236f03ed95741b961738a3afc8e2d8cf006a43411b8c8f32bf3",
+      "reviewedTargetUtf16Sha256": "f7de4933dafa2a935e71442fd5bb137034bb306e9d7cd0d1907b0c700e5f96b1",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:12420",
+          "english.lang:12422"
+        ],
+        "specialScenes": [],
+        "context": "Read all three paragraphs and retain the blizzard, transport and proposed Beacon search."
+      },
+      "target": "Dorazili jsme k místu, kde stojí Generátor, a sazenice jsou bezpečně uložené v Archách sazenic.\n\nMěli jsme nasadit Automaty, aby město dokázalo fungovat samo za každého počasí. Transport s plány Továrny se ale ztratil ve vánici.\n\nMusíme postavit Maják a vyslat výpravu, aby po transportu pátrala."
+    },
+    {
+      "id": "english.lang:12465",
+      "decision": "accept",
+      "reason": "Stezka is a route the scouts propose to follow out into the wilderness.",
+      "sourceUtf16Sha256": "2e768958c9466f0a48127f6fd5387e7c2a0ada4723b4c01bbf7651293f023973",
+      "reviewedTargetUtf16Sha256": "6a3d0beb144c3d6b0734405fa1149bdfed5de5a4864126438dd9aa19348015e7",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:12464",
+          "english.lang:12466",
+          "english.lang:12469"
+        ],
+        "specialScenes": [],
+        "context": "Compare both exact occurrences and preserve the purpose of seeking other people."
+      },
+      "target": "Naši lidé našli stezku vedoucí do pustiny. Měli bychom se po ní vydat. Musíme najít další lidi a požádat je o pomoc, abychom přežili."
+    },
+    {
+      "id": "english.lang:12469",
+      "decision": "accept",
+      "reason": "Stezka is a route the scouts propose to follow out into the wilderness.",
+      "sourceUtf16Sha256": "2e768958c9466f0a48127f6fd5387e7c2a0ada4723b4c01bbf7651293f023973",
+      "reviewedTargetUtf16Sha256": "6a3d0beb144c3d6b0734405fa1149bdfed5de5a4864126438dd9aa19348015e7",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:12465",
+          "english.lang:12468",
+          "english.lang:12470"
+        ],
+        "specialScenes": [],
+        "context": "Compare both exact occurrences and preserve the purpose of seeking other people."
+      },
+      "target": "Naši lidé našli stezku vedoucí do pustiny. Měli bychom se po ní vydat. Musíme najít další lidi a požádat je o pomoc, abychom přežili."
+    },
+    {
+      "id": "english.lang:12477",
+      "decision": "revise",
+      "reason": "The storm's strongest winds cause the unprecedented drop, independently of how gusty it might be.",
+      "sourceUtf16Sha256": "5f89f4c646372043081cd5bed8df4f372f966b1acf7bf962f00597d23ef22a06",
+      "reviewedTargetUtf16Sha256": "34f676ffa2e2d10cda35f3ec5a06b7695284943b79a6963a4a546fbaddc66490",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:12476",
+          "english.lang:12478"
+        ],
+        "specialScenes": [],
+        "context": "Read the scientists' report and the consequences for hunting, plants and unheated homes, preserving colors and line breaks."
+      },
+      "target": "Pane... Vědci nevěřili vlastním očím, ale výpočty zkontrolovali dvakrát i třikrát. Tvrdí, že nejsilnější větry bouře srazí teplotu níž, než jsme kdy zažili.\n\nLov nebude možný. Rostliny ve Sklenících zmrznou. Každý, kdo zůstane mimo město, zahyne. A my také, pokud nedokážeme pořádně vytopit domovy. Musíme se připravit!\n|#color=d21820|\nNaděje klesá"
+    },
+    {
+      "id": "english.lang:12594",
+      "decision": "accept",
+      "reason": "The remote supply site is distinct from the city's Outpost Depot and the team that sets it up.",
+      "sourceUtf16Sha256": "0b77b8336e7ddd47bf7c6ba9036862db0db4a5abed284c8abca755f059deed54",
+      "reviewedTargetUtf16Sha256": "6e68d3dc581efc629a0ef8f03e8dcf132e1dc84b69c18bab785c9c32b5b16348",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:232",
+          "english.lang:233",
+          "english.lang:234",
+          "english.lang:12593",
+          "english.lang:12595",
+          "english.lang:12596"
+        ],
+        "specialScenes": [],
+        "context": "Reread the introduction, tooltip and repeated term across resource quests; keep the daily delivery condition."
+      },
+      "target": "Vyšlete Předsunutý tým, aby v Mrazivých pustinách na místě bohatém na suroviny založil |#color=FFD000|zásobovací stanoviště|#defaultcolor|. Odtud budou do města každý den proudit suroviny, dokud týmu nenařídíte návrat."
+    },
+    {
+      "id": "english.lang:12595",
+      "decision": "accept",
+      "reason": "Use the remote-resource term from the same tutorial in the uppercase heading.",
+      "sourceUtf16Sha256": "ebd452f729d9db78a28387628d13725925200fba86f2a20117ca0a9415cb815d",
+      "reviewedTargetUtf16Sha256": "df048f67852316f4ad3ca6388d6adab6c9e6c4f87f17b95981ed9f3feba0f507",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:12593",
+          "english.lang:12594",
+          "english.lang:12596"
+        ],
+        "specialScenes": [],
+        "context": "Compare all three named objects in the complete tutorial."
+      },
+      "target": "ZÁSOBOVACÍ STANOVIŠTĚ"
+    },
+    {
+      "id": "english.lang:12605",
+      "decision": "revise",
+      "reason": "The city is protected. Singular ho matches město while the plural hranice stays the first clause's object.",
+      "sourceUtf16Sha256": "05256933b9a97454218edc82b3c18e46d6d1cf10175697dd6e065a3d74a653d9",
+      "reviewedTargetUtf16Sha256": "0135044ffa390958bfad5f1d231ea571a1daa116aa882058db2dc25a6eef3589",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:12604",
+          "english.lang:12606"
+        ],
+        "specialScenes": [],
+        "context": "Read the complete Guarded Outpost Depot tutorial with the explicit replacement and placement rules."
+      },
+      "target": "V tomto scénáři můžete stavět |#color=FFD000|Střežené předsunuté základny|#defaultcolor|, které zabezpečí hranice města a ochrání ho před vpády Lordů.\n\nStřežené předsunuté základny najdete na kartě Technologie na panelu stavby. Stavějte je na stěnách prolákliny stejně jako Předsunuté základny, které nahrazují."
+    },
+    {
+      "id": "english.lang:12637",
+      "decision": "revise",
+      "reason": "The effects on motivation are possible and may come from factors the player cannot control.",
+      "sourceUtf16Sha256": "4eadde756eba1dcb1e140e7a1a09c7d89aecb5629c7d525667aeb2f5d6e99bb9",
+      "reviewedTargetUtf16Sha256": "7e49ea2d1fb9fcb3b52e5560c3a30fd0b07b252679a6a2d40cc9113d35407434",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:12636",
+          "english.lang:12638"
+        ],
+        "specialScenes": [],
+        "context": "Read with the adjacent motivation text and preserve both opening and trailing framing."
+      },
+      "target": "|#color=FFD000||#defaultcolor|\n\nNa motivaci vašich zaměstnanců může působit řada událostí a okolností. Některé z nich nemáte pod kontrolou.\n"
+    },
+    {
+      "id": "english.lang:12656",
+      "decision": "accept",
+      "reason": "The improvements raise extraction output and give partial protection from cold; outside heating is unavailable.",
+      "sourceUtf16Sha256": "2e395d3707820a97a8e76df390c5d0e4d1599e988427c13a7fa7019391e36632",
+      "reviewedTargetUtf16Sha256": "951402cdb45565e60638f5ff824de432846c0854b8637197e5a41d91766b0ff6",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:12655",
+          "english.lang:12657"
+        ],
+        "specialScenes": [],
+        "context": "Read the preceding choice of two resources and the proposed research in sequence."
+      },
+      "target": "Vaši Inženýři mohou vymyslet, jak zlepšit pracovní podmínky v Armádním skladu. Dělníci tak získají víc surovin a budou do jisté míry chráněni před zimou. Později to bude rozhodující, protože sklad nelze vytápět zvenčí. "
+    }
+  ]
+}

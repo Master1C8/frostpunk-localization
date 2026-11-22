@@ -1,0 +1,202 @@
+{
+  "schemaVersion": 1,
+  "locale": "cs",
+  "role": "coordinator semantic adjudication",
+  "baseline": {
+    "path": "dist/cs-semantic-baseline-20261122/manifest.json",
+    "sha256": "68f32b77d5291d268effdf628e73832c31cdbe8ee45b629a3e8a1b52272dbb5f"
+  },
+  "target": {
+    "path": "dist/cs-ordinary-210-20261122/draft-b1117982363d185d.lang",
+    "sha256": "b1117982363d185defcd577e9dbb9366a9188fb34f28485a90831aa6007b3565"
+  },
+  "model": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "glossarySha256": "0521027bd04b55bfbe724bd3a7f5b6a783c87bdb8fb0cccf56172a97081bce02",
+  "readingReceiptRange": [
+    46,
+    46
+  ],
+  "readingReceipts": [
+    {
+      "path": "localization/locales/cs/audit/semantic-215-218-ability-notices-and-refugees-objectives.json",
+      "sha256": "e97d7eeab758b7926bad9424701207aafe482d65a9407cd773beb4bd76ed416b",
+      "firstPacket": 215,
+      "lastPacket": 218,
+      "units": 254,
+      "findings": 10,
+      "regressionUnits": 4
+    }
+  ],
+  "decisions": [
+    {
+      "id": "english.lang:12176",
+      "decision": "accept",
+      "reason": "The influence of the Temple is the cause of a change in conduct. Preserve the period in the descriptive occurrence.",
+      "sourceUtf16Sha256": "1f865d802bc5ec7a41b0b79ad50c13efe37ee59eb02619084a026e0da4865460",
+      "reviewedTargetUtf16Sha256": "ea6175fe4ce52e00e974cbb22d6590dac319f9d7181e296e9c41ad75088e9019",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:12175",
+          "english.lang:12177"
+        ],
+        "specialScenes": [],
+        "context": "Compare linked description and news title with their exact respective endings."
+      },
+      "target": "Pod vlivem Chrámu se někteří lidé polepšili."
+    },
+    {
+      "id": "english.lang:12177",
+      "decision": "accept",
+      "reason": "Repeat the outcome in the title without the description's period.",
+      "sourceUtf16Sha256": "8d8ddce186b0ad750aea6958a390ba54833917ef4865a6b3e3ebce0adde1820d",
+      "reviewedTargetUtf16Sha256": "844229b4594e1c3d423d7f1a7fbba7324af1e0bcd5fbc38fb42c44fd9c1c6bc8",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:12176",
+          "english.lang:12178"
+        ],
+        "specialScenes": [],
+        "context": "Read the two texts together and keep their different display roles."
+      },
+      "target": "Pod vlivem Chrámu se někteří lidé polepšili"
+    },
+    {
+      "id": "english.lang:12218",
+      "decision": "accept",
+      "reason": "The people are increasingly indifferent to the sight of bodies. Retain the image of something within them going numb.",
+      "sourceUtf16Sha256": "f25d01ae7a8c9a9a2bde81865e85e0fa4b51b012046c749068b0d0ba72ffb127",
+      "reviewedTargetUtf16Sha256": "9199428e6fa5ca285f92dd33456d08e2cdd47696a93d1948c1a3e220da8ee5b7",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:12219",
+          "english.lang:12298"
+        ],
+        "specialScenes": [],
+        "context": "Compare the mud and snow variants and preserve their separate modifiers and exact line endings."
+      },
+      "target": "Pohled na těla ležící ve sněhu lidi znepokojuje čím dál méně a cosi v jejich nitru přitom otupuje. Taková je cena za přežití.\n\n|#color=d21820|Naděje klesne\n\nNespokojenost vzroste"
+    },
+    {
+      "id": "english.lang:12240",
+      "decision": "accept",
+      "reason": "People's knowledge of present inability to feed them causes longer-term fear.",
+      "sourceUtf16Sha256": "17b7fc754271e2f1a034175150fea931ceac9019625f7a2cc7c4b4b0ac42ea04",
+      "reviewedTargetUtf16Sha256": "ac706854d48b1a69f8976fbb79126bc6df4212e9c9f73d007ae64234db222df1",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:11803",
+          "english.lang:12239",
+          "english.lang:12241"
+        ],
+        "specialScenes": [],
+        "context": "Compare this future-facing version with the Builders concern about tomorrow and retain Hope and Discontent effects."
+      },
+      "target": "Většina lidí má pořád hlad. Vědí, že je nedokážete nasytit ani dnes, a mají proto strach z budoucnosti.\n\n|#color=d21820|Naděje klesne\n\nNespokojenost vzroste"
+    },
+    {
+      "id": "english.lang:12268",
+      "decision": "accept",
+      "reason": "The working Agitators make the words audible to more people. This variant retains its own Hope effect.",
+      "sourceUtf16Sha256": "bf2a31059f3897200d9f0657aa92ef12390ea531716c93790d5750326b4d11cf",
+      "reviewedTargetUtf16Sha256": "95bad52a79bc51b4cc1a37c90c35f9d577f608d3cb5ec72915d889cbdb6b6f6f",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:12075",
+          "english.lang:12267",
+          "english.lang:12269"
+        ],
+        "specialScenes": [],
+        "context": "Compare the exact shared sentence and distinct colored modifiers."
+      },
+      "target": "První Agitátory jsou v provozu! Vaše povzbuzující slova teď může slyšet víc lidí.\n\n|#color=4ac5e8|Naděje vzroste"
+    },
+    {
+      "id": "english.lang:12283",
+      "decision": "accept",
+      "reason": "Name the commitment to provide shelter and retain this title's fulfillment status.",
+      "sourceUtf16Sha256": "383ff2af8613e877d73c80deec9d3db53e612062fd390ce13eea87c06adddf91",
+      "reviewedTargetUtf16Sha256": "b82f8c22e4babcbecc750cf3c4e13e9a8d4c2703cec38e2e86dd1c3cdeda4501",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:11812",
+          "english.lang:12282",
+          "english.lang:12285"
+        ],
+        "specialScenes": [],
+        "context": "Compare both promise outcomes in both scenario families and keep the exclamation."
+      },
+      "target": "Slib zajistit přístřeší porušen!"
+    },
+    {
+      "id": "english.lang:12285",
+      "decision": "accept",
+      "reason": "Name the commitment to provide shelter and retain this title's fulfillment status.",
+      "sourceUtf16Sha256": "7685ba98bfc56bd62c4aadc8359515fe92903a6ffeacd38d042083519d9e9697",
+      "reviewedTargetUtf16Sha256": "ebce21f24bf07ca8421c7785375d2de4faeafd91233d8f29b0018ef604fab7e0",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:11814",
+          "english.lang:12283",
+          "english.lang:12284"
+        ],
+        "specialScenes": [],
+        "context": "Compare both promise outcomes in both scenario families and keep the exclamation."
+      },
+      "target": "Slib zajistit přístřeší splněn!"
+    },
+    {
+      "id": "english.lang:12298",
+      "decision": "accept",
+      "reason": "The people are increasingly indifferent to the sight of bodies. Retain the image of something within them going numb.",
+      "sourceUtf16Sha256": "f25d01ae7a8c9a9a2bde81865e85e0fa4b51b012046c749068b0d0ba72ffb127",
+      "reviewedTargetUtf16Sha256": "9199428e6fa5ca285f92dd33456d08e2cdd47696a93d1948c1a3e220da8ee5b7",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:12218",
+          "english.lang:12299"
+        ],
+        "specialScenes": [],
+        "context": "Compare the mud and snow variants and preserve their separate modifiers and exact line endings."
+      },
+      "target": "Pohled na těla ležící ve sněhu lidi znepokojuje čím dál méně a cosi v jejich nitru přitom otupuje. Taková je cena za přežití.\n\n|#color=d21820|Naděje klesne\n\nNespokojenost vzroste"
+    },
+    {
+      "id": "english.lang:12370",
+      "decision": "accept",
+      "reason": "The failure title states that the lords' basic needs are unfulfilled.",
+      "sourceUtf16Sha256": "865a9fa31915b0cc14419460e36b4dd987155b800404e459608b4c9c4d9654c0",
+      "reviewedTargetUtf16Sha256": "6f7197222a7243944fbadda3bd0627173bc98d8db5e416d25471c30aba0f2b0e",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:12369",
+          "english.lang:12371",
+          "english.lang:12372"
+        ],
+        "specialScenes": [],
+        "context": "Compare the positive and negative outcome and the accompanying nourishment and shelter."
+      },
+      "target": "Základní potřeby Lordů nenaplněny"
+    },
+    {
+      "id": "english.lang:12372",
+      "decision": "accept",
+      "reason": "The success title is the positive counterpart for the same basic needs.",
+      "sourceUtf16Sha256": "7c932b92bb811101f8204927177da60fafdff67530c44f0b3e7d0d896eb57283",
+      "reviewedTargetUtf16Sha256": "5cec269890a8e3ab411272227b59475605f87464989d9c4a99c12d5060cc9791",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:12370",
+          "english.lang:12371",
+          "english.lang:12373"
+        ],
+        "specialScenes": [],
+        "context": "Read the completed and upcoming objectives with their distinct states."
+      },
+      "target": "Základní potřeby Lordů naplněny"
+    }
+  ]
+}
