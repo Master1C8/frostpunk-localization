@@ -13,6 +13,13 @@ from verify_cs_semantic_adjudication import pinned
 CHECKPOINT = ROOT / 'localization/CHECKPOINT.json'
 
 
+def preserve_whitespace(identity, previous, value):
+    if previous.count('\n') != value.count('\n'):
+        raise ValueError(f'Line-break count changed for {identity}')
+    if previous[len(previous.rstrip()):] != value[len(value.rstrip()):]:
+        raise ValueError(f'Trailing whitespace changed for {identity}')
+
+
 def verified_decisions(spec, closure, authorization):
     assert spec['locale'] == 'cs' and spec['closureManifest'] == closure
     verification = load(pinned(spec['verification']))
@@ -37,6 +44,7 @@ def verified_decisions(spec, closure, authorization):
             assert 'value' not in decision
             continue
         assert (decision['value'] == finding['suggestedTarget']) == (action == 'accept')
+        preserve_whitespace(identity, values[identity][1], decision['value'])
         dependencies = decision['dependencyIds']
         assert len(dependencies) == len(set(dependencies)) and set(dependencies) <= values.keys()
         assert set(finding['dependencyIds']) <= set(dependencies)
@@ -50,6 +58,7 @@ def verified_decisions(spec, closure, authorization):
         assert decision['sourceUtf16Sha256'] == fingerprint(source)
         assert decision['reviewedTargetUtf16Sha256'] == fingerprint(target)
         assert decision['value'] != target
+        preserve_whitespace(identity, target, decision['value'])
         dependencies = set(decision['dependencyIds'])
         assert dependencies <= values.keys() and len(dependencies) == len(decision['dependencyIds'])
         triggers = set(decision['becauseOf'])
