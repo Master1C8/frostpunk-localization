@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "locale": "cs",
+  "role": "coordinator semantic adjudication",
+  "baseline": {
+    "path": "dist/cs-semantic-baseline-20261122/manifest.json",
+    "sha256": "68f32b77d5291d268effdf628e73832c31cdbe8ee45b629a3e8a1b52272dbb5f"
+  },
+  "target": {
+    "path": "dist/cs-ordinary-210-20261122/draft-b1117982363d185d.lang",
+    "sha256": "b1117982363d185defcd577e9dbb9366a9188fb34f28485a90831aa6007b3565"
+  },
+  "model": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "glossarySha256": "0521027bd04b55bfbe724bd3a7f5b6a783c87bdb8fb0cccf56172a97081bce02",
+  "readingReceiptRange": [
+    27,
+    27
+  ],
+  "readingReceipts": [
+    {
+      "path": "localization/locales/cs/audit/semantic-147-148-reconquest-bridge-and-safe-route.json",
+      "sha256": "5a2e8b341d3c5517e23e6132847029d027dc407c84eb452fc9f1f5b3d947c37a",
+      "firstPacket": 147,
+      "lastPacket": 148,
+      "units": 120,
+      "findings": 3,
+      "regressionUnits": 51
+    }
+  ],
+  "decisions": [
+    {
+      "id": "english.lang:8031",
+      "decision": "accept",
+      "reason": "Podle všeho marks the stronger inference; the earlier zřejmě still conveys weaker confidence about use in the field.",
+      "sourceUtf16Sha256": "22f422a6f7b4f5ece3767dff0b5808947c019967eaa246fc1b62dedbca8fbbdd",
+      "reviewedTargetUtf16Sha256": "04df69e255610067233ae07b82cfce9a3856c1b912c3f4f05aa6c8d7ae60088b",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:8029",
+          "english.lang:8030",
+          "english.lang:8032"
+        ],
+        "specialScenes": [],
+        "context": "Read the salvage and machine captions with the two independent inferences and preserved evidence about the core."
+      },
+      "target": "Prozkoumali jsme rezavějící vrak automatu. Byl to víceúčelový stroj, který lidé z Winterhome zřejmě používali v terénu jako pomoc při stavbě. Podle všeho ho opustili poté, co utrpěl neopravitelné poškození. Parní jádro už někdo vyjmul, ale z automatu ještě můžeme získat trochu oceli."
+    },
+    {
+      "id": "english.lang:8037",
+      "decision": "accept",
+      "reason": "The springs protected the plants. Preserve the uncertainty about when they died and the separate alternatives for the animals.",
+      "sourceUtf16Sha256": "86261c0d80403c8cb45ab023993f7ea8a61686eed536b099ce9a71ca7df809cb",
+      "reviewedTargetUtf16Sha256": "eb1af008b4d7f024306445b26840e14c7383d68959db681bb5d6a94c0c303673",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:8035",
+          "english.lang:8036",
+          "english.lang:8038"
+        ],
+        "specialScenes": [],
+        "context": "Read the heat circulation, freezing and affected vegetation in order alongside the site title."
+      },
+      "target": "Prameny sotva tečou. Zdá se, že Velká bouře nějak narušila proudění vody, které přivádělo teplo z hlubin. Bez něj začaly prameny zamrzat.\nRostliny chráněné prameny musely uhynout za bouře nebo krátce po ní. Zvířata, která se jimi živila, pak odešla nebo zahynula hlady."
+    },
+    {
+      "id": "english.lang:8085",
+      "decision": "accept",
+      "reason": "The scouts knowingly consider disregarding a recognized danger. The later risk stays possible and the final space is preserved.",
+      "sourceUtf16Sha256": "5c5049cb774f9e30d1f74e538b54246aa41689a0bb63626294955fac9d95ab89",
+      "reviewedTargetUtf16Sha256": "866dee57a6e6336cb1c0ee16261ff86d9c4a9ab588256e0bc8cf326ffbeddcf8",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:8083",
+          "english.lang:8084",
+          "english.lang:8086"
+        ],
+        "specialScenes": [],
+        "context": "Read both planned-avalanche responses with the conditions and the cleanup cost."
+      },
+      "target": "Narazili jsme na nečekanou překážku. Na svahu přímo nad plánovanou bezpečnou trasou se nahromadily obrovské masy sněhu. Můžeme vyvolat lavinu, ale odklízení sněhu zabere spoustu času a spotřebujeme při něm nějaké suroviny. Když se rozhodneme nebezpečí ignorovat, může nás to později mrzet. "
+    }
+  ]
+}

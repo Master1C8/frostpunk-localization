@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "locale": "cs",
+  "role": "coordinator semantic adjudication",
+  "baseline": {
+    "path": "dist/cs-semantic-baseline-20261122/manifest.json",
+    "sha256": "68f32b77d5291d268effdf628e73832c31cdbe8ee45b629a3e8a1b52272dbb5f"
+  },
+  "target": {
+    "path": "dist/cs-ordinary-210-20261122/draft-b1117982363d185d.lang",
+    "sha256": "b1117982363d185defcd577e9dbb9366a9188fb34f28485a90831aa6007b3565"
+  },
+  "model": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "glossarySha256": "0521027bd04b55bfbe724bd3a7f5b6a783c87bdb8fb0cccf56172a97081bce02",
+  "readingReceiptRange": [
+    25,
+    25
+  ],
+  "readingReceipts": [
+    {
+      "path": "localization/locales/cs/audit/semantic-135-142-order-consequences-and-settlement-disputes.json",
+      "sha256": "813ade6b243a5f87e69d3b9d39d57761983cb545d1ba4ccbe047bfae66dbb550",
+      "firstPacket": 135,
+      "lastPacket": 142,
+      "units": 491,
+      "findings": 7,
+      "regressionUnits": 16
+    }
+  ],
+  "decisions": [
+    {
+      "id": "english.lang:7261",
+      "decision": "accept",
+      "reason": "The engineer is predicted to be injured, and the result does not identify an actor for that injury.",
+      "sourceUtf16Sha256": "7f4f56d9dda080517c28ff949288abe434278b300b2eaa87a7734955e13c8df3",
+      "reviewedTargetUtf16Sha256": "130730e1caf07293fa7b7ad5384d1ba80418f3c1019bec03391286f33f3e3f38",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:7260",
+          "english.lang:7262"
+        ],
+        "specialScenes": [],
+        "context": "Compare the two choices and retain the three informers and the drop in Hope."
+      },
+      "target": "Získáte 3 informátory. Inženýr utrpí zranění. Naděje klesne."
+    },
+    {
+      "id": "english.lang:7394",
+      "decision": "accept",
+      "reason": "The leader rules the city and leads the New Order. Preserve the citizens' deaths and the remaining residents' separate decision.",
+      "sourceUtf16Sha256": "bd8fa3a2a20c4192d6cb37ff83155224e6aed8473a1e852cc361616d8bdad9a8",
+      "reviewedTargetUtf16Sha256": "aca17cb5dc76455c86e294b90d31731706549692e3c2929f19fc2167da4836c8",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:7393",
+          "english.lang:7395"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Reread the declaration and both outcomes. The death count stays outside the running clause."
+      },
+      "target": "Rozednívá se a v ulicích je ticho. Prohlásil jste naše město za baštu nejsilnějších, nejodolnějších a nejposlušnějších lidí! Není v něm místo pro pochyby, výtržníky, vzbouřence ani reakcionáře. Se všemi, kdo ohrožovali jednotu našeho města, jemuž vládnete v čele Nového řádu, jste se vypořádal.\n\nPočet mrtvých obyvatel: {dead2}. Ostatní zavrhli své názory.\nNaděje už nikdy nebude problém. Nikdo už nebude v takových kategoriích uvažovat."
+    },
+    {
+      "id": "english.lang:7443",
+      "decision": "accept",
+      "reason": "The object assigned to Hot Springs is the Coal from the stash in this branch.",
+      "sourceUtf16Sha256": "dda71207c55bc484691201852d70583ad0034494db05979237dd05fe659653a1",
+      "reviewedTargetUtf16Sha256": "f78b975142f39b0d1a19325535cbafcdaed4a450eeebb64f0c36f875ec82472d",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:7442",
+          "english.lang:7444",
+          "english.lang:7445",
+          "english.lang:7447",
+          "english.lang:7448"
+        ],
+        "specialScenes": [],
+        "context": "Compare all local choices and outcomes. Exact English matches in other disputes can concern other goods."
+      },
+      "target": "Dát uhlí Horkým pramenům"
+    },
+    {
+      "id": "english.lang:7445",
+      "decision": "accept",
+      "reason": "The player chooses to keep the discovered Coal instead of assigning it to either settlement.",
+      "sourceUtf16Sha256": "95cd2e25285d04bba36194be85e87cdb2e0e9603575a7ec7676ad69a4cc83d29",
+      "reviewedTargetUtf16Sha256": "90c7c719209e3d5d82046a77311e35a6d81bc4560ede07339ab71b3cdfdd97ca",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:7443",
+          "english.lang:7444",
+          "english.lang:7446",
+          "english.lang:7447",
+          "english.lang:7448"
+        ],
+        "specialScenes": [],
+        "context": "Check whose favor is exhausted and what the object is in this specific dispute."
+      },
+      "target": "Necháme si uhlí"
+    },
+    {
+      "id": "english.lang:7447",
+      "decision": "accept",
+      "reason": "The Coal may be assigned to Shipwreck Camp. Name the resource so it cannot be confused with the stash.",
+      "sourceUtf16Sha256": "b5fb057e68e3e9a2b832b792a975871841b2340574dfc10536d8721686e352a1",
+      "reviewedTargetUtf16Sha256": "e888a9e309fea7da6fd45274f55f4920b53ea9e9782fea67995dba19e7aca2e4",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:7443",
+          "english.lang:7445",
+          "english.lang:7446",
+          "english.lang:7448"
+        ],
+        "specialScenes": [],
+        "context": "Read the complete dispute and compare both named settlements against their own outcomes."
+      },
+      "target": "Dát uhlí Táboru u vraku"
+    },
+    {
+      "id": "english.lang:7603",
+      "decision": "accept",
+      "reason": "Only the final invitation needs clarification. Taking time off to play distracts the children as a result.",
+      "sourceUtf16Sha256": "05fed768d5229b1d03bc760c6739935bc456c78e0af4d8a98a093fef959602bd",
+      "reviewedTargetUtf16Sha256": "9933dd9c6373e50d8ecc61cc62ebfa0227b7c9707d8b0c0b940a1fe6edb4afd4",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:7602",
+          "english.lang:7604"
+        ],
+        "specialScenes": [],
+        "context": "Read the full complaint with the response. Keep the speaker's understanding, previous punishment and request."
+      },
+      "target": "Potřebuji s vámi mluvit o chování vašich lidí. Někteří si berou volno z práce, což je samo o sobě dost špatné, a hrají si s dětmi, které u nás pracují. Děti to pak odvádí od jejich vlastních povinností. Věřte mi, chápu, proč to dělají. V naší situaci si ale nemůžeme dovolit ztrácet čas hrami. Některé děti už ode mě dostaly trest za to, že nepřišly do práce. Postarejte se prosím, aby je vaši lidé přestali lákat ke hrám."
+    },
+    {
+      "id": "english.lang:7730",
+      "decision": "accept",
+      "reason": "The objection is to creating unnecessary divisions in the community, alongside a request for intervention.",
+      "sourceUtf16Sha256": "b0848d84c29b50339518d53d31e242a0dc8ccafbd4895c816f2a43f249f51fe4",
+      "reviewedTargetUtf16Sha256": "a1bf7875680e915636a874fa813a989eee48310bd281036c4c14477cb6a322b5",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:7728",
+          "english.lang:7729",
+          "english.lang:7731"
+        ],
+        "specialScenes": [],
+        "context": "Read the full cultivation request and the speaker's stated concern for unity."
+      },
+      "target": "Vaši lidé požadují vlastní vyhřívaný pozemek, aby si mohli pěstovat vlastní jídlo. Zbytečné rozdělování naší obci dlouhodobě neprospěje. Mohl byste jim prosím v zájmu souladu a jednoty domluvit?"
+    }
+  ]
+}
