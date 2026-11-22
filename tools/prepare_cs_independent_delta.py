@@ -80,7 +80,10 @@ def prepare(correction_ref):
     assert list(past) == list(current) == order
     changed = correction['changedLang'] + correction['changedNative']
     assert changed == [i for i in order if past[i]['target'] != current[i]['target']]
-    edits = {row['id']: row for row in decisions['decisions'] if row['decision'] != 'reject'}
+    accepted = [row for row in decisions['decisions'] if row['decision'] != 'reject']
+    accepted.extend(decisions.get('supplementalCorrections', []))
+    edits = {row['id']: row for row in accepted}
+    assert len(edits) == len(accepted)
     assert set(changed) == edits.keys()
     assert all(edits[i]['value'] == current[i]['target'] for i in changed)
 

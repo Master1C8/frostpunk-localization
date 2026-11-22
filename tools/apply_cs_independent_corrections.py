@@ -41,6 +41,21 @@ def verified_decisions(spec, closure, authorization):
         assert len(dependencies) == len(set(dependencies)) and set(dependencies) <= values.keys()
         assert set(finding['dependencyIds']) <= set(dependencies)
         edits[identity] = decision
+    reviewed_edits = edits.copy()
+    for decision in spec.get('supplementalCorrections', []):
+        identity = decision['id']
+        assert identity in values and identity not in findings and identity not in edits
+        source, target = values[identity]
+        assert decision['decision'] == 'revise' and decision['reason'].strip()
+        assert decision['sourceUtf16Sha256'] == fingerprint(source)
+        assert decision['reviewedTargetUtf16Sha256'] == fingerprint(target)
+        assert decision['value'] != target
+        dependencies = set(decision['dependencyIds'])
+        assert dependencies <= values.keys() and len(dependencies) == len(decision['dependencyIds'])
+        triggers = set(decision['becauseOf'])
+        assert triggers and triggers <= reviewed_edits.keys() and triggers <= dependencies
+        assert all(identity in reviewed_edits[i]['dependencyIds'] for i in triggers)
+        edits[identity] = decision
     return edits
 
 
