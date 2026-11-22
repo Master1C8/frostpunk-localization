@@ -1,0 +1,241 @@
+{
+  "schemaVersion": 1,
+  "locale": "cs",
+  "role": "coordinator semantic adjudication",
+  "baseline": {
+    "path": "dist/cs-semantic-baseline-20261122/manifest.json",
+    "sha256": "68f32b77d5291d268effdf628e73832c31cdbe8ee45b629a3e8a1b52272dbb5f"
+  },
+  "target": {
+    "path": "dist/cs-ordinary-210-20261122/draft-b1117982363d185d.lang",
+    "sha256": "b1117982363d185defcd577e9dbb9366a9188fb34f28485a90831aa6007b3565"
+  },
+  "model": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "glossarySha256": "0521027bd04b55bfbe724bd3a7f5b6a783c87bdb8fb0cccf56172a97081bce02",
+  "readingReceiptRange": [
+    73,
+    73
+  ],
+  "readingReceipts": [
+    {
+      "path": "localization/locales/cs/audit/semantic-323-326-settlement-improvements-and-shipment-branches.json",
+      "sha256": "354af83f4a7ed5071e7e338ae156f1259d3896df014580164f43f30a36acaa89",
+      "firstPacket": 323,
+      "lastPacket": 326,
+      "units": 256,
+      "findings": 12,
+      "regressionUnits": 3
+    }
+  ],
+  "decisions": [
+    {
+      "id": "english.lang:18794",
+      "decision": "accept",
+      "reason": "Use remote supply-site wording in the base branch and preserve the Foragers' camp in The Last Autumn.",
+      "sourceUtf16Sha256": "090caae5820fff26ad39c7bc297ee390de3be482a479913ef52064f3a28bf25a",
+      "reviewedTargetUtf16Sha256": "cdda6ce23ec9a7b8d7a7354207009c7ab988f47a4d7438157a2c3cdff5629ebc",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:12594",
+          "english.lang:18793",
+          "english.lang:18795"
+        ],
+        "specialScenes": [
+          "FP-COND"
+        ],
+        "context": "Read each assembled branch and compare both independent expedition types."
+      },
+      "target": "|#if TLA|Sběrači potravy tu zřídí tábor|#else|Předsunutý tým tu postaví a obsadí zásobovací stanoviště|#endif|"
+    },
+    {
+      "id": "english.lang:18832",
+      "decision": "accept",
+      "reason": "A medical facility will cover most healthcare needs for locals and our people; preserve the 30-unit return.",
+      "sourceUtf16Sha256": "093210dbfb2d2fb2398a170c4f1d8622b1a670e03cd21510e7d1230f3b690f3d",
+      "reviewedTargetUtf16Sha256": "5ca499120242acce69c8a420549a84ceb5be1c48d610a9fd373911a63c5a6674",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:18831",
+          "english.lang:18833",
+          "english.lang:18962"
+        ],
+        "specialScenes": [],
+        "context": "Compare the exact paragraph separator and the counterpart without the campaign field's final space before the newline."
+      },
+      "target": "Základní zdravotnické zařízení, které zajistí většinu potřebné péče pro místní i naše lidi. \nHorké prameny nám výměnou dají 30 jedn. syrových potravin."
+    },
+    {
+      "id": "english.lang:18856",
+      "decision": "accept",
+      "reason": "The locals join the patrols protecting the machinery, and the text calls them partners.",
+      "sourceUtf16Sha256": "183e9a7aed0e12ed1052f44b9bcf898cce9772fee614a36f3183bae876043a35",
+      "reviewedTargetUtf16Sha256": "82f6b30230424339ab2b996f6dd41c0183b417f06c9fda43147eb5745bfa279d",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:18855",
+          "english.lang:18857"
+        ],
+        "specialScenes": [],
+        "context": "Read the English and Czech fields with the listed nearby or repeated display context."
+      },
+      "target": "Spolu s místními zorganizujeme hlídky, které budou střežit choulostivé stroje. Jsou to naši partneři."
+    },
+    {
+      "id": "english.lang:18880",
+      "decision": "accept",
+      "reason": "Keep poor manufacture and near breakage as separate defects.",
+      "sourceUtf16Sha256": "98581d06e889e29bae4ba47892ff1a6b5809783986093fd3817184b0f5b0e7a3",
+      "reviewedTargetUtf16Sha256": "33a59f5d6ae18666a0ec3edd2828c20e6eb26f04f70a74142861355dc2822c95",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:18879",
+          "english.lang:18881",
+          "english.lang:19008"
+        ],
+        "specialScenes": [],
+        "context": "Read the English and Czech fields with the listed nearby or repeated display context."
+      },
+      "target": "V Dětském dole se nedostává oceli, a tak mají nekvalitní nástroje, které už sotva drží pohromadě. Pošleme jim nové."
+    },
+    {
+      "id": "english.lang:18900",
+      "decision": "accept",
+      "reason": "Keep the exact worker replacement, supplies for the children's safe journey and Coal return.",
+      "sourceUtf16Sha256": "5a167d5385ae68c0ae30203f005ed02ea1c7752f91adf5156fac6eb75ae711c5",
+      "reviewedTargetUtf16Sha256": "d01a53d4e891f0f50d34f083d738a37a3cf42c27b53df07a38683db461a01697",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:18899",
+          "english.lang:18901"
+        ],
+        "specialScenes": [],
+        "context": "Read the English and Czech fields with the listed nearby or repeated display context."
+      },
+      "target": "15 dělníků místo dětí, které chtějí odejít do Nového Londýna, a trochu zásob, aby tam děti bezpečně dorazily. Dětský důl nám výměnou dá 100 jedn. uhlí."
+    },
+    {
+      "id": "english.lang:18901",
+      "decision": "accept",
+      "reason": "The replacements are workers, and the terminal space remains exact.",
+      "sourceUtf16Sha256": "45858f90df14bbe7f43a6c1f353addb0d0ebdd8fad4464636564c62b847689a9",
+      "reviewedTargetUtf16Sha256": "dee04063b72fac5bde5fcbe2bd950803286ccfbb666e83ee049726a7e33e2aeb",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:18900",
+          "english.lang:18902"
+        ],
+        "specialScenes": [],
+        "context": "Read the English and Czech fields with the listed nearby or repeated display context."
+      },
+      "target": "Náhradní pracovníci a zásoby "
+    },
+    {
+      "id": "english.lang:18954",
+      "decision": "accept",
+      "reason": "The proposed vehicle upgrade could shorten journeys; afterward shipments are transported at double the speed.",
+      "sourceUtf16Sha256": "8097994b82534ccb0fef25d9770516a7c81a6597c04093456cf3f583b524af0e",
+      "reviewedTargetUtf16Sha256": "88b1d6c95c08b8404dee844cad1170858c540b96920b6efdce1a582c5ac228a6",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:18953",
+          "english.lang:18955",
+          "english.lang:18998",
+          "english.lang:19048"
+        ],
+        "specialScenes": [],
+        "context": "Compare all three exact settlement upgrade descriptions and both effect lines."
+      },
+      "target": "Vylepšením nákladních vozidel bychom mohli zkrátit dobu přepravy.\nZásilky se budou přepravovat dvojnásobnou rychlostí."
+    },
+    {
+      "id": "english.lang:18962",
+      "decision": "accept",
+      "reason": "Match the campaign healthcare description and keep this variant's line contract and payoff.",
+      "sourceUtf16Sha256": "0fee1ee1dcf28807357600f286e8eb738d95ad9d1935438452c72e432dbe3788",
+      "reviewedTargetUtf16Sha256": "e5b0789503feceddae07b7225381bf7c282d51afc4a7ecbe8ca850661f461eee",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:18832",
+          "english.lang:18961",
+          "english.lang:18963"
+        ],
+        "specialScenes": [],
+        "context": "Read the English and Czech fields with the listed nearby or repeated display context."
+      },
+      "target": "Základní zdravotnické zařízení, které zajistí většinu potřebné péče pro místní i naše lidi.\nHorké prameny nám výměnou dají 30 jedn. syrových potravin."
+    },
+    {
+      "id": "english.lang:18972",
+      "decision": "accept",
+      "reason": "Adding hot-water pipes allows more land to be cultivated, supporting increased production, with a distinct trade return.",
+      "sourceUtf16Sha256": "2b1264e3cd238f743fa18542f44615e9842662e16fe5fc8e9b5c15aefcecbb06",
+      "reviewedTargetUtf16Sha256": "6001e6c7215875a01a8c28f8bff357ab33fed1b44df0a3d8e00efd2585cb9433",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:18971",
+          "english.lang:18973"
+        ],
+        "specialScenes": [],
+        "context": "Read the English and Czech fields with the listed nearby or repeated display context."
+      },
+      "target": "Když přidáme potrubí, které k plodinám přivádí horkou vodu, můžeme zvětšit obdělávanou plochu a zvýšit produkci potravin.\nHorké prameny nám výměnou dají 30 jedn. syrových potravin."
+    },
+    {
+      "id": "english.lang:18998",
+      "decision": "accept",
+      "reason": "The proposed vehicle upgrade could shorten journeys; afterward shipments are transported at double the speed.",
+      "sourceUtf16Sha256": "8097994b82534ccb0fef25d9770516a7c81a6597c04093456cf3f583b524af0e",
+      "reviewedTargetUtf16Sha256": "88b1d6c95c08b8404dee844cad1170858c540b96920b6efdce1a582c5ac228a6",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:18954",
+          "english.lang:18997",
+          "english.lang:18999",
+          "english.lang:19048"
+        ],
+        "specialScenes": [],
+        "context": "Compare all three exact settlement upgrade descriptions and both effect lines."
+      },
+      "target": "Vylepšením nákladních vozidel bychom mohli zkrátit dobu přepravy.\nZásilky se budou přepravovat dvojnásobnou rychlostí."
+    },
+    {
+      "id": "english.lang:19008",
+      "decision": "accept",
+      "reason": "Use the same description of the tools as the campaign and retain the specific Coal return.",
+      "sourceUtf16Sha256": "09c047ff6b0c98cf15aa4babd4c2e2a61008eacf8d840a65f8d40bf60dcfe7f7",
+      "reviewedTargetUtf16Sha256": "e2c0e1d22ab0223233715ac57f845e5c1b240ff6623cd743065a7c7a042a2801",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:18880",
+          "english.lang:19007",
+          "english.lang:19009"
+        ],
+        "specialScenes": [],
+        "context": "Read the English and Czech fields with the listed nearby or repeated display context."
+      },
+      "target": "V Dětském dole se nedostává oceli, a tak mají nekvalitní nástroje, které už sotva drží pohromadě. Pošleme jim nové.\nDětský důl nám výměnou dá 100 jedn. uhlí."
+    },
+    {
+      "id": "english.lang:19048",
+      "decision": "accept",
+      "reason": "The proposed vehicle upgrade could shorten journeys; afterward shipments are transported at double the speed.",
+      "sourceUtf16Sha256": "8097994b82534ccb0fef25d9770516a7c81a6597c04093456cf3f583b524af0e",
+      "reviewedTargetUtf16Sha256": "88b1d6c95c08b8404dee844cad1170858c540b96920b6efdce1a582c5ac228a6",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:18954",
+          "english.lang:18998",
+          "english.lang:19047",
+          "english.lang:19049"
+        ],
+        "specialScenes": [],
+        "context": "Compare all three exact settlement upgrade descriptions and both effect lines."
+      },
+      "target": "Vylepšením nákladních vozidel bychom mohli zkrátit dobu přepravy.\nZásilky se budou přepravovat dvojnásobnou rychlostí."
+    }
+  ]
+}

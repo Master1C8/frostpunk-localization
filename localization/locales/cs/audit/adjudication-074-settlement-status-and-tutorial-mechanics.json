@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "locale": "cs",
+  "role": "coordinator semantic adjudication",
+  "baseline": {
+    "path": "dist/cs-semantic-baseline-20261122/manifest.json",
+    "sha256": "68f32b77d5291d268effdf628e73832c31cdbe8ee45b629a3e8a1b52272dbb5f"
+  },
+  "target": {
+    "path": "dist/cs-ordinary-210-20261122/draft-b1117982363d185d.lang",
+    "sha256": "b1117982363d185defcd577e9dbb9366a9188fb34f28485a90831aa6007b3565"
+  },
+  "model": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "glossarySha256": "0521027bd04b55bfbe724bd3a7f5b6a783c87bdb8fb0cccf56172a97081bce02",
+  "readingReceiptRange": [
+    74,
+    74
+  ],
+  "readingReceipts": [
+    {
+      "path": "localization/locales/cs/audit/semantic-327-330-settlement-status-and-tutorial-mechanics.json",
+      "sha256": "01000182623afc5b1f8fcf0eb2ce343434975f655307815ef41e65aadc8c2656",
+      "firstPacket": 327,
+      "lastPacket": 330,
+      "units": 237,
+      "findings": 10,
+      "regressionUnits": 25
+    }
+  ],
+  "decisions": [
+    {
+      "id": "english.lang:19056",
+      "decision": "accept",
+      "reason": "Food supplies fail to keep up with rising worker numbers. Preserve the relief proposal and both returns.",
+      "sourceUtf16Sha256": "d84823b975e989d33e9f5b48f85fb798f8c8a02436cd666ddcd39703b24cb60d",
+      "reviewedTargetUtf16Sha256": "20d786a7d6d1921c65a81a2082ccec50c593adfc81e86f61e558a8d1f727b6ff",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:19055",
+          "english.lang:19057"
+        ],
+        "specialScenes": [],
+        "context": "Read the English and Czech fields with the listed nearby or repeated display context."
+      },
+      "target": "Zásoby jídla v Táboře u vraku už nestačí pro rostoucí počet pracovníků. Můžeme jim pomoci a poslat nějaké jídlo.\nTábor u vraku nám výměnou dá 50 jedn. dřeva a 30 jedn. oceli."
+    },
+    {
+      "id": "english.lang:19066",
+      "decision": "accept",
+      "reason": "State both proposed actions and the benefit of recovery without putting our community's health at risk.",
+      "sourceUtf16Sha256": "03b71aa421a99c6eea491cc9c20007dac09e1a7e8cfbbf83ed5c5a8c1130240e",
+      "reviewedTargetUtf16Sha256": "0ad001fa4178988deb7fba398e1dea8d97f1766e24452f459c15cc11bfa18002",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:14795",
+          "english.lang:14978",
+          "english.lang:19065",
+          "english.lang:19067"
+        ],
+        "specialScenes": [],
+        "context": "Read the English and Czech fields with the listed nearby or repeated display context."
+      },
+      "target": "V Táboře u vraku propukla nákaza. Kdybychom postavili pečovatelský dům a poslali další inženýry, nemocným bychom ulevili a dali jim čas na zotavení, aniž bychom ohrozili zdraví naší komunity."
+    },
+    {
+      "id": "english.lang:19125",
+      "decision": "revise",
+      "reason": "A count label is grammatical at single and multiple values, and už retains the prior state.",
+      "sourceUtf16Sha256": "45a59bec363c9f724bcbcfcaf904bb08910c0c7696b42cfff4afa4384c676ebd",
+      "reviewedTargetUtf16Sha256": "dbae1bcc503663dbb702fcc82c4d35a1810fc40c54be1df1b8b04b1c964afb0f",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:19124",
+          "english.lang:19126"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Compare the nearby return-to-work confirmation and read at 1, 2, 5 and 21."
+      },
+      "target": "Počet osob, které už pracují: {CitizensCount}."
+    },
+    {
+      "id": "english.lang:19130",
+      "decision": "accept",
+      "reason": "Preserve the complete supplied display name and destination, without forcing Czech gender agreement.",
+      "sourceUtf16Sha256": "3b8636f2b439f6274393f808c0ffa1463d10a33b97399e5b7a7f0f66941963f6",
+      "reviewedTargetUtf16Sha256": "33c55cf562cf92de367c23dab3839b1d1702efa16c2efdb73749780cc52e4ac8",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:19129",
+          "english.lang:19131"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Read with full prefixed and unprefixed expedition names; confirm actual runtime composition during QA."
+      },
+      "target": "Vysláno: {ExpeditionName}. Cíl: {TargetName}"
+    },
+    {
+      "id": "english.lang:19169",
+      "decision": "accept",
+      "reason": "Initially children cannot be employed, a staffing constraint. Preserve all colored population roles and both paragraphs.",
+      "sourceUtf16Sha256": "2ffcca05499a56e6a17a1bd21118d5b57f959adc8e50d1b2b09f056cccdad451",
+      "reviewedTargetUtf16Sha256": "47f06e800af4c9423deaa92bcd015a6d5d1d7dc489585b0f70c1e0256e9d5a00",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:15223",
+          "english.lang:19168",
+          "english.lang:19170"
+        ],
+        "specialScenes": [],
+        "context": "Read the English and Czech fields with the listed nearby or repeated display context."
+      },
+      "target": "Některé budovy, například ošetřovna nebo dílna, vyžadují náročnou duševní práci a mohou v nich pracovat jen |#color=FFD000|inženýři|#defaultcolor|. |#color=FFD000|Dělníci|#defaultcolor| vykonávají pouze manuální práci.\n\n|#color=FFD000|Děti|#defaultcolor| zpočátku nelze zaměstnat.\nKliknutím na ikonu v pravém dolním rohu zjistíte, kam jsou pracovníci přiděleni."
+    },
+    {
+      "id": "english.lang:19171",
+      "decision": "accept",
+      "reason": "Preserve inability to work, half the standard food consumption, and the law-triggered relocation.",
+      "sourceUtf16Sha256": "c00fea15152fad8d55f52fb0f5ef697b71cddc0c5aa1d69b776bd2c850afaf2b",
+      "reviewedTargetUtf16Sha256": "da727948522d24f309558bd84b9fe53e425bcab575c74e47254d284e5135ebad",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:14795",
+          "english.lang:14978",
+          "english.lang:19170",
+          "english.lang:19172"
+        ],
+        "specialScenes": [],
+        "context": "Read the English and Czech fields with the listed nearby or repeated display context."
+      },
+      "target": "Lidé po amputaci se přestěhují do |#color=FFD000|pečovatelských domů|#defaultcolor| a jejich bydlení se uvolní pro ostatní. Obyvatelé pečovatelských domů nemohou pracovat, ale spotřebují jen polovinu běžného množství jídla. Po podpisu zákona |#color=FFD000|Udržování při životě|#defaultcolor| se do pečovatelských domů přestěhují i vážně nemocní."
+    },
+    {
+      "id": "english.lang:19172",
+      "decision": "accept",
+      "reason": "Numerous absences lower Efficiency at the affected workplaces. Retain the healthcare remedy and timing requirement.",
+      "sourceUtf16Sha256": "663566acc66d49e90df07a0f19e93c52c9e30f23eabb77f5eb99bf0b4757543d",
+      "reviewedTargetUtf16Sha256": "288d805785ab0bd916cdec868e36463b88be9a321649e078a4d5923912a59f71",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:19171",
+          "english.lang:19173"
+        ],
+        "specialScenes": [],
+        "context": "Read the English and Czech fields with the listed nearby or repeated display context."
+      },
+      "target": "Lidé v léčbě nechodí do práce, dokud se neuzdraví. To snižuje |#color=FFD000|efektivitu|#defaultcolor| jejich pracovišť. Když kvůli nemoci chybí hodně lidí, může to vážně zasáhnout vaše hospodářství.\nPředejděte tomu zajištěním potřebné zdravotní péče. Otevřete dost zařízení, aby se všichni nemocní dočkali rychlé léčby."
+    },
+    {
+      "id": "english.lang:19190",
+      "decision": "accept",
+      "reason": "Distinguish a remote supply site from the Depot that receives its shipments, preserving the separate second-building requirement.",
+      "sourceUtf16Sha256": "056081c6c6497cfdfa6a2afd7eb54a8db1e513ca5d2e7689a05aad47e2e04d93",
+      "reviewedTargetUtf16Sha256": "0dbacaf917767b0b9f20abb7284785f9cdac4f6fd706ff257c1690420c8fd055",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:12593",
+          "english.lang:12594",
+          "english.lang:18737",
+          "english.lang:19189",
+          "english.lang:19191"
+        ],
+        "specialScenes": [],
+        "context": "Read the English and Czech fields with the listed nearby or repeated display context."
+      },
+      "target": "Nyní můžete vyslat předsunutý tým, aby mimo město vybudoval stálé zásobovací stanoviště. Předsunutá základna s ním bude udržovat spojení a přijímat jeho zásilky.\n\nPro další zásobovací stanoviště musíte postavit další předsunutou základnu."
+    },
+    {
+      "id": "english.lang:19225",
+      "decision": "accept",
+      "reason": "Pruh identifies how Efficiency is shown and avoids a repeated verb stem. Preserve trailing space.",
+      "sourceUtf16Sha256": "60ecb9465cd7711c7616366a728c4cf51bf1767c38bdaa21d1e1f2f52b74201c",
+      "reviewedTargetUtf16Sha256": "4d3019de0e0f27bb32ab7e911525b3db476b1e1abfb2d02842baf896d516a08a",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:19224",
+          "english.lang:19226"
+        ],
+        "specialScenes": [],
+        "context": "Read the English and Czech fields with the listed nearby or repeated display context."
+      },
+      "target": "Efektivitu budovy ukazuje pruh nad ní "
+    },
+    {
+      "id": "english.lang:19248",
+      "decision": "accept",
+      "reason": "The specified degree is the indoor temperature of the Seedling Arks, with the CHLADNO tier intact.",
+      "sourceUtf16Sha256": "b82d61743f24f53af2d96d6820d1432c4d71fa5c61c4d48e44bc8a43956a5590",
+      "reviewedTargetUtf16Sha256": "bd68e95dd0a7afa40832992cd34ebf32aecfd11cdd0bbfe448016faec6b13c79",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:11633",
+          "english.lang:19247",
+          "english.lang:19249",
+          "english.lang:19313"
+        ],
+        "specialScenes": [],
+        "context": "Read the English and Czech fields with the listed nearby or repeated display context."
+      },
+      "target": "Teplota uvnitř arch sazenic musí dosahovat alespoň stupně CHLADNO"
+    }
+  ]
+}

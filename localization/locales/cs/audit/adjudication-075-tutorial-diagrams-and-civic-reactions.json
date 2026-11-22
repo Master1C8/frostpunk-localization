@@ -1,0 +1,255 @@
+{
+  "schemaVersion": 1,
+  "locale": "cs",
+  "role": "coordinator semantic adjudication",
+  "baseline": {
+    "path": "dist/cs-semantic-baseline-20261122/manifest.json",
+    "sha256": "68f32b77d5291d268effdf628e73832c31cdbe8ee45b629a3e8a1b52272dbb5f"
+  },
+  "target": {
+    "path": "dist/cs-ordinary-210-20261122/draft-b1117982363d185d.lang",
+    "sha256": "b1117982363d185defcd577e9dbb9366a9188fb34f28485a90831aa6007b3565"
+  },
+  "model": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "glossarySha256": "0521027bd04b55bfbe724bd3a7f5b6a783c87bdb8fb0cccf56172a97081bce02",
+  "readingReceiptRange": [
+    75,
+    75
+  ],
+  "readingReceipts": [
+    {
+      "path": "localization/locales/cs/audit/semantic-331-334-tutorial-diagrams-and-first-oneliners.json",
+      "sha256": "e3c61663dc55d16286d390c89234facfc229bad271ea1ba98f9e7530ace726d6",
+      "firstPacket": 331,
+      "lastPacket": 334,
+      "units": 246,
+      "findings": 13,
+      "regressionUnits": 14
+    }
+  ],
+  "decisions": [
+    {
+      "id": "english.lang:19308",
+      "decision": "accept",
+      "reason": "Obvodová stráž is the ability name shown in the matching building field.",
+      "sourceUtf16Sha256": "3d3a42eec3691995009a9cfea02ff344fb6c16993c364b980fb6c0ff70da8f6c",
+      "reviewedTargetUtf16Sha256": "7c799de67b384e69a9e6e1034b5321a045b893515926b9bb0e5ef847947582bf",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:15771",
+          "english.lang:19307",
+          "english.lang:19309"
+        ],
+        "specialScenes": [],
+        "context": "Read the English and Czech fields with the listed nearby or repeated display context."
+      },
+      "target": "Obvodová stráž"
+    },
+    {
+      "id": "english.lang:19309",
+      "decision": "accept",
+      "reason": "Řád is the faction that gains quick access to the city perimeter. Preserve the final space.",
+      "sourceUtf16Sha256": "dc5eee42cfe1bb0376155dcf1a516f5c816d9ee8b4a794703f41a04db1013ce8",
+      "reviewedTargetUtf16Sha256": "bd996becfedbb8c21811f5476e03aa95de8a128632e8632d810e4a4c1ff1958b",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:12605",
+          "english.lang:15771",
+          "english.lang:19308",
+          "english.lang:19310"
+        ],
+        "specialScenes": [],
+        "context": "Read the English and Czech fields with the listed nearby or repeated display context."
+      },
+      "target": "Tato předsunutá základna byla upravena, aby se jednotky Řádu rychle dostaly k obvodu města. "
+    },
+    {
+      "id": "english.lang:19313",
+      "decision": "accept",
+      "reason": "Make the inside temperature and threshold explicit in the diagram, preserving tier case and final space.",
+      "sourceUtf16Sha256": "4eda8ab97117826dd01ce7d9254c0da46165155f77f33b16ad84f55ba306892f",
+      "reviewedTargetUtf16Sha256": "2c1d129d49baab888fa8579f1eaf068f20e1261a5fd407a3fe8ad2a3487859ab",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:11633",
+          "english.lang:19248",
+          "english.lang:19312",
+          "english.lang:19314"
+        ],
+        "specialScenes": [],
+        "context": "Read the English and Czech fields with the listed nearby or repeated display context."
+      },
+      "target": "V budovách s touto ikonou musí být teplota alespoň na stupni CHLADNO "
+    },
+    {
+      "id": "english.lang:19357",
+      "decision": "accept",
+      "reason": "Use the same remote supply-site label as the tutorial and map captions.",
+      "sourceUtf16Sha256": "269986573dc7f392adaecc43da1a6b4921d8e9cfcb438aacd2a151ee2ebf96ec",
+      "reviewedTargetUtf16Sha256": "6620270ca85a53874f48b9ae82f57298f24578914d38d9f7030005d06b66d12d",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:12594",
+          "english.lang:16674",
+          "english.lang:19356",
+          "english.lang:19358"
+        ],
+        "specialScenes": [],
+        "context": "Read the English and Czech fields with the listed nearby or repeated display context."
+      },
+      "target": "Místo pro zásobovací stanoviště"
+    },
+    {
+      "id": "english.lang:19378",
+      "decision": "accept",
+      "reason": "Name the ordinary and grave categories unambiguously.",
+      "sourceUtf16Sha256": "dec99ed9daa13313da5830462eccc6e4b913bff23616fb1f2d3c130c621ab077",
+      "reviewedTargetUtf16Sha256": "c8995dc87d6c2f1aab475e77cb08cf255ec7cae0c1907e57aadeb5233d2c7e2f",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:19377",
+          "english.lang:19379"
+        ],
+        "specialScenes": [],
+        "context": "Read the English and Czech fields with the listed nearby or repeated display context."
+      },
+      "target": "Počet běžně a vážně nemocných"
+    },
+    {
+      "id": "english.lang:19427",
+      "decision": "accept",
+      "reason": "Use a direct label for the panel where workers are assigned.",
+      "sourceUtf16Sha256": "d3c02e410249def8246e475a683e61fdfc88a0bcc990f0721364c8a4f0344521",
+      "reviewedTargetUtf16Sha256": "739fade6a640db8bc290f75e27c68d8ca4f537eb193b9d331eb97fd9d532fa69",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:19426",
+          "english.lang:19428"
+        ],
+        "specialScenes": [],
+        "context": "Read the English and Czech fields with the listed nearby or repeated display context."
+      },
+      "target": "Panel přidělování pracovníků"
+    },
+    {
+      "id": "english.lang:19457",
+      "decision": "accept",
+      "reason": "Use a concise start notification matching the adjacent completion and keep the site token.",
+      "sourceUtf16Sha256": "d077f182416bb000190ed8900e5b490b877c1ad2c523ae025e55ccb69a769b28",
+      "reviewedTargetUtf16Sha256": "d4491539d45dda20e8abb3c2a771e1b01f7d91b828e23fa28f047168f104afc7",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:19456",
+          "english.lang:19458"
+        ],
+        "specialScenes": [
+          "FP-DYNAMIC"
+        ],
+        "context": "Read the English and Czech fields with the listed nearby or repeated display context."
+      },
+      "target": "Výprava zahájila práci na místě: {Site}."
+    },
+    {
+      "id": "english.lang:19466",
+      "decision": "accept",
+      "reason": "The last stand is a rallying appeal to resist through the end, with collective certainty of victory.",
+      "sourceUtf16Sha256": "dff29af2923ed9633b87d2d2c340317176c1777fb58feedb7cfeef74f40bb6e8",
+      "reviewedTargetUtf16Sha256": "f1509ece888a6aff3c6f4719ebd16d2d704a7cd31230b1327c22a705ca7cbc12",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:19465",
+          "english.lang:19467",
+          "english.lang:19469"
+        ],
+        "specialScenes": [],
+        "context": "Read the English and Czech fields with the listed nearby or repeated display context."
+      },
+      "target": "Jsme vyvolení! Ubráníme se až do konce! Zvítězíme!"
+    },
+    {
+      "id": "english.lang:19469",
+      "decision": "accept",
+      "reason": "The last stand is a rallying appeal to resist through the end, with collective certainty of victory.",
+      "sourceUtf16Sha256": "dff29af2923ed9633b87d2d2c340317176c1777fb58feedb7cfeef74f40bb6e8",
+      "reviewedTargetUtf16Sha256": "f1509ece888a6aff3c6f4719ebd16d2d704a7cd31230b1327c22a705ca7cbc12",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:19466",
+          "english.lang:19468",
+          "english.lang:19470"
+        ],
+        "specialScenes": [],
+        "context": "Read the English and Czech fields with the listed nearby or repeated display context."
+      },
+      "target": "Jsme vyvolení! Ubráníme se až do konce! Zvítězíme!"
+    },
+    {
+      "id": "english.lang:19487",
+      "decision": "accept",
+      "reason": "Keep the final collective effort in a short spoken utterance.",
+      "sourceUtf16Sha256": "1156c63ac33109bda2e4f657b71fc7cb32e7bc6ea935a531395f9debe82d0760",
+      "reviewedTargetUtf16Sha256": "4a7ac737f2c0089e41dc666d298148d3b311648d39b36a60354de7f938e58371",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:19486",
+          "english.lang:19488"
+        ],
+        "specialScenes": [],
+        "context": "Read the English and Czech fields with the listed nearby or repeated display context."
+      },
+      "target": "Musíme naposledy zabrat."
+    },
+    {
+      "id": "english.lang:19493",
+      "decision": "accept",
+      "reason": "Keep the prayer, confession and neutral speaker agreement, with the vocative separated.",
+      "sourceUtf16Sha256": "0c8d4a7bafc4291e4d175a3a36856c091644899f1f59065b3a5d565e02367d6a",
+      "reviewedTargetUtf16Sha256": "a19199b07c21febb30fcd745a55abc3df118507fdc3e198680b9c2d412c68dfe",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:19492",
+          "english.lang:19494"
+        ],
+        "specialScenes": [],
+        "context": "Read the English and Czech fields with the listed nearby or repeated display context."
+      },
+      "target": "Pane, smiluj se nade mnou, neboť mám na svědomí hříchy."
+    },
+    {
+      "id": "english.lang:19494",
+      "decision": "revise",
+      "reason": "Express readiness in the final prayer without supplying a gender.",
+      "sourceUtf16Sha256": "a1ddcbfc870605cccfe8e5da81f44ed5402b15201970fa1be84d39b3b8d0e969",
+      "reviewedTargetUtf16Sha256": "bb64f0d3627b100c7d51581d79a974ca4e55904af899df9188c34725e5a10c26",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:19493",
+          "english.lang:19495"
+        ],
+        "specialScenes": [],
+        "context": "Read the English and Czech fields with the listed nearby or repeated display context."
+      },
+      "target": "Pane, přijímám svůj konec. Vezmi mě do svého království."
+    },
+    {
+      "id": "english.lang:19527",
+      "decision": "accept",
+      "reason": "Use the speaker's continuing anger in the same informal register.",
+      "sourceUtf16Sha256": "93ebb1d1e12a0b65cc3081f71b26eaf3f5afc8293a43ade1d016e1b8957ae408",
+      "reviewedTargetUtf16Sha256": "5cedce83dcaece5221199f7f00c52f1bc98c304a519f3cbb0a58892e0ef72288",
+      "dependencies": {
+        "relatedIds": [
+          "english.lang:19526",
+          "english.lang:19528"
+        ],
+        "specialScenes": [],
+        "context": "Read the English and Czech fields with the listed nearby or repeated display context."
+      },
+      "target": "Pořád chci toho zatraceného lidožrouta oddělat."
+    }
+  ]
+}
