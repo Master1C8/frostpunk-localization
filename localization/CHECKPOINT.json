@@ -28006,10 +28006,10 @@
       }
     },
     "cs": {
-      "updatedAt": "2026-11-22T13:35:16Z",
+      "updatedAt": "2026-11-22T13:36:14Z",
       "scope": "Local Czech text and fonts, GOG macOS x86_64 content 1.6.1.",
       "status": "Czech text is complete. Coordinator corrections were rebuilt; independent editorial review and release verification are pending.",
-      "currentStage": "Apply verified independent editorial corrections",
+      "currentStage": "Freeze corrected Czech target and affected dependencies for independent reread",
       "corpusFontPreflight": {
         "status": "All corrected corpus characters covered by the verified bitmap assets. Check again against the exact eventual installed ZIP.",
         "path": "dist/cs-independent-cycle2-corrections-20261122/corpus-font-preflight.json",
@@ -28119,7 +28119,7 @@
         "glossary": "passed retained local reviews",
         "translate-edit": "complete with compiled coverage of 23,479 dispositions",
         "editorial": "Cycle 2 reread complete; applying the verified adjudication",
-        "resources": "final-to-date candidate passed complete bitmap coverage and guard preflights",
+        "resources": "Recheck full font coverage and package binding on the corrected target",
         "package": "assembly guarded by clean independent editorial acceptance",
         "runtime": "owner authorized final isolated launch after acceptance, exact ZIP installation and read-back",
         "screenshot-upload": "not-applicable",
@@ -28510,7 +28510,7 @@
         "ownerRiskDecision": "Owner explicitly authorized Czech game-text translation while the remaining early feasibility checks are open."
       },
       "independentEditorialReview": {
-        "status": "Verified correction reread and exact adjudication recorded.",
+        "status": "Independently found defects corrected and compiled. Exact reread is pending.",
         "reviewer": {
           "provider": "openai",
           "model": "gpt-6.2-sol",
@@ -28647,7 +28647,20 @@
               "sha256": "1ee760188c5f427d50aea056edc07318fbaed4a9b7522d6ed1735575680b24e5"
             },
             "decisions": 108,
-            "supplementalCorrections": 22
+            "supplementalCorrections": 22,
+            "corrections": {
+              "path": "dist/cs-independent-cycle3-corrections-20261122/corrections.json",
+              "sha256": "ef9a8028acc8a48d84ccdf561d6b2864f8264224c1c8d92230ab5036d0ca9311"
+            },
+            "correctionReadBack": {
+              "changedLang": 130,
+              "changedNative": 0,
+              "matchedKeys": 23475,
+              "wholeValueLocks": 804,
+              "otherLangValuesExact": 23345,
+              "subtitleCueChanges": {},
+              "ordinaryRebuildByteExact": true
+            }
           }
         ],
         "cycle1Verification": {
@@ -28681,23 +28694,23 @@
           "sha256": "ee7625676a01711f3dec0260be67452504cdeb01d483bc7a4251a1e235a4fcb2"
         }
       },
-      "nextAction": "Apply verified independent editorial corrections",
+      "nextAction": "Freeze corrected Czech target and affected dependencies for independent reread",
       "configuration": {
         "path": "localization/locales/cs/translation.json",
-        "sha256": "c6570b9539def809e86668f14a9c20b3af5318f198d9dba4bceedd848d1f93b6"
+        "sha256": "633cc9f6d9195d18b030b43428bf5ccc8fa26c260ee739f79643d0060958b9fe"
       },
       "draft": {
         "config": {
           "path": "localization/locales/cs/translation.json",
-          "sha256": "74be0ab11183430abda526b04d5a24afad6b78cb0a5cec13cbd0113e16c9c168"
+          "sha256": "633cc9f6d9195d18b030b43428bf5ccc8fa26c260ee739f79643d0060958b9fe"
         },
         "verification": {
-          "path": "dist/cs-independent-cycle2-corrections-20261122/build/verification.json",
-          "sha256": "526bbaf1d9bce08d74186e45b134a3100679327ddea39f6c0f313c9a0869d64a"
+          "path": "dist/cs-independent-cycle3-corrections-20261122/build/verification.json",
+          "sha256": "875ae78cd63af207e6223b6b2065e57aa73def2892d13f79fdc137f71c557197"
         },
         "compiledLang": {
-          "path": "dist/cs-independent-cycle2-corrections-20261122/build/draft-d2c1f11c891902d1.lang",
-          "sha256": "d2c1f11c891902d1289ac5287e010ac78da9edf017b76d3ad9857a9db1b0cae2"
+          "path": "dist/cs-independent-cycle3-corrections-20261122/build/draft-239482eb63157b8f.lang",
+          "sha256": "239482eb63157b8fae442687d3be633c4e650cf9578627eb0ff0dcee41b0b6c1"
         },
         "translatedAndImmediatelyEditedLangRecords": 22542,
         "intentionalUnchangedLangRecords": 933,
@@ -30409,7 +30422,7 @@
         ],
         "specialSceneDecisionGate": {
           "path": "localization/locales/cs/special-cases/decisions.json",
-          "sha256": "3ddc94044eb6efea98b97c938d8b2e942fbbcba91a68200f3da7a48c01405692"
+          "sha256": "91f814de7d9eaab55f359f6f2164bec6881aca42187be97d66a2805e7e2cd1f6"
         },
         "ordinaryDispositions": 21192,
         "ordinaryBatches": [
