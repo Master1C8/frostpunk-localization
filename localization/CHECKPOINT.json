@@ -28012,8 +28012,8 @@
       "currentStage": "independent-editorial-review",
       "corpusFontPreflight": {
         "status": "All corrected corpus characters covered by the verified bitmap assets. Check again against the exact eventual installed ZIP.",
-        "path": "dist/cs-prereview-corrected-20261122/corpus-font-preflight.json",
-        "sha256": "cca448b6ec9ecf19d515e1f9cb35c28b87ff4def3e3a1d53ae71a5d1f02053b4",
+        "path": "dist/cs-independent-cycle2-corrections-20261122/corpus-font-preflight.json",
+        "sha256": "e9a8d9a18cdd03aa02d43a10ddc696fb7c842aea400c6420cbc1110a55628bd4",
         "textRoles": 4,
         "repairedPicker": true
       },
@@ -28033,23 +28033,32 @@
         }
       },
       "editorialClosure": {
-        "cycle": 1,
-        "closureUnits": 9570,
-        "closureIdsSha256": "ea4f810bd54cc3814712a42505d46ecef0b7be036f512aad35f88626ab826b54",
-        "changedUnits": 1016,
-        "mandatoryRegressionUnits": 4351,
-        "packets": 172,
+        "cycle": 2,
         "target": {
-          "path": "dist/cs-prereview-corrected-20261122/build/draft-b75b6462ce1c02f1.lang",
-          "sha256": "b75b6462ce1c02f1d22f9014dcb4e2c3b8e2ca61a4082a86bab04b1ffdc11e31"
+          "path": "dist/cs-independent-cycle2-corrections-20261122/build/draft-d2c1f11c891902d1.lang",
+          "sha256": "d2c1f11c891902d1289ac5287e010ac78da9edf017b76d3ad9857a9db1b0cae2"
         },
-        "affectedGlossaryConcepts": 14,
+        "closureUnits": 6179,
+        "changedUnits": 378,
+        "closureIdsSha256": "6c73148cbe55594c0f5ca178be3802a3098f4d30d303268c1787d297068d765e",
+        "reviewUnits": 2926,
+        "reviewIdsSha256": "a70936fe00ecbefb2df5dc72f8f74ddd47819abc819433dc2f5c8a52204445a5",
+        "mandatoryRegressionUnits": 4351,
+        "mandatoryRegressionReviewUnits": 1098,
+        "packets": 55,
         "manifest": {
+          "path": "dist/cs-independent-cycle2-scoped-20261122/manifest.json",
+          "sha256": "faedcd9702d9c62f8b0bda996ff389ad46d06de4912e94e1f841e60821944964"
+        },
+        "prior": {
           "path": "dist/cs-editorial-prereview-20261122/manifest.json",
           "sha256": "ad03a799d9298e8c8c9e9718b28138cfba35470ee445647af0c7a9912216067d"
         },
-        "verification": "All input, output, source and target fingerprints passed the reproducible packet verification.",
-        "status": "Frozen after the pre-review fixes. Independent editorial review and runtime pending."
+        "preliminary": {
+          "path": "dist/cs-independent-cycle2-scope-20261122/manifest.json",
+          "sha256": "f3b1a3e856464474cc1b19e8b83a25741049372602884400cf52466f93d4ea0a"
+        },
+        "status": "Frozen exact correction reread, dispatched to the same authorized reviewer."
       },
       "semanticCorrectionApplication": {
         "manifest": {
@@ -28109,7 +28118,7 @@
         "source": "passed",
         "glossary": "passed retained local reviews",
         "translate-edit": "complete with compiled coverage of 23,479 dispositions",
-        "editorial": "first cycle findings resolved in authored text; same-reviewer correction reread pending",
+        "editorial": "cycle 1 passed coverage; same-reviewer correction reread underway",
         "resources": "final-to-date candidate passed complete bitmap coverage and guard preflights",
         "package": "assembly guarded by clean independent editorial acceptance",
         "runtime": "owner authorized final isolated launch after acceptance, exact ZIP installation and read-back",
@@ -28501,7 +28510,7 @@
         "ownerRiskDecision": "Owner explicitly authorized Czech game-text translation while the remaining early feasibility checks are open."
       },
       "independentEditorialReview": {
-        "status": "first cycle verified; corrected corpus rebuilt",
+        "status": "same authorized reviewer continuing with cycle 2",
         "reviewer": {
           "provider": "openai",
           "model": "gpt-6.2-sol",
@@ -28592,6 +28601,17 @@
           },
           "verification": "All input, output, source and target fingerprints passed the reproducible packet verification.",
           "status": "Frozen after the pre-review fixes. Independent editorial review and runtime pending."
+        },
+        "delta": {
+          "manifest": {
+            "path": "dist/cs-independent-cycle2-scoped-20261122/manifest.json",
+            "sha256": "faedcd9702d9c62f8b0bda996ff389ad46d06de4912e94e1f841e60821944964"
+          },
+          "outputDirectory": "dist/cs-independent-cycle2-review-20261122",
+          "launchCounters": {
+            "path": "dist/cs-independent-cycle2-review-20261122/launch-counters.json",
+            "sha256": "68fb0c8cdc9f591938af71b310fc456e4601b846d04be7fdf73d2dd6cb651129"
+          }
         }
       },
       "usage": {
@@ -28620,7 +28640,7 @@
           "sha256": "ee7625676a01711f3dec0260be67452504cdeb01d483bc7a4251a1e235a4fcb2"
         }
       },
-      "nextAction": "Freeze the exact correction dependency delta, replay package and font preflights, and send the verified delta to the same independent reviewer.",
+      "nextAction": "Verify the exact cycle-2 reread by the same authorized reviewer. Resolve any new findings through further exact deltas. On clean acceptance, build the local ZIP and install/read it back. The owner approved final background muted game QA for the installed ZIP.",
       "configuration": {
         "path": "localization/locales/cs/translation.json",
         "sha256": "c6570b9539def809e86668f14a9c20b3af5318f198d9dba4bceedd848d1f93b6"
@@ -32922,12 +32942,12 @@
         "status": "passed; in-memory only",
         "recipe": "tools/prepare_cs_package.py",
         "receipt": {
-          "path": "dist/cs-prereview-corrected-20261122/package-binding-preflight.json",
-          "sha256": "8ae6163fa9778e5078a430da7f85dccff180212ac4eaf2696c701ecaca6620c7"
+          "path": "dist/cs-independent-cycle2-corrections-20261122/package-binding-preflight.json",
+          "sha256": "e0cd9c6fa918539357317f03ddccab3e25532dbd570bb0cae2e632296a540d22"
         },
         "candidate": {
-          "path": "dist/cs-prereview-corrected-20261122/build/draft-b75b6462ce1c02f1.lang",
-          "sha256": "b75b6462ce1c02f1d22f9014dcb4e2c3b8e2ca61a4082a86bab04b1ffdc11e31"
+          "path": "dist/cs-independent-cycle2-corrections-20261122/build/draft-d2c1f11c891902d1.lang",
+          "sha256": "d2c1f11c891902d1289ac5287e010ac78da9edf017b76d3ad9857a9db1b0cae2"
         },
         "base": {
           "path": "dist/ar-mixed-color-package-20261121/frostpunk-ar-vn-1.6.1.zip",
