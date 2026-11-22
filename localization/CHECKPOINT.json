@@ -33301,7 +33301,7 @@
     },
     "hu": {
       "runtimeLanguageId": "HungarianVN",
-      "translatedReviewedUnits": 296,
+      "translatedReviewedUnits": 666,
       "sourceDenominator": 23479,
       "status": "needs-review",
       "scope": "Local standard Hungarian text and fonts for Frostpunk GOG macOS x86_64, content 1.6.1.",
@@ -33548,7 +33548,7 @@
           "scope": "Current chat cumulative setup, runtime and bounded drafting usage through this measurement. Later verification and reporting are outside the cutoff."
         }
       },
-      "nextAction": "Resume missing FP-DYNAMIC and FP-CINEMATIC units by complete contextual group, bind all eleven special-scene decisions, and continue ordinary translation with runtime and visual QA still open.",
+      "nextAction": "Continue the missing cinematic baskets and registered dynamic groups in complete contextual packets, then bind the eleven special-scene decisions before ordinary batches.",
       "updatedAt": "2026-11-22",
       "configuration": {
         "path": "localization/locales/hu/translation.json",
@@ -33556,9 +33556,9 @@
       },
       "draft": {
         "status": "bounded special-scene preparation in progress",
-        "dispositions": 296,
-        "translatedAndImmediatelyEditedLangRecords": 293,
-        "intentionalUnchangedLangRecords": 3,
+        "dispositions": 682,
+        "translatedAndImmediatelyEditedLangRecords": 663,
+        "intentionalUnchangedLangRecords": 19,
         "nativeDispositions": 4,
         "ordinaryDispositions": 0,
         "totalSpecialScenes": 11,
@@ -33846,15 +33846,71 @@
             "derived": {
               "cinematicConfigSha256": "d823f326e91148ea66cd7389f1cbd5ad78ac77032fd4b9dfc4ccc05bafb4b935"
             }
+          },
+          {
+            "path": "localization/locales/hu/batches/018-cinematic-faith-ending.json",
+            "sha256": "c229dfa31a88fa85a4801bb0f676e026e2479ca10ea2f2c37194bcae0da12779",
+            "caseGroups": {
+              "FP-CINEMATIC": [
+                "Faith"
+              ]
+            },
+            "dispositions": 47,
+            "derived": {
+              "cinematicConfigSha256": "d823f326e91148ea66cd7389f1cbd5ad78ac77032fd4b9dfc4ccc05bafb4b935"
+            }
+          },
+          {
+            "path": "localization/locales/hu/batches/019-cinematic-order-ending.json",
+            "sha256": "8632a86777c016c8e80cab42eccef271840774b192d2690d9bdbd32be643b84b",
+            "caseGroups": {
+              "FP-CINEMATIC": [
+                "Order"
+              ]
+            },
+            "dispositions": 52,
+            "derived": {
+              "cinematicConfigSha256": "d823f326e91148ea66cd7389f1cbd5ad78ac77032fd4b9dfc4ccc05bafb4b935"
+            }
+          },
+          {
+            "path": "localization/locales/hu/batches/020-cinematic-neutral-variants.json",
+            "sha256": "3d8beccc6e303e7c560c390b360a3a9f29085a4386c45d4d4b1154758cf375b3",
+            "caseGroups": {
+              "FP-CINEMATIC": [
+                "Neutral",
+                "Neutral_PM",
+                "NeutralSmallCommunity",
+                "TinyCommunityNeutral"
+              ]
+            },
+            "dispositions": 192,
+            "derived": {
+              "cinematicConfigSha256": "d823f326e91148ea66cd7389f1cbd5ad78ac77032fd4b9dfc4ccc05bafb4b935"
+            }
+          },
+          {
+            "path": "localization/locales/hu/batches/021-cinematic-faith-and-order-mixed.json",
+            "sha256": "1b4f23436c8c65440bb4f1467649a521d9b61a8c16db9798e3d1608f52ad5a5f",
+            "caseGroups": {
+              "FP-CINEMATIC": [
+                "FaithMixed",
+                "OrderMixed"
+              ]
+            },
+            "dispositions": 95,
+            "derived": {
+              "cinematicConfigSha256": "d823f326e91148ea66cd7389f1cbd5ad78ac77032fd4b9dfc4ccc05bafb4b935"
+            }
           }
         ],
         "compilation": {
-          "path": "dist/hu-special-cases-17-20261122/verification.json",
-          "sha256": "8f423a459bfd4c6cc315971d3430bc8c340c898a2e9a6d248be5654123d6949d"
+          "path": "dist/hu-special-cases-21-verified-20261122/verification.json",
+          "sha256": "958c06afde3abea0feb6d34d6cb194b6c22bb54cc0cdfdef3904b752929ddf4f"
         },
         "compiledLang": {
-          "path": "dist/hu-special-cases-17-20261122/draft-22741da8ab8e136e.lang",
-          "sha256": "22741da8ab8e136e04c8efa7f9fb6fa81d99fb0c11fa056e9087391fe87cc0b2"
+          "path": "dist/hu-special-cases-21-verified-20261122/draft-ac8dde33de617c87.lang",
+          "sha256": "ac8dde33de617c87acb029a4e05bb986eaecb650d645c7ab5ea7ec506822d347"
         },
         "sourceOnlyCompilerControl": {
           "path": "dist/hu-source-baseline-20261122/verification.json",
@@ -33868,8 +33924,8 @@
         },
         "registeredCaseDraftCoverage": {
           "FP-COND": 99,
-          "FP-DYNAMIC": 97,
-          "FP-CINEMATIC": 78
+          "FP-DYNAMIC": 110,
+          "FP-CINEMATIC": 464
         },
         "creditSpans": 201,
         "distinctCreditLabels": 139,
@@ -33881,7 +33937,21 @@
         "nativeVerification": {
           "path": "localization/locales/hu/native-text/static-verification.json",
           "sha256": "16020dfc0dc0e34f415826761eb4c6309b2930fbda3e2b0d5ccf3d35f48bad4b"
-        }
+        },
+        "cinematicBasketsDrafted": [
+          "General",
+          "FaithGeneral",
+          "OrderGeneral",
+          "NeutralGeneral",
+          "Faith",
+          "Order",
+          "Neutral",
+          "Neutral_PM",
+          "NeutralSmallCommunity",
+          "TinyCommunityNeutral",
+          "FaithMixed",
+          "OrderMixed"
+        ]
       }
     },
     "nl": {
