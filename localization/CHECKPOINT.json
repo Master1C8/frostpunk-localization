@@ -28006,10 +28006,10 @@
       }
     },
     "cs": {
-      "updatedAt": "2026-11-22",
+      "updatedAt": "2026-11-22T13:35:16Z",
       "scope": "Local Czech text and fonts, GOG macOS x86_64 content 1.6.1.",
       "status": "Czech text is complete. Coordinator corrections were rebuilt; independent editorial review and release verification are pending.",
-      "currentStage": "independent-editorial-review",
+      "currentStage": "Apply verified independent editorial corrections",
       "corpusFontPreflight": {
         "status": "All corrected corpus characters covered by the verified bitmap assets. Check again against the exact eventual installed ZIP.",
         "path": "dist/cs-independent-cycle2-corrections-20261122/corpus-font-preflight.json",
@@ -28118,7 +28118,7 @@
         "source": "passed",
         "glossary": "passed retained local reviews",
         "translate-edit": "complete with compiled coverage of 23,479 dispositions",
-        "editorial": "cycle 1 passed coverage; same-reviewer correction reread underway",
+        "editorial": "Cycle 2 reread complete; applying the verified adjudication",
         "resources": "final-to-date candidate passed complete bitmap coverage and guard preflights",
         "package": "assembly guarded by clean independent editorial acceptance",
         "runtime": "owner authorized final isolated launch after acceptance, exact ZIP installation and read-back",
@@ -28510,7 +28510,7 @@
         "ownerRiskDecision": "Owner explicitly authorized Czech game-text translation while the remaining early feasibility checks are open."
       },
       "independentEditorialReview": {
-        "status": "same authorized reviewer continuing with cycle 2",
+        "status": "Verified correction reread and exact adjudication recorded.",
         "reviewer": {
           "provider": "openai",
           "model": "gpt-6.2-sol",
@@ -28542,8 +28542,8 @@
         },
         "cycle": 1,
         "verification": {
-          "path": "dist/cs-independent-editorial-20261122/coordinator-verification.json",
-          "sha256": "64b6fa876fd757ad626a7c1ba7bd837d1aa4c21296542df379300b83b747b097"
+          "path": "dist/cs-independent-cycle2-review-20261122/coordinator-verification.json",
+          "sha256": "4d46fbce14a07abedea5b587cd54b246bb251939656f1c04388c96ce47e26a13"
         },
         "reviewerIndex": {
           "path": "dist/cs-independent-editorial-20261122/review-index.json",
@@ -28612,6 +28612,47 @@
             "path": "dist/cs-independent-cycle2-review-20261122/launch-counters.json",
             "sha256": "68fb0c8cdc9f591938af71b310fc456e4601b846d04be7fdf73d2dd6cb651129"
           }
+        },
+        "completedDeltaCycles": [
+          {
+            "cycle": 2,
+            "manifest": {
+              "path": "dist/cs-independent-cycle2-scoped-20261122/manifest.json",
+              "sha256": "faedcd9702d9c62f8b0bda996ff389ad46d06de4912e94e1f841e60821944964"
+            },
+            "outputDirectory": "dist/cs-independent-cycle2-review-20261122",
+            "launchCounters": {
+              "path": "dist/cs-independent-cycle2-review-20261122/launch-counters.json",
+              "sha256": "68fb0c8cdc9f591938af71b310fc456e4601b846d04be7fdf73d2dd6cb651129"
+            },
+            "verification": {
+              "path": "dist/cs-independent-cycle2-review-20261122/coordinator-verification.json",
+              "sha256": "4d46fbce14a07abedea5b587cd54b246bb251939656f1c04388c96ce47e26a13"
+            },
+            "usage": {
+              "path": "dist/cs-independent-cycle2-review-20261122/usage.json",
+              "sha256": "20ab166e8eb7d43e12dce4af90c832c58aa875cbfb9825af7291e1fdcb492fc0"
+            },
+            "reviewedUnits": 2926,
+            "mandatoryRegressionsReviewed": 1098,
+            "structuredReview": {
+              "creditHeadingSpans": 0,
+              "timedSubtitleCues": 59
+            },
+            "findings": 107,
+            "contextFindings": 1,
+            "clean": false,
+            "adjudication": {
+              "path": "localization/locales/cs/audit/independent-adjudication-cycle-2.json",
+              "sha256": "1ee760188c5f427d50aea056edc07318fbaed4a9b7522d6ed1735575680b24e5"
+            },
+            "decisions": 108,
+            "supplementalCorrections": 22
+          }
+        ],
+        "cycle1Verification": {
+          "path": "dist/cs-independent-editorial-20261122/coordinator-verification.json",
+          "sha256": "64b6fa876fd757ad626a7c1ba7bd837d1aa4c21296542df379300b83b747b097"
         }
       },
       "usage": {
@@ -28640,7 +28681,7 @@
           "sha256": "ee7625676a01711f3dec0260be67452504cdeb01d483bc7a4251a1e235a4fcb2"
         }
       },
-      "nextAction": "Verify the exact cycle-2 reread by the same authorized reviewer. Resolve any new findings through further exact deltas. On clean acceptance, build the local ZIP and install/read it back. The owner approved final background muted game QA for the installed ZIP.",
+      "nextAction": "Apply verified independent editorial corrections",
       "configuration": {
         "path": "localization/locales/cs/translation.json",
         "sha256": "c6570b9539def809e86668f14a9c20b3af5318f198d9dba4bceedd848d1f93b6"
