@@ -5,6 +5,8 @@ from pathlib import Path
 
 from build_es419_draft import ROOT, encode, load, sha
 from frostpunk_assets import parse_lang
+from frostpunk_credits import DEFAULT_CONTRACT
+from prepare_ar_editorial_closure import SUBTITLE_IDS, structured_text_evidence
 from prepare_cs_semantic_baseline import fingerprint
 from ru_editorial_review_sets import ids_hash
 from verify_ar_independent_review import REVIEWER, manifest_output, verify_structured
@@ -58,6 +60,30 @@ def preflight(reference):
         for field in ('source', 'target'):
             assert fingerprint(row[field]) == row[field + 'Utf16Sha256']
 
+    # Replay the structured worksheets from the exact compiled text.
+    build = load(pinned(applied['buildVerification']))
+    assert build['compiledLangSha256'] == manifest['target']['sha256']
+    glossary = output('glossary-cs.json')
+    assert sha(glossary) == build['targetGlossaryLayerSha256'] and len(load(glossary)) == 328
+    derived, = [r['derived'] for r in build['batches'] if 'headingsPath' in r['derived']]
+    contract = load(pinned({'path': str(DEFAULT_CONTRACT), 'sha256': derived['contractSha256']}))
+    headings = load(pinned({'path': derived['headingsPath'], 'sha256': derived['headingsSha256']}))
+    original_target = parse_lang(pinned(baseline['target']))
+    assert [r['key'] for r in original_target] == [r['key'] for r in source]
+    assert changed == [f'english.lang:{i}' for i, (a, b) in enumerate(zip(original_target, target))
+                       if a['value'] != b['value']]
+    for identity in changed:
+        row = by_id[identity]
+        old = original_target[row['ordinal']]['value']
+        assert row['baselineTarget'] == old and row['baselineTargetUtf16Sha256'] == fingerprint(old)
+    old_tracks = {i: {'target': original_target[int(i.rsplit(':', 1)[1])]['value']} for i in SUBTITLE_IDS}
+    credits, tracks = structured_text_evidence(by_id, old_tracks, contract, headings)
+    assert credits == [load(line) for line in output('editable-credit-headings.jsonl').splitlines()]
+    assert tracks == load(output('timed-subtitle-cues.json'))
+    assert manifest['structuredText'] == {
+        'creditHeadingSpans': len(credits), 'timedSubtitleCues': sum(len(track['cues']) for track in tracks),
+    }
+
     packets = load(output('packet-index.json'))
     assert [p['id'] for p in packets] == list(range(1, manifest['packets'] + 1))
     seen = set()
@@ -71,6 +97,8 @@ def preflight(reference):
         assert rows == [by_id[i] for i in ids]
         seen.update(ids)
     assert seen == assigned
+    structured_ids = SUBTITLE_IDS | {contract['sourceId']} | native_values.keys()
+    assert structured_ids <= {p['ids'][0] for p in packets if len(p['ids']) == 1}
     return manifest, packets, values
 
 
