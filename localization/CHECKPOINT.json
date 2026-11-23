@@ -33548,7 +33548,7 @@
           "scope": "Current chat cumulative localization usage through this measurement. Later verification and reporting are outside the cutoff."
         }
       },
-      "nextAction": "Continue exact independent delta reread from packet 008 of 015.",
+      "nextAction": "Apply adjudicated findings and their exact dependencies, then independently reread the corrected artifact.",
       "updatedAt": "2026-11-23",
       "configuration": {
         "path": "localization/locales/hu/translation.json",
@@ -43652,7 +43652,7 @@
         "structureAndPacketVerification": "Checked source and current LANG/native values, all packet IDs/hashes, and replayed 201 credit spans and 59 subtitle cues."
       },
       "independentEditorialReview": {
-        "status": "Correction reread findings adjudicated and rebuilt. Next independent correction reread pending.",
+        "status": "Independent editorial cycle 4 completed and replayed.",
         "reviewerSessionId": "01a20588-6202-7ee0-a2d3-cc70699cf209",
         "reviewReceipts": [
           {
@@ -43924,17 +43924,21 @@
             "timedSubtitleCues": 0
           },
           "reviewIdsSha256": "8769366e0b120450f1aed752a177c3fbb08525c1aef1686d4ebeae6ec005f747",
-          "status": "Independent correction reread is active at packet 008.",
+          "status": "Exact cycle 4 receipts replayed. Adjudication pending for 5 findings.",
           "receiptDirectory": "dist/hu-independent-delta-review-04-20261123",
-          "reviewedPackets": 7,
-          "nextPacket": 8,
-          "reviewedUnits": 417,
-          "mandatoryRegressionsReviewed": 95,
-          "findingRows": 4,
+          "reviewedPackets": 15,
+          "nextPacket": 16,
+          "reviewedUnits": 864,
+          "mandatoryRegressionsReviewed": 196,
+          "findingRows": 5,
           "reviewReceipts": [
             {
               "path": "dist/hu-independent-delta-review-04-20261123/review-001.json",
               "sha256": "8e0f07827578969cc2b626d372b9511cc59b6462d43f957edec2298ee3b88e9e"
+            },
+            {
+              "path": "dist/hu-independent-delta-review-04-20261123/review-008.json",
+              "sha256": "53869e83d8c7d60ce2f1c435167350639a5eb0f20e854a8721f6b8677607a897"
             }
           ],
           "assignments": [
@@ -43978,24 +43982,52 @@
                   "total_tokens": 1455949
                 }
               }
-            }
-          ],
-          "activeAssignment": {
-            "agent": "/root/hu_delta_19",
-            "sessionId": "01a20642-2657-7622-95cf-9dbf158d2650",
-            "verifiedTurnId": "01a20642-268e-7f91-a921-f5d8aac8416c",
-            "firstPacket": 8,
-            "coordinatorPreDispatchUsage": {
-              "timestamp": "2026-11-23T02:35:07.154Z",
-              "usage": {
-                "input_tokens": 679170020,
-                "cached_input_tokens": 674301056,
+            },
+            {
+              "agent": "/root/hu_delta_19",
+              "sessionId": "01a20642-2657-7622-95cf-9dbf158d2650",
+              "verifiedTurnId": "01a20642-268e-7f91-a921-f5d8aac8416c",
+              "provider": "openai",
+              "model": "gpt-6.2-sol",
+              "reasoningEffort": "medium",
+              "inheritChatHistory": false,
+              "firstPacket": 8,
+              "lastPacket": 15,
+              "reviewReceipts": [
+                {
+                  "path": "dist/hu-independent-delta-review-04-20261123/review-008.json",
+                  "sha256": "53869e83d8c7d60ce2f1c435167350639a5eb0f20e854a8721f6b8677607a897"
+                }
+              ],
+              "units": 447,
+              "mandatory": 101,
+              "findings": 1,
+              "reviewerUsage": {
+                "timestamp": "2026-11-23T02:37:57.843Z",
+                "input_tokens": 1587946,
+                "cached_input_tokens": 1522304,
                 "cache_write_input_tokens": 0,
-                "output_tokens": 1178080,
-                "reasoning_output_tokens": 131764,
-                "total_tokens": 680348100
+                "output_tokens": 4969,
+                "reasoning_output_tokens": 876,
+                "total_tokens": 1592915
+              },
+              "coordinatorMixedUsage": {
+                "start": "2026-11-23T02:35:07.154Z",
+                "end": "2026-11-23T02:38:00.855Z",
+                "usage": {
+                  "input_tokens": 1875810,
+                  "cached_input_tokens": 1869056,
+                  "cache_write_input_tokens": 0,
+                  "output_tokens": 3774,
+                  "reasoning_output_tokens": 1844,
+                  "total_tokens": 1879584
+                }
               }
             }
+          ],
+          "verification": {
+            "path": "dist/hu-independent-delta-review-04-20261123/verification.json",
+            "sha256": "de254ed0b93d9551759278b44f48dcddd9c075abe8d63777b49b855e486a1f0a"
           }
         },
         "deltaHistory": [
