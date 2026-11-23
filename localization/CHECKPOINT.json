@@ -45352,9 +45352,9 @@
     },
     "nl": {
       "updatedAt": "2026-11-23",
-      "status": "DutchVN picker, Apply and restart verified. Scoped renderer evidence recorded. Explicit feasibility decision pending.",
+      "status": "Eight special-scene draft groups compiled. Dynamic, conditional and cinematic cases remain open before ordinary translation.",
       "scope": "Standard Dutch text and fonts for GOG macOS x86_64 content 1.6.1.",
-      "currentStage": "probe",
+      "currentStage": "translate-edit",
       "runtimeLanguageId": "DutchVN",
       "runtimeGuidHex": "61b262852b8a4a208b61f8e315d4cc08",
       "autonym": "Nederlands (VN)",
@@ -45374,7 +45374,7 @@
         }
       },
       "identityStatus": "Selectable as Nederlands (VN); Apply activated DutchVN in the running game and survived a fresh process launch.",
-      "translatedReviewedUnits": 0,
+      "translatedReviewedUnits": 115,
       "sourceDenominator": 23479,
       "processBinding": {
         "/Users/antonkrutov/.codex/instructions/sitefor-mods.md": "3ef8d75a62dd323cfa1bb536ee30a9c5e75ca3800af55729440e1f3a12894ebf",
@@ -45547,7 +45547,7 @@
           "Native schedule label in the active game.",
           "Separate inline bold sample if the game uses a different path from the observed heading."
         ],
-        "ownerRiskDecision": null,
+        "ownerRiskDecision": "After being told which renderer checks remained open, the owner answered “переводи” and “поставь цель и делай”. Translation may proceed. The recorded renderer checks remain open for QA.",
         "runtime": {
           "path": "localization/locales/nl/probe/synthetic-runtime-20261123.json",
           "sha256": "42cb4d8ca91a5f0df0cf9f9ebc680f13c60ec2a67cb240a3454eff7cd61643eb"
@@ -45555,10 +45555,10 @@
       },
       "stages": {
         "scope": "passed",
-        "probe": "scoped runtime and visual checks passed; remaining feasibility checks require owner decision before mass translation",
+        "probe": "Scoped runtime and visual checks passed. Owner authorized translation with recorded renderer checks open.",
         "source": "passed for declared shared static scope",
         "glossary": "passed with retained evidence",
-        "translate-edit": "not-run",
+        "translate-edit": "115 changed LANG records immediately reviewed. Four exact dispositions verified. Eight special cases drafted, plus three dynamic dependency groups and 16 conditional records. Native units pending.",
         "semantic-audit": "not-run",
         "editorial": "not-run",
         "resources": "not-run for final corpus",
@@ -45588,30 +45588,71 @@
         },
         "additionalModelLaunches": 0,
         "chatThroughLatestMeasurementCutoff": {
-          "cutoffUtc": "2026-11-23T07:12:52.444Z",
+          "cutoffUtc": "2026-11-23T07:49:22.805Z",
           "cumulativeTokens": {
-            "input_tokens": 37351404,
-            "cached_input_tokens": 37095680,
+            "input_tokens": 42971212,
+            "cached_input_tokens": 42682624,
             "cache_write_input_tokens": 0,
-            "output_tokens": 53588,
-            "reasoning_output_tokens": 9354,
-            "total_tokens": 37404992
+            "output_tokens": 67735,
+            "reasoning_output_tokens": 11344,
+            "total_tokens": 43038947
           },
-          "scope": "Cumulative chat setup and runtime probe through the cutoff, overlapping the earlier setup measurement. Cached input and reasoning are subsets. Subsequent verification and the report are outside the cutoff."
+          "scope": "Cumulative mixed chat usage through the first Dutch special-scene drafts, including preparatory, status, runtime and authoring turns. Earlier snapshots overlap. Cached input and reasoning are subsets. Subsequent verification and reporting are outside the cutoff."
         }
       },
-      "nextAction": "Obtain the explicit owner decision for the remaining feasibility checks, then author and immediately review the eleven Dutch special-scene groups before ordinary batches.",
+      "nextAction": "Continue the remaining FP-COND source prefixes, beginning with the coverage partition used by hu/batches/010, then FP-CINEMATIC serialized baskets and remaining FP-DYNAMIC prefixes. Use Hungarian receipts only for structural scope; derive NL wording directly from canonical English and approved Dutch glossary. Bind all eleven reviewed cases before ordinary batches.",
       "configuration": {
         "path": "localization/locales/nl/translation.json",
-        "sha256": "28adaf2ef6eae790f6d9d527fa56479234df3cdbeacaf71246be8e481771a553"
+        "sha256": "c67401dbd57bab0a4919072f6c6e5cdaa5d0b171d6722283644e1dea5f038e17"
       },
       "draft": {
-        "status": "Compiler ready for bounded special-scene drafting after the feasibility decision.",
+        "status": "Partial special-scene draft. Ordinary batch gate remains closed.",
         "sourceOnlyCompilerControl": {
           "path": "dist/nl-source-only-compiler-20261123/verification.json",
           "sha256": "37cf57faafa66f1c1aa822c855d56121d9e2a510a7af0793a33b9e3c4d75220d"
         },
-        "compilerCommand": "PYTHONPATH=tools python3 -B -c \"from build_es419_draft import main; main('nl', 'translation.json')\" --output <fresh-dist-directory>"
+        "compilerCommand": "PYTHONPATH=tools python3 -B -c \"from build_es419_draft import main; main('nl', 'translation.json')\" --output <fresh-dist-directory>",
+        "compiledLang": {
+          "path": "dist/nl-special-first-conditionals-20261123/draft-e4fa0ccd3f17a0e6.lang",
+          "sha256": "e4fa0ccd3f17a0e61ad9ad60fd61cfd35ca34b182622414a84b1aa4bb90f4e69"
+        },
+        "compilation": {
+          "path": "dist/nl-special-first-conditionals-20261123/verification.json",
+          "sha256": "f569c402fcf814c382788329ec5de6c67a201faba8e599d41675d4e527803628"
+        },
+        "batches": 12,
+        "dispositions": 119,
+        "translatedAndImmediatelyEditedLangRecords": 115,
+        "intentionalUnchangedLangRecords": 4,
+        "completeSpecialSceneDrafts": [
+          "FP-SUBTITLE",
+          "FP-FOLIO",
+          "FP-TRAIN",
+          "FP-CREDITS",
+          "FP-AUNT-BERTHA",
+          "FP-PLACEHOLDER-VERSE",
+          "FP-REACTION-ALLUSIONS",
+          "FP-CN-GREETINGS"
+        ],
+        "totalSpecialScenes": 11,
+        "subtitleCheck": {
+          "sourceAndCompiledFrameMatch": true,
+          "cues": 59,
+          "sheet": {
+            "path": "localization/locales/nl/subtitles/intro-cues.json",
+            "sha256": "ec5ff5b348903484624f31ed1784be9d29a284448eac6da7a4494b1a5208a799"
+          },
+          "runtime": "not-run"
+        },
+        "credits": {
+          "editableSpans": 201,
+          "distinctLabels": 139,
+          "sheet": {
+            "path": "localization/locales/nl/credits/headings.json",
+            "sha256": "0a2a37ca15bbeb5d569744938bd25d2c8dc4a58e00aea09d255dd322d78a18d9"
+          }
+        },
+        "conditionalRecords": 16
       }
     },
     "fa": {
