@@ -162,10 +162,12 @@ def prepare(correction_ref, locale='cs'):
         for i, entry in edits.items() if entry['dependencyIds']
     ]
     excluded_matches = []
+    local_terms = CONTEXT_LOCAL_TERMS if locale == 'cs' else {}
+    if locale == 'hu' and cycle == 2:
+        local_terms = HUNGARIAN_CONTEXT_LOCAL_TERMS
     for item in affected_terms(terms, glossary, past, current, set(changed)):
         identifier = item['id']
         triggers = {int(i.rsplit(':', 1)[1]) for i in item['triggerIds']}
-        local_terms = CONTEXT_LOCAL_TERMS if locale == 'cs' else HUNGARIAN_CONTEXT_LOCAL_TERMS
         local = local_terms.get(identifier)
         if locale == 'hu' and local is not None:
             assert triggers == local[0], identifier
