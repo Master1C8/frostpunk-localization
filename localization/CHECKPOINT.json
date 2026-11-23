@@ -33548,7 +33548,7 @@
           "scope": "Current chat cumulative localization usage through this measurement. Later verification and reporting are outside the cutoff."
         }
       },
-      "nextAction": "Begin authorized independent delta reread at packet 001 of 083. Release assembly remains gated by independent acceptance.",
+      "nextAction": "Independent delta reread is active at packet 001 of 083.",
       "updatedAt": "2026-11-23",
       "configuration": {
         "path": "localization/locales/hu/translation.json",
@@ -43920,7 +43920,7 @@
             "timedSubtitleCues": 59
           },
           "reviewIdsSha256": "cc13cd4258714fc01f4530a996c608abf4e4eeda10dec2695340a1e5e4caea32",
-          "status": "Exact corrected-dependency review ready. No correction reread receipts recorded.",
+          "status": "Independent correction reread in progress.",
           "receiptDirectory": "dist/hu-independent-delta-review-02-20261123",
           "reviewedPackets": 0,
           "nextPacket": 1,
@@ -43928,18 +43928,39 @@
           "mandatoryRegressionsReviewed": 0,
           "findingRows": 0,
           "reviewReceipts": [],
-          "assignments": []
+          "assignments": [],
+          "activeAssignment": {
+            "agent": "/root/hu_delta_01",
+            "sessionId": "01a205fe-61cd-7251-ba56-9304a98d5a65",
+            "verifiedTurnId": "01a205fe-61fe-7441-af10-bb9699638035",
+            "firstPacket": 1,
+            "coordinatorPreDispatchUsage": {
+              "timestamp": "2026-11-23T01:21:03.048Z",
+              "usage": {
+                "input_tokens": 608357677,
+                "cached_input_tokens": 603745408,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 1114214,
+                "reasoning_output_tokens": 113495,
+                "total_tokens": 609471891
+              }
+            }
+          }
         }
       },
       "releaseBindingPreflight": {
         "receipt": {
-          "path": "dist/hu-release-binding-20261123/initial.json",
-          "sha256": "b18a39d7adf01a32224afe77819d024d66e17b3c1051d102b31558febba29583"
+          "path": "dist/hu-release-binding-20261123/after-editorial-corrections.json",
+          "sha256": "2eb1bcfe1e3a88f33f5df72b3f94f2b20610c53c5f38dc2a38d6a0715d4c7fe3"
         },
-        "status": "Historical pre-editorial binding. Recheck against the exact corrected LANG and descriptor.",
+        "status": "Current corrected target and current native descriptor passed in-memory release bindings against the pinned Czech ZIP and verified install.",
         "originalEnglishBodiesExact": 23475,
         "previousCustomPacksByteExact": 9,
-        "arabicDescriptorExact": true
+        "arabicDescriptorExact": true,
+        "previousReceipt": {
+          "path": "dist/hu-release-binding-20261123/initial.json",
+          "sha256": "b18a39d7adf01a32224afe77819d024d66e17b3c1051d102b31558febba29583"
+        }
       }
     },
     "nl": {
