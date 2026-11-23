@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Freeze and packetize the complete Hungarian semantic audit input."""
+"""Freeze and packetize the complete Hungarian or Dutch semantic audit input."""
 import argparse
 import json
 from collections import defaultdict
@@ -16,7 +16,6 @@ from ru_editorial_review_sets import compare_corpora, ids_hash
 from validate_source import validate_target
 
 LOCALIZATION = Path('localization')
-HUNGARIAN = LOCALIZATION / 'locales/hu'
 CHECKPOINT = LOCALIZATION / 'CHECKPOINT.json'
 SOURCE = LOCALIZATION / 'source'
 REGRESSIONS = LOCALIZATION / 'locales/ru/audit/regressions-20261101-v3/catalog.json'
@@ -52,6 +51,7 @@ def main():
     if not __debug__:
         raise RuntimeError('Semantic preflight requires enabled validation assertions')
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--locale', choices=('hu', 'nl'), default='hu')
     parser.add_argument('--rebuild', type=Path, required=True)
     parser.add_argument('--output', type=Path, required=True)
     args = parser.parse_args()
@@ -77,8 +77,10 @@ def main():
     def read(reference):
         return load(pin(**reference))
 
-    hu = load(pin(CHECKPOINT))['locales']['hu']
-    draft = hu['draft']
+    locale_dir = LOCALIZATION / 'locales' / args.locale
+    locale_name = {'hu': 'Hungarian', 'nl': 'Dutch'}[args.locale]
+    locale = load(pin(CHECKPOINT))['locales'][args.locale]
+    draft = locale['draft']
     verified = read(draft['compilation'])
     rebuild_ref = ref(args.rebuild)
     rebuilt = read(rebuild_ref)
@@ -91,15 +93,15 @@ def main():
     assert verified['wholeValueLocksChecked'] == 804
     for batch in verified['batches']:
         pin(batch['path'], batch['sha256'])
-    for path, expected in hu['processBinding'].items():
+    for path, expected in locale['processBinding'].items():
         pin(path, expected)
-    read(hu['configuration'])
+    read(locale['configuration'])
     read(draft['specialSceneDecisionGate'])
 
-    source_ref, = [item for item in hu['sourceBinding']['inputs']
+    source_ref, = [item for item in locale['sourceBinding']['inputs']
                    if Path(item['path']).name == 'english.lang']
     assert source_ref['sha256'] == verified['sourceLangSha256']
-    for reference in hu['sourceBinding']['inputs']:
+    for reference in locale['sourceBinding']['inputs']:
         pin(**reference)
     inventory_ref = ref(SOURCE / 'english-occurrences.jsonl')
     assert inventory_ref['sha256'] == verified['sourceInventorySha256']
@@ -114,13 +116,13 @@ def main():
     assert protection['sha256'] == verified['protectionSha256']
     glossary_source = ref(GLOSSARY / 'glossary.json')
     assert glossary_source['sha256'] == verified['sourceGlossaryRawSha256']
-    glossary = load(pin(GLOSSARY / 'glossary-translations.json'))['hu']
+    glossary = load(pin(GLOSSARY / 'glossary-translations.json'))[args.locale]
     assert list(glossary) == [entry['id'] for entry in read(glossary_source)]
     glossary_raw = encode(glossary)
     assert len(glossary) == 328
     assert sha(glossary_raw) == verified['targetGlossaryLayerSha256']
     canonical = json.dumps(glossary, ensure_ascii=False, separators=(',', ':')).encode()
-    assert sha(canonical) == hu['glossary']['localeSha256']
+    assert sha(canonical) == locale['glossary']['localeSha256']
 
     source, target = parse_lang(pin(**source_ref)), parse_lang(target_raw)
     inventory = [load(line) for line in pin(**inventory_ref).splitlines()]
@@ -140,7 +142,7 @@ def main():
         })
     assert sum(row['source'] != row['target'] for row in corpus) == verified['changedRecords']
 
-    subtitle_ref = ref(HUNGARIAN / 'subtitles/intro-cues.json')
+    subtitle_ref = ref(locale_dir / 'subtitles/intro-cues.json')
     subtitle_wording = read(subtitle_ref)['tracks']
     subtitle_ids = {f'english.lang:{ordinal}' for ordinal in TRACKS}
     actual_cues = 0
@@ -184,7 +186,7 @@ def main():
                        'targetUtf16Sha256': fingerprint(target_value)})
 
     order = [row['id'] for row in corpus]
-    assert len(order) == hu['sourceDenominator'] == 23479
+    assert len(order) == locale['sourceDenominator'] == 23479
     assert not compare_corpora(corpus, corpus)
     catalog_ref = ref(REGRESSIONS)
     catalog = read(catalog_ref)
@@ -193,12 +195,13 @@ def main():
     components = {row['id']: row['sourceIds'] for row in catalog['components']}
     assert set(catalog['sourceIds']) == set().union(*(set(ids) for ids in components.values()))
     locked_ids = {row['id'] for row in read(protection)['wholeValueLocks']}
-    components['hungarian-unchanged-display'] = [identity for identity in exact_ids if identity not in locked_ids]
-    components['hungarian-special-scenes'] = [
+    language_label = locale_name.lower()
+    components[f'{language_label}-unchanged-display'] = [identity for identity in exact_ids if identity not in locked_ids]
+    components[f'{language_label}-special-scenes'] = [
         identity for identity in (row['id'] for row in corpus)
         if identity in special_scene_ids
     ]
-    components['hungarian-native-display'] = list(native_source)
+    components[f'{language_label}-native-display'] = list(native_source)
     mandatory = set().union(*(set(ids) for ids in components.values()))
     assert mandatory <= set(order) and subtitle_ids <= mandatory
     regression_ids = [identity for identity in order if identity in mandatory]
@@ -213,7 +216,7 @@ def main():
     for row in corpus:
         if row['id'] not in dedicated:
             groups[parent(row['key'], row['id'])].append(row)
-    payloads = {'paired-corpus.jsonl': json_lines(corpus), 'glossary-hu.json': glossary_raw,
+    payloads = {'paired-corpus.jsonl': json_lines(corpus), f'glossary-{args.locale}.json': glossary_raw,
                 'mandatory-regressions.json': encode({
                     'sourceCatalog': catalog_ref, 'components': components,
                     'ids': regression_ids, 'idsSha256': ids_hash(regression_ids),
@@ -233,17 +236,17 @@ def main():
     pin(Path(__file__).resolve())
     frozen_refs = [ref(path) for path in frozen if path != ROOT / CHECKPOINT]
     manifest = {
-        'schemaVersion': 1, 'locale': 'hu', 'sourceLocale': 'en',
+        'schemaVersion': 1, 'locale': args.locale, 'sourceLocale': 'en',
         'contentVersion': '1.6.1', 'platform': 'GOG macOS x86_64',
         'createdFromHead': subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=ROOT, text=True).strip(),
-        'model': hu['modelGate']['approved'], 'source': source_ref, 'inventory': inventory_ref,
+        'model': locale['modelGate']['approved'], 'source': source_ref, 'inventory': inventory_ref,
         'specialScenes': special_ref, 'subtitles': subtitle_ref, 'protection': protection,
         'target': draft['compiledLang'], 'verification': draft['compilation'], 'rebuild': rebuild_ref,
         'native': {'authored': native_ref, 'staticVerification': draft['nativeVerification']},
         'records': len(order), 'canonicalIdsSha256': ids_hash(order), 'packets': len(packets),
         'regressionUnits': len(regression_ids), 'timedCues': actual_cues, 'semanticCoverageCredited': 0,
         'previousAcceptedLocaleRelease': None, 'imageTextScope': 'No translated video or texture plans in scope.',
-        'runtimeBoundary': 'Hungarian synthetic probe evidence is separate; exact package runtime pending.',
+        'runtimeBoundary': f'{locale_name} synthetic probe evidence is separate; exact package runtime pending.',
         'frozenInputs': frozen_refs,
         'outputs': {name: {'sha256': sha(data), 'bytes': len(data)} for name, data in payloads.items()},
     }

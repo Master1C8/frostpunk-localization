@@ -45352,9 +45352,9 @@
     },
     "nl": {
       "updatedAt": "2026-11-23",
-      "status": "Ordinary drafting in progress. Remaining scenario and civic objectives, scenario setup and weather settings, system settings, and Londoner and law categories through batch 223 compiled and read back.",
+      "status": "Complete Dutch draft compiled and reproducible. Coordinator semantic audit in progress.",
       "scope": "Standard Dutch text and fonts for GOG macOS x86_64 content 1.6.1.",
-      "currentStage": "translate-edit",
+      "currentStage": "semantic-audit",
       "runtimeLanguageId": "DutchVN",
       "runtimeGuidHex": "61b262852b8a4a208b61f8e315d4cc08",
       "autonym": "Nederlands (VN)",
@@ -45559,7 +45559,7 @@
         "source": "passed for declared shared static scope",
         "glossary": "passed with retained evidence",
         "translate-edit": "All 23,475 LANG and four native display dispositions drafted and immediately edited. All 11 special scenes static-verified at draft stage.",
-        "semantic-audit": "not-run",
+        "semantic-audit": "79 of 23,479 units reviewed across ten of 402 packets, including all 59 subtitle cues and the four native slots.",
         "editorial": "not-run",
         "resources": "not-run for final corpus",
         "package": "not-run",
@@ -45600,7 +45600,7 @@
           "scope": "Cumulative overlapping chat usage through the complete special-scene gate and first ordinary packet. Cached input and reasoning are subsets. Later checking and reporting are outside the cutoff."
         }
       },
-      "nextAction": "Freeze a reproducible 23,479-unit semantic audit input and begin the full coordinator semantic audit.",
+      "nextAction": "Continue the complete coordinator semantic audit from packet 11. Retain findings against the frozen draft until adjudication.",
       "configuration": {
         "path": "localization/locales/nl/translation.json",
         "sha256": "a491cb10406206998f9cecad988bd4cd7732f08cf1f6f0e333d974eae67c0876"
@@ -46202,6 +46202,26 @@
           "path": "localization/locales/nl/native-text/static-verification.json",
           "sha256": "a9d375e05338cca1d3772def4b17ce1665caa24ef8a92a5edd48e7980d10060a"
         }
+      },
+      "semanticAudit": {
+        "baseline": {
+          "path": "dist/nl-semantic-baseline-20261123/manifest.json",
+          "sha256": "6aa1315f41f3d58bec3f8db698af8d4e94a35dcd87640f9161744c64498f9612"
+        },
+        "sourceUnits": 23479,
+        "packets": 402,
+        "mandatoryRegressions": 4418,
+        "reviewedUnits": 79,
+        "reviewedPackets": 10,
+        "nextPacket": 11,
+        "receipts": [
+          {
+            "path": "localization/locales/nl/audit/semantic-001-intros-native-and-building-labels.json",
+            "sha256": "dfeb1c72f624052764768fcf7fde3106abd4c677695e1201dc95008ebcb2be2d"
+          }
+        ],
+        "readingCoverage": "partial",
+        "adjudication": "pending"
       }
     },
     "fa": {
