@@ -33303,9 +33303,9 @@
       "runtimeLanguageId": "HungarianVN",
       "translatedReviewedUnits": 22541,
       "sourceDenominator": 23479,
-      "status": "Hungarian corrections rebuilt. Independent acceptance and exact-package runtime remain pending.",
+      "status": "Hungarian editorial acceptance and static font coverage verified. Exact ZIP assembly pending.",
       "scope": "Local standard Hungarian text and fonts for Frostpunk GOG macOS x86_64, content 1.6.1.",
-      "currentStage": "editorial",
+      "currentStage": "package",
       "sourceBinding": {
         "inputs": [
           {
@@ -33515,8 +33515,8 @@
         "probe": "scoped runtime checks passed; owner authorized translation with remaining visual and native checks open",
         "translate-edit": "complete contextual translation and immediate editing for all 23475 LANG occurrences and four native units; eleven special-scene drafts verified",
         "semantic-audit": "Baseline read and corrections complete; exact rebuilt dependency closure verified and sent to the independent stage.",
-        "editorial": "not-run",
-        "resources": "Corrected draft passed static bitmap coverage. Runtime glyph and layout checks remain open.",
+        "editorial": "passed on exact final text with clean independent correction reread",
+        "resources": "Final text passed static corpus coverage for all mapped fonts and the Hungarian picker.",
         "package": "not-run",
         "runtime": "not-run",
         "screenshot-upload": "not-applicable to local delivery",
@@ -33524,7 +33524,7 @@
         "delivery": "not-run"
       },
       "usage": {
-        "additionalModelLaunches": 0,
+        "additionalModelLaunches": 45,
         "setupChatThroughMeasurementCutoff": {
           "cutoffUtc": "2026-11-22T15:11:49.456Z",
           "cumulativeTokens": {
@@ -33546,16 +33546,27 @@
             "total_tokens": 530765538
           },
           "scope": "Current chat cumulative localization usage through this measurement. Later verification and reporting are outside the cutoff."
+        },
+        "independentEditorialMeasured": {
+          "assignments": 45,
+          "scope": "Unique authorized reviewer sessions. Per-session measured cutoffs and coordinator windows are recorded in the assignment receipts.",
+          "cumulativeTokens": {
+            "input_tokens": 69211779,
+            "cached_input_tokens": 65875456,
+            "output_tokens": 314768,
+            "reasoning_output_tokens": 78504,
+            "total_tokens": 69526547
+          }
         }
       },
-      "nextAction": "Independently reread cycle 7 on 9 exact units in 1 packets, then replay its receipts.",
+      "nextAction": "Build the exact local Hungarian ZIP, verify its checksum, and install it in a clean task-owned copy.",
       "updatedAt": "2026-11-23",
       "configuration": {
         "path": "localization/locales/hu/translation.json",
         "sha256": "c5b4b007aa5140063692278703cbbfc36435c6d032243ed5841d13ef6646b106"
       },
       "draft": {
-        "status": "complete contextual text draft verified",
+        "status": "Independent accepted text and exact protected dispositions.",
         "dispositions": 23475,
         "translatedAndImmediatelyEditedLangRecords": 22538,
         "intentionalUnchangedLangRecords": 937,
@@ -43652,7 +43663,7 @@
         "structureAndPacketVerification": "Checked source and current LANG/native values, all packet IDs/hashes, and replayed 201 credit spans and 59 subtitle cues."
       },
       "independentEditorialReview": {
-        "status": "Correction reread findings adjudicated and rebuilt. Next independent correction reread pending.",
+        "status": "Independent editorial acceptance verified.",
         "reviewerSessionId": "01a20588-6202-7ee0-a2d3-cc70699cf209",
         "reviewReceipts": [
           {
@@ -43924,31 +43935,65 @@
             "timedSubtitleCues": 0
           },
           "reviewIdsSha256": "e6e7fe4253cfee0329763b32e0e7f5db1f4c7810a3d54771f8ff00c3718fc5e8",
-          "status": "Independent correction reread is active at packet 001.",
+          "status": "Clean independent correction reread verified on the exact final target and native hashes.",
           "receiptDirectory": "dist/hu-independent-delta-review-07-20261123",
-          "reviewedPackets": 0,
-          "nextPacket": 1,
-          "reviewedUnits": 0,
+          "reviewedPackets": 1,
+          "nextPacket": 2,
+          "reviewedUnits": 9,
           "mandatoryRegressionsReviewed": 0,
           "findingRows": 0,
-          "reviewReceipts": [],
-          "assignments": [],
-          "activeAssignment": {
-            "agent": "/root/hu_delta_22",
-            "sessionId": "01a2064e-686b-74b0-bf2b-8f54e11bb619",
-            "verifiedTurnId": "01a2064e-6898-7a12-af72-93dee6ba7004",
-            "firstPacket": 1,
-            "coordinatorPreDispatchUsage": {
-              "timestamp": "2026-11-23T02:48:35.201Z",
-              "usage": {
-                "input_tokens": 691707367,
-                "cached_input_tokens": 686797440,
+          "reviewReceipts": [
+            {
+              "path": "dist/hu-independent-delta-review-07-20261123/review-001.json",
+              "sha256": "3257012711710baab401bf475cc9fcd62be564875355b36ac31985b065feeebd"
+            }
+          ],
+          "assignments": [
+            {
+              "agent": "/root/hu_delta_22",
+              "sessionId": "01a2064e-686b-74b0-bf2b-8f54e11bb619",
+              "verifiedTurnId": "01a2064e-6898-7a12-af72-93dee6ba7004",
+              "provider": "openai",
+              "model": "gpt-6.2-sol",
+              "reasoningEffort": "medium",
+              "inheritChatHistory": false,
+              "firstPacket": 1,
+              "lastPacket": 1,
+              "reviewReceipts": [
+                {
+                  "path": "dist/hu-independent-delta-review-07-20261123/review-001.json",
+                  "sha256": "3257012711710baab401bf475cc9fcd62be564875355b36ac31985b065feeebd"
+                }
+              ],
+              "units": 9,
+              "mandatory": 0,
+              "findings": 0,
+              "reviewerUsage": {
+                "timestamp": "2026-11-23T02:50:30.399Z",
+                "input_tokens": 815960,
+                "cached_input_tokens": 787584,
                 "cache_write_input_tokens": 0,
-                "output_tokens": 1196919,
-                "reasoning_output_tokens": 140389,
-                "total_tokens": 692904286
+                "output_tokens": 3399,
+                "reasoning_output_tokens": 468,
+                "total_tokens": 819359
+              },
+              "coordinatorMixedUsage": {
+                "start": "2026-11-23T02:48:35.201Z",
+                "end": "2026-11-23T02:50:30.421Z",
+                "usage": {
+                  "input_tokens": 1978155,
+                  "cached_input_tokens": 1973376,
+                  "cache_write_input_tokens": 0,
+                  "output_tokens": 2382,
+                  "reasoning_output_tokens": 449,
+                  "total_tokens": 1980537
+                }
               }
             }
+          ],
+          "verification": {
+            "path": "dist/hu-independent-delta-review-07-20261123/verification.json",
+            "sha256": "07b1828a094319f802b9c2858ea0ea33e1bd6bd1263928d4bb1aaeb1228673f3"
           }
         },
         "deltaHistory": [
@@ -45191,7 +45236,11 @@
               "sha256": "ad41324bff3a55bd22e204c099c44eb787790b61c234581a0f4e335c5779e678"
             }
           }
-        ]
+        ],
+        "acceptance": {
+          "path": "dist/hu-independent-delta-07-20261123/editorial-acceptance.json",
+          "sha256": "22418e2beca46967ee693ad58ee4d16b08b1c9ccdad0f54921b1047996078f35"
+        }
       },
       "releaseBindingPreflight": {
         "receipt": {
