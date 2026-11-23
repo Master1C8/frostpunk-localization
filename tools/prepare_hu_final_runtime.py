@@ -77,9 +77,16 @@ def driver_for(phase):
     assert driver.count('CzechVN') == 3
     driver = driver.replace('CzechVN', 'HungarianVN')
     replacements = {
-        "'cs-CZ', 'en-US'": "'hu-HU', 'en-US'",
+        "'cs-CZ', 'en-US'": "'en-US', 'hu-HU'",
+        "matching = [item for item in items if target == normal(item['text'])]": """matching = [
+                    item for item in items
+                    if target == normal(item['text']) or (
+                        name == 'title' and normal(item['text']).endswith(target)
+                        and 0.8 <= item['width'] <= 0.96 and 0.3 <= item['height'] <= 0.7)
+                ]""",
         "wait_ocr('title',(570,1160,1420,485),[anchors['title']],anchors['title'],165)":
-            "wait_ocr('title',(0,0,2560,1656),[anchors['title']],anchors['title'],235)",
+            "wait_ocr('title',(740,1420,1120,112),"
+            "[' '.join(anchors['title'].split()[-3:])],' '.join(anchors['title'].split()[-3:]),235)",
         "wait_ocr('opening',(661,1015,211,97),[anchors['openingChoice']],anchors['openingChoice'],95)":
             "wait_ocr('opening',(625,980,315,170),[anchors['openingChoice']],anchors['openingChoice'],125)",
         "    sdl(win,1071,541)": """    detail = prep(node, 'sign-law', (1750,1095,260,110))
