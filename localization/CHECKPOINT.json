@@ -33548,7 +33548,7 @@
           "scope": "Current chat cumulative localization usage through this measurement. Later verification and reporting are outside the cutoff."
         }
       },
-      "nextAction": "Continue exact independent review from packet 177.",
+      "nextAction": "Adjudicate 477 candidate findings and exact dependent occurrences, compile one bounded correction batch and prepare independent correction reread.",
       "updatedAt": "2026-11-23",
       "configuration": {
         "path": "localization/locales/hu/translation.json",
@@ -42534,7 +42534,7 @@
         "reasoningEffort": "medium",
         "inheritChatHistory": false,
         "entryGate": "Corrected draft and verified independent dependency closure",
-        "execution": "Independent review is active at packet 177.",
+        "execution": "Independent review receipts are ready for exact verification.",
         "sessionId": "01a20588-6202-7ee0-a2d3-cc70699cf209",
         "agent": "/root/hu_editorial",
         "verifiedTurnId": "01a20588-623a-7150-abfb-baba2dc06ad8",
@@ -42550,7 +42550,6 @@
         "continuationAuthorization": {
           "ownerResponse": "давай уже",
           "scope": "Sequential independent read-only contexts under the prior OpenAI gpt-6.2-sol medium approval, with no inherited history. Includes independent rereads of corrections.",
-          "liveAssignment": "/root/hu_editorial_23",
           "firstPacket": 177,
           "sessionId": "01a205ea-fce0-71b3-bb84-a6ecb05a2fe8",
           "model": "gpt-6.2-sol",
@@ -43568,6 +43567,47 @@
                 "total_tokens": 1710116
               }
             }
+          },
+          {
+            "agent": "/root/hu_editorial_23",
+            "sessionId": "01a205ea-fce0-71b3-bb84-a6ecb05a2fe8",
+            "verifiedTurnId": "01a205ea-fd12-7772-bdbc-fac1f519698d",
+            "provider": "openai",
+            "model": "gpt-6.2-sol",
+            "reasoningEffort": "medium",
+            "inheritChatHistory": false,
+            "firstPacket": 177,
+            "lastPacket": 183,
+            "reviewReceipts": [
+              {
+                "path": "dist/hu-independent-review-01-20261123/review-177.json",
+                "sha256": "9f45d4d341a5d0002daa57b1ba275323e8cefcf70f40e32d6bc1c83349cb4e6c"
+              }
+            ],
+            "units": 187,
+            "mandatory": 187,
+            "findings": 6,
+            "reviewerUsage": {
+              "timestamp": "2026-11-23T01:04:33.819Z",
+              "input_tokens": 2173491,
+              "cached_input_tokens": 2083072,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 9763,
+              "reasoning_output_tokens": 2599,
+              "total_tokens": 2183254
+            },
+            "coordinatorMixedUsage": {
+              "start": "2026-11-23T00:59:55.920Z",
+              "end": "2026-11-23T01:04:33.807Z",
+              "usage": {
+                "input_tokens": 2233187,
+                "cached_input_tokens": 2228352,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 2679,
+                "reasoning_output_tokens": 578,
+                "total_tokens": 2235866
+              }
+            }
           }
         ]
       },
@@ -43604,7 +43644,7 @@
         "structureAndPacketVerification": "Checked source and current LANG/native values, all packet IDs/hashes, and replayed 201 credit spans and 59 subtitle cues."
       },
       "independentEditorialReview": {
-        "status": "partial; no acceptance",
+        "status": "Full independent pass verified. Adjudication, applied corrections and independent delta reread pending.",
         "reviewerSessionId": "01a20588-6202-7ee0-a2d3-cc70699cf209",
         "reviewReceipts": [
           {
@@ -43794,14 +43834,18 @@
           {
             "path": "dist/hu-independent-review-01-20261123/review-163.json",
             "sha256": "f759e4c35a8f55c4a98a3c6a3be6e3d2893837cc009e013da4c1c49840681502"
+          },
+          {
+            "path": "dist/hu-independent-review-01-20261123/review-177.json",
+            "sha256": "9f45d4d341a5d0002daa57b1ba275323e8cefcf70f40e32d6bc1c83349cb4e6c"
           }
         ],
-        "reviewedPackets": 176,
-        "nextPacket": 177,
-        "reviewedUnits": 10060,
-        "mandatoryRegressionsReviewed": 4165,
+        "reviewedPackets": 183,
+        "nextPacket": 184,
+        "reviewedUnits": 10247,
+        "mandatoryRegressionsReviewed": 4352,
         "editableCreditHeadingSpansReviewed": 201,
-        "findingRows": 471,
+        "findingRows": 477,
         "reviewerUsage": {
           "timestamp": "2026-11-22T23:16:47.500Z",
           "input": 3392724,
@@ -43823,7 +43867,15 @@
           "sameSessionCli": "Metadata read verified the same sub-agent ID. thread/resume rejected an unloaded multi-agent v2 sub-agent while its parent remains owned by the desktop app.",
           "desktop": "Computer Use does not permit access to the Codex app.",
           "modelRequestsMadeByRecoveryProbe": 0,
-          "state": "Independent review is active in the next approved context."
+          "state": "Completed all 183 planned packets. Latest review holds no open worker."
+        },
+        "verification": {
+          "path": "dist/hu-independent-review-01-20261123/verification.json",
+          "sha256": "fcffdb639b472f30a6dda6f15a781f2b340d3ce88edd4e90e457bebb96ee903e"
+        },
+        "reviewerFollowups": {
+          "path": "dist/hu-editorial-continuation-20261123/finding-followups.json",
+          "sha256": "bb1dd7e91fc900533bd540130b6768df3c288d842b26b5f4ea4ce16193f20b1d"
         }
       },
       "releaseBindingPreflight": {
