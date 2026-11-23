@@ -1,0 +1,252 @@
+{
+  "schemaVersion": 1,
+  "locale": "hu",
+  "track": "The Last Autumn",
+  "runtimeName": "HungarianVN",
+  "verifiedAt": "2026-11-23T04:19:23.756092+00:00",
+  "status": "Reported timing drift did not recur in the controlled replay.",
+  "package": {
+    "path": "dist/hu-release-20261123/frostpunk-hu-vn-1.6.1.zip",
+    "sha256": "e806cc6c021e7f4ed9326de45c6072117b568349cfa140b396678579b7c6d977"
+  },
+  "installationReadBack": {
+    "path": "dist/hu-release-20261123/installation-test/receipt.json",
+    "sha256": "55ef6d4ddeff9edd2f9c51d225433ccb919b25037751dfa89bad03acd442420c"
+  },
+  "previousIntroVerification": {
+    "path": "localization/locales/hu/audit/intro-playback-exact-zip-20261123.json",
+    "sha256": "99c79566a104bc98d792ece2d7d7300ef91425b0750b19d60773d4f7a1f6ffc0"
+  },
+  "sourceTimingBinding": {
+    "path": "dist/hu-intro-qa-20261123/installed-timings.json",
+    "sha256": "ff5b16eb4f9d2e4732e4ae72dff0651e26d503895460640dcb90beacd01e956d"
+  },
+  "videoSha256": "6b417f1ec820e9b298a49312344e49db535b365b8acbf30f34c02c88a41d775f",
+  "flaggedCueIds": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    16,
+    17
+  ],
+  "recheckedCueCount": 17,
+  "diagnosis": [
+    "The installed track retains all 17 source intervals, including the seven flagged cue IDs.",
+    "The previous run had irregular capture timing and visible movie playback lag after approximately 40 seconds. Movie time in the 55–60 s block lagged elapsed time by a median 2.14 s.",
+    "The largest previous sample gap was 1.153 s, around the 53 s cue boundary. The playback lag and sparse sampling account for the initial mismatch. The comparison implicates load during the prior test and does not isolate JPEG encoding as its sole cause.",
+    "With compact capture at the same nominal 0.28 s interval, all 17 measured captions aligned to the visible video within the measurement resolution. The seven flagged cues had at most one 12 fps reference frame (0.083 s) outside the estimated transition brackets. At the final fade, image-match confidence falls and the elapsed-time bracket still contains the expected end."
+  ],
+  "comparison": {
+    "sameIsolatedAppAndAppliedLanguage": true,
+    "backgroundAndZeroGain": true,
+    "nominalSampleIntervalSeconds": 0.28,
+    "decodedReferenceFps": 12,
+    "previousMaxSampleGapSeconds": 1.152686,
+    "replayMaxSampleGapSeconds": 0.335475,
+    "previousEncodeWriteP95Seconds": 0.161071,
+    "replayConvertWriteP95Seconds": 0.03407,
+    "replayFlaggedMaxSecondsOutsideVideoBracket": 0.0833333333333286,
+    "replayFlaggedMaxSecondsOutsideWallBracket": 0.030036211013793945,
+    "cueTransitions": [
+      {
+        "cue": 9,
+        "expected": [
+          42.0,
+          47.5
+        ],
+        "oldFrameRelative": [
+          -0.25,
+          -0.25
+        ],
+        "replayFrameRelative": [
+          0.0,
+          0.0
+        ],
+        "replayWallRelative": [
+          0.0,
+          -0.030036211013793945
+        ]
+      },
+      {
+        "cue": 10,
+        "expected": [
+          49.0,
+          53.0
+        ],
+        "oldFrameRelative": [
+          -0.5,
+          -0.75
+        ],
+        "replayFrameRelative": [
+          0.0,
+          0.0
+        ],
+        "replayWallRelative": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "cue": 11,
+        "expected": [
+          53.0,
+          59.5
+        ],
+        "oldFrameRelative": [
+          -0.75,
+          -0.5833333333333357
+        ],
+        "replayFrameRelative": [
+          0.0,
+          0.0
+        ],
+        "replayWallRelative": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "cue": 12,
+        "expected": [
+          59.5,
+          62.5
+        ],
+        "oldFrameRelative": [
+          -0.5833333333333357,
+          -0.25
+        ],
+        "replayFrameRelative": [
+          0.0,
+          0.0
+        ],
+        "replayWallRelative": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "cue": 13,
+        "expected": [
+          64.0,
+          67.0
+        ],
+        "oldFrameRelative": [
+          -0.5,
+          -0.0833333333333286
+        ],
+        "replayFrameRelative": [
+          0.0,
+          0.0
+        ],
+        "replayWallRelative": [
+          -0.006074666976928711,
+          0.0
+        ]
+      },
+      {
+        "cue": 16,
+        "expected": [
+          75.0,
+          77.0
+        ],
+        "oldFrameRelative": [
+          -0.25,
+          -0.75
+        ],
+        "replayFrameRelative": [
+          0.0,
+          0.0
+        ],
+        "replayWallRelative": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "cue": 17,
+        "expected": [
+          77.0,
+          80.0
+        ],
+        "oldFrameRelative": [
+          -0.75,
+          -1.5833333333333286
+        ],
+        "replayFrameRelative": [
+          0.0,
+          -0.0833333333333286
+        ],
+        "replayWallRelative": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "nativeWindowDimensions": [
+      2560,
+      1656
+    ]
+  },
+  "previousMeasurement": {
+    "path": "localization/runtime/hu-final-intros-scenario-02-20261123/timing-measurement-controlled-v2.json",
+    "sha256": "eb06330698f66a51d1d4417f6fc7c4ebb3678070c06cf0bf16aaa92750fce246"
+  },
+  "replayEvidence": [
+    {
+      "path": "localization/runtime/hu-last-autumn-timing-recheck-20261123/setup.json",
+      "sha256": "d9794032e7d652f42bfd27057837ea52141c4c4e2973e657da2d3aea69398f82"
+    },
+    {
+      "path": "localization/runtime/hu-last-autumn-timing-recheck-20261123/process-final.json",
+      "sha256": "941d5be462dfd24926adde697238db15fe654dbd7c781bd9b076ac02ff616353"
+    },
+    {
+      "path": "localization/runtime/hu-last-autumn-timing-recheck-20261123/stdout.log",
+      "sha256": "c43bc60371f6c4de9a99274c31dc90a61334b0df1a5fa503e55b8e7804468fc6"
+    },
+    {
+      "path": "localization/runtime/hu-last-autumn-timing-recheck-20261123/frames.tsv",
+      "sha256": "87149b1326eab401fb6f9b085ba665db8a6224613fac424418f21ede90e239d1"
+    },
+    {
+      "path": "localization/runtime/hu-last-autumn-timing-recheck-20261123/video-click.json",
+      "sha256": "17b8663bd445334065a7410ec14d382a913ffe38690105dca857551779e7a4ac"
+    },
+    {
+      "path": "localization/runtime/hu-last-autumn-timing-recheck-20261123/timing-measurement-controlled-v2.json",
+      "sha256": "5dbbce807b7b3371df4ac8f9a2f67589d781ffcc308f844d3a6e53069bc25846"
+    },
+    {
+      "path": "localization/runtime/hu-last-autumn-timing-recheck-20261123/frames/pixels.bin",
+      "sha256": "bde2de06f3cf0f71fa40f98b2811a780219e0493faeb2f1442c49d94a844feb9"
+    }
+  ],
+  "method": [
+    {
+      "path": "dist/hu-last-autumn-timing-20261123/measure-v2.py",
+      "sha256": "185fad4f26ae2736e5cf70018ce3815334b7e1be2cb817c20e671b3fb754df92"
+    },
+    {
+      "path": "dist/hu-last-autumn-timing-20261123/capture-light.m",
+      "sha256": "2e43e8195674d6ae205047d5e86644023c6f9b44bc25811d319b5c4351bf8628"
+    },
+    {
+      "path": "dist/hu-last-autumn-timing-20261123/bind-replay.py",
+      "sha256": "91d2aaa2e0310313737939d419fa18a5085f1dd8dcbee4cffea14a3efe9a91c3"
+    },
+    {
+      "path": "dist/hu-last-autumn-timing-20261123/tla-12fps.gray",
+      "sha256": "256d4f90ce878642b146a8af81b7b6044c6e96812fcb65c4c4357a1c47ff736d"
+    },
+    {
+      "path": "dist/hu-last-autumn-timing-20261123/decode.log",
+      "sha256": "01bff63f77964396d96c5df8a35ec04eea8568c658ea9a54543919ac669ffbd8"
+    }
+  ],
+  "limitations": [
+    "Frame sampling is approximately every 0.28 s and the reference is 12 fps. Findings do not establish frame-exact synchronization. The muted run compares captions with picture timing."
+  ],
+  "regression": "When cue timestamps match the installed source and the first playback looks out of sync, retain both the wall clock and monotonic video-frame alignment. Verify actual capture gaps and retry with the same cue track and a lower-overhead capture. The first Last Autumn run had a 1.153 s sample gap and lag near the 53 s boundary. The 0.335 s maximum-gap retry resolved all seven flagged cues at the test resolution."
+}
