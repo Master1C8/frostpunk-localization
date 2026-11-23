@@ -55,6 +55,10 @@ HUNGARIAN_CYCLE_4_LOCAL_TERMS = {
     'frostpunk-dreadnought': ({10958}, 'This tooltip adopts the wording of the exact 10950 match. The ship identity and label stay fixed.'),
     'frostpunk-two-shifts': ({14616}, 'The tooltip makes Two Shifts the grammatical subject and restores the comparison stated in the adjacent named effect.'),
 }
+HUNGARIAN_CYCLE_5_LOCAL_TERMS = {
+    'frostpunk-convicts': ({3035}, 'The Irish republicans arrive among the convicts in this intake scene. The approved convict class stays fixed and the exact intake counterparts are linked.'),
+    'frostpunk-administration': ({22179}, 'The patch-note heading adopts the previously verified building label. The tutorial, building labels and relevant completion scene are linked explicitly.'),
+}
 
 
 def prepare(correction_ref, locale='cs'):
@@ -183,6 +187,7 @@ def prepare(correction_ref, locale='cs'):
             2: HUNGARIAN_CONTEXT_LOCAL_TERMS,
             3: HUNGARIAN_CYCLE_3_LOCAL_TERMS,
             4: HUNGARIAN_CYCLE_4_LOCAL_TERMS,
+            5: HUNGARIAN_CYCLE_5_LOCAL_TERMS,
         }.get(cycle, {})
     for item in affected_terms(terms, glossary, past, current, set(changed)):
         identifier = item['id']
