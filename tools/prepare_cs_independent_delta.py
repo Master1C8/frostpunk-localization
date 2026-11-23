@@ -50,6 +50,11 @@ HUNGARIAN_CYCLE_3_LOCAL_TERMS = {
     'frostpunk-dreadnought': ({10950}, 'The group sets out for the same Dreadnought under its own means. The correction changes arrival certainty and the grammatical case of the ship name.'),
     'frostpunk-two-shifts': ({2600}, 'The worker dialogue asks whether the same Two Shifts schedule is justified. The linked strike and schedule fields retain that approved name.'),
 }
+HUNGARIAN_CYCLE_4_LOCAL_TERMS = {
+    'frostpunk-discontent': ({14616}, 'The tooltip restores the stated comparison in the specific Two Shifts tradeoff. The Discontent metric name and its other consumers stay fixed.'),
+    'frostpunk-dreadnought': ({10958}, 'This tooltip adopts the wording of the exact 10950 match. The ship identity and label stay fixed.'),
+    'frostpunk-two-shifts': ({14616}, 'The tooltip makes Two Shifts the grammatical subject and restores the comparison stated in the adjacent named effect.'),
+}
 
 
 def prepare(correction_ref, locale='cs'):
@@ -173,10 +178,12 @@ def prepare(correction_ref, locale='cs'):
     ]
     excluded_matches = []
     local_terms = CONTEXT_LOCAL_TERMS if locale == 'cs' else {}
-    if locale == 'hu' and cycle == 2:
-        local_terms = HUNGARIAN_CONTEXT_LOCAL_TERMS
-    if locale == 'hu' and cycle == 3:
-        local_terms = HUNGARIAN_CYCLE_3_LOCAL_TERMS
+    if locale == 'hu':
+        local_terms = {
+            2: HUNGARIAN_CONTEXT_LOCAL_TERMS,
+            3: HUNGARIAN_CYCLE_3_LOCAL_TERMS,
+            4: HUNGARIAN_CYCLE_4_LOCAL_TERMS,
+        }.get(cycle, {})
     for item in affected_terms(terms, glossary, past, current, set(changed)):
         identifier = item['id']
         triggers = {int(i.rsplit(':', 1)[1]) for i in item['triggerIds']}
