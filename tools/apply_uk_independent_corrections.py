@@ -11,6 +11,7 @@ import build_es419_draft as builder
 from apply_uk_semantic_corrections import DIST, git, ref
 from apply_zh_tw_editorial_corrections import check_edit, indexed
 from build_es419_draft import ROOT, case_values_sha256, encode, load, ordinal, sha
+from build_es419_vn_candidate import adapt_descriptor
 from frostpunk_assets import build_lang, parse_lang
 from frostpunk_credits import DEFAULT_CONTRACT, apply_authored_headings
 from frostpunk_native_text_patch import patch_literal_data
@@ -128,7 +129,20 @@ def update_lang(source, before, decisions, changes, build, document, pin):
     return updated, expected, changed, subtitle_changes, credit_changes, unchanged
 
 
-def update_native(state, edits, document, pin):
+def refresh_native_descriptor(static, authored, original, original_ref, identity, pin):
+    descriptor_path = Path(original_ref['path']).with_name('locales.json')
+    descriptor = load(pin(descriptor_path, static['baseDescriptorSha256']))
+    previous = tuple(descriptor['languages'])
+    descriptor_bytes, readback = adapt_descriptor(original, descriptor, authored, identity, previous)
+    assert readback['targetSha256'] == static['targetSha256']
+    translated = load(descriptor_bytes)['languages']
+    assert len(previous) == static['previousDescriptorsExact']
+    assert translated['ArabicVN']['nativeRTLProbe'] is True
+    assert not translated[identity['name']].get('nativeRTLProbe')
+    static['descriptorSha256'] = sha(descriptor_bytes)
+
+
+def update_native(state, edits, document, pin, identity=None):
     authored = document(**state['authored'])
     static = document(**state['staticVerification'])
     ledger = load(pin(**authored['sourceRoleLedger']))
@@ -143,32 +157,34 @@ def update_native(state, edits, document, pin):
     assert proof['targetSha256'] == static['targetSha256']
     updates = indexed(authored['edits'])
     exact = authored['intentionalUnchanged']
-    for identity, edit in edits.items():
-        source = native_rows[identity]
+    for unit_id, edit in edits.items():
+        source = native_rows[unit_id]
         a, b = source['sourceSpan']
         assert original[a:b].decode('utf-16le') == source['value']
-        prior = updates.get(identity)
-        previous = prior['target'] if prior else exact[identity]['value']
+        prior = updates.get(unit_id)
+        previous = prior['target'] if prior else exact[unit_id]['value']
         value, reason = check_edit(edit, source['value'], previous)
         if reason:
-            updates.pop(identity, None)
-            exact[identity] = {'value': value, 'reason': reason}
+            updates.pop(unit_id, None)
+            exact[unit_id] = {'value': value, 'reason': reason}
         else:
-            updates[identity] = {'id': identity, 'source': source['value'], 'sourceSpan': source['sourceSpan'],
+            updates[unit_id] = {'id': unit_id, 'source': source['value'], 'sourceSpan': source['sourceSpan'],
                                  'target': value, 'context': source['reason']}
-            exact.pop(identity, None)
+            exact.pop(unit_id, None)
     assert updates.keys().isdisjoint(exact) and updates.keys() | exact.keys() == native_rows.keys()
     authored['edits'] = [updates[i] for i in native_rows if i in updates]
     candidate, proof = patch_literal_data(original, authored)
-    for identity, row in native_rows.items():
+    for unit_id, row in native_rows.items():
         a, b = row['sourceSpan']
-        value = updates[identity]['target'] if identity in updates else exact[identity]['value']
+        value = updates[unit_id]['target'] if unit_id in updates else exact[unit_id]['value']
         assert candidate[a:b].decode('utf-16le').rstrip('\0') == value
     static.update(proof, authored=ref(state['authored']['path'], encode(authored)), intentionalUnchanged=exact)
     if 'intentionalUnchangedIds' in static:
         static['intentionalUnchangedIds'] = list(exact)
     if static.get('negativeControl', {}).get('sourceId') not in updates:
         static.pop('negativeControl', None)
+    if identity is not None:
+        refresh_native_descriptor(static, authored, original, original_ref, identity, pin)
     return {**state, 'authored': static['authored'],
             'staticVerification': ref(state['staticVerification']['path'], encode(static))}
 
@@ -211,10 +227,11 @@ def apply(spec, spec_ref, draft, closure_ref, edits, output, head, initial_statu
         expected_native = closure['native']
     assert native['authored'] == expected_native
     previous_native_raw = pin(**native['authored'])
-    if native_edits:
-        native = update_native(native, native_edits, document, pin)
-
     config = load(pin(**draft['configuration']))
+    if native_edits:
+        identity = config['runtimeIdentity'] if locale == 'hu' else None
+        native = update_native(native, native_edits, document, pin, identity)
+
     special_ref = config['pretranslation']['specialSceneDecisions']
     previous_special = special_ref.copy()
     special = load(pin(**special_ref))

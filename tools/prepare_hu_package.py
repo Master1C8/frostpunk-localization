@@ -92,6 +92,7 @@ def prepare(locales):
     new_descriptor, native_readback = adapt_descriptor(
         original, load(descriptor_raw), native, identity, previous_names)
     assert native_readback['targetSha256'] == native_static['targetSha256']
+    assert sha(new_descriptor) == native_static['descriptorSha256']
     new_descriptors = load(new_descriptor)['languages']
     assert all(new_descriptors[name] == value for name, value in prior_descriptors.items())
     assert not new_descriptors[identity['name']].get('nativeRTLProbe')

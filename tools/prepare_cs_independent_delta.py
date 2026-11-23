@@ -31,6 +31,17 @@ CONTEXT_LOCAL_TERMS = {
     'frostpunk-bridge': ({6053}, 'The dismantling outcome changes how snow settles and retains the same bridge.'),
     'frostpunk-outpost-team': ({12593}, 'The tutorial inflects the existing team name for the assignment instruction.'),
 }
+HUNGARIAN_CONTEXT_LOCAL_TERMS = {
+    'frostpunk-generator': ({23112}, 'The deictic construction-site logistics instruction changes syntax. The Generator referent and its displayed name are unchanged.'),
+    'frostpunk-discontent': ({15732, 15734}, 'The identical captions restore an actual reduction effect and keep the same Discontent metric and wording.'),
+    'frostpunk-order': ({7394}, 'The scene corrects the relationship between city unity and the player leading the New Order. The separate Order faction name is unchanged.'),
+    'frostpunk-guards': ({9828}, 'The capture outcome keeps the guards and clarifies who recovered the supplies. The troop name is unchanged.'),
+    'frostpunk-londoners': ({6765}, 'The outcome restores persuasion to stay and keeps the same named Londoners group. Only its syntactic case changes.'),
+    'frostpunk-wood': ({7065}, 'The recovered amount stays 47 units of Wood. The resource noun changes from object case to subject case.'),
+    'frostpunk-efficiency': ({23044}, 'Potential gains the exact extraction-efficiency referent in this panel. The established efficiency measurement and other labels are unchanged.'),
+    'frostpunk-shipment': ({22801}, 'This evacuation panel distinguishes a mixed transport from cargo. The typed evacuation surfaces are bound explicitly in the adjudication.'),
+    'frostpunk-raw-food': ({14174}, 'The objective keeps the Raw Food resource and corrects the staffing complement for this industry.'),
+}
 
 
 def prepare(correction_ref, locale='cs'):
@@ -154,7 +165,10 @@ def prepare(correction_ref, locale='cs'):
     for item in affected_terms(terms, glossary, past, current, set(changed)):
         identifier = item['id']
         triggers = {int(i.rsplit(':', 1)[1]) for i in item['triggerIds']}
-        local = CONTEXT_LOCAL_TERMS.get(identifier) if locale == 'cs' else None
+        local_terms = CONTEXT_LOCAL_TERMS if locale == 'cs' else HUNGARIAN_CONTEXT_LOCAL_TERMS
+        local = local_terms.get(identifier)
+        if locale == 'hu' and local is not None:
+            assert triggers == local[0], identifier
         if local is not None and triggers <= local[0]:
             assert set(item['triggerIds']) <= context
             excluded_matches.append({'id': identifier, 'triggerIds': item['triggerIds'], 'reason': local[1]})
