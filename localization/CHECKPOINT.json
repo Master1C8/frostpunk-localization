@@ -45352,7 +45352,7 @@
     },
     "nl": {
       "updatedAt": "2026-11-23",
-      "status": "Static preflight passed. Awaiting owner decisions.",
+      "status": "DutchVN picker, Apply and restart verified. Scoped renderer evidence recorded. Explicit feasibility decision pending.",
       "scope": "Standard Dutch text and fonts for GOG macOS x86_64 content 1.6.1.",
       "currentStage": "probe",
       "runtimeLanguageId": "DutchVN",
@@ -45373,7 +45373,7 @@
           "robotoslab-bold.ttf": "robotoslab-bold.ttf"
         }
       },
-      "identityStatus": "Registered and read back in the synthetic fixture. No collision with built-in IDs, the ten preceding packs or pinned locale GUIDs. Runtime selection pending.",
+      "identityStatus": "Selectable as Nederlands (VN); Apply activated DutchVN in the running game and survived a fresh process launch.",
       "translatedReviewedUnits": 0,
       "sourceDenominator": 23479,
       "processBinding": {
@@ -45471,7 +45471,7 @@
         }
       },
       "modelGate": {
-        "status": "awaiting explicit Dutch authorization",
+        "status": "passed",
         "observed": {
           "provider": "openai",
           "model": "gpt-6.2-sol",
@@ -45482,7 +45482,12 @@
           "model": "gpt-6.1-sol",
           "reasoning": "high"
         },
-        "basis": "Current session provider and active turn model and effort. Dutch model-backed authoring and editorial reading have not started."
+        "basis": "Owner explicitly approved this exact configuration for Dutch localization in the current chat. Active provider, model and reasoning reverified from this turn.",
+        "approved": {
+          "provider": "openai",
+          "model": "gpt-6.2-sol",
+          "reasoning": "medium"
+        }
       },
       "glossary": {
         "status": "passed with retained editorial evidence and exact canonical parity",
@@ -45523,7 +45528,7 @@
         "verification": "SHA-256, ZIP CRC, manifest, isolated installed tree, primary signatures, signing-only derivative and ten actual custom pack GUIDs verified."
       },
       "probe": {
-        "status": "Static fixture passed. Runtime and visual checks await authorization.",
+        "status": "Scoped runtime checks passed. Renderer feasibility remains open on recorded surfaces.",
         "fixture": {
           "path": "dist/nl-synthetic-probe-20261123/fixture.json",
           "sha256": "cd2754a2c76a9341c9f760ce80e8126edc2bcf52fb34336925566411734fe82c",
@@ -45537,14 +45542,20 @@
           "fonts/notosanscjksc-medium.otf.binfont": "921e03e103b4919ffe4569d47a5c21bd5d6b97d9970b5b9412be40439ef0710e"
         },
         "pending": [
-          "Picker label, Apply and persistence after a fresh restart.",
-          "Heading, bold, body, narrow field, multiline field, small HUD and native label rendering."
+          "Fine visual confirmation of Dutch small HUD text.",
+          "A constrained field and forced line wrapping.",
+          "Native schedule label in the active game.",
+          "Separate inline bold sample if the game uses a different path from the observed heading."
         ],
-        "ownerRiskDecision": null
+        "ownerRiskDecision": null,
+        "runtime": {
+          "path": "localization/locales/nl/probe/synthetic-runtime-20261123.json",
+          "sha256": "42cb4d8ca91a5f0df0cf9f9ebc680f13c60ec2a67cb240a3454eff7cd61643eb"
+        }
       },
       "stages": {
         "scope": "passed",
-        "probe": "static passed, runtime pending",
+        "probe": "scoped runtime and visual checks passed; remaining feasibility checks require owner decision before mass translation",
         "source": "passed for declared shared static scope",
         "glossary": "passed with retained evidence",
         "translate-edit": "not-run",
@@ -45552,13 +45563,13 @@
         "editorial": "not-run",
         "resources": "not-run for final corpus",
         "package": "not-run",
-        "runtime": "not-run",
+        "runtime": "synthetic picker, Apply, restart and scoped gameplay passed; exact final ZIP not run",
         "screenshot-upload": "not-applicable to local delivery",
-        "screenshot-review": "not-run",
+        "screenshot-review": "Scoped source-pixel crops checked for the picker label and objective. HUD and additional visual surfaces pending.",
         "delivery": "pending"
       },
       "runtimeAuthorization": {
-        "earlyProbe": "pending",
+        "earlyProbe": "Owner explicitly authorized only the isolated Dutch synthetic copy, in background with sound disabled and no access to normal saves.",
         "finalExactZip": "not requested yet"
       },
       "editorialAuthorization": "not requested yet",
@@ -45575,9 +45586,33 @@
           },
           "scope": "Preparatory chat usage through the measurement cutoff. Cached input and reasoning are subsets. Subsequent verification and report are outside the cutoff."
         },
-        "additionalModelLaunches": 0
+        "additionalModelLaunches": 0,
+        "chatThroughLatestMeasurementCutoff": {
+          "cutoffUtc": "2026-11-23T07:12:52.444Z",
+          "cumulativeTokens": {
+            "input_tokens": 37351404,
+            "cached_input_tokens": 37095680,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 53588,
+            "reasoning_output_tokens": 9354,
+            "total_tokens": 37404992
+          },
+          "scope": "Cumulative chat setup and runtime probe through the cutoff, overlapping the earlier setup measurement. Cached input and reasoning are subsets. Subsequent verification and the report are outside the cutoff."
+        }
       },
-      "nextAction": "Await owner approval for the observed Dutch chat model and separate isolated launch authorization. Complete Dutch renderer checks or obtain an explicit owner decision on remaining feasibility checks before mass translation."
+      "nextAction": "Obtain the explicit owner decision for the remaining feasibility checks, then author and immediately review the eleven Dutch special-scene groups before ordinary batches.",
+      "configuration": {
+        "path": "localization/locales/nl/translation.json",
+        "sha256": "28adaf2ef6eae790f6d9d527fa56479234df3cdbeacaf71246be8e481771a553"
+      },
+      "draft": {
+        "status": "Compiler ready for bounded special-scene drafting after the feasibility decision.",
+        "sourceOnlyCompilerControl": {
+          "path": "dist/nl-source-only-compiler-20261123/verification.json",
+          "sha256": "37cf57faafa66f1c1aa822c855d56121d9e2a510a7af0793a33b9e3c4d75220d"
+        },
+        "compilerCommand": "PYTHONPATH=tools python3 -B -c \"from build_es419_draft import main; main('nl', 'translation.json')\" --output <fresh-dist-directory>"
+      }
     },
     "fa": {
       "runtimeLanguageId": null,

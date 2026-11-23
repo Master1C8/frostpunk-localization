@@ -1,0 +1,265 @@
+{
+  "schemaVersion": 1,
+  "locale": "nl",
+  "runtimeName": "DutchVN",
+  "fixture": {
+    "path": "dist/nl-synthetic-probe-20261123/fixture.json",
+    "sha256": "cd2754a2c76a9341c9f760ce80e8126edc2bcf52fb34336925566411734fe82c",
+    "app": "dist/nl-synthetic-probe-20261123/Frostpunk.app"
+  },
+  "scope": "Authorized isolated synthetic test in background with audio disabled.",
+  "status": "Scoped runtime checks passed. Renderer feasibility remains open on recorded surfaces.",
+  "checks": {
+    "apply": {
+      "path": "localization/runtime/nl-synthetic-apply-template-20261123/phase-passed.json",
+      "sha256": "f8716e1589d43cf524f64a33e08c81395f199c7ca3eea5fbe73cc1ac169883dd"
+    },
+    "persistence": {
+      "path": "localization/runtime/nl-synthetic-restart-20261123/restart-passed.json",
+      "sha256": "9f1e3f874e994f8d10c3ec4c70ddc151f270db4230276d86edf214b608ad9046"
+    },
+    "opening": {
+      "path": "localization/runtime/nl-synthetic-gameplay-20261123/opening-match.json",
+      "sha256": "d2c592969f9c7389a446df3e21d3ce2e41d35b1bde462da95280e045486d2ca4"
+    },
+    "continuation": {
+      "path": "localization/runtime/nl-synthetic-gameplay-20261123/driver-handoff.json",
+      "sha256": "9618ac7bb8b5c7b1d53b6e4b6e524bc64a964e899322489272c8c41b260a316b"
+    },
+    "continuationLog": {
+      "path": "localization/runtime/nl-synthetic-gameplay-20261123/continuation.log",
+      "sha256": "5501d01a556150fb3ed7317a45215df959bc96f7465567690ac4d2b72ba4e5d0"
+    },
+    "visualEvidence": {
+      "picker": {
+        "original": {
+          "path": "localization/runtime/nl-synthetic-apply-ocr-20261123/picker-9.png",
+          "sha256": "8cfb5a97f8b73241aa9b8af0c1f50a3554becf127305771e195062b16e3bedf5"
+        },
+        "prepared": {
+          "path": "localization/runtime/nl-synthetic-apply-ocr-20261123/previews/picker-9-label.webp",
+          "sha256": "bb84cfc29b6496aa972f405ca0b92f8ea02c5a01a253de6ec979490e177ff639"
+        },
+        "provenance": {
+          "path": "localization/runtime/nl-synthetic-apply-ocr-20261123/picker-9.preview.json",
+          "sha256": "5d73ae3a3c6e3cbb6ba2fc9406f1387adb4c0a17df927f5e7b79c16cf8f0e961"
+        },
+        "sourcePixelCrop": [
+          710,
+          700,
+          300,
+          78
+        ],
+        "visual": "Nederlands (VN) is complete and legible in the sampled picker field."
+      },
+      "objective": {
+        "original": {
+          "path": "localization/runtime/nl-synthetic-gameplay-20261123/city-message.png",
+          "sha256": "354009dba03474c3a0254cec89962e7c11f110b54015cdcf4e9e8a2e9c3d945f"
+        },
+        "prepared": {
+          "path": "localization/runtime/nl-synthetic-gameplay-20261123/previews/city-text.webp",
+          "sha256": "5764ebb399e19caef009bec36ac550e4ca95f2c2149c1b2f1de8695f40b5d784"
+        },
+        "provenance": {
+          "path": "localization/runtime/nl-synthetic-gameplay-20261123/city-text.preview.json",
+          "sha256": "a9c09783aa08ae815c0a27877cfbe857ca84f4b8d408733fc893a85fecf7dddd"
+        },
+        "sourcePixelCrop": [
+          875,
+          530,
+          815,
+          605
+        ],
+        "visual": "The bold heading, both body paragraphs, long compound, accents, IJ/ij, punctuation and mixed identifier/number sample are legible within the sampled panel. The two body paragraphs are separated by the authored breaks. This panel did not require forced wrapping."
+      },
+      "hud": {
+        "original": {
+          "path": "localization/runtime/nl-synthetic-gameplay-20261123/hud.png",
+          "sha256": "a433c18dc7c4750c08e08507c2b6d07df559cd84905d366a0ecc4977c54c43a9"
+        },
+        "prepared": {
+          "path": "localization/runtime/nl-synthetic-gameplay-20261123/previews/hud-time.webp",
+          "sha256": "4606635c31a118d04a53a02ef08b14f414ad363ac09fef02435d637061908e45"
+        },
+        "provenance": {
+          "path": "localization/runtime/nl-synthetic-gameplay-20261123/hud-time.preview.json",
+          "sha256": "d344b16581911fc2369896ac2a6cdea5b71621a66b8af9145ab24ee278d44d75"
+        },
+        "sourcePixelCrop": [
+          710,
+          67,
+          1120,
+          175
+        ],
+        "visual": "Captured during gameplay. Offline OCR confirmed HUD context but did not reliably recover the Dutch small-text sample. Fine visual validation pending.",
+        "offlineOcr": {
+          "path": "localization/runtime/nl-synthetic-gameplay-20261123/hud-offline-ocr.json",
+          "sha256": "ec1d644b47d7f4dd23d44476ad0f75dcbc556620687432e03b958757a7899689"
+        }
+      }
+    }
+  },
+  "isolation": {
+    "home": "Each run had its own CFFIXED_USER_HOME. Fresh launch reused only the exact task-owned config.",
+    "filesystem": "Writes restricted to the attempt home. Reads of file data outside the test app and attempt denied under the owner home. Full read denial on the normal game and cloud-save directories.",
+    "controls": "Negative fixture read outside the scope and positive app/profile reads verified under the game policy.",
+    "audio": "SDL dummy audio and the OpenAL playback suppressor were verified in the game log.",
+    "cleanup": "Every task-owned game process exited. No stock game or owner profile was opened."
+  },
+  "attempts": {
+    "helperLink": {
+      "observation": "Historical input helper pointed to SDL in a prior copy. dyld aborted before game startup.",
+      "pid": 38553,
+      "exitCode": -6,
+      "setup": {
+        "path": "localization/runtime/nl-synthetic-apply-20261123/setup.json",
+        "sha256": "2c07c2fab638df872d8fa0797339ea7b214761f82d65fe6f5dbb7a5a5f3c87b2"
+      },
+      "processFinal": {
+        "path": "localization/runtime/nl-synthetic-apply-20261123/process-final.json",
+        "sha256": "1a9edbf8523880b34f09abf2229cc437c297fa1fe2bd2df74c4fe927066080dd"
+      },
+      "runtimeLog": {
+        "path": "localization/runtime/nl-synthetic-apply-20261123/stdout.log",
+        "sha256": "d7626140624e9995d99184d1360f15a8c6dabe4b27fee04621c74b496a304ea6"
+      },
+      "driverLog": {
+        "path": "localization/runtime/nl-synthetic-apply-20261123/driver.log",
+        "sha256": "c41defb13dee86196276da3b6889a8b243da8b0c46c1cd8a099e23b53dc6787f"
+      }
+    },
+    "sandboxPath": {
+      "observation": "Application loader realpath failed while ancestor metadata was denied.",
+      "pid": 40303,
+      "exitCode": 78,
+      "setup": {
+        "path": "localization/runtime/nl-synthetic-apply-sdl-20261123/setup.json",
+        "sha256": "b424802be8b142fba14c15975b965005141748a81fa308ffee7628a2ca49faf8"
+      },
+      "processFinal": {
+        "path": "localization/runtime/nl-synthetic-apply-sdl-20261123/process-final.json",
+        "sha256": "4b228645faccab6820966830546b482ff3b8fc316f875346fac4e2c0eadff3e7"
+      },
+      "runtimeLog": {
+        "path": "localization/runtime/nl-synthetic-apply-sdl-20261123/stdout.log",
+        "sha256": "e361f8f7baee3f53bca00730c2a6ecc391de5d64e590075e1a4bff788fec511d"
+      },
+      "driverLog": {
+        "path": "localization/runtime/nl-synthetic-apply-sdl-20261123/driver.log",
+        "sha256": "a54ccbac080a9c6b25cf0b883e51ea41a73be011c818a54d8af1336a9e4872ab"
+      }
+    },
+    "ocrArguments": {
+      "observation": "Game opened and settings worked. The OCR helper rejected two language arguments.",
+      "pid": 40389,
+      "exitCode": 0,
+      "setup": {
+        "path": "localization/runtime/nl-synthetic-apply-path-20261123/setup.json",
+        "sha256": "b309771b41d266b3e8e56baeb4da5c24729703be370350eac76ffd7953f108c8"
+      },
+      "processFinal": {
+        "path": "localization/runtime/nl-synthetic-apply-path-20261123/process-final.json",
+        "sha256": "bd04b73ee64850db97be776dbf69f92e1898eb3b2e52c21df67c8b5910b9c2dd"
+      },
+      "runtimeLog": {
+        "path": "localization/runtime/nl-synthetic-apply-path-20261123/stdout.log",
+        "sha256": "246f09f7ecab162dc6508ee97c3169c68d2482053899ff30aabf4fb51d0f9b7b"
+      },
+      "driverLog": {
+        "path": "localization/runtime/nl-synthetic-apply-path-20261123/driver.log",
+        "sha256": "12093972f8621e5dbf3c0964f91a831391ab7950eb10ee9704e934047bbbae5c"
+      }
+    },
+    "pickerControls": {
+      "observation": "Nederlands (VN) appeared. The OCR result replaced the retained settings anchor list, so Apply was not clicked.",
+      "pid": 42343,
+      "exitCode": 0,
+      "setup": {
+        "path": "localization/runtime/nl-synthetic-apply-ocr-20261123/setup.json",
+        "sha256": "b7e4709c819108f1885f388b0d8ba5a034cf37c8f31533df34c7ac7d93639f65"
+      },
+      "processFinal": {
+        "path": "localization/runtime/nl-synthetic-apply-ocr-20261123/process-final.json",
+        "sha256": "c07d97b227c923892ba4fe3be765d237ab64d6a494870472819d1f8956cf40ab"
+      },
+      "runtimeLog": {
+        "path": "localization/runtime/nl-synthetic-apply-ocr-20261123/stdout.log",
+        "sha256": "79e7ce92b3d95a9f0061cbbe665e07817defd63e1bdf3c5cb81771826c31a2e7"
+      },
+      "driverLog": {
+        "path": "localization/runtime/nl-synthetic-apply-ocr-20261123/driver.log",
+        "sha256": "1cdc861429069c228d7a7f14462ed2e418fb5a1f6e934d77ca1f9cda6d1b2cde"
+      }
+    },
+    "apply": {
+      "observation": "Confirmed exact label and applied it. DutchVN appeared exactly once in the isolated profile and in the active native locale log.",
+      "pid": 45385,
+      "exitCode": 0,
+      "setup": {
+        "path": "localization/runtime/nl-synthetic-apply-template-20261123/setup.json",
+        "sha256": "bde0dd9175aafe12ff86496d7364e510b12a46737b9850203cd1a985e63c6d58"
+      },
+      "processFinal": {
+        "path": "localization/runtime/nl-synthetic-apply-template-20261123/process-final.json",
+        "sha256": "16425542f3ae0390c6bb067493e669d9485a677f5ca606f093d82d493d2c8cd8"
+      },
+      "runtimeLog": {
+        "path": "localization/runtime/nl-synthetic-apply-template-20261123/stdout.log",
+        "sha256": "2cc7181ab4ca44fef587984eee98956bf81d928b5baef43b6f43602a4a48f5e6"
+      },
+      "driverLog": {
+        "path": "localization/runtime/nl-synthetic-apply-template-20261123/driver.log",
+        "sha256": "6a6305b0a6af7148018ee77eb640a8fe9e2e1516ff8a6b117842fc9fe528439b"
+      }
+    },
+    "restart": {
+      "observation": "A fresh PID activated DutchVN from the exact profile. Reached the scenario opening, where an exact OCR guard stopped before input.",
+      "pid": 47344,
+      "exitCode": 0,
+      "setup": {
+        "path": "localization/runtime/nl-synthetic-restart-20261123/setup.json",
+        "sha256": "dc230dbd55715581452518f751efcf4047cb7c791d53dfed6d553c4b59db4db2"
+      },
+      "processFinal": {
+        "path": "localization/runtime/nl-synthetic-restart-20261123/process-final.json",
+        "sha256": "8395a295d4e0e76a41baf3dc03da7f901eeb3276b428965c543c63252581a733"
+      },
+      "runtimeLog": {
+        "path": "localization/runtime/nl-synthetic-restart-20261123/stdout.log",
+        "sha256": "5ce0a2194e3be38a183ab06a9504cb4dd6d2bfc9233109d181d7603b45c96f2b"
+      },
+      "driverLog": {
+        "path": "localization/runtime/nl-synthetic-restart-20261123/driver.log",
+        "sha256": "b81bae26325b953bb23db2cd8596dc4eb54e39181f77a9298b73630beca10f9e"
+      }
+    },
+    "gameplay": {
+      "observation": "Matched the persisted title, menu and opening with screenshot templates and captured the city objective and HUD. The HUD OCR timeout stopped the route before the native schedule label.",
+      "pid": 50752,
+      "exitCode": 0,
+      "setup": {
+        "path": "localization/runtime/nl-synthetic-gameplay-20261123/setup.json",
+        "sha256": "2ae7c5906134c70702ebf9344b11d3760bb7348e382f100d09a75a0e7470af61"
+      },
+      "processFinal": {
+        "path": "localization/runtime/nl-synthetic-gameplay-20261123/process-final.json",
+        "sha256": "a54155f46cc666a6f0b42c018dfb8fa88f09fffe87d1e972b0d3f3ac95a859f9"
+      },
+      "runtimeLog": {
+        "path": "localization/runtime/nl-synthetic-gameplay-20261123/stdout.log",
+        "sha256": "cefeb86ed12ad1f5464a81e72a0c7e8cfa949e1352149478b543aecbd1ab51b5"
+      },
+      "driverLog": {
+        "path": "localization/runtime/nl-synthetic-gameplay-20261123/driver.log",
+        "sha256": "bbaf24bb9764650c11a43bbf9d761ed667dfb0e8238c2aeacfd241d4858744fe"
+      }
+    }
+  },
+  "pending": [
+    "Fine visual confirmation of Dutch small HUD text.",
+    "A constrained field and forced line wrapping.",
+    "Native schedule label in the active game.",
+    "Separate inline bold sample if the game uses a different path from the observed heading."
+  ]
+}
