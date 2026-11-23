@@ -42,6 +42,14 @@ HUNGARIAN_CONTEXT_LOCAL_TERMS = {
     'frostpunk-shipment': ({22801}, 'This evacuation panel distinguishes a mixed transport from cargo. The typed evacuation surfaces are bound explicitly in the adjudication.'),
     'frostpunk-raw-food': ({14174}, 'The objective keeps the Raw Food resource and corrects the staffing complement for this industry.'),
 }
+HUNGARIAN_CYCLE_3_LOCAL_TERMS = {
+    'frostpunk-londoners': ({6849}, 'The agitator remains a member of the named Londoners faction. The three related crowd outcomes are linked explicitly.'),
+    'frostpunk-wood': ({9762}, 'This requirement retains 100 units of Wood and switches to an impersonal requirement using the same resource noun.'),
+    'frostpunk-hope': ({22046}, 'The introductory subtitle resumes the plural weeks across the neighboring cues. It uses hope as an ordinary emotion outside the game metric.'),
+    'frostpunk-discontent': ({14616}, 'The two-shift tooltip identifies the schedule as the cause of greater discontent. The name and definition of the metric stay fixed.'),
+    'frostpunk-dreadnought': ({10950}, 'The group sets out for the same Dreadnought under its own means. The correction changes arrival certainty and the grammatical case of the ship name.'),
+    'frostpunk-two-shifts': ({2600}, 'The worker dialogue asks whether the same Two Shifts schedule is justified. The linked strike and schedule fields retain that approved name.'),
+}
 
 
 def prepare(correction_ref, locale='cs'):
@@ -136,7 +144,9 @@ def prepare(correction_ref, locale='cs'):
         groups[owner[i]].append(i)
     links = {i for entry in edits.values() for i in entry['dependencyIds']}
     context_scope = set(changed)
-    if locale == 'hu':
+    # Keep cycle 2 reproducible. Later Hungarian cycles retain every linked
+    # unit in the selectors without expanding unrelated rows of its parent.
+    if locale == 'hu' and cycle == 2:
         context_scope.update(links)
     context = {member for i in context_scope for member in groups[owner[i]]}
     scenes = load(pin(baseline['specialScenes']))['cases']
@@ -165,6 +175,8 @@ def prepare(correction_ref, locale='cs'):
     local_terms = CONTEXT_LOCAL_TERMS if locale == 'cs' else {}
     if locale == 'hu' and cycle == 2:
         local_terms = HUNGARIAN_CONTEXT_LOCAL_TERMS
+    if locale == 'hu' and cycle == 3:
+        local_terms = HUNGARIAN_CYCLE_3_LOCAL_TERMS
     for item in affected_terms(terms, glossary, past, current, set(changed)):
         identifier = item['id']
         triggers = {int(i.rsplit(':', 1)[1]) for i in item['triggerIds']}
