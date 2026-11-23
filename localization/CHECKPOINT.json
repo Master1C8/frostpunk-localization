@@ -33548,7 +33548,7 @@
           "scope": "Current chat cumulative localization usage through this measurement. Later verification and reporting are outside the cutoff."
         }
       },
-      "nextAction": "Continue exact independent delta reread from packet 007 of 026.",
+      "nextAction": "Continue exact independent delta reread from packet 013 of 026.",
       "updatedAt": "2026-11-23",
       "configuration": {
         "path": "localization/locales/hu/translation.json",
@@ -43924,13 +43924,13 @@
             "timedSubtitleCues": 59
           },
           "reviewIdsSha256": "1a7a24210ffb25b9c8e4ccf7d99933c025d56947b7c1eaf64314bf4f558fed74",
-          "status": "Independent correction reread is active at packet 007.",
+          "status": "Independent correction reread is active at packet 013.",
           "receiptDirectory": "dist/hu-independent-delta-review-03-20261123",
-          "reviewedPackets": 6,
-          "nextPacket": 7,
-          "reviewedUnits": 370,
-          "mandatoryRegressionsReviewed": 62,
-          "findingRows": 2,
+          "reviewedPackets": 12,
+          "nextPacket": 13,
+          "reviewedUnits": 745,
+          "mandatoryRegressionsReviewed": 126,
+          "findingRows": 51,
           "reviewReceipts": [
             {
               "path": "dist/hu-independent-delta-review-03-20261123/review-001.json",
@@ -43939,6 +43939,10 @@
             {
               "path": "dist/hu-independent-delta-review-03-20261123/review-005.json",
               "sha256": "00ddb942db4efcfa38b26cada80dbf1f60b84a1d959475e94d4aab0c5d465c0f"
+            },
+            {
+              "path": "dist/hu-independent-delta-review-03-20261123/review-007.json",
+              "sha256": "dc8f0a285f9a1a2cf746a12c6ae625270470b862c68574fff6dd8a6106b8f379"
             }
           ],
           "assignments": [
@@ -43986,22 +43990,63 @@
                   "total_tokens": 2045888
                 }
               }
+            },
+            {
+              "agent": "/root/hu_delta_15",
+              "sessionId": "01a20630-cb85-77c3-b467-1be632b48866",
+              "verifiedTurnId": "01a20630-cbb8-7fc0-96e6-af05c1d00bce",
+              "provider": "openai",
+              "model": "gpt-6.2-sol",
+              "reasoningEffort": "medium",
+              "inheritChatHistory": false,
+              "firstPacket": 7,
+              "lastPacket": 12,
+              "reviewReceipts": [
+                {
+                  "path": "dist/hu-independent-delta-review-03-20261123/review-007.json",
+                  "sha256": "dc8f0a285f9a1a2cf746a12c6ae625270470b862c68574fff6dd8a6106b8f379"
+                }
+              ],
+              "units": 375,
+              "mandatory": 64,
+              "findings": 49,
+              "reviewerUsage": {
+                "timestamp": "2026-11-23T02:20:41.152Z",
+                "input_tokens": 1938915,
+                "cached_input_tokens": 1852160,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 8910,
+                "reasoning_output_tokens": 2649,
+                "total_tokens": 1947825
+              },
+              "coordinatorMixedUsage": {
+                "start": "2026-11-23T02:16:09.986Z",
+                "end": "2026-11-23T02:20:41.936Z",
+                "usage": {
+                  "input_tokens": 2101889,
+                  "cached_input_tokens": 2093312,
+                  "cache_write_input_tokens": 0,
+                  "output_tokens": 3947,
+                  "reasoning_output_tokens": 1280,
+                  "total_tokens": 2105836
+                }
+              }
             }
           ],
           "activeAssignment": {
-            "agent": "/root/hu_delta_15",
-            "sessionId": "01a20630-cb85-77c3-b467-1be632b48866",
-            "verifiedTurnId": "01a20630-cbb8-7fc0-96e6-af05c1d00bce",
-            "firstPacket": 7,
+            "agent": "/root/hu_delta_16",
+            "sessionId": "01a20635-02ef-76c0-9b86-426cbb82ca55",
+            "verifiedTurnId": "01a20635-03c2-7392-86a3-977bf0005326",
+            "firstPacket": 13,
             "coordinatorPreDispatchUsage": {
-              "timestamp": "2026-11-23T02:16:09.986Z",
+              "timestamp": "2026-11-23T02:20:45.078Z",
               "usage": {
-                "input_tokens": 666397199,
-                "cached_input_tokens": 661595904,
+                "input_tokens": 668636659,
+                "cached_input_tokens": 663822976,
                 "cache_write_input_tokens": 0,
-                "output_tokens": 1152797,
-                "reasoning_output_tokens": 123220,
-                "total_tokens": 667549996
+                "output_tokens": 1156787,
+                "reasoning_output_tokens": 124500,
+                "total_tokens": 669793446
               }
             }
           }
