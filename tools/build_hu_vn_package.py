@@ -71,13 +71,24 @@ def accepted_evidence(locale):
     assert len(assignments) == 1 or continuation['ownerResponse'].strip()
     verify_assignments(assignments, closure_proof['reviewReceipts'], independent_input['packets'])
     if closure_proof['findings'] or closure_proof['reviewedTarget'] != draft['compiledLang']:
-        delta = load(pinned(acceptance['deltaVerification']))
-        assert delta == verify_delta(delta['closureManifest'], delta['reviewReceipts'])
-        assert delta['status'] == 'clean' and delta['reviewedTarget'] == draft['compiledLang']
-        assert delta['native'] == draft['nativeAuthored']
-        assert delta['previousVerification'] == acceptance['closureVerification']
-        delta_manifest = load(pinned(delta['closureManifest']))
-        verify_assignments(editorial['deltaAssignments'], delta['reviewReceipts'], delta_manifest['packets'])
+        assert continuation and continuation['ownerResponse'].strip()
+        current = editorial['deltaReview']
+        assert current['verification'] == acceptance['deltaVerification']
+        previous = acceptance['closureVerification']
+        stages = [*editorial.get('deltaHistory', []), current]
+        for cycle, stage in enumerate(stages, start=2):
+            report = load(pinned(stage['verification']))
+            assert report['closureManifest'] == stage['manifest'] and report['previousVerification'] == previous
+            manifest = load(pinned(stage['manifest']))
+            assert manifest['cycle'] == cycle
+            assert report['reviewedTarget'] == manifest['target'] and report['native'] == manifest['native']
+            assert report['reviewedUnits'] == manifest['reviewUnits']
+            assert report['mandatoryRegressionsReviewed'] == manifest['mandatoryRegressionReviewUnits']
+            verify_assignments(stage['assignments'], report['reviewReceipts'], manifest['packets'])
+            previous = stage['verification']
+        assert report == verify_delta(report['closureManifest'], report['reviewReceipts'])
+        assert report['status'] == 'clean' and report['reviewedTarget'] == draft['compiledLang']
+        assert report['native'] == draft['nativeAuthored']
     return acceptance_ref, acceptance
 
 

@@ -9,8 +9,10 @@ from apply_zh_tw_editorial_corrections import indexed
 from build_es419_draft import ROOT, encode, load
 from prepare_hu_semantic_baseline import fingerprint
 from record_hu_editorial_packets import historical_reader, verify_review
+from verify_cs_independent_delta import preflight as preflight_delta
 from verify_cs_independent_review import preflight
 from verify_cs_semantic_adjudication import pinned
+from verify_hu_independent_delta import verify as verify_delta
 
 CHECKPOINT = ROOT / 'localization/CHECKPOINT.json'
 
@@ -19,9 +21,14 @@ def verified_decisions(spec, closure_ref, verification_ref):
     verification = load(pinned(verification_ref))
     assert spec['locale'] == 'hu' and spec['closureManifest'] == closure_ref == verification['closureManifest']
     assert spec['verification'] == verification_ref
-    assert verification == verify_review(closure_ref, verification['reviewReceipts'])
     closure = load(pinned(closure_ref))
-    _, _, values = preflight(closure_ref, 'hu', historical_reader(closure['headAtPreparation']))
+    if closure['cycle'] == 1:
+        assert verification == verify_review(closure_ref, verification['reviewReceipts'])
+        _, _, values = preflight(closure_ref, 'hu', historical_reader(closure['headAtPreparation']))
+    else:
+        assert verification == verify_delta(closure_ref, verification['reviewReceipts'])
+        assert verification['status'] == 'findings'
+        _, _, values = preflight_delta(closure_ref, 'hu')
     findings = indexed(verification['findings'])
     decisions = indexed(spec['decisions'])
     assert decisions.keys() == findings.keys()
@@ -78,10 +85,12 @@ def main():
     raw = CHECKPOINT.read_bytes()
     assert raw == git('show', f'{head}:{CHECKPOINT.relative_to(ROOT)}')
     hu = load(raw)['locales']['hu']
-    verification_ref = hu['independentEditorialReview'].get('verification')
+    review = hu['independentEditorialReview']
+    delta = review.get('deltaReview')
+    verification_ref = (delta if delta else review).get('verification')
     if verification_ref is None:
         raise ValueError('No completed Hungarian independent review is recorded')
-    closure_ref = hu['independentReviewInput']['manifest']
+    closure_ref = (delta if delta else hu['independentReviewInput'])['manifest']
     spec_ref = ref(args.decisions.resolve())
     spec = load(pinned(spec_ref))
     edits = verified_decisions(spec, closure_ref, verification_ref)
