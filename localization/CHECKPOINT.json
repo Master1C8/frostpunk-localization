@@ -46743,7 +46743,7 @@
         "intentionalRetention": 979
       },
       "semanticAuditReviewedUnits": 23479,
-      "independentEditorialReview": "Cycle 2 underway. Immutable receipts through packet 75 cover 4,377 delta units and 1,122 regressions. A hash-bound 12361 finding correction preserves its original packet.",
+      "independentEditorialReview": "Cycle 3 exact correction delta frozen. Independent review pending.",
       "packageStatus": "Review candidate verified statically. Editorial acceptance and exact-package runtime remain pending.",
       "draftVerification": {
         "path": "dist/ro-draft-ordinary-349-20261124/verification.json",
@@ -47141,26 +47141,37 @@
             "sha256": "a0906f65712f2ad27eec0d605e43522858a47ff088d03b0b3a4172e6131f111c"
           },
           "receiptDirectory": "dist/ro-independent-review-cycle1-20261124"
+        },
+        {
+          "manifest": {
+            "path": "dist/ro-editorial-delta-cycle2-a-20261124/manifest.json",
+            "sha256": "ea0f7c76ca022d1e5e92b86899036c7b060a679b89facd29c3508e872886ca40"
+          },
+          "verification": {
+            "path": "dist/ro-independent-cycle2-verification-20261124.json",
+            "sha256": "ba8a8c7f5b62796ce7867920e856030326fce7dc6a39885c18b2e357abca3f93"
+          },
+          "receiptDirectory": "dist/ro-independent-review-cycle2-20261124"
         }
       ],
       "independentDeltaScope": {
         "manifest": {
-          "path": "dist/ro-editorial-delta-cycle2-a-20261124/manifest.json",
-          "sha256": "ea0f7c76ca022d1e5e92b86899036c7b060a679b89facd29c3508e872886ca40"
+          "path": "dist/ro-editorial-delta-cycle3-a-20261124/manifest.json",
+          "sha256": "97ee6abe196b7c762c711454bf612512e764d826b63c08141cca8e09a65bb785"
         },
         "byteIdenticalReproduction": {
-          "path": "dist/ro-editorial-delta-cycle2-b-20261124/manifest.json",
-          "sha256": "ea0f7c76ca022d1e5e92b86899036c7b060a679b89facd29c3508e872886ca40"
+          "path": "dist/ro-editorial-delta-cycle3-b-20261124/manifest.json",
+          "sha256": "97ee6abe196b7c762c711454bf612512e764d826b63c08141cca8e09a65bb785"
         },
-        "cycle": 2,
-        "units": 5883,
-        "packets": 104,
-        "mandatoryInScope": 2025,
-        "correctedUnits": 724,
-        "reviewIdsSha256": "d97219f9f85378b746e0d62e9e460b50d422465664211c4b2b2c1ececc41fc40",
+        "cycle": 3,
+        "units": 2778,
+        "packets": 51,
+        "mandatoryInScope": 979,
+        "correctedUnits": 244,
+        "reviewIdsSha256": "8b0a1bb32e79dfbb50cb9c97cd552827a4c2e5b12fca3c63e05759926e539a49",
         "target": {
-          "path": "dist/ro-cycle2-build-a-20261124/draft-99e2f06b83c9838c.lang",
-          "sha256": "99e2f06b83c9838ca5f627a0beaf65fdf67577d186ace955fc8f2bda7e09bae7"
+          "path": "dist/ro-cycle3-build-a-20261124/draft-8932a77e64f527af.lang",
+          "sha256": "8932a77e64f527af634bba84ca61d875e2fa746946a99250841ee83bfdebb4d1"
         }
       },
       "firstIndependentReviewCompletion": {
@@ -47259,6 +47270,44 @@
               "sha256": "ab3dfe73b168cf1c4c81c8928d665d3ccd33a7e085b2cc4df9b29a7476fefeb2"
             },
             "result": "Reached New Home again. The reported viewport changed and the guarded route could not complete resource setup. The task-owned process was stopped cleanly."
+          },
+          {
+            "setup": {
+              "path": "localization/runtime/ro-exact-candidate-restart-native-sites-fixed-viewport-20261124/setup.json",
+              "sha256": "0fc18dc55e0b54650359f9ac181444cb07533144606bb899df9d1ce563aa41f7"
+            },
+            "process": {
+              "path": "localization/runtime/ro-exact-candidate-restart-native-sites-fixed-viewport-20261124/process-final.json",
+              "sha256": "164c42b8579cbe44fd0ca6de210764881e7a229c1a848f89732523373ddddbfe"
+            },
+            "driver": {
+              "path": "localization/runtime/ro-exact-candidate-restart-native-sites-fixed-viewport-20261124/driver.log",
+              "sha256": "23c10cc7c97f5218569e08fcd158febaa80aca08fa8bedb0ecf0d9c833e18e3c"
+            },
+            "windowDriver": {
+              "path": "localization/runtime/ro-exact-candidate-restart-native-sites-fixed-viewport-20261124/stdout.log",
+              "sha256": "3b1f301bcb9b5f4030779d8ac1c6c4d2d2dbd383699e2c5ddaac751d64c9892f"
+            },
+            "result": "The detached viewport helper lacked the executable-relative SDL2 rpath. The isolated process exited before graphics initialization."
+          },
+          {
+            "setup": {
+              "path": "localization/runtime/ro-exact-candidate-restart-native-sites-fixed-viewport-rpath-20261124/setup.json",
+              "sha256": "cc41f9104c4f8e6cf688576c2a2ac6d86622ec6741eed9cfa5c600c871ce5d8d"
+            },
+            "process": {
+              "path": "localization/runtime/ro-exact-candidate-restart-native-sites-fixed-viewport-rpath-20261124/process-final.json",
+              "sha256": "cef962681b7334d6ed646cd3fbc9911c72845c00f68941e1cfd4e27687998042"
+            },
+            "driver": {
+              "path": "localization/runtime/ro-exact-candidate-restart-native-sites-fixed-viewport-rpath-20261124/driver.log",
+              "sha256": "0050200e50a2b8e7e38730d94b8dd1482c18873c73ecd7975d4478d35d9cd7ad"
+            },
+            "windowDriver": {
+              "path": "localization/runtime/ro-exact-candidate-restart-native-sites-fixed-viewport-rpath-20261124/stdout.log",
+              "sha256": "3aee8fb61adf03f53fdb9ff172a6af914d662b63677b7f826cfa3c8e2017ead6"
+            },
+            "result": "Loaded the packaged Romanian resources and reached New Home in a fixed logical window. Placed a Workshop. The left-click input harness could not leave repeated construction placement, and no scouts were created. The task-owned process exited cleanly."
           }
         ],
         "checkedSourceTemplate": {
@@ -47302,11 +47351,60 @@
           "sha256": "99e2f06b83c9838ca5f627a0beaf65fdf67577d186ace955fc8f2bda7e09bae7"
         },
         "negativeResult": "Rejected at the altered Faith Basket 6A flag-0 sentence. The corrected preview passed all four exact joins.",
-        "boundary": "The static graph verifies pairing and recorded wording. Playback remains separate."
+        "boundary": "The static graph verifies pairing and recorded wording. Playback remains separate.",
+        "cycle3Target": {
+          "path": "dist/ro-cinematic-join-regression-cycle3-20261124.json",
+          "sha256": "aac2edc3fee3d0b013538e0e68e35cb3f5b9c0664485fce46a222e166a6a6ee7"
+        }
       },
       "cycle2InFlightFindingRevision": {
         "path": "dist/ro-independent-review-cycle2-20261124/revision-067-01.json",
         "sha256": "b5f295ba3f07251c5adff33a4fa8efeedf76105df17d923a26184f950d5a63be"
+      },
+      "cycle3CoordinatorCorrections": {
+        "overlay": {
+          "path": "localization/locales/ro/audit/independent-corrections-cycle3.json",
+          "sha256": "2516df14a0a0f701c75ea8585ad537817e4d3faa4f94c00302931fcb4f2f7a20"
+        },
+        "configuration": {
+          "path": "localization/locales/ro/translation-cycle3.json",
+          "sha256": "fb68cd78f19c7f4278a2bc3b2ec3d54d05d8038b26acd2f594d03378e5d9b702"
+        },
+        "previousReview": {
+          "path": "dist/ro-independent-cycle2-verification-20261124.json",
+          "sha256": "ba8a8c7f5b62796ce7867920e856030326fce7dc6a39885c18b2e357abca3f93"
+        },
+        "previousReviewerCheckpoint": {
+          "path": "dist/ro-independent-review-cycle2-20261124/checkpoint-after-104.json",
+          "sha256": "69f51a83fe1be88cc872bd7a4a73a2464a6415d3de10eb2366f28b82f635dc81"
+        },
+        "findings": 240,
+        "acceptedFindings": 240,
+        "runtimePresentationEdits": 4,
+        "totalEdits": 244,
+        "subtitleCorrection": "The first compilation delivered a complete SRT value and failed the draft format assertion before builds wrote outputs. The corrected overlay supplies cue 5 only. The original framing and timings are reconstructed from source.",
+        "previousReviewerUsage": {
+          "provider": "openai",
+          "model": "gpt-6.2-sol",
+          "reasoning": "medium",
+          "baselineUtc": "2026-11-24T04:50:55.533Z",
+          "cutoffUtc": "2026-11-24T05:31:38.729Z",
+          "input_tokens": 44689608,
+          "cached_input_tokens": 44161664,
+          "output_tokens": 81152,
+          "reasoning_output_tokens": 31979,
+          "total_tokens": 44770760
+        },
+        "coordinatorMixedUsage": {
+          "scope": "Adjudication, runtime QA and coordination. Counters do not separate individual activities.",
+          "baselineUtc": "2026-11-24T04:51:00.314Z",
+          "cutoffUtc": "2026-11-24T05:31:57.605Z",
+          "input_tokens": 63825334,
+          "cached_input_tokens": 63591168,
+          "output_tokens": 75524,
+          "reasoning_output_tokens": 30283,
+          "total_tokens": 63900858
+        }
       }
     },
     "hi": {

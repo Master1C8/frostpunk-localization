@@ -5,7 +5,7 @@ from pathlib import Path
 import re
 
 from build_es419_draft import ROOT, encode, load, sha
-from build_ro_draft import LOCALE, bind, pin
+from build_ro_draft import LOCALE, TRACKS, bind, pin
 from frostpunk_assets import parse_lang
 from rebind_source_classification import write_rebind_outputs
 from verify_ro_independent_review import utf16_sha, verify
@@ -90,6 +90,12 @@ def adjudicated_overlay(closure_ref, review, adjudications, follow_through=(), p
     ordered = [rulings[f'english.lang:{ordinal}'] for ordinal in range(len(rows))
                if f'english.lang:{ordinal}' in rulings]
     assert len(ordered) == len(rulings)
+    structured = {'english.lang:330', *(f'english.lang:{number}' for number in TRACKS)}
+    for ruling in ordered:
+        identity = ruling['id']
+        if 'wording' in ruling and isinstance(ruling['wording'], dict) != (identity in structured):
+            raise ValueError(f'{identity} requires individual cue or credit-span replacements'
+                             if identity in structured else f'{identity} requires a plain text replacement')
     edits = {r['id']: {'beforeUtf16Sha256': r['reviewedTargetUtf16Sha256'], 'wording': r['wording']}
              for r in ordered if 'wording' in r}
     return {'schemaVersion': 1, 'siteLocale': 'ro', 'model': manifest['model'],
