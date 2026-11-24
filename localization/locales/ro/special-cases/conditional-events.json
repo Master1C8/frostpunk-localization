@@ -1,0 +1,207 @@
+{
+  "schemaVersion": 1,
+  "siteLocale": "ro",
+  "caseId": "FP-COND",
+  "sourceRegistry": {
+    "path": "localization/source/special-scenes.json",
+    "sha256": "81b1dd09a742ccd249a160cdae8a3a2b0ca982df855add0b5a0d47f5ec6b582b"
+  },
+  "sourceLang": {
+    "path": "localization/assets/localizations/english.lang",
+    "sha256": "de699eadec1bae4a6e538be511cc0569946c6ed29383ddbdcf6115e6095bacd2"
+  },
+  "localeGlossarySha256": "24c950c42c19020223422d8b014cacdd5718ff603b52fc2f22fd18bd349cb1d9",
+  "modelSelection": {
+    "path": "dist/ro-synthetic-probe-20261123/model-selection.json",
+    "sha256": "43f24b29133fa9b0c27f746d0833eb75d673498d1246e1f1e087db7903c3159a"
+  },
+  "status": "coordinator draft and immediate edit; all registered conditional fields have drafts; runtime branch checks pending",
+  "decisions": [
+    "Keep each last-ship outcome distinct. The optional departure before winter stays inside the original GeneratorFinished branch.",
+    "Retain reports, allegations and predictions as statements by their actual speakers. Preserve the distinction between completed milestones and remaining schedule concerns.",
+    "Use the same consequences across equivalent failed promises and preserve the separate all-workspaces strike risk. Keep the original unprefixed else token in english.lang:8473."
+  ],
+  "targets": [
+    {
+      "id": "english.lang:3872",
+      "target": "În timp ce ultimele nave se pregătesc să plece, o mulțime se adună pe chei și așteaptă să se îmbarce ca să se întoarcă acasă. E ultima șansă să-i convingi pe unii să se răzgândească sau să-i silești pe toți să rămână.|#if GeneratorFinished|\n\nAceasta este și ultima șansă de a te întoarce acasă înainte să se instaleze iarna, dacă alegi să renunți la încercarea finală.|#endif| "
+    },
+    {
+      "id": "english.lang:3882",
+      "target": "În timp ce ultimele nave se pregătesc să plece, grupurile de oameni pe care n-ai reușit să-i convingi să rămână se adună pe chei și așteaptă să se îmbarce.  E ultima șansă să-i silești să rămână.|#if GeneratorFinished|\n\nAceasta este și ultima șansă de a te întoarce acasă înainte să se instaleze iarna, dacă alegi să renunți la încercarea finală.|#endif| "
+    },
+    {
+      "id": "english.lang:3898",
+      "target": "În timp ce ultimele nave se pregătesc să plece, un grup mare de oameni se adună pe chei, îți contestă autoritatea și vrea să se îmbarce pe navele care pleacă. E ultima șansă să-i convingi pe unii să se răzgândească sau să-i silești pe toți să rămână.|#if GeneratorFinished|\n\nAceasta este și ultima șansă de a te întoarce acasă înainte să se instaleze iarna, dacă alegi să renunți la încercarea finală.|#endif| "
+    },
+    {
+      "id": "english.lang:3911",
+      "target": "În timp ce ultimele nave se pregătesc să plece, o mulțime furioasă se adună pe chei, hotărâtă să urce cu forța la bordul navelor care pleacă. E ultima șansă să-i silești să rămână.|#if GeneratorFinished|\n\nAceasta este și ultima șansă de a te întoarce acasă înainte să se instaleze iarna, dacă alegi să renunți la încercarea finală.|#endif| "
+    },
+    {
+      "id": "english.lang:3924",
+      "target": "În timp ce ultimele nave se pregătesc să plece sub privirile atente ale|#if militia| miliției|#endif||#if overseers| supraveghetorilor înarmați|#endif|, un grup de oameni disperați se năpustește pe chei, hotărât să urce la bord cu forța. Nu se vor opri dacă nu recurgem la forță.|#if GeneratorFinished|\n\nSau i-am putea urma cu toții și am ajunge acasă înainte să se instaleze iarna, dacă alegi să renunți la încercarea finală.|#endif| "
+    },
+    {
+      "id": "english.lang:4112",
+      "target": "Domnule, femeia care ar fi fost agresată de |#if militia|un milițian|#endif||#if overseers|un supraveghetor|#endif| l-a înfruntat în stradă și l-a înjunghiat cu un cuțit. La scurt timp a murit din cauza rănilor. Se pare că nu avea niciun prieten, nici măcar printre colegii de muncă."
+    },
+    {
+      "id": "english.lang:4116",
+      "target": "Domnule, rezervele de cărbune sunt mici. Am putea lua în calcul alte surse. \n\nPe lângă cărbunele strâns din grămezi, putem obține cărbune din lemn dacă |#if kiln|construim Cuptoare de mangal|#else|cercetăm și construim Cuptoare de mangal|#endif|."
+    },
+    {
+      "id": "english.lang:4157",
+      "target": "Domnule, femeia care ar fi fost agresată de |#if militia|un milițian|#endif||#if overseers|un supraveghetor|#endif| s-a spânzurat. N-a lăsat niciun bilet. E, desigur, regretabil, dar firește că n-aveați de unde să știți cine spune adevărul sau că avea să recurgă la așa ceva!"
+    },
+    {
+      "id": "english.lang:4170",
+      "target": "Domnule, acum că a venit frigul, oamenii se tem că nu va ajunge hrana. Se plâng că |#if militia|miliția face abuz de autoritate|#endif||#if overseers|supraveghetorii fac abuz de autoritate|#endif| ca să controleze distribuirea rațiilor și să se pună pe ei înșiși înaintea tuturor."
+    },
+    {
+      "id": "english.lang:4210",
+      "target": "Domnule, oamenii care lucrează pe șantier se plâng de frigul insuportabil. Vă roagă, dacă se poate, să |#if heater|porniți|#else|instalați și să porniți|#endif| radiatoare în apropierea locurilor de muncă."
+    },
+    {
+      "id": "english.lang:4222",
+      "target": "Domnule, avem puțin lemn în depozit. Trebuie să intensificăm tăierile.\n\nDin fericire, împrejurimile taberei sunt pline de copaci. Putem |#if sawmill|construi mai multe Gatere|#else|cerceta și construi Gatere|#endif| și îi putem tăia pe toți."
+    },
+    {
+      "id": "english.lang:4364",
+      "target": "|#if lettersintrodone|Domnule, |#else|Domnule, navele de aprovizionare aduc uneori saci cu poștă pentru echipaj. Din motive de securitate, deschidem și citim toată corespondența primită și expediată, dar uneori s-ar putea să avem nevoie de îndrumări privind cenzura.\n\nÎn cazul de față, |#endif|un muncitor a primit o scrisoare de la soție, care îi spune că una dintre fiicele lui e grav bolnavă. Asemenea vești cumplite pot afecta moralul echipajului. Să eliminăm pasajul despre fiica bolnavă?"
+    },
+    {
+      "id": "english.lang:4393",
+      "target": "|#if lettersintrodone|Domnule, |#else|Domnule, din când în când, navele de aprovizionare aduc corespondență pentru echipaj. Din motive de securitate, toate scrisorile sunt deschise și citite, dar uneori vă putem cere îndrumări.\n\nÎn cazul de față, |#endif|unul dintre oamenii noștri a primit o scrisoare înflăcărată de la o prietenă, împreună cu o fotografie... cât se poate de sugestivă. Să îngăduim asemenea desfrâu nerușinat?"
+    },
+    {
+      "id": "english.lang:4411",
+      "target": "|#if lettersintrodone|Domnule, |#else|Domnule, din când în când, navele de aprovizionare aduc corespondență pentru echipaj. Din motive de securitate, toate scrisorile sunt deschise și citite, dar uneori vă putem cere îndrumări.\n\nÎn cazul de față, |#endif| un inginer a primit o scrisoare de la rudele sale din India. Îi spun că un îngheț năprasnic le-a pustiit plantația și că se întorc în Anglia, pentru că în colonie se instalează haosul și populația se ridică împotriva stăpânirii britanice.\n\n|#if propaganda|Poate că putem folosi vestea ca să subliniem importanța muncii noastre aici și să-i mobilizăm pe muncitori.|#else|Cu siguranță nu putem lăsa asemenea vești să afecteze moralul oamenilor noștri.|#endif|"
+    },
+    {
+      "id": "english.lang:4449",
+      "target": "|#if lettersintrodone|Domnule, |#else|Domnule, din când în când, navele de aprovizionare aduc corespondență pentru echipaj. Din motive de securitate, toate scrisorile sunt deschise și citite, dar uneori vă putem cere îndrumări.\n\nÎn cazul de față, |#endif|mama unui muncitor îi scrie că fratele lui a fost împușcat mortal la o manifestație împotriva recrutării obligatorii, o nouă măsură foarte controversată, introdusă în al doilea an al Războiului Balcanic. Tinerii protestează împotriva ei de la bun început, dar e prima dată când lăncierii mecanizați au fost trimiși împotriva lor."
+    },
+    {
+      "id": "english.lang:4462",
+      "target": "|#if 003_ahead|Felicitări pentru încheierea la termen a primei etape.|#endif||#if 003_behind|Prima etapă s-a încheiat. Încercați să respectați programul.|#endif|\n\nÎntre timp, după tăierea finanțării și un accident catastrofal la Șantierul 107, proiectul de acolo a fost abandonat, iar muncitorii rămași urmează să fie evacuați. Dacă vă puteți lipsi de câțiva oameni, trimiteți culegători la aceste coordonate să recupereze ce materiale pot.\n\nNu vom avea nici pe departe suficiente Generatoare ca să evacuăm pe toată lumea dacă se întâmplă inimaginabilul. Sarcina dumneavoastră e acum și mai importantă."
+    },
+    {
+      "id": "english.lang:4466",
+      "target": "|#if 004_ahead|Ați lucrat excelent la fundația Generatorului. Înaintați cu spor.|#endif||#if 004_behind|Am luat act de finalizarea fundației, dar programul dumneavoastră ne îngrijorează în continuare.|#endif|\n\nAici, vremea rea și recoltele compromise au stârnit un exod către colonii. Cei care rămân își pun speranța în planul de evacuare tocmai prezentat de guvern. Politicienii din opoziție au acuzat compania noastră că urmărește să profite de pe urma crizei. Calomnie curată, firește.\n\nDin păcate, am pierdut legătura cu Șantierul 120. Vă trimitem coordonatele și v-am fi recunoscători dacă ați putea trimite câțiva oameni să vadă ce s-a întâmplat acolo.\n"
+    },
+    {
+      "id": "english.lang:4474",
+      "target": "Vă mulțumim că ați cercetat Șantierul 120. Ne-a părut rău să aflăm ce soartă au avut.\n\nE foarte regretabil că n-ați găsit niciun supraviețuitor. Probabil că nu vom afla niciodată ce s-a întâmplat, deși bănuim serios că a fost vreun complot sindicalist.|#if union| Să vă fie de învățătură: țineți sub observație micul sindicat pe care ați socotit de cuviință să-l înființați.|#endif|\n\nPotrivit rapoartelor din întreaga lume, răcirea nu dă semne că ar încetini. Cum proiectul celuilalt Generator a fost abandonat, șantierul dumneavoastră este acum ultima speranță a Liverpoolului, dacă evacuarea va deveni necesară."
+    },
+    {
+      "id": "english.lang:4482",
+      "target": "Deși n-ați găsit supraviețuitori de la Șantierul 120, vă mulțumim pentru efort.\n\nProbabil că nu vom afla niciodată ce s-a întâmplat, deși bănuim serios că a fost vreun complot sindicalist.|#if union| Să vă fie de învățătură: țineți sub observație micul sindicat pe care ați socotit de cuviință să-l înființați.|#endif|\n\nPotrivit rapoartelor din întreaga lume, răcirea nu dă semne că ar încetini. Cum proiectul celuilalt Generator a fost abandonat, șantierul dumneavoastră este acum ultima speranță a Liverpoolului, dacă evacuarea va deveni necesară."
+    },
+    {
+      "id": "english.lang:4490",
+      "target": "|#if 005_ahead|Odată terminată inima Generatorului, proiectul e pe drumul cel bun spre finalizare. Bravo.|#endif||#if 005_behind|Odată terminată inima Generatorului, proiectul se apropie de încheiere, slavă Domnului!|#endif|\n\nÎn mijlocul tulburărilor politice de acasă, s-a aflat că majoritatea Generatoarelor nu vor fi funcționale la timp, iar panica s-a răspândit. Guvernul provizoriu a organizat o tragere la sorți, dar oamenii spun că e măsluită. Situația e instabilă, iar autoritățile se pregătesc pentru revolte.\n\nȚara se cufundă în haos."
+    },
+    {
+      "id": "english.lang:5210",
+      "target": "Tocmai am folosit primul nostru Nucleu cu abur. Nucleele cu abur sunt componente indispensabile tehnologiilor avansate. Nu putem fabrica Nuclee cu abur |#if TLA|pe șantier|#else|în oraș|#endif|, așa că să sperăm că |#if TLA|culegătorii|#else|cercetașii|#endif| noștri vor găsi câteva în expediții."
+    },
+    {
+      "id": "english.lang:5562",
+      "target": "Câțiva bărbați posomorâți te târăsc |#if nogenerator|până la inelul central.|#else|sub Generator.|#endif| Mulțimea izbucnește în strigăte de furie. „Spânzurați-l pe nemernic!” „Aruncați-l |#if nogenerator|de pe margine!”|#else|în Generator!”|#endif|\n\nEști judecat pe loc, iar eforturile tale sunt luate în seamă și scapi de condamnarea la moarte. În schimb, ești alungat din oraș."
+    },
+    {
+      "id": "english.lang:5588",
+      "target": "Zăpada acoperă orașul mort|#if nogenerator|.|#else|, rămas fără căldura ocrotitoare a Generatorului.|#endif| Lună după lună, troienele cresc până umplu toată adâncitura, iar de pe fața pământului înghețat piere orice urmă a orașului."
+    },
+    {
+      "id": "english.lang:5596",
+      "target": "Câțiva bărbați posomorâți te duc sub escortă |#if nogenerator|la inelul central.|#else|sub Generator.|#endif| Mulțimea care așteaptă păstrează tăcerea. Te urmăresc cum treci, cu fețele nemișcate, de parcă s-ar uita cum cade zăpada.\n\nEști judecat pe loc, iar eforturile tale sunt luate în seamă și scapi de condamnarea la moarte. În schimb, ești alungat din oraș."
+    },
+    {
+      "id": "english.lang:8414",
+      "target": "|#if NewLondonConnected|Avanpostul 11, vă recepționăm tare și clar. Cum decurge operațiunea? |#endif|"
+    },
+    {
+      "id": "english.lang:8417",
+      "target": "Sarcina voastră e să explorați depozitul și să recuperați cât de mult oțel |#if SteamCoresFound|și câte Nuclee cu abur |#endif|puteți. Așteptăm cel puțin un transport la câteva zile. |#if ShipmentForShipment|Vă vom trimite hrană abia după ce ne expediați proviziile.|#else|Vă vom trimite hrană în fiecare zi.|#endif|"
+    },
+    {
+      "id": "english.lang:8473",
+      "target": "|#if NewLondonConnected|Comunicarea este posibilă |else|Comunicarea nu este posibilă|#endif|"
+    },
+    {
+      "id": "english.lang:11803",
+      "target": "Cei mai mulți oameni sunt încă flămânzi, iar acum își fac griji pentru ziua de mâine, știind că nu-i poți hrăni nici astăzi.\n\n|#color=d21820|Motivația scade\n\nNemulțumirea crește\n\n|#if strike|Riscul de grevă crește|#endif|"
+    },
+    {
+      "id": "english.lang:11807",
+      "target": "„Nu-i pasă de bolnavi, doar de termen”, mormăie câțiva muncitori. Se simt înșelați și descurajați.\n\n|#color=d21820|Motivația scade\n\nNemulțumirea crește\n\n|#if strike|Riscul de grevă crește|#endif|"
+    },
+    {
+      "id": "english.lang:11811",
+      "target": "Nici urmă de adăpostul promis. Oamenii sunt amarnic dezamăgiți.\n\n|#color=d21820|Motivația scade\n\nNemulțumirea crește\n\n|#if strike|Riscul de grevă crește|#endif|"
+    },
+    {
+      "id": "english.lang:11815",
+      "target": "Le-ai promis oamenilor căldură. Nu ți-ai ținut promisiunea.\n\n|#color=d21820|Motivația scade\n\nNemulțumirea crește\n\n|#if strike|Riscul de grevă crește|#endif|"
+    },
+    {
+      "id": "english.lang:11819",
+      "target": "Ai promis că vei îmbunătăți siguranța la locul de muncă. Nu ți-ai ținut promisiunea.\n\n|#color=d21820|Motivația scade\n\nNemulțumirea crește\n\nRiscul de grevă crește la toate locurile de muncă\n\n|#if strike|Riscul de grevă crește|#endif|"
+    },
+    {
+      "id": "english.lang:11823",
+      "target": "N-ai reușit să le asiguri oamenilor suficiente mese consistente. Sunt dezamăgiți.\n\n|#color=d21820|Motivația scade\n\nNemulțumirea crește\n\n|#if strike|Riscul de grevă crește|#endif|"
+    },
+    {
+      "id": "english.lang:11827",
+      "target": "Ai promis că vei amenaja un loc pentru cei morți, dar nu te-ai ținut de cuvânt.\n\n|#color=d21820|Motivația scade\n\nNemulțumirea crește\n\n|#if strike|Riscul de grevă crește|#endif|"
+    },
+    {
+      "id": "english.lang:11831",
+      "target": "N-ai reușit să le asiguri oamenilor destulă hrană decentă. Sunt iritați.\n\n|#color=d21820|Motivația scade\n\nNemulțumirea crește\n\n|#if strike|Riscul de grevă crește|#endif|"
+    },
+    {
+      "id": "english.lang:11835",
+      "target": "I-ai silit pe oameni să lucreze într-un Schimb de urgență, după ce ai promis că nu o vei face.\n\n|#color=d21820|Motivația scade\n\nNemulțumirea crește\n\n|#if strike|Riscul de grevă crește|#endif|"
+    },
+    {
+      "id": "english.lang:11839",
+      "target": "Ai promis că-i vei lăsa pe oameni să se odihnească. Ți-ai încălcat promisiunea și i-ai silit să lucreze peste program.\n\n|#color=d21820|Motivația scade\n\nNemulțumirea crește\n\n|#if strike|Riscul de grevă crește|#endif|"
+    },
+    {
+      "id": "english.lang:11843",
+      "target": "Ai promis că-i vei lăsa pe oameni să se odihnească. Ți-ai încălcat promisiunea și i-ai silit să lucreze peste program.\n\n|#color=d21820|Motivația scade\n\nNemulțumirea crește\n\n|#if strike|Riscul de grevă crește|#endif|"
+    },
+    {
+      "id": "english.lang:11944",
+      "target": "Ți-ai încălcat promisiunea de a construi o Baie publică în termenul anunțat.\n\n|#color=d21820|Motivația scade\n\nNemulțumirea crește\n\n|#if strike|Riscul de grevă crește|#endif|"
+    },
+    {
+      "id": "english.lang:11948",
+      "target": "Ți-ai încălcat promisiunea de a construi un Cămin de îngrijire în termenul anunțat.\n\n|#color=d21820|Motivația scade\n\nNemulțumirea crește\n\n|#if strike|Riscul de grevă crește|#endif|"
+    },
+    {
+      "id": "english.lang:11952",
+      "target": "Ți-ai încălcat promisiunea de a adopta legea „Locuințe confortabile”.\n\n|#color=d21820|Motivația scade\n\nNemulțumirea crește\n\n|#if strike|Riscul de grevă crește|#endif|"
+    },
+    {
+      "id": "english.lang:11960",
+      "target": "Ți-ai încălcat promisiunea de a adopta legea „Mese consistente”.\n\n|#color=d21820|Motivația scade\n\nNemulțumirea crește\n\n|#if strike|Riscul de grevă crește|#endif|"
+    },
+    {
+      "id": "english.lang:11976",
+      "target": "Ți-ai încălcat promisiunea de a construi o Cârciumă în termenul anunțat.\n\n|#color=d21820|Motivația scade\n\nNemulțumirea crește\n\n|#if strike|Riscul de grevă crește|#endif|"
+    },
+    {
+      "id": "english.lang:11984",
+      "target": "Ți-ai încălcat promisiunea de a adopta legea „Proceduri de siguranță”.\n\n|#color=d21820|Motivația scade\n\nNemulțumirea crește\n\n|#if strike|Riscul de grevă crește|#endif|"
+    },
+    {
+      "id": "english.lang:11996",
+      "target": "Ți-ai încălcat promisiunea de a adopta legea „Schimb scurt”.\n\n|#color=d21820|Motivația scade\n\nNemulțumirea crește\n\n|#if strike|Riscul de grevă crește|#endif|"
+    }
+  ],
+  "compiledFixtureSha256": "ef0a28f23fe155bb56b846a93f2c806453818535c54ee07a5c22f4dd8c33e1d6"
+}
