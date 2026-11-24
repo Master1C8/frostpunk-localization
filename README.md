@@ -2933,3 +2933,24 @@ when changing that field. Changing only the template captions at
 `english.lang:22597` and `english.lang:22598` left both rendered glyph masks
 identical in two isolated runs. The corrected generated names and the exact
 package runtime evidence are recorded in the Romanian checkpoint.
+
+The scenario list and workplace heading use the engine's uppercase conversion.
+Its UTF-16 table omits comma-below `ș` and `ț`, so it produced `REFUGIAțII` and
+`EFICIENțĂ`. The casing candidate extends this conversion while `RomanianVN`
+is active. It keeps the engine's protected formatting spans and the accepted
+LANG bytes.
+
+To rebuild the casing candidate, restore the pinned cumulative bridge build
+at `dist/ar-mixed-and-color-runtime-20261121/build/` and the accepted Romanian
+closure. The first command verifies the predecessor source snapshot and runs
+the x86_64 bridge and casing tests. The second packages the verified bridge and
+exercises the existing installer in a disposable copy.
+
+```sh
+python3 -B tools/build_ro_uppercase_bridge.py \
+  --predecessor-build dist/ar-mixed-and-color-runtime-20261121/build/build.json \
+  --output dist/ro-uppercase-bridge-new
+python3 -B tools/build_ro_vn_candidate.py --accepted --closure "$romanian_closure" \
+  --uppercase-bridge dist/ro-uppercase-bridge-new/build/build.json \
+  --output dist/ro-uppercase-package-new
+```

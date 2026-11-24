@@ -1,0 +1,46 @@
+--- a/locale_bridge.mm
++++ b/locale_bridge.mm
+@@ -18,0 +19 @@
++#include "romanian_uppercase.h"
+@@ -44,0 +46,4 @@
++static bool nativeRomanianUppercase;
++static std::atomic<uintptr_t> romanianName{0};
++using UppercaseText=void (*)(char16_t *,unsigned char);
++static UppercaseText originalUppercaseText;
+@@ -452,0 +458,7 @@
++}
++
++static void uppercaseRomanianText(char16_t *text,unsigned char mode) {
++    const uintptr_t romanian=romanianName.load(std::memory_order_acquire);
++    if (romanian && activeLanguageName()==romanian)
++        completeRomanianUppercase(text,(mode & 1)!=0);
++    originalUppercaseText(text,mode);
+@@ -592,0 +605,2 @@
++            if (nativeRomanianUppercase && !strcmp(name,"RomanianVN"))
++                romanianName.store(result->name,std::memory_order_release);
+@@ -678,0 +693,7 @@
++        }
++        const id uppercase=descriptors[@"RomanianVN"][@"nativeRomanianUppercase"];
++        if (uppercase) {
++            if (CFGetTypeID((__bridge CFTypeRef)uppercase)!=CFBooleanGetTypeID() || ![uppercase boolValue] ||
++                ![descriptors[@"RomanianVN"][@"guidHex"] isEqualToString:@"564865e6a08d2f509a66152459706dad"])
++                fatal("Unexpected Romanian uppercase identity");
++            nativeRomanianUppercase=true;
+@@ -701,0 +723,2 @@
++    static const unsigned char uppercaseBytes[]={0x55,0x48,0x89,0xe5,0x41,0x57,0x41,0x56,0x41,0x55,0x41,0x54,0x53,0x50,0x48,0x85,0xff};
++    VNHook uppercaseHook{address(0x10111683c),(void *)uppercaseRomanianText,uppercaseBytes,sizeof(uppercaseBytes),-1,0,nullptr};
+@@ -703,0 +727 @@
++    const size_t totalHookCount=hookCount+(nativeRomanianUppercase ? 1 : 0);
+@@ -704,0 +729,4 @@
++    if (nativeRomanianUppercase) {
++        if (!vn_prepare_hook(&uppercaseHook,error,sizeof(error))) fatal(error);
++        originalUppercaseText=(UppercaseText)uppercaseHook.original;
++    }
+@@ -722 +750 @@
+-        fprintf(stderr,"[VN language bridge] PASS: original executable, descriptors, %zu exact prologues and trampolines\n",hookCount);
++        fprintf(stderr,"[VN language bridge] PASS: original executable, descriptors, %zu exact prologues and trampolines\n",totalHookCount);
+@@ -725,0 +754 @@
++    if (nativeRomanianUppercase && !vn_install_hook(&uppercaseHook,error,sizeof(error))) fatal(error);
+@@ -728 +757 @@
+-        fprintf(stderr,"[VN language bridge] PASS: %zu private code redirects installed before game initialization\n",hookCount);
++        fprintf(stderr,"[VN language bridge] PASS: %zu private code redirects installed before game initialization\n",totalHookCount);

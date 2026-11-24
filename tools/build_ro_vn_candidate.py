@@ -6,8 +6,9 @@ from pathlib import Path
 import subprocess
 from zipfile import ZipFile
 
+from build_ar_probe import NATIVE_BRIDGE
 from build_es419_draft import ROOT, encode, load, sha
-from build_es419_vn_candidate import RUNTIME_ENGINE, RUNTIME_ORIGINAL
+from build_es419_vn_candidate import DESCRIPTOR, RUNTIME_ENGINE, RUNTIME_ORIGINAL
 from build_es419_vn_package import verified_payload
 from build_id_vn_package import RESOURCE
 from build_uk_vn_package import COMMON_DATA, ref, replace_tail, verify_common, write_zip
@@ -53,7 +54,30 @@ def accepted_evidence(locale, closure_ref, closure, coverage_ref):
     return acceptance_ref
 
 
-def run(closure_path, output, accepted=False):
+def bind_uppercase_bridge(build_path, locale, identity, preflight, manifest, replacements):
+    prototype_ref = locale['romanianUppercaseBridgePrototype']
+    prototype = load(pinned(prototype_ref))['prototype']
+    original_build = load(pinned(prototype['build']))
+    build = load(build_path.read_bytes())
+    bridge_path = build_path.with_name(Path(NATIVE_BRIDGE).name)
+    bridge = bridge_path.read_bytes()
+    assert build['sourceSha256'] == original_build['sourceSha256']
+    assert sha(bridge) == build['artifacts'][bridge_path.name] == prototype['dylib']['sha256']
+    assert preflight['existingBridgeSha256'] == manifest['files'][NATIVE_BRIDGE]['target']
+    descriptor = load(replacements[DESCRIPTOR])
+    romanian = descriptor['languages'][identity['name']]
+    assert romanian['guidHex'] == identity['guidHex']
+    assert all('nativeRomanianUppercase' not in row for row in descriptor['languages'].values())
+    romanian['nativeRomanianUppercase'] = True
+    replacements[DESCRIPTOR] = encode(descriptor)
+    replacements[NATIVE_BRIDGE] = bridge
+    preflight['descriptorSha256'] = sha(replacements[DESCRIPTOR])
+    preflight['installedBridgeSha256'] = sha(bridge)
+    preflight['uppercaseBridgePrototype'] = prototype_ref
+    manifest['uppercaseBridgePrototype'] = prototype_ref
+
+
+def run(closure_path, output, accepted=False, uppercase_bridge=None):
     checkpoint = load((ROOT / 'localization/CHECKPOINT.json').read_bytes())['locales']
     closure_ref = ref(closure_path)
     closure = load(pinned(closure_ref))
@@ -113,11 +137,14 @@ def run(closure_path, output, accepted=False):
         licenses = {name: archive.read(name) for name in manifest['fontLicenses']}
     assert {name: sha(content) for name, content in licenses.items()} == manifest['fontLicenses']
 
+    replacements = data['replacements']
+    if uppercase_bridge is not None:
+        assert accepted
+        bind_uppercase_bridge(uppercase_bridge, checkpoint['ro'], identity, preflight, manifest, replacements)
     output.mkdir()
     build_copy = output / 'Frostpunk.app'
     subprocess.run(['/bin/cp', '-cRP', str(base), str(build_copy)], check=True)
     require_closed(build_copy)
-    replacements = data['replacements']
     for relative, content in replacements.items():
         (build_copy / relative).write_bytes(content)
     start = preflight['commonOverlay']['oldDataSize']
@@ -130,7 +157,11 @@ def run(closure_path, output, accepted=False):
 
     payload = verified_payload(source, build_copy, manifest)
     manifest['payloadHashes'] = {name: sha(content) for name, content in payload.items()}
-    package = output / ('frostpunk-ro-vn-1.6.1.zip' if accepted else 'frostpunk-ro-vn-1.6.1-review.zip')
+    if uppercase_bridge is not None:
+        name = 'frostpunk-ro-vn-1.6.1-uppercase-candidate.zip'
+    else:
+        name = 'frostpunk-ro-vn-1.6.1.zip' if accepted else 'frostpunk-ro-vn-1.6.1-review.zip'
+    package = output / name
     manifest_hash = write_zip(package, payload, manifest, licenses)
     del payload
     checksum = package.with_suffix('.zip.sha256')
@@ -153,7 +184,7 @@ def run(closure_path, output, accepted=False):
                   packageSize=package.stat().st_size, sourceApp=str(source.relative_to(ROOT)),
                   status=('editorial-accepted' if accepted else 'review candidate') + '; exact ZIP installed and read back',
                   independentReview='clean final unchanged hashes' if accepted else 'awaiting current owner authorization',
-                  runtime='not run')
+                  runtime='uppercase bridge candidate, not run' if uppercase_bridge is not None else 'not run')
     if accepted:
         report['editorialAcceptance'] = acceptance_ref
         report['cinematicJoinVerification'] = cinematic_joins
@@ -169,10 +200,16 @@ def main():
     parser.add_argument('--closure', type=Path, required=True)
     parser.add_argument('--output', type=Path, required=True)
     parser.add_argument('--accepted', action='store_true', help='Require completed independent acceptance for a release ZIP')
+    parser.add_argument('--uppercase-bridge', type=Path, help='Build a casing validation candidate from the pinned bridge build receipt')
     args = parser.parse_args()
     output = args.output.resolve()
     assert (ROOT / 'dist') in output.parents and not output.exists()
-    run(args.closure.resolve(strict=True), output, args.accepted)
+    bridge = args.uppercase_bridge
+    if bridge is not None:
+        if not args.accepted:
+            parser.error('--uppercase-bridge requires --accepted')
+        bridge = bridge.resolve(strict=True)
+    run(args.closure.resolve(strict=True), output, args.accepted, bridge)
 
 
 if __name__ == '__main__':
