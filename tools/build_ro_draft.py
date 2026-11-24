@@ -7,7 +7,7 @@ from pathlib import Path
 from build_es419_draft import GLOSSARY, ROOT, apply_values, case_values_sha256, encode, load, ordinal, sha
 from frostpunk_assets import build_lang, parse_lang
 from frostpunk_credits import apply_authored_headings
-from frostpunk_subtitles import apply_authored_cues, frame
+from frostpunk_subtitles import TRACKS, apply_authored_cues, frame
 from localization_review_scope import index_review_groups, resolve_review_groups
 from validate_source import validate_target
 
@@ -126,8 +126,7 @@ def apply_ordinary_batches(config, glossary, source, target, authored, spans, lo
     return receipts
 
 
-def apply_editorial_corrections(config, source, target, authored, spans, locks):
-    binding = config['editorialCorrections']
+def apply_editorial_corrections(config, binding, source, target, authored, spans, locks, accepted):
     correction_path = pin(binding)
     assert correction_path.parent == LOCALE / 'audit'
     corrections = load(correction_path.read_bytes())
@@ -136,6 +135,8 @@ def apply_editorial_corrections(config, source, target, authored, spans, locks):
     edits = corrections['edits']
     assert edits.keys() <= authored.keys() and edits.keys().isdisjoint(locks)
     assert edits.keys().isdisjoint(corrections['retainedIds'])
+    structured = {'english.lang:330', *(f'english.lang:{number}' for number in TRACKS)}
+    assert all(isinstance(entry['wording'], dict) == (identity in structured) for identity, entry in edits.items())
     original_values = {identity: target[ordinal(identity)]['value'] for identity in edits}
     assert all(sha(value.encode('utf-16-le', errors='surrogatepass')) ==
                edits[identity]['beforeUtf16Sha256'] for identity, value in original_values.items())
@@ -143,14 +144,18 @@ def apply_editorial_corrections(config, source, target, authored, spans, locks):
              if isinstance(entry['wording'], str)}
     apply_values(plain, {}, source, target, spans, locks)
     if len(plain) != len(edits):
-        apply_structured_edits(config, source, target, edits, plain.keys())
+        apply_structured_edits(config, source, target, edits, plain.keys(), accepted)
     for identity, original in original_values.items():
         current = target[ordinal(identity)]['value']
         assert current != original and current != source[ordinal(identity)]['value'], identity
         authored[identity] = True
+    for identity, entry in edits.items():
+        wording = entry['wording']
+        if isinstance(wording, dict):
+            accepted.setdefault(identity, {}).update(wording)
 
 
-def apply_structured_edits(config, source, target, edits, plain):
+def apply_structured_edits(config, source, target, edits, plain, accepted):
     decisions = load(pin(config['pretranslation']['specialSceneDecisions']).read_bytes())
     cases = {case['id']: case for case in decisions['cases']}
     credits_binding, = cases['FP-CREDITS']['wording']
@@ -164,13 +169,13 @@ def apply_structured_edits(config, source, target, edits, plain):
         replacements = edits[identity]['wording']
         assert isinstance(replacements, dict) and replacements
         if identity == credits['id']:
-            headings = credits['authoredSpans']
+            headings = credits['authoredSpans'] | accepted.get(identity, {})
             assert replacements.keys() <= headings.keys()
             assert replacements.keys().isdisjoint(credits['intentionalUnchanged'])
             assert apply_authored_headings(original, headings, contract) == target[index]['value']
             target[index]['value'] = apply_authored_headings(original, headings | replacements, contract)
         else:
-            previous = tracks[identity]['cues']
+            previous = tracks[identity]['cues'] | accepted.get(identity, {})
             assert replacements.keys() <= previous.keys()
             assert apply_authored_cues(original, previous) == target[index]['value']
             target[index]['value'] = apply_authored_cues(original, previous | replacements)
@@ -182,11 +187,15 @@ def main():
         raise RuntimeError('Draft compilation requires enabled validation assertions')
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--output', type=Path, required=True)
-    output = parser.parse_args().output.resolve()
+    parser.add_argument('--configuration', type=Path, default=LOCALE / 'translation.json')
+    args = parser.parse_args()
+    output = args.output.resolve()
     if ROOT / 'dist' not in output.parents or output.exists():
         raise ValueError('Use a new output directory under project dist/')
 
-    config_path = LOCALE / 'translation.json'
+    config_path = args.configuration.resolve()
+    if config_path.parent != LOCALE:
+        raise ValueError('Use a Romanian configuration in the canonical locale directory')
     config = load(config_path.read_bytes())
     assert (config['siteLocale'], config['sourceLocale']) == ('ro', 'en')
     assert load(pin(config['modelSelection']).read_bytes())['model'] == config['model']
@@ -213,7 +222,11 @@ def main():
     batches = apply_ordinary_batches(config, glossary, source, target, authored, spans, locks)
     if 'editorialCorrections' in config:
         assert len(authored) == len(source)
-        apply_editorial_corrections(config, source, target, authored, spans, locks)
+        accepted = {}
+        for binding in (config['editorialCorrections'], *config.get('independentCorrections', [])):
+            apply_editorial_corrections(config, binding, source, target, authored, spans, locks, accepted)
+    else:
+        assert not config.get('independentCorrections')
     special_hashes = {case_id: case_values_sha256(case, target) for case_id, case in cases.items()}
 
     artifact = build_lang(target)
@@ -240,6 +253,8 @@ def main():
               'status': 'LANG draft complete' if len(authored) == len(source) else 'partial LANG draft'}
     if 'editorialCorrections' in config:
         report['editorialCorrections'] = config['editorialCorrections']
+    if config.get('independentCorrections'):
+        report['independentCorrections'] = config['independentCorrections']
     output.mkdir()
     path.write_bytes(artifact)
     assert path.read_bytes() == artifact

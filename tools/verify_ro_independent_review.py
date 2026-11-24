@@ -5,7 +5,8 @@ from pathlib import Path
 
 from build_es419_draft import ROOT, encode, load, sha
 from build_zh_tw_probe import pinned
-from ru_editorial_review_sets import ids_hash
+from frostpunk_assets import parse_lang
+from ru_editorial_review_sets import compare_corpora, delta_review, ids_hash
 
 
 def utf16_sha(value):
@@ -14,7 +15,8 @@ def utf16_sha(value):
 
 def verify(closure_ref, directory, allow_partial):
     manifest = load(pinned(closure_ref))
-    assert manifest['locale'] == 'ro' and manifest['cycle'] == 1
+    cycle = manifest['cycle']
+    assert manifest['locale'] == 'ro' and cycle >= 1
     assert manifest['model'] == {'provider': 'openai', 'model': 'gpt-6.2-sol', 'reasoning': 'medium'}
     folder = (ROOT / closure_ref['path']).parent
     assert directory.is_relative_to(ROOT / 'dist') and directory != folder
@@ -26,38 +28,84 @@ def verify(closure_ref, directory, allow_partial):
         assert len(raw) == expected['bytes'] and sha(raw) == expected['sha256'], path
         return raw
 
-    for key in ('source', 'target', 'inventory', 'configuration'):
+    for key in ('inventory', 'configuration'):
         pinned(manifest[key])
+    original = parse_lang(pinned(manifest['source']))
+    translated = parse_lang(pinned(manifest['target']))
+    assert len(original) == len(translated) == 23475
     closure = load(output('closure.json'))
-    order = closure['closureIds']
-    closure_set = set(order)
+    closure_order = closure['closureIds']
+    closure_set = set(closure_order)
     mandatory = closure['components']['mandatory-regressions']['ids']
     changed = closure['changedIds']
-    assert len(order) == len(closure_set) == manifest['closureUnits']
+    assert len(closure_order) == len(closure_set) == manifest['closureUnits']
     assert len(mandatory) == len(set(mandatory)) == manifest['mandatoryRegressions']
     assert set(mandatory) <= closure_set and set(changed) <= closure_set
-    for key, ids in (('changed', changed), ('closure', order)):
-        assert ids_hash(ids) == closure[f'{key}IdsSha256'] == manifest[f'{key}IdsSha256']
-        assert output(key + '-ids.txt').decode().splitlines() == ids
+    assert ids_hash(changed) == closure['changedIdsSha256']
+    assert ids_hash(closure_order) == closure['closureIdsSha256'] == manifest['closureIdsSha256']
     for component in closure['components'].values():
         assert len(component['ids']) == len(set(component['ids'])) == component['count']
         assert ids_hash(component['ids']) == component['idsSha256']
     assert closure_set == set().union(*(set(item['ids']) for item in closure['components'].values()))
+    if cycle == 1:
+        assert ids_hash(changed) == manifest['changedIdsSha256']
+        assert output('changed-ids.txt').decode().splitlines() == changed
+        assert output('closure-ids.txt').decode().splitlines() == closure_order
+        order = closure_order
+    else:
+        delta = load(output('delta.json'))
+        order = delta['reviewIds']
+        assert len(order) == len(set(order)) == manifest['reviewUnits']
+        assert ids_hash(order) == delta['reviewIdsSha256'] == manifest['reviewIdsSha256']
+        assert output('review-ids.txt').decode().splitlines() == order
+        assert set(order) == set(delta['correctedIds'] + delta['newClosureIds'] + delta['explicitlyInvalidatedIds'])
+        assert len(delta['correctedIds']) == manifest['correctedUnits']
+        assert delta['correctedIds'] == closure['components']['current-cycle-corrections']['ids']
+        assert len(delta['removedDependencyIds']) == manifest['retiredUnits']
+        assert set(delta['removedDependencyIds']) == set(delta['retirementReasons'])
+        assert all(reason.strip() for reason in delta['retirementReasons'].values())
+    review_set = set(order)
+    assert review_set <= closure_set
     structured = load(output('structured-text.json'))
     assert sum(len(track['cues']) for track in structured['tracks']) == 59
     assert len(structured['credits']) == 201
-    structured_ids = {'english.lang:330', *(track['id'] for track in structured['tracks'])}
-    mandatory_set = set(mandatory)
+    structured_ids = review_set & {'english.lang:330', *(track['id'] for track in structured['tracks'])}
+    mandatory_set = set(mandatory) & review_set
+    assert len(mandatory_set) == manifest.get('mandatoryInDelta', manifest['mandatoryRegressions'])
     corpus = [load(line) for line in output('corrected-corpus.jsonl').splitlines()]
     declared = {row['id']: row for row in corpus}
     assert len(declared) == len(corpus) == manifest['sourceUnits']
-    assert [row['id'] for row in corpus if row['id'] in closure_set] == order
+    for row, source, target in zip(corpus, original, translated):
+        assert (row['ordinal'], row['key'], row['source'], row['target']) == (
+            source['ordinal'], source['key'], source['value'], target['value'])
+        assert (source['ordinal'], source['key']) == (target['ordinal'], target['key'])
+    assert [row['id'] for row in corpus if row['id'] in closure_set] == closure_order
+    assert [row['id'] for row in corpus if row['id'] in review_set] == order
     reviewed_rows = {row['id']: row for row in map(load, output('review-rows.jsonl').splitlines())}
     assert list(reviewed_rows) == order
+    if cycle > 1:
+        previous_reference = manifest['previousClosure']
+        previous = load(pinned(previous_reference))
+        previous_folder = Path(previous_reference['path']).parent
+        assert previous['cycle'] == cycle - 1 and previous['target'] == manifest['previousTarget']
+        assert previous['source'] == manifest['source'] and previous['inventory'] == manifest['inventory']
+        def read_previous(name):
+            data = pinned({'path': str(previous_folder / name), 'sha256': previous['outputs'][name]['sha256']})
+            assert len(data) == previous['outputs'][name]['bytes']
+            return data
+        previous_closure = load(read_previous('closure.json'))
+        previous_rows = [load(line) for line in read_previous('corrected-corpus.jsonl').splitlines()]
+        assert compare_corpora(previous_rows, corpus) == delta['correctedIds']
+        assert delta_review(list(declared), previous_closure, closure, delta['correctedIds'],
+                            delta['explicitlyInvalidatedIds'], delta['retirementReasons']) == delta
+        for previous_row in previous_rows:
+            reviewed_row = reviewed_rows.get(previous_row['id'])
+            if reviewed_row is not None:
+                assert reviewed_row['baselineTarget'] == previous_row['target']
     packets = load(output('packet-index.json'))
     assert len(packets) == manifest['reviewPackets']
     packet_ids = [identity for packet in packets for identity in packet['ids']]
-    assert len(packet_ids) == len(set(packet_ids)) and set(packet_ids) == closure_set
+    assert len(packet_ids) == len(set(packet_ids)) and set(packet_ids) == review_set
     receipts = sorted(directory.glob('packet-*.json'))
     assert len(receipts) <= len(packets)
     assert [path.name for path in receipts] == [f'packet-{i:03d}.json' for i in range(1, len(receipts)+1)]
@@ -104,7 +152,7 @@ def verify(closure_ref, directory, allow_partial):
         references.append({'path': str(path.relative_to(ROOT)), 'sha256': sha(raw_receipt)})
     completed = len(receipts) == len(packets)
     if completed:
-        assert reviewed == closure_set and regressions == mandatory_set and structured_reviewed == structured_ids
+        assert reviewed == review_set and regressions == mandatory_set and structured_reviewed == structured_ids
     if not allow_partial and not completed:
         raise ValueError(f'Independent review is incomplete: {len(receipts)} of {len(packets)} packet receipts.')
     return {
@@ -122,11 +170,16 @@ def main():
         raise RuntimeError('Independent review verification requires enabled assertions')
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--directory', type=Path, required=True)
+    parser.add_argument('--manifest', type=Path, help='A pinned Romanian delta manifest under project dist/')
     parser.add_argument('--allow-partial', action='store_true')
     parser.add_argument('--output', type=Path)
     args = parser.parse_args()
     checkpoint = load((ROOT / 'localization/CHECKPOINT.json').read_bytes())
-    reference = checkpoint['locales']['ro']['independentReviewScope']['manifest']
+    state = checkpoint['locales']['ro']
+    reference = state['independentReviewScope']['manifest']
+    if args.manifest is not None:
+        reference = state['independentDeltaScope']['manifest']
+        assert args.manifest.resolve() == ROOT / reference['path']
     result = verify(reference, args.directory.resolve(), args.allow_partial)
     if args.output is not None:
         assert args.output.resolve().is_relative_to(ROOT / 'dist')

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build and statically verify a Romanian review candidate with the stock installer."""
+"""Build and statically verify the Romanian package with the stock installer."""
 import argparse
 from copy import deepcopy
 from pathlib import Path
@@ -15,26 +15,61 @@ from build_vi_vn_package import install_check
 from build_zh_tw_probe import pinned
 from prepare_ro_package import prepare
 from ru_vn_installer import require_closed, sha as file_sha, state, verify_signature
+from verify_ro_independent_review import verify
 
 
-def run(closure_path, output):
+def accepted_evidence(locale, closure_ref, closure, coverage_ref):
+    acceptance_ref = locale['independentEditorialAcceptance']
+    acceptance = load(pinned(acceptance_ref))
+    assert acceptance['locale'] == 'ro' and acceptance['status'] == 'accepted'
+    assert acceptance['closureManifest'] == closure_ref and acceptance['target'] == closure['target']
+    assert acceptance['native'] == closure['native'] and acceptance['fontCoverage'] == coverage_ref
+    assert acceptance['authorization'] == locale['independentReviewAuthorization']
+    assert acceptance['authorization']['ownerResponse'] == 'разрешаю'
+    assert len(acceptance['cycles']) == closure['cycle'] >= 2
+    previous = None
+    for cycle, item in enumerate(acceptance['cycles'], 1):
+        manifest_ref = item['manifest']
+        manifest = load(pinned(manifest_ref))
+        assert manifest['cycle'] == cycle and manifest['model'] == closure['model']
+        assert manifest['source'] == closure['source'] and manifest['native'] == closure['native']
+        assert manifest.get('previousClosure') == previous
+        report = load(pinned(item['verification']))
+        receipt_dir = (ROOT / item['receiptDirectory']).resolve(strict=True)
+        assert report == verify(manifest_ref, receipt_dir, allow_partial=False)
+        previous = manifest_ref
+    assert previous == closure_ref and report['status'] == 'clean' and not report['findings']
+    assert report['target'] == closure['target']
+    assert pinned(acceptance['reproducedClosure']) == pinned(closure_ref)
+    first_build = load(pinned(closure['verification']))
+    second_build = load(pinned(closure['cleanRebuild']))
+    assert first_build['compiledLang'] == closure['target']
+    assert pinned(first_build['compiledLang']) == pinned(second_build['compiledLang'])
+    return acceptance_ref
+
+
+def run(closure_path, output, accepted=False):
     checkpoint = load((ROOT / 'localization/CHECKPOINT.json').read_bytes())['locales']
     closure_ref = ref(closure_path)
     closure = load(pinned(closure_ref))
     assert closure['locale'] == 'ro' and closure['sourceUnits'] == 23479
     assert closure['mandatoryRegressions'] == 4386
-    assert closure['independentReview'] == 'awaiting current owner authorization'
-    for name in ('scope.json', 'closure.json', 'changed-ids.txt', 'closure-ids.txt', 'font-coverage.json'):
+    if not accepted:
+        assert closure['cycle'] == 1 and closure['independentReview'] == 'awaiting current owner authorization'
+    bindings = ('delta.json', 'review-ids.txt') if accepted else ('changed-ids.txt', 'closure-ids.txt')
+    for name in ('scope.json', 'closure.json', 'font-coverage.json', *bindings):
         expected = closure['outputs'][name]
         path = closure_path.parent / name
         assert path.stat().st_size == expected['bytes'] and file_sha(path) == expected['sha256']
-    assert closure['closureIdsSha256'] == file_sha(closure_path.parent / 'closure-ids.txt')
-    assert closure['changedIdsSha256'] == file_sha(closure_path.parent / 'changed-ids.txt')
+    if not accepted:
+        assert closure['closureIdsSha256'] == file_sha(closure_path.parent / 'closure-ids.txt')
+        assert closure['changedIdsSha256'] == file_sha(closure_path.parent / 'changed-ids.txt')
     coverage_ref = ref(closure_path.parent / 'font-coverage.json')
     coverage = load(pinned(coverage_ref))
     assert coverage['target'] == closure['target'] and coverage['native'] == closure['native']
     assert all(not group['missing'] for face in coverage['faces'].values()
                for group in face['coverage'].values())
+    acceptance_ref = accepted_evidence(checkpoint['ro'], closure_ref, closure, coverage_ref) if accepted else None
 
     baseline = (ROOT / closure['baseline']['path']).parent
     dutch = checkpoint['nl']['finalPackage']
@@ -58,10 +93,13 @@ def run(closure_path, output):
     identity = preflight['runtimeIdentity']
     manifest.update(
         runtimeName=identity['name'], displayName=identity['nativeName'],
-        packageStatus='editorial-review-candidate', editorialCandidate=closure['target'],
+        packageStatus='editorial-accepted' if accepted else 'editorial-review-candidate',
+        editorialCandidate=closure['target'],
         nativeDraft=closure['native']['authored'], fontCoverage=coverage_ref, independentReviewInput=closure_ref,
         predecessorDutchVN={'package': dutch['package'], **previous_editorial},
     )
+    if accepted:
+        manifest['editorialAcceptance'] = acceptance_ref
     custom = {'runtimeName': identity['name'], 'displayName': identity['nativeName'], 'guidHex': identity['guidHex']}
     manifest['customLocales'].append(custom)
     assert len({item['runtimeName'] for item in manifest['customLocales']}) == len(manifest['customLocales']) == 12
@@ -86,7 +124,7 @@ def run(closure_path, output):
 
     payload = verified_payload(source, build_copy, manifest)
     manifest['payloadHashes'] = {name: sha(content) for name, content in payload.items()}
-    package = output / 'frostpunk-ro-vn-1.6.1-review.zip'
+    package = output / ('frostpunk-ro-vn-1.6.1.zip' if accepted else 'frostpunk-ro-vn-1.6.1-review.zip')
     manifest_hash = write_zip(package, payload, manifest, licenses)
     del payload
     checksum = package.with_suffix('.zip.sha256')
@@ -107,8 +145,11 @@ def run(closure_path, output):
     report = dict(preflight, package=ref(package), checksum=ref(checksum), packageManifestSha256=manifest_hash,
                   installationReadBack=install, editorialClosure=closure_ref, fontCoverage=coverage_ref,
                   packageSize=package.stat().st_size, sourceApp=str(source.relative_to(ROOT)),
-                  status='review candidate; exact ZIP installed and read back',
-                  independentReview='awaiting current owner authorization', runtime='not run')
+                  status=('editorial-accepted' if accepted else 'review candidate') + '; exact ZIP installed and read back',
+                  independentReview='clean final unchanged hashes' if accepted else 'awaiting current owner authorization',
+                  runtime='not run')
+    if accepted:
+        report['editorialAcceptance'] = acceptance_ref
     with (output / 'build.json').open('xb') as stream:
         stream.write(encode(report))
     print(package)
@@ -120,10 +161,11 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--closure', type=Path, required=True)
     parser.add_argument('--output', type=Path, required=True)
+    parser.add_argument('--accepted', action='store_true', help='Require completed independent acceptance for a release ZIP')
     args = parser.parse_args()
     output = args.output.resolve()
     assert (ROOT / 'dist') in output.parents and not output.exists()
-    run(args.closure.resolve(strict=True), output)
+    run(args.closure.resolve(strict=True), output, args.accepted)
 
 
 if __name__ == '__main__':
