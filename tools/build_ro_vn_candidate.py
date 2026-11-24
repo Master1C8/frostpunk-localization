@@ -19,7 +19,9 @@ from verify_ro_independent_review import verify
 
 
 def accepted_evidence(locale, closure_ref, closure, coverage_ref):
-    acceptance_ref = locale['independentEditorialAcceptance']
+    acceptance_ref = locale.get('independentEditorialAcceptance')
+    if acceptance_ref is None:
+        raise ValueError('A final Romanian ZIP requires independent editorial acceptance')
     acceptance = load(pinned(acceptance_ref))
     assert acceptance['locale'] == 'ro' and acceptance['status'] == 'accepted'
     assert acceptance['closureManifest'] == closure_ref and acceptance['target'] == closure['target']
