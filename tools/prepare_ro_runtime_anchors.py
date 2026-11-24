@@ -20,6 +20,8 @@ ROMANIAN_ANCHORS = {
     'hudWorkTime': (22644, 'UI/OtherPanels/Time/WorkTime'),
     'hudDiscontent': (22597, 'UI/OtherPanels/SocietyStatePanel/DiscontentBarTag'),
     'hudHope': (22598, 'UI/OtherPanels/SocietyStatePanel/HopeBarTag'),
+    'hudDiscontentDisplayName': (2205, 'Generated/CitizenNeedsConfig/Discontent/Display name'),
+    'hudHopeDisplayName': (1026, 'Generated/AgentStatisticsConfig/Hope/Display name'),
     'workplaceWorkforce': (22766, 'UI/SelectionPanel/Controls/EmploymentManagement/Workforce'),
     'steelWreckage': (21695, 'Resources/Names/SteelWreckage'),
     'hudCoalObjective': (13800, 'Generated/QuestsConfig/Quests/Default/Entries/'

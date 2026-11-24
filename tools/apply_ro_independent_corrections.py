@@ -153,8 +153,14 @@ def main():
         frozen[path] = path.read_bytes()
         document = load(frozen[path])
         assert document['closureManifest'] == closure_ref and document['target'] == review['target']
-        assert document['package'] == state['candidateRuntimeRestart']['package']
-        assert document['restart'] == state['candidateRuntimeRestart']['restartReceipt']
+        final_runtime = state.get('finalRuntimeVerification')
+        if final_runtime is not None and document['package'] == final_runtime['package']:
+            assert document['package'] == state['finalPackage']['package']
+            assert document['target'] == state['finalPackage']['target']
+            assert document['restart'] == final_runtime['freshRestart']['restart-passed.json']
+        else:
+            assert document['package'] == state['candidateRuntimeRestart']['package']
+            assert document['restart'] == state['candidateRuntimeRestart']['restartReceipt']
         presentation = document['decisions']
         for ruling in presentation:
             for reference in ruling['runtimeEvidence']:
