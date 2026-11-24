@@ -46700,9 +46700,9 @@
       "runtimeLanguageId": "PersianVN",
       "translatedReviewedUnits": 22618,
       "sourceDenominator": 23479,
-      "status": "Complete Persian draft with deterministic preflight passed. Coordinator semantic audit in progress.",
+      "status": "Persian editorial and local installer delivery accepted. Runtime coverage and remaining paths are recorded separately.",
       "scope": "Standard Iranian Persian for GOG macOS x86_64 1.6.1. Text subtitles and credits are included.",
-      "currentStage": "rebuild-accepted-package-after-runtime-renderer-fix",
+      "currentStage": "local-delivery-with-scoped-runtime-evidence",
       "runtimeIdentity": {
         "name": "PersianVN",
         "guidHex": "de706b7220af7453917d079612bee4ed",
@@ -51303,7 +51303,7 @@
         }
       },
       "package": {
-        "status": "Exact local installer, installation, preserved assets and pinned runtime anchors verified.",
+        "status": "Accepted local installer and unchanged resource hashes verified. Exact isolated runtime passed for the recorded scope.",
         "sourcePackage": {
           "path": "dist/ro-uppercase-package-candidate-20261124/frostpunk-ro-vn-1.6.1-uppercase-candidate.zip",
           "sha256": "c3e3e4f364bf7ffd18336c7b9418099612a1c296e6bf81ccbf4118c39be6779f"
@@ -51324,7 +51324,10 @@
           "path": "tools/build_fa_corpus_fonts.py",
           "sha256": "37a90dcee64df462fb302ed603fd5e261765ba25afc953c6bc927eae0d57d0ae"
         },
-        "runtime": "not-run on the combined bridge and full Persian text.",
+        "runtime": {
+          "path": "localization/locales/fa/probe/exact-final-runtime-20261124.json",
+          "sha256": "144ed04041407d04feb296444b89ee8c1a41d3efa3c34e009188328c54094bd9"
+        },
         "supersededReviewCandidate": {
           "build": {
             "path": "dist/fa-package-review-20261124/build.json",
@@ -51604,7 +51607,7 @@
             "commonDeadOverlayBytesRemoved": 133332021,
             "localizationDeadOverlayBytesRemoved": 8605489
           },
-          "runtime": "Owner authorized. Exact isolated runtime is pending.",
+          "runtime": "Verified isolated picker, Apply, fresh restart and Persian main-menu visuals on this exact ZIP. Scoped open paths are listed in the runtime receipt.",
           "integrityVerification": {
             "path": "dist/fa-release-star-banners-20261124/integrity-verification.json",
             "sha256": "cff903fc95dd0087948d0ea9c401a71f5f535c97482172de7b025d090203ec2d"
@@ -51620,6 +51623,10 @@
           "runtimeAnchorGenerator": {
             "path": "tools/prepare_fa_runtime_anchors.py",
             "sha256": "ec630ff7c54441526112e8e81fc596742b5982be7061ec8ee8b4bd8609091409"
+          },
+          "runtimeVerification": {
+            "path": "localization/locales/fa/probe/exact-final-runtime-20261124.json",
+            "sha256": "144ed04041407d04feb296444b89ee8c1a41d3efa3c34e009188328c54094bd9"
           }
         }
       }
