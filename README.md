@@ -2925,3 +2925,11 @@ Check the adjacent `.zip.sha256` file from the package directory. Extract the
 verified ZIP and use the included `install.py` with the closed GOG game copy.
 The default command checks compatibility and `--apply` installs the package.
 Select `Română (VN)` under the language settings and choose Apply.
+
+The Hope and Discontent HUD bars replace their template captions with the
+generated display names at `english.lang:1026` and `english.lang:2205`. The
+Hope tooltip also reads `english.lang:1026` for its title. Review both consumers
+when changing that field. Changing only the template captions at
+`english.lang:22597` and `english.lang:22598` left both rendered glyph masks
+identical in two isolated runs. The corrected generated names and the exact
+package runtime evidence are recorded in the Romanian checkpoint.
