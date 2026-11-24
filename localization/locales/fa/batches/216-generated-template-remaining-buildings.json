@@ -1,0 +1,599 @@
+{
+  "glossaryIds": [
+    "frostpunk-relics",
+    "frostpunk-archives",
+    "frostpunk-child-shelter",
+    "frostpunk-guarded-outpost-depot",
+    "frostpunk-outpost-depot",
+    "frostpunk-outpost-team",
+    "frostpunk-scouts",
+    "frostpunk-evacuation-centre",
+    "frostpunk-dreadnought",
+    "frostpunk-generator",
+    "frostpunk-administration",
+    "frostpunk-construction-team",
+    "frostpunk-transport-depot",
+    "frostpunk-upgraded-transport-depot",
+    "frostpunk-army-warehouse",
+    "frostpunk-repair-station",
+    "frostpunk-large-resource-depot",
+    "frostpunk-resource-depot",
+    "frostpunk-coal",
+    "frostpunk-wood",
+    "frostpunk-steel",
+    "frostpunk-raw-food",
+    "frostpunk-food-rations",
+    "frostpunk-bridge",
+    "frostpunk-frostland",
+    "frostpunk-convicts",
+    "frostpunk-seedling-ark",
+    "frostpunk-chilly",
+    "frostpunk-cemetery",
+    "frostpunk-ceremonial-funerals",
+    "frostpunk-hope",
+    "frostpunk-propaganda-centre",
+    "frostpunk-faith-keepers",
+    "frostpunk-discontent",
+    "frostpunk-fighting-arena",
+    "frostpunk-house-of-healing",
+    "frostpunk-house-of-prayer",
+    "frostpunk-public-house",
+    "frostpunk-motivation",
+    "frostpunk-shrines",
+    "frostpunk-temple",
+    "frostpunk-steam-hub"
+  ],
+  "coordinatorEdit": "Reviewed the remaining building entities, preserving the different square sizes, facility caps and effects, the exact protected markers, and the whitespace in the Seedling Ark paragraph. Kept the Stockpiles dining override as stored. Carried prepared area effects by ID. Live layout remains pending.",
+  "ordinaryGroups": [
+    "Generated/Templates/GameEntities/Buildings/Cultural/CitySquare_01_var_00",
+    "Generated/Templates/GameEntities/Buildings/Cultural/CitySquare_02_var_00",
+    "Generated/Templates/GameEntities/Buildings/Cultural/CitySquare_03_var_00",
+    "Generated/Templates/GameEntities/Buildings/Cultural/CitySquare_Xmas_var_00",
+    "Generated/Templates/GameEntities/Buildings/Cultural/GardenBig",
+    "Generated/Templates/GameEntities/Buildings/Cultural/GardenMedium",
+    "Generated/Templates/GameEntities/Buildings/Cultural/GardenSmall",
+    "Generated/Templates/GameEntities/Buildings/Cultural/Lantern_01",
+    "Generated/Templates/GameEntities/Buildings/Cultural/Monument",
+    "Generated/Templates/GameEntities/Buildings/EngineersLab",
+    "Generated/Templates/GameEntities/Buildings/Expedition/ArmoredExpeditionCenter",
+    "Generated/Templates/GameEntities/Buildings/Expedition/Beacon",
+    "Generated/Templates/GameEntities/Buildings/Expedition/EvacuationCenter",
+    "Generated/Templates/GameEntities/Buildings/Expedition/ExpeditionCenter",
+    "Generated/Templates/GameEntities/Buildings/Expedition/ExpeditionCenter_Winterhome",
+    "Generated/Templates/GameEntities/Buildings/Generator_BuildersEndless",
+    "Generated/Templates/GameEntities/Buildings/HousingHealthcare/Ambulatorium",
+    "Generated/Templates/GameEntities/Buildings/HousingHealthcare/MedicalPost",
+    "Generated/Templates/GameEntities/Buildings/HousingHealthcare/Tent",
+    "Generated/Templates/GameEntities/Buildings/Reconquest/Administartion",
+    "Generated/Templates/GameEntities/Buildings/Reconquest/Endless/Administartion",
+    "Generated/Templates/GameEntities/Buildings/Reconquest/Endless/SettlementDepot",
+    "Generated/Templates/GameEntities/Buildings/Reconquest/Endless/SettlementDepotBridgesVersion",
+    "Generated/Templates/GameEntities/Buildings/Reconquest/SettlementDepot",
+    "Generated/Templates/GameEntities/Buildings/Reconquest/SettlementDepot_v2",
+    "Generated/Templates/GameEntities/Buildings/Reconquest/Vault",
+    "Generated/Templates/GameEntities/Buildings/RepairStation",
+    "Generated/Templates/GameEntities/Buildings/ResourceDepotBig",
+    "Generated/Templates/GameEntities/Buildings/ResourceProcessing/FoodProcessing",
+    "Generated/Templates/GameEntities/Buildings/SeasonPass/Bridge",
+    "Generated/Templates/GameEntities/Buildings/SeasonPass/Ship_EasterEgg",
+    "Generated/Templates/GameEntities/Buildings/SeasonPass/Village_EasterEgg",
+    "Generated/Templates/GameEntities/Buildings/SeedlingsArk",
+    "Generated/Templates/GameEntities/Buildings/Sociotech/Cemetery",
+    "Generated/Templates/GameEntities/Buildings/Sociotech/CensusStation",
+    "Generated/Templates/GameEntities/Buildings/Sociotech/FaithKeepers",
+    "Generated/Templates/GameEntities/Buildings/Sociotech/FightClube",
+    "Generated/Templates/GameEntities/Buildings/Sociotech/Guardpost",
+    "Generated/Templates/GameEntities/Buildings/Sociotech/HospitalOfMercy",
+    "Generated/Templates/GameEntities/Buildings/Sociotech/HouseOfPrayer",
+    "Generated/Templates/GameEntities/Buildings/Sociotech/NeighborhoodWatch",
+    "Generated/Templates/GameEntities/Buildings/Sociotech/PublicHouse",
+    "Generated/Templates/GameEntities/Buildings/Sociotech/PunishmentPlace_Faith",
+    "Generated/Templates/GameEntities/Buildings/Sociotech/PunishmentPlace_Order",
+    "Generated/Templates/GameEntities/Buildings/Sociotech/SnowPit",
+    "Generated/Templates/GameEntities/Buildings/Sociotech/SocioTechMechanicalAgitator",
+    "Generated/Templates/GameEntities/Buildings/Sociotech/SocioTechShrine",
+    "Generated/Templates/GameEntities/Buildings/Sociotech/Temple",
+    "Generated/Templates/GameEntities/Buildings/Sociotech/WarmSoup",
+    "Generated/Templates/GameEntities/Buildings/SteamHub",
+    "Generated/Templates/GameEntities/Buildings/Stockpiles"
+  ],
+  "targets": [
+    {
+      "id": "english.lang:15741",
+      "target": "میدان بزرگی در شهر که مردم می‌توانند در آن دور هم جمع شوند."
+    },
+    {
+      "id": "english.lang:15742",
+      "target": "میدان بزرگ"
+    },
+    {
+      "id": "english.lang:15743",
+      "target": "فضای باز بزرگی که مردم می‌توانند در آن یکدیگر را ببینند و معاشرت کنند. هر شهر درست‌وحسابی باید دست‌کم یکی از این میدان‌ها داشته باشد."
+    },
+    {
+      "id": "english.lang:15744",
+      "target": "میدانی متوسط در شهر که مردم می‌توانند در آن دور هم جمع شوند."
+    },
+    {
+      "id": "english.lang:15745",
+      "target": "میدان متوسط"
+    },
+    {
+      "id": "english.lang:15746",
+      "target": "فضای بازِ متوسطی که مردم می‌توانند در آن یکدیگر را ببینند و معاشرت کنند. هر شهر درست‌وحسابی باید دست‌کم دو تا از این میدان‌ها داشته باشد."
+    },
+    {
+      "id": "english.lang:15747",
+      "target": "میدان کوچکی در شهر که مردم می‌توانند در آن دور هم جمع شوند."
+    },
+    {
+      "id": "english.lang:15748",
+      "target": "میدان کوچک"
+    },
+    {
+      "id": "english.lang:15749",
+      "target": "فضای باز کوچکی که مردم می‌توانند در آن یکدیگر را ببینند و معاشرت کنند. هر شهر درست‌وحسابی باید چند تا از این میدان‌ها داشته باشد."
+    },
+    {
+      "id": "english.lang:15750",
+      "target": "درخت زیبای کریسمس."
+    },
+    {
+      "id": "english.lang:15751",
+      "target": "درخت کریسمس"
+    },
+    {
+      "id": "english.lang:15752",
+      "target": "درخت زیبای کریسمس که ماهرترین صنعتگرانمان آن را از مواد مقاوم در برابر یخبندان ساخته‌اند."
+    },
+    {
+      "id": "english.lang:15753",
+      "target": "باغ زمستانی بزرگی که با بخار گرم می‌شود."
+    },
+    {
+      "id": "english.lang:15754",
+      "target": "باغ بزرگ"
+    },
+    {
+      "id": "english.lang:15755",
+      "target": "افراد زیادی می‌توانند به اینجا بیایند، سرسبزی را تماشا کنند و مدتی زمستان را از یاد ببرند."
+    },
+    {
+      "id": "english.lang:15756",
+      "target": "باغ زمستانی متوسطی که با بخار گرم می‌شود."
+    },
+    {
+      "id": "english.lang:15757",
+      "target": "باغ متوسط"
+    },
+    {
+      "id": "english.lang:15758",
+      "target": "مردم می‌توانند به اینجا بیایند، سرسبزی را تماشا کنند و مدتی زمستان را از یاد ببرند."
+    },
+    {
+      "id": "english.lang:15759",
+      "target": "باغ زمستانی کوچکی که با بخار گرم می‌شود."
+    },
+    {
+      "id": "english.lang:15760",
+      "target": "باغ کوچک"
+    },
+    {
+      "id": "english.lang:15761",
+      "target": "چند نفر می‌توانند به اینجا بیایند، سرسبزی را تماشا کنند و مدتی زمستان را از یاد ببرند."
+    },
+    {
+      "id": "english.lang:15762",
+      "target": "چراغ خیابانی بلند و تزئینی."
+    },
+    {
+      "id": "english.lang:15763",
+      "target": "چراغ خیابان"
+    },
+    {
+      "id": "english.lang:15764",
+      "target": "این چراغ تزئینی خیابان مردممان را به یاد خانه می‌اندازد."
+    },
+    {
+      "id": "english.lang:15765",
+      "target": "جایی برای نگهداری امن و نمایش همهٔ یادگارهایی که از گذشته‌مان جمع کرده‌ایم."
+    },
+    {
+      "id": "english.lang:15766",
+      "target": "بایگانی"
+    },
+    {
+      "id": "english.lang:15767",
+      "target": "به پناهگاه کودک نیاز دارد"
+    },
+    {
+      "id": "english.lang:15768",
+      "target": "این مرکز پایگاه‌های دوردست طوری تغییر داده شده که نیروهای نظم بتوانند برای مراقبت از شهر سریع به آن دسترسی پیدا کنند. هیچ‌کس نمی‌تواند بی‌آنکه دیده شود نزدیک بیاید. همچنین مانند مرکز معمولی پایگاه‌های دوردست می‌تواند گروه‌های پایگاه دوردست را مدیریت کند و از آن‌ها منابع بگیرد."
+    },
+    {
+      "id": "english.lang:15769",
+      "target": "مرکز حفاظت‌شدهٔ پایگاه‌های دوردست"
+    },
+    {
+      "id": "english.lang:15770",
+      "target": "این مرکز پایگاه‌های دوردست طوری تغییر داده شده که نیروهای نظم بتوانند برای مراقبت از شهر سریع به آن دسترسی پیدا کنند."
+    },
+    {
+      "id": "english.lang:15771",
+      "target": "نگهبانی از پیرامون شهر"
+    },
+    {
+      "id": "english.lang:15772",
+      "target": "گروه تازه‌ای برای پایگاه دوردست تشکیل دهید"
+    },
+    {
+      "id": "english.lang:15773",
+      "target": "گروه دیده‌بانی تازه تشکیل دهید"
+    },
+    {
+      "id": "english.lang:15774",
+      "target": "فقط می‌توان یک مرکز تخلیه داشت"
+    },
+    {
+      "id": "english.lang:15775",
+      "target": "به ما امکان می‌دهد افراد و منابع را به دردنوت بفرستیم "
+    },
+    {
+      "id": "english.lang:15776",
+      "target": "مرکز تخلیه"
+    },
+    {
+      "id": "english.lang:15777",
+      "target": "اکنون می‌توانیم مرکز تخلیه را بسازیم."
+    },
+    {
+      "id": "english.lang:15778",
+      "target": "به ما امکان می‌دهد افراد و منابع را به دردنوت بفرستیم "
+    },
+    {
+      "id": "english.lang:15779",
+      "target": "محمولهٔ تازه‌ای بفرستید"
+    },
+    {
+      "id": "english.lang:15780",
+      "target": "گروه تازه‌ای برای پایگاه دوردست تشکیل دهید"
+    },
+    {
+      "id": "english.lang:15781",
+      "target": "گروه تازه‌ای برای پایگاه دوردست تشکیل دهید"
+    },
+    {
+      "id": "english.lang:15782",
+      "target": "مولد"
+    },
+    {
+      "id": "english.lang:15783",
+      "target": "حداکثر تعداد بیماران"
+    },
+    {
+      "id": "english.lang:15784",
+      "target": "[NOT USED #235]",
+      "intentionalUnchanged": "Preserve the exact numbered deprecation marker."
+    },
+    {
+      "id": "english.lang:15785",
+      "target": "حداکثر تعداد بیماران"
+    },
+    {
+      "id": "english.lang:15786",
+      "target": "[NOT USED #234]",
+      "intentionalUnchanged": "Preserve the exact numbered deprecation marker."
+    },
+    {
+      "id": "english.lang:15787",
+      "target": "[NOT USED #237]",
+      "intentionalUnchanged": "Preserve the exact numbered deprecation marker."
+    },
+    {
+      "id": "english.lang:15788",
+      "target": "[NOT USED #236]",
+      "intentionalUnchanged": "Preserve the exact numbered deprecation marker."
+    },
+    {
+      "id": "english.lang:15789",
+      "target": "فقط می‌توان یک ساختمان اداره داشت"
+    },
+    {
+      "id": "english.lang:15790",
+      "target": "امکانات ارتباطی این ساختمان برای تماس با آبادی‌های دیگر ضروری‌اند."
+    },
+    {
+      "id": "english.lang:15791",
+      "target": "اداره"
+    },
+    {
+      "id": "english.lang:15792",
+      "target": "فقط می‌توان یک ساختمان اداره داشت"
+    },
+    {
+      "id": "english.lang:15793",
+      "target": "امکانات ارتباطی این ساختمان برای تماس با آبادی‌های دیگر ضروری‌اند."
+    },
+    {
+      "id": "english.lang:15794",
+      "target": "اداره"
+    },
+    {
+      "id": "english.lang:15795",
+      "target": "به ما امکان می‌دهد محموله‌های تدارکات را بفرستیم و دریافت کنیم. گروه‌های ساخت‌وساز که مسیرهای تدارکاتی برقرار می‌کنند، در اینجا تشکیل می‌شوند."
+    },
+    {
+      "id": "english.lang:15796",
+      "target": "مرکز حمل‌ونقل"
+    },
+    {
+      "id": "english.lang:15797",
+      "target": "به ما امکان می‌دهد محموله‌های تدارکات را بفرستیم و دریافت کنیم. گروه‌های ساخت‌وساز که مسیرهای تدارکاتی برقرار می‌کنند، در اینجا تشکیل می‌شوند."
+    },
+    {
+      "id": "english.lang:15798",
+      "target": "مرکز حمل‌ونقل"
+    },
+    {
+      "id": "english.lang:15799",
+      "target": "به ما امکان می‌دهد محموله‌های تدارکات را بفرستیم و دریافت کنیم. گروه‌های ساخت‌وساز که مسیرهای تدارکاتی برقرار می‌کنند، در اینجا تشکیل می‌شوند."
+    },
+    {
+      "id": "english.lang:15800",
+      "target": "مرکز حمل‌ونقل"
+    },
+    {
+      "id": "english.lang:15801",
+      "target": "به ما امکان می‌دهد محموله‌های تدارکات را بفرستیم و دریافت کنیم. گروه‌های ساخت‌وساز که مسیرهای تدارکاتی برقرار می‌کنند، در اینجا تشکیل می‌شوند."
+    },
+    {
+      "id": "english.lang:15802",
+      "target": "مرکز حمل‌ونقل ارتقایافته"
+    },
+    {
+      "id": "english.lang:15803",
+      "target": "انبار زیرزمینی عظیمی که ارتش برای هدفی نامعلوم ساخته است. شاید می‌خواستند سلطهٔ امپراتوری را در دنیای پس از فاجعه حفظ کنند."
+    },
+    {
+      "id": "english.lang:15804",
+      "target": "انبار ارتش"
+    },
+    {
+      "id": "english.lang:15805",
+      "target": "فقط می‌توان یک ایستگاه تعمیر داشت"
+    },
+    {
+      "id": "english.lang:15806",
+      "target": "به ما امکان می‌دهد مولد را بررسی کنیم و بر کارش نظارت داشته باشیم."
+    },
+    {
+      "id": "english.lang:15807",
+      "target": "ایستگاه تعمیر"
+    },
+    {
+      "id": "english.lang:15808",
+      "target": "به ما امکان می‌دهد مولد را بررسی کنیم و بر کارش نظارت داشته باشیم."
+    },
+    {
+      "id": "english.lang:15809",
+      "target": "به ما امکان می‌دهد مولد را بررسی کنیم و بر کارش نظارت داشته باشیم."
+    },
+    {
+      "id": "english.lang:15810",
+      "target": "ظرفیت نگهداری یکی از این منابع را که انتخاب می‌کنید، افزایش می‌دهد: زغال‌سنگ، چوب، فولاد، غذای خام یا جیرهٔ غذایی.\n\nنمی‌توان آن را به‌جای انبار منابع موجود ساخت."
+    },
+    {
+      "id": "english.lang:15811",
+      "target": "انبار بزرگ منابع"
+    },
+    {
+      "id": "english.lang:15812",
+      "target": "حداکثر شمار غذاخورندگان"
+    },
+    {
+      "id": "english.lang:15813",
+      "target": "بخش‌های شهر را در دو سوی شکاف‌ها به هم وصل می‌کند."
+    },
+    {
+      "id": "english.lang:15814",
+      "target": "پل"
+    },
+    {
+      "id": "english.lang:15815",
+      "target": "بدنهٔ کشتی بزرگی که در اوج استعمار سرزمین یخبندان از آن استفاده می‌شد. کشتی را برای حمل محکومان تجهیز کرده بودند، اما نمی‌دانیم آن‌ها از روی قصد اینجا پیاده شدند یا نه."
+    },
+    {
+      "id": "english.lang:15816",
+      "target": "بدنهٔ کشتی بزرگی که در اوج استعمار سرزمین یخبندان از آن استفاده می‌شد. کشتی را برای حمل محکومان تجهیز کرده بودند، اما نمی‌دانیم آن‌ها از روی قصد اینجا پیاده شدند یا نه."
+    },
+    {
+      "id": "english.lang:15817",
+      "target": "لاشهٔ کشتی"
+    },
+    {
+      "id": "english.lang:15818",
+      "target": "ویرانه‌های آبادی بزرگی است. این مستعمره خودکفا نبوده، چون بقایای سامانهٔ تأمین تدارکات از بیرون را پیدا کردیم. نمی‌دانیم چرا آن را اینجا بنا کرده‌اند."
+    },
+    {
+      "id": "english.lang:15819",
+      "target": "ویرانه‌های آبادی بزرگی است. این مستعمره خودکفا نبوده، چون بقایای سامانهٔ تأمین تدارکات از بیرون را پیدا کردیم. نمی‌دانیم چرا آن را اینجا بنا کرده‌اند."
+    },
+    {
+      "id": "english.lang:15820",
+      "target": "مستعمرهٔ متروک"
+    },
+    {
+      "id": "english.lang:15821",
+      "target": "بذرها و نهال‌هایی از سراسر جهان در آن نگهداری می‌شود که در آینده به بازسازی دنیا کمکمان می‌کنند.\n \nدمای ساختمان را دست‌کم در سطح «خنک» نگه دارید، وگرنه بذرهای داخلش چنان یخ می‌زنند که دیگر نمی‌توان آن‌ها را نجات داد."
+    },
+    {
+      "id": "english.lang:15822",
+      "target": "خزانهٔ نهال"
+    },
+    {
+      "id": "english.lang:15823",
+      "target": "بذرها و نهال‌هایی از سراسر جهان در آن نگهداری می‌شود که در آینده به بازسازی دنیا کمکمان می‌کنند.\n \nدمای ساختمان را دست‌کم در سطح «خنک» نگه دارید، وگرنه بذرهای داخلش چنان یخ می‌زنند که دیگر نمی‌توان آن‌ها را نجات داد."
+    },
+    {
+      "id": "english.lang:15824",
+      "target": "خزانهٔ نهال"
+    },
+    {
+      "id": "english.lang:15825",
+      "target": "این خزانهٔ نهال دارد یخ می‌زند."
+    },
+    {
+      "id": "english.lang:15826",
+      "target": "خزانهٔ نهال یخ‌زده"
+    },
+    {
+      "id": "english.lang:15827",
+      "target": "فقط می‌توان یک گورستان داشت"
+    },
+    {
+      "id": "english.lang:15828",
+      "target": "خاک‌سپاری شایسته وقت می‌گیرد، اما پس از تصویب قانون تشییع تشریفاتی، می‌تواند افت امید بر اثر مرگ یک نفر را به نصف برساند."
+    },
+    {
+      "id": "english.lang:15829",
+      "target": "وقتی یکی از افرادمان جان می‌بازد، مراسم تشییع از اندوه مردم می‌کاهد."
+    },
+    {
+      "id": "english.lang:15830",
+      "target": "بدون گور"
+    },
+    {
+      "id": "english.lang:15831",
+      "target": "اینجا آرمیده‌اند"
+    },
+    {
+      "id": "english.lang:15832",
+      "target": "مرکز تبلیغات خبرها را به خانه‌های مردم می‌رساند و امید را بالا می‌برد."
+    },
+    {
+      "id": "english.lang:15833",
+      "target": "پاسداران ایمان از امنیت و آرامشمان پاسداری می‌کنند، پیام ایمان را می‌گسترانند و نارضایتی را کاهش می‌دهند."
+    },
+    {
+      "id": "english.lang:15834",
+      "target": "عصرها اینجا مبارزه برگزار می‌شود. هرکس می‌تواند پس از کار برای رفع خستگی در مبارزه شرکت کند یا به تماشایش بنشیند."
+    },
+    {
+      "id": "english.lang:15835",
+      "target": "ساکنان نزدیک میدان مبارزه می‌توانند با تماشای صحنه‌های خونین حواسشان را از گرفتاری‌ها پرت کنند."
+    },
+    {
+      "id": "english.lang:15836",
+      "target": "تماشاگران مبارزه"
+    },
+    {
+      "id": "english.lang:15837",
+      "target": "میدان مبارزه بسته است"
+    },
+    {
+      "id": "english.lang:15839",
+      "target": "حضور نگهبانان نارضایتی را کم می‌کند و امید را به ساکنان اطراف برمی‌گرداند."
+    },
+    {
+      "id": "english.lang:15840",
+      "target": "شفاخانه"
+    },
+    {
+      "id": "english.lang:15841",
+      "target": "در شفاخانه مردم چیزی بیش از سلامتی‌شان را بازمی‌یابند. مراقبت دلسوزانه و سخنان کتاب مقدس کمی امید هم به دلشان برمی‌گرداند."
+    },
+    {
+      "id": "english.lang:15842",
+      "target": "به پناهگاه کودک نیاز دارد"
+    },
+    {
+      "id": "english.lang:15844",
+      "target": "مردم از زندگی در نزدیکی نمازخانه حال بسیار بهتری پیدا می‌کنند. نمازخانه هدف والاترشان را به یادشان می‌آورد و به آن‌ها امید می‌دهد."
+    },
+    {
+      "id": "english.lang:15846",
+      "target": "وقتی همسایه‌ها برای حفظ امنیت و نظم حاضرند، مردم امیدوارترند."
+    },
+    {
+      "id": "english.lang:15847",
+      "target": "فقط می‌توان یک میخانه داشت"
+    },
+    {
+      "id": "english.lang:15848",
+      "target": "نارضایتی را در سراسر شهر کمی کاهش می‌دهد"
+    },
+    {
+      "id": "english.lang:15849",
+      "target": "مشتریان حاضر"
+    },
+    {
+      "id": "english.lang:15850",
+      "target": "میخانه بسته است"
+    },
+    {
+      "id": "english.lang:15851",
+      "target": "کسانی که بخواهند با شما مخالفت کنند بقای شهرمان را به خطر می‌اندازند. به فرمان شما آن‌ها را به دست عدالت می‌سپاریم. این نمایش قاطعیت از نارضایتی می‌کاهد."
+    },
+    {
+      "id": "english.lang:15852",
+      "target": "کسانی که بخواهند با شما مخالفت کنند بقای شهرمان را به خطر می‌اندازند. به فرمان شما آن‌ها را به دست عدالت می‌سپاریم. این نمایش قاطعیت از نارضایتی می‌کاهد."
+    },
+    {
+      "id": "english.lang:15853",
+      "target": "خالی"
+    },
+    {
+      "id": "english.lang:15855",
+      "target": "مردم با شنیدن سخنان دلگرم‌کننده، با انگیزهٔ بیشتری کار می‌کنند."
+    },
+    {
+      "id": "english.lang:15856",
+      "target": "زیارتگاهی کوچک که رهگذران می‌توانند در آن دعا بخوانند، به ایمانشان پناه ببرند و امید بگیرند. کسانی که در اطراف‌اند به یاد می‌آورند برای چه زحمت می‌کشند و کارآمدتر کار می‌کنند."
+    },
+    {
+      "id": "english.lang:15857",
+      "target": "بازده محل‌های کار اطراف را بالا می‌برد."
+    },
+    {
+      "id": "english.lang:15858",
+      "target": "زیارتگاه‌ها روحیهٔ کارکنان محل‌های کار اطراف را بالا می‌برند تا با بازده بیشتری کار کنند و امیدوارتر باشند."
+    },
+    {
+      "id": "english.lang:15859",
+      "target": "افراد مشغول دعا"
+    },
+    {
+      "id": "english.lang:15860",
+      "target": "فقط می‌توان یک معبد داشت"
+    },
+    {
+      "id": "english.lang:15862",
+      "target": "معبد بر فراز شهر قد کشیده، نشانی آشکار از پایبندی ما به ایمان که دل مؤمنان را از امید پر می‌کند."
+    },
+    {
+      "id": "english.lang:15863",
+      "target": "غذای گرمی که در این ساختمان می‌دهند، گرمایش محل‌های کارِ در محدوده را افزایش می‌دهد."
+    },
+    {
+      "id": "english.lang:15864",
+      "target": "حداکثر 2 مرکز بخار می‌توان ساخت."
+    },
+    {
+      "id": "english.lang:15865",
+      "target": "حداکثر شمار غذاخورندگان"
+    }
+  ],
+  "schemaVersion": 1,
+  "siteLocale": "fa",
+  "sourceLocale": "en",
+  "modelSelection": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "sourceInventory": {
+    "path": "localization/source/english-occurrences.jsonl",
+    "sha256": "ab78e54cb50b095c8ef45cfe2e3cb4200dba2c00dc53bb8778b1e9aac9103230"
+  },
+  "localeGlossarySha256": "fea89466706d3a35649a94ea54c80a367dd3e7a9a0f3a3bf828af9be1970a91d"
+}

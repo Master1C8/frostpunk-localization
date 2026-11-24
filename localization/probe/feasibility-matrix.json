@@ -1336,12 +1336,23 @@
         }
       },
       "staticFontStatus": "some shipped font has sample glyph ink; role-specific fallback still required",
-      "shapingBidi": "not-run",
-      "layoutSmallFields": "not-run",
-      "gameLoader": "not-run",
-      "platform": "macOS 1.6.1 only",
-      "overall": "unverified; mass localization gate not passed",
-      "next": "verify new language selection, actual font fallback and synthetic sample in the game; repair missing glyphs first if listed"
+      "shapingBidi": "Detached logical and shaping checks passed. Isolated probes exercised plain and styled RTL, half-spaces, mixed script, contextual Persian glyphs, and Persian digits next to a native unit.",
+      "layoutSmallFields": "Sampled multiline wrap and advance, visible dynamic HUD number and unit with adjacent Persian glyphs, and narrow Graphics fit with Persian Yeh and Kaf.",
+      "gameLoader": "Installed synthetic probe passed picker selection, Apply, and a subsequent fresh process. Native Working Hours exercised. Revealed sites, Feedback and Invalid remain unverified.",
+      "platform": "GOG macOS x86_64 1.6.1 only",
+      "feasibilityReceipt": {
+        "path": "localization/locales/fa/probe/feasibility-20261124.json",
+        "sha256": "d54ef6115718a0dc89ab3dfaad3ee30ef3d3c61e6c6db5ecc400335caf4a5904"
+      },
+      "runtimeEvidence": [
+        "localization/locales/fa/probe/renderer-restart-20261124.json",
+        "localization/locales/fa/probe/styled-zwnj-pixels-20261124.json",
+        "localization/locales/fa/probe/narrow-graphics-glyphs-20261124.json",
+        "localization/locales/fa/probe/wrap-hud-runtime-20261124.json",
+        "localization/locales/fa/probe/native-hours-runtime-20261124.json"
+      ],
+      "overall": "passed for bounded early representative paths; ordinary translation awaits special-scene entry",
+      "next": "Prepare the remaining locale special-scene cases. Verify exact-package runtime, including the outstanding native label surfaces."
     },
     {
       "locale": "he",

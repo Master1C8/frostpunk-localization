@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "locale": "fa",
+  "stage": "probe",
+  "status": "Scoped native Working Hours rendering observed.",
+  "exactBuild": {
+    "path": "dist/fa-wrap-hud-probe-20261124/receipt.json",
+    "sha256": "54a1eb57c7788892236ba92fcbe733550acd4cb62a1704dcaff593900b698107"
+  },
+  "rendererSourceEvidence": {
+    "path": "localization/locales/fa/probe/native-hours-shaping-20261124.json",
+    "sha256": "8e273d5c3c6e5c93be1aa526e4969fa3624b3d6ea66b7220b50dc54b5fe8b2e6"
+  },
+  "nativeFixture": {
+    "id": "native.__ustring:20365152",
+    "address": "0x10136bf60",
+    "sourceHex": "320034006800",
+    "targetHex": "f206f4063306"
+  },
+  "process": {
+    "path": "localization/runtime/fa-native-hours-retry-20261124/process-final.json",
+    "sha256": "462eced684854100c7124db37b5ef885a87ed302c893f0f44392be5d018d5f89"
+  },
+  "route": {
+    "path": "localization/runtime/fa-native-hours-retry-20261124/working-hours-route.json",
+    "sha256": "4a23018582d155ee82e7f8798ed5028170cc4a203ac1e7007c42f030844aaa44"
+  },
+  "runtimeLog": {
+    "path": "localization/runtime/fa-native-hours-retry-20261124/stdout.log",
+    "sha256": "ba287d215b6796d5af36c2be64f62fd0bed0204b883cd5709cdf47fbcfb8d8f7"
+  },
+  "nativeEvidence": {
+    "nativeFrame": {
+      "path": "localization/runtime/fa-native-hours-retry-20261124/native-hours.png",
+      "sha256": "acf317617b8c393784446be386752550d2a0d644d255dfc92f67f7b96c88485a"
+    },
+    "beforeControlFrame": {
+      "path": "localization/runtime/fa-native-hours-retry-20261124/staffed-workplace-1.png",
+      "sha256": "c371638d12e780f86b99a1c81923f0f2aaf9a0b9ee366aa6324545e1ce1f2fdf"
+    },
+    "captureMetadata": {
+      "path": "localization/runtime/fa-native-hours-retry-20261124/native-hours.preview.json",
+      "sha256": "cd984aee1a6eebca53b5734c5609ef05d41f83438d7798154b55c5a3563870f9"
+    },
+    "opticalComparison": {
+      "path": "dist/fa-native-hours-route-20261124/optical-match.json",
+      "sha256": "16a59fd0a6564637f5232177c0c4620df8b145a23f61ce81e7074628bd552da4"
+    },
+    "comparisonSource": {
+      "path": "dist/fa-native-hours-route-20261124/verify-native-hours.py",
+      "sha256": "d7ccba2f1335a5b84d67aa086d94ce197a9f65c41813c78487497dc37480a28b"
+    }
+  },
+  "finding": "The rendered native field matches the expected isolated Persian unit and \u06f2\u06f4 digits better than the reversed, reordered, vendor and pre-schedule controls.",
+  "boundary": "Bounded source-pixel template comparison. OCR alone did not reliably read the Persian letters. The result applies to Working Hours and this exact synthetic build. Other native labels and complete visual review remain pending."
+}

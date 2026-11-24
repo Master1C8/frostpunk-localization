@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "scope": "Detached shaping and exact previous Arabic rendering output comparison.",
+  "model": {
+    "provider": "openai",
+    "name": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "baseline": {
+    "path": "dist/ar-mixed-and-color-runtime-20261121/build/build.json",
+    "sha256": "b1bf2b4517a384cdc1c550b73e3e9473e95d2b165f8e68dca186082ea28a25d0"
+  },
+  "candidate": {
+    "path": "dist/fa-renderer-build-20261124/build.json",
+    "sha256": "4c455d60f649a7e91495c00ae8427ceee169b4b2b8f2f5c6f4bbe293177f2450"
+  },
+  "patch": {
+    "path": "localization/locales/fa/probe/persian-renderer.patch",
+    "sha256": "3f8c5bc95626097d5c237d744b9b983d3327691641c469b8277bdcf7854dd7ca"
+  },
+  "checks": [
+    "Persian-only half-space separates the two joinable letters and is omitted from visual output.",
+    "Latin text, Persian digits and the unit order are preserved in the detached mixed fixture.",
+    "Color markers remain attached to the intended Persian glyphs, and paragraph separators survive.",
+    "The original Arabic plain path still rejects the non-joiner fixture."
+  ],
+  "persianFixtureTool": {
+    "path": "dist/fa-renderer-recipe-20261124/test-persian.cpp",
+    "sha256": "a491da2982c082e14dd08b4dde92ddb5d368ab29431c1e2380e6936bfae6a258"
+  },
+  "arabicRegressions": [
+    {
+      "path": "plain",
+      "fields": 2498,
+      "sameBytes": true,
+      "candidate": {
+        "path": "dist/fa-renderer-recipe-20261124/ar-plain-verified.out",
+        "sha256": "8f5ca250f6587690f3fc8650ac48772edb012b67e6a917fd55578835ff9c3fde"
+      },
+      "baseline": {
+        "path": "dist/ar-mixed-and-color-runtime-20261121/plain-mixed.out",
+        "sha256": "8f5ca250f6587690f3fc8650ac48772edb012b67e6a917fd55578835ff9c3fde"
+      }
+    },
+    {
+      "path": "color",
+      "fields": 407,
+      "sameBytes": true,
+      "candidate": {
+        "path": "dist/fa-renderer-recipe-20261124/ar-color-verified.out",
+        "sha256": "fbf2e5a4d6ac6ba4db125fcff4302967fc630a504052fad7e928fc3bace9dfe5"
+      },
+      "baseline": {
+        "path": "dist/ar-mixed-and-color-runtime-20261121/color.out",
+        "sha256": "fbf2e5a4d6ac6ba4db125fcff4302967fc630a504052fad7e928fc3bace9dfe5"
+      }
+    }
+  ]
+}

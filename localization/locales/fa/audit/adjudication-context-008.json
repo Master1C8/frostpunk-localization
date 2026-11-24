@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "baseline": {
+    "path": "dist/fa-semantic-baseline-20261124/manifest.json",
+    "sha256": "cf4f447905eed38d78f61a16657bc98ee3f56dca24682a14e41cfcf6cd3ae3cc"
+  },
+  "coverage": {
+    "path": "localization/locales/fa/audit/full-reading-verification.json",
+    "sha256": "0ee43d77cc29d29d1e8f18682edb127d30ac7923a1b92a5c7efb0176aec5e71e"
+  },
+  "model": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "decisions": [
+    {
+      "id": "english.lang:20455",
+      "decision": "reject",
+      "sourceUtf16Sha256": "bceee4ae8d63a18e6d6009e4c99428ab9e07ff50458b508c7f6c78a93cd0b346",
+      "reviewedTargetUtf16Sha256": "b6fba2477ac2f240a45f85ab7d23b5a68f22a22aed056501cd9d68dff6391165",
+      "proposalUtf16Sha256": "9973a97fa42a225cce1520ebb0f1dbfd08605cc726e46e06558640f5ea40692b",
+      "proposalReceipt": {
+        "path": "localization/locales/fa/audit/semantic-341.json",
+        "sha256": "d149b0d56dae372829e982c751736ae35d2729493c2ff7e3faf5ae9aa8a307cd"
+      },
+      "target": "می‌خوای سالم بمیری؟ برو داروخانه.",
+      "reason": "The canonical Persian glossary and all ten exact Dispensary labels identify the named facility as داروخانه. The sarcastic line refers to that facility, so preserve the existing term.",
+      "relatedIds": [
+        "english.lang:2738",
+        "english.lang:2742",
+        "english.lang:2746",
+        "english.lang:2751",
+        "english.lang:12126",
+        "english.lang:12128",
+        "english.lang:12130",
+        "english.lang:14105",
+        "english.lang:14572",
+        "english.lang:14927",
+        "english.lang:15693"
+      ]
+    }
+  ]
+}

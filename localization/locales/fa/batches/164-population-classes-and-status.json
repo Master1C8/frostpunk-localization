@@ -1,0 +1,634 @@
+{
+  "glossaryIds": [
+    "frostpunk-automaton",
+    "frostpunk-convicts",
+    "frostpunk-workers",
+    "frostpunk-engineers",
+    "frostpunk-children",
+    "frostpunk-scouts",
+    "frostpunk-amputees",
+    "frostpunk-prostheses",
+    "frostpunk-infirmary",
+    "frostpunk-medical-post",
+    "frostpunk-homeless",
+    "frostpunk-hungry",
+    "frostpunk-starving",
+    "frostpunk-sick",
+    "frostpunk-gravely-ill",
+    "frostpunk-food-rations",
+    "frostpunk-raw-food",
+    "frostpunk-coal",
+    "frostpunk-discontent"
+  ],
+  "coordinatorEdit": "Reviewed the entire identity and status groups, using separate labels for ordinary illness, grave illness and brink-of-death illness. Preserved stored inconsistencies including exhaustion under Rested and neutral mood under Optimistic. Retained exact status markers, trailing whitespace, and the prepared convict serial-number template. Runtime reachability and rendered widths remain pending.",
+  "targets": [
+    {
+      "id": "english.lang:21357",
+      "target": "در حال دویدن برای پنهان شدن"
+    },
+    {
+      "id": "english.lang:21439",
+      "target": "آدمک‌های خودکار"
+    },
+    {
+      "id": "english.lang:21440",
+      "target": "آدمک خودکار"
+    },
+    {
+      "id": "english.lang:21441",
+      "target": "آدمک‌های خودکار یا شهروندان"
+    },
+    {
+      "id": "english.lang:21442",
+      "target": "آدمک خودکار یا شهروند"
+    },
+    {
+      "id": "english.lang:21443",
+      "target": "شهروندان"
+    },
+    {
+      "id": "english.lang:21444",
+      "target": "شهروند"
+    },
+    {
+      "id": "english.lang:21445",
+      "target": "این فرد یکی از اندام‌هایش را از دست داده است. تا اندام مصنوعی نگیرد، نمی‌تواند کار کند."
+    },
+    {
+      "id": "english.lang:21446",
+      "target": "فرد دچار قطع عضو"
+    },
+    {
+      "id": "english.lang:21447",
+      "target": "گرسنگی شدید این فرد را ناچار کرده گوشت انسان دیگری را بخورد، و شما اجازه دادید."
+    },
+    {
+      "id": "english.lang:21448",
+      "target": "آدم‌خوار"
+    },
+    {
+      "id": "english.lang:21449",
+      "target": "این فرد سرمای شدیدی را تحمل کرده و به‌شدت در خطر مرگ بر اثر سرماست!"
+    },
+    {
+      "id": "english.lang:21450",
+      "target": "در حال یخ زدن"
+    },
+    {
+      "id": "english.lang:21451",
+      "target": "در آستانهٔ یخ زدن"
+    },
+    {
+      "id": "english.lang:21452",
+      "target": "[NOT USED] این فرد به‌تازگی شرایط بسیار سختی را تحمل کرده و دیگر توانی برایش نمانده است."
+    },
+    {
+      "id": "english.lang:21453",
+      "target": "[NOT USED] این فرد در 24 ساعت گذشته در شرایط خوبی بوده است."
+    },
+    {
+      "id": "english.lang:21454",
+      "target": "[NOT USED] این فرد به‌تازگی در شرایط نامساعدی بوده و توانش کم شده است."
+    },
+    {
+      "id": "english.lang:21455",
+      "target": "[NOT USED] این فرد سردش است و ممکن است بیمار شود"
+    },
+    {
+      "id": "english.lang:21456",
+      "target": "[NOT USED] سردش است"
+    },
+    {
+      "id": "english.lang:21457",
+      "target": "این فرد جان باخته است"
+    },
+    {
+      "id": "english.lang:21458",
+      "target": "درگذشته"
+    },
+    {
+      "id": "english.lang:21459",
+      "target": "[NOT USED] این فرد بیش از توانش کار کرده و حالا از پا افتاده است. می‌رود بخوابد تا توانش را بازیابد."
+    },
+    {
+      "id": "english.lang:21460",
+      "target": "[NOT USED] ازپافتاده"
+    },
+    {
+      "id": "english.lang:21461",
+      "target": "[NOT USED] این فرد بسیار بیش از توانش کار کرده و از پا افتاده است."
+    },
+    {
+      "id": "english.lang:21462",
+      "target": "[NOT USED] این فرد به‌تازگی آن‌قدر خسته شده که دیگر توان کاری ندارد و دارد استراحت می‌کند."
+    },
+    {
+      "id": "english.lang:21463",
+      "target": "[NOT USED] ازپافتاده (در حال استراحت)"
+    },
+    {
+      "id": "english.lang:21464",
+      "target": "[NOT USED] این فرد به‌دلیل کار کردن بسیار بیش از توانش، خوابیده است."
+    },
+    {
+      "id": "english.lang:21465",
+      "target": "[NOT USED] این فرد سیر است"
+    },
+    {
+      "id": "english.lang:21466",
+      "target": "[NOT USED] سیر"
+    },
+    {
+      "id": "english.lang:21467",
+      "target": "[NOT USED] این فرد دارد یخ می‌زند و اگر این وضع ادامه پیدا کند، ممکن است بمیرد. "
+    },
+    {
+      "id": "english.lang:21468",
+      "target": "[NOT USED] در حال یخ زدن"
+    },
+    {
+      "id": "english.lang:21469",
+      "target": "حال این فرد وخیم است و اگر فوراً درمان نشود، جانش را از دست می‌دهد. فقط در بیمارستان می‌توان او را درمان کرد؛ درمانگاه فقط تا جایی که بتواند او را زنده نگه می‌دارد."
+    },
+    {
+      "id": "english.lang:21470",
+      "target": "بیمار بدحال"
+    },
+    {
+      "id": "english.lang:21471",
+      "target": "[NOT USED] این فرد مشکل سلامتی ندارد. "
+    },
+    {
+      "id": "english.lang:21472",
+      "target": "سالم"
+    },
+    {
+      "id": "english.lang:21473",
+      "target": "این فرد برای شب سرپناهی ندارد و ناچار می‌شود روی زمین بخوابد."
+    },
+    {
+      "id": "english.lang:21474",
+      "target": "بی‌خانمان"
+    },
+    {
+      "id": "english.lang:21475",
+      "target": "مدتی است که این فرد غذا نخورده است."
+    },
+    {
+      "id": "english.lang:21476",
+      "target": "گرسنه"
+    },
+    {
+      "id": "english.lang:21477",
+      "target": "[NOT USED] توضیح شکار"
+    },
+    {
+      "id": "english.lang:21478",
+      "target": "[NOT USED] در حال شکار"
+    },
+    {
+      "id": "english.lang:21479",
+      "target": "این فرد بیمار است و اگر درست درمان نشود، حالش بدتر خواهد شد."
+    },
+    {
+      "id": "english.lang:21480",
+      "target": "بیمار"
+    },
+    {
+      "id": "english.lang:21481",
+      "target": "این فرد تحت مراقبت تسکینی است"
+    },
+    {
+      "id": "english.lang:21482",
+      "target": "تحت مراقبت تسکینی"
+    },
+    {
+      "id": "english.lang:21483",
+      "target": "این فرد تحت مراقبت تسکینی است"
+    },
+    {
+      "id": "english.lang:21484",
+      "target": "تحت مراقبت تسکینی"
+    },
+    {
+      "id": "english.lang:21485",
+      "target": "این فرد بدحال است، اما دارد درمان می‌شود."
+    },
+    {
+      "id": "english.lang:21486",
+      "target": "تحت درمان"
+    },
+    {
+      "id": "english.lang:21487",
+      "target": "این فرد بیمار است، اما دارد درمان می‌شود."
+    },
+    {
+      "id": "english.lang:21488",
+      "target": "تحت درمان"
+    },
+    {
+      "id": "english.lang:21489",
+      "target": "این فرد در آستانهٔ مرگ است، اما دارد درمان می‌شود."
+    },
+    {
+      "id": "english.lang:21490",
+      "target": "تحت درمان"
+    },
+    {
+      "id": "english.lang:21491",
+      "target": "[NOT USED] این فرد استراحت کرده و آمادهٔ کار است"
+    },
+    {
+      "id": "english.lang:21492",
+      "target": "[NOT USED] استراحت‌کرده"
+    },
+    {
+      "id": "english.lang:21493",
+      "target": "[NOT USED] این فرد بسیار بیش از توانش کار کرده و از پا افتاده است."
+    },
+    {
+      "id": "english.lang:21494",
+      "target": "مدت‌هاست که این فرد غذا نخورده و حالا دچار گرسنگی شدید است. برای تکه‌ای نان حاضر است هر کاری بکند."
+    },
+    {
+      "id": "english.lang:21495",
+      "target": "دچار گرسنگی شدید"
+    },
+    {
+      "id": "english.lang:21496",
+      "target": "این فرد در آستانهٔ مرگ است، اما شاید متخصصی در بیمارستان هنوز بتواند کاری بکند."
+    },
+    {
+      "id": "english.lang:21497",
+      "target": "بیمار در آستانهٔ مرگ"
+    },
+    {
+      "id": "english.lang:21498",
+      "target": "مدت زیادی است که این فرد غذا نخورده است."
+    },
+    {
+      "id": "english.lang:21499",
+      "target": "گرسنه"
+    },
+    {
+      "id": "english.lang:21500",
+      "target": "[NOT USED] این فرد در آستانهٔ مرگ از گرسنگی است"
+    },
+    {
+      "id": "english.lang:21501",
+      "target": "[NOT USED] دچار گرسنگی بحرانی"
+    },
+    {
+      "id": "english.lang:21502",
+      "target": "[NOT USED] این فرد در جایی نسبتاً گرم است. "
+    },
+    {
+      "id": "english.lang:21503",
+      "target": "[NOT USED] گرمش است"
+    },
+    {
+      "id": "english.lang:21504",
+      "target": "خانه"
+    },
+    {
+      "id": "english.lang:21505",
+      "target": "بی‌خانمان"
+    },
+    {
+      "id": "english.lang:21506",
+      "target": "هر طبقه‌ای"
+    },
+    {
+      "id": "english.lang:21511",
+      "target": "بیکار"
+    },
+    {
+      "id": "english.lang:21512",
+      "target": "[NOT USED] کمبود ذخیرهٔ زغال‌سنگ"
+    },
+    {
+      "id": "english.lang:21513",
+      "target": "[NOT USED] نبود خانهٔ مناسب"
+    },
+    {
+      "id": "english.lang:21514",
+      "target": "[NOT USED] کمبود غذا"
+    },
+    {
+      "id": "english.lang:21515",
+      "target": "[NOT USED] نبود مراقبت درمانی"
+    },
+    {
+      "id": "english.lang:21516",
+      "target": "[NOT USED] نبود سرپناه"
+    },
+    {
+      "id": "english.lang:21517",
+      "target": "پناه‌گرفته‌ها"
+    },
+    {
+      "id": "english.lang:21518",
+      "target": "ساکنان"
+    },
+    {
+      "id": "english.lang:21519",
+      "target": "ساکنان"
+    },
+    {
+      "id": "english.lang:21520",
+      "target": "سازندگان"
+    },
+    {
+      "id": "english.lang:21521",
+      "target": "نیروی کار"
+    },
+    {
+      "id": "english.lang:21522",
+      "target": "شکارچیان"
+    },
+    {
+      "id": "english.lang:21523",
+      "target": "بیماران"
+    },
+    {
+      "id": "english.lang:21524",
+      "target": "دیده‌بانان"
+    },
+    {
+      "id": "english.lang:21525",
+      "target": "آدمک‌های خودکار"
+    },
+    {
+      "id": "english.lang:21526",
+      "target": "آدمک‌های خودکار"
+    },
+    {
+      "id": "english.lang:21527",
+      "target": "آدمک خودکار"
+    },
+    {
+      "id": "english.lang:21528",
+      "target": "توضیح کودکان"
+    },
+    {
+      "id": "english.lang:21529",
+      "target": "کودکان"
+    },
+    {
+      "id": "english.lang:21530",
+      "target": "کودک"
+    },
+    {
+      "id": "english.lang:21531",
+      "target": "توضیح شهروندان"
+    },
+    {
+      "id": "english.lang:21532",
+      "target": "شهروندان"
+    },
+    {
+      "id": "english.lang:21533",
+      "target": "شهروند"
+    },
+    {
+      "id": "english.lang:21534",
+      "target": "مجرمان محکومی که با کار کردن دِینشان را به جامعه ادا می‌کنند"
+    },
+    {
+      "id": "english.lang:21536",
+      "target": "محکومان"
+    },
+    {
+      "id": "english.lang:21537",
+      "target": "محکوم"
+    },
+    {
+      "id": "english.lang:21538",
+      "target": "توضیح مهندسان"
+    },
+    {
+      "id": "english.lang:21539",
+      "target": "مهندسان"
+    },
+    {
+      "id": "english.lang:21540",
+      "target": "مهندس"
+    },
+    {
+      "id": "english.lang:21541",
+      "target": "توضیح کارگران"
+    },
+    {
+      "id": "english.lang:21542",
+      "target": "کارگران"
+    },
+    {
+      "id": "english.lang:21543",
+      "target": "کارگر"
+    },
+    {
+      "id": "english.lang:21544",
+      "target": "[NOT USED] افزودهٔ زیاد نارضایتی"
+    },
+    {
+      "id": "english.lang:21545",
+      "target": "[NOT USED] افزودهٔ کم نارضایتی"
+    },
+    {
+      "id": "english.lang:21546",
+      "target": "[NOT USED] همه باید غذا بخورند. کمبود غذا به مرگ می‌انجامد. مردم جیرهٔ غذایی می‌خورند. کسانی که دچار گرسنگی شدیدند، غذای خام می‌خورند."
+    },
+    {
+      "id": "english.lang:21547",
+      "target": "[NOT USED] سیر"
+    },
+    {
+      "id": "english.lang:21548",
+      "target": "[NOT USED] همه باید غذا بخورند. کمبود غذا به مرگ می‌انجامد. مردم جیرهٔ غذایی می‌خورند. کسانی که دچار گرسنگی شدیدند، غذای خام می‌خورند."
+    },
+    {
+      "id": "english.lang:21549",
+      "target": "[NOT USED] گرسنه"
+    },
+    {
+      "id": "english.lang:21550",
+      "target": "[NOT USED] همه باید غذا بخورند. کمبود غذا به مرگ می‌انجامد. مردم جیرهٔ غذایی می‌خورند. کسانی که دچار گرسنگی شدیدند، غذای خام می‌خورند."
+    },
+    {
+      "id": "english.lang:21551",
+      "target": "[NOT USED] دچار گرسنگی شدید"
+    },
+    {
+      "id": "english.lang:21552",
+      "target": "[NOT USED] همه باید غذا بخورند. کمبود غذا به مرگ می‌انجامد. مردم جیرهٔ غذایی می‌خورند. کسانی که دچار گرسنگی شدیدند، غذای خام می‌خورند."
+    },
+    {
+      "id": "english.lang:21553",
+      "target": "[NOT USED] بسیار گرسنه"
+    },
+    {
+      "id": "english.lang:21554",
+      "target": "درگذشته"
+    },
+    {
+      "id": "english.lang:21555",
+      "target": "[NOT USED] سلامت به شرایط زندگی و کار بستگی دارد. دمای پایین خطر بیماری را بیشتر می‌کند."
+    },
+    {
+      "id": "english.lang:21556",
+      "target": "[NOT USED] بیمار بدحال"
+    },
+    {
+      "id": "english.lang:21557",
+      "target": "[NOT USED] سلامت به شرایط زندگی و کار بستگی دارد. دمای پایین خطر بیماری را بیشتر می‌کند."
+    },
+    {
+      "id": "english.lang:21558",
+      "target": "[NOT USED] سالم"
+    },
+    {
+      "id": "english.lang:21559",
+      "target": "[NOT USED] سلامت به شرایط زندگی و کار بستگی دارد. دمای پایین خطر بیماری را بیشتر می‌کند."
+    },
+    {
+      "id": "english.lang:21560",
+      "target": "[NOT USED] بیمار"
+    },
+    {
+      "id": "english.lang:21561",
+      "target": "[NOT USED] سلامت به شرایط زندگی و کار بستگی دارد. دمای پایین خطر بیماری را بیشتر می‌کند."
+    },
+    {
+      "id": "english.lang:21562",
+      "target": "[NOT USED] به‌شدت بیمار"
+    },
+    {
+      "id": "english.lang:21563",
+      "target": "[NOT USED] روحیه بازتاب وضعیت روانی فرد است و به عواملی مانند سلامت و گرسنگی بستگی دارد."
+    },
+    {
+      "id": "english.lang:21564",
+      "target": "[NOT USED] ناامید"
+    },
+    {
+      "id": "english.lang:21565",
+      "target": "[NOT USED] روحیه بازتاب وضعیت روانی فرد است و به عواملی مانند سلامت و گرسنگی بستگی دارد."
+    },
+    {
+      "id": "english.lang:21566",
+      "target": "[NOT USED] باانگیزه"
+    },
+    {
+      "id": "english.lang:21567",
+      "target": "[NOT USED] روحیه بازتاب وضعیت روانی فرد است و به عواملی مانند سلامت و گرسنگی بستگی دارد."
+    },
+    {
+      "id": "english.lang:21568",
+      "target": "[NOT USED] نگران"
+    },
+    {
+      "id": "english.lang:21569",
+      "target": "[NOT USED] روحیه بازتاب وضعیت روانی فرد است و به عواملی مانند سلامت و گرسنگی بستگی دارد."
+    },
+    {
+      "id": "english.lang:21570",
+      "target": "[NOT USED] خنثی"
+    },
+    {
+      "id": "english.lang:21571",
+      "target": "[NOT USED] روحیه بازتاب وضعیت روانی فرد است و به عواملی مانند سلامت و گرسنگی بستگی دارد."
+    },
+    {
+      "id": "english.lang:21572",
+      "target": "[NOT USED] افسرده"
+    },
+    {
+      "id": "english.lang:21573",
+      "target": "[NOT USED] این فرد بیش از توانش کار کرده و حالا از پا افتاده است. می‌رود بخوابد تا توانش را بازیابد."
+    },
+    {
+      "id": "english.lang:21574",
+      "target": "[NOT USED] ازپافتاده"
+    },
+    {
+      "id": "english.lang:21575",
+      "target": "[NOT USED] این فرد خوب استراحت کرده و آمادهٔ کار است."
+    },
+    {
+      "id": "english.lang:21576",
+      "target": "[NOT USED] استراحت‌کرده"
+    },
+    {
+      "id": "english.lang:21577",
+      "target": "[NOT USED] این فرد خسته است، اما فعلاً وضعش جدی نیست."
+    },
+    {
+      "id": "english.lang:21578",
+      "target": "[NOT USED] خسته"
+    },
+    {
+      "id": "english.lang:21579",
+      "target": "[NOT USED] این فرد بسیار خسته است و اگر از کار مرخص نشود، از پا می‌افتد."
+    },
+    {
+      "id": "english.lang:21580",
+      "target": "[NOT USED] بسیار خسته"
+    },
+    {
+      "id": "english.lang:21581",
+      "target": "[NOT USED] این فرد سردش است. اگر این وضع مدت زیادی ادامه پیدا کند، ممکن است به سلامتش آسیب بزند."
+    },
+    {
+      "id": "english.lang:21582",
+      "target": "[NOT USED] سردش است"
+    },
+    {
+      "id": "english.lang:21583",
+      "target": "[NOT USED] این فرد سرمای شدیدی را تحمل کرده و به‌شدت در خطر مرگ بر اثر سرماست!"
+    },
+    {
+      "id": "english.lang:21584",
+      "target": "[NOT USED] در حال یخ زدن"
+    },
+    {
+      "id": "english.lang:21585",
+      "target": "[NOT USED] این فرد خیلی سردش است و ممکن است به سلامتش آسیب برسد!"
+    },
+    {
+      "id": "english.lang:21586",
+      "target": "[NOT USED] خیلی سردش است"
+    },
+    {
+      "id": "english.lang:21587",
+      "target": "[NOT USED] این فرد گرمش است. چیزی کمیاب در این سرزمین بی‌رحم..."
+    },
+    {
+      "id": "english.lang:21588",
+      "target": "[NOT USED] گرمش است"
+    }
+  ],
+  "ordinaryGroups": [
+    "Population/ActionNames",
+    "Population/AgentTypes",
+    "Population/CitizenDisplayStatuses",
+    "Population/CitizenStates",
+    "Population/General",
+    "Population/Riots",
+    "Population/RoleNames",
+    "Population/SocialClasses",
+    "Population/Statistics"
+  ],
+  "schemaVersion": 1,
+  "siteLocale": "fa",
+  "sourceLocale": "en",
+  "modelSelection": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "sourceInventory": {
+    "path": "localization/source/english-occurrences.jsonl",
+    "sha256": "ab78e54cb50b095c8ef45cfe2e3cb4200dba2c00dc53bb8778b1e9aac9103230"
+  },
+  "localeGlossarySha256": "fea89466706d3a35649a94ea54c80a367dd3e7a9a0f3a3bf828af9be1970a91d"
+}

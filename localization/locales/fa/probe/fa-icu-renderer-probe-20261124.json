@@ -1,0 +1,127 @@
+{
+  "status": "Detached ICU checks passed; running-game renderer unverified.",
+  "library": "/usr/lib/libicucore.A.dylib",
+  "rendererSources": [
+    {
+      "path": "localization/locales/ar/probe/plain-mixed-renderer.patch",
+      "sha256": "9fa4edfaf6e1544339616e18ebbf48fe99d11dad8c98997b1b963e2c5035d8e4"
+    },
+    {
+      "path": "localization/locales/ar/probe/combined-color-renderer.patch",
+      "sha256": "064a96c93e4bdc75475fad3dc599ed1eb35a502e6ef136e9c263279acc372900"
+    }
+  ],
+  "reuseBoundary": {
+    "plain": "Existing Arabic mixed path declines U+200C.",
+    "styled": "Existing color path can reach layout emission with U+200C still present.",
+    "candidate": "Keep U+200C for shaping and bidi indexing, skip its drawable emission."
+  },
+  "joined": {
+    "logical": [
+      "U+0628",
+      "U+0628"
+    ],
+    "shaped": [
+      "U+FE91",
+      "U+FE90"
+    ]
+  },
+  "halfSpace": {
+    "logical": [
+      "U+0628",
+      "U+200C",
+      "U+0628"
+    ],
+    "shaped": [
+      "U+FE8F",
+      "U+200C",
+      "U+FE8F"
+    ],
+    "visible": [
+      "U+FE8F",
+      "U+FE8F"
+    ]
+  },
+  "persianContextualForms": {
+    "U+06CC": "U+FBFF",
+    "U+06A9": "U+FB91",
+    "U+06AF": "U+FB95",
+    "U+0686": "U+FB7D",
+    "U+067E": "U+FB59",
+    "U+0698": "U+FB8B"
+  },
+  "mixed": {
+    "logical": [
+      "U+0628",
+      "U+200C",
+      "U+0628",
+      "U+0020",
+      "U+0046",
+      "U+0050",
+      "U+002D",
+      "U+0031",
+      "U+0036",
+      "U+0031",
+      "U+0020",
+      "U+0028",
+      "U+0056",
+      "U+004E",
+      "U+0029",
+      "U+0020",
+      "U+06F1",
+      "U+06F2",
+      "U+06F3",
+      "U+0020",
+      "U+006B",
+      "U+0057",
+      "U+0020",
+      "U+060C",
+      "U+0020",
+      "U+2212",
+      "U+0034",
+      "U+0030",
+      "U+00B0",
+      "U+0043",
+      "U+061F"
+    ],
+    "visible": [
+      "U+061F",
+      "U+0046",
+      "U+0050",
+      "U+002D",
+      "U+0031",
+      "U+0036",
+      "U+0031",
+      "U+0020",
+      "U+0028",
+      "U+0056",
+      "U+004E",
+      "U+0029",
+      "U+0020",
+      "U+06F1",
+      "U+06F2",
+      "U+06F3",
+      "U+0020",
+      "U+006B",
+      "U+0057",
+      "U+0020",
+      "U+060C",
+      "U+0020",
+      "U+2212",
+      "U+0034",
+      "U+0030",
+      "U+00B0",
+      "U+0043",
+      "U+0020",
+      "U+FE8F",
+      "U+FE8F"
+    ]
+  },
+  "unverified": [
+    "style span attachment",
+    "wrapping and clipping",
+    "dynamic engine substitution",
+    "picker and restart",
+    "native display and glyph fallback"
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "siteLocale": "fa",
+  "platform": "GOG macOS x86_64 1.6.1",
+  "model": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "status": "Passed for bounded early representative paths",
+  "records": [
+    {
+      "requirement": "Independent picker selection, Apply and fresh restart",
+      "evidence": [
+        {
+          "path": "localization/locales/fa/probe/renderer-restart-20261124.json",
+          "sha256": "9fd1ccd73e29ec46e0e2d4c2ae519eae645b78729f433c39906608fb13786876"
+        }
+      ]
+    },
+    {
+      "requirement": "Logical archive and preservation of built-ins and prior VN packs",
+      "evidence": [
+        {
+          "path": "localization/locales/fa/probe/fa-logical-archive-probe-20261124.json",
+          "sha256": "bd968540fd0024bb29959cd8dd6d6cac3ceece7e08d40431f51a5eecc4a046a3"
+        }
+      ]
+    },
+    {
+      "requirement": "Logical Persian forms and joining",
+      "evidence": [
+        {
+          "path": "localization/locales/fa/probe/fa-icu-renderer-probe-20261124.json",
+          "sha256": "6e01bf6961d6ea1b392af28f9f724a6aa03ab584897ab3dd835f2503e832b828"
+        },
+        {
+          "path": "localization/locales/fa/probe/renderer-static-20261124.json",
+          "sha256": "758440578f0b32bdb84480ae958f08d3d78ce090992bbbc1a93e25010249282d"
+        }
+      ]
+    },
+    {
+      "requirement": "Rendered contextual, final and isolated Persian forms and half-space controls",
+      "evidence": [
+        {
+          "path": "localization/locales/fa/probe/narrow-graphics-glyphs-20261124.json",
+          "sha256": "1e1306d4f3f3ba62f544c550ba28d4d7d3cf7081f8bd2ae65247e068638597e6"
+        },
+        {
+          "path": "localization/locales/fa/probe/narrow-graphics-runtime-20261124.json",
+          "sha256": "6b7a2e9dcb214372a81c6d0dff3fbf60a2c56df6c90cae102e086124b07abcd3"
+        },
+        {
+          "path": "localization/locales/fa/probe/styled-zwnj-pixels-20261124.json",
+          "sha256": "65b25a694e0f20e401362244e3c44f3ad7cefa6f0b586e14f96150f6aa280338"
+        }
+      ]
+    },
+    {
+      "requirement": "Mixed direction, digit order, punctuation and multiline wrapping",
+      "evidence": [
+        {
+          "path": "localization/locales/fa/probe/wrap-hud-runtime-20261124.json",
+          "sha256": "8542af46bd28f7b386a5220fac015809f95ff7349bbc14f2fa67d2363fac9fdb"
+        },
+        {
+          "path": "localization/locales/fa/probe/wrapped-punctuation-runtime-20261124.json",
+          "sha256": "84455aa44a5f0b0ba5f64459151eafc46fc8f2605e8f2ef3689bb5a91a3cf526"
+        }
+      ]
+    },
+    {
+      "requirement": "Dynamic number and unit, small HUD, and progression after dialog",
+      "evidence": [
+        {
+          "path": "localization/locales/fa/probe/fixed-viewport-hud-20261124.json",
+          "sha256": "be76f5cc18f665af0798d3511643017e0d9157a730a5e70445e901b06a25d372"
+        },
+        {
+          "path": "localization/locales/fa/probe/narrow-hud-glyphs-20261124.json",
+          "sha256": "dee960981dbb38ea3fdef59174c578344da149ee4228aeb8906fb18394da4b92"
+        }
+      ]
+    },
+    {
+      "requirement": "Representative native fixed field and Persian number next to unit",
+      "evidence": [
+        {
+          "path": "localization/locales/fa/probe/native-hours-runtime-20261124.json",
+          "sha256": "c67219d4f894f7cb871512adc3607f167a9784a57958156bb65727d0477f6f9b"
+        }
+      ]
+    }
+  ],
+  "unverified": [
+    "Native consumers revealed sites, feedback and invalid status. The Working Hours capture covers one of four confirmed native display units.",
+    "Additional engine-specific paths including special-scene token handling, final subtitles and scrolling credits require their case evidence and final package runtime.",
+    "Final corpus and exact ZIP visual acceptance, other viewports, gameplay scenes and all narrow-field permutations."
+  ],
+  "nextGate": "Complete locale-specific conditional, dynamic and cinematic decisions and the required locale-entry checks before ordinary translation."
+}

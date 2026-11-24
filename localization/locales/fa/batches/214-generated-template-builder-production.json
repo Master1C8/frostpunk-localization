@@ -1,0 +1,663 @@
+{
+  "glossaryIds": [
+    "frostpunk-brazier",
+    "frostpunk-heat-zone",
+    "frostpunk-ventilation-plant",
+    "frostpunk-foundry",
+    "frostpunk-steel-composites",
+    "frostpunk-machine-shop",
+    "frostpunk-steam-exchangers",
+    "frostpunk-profiles-manufacture",
+    "frostpunk-structural-profiles",
+    "frostpunk-fishing-harbour",
+    "frostpunk-advanced-fishing-harbour",
+    "frostpunk-raw-food",
+    "frostpunk-docks",
+    "frostpunk-shaft-structure",
+    "frostpunk-generator",
+    "frostpunk-pressure-valves",
+    "frostpunk-tower-pumps",
+    "frostpunk-support-frame",
+    "frostpunk-core",
+    "frostpunk-steam-boiler",
+    "frostpunk-thermal-hull",
+    "frostpunk-foragers-quarters",
+    "frostpunk-foragers"
+  ],
+  "coordinatorEdit": "Reviewed the Builder production, docking and Generator construction templates by building. Checked exact repetitions across Endless and story components, kept the three distinct ventilation caps and dock tiers, and preserved the finished-pump descriptions that actually describe pipes. Carried all three formatted fields by prepared ID. Live layout remains pending.",
+  "ordinaryGroups": [
+    "Generated/Templates/GameEntities/Buildings/Builders/Brazier",
+    "Generated/Templates/GameEntities/Buildings/Builders/ConstructionSite/AirScrubber",
+    "Generated/Templates/GameEntities/Buildings/Builders/ConstructionSite/MetalPlateForge",
+    "Generated/Templates/GameEntities/Buildings/Builders/ConstructionSite/PipeFoundry",
+    "Generated/Templates/GameEntities/Buildings/Builders/ConstructionSite/ScaffoldingsManufacture",
+    "Generated/Templates/GameEntities/Buildings/Builders/Dock_Fishing",
+    "Generated/Templates/GameEntities/Buildings/Builders/Dock_Fishingv2",
+    "Generated/Templates/GameEntities/Buildings/Builders/Docks/DockFishingProper_LVL1",
+    "Generated/Templates/GameEntities/Buildings/Builders/Docks/DockFishingProper_LVL2",
+    "Generated/Templates/GameEntities/Buildings/Builders/Docks/DockProper_LVL1",
+    "Generated/Templates/GameEntities/Buildings/Builders/Docks/DockProper_LVL2",
+    "Generated/Templates/GameEntities/Buildings/Builders/Docks/DockProper_LVL3",
+    "Generated/Templates/GameEntities/Buildings/Builders/Endless/Gen01_ConstructionSite_Endless",
+    "Generated/Templates/GameEntities/Buildings/Builders/Endless/Gen01_ConstructionSite_Finished_Endless",
+    "Generated/Templates/GameEntities/Buildings/Builders/Endless/Gen02_PumpingSystem_Endless",
+    "Generated/Templates/GameEntities/Buildings/Builders/Endless/Gen02_PumpingSystem_Finished_Endless",
+    "Generated/Templates/GameEntities/Buildings/Builders/Endless/Gen02_SubmersiblePump_Endless",
+    "Generated/Templates/GameEntities/Buildings/Builders/Endless/Gen02_SubmersiblePump_Finished_Endless",
+    "Generated/Templates/GameEntities/Buildings/Builders/Endless/Gen03_Scaffolding_Endless",
+    "Generated/Templates/GameEntities/Buildings/Builders/Endless/Gen03_Scaffolding_Finished_Endless",
+    "Generated/Templates/GameEntities/Buildings/Builders/Endless/Gen04_Cauldron_Endless",
+    "Generated/Templates/GameEntities/Buildings/Builders/Endless/Gen04_Cauldron_Finished_Endless",
+    "Generated/Templates/GameEntities/Buildings/Builders/Endless/Gen05_Chimney_Endless",
+    "Generated/Templates/GameEntities/Buildings/Builders/Endless/Gen05_Chimney_Finished_Endless",
+    "Generated/Templates/GameEntities/Buildings/Builders/Endless/Gen06_Heater_Endless",
+    "Generated/Templates/GameEntities/Buildings/Builders/Endless/Gen06_Heater_Finished_Endless",
+    "Generated/Templates/GameEntities/Buildings/Builders/ForagersQuarters",
+    "Generated/Templates/GameEntities/Buildings/Builders/Generator/Gen01_ConstructionSite",
+    "Generated/Templates/GameEntities/Buildings/Builders/Generator/Gen01_ConstructionSite_Finished",
+    "Generated/Templates/GameEntities/Buildings/Builders/Generator/Gen02_PumpingSystem",
+    "Generated/Templates/GameEntities/Buildings/Builders/Generator/Gen02_PumpingSystem_Finished",
+    "Generated/Templates/GameEntities/Buildings/Builders/Generator/Gen02_SubmersiblePump",
+    "Generated/Templates/GameEntities/Buildings/Builders/Generator/Gen02_SubmersiblePump_Finished",
+    "Generated/Templates/GameEntities/Buildings/Builders/Generator/Gen03_Scaffolding",
+    "Generated/Templates/GameEntities/Buildings/Builders/Generator/Gen03_Scaffolding_Finished",
+    "Generated/Templates/GameEntities/Buildings/Builders/Generator/Gen04_Cauldron",
+    "Generated/Templates/GameEntities/Buildings/Builders/Generator/Gen04_Cauldron_Finished",
+    "Generated/Templates/GameEntities/Buildings/Builders/Generator/Gen05_Chimney",
+    "Generated/Templates/GameEntities/Buildings/Builders/Generator/Gen05_Chimney_Finished",
+    "Generated/Templates/GameEntities/Buildings/Builders/Generator/Gen06_Heater",
+    "Generated/Templates/GameEntities/Buildings/Builders/Generator/Gen06_Heater_Finished",
+    "Generated/Templates/GameEntities/Buildings/Builders/Generator/Gen06_Heater_Finished_Whole_Generator"
+  ],
+  "targets": [
+    {
+      "id": "english.lang:15496",
+      "target": "منقل"
+    },
+    {
+      "id": "english.lang:15497",
+      "target": "برای ایجاد محدوده‌های گرمایش منقل بسازید."
+    },
+    {
+      "id": "english.lang:15498",
+      "target": "|#color=4ac5e8| فقط می‌توان دو تأسیسات تهویه داشت |#defaultcolor|"
+    },
+    {
+      "id": "english.lang:15499",
+      "target": "|#color=4ac5e8| فقط می‌توان دو تأسیسات تهویه داشت |#defaultcolor|"
+    },
+    {
+      "id": "english.lang:15500",
+      "target": "|#color=4ac5e8| فقط می‌توان یک تأسیسات تهویه داشت |#defaultcolor|"
+    },
+    {
+      "id": "english.lang:15501",
+      "target": "|#color=4ac5e8| فقط می‌توان سه تأسیسات تهویه داشت |#defaultcolor|"
+    },
+    {
+      "id": "english.lang:15502",
+      "target": "|#color=4ac5e8| فقط می‌توان سه تأسیسات تهویه داشت |#defaultcolor|"
+    },
+    {
+      "id": "english.lang:15504",
+      "target": "|#color=4ac5e8| فقط می‌توان دو تأسیسات تهویه داشت |#defaultcolor|"
+    },
+    {
+      "id": "english.lang:15505",
+      "target": "|#color=4ac5e8| فقط می‌توان سه تأسیسات تهویه داشت |#defaultcolor|"
+    },
+    {
+      "id": "english.lang:15506",
+      "target": "|#color=4ac5e8| فقط می‌توان یک تأسیسات تهویه داشت |#defaultcolor|"
+    },
+    {
+      "id": "english.lang:15507",
+      "target": "تأسیسات تهویه"
+    },
+    {
+      "id": "english.lang:15508",
+      "target": "تأسیسات تهویه بسازید تا ایمنی سراسر محل ساخت‌وساز بهتر شود."
+    },
+    {
+      "id": "english.lang:15509",
+      "target": "این ساختمان هوای تازه را به سراسر محل ساخت‌وساز می‌رساند و ایمنی همهٔ محل‌های کار را بهتر می‌کند."
+    },
+    {
+      "id": "english.lang:15510",
+      "target": "هوای تازه را به سراسر محل ساخت‌وساز می‌رساند و ایمنی همهٔ محل‌های کار را بهتر می‌کند."
+    },
+    {
+      "id": "english.lang:15511",
+      "target": "تأسیسات تهویه"
+    },
+    {
+      "id": "english.lang:15512",
+      "target": "ایمنی سراسر محل ساخت‌وساز را بهتر می‌کند."
+    },
+    {
+      "id": "english.lang:15513",
+      "target": "ریخته‌گری پیشرفته‌ای که در آن آهن، زغال‌سنگ و کانی‌های کمیاب را ترکیب می‌کنند تا کامپوزیت‌های فولادی مقاوم در برابر گرما تولید کنند."
+    },
+    {
+      "id": "english.lang:15514",
+      "target": "ریخته‌گری"
+    },
+    {
+      "id": "english.lang:15515",
+      "target": "ریخته‌گری را بسازید تا کامپوزیت فولادی تولید کنید."
+    },
+    {
+      "id": "english.lang:15516",
+      "target": "ریخته‌گری پیشرفته‌ای که در آن آهن، زغال‌سنگ و کانی‌های کمیاب را ترکیب می‌کنند تا کامپوزیت‌های فولادی مقاوم در برابر گرما تولید کنند."
+    },
+    {
+      "id": "english.lang:15517",
+      "target": "کارخانه‌ای تخصصی که می‌توان در آن مبدل‌های بخار چندمنظوره تولید کرد."
+    },
+    {
+      "id": "english.lang:15518",
+      "target": "کارگاه ماشین‌سازی"
+    },
+    {
+      "id": "english.lang:15519",
+      "target": "کارگاه ماشین‌سازی را بسازید تا مبدل بخار تولید کنید."
+    },
+    {
+      "id": "english.lang:15520",
+      "target": "تأسیساتی تخصصی که می‌توان در آن مبدل‌های بخار چندمنظوره تولید کرد."
+    },
+    {
+      "id": "english.lang:15521",
+      "target": "کارخانه‌ای که می‌توان در آن پروفیل‌های سازه‌ای چندمنظوره تولید کرد."
+    },
+    {
+      "id": "english.lang:15522",
+      "target": "کارخانهٔ پروفیل"
+    },
+    {
+      "id": "english.lang:15523",
+      "target": "کارخانهٔ پروفیل را بسازید تا پروفیل سازه‌ای تولید کنید"
+    },
+    {
+      "id": "english.lang:15524",
+      "target": "کارخانه‌ای که می‌توان در آن پروفیل‌های سازه‌ای چندمنظوره تولید کرد."
+    },
+    {
+      "id": "english.lang:15525",
+      "target": "ماهیگیران از اینجا راهی دریای سردِ سرد می‌شوند تا ماهی بگیرند."
+    },
+    {
+      "id": "english.lang:15526",
+      "target": "بندر ماهیگیری"
+    },
+    {
+      "id": "english.lang:15527",
+      "target": "بندر ماهیگیری بسازید تا منبع پایداری برای غذای خام داشته باشید."
+    },
+    {
+      "id": "english.lang:15528",
+      "target": "ماهیگیران از اینجا راهی دریای سردِ سرد می‌شوند تا ماهی بگیرند."
+    },
+    {
+      "id": "english.lang:15529",
+      "target": "با طعمه و ابزار ماهیگیری بهتر، ماهیگیران می‌توانند صیدشان را به‌طور چشمگیری افزایش دهند."
+    },
+    {
+      "id": "english.lang:15530",
+      "target": "بندر ماهیگیری پیشرفته"
+    },
+    {
+      "id": "english.lang:15531",
+      "target": "بندر ماهیگیری پیشرفته بسازید تا غذای خام بسیار بیشتری به دست آورید."
+    },
+    {
+      "id": "english.lang:15532",
+      "target": "با طعمه و ابزار ماهیگیری بهتر، ماهیگیران می‌توانند صیدشان را به‌طور چشمگیری افزایش دهند."
+    },
+    {
+      "id": "english.lang:15533",
+      "target": "ماهیگیران از اینجا راهی دریای سردِ سرد می‌شوند تا ماهی بگیرند."
+    },
+    {
+      "id": "english.lang:15534",
+      "target": "بندر ماهیگیری"
+    },
+    {
+      "id": "english.lang:15535",
+      "target": "بندر ماهیگیری بسازید تا منبع پایداری برای غذای خام داشته باشید."
+    },
+    {
+      "id": "english.lang:15536",
+      "target": "ماهیگیران می‌توانند از آنجا راهی دریای سردِ سرد شوند و ماهی بگیرند."
+    },
+    {
+      "id": "english.lang:15537",
+      "target": "ماهیگیران از اینجا راهی دریای سردِ سرد می‌شوند تا ماهی بگیرند."
+    },
+    {
+      "id": "english.lang:15538",
+      "target": "بندر ماهیگیری"
+    },
+    {
+      "id": "english.lang:15539",
+      "target": "بندر ماهیگیری بسازید تا منبع پایداری برای غذای خام داشته باشید."
+    },
+    {
+      "id": "english.lang:15540",
+      "target": "ماهیگیران می‌توانند از آنجا راهی دریای سردِ سرد شوند و ماهی بگیرند."
+    },
+    {
+      "id": "english.lang:15541",
+      "target": "بار کشتی‌هایی که مواد اولیه را از منابع محلی می‌آورند، اینجا تخلیه می‌شود."
+    },
+    {
+      "id": "english.lang:15542",
+      "target": "اسکلهٔ ابتدایی"
+    },
+    {
+      "id": "english.lang:15543",
+      "target": "اسکلهٔ ابتدایی بسازید تا بتوانید منابع را از کشتی‌ها تخلیه کنید."
+    },
+    {
+      "id": "english.lang:15544",
+      "target": "می‌توان بار کشتی‌هایی را که مواد اولیه از منابع محلی می‌آورند، آنجا تخلیه کرد."
+    },
+    {
+      "id": "english.lang:15545",
+      "target": "کشتی‌هایی که حجم زیادی از مواد اولیه را از منابع محلی می‌آورند، اینجا با بازده بالا تخلیه می‌شوند."
+    },
+    {
+      "id": "english.lang:15546",
+      "target": "اسکلهٔ ارتقایافته"
+    },
+    {
+      "id": "english.lang:15547",
+      "target": "اسکلهٔ ارتقایافته بسازید تا بتوانید حجم زیادی از منابع را با بازده بالا از کشتی‌ها تخلیه کنید."
+    },
+    {
+      "id": "english.lang:15548",
+      "target": "کشتی‌هایی که حجم زیادی از مواد اولیه را از منابع محلی می‌آورند، آنجا با بازده بالا تخلیه می‌شوند."
+    },
+    {
+      "id": "english.lang:15549",
+      "target": "بار کشتی‌هایی که حجم عظیمی از مواد اولیه را از منابع محلی می‌آورند، اینجا با سرعت زیادی تخلیه می‌شود."
+    },
+    {
+      "id": "english.lang:15550",
+      "target": "اسکلهٔ پیشرفته"
+    },
+    {
+      "id": "english.lang:15551",
+      "target": "اسکلهٔ پیشرفته بسازید تا بتوانید حجم عظیمی از منابع را با سرعت زیاد از کشتی‌ها تخلیه کنید."
+    },
+    {
+      "id": "english.lang:15552",
+      "target": "می‌توان بار کشتی‌هایی را که حجم عظیمی از مواد اولیه را از منابع محلی می‌آورند، آنجا با سرعت زیادی تخلیه کرد."
+    },
+    {
+      "id": "english.lang:15553",
+      "target": "این سازه وزن عظیم مولد را تحمل می‌کند و نیروهای شدیدی را که هنگام کار مولد ایجاد می‌شوند به پی انتقال می‌دهد."
+    },
+    {
+      "id": "english.lang:15554",
+      "target": "سازهٔ چاه"
+    },
+    {
+      "id": "english.lang:15555",
+      "target": "این سازه وزن عظیم مولد را تحمل می‌کند و نیروهای شدیدی را که هنگام کار مولد ایجاد می‌شوند به پی انتقال می‌دهد."
+    },
+    {
+      "id": "english.lang:15556",
+      "target": "سازهٔ چاه"
+    },
+    {
+      "id": "english.lang:15557",
+      "target": "شیرهای بزرگی از فولاد مرغوب، جریان آب و بخار فوق‌گرم را هدایت می‌کنند تا فشار در محدودهٔ تعیین‌شده در طراحی بماند و مولد از جهش‌های دما در منبع در امان بماند."
+    },
+    {
+      "id": "english.lang:15558",
+      "target": "شیرهای فشار"
+    },
+    {
+      "id": "english.lang:15559",
+      "target": "شیرهای بزرگی از فولاد مرغوب، جریان آب و بخار فوق‌گرم را هدایت می‌کنند تا فشار در محدودهٔ تعیین‌شده در طراحی بماند و مولد از جهش‌های دما در منبع در امان بماند."
+    },
+    {
+      "id": "english.lang:15560",
+      "target": "شیرهای فشار"
+    },
+    {
+      "id": "english.lang:15561",
+      "target": "شیرهای بزرگی از فولاد مرغوب، جریان آب و بخار فوق‌گرم را هدایت می‌کنند تا فشار در محدودهٔ تعیین‌شده در طراحی بماند و مولد از جهش‌های دما در منبع در امان بماند."
+    },
+    {
+      "id": "english.lang:15562",
+      "target": "شیرهای فشار"
+    },
+    {
+      "id": "english.lang:15563",
+      "target": "شیرهای بزرگی از فولاد مرغوب، جریان آب و بخار فوق‌گرم را هدایت می‌کنند تا فشار در محدودهٔ تعیین‌شده در طراحی بماند و مولد از جهش‌های دما در منبع در امان بماند."
+    },
+    {
+      "id": "english.lang:15564",
+      "target": "شیرهای فشار"
+    },
+    {
+      "id": "english.lang:15565",
+      "target": "سامانه‌ای از پمپ‌های پرتوان که آب را با فشار به اعماق زمین می‌فرستند تا به بخار فوق‌گرم تبدیل شود."
+    },
+    {
+      "id": "english.lang:15566",
+      "target": "پمپ‌های برج"
+    },
+    {
+      "id": "english.lang:15567",
+      "target": "سامانه‌ای از پمپ‌های پرتوان که آب را با فشار به اعماق زمین می‌فرستند تا به بخار فوق‌گرم تبدیل شود."
+    },
+    {
+      "id": "english.lang:15568",
+      "target": "پمپ‌های برج"
+    },
+    {
+      "id": "english.lang:15569",
+      "target": "سامانهٔ لوله‌های بزرگ پرفشاری که بخار فوق‌گرم را از اعماق زمین می‌رسانند."
+    },
+    {
+      "id": "english.lang:15570",
+      "target": "پمپ‌های برج"
+    },
+    {
+      "id": "english.lang:15571",
+      "target": "سامانه‌ای از لوله‌های بزرگ پرفشاری که بخار فوق‌گرم را از اعماق زمین می‌رسانند."
+    },
+    {
+      "id": "english.lang:15572",
+      "target": "پمپ‌های برج"
+    },
+    {
+      "id": "english.lang:15573",
+      "target": "یکی از چارچوب‌های نگهدارنده که وزن دیگر اجزای مولد را تحمل خواهد کرد."
+    },
+    {
+      "id": "english.lang:15574",
+      "target": "چارچوب نگهدارنده"
+    },
+    {
+      "id": "english.lang:15575",
+      "target": "یکی از چارچوب‌های نگهدارنده که وزن دیگر اجزای مولد را تحمل خواهد کرد."
+    },
+    {
+      "id": "english.lang:15576",
+      "target": "چارچوب نگهدارنده"
+    },
+    {
+      "id": "english.lang:15577",
+      "target": "قلب مولد. اینجا نیروی بخار فوق‌گرم به صد جریان تقسیم می‌شود و برای به کار انداختن پمپ‌ها، روشن کردن شهر، گرم کردن خانه‌ها و به حرکت درآوردن کارخانه‌ها به کار می‌رود."
+    },
+    {
+      "id": "english.lang:15578",
+      "target": "هسته"
+    },
+    {
+      "id": "english.lang:15579",
+      "target": "دیگ بخار بزرگی که بخار پرفشار لازم برای به کار انداختن پمپ‌های مولد را تأمین می‌کند."
+    },
+    {
+      "id": "english.lang:15580",
+      "target": "دیگ بخار"
+    },
+    {
+      "id": "english.lang:15581",
+      "target": "این پوستهٔ عظیم روی قلب آتشین مولد را می‌پوشاند، بیشتر گرما را به داخل بازمی‌گرداند و بخشی از سامانهٔ کنترل دماست."
+    },
+    {
+      "id": "english.lang:15582",
+      "target": "پوستهٔ حرارتی"
+    },
+    {
+      "id": "english.lang:15583",
+      "target": "سامانه‌ای پیشرفته از مجراهای دود، گازهای حاصل از احتراق و گرمای اضافی را از راه این دودکش مرکزی خارج می‌کند."
+    },
+    {
+      "id": "english.lang:15584",
+      "target": "پوستهٔ حرارتی"
+    },
+    {
+      "id": "english.lang:15585",
+      "target": "این پوستهٔ عظیم روی قلب آتشین مولد را می‌پوشاند، بیشتر گرما را به داخل بازمی‌گرداند و بخشی از سامانهٔ کنترل دماست."
+    },
+    {
+      "id": "english.lang:15586",
+      "target": "پوستهٔ حرارتی"
+    },
+    {
+      "id": "english.lang:15587",
+      "target": "این پوستهٔ عظیم روی قلب آتشین مولد را می‌پوشاند، بیشتر گرما را به داخل بازمی‌گرداند و بخشی از سامانهٔ کنترل دماست."
+    },
+    {
+      "id": "english.lang:15588",
+      "target": "پوستهٔ حرارتی"
+    },
+    {
+      "id": "english.lang:15589",
+      "target": "فقط می‌توان یک اقامتگاه آذوقه‌یابان داشت"
+    },
+    {
+      "id": "english.lang:15590",
+      "target": "فقط می‌توان سه اقامتگاه آذوقه‌یابان داشت"
+    },
+    {
+      "id": "english.lang:15591",
+      "target": "فقط می‌توان دو اقامتگاه آذوقه‌یابان داشت"
+    },
+    {
+      "id": "english.lang:15593",
+      "target": "|#color=4ac5e8| فقط می‌توان یک اقامتگاه آذوقه‌یابان داشت |#defaultcolor|"
+    },
+    {
+      "id": "english.lang:15594",
+      "target": "|#color=4ac5e8| فقط می‌توان دو اقامتگاه آذوقه‌یابان داشت |#defaultcolor|"
+    },
+    {
+      "id": "english.lang:15595",
+      "target": "|#color=4ac5e8| فقط می‌توان سه اقامتگاه آذوقه‌یابان داشت |#defaultcolor|"
+    },
+    {
+      "id": "english.lang:15596",
+      "target": "اقامتگاه آذوقه‌یابان"
+    },
+    {
+      "id": "english.lang:15597",
+      "target": "گروه تازه‌ای از آذوقه‌یابان تشکیل دهید"
+    },
+    {
+      "id": "english.lang:15598",
+      "target": "این سازه وزن عظیم مولد را تحمل می‌کند و نیروهای شدیدی را که هنگام کار مولد ایجاد می‌شوند به پی انتقال می‌دهد."
+    },
+    {
+      "id": "english.lang:15599",
+      "target": "سازهٔ چاه"
+    },
+    {
+      "id": "english.lang:15600",
+      "target": "این سازه وزن عظیم مولد را تحمل می‌کند و نیروهای شدیدی را که هنگام کار مولد ایجاد می‌شوند به پی انتقال می‌دهد."
+    },
+    {
+      "id": "english.lang:15601",
+      "target": "این سازه وزن عظیم مولد را تحمل می‌کند و نیروهای شدیدی را که هنگام کار مولد ایجاد می‌شوند به پی انتقال می‌دهد."
+    },
+    {
+      "id": "english.lang:15602",
+      "target": "سازهٔ چاه"
+    },
+    {
+      "id": "english.lang:15603",
+      "target": "شیرهای بزرگی از فولاد مرغوب، جریان آب و بخار فوق‌گرم را هدایت می‌کنند تا فشار در محدودهٔ تعیین‌شده در طراحی بماند و مولد از جهش‌های دما در منبع در امان بماند."
+    },
+    {
+      "id": "english.lang:15604",
+      "target": "شیرهای فشار"
+    },
+    {
+      "id": "english.lang:15605",
+      "target": "شیرهای بزرگی از فولاد مرغوب، جریان آب و بخار فوق‌گرم را هدایت می‌کنند تا فشار در محدودهٔ تعیین‌شده در طراحی بماند و مولد از جهش‌های دما در منبع در امان بماند."
+    },
+    {
+      "id": "english.lang:15606",
+      "target": "شیرهای فشار"
+    },
+    {
+      "id": "english.lang:15607",
+      "target": "شیرهای بزرگی از فولاد مرغوب، جریان آب و بخار فوق‌گرم را هدایت می‌کنند تا فشار در محدودهٔ تعیین‌شده در طراحی بماند و مولد از جهش‌های دما در منبع در امان بماند."
+    },
+    {
+      "id": "english.lang:15608",
+      "target": "شیرهای بزرگی از فولاد مرغوب، جریان آب و بخار فوق‌گرم را هدایت می‌کنند تا فشار در محدودهٔ تعیین‌شده در طراحی بماند و مولد از جهش‌های دما در منبع در امان بماند."
+    },
+    {
+      "id": "english.lang:15609",
+      "target": "شیرهای فشار"
+    },
+    {
+      "id": "english.lang:15610",
+      "target": "شیرهای بزرگی از فولاد مرغوب، جریان آب و بخار فوق‌گرم را هدایت می‌کنند تا فشار در محدودهٔ تعیین‌شده در طراحی بماند و مولد از جهش‌های دما در منبع در امان بماند."
+    },
+    {
+      "id": "english.lang:15611",
+      "target": "شیرهای فشار"
+    },
+    {
+      "id": "english.lang:15612",
+      "target": "سامانه‌ای از پمپ‌های پرتوان که آب را با فشار به اعماق زمین می‌فرستند تا به بخار فوق‌گرم تبدیل شود."
+    },
+    {
+      "id": "english.lang:15613",
+      "target": "پمپ‌های برج"
+    },
+    {
+      "id": "english.lang:15614",
+      "target": "سامانه‌ای از پمپ‌های پرتوان که آب را با فشار به اعماق زمین می‌فرستند تا به بخار فوق‌گرم تبدیل شود."
+    },
+    {
+      "id": "english.lang:15615",
+      "target": "پمپ‌های برج"
+    },
+    {
+      "id": "english.lang:15616",
+      "target": "سامانه‌ای از پمپ‌های پرتوان که آب را با فشار به اعماق زمین می‌فرستند تا به بخار فوق‌گرم تبدیل شود."
+    },
+    {
+      "id": "english.lang:15617",
+      "target": "سامانه‌ای از پمپ‌های پرتوان که آب را با فشار به اعماق زمین می‌فرستند تا به بخار فوق‌گرم تبدیل شود."
+    },
+    {
+      "id": "english.lang:15618",
+      "target": "پمپ‌های برج"
+    },
+    {
+      "id": "english.lang:15619",
+      "target": "سامانه‌ای از پمپ‌های پرتوان که آب را با فشار به اعماق زمین می‌فرستند تا به بخار فوق‌گرم تبدیل شود."
+    },
+    {
+      "id": "english.lang:15620",
+      "target": "پمپ‌های برج"
+    },
+    {
+      "id": "english.lang:15621",
+      "target": "یکی از چارچوب‌های نگهدارنده که وزن دیگر اجزای مولد را تحمل خواهد کرد."
+    },
+    {
+      "id": "english.lang:15622",
+      "target": "چارچوب نگهدارنده"
+    },
+    {
+      "id": "english.lang:15623",
+      "target": "یکی از چارچوب‌های نگهدارنده که وزن دیگر اجزای مولد را تحمل خواهد کرد."
+    },
+    {
+      "id": "english.lang:15624",
+      "target": "یکی از چارچوب‌های نگهدارنده که وزن دیگر اجزای مولد را تحمل خواهد کرد."
+    },
+    {
+      "id": "english.lang:15625",
+      "target": "چارچوب نگهدارنده"
+    },
+    {
+      "id": "english.lang:15626",
+      "target": "قلب مولد. اینجا نیروی بخار فوق‌گرم به صد جریان تقسیم می‌شود و برای به کار انداختن پمپ‌ها، روشن کردن شهر، گرم کردن خانه‌ها و به حرکت درآوردن کارخانه‌ها به کار می‌رود."
+    },
+    {
+      "id": "english.lang:15627",
+      "target": "هسته"
+    },
+    {
+      "id": "english.lang:15628",
+      "target": "قلب مولد. اینجا نیروی بخار فوق‌گرم به صد جریان تقسیم می‌شود و برای به کار انداختن پمپ‌ها، روشن کردن شهر، گرم کردن خانه‌ها و به حرکت درآوردن کارخانه‌ها به کار می‌رود."
+    },
+    {
+      "id": "english.lang:15629",
+      "target": "قلب مولد. اینجا نیروی بخار فوق‌گرم به صد جریان تقسیم می‌شود و برای به کار انداختن پمپ‌ها، روشن کردن شهر، گرم کردن خانه‌ها و به حرکت درآوردن کارخانه‌ها به کار می‌رود."
+    },
+    {
+      "id": "english.lang:15630",
+      "target": "هسته"
+    },
+    {
+      "id": "english.lang:15631",
+      "target": "این پوستهٔ عظیم روی قلب آتشین مولد را می‌پوشاند، بیشتر گرما را به داخل بازمی‌گرداند و بخشی از سامانهٔ کنترل دماست."
+    },
+    {
+      "id": "english.lang:15632",
+      "target": "پوستهٔ حرارتی"
+    },
+    {
+      "id": "english.lang:15633",
+      "target": "این پوستهٔ عظیم روی قلب آتشین مولد را می‌پوشاند، بیشتر گرما را به داخل بازمی‌گرداند و بخشی از سامانهٔ کنترل دماست."
+    },
+    {
+      "id": "english.lang:15634",
+      "target": "این پوستهٔ عظیم روی قلب آتشین مولد را می‌پوشاند، بیشتر گرما را به داخل بازمی‌گرداند و بخشی از سامانهٔ کنترل دماست."
+    },
+    {
+      "id": "english.lang:15635",
+      "target": "پوستهٔ حرارتی"
+    },
+    {
+      "id": "english.lang:15636",
+      "target": "این پوستهٔ عظیم روی قلب آتشین مولد را می‌پوشاند، بیشتر گرما را به داخل بازمی‌گرداند و بخشی از سامانهٔ کنترل دماست."
+    },
+    {
+      "id": "english.lang:15637",
+      "target": "پوستهٔ حرارتی"
+    },
+    {
+      "id": "english.lang:15638",
+      "target": "این پوستهٔ عظیم روی قلب آتشین مولد را می‌پوشاند، بیشتر گرما را به داخل بازمی‌گرداند و بخشی از سامانهٔ کنترل دماست."
+    },
+    {
+      "id": "english.lang:15639",
+      "target": "این پوستهٔ عظیم روی قلب آتشین مولد را می‌پوشاند، بیشتر گرما را به داخل بازمی‌گرداند و بخشی از سامانهٔ کنترل دماست."
+    },
+    {
+      "id": "english.lang:15640",
+      "target": "پوستهٔ حرارتی"
+    },
+    {
+      "id": "english.lang:15641",
+      "target": "مولد"
+    }
+  ],
+  "schemaVersion": 1,
+  "siteLocale": "fa",
+  "sourceLocale": "en",
+  "modelSelection": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "sourceInventory": {
+    "path": "localization/source/english-occurrences.jsonl",
+    "sha256": "ab78e54cb50b095c8ef45cfe2e3cb4200dba2c00dc53bb8778b1e9aac9103230"
+  },
+  "localeGlossarySha256": "fea89466706d3a35649a94ea54c80a367dd3e7a9a0f3a3bf828af9be1970a91d"
+}

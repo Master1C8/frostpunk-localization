@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "locale": "fa",
+  "field": "english.lang:22254",
+  "logicalFixture": "ی ک بی بک FP 1920×1080",
+  "build": {
+    "path": "dist/fa-narrow-glyph-probe-20261124/receipt.json",
+    "sha256": "7a1628c617085bfc87ae6d296a2618c0014bdfe6cb54c24d064ff91913e1fe68"
+  },
+  "buildScript": {
+    "path": "dist/fa-narrow-glyph-probe-20261124/build.py",
+    "sha256": "76fde9dc85a3cb1bebe6aa6f620a23920cadc692f729013803d8b20c50340f47"
+  },
+  "runtimeDriver": {
+    "path": "dist/fa-narrow-glyph-probe-20261124/run.py",
+    "sha256": "33cfc1b2ec7c88e9fedda35d2b4f3afce13699faf6bd910abcf840bc8e4d0eab"
+  },
+  "shapeHarness": {
+    "path": "dist/fa-narrow-glyph-probe-20261124/shape-isolated.cpp",
+    "sha256": "0f1704075ac563bf17af4377c76555532616e9c5ef2b79d9637e7e365920fb9a"
+  },
+  "visualCodepoints": {
+    "path": "dist/fa-narrow-glyph-probe-20261124/shape-isolated.txt",
+    "sha256": "35db38f1f5814d674b2e66b6d0b197e92b741950923f9a37e4a42f5ddd74cf87"
+  },
+  "pixelMethod": {
+    "path": "dist/fa-narrow-glyph-probe-20261124/measure-isolated.py",
+    "sha256": "42765345038681266901fbbc04990ef8f53629609502fbf1a7ec90d6282cbe9d"
+  },
+  "differentFixtureControl": {
+    "path": "dist/fa-narrow-glyph-probe-20261124/measure-isolated-negative.json",
+    "sha256": "b7c19fc65000b31ab8e893ba3c84822b83773499a6c06c1e2118631f29eabdab"
+  },
+  "staticStatus": "Passed. Changed one Persian probe text record and derived signature. Other language payloads, original engine, signed derivative, native descriptor, renderer and atlases were preserved.",
+  "runtimeStatus": "Fixed-viewport retry passed. Captured Graphics while inactive and verified scoped glyph and edge evidence.",
+  "usage": {
+    "scope": "Coordinator active turn through recorded cutoff, including earlier Working Hours analysis and later Graphics checks. Final reporting tail excluded.",
+    "model": "openai/gpt-6.2-sol",
+    "reasoning": "medium",
+    "baseline": "2026-11-24T03:41:09.539Z",
+    "cutoff": "2026-11-24T03:51:20.010Z",
+    "measuredTokenDelta": {
+      "input_tokens": 5348028,
+      "cached_input_tokens": 5262464,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 15027,
+      "reasoning_output_tokens": 2585,
+      "total_tokens": 5363055
+    }
+  },
+  "attempts": [
+    {
+      "status": "stopped at background input guard",
+      "pid": 17324,
+      "processFinal": {
+        "path": "localization/runtime/fa-narrow-glyph-probe-20261124/process-final.json",
+        "sha256": "b91ef7349ed18e971527868d900179f03f9cc2201a2b3b8a4ebefc284c2cda81"
+      },
+      "startupSample": {
+        "path": "localization/runtime/fa-narrow-glyph-probe-20261124/startup-sample.txt",
+        "sha256": "4b9e9cdd2f08cf5bd385bef575a4521c7304d254e39deda33d37e43cec22cf65"
+      },
+      "startupLog": {
+        "path": "localization/runtime/fa-narrow-glyph-probe-20261124/stdout.log",
+        "sha256": "fb4801b3b6a344f24fbf7ea7eeaa0f39e3dd9569718ae6739170cbc3d9eaf3b1"
+      },
+      "driverLog": {
+        "path": "localization/runtime/fa-narrow-glyph-probe-20261124/driver.log",
+        "sha256": "94c4feb80bac4a68e475447a9461e775ff0a25f91c01a7aa4142aad4f6acc833"
+      },
+      "observed": "The window was on-screen. AppKit reported PID 17324 both active and foreground. The guard sent no input. The task-owned process exited cleanly.",
+      "boundary": "Initial Rosetta-only sample preceded eventual renderer initialization. It did not establish a renderer failure."
+    }
+  ],
+  "nextProbe": {
+    "driver": {
+      "path": "dist/fa-narrow-glyph-probe-20261124/run-fixed.py",
+      "sha256": "c4bf9b0cc0161fefc974f3869891449d25a88c6bde77e9521276d0c2e704fbf8"
+    },
+    "status": "Launched and completed in a fresh isolated profile.",
+    "changedInput": "Reuse the verified fixed background viewport helper, which suppresses SDL_RaiseWindow. Use the same signed application bytes and a fresh isolated profile."
+  },
+  "latestTurnUsage": {
+    "scope": "Coordinator session through recorded cutoff. Final reporting tail excluded.",
+    "baseline": "2026-11-24T03:51:47.267Z",
+    "cutoff": "2026-11-24T04:03:47.002Z",
+    "measuredTokenDelta": {
+      "input_tokens": 9136019,
+      "cached_input_tokens": 9062144,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 23393,
+      "reasoning_output_tokens": 4039,
+      "total_tokens": 9159412
+    }
+  },
+  "fixedViewportResult": {
+    "path": "localization/locales/fa/probe/narrow-graphics-runtime-20261124.json",
+    "sha256": "6b7a2e9dcb214372a81c6d0dff3fbf60a2c56df6c90cae102e086124b07abcd3"
+  }
+}

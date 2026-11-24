@@ -1,0 +1,333 @@
+{
+  "schemaVersion": 1,
+  "baseline": {
+    "path": "dist/fa-semantic-baseline-20261124/manifest.json",
+    "sha256": "cf4f447905eed38d78f61a16657bc98ee3f56dca24682a14e41cfcf6cd3ae3cc"
+  },
+  "coverage": {
+    "path": "localization/locales/fa/audit/full-reading-verification.json",
+    "sha256": "0ee43d77cc29d29d1e8f18682edb127d30ac7923a1b92a5c7efb0176aec5e71e"
+  },
+  "model": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "decisions": [
+    {
+      "id": "english.lang:2736",
+      "decision": "accept",
+      "sourceUtf16Sha256": "a818f37da2a426e2accaa631d03903260485574224bc753e2d6ab9135850f8f3",
+      "reviewedTargetUtf16Sha256": "e5c885b0d6dee112ac412154ae0612e8de04f0434f4554f26845224bce96cef1",
+      "proposalUtf16Sha256": "621c237f985b43528d0fe33f0dd27a2eb82fb86dc3c683f0ec189ad6946d4cb7",
+      "proposalReceipt": {
+        "path": "localization/locales/fa/audit/semantic-050.json",
+        "sha256": "0d50eab694ed31eab509c32a991fa87dc8e58f2a619dab7c538ef6ecd7947c02"
+      },
+      "target": "قربان، مایع خنک‌کنندهٔ اضطراری که برای مسدود کردن منبع ریختیم مؤثر بود و گرما و انتشار بخارهای سمی را کاهش داد. کارگران از چاه بیرون می‌آیند و به‌سختی نفس می‌کشند. زبانشان از تشکر قاصر است. اگر به‌موقع دست به کار نمی‌شدید، ممکن بود ماجرا جور دیگری تمام شود.\n\nاما مهندسان نگران‌اند: «قربان، برآورد ما این است که توان موجود 30-40% کم شده. مولد هرگز به سطح گرمایشی که برایش طراحی شده نمی‌رسد.»",
+      "reason": "The rescued crew struggles to breathe, while the engineer estimate remains an attributed range.",
+      "relatedIds": [
+        "english.lang:2727"
+      ]
+    },
+    {
+      "id": "english.lang:2751",
+      "decision": "accept",
+      "sourceUtf16Sha256": "5ce3c9c1f8c16939f1e4178da79abcf63f10316722a1012597a5f5919608b143",
+      "reviewedTargetUtf16Sha256": "ca30ae0ece6252c82ba2f02c8fbfbf83cd3246d617f06aabac66745dbbf29f4b",
+      "proposalUtf16Sha256": "ad903ca0f5f4a01ca60896ece0305b19f336911c325b6d1fdf972d08bae328b9",
+      "proposalReceipt": {
+        "path": "localization/locales/fa/audit/semantic-050.json",
+        "sha256": "0d50eab694ed31eab509c32a991fa87dc8e58f2a619dab7c538ef6ecd7947c02"
+      },
+      "target": "قربان، گزارش رسیده که چند نفر سر کار از هوش رفته‌اند یا دچار تب خطرناکی شده‌اند. انگار داروهایی که در داروخانه به آن‌ها می‌دهند دیگر رویشان اثر ندارد. بعضی از امدادگران پزشکی فکر می‌کنند بهتر است به روش معمول درمانشان کنیم. نظر شما چیست؟",
+      "reason": "Use natural Persian for developing a dangerous fever while retaining the Dispensary title from the approved glossary.",
+      "relatedIds": [
+        "english.lang:2738",
+        "english.lang:2742",
+        "english.lang:2746",
+        "english.lang:12126",
+        "english.lang:20455"
+      ]
+    },
+    {
+      "id": "english.lang:2763",
+      "decision": "revise",
+      "sourceUtf16Sha256": "486d724cd1bc532dd8c0e64f26919a0c6342d71448106d412f2fc4ddb44880e3",
+      "reviewedTargetUtf16Sha256": "8f2001afefedd0ae6f68e5a294071e1b7f7da10ffe18963c9fc92d06ed38a98c",
+      "proposalUtf16Sha256": "92ce678247fde38f10272328f1826f31073000d76ea14ae24a0ef574f50b2e13",
+      "proposalReceipt": {
+        "path": "localization/locales/fa/audit/semantic-050.json",
+        "sha256": "0d50eab694ed31eab509c32a991fa87dc8e58f2a619dab7c538ef6ecd7947c02"
+      },
+      "target": "برای پزشکی که عضو آن بیمار درمانده را قطع کرد، یادداشتی گذاشته‌اند: «ممنونم. درد وحشتناکی داشتم و ترس نمی‌گذاشت درست فکر کنم. اگر به انتخابم عمل کرده بودم، خودم و خانواده‌ام را به نابودی می‌کشاندم. درست است که عضوی از بدنم را از دست داده‌ام، اما زنده می‌مانم. فقط امیدوارم شرکت مرا به حال خودم رها نکند.»",
+      "reason": "Keep fear impairing judgement in this first-person note, the counterfactual for both patient and family, and the uncertainty about company support.",
+      "relatedIds": [
+        "english.lang:2780",
+        "english.lang:2933",
+        "english.lang:2940"
+      ]
+    },
+    {
+      "id": "english.lang:2780",
+      "decision": "accept",
+      "sourceUtf16Sha256": "71feb83802c9f4fb7817c6c7c581d5a3f7c0814f8100a820efa2cfdd86230932",
+      "reviewedTargetUtf16Sha256": "33e9f79c6e1b34f7949ea00f0b7518609041ad34794927e83f058ed34c3a0a70",
+      "proposalUtf16Sha256": "27092f71b73b4f3e384990ac9ebf83b5808960e2f7596034d5aacd326771f803",
+      "proposalReceipt": {
+        "path": "localization/locales/fa/audit/semantic-051.json",
+        "sha256": "838f035b8ae3f3ac96300125306c1aae669238cdfee7cff5930f720d5cbdb340"
+      },
+      "target": "قربان، گروه درمان با مشکلی روبه‌رو شده است. مردی با قطع عضو مخالفت می‌کند، با اینکه زخمش دارد دچار قانقاریا می‌شود. \nمی‌گوید سربار خانواده‌اش نمی‌شود و برایشان بهتر است که او بمیرد تا بتوانند از شرکت غرامت بگیرند. ",
+      "reason": "The infection has begun and the speaker believes his family would benefit from compensation. Preserve the attributed belief and source whitespace.",
+      "relatedIds": [
+        "english.lang:2763",
+        "english.lang:2933",
+        "english.lang:2940"
+      ]
+    },
+    {
+      "id": "english.lang:2813",
+      "decision": "accept",
+      "sourceUtf16Sha256": "ff958f5b5b02823ae179187be343db0bb28b89e1d370ec02dd59fe403f090365",
+      "reviewedTargetUtf16Sha256": "73d0b466170a9cd2ab1cf11d642b6f476dd31d288b16bb71ab9df2b63b2b5307",
+      "proposalUtf16Sha256": "f7e9865ca3066ceb6ab97cb24924edfe04a2255af49162f476e40363efd1a55f",
+      "proposalReceipt": {
+        "path": "localization/locales/fa/audit/semantic-051.json",
+        "sha256": "838f035b8ae3f3ac96300125306c1aae669238cdfee7cff5930f720d5cbdb340"
+      },
+      "target": "آتش‌سوزی دیگری کارگاه را فرا گرفت، اما این بار آتش‌افروز وسط نوبت کاری دست به کار شد. به لطف تمرین‌های ایمنی، همه به‌موقع بیرون رفتند، اما 10 نفر از مردممان به‌شدت سوختند. کارگران عصبانی‌اند: «رئیس باید جلوی آتش‌افروزی را بگیرد! به نیروی شبه‌نظامی نیاز داریم!»\n\nبخش قابل‌توجهی از پیشرفت ساخت‌وساز از دست رفته و کارگاه پر از آوار آتش‌سوزی است. اولویت شما چیست؟",
+      "reason": "The safe and fatal outcomes report loss of construction progress. Leave their differing serious injuries and confirmed deaths intact.",
+      "relatedIds": [
+        "english.lang:2821",
+        "english.lang:2842",
+        "english.lang:2849"
+      ]
+    },
+    {
+      "id": "english.lang:2821",
+      "decision": "accept",
+      "sourceUtf16Sha256": "734e4ea8a266bfb41d0595d44caea7f0c2565cc72817c33303363d18648c575a",
+      "reviewedTargetUtf16Sha256": "d2a2c1177f3a673605bc9f59f46604fa3447d43bfeab0f6b5859f19c526b3343",
+      "proposalUtf16Sha256": "ec370ab45e34c060ae75bb739748e9711802aadde4900bb6efeb3ccdcd9961ae",
+      "proposalReceipt": {
+        "path": "localization/locales/fa/audit/semantic-051.json",
+        "sha256": "838f035b8ae3f3ac96300125306c1aae669238cdfee7cff5930f720d5cbdb340"
+      },
+      "target": "آتش‌افروز باز در کارگاه دست به کار شد، این بار در ساعت کار. مردم سراسیمه از شعله‌ها گریختند و 10 نفر در آتش جان باختند. کارگران خشمگین‌اند: «خونشان به گردن رئیس است! برای جلوگیری از آتش‌افروزی نیروی شبه‌نظامی لازم داریم و برای جلوگیری از تلفات باید ایمنی بهتر شود!»\n\nبخش قابل‌توجهی از پیشرفت ساخت‌وساز از دست رفته و کارگاه پر از آوار آتش‌سوزی است. اولویت شما چیست؟",
+      "reason": "The safe and fatal outcomes report loss of construction progress. Leave their differing serious injuries and confirmed deaths intact.",
+      "relatedIds": [
+        "english.lang:2813",
+        "english.lang:2842",
+        "english.lang:2849"
+      ]
+    },
+    {
+      "id": "english.lang:2828",
+      "decision": "accept",
+      "sourceUtf16Sha256": "b024e9d68fe1cba6b3874b92978042b054be744afaff550d79ee95f8e0053cf8",
+      "reviewedTargetUtf16Sha256": "65d22d0a3fdf90461cba4a44e1da8042baf05148177738de3f84c3cb8b80bd0c",
+      "proposalUtf16Sha256": "eb9011c2aafce37f95dc3f4c37f461d954731c249aa6021d4864f0c5656595fa",
+      "proposalReceipt": {
+        "path": "localization/locales/fa/audit/semantic-051.json",
+        "sha256": "838f035b8ae3f3ac96300125306c1aae669238cdfee7cff5930f720d5cbdb340"
+      },
+      "target": "گروهی از نمایندگان شورای کارگران نزدتان می‌آیند تا دربارهٔ ایمنی مولد حرف بزنند: «مردم نگران‌اند. حالا می‌دانیم خائنانی بینمان پنهان شده‌اند. مرتجعان برای حفظ نظم کهنه از هیچ کاری دریغ نمی‌کنند و در این راه بشر را به نابودی می‌کشانند! چیزهای زیادی در خطر است. باید نیروی شبه‌نظامی مسلح تشکیل دهیم و در اردوگاه گشت بزنیم.»",
+      "reason": "The accusation predicts that pursuing the old order will doom humanity. Keep it framed as the workers' claim.",
+      "relatedIds": []
+    },
+    {
+      "id": "english.lang:2842",
+      "decision": "revise",
+      "sourceUtf16Sha256": "cf77e939509bea4623b8920e4273356d2312b57736484009b4c36fc481fd130d",
+      "reviewedTargetUtf16Sha256": "8d186b5bd2b3f043a7a1041d4d9bbfdb95e78d15d6345e4f8b61a620f6d3c817",
+      "proposalUtf16Sha256": "5b72760645e3ae83b8fa3e1c01945d7c5d72d36d611870377e449684c8627096",
+      "proposalReceipt": {
+        "path": "localization/locales/fa/audit/semantic-052.json",
+        "sha256": "57ca01e7495d24760777e703a244794fec172ccc11420e68590e93fa88c6eacc"
+      },
+      "target": "آتش‌سوزی کارگاه را ویران کرد. خوشبختانه آتش بعد از ساعت کار شروع شد و کسی آسیب ندید. سرعت گسترش آتش احتمال عمدی بودن آن را مطرح می‌کند. مردم می‌گویند کمی پیش از آتش‌سوزی کسی را دیده‌اند که اطراف کارگاه پرسه می‌زد. \n\nاندکی از پیشرفت ساخت‌وساز از دست رفته و کارگاه پر از آوار آتش‌سوزی است. اولویت شما چیست؟",
+      "reason": "Use natural wording for the outbreak after working hours. Preserve the progress loss, uncertainty about arson and line boundary whitespace.",
+      "relatedIds": [
+        "english.lang:2813",
+        "english.lang:2821",
+        "english.lang:2849"
+      ]
+    },
+    {
+      "id": "english.lang:2849",
+      "decision": "accept",
+      "sourceUtf16Sha256": "5048dab589227e9552570a0cc63120ac17685d67a58b0cc35f8e39b169adf1ec",
+      "reviewedTargetUtf16Sha256": "d42caea4a17ee99cd063d5e57784c161d124e292eaa94f10f10bd4d0d1e1d08d",
+      "proposalUtf16Sha256": "d0a492556312fb0a0031b48b0408cfe28d1a9cd2cd39c1432a207d6a8128b7f5",
+      "proposalReceipt": {
+        "path": "localization/locales/fa/audit/semantic-052.json",
+        "sha256": "57ca01e7495d24760777e703a244794fec172ccc11420e68590e93fa88c6eacc"
+      },
+      "target": "آتش‌سوزی کارگاه را ویران کرد و چند کارگر زخمی شدند. سرعت گسترش آتش احتمال عمدی بودن آن را مطرح می‌کند. مردم می‌گویند کمی پیش از آتش‌سوزی کسی را دیده‌اند که اطراف کارگاه پرسه می‌زد. \n\nاندکی از پیشرفت ساخت‌وساز از دست رفته و کارگاه پر از آوار آتش‌سوزی است. اولویت شما چیست؟",
+      "reason": "The injuries, uncertain arson and sighting remain distinct. The setback itself is a slight reduction of existing progress.",
+      "relatedIds": [
+        "english.lang:2813",
+        "english.lang:2821",
+        "english.lang:2842"
+      ]
+    },
+    {
+      "id": "english.lang:2896",
+      "decision": "accept",
+      "sourceUtf16Sha256": "67f2c291a48e77f068e5db1b6cbb03c11cc3b60305a62adc28093b5510d1f07e",
+      "reviewedTargetUtf16Sha256": "bc9b5e675f0a5ebcc27f9126ae4fe62d32d7d6f50a17d86cc5fcd86dab1dd96d",
+      "proposalUtf16Sha256": "5af54d55c2b7ff5881464e5574bc9641c063359df5a03a97483f2a2427488edf",
+      "proposalReceipt": {
+        "path": "localization/locales/fa/audit/semantic-053.json",
+        "sha256": "be9a556cb37ae7cf685542a2e116bdd53a3d0d325f6176eca0cb7c2b99387e85"
+      },
+      "target": "مردم دفعات بیشتری بیمار می‌شوند\nنارضایتی افزایش می‌یابد\n",
+      "reason": "The choice raises the frequency of sickness. Preserve the increase in discontent and the trailing linebreak.",
+      "relatedIds": [
+        "english.lang:2898",
+        "english.lang:2900"
+      ]
+    },
+    {
+      "id": "english.lang:2898",
+      "decision": "accept",
+      "sourceUtf16Sha256": "ba386bac9e7131bf0746cdb7991e0cede9e541e02eb635cf92c6f62766aadebd",
+      "reviewedTargetUtf16Sha256": "91adeb675555015f2ee59c774750876d896d944b306524bdd2b49f3f4e0277c1",
+      "proposalUtf16Sha256": "c8fb3c40babf90091aacc4692def019fb8a0929c17da78f8cccb2f8f5264c2e6",
+      "proposalReceipt": {
+        "path": "localization/locales/fa/audit/semantic-053.json",
+        "sha256": "be9a556cb37ae7cf685542a2e116bdd53a3d0d325f6176eca0cb7c2b99387e85"
+      },
+      "target": "زنان تن‌فروش مبتلا در شمار بیماران بدحال قرار می‌گیرند\nنارضایتی افزایش می‌یابد\n",
+      "reason": "These decision results set different treatment-status categories. Keep the game rules distinct and preserve the differing discontent increases.",
+      "relatedIds": [
+        "english.lang:2896",
+        "english.lang:2900",
+        "english.lang:2901",
+        "english.lang:2902",
+        "english.lang:2905"
+      ]
+    },
+    {
+      "id": "english.lang:2900",
+      "decision": "accept",
+      "sourceUtf16Sha256": "9a704f4dd872dbfc8abcaa2afbecd5fe85627e23a53353536dd3dca54e9d28d6",
+      "reviewedTargetUtf16Sha256": "18f32314f33b298aba0180e8853f350b79e02e7d7bf069b9dcc8299e5eb10260",
+      "proposalUtf16Sha256": "7e4ad2d634c072f5366b145fd85c0a8a6a406ce878a7868894553bc1a5b63c7c",
+      "proposalReceipt": {
+        "path": "localization/locales/fa/audit/semantic-053.json",
+        "sha256": "be9a556cb37ae7cf685542a2e116bdd53a3d0d325f6176eca0cb7c2b99387e85"
+      },
+      "target": "زنان تن‌فروش مبتلا در شمار افراد دارای معلولیت قرار می‌گیرند. نارضایتی اندکی افزایش می‌یابد",
+      "reason": "These decision results set different treatment-status categories. Keep the game rules distinct and preserve the differing discontent increases.",
+      "relatedIds": [
+        "english.lang:2896",
+        "english.lang:2898",
+        "english.lang:2901",
+        "english.lang:2902",
+        "english.lang:2905"
+      ]
+    },
+    {
+      "id": "english.lang:2902",
+      "decision": "revise",
+      "sourceUtf16Sha256": "27aafda44f817dcf4d76dae820fd91a7b9228996859a11c147064c0c3023e027",
+      "reviewedTargetUtf16Sha256": "62441341cf9208dc901cb7cececba1344626682bbb0499cd55b25e8c966c9951",
+      "proposalUtf16Sha256": "ef99f65e33881d45690059de291926645900f60a83c33722bc17ac70b2c664c6",
+      "proposalReceipt": {
+        "path": "localization/locales/fa/audit/semantic-053.json",
+        "sha256": "be9a556cb37ae7cf685542a2e116bdd53a3d0d325f6176eca0cb7c2b99387e85"
+      },
+      "target": "مبتلایان را اخراج و به وطن بازگردانید",
+      "reason": "The English button is explicitly coercive, and the medical repatriation prerequisite confirms the destination. Retain both in the button wording and check fit.",
+      "relatedIds": [
+        "english.lang:2900",
+        "english.lang:2901",
+        "english.lang:2905"
+      ]
+    },
+    {
+      "id": "english.lang:2905",
+      "decision": "accept",
+      "sourceUtf16Sha256": "b75b344bf462b83be67ba39e42d08f60dfb6e36f9d13e647727ae062036fe5e1",
+      "reviewedTargetUtf16Sha256": "111d082673dcaa56e746f07497a5abb716af6c94374d7a94660979698ea25ce3",
+      "proposalUtf16Sha256": "248066cd0fb107c395b5deed4b080770fc4ca58ce7e3668cd98081c274631ea6",
+      "proposalReceipt": {
+        "path": "localization/locales/fa/audit/semantic-053.json",
+        "sha256": "be9a556cb37ae7cf685542a2e116bdd53a3d0d325f6176eca0cb7c2b99387e85"
+      },
+      "target": "امدادگری نگران از شیوع بیماری مقاربتی در خانهٔ عیش خبر می‌دهد: «دست‌کم یکی از کارکنان سوزاک گرفته و دارد آن را منتقل می‌کند. باید معاینهٔ کارکنان را اجباری کنیم و مبتلایان را به وطن بفرستیم یا دست‌کم آن‌ها را جدا کنیم.»",
+      "reason": "The repatriation branch and its prerequisite identify home as the homeland here. Keep the doctor's fall-back alternative of isolation.",
+      "relatedIds": [
+        "english.lang:2900",
+        "english.lang:2901",
+        "english.lang:2902"
+      ]
+    },
+    {
+      "id": "english.lang:2919",
+      "decision": "revise",
+      "sourceUtf16Sha256": "76657a0558eba3d9dace8c3184073b3c17c50a8360aeac07cc72f387bb9d9299",
+      "reviewedTargetUtf16Sha256": "291ba5b582de0c50e514608ea944c2501dab39baa2865daaa953a5fd65940c48",
+      "proposalUtf16Sha256": "2d772763468dc88eb174ec3a36e0517d3c039026523508f79966cd7059d5166a",
+      "proposalReceipt": {
+        "path": "localization/locales/fa/audit/semantic-053.json",
+        "sha256": "be9a556cb37ae7cf685542a2e116bdd53a3d0d325f6176eca0cb7c2b99387e85"
+      },
+      "target": "قربان، یکی از افرادمان که نقش مهمی در دستکاری انتخابات اتحادیه داشت، در میخانه به نقشش در این کار بالیده است. کارگران خشمگین خواستار توضیح‌اند. به آن‌ها چه می‌گویید؟",
+      "reason": "Preserve the disapproving sense of bragging and the speaker's role in rigging the election.",
+      "relatedIds": []
+    },
+    {
+      "id": "english.lang:2933",
+      "decision": "accept",
+      "sourceUtf16Sha256": "1867786b127800544af169426b3105a08498075456532427e81a50f866a77e66",
+      "reviewedTargetUtf16Sha256": "adfc4390a0ec1944e4f8821175b8ab43863f06c0c426492dd0bfc96c0202a1e9",
+      "proposalUtf16Sha256": "c25841668043667b41e0710cc8249fb094f4119fb0bd0165e903b44e67525a44",
+      "proposalReceipt": {
+        "path": "localization/locales/fa/audit/semantic-053.json",
+        "sha256": "be9a556cb37ae7cf685542a2e116bdd53a3d0d325f6176eca0cb7c2b99387e85"
+      },
+      "target": "افراد دچار قطع عضو را به اسکله می‌برند تا به لندن برگردانند. مردی که پیش‌تر التماس کرده بود نگذارید آن‌ها را ببرند، رو به تماشاگران فریاد می‌زند:\n\n«رئیس گفت می‌توانیم بمانیم، اما حرفش هیچ ارزشی ندارد! حالا خانواده‌هایمان دچار گرسنگی شدید می‌شوند! دستگاه خراب را تعمیر می‌کنند، اما کارگر ازکارافتاده را عوض می‌کنند! یادتان باشد، نوبت بعدی شما هستید!»",
+      "reason": "The worker predicts severe hunger and distinguishes it from the claim that the families will inevitably die. Keep the involuntary return to London and parallel appeal about the company's duty.",
+      "relatedIds": [
+        "english.lang:2763",
+        "english.lang:2780",
+        "english.lang:2940"
+      ]
+    },
+    {
+      "id": "english.lang:2940",
+      "decision": "accept",
+      "sourceUtf16Sha256": "17f42547c715e3f399f79bd6b89941218fc85eb9f8d547149c0a79a5fb155526",
+      "reviewedTargetUtf16Sha256": "4eae8233a5fd71827e713e65fc78f3d9965db2af9bd5b289349b500d28e7c1b2",
+      "proposalUtf16Sha256": "afd8efa5db5b1f601ddb2e2f761adb51410e95f962ee897586a40a6fbb5c117d",
+      "proposalReceipt": {
+        "path": "localization/locales/fa/audit/semantic-053.json",
+        "sha256": "be9a556cb37ae7cf685542a2e116bdd53a3d0d325f6176eca0cb7c2b99387e85"
+      },
+      "target": "تماشا می‌کنید که افراد دچار قطع عضو، پیش از اینکه آن‌ها را به وطن برگردانند، خرده‌وسایلشان را جمع می‌کنند. یکی از آن‌ها به شما نزدیک می‌شود:\n\n«قربان، اگر مرا برگردانند، شرکت دیگر به من دستمزد نمی‌دهد. هیچ‌وقت در زندگی‌ام مجبور نبودم دست گدایی دراز کنم... اما نمی‌توانم بگذارم بچه‌هایم دچار گرسنگی شدید شوند. خواهش می‌کنم نگذارید ما را ببرند. دستم را سر کاری از دست دادم که شما به من دادید. این هیچ ارزشی ندارد؟»",
+      "reason": "The worker predicts severe hunger and distinguishes it from the claim that the families will inevitably die. Keep the involuntary return to London and parallel appeal about the company's duty.",
+      "relatedIds": [
+        "english.lang:2763",
+        "english.lang:2780",
+        "english.lang:2933"
+      ]
+    },
+    {
+      "id": "english.lang:2953",
+      "decision": "accept",
+      "sourceUtf16Sha256": "db710dd85f03c94a1c173db9a36a30aa5456eb78ee3f5bee2976a1612e97a8ad",
+      "reviewedTargetUtf16Sha256": "d98b093fcd92fdacf683a8432496e9f44941d60ced06815281b90945b3041049",
+      "proposalUtf16Sha256": "8d7ba5fa81bddb25a278516670208cc48827e8d782b5e5350dcf1ba71657168b",
+      "proposalReceipt": {
+        "path": "localization/locales/fa/audit/semantic-053.json",
+        "sha256": "be9a556cb37ae7cf685542a2e116bdd53a3d0d325f6176eca0cb7c2b99387e85"
+      },
+      "target": "قربان، فعال‌ترین کارگران برای اینکه اهمیت کارمان را به همه نشان دهند، دارند «روز مولد» را تدارک می‌بینند. می‌خواهند همه را گرد هم بیاورند و به افتخار ساخت مولد ضیافتی برپا کنند.\n\nفعالان می‌گویند پیشنهادشان با استقبال گسترده روبه‌رو شده است. انگار مردم دارند به اندیشه‌های رادیکال روی خوش نشان می‌دهند. می‌پرسند مایلید از ابتکارشان حمایت کنید؟",
+      "reason": "Keep radical ideas broad. The report says people are becoming receptive, without naming a revolution.",
+      "relatedIds": []
+    }
+  ]
+}

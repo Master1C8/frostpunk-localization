@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "scope": "Isolated synthetic Persian renderer probe",
+  "model": "openai/gpt-6.2-sol",
+  "reasoning": "medium",
+  "status": "Renderer paths exercised; visual feasibility needs review.",
+  "build": {
+    "path": "dist/fa-synthetic-renderer-20261124/receipt.json",
+    "sha256": "179d216fa7cc1090a51808047cbd75a49946b495af490f51a4a3331f55028f77"
+  },
+  "static": {
+    "path": "localization/locales/fa/probe/renderer-static-20261124.json",
+    "sha256": "758440578f0b32bdb84480ae958f08d3d78ce090992bbbc1a93e25010249282d"
+  },
+  "attempts": [
+    {
+      "process": {
+        "path": "localization/runtime/fa-synthetic-renderer-20261124/process-final.json",
+        "sha256": "881b1ec2b5d13e0f831fb52ab6bfad0b05e4847988db481c3d93f74001ceeb10"
+      },
+      "outcome": "Copied profile launch did not produce a guarded window."
+    },
+    {
+      "process": {
+        "path": "localization/runtime/fa-synthetic-renderer-fresh-profile-20261124/process-final.json",
+        "sha256": "1355878cd16ca32e8202d4f24b96cba0ad06fa9a703ab9c1d02547be4bdf33b0"
+      },
+      "outcome": "Fresh profile reached a window, but the guard expected a different capture size."
+    },
+    {
+      "process": {
+        "path": "localization/runtime/fa-synthetic-renderer-normalized-20261124/process-final.json",
+        "sha256": "7ed20983349ab131f855245e1828571b4c7ace99531ecbc07a3624bb4448e97e"
+      },
+      "outcome": "Fresh profile with resolution-normalized guards reached picker, Apply, main menu, opening choice, and city message."
+    }
+  ],
+  "apply": {
+    "path": "localization/runtime/fa-synthetic-renderer-normalized-20261124/phase-passed.json",
+    "sha256": "ba7c6ddf401104a5eac4b9e6fe14f7b86a3c6053f592ba66b24e44036f7c8d0d"
+  },
+  "rendererMarkers": {
+    "path": "localization/runtime/fa-synthetic-renderer-normalized-20261124/render-paths.json",
+    "sha256": "b8647a6f992e9ee0b2201598fcb8f3aa5d5e5de0d30e48f1f2590e70c28a8769"
+  },
+  "log": {
+    "path": "localization/runtime/fa-synthetic-renderer-normalized-20261124/stdout.log",
+    "sha256": "1f3b87a71a25aeb4fd509c2393228904418a52ca16b3230e4b8db26c3e7ade27"
+  },
+  "readBack": "Checked emitted build files retained their recorded hashes after runtime.",
+  "visualFrames": [
+    {
+      "original": {
+        "path": "localization/runtime/fa-synthetic-renderer-normalized-20261124/styled-menu.png",
+        "sha256": "1363386ed20eb3125fa79b88df0bb9d75bb752b6aae29a710b953d51468e4716"
+      },
+      "preparedWebP": {
+        "path": "localization/runtime/fa-synthetic-renderer-normalized-20261124/previews/styled-menu.webp",
+        "sha256": "7eb120d5ac1be07b6018580dbc29c67481f99185c234a06d1e5f23c25195de0f"
+      },
+      "observation": "The synthetic two-letter span draws in gold, while the following Latin run remains white and reads FP (VN). The individual letter outlines are small at this prepared resolution.",
+      "status": "color span and Latin run observed; fine glyph spacing needs review"
+    },
+    {
+      "original": {
+        "path": "localization/runtime/fa-synthetic-renderer-normalized-20261124/mixed-city-message.png",
+        "sha256": "7de8e995ec171e443ca768792390b9ba346f44c64969784667b18c54d918b237"
+      },
+      "preparedWebP": {
+        "path": "localization/runtime/fa-synthetic-renderer-normalized-20261124/previews/mixed-city-message.webp",
+        "sha256": "be7d45dddd50a16992ce8fae0cd88406764652f09b502ff211fcaecb21c8bcc1"
+      },
+      "observation": "The Persian heading and intact (VN) suffix are legible. The body shows mixed runs and repeated text within the dialog. A short line appears between the short and long lines; exact paragraph and wrap order and fine glyph details could not be resolved at this scale.",
+      "status": "heading rendered; body wrap order and fine glyph detail need review"
+    }
+  ],
+  "openChecks": [
+    "Exact multiline wrap order and readability",
+    "Dynamic quantities and units at HUD scale",
+    "Narrow menu fields and native label appearance",
+    "Fresh restart of the adapted bridge after Apply"
+  ],
+  "usage": {
+    "scope": "Authorized renderer adaptation turn through latest available telemetry. Final reporting tail excluded.",
+    "input_tokens": 19204318,
+    "cached_input_tokens": 19139968,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 23984,
+    "reasoning_output_tokens": 8017,
+    "total_tokens": 19228302
+  }
+}

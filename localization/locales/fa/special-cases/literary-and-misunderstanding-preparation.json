@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "siteLocale": "fa",
+  "sourceLocale": "en",
+  "sourceRegistry": {
+    "path": "localization/source/special-scenes.json",
+    "sha256": "81b1dd09a742ccd249a160cdae8a3a2b0ca982df855add0b5a0d47f5ec6b582b"
+  },
+  "sourceLang": {
+    "path": "localization/assets/localizations/english.lang",
+    "sha256": "de699eadec1bae4a6e538be511cc0569946c6ed29383ddbdcf6115e6095bacd2"
+  },
+  "sourceInventory": {
+    "path": "localization/source/english-occurrences.jsonl",
+    "sha256": "ab78e54cb50b095c8ef45cfe2e3cb4200dba2c00dc53bb8778b1e9aac9103230"
+  },
+  "localeGlossarySha256": "fea89466706d3a35649a94ea54c80a367dd3e7a9a0f3a3bf828af9be1970a91d",
+  "modelSelection": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "stage": "Bounded special-scene preparation pending the locale entry gate",
+  "compiledProbeSha256": "0a54927643a5d33bdbcd6f6e05bc52a6b299f291c9376bb6a7b8b0ef7960a5a2",
+  "cases": [
+    {
+      "caseId": "FP-FOLIO",
+      "wordingRoute": "Render the two excerpts directly from the in-game English in literary Persian. Treat the winter line as a continuation across the source punctuation, and preserve the line break. Preserve both quotation blocks, the note and the signature.",
+      "coordinatorEdit": "The first excerpt moves from sunlight to cloud and summer to winter before naming sorrows and joys. The letter urges hope and endurance. The closing excerpt retains the bride metaphor and the embrace of darkness.",
+      "glossaryIds": [
+        "frostpunk-first-folio",
+        "frostpunk-wetherby"
+      ],
+      "targets": [
+        {
+          "id": "english.lang:18777",
+          "target": "این کتاب در سال 1623 منتشر شد و 36 نمایشنامه از ویلیام شکسپیر را در بر دارد. آن را در جعبه‌ای زره‌پوش و پر از گاز خنثی نگه داشته بودند. یادداشتی هم همراهش پیدا شد."
+        },
+        {
+          "id": "english.lang:18778",
+          "target": "فولیوی نخست"
+        },
+        {
+          "id": "english.lang:18779",
+          "target": "به یابندهٔ این گنج\n\n«روشن‌ترین روز نیز گاهی ابری دارد؛\nو از پی تابستان همواره می‌رسد\nزمستانِ بی‌بار، با سوزِ گزنده و خشمگینش؛\nو با گذر فصل‌ها، غم و شادی فراوان است.»\n\nبه یاد داشته باش: هنوز همه‌چیز از دست نرفته است. بهار خواهد آمد. امیدت را نگه دار و تاب بیاور.\nبا این سخن بدرود می‌گویم و برایت دلیری آرزو می‌کنم.\nهنری وتربی، کتاب‌خوانِ دوآتشه\n\n«اگر باید بمیرم،\nبه دیدار تاریکی می‌روم، چون به دیدار عروس،\nو او را در آغوش می‌گیرم.»"
+        }
+      ],
+      "sourceValuesSha256": "3840398bd2c8a446a85383a7738cbdaaa1973f19b588a734f95372cea9036354",
+      "targetValuesSha256": "5878c21f5f95644946dc9ef9866091f760398bd9574023f8e7b5d2d6fef9ca95",
+      "structural": "Passed ordered LANG read-back and authored-value protection checks.",
+      "editorial": "Coordinator authored and edited against the complete source group.",
+      "runtimeVisual": "Not run for this wording."
+    },
+    {
+      "caseId": "FP-TRAIN",
+      "wordingRoute": "Use the approved transliteration both times. The narrator suspects a prank, and the outcome repeats their ignorance. The site subtitle stays an engine substitution.",
+      "coordinatorEdit": "Same unknown term across report and outcome. Choice remains a reaction to the laughter, and the title echoes the scouts’ insistence.",
+      "glossaryIds": [
+        "frostpunk-creve-neige"
+      ],
+      "targets": [
+        {
+          "id": "english.lang:3569",
+          "target": "{siteName}",
+          "intentionalUnchanged": "The site name is injected through this whole-value placeholder."
+        },
+        {
+          "id": "english.lang:3570",
+          "target": "اصلاً نمی‌دانیم کرِو‌نِژ چیست."
+        },
+        {
+          "id": "english.lang:3571",
+          "target": "خنده‌دار نیست"
+        },
+        {
+          "id": "english.lang:3572",
+          "target": "به رئیس ایستگاه برمی‌خوریم، پیرمردی فرانسوی که می‌گوید حرکت همهٔ کرِو‌نِژها تا اطلاع ثانوی متوقف شده است. تا می‌پرسیم کرِو‌نِژ چیست، طوری می‌خندد که انگار لطیفهٔ خوبی برایش تعریف کرده‌ایم. شاید حرفمان را درست نفهمیده؛ بالاخره فرانسوی‌مان تعریفی ندارد. ولی حس می‌کنیم کسی دارد سر به سرمان می‌گذارد."
+        },
+        {
+          "id": "english.lang:3573",
+          "target": "نه، جدی می‌گوییم..."
+        }
+      ],
+      "sourceValuesSha256": "de5816a43085d1ab2bba75c15b4bdf75d1977debb5a03596ded9bca0f43b0850",
+      "targetValuesSha256": "b5f4d7345463546b3a0757f34f3ec8b546936ec0a1eb7a46e88a500d089bdb47",
+      "structural": "Passed ordered LANG read-back and authored-value protection checks.",
+      "editorial": "Coordinator authored and edited against the complete source group.",
+      "runtimeVisual": "Not run for this wording."
+    },
+    {
+      "caseId": "FP-AUNT-BERTHA",
+      "wordingRoute": "Keep Bertha as a name the speakers hear as German. The Persian examples reproduce the two technical phrases and two absurd phrases as alleged results from unavailable correspondence.",
+      "coordinatorEdit": "The report stays speculative about kinship, evidence and code. Interception, dismissal and censorship stay distinct, with the Motivation effect and Terror prerequisite attached to censorship.",
+      "glossaryIds": [
+        "frostpunk-engineers",
+        "frostpunk-motivation",
+        "frostpunk-terror"
+      ],
+      "targets": [
+        {
+          "id": "english.lang:4413",
+          "target": "نامه‌هایی از خانه"
+        },
+        {
+          "id": "english.lang:4414",
+          "target": "همهٔ نامه‌هایش را توقیف کنید"
+        },
+        {
+          "id": "english.lang:4415",
+          "target": "دست از بدگمانی بردارید"
+        },
+        {
+          "id": "english.lang:4416",
+          "target": "انگیزه افزایش می‌یابد."
+        },
+        {
+          "id": "english.lang:4417",
+          "target": "نیازمند حکومت وحشت"
+        },
+        {
+          "id": "english.lang:4418",
+          "target": "نامه را سانسور کنید"
+        },
+        {
+          "id": "english.lang:4419",
+          "target": "قربان، متوجه شدیم یکی از مهندسان تقریباً هر روز نامه‌های خیلی بلندی برای «عمه برتا» می‌فرستد. نامه‌ها دربارهٔ مسائل خانوادگی و مذهبی‌اند و بی‌ضرر به نظر می‌رسند، اما اسم این «عمه» به گوشمان آلمانی آمد و شک کردیم. دیدیم اگر جای بعضی حروف را عوض کنیم، عبارت‌هایی مثل «روتورِ محور» یا «کوپلینگِ آهنی» به دست می‌آید. «کرگدنِ آنفلوانزایی» و «ننه‌بزرگِ قهقهه‌زن» هم پیدا کردیم، اما شاید رمز باشند. با این مهندس چه کنیم؟"
+        },
+        {
+          "id": "english.lang:4420",
+          "target": "بدگمانی"
+        }
+      ],
+      "sourceValuesSha256": "1dd3f113ba3ac005b23c9ae1a3b4e3a5c6d44566a428edd5d7aadb05e19e8729",
+      "targetValuesSha256": "8a058bba66d0eb803fd53b30f2bb93fb92e2ebf0d0f2b45350d2156029db07e7",
+      "structural": "Passed ordered LANG read-back and authored-value protection checks.",
+      "editorial": "Coordinator authored and edited against the complete source group.",
+      "runtimeVisual": "Not run for this wording."
+    }
+  ]
+}

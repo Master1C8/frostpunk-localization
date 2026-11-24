@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "siteLocale": "fa",
+  "sourceLocale": "en",
+  "sourceRegistry": {
+    "path": "localization/source/special-scenes.json",
+    "sha256": "81b1dd09a742ccd249a160cdae8a3a2b0ca982df855add0b5a0d47f5ec6b582b"
+  },
+  "sourceLang": {
+    "path": "localization/assets/localizations/english.lang",
+    "sha256": "de699eadec1bae4a6e538be511cc0569946c6ed29383ddbdcf6115e6095bacd2"
+  },
+  "sourceInventory": {
+    "path": "localization/source/english-occurrences.jsonl",
+    "sha256": "ab78e54cb50b095c8ef45cfe2e3cb4200dba2c00dc53bb8778b1e9aac9103230"
+  },
+  "localeGlossarySha256": "fea89466706d3a35649a94ea54c80a367dd3e7a9a0f3a3bf828af9be1970a91d",
+  "modelSelection": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "stage": "Bounded special-scene preparation pending the locale entry gate",
+  "compiledProbeSha256": "d8fcc247e3223040df4a258a3450119b8ca2f61670f24612c46fb6c1110383aa",
+  "cases": [
+    {
+      "caseId": "FP-CN-GREETINGS",
+      "wordingRoute": "Render the original Chinese messages stored in the English inventory. Name their historical cycle years as Earth Pig and Metal Rat and retain the studio’s Latin brand spelling.",
+      "coordinatorEdit": "The first message thanks the player for being there along the way. The second is a Spring Festival joke about rescuing yourself through production. The two greetings keep their separate year names and the same sender.",
+      "glossaryIds": [],
+      "targets": [
+        {
+          "id": "english.lang:22486",
+          "target": "ممنون که در تمام این راه همراهمان بودید.\n11 bit studios سال خوکِ خاکی را به همه تبریک می‌گوید!"
+        },
+        {
+          "id": "english.lang:22487",
+          "target": "حتی جشن بهار هم نمی‌تواند جلوی تلاش بزرگتان برای نجات خود از راه تولید را بگیرد.\n11 bit studios سال موشِ فلزی را به همه تبریک می‌گوید!"
+        }
+      ],
+      "sourceValuesSha256": "0989f6996f2b7bf967735307b88098faaa3dc7489df044084cb494396ebb3239",
+      "targetValuesSha256": "061cbe712bc88eae87bf652cfd4cd9251aaddbd15a7664608cee557616a4ef86",
+      "structural": "Passed ordered LANG read-back and authored-value protection checks.",
+      "editorial": "Coordinator authored and edited against the complete source group.",
+      "runtimeVisual": "Not run for this wording."
+    }
+  ]
+}

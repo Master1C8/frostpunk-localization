@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "locale": "fa",
+  "stage": "probe",
+  "status": "HUD is unverified; title or dialog capture is sensitive to viewport size.",
+  "exactBuild": {
+    "path": "dist/fa-wrap-hud-probe-20261124/receipt.json",
+    "sha256": "54a1eb57c7788892236ba92fcbe733550acd4cb62a1704dcaff593900b698107"
+  },
+  "previousClick": {
+    "source": {
+      "path": "localization/runtime/fa-wrap-hud-probe-native-regions-20261124/wrap-city.png",
+      "sha256": "a531f80917e33f222ec787ea1631b44093b22107671ed143386519055376afb3"
+    },
+    "sourcePixelBounds": [
+      2304,
+      2042,
+      2816,
+      2100
+    ],
+    "sameButtonPixelsInSubsequentFrames": [
+      {
+        "path": "localization/runtime/fa-wrap-hud-probe-native-regions-20261124/hud-1.png",
+        "sha256": "4058ead35d3440f4731b8fbd0f337bcccd9508b49ad3906b15b52c93a41cd0dd"
+      },
+      {
+        "path": "localization/runtime/fa-wrap-hud-probe-native-regions-20261124/hud-2.png",
+        "sha256": "be62963e45f88b0576f28aa9f4a4cd962352d84013b3f41246e322fb3e7cd311"
+      },
+      {
+        "path": "localization/runtime/fa-wrap-hud-probe-native-regions-20261124/hud-3.png",
+        "sha256": "5d70dd1617dbebb6b2c81a0d91e6dc1c9f1450568bb824c0d1f7a3253471c4b2"
+      }
+    ],
+    "finding": "The button pixels were unchanged after the queued click. Waiting alone does not establish dismissal."
+  },
+  "smallViewportAttempt": {
+    "process": {
+      "path": "localization/runtime/fa-hud-dismissal-20261124/process-final.json",
+      "sha256": "bafe42c9e23cc6cb36ab8634e320e780f84cfa6d899731979034c5f1f773aa4f"
+    },
+    "modalFrame": {
+      "path": "localization/runtime/fa-hud-dismissal-20261124/wrap-city-unmatched.png",
+      "sha256": "39966378ae44357ad498b0d627d1578c7865d6b8184419680288c2100dc3b3d9"
+    },
+    "modalOCR": {
+      "path": "localization/runtime/fa-hud-dismissal-20261124/unmatched-full.ocr.json",
+      "sha256": "b868cf5cbc21dc8e52ed5632e06785d1147c665ccb43a712bc1153fdda23b22d"
+    },
+    "finding": "The city fixture appeared at 1280x828; OCR did not identify OK."
+  },
+  "shapeGuard": {
+    "driver": {
+      "path": "localization/runtime/fa-hud-button-shape-20261124/drive-button.py",
+      "sha256": "3c3ddf2f27b505a273d35371a0738bb25a9f9974a7319d0a88e878081698ee10"
+    },
+    "process": {
+      "path": "localization/runtime/fa-hud-button-shape-20261124/process-final.json",
+      "sha256": "a7e527e80cda075576ab9fc8b662daa2573ae7d5e1287eae56cfdefd4eec156c"
+    },
+    "finding": "The saved large and small dialog frames passed the shape detector. The title and menu controls did not. The live run stopped at the title guard on a 5120x3256 capture."
+  },
+  "nextProbe": {
+    "viewportHelper": {
+      "path": "dist/fa-fixed-viewport-qa-20261124/receipt.json",
+      "sha256": "37d79c2deae995eadabbedce9be865c8b4431f50b766abef8e4ab8549bbf16ef"
+    },
+    "runner": {
+      "path": "dist/fa-fixed-viewport-qa-20261124/run.py",
+      "sha256": "d59113616904e73dc9d4e08d6edf5211f64c7588e85032625647fd37cec51732"
+    },
+    "scope": "Force the main client to 1280x800 in the isolated input helper, retain the exact renderer build, then verify dismissal and the live HUD."
+  },
+  "windowOwnership": {
+    "receipt": {
+      "path": "localization/runtime/ro-exact-candidate-apply-20261124/process.json",
+      "sha256": "26f733fc9e14af9065e9fcb4eab575cbfc38617b3f8f5bd059ee69866a5bb1df"
+    },
+    "observedPID": 73107
+  }
+}

@@ -1,0 +1,531 @@
+{
+  "schemaVersion": 1,
+  "baseline": {
+    "path": "dist/fa-semantic-baseline-20261124/manifest.json",
+    "sha256": "cf4f447905eed38d78f61a16657bc98ee3f56dca24682a14e41cfcf6cd3ae3cc"
+  },
+  "coverage": {
+    "path": "localization/locales/fa/audit/full-reading-verification.json",
+    "sha256": "0ee43d77cc29d29d1e8f18682edb127d30ac7923a1b92a5c7efb0176aec5e71e"
+  },
+  "model": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "decisions": [
+    {
+      "id": "english.lang:21738",
+      "decision": "accept",
+      "sourceUtf16Sha256": "c02e6fdd701a938154ebfa42de7e501abe1f3e4aba485ea4a596f1ac89cc4ef8",
+      "reviewedTargetUtf16Sha256": "0c4ae683235611f663cf01861e22eb8745f8e92f5f091461a68d0d52e78351e9",
+      "proposalUtf16Sha256": "59a30fd65b6bb585208cb00dc794813380eefc2a272e24c6e9cd4497134261eb",
+      "proposalReceipt": {
+        "path": "localization/locales/fa/audit/semantic-363.json",
+        "sha256": "6bb32afdfc3a3e9ebdb709371e766be937c0a456fb5115f2ae6ab3380f944ebd"
+      },
+      "target": "می‌توانیم از بخاری‌ها برای گرم کردن محل‌های کار در ساعات کاری استفاده کنیم.\nهر بخاری دمای محل کار را 1 سطح بالا می‌برد و وقتی روشن است، در هر ساعت 1 واحد زغال‌سنگ مصرف می‌کند.",
+      "reason": "Bind hourly coal use to an active heater across all three tiers.",
+      "relatedIds": [
+        "english.lang:21741",
+        "english.lang:21744"
+      ]
+    },
+    {
+      "id": "english.lang:21741",
+      "decision": "accept",
+      "sourceUtf16Sha256": "7ee61249f9377458f7933f1b32b662b5155539902dcb206a3edfad32cb7ebee2",
+      "reviewedTargetUtf16Sha256": "b45ec88cd71c13c0aeb149913c62d1e01730868c785531edb0cf4050f06866ef",
+      "proposalUtf16Sha256": "1148d38cbe8895db305663760ab41c77ba85c1bd37ec03d6e67c2df894a53209",
+      "proposalReceipt": {
+        "path": "localization/locales/fa/audit/semantic-363.json",
+        "sha256": "6bb32afdfc3a3e9ebdb709371e766be937c0a456fb5115f2ae6ab3380f944ebd"
+      },
+      "target": "بخاری‌های بهبودیافته دمای محل‌های کار را 2 سطح بالا می‌برند. هر بخاری وقتی روشن است، در هر ساعت 2 واحد زغال‌سنگ مصرف می‌کند.",
+      "reason": "Bind hourly coal use to an active heater across all three tiers.",
+      "relatedIds": [
+        "english.lang:21738",
+        "english.lang:21744"
+      ]
+    },
+    {
+      "id": "english.lang:21744",
+      "decision": "accept",
+      "sourceUtf16Sha256": "41acb315ad4c317158cea77a6d4845ba79682ddef7cad70966e2f8e4167d3c91",
+      "reviewedTargetUtf16Sha256": "c8cd74d06847015f3dab19fd62dc33b0006827550ee6edf9d8741563631a0476",
+      "proposalUtf16Sha256": "2c6e77a66c99c1f21b67c97ad865ca98488115346e25277218fc5d295dafdf33",
+      "proposalReceipt": {
+        "path": "localization/locales/fa/audit/semantic-363.json",
+        "sha256": "6bb32afdfc3a3e9ebdb709371e766be937c0a456fb5115f2ae6ab3380f944ebd"
+      },
+      "target": "بخاری‌های پیشرفته دمای محل‌های کار را 3 سطح بالا می‌برند. هر بخاری وقتی روشن است، در هر ساعت 3 واحد زغال‌سنگ مصرف می‌کند.",
+      "reason": "Bind hourly coal use to an active heater across all three tiers.",
+      "relatedIds": [
+        "english.lang:21738",
+        "english.lang:21741"
+      ]
+    },
+    {
+      "id": "english.lang:21783",
+      "decision": "accept",
+      "sourceUtf16Sha256": "7865a0939fa0e751d5b33bf90a7090ba4dbfe8ee5697767bfe542ea1f415cb60",
+      "reviewedTargetUtf16Sha256": "5ac0c77c540a056edfc443a236a19521e00a09f333ebd852dd7f74ea8b1a1005",
+      "proposalUtf16Sha256": "548325796855f62db29cb33b67684ab29c83d94e0ef960d2250d1500a55bdfff",
+      "proposalReceipt": {
+        "path": "localization/locales/fa/audit/semantic-364.json",
+        "sha256": "00857a3a491fc7aca2ab7688baf5258b5f58b04eab248d32bc9af68b2166e838"
+      },
+      "target": "شکارچیانی که از آشیانهٔ شکارچیان راه می‌افتند به لطف سلاح‌های بهتر و توان بیشتر در یافتن شکار، در هر بار شکار غذای خام بیشتری می‌آورند (تا {Count} واحد غذای خام در هر شکار).",
+      "reason": "Keep each hunter dispatch facility and the per-hunt raw-food yield in matching language.",
+      "relatedIds": [
+        "english.lang:21785",
+        "english.lang:21841",
+        "english.lang:21843"
+      ]
+    },
+    {
+      "id": "english.lang:21785",
+      "decision": "accept",
+      "sourceUtf16Sha256": "8c47b11ed6c4fab2a9330d90cbd939236b83cb5cf0f027fdf92dfa8aa76ddd82",
+      "reviewedTargetUtf16Sha256": "34bcd88e52b232910d910892602a807656c12b2ba5859c7a0b939f8a9c85e946",
+      "proposalUtf16Sha256": "a6f45150a29f6bc98f1361d04b65195e103d928abf5eee320be7619bce39a8c5",
+      "proposalReceipt": {
+        "path": "localization/locales/fa/audit/semantic-364.json",
+        "sha256": "00857a3a491fc7aca2ab7688baf5258b5f58b04eab248d32bc9af68b2166e838"
+      },
+      "target": "شکارچیانی که از آشیانهٔ شکارچیان راه می‌افتند در هر بار شکار تا {Count} واحد غذای خام می‌آورند.",
+      "reason": "Keep each hunter dispatch facility and the per-hunt raw-food yield in matching language.",
+      "relatedIds": [
+        "english.lang:21783",
+        "english.lang:21841",
+        "english.lang:21843"
+      ]
+    },
+    {
+      "id": "english.lang:21786",
+      "decision": "accept",
+      "sourceUtf16Sha256": "f4786b5cefcf89ea9b9e39c28dbe92af63bd3dfff44e66b09ec9f336d0cd484b",
+      "reviewedTargetUtf16Sha256": "460f8054317e367afa22e4067134d2c5d20e2315552878bc56a95c16e8a69cc0",
+      "proposalUtf16Sha256": "18a876e3f28d0885536e5ad95350e8cb3b89be2ad7dd0873ba7597e93dfcf80c",
+      "proposalReceipt": {
+        "path": "localization/locales/fa/audit/semantic-364.json",
+        "sha256": "00857a3a491fc7aca2ab7688baf5258b5f58b04eab248d32bc9af68b2166e838"
+      },
+      "target": "کسانی که از |#if Winterhome|ویرانه‌ها و توده‌های زغال‌سنگ|#else|توده‌های زغال‌سنگ، صندوق‌های چوب و لاشهٔ فولادی|#endif| منابع جمع می‌کنند، به کمک ابزارها و روش‌های بهتر 15٪ سریع‌تر کار می‌کنند، چه از ایستگاه جمع‌آوری استفاده کنند چه نکنند.",
+      "reason": "Use the map name for steel wreckage in the default branch and preserve Winterhome’s distinct resource list.",
+      "relatedIds": [
+        "english.lang:21695",
+        "english.lang:21788",
+        "english.lang:21789",
+        "english.lang:21791"
+      ]
+    },
+    {
+      "id": "english.lang:21788",
+      "decision": "accept",
+      "sourceUtf16Sha256": "918a7d272d2b760720c6890d5fbbf0ea5a9b6013e1410d20d84542ba02320d82",
+      "reviewedTargetUtf16Sha256": "e20a5e348da6a2ec1df0d5a14d5d4346f329ac938c000b7551cb826aab2f25f1",
+      "proposalUtf16Sha256": "7c43fcf5790910282f01ea4857090802c2ea8f19d0e2345eda45727c4749f7af",
+      "proposalReceipt": {
+        "path": "localization/locales/fa/audit/semantic-364.json",
+        "sha256": "00857a3a491fc7aca2ab7688baf5258b5f58b04eab248d32bc9af68b2166e838"
+      },
+      "target": "منابعِ |#if Winterhome|ویرانه‌ها و توده‌های زغال‌سنگ|#else|توده‌های زغال‌سنگ، صندوق‌های چوب و لاشهٔ فولادی|#endif| حالا 15٪ سریع‌تر جمع می‌شوند.",
+      "reason": "Use the map name for steel wreckage in the default branch and preserve Winterhome’s distinct resource list.",
+      "relatedIds": [
+        "english.lang:21695",
+        "english.lang:21786",
+        "english.lang:21789",
+        "english.lang:21791"
+      ]
+    },
+    {
+      "id": "english.lang:21789",
+      "decision": "accept",
+      "sourceUtf16Sha256": "9de87ed74c851e54d9b032c29804af269289bce2aaeb4193092a1f73f4aef433",
+      "reviewedTargetUtf16Sha256": "00560b1454fb9151966ae5682fc7de40baa1cef7f1471abe15ed71108ac15542",
+      "proposalUtf16Sha256": "bd154e29313104c783b4431e766e0208e742210a5815dea37676f3ba1d30ca2b",
+      "proposalReceipt": {
+        "path": "localization/locales/fa/audit/semantic-364.json",
+        "sha256": "00857a3a491fc7aca2ab7688baf5258b5f58b04eab248d32bc9af68b2166e838"
+      },
+      "target": "به لطف سامان‌دهی پیشرفتهٔ کار، منابعِ |#if Winterhome|ویرانه‌ها و توده‌های زغال‌سنگ|#else|توده‌های زغال‌سنگ، صندوق‌های چوب و لاشهٔ فولادی|#endif| 15٪ سریع‌تر جمع می‌شوند.",
+      "reason": "Use the map name for steel wreckage in the default branch and preserve Winterhome’s distinct resource list.",
+      "relatedIds": [
+        "english.lang:21695",
+        "english.lang:21786",
+        "english.lang:21788",
+        "english.lang:21791"
+      ]
+    },
+    {
+      "id": "english.lang:21791",
+      "decision": "accept",
+      "sourceUtf16Sha256": "918a7d272d2b760720c6890d5fbbf0ea5a9b6013e1410d20d84542ba02320d82",
+      "reviewedTargetUtf16Sha256": "e20a5e348da6a2ec1df0d5a14d5d4346f329ac938c000b7551cb826aab2f25f1",
+      "proposalUtf16Sha256": "7c43fcf5790910282f01ea4857090802c2ea8f19d0e2345eda45727c4749f7af",
+      "proposalReceipt": {
+        "path": "localization/locales/fa/audit/semantic-364.json",
+        "sha256": "00857a3a491fc7aca2ab7688baf5258b5f58b04eab248d32bc9af68b2166e838"
+      },
+      "target": "منابعِ |#if Winterhome|ویرانه‌ها و توده‌های زغال‌سنگ|#else|توده‌های زغال‌سنگ، صندوق‌های چوب و لاشهٔ فولادی|#endif| حالا 15٪ سریع‌تر جمع می‌شوند.",
+      "reason": "Use the map name for steel wreckage in the default branch and preserve Winterhome’s distinct resource list.",
+      "relatedIds": [
+        "english.lang:21695",
+        "english.lang:21786",
+        "english.lang:21788",
+        "english.lang:21789"
+      ]
+    },
+    {
+      "id": "english.lang:21841",
+      "decision": "accept",
+      "sourceUtf16Sha256": "e26b86fe6bcba8d25ecc6f02cafe9db86c3297b3e5106b68bf2452ad5f0eb634",
+      "reviewedTargetUtf16Sha256": "0770ae1a714e5622d9f79d2a89f2f573ff88242aae4181810ddc698d348b8e78",
+      "proposalUtf16Sha256": "c200089c511092568edf765107b48e58ae46c359c831e534841ed89fa4ff75b8",
+      "proposalReceipt": {
+        "path": "localization/locales/fa/audit/semantic-365.json",
+        "sha256": "f0094313f677acb564d0d138e663bf640003d3ee7b0d0e04046c73dfbd877696"
+      },
+      "target": "شکارچیانی که از کلبهٔ شکارچیان راه می‌افتند به لطف کفش‌های برفی بهتر و استتار مؤثرتر، در هر بار شکار غذای خام بیشتری می‌آورند (تا {Count} واحد غذای خام در هر شکار).",
+      "reason": "Keep each hunter dispatch facility and the per-hunt raw-food yield in matching language.",
+      "relatedIds": [
+        "english.lang:21783",
+        "english.lang:21785",
+        "english.lang:21843"
+      ]
+    },
+    {
+      "id": "english.lang:21843",
+      "decision": "accept",
+      "sourceUtf16Sha256": "77ef499fb33db601317debca9eb7b319c099536483aa7a5d7f5cdbec1753cec5",
+      "reviewedTargetUtf16Sha256": "09d4bcccfcd2cc2315d738fa8d6d6afd263bc83d5cf3e693c9fefe7cfb5a9f59",
+      "proposalUtf16Sha256": "85ea3c9d375b6a636d50973b3629f7ae5f1865c829d47111c6eb635c61167f51",
+      "proposalReceipt": {
+        "path": "localization/locales/fa/audit/semantic-365.json",
+        "sha256": "f0094313f677acb564d0d138e663bf640003d3ee7b0d0e04046c73dfbd877696"
+      },
+      "target": "شکارچیانی که از کلبهٔ شکارچیان راه می‌افتند در هر بار شکار تا {Count} واحد غذای خام می‌آورند.",
+      "reason": "Keep each hunter dispatch facility and the per-hunt raw-food yield in matching language.",
+      "relatedIds": [
+        "english.lang:21783",
+        "english.lang:21785",
+        "english.lang:21841"
+      ]
+    },
+    {
+      "id": "english.lang:21859",
+      "decision": "accept",
+      "sourceUtf16Sha256": "d30b095ee5edf86e1d019416a9bdc64b9d4fd023cdca71d46ec8818aab391922",
+      "reviewedTargetUtf16Sha256": "20fce8187d0cc47a232a26f01d6eb3f5d5c8b981c33aac4cc96a37528c021eff",
+      "proposalUtf16Sha256": "fb6c54a9c29a44aed527028a6e0dac77e047cd414cc24cc3181659adedfd8580",
+      "proposalReceipt": {
+        "path": "localization/locales/fa/audit/semantic-365.json",
+        "sha256": "f0094313f677acb564d0d138e663bf640003d3ee7b0d0e04046c73dfbd877696"
+      },
+      "target": "امکان ساخت کلبه‌های شکارچیانِ موتوری را فراهم می‌کند تا غذای خام بیشتری به دست آوریم.",
+      "reason": "Keep motorisation with the hunters and retain both Repair Station capabilities.",
+      "relatedIds": []
+    },
+    {
+      "id": "english.lang:21869",
+      "decision": "accept",
+      "sourceUtf16Sha256": "14313d77a3904dd471ac3b3b5f2a57b8fcb08d5821d8970f52cc64de60eed7af",
+      "reviewedTargetUtf16Sha256": "437c71796fd241656e1d28022d5f06390061a3358348b1ecda78f002783ed868",
+      "proposalUtf16Sha256": "f81d030c38dfdd3383bf5b191e677519153fa88cbb4f630ed228233f7aa307f0",
+      "proposalReceipt": {
+        "path": "localization/locales/fa/audit/semantic-365.json",
+        "sha256": "f0094313f677acb564d0d138e663bf640003d3ee7b0d0e04046c73dfbd877696"
+      },
+      "target": "می‌توانیم ایستگاه تعمیر بسازیم و آدمک‌های خودکارِ ازکارافتاده را تعمیر کنیم. ",
+      "reason": "Keep motorisation with the hunters and retain both Repair Station capabilities.",
+      "relatedIds": []
+    },
+    {
+      "id": "english.lang:21918",
+      "decision": "accept",
+      "sourceUtf16Sha256": "b8cc51cf10ad7bc3afe1de7dbf655ca0da2e2cb4d311b712bb61e8dafd8d5cbd",
+      "reviewedTargetUtf16Sha256": "b2469f7a7d657eaa23e6f9a2fb820c4b98fd2d30a685c19641f08ca6a5b23d67",
+      "proposalUtf16Sha256": "1e4fb176457c5027d6a392970f5f3ffd4ba680bea76d37e48c0bb037655da0e9",
+      "proposalReceipt": {
+        "path": "localization/locales/fa/audit/semantic-366.json",
+        "sha256": "c7f856433d072cf494ab32d0331ff54909e109c69724f887d43c7e790f62b7b9"
+      },
+      "target": "امکان پژوهش دربارهٔ فناوری‌های ردهٔ 1 را فراهم می‌کند.",
+      "reason": "Use one idiomatic research expression across all five available and researched tier states.",
+      "relatedIds": [
+        "english.lang:21920",
+        "english.lang:21921",
+        "english.lang:21923",
+        "english.lang:21924",
+        "english.lang:21926",
+        "english.lang:21927",
+        "english.lang:21929",
+        "english.lang:21930",
+        "english.lang:21932"
+      ]
+    },
+    {
+      "id": "english.lang:21920",
+      "decision": "accept",
+      "sourceUtf16Sha256": "e759c3a802fb55d6f1687a03ccd9a161ce637ab297f772c3d57a3399d8ece857",
+      "reviewedTargetUtf16Sha256": "eeca3fd38365fb25b98f302ed98f8fd574633017e880ac1d1ef3e7bd396f4aa6",
+      "proposalUtf16Sha256": "f032b66f9d86fb360af78af8d1c89fd94ed271f2cb27550fd6a79d7547a9808c",
+      "proposalReceipt": {
+        "path": "localization/locales/fa/audit/semantic-366.json",
+        "sha256": "c7f856433d072cf494ab32d0331ff54909e109c69724f887d43c7e790f62b7b9"
+      },
+      "target": "اکنون می‌توانیم دربارهٔ فناوری‌های ردهٔ 1 پژوهش کنیم.",
+      "reason": "Use one idiomatic research expression across all five available and researched tier states.",
+      "relatedIds": [
+        "english.lang:21918",
+        "english.lang:21921",
+        "english.lang:21923",
+        "english.lang:21924",
+        "english.lang:21926",
+        "english.lang:21927",
+        "english.lang:21929",
+        "english.lang:21930",
+        "english.lang:21932"
+      ]
+    },
+    {
+      "id": "english.lang:21921",
+      "decision": "accept",
+      "sourceUtf16Sha256": "b0dfa25b02b273f5e39cd30cce51792c492ae524758e915cbf4164f82e0a9ed8",
+      "reviewedTargetUtf16Sha256": "bf819ef97dd755512d9794b41cbecf236186c30f6f4ef70dd399080aebeabf70",
+      "proposalUtf16Sha256": "771f3a6bbe2332ed16e9dfc7ef0f2bcfcce4802772c48a3cb643e8e89f02e8fc",
+      "proposalReceipt": {
+        "path": "localization/locales/fa/audit/semantic-366.json",
+        "sha256": "c7f856433d072cf494ab32d0331ff54909e109c69724f887d43c7e790f62b7b9"
+      },
+      "target": "امکان پژوهش دربارهٔ فناوری‌های ردهٔ 2 را فراهم می‌کند.",
+      "reason": "Use one idiomatic research expression across all five available and researched tier states.",
+      "relatedIds": [
+        "english.lang:21918",
+        "english.lang:21920",
+        "english.lang:21923",
+        "english.lang:21924",
+        "english.lang:21926",
+        "english.lang:21927",
+        "english.lang:21929",
+        "english.lang:21930",
+        "english.lang:21932"
+      ]
+    },
+    {
+      "id": "english.lang:21923",
+      "decision": "accept",
+      "sourceUtf16Sha256": "0372c4c353a20570e18ba32c167889a87a16ef0605b8d9160c7ab8c07858454c",
+      "reviewedTargetUtf16Sha256": "6b23657fe794adba7ef5cbda61ace690c507f7a44cee22fd363ac9f6d63773de",
+      "proposalUtf16Sha256": "93bbab100fcd6e3d0c97b07b1c061a6efdb0e3b0bec810c965c0baacc0c74059",
+      "proposalReceipt": {
+        "path": "localization/locales/fa/audit/semantic-366.json",
+        "sha256": "c7f856433d072cf494ab32d0331ff54909e109c69724f887d43c7e790f62b7b9"
+      },
+      "target": "اکنون می‌توانیم دربارهٔ فناوری‌های ردهٔ 2 پژوهش کنیم.",
+      "reason": "Use one idiomatic research expression across all five available and researched tier states.",
+      "relatedIds": [
+        "english.lang:21918",
+        "english.lang:21920",
+        "english.lang:21921",
+        "english.lang:21924",
+        "english.lang:21926",
+        "english.lang:21927",
+        "english.lang:21929",
+        "english.lang:21930",
+        "english.lang:21932"
+      ]
+    },
+    {
+      "id": "english.lang:21924",
+      "decision": "accept",
+      "sourceUtf16Sha256": "6a5f79fc17cf108cd6f626115f777700574d0ace7d33decdbd61896ad6106e3d",
+      "reviewedTargetUtf16Sha256": "f31da26a37813d11971dfc1a0360306ed12460ec4362d87867efbe23633f22c3",
+      "proposalUtf16Sha256": "914cfb9167e77a730be53faeeb12f4abb85703c2e3a2cd82f4099a951369fccc",
+      "proposalReceipt": {
+        "path": "localization/locales/fa/audit/semantic-366.json",
+        "sha256": "c7f856433d072cf494ab32d0331ff54909e109c69724f887d43c7e790f62b7b9"
+      },
+      "target": "امکان پژوهش دربارهٔ فناوری‌های ردهٔ 3 را فراهم می‌کند.",
+      "reason": "Use one idiomatic research expression across all five available and researched tier states.",
+      "relatedIds": [
+        "english.lang:21918",
+        "english.lang:21920",
+        "english.lang:21921",
+        "english.lang:21923",
+        "english.lang:21926",
+        "english.lang:21927",
+        "english.lang:21929",
+        "english.lang:21930",
+        "english.lang:21932"
+      ]
+    },
+    {
+      "id": "english.lang:21926",
+      "decision": "accept",
+      "sourceUtf16Sha256": "67fb680a84d6800721ed61465352833fcc09a47521b503606ab55fecafb6fb22",
+      "reviewedTargetUtf16Sha256": "9e374a9a0063fc2181c0fc057f990a16efea49dce968fd68cd84b2706445c50f",
+      "proposalUtf16Sha256": "b141ff32f085dc9ddbaacf411143f242c7552da9295662e79107c1eb54e05249",
+      "proposalReceipt": {
+        "path": "localization/locales/fa/audit/semantic-366.json",
+        "sha256": "c7f856433d072cf494ab32d0331ff54909e109c69724f887d43c7e790f62b7b9"
+      },
+      "target": "اکنون می‌توانیم دربارهٔ فناوری‌های ردهٔ 3 پژوهش کنیم.",
+      "reason": "Use one idiomatic research expression across all five available and researched tier states.",
+      "relatedIds": [
+        "english.lang:21918",
+        "english.lang:21920",
+        "english.lang:21921",
+        "english.lang:21923",
+        "english.lang:21924",
+        "english.lang:21927",
+        "english.lang:21929",
+        "english.lang:21930",
+        "english.lang:21932"
+      ]
+    },
+    {
+      "id": "english.lang:21927",
+      "decision": "accept",
+      "sourceUtf16Sha256": "054945da5b9c363a0a38576a66ddd1d1e9e6faeac5057d8bfb564f91c5ceb1cf",
+      "reviewedTargetUtf16Sha256": "6ea8f6dc0dc091755732afdc65927bf9ddd781fae20391362acd6eb580a0c52e",
+      "proposalUtf16Sha256": "2aa5efab336bf8e7e7f52277c26e9c70a2c2e6bcd72a67b4c2de7f2bbeb92ae3",
+      "proposalReceipt": {
+        "path": "localization/locales/fa/audit/semantic-366.json",
+        "sha256": "c7f856433d072cf494ab32d0331ff54909e109c69724f887d43c7e790f62b7b9"
+      },
+      "target": "امکان پژوهش دربارهٔ فناوری‌های ردهٔ 4 را فراهم می‌کند.",
+      "reason": "Use one idiomatic research expression across all five available and researched tier states.",
+      "relatedIds": [
+        "english.lang:21918",
+        "english.lang:21920",
+        "english.lang:21921",
+        "english.lang:21923",
+        "english.lang:21924",
+        "english.lang:21926",
+        "english.lang:21929",
+        "english.lang:21930",
+        "english.lang:21932"
+      ]
+    },
+    {
+      "id": "english.lang:21929",
+      "decision": "accept",
+      "sourceUtf16Sha256": "624219449ab4c537d40de539f1bf65a539571470796e1ee719345c059bc94a9b",
+      "reviewedTargetUtf16Sha256": "47729d78e80de5062d897b2f31dc25fec2329d1c2b246372ad4aadcdf4ff04ab",
+      "proposalUtf16Sha256": "98c7df23da2252783c2b0dbc278088c0de17ad48825f6461b4b5c464f24b73b7",
+      "proposalReceipt": {
+        "path": "localization/locales/fa/audit/semantic-366.json",
+        "sha256": "c7f856433d072cf494ab32d0331ff54909e109c69724f887d43c7e790f62b7b9"
+      },
+      "target": "اکنون می‌توانیم دربارهٔ فناوری‌های ردهٔ 4 پژوهش کنیم.",
+      "reason": "Use one idiomatic research expression across all five available and researched tier states.",
+      "relatedIds": [
+        "english.lang:21918",
+        "english.lang:21920",
+        "english.lang:21921",
+        "english.lang:21923",
+        "english.lang:21924",
+        "english.lang:21926",
+        "english.lang:21927",
+        "english.lang:21930",
+        "english.lang:21932"
+      ]
+    },
+    {
+      "id": "english.lang:21930",
+      "decision": "accept",
+      "sourceUtf16Sha256": "4beaae080dc9834708e4b923a74f65b1f9441013e44ce6bae8dea7580c2c514e",
+      "reviewedTargetUtf16Sha256": "8a246bb2b8dd50ef47d807449ba7e6c32be847ee22fc3894ed3477550f3b491c",
+      "proposalUtf16Sha256": "8883ef8bb65bb18d2d2283c3bb7d2701f40b76ce91eb74ced5a457c04dc914c1",
+      "proposalReceipt": {
+        "path": "localization/locales/fa/audit/semantic-366.json",
+        "sha256": "c7f856433d072cf494ab32d0331ff54909e109c69724f887d43c7e790f62b7b9"
+      },
+      "target": "امکان پژوهش دربارهٔ فناوری‌های ردهٔ 5 را فراهم می‌کند.",
+      "reason": "Use one idiomatic research expression across all five available and researched tier states.",
+      "relatedIds": [
+        "english.lang:21918",
+        "english.lang:21920",
+        "english.lang:21921",
+        "english.lang:21923",
+        "english.lang:21924",
+        "english.lang:21926",
+        "english.lang:21927",
+        "english.lang:21929",
+        "english.lang:21932"
+      ]
+    },
+    {
+      "id": "english.lang:21932",
+      "decision": "accept",
+      "sourceUtf16Sha256": "ffea7e9658700cacdbd6d50f92568fb0fa4f8cf43a893e6ded590bc38cd1e89b",
+      "reviewedTargetUtf16Sha256": "588e755f8f5d3989dba90fb7ab40a0137157fb5cbaa2b1b228288889ad1393fe",
+      "proposalUtf16Sha256": "3ea6c5ccabb92faf544ef16f7787c34fe8037290bd0b9b48ff3169baf8636d3f",
+      "proposalReceipt": {
+        "path": "localization/locales/fa/audit/semantic-366.json",
+        "sha256": "c7f856433d072cf494ab32d0331ff54909e109c69724f887d43c7e790f62b7b9"
+      },
+      "target": "اکنون می‌توانیم دربارهٔ فناوری‌های ردهٔ 5 پژوهش کنیم.",
+      "reason": "Use one idiomatic research expression across all five available and researched tier states.",
+      "relatedIds": [
+        "english.lang:21918",
+        "english.lang:21920",
+        "english.lang:21921",
+        "english.lang:21923",
+        "english.lang:21924",
+        "english.lang:21926",
+        "english.lang:21927",
+        "english.lang:21929",
+        "english.lang:21930"
+      ]
+    },
+    {
+      "id": "english.lang:21956",
+      "decision": "revise",
+      "sourceUtf16Sha256": "717b81b0807376aa6f70bdaff519f45679f7c03e31e20d4516a874ebb7e4f475",
+      "reviewedTargetUtf16Sha256": "5899d6a70851c79e67218f2b928a2a1b42404c201bbbc7f5c715c21b18697e2e",
+      "proposalUtf16Sha256": "bbb8d8f03a55e562c734d3c659b6c514f48bbc6fcfa4a6e49f5bace715b9afe5",
+      "proposalReceipt": {
+        "path": "localization/locales/fa/audit/semantic-366.json",
+        "sha256": "c7f856433d072cf494ab32d0331ff54909e109c69724f887d43c7e790f62b7b9"
+      },
+      "target": "همهٔ جایگاه‌های کاری پر است",
+      "reason": "Keep the compact staffing status explicit about all positions being filled.",
+      "relatedIds": []
+    },
+    {
+      "id": "english.lang:21995",
+      "decision": "accept",
+      "sourceUtf16Sha256": "639ea3ce10063cdc6fa2f1b0eb4eb3f8592d5f3966aee3d7f00ced679f1e5637",
+      "reviewedTargetUtf16Sha256": "7678a79b44aae3bb833ad00774aad2b251b98b0502ea552c1a08197ef4bbd381",
+      "proposalUtf16Sha256": "0775a514ba7be5850f59d25636f0bcff0677bed212a20f738d7b18efc829ca86",
+      "proposalReceipt": {
+        "path": "localization/locales/fa/audit/semantic-367.json",
+        "sha256": "f515ea8653d8e11dc9a7df970fd4ce0ef0d579950ce0b614b140e557117d69a1"
+      },
+      "target": "در حق مردمتان کوتاهی کردید",
+      "reason": "Keep broad failure of responsibility and the different pronouns in the paired ending captions.",
+      "relatedIds": [
+        "english.lang:21996"
+      ]
+    },
+    {
+      "id": "english.lang:21996",
+      "decision": "accept",
+      "sourceUtf16Sha256": "4164c80eb815f8f420b15f3856fa466a66e0f98a270d4680569f5fc3e4742941",
+      "reviewedTargetUtf16Sha256": "93a83dcf70b2aa41593cb785b0bf128623be06e73da67985247205eea8f2ce79",
+      "proposalUtf16Sha256": "92c3287b3cc673aaee20989d0d07d912faa9cf9cdc3508033c9886b646d9f7fa",
+      "proposalReceipt": {
+        "path": "localization/locales/fa/audit/semantic-367.json",
+        "sha256": "f515ea8653d8e11dc9a7df970fd4ce0ef0d579950ce0b614b140e557117d69a1"
+      },
+      "target": "در حقشان کوتاهی کردیم…",
+      "reason": "Keep broad failure of responsibility and the different pronouns in the paired ending captions.",
+      "relatedIds": [
+        "english.lang:21995"
+      ]
+    }
+  ]
+}

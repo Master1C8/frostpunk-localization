@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "locale": "fa",
+  "stage": "probe",
+  "status": "passed with detached SDL stubs",
+  "helper": {
+    "path": "dist/fa-fixed-viewport-qa-20261124/receipt.json",
+    "sha256": "37d79c2deae995eadabbedce9be865c8b4431f50b766abef8e4ab8549bbf16ef"
+  },
+  "testSource": {
+    "path": "dist/fa-fixed-viewport-qa-20261124/test-fixed-viewport.c",
+    "sha256": "253892acf95515593295212932c48c2e5d7f2839699df4c8fa17d6fbcc1a72f4"
+  },
+  "result": {
+    "path": "dist/fa-fixed-viewport-qa-20261124/detached-test.txt",
+    "sha256": "0ec5fcda080bcb1e8b2bbb1db39a4e875ea8c0a7749aacda361c1b5480a2216e"
+  },
+  "observed": {
+    "mainClient": [
+      1280,
+      800
+    ],
+    "auxiliaryAfterResize": [
+      96,
+      32
+    ],
+    "queuedAction": "click",
+    "frameHeight": 828,
+    "expectedSDLPosition": [
+      640,
+      501
+    ]
+  },
+  "boundary": "Tested the helper logic with stubbed SDL calls. Capture, game input and live HUD still require an isolated launch."
+}

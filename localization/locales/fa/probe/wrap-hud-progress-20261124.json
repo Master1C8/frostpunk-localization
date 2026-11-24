@@ -1,0 +1,43 @@
+{
+  "locale": "fa",
+  "schemaVersion": 1,
+  "stage": "probe",
+  "status": "needs-review",
+  "build": {
+    "path": "dist/fa-wrap-hud-probe-20261124/receipt.json",
+    "sha256": "54a1eb57c7788892236ba92fcbe733550acd4cb62a1704dcaff593900b698107"
+  },
+  "graphicsEvidence": {
+    "path": "localization/locales/fa/probe/wrap-hud-graphics-20261124.json",
+    "sha256": "24cc4205d2bee3b8477300d2dff42e7381d7ccbe30e8feb58e4e8f27d7ac84fb"
+  },
+  "openingRecovery": {
+    "process": {
+      "path": "localization/runtime/fa-wrap-hud-probe-recovery-20261124/process-final.json",
+      "sha256": "e6c62ac793577d5bdf28cc0783ad66ebd00d7afa38aa82d3c3cbd0b8a9a82bc2"
+    },
+    "log": {
+      "path": "localization/runtime/fa-wrap-hud-probe-recovery-20261124/stdout.log",
+      "sha256": "4124f1c8dc5e517d4b8338552755cfd32d544b06300cb722601a272ee0edae2a"
+    },
+    "crop": {
+      "path": "localization/runtime/fa-wrap-hud-probe-recovery-20261124/opening-region-guarded.preview.json",
+      "sha256": "bb7a837191ab9a877d74fb8276f69cb2c868336a818c48516ed0bfd67aed03b3"
+    },
+    "ocr": {
+      "path": "localization/runtime/fa-wrap-hud-probe-recovery-20261124/opening-region-guarded.ocr.json",
+      "sha256": "94356dda279b8519a04baaa1005b4c12efa7f75652c1d32fa02472272426043a"
+    },
+    "status": "The 5120-pixel opening frame required a native-pixel button crop. Recognition and click were recorded."
+  },
+  "unverified": [
+    "City message with unique wrap anchors",
+    "Dynamic day value and unit",
+    "Native label appearance"
+  ],
+  "nextRunner": {
+    "path": "dist/fa-wrap-hud-probe-20261124/drive-native-regions.py",
+    "sha256": "7c608b8927dc4dc7da2ca31b998746ae01ba5a7cfe91e6d05f87be692329ff88"
+  },
+  "nextAction": "Use native-pixel regions in the guarded run and allow a bounded full city-load wait after the opening click."
+}
