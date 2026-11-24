@@ -2,6 +2,7 @@
 """Bind a coordinator's Romanian semantic findings to unchanged packet bytes."""
 import argparse
 from collections import defaultdict
+import json
 from pathlib import Path
 import sys
 
@@ -66,13 +67,76 @@ def cinematic_entries(baseline, manifest, selected):
                 displayed.add(identity)
     return displayed
 
+
+def checkpoint_progress(baseline, manifest_raw, manifest, index):
+    checkpoint = ROOT / 'localization/CHECKPOINT.json'
+    original = checkpoint.read_bytes()
+    before = load(original)
+    previous = before['locales']['ro']
+    manifest_sha = sha(manifest_raw)
+    assert previous['semanticAuditBaseline'] == {
+        'path': str((baseline / 'manifest.json').relative_to(ROOT)), 'sha256': manifest_sha}
+    paths = sorted((LOCALE / 'audit').glob('semantic-*.json'))
+    assert previous['semanticAuditProgress']['packetsCompleted'] <= len(paths) <= len(index)
+    reviewed, regressions, ledger = set(), set(), []
+    findings = 0
+    for entry, path in zip(index, paths):
+        number = entry['id']
+        assert path.name == f'semantic-{number:03d}.json'
+        read_packet(baseline, number, manifest, index)
+        raw = path.read_bytes()
+        record = load(raw)
+        assert record['reviewerRole'] == 'coordinator' and record['model'] == manifest['model']
+        assert record['baselineSha256'] == manifest_sha
+        assert (record['packet'], record['packetSha256'], record['reviewedIds'], record['mandatoryIds']) == (
+            number, entry['sha256'], entry['ids'], entry['mandatoryIds'])
+        assert reviewed.isdisjoint(record['reviewedIds'])
+        reviewed.update(record['reviewedIds'])
+        regressions.update(record['mandatoryIds'])
+        findings += len(record['findings'])
+        ledger.append(f'{sha(raw)}  {path.relative_to(ROOT)}\n')
+    if len(paths) == len(index):
+        assert len(reviewed) == manifest['records'] and len(regressions) == manifest['regressionUnits']
+    evidence = ''.join(ledger).encode('ascii')
+    ledger_path = ROOT / 'dist' / f'ro-audit-checkpoint-{len(paths):03d}.sha256'
+    if ledger_path.exists():
+        assert ledger_path.read_bytes() == evidence
+    else:
+        with ledger_path.open('xb') as out:
+            out.write(evidence)
+    updates = {**previous['semanticAuditProgress'], 'packetsCompleted': len(paths),
+               'nextPacket': len(paths) + 1 if len(paths) < len(index) else None,
+               'findings': findings, 'mandatoryRegressionUnitsReviewed': len(regressions),
+               'receipts': {'path': str(ledger_path.relative_to(ROOT)), 'sha256': sha(evidence)}}
+    current = {**previous, 'semanticAuditReviewedUnits': len(reviewed), 'semanticAuditProgress': updates}
+
+    def locale_bytes(entry):
+        return ('    "ro": ' + json.dumps(entry, ensure_ascii=False, indent=2).replace('\n', '\n    ')).encode()
+
+    old, new = locale_bytes(previous), locale_bytes(current)
+    assert original.count(old) == 1
+    updated = original.replace(old, new, 1)
+    assert updated.replace(new, old, 1) == original
+    before['locales']['ro'] = current
+    assert load(updated) == before
+    temporary = checkpoint.with_name('.CHECKPOINT.ro.audit.pending')
+    with temporary.open('xb') as out:
+        out.write(updated)
+    if checkpoint.read_bytes() != original:
+        temporary.unlink()
+        raise RuntimeError('Concurrent checkpoint change. Recheck the existing receipts and retry.')
+    temporary.replace(checkpoint)
+    print(f'{len(paths)}/{len(index)} packets, {len(reviewed)} units, {findings} findings.')
+
+
 def main():
     if not __debug__:
         raise RuntimeError('Packet verification requires enabled assertions')
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--baseline', type=Path, required=True)
-    parser.add_argument('packets', type=int, nargs='+')
+    parser.add_argument('packets', type=int, nargs='*')
     parser.add_argument('--read', action='store_true')
+    parser.add_argument('--checkpoint', action='store_true', help='Verify contiguous coordinator receipts and update Romanian progress')
     parser.add_argument('--cinematic', action='store_true', help='Show serialized basket entries with complete part context')
     args = parser.parse_args()
     baseline = args.baseline.resolve(strict=True)
@@ -84,6 +148,13 @@ def main():
     assert sha(index_raw) == manifest['outputs']['packet-index.json']['sha256']
     index = load(index_raw)
     assert len(index) == manifest['packets']
+    if args.checkpoint:
+        if args.packets or args.read or args.cinematic:
+            parser.error('--checkpoint operates on the saved receipts')
+        checkpoint_progress(baseline, manifest_raw, manifest, index)
+        return
+    if not args.packets:
+        parser.error('Select one or more packet numbers')
     assert len(set(args.packets)) == len(args.packets)
     assert all(1 <= number <= len(index) for number in args.packets)
     selected = [read_packet(baseline, number, manifest, index) for number in args.packets]
