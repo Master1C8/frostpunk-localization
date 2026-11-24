@@ -46704,9 +46704,9 @@
     },
     "ro": {
       "runtimeLanguageId": "RomanianVN",
-      "translatedReviewedUnits": 22500,
+      "translatedReviewedUnits": 22501,
       "sourceDenominator": 23479,
-      "status": "Coordinator semantic audit and correction application complete. Checksummed local review candidate passed installation and read-back.",
+      "status": "Romanian EN-to-RO localization passed complete editorial validation and static package verification.",
       "scope": "Standard Romanian text, native labels and font selection for GOG macOS x86_64 1.6.1.",
       "activeModel": {
         "provider": "openai",
@@ -46729,8 +46729,8 @@
         }
       },
       "translationConfig": {
-        "path": "localization/locales/ro/translation.json",
-        "sha256": "d201d5b34b4670b6078e3e391beed670ed16b3d1a5d8e8f254b66c72efcb6485"
+        "path": "localization/locales/ro/translation-cycle5.json",
+        "sha256": "df88280a71ebafa42d82ea0a82dbbd331c3b892eba01316ce5d88ee646830ac6"
       },
       "specialAndLinkedReadback": {
         "path": "dist/ro-synthetic-probe-20261123/special-and-linked-readback.json",
@@ -46740,11 +46740,11 @@
         "lang": 23475,
         "native": 4,
         "total": 23479,
-        "intentionalRetention": 979
+        "intentionalRetention": 978
       },
       "semanticAuditReviewedUnits": 23479,
-      "independentEditorialReview": "Cycle 5 exact correction delta frozen. Independent review pending.",
-      "packageStatus": "Review candidate verified statically. Editorial acceptance and exact-package runtime remain pending.",
+      "independentEditorialReview": "Accepted after a clean independent cycle 5 on unchanged target hashes.",
+      "packageStatus": "Editorially accepted ZIP installed and read back. Exact package runtime pending.",
       "draftVerification": {
         "path": "dist/ro-draft-ordinary-349-20261124/verification.json",
         "sha256": "77a2cdf4a64e42617f19f37c38e443844f9a9b91aa2c2a545ea791e901560e5f"
@@ -46844,9 +46844,10 @@
           "sha256": "77a2cdf4a64e42617f19f37c38e443844f9a9b91aa2c2a545ea791e901560e5f"
         },
         "correctedDeterministicReadBack": "passed on unchanged corrected LANG and closure bytes",
-        "finalPostEditorialGate": "pending independent acceptance",
+        "finalPostEditorialGate": "Passed on unchanged final editorial, LANG, native and font evidence.",
         "exactPackageRuntime": "Candidate picker, Apply, fresh restart, introductory gameplay and native 24h schedule passed. Post-run installed target hashes and the primary code signature still verify.",
-        "exactPackageVisual": "Candidate Graphics shows a lowercase comma-below ț in an uppercase label. The Romanian HUD tracker renders readable Romanian wording in OCR. Additional native and exact corrected-package visual checks remain open."
+        "exactPackageVisual": "Candidate Graphics shows a lowercase comma-below ț in an uppercase label. The Romanian HUD tracker renders readable Romanian wording in OCR. Additional native and exact corrected-package visual checks remain open.",
+        "exactFinalPackageRuntime": "Current owner authorization pending for the accepted ZIP."
       },
       "historicalPackageBindingPreflight": {
         "path": "dist/ro-package-binding-preflight-20261124.json",
@@ -47174,6 +47175,17 @@
             "sha256": "036e41b94e96cf45d8666cc8cb937467edc426885838ac9b4d56ce86cb2a5d20"
           },
           "receiptDirectory": "dist/ro-independent-review-cycle4-20261124"
+        },
+        {
+          "manifest": {
+            "path": "dist/ro-editorial-delta-cycle5-a-20261124/manifest.json",
+            "sha256": "9ad3da115f69dff73c7fb5d4f2295f98e88e484c18824c937e3becdd5ba2e4a9"
+          },
+          "verification": {
+            "path": "dist/ro-independent-cycle5-verification-20261124.json",
+            "sha256": "07b1b170bdd1f0be32d3742d5f40c52c8431235376d0289d5458848ad946a9ea"
+          },
+          "receiptDirectory": "dist/ro-independent-review-cycle5-20261124"
         }
       ],
       "independentDeltaScope": {
@@ -47550,6 +47562,60 @@
           "reasoning_output_tokens": 4130,
           "total_tokens": 4337022
         }
+      },
+      "independentEditorialAcceptance": {
+        "path": "localization/locales/ro/audit/independent-acceptance-cycle5.json",
+        "sha256": "7b889fa4f35099e86b55f944d83e872045891017826fa840e7e964e4f1bb199c"
+      },
+      "finalPackage": {
+        "package": {
+          "path": "dist/ro-release-20261124/frostpunk-ro-vn-1.6.1.zip",
+          "sha256": "1dd0c090ebf915c364b47bf68b0783ff98146b8398c826d71e46a3d91dfba1a5"
+        },
+        "checksum": {
+          "path": "dist/ro-release-20261124/frostpunk-ro-vn-1.6.1.zip.sha256",
+          "sha256": "4691c5f142e4393be694efbe48888d2ed6b04dc4de14ca623dafa98b50be6912"
+        },
+        "packageManifestSha256": "c55483282d07a115700974983d121d5e1546bbeb6e5a4abfee4a50df4a03d9e1",
+        "packageSize": 162406357,
+        "installationReadBack": {
+          "path": "dist/ro-release-20261124/installation-test/receipt.json",
+          "sha256": "0b5f2d8203777c1e6d4b9bd754db297e2ceeb076482fcae90ea62cf20a2062fd"
+        },
+        "sourcePackage": {
+          "path": "dist/nl-release-20261124/frostpunk-nl-vn-1.6.1.zip",
+          "sha256": "d1b28f30b7857d3ce044d6e0a9e20d40e8c959da3dfb1a0593e65cc1c7bfa626"
+        },
+        "previousCustomPacksPreserved": 11,
+        "builtInSlotsReplaced": 0,
+        "runtime": "not run",
+        "editorialAcceptance": {
+          "path": "localization/locales/ro/audit/independent-acceptance-cycle5.json",
+          "sha256": "7b889fa4f35099e86b55f944d83e872045891017826fa840e7e964e4f1bb199c"
+        },
+        "editorialClosure": {
+          "path": "dist/ro-editorial-delta-cycle5-a-20261124/manifest.json",
+          "sha256": "9ad3da115f69dff73c7fb5d4f2295f98e88e484c18824c937e3becdd5ba2e4a9"
+        },
+        "fontCoverage": {
+          "path": "dist/ro-editorial-delta-cycle5-a-20261124/font-coverage.json",
+          "sha256": "d97784211893d98fa0aa4c1dd2930dc76b5a5e15d81ff20d9ad177004bc6d461"
+        },
+        "target": {
+          "path": "dist/ro-cycle5-build-a-20261124/draft-74477bf5a3361fe7.lang",
+          "sha256": "74477bf5a3361fe7aec35f173ce450afc1bd51def587f66d91aa4acba87d5641"
+        },
+        "build": {
+          "path": "dist/ro-release-20261124/build.json",
+          "sha256": "1c11b07a0b3b5f4eaafed0f6ee0cfcb178ac5df975699fd99ded3ff5ec7051a7"
+        }
+      },
+      "exactFinalRuntimeAnchors": {
+        "path": "dist/ro-release-20261124/runtime-anchors.json",
+        "sha256": "6b631d594e9c26396b3023c3be0151b62dd2f94d1108a3605aa7c55c17d98ce8",
+        "verifiedInstalledLangAnchors": 23,
+        "expectedNativeSurfaces": 4,
+        "status": "Installed read-back passed. Exact release runtime authorization pending."
       }
     },
     "hi": {
