@@ -48426,8 +48426,8 @@
           "native.__ustring:20365028": {
             "expected": "OPINII",
             "capture": "Native feedback fallback, distinguished from possible LANG controls.",
-            "result": "Unverified. Normal road placement, street dismantling and building dismantling showed their normal feedback. The null or empty native fallback did not appear.",
-            "fixtureCandidate": "The installed StreetPlacementSystem and DemolishPainter use the feedback entry point with a length-constructed UTF-16 string. Candidate normal UI tests are pending runtime authorization for those actions.",
+            "result": "Passed with one controlled empty input to the existing native road feedback call. Normal gameplay reachability remains unverified.",
+            "fixtureCandidate": "Winterhome street placement renders ordinary feedback with its normal input and exercises the native fallback when the guarded QA fixture supplies one empty input.",
             "exactCasingRuntimeProof": {
               "path": "dist/ro-uppercase-package-candidate-20261124/uppercase-runtime-verification.json",
               "sha256": "7a42866d3338fc197678c38fafc4e9d9723c43f56a1a0819386ccb7938889648"
@@ -48453,7 +48453,11 @@
                 "path": "dist/ro-native-feedback-controlled-20261124/launcher-environment-control.c",
                 "sha256": "3b16cedc3113b7ded3e1f8b688448635816ff38e6437545f78b456510194630f"
               },
-              "scope": "The x86_64 control used the shipped launcher code with a mock engine and bridge. It verified argv, isolated home, descriptor path and QA dylib propagation through exec. The real game remains pending current controlled-test approval."
+              "scope": "The x86_64 control used the shipped launcher code with a mock engine and bridge to verify argv, isolated home, descriptor path and QA dylib propagation through exec."
+            },
+            "controlledRuntimeVerification": {
+              "path": "dist/ro-native-feedback-controlled-20261124/controlled-runtime-verification.json",
+              "sha256": "828dd4328ade0396ce51d033e11720e92a43fb3d3d08ed503249cfdd09f98731"
             }
           },
           "native.__ustring:20365152": {
