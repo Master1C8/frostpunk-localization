@@ -1,0 +1,40 @@
+{
+  "siteLocale": "fa",
+  "originPackage": {
+    "path": "dist/fa-release-star-banners-20261124/frostpunk-fa-vn-1.6.1.zip",
+    "sha256": "1e3f97cffafccbc55812a91037642444f7d350e874ba217fa66dbc50fd0ccb2a"
+  },
+  "setup": {
+    "path": "localization/runtime/fa-hud-number-diagnostic-20261124/setup.json",
+    "sha256": "97d2a8d950928e71c460c3302dd178d3e75dce0f7f30629037e45a16386d4b98"
+  },
+  "process": {
+    "path": "localization/runtime/fa-hud-number-diagnostic-20261124/process-final.json",
+    "sha256": "b77eec2f45e9f09617edbd2222b2dd483e53e94e1415820ed289def435c09403"
+  },
+  "log": {
+    "path": "localization/runtime/fa-hud-number-diagnostic-20261124/stdout.log",
+    "sha256": "3ca6e2da6fe4edf0ea7210bf5982caf92b7e419109279df407af71680af3f585"
+  },
+  "capturedHUD": {
+    "path": "localization/runtime/fa-hud-number-diagnostic-20261124/diagnostic-hud.capture.json",
+    "sha256": "535a119606c7a6a847a20a2df3bce3cc325c17092d1b71907dc04eb89dcee7a2"
+  },
+  "diagnosticSource": {
+    "path": "dist/fa-hud-number-probe-20261124/recipe/locale_bridge.mm",
+    "sha256": "b64d12fa58d53d94646b0dc2c723454c438e248b5ea4920689cb473f7ea13fe4"
+  },
+  "productionPatch": {
+    "path": "localization/locales/fa/probe/persian-hud-numbers.patch",
+    "sha256": "7c6f7887b89678971a495fc31aea0e0ed50d9816097bf0288ad59a8b03491e14"
+  },
+  "stockDrawTextInputs": {
+    "-20\u00b0C": "002d 0032 0030 00b0 0043",
+    "+0\u00b0C": "002b 0030 00b0 0043",
+    "1": "0031",
+    "100": "0031 0030 0030"
+  },
+  "observed": "The Persian diagnostic displayed the complete -20\u00b0C temperature and the adjacent 0001 counter in the live A New Home HUD.",
+  "cause": "The game passed the complete ordinary ASCII temperature to the draw hook. The native RTL fallback failed to display those digit glyphs. Forward drawing with the same input restored them.",
+  "boundary": "Controlled diagnostic bridge layered on the previous installer tree and isolated profile. This capture does not qualify any shipping ZIP."
+}

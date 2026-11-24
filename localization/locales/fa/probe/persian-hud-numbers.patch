@@ -1,0 +1,62 @@
+--- a/locale_bridge.mm
++++ b/locale_bridge.mm
+@@ -318,6 +318,30 @@
+     return true;
+ }
+ 
++// The native RTL pass drops the ASCII digits in the stock temperature and counter labels.
++static bool preparePersianNumericLabel(std::u16string_view input,std::u16string &visual) {
++    if (input.empty() || input.size()>48) return false;
++    bool hasDigit=false;
++    std::u16string numeric;
++    for (const auto cp : input) {
++        if ((cp>=u'0' && cp<=u'9') || (cp>=0x06f0 && cp<=0x06f9)) {
++            hasDigit=true;
++        } else if (cp>=0x0660 && cp<=0x0669) {
++            hasDigit=true;
++            numeric.push_back(static_cast<char16_t>(0x06f0+cp-0x0660));
++            continue;
++        } else if (cp==u'C' || cp==u'F') {
++            if (numeric.empty() || numeric.back()!=u'°') return false;
++        } else if (std::u16string_view(u"-+.,:/% °\u00a0\u202f\u2212\u066a").find(cp)==input.npos) {
++            return false;
++        }
++        numeric.push_back(cp);
++    }
++    if (!hasDigit) return false;
++    visual=std::move(numeric);
++    return true;
++}
++
+ static void drawArabicVisualText(const uint16_t *text,void *settings,void *result,void *remaining) {
+     if (text && settings && activeArabic() && !arabicForwardLayoutActive) {
+         size_t length=0;
+@@ -327,7 +351,8 @@
+         const bool color=input.find(u'|')!=input.npos;
+         const bool persian=activePersian();
+         const bool starBanner=length<=0xffff && persian && preparePersianStarBanner(input,visual);
+-        if (length<=0xffff && (starBanner ||
++        const bool numericLabel=length<=0xffff && persian && !color && preparePersianNumericLabel(input,visual);
++        if (length<=0xffff && (starBanner || numericLabel ||
+             (color?prepareColorArabic(input,visual,persian):preparePlainMixedArabic(input,visual,persian)))) {
+             uint32_t limit;
+             memcpy(&limit,static_cast<const unsigned char *>(settings)+0x88,sizeof(limit));
+@@ -339,12 +364,16 @@
+                 layout.units=nullptr;
+                 layout.lines=nullptr;
+                 static std::atomic<bool> reportedMixed{false},reportedColor{false};
+-                if (!starBanner && !(color?reportedColor:reportedMixed).exchange(true,std::memory_order_relaxed))
++                if (!starBanner && !numericLabel && !(color?reportedColor:reportedMixed).exchange(true,std::memory_order_relaxed))
+                     fprintf(stderr,color?"[VN language bridge] Arabic color-span renderer selected\n":
+                                          "[VN language bridge] Plain mixed Arabic visual renderer selected\n");
+                 static std::atomic<bool> reportedPersianPlain{false},reportedPersianColor{false},reportedPersianZwnj{false};
+                 static std::atomic<bool> reportedPersianStarBanner{false};
+-                if (starBanner) {
++                if (numericLabel) {
++                    static std::atomic<bool> reportedTemperature{false};
++                    if (input.find(u'°')!=input.npos && !reportedTemperature.exchange(true,std::memory_order_relaxed))
++                        fprintf(stderr,"[VN language bridge] Persian numeric temperature renderer selected\n");
++                } else if (starBanner) {
+                     if (!reportedPersianStarBanner.exchange(true))
+                         fprintf(stderr,"[VN language bridge] Persian star-banner renderer selected\n");
+                 } else if (persian && !(color?reportedPersianColor:reportedPersianPlain).exchange(true)) {

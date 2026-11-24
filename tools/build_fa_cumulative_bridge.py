@@ -27,7 +27,12 @@ STAR_BANNER_PATCH = {
     'path': 'localization/locales/fa/probe/persian-star-banners.patch',
     'sha256': '3991c24452d2c8d01b2acd32dd46073b07742e951a3b8865161a3d99515f9462',
 }
-FINAL_SOURCE_SHA256 = 'b46f74310867d7c001edbed9881badbb2fd755087a723c21b22352621ae9aac0'
+STAR_BANNER_SOURCE_SHA256 = 'b46f74310867d7c001edbed9881badbb2fd755087a723c21b22352621ae9aac0'
+HUD_NUMBERS_PATCH = {
+    'path': 'localization/locales/fa/probe/persian-hud-numbers.patch',
+    'sha256': '7c6f7887b89678971a495fc31aea0e0ed50d9816097bf0288ad59a8b03491e14',
+}
+FINAL_SOURCE_SHA256 = 'c3a3d146958aabbc9477c4eca3c666125b5f64dc5eb394d12c0570749f910ad8'
 ARCH = ['-arch', 'x86_64', '-mmacosx-version-min=11.0']
 ARABIC_CASES = [
     ('plain', 'plain-mixed', 'ar-plain-mixed-bidi-preflight-20261121/input.bin',
@@ -37,6 +42,19 @@ ARABIC_CASES = [
      'c7cfadd4b0505e71e956836f3ea3e0a397067c3b08aa4e472fa0a1c1dd3f33d6',
      'ec9ed79f199e78d2e7177bdade8caaf5f8668699af6e908b9ad8a8524e9ceb83'),
 ]
+HUD_NUMBERS_FIXTURE = br'''
+    assert(preparePersianNumericLabel(u"-20\u00b0C",visual) && visual==u"-20\u00b0C");
+    assert(preparePersianNumericLabel(u"+0\u00b0C",visual) && visual==u"+0\u00b0C");
+    assert(preparePersianNumericLabel(u"100",visual) && visual==u"100");
+    assert(preparePersianNumericLabel(u"\u2212\u0662\u0660\u00b0C",visual) &&
+           visual==u"\u2212\u06f2\u06f0\u00b0C");
+    assert(preparePersianNumericLabel(u"\u06f1\u06f0:\u06f0\u06f5",visual) &&
+           visual==u"\u06f1\u06f0:\u06f0\u06f5");
+    for (const std::u16string_view other : {u"F1",u"\u00b0C",u"|Point|20",u"20 Coal",
+                                          u"\u06f2\u06f4\u0633",u"20\n30"})
+        assert(!preparePersianNumericLabel(other,visual));
+    puts("PASS: stock Persian HUD numbers use forward layout without rewriting ASCII values");
+'''
 
 
 def pin(ref):
@@ -139,6 +157,10 @@ def build(output):
     pin(STAR_BANNER_PATCH)
     subprocess.run(['/usr/bin/patch', '-p1', '-F', '0', '-i', str(ROOT / STAR_BANNER_PATCH['path'])],
                    cwd=recipe, check=True)
+    assert sha((recipe / 'locale_bridge.mm').read_bytes()) == STAR_BANNER_SOURCE_SHA256
+    pin(HUD_NUMBERS_PATCH)
+    subprocess.run(['/usr/bin/patch', '-p1', '-F', '0', '-i', str(ROOT / HUD_NUMBERS_PATCH['path'])],
+                   cwd=recipe, check=True)
     fixed = (recipe / 'locale_bridge.mm').read_bytes()
     assert sha(fixed) == FINAL_SOURCE_SHA256
     updated_section = renderer_section(fixed)
@@ -163,7 +185,7 @@ def build(output):
     harness = tool_source[end:]
     before_report = b'    puts("PASS: Persian joining'
     assert harness.count(before_report) == 1
-    harness = harness.replace(before_report, banner_fixture + before_report)
+    harness = harness.replace(before_report, banner_fixture + HUD_NUMBERS_FIXTURE + before_report)
     test.write_bytes(tool_source[:start] + updated_section + b'\n\n' + harness)
     tests = {'persian': run_fixture(test, output / 'test-persian')}
     test_ro = destination / 'source/test_romanian_uppercase.cpp'
@@ -188,7 +210,8 @@ def build(output):
                        'result': ref(actual), 'expected': expected['baseline']})
     report = {
         'siteLocale': 'fa', 'sourcePatch': MERGE_PATCH, 'mergedSourceSha256': MERGED_SOURCE_SHA256,
-        'starBannerPatch': STAR_BANNER_PATCH, 'finalSourceSha256': FINAL_SOURCE_SHA256,
+        'starBannerPatch': STAR_BANNER_PATCH, 'hudNumbersPatch': HUD_NUMBERS_PATCH,
+        'finalSourceSha256': FINAL_SOURCE_SHA256,
         'stockStarBannerCoverage': {'target': target, 'ids': banner_ids},
         'deliveredRomanianPackage': ro['finalPackage']['package'], 'romanianBridge': prototype_ref,
         'testedPersianBridge': RENDERER_EVIDENCE, 'testedPersianRuntime': fa['probe']['wrapHudRuntime'],
