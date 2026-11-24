@@ -155,7 +155,10 @@ def main():
         assert orthography['closureManifest'] == closure_ref and orthography['target'] == review['target']
     overlay = adjudicated_overlay(closure_ref, review, adjudications, linked, presentation, orthography)
     overlay['packetReceipts'] = review['packetReceipts']
-    for reference in review['packetReceipts']:
+    revisions = review.get('findingRevisions', [])
+    if revisions:
+        overlay['findingRevisions'] = revisions
+    for reference in review['packetReceipts'] + revisions:
         path = pin(reference)
         frozen[path] = path.read_bytes()
         assert sha(frozen[path]) == reference['sha256']

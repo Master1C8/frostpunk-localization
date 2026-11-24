@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Verify exact coverage and attribution of independent Romanian review receipts."""
 import argparse
+from collections import defaultdict
 from pathlib import Path
 
 from build_es419_draft import ROOT, encode, load, sha
@@ -109,11 +110,21 @@ def verify(closure_ref, directory, allow_partial):
     receipts = sorted(directory.glob('packet-*.json'))
     assert len(receipts) <= len(packets)
     assert [path.name for path in receipts] == [f'packet-{i:03d}.json' for i in range(1, len(receipts)+1)]
+    revisions = defaultdict(list)
+    for path in sorted(directory.glob('revision-*.json')):
+        raw = path.read_bytes()
+        revision = load(raw)
+        packet = revision['packet']
+        assert 1 <= packet <= len(receipts)
+        group = revisions[packet]
+        assert path.name == f'revision-{packet:03d}-{len(group)+1:02d}.json'
+        group.append((revision, {'path': str(path.relative_to(ROOT)), 'sha256': sha(raw)}))
     reviewed = set()
     regressions = set()
     structured_reviewed = set()
     findings = []
     references = []
+    finding_revisions = []
     for position, packet in enumerate(packets, 1):
         assert packet['packet'] == position
         assert packet['path'] == f'packet-{position:03d}.jsonl'
@@ -139,23 +150,40 @@ def verify(closure_ref, directory, allow_partial):
         assert receipt['observation'].strip()
         assert receipt['mandatoryIds'] == [identity for identity in packet['ids'] if identity in mandatory_set]
         assert receipt['reviewedStructured'] == [identity for identity in packet['ids'] if identity in structured_ids]
-        for finding in receipt['findings']:
+        effective = {item['id']: item for item in receipt['findings']}
+        assert len(effective) == len(receipt['findings'])
+        for revision, reference in revisions.get(position, []):
+            assert revision['receiptSha256'] == sha(raw_receipt), path
+            if 'observationCorrection' in revision:
+                assert revision['observationCorrection'].strip()
+            corrections = revision.get('findingsCorrections', [])
+            if corrections:
+                assert len(corrections) == len({item['id'] for item in corrections})
+                for item in corrections:
+                    assert set(item) == {'id', 'suggestedTarget'} and item['id'] in effective
+                    previous = effective[item['id']]
+                    assert item['suggestedTarget'] != previous['suggestedTarget']
+                    effective[item['id']] = {**previous, 'suggestedTarget': item['suggestedTarget']}
+                finding_revisions.append(reference)
+            else:
+                assert 'observationCorrection' in revision
+        for finding in effective.values():
             identity = finding['id']
             assert identity in packet['ids'] and finding['objectiveReason'].strip()
             assert isinstance(finding['dependencyIds'], list) and set(finding['dependencyIds']) <= declared.keys()
             suggestion = finding['suggestedTarget']
-            assert suggestion and suggestion != declared[identity]['target']
+            assert suggestion and suggestion != declared[identity]['target'], f'{identity} repeats the current target'
         reviewed.update(receipt['reviewedIds'])
         regressions.update(receipt['mandatoryIds'])
         structured_reviewed.update(receipt['reviewedStructured'])
-        findings.extend(receipt['findings'])
+        findings.extend(effective.values())
         references.append({'path': str(path.relative_to(ROOT)), 'sha256': sha(raw_receipt)})
     completed = len(receipts) == len(packets)
     if completed:
         assert reviewed == review_set and regressions == mandatory_set and structured_reviewed == structured_ids
     if not allow_partial and not completed:
         raise ValueError(f'Independent review is incomplete: {len(receipts)} of {len(packets)} packet receipts.')
-    return {
+    report = {
         'closureManifest': closure_ref, 'target': manifest['target'],
         'status': ('complete with findings' if findings else 'clean') if completed else 'in progress',
         'packetReceipts': references, 'packetsReviewed': len(receipts), 'packetsTotal': len(packets),
@@ -163,6 +191,9 @@ def verify(closure_ref, directory, allow_partial):
         'structuredOwnersReviewed': [identity for identity in order if identity in structured_reviewed],
         'findings': findings,
     }
+    if finding_revisions:
+        report['findingRevisions'] = finding_revisions
+    return report
 
 
 def main():

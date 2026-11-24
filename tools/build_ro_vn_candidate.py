@@ -15,6 +15,7 @@ from build_vi_vn_package import install_check
 from build_zh_tw_probe import pinned
 from prepare_ro_package import prepare
 from ru_vn_installer import require_closed, sha as file_sha, state, verify_signature
+from verify_ro_cinematic_joins import verify as verify_cinematic_joins
 from verify_ro_independent_review import verify
 
 
@@ -74,6 +75,7 @@ def run(closure_path, output, accepted=False):
     assert all(not group['missing'] for face in coverage['faces'].values()
                for group in face['coverage'].values())
     acceptance_ref = accepted_evidence(checkpoint['ro'], closure_ref, closure, coverage_ref) if accepted else None
+    cinematic_joins = verify_cinematic_joins(pinned(closure['target'])) if accepted else None
 
     baseline = (ROOT / closure['baseline']['path']).parent
     dutch = checkpoint['nl']['finalPackage']
@@ -154,6 +156,7 @@ def run(closure_path, output, accepted=False):
                   runtime='not run')
     if accepted:
         report['editorialAcceptance'] = acceptance_ref
+        report['cinematicJoinVerification'] = cinematic_joins
     with (output / 'build.json').open('xb') as stream:
         stream.write(encode(report))
     print(package)

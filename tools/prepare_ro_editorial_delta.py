@@ -63,7 +63,7 @@ def prepare(previous_path, verification_path, rebuild_path, output):
     correction = load(read(**correction_ref))
     assert correction['reviewClosure'] == previous_ref and correction['baseLangSha256'] == previous['target']['sha256']
     assert correction['model'] == previous['model'] and correction['siteLocale'] == 'ro'
-    for receipt in correction['packetReceipts']:
+    for receipt in correction['packetReceipts'] + correction.get('findingRevisions', []):
         read(**receipt)
 
     baseline_ref = previous['baseline']

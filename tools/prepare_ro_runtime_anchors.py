@@ -18,6 +18,10 @@ ROMANIAN_ANCHORS = {
     'graphicsResolution': (22254, 'UI/Menu/Settings/Resolution'),
     'back': (22052, 'UI/Menu/Buttons/Back'),
     'hudWorkTime': (22644, 'UI/OtherPanels/Time/WorkTime'),
+    'hudDiscontent': (22597, 'UI/OtherPanels/SocietyStatePanel/DiscontentBarTag'),
+    'hudHope': (22598, 'UI/OtherPanels/SocietyStatePanel/HopeBarTag'),
+    'workplaceWorkforce': (22766, 'UI/SelectionPanel/Controls/EmploymentManagement/Workforce'),
+    'steelWreckage': (21695, 'Resources/Names/SteelWreckage'),
     'hudCoalObjective': (13800, 'Generated/QuestsConfig/Quests/Default/Entries/'
                                '[Main Narrative Line] 001 ACTIVATE GENERATOR/Objectives/GatherResourceQuestObjective377/Text'),
     'hudChildCount': (22517, 'UI/OtherPanels/Population/ChildCountTooltip'),

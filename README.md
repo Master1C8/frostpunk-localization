@@ -2560,6 +2560,11 @@ configuration: 19 baskets, 95 entries, 212 parts, all 840 stored text occurrence
 10 cinematic groups/69 entries, 219 bound basket-slot references and nine text
 parameters. A separate serializer reconstructs the original bytes exactly.
 The serialized DLC3 lesson uses IDs1379/1378/1377, not language-table order.
+Match a conditioned opener and ending by reference GUID and flag before checking
+the Romanian sentence. In Basket 6A, Faith joins 1440 to 1438 and 1439 to 1441.
+Order joins 1737 to 1739 and 1738 to 1736. The first branch takes a direct verb.
+The second completes the speaker's fear with a subordinate clause. Verify the
+compiled Romanian target with `tools/verify_ro_cinematic_joins.py --lang PATH`.
 Eleven real-input positive/negative controls cover reference binding, opaque marker
 lookalikes, variable-size headers, nullable strings, three lost-agent flags,
 unknown types/targets/parameters/presets, duplicate membership and exact EOF.
