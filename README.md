@@ -2936,11 +2936,14 @@ package runtime evidence are recorded in the Romanian checkpoint.
 
 The scenario list and workplace heading use the engine's uppercase conversion.
 Its UTF-16 table omits comma-below `ș` and `ț`, so it produced `REFUGIAțII` and
-`EFICIENțĂ`. The casing candidate extends this conversion while `RomanianVN`
-is active. It keeps the engine's protected formatting spans and the accepted
-LANG bytes.
+`EFICIENțĂ`. The casing-enabled package extends this conversion while
+`RomanianVN` is active and preserves the protected formatting spans. The exact
+ZIP displayed `REFUGIAȚII` and `EFICIENȚĂ: 100%` in the isolated Winterhome run.
+The same ZIP passed picker Apply, restart persistence, the tested HUD fields,
+and the native `24h` schedule. The checkpoint records the three native
+display branches that still lack runtime evidence.
 
-To rebuild the casing candidate, restore the pinned cumulative bridge build
+To rebuild the tested casing package, restore the pinned cumulative bridge build
 at `dist/ar-mixed-and-color-runtime-20261121/build/` and the accepted Romanian
 closure. The first command verifies the predecessor source snapshot and runs
 the x86_64 bridge and casing tests. The second packages the verified bridge and
