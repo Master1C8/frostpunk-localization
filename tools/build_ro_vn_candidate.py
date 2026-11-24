@@ -40,10 +40,12 @@ def accepted_evidence(locale, closure_ref, closure, coverage_ref):
         previous = manifest_ref
     assert previous == closure_ref and report['status'] == 'clean' and not report['findings']
     assert report['target'] == closure['target']
+    assert acceptance['reproducedClosure']['path'] != closure_ref['path']
     assert pinned(acceptance['reproducedClosure']) == pinned(closure_ref)
     first_build = load(pinned(closure['verification']))
     second_build = load(pinned(closure['cleanRebuild']))
     assert first_build['compiledLang'] == closure['target']
+    assert first_build['compiledLang']['path'] != second_build['compiledLang']['path']
     assert pinned(first_build['compiledLang']) == pinned(second_build['compiledLang'])
     return acceptance_ref
 

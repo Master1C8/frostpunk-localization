@@ -42,12 +42,14 @@ def prepare(previous_path, verification_path, rebuild_path, output):
         return raw
 
     previous_ref, verification_ref, rebuild_ref = map(ref, (previous_path, verification_path, rebuild_path))
+    assert verification_ref['path'] != rebuild_ref['path']
     previous, verified, rebuilt = (load(read(**x)) for x in (previous_ref, verification_ref, rebuild_ref))
     assert previous['locale'] == 'ro' and previous['cycle'] >= 1
     cycle = previous['cycle'] + 1
     assert {k: v for k, v in verified.items() if k != 'compiledLang'} == {
         k: v for k, v in rebuilt.items() if k != 'compiledLang'}
     target_ref = verified['compiledLang']
+    assert target_ref['path'] != rebuilt['compiledLang']['path']
     target = read(**target_ref)
     assert target == read(**rebuilt['compiledLang'])
     assert verified['totalRecords'] == verified['authoredDispositions'] == 23475
@@ -211,6 +213,15 @@ def prepare(previous_path, verification_path, rebuild_path, output):
         for new, old in zip(a['cues'], b['cues']):
             assert (new['index'], new['timing']) == (old['index'], old['timing'])
             new['baselineTarget'] = old['target']
+            bounds = []
+            for stamp in new['timing'].split(' --> '):
+                hours, minutes, seconds, milliseconds = map(int, re.split(r'[:,]', stamp))
+                bounds.append(((hours * 60 + minutes) * 60 + seconds) * 1000 + milliseconds)
+            start, end = bounds
+            new['durationMilliseconds'] = end - start
+            assert end > start
+            for field in ('source', 'target'):
+                new[f'{field}CodepointsPerSecond'] = round(len(new[field]) * 1000 / (end - start), 2)
     dedicated = {parents[i] for i in [credit_id, *(track['id'] for track in structured['tracks'])]}
 
     fonts = load(file_from_manifest(baseline_ref, baseline, 'font-preflight.json'))
