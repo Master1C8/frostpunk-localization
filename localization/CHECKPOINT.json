@@ -48113,7 +48113,11 @@
               "path": "dist/ro-release-hud-20261124/scouting-route-proof.json",
               "sha256": "4b4f313e498451d7a83712a309417128731c58a84b8f13de2ddd31a4bf376d95"
             },
-            "fixtureTrace": "The exact child lookup is in the shipped engine. A bounded search across all records in five decoded archives found no plain-text marker or tested variant. Runtime-generated names or encoded IDs remain possible."
+            "fixtureTrace": "The exact child lookup is in the shipped engine. A bounded search across all records in five decoded archives found no plain-text marker or tested variant. Runtime-generated names or encoded IDs remain possible.",
+            "observedTemplateBinding": {
+              "path": "dist/ro-uppercase-package-candidate-20261124/native-dilemma-template-binding.json",
+              "sha256": "d2920c02061917255c84d1c4f93499af39fae8903c6eec822ee16099984cf42a"
+            }
           },
           "native.__ustring:20365028": {
             "expected": "OPINII",
@@ -48201,6 +48205,21 @@
         "canonicalReproduction": {
           "path": "dist/ro-uppercase-package-canonical-rebuild-20261124/canonical-reproduction.json",
           "sha256": "24ad319132296f779fc1c0430f87489db20aeec9724f4dbefff51526a88fb2ca"
+        },
+        "prelaunchValidation": {
+          "runner": {
+            "path": "dist/run-ro-uppercase-runtime-verified.py",
+            "sha256": "4c61994b67986b100f54a3037731cf5ed2303c08334c3d9f5d6f49aebdafef06"
+          },
+          "prepare": {
+            "path": "dist/prepare-ro-uppercase-runtime.py",
+            "sha256": "887d81ece775a67762bc564b3e9384509324e2ee25aa21b7a93779f45b2b3a7f"
+          },
+          "readBack": {
+            "path": "dist/ro-uppercase-package-candidate-20261124/runtime-anchors.json",
+            "sha256": "b496f12e40d4e5c2bc13c5870f3cee468ff1217e605fdf89a80cbe433d09f054"
+          },
+          "verification": "Exact installed anchors reproduced byte for byte in the same temporary output boundary as prelaunch. The runner rejected an earlier approval recast with the current package before any game process was created."
         }
       }
     },
