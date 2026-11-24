@@ -4,10 +4,10 @@ import argparse
 import json
 from pathlib import Path
 
-from build_es419_draft import GLOSSARY, ROOT, apply_values, case_values_sha256, encode, load, sha
+from build_es419_draft import GLOSSARY, ROOT, apply_values, case_values_sha256, encode, load, ordinal, sha
 from frostpunk_assets import build_lang, parse_lang
 from frostpunk_credits import apply_authored_headings
-from frostpunk_subtitles import apply_authored_cues
+from frostpunk_subtitles import apply_authored_cues, frame
 from localization_review_scope import index_review_groups, resolve_review_groups
 from validate_source import validate_target
 
@@ -85,7 +85,6 @@ def apply_special_decisions(config, cases, source, target, spans, locks):
     assert len(union) == index['registeredLangDispositions']
     assert authored.keys() == union | {item['id'] for item in load(dependency.read_bytes())['targets']}
     assert len(authored) - len(union) == index['linkedLangDispositions']
-    special_hashes = {}
     for case_id, case in cases.items():
         decision = registered[case_id]
         own = {ROOT / item['path'] for item in decision['wording']}
@@ -93,8 +92,7 @@ def apply_special_decisions(config, cases, source, target, spans, locks):
                   if occurrence_paths[identity] not in own}
         assert decision['sharedWording'] == shared
         assert decision['registeredDispositions'] == len(case['sourceIds'])
-        special_hashes[case_id] = case_values_sha256(case, target)
-    return authored, special_hashes
+    return authored
 
 
 def apply_ordinary_batches(config, glossary, source, target, authored, spans, locks):
@@ -126,6 +124,57 @@ def apply_ordinary_batches(config, glossary, source, target, authored, spans, lo
         receipts.append({'path': str(path.relative_to(ROOT)), 'sha256': sha(raw),
                          'ordinaryGroups': groups, 'dispositions': len(values)})
     return receipts
+
+
+def apply_editorial_corrections(config, source, target, authored, spans, locks):
+    binding = config['editorialCorrections']
+    correction_path = pin(binding)
+    assert correction_path.parent == LOCALE / 'audit'
+    corrections = load(correction_path.read_bytes())
+    assert corrections['siteLocale'] == 'ro' and corrections['model'] == config['model']
+    assert corrections['baseLangSha256'] == sha(build_lang(target))
+    edits = corrections['edits']
+    assert edits.keys() <= authored.keys() and edits.keys().isdisjoint(locks)
+    assert edits.keys().isdisjoint(corrections['retainedIds'])
+    original_values = {identity: target[ordinal(identity)]['value'] for identity in edits}
+    assert all(sha(value.encode('utf-16-le', errors='surrogatepass')) ==
+               edits[identity]['beforeUtf16Sha256'] for identity, value in original_values.items())
+    plain = {identity: entry['wording'] for identity, entry in edits.items()
+             if isinstance(entry['wording'], str)}
+    apply_values(plain, {}, source, target, spans, locks)
+    if len(plain) != len(edits):
+        apply_structured_edits(config, source, target, edits, plain.keys())
+    for identity, original in original_values.items():
+        current = target[ordinal(identity)]['value']
+        assert current != original and current != source[ordinal(identity)]['value'], identity
+        authored[identity] = True
+
+
+def apply_structured_edits(config, source, target, edits, plain):
+    decisions = load(pin(config['pretranslation']['specialSceneDecisions']).read_bytes())
+    cases = {case['id']: case for case in decisions['cases']}
+    credits_binding, = cases['FP-CREDITS']['wording']
+    subtitles_binding, = cases['FP-SUBTITLE']['wording']
+    credits = load(pin(credits_binding).read_bytes())
+    contract = load(pin(credits['creditsContract']).read_bytes())
+    tracks = {track['id']: track for track in load(pin(subtitles_binding).read_bytes())['tracks']}
+    for identity in edits.keys() - plain:
+        index = ordinal(identity)
+        original = source[index]['value']
+        replacements = edits[identity]['wording']
+        assert isinstance(replacements, dict) and replacements
+        if identity == credits['id']:
+            headings = credits['authoredSpans']
+            assert replacements.keys() <= headings.keys()
+            assert replacements.keys().isdisjoint(credits['intentionalUnchanged'])
+            assert apply_authored_headings(original, headings, contract) == target[index]['value']
+            target[index]['value'] = apply_authored_headings(original, headings | replacements, contract)
+        else:
+            previous = tracks[identity]['cues']
+            assert replacements.keys() <= previous.keys()
+            assert apply_authored_cues(original, previous) == target[index]['value']
+            target[index]['value'] = apply_authored_cues(original, previous | replacements)
+            assert frame(target[index]['value']) == frame(original)
 
 
 def main():
@@ -160,8 +209,12 @@ def main():
     assert len(source) == config['source']['langRecords'] and build_lang(source) == source_raw
     target = [dict(row) for row in source]
     cases = {case['id']: case for case in load((SOURCE / 'special-scenes.json').read_bytes())['cases']}
-    authored, special_hashes = apply_special_decisions(config, cases, source, target, spans, locks)
+    authored = apply_special_decisions(config, cases, source, target, spans, locks)
     batches = apply_ordinary_batches(config, glossary, source, target, authored, spans, locks)
+    if 'editorialCorrections' in config:
+        assert len(authored) == len(source)
+        apply_editorial_corrections(config, source, target, authored, spans, locks)
+    special_hashes = {case_id: case_values_sha256(case, target) for case_id, case in cases.items()}
 
     artifact = build_lang(target)
     readback = parse_lang(artifact)
@@ -185,6 +238,8 @@ def main():
               'unchangedDispositions': [identity for identity, edited in authored.items() if not edited],
               'caseValueHashes': special_hashes, 'batches': batches,
               'status': 'LANG draft complete' if len(authored) == len(source) else 'partial LANG draft'}
+    if 'editorialCorrections' in config:
+        report['editorialCorrections'] = config['editorialCorrections']
     output.mkdir()
     path.write_bytes(artifact)
     assert path.read_bytes() == artifact

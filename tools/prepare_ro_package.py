@@ -32,8 +32,8 @@ def extend_registry(raw, faces):
     return struct.pack('<I', len(target)) + b'\0'.join(target) + b'\0'
 
 
-def verify_common_overlay(resources, source_project, prior_project, project, fonts, autonym):
-    old, index, strings, tail = common_updates(resources, project, fonts)
+def verify_common_overlay(resources, source_project, prior_project, project, fonts, autonym, overlay):
+    old, index, strings, tail = overlay
     prior = {row['name']: row for row in old}
     expected = {'project.configbin': project, **fonts}
     names = names_from_str(strings)
@@ -62,13 +62,20 @@ def verify_common_overlay(resources, source_project, prior_project, project, fon
             'priorResourceEntriesPreserved': len(prior) - 1}
 
 
-def prepare(baseline, predecessor):
+def prepare(baseline, predecessor, *, corrected=None):
     checkpoint = load((ROOT / 'localization/CHECKPOINT.json').read_bytes())['locales']
     state_ro = checkpoint['ro']
     preflight_ref = state_ro['semanticAuditBaseline']
     assert ROOT / preflight_ref['path'] == baseline / 'manifest.json'
     audit = load(pinned(preflight_ref))
-    config = load(pinned(state_ro['translationConfig']))
+    if corrected is None:
+        configuration = state_ro['translationConfig']
+        target_ref = audit['target']
+    else:
+        assert corrected['baseline'] == preflight_ref and corrected['native'] == audit['native']
+        configuration = corrected['configuration']
+        target_ref = corrected['target']
+    config = load(pinned(configuration))
     assets = {Path(item['path']).name: item for item in config['source']['inputs']}
     identity = config['runtimeIdentity']
     assert state_ro['runtimeIdentity'] == identity
@@ -122,7 +129,7 @@ def prepare(baseline, predecessor):
     assert all(load(new_descriptor)['languages'][name] == entry for name, entry in old_descriptor.items())
 
     english = pinned(audit['source'])
-    target = pinned(audit['target'])
+    target = pinned(target_ref)
     resources = app / 'Contents/Resources'
     records = {row['name']: row for row in archive_records(resources, 'localizations')}
     with (resources / 'localizations.dat').open('rb') as stream:
@@ -140,8 +147,9 @@ def prepare(baseline, predecessor):
         data = (baseline / asset).read_bytes()
         assert sha(data) == audit['outputs'][asset]['sha256']
         fonts['fonts/' + asset] = data
+    overlay = common_updates(resources, target_config, fonts)
     common = verify_common_overlay(resources, previous_fonts, custom_project_config(previous_fonts, previous),
-                                   target_config, fonts, identity['nativeName'])
+                                   target_config, fonts, identity['nativeName'], overlay)
 
     font_index = next(row for row in records_from_bytes(archive, 'localizations')
                       if row['name'] == 'fonts.config')
@@ -161,9 +169,9 @@ def prepare(baseline, predecessor):
                 assert sha(data) == pack_sha
             elif name != 'english.lang':
                 assert sha(data) == preserved[name]
-    return {
+    report = {
         'locale': 'ro', 'status': 'Passed in-memory archive, descriptor, and font binding preflight',
-        'target': audit['target'], 'preflight': preflight_ref, 'runtimeIdentity': identity,
+        'target': target_ref, 'preflight': preflight_ref, 'runtimeIdentity': identity,
         'sourcePackage': zip_ref, 'sourceInstallReadBack': install_ref,
         'descriptorSha256': sha(new_descriptor), 'native': native_check, 'signingDerivative': signatures,
         'existingBridgeSha256': bridge_hash, 'previousCustomPacksPreserved': len(previous),
@@ -173,6 +181,19 @@ def prepare(baseline, predecessor):
         'fontRegistrySha256': sha(registry), 'fontAssets': {name: sha(raw) for name, raw in fonts.items()},
         'commonOverlay': common, 'builtInSlotsReplaced': 0,
         'scope': 'Draft preflight. App, installer ZIP and runtime unchanged.',
+    }
+    if corrected is None:
+        return report
+    old_common, common_index, common_strings, tail = overlay
+    return report, {
+        'baseApp': app, 'predecessor': manifest, 'oldCommon': old_common,
+        'commonTail': tail, 'fonts': fonts, 'project': target_config,
+        'replacements': {
+            **{'Contents/Resources/' + name: content for name, content in archive.items()},
+            'Contents/Resources/common.idx': common_index,
+            'Contents/Resources/common.str': common_strings,
+            DESCRIPTOR: new_descriptor,
+        },
     }
 
 

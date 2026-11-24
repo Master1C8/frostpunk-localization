@@ -46704,9 +46704,9 @@
     },
     "ro": {
       "runtimeLanguageId": "RomanianVN",
-      "translatedReviewedUnits": 22496,
+      "translatedReviewedUnits": 22500,
       "sourceDenominator": 23479,
-      "status": "Romanian draft complete. Full deterministic preflight passed; coordinator semantic audit in progress.",
+      "status": "Coordinator semantic audit and correction application complete. Checksummed local review candidate passed installation and read-back.",
       "scope": "Standard Romanian text, native labels and font selection for GOG macOS x86_64 1.6.1.",
       "activeModel": {
         "provider": "openai",
@@ -46730,7 +46730,7 @@
       },
       "translationConfig": {
         "path": "localization/locales/ro/translation.json",
-        "sha256": "4340a893467fa7cd00ccad66c3afff021752ecef4ad451b0d91653c1731ff888"
+        "sha256": "d201d5b34b4670b6078e3e391beed670ed16b3d1a5d8e8f254b66c72efcb6485"
       },
       "specialAndLinkedReadback": {
         "path": "dist/ro-synthetic-probe-20261123/special-and-linked-readback.json",
@@ -46740,11 +46740,11 @@
         "lang": 23475,
         "native": 4,
         "total": 23479,
-        "intentionalRetention": 983
+        "intentionalRetention": 979
       },
       "semanticAuditReviewedUnits": 23479,
-      "independentEditorialReview": "Pending current owner authorization.",
-      "packageStatus": "Delivery build follows editorial acceptance. Static language and font preflight passed; exact ZIP runtime pending.",
+      "independentEditorialReview": "Current owner authorization pending for the independent diff and any correction-delta review.",
+      "packageStatus": "Review candidate verified statically. Editorial acceptance and exact-package runtime remain pending.",
       "draftVerification": {
         "path": "dist/ro-draft-ordinary-349-20261124/verification.json",
         "sha256": "77a2cdf4a64e42617f19f37c38e443844f9a9b91aa2c2a545ea791e901560e5f"
@@ -46842,11 +46842,98 @@
         "draftReadBack": {
           "path": "dist/ro-draft-ordinary-349-20261124/verification.json",
           "sha256": "77a2cdf4a64e42617f19f37c38e443844f9a9b91aa2c2a545ea791e901560e5f"
-        }
+        },
+        "correctedDeterministicReadBack": "passed on unchanged corrected LANG and closure bytes",
+        "finalPostEditorialGate": "pending independent acceptance",
+        "exactPackageRuntime": "not run. Current owner authorization pending.",
+        "exactPackageVisual": "not run. Synthetic feasibility results remain in the renderer evidence."
       },
       "historicalPackageBindingPreflight": {
         "path": "dist/ro-package-binding-preflight-20261124.json",
         "sha256": "dbbe016787ed2d9945b12df2d9f37b1f0d287e94ce6b18a85f50d999334b4ef2"
+      },
+      "correctedDraft": {
+        "verification": {
+          "path": "dist/ro-corrected-build-20261124/verification.json",
+          "sha256": "02b12611ff77c1e923cd7ceb85c22ad3d94a99ea66f7428a58502935b956df39"
+        },
+        "canonicalRebuild": {
+          "path": "dist/ro-corrected-repeat-final-20261124/verification.json",
+          "sha256": "d7c58ac9790725ba00b3b08136d843a3a91fe7dc0a507bfff66aa168939f069f"
+        },
+        "target": {
+          "path": "dist/ro-corrected-build-20261124/draft-07e7521743c11201.lang",
+          "sha256": "07e7521743c112015ebc94f935d482eab0ebc922f97ed32f52bab801120dc655"
+        },
+        "corrections": {
+          "path": "localization/locales/ro/audit/editorial-corrections.json",
+          "sha256": "999acc09f4aedfece97872afab5f0303a9fce08d5955542fc92422a9f69e4aa3"
+        },
+        "correctedLangRecords": 1197,
+        "findings": 1187,
+        "adjudicationNotes": 26,
+        "dispositionsChangedFromEnglish": {
+          "lang": 22497,
+          "native": 3,
+          "total": 22500
+        }
+      },
+      "independentReviewScope": {
+        "manifest": {
+          "path": "dist/ro-editorial-closure-cycle1-final-20261124/manifest.json",
+          "sha256": "538ed9d50d4aefdd51e2eeb4df21d89e76aebc239db0291bd857e07ef9638e7d"
+        },
+        "byteIdenticalReproduction": {
+          "path": "dist/ro-editorial-closure-cycle1-repeat-20261124/manifest.json",
+          "sha256": "538ed9d50d4aefdd51e2eeb4df21d89e76aebc239db0291bd857e07ef9638e7d"
+        },
+        "units": 10208,
+        "packets": 175,
+        "mandatoryRegressions": 4386,
+        "changedIdsSha256": "270b34cc577ac47989221547645c353d1a5bf1b7da2392bbbf7f56a16b9a703f",
+        "closureIdsSha256": "cdb9cbcf242c7f67a96fda353f14d855f027f28e9033fc3a75df7d127587392b",
+        "fontCoverage": {
+          "path": "dist/ro-editorial-closure-cycle1-final-20261124/font-coverage.json",
+          "sha256": "a8f663d7efd29292225d3b8b291c62cb60cee2ce514a4d51edc6ce3d01109c01"
+        }
+      },
+      "reviewCandidate": {
+        "package": {
+          "path": "dist/ro-review-final-20261124/frostpunk-ro-vn-1.6.1-review.zip",
+          "sha256": "ad0a4594a4dee702272d55f3e9a7042f917e8c3a7fa62d77a96afbd426d0d8c6"
+        },
+        "checksum": {
+          "path": "dist/ro-review-final-20261124/frostpunk-ro-vn-1.6.1-review.zip.sha256",
+          "sha256": "413c9ef4717e043c35ba479c2082ff054d73362b80fd5811f8215cb83105bae3"
+        },
+        "packageManifestSha256": "4c7fdce43e39042af5ae15676afc334acf3f7c8d0725a33b117b496f6d1018a5",
+        "packageSize": 162404555,
+        "installationReadBack": {
+          "path": "dist/ro-review-final-20261124/installation-test/receipt.json",
+          "sha256": "345d8b1e3fc8fbd8aba72168626154ddcd87c6919c4a028503d92d51ec92945f"
+        },
+        "sourcePackage": {
+          "path": "dist/nl-release-20261124/frostpunk-nl-vn-1.6.1.zip",
+          "sha256": "d1b28f30b7857d3ce044d6e0a9e20d40e8c959da3dfb1a0593e65cc1c7bfa626"
+        },
+        "previousCustomPacksPreserved": 11,
+        "builtInSlotsReplaced": 0,
+        "runtime": "not run",
+        "build": {
+          "path": "dist/ro-review-final-20261124/build.json",
+          "sha256": "d7e189ea686bdb28d5539d64a54994918313dd9e60c69ead047df0196836a4bd"
+        }
+      },
+      "measuredUsage": {
+        "scope": "Cumulative measured coordinator session through the stated cutoff.",
+        "cutoffUtc": "2026-11-24T02:12:48.296Z",
+        "input_tokens": 497025815,
+        "cached_input_tokens": 491645568,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1152825,
+        "reasoning_output_tokens": 118929,
+        "total_tokens": 498178640,
+        "independentReviewerSessions": 0
       }
     },
     "hi": {
