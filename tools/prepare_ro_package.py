@@ -62,7 +62,7 @@ def verify_common_overlay(resources, source_project, prior_project, project, fon
             'priorResourceEntriesPreserved': len(prior) - 1}
 
 
-def prepare(baseline):
+def prepare(baseline, predecessor):
     checkpoint = load((ROOT / 'localization/CHECKPOINT.json').read_bytes())['locales']
     state_ro = checkpoint['ro']
     preflight_ref = state_ro['semanticAuditBaseline']
@@ -74,22 +74,25 @@ def prepare(baseline):
     assert state_ro['runtimeIdentity'] == identity
     assert (identity['name'], identity['isoCode'], identity['nativeName']) == ('RomanianVN', 'ro', 'Română (VN)')
 
-    hu = checkpoint['hu']['finalPackage']
-    install = load(pinned(hu['installationReadBack']))
-    assert install['package'] == hu['zip'] and install['readBack'] == 'passed'
+    prior_locale = checkpoint[predecessor]
+    prior_package = prior_locale['finalPackage']
+    zip_ref = prior_package['package'] if predecessor == 'nl' else prior_package['zip']
+    install_ref = prior_package['installationReadBack']
+    install = load(pinned(install_ref))
+    assert install['package'] == zip_ref and install['readBack'] == 'passed'
     app = ROOT / install['app']
     assert app.resolve(strict=True).is_relative_to(ROOT / 'dist')
     require_closed(app)
     verify_signature(app)
-    zip_path = ROOT / hu['zip']['path']
-    assert file_sha(zip_path) == hu['zip']['sha256']
+    zip_path = ROOT / zip_ref['path']
+    assert file_sha(zip_path) == zip_ref['sha256']
     with ZipFile(zip_path) as archive:
         manifest_raw = archive.read('manifest.json')
-        assert sha(manifest_raw) == hu['packageManifestSha256']
+        assert sha(manifest_raw) == prior_package['packageManifestSha256']
         assert archive.testzip() is None
         descriptor_raw = archive.read('payload/locales.json')
     manifest = load(manifest_raw)
-    assert manifest['builtInSlotsReplaced'] == 0 and manifest['runtimeName'] == 'HungarianVN'
+    assert manifest['builtInSlotsReplaced'] == 0 and manifest['runtimeName'] == prior_locale['runtimeIdentity']['name']
     assert (app / DESCRIPTOR).read_bytes() == descriptor_raw and state(app, manifest) == 'installed'
     original, engine = ((app / path).read_bytes() for path in (RUNTIME_ORIGINAL, RUNTIME_ENGINE))
     assert sha(original) == manifest['originalExecutableSha256'] and sha(engine) == manifest['runtimeSha256']
@@ -107,9 +110,11 @@ def prepare(baseline):
     for name in ('vi/probe-config', 'id/probe-config', 'uk/probe-config', 'ar/translation'):
         previous.append(load((directory / (name + '.json')).read_bytes())['runtimeIdentity'])
     previous.extend(checkpoint[locale]['runtimeIdentity'] for locale in ('cs', 'hu'))
+    if predecessor == 'nl':
+        previous.append(prior_locale['runtimeIdentity'])
     prior_names = [entry['name'] for entry in previous]
     old_descriptor = load(descriptor_raw)['languages']
-    assert len(prior_names) == 10 and list(old_descriptor) == prior_names
+    assert list(old_descriptor) == prior_names
     assert prior_names == [entry['runtimeName'] for entry in manifest['customLocales']]
     native = load(pinned(audit['native']['authored']))
     new_descriptor, native_check = adapt_descriptor(original, load(descriptor_raw), native, identity, prior_names)
@@ -125,7 +130,7 @@ def prepare(baseline):
     assert [entry['key'] for entry in fallback] == [PICKER_PREFIX + name for name in prior_names]
     fallback_locales = [dict(entry, nativeName=row['value']) for entry, row in zip(previous, fallback)]
     archive, pack_sha, preserved = adapt_archive(resources, english, target, fallback_locales, identity)
-    assert len(preserved) == 29
+    assert len(preserved) == 19 + len(previous)
     previous_fonts = pinned(assets['project.configbin'])
     target_config = custom_project_config(previous_fonts, [*previous, identity])
     faces = set(identity['fontFaceOverrides'].values())
@@ -159,7 +164,7 @@ def prepare(baseline):
     return {
         'locale': 'ro', 'status': 'Passed in-memory archive, descriptor, and font binding preflight',
         'target': audit['target'], 'preflight': preflight_ref, 'runtimeIdentity': identity,
-        'sourcePackage': hu['zip'], 'sourceInstallReadBack': hu['installationReadBack'],
+        'sourcePackage': zip_ref, 'sourceInstallReadBack': install_ref,
         'descriptorSha256': sha(new_descriptor), 'native': native_check, 'signingDerivative': signatures,
         'existingBridgeSha256': bridge_hash, 'previousCustomPacksPreserved': len(previous),
         'priorDescriptorsPreserved': len(old_descriptor), 'preservedArchivePayloads': preserved,
@@ -176,11 +181,12 @@ def main():
         raise RuntimeError('Package preflight requires enabled validation assertions')
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument('--baseline', type=Path, required=True)
+    cli.add_argument('--predecessor', choices=('hu', 'nl'), required=True)
     cli.add_argument('--output', type=Path, required=True)
     config = cli.parse_args()
     output = config.output.resolve()
     assert output.is_relative_to(ROOT / 'dist') and not output.exists()
-    result = prepare(config.baseline.resolve(strict=True))
+    result = prepare(config.baseline.resolve(strict=True), config.predecessor)
     with output.open('xb') as out:
         out.write(encode(result))
     print(f"Verified Romanian bindings and preserved {result['previousCustomPacksPreserved']} prior custom locales.")
