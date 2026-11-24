@@ -3,6 +3,7 @@
 import argparse
 from collections import defaultdict
 from pathlib import Path
+import re
 import unicodedata
 
 from build_es419_draft import ROOT, encode, load, sha
@@ -98,18 +99,47 @@ def prepare(previous_path, verification_path, rebuild_path, output):
     plan = load(file_from_manifest(previous_ref, previous, 'scope.json'))
     for binding in plan['contextFiles']:
         read(binding['path'], binding['sha256'])
+    context_paths = {binding['path'] for binding in plan['contextFiles']}
+    runtime_ids = set(plan['runtimeIds'])
+    for decision in correction['adjudication']:
+        for binding in decision.get('runtimeEvidence', []):
+            read(**binding)
+            runtime_ids.add(decision['id'])
+            if binding['path'] not in context_paths:
+                plan['contextFiles'].append({**binding, 'reason': 'Casing evidence from the corresponding exact-package control.'})
+                context_paths.add(binding['path'])
+    plan['runtimeIds'] = [i for i in order if i in runtime_ids]
+    assert runtime_ids == set(plan['runtimeIds'])
     prior_by_id = {row['id']: row for row in prior}
     related = {i for item in correction['adjudication'] if 'wording' in item for i in item['dependencies']}
     related.update(corrected)
+    direct = related.copy()
     glossary_raw = file_from_manifest(baseline_ref, baseline, 'glossary-ro.json')
     glossary = load(glossary_raw)
     terms = load(read(**configuration['glossary']['canonicalSource']))
     assert [term['id'] for term in terms] == list(glossary) and len(glossary) == 328
+    glossary_projection = {}
     for selector in affected_terms(terms, glossary, prior_by_id, current, set(corrected)):
-        selector['id'] = f'independent-cycle{cycle}-' + selector['id']
-        selector['reason'] = 'An independently corrected occurrence changes the use of a glossary form or named label.'
-        plan['selectors'].append(selector)
-        related.update(selector['sourceIds'])
+        term = selector['id']
+        candidates = selector['sourceIds']
+        reason = 'The correction changes a local use. Review the exact edited and directly dependent uses of the glossary term.'
+        included = set(candidates) & direct
+        if term in {'frostpunk-hephaestus', 'frostpunk-prometheus'}:
+            included.update(candidates)
+            reason = 'The corrected vessel identity is shared by its other named occurrences.'
+        if term in {'frostpunk-efficiency', 'frostpunk-convicts'}:
+            risk = r'\brandament\w*' if term == 'frostpunk-efficiency' else r'\bdeținu\w*'
+            included.update(i for i in candidates if re.search(risk, prior_by_id[i]['target'], re.IGNORECASE))
+            reason = 'Include uses vulnerable to the same unapproved alternative and the explicitly related uses.'
+        projected = [i for i in candidates if i in included]
+        assert projected and set(selector['triggerIds']) <= included
+        glossary_projection[term] = {'candidateCount': len(candidates), 'candidateIdsSha256': ids_hash(candidates),
+                                     'triggerIds': selector['triggerIds'], 'retainedContextIds': projected,
+                                     'reason': reason}
+        plan['selectors'].append({'id': f'independent-cycle{cycle}-{term}',
+                                  'sourceIds': projected, 'reason': reason})
+        related.update(projected)
+    plan.setdefault('glossaryProjectionByCycle', {})[str(cycle)] = glossary_projection
     cinematic_ref = ref(SOURCE / 'cinematic-structure.json')
     scenes = load(read(**baseline['specialScenes']))['cases']
     scopes = matching_dependencies(ROOT / cinematic_ref['path'], scenes, set(corrected))

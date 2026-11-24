@@ -2,6 +2,7 @@
 """Prepare a reproducible overlay from coordinator rulings on Romanian review findings."""
 import argparse
 from pathlib import Path
+import re
 
 from build_es419_draft import ROOT, encode, load, sha
 from build_ro_draft import LOCALE, bind, pin
@@ -10,7 +11,7 @@ from rebind_source_classification import write_rebind_outputs
 from verify_ro_independent_review import utf16_sha, verify
 
 
-def adjudicated_overlay(closure_ref, review, adjudications, follow_through=()):
+def adjudicated_overlay(closure_ref, review, adjudications, follow_through=(), presentation=(), orthography=None):
     manifest = load(pin(closure_ref).read_bytes())
     target = manifest['target']
     assert review['closureManifest'] == closure_ref and review['target'] == target
@@ -56,6 +57,36 @@ def adjudicated_overlay(closure_ref, review, adjudications, follow_through=()):
         assert ruling['wording'] and origin in ruling['dependencies']
         linked[identity] = dict(ruling, reviewPacket=anchor['reviewPacket'])
     rulings.update(linked)
+    for ruling in presentation:
+        identity = ruling['id']
+        prefix, ordinal = identity.split(':', 1)
+        assert prefix == 'english.lang' and ruling['objectiveReason'].strip()
+        original = rows[int(ordinal)]
+        assert original['key'] == ruling['langKey']
+        assert utf16_sha(original['value']) == ruling['reviewedTargetUtf16Sha256']
+        prior = rulings.get(identity, {})
+        current = prior.get('wording', original['value'])
+        revised = ruling['wording']
+        assert isinstance(current, str) and current.upper() == revised != original['value']
+        dependencies = list(dict.fromkeys(prior.get('dependencies', []) + ruling['dependencies']))
+        rulings[identity] = {**prior, **ruling, 'dependencies': dependencies}
+    if orthography is not None:
+        forms = orthography['forms']
+        pattern = re.compile(r'\b(?:' + '|'.join(re.escape(value) for value in forms) + r')\b')
+        expected = {f"english.lang:{row['ordinal']}": utf16_sha(row['value'])
+                    for row in rows if pattern.search(row['value'])}
+        assert expected == orthography['affectedBeforeFingerprints']
+        authority = orthography['reviewReceipt']
+        assert authority in receipts and orthography['objectiveReason'].strip()
+        for identity, before_sha in expected.items():
+            prior = rulings.get(identity, {})
+            current = prior.get('wording', rows[int(identity.split(':', 1)[1])]['value'])
+            assert isinstance(current, str)
+            revised = pattern.sub(lambda match: forms[match.group()], current)
+            if revised != current:
+                rulings[identity] = {**prior, 'id': identity, 'reviewedTargetUtf16Sha256': before_sha,
+                    'wording': revised, 'objectiveReason': prior.get('objectiveReason', orthography['objectiveReason']),
+                    'dependencies': prior.get('dependencies', []), 'orthographyReviewReceipt': authority}
     ordered = [rulings[f'english.lang:{ordinal}'] for ordinal in range(len(rows))
                if f'english.lang:{ordinal}' in rulings]
     assert len(ordered) == len(rulings)
@@ -73,7 +104,10 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--directory', type=Path, required=True)
     parser.add_argument('--adjudications', type=Path, nargs='+', required=True)
-    parser.add_argument('--follow-through', type=Path, help='Authorized coordinator wording for exact linked dependencies')
+    parser.add_argument('--follow-through', type=Path, nargs='+', default=[],
+                        help='Coordinator wording for exact linked dependencies')
+    parser.add_argument('--presentation', type=Path, help='Coordinator casing decisions for observed exact-package surfaces')
+    parser.add_argument('--orthography', type=Path, help='Pinned exact spellings for the reviewed Dreadnought suffixes')
     parser.add_argument('--cycle', type=int, default=2)
     args = parser.parse_args()
     checkpoint_path = ROOT / 'localization/CHECKPOINT.json'
@@ -90,14 +124,36 @@ def main():
         frozen[path] = path.read_bytes()
         adjudications.append(load(frozen[path]))
     linked = []
-    if args.follow_through is not None:
-        path = args.follow_through.resolve(strict=True)
+    for path in args.follow_through:
+        path = path.resolve(strict=True)
         assert path.is_relative_to(ROOT / 'dist') and path not in frozen
         frozen[path] = path.read_bytes()
         document = load(frozen[path])
         assert document['closureManifest'] == closure_ref and document['target'] == review['target']
-        linked = document['decisions']
-    overlay = adjudicated_overlay(closure_ref, review, adjudications, linked)
+        linked.extend(document['decisions'])
+    presentation = []
+    if args.presentation is not None:
+        path = args.presentation.resolve(strict=True)
+        assert path.is_relative_to(ROOT / 'dist') and path not in frozen
+        frozen[path] = path.read_bytes()
+        document = load(frozen[path])
+        assert document['closureManifest'] == closure_ref and document['target'] == review['target']
+        assert document['package'] == state['candidateRuntimeRestart']['package']
+        assert document['restart'] == state['candidateRuntimeRestart']['restartReceipt']
+        presentation = document['decisions']
+        for ruling in presentation:
+            for reference in ruling['runtimeEvidence']:
+                path = pin(reference)
+                frozen[path] = path.read_bytes()
+                assert sha(frozen[path]) == reference['sha256']
+    orthography = None
+    if args.orthography is not None:
+        path = args.orthography.resolve(strict=True)
+        assert path.is_relative_to(ROOT / 'dist') and path not in frozen
+        frozen[path] = path.read_bytes()
+        orthography = load(frozen[path])
+        assert orthography['closureManifest'] == closure_ref and orthography['target'] == review['target']
+    overlay = adjudicated_overlay(closure_ref, review, adjudications, linked, presentation, orthography)
     overlay['packetReceipts'] = review['packetReceipts']
     for reference in review['packetReceipts']:
         path = pin(reference)
