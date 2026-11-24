@@ -48421,6 +48421,18 @@
             "displayPathBinding": {
               "path": "dist/ro-uppercase-package-candidate-20261124/native-scouting-display-paths.json",
               "sha256": "76d75ce90f4cd023d09b4c88eb50205714253abacd0d75886543c5efe89025a2"
+            },
+            "typedWidgetLookup": {
+              "recipe": {
+                "path": "dist/ro-uppercase-package-candidate-20261124/trace-numeric-widget-lookup.py",
+                "sha256": "38772f13df29c59094c7b932e73fc72cf83ede64d79d8b0d95ad6382ec00ecfd"
+              },
+              "receipt": {
+                "path": "dist/ro-uppercase-package-candidate-20261124/numeric-widget-lookup.json",
+                "sha256": "81fea0e22c44eedd3dcf4252f0a7c6a4089375eeaf2234c0636a6f3e6a2b4793"
+              },
+              "finding": "The recursive lookup compares the requested name with the stored node name using strcmp. Its requested name is REVEALED_SITES_TEXT. Both stock expedition templates serialize the related names in plain typed recipe fields, with no occurrence of the requested name. REVEALS_TEXT is a distinct name.",
+              "boundary": "A loader could construct the requested runtime name from other data or dynamically add a child. Field offsets do not establish complete tree parentage. The visible numeric result remains unverified."
             }
           },
           "native.__ustring:20365028": {
