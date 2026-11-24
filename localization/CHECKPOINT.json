@@ -46706,7 +46706,7 @@
       "runtimeLanguageId": "RomanianVN",
       "translatedReviewedUnits": 22501,
       "sourceDenominator": 23479,
-      "status": "Romanian EN-to-RO localization passed complete editorial validation and static package verification.",
+      "status": "Romanian text and local installer accepted. Isolated exact-package runtime checks completed with scoped visual and native findings.",
       "scope": "Standard Romanian text, native labels and font selection for GOG macOS x86_64 1.6.1.",
       "activeModel": {
         "provider": "openai",
@@ -46744,7 +46744,7 @@
       },
       "semanticAuditReviewedUnits": 23479,
       "independentEditorialReview": "Accepted after a clean independent cycle 5 on unchanged target hashes.",
-      "packageStatus": "Editorially accepted ZIP installed and read back. Exact package runtime pending.",
+      "packageStatus": "Editorially accepted ZIP verified by installation, resource read-back, picker, Apply and fresh-restart persistence. HUD rendering issue and unverified native surfaces remain explicit.",
       "draftVerification": {
         "path": "dist/ro-draft-ordinary-349-20261124/verification.json",
         "sha256": "77a2cdf4a64e42617f19f37c38e443844f9a9b91aa2c2a545ea791e901560e5f"
@@ -46847,7 +46847,7 @@
         "finalPostEditorialGate": "Passed on unchanged final editorial, LANG, native and font evidence.",
         "exactPackageRuntime": "Candidate picker, Apply, fresh restart, introductory gameplay and native 24h schedule passed. Post-run installed target hashes and the primary code signature still verify.",
         "exactPackageVisual": "Candidate Graphics shows a lowercase comma-below ț in an uppercase label. The Romanian HUD tracker renders readable Romanian wording in OCR. Additional native and exact corrected-package visual checks remain open.",
-        "exactFinalPackageRuntime": "Current owner authorization pending for the accepted ZIP.",
+        "exactFinalPackageRuntime": "Picker, Apply and fresh-restart persistence passed. Visual findings and native surface results are recorded separately.",
         "repositoryRegressionSuite": {
           "count": 139,
           "status": "passed",
@@ -46856,7 +46856,8 @@
             "sha256": "5e7de2a34c24b02d0953cea9d96a2dc5ee21e41c044a1ce9454ac4850d2a0037"
           }
         },
-        "sourceOnlyArchival": "Pending project-level finalization. Other locale work continues and the task delivers a local ZIP."
+        "sourceOnlyArchival": "Pending project-level finalization. Other locale work continues and the task delivers a local ZIP.",
+        "exactFinalPackageVisual": "Graphics, workplace and menu anchors passed within tested scope. Two Society HUD bars still render mixed-case ț."
       },
       "historicalPackageBindingPreflight": {
         "path": "dist/ro-package-binding-preflight-20261124.json",
@@ -47597,7 +47598,7 @@
         },
         "previousCustomPacksPreserved": 11,
         "builtInSlotsReplaced": 0,
-        "runtime": "not run",
+        "runtime": "Picker, Apply and fresh-restart persistence passed. Visual findings and native surface results are recorded separately.",
         "editorialAcceptance": {
           "path": "localization/locales/ro/audit/independent-acceptance-cycle5.json",
           "sha256": "7b889fa4f35099e86b55f944d83e872045891017826fa840e7e964e4f1bb199c"
@@ -47673,6 +47674,175 @@
           "total_tokens": 3800152
         },
         "measurementBoundary": "Cached input and reasoning tokens are subsets. Reporting beyond each cutoff and platform overhead are unmeasured."
+      },
+      "finalRuntimeAuthorization": {
+        "package": {
+          "path": "dist/ro-release-20261124/frostpunk-ro-vn-1.6.1.zip",
+          "sha256": "1dd0c090ebf915c364b47bf68b0783ff98146b8398c826d71e46a3d91dfba1a5"
+        },
+        "ownerResponse": "разрешаю",
+        "observedUtc": "2026-11-24T07:16:14Z",
+        "scope": "Exact accepted ZIP in disposable game copy and profile. Picker, Apply, restart, glyphs and reachable native display surfaces."
+      },
+      "finalRuntimeVerification": {
+        "package": {
+          "path": "dist/ro-release-20261124/frostpunk-ro-vn-1.6.1.zip",
+          "sha256": "1dd0c090ebf915c364b47bf68b0783ff98146b8398c826d71e46a3d91dfba1a5"
+        },
+        "authorization": {
+          "package": {
+            "path": "dist/ro-release-20261124/frostpunk-ro-vn-1.6.1.zip",
+            "sha256": "1dd0c090ebf915c364b47bf68b0783ff98146b8398c826d71e46a3d91dfba1a5"
+          },
+          "ownerResponse": "разрешаю",
+          "observedUtc": "2026-11-24T07:16:14Z",
+          "scope": "Exact accepted ZIP in disposable game copy and profile. Picker, Apply, restart, glyphs and reachable native display surfaces."
+        },
+        "apply": {
+          "setup.json": {
+            "path": "localization/runtime/ro-exact-final-apply-window-diagnostic-20261124/setup.json",
+            "sha256": "e23fec28a81ae67395c75665bc82b974bd5ecf415d2ae4915a6b8ea0d1e443b9"
+          },
+          "phase-passed.json": {
+            "path": "localization/runtime/ro-exact-final-apply-window-diagnostic-20261124/phase-passed.json",
+            "sha256": "6c793119e95d27a59ce706a6b6490e6772025dc9c10498f5e69bb23d14775dd5"
+          },
+          "process-final.json": {
+            "path": "localization/runtime/ro-exact-final-apply-window-diagnostic-20261124/process-final.json",
+            "sha256": "57eed5ee1573cfff4bb9c380f8461e4dae53e550a4a6778a9dbebd259724d49a"
+          },
+          "picker-6.ocr.json": {
+            "path": "localization/runtime/ro-exact-final-apply-window-diagnostic-20261124/picker-6.ocr.json",
+            "sha256": "3da796ac307cb4fc8d2f9e48a798f6b9e233ef7e08b53553dc34a5fdd2dd7227"
+          },
+          "stdout.log": {
+            "path": "localization/runtime/ro-exact-final-apply-window-diagnostic-20261124/stdout.log",
+            "sha256": "5c62990e2ea5f34c21ab83273351e5bd7ded1fe62bf25f333fdead4e06c39634"
+          }
+        },
+        "freshRestart": {
+          "setup.json": {
+            "path": "localization/runtime/ro-exact-final-restart-window-diagnostic-20261124/setup.json",
+            "sha256": "0ca6e7cf05057a5cd20baa7d4a4437005c393add3bc4f0f5fcc5fe6d59bed903"
+          },
+          "restart-passed.json": {
+            "path": "localization/runtime/ro-exact-final-restart-window-diagnostic-20261124/restart-passed.json",
+            "sha256": "fad3fc8132ee9892784a1359d110eba77fb0c2497d9871914b09d34901f15af0"
+          },
+          "process-final.json": {
+            "path": "localization/runtime/ro-exact-final-restart-window-diagnostic-20261124/process-final.json",
+            "sha256": "aca9ea6319c481e84092f34c910fa1c3d01dee8d74c5dd34c1d3af2c1e480a91"
+          },
+          "driver.log": {
+            "path": "localization/runtime/ro-exact-final-restart-window-diagnostic-20261124/driver.log",
+            "sha256": "4c4d47592623f581aecd596dfee916a147b42047d75aaaad611ae2e7e552083b"
+          }
+        },
+        "pickerApplyPersistence": "Passed using independently observed picker text, Apply, two different processes and the same persisted profile bytes.",
+        "visual": {
+          "menu": {
+            "status": "passed on the inspected crop",
+            "expected": "MOD FĂRĂ SFÂRȘIT",
+            "source": {
+              "path": "localization/runtime/ro-exact-final-restart-window-diagnostic-20261124/menu.png",
+              "sha256": "b6cbda269471ccd6d8105d0bee8ccdc45b2c55cfd0edcb18c763fd5ce3d10182"
+            },
+            "preview": {
+              "path": "localization/runtime/ro-exact-final-restart-window-diagnostic-20261124/previews/menu-endless-mode.webp",
+              "sha256": "8f0c0e5a4e0082d1d4a300a7372cc7d69cef905eba3da9e69f883159a8a1d2da"
+            },
+            "previewMetadata": {
+              "path": "localization/runtime/ro-exact-final-restart-window-diagnostic-20261124/menu-endless-mode.preview.json",
+              "sha256": "4f1c764472a45eaf026583e243cad1cf882837e63e9c3e8f22fa38a58f50de00"
+            }
+          },
+          "graphicsResolution": {
+            "status": "exact OCR passed",
+            "ocr": {
+              "path": "localization/runtime/ro-exact-final-restart-window-diagnostic-20261124/settings-resolution-exact.ocr.json",
+              "sha256": "ce257e3f34557e8ba030cea7ae8290c790a981ccbbd02badf4e22e3bc8b1d270"
+            }
+          },
+          "workforce": {
+            "status": "exact OCR passed",
+            "ocr": {
+              "path": "localization/runtime/ro-exact-final-restart-window-diagnostic-20261124/workplace-labels.ocr.json",
+              "sha256": "61cb3a06f06ce05744cffad799b896d196083b828a844dc3faba9ff5134345fe"
+            }
+          },
+          "steelWreckage": {
+            "status": "exact OCR passed",
+            "ocr": {
+              "path": "dist/ro-release-20261124/workplace-full-runtime.ocr.json",
+              "sha256": "a53a73098bdd9993d128e27fdabeb441b890a2529e97302b1c3b8e6c01ed8855"
+            }
+          },
+          "objectiveTracker": {
+            "status": "exact OCR passed for the lower-case ș",
+            "ocr": {
+              "path": "localization/runtime/ro-exact-final-restart-window-diagnostic-20261124/hud-objective-tracker.ocr.json",
+              "sha256": "b33a8fa7bef81cbc3a98fb241d2d96b9344d06073c3dff24dce4b958678feb77"
+            }
+          },
+          "hudBars": {
+            "status": "mixed-case rendering persists",
+            "trace": {
+              "path": "dist/ro-release-20261124/hud-bar-runtime-trace.json",
+              "sha256": "582b6e8a34d7fea7471596ad5cf3adaa556465094d6416a05e292cb0e9b8d0e2"
+            },
+            "source": {
+              "path": "localization/runtime/ro-exact-final-restart-window-diagnostic-20261124/hud.png",
+              "sha256": "4d73652fe0c1618c0f51954e75c346e89422ee2e9a05d2e6c1fee7aa354fbc31"
+            },
+            "preview": {
+              "path": "localization/runtime/ro-exact-final-restart-window-diagnostic-20261124/previews/hud-bars-glyph-review.webp",
+              "sha256": "88b1fd7ab064ca639e6fb3eac317b46ee930fede361ef10cbf97464290c70087"
+            },
+            "previewMetadata": {
+              "path": "localization/runtime/ro-exact-final-restart-window-diagnostic-20261124/hud-bars-glyph-review.preview.json",
+              "sha256": "9d93a806cdb9e958b3237d8a922a90b22d7573ce3a4171b3cbe9bda07cc76abc"
+            }
+          }
+        },
+        "native": {
+          "native.__ustring:20364802": {
+            "expected": "Locuri găsite: ",
+            "capture": "Second dilemma panel with a positive revealed-site count.",
+            "result": "Unverified. A Workshop placement consumed 15 wood in the normal city. Right-click cleared placement and the game clock advanced. With delayed button-up dispatch, subsequent guarded world clicks still did not open staffing for the Workshop. The attempt ended before scouting or the positive revealed-site result panel.",
+            "evidence": {
+              "path": "dist/ro-release-20261124/native-route-result.json",
+              "sha256": "c562069745db76012246606f40869108152aaa10da4d547699af56b14b494b42"
+            }
+          },
+          "native.__ustring:20365028": {
+            "expected": "OPINII",
+            "capture": "Native feedback fallback, distinguished from possible LANG controls.",
+            "result": "Unverified. The native fallback requires a callback with a null or empty input. The exercised screens did not produce that input."
+          },
+          "native.__ustring:20365152": {
+            "expected": "24h",
+            "capture": "Compact full-day work-rigor option in a staffed workplace.",
+            "result": "Passed in the staffed workplace after signing and selecting the full-day schedule.",
+            "ocr": {
+              "path": "localization/runtime/ro-exact-final-restart-window-diagnostic-20261124/native-working-hours.ocr.json",
+              "sha256": "862085d0f51b945e1fb2a0df348cd32bab9389514987e602832628d7e6034043"
+            },
+            "route": {
+              "path": "localization/runtime/ro-exact-final-restart-window-diagnostic-20261124/schedule-route.json",
+              "sha256": "73268a800b5c6b0001a541616c0b8aa0621cda9b391121ff79f303435913c9e1"
+            }
+          },
+          "native.__ustring:20365682": {
+            "expected": "(Nevalid)",
+            "capture": "Normal objective branch with a verified missing-entity fixture.",
+            "result": "Unverified. No normal-game missing-entity objective fixture was available."
+          }
+        },
+        "postRuntimeResourceReadBack": {
+          "path": "dist/ro-release-20261124/runtime-postflight-anchors.json",
+          "sha256": "6b631d594e9c26396b3023c3be0151b62dd2f94d1108a3605aa7c55c17d98ce8"
+        },
+        "scope": "Disposable game copy and sandboxed profiles. All task-owned processes stopped. Visual findings are scoped to the captured views."
       }
     },
     "hi": {
