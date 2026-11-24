@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "locale": "hi",
+  "runtimeName": "HindiVN",
+  "playerLabel": "हिन्दी (VN)",
+  "platform": "GOG macOS x86_64",
+  "contentVersion": "1.6.1",
+  "status": "pass for the bounded early feasibility paths",
+  "workflowBinding": {
+    "path": "localization/locales/hi/workflow-binding.json",
+    "sha256": "7eefc467c2fc37972a1ace38ba4a2b2d6b23209e362eb445c572648b1d37ea3c"
+  },
+  "builds": [
+    {
+      "path": "localization/locales/hi/probe/static-20261124.json",
+      "sha256": "75baf5779f75bca8d48319ec563fba1d3f0f831f684f920ba23b64f31baf53fb"
+    },
+    {
+      "path": "localization/locales/hi/probe/grapheme-atlas-20261124.json",
+      "sha256": "247a3b008c38eb850cdb3d8959b4b01b0b26f9c80b80ce77aa311bed0fb5b63a"
+    },
+    {
+      "path": "localization/locales/hi/probe/synthetic-game-20261124.json",
+      "sha256": "ae1c3efd23337a3ae29817f3aa0ff314f7f94b54277b6b72e90338c7a91878c2"
+    }
+  ],
+  "paths": [
+    {
+      "mechanism": "locale registration and picker LIN/binfont",
+      "surfaces": [
+        "picker",
+        "menu"
+      ],
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "localization/locales/hi/probe/picker-runtime-20261124.json",
+          "sha256": "c0985d4e2b754a2177ad803ebe6ad357d833a6f2ba6f88a2a2911630d8a31a50"
+        },
+        {
+          "path": "localization/locales/hi/probe/picker-visual-20261124.json",
+          "sha256": "cd8042214c95c891c2ee3f155357432e476f302e426d10a268dacce18498d9f3"
+        }
+      ]
+    },
+    {
+      "mechanism": "managed LANG text and shaped grapheme aliases",
+      "surfaces": [
+        "menu",
+        "opening",
+        "HUD",
+        "mixed-script labels",
+        "narrow UI"
+      ],
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "localization/locales/hi/probe/gameplay-runtime-20261124.json",
+          "sha256": "8addf01d56e2576b8aaeb73c38061839d2568e4ea89d1cfba7a2168e9b6e8c44"
+        },
+        {
+          "path": "localization/locales/hi/probe/gameplay-visual-20261124.json",
+          "sha256": "03517de94a9c4308e200c28dd3c085145a6a908d38a2ff0988ffc4d852a2ce2a"
+        },
+        {
+          "path": "localization/locales/hi/probe/wrap-visual-20261124.json",
+          "sha256": "caa1790488e5b844615b518bfae419aa650e5f59e9d42830b5d80fadccf2bd39"
+        }
+      ]
+    },
+    {
+      "mechanism": "timed subtitle LANG field",
+      "surfaces": [
+        "main intro cue then opening choice"
+      ],
+      "status": "passed for the synthetic cue and subsequent state",
+      "evidence": [
+        {
+          "path": "localization/locales/hi/probe/subtitle-runtime-20261124.json",
+          "sha256": "5cdf9aa143f65f41a0ceaf4365f37af5cb3d2053b12011029253df2ea37ef4f1"
+        }
+      ]
+    },
+    {
+      "mechanism": "bridge-patched native string slots",
+      "surfaces": [
+        "native work-hours label"
+      ],
+      "status": "passed for the representative hours row",
+      "evidence": [
+        {
+          "path": "localization/locales/hi/probe/native-slot-readback-20261124.json",
+          "sha256": "34ca1283e655847f777c6dc8abf055fc9909634c097848de4735a8428c52132c"
+        },
+        {
+          "path": "localization/locales/hi/probe/native-work-hours-runtime-20261124.json",
+          "sha256": "9c7ebe3d184b53f38ee682e5b1875867430020db4d9ca17d60ea4e0843bd38a5"
+        },
+        {
+          "path": "localization/locales/hi/probe/native-work-hours-shape-20261124.json",
+          "sha256": "b69489dc17c515fc8478fbda48f6cea1c6a86092ac4c192da5e4b48332fbb2e9"
+        },
+        {
+          "path": "localization/locales/hi/probe/native-work-hours-visual-20261124.json",
+          "sha256": "fb0ffff2ac5198732e8331c9bf8f5f9c3820316e45f2d8efd8e0bc6c4b5b22d2"
+        }
+      ]
+    }
+  ],
+  "preservation": [
+    {
+      "path": "localization/locales/hi/probe/source-preservation-20261124.json",
+      "sha256": "6b04f5ee2e6e681395bed3aa865e2032f08369bdc4cdb6c3e10cdcf1fa895b8e"
+    },
+    {
+      "path": "localization/locales/hi/probe/shared-source-20261124.json",
+      "sha256": "f4f8d26753db4ba5c131312ec36533a6ccf4716b3c9082c543bda25a55c40d4f"
+    }
+  ],
+  "limitations": [
+    "Coverage, atlas capacity and final fit for the authored corpus require the delivery build.",
+    "Revealed Sites, Feedback and Invalid have native slot read-back and activation evidence. Their UI exposure and final visual checks remain open.",
+    "Exact delivery ZIP, final subtitles, credits and target dynamic branches require separate verification."
+  ],
+  "translationEntry": {
+    "renderer": "passed for the bounded early evidence",
+    "glossary": "328 entries and two clean editorial layers already verified",
+    "specialScenes": "nine complete; dynamic and cinematic preparation remains in progress",
+    "ordinaryTranslation": "pending completion of special-scene preparation"
+  }
+}

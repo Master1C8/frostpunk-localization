@@ -1,0 +1,56 @@
+{
+  "kind": "Live isolated native work-hours route",
+  "scope": "Foreground testing authorized for the isolated Hindi copy. Inputs sent through its PID-checked SDL queue.",
+  "build": {
+    "path": "dist/hi-synthetic-game-20261124/receipt.json",
+    "sha256": "ae1c3efd23337a3ae29817f3aa0ff314f7f94b54277b6b72e90338c7a91878c2"
+  },
+  "setup": {
+    "path": "localization/runtime/hi-authorized-short-native-20261124/setup.json",
+    "sha256": "de4a964d8ef55e10445b77839a62f221d5c5af566ac587507322f15ad32b7878"
+  },
+  "processFinal": {
+    "path": "localization/runtime/hi-authorized-short-native-20261124/process-final.json",
+    "sha256": "5a01315d0623c8d3d356a28f08e372da1531b01111f6d70a4973586687c04fa9"
+  },
+  "nativeSlot": "native.__ustring:20365152",
+  "matches": [
+    "Emergency Shift sign action accepted",
+    "Steel Wreckage opened",
+    "Staffing moved 0/15 to 1/15",
+    "Emergency Shift changed the displayed work-hours slot"
+  ],
+  "controlsFromLiveLog": {
+    "sign": [
+      1071,
+      539
+    ],
+    "workplace": [
+      190,
+      509
+    ],
+    "addOneWorker": [
+      1069,
+      521
+    ],
+    "emergencyShift": [
+      1038,
+      229
+    ]
+  },
+  "earlierRouteSummaryNote": "The inherited summary reports historical staffing coordinates. This receipt uses observed coordinates from the current PID log.",
+  "crop": {
+    "path": "localization/runtime/hi-authorized-short-native-20261124/native-working-hours.preview.json",
+    "sha256": "60b5aa9c63e3108d8193395365063d774062541065d1d9334f8f60eded4e8cde"
+  },
+  "ocr": {
+    "path": "localization/runtime/hi-authorized-short-native-20261124/native-working-hours.ocr.json",
+    "sha256": "0468a2e972b81896fa544590e67fd44762488f82cf57fbeab93b143ecf56621d"
+  },
+  "frame": {
+    "path": "localization/runtime/hi-authorized-short-native-20261124/emergency-schedule.png",
+    "sha256": "1ef8d0e68ddcb2c2b139cafa7a157d57a2bdeea268d36ec7e400d85f37f1f28f"
+  },
+  "visual": "pending. English OCR identifies the prefix 24, but does not resolve the Devanagari mark.",
+  "boundary": "One positive work-hours route. The other three native slots have independent static read-back and runtime activation evidence. Their UI exposure remains unverified."
+}

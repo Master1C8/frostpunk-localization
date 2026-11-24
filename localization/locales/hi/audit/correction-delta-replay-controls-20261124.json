@@ -1,0 +1,45 @@
+{
+  "scope": "Software verification with temporary synthetic review receipts. This is not independent editorial evidence or owner authorization.",
+  "previousControl": {
+    "path": "localization/locales/hi/audit/correction-delta-tool-controls-20261124.json",
+    "sha256": "fa90d910de24c6045e17297c64c5a56dc5d6c0d7eae7be4a94cebe949bc32c76"
+  },
+  "historicalPreparerSnapshot": {
+    "path": "dist/hi-independent-packets-cycle-2-rebuild-20261124/delta-preparer-tool-controls-snapshot.py",
+    "sha256": "4012705e90254c958950aa74a70f75d355bc90b804ec2ba6331e81c389fa4f00"
+  },
+  "preparer": {
+    "path": "tools/prepare_hi_independent_delta.py",
+    "sha256": "9d03d939f5f89116b054b8957fca1c5ef0d8fad68d74a0a66f41bce34f2d4bba"
+  },
+  "verifier": {
+    "path": "tools/verify_hi_independent_delta.py",
+    "sha256": "e206b139e064f940189f28077084f39a2dfab5c706209548af128a75593cb3cc"
+  },
+  "historicalInputs": [
+    {
+      "path": "dist/hi-independent-packets-cycle-1-20261124/manifest.json",
+      "sha256": "4bfca35a086aa5fa7acd55f869109e650fc9b8cc74dcf831f8b3ba74e612b10f"
+    },
+    {
+      "path": "dist/hi-independent-packets-cycle-2-20261124/manifest.json",
+      "sha256": "ca7bafdb478dd7b34d3c1dd31643e2837ab369a0684c1ed02f2985f5c0b85a61"
+    }
+  ],
+  "controls": {
+    "completeFixture": {
+      "outcome": "pass",
+      "correctedUnits": 2,
+      "reviewUnits": 2,
+      "currentClosureUnits": 11513
+    },
+    "missingReceipt": {
+      "outcome": "rejected",
+      "boundary": "exact receipt set"
+    },
+    "wrongPredecessorHash": {
+      "outcome": "rejected",
+      "boundary": "replayed source, prior target and new target fingerprint checks"
+    }
+  }
+}

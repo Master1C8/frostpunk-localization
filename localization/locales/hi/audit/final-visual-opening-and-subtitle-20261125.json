@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "siteLocale": "hi",
+  "package": {
+    "path": "dist/hi-local-delivery-20261125/frostpunk-hi-vn-1.6.1.zip",
+    "sha256": "d628a01f45543b385731ff5744f7172ecedce4efbbf3d983111c06a66ea3f361"
+  },
+  "dossier": {
+    "path": "dist/hi-final-story-visual-20261125.json",
+    "sha256": "a97fee002f36a970bd5c1a4ab254b1f58ac3647ac6584ae187dfc4819bb977a2"
+  },
+  "reviewer": {
+    "agent": "/root/hi_final_opening_subtitle",
+    "sessionId": "01a20f14-5ca6-7451-b352-94d3d87d63aa",
+    "model": {
+      "provider": "openai",
+      "name": "gpt-6.2-sol",
+      "reasoning": "medium"
+    }
+  },
+  "visualResults": {
+    "opening": {
+      "result": "passed",
+      "evidence": {
+        "preparedImage": {
+          "path": "localization/runtime/hi-final-campaign-20261125/previews/opening-paragraphs.webp",
+          "sha256": "ff3b7fe6eb3bcc72d4ca0b20fd34397ffcc758c1308207ab7ef47f0b1787fd91"
+        },
+        "sourceCapture": {
+          "path": "localization/runtime/hi-final-campaign-20261125/opening.png",
+          "sha256": "def1bbf8e5272007f0663ee317b8667c4031fd4a92f5603dfe7f83232e34c54b"
+        },
+        "preparation": {
+          "path": "localization/runtime/hi-final-campaign-20261125/opening-paragraphs.preview.json",
+          "sha256": "02ffc74c2300322f3a1796b8fa82d49d9d6e088257c0c4b92ca61979db8fb332"
+        },
+        "crop": [
+          80,
+          435,
+          1240,
+          690
+        ]
+      },
+      "observed": "All three paragraphs and हिन्दी choice match. Text wraps 2, 3 and 2 lines at word boundaries. Conjuncts, nukta and chandrabindu are intact and no clipping was visible."
+    },
+    "firstMainCue": {
+      "result": "passed",
+      "evidence": {
+        "preparedImage": {
+          "path": "localization/runtime/hi-final-campaign-20261125/previews/main-intro-cue-candidate.webp",
+          "sha256": "07970b6a757977ecaf23f03bb5fc71424e2753768cdfdfa316016183f091913f"
+        },
+        "sourceCapture": {
+          "path": "localization/runtime/hi-final-campaign-20261125/intro-frames/00074.jpg",
+          "sha256": "5cfead60c7a24d2060ef83f580564f05b6e33c502321b0aeda936c9e5ad7b3df"
+        },
+        "preparation": {
+          "path": "localization/runtime/hi-final-campaign-20261125/main-intro-cue-candidate.preview.json",
+          "sha256": "8dc0c5cc49030c31dd5b309fcd56e667cae0c96502b6a48c8a90924d579fb36f"
+        },
+        "crop": [
+          307,
+          1076,
+          1946,
+          530
+        ]
+      },
+      "observed": "Main cue 1 matches the exact expected reading. Its conjuncts and final punctuation are intact and the centered line fits."
+    }
+  },
+  "usage": {
+    "input": 437485,
+    "cachedInput": 401408,
+    "output": 1360,
+    "reasoning": 11,
+    "total": 438845,
+    "cutoffUTC": "2026-11-24T19:42:43.301Z"
+  },
+  "boundary": "Opening and sampled subtitle crop only. Live cue timing continuity across all tracks remains unverified."
+}

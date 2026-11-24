@@ -1,0 +1,68 @@
+{
+  "kind": "Bounded independent visual review of Hindi gameplay probe",
+  "reviewer": {
+    "task": "hi_scene_visual",
+    "session": "01a20b9a-da16-7370-975e-ec2a1e299418",
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium",
+    "history": "none"
+  },
+  "outcome": "pass in both diagnostic crops",
+  "findings": {
+    "opening": {
+      "bounds": "source x625–906, y653–763",
+      "observed": "All three sample lines legible in order. Pre-base ि, conjuncts, reph, rakar, nukta, chandrabindu, below-base ु and क्। visible. −40°C and 24 घं. correctly ordered. No clipping or tofu."
+    },
+    "hud": {
+      "bounds": "source x1440–1471, y114–129",
+      "observed": "दिन 1 legible with pre-base mark and a shared baseline. WORK TIME 08:02 readable. No clipping or tofu."
+    }
+  },
+  "images": [
+    {
+      "surface": "opening",
+      "source": "/Users/antonkrutov/Desktop/frostpunk/localization/runtime/hi-hud-probe-20261124/opening-choice.png",
+      "sourceSha256": "2313c1d7a07d541cd14eee278eff5ae4eaf81c08d14e7dea5d95dd9759a5498b",
+      "crop": [
+        450,
+        535,
+        780,
+        285
+      ],
+      "preparedSha256": "7031381aa88838d845b9c9e623934b8cbdf0bb482465c13bd5ab4bd5aad57905"
+    },
+    {
+      "surface": "hud",
+      "source": "/Users/antonkrutov/Desktop/frostpunk/localization/runtime/hi-hud-probe-20261124/guarded-hud-after-dismiss.png",
+      "sourceSha256": "20633cc5e42883d22077878a3d1a6ef7d317fe28180b2cf6b3f396f12333e1bd",
+      "crop": [
+        840,
+        85,
+        690,
+        100
+      ],
+      "preparedSha256": "f62a5bdd94c176aafb2c532db78a3b7a7a36a49f4801c6b800ac87afc2ab91bb"
+    }
+  ],
+  "limitations": "One HUD value, no day progression, no full-frame review, no active wrap observed. Opening title and HUD temperature outside crop.",
+  "usage": {
+    "input": 220336,
+    "cachedInput": 177792,
+    "output": 1369,
+    "reasoningOutput": 295,
+    "total": 221705,
+    "through": "2026-11-24T03:31:17.618Z",
+    "tail": "unmeasured"
+  },
+  "mixedCoordinatorUsage": {
+    "from": "2026-11-24T03:30:03.569Z",
+    "through": "2026-11-24T03:31:35.649Z",
+    "input": 1575674,
+    "cachedInput": 1569664,
+    "output": 2715,
+    "reasoningOutput": 1042,
+    "total": 1578389,
+    "scope": "includes subtitle diagnostics and review orchestration"
+  }
+}

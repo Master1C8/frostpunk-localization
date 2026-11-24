@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "locale": "hi",
+  "reviewerRole": "coordinator",
+  "model": {
+    "provider": "openai",
+    "name": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "baselineSha256": "6c76e106adba4823363f111f35503ae5868ef1801b8f42fa5d80421fcd20ed71",
+  "packet": 43,
+  "packetSha256": "11d83c8be5d8987679e40d61bb168be54333778355be8722ec509bbbb58d3f22",
+  "reviewedIds": [
+    "english.lang:2319",
+    "english.lang:2320",
+    "english.lang:2321",
+    "english.lang:2322",
+    "english.lang:2323",
+    "english.lang:2324",
+    "english.lang:2325",
+    "english.lang:2326",
+    "english.lang:2327",
+    "english.lang:2328",
+    "english.lang:2329",
+    "english.lang:2330",
+    "english.lang:2331",
+    "english.lang:2332",
+    "english.lang:2333",
+    "english.lang:2334",
+    "english.lang:2335",
+    "english.lang:2336",
+    "english.lang:2337",
+    "english.lang:2338",
+    "english.lang:2339",
+    "english.lang:2340",
+    "english.lang:2341",
+    "english.lang:2342",
+    "english.lang:2343",
+    "english.lang:2344",
+    "english.lang:2345",
+    "english.lang:2346",
+    "english.lang:2347",
+    "english.lang:2348",
+    "english.lang:2349",
+    "english.lang:2350",
+    "english.lang:2351",
+    "english.lang:2352",
+    "english.lang:2353",
+    "english.lang:2354",
+    "english.lang:2355",
+    "english.lang:2356",
+    "english.lang:2357",
+    "english.lang:2358",
+    "english.lang:2359",
+    "english.lang:2360",
+    "english.lang:2361",
+    "english.lang:2362",
+    "english.lang:2363",
+    "english.lang:2364",
+    "english.lang:2365",
+    "english.lang:2366",
+    "english.lang:2367",
+    "english.lang:2368",
+    "english.lang:2369",
+    "english.lang:2370",
+    "english.lang:2371",
+    "english.lang:2372"
+  ],
+  "mandatoryIds": [
+    "english.lang:2331",
+    "english.lang:2335",
+    "english.lang:2337",
+    "english.lang:2348",
+    "english.lang:2357",
+    "english.lang:2371"
+  ],
+  "findings": [
+    {
+      "id": "english.lang:2337",
+      "objectiveReason": "Avoid a fixed plural after the injected number and keep the possibility of harm distinct from the completed public penance effect.",
+      "correction": "सार्वजनिक प्रायश्चित कराया जाएगा (लोगों की संख्या: {NumberOfPeople})। उन्हें चोट लग सकती है।"
+    },
+    {
+      "id": "english.lang:2350",
+      "objectiveReason": "The messenger describes groups of starving people. झुंड adds a disparaging characterization absent from the source.",
+      "correction": "साहब, भुखमरी झेल रहे लोगों के समूह नरभक्षियों के घरों पर धावा बोल रहे हैं। वे उन्हें सज़ा देने गए हैं या मांस लेने, हमें नहीं पता।\n\nहमारे शहर और उसके नागरिकों के लिए ये बुरा वक़्त है। हमें मौजूदा हालात और भुखमरी, दोनों से निपटने के लिए कुछ करना होगा।"
+    },
+    {
+      "id": "english.lang:2371",
+      "objectiveReason": "The crowd demands an Infirmary. The current verb weakens the pressure to a desire. Preserve the conditional strike branch as a possible consequence.",
+      "correction": "साहब, इलाज की बदहाल व्यवस्था के विरोध में गुस्साई भीड़ जमा हो गई है। हमारे कई श्रमिक लंबे समय से बीमार हैं और मदद की कोई उम्मीद नहीं दिखती। वे नया चिकित्सालय खोलने की माँग कर रहे हैं|#if strike|। अगर आपने उसे नहीं खोला, तो वे हड़ताल पर जा सकते हैं|#endif|।"
+    }
+  ],
+  "notes": [
+    "Reviewed all four desperation and cannibalism decisions through their punishments, group sizes, city departure and rescue alternative. Kept the branches and unknown motives distinct.",
+    "Checked all health protest choices, explicit speaker address, hidden strike-condition join and disabled prerequisite."
+  ]
+}

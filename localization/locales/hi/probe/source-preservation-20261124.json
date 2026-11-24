@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "scope": "extracted LANG preservation only",
+  "archiveResourcesVerified": null,
+  "storedBytes": null,
+  "decodedBytes": null,
+  "installationFilesRehashed": 0,
+  "installationUnchanged": null,
+  "englishRecords": 23475,
+  "allLanguageTablesExactRoundTrip": 16,
+  "regressions": [
+    "legacy key bytes",
+    "duplicate key occurrences",
+    "UTF-16 supplementary characters",
+    "conditional token rejects changed flag",
+    "valid per-branch display edit",
+    "reject placeholder moved across conditional branches",
+    "valid display edit control",
+    "non-Latin visible greeting edits accepted",
+    "numeric/icon-only value remains locked",
+    "actual numbered-percent prose edit accepted",
+    "reject lost percent with unchanged digits",
+    "ordinary trailing percentage is not indexed",
+    "valid reviewed credit heading edit",
+    "reject changed protected credit name",
+    "reject changed technical key",
+    "valid subtitle prose edit control",
+    "reject changed subtitle timing",
+    "reject protected source directive",
+    "page255 sentinel not drawable"
+  ],
+  "runtime": "not-run",
+  "wholeGameTranslationReady": false,
+  "boundary": "LANG byte hashes/round trips and preservation regressions; full resource/original hashes only in full mode. No game consumer, rendering or semantic certification.",
+  "sourceConditionalAnomalies": [
+    {
+      "id": "english.lang:22371",
+      "key": "UI/OtherPanels/Economy/SteamhubsCountTag",
+      "issues": [
+        [
+          "nested if",
+          1
+        ],
+        [
+          "unclosed if",
+          [
+            0
+          ]
+        ]
+      ]
+    }
+  ],
+  "inputs": {
+    "englishLangSha256": "de699eadec1bae4a6e538be511cc0569946c6ed29383ddbdcf6115e6095bacd2",
+    "sourceInventorySha256": "ab78e54cb50b095c8ef45cfe2e3cb4200dba2c00dc53bb8778b1e9aac9103230",
+    "preserveExactlySha256": "7b84b124eda9fdcd5b89ee7a853425f6864354fa544c5cec3a1476d8ce62fa3e",
+    "sourceAdjudicationSha256": "218396466a2036facffd0fd5f73c8c2c7615068c9f5eae2800b4c799314162cb",
+    "creditsContractSha256": "1de01b6345f8f1c6533b02e6bbb731d8df49087b0f9441ecfa372636a377ca2f",
+    "codeSha256": {
+      "frostpunk_assets.py": "a5104a5c779b1b1cc15d184d996e52352433ab79f8d7e2062b56d2d505124186",
+      "prepare_source_handoff.py": "90f0d53ee5282f492a6527b5c3a5a03168755bb0b2eb920fd85da4a74d11b5f0",
+      "frostpunk_source_adjudication.py": "617a8f04f0621300da5031f8c52c692f08b4588bc3ac8a7c159539fa443dbd45",
+      "frostpunk_credits.py": "5ed64b0e0e8b7e36be922d0492c8b919ee38e9d459734b8048dde2b513f3758b",
+      "validate_source.py": "b733a83ad140dcf983315caf7ec82b2ce773b777bc37c7d982b693dd3584d8f0"
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "locale": "hi",
+  "priorCorrectedLANG": {
+    "path": "dist/hi-corrected-cycle-2-20261124/corrected-3d5aa2ffe2281fe5.lang",
+    "sha256": "3d5aa2ffe2281fe5a45d5e8bae150e6ab29ddbc0fd97853b631b224209aeb69a"
+  },
+  "partialVerification": {
+    "path": "dist/hi-independent-text-review-20261124/partial-verification-185.json",
+    "sha256": "073bd9278b2fa5d47e6da33373bca2963fbdadcbe7d3d9f96a8acbaef12b335d"
+  },
+  "status": "Coordinator-authored. Independent baseline remains frozen.",
+  "scope": "The separate Photo Mode greeting widget bound by the stock template.",
+  "decisions": [
+    {
+      "id": "english.lang:22492",
+      "decision": "revise",
+      "target": "शुभकामनाएँ",
+      "reason": "The postcard greeting and the city name occupy separate serialized text widgets. Use a standalone greeting that also reads naturally with a city signature and does not place the postposition before its noun. Live layout remains unverified.",
+      "sourceUtf16Sha256": "63e15898297270c4a94c8accee6e502f480953248c9013fea8b9fc993da82314",
+      "previousTargetUtf16Sha256": "04fb198601269ac389397e3c81cfbc1ccb5ed9172d5dc29c126ec5c6ec989da1",
+      "dependencyIds": [
+        "english.lang:22500",
+        "english.lang:22485"
+      ],
+      "evidence": {
+        "path": "localization/source/photo-mode-caption-layout.json",
+        "sha256": "935ecdcd12474e148216231087d3701b2ca24b4ccc38388b62148786838c852b"
+      },
+      "contextFiles": [
+        {
+          "path": "localization/source/photo-mode-caption-layout.json",
+          "sha256": "935ecdcd12474e148216231087d3701b2ca24b4ccc38388b62148786838c852b",
+          "reason": "Verified separate Photo Mode city-name and localized greeting text recipes."
+        }
+      ]
+    }
+  ],
+  "previousDraft": {
+    "path": "dist/hi-photo-mode-draft-before-closure-context-20261125.json",
+    "sha256": "aa8ca47b1e0409fd39e41f5b26f85b85d3fbf79dda68d18db6b6588f42168c61"
+  }
+}

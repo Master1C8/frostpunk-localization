@@ -1,0 +1,97 @@
+{
+  "status": "First main intro cue displayed and playback advanced to the opening choice.",
+  "candidate": {
+    "path": "localization/locales/hi/probe/synthetic-game-20261124.json",
+    "sha256": "ae1c3efd23337a3ae29817f3aa0ff314f7f94b54277b6b72e90338c7a91878c2"
+  },
+  "sourceCue": "UI/IntroSubtitles/Main:1",
+  "firstAttempt": {
+    "result": "Title guard timed out with playback disabled by the audio helper",
+    "log": {
+      "path": "localization/runtime/hi-subtitle-probe-20261124/driver.log",
+      "sha256": "7b0914593ae28679bacf5513b0b7527ad3e46e8383845188ac35a9166231dedc"
+    },
+    "finalProcess": {
+      "path": "localization/runtime/hi-subtitle-probe-20261124/process-final.json",
+      "sha256": "2c5752c3140dcc1c7e3cf0009f5f79313438f8112670587e6be63e1a048dedfc"
+    }
+  },
+  "retry": {
+    "result": {
+      "path": "localization/runtime/hi-subtitle-muted-20261124/probe-passed.json",
+      "sha256": "0699b49dfcdad4fbcea27aa10b500e9628eb24fdf5bf1839650d36188a03e727"
+    },
+    "finalProcess": {
+      "path": "localization/runtime/hi-subtitle-muted-20261124/process-final.json",
+      "sha256": "4e301bfb3f7d4401a5b4a2f7c1bb9d3f9deaea2c924d4cdb9beac695ac3fbe7a"
+    },
+    "cueFrame": {
+      "path": "localization/runtime/hi-subtitle-muted-20261124/english-main-cue-one.png",
+      "sha256": "a2bde64513e01b1236faada9345a7e09425d0dcc2fc5a694da323a6e37e65691"
+    },
+    "nextState": {
+      "path": "localization/runtime/hi-subtitle-muted-20261124/opening-choice.png",
+      "sha256": "caf12c3092ef7b3f8da5d9036405caef5773d200729a4b97163e7f3b506f9065"
+    },
+    "sourceCueFrameProof": {
+      "path": "localization/runtime/hi-subtitle-muted-20261124/english-main-cue-one.preview.json",
+      "sha256": "c06d126caa1866639c20e2999d04cf60eb467d29d171919de879f04db71c8e58"
+    },
+    "playbackHelper": {
+      "path": "localization/runtime/hi-subtitle-muted-20261124/openal-silent.dylib",
+      "sha256": "f5cbe0ad8183fe5d523315d683723f290d18dfc07646825a048efa7bec62c0ec"
+    }
+  },
+  "visual": {
+    "task": "hi_subtitle_visual",
+    "session": "01a20ba6-5fff-7021-abb8-da1799aa443f",
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium",
+    "history": "none",
+    "outcome": "pass in one frame",
+    "observations": [
+      "Complete Hindi cue legible with expected marks and mixed token order",
+      "No visible clipping, overlap, stray glyphs or unrelated overlay"
+    ],
+    "images": [
+      {
+        "surface": "full-frame",
+        "crop": null,
+        "sourceSha256": "a2bde64513e01b1236faada9345a7e09425d0dcc2fc5a694da323a6e37e65691",
+        "preparedSha256": "ca3d08ddc91bda33e590a72a7037852cecdc0820b750bdf4a4ad6ce6d69878cd"
+      },
+      {
+        "surface": "cue",
+        "crop": [
+          307,
+          1076,
+          1946,
+          530
+        ],
+        "sourceSha256": "a2bde64513e01b1236faada9345a7e09425d0dcc2fc5a694da323a6e37e65691",
+        "preparedSha256": "b9d1278c897c1bc1cf7d401c6a55eccc246c2217004a24d0e5082126cbba4418"
+      }
+    ],
+    "usage": {
+      "input": 138767,
+      "cachedInput": 135936,
+      "output": 666,
+      "reasoningOutput": 0,
+      "total": 139433,
+      "through": "2026-11-24T03:43:24.786Z",
+      "tail": "unmeasured"
+    },
+    "mixedCoordinatorUsage": {
+      "from": "2026-11-24T03:40:40.364Z",
+      "through": "2026-11-24T03:43:41.291Z",
+      "input": 3578684,
+      "cachedInput": 3570176,
+      "output": 3720,
+      "reasoningOutput": 1832,
+      "total": 3582404,
+      "scope": "review orchestration and playback monitoring"
+    }
+  },
+  "boundary": "A single synthetic main-intro cue and transition. Actual onset/offset timing and other tracks are outside this run."
+}

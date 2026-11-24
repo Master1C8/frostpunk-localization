@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "siteLocale": "hi",
+  "sourceLocale": "en",
+  "runtimeName": "HindiVN",
+  "stage": "Bounded special-scene preparation",
+  "source": {
+    "path": "localization/locales/hi/source-binding.json",
+    "sha256": "8d04ff80bc8d5fe7272ec5ac2e81ac1f6f0fbf31fe9160127cc3c5532cf4be84"
+  },
+  "binding": {
+    "path": "localization/locales/hi/workflow-binding.json",
+    "sha256": "7eefc467c2fc37972a1ace38ba4a2b2d6b23209e362eb445c572648b1d37ea3c"
+  },
+  "registry": {
+    "path": "localization/source/special-scenes.json",
+    "sha256": "81b1dd09a742ccd249a160cdae8a3a2b0ca982df855add0b5a0d47f5ec6b582b"
+  },
+  "glossaryLayerSha256": "4309675370e2557bd5af7d29927af72ec8c8c186894bd11ffde0b9fdcea37740",
+  "model": {
+    "provider": "openai",
+    "name": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "cases": {
+    "FP-AUNT-BERTHA": {
+      "sourceValuesSha256": "1dd3f113ba3ac005b23c9ae1a3b4e3a5c6d44566a428edd5d7aadb05e19e8729",
+      "targetValuesSha256": "ec056b253faa4127bef4f15ca66989958919f29aa05b4622b2a7d0001b85f08f",
+      "values": {
+        "english.lang:4413": "घर से आए पत्र",
+        "english.lang:4414": "उसके सारे पत्र रोकें",
+        "english.lang:4415": "बेवजह शक़ करना बंद करो",
+        "english.lang:4416": "प्रेरणा बढ़ेगी।",
+        "english.lang:4417": "आतंक कानून आवश्यक है",
+        "english.lang:4418": "पत्र सेंसर करें",
+        "english.lang:4419": "साहब, हमने देखा कि एक इंजीनियर लगभग हर दिन “आंटी बर्था” को बहुत लंबे पत्र भेजता है। उनमें परिवार और धर्म की बातें हैं और वे देखने में बेक़सूर लगते हैं, पर इस \"आंटी\" का नाम जर्मन जैसा सुनाई दिया, तो हमें शक़ हुआ। हमें पता चला कि कुछ अक्षरों का क्रम बदलने पर “shaft rotor” या “iron coupler” जैसे वाक्य बन सकते हैं। “flu rhino” और “cackle gran” भी मिले, पर हो सकता है यह कोई कूट हो। इस इंजीनियर के बारे में हम क्या करें?",
+        "english.lang:4420": "शक़ी दिमाग़"
+      },
+      "nonTextDependenciesVerified": [
+        {
+          "name": "configs/frostpunkdilemmasconfig.bin",
+          "decodedSha256": "a21580d4e750f422b3b684ae0ed2c1e3d01e28d3de222b090557ac7d86ae9e7d",
+          "locator": "Builders [Letters] Spy event and response consumers"
+        }
+      ],
+      "glossaryIds": [
+        "frostpunk-boss",
+        "frostpunk-terror",
+        "frostpunk-motivation",
+        "frostpunk-engineers"
+      ],
+      "decisions": [
+        "Read the heading, report, disabled requirement, motivation effect and all three choices together.",
+        "“आंटी बर्था” remains a quoted name. The report treats the name as German-sounding and the engineer, code and relationship as unproven.",
+        "Keep all four quoted letter rearrangements byte-exact in English and in order. This preserves the contrast between plausible machine terms and absurd false positives without giving a solved code."
+      ],
+      "pending": "Typed branch reachability and final form-factor fit remain unverified."
+    },
+    "FP-PLACEHOLDER-VERSE": {
+      "sourceValuesSha256": "8657a0d5d405d6a59d6ef4224f29b58b624dc547bacb27e21fef61800c5f06c2",
+      "targetValuesSha256": "0b7269045d84a6d6d59e215a189a6e6627b2d3443ed8fb6d185d42f5ccac5f62",
+      "values": {
+        "english.lang:4172": "आख़िरी दिन",
+        "english.lang:4173": "मरने वालों की संख्या: {occupants}",
+        "english.lang:4174": "धरपकड़ कानून आवश्यक है",
+        "english.lang:4175": "समझ में आया",
+        "english.lang:4176": "पाठ ग़ायब, पाठ ग़ायब, सारा पाठ ग़ायब\nवाह, जिसे ज़ोर से कहना मेरे बस में नहीं, उसे लिखने में कितना मज़ा!",
+        "english.lang:4177": "बीमारी का भारी बोझ"
+      },
+      "nonTextDependenciesVerified": [
+        {
+          "name": "configs/frostpunkdilemmasconfig.bin",
+          "decodedSha256": "a21580d4e750f422b3b684ae0ed2c1e3d01e28d3de222b090557ac7d86ae9e7d",
+          "locator": "Builders [Act III] Sickness overload event"
+        }
+      ],
+      "glossaryIds": [
+        "frostpunk-roundups"
+      ],
+      "decisions": [
+        "Read all six fields together. Retained the conspicuously missing prose as a repeated comic placeholder with no added illness narrative or named speaker.",
+        "The death count uses an invariant standalone count before the unaltered {occupants} placeholder. The label reads naturally with both 1 and 21."
+      ],
+      "pending": "Actual formatter values and event reachability remain unverified."
+    },
+    "FP-REACTION-ALLUSIONS": {
+      "sourceValuesSha256": "c6a7b8d27984fee51551771b5b108569ee2078d4abe6f82634cca0e9c44e5891",
+      "targetValuesSha256": "d2258c046c19d4832963f7700701795f2fc173718d2e0e325459c53df2e88a6f",
+      "values": {
+        "english.lang:19675": "*बीप*",
+        "english.lang:19676": "जागो, लोगो! हमें एक शहर जलाना है।",
+        "english.lang:19677": "जॉनी कहाँ है?",
+        "english.lang:19678": "कोई भविष्य नहीं। यहाँ हमारा कोई भविष्य नहीं है।",
+        "english.lang:19679": "अब ऐसा जानवर बने रहने की मेरी इच्छा नहीं है।"
+      },
+      "nonTextDependenciesVerified": [
+        {
+          "name": "configs/frostpunkpopulationconfig.bin",
+          "decodedSha256": "0675ac6e38bdcd25a43c3124add669eb02f883e38ab76d19c58979588cb971cf",
+          "locator": "population reaction pool consumer; exact trigger still unresolved"
+        }
+      ],
+      "glossaryIds": [
+        "frostpunk-automaton-reaction-pool"
+      ],
+      "decisions": [
+        "Read the five reactions as distinct fields. Preserve the starred machine sound, the workers’ despair and question, and the specialist’s first-person plural.",
+        "Do not map Johnny to an external character. Keep the final first-person animal metaphor and its reluctance without introducing gender or asserting a biological identity."
+      ],
+      "pending": "Exact reaction triggers and runtime visibility remain unverified."
+    }
+  },
+  "validated": {
+    "onlyNewRecords": [
+      "english.lang:4172",
+      "english.lang:4173",
+      "english.lang:4174",
+      "english.lang:4175",
+      "english.lang:4176",
+      "english.lang:4177",
+      "english.lang:4413",
+      "english.lang:4414",
+      "english.lang:4415",
+      "english.lang:4416",
+      "english.lang:4417",
+      "english.lang:4418",
+      "english.lang:4419",
+      "english.lang:4420",
+      "english.lang:19675",
+      "english.lang:19676",
+      "english.lang:19677",
+      "english.lang:19678",
+      "english.lang:19679"
+    ],
+    "translatedAndImmediatelyEditedRecords": 19,
+    "preserveExactlyWholeValueLocks": 804,
+    "combinedProbeLANGSha256": "2a48d67c3c9f9aa3583b928010b8e51bdda7e142e80fc7e866721e7f57ba171e",
+    "negativeControl": "Changed {occupants} rejected at the protected-token check."
+  },
+  "boundary": "Three bounded managed-text groups received immediate coordinator review. Exact LANG delta and source resources verified. No runtime of this wording or independent editorial acceptance."
+}

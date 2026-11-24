@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "locale": "hi",
+  "reviewerRole": "coordinator",
+  "model": {
+    "provider": "openai",
+    "name": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "baselineSha256": "6c76e106adba4823363f111f35503ae5868ef1801b8f42fa5d80421fcd20ed71",
+  "packet": 45,
+  "packetSha256": "501710d5519690ef17855ede1369d72502dcaf372af9aab44147f8b0e0c9bcd2",
+  "reviewedIds": [
+    "english.lang:2428",
+    "english.lang:2429",
+    "english.lang:2430",
+    "english.lang:2431",
+    "english.lang:2432",
+    "english.lang:2433",
+    "english.lang:2434",
+    "english.lang:2435",
+    "english.lang:2436",
+    "english.lang:2437",
+    "english.lang:2438",
+    "english.lang:2439",
+    "english.lang:2440",
+    "english.lang:2441",
+    "english.lang:2442",
+    "english.lang:2443",
+    "english.lang:2444",
+    "english.lang:2445",
+    "english.lang:2446",
+    "english.lang:2447",
+    "english.lang:2448",
+    "english.lang:2449",
+    "english.lang:2450",
+    "english.lang:2451",
+    "english.lang:2452",
+    "english.lang:2453",
+    "english.lang:2454",
+    "english.lang:2455",
+    "english.lang:2456",
+    "english.lang:2457",
+    "english.lang:2458",
+    "english.lang:2459",
+    "english.lang:2460",
+    "english.lang:2461",
+    "english.lang:2462",
+    "english.lang:2463",
+    "english.lang:2464",
+    "english.lang:2465",
+    "english.lang:2466",
+    "english.lang:2467",
+    "english.lang:2468",
+    "english.lang:2469",
+    "english.lang:2470",
+    "english.lang:2471",
+    "english.lang:2472",
+    "english.lang:2473",
+    "english.lang:2474",
+    "english.lang:2475",
+    "english.lang:2476",
+    "english.lang:2477",
+    "english.lang:2478",
+    "english.lang:2479"
+  ],
+  "mandatoryIds": [
+    "english.lang:2436",
+    "english.lang:2438",
+    "english.lang:2449",
+    "english.lang:2451",
+    "english.lang:2459",
+    "english.lang:2461",
+    "english.lang:2463",
+    "english.lang:2474",
+    "english.lang:2476",
+    "english.lang:2478"
+  ],
+  "findings": [
+    {
+      "id": "english.lang:2436",
+      "objectiveReason": "The placeholder can resolve to a single person. Keep the deadline and shelter obligation while avoiding a fixed plural.",
+      "correction": "आश्रय का इंतज़ाम करने के लिए आपको 1 दिन मिलेगा (लोगों की संख्या: {count_full})।"
+    },
+    {
+      "id": "english.lang:2449",
+      "objectiveReason": "The placeholder can resolve to a single person. Keep the deadline and shelter obligation while avoiding a fixed plural.",
+      "correction": "आश्रय का इंतज़ाम करने के लिए आपको 1 दिन मिलेगा (लोगों की संख्या: {count})।"
+    },
+    {
+      "id": "english.lang:2459",
+      "objectiveReason": "The placeholder can resolve to a single person. Keep the deadline and shelter obligation while avoiding a fixed plural.",
+      "correction": "आश्रय का इंतज़ाम करने के लिए आपको 2 दिन मिलेंगे (लोगों की संख्या: {count})।"
+    },
+    {
+      "id": "english.lang:2461",
+      "objectiveReason": "The placeholder can resolve to a single person. Keep the deadline and shelter obligation while avoiding a fixed plural.",
+      "correction": "आश्रय का इंतज़ाम करने के लिए आपको 2 दिन मिलेंगे (लोगों की संख्या: {count_full})।"
+    },
+    {
+      "id": "english.lang:2438",
+      "objectiveReason": "Keep their demand for immediate action, distinct from the gentler assembly request. The possibility of a strike remains conditional.",
+      "correction": "साहब, लोग इतने लंबे समय से बेघर रहने पर नाराज़ हैं। उनकी माँग है कि आप उनकी समस्या तुरंत हल करें|#if strike|। अगर आपने कुछ नहीं किया, तो वे हड़ताल पर जा सकते हैं|#endif|।"
+    },
+    {
+      "id": "english.lang:2474",
+      "objectiveReason": "The filtered count can be one. Preserve the 24 hour treatment window and separate 1 day duration.",
+      "correction": "ख़तरनाक कार्यस्थलों की तय संख्या ({count_big}) में 24 घंटे के अंदर सुरक्षा सुधारनी होगी, फिर 1 दिन तक उसे बनाए रखना होगा।"
+    },
+    {
+      "id": "english.lang:2476",
+      "objectiveReason": "Avoid a plural postposition form when the workplace count is one.",
+      "correction": "तय संख्या में ख़तरनाक कार्यस्थलों की सुरक्षा सुधारने के लिए आपको 2 दिन मिलेंगे (संख्या: {count})"
+    }
+  ],
+  "notes": [
+    "Checked the three housing levels, which branches can be dispersed, the conditional threats, both safe-work promises and every time limit."
+  ]
+}

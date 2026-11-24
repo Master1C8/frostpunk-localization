@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "locale": "hi",
+  "caseId": "FP-DYNAMIC",
+  "packet": "date patterns, city rename and prototype intro",
+  "sourceBindingSha256": "8d04ff80bc8d5fe7272ec5ac2e81ac1f6f0fbf31fe9160127cc3c5532cf4be84",
+  "targetGlossaryLayerSha256": "4309675370e2557bd5af7d29927af72ec8c8c186894bd11ffde0b9fdcea37740",
+  "model": {
+    "provider": "openai",
+    "name": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "values": {
+    "english.lang:1515": "न्यू लंदन",
+    "english.lang:1582": "न्यू लंदन",
+    "english.lang:1643": "न्यू लंदन",
+    "english.lang:1698": "न्यू लंदन",
+    "english.lang:1814": "न्यू लंदन",
+    "english.lang:1997": "न्यू लंदन",
+    "english.lang:8415": "न्यू लंदन",
+    "english.lang:8418": "न्यू लंदन",
+    "english.lang:8437": "न्यू लंदन",
+    "english.lang:8440": "न्यू लंदन",
+    "english.lang:8443": "न्यू लंदन",
+    "english.lang:8446": "न्यू लंदन",
+    "english.lang:8449": "न्यू लंदन",
+    "english.lang:8452": "न्यू लंदन",
+    "english.lang:8456": "न्यू लंदन",
+    "english.lang:8460": "न्यू लंदन",
+    "english.lang:8467": "न्यू लंदन",
+    "english.lang:8959": "न्यू लंदन",
+    "english.lang:8966": "न्यू लंदन",
+    "english.lang:8973": "न्यू लंदन",
+    "english.lang:8978": "न्यू लंदन",
+    "english.lang:8985": "न्यू लंदन",
+    "english.lang:8992": "न्यू लंदन",
+    "english.lang:8996": "न्यू लंदन",
+    "english.lang:9000": "न्यू लंदन",
+    "english.lang:9004": "न्यू लंदन",
+    "english.lang:9008": "न्यू लंदन",
+    "english.lang:9012": "न्यू लंदन",
+    "english.lang:9016": "न्यू लंदन",
+    "english.lang:9020": "न्यू लंदन",
+    "english.lang:9024": "न्यू लंदन",
+    "english.lang:9031": "न्यू लंदन",
+    "english.lang:9038": "न्यू लंदन",
+    "english.lang:9045": "न्यू लंदन",
+    "english.lang:13516": "न्यू लंदन",
+    "english.lang:16597": "न्यू लंदन",
+    "english.lang:16599": "न्यू लंदन",
+    "english.lang:16601": "न्यू लंदन",
+    "english.lang:16603": "न्यू लंदन",
+    "english.lang:16604": "न्यू लंदन",
+    "english.lang:688": "{Day} {LongMonthName} {Year}",
+    "english.lang:689": "अप्रैल",
+    "english.lang:690": "अगस्त",
+    "english.lang:691": "दिसंबर",
+    "english.lang:692": "फ़रवरी",
+    "english.lang:693": "जनवरी",
+    "english.lang:694": "जुलाई",
+    "english.lang:695": "जून",
+    "english.lang:696": "मार्च",
+    "english.lang:697": "मई",
+    "english.lang:698": "नवंबर",
+    "english.lang:699": "अक्टूबर",
+    "english.lang:700": "सितंबर",
+    "english.lang:705": "{Day} {ShortMonthName} {Year}",
+    "english.lang:706": "अप्रै.",
+    "english.lang:707": "अग.",
+    "english.lang:708": "दिसं.",
+    "english.lang:709": "फ़र.",
+    "english.lang:710": "जन.",
+    "english.lang:711": "जुल.",
+    "english.lang:712": "जून",
+    "english.lang:713": "मार्च",
+    "english.lang:714": "मई",
+    "english.lang:715": "नवं.",
+    "english.lang:716": "अक्टू.",
+    "english.lang:717": "सितं.",
+    "english.lang:4819": "हमें ज़िंदा रहना है",
+    "english.lang:4820": "हम <starting population> से भाग निकले और समुद्र पार करके बर्फ़ से जमे उत्तर में पहुँचे। रास्ते में एक बर्फ़ीले तूफ़ान ने हमारे काफ़िले को तितर-बितर कर दिया।\n\nहममें से मुट्ठी भर लोग <landing site> तक पहुँच पाए। \n\nहमें <goal> पर ध्यान देना चाहिए और उसे हासिल करने के लिए <region> में खोज करनी चाहिए।\n\nहम चाहे जो करें, हमें अब बुरे से बुरे हालात के लिए तैयार रहना चाहिए। जिस दुनिया को हम जानते थे, वह ढह चुकी है।",
+    "english.lang:4821": "एक नई कहानी"
+  },
+  "intentionalUnchanged": {
+    "english.lang:688": "Preserve the whole-value date format and its ordered formatter tokens.",
+    "english.lang:705": "Preserve the whole-value date format and its ordered formatter tokens."
+  },
+  "sourceGroupIds": [
+    "dateMonthDependencyGroup",
+    "cityRenameDependencyGroup",
+    "prototypeIntroDependencyGroup"
+  ],
+  "review": {
+    "status": "translated and immediately edited",
+    "decisions": [
+      "The Hindi day–month–year order matches both protected formats. Use full month names where space allows and short names in the narrow format. Hindi month names use the same form in dates and standalone headings.",
+      "Use the approved city name in all forty exact labels and the expected-name field. Preserve the raw quest config and the four opaque prototype substitutions.",
+      "Keep the prototype wording agnostic about the actual origin, site, goal and search area."
+    ],
+    "runtime": "Engine date formatting and widths, the exact rename comparison and achievement trigger, and prototype substitution types and reachability are pending."
+  },
+  "validated": {
+    "dispositions": 69,
+    "records": 67,
+    "dateExamples": 72,
+    "dateExampleSha256": "846adcb311bf3df062a03a9655aed1fcb39440ca334cb8bb909e7c4eafa0ab26",
+    "wholeValueLocksExact": 804,
+    "nonTextDependenciesVerified": [
+      {
+        "name": "project.configbin",
+        "source": "pinned original config input"
+      },
+      {
+        "name": "configs/frostpunkpopulationconfig.bin",
+        "source": "isolated archive read-back"
+      },
+      {
+        "name": "configs/frostpunkquestsconfig.bin",
+        "source": "isolated archive read-back"
+      }
+    ],
+    "priorOverlaySha256": "48f86a0580a74d3a2741af39a26a2688d0469868abef06d51fb20bef5ffed829",
+    "combinedProbeLANGSha256": "e84e055a9e374d0dd2f4e1176cb48dffb6ef9020814cf568bcfee3ed3e169691",
+    "negativeControls": [
+      "Changed prototype angle annotation rejected.",
+      "Changed date token rejected."
+    ]
+  }
+}

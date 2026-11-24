@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "siteLocale": "hi",
+  "sourceLocale": "en",
+  "runtimeName": "HindiVN",
+  "stage": "Bounded special-scene preparation",
+  "binding": {
+    "path": "localization/locales/hi/workflow-binding.json",
+    "sha256": "7eefc467c2fc37972a1ace38ba4a2b2d6b23209e362eb445c572648b1d37ea3c"
+  },
+  "source": {
+    "path": "localization/locales/hi/source-binding.json",
+    "sha256": "8d04ff80bc8d5fe7272ec5ac2e81ac1f6f0fbf31fe9160127cc3c5532cf4be84"
+  },
+  "registry": {
+    "path": "localization/source/special-scenes.json",
+    "sha256": "81b1dd09a742ccd249a160cdae8a3a2b0ca982df855add0b5a0d47f5ec6b582b"
+  },
+  "glossaryLayerSha256": "4309675370e2557bd5af7d29927af72ec8c8c186894bd11ffde0b9fdcea37740",
+  "model": {
+    "provider": "openai",
+    "name": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "cases": {
+    "FP-FOLIO": {
+      "sourceValuesSha256": "3840398bd2c8a446a85383a7738cbdaaa1973f19b588a734f95372cea9036354",
+      "targetValuesSha256": "d67769aa4e1770db7a52dc6f6b2cecbba20df8511ff0a056b056457daf948d22",
+      "values": {
+        "english.lang:18777": "यह किताब 1623 में प्रकाशित हुई थी। इसमें विलियम शेक्सपियर के 36 नाटक हैं। किताब एक उदासीन गैस से भरे बख़्तरबंद संदूक में बंद थी। इसके साथ एक लिखित संदेश भी मिला।",
+        "english.lang:18778": "प्रथम फ़ोलियो",
+        "english.lang:18779": "जिसे यह ख़ज़ाना मिले, उसके नाम\n\n\"कभी सबसे उजले दिन पर भी बादल छा जाता है;\nऔर ग्रीष्म के पीछे सदा चली आती है\nबाँझ सर्दी, अपनी क्रुद्ध, चुभती ठंड लिए:\nयों ऋतुएँ बीतती हैं, और चिंताएँ व खुशियाँ उमड़ती हैं।\"\n\nयाद रखिए: अभी सब कुछ खोया नहीं है। वसंत आएगा। आशा रखिए और धीरज बनाए रखिए।\nइन्हीं शब्दों के साथ आपसे विदा। आपके लिए साहस की कामना।\nहेनरी वेदरबी, किताबी कीड़ा\n\n\"यदि मरना ही पड़े,\nतो अँधेरे को दुलहन मानकर उससे मिलना है,\nऔर उसे अपनी बाँहों में भर लेना है।\""
+      },
+      "intentionalUnchanged": {},
+      "glossaryIds": [
+        "frostpunk-first-folio",
+        "frostpunk-wetherby"
+      ],
+      "decisions": [
+        "Keep attribution to William Shakespeare and 1623/36 exact. Both excerpts remain quoted and separated from the letter. Keep winter, spring, hope and mortality distinct.",
+        "Use the glossary title and signature name. किताबी कीड़ा keeps the self-deprecating signature as a metaphor without assigning human gender. Neither the letter nor the death quotation uses gender-marked first-person endings."
+      ],
+      "review": "Read together against the English object, four-line verse, complete letter, full signature and three-line death quotation. Preserved the comparison of darkness to a bride and the speaker’s resolve to embrace it."
+    },
+    "FP-TRAIN": {
+      "sourceValuesSha256": "de5816a43085d1ab2bba75c15b4bdf75d1977debb5a03596ded9bca0f43b0850",
+      "targetValuesSha256": "72691108499580e37246a931c894f4ed9ff07be459136b7bc97ec8e61c4f93ef",
+      "values": {
+        "english.lang:3569": "{siteName}",
+        "english.lang:3570": "हमें ज़रा भी अंदाज़ा नहीं कि क्रेव-नेज क्या है।",
+        "english.lang:3571": "यह हँसने की बात नहीं है",
+        "english.lang:3572": "हमें एक बुज़ुर्ग फ़्रांसीसी स्टेशन मास्टर मिलता है। वह कहता है कि अगली सूचना तक क्रेव-नेज की सारी रवानगियाँ रोक दी गई हैं। जब हम पूछते हैं कि क्रेव-नेज क्या है, तो वह ऐसे हँसता है जैसे हमने कोई बढ़िया चुटकुला सुनाया हो। शायद हमारी बात ठीक से समझ में नहीं आई – आख़िर फ़्रांसीसी पर हमारी पकड़ कमज़ोर है। पर हमें लगता है कि कोई हमारे साथ मज़ाक कर रहा था।",
+        "english.lang:3573": "नहीं, सच में..."
+      },
+      "intentionalUnchanged": {
+        "english.lang:3569": "This field is the entire site-name placeholder. The caller supplies the displayed name."
+      },
+      "glossaryIds": [
+        "frostpunk-creve-neige",
+        "frostpunk-scouts"
+      ],
+      "decisions": [
+        "Use the approved opaque phonetic form क्रेव-नेज consistently. Do not supply a locomotive explanation from the glossary in a scene where the scouts are still asking what the word means.",
+        "The whole site-name placeholder is exact. The choice stays a complaint about the laughter. The outcome retains the group’s ignorance and the suspicion in the description remains attributed to the group."
+      ],
+      "review": "Read as one exchange. The stationmaster announces the hold, laughs after the question, and remains unconfirmed as the source of the apparent prank. The title and choice retain different reactions."
+    }
+  },
+  "validated": {
+    "exactChangedRecords": [
+      "english.lang:3570",
+      "english.lang:3571",
+      "english.lang:3572",
+      "english.lang:3573",
+      "english.lang:18777",
+      "english.lang:18778",
+      "english.lang:18779"
+    ],
+    "reviewedGroupRecords": 8,
+    "translatedAndImmediatelyEditedRecords": 7,
+    "preserveExactlyWholeValueLocks": 804,
+    "compiledLANGSha256": "e8daa0d3c96a78bb6772b5b4c911f7b6d3e620839bde43d7b72f3f9b8b0b7ae0",
+    "siteNameNegativeControl": "locked source value changed"
+  },
+  "boundary": "Coordinator wording and immediate review for two complete managed-text groups. The controls use an already verified Devanagari and wrapping path. Actual wording and fit in game, independent editorial audit and ordinary translation remain separate."
+}

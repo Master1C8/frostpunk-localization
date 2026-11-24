@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "siteLocale": "hi",
+  "package": {
+    "path": "dist/hi-local-delivery-20261125/frostpunk-hi-vn-1.6.1.zip",
+    "sha256": "d628a01f45543b385731ff5744f7172ecedce4efbbf3d983111c06a66ea3f361"
+  },
+  "dossier": {
+    "path": "dist/hi-final-hud-visual-20261125.json",
+    "sha256": "5abed55d70e26c9a3a99fddef521592fe5941a9575ffd26c04f4bdf052e67bde"
+  },
+  "reviewer": {
+    "agent": "/root/hi_final_hud",
+    "sessionId": "01a20f14-f65a-7a91-8175-6d3929bfc59f",
+    "model": {
+      "provider": "openai",
+      "name": "gpt-6.2-sol",
+      "reasoning": "medium"
+    }
+  },
+  "visualResults": {
+    "hudClock": {
+      "result": "passed",
+      "evidence": {
+        "preparedImage": {
+          "path": "localization/runtime/hi-final-campaign-20261125/previews/hud-clock.webp",
+          "sha256": "5966b1efbdd344729de1e99afe67eb85f7deba93ab05d8183b137916ccbdbd08"
+        },
+        "sourceCapture": {
+          "path": "localization/runtime/hi-final-campaign-20261125/hud.png",
+          "sha256": "d0f01dc867c4b5e658302e3a3785065d07e6bc4524e10607f190d9034b4a0121"
+        },
+        "preparation": {
+          "path": "localization/runtime/hi-final-campaign-20261125/hud-clock.preview.json",
+          "sha256": "11df512bd3ba8c0e9f2a7d68c182d8d56d328c60910c913887ce6aff1724fe34"
+        },
+        "crop": [
+          845,
+          38,
+          870,
+          198
+        ]
+      },
+      "observed": "काम का समय and 08:05 are clearly separated. दिन 1 has correct pre-base ि. Foreground resource digits and −20°C are legible."
+    },
+    "hudLower": {
+      "result": "passed for named labels and lines",
+      "evidence": {
+        "preparedImage": {
+          "path": "localization/runtime/hi-final-campaign-20261125/previews/hud-lower-detail.webp",
+          "sha256": "bb6dba3221c1659f13b2757d5c3e7e69368a5401c73c8a3af8d14d06fd2e16c9"
+        },
+        "sourceCapture": {
+          "path": "localization/runtime/hi-final-campaign-20261125/hud.png",
+          "sha256": "d0f01dc867c4b5e658302e3a3785065d07e6bc4524e10607f190d9034b4a0121"
+        },
+        "preparation": {
+          "path": "localization/runtime/hi-final-campaign-20261125/hud-lower-detail.preview.json",
+          "sha256": "f80668580d68c480783dd7c7f1cc8439f116f55b5ea75f6c9f8fe8982270d925"
+        },
+        "crop": [
+          28,
+          1368,
+          1368,
+          255
+        ]
+      },
+      "observed": "असंतोष, आशा, the three objective lines, (0 / 200) and 80 are distinct. Pixel-level visibility of the smallest nukta remains unverified in this crop."
+    }
+  },
+  "usage": {
+    "input": 437617,
+    "cachedInput": 404736,
+    "output": 1439,
+    "reasoning": 35,
+    "total": 439056,
+    "cutoffUTC": "2026-11-24T19:43:22.513Z"
+  },
+  "coordinatorSharedUsage": {
+    "path": "dist/hi-visual-coordinator-story-hud-usage-20261125.json",
+    "sha256": "88322569556f14f56d9cb3046617af0abc1ee5229ac1388a9fef7129c2d2cb55"
+  },
+  "boundary": "Target HUD regions only. Bar ends and day tick 4 meet the crop edges."
+}

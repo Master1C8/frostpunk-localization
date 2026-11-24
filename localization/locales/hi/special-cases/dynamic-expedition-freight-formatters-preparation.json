@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "locale": "hi",
+  "caseId": "FP-DYNAMIC",
+  "packet": "expedition freight, survivor counts, and unit formatters",
+  "scopePrefixes": [
+    "Expeditions/",
+    "Population/General/",
+    "Resources/Economy/",
+    "UI/Format/"
+  ],
+  "sourceBindingSha256": "8d04ff80bc8d5fe7272ec5ac2e81ac1f6f0fbf31fe9160127cc3c5532cf4be84",
+  "model": {
+    "provider": "openai",
+    "name": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "targetGlossaryLayerSha256": "4309675370e2557bd5af7d29927af72ec8c8c186894bd11ffde0b9fdcea37740",
+  "values": {
+    "english.lang:537": "{Origin} से आया ऑटोमेटन।",
+    "english.lang:541": "{ImprovementName} की सामग्री {Target} पहुँचाई जा रही है।\n\nवहाँ पहुँचने में {ETA}।",
+    "english.lang:542": "हमारी चौकी से {Cargo} लेकर {Target} जा रहे हैं।\n\nवहाँ पहुँचने में {ETA}।",
+    "english.lang:543": "{Home} से हमारी चौकी तक {Cargo} पहुँचाया जा रहा है।\n\nवहाँ पहुँचने में {ETA}।",
+    "english.lang:544": "{Home} से हमारी चौकी तक {Cargo} पहुँचाया जा रहा है।\n\nभंडार भरा है, इसलिए ढुलाई रुकी है।",
+    "english.lang:562": "{Origin} से आए इंजीनियर ({SurvivorCount})।",
+    "english.lang:596": "रुका हुआ ({CurrentLocation})",
+    "english.lang:597": "रास्ते में (मंज़िल: {Target})",
+    "english.lang:600": "हर {Interval} में हमारे शहर को {Cargo} की खेप भेजी जाती है।",
+    "english.lang:602": "{Home} से हमारे शहर तक {Cargo} पहुँचाया जा रहा है।\n \nवहाँ पहुँचने में {ETA}।",
+    "english.lang:603": "अगली खेप ({Cargo}) लेने {Home} लौट रहे हैं।\n\nवहाँ पहुँचने में {ETA}।",
+    "english.lang:604": "{Home} से हमारे शहर तक {Cargo} पहुँचाया जा रहा है।\n \nभंडार भरा है, इसलिए ढुलाई रुकी है।",
+    "english.lang:608": "हमारे शहर तक पहुँचने में {DaysToReach} दिन।",
+    "english.lang:609": "इनमें से रास्ते में अब तक {DeadSurvivorCount} की मौत हो चुकी है।",
+    "english.lang:611": "{Origin} से आए जीवित बचे लोग ({SurvivorCount})।",
+    "english.lang:21507": "[NOT USED] भूखे लोग: {CitizensBelowMaxLevelCount}। इनमें से भुखमरी की हालत में: {CitizensOnLowestLevelCount}।",
+    "english.lang:21508": "[NOT USED] बीमार लोग: {CitizensBelowMaxLevelCount}। इनमें से गंभीर रूप से बीमार: {CitizensOnLowestLevelCount}।",
+    "english.lang:21509": "[NOT USED] थके लोग: {CitizensBelowMaxLevelCount}। इनमें से थककर चूर: {CitizensOnLowestLevelCount}।",
+    "english.lang:21510": "[NOT USED] ठंड महसूस कर रहे लोग: {CitizensBelowMaxLevelCount}। इनमें से ठिठुर रहे लोग: {CitizensOnLowestLevelCount}।",
+    "english.lang:21675": "{Resource}/दिन",
+    "english.lang:21677": "{Resource}/दिन",
+    "english.lang:22027": "करीब {Value} दिन",
+    "english.lang:22028": "करीब {Value} घं.",
+    "english.lang:22029": "करीब {Value} माह",
+    "english.lang:22030": "करीब {Value} वर्ष",
+    "english.lang:557": "{survivors}",
+    "english.lang:591": "{siteName}",
+    "english.lang:555": "{bonusResources}",
+    "english.lang:559": "{survivors}|_4||#color=FFCD00||Danger||#defaultcolor|",
+    "english.lang:546": "|_4|",
+    "english.lang:556": "{bothResources}",
+    "english.lang:563": "{ExpeditionTypeName} {ExpeditionId}",
+    "english.lang:554": "{baseResources}",
+    "english.lang:606": "{siteName}",
+    "english.lang:545": ",|_|",
+    "english.lang:558": "{survivors}|_4||#color=FFCD00||GreatDanger||#defaultcolor|"
+  },
+  "intentionalUnchanged": {
+    "english.lang:557": "Preserve the source formatter, icon or spacing sequence exactly.",
+    "english.lang:591": "Preserve the source formatter, icon or spacing sequence exactly.",
+    "english.lang:555": "Preserve the source formatter, icon or spacing sequence exactly.",
+    "english.lang:559": "Preserve the source formatter, icon or spacing sequence exactly.",
+    "english.lang:546": "Preserve the source formatter, icon or spacing sequence exactly.",
+    "english.lang:556": "Preserve the source formatter, icon or spacing sequence exactly.",
+    "english.lang:563": "Preserve the source formatter, icon or spacing sequence exactly.",
+    "english.lang:554": "Preserve the source formatter, icon or spacing sequence exactly.",
+    "english.lang:606": "Preserve the source formatter, icon or spacing sequence exactly.",
+    "english.lang:545": "Preserve the source formatter, icon or spacing sequence exactly.",
+    "english.lang:558": "Preserve the source formatter, icon or spacing sequence exactly."
+  },
+  "review": {
+    "status": "translated and immediately edited",
+    "decisions": [
+      "Keep separate freight directions, destinations, stops and cargo variables. Exercise the complete registered expedition family, including exact token-only values.",
+      "Use plural-independent count labels and compact Hindi time units. Preserve the obsolete status markers and the distinct populations and thresholds."
+    ],
+    "runtime": "Live substitutions and final fit remain unverified."
+  },
+  "validated": {
+    "staticExamples": 100,
+    "exampleSha256": "f9520827c0ed722c9e4c6a1c92c64efe72837b3fe537791a37aa754c5c365211",
+    "priorOverlaySha256": "0af1badfbaf0cac30986e6b2a26f06576dec115241f5230717978aa208ce8c71",
+    "combinedProbeLANGSha256": "0d4ef1c520271fe676e4da3fea5524f3b3c2009715137e67a260162b1d98558a",
+    "dispositions": 36,
+    "changed": 25,
+    "wholeValueLocksExact": 804
+  }
+}

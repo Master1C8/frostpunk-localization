@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "packetManifest": {
+    "path": "dist/hi-independent-packets-cycle-2-20261124/manifest.json",
+    "sha256": "ca7bafdb478dd7b34d3c1dd31643e2837ab369a0684c1ed02f2985f5c0b85a61"
+  },
+  "reviewer": {
+    "agentId": "/root/hi_independent_text",
+    "sessionId": "01a20e67-05ca-7220-a749-8d4243aeb606",
+    "model": {
+      "provider": "openai",
+      "name": "gpt-6.2-sol",
+      "reasoning": "medium"
+    }
+  },
+  "note": "Reviewer messages recorded as additive observations. Sealed receipts remain immutable.",
+  "observations": [
+    {
+      "type": "terminology finding",
+      "packet": 3,
+      "contextIds": [
+        "english.lang:218",
+        "english.lang:219",
+        "english.lang:220"
+      ],
+      "suggestedTargets": {
+        "english.lang:218": "10 लोगों के लिए आरामदेह मकान, जिसे मौसम से अच्छी सुरक्षा मिलती है।",
+        "english.lang:219": "मकान",
+        "english.lang:220": "रात की ठंड से बेहतर बचाव के लिए मकान बनाएँ।"
+      },
+      "reason": "Reviewer identified that the exact House building label must use glossary concept frostpunk-house, मकान. Other House-tier dependencies await deterministic scoping."
+    },
+    {
+      "type": "withdrawn finding",
+      "id": "english.lang:1302",
+      "evidence": {
+        "path": "localization/source/cinematic-structure.json",
+        "sha256": "ec5f8980678666f92e089d04803a870e9af94ab1bce50299d89d6c7db5d4c02b"
+      },
+      "reason": "The reviewer verified DLC3 Basket 2 typed playback order 1301, 1303, 1304, 1302. The subject stays WE and the authored उन्हें/उनसे relationship does not reverse the agency.",
+      "disposition": "Preserve reviewed wording and reject the withdrawn correction when consolidating the full audit."
+    }
+  ]
+}

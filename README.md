@@ -69,6 +69,28 @@ Decoded bytes and counts must match; actual receipt storage paths/hashes can dif
 The source formatter and consumer maps are partial research, and the scripts do not
 produce a translation-ready whole-game handoff or a playable localization.
 
+## Hindi local installer
+
+The Hindi pack adds **हिन्दी (VN)** to GOG macOS x86_64 content 1.6.1.
+Its runtime name is `HindiVN`, site locale is `hi`, and GUID is
+`a358cf31e7f64fc69f0ebba9336d90bc`. Editable Hindi text, special-scene
+decisions, and audit records are in [localization/locales/hi](localization/locales/hi).
+The [checkpoint](localization/CHECKPOINT.json) binds the accepted cycle, source,
+atlas, predecessor installer, final ZIP, and scoped runtime evidence.
+
+From the canonical checkout, with the pinned inputs in their checkpoint paths,
+rebuild the accepted cycle into a fresh output directory:
+
+```sh
+PYTHONPATH=tools uv run --offline --no-project --python 3.12 \
+  --with fonttools==4.68.0 --with pillow==13.0.0 --with numpy==2.5.5 \
+  python -B tools/build_hi_vn_candidate.py --accepted --cycle 6 \
+  --output dist/hi-local-rebuild
+```
+
+Follow the ZIP's README to install on an unmodified copy of the exact GOG
+build. Select **हिन्दी (VN)** in Settings and click Apply.
+
 ## Independent Russian text localization
 
 The owner requested an independent Russian localization from English, excluding

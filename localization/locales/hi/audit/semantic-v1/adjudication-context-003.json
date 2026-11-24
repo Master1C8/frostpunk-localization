@@ -1,0 +1,509 @@
+{
+  "baseline": {
+    "path": "dist/hi-semantic-preflight-20261124/manifest.json",
+    "sha256": "6c76e106adba4823363f111f35503ae5868ef1801b8f42fa5d80421fcd20ed71",
+    "status": "passed",
+    "units": 23479,
+    "packets": 402,
+    "mandatoryRegressions": 4285
+  },
+  "coverage": {
+    "path": "localization/locales/hi/audit/semantic-v1/coverage-verification.json",
+    "sha256": "f549fe428593c8be1e9b8a88e63ff2c641e2963ca0e3d771c2cded5964212c9c"
+  },
+  "model": {
+    "provider": "openai",
+    "name": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "decisions": [
+    {
+      "id": "english.lang:451",
+      "decision": "accept",
+      "reason": "This error blocks further orders while the relic is in transit. Match the individual recoverable relic terms on the map.",
+      "relatedIds": [
+        "english.lang:452",
+        "english.lang:521",
+        "english.lang:23420",
+        "english.lang:23437"
+      ],
+      "sourceUtf16Sha256": "53eb148fc5951469187df683632af0576866ecade82c57952ed1b2986e841f9b",
+      "reviewedTargetUtf16Sha256": "e9aa5eaba33842f09d5e781a207f6255282ec6dbf270c54b4ab13cfa1f9b3a3c",
+      "proposalUtf16Sha256": "7d2313b286582dceab0f20df65fe9dad60e9c685b0bda6f06bd619e4194b38a5",
+      "proposalReceipt": {
+        "path": "localization/locales/hi/audit/semantic-v1/packet-011.json",
+        "sha256": "8db354cd0c0002f14623250bc97d9d4562aa1f77bd6ed08c9e57626f739d5cef"
+      },
+      "target": "खोजी दल एक ऐतिहासिक अवशेष ले जा रहा है। अभी उसे दूसरे आदेश नहीं दे सकते।"
+    },
+    {
+      "id": "english.lang:453",
+      "decision": "accept",
+      "reason": "The location has already been explored. Use the same exploration term as the adjacent prohibition and the map action.",
+      "relatedIds": [
+        "english.lang:455",
+        "english.lang:456",
+        "english.lang:582",
+        "english.lang:583",
+        "english.lang:590",
+        "english.lang:621",
+        "english.lang:23450"
+      ],
+      "sourceUtf16Sha256": "00a9333095da057f0920607b1a4980fd5622255211eb143cfbd7f0b98567f23d",
+      "reviewedTargetUtf16Sha256": "e05e44981ed6e429b20e5ffd8757f4de143a1c1d4035a4ab54bb9a4a24298777",
+      "proposalUtf16Sha256": "13a4cd9541a6a915dc435c85503e16bf551da02efff8f185b1c0b4a9f59c8de7",
+      "proposalReceipt": {
+        "path": "localization/locales/hi/audit/semantic-v1/packet-011.json",
+        "sha256": "8db354cd0c0002f14623250bc97d9d4562aa1f77bd6ed08c9e57626f739d5cef"
+      },
+      "target": "खोजी दल इस जगह की खोजबीन पहले ही कर चुका है"
+    },
+    {
+      "id": "english.lang:455",
+      "decision": "accept",
+      "reason": "The restriction applies when exploration has not occurred. Keep distinct from a site that is inaccessible for another reason.",
+      "relatedIds": [
+        "english.lang:453",
+        "english.lang:456",
+        "english.lang:582",
+        "english.lang:583",
+        "english.lang:590",
+        "english.lang:621",
+        "english.lang:454"
+      ],
+      "sourceUtf16Sha256": "91034632cefdec16bed1d2e6ee059c44e3bcbebda987b95d69c13a3f8905a403",
+      "reviewedTargetUtf16Sha256": "413b3d5cfa8fb277f5ced6d2cf4d1af233a91c710c9554f1cecad37da966268f",
+      "proposalUtf16Sha256": "79600f9d28b4257d0778d9d211d8a851fbfd74f5e7b753007c8c12fa41e52226",
+      "proposalReceipt": {
+        "path": "localization/locales/hi/audit/semantic-v1/packet-011.json",
+        "sha256": "8db354cd0c0002f14623250bc97d9d4562aa1f77bd6ed08c9e57626f739d5cef"
+      },
+      "target": "जिस जगह की खोजबीन नहीं हुई है, वहाँ यह अभियान नहीं भेज सकते!"
+    },
+    {
+      "id": "english.lang:456",
+      "decision": "accept",
+      "reason": "The target awaits reconnaissance. Use wording for surveying so the separate already-explored and unexplored statuses stay clear.",
+      "relatedIds": [
+        "english.lang:453",
+        "english.lang:455",
+        "english.lang:582",
+        "english.lang:583",
+        "english.lang:590",
+        "english.lang:621"
+      ],
+      "sourceUtf16Sha256": "43e984bf0b1f10407a31adc6af3c2a745ea7bfd70d492f18314ddb5ad721b0b2",
+      "reviewedTargetUtf16Sha256": "428595e7bb52e6c696753b333eaed1cf831a4de95634a826dad08b1c22f640fc",
+      "proposalUtf16Sha256": "32d28c775de1e3f4306f2356ff55fc05aec53e88eb11794455d40113816c2445",
+      "proposalReceipt": {
+        "path": "localization/locales/hi/audit/semantic-v1/packet-011.json",
+        "sha256": "8db354cd0c0002f14623250bc97d9d4562aa1f77bd6ed08c9e57626f739d5cef"
+      },
+      "target": "अभियान की मंज़िल का अभी मुआयना नहीं हुआ है।"
+    },
+    {
+      "id": "english.lang:479",
+      "decision": "reject",
+      "reason": "The Introduce action and its availability notice both use लागू करें/लागू कर सकते हैं. The proposed verb would make the error sound like a separate presentation stage.",
+      "relatedIds": [
+        "english.lang:478",
+        "english.lang:480",
+        "english.lang:482",
+        "english.lang:22602",
+        "english.lang:22606",
+        "english.lang:22610"
+      ],
+      "sourceUtf16Sha256": "63f352d5e287333723bc8e29f6536e93ad0c700d8d819d599bccec5305e8048b",
+      "reviewedTargetUtf16Sha256": "6224d1b1cb57d277e38d55e18bbb45e08f16dedeb055765427c92d048632e5b7",
+      "proposalUtf16Sha256": "ec3745e4c2861b9a7be322aa8ecbafc59e1a4cd9e2e4ebdab1ac87444866b8c3",
+      "proposalReceipt": {
+        "path": "localization/locales/hi/audit/semantic-v1/packet-011.json",
+        "sha256": "8db354cd0c0002f14623250bc97d9d4562aa1f77bd6ed08c9e57626f739d5cef"
+      },
+      "target": "असंतोष इतना ज़्यादा है कि यह कानून लागू नहीं कर सकते।"
+    },
+    {
+      "id": "english.lang:503",
+      "decision": "accept",
+      "reason": "The sibling arrivals confirm separate conditions and the report’s numerical format. Preserve all three ailments and the reported brink of death with the urgent expedition.",
+      "relatedIds": [
+        "english.lang:502",
+        "english.lang:504",
+        "english.lang:505",
+        "english.lang:506",
+        "english.lang:507"
+      ],
+      "sourceUtf16Sha256": "9ef6df6ffcfcd0820105d8de7fb2976a2df7064f8f4695e32383b04944e3a8b6",
+      "reviewedTargetUtf16Sha256": "205c9b0b93f9c8ca3c3a1f43d37ab0bd8c1a4be41dff55888e0839bc40534ae6",
+      "proposalUtf16Sha256": "476a8b7d606ef9cfc18e956dabbeb43b06ce26de9d614a574da435ca34a751a9",
+      "proposalReceipt": {
+        "path": "localization/locales/hi/audit/semantic-v1/packet-011.json",
+        "sha256": "8db354cd0c0002f14623250bc97d9d4562aa1f77bd6ed08c9e57626f739d5cef"
+      },
+      "target": "[NOT USED] साहब, 6 श्रमिकों, 11 इंजीनियरों और 3 बच्चों का एक दल अभी हमारे शहर पहुँचा है। वे भूख से बेहाल हैं, ठंड से जम रहे हैं और थककर चूर हैं। वे मौत के कगार पर हैं। हमें जल्द से जल्द अभियान दल भेजना होगा।"
+    },
+    {
+      "id": "english.lang:508",
+      "decision": "revise",
+      "reason": "Keep the ordeal and plea, preserve the list structure and counts, and report the party’s arrival only once.",
+      "relatedIds": [
+        "english.lang:509"
+      ],
+      "sourceUtf16Sha256": "daeb777ccd2cee122e1e810855504973bd8a427a70b73781fea0325b2aefe53e",
+      "reviewedTargetUtf16Sha256": "590dc2bbfd3fd8e2c837ee38bdaaca2229dd32205ba8bd705dd38695bc7a7f97",
+      "proposalUtf16Sha256": "923931d7003cc41024cd61874ac5bc73fdb93ac5d6af35eedc562be436b45f16",
+      "proposalReceipt": {
+        "path": "localization/locales/hi/audit/semantic-v1/packet-012.json",
+        "sha256": "c1028e25ed9f47c14f2211a39d607f92cb01272a3fd2b68e35139891b08c5b6a"
+      },
+      "target": "[NOT USED] हमारे लापता लोगों में से कुछ शहर पहुँच पाए हैं। वे बता रहे हैं कि बर्फ़ीला वीराना पार करते हुए उन पर क्या बीती। वे आपसे अपने बाक़ी साथियों को बचाने की गुहार लगा रहे हैं।\n\nइस दल में थे:\n* 15 श्रमिक\n* 10 इंजीनियर\nयह दल अब शहर में शामिल हो गया है"
+    },
+    {
+      "id": "english.lang:521",
+      "decision": "accept",
+      "reason": "Use the same individual relic term as the transport restriction and map recovery. Keep the in-transit display distinct from the collected archive category.",
+      "relatedIds": [
+        "english.lang:451",
+        "english.lang:522",
+        "english.lang:523",
+        "english.lang:23186",
+        "english.lang:23420",
+        "english.lang:23437"
+      ],
+      "sourceUtf16Sha256": "d332bdc90fff6a76ae40794ad3df6fadab34592bb605861e46840c8b0bff1ed8",
+      "reviewedTargetUtf16Sha256": "5e705241cbebb794f2aaeb7b3859d49ae92284af5ea22d46cb368216d02ecfc8",
+      "proposalUtf16Sha256": "5cba573e9d09e00372d461fbbce62839d9a203cac979f51e0b8f17d5ffd3ef7e",
+      "proposalReceipt": {
+        "path": "localization/locales/hi/audit/semantic-v1/packet-012.json",
+        "sha256": "c1028e25ed9f47c14f2211a39d607f92cb01272a3fd2b68e35139891b08c5b6a"
+      },
+      "target": "ऐतिहासिक अवशेष शहर लाया जा रहा है"
+    },
+    {
+      "id": "english.lang:522",
+      "decision": "accept",
+      "reason": "The escort action is ongoing. The construction identifies movement with the survivors rather than merely transportation.",
+      "relatedIds": [
+        "english.lang:452",
+        "english.lang:523",
+        "english.lang:610",
+        "english.lang:23458"
+      ],
+      "sourceUtf16Sha256": "341b46df7878bb7abdfc194f975ee7486c482f4471358dd0ee2c8004ba0c6d09",
+      "reviewedTargetUtf16Sha256": "ddb9fb6295cfb0c565a8b977cc8cedddc91c4a0aa1b57e852590c678eeee7f1a",
+      "proposalUtf16Sha256": "7b3ae548af7b3baf2593a67fa4838a86b853725a71d038da3077e6f844e55aed",
+      "proposalReceipt": {
+        "path": "localization/locales/hi/audit/semantic-v1/packet-012.json",
+        "sha256": "c1028e25ed9f47c14f2211a39d607f92cb01272a3fd2b68e35139891b08c5b6a"
+      },
+      "target": "जीवित बचे लोगों को साथ लेकर शहर जा रहे हैं"
+    },
+    {
+      "id": "english.lang:523",
+      "decision": "accept",
+      "reason": "The second interface binding repeats the same escort state. Keep its target identical to the shared line.",
+      "relatedIds": [
+        "english.lang:452",
+        "english.lang:522",
+        "english.lang:610",
+        "english.lang:23458"
+      ],
+      "sourceUtf16Sha256": "341b46df7878bb7abdfc194f975ee7486c482f4471358dd0ee2c8004ba0c6d09",
+      "reviewedTargetUtf16Sha256": "ddb9fb6295cfb0c565a8b977cc8cedddc91c4a0aa1b57e852590c678eeee7f1a",
+      "proposalUtf16Sha256": "7b3ae548af7b3baf2593a67fa4838a86b853725a71d038da3077e6f844e55aed",
+      "proposalReceipt": {
+        "path": "localization/locales/hi/audit/semantic-v1/packet-012.json",
+        "sha256": "c1028e25ed9f47c14f2211a39d607f92cb01272a3fd2b68e35139891b08c5b6a"
+      },
+      "target": "जीवित बचे लोगों को साथ लेकर शहर जा रहे हैं"
+    },
+    {
+      "id": "english.lang:561",
+      "decision": "accept",
+      "reason": "The map companion command supports an escort to the city after meeting the engineers. Keep both the meeting and safe arrival in the parenthetical hint.",
+      "relatedIds": [
+        "english.lang:610",
+        "english.lang:23431"
+      ],
+      "sourceUtf16Sha256": "3f91d969a62edef6ae1959d23311eaa60b7f4ef2c9ab8622e9d68fbd29e8e143",
+      "reviewedTargetUtf16Sha256": "3986d41ab08f0b45b07932bb3422e88e0558a8bf80cae08497a8a247007004aa",
+      "proposalUtf16Sha256": "a6b8af90d4847b0694ba62da3a3347138ae8a9b2270690151450f28823bfd07c",
+      "proposalReceipt": {
+        "path": "localization/locales/hi/audit/semantic-v1/packet-013.json",
+        "sha256": "16071da3c143b08f5da09a1f14df708cebec318b7a063f9099ffc4837aa249f9"
+      },
+      "target": "(आप इंजीनियरों से मिलने के लिए खोजी दल भेज सकते हैं, ताकि वह उन्हें साथ लेकर सुरक्षित रूप से हमारे शहर तक पहुँचे।)"
+    },
+    {
+      "id": "english.lang:582",
+      "decision": "revise",
+      "reason": "Use an intermediate point on the route and clearly mark it as already explored, without making it sound like a constructed sign.",
+      "relatedIds": [
+        "english.lang:453",
+        "english.lang:455",
+        "english.lang:456",
+        "english.lang:583",
+        "english.lang:590",
+        "english.lang:621"
+      ],
+      "sourceUtf16Sha256": "e071ff3330c800bb1613b7e1cf6813aa1c7a40909d90fa290fb8bae2ea10c841",
+      "reviewedTargetUtf16Sha256": "093e2abb83c96f05aa08fe170fcfce2b7404d54241671cbce4be416c7c46f033",
+      "proposalUtf16Sha256": "fd3e894fa128f5d36bdea345a2208681efe4271e0fa259a77e074f38dc1f176c",
+      "proposalReceipt": {
+        "path": "localization/locales/hi/audit/semantic-v1/packet-014.json",
+        "sha256": "e0ed2c65983cca2cfc04048f51212da19afaaca9cc338b0da4992bff5f0a258f"
+      },
+      "target": "रास्ते की एक जगह, जिसकी खोजबीन हमारे खोजी दल कर चुके हैं।"
+    },
+    {
+      "id": "english.lang:583",
+      "decision": "accept",
+      "reason": "The next landmark description confirms that the terrain stands out. Retain its prospective use as a navigation point for further exploration.",
+      "relatedIds": [
+        "english.lang:453",
+        "english.lang:455",
+        "english.lang:456",
+        "english.lang:582",
+        "english.lang:590",
+        "english.lang:621",
+        "english.lang:584"
+      ],
+      "sourceUtf16Sha256": "73e672513bd0932c18151ac220c73c254ee8fdcb34e5b08c68ebc3b8668d3cdd",
+      "reviewedTargetUtf16Sha256": "275780b77856cedc90dce0febd1c15eb0a179c585247614f9fe3bfd772cb3fde",
+      "proposalUtf16Sha256": "f097e0bd804dc936007adbc28c69fdb29b6b385f32df49ff1942bc79031de269",
+      "proposalReceipt": {
+        "path": "localization/locales/hi/audit/semantic-v1/packet-013.json",
+        "sha256": "16071da3c143b08f5da09a1f14df708cebec318b7a063f9099ffc4837aa249f9"
+      },
+      "target": "हिमप्रदेश में एक ऐसी जगह जो अलग से दिखती है। आगे की खोजबीन में इसे रास्ते के निशान की तरह इस्तेमाल कर सकते हैं।"
+    },
+    {
+      "id": "english.lang:590",
+      "decision": "accept",
+      "reason": "Use the completed activity as the consistent landmark outcome. Exact repeats across individual locations belong to the repetition component of closure.",
+      "relatedIds": [
+        "english.lang:453",
+        "english.lang:455",
+        "english.lang:456",
+        "english.lang:582",
+        "english.lang:583",
+        "english.lang:621"
+      ],
+      "sourceUtf16Sha256": "92458a671c62719821d2b32ef476f17efa8e22e854f8725dba82034571f39468",
+      "reviewedTargetUtf16Sha256": "db4cfc791d2cdf609b34076ccb1d9522d8607e7bf7891cb553f48fddeeac1733",
+      "proposalUtf16Sha256": "436a1bee4e4385f0a324ab1b69d2608c1f3de808c53c108d732692eb92efe957",
+      "proposalReceipt": {
+        "path": "localization/locales/hi/audit/semantic-v1/packet-013.json",
+        "sha256": "16071da3c143b08f5da09a1f14df708cebec318b7a063f9099ffc4837aa249f9"
+      },
+      "target": "हम इस जगह की खोजबीन कर चुके हैं।"
+    },
+    {
+      "id": "english.lang:610",
+      "decision": "accept",
+      "reason": "The rescue control pairs with the engineers’ hint and the in-transit escort state. Keep both the meeting and safe destination.",
+      "relatedIds": [
+        "english.lang:561",
+        "english.lang:522",
+        "english.lang:523",
+        "english.lang:23458"
+      ],
+      "sourceUtf16Sha256": "0a54a39cf640ea64d53b00516cf6dc75b754d9fde34b70b5501ea6201c0795e9",
+      "reviewedTargetUtf16Sha256": "d98896acd15c04bffc3c4c693bbfb3a876fc9073c67fc605620c2436cffdb4f5",
+      "proposalUtf16Sha256": "0cab8d634375bb07f8c9121c708009b401072fc347c77c951dcfc2bcb4714255",
+      "proposalReceipt": {
+        "path": "localization/locales/hi/audit/semantic-v1/packet-013.json",
+        "sha256": "16071da3c143b08f5da09a1f14df708cebec318b7a063f9099ffc4837aa249f9"
+      },
+      "target": "(आप जीवित बचे लोगों से मिलने के लिए खोजी दल भेज सकते हैं, ताकि वह उन्हें साथ लेकर सुरक्षित रूप से हमारे शहर तक पहुँचे।)"
+    },
+    {
+      "id": "english.lang:621",
+      "decision": "accept",
+      "reason": "Keep the negative status and the scouting actor. Use the same exploration term on the status and its map action.",
+      "relatedIds": [
+        "english.lang:453",
+        "english.lang:455",
+        "english.lang:456",
+        "english.lang:582",
+        "english.lang:583",
+        "english.lang:590",
+        "english.lang:23450",
+        "english.lang:23461"
+      ],
+      "sourceUtf16Sha256": "9b05434bf7a8076db962488ceddfe606b7ccfd4cda3508e1faa673ec6cbd6296",
+      "reviewedTargetUtf16Sha256": "9cab8d0fbf6635a0d14dddc6079e0710a568091c64fc95a0cd678be4e02991c4",
+      "proposalUtf16Sha256": "4b378f4f8a97f3ac00ebe2883d27c0603d5a96a03ef4c169f800e678e042b3e8",
+      "proposalReceipt": {
+        "path": "localization/locales/hi/audit/semantic-v1/packet-013.json",
+        "sha256": "16071da3c143b08f5da09a1f14df708cebec318b7a063f9099ffc4837aa249f9"
+      },
+      "target": "खोजी दल ने अभी इस जगह की खोजबीन नहीं की है।"
+    },
+    {
+      "id": "english.lang:742",
+      "decision": "accept",
+      "reason": "The ability’s title and effects distinguish using force to persuade from guaranteed compliance. Keep the possible injuries and release only for those persuaded.",
+      "relatedIds": [
+        "english.lang:743"
+      ],
+      "sourceUtf16Sha256": "183f5a58142b7ceb2e647592f14ec40ec26965a177e5fe51970ed3726b97f29c",
+      "reviewedTargetUtf16Sha256": "413e254604e427266d9b620680fc7eb30c618577800b00de3d5d32c848f74f9d",
+      "proposalUtf16Sha256": "d4004de313dcf6c72ca3f3abc88544d919a3b5cb55577c86966ddf59fa0785c9",
+      "proposalReceipt": {
+        "path": "localization/locales/hi/audit/semantic-v1/packet-016.json",
+        "sha256": "073e35a88e7fdf22508a19270681f2ba387507e2c4f9f3d58ad52dd082efd5ad"
+      },
+      "target": "जेल के पहरेदार कुछ कैदियों को उनके बुरे तौर-तरीक़े छोड़ने के लिए मनाने में बल प्रयोग करेंगे।\n|#color=4ac5e8|\nजो कैदी मान जाएँगे उन्हें जेल से छोड़ दिया जाएगा\n|#color=d21820|लोग घायल हो सकते हैं या मारे जा सकते हैं\n|#color=d21820|आशा बेहद घटेगी"
+    },
+    {
+      "id": "english.lang:795",
+      "decision": "accept",
+      "reason": "The Captain’s Words description promises dissemination and enforcement of obedience, with the unchanged district-wide effect line.",
+      "relatedIds": [
+        "english.lang:796"
+      ],
+      "sourceUtf16Sha256": "90bd1874444e0c0b34c0116e244bc0bf0869212acf9f14f8bbfdc068a79f53e7",
+      "reviewedTargetUtf16Sha256": "061b8ec153d1293ff5f540c93ab86629c764f37ea0caade0d9c9e94ea060eb96",
+      "proposalUtf16Sha256": "b76a55e0f25596b8f65350d9d780dfe7c8523867cfc0e727056678223d2502a4",
+      "proposalReceipt": {
+        "path": "localization/locales/hi/audit/semantic-v1/packet-017.json",
+        "sha256": "7f159884f88901fc0f1235eab0b1b3dac510229c2107d6565f69732e841f7acf"
+      },
+      "target": "हमारे आस्था रक्षक हर दरवाज़े पर दस्तक देकर कप्तान की बात सब तक पहुँचाएँगे और यह सुनिश्चित करेंगे कि लोग उसे मानें।\n|#color=4ac5e8|\nअसंतोष घटेगा"
+    },
+    {
+      "id": "english.lang:839",
+      "decision": "accept",
+      "reason": "The inspection description affects both motivation and strike risk. Use full hours in each effect line and preserve the listed signs and values.",
+      "relatedIds": [
+        "english.lang:840",
+        "english.lang:848",
+        "english.lang:850"
+      ],
+      "sourceUtf16Sha256": "1200c6563b7c3abf1f331a66181dd2f0b237aa86b849e0ebdbfd8832d03ca0d9",
+      "reviewedTargetUtf16Sha256": "6f71962b79812e87073e2d51422feb9636d0fb8be0c8b68b6f03440381208b14",
+      "proposalUtf16Sha256": "61c7b80b9bdb482b34d29a5605260a17ebaa8c8e26de11a790fa4a22e8422c81",
+      "proposalReceipt": {
+        "path": "localization/locales/hi/audit/semantic-v1/packet-018.json",
+        "sha256": "a94a70cf9e31cb31a7d22ba40dc4756527a0d0ab769efc3cdd15757fd6c19216"
+      },
+      "target": "पर्यवेक्षकों को कार्यस्थलों पर भेजा जाएगा ताकि वे श्रमिकों का उत्साह बढ़ाएँ (और उन्हें तंग भी करें) \n|#color=4ac5e8|\n24 घंटे के लिए हड़ताल का ख़तरा +1\n24 घंटे के लिए प्रेरणा +20%"
+    },
+    {
+      "id": "english.lang:848",
+      "decision": "accept",
+      "reason": "Keep the original material requirement, workplace coverage, one-level change and full-duration unit in the first protective variant.",
+      "relatedIds": [
+        "english.lang:849",
+        "english.lang:850",
+        "english.lang:851"
+      ],
+      "sourceUtf16Sha256": "ca3e11e3e8b096a6c6db79036f51ec8fe69b49a64a04810ff5175df949399c72",
+      "reviewedTargetUtf16Sha256": "3fae8e6400e274066f560cfba738a192e7a2d55932e2f68c303ede0187087a20",
+      "proposalUtf16Sha256": "eb3d0ae7988698212c6ce2b528529208235def2a09b61cbc74b2f130c55ef42e",
+      "proposalReceipt": {
+        "path": "localization/locales/hi/audit/semantic-v1/packet-018.json",
+        "sha256": "a94a70cf9e31cb31a7d22ba40dc4756527a0d0ab769efc3cdd15757fd6c19216"
+      },
+      "target": "6 संरचनात्मक प्रोफ़ाइल इस्तेमाल करके पूरे कार्यस्थल में हल्की सुरक्षात्मक संरचनाएँ लगाएँ और 24 घंटे के लिए सुरक्षा 1 स्तर बढ़ाएँ।"
+    },
+    {
+      "id": "english.lang:850",
+      "decision": "accept",
+      "reason": "The other cost is 4 rather than 6. Keep the same effect, time and unit as the parallel protective variant.",
+      "relatedIds": [
+        "english.lang:848",
+        "english.lang:849",
+        "english.lang:851"
+      ],
+      "sourceUtf16Sha256": "8f0189beb1acd6f7bcee85a94f70a006556c89192c4ce8bde9043d1ff659fabe",
+      "reviewedTargetUtf16Sha256": "cb07f971efb449e76bc6bdd620ff3549c8bf00382a928dd241e3349acd585bd2",
+      "proposalUtf16Sha256": "211ada7e73c037a20c4c56b83674e01e00246b1eced8a44bae252f8ff6713b52",
+      "proposalReceipt": {
+        "path": "localization/locales/hi/audit/semantic-v1/packet-018.json",
+        "sha256": "a94a70cf9e31cb31a7d22ba40dc4756527a0d0ab769efc3cdd15757fd6c19216"
+      },
+      "target": "4 संरचनात्मक प्रोफ़ाइल इस्तेमाल करके पूरे कार्यस्थल में हल्की सुरक्षात्मक संरचनाएँ लगाएँ और 24 घंटे के लिए सुरक्षा 1 स्तर बढ़ाएँ।"
+    },
+    {
+      "id": "english.lang:945",
+      "decision": "accept",
+      "reason": "Use the term for a member of the watch in the Hope change label. Keep the prefix and the beating distinct from death.",
+      "relatedIds": [],
+      "sourceUtf16Sha256": "96116a247977c66d4ecb761e6c78a7486273ea125a7bd3aa52f2bb7af21bf581",
+      "reviewedTargetUtf16Sha256": "62165434f1013201cba1fa479a91fcb94f609ada88a1b2b484cd44671ad6e49b",
+      "proposalUtf16Sha256": "551e4be6e90224c8a9d49c9508a951a1543af438a6ea9951b8a03dae9678f01a",
+      "proposalReceipt": {
+        "path": "localization/locales/hi/audit/semantic-v1/packet-019.json",
+        "sha256": "1328166b2cd2fcca4dc065ee1e0029e2a3d1fc979681f2ad0a2a91b7652a8923"
+      },
+      "target": "× पहरेदार की पिटाई हुई"
+    },
+    {
+      "id": "english.lang:959",
+      "decision": "accept",
+      "reason": "The Hope record concerns the loss of a named role, so natural first-person plural wording preserves the viewpoint without inventing the cause.",
+      "relatedIds": [],
+      "sourceUtf16Sha256": "2c50591792aa9ec139e500dbcfe140b9b69677b1abeda994bc5d9223aa49c46e",
+      "reviewedTargetUtf16Sha256": "197cde56d7a321391c5bf143f22a0cb48c30e345bdb93bec4aa9d2e6782ceeaf",
+      "proposalUtf16Sha256": "471cfa598a4b74434bf02ebf67a15fcf75173827aa393810ffeacf439ce5a108",
+      "proposalReceipt": {
+        "path": "localization/locales/hi/audit/semantic-v1/packet-020.json",
+        "sha256": "09bfd083eeaca43d16c1e8dc06a1f1b667c28bec627e07a1170371e6d5a2d40e"
+      },
+      "target": "हमने गुप्त मुखबिर खो दिया"
+    },
+    {
+      "id": "english.lang:1047",
+      "decision": "accept",
+      "reason": "Use the same ongoing crowd dispersal across the three guard displays. The line describes activity rather than guaranteeing that a riot was stopped.",
+      "relatedIds": [
+        "english.lang:1048",
+        "english.lang:1049"
+      ],
+      "sourceUtf16Sha256": "0c8c6b838e1cee28f2de3a7ad32140ed7c7fbde22c7c60631984a6d0d29f0f6f",
+      "reviewedTargetUtf16Sha256": "12b325eec019c4b8b94e420f6d3323618432a9f12930e8ffd81cf47997281df5",
+      "proposalUtf16Sha256": "84f0422ae9d756cc64a31ce8e1636e12994850495097c6e14566bb776ffeb5f6",
+      "proposalReceipt": {
+        "path": "localization/locales/hi/audit/semantic-v1/packet-021.json",
+        "sha256": "8eae04f4125d58fa40a1e97a3aa5d5cf27bbfc7de90ced83807f3432b99d38e7"
+      },
+      "target": "दंगे की भीड़ को तितर-बितर करते हुए"
+    },
+    {
+      "id": "english.lang:1048",
+      "decision": "accept",
+      "reason": "Use the same ongoing crowd dispersal across the three guard displays. The line describes activity rather than guaranteeing that a riot was stopped.",
+      "relatedIds": [
+        "english.lang:1047",
+        "english.lang:1049"
+      ],
+      "sourceUtf16Sha256": "0c8c6b838e1cee28f2de3a7ad32140ed7c7fbde22c7c60631984a6d0d29f0f6f",
+      "reviewedTargetUtf16Sha256": "12b325eec019c4b8b94e420f6d3323618432a9f12930e8ffd81cf47997281df5",
+      "proposalUtf16Sha256": "84f0422ae9d756cc64a31ce8e1636e12994850495097c6e14566bb776ffeb5f6",
+      "proposalReceipt": {
+        "path": "localization/locales/hi/audit/semantic-v1/packet-021.json",
+        "sha256": "8eae04f4125d58fa40a1e97a3aa5d5cf27bbfc7de90ced83807f3432b99d38e7"
+      },
+      "target": "दंगे की भीड़ को तितर-बितर करते हुए"
+    },
+    {
+      "id": "english.lang:1049",
+      "decision": "accept",
+      "reason": "Use the same ongoing crowd dispersal across the three guard displays. The line describes activity rather than guaranteeing that a riot was stopped.",
+      "relatedIds": [
+        "english.lang:1047",
+        "english.lang:1048"
+      ],
+      "sourceUtf16Sha256": "0c8c6b838e1cee28f2de3a7ad32140ed7c7fbde22c7c60631984a6d0d29f0f6f",
+      "reviewedTargetUtf16Sha256": "12b325eec019c4b8b94e420f6d3323618432a9f12930e8ffd81cf47997281df5",
+      "proposalUtf16Sha256": "84f0422ae9d756cc64a31ce8e1636e12994850495097c6e14566bb776ffeb5f6",
+      "proposalReceipt": {
+        "path": "localization/locales/hi/audit/semantic-v1/packet-021.json",
+        "sha256": "8eae04f4125d58fa40a1e97a3aa5d5cf27bbfc7de90ced83807f3432b99d38e7"
+      },
+      "target": "दंगे की भीड़ को तितर-बितर करते हुए"
+    }
+  ]
+}

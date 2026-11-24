@@ -1,0 +1,351 @@
+{
+  "baseline": {
+    "path": "dist/hi-semantic-preflight-20261124/manifest.json",
+    "sha256": "6c76e106adba4823363f111f35503ae5868ef1801b8f42fa5d80421fcd20ed71",
+    "status": "passed",
+    "units": 23479,
+    "packets": 402,
+    "mandatoryRegressions": 4285
+  },
+  "coverage": {
+    "path": "localization/locales/hi/audit/semantic-v1/coverage-verification.json",
+    "sha256": "f549fe428593c8be1e9b8a88e63ff2c641e2963ca0e3d771c2cded5964212c9c"
+  },
+  "model": {
+    "provider": "openai",
+    "name": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "decisions": [
+    {
+      "id": "english.lang:4095",
+      "decision": "reject",
+      "reason": "Keep the workers’ arrival in the same form as the engineer arrival, with both readiness sentences. The proposed noun परिवहन does not naturally denote the arriving group.",
+      "relatedIds": [
+        "english.lang:4088",
+        "english.lang:4089",
+        "english.lang:4092",
+        "english.lang:4094",
+        "english.lang:4096"
+      ],
+      "sourceUtf16Sha256": "1c6e338fce4a4cdb367109005ca8165f9c08a4241cae8bbea76435716b38ce4d",
+      "reviewedTargetUtf16Sha256": "0c23a57425433a8190fdbf5a769522880320bbed45adb027f7a446c97eb10729",
+      "proposalUtf16Sha256": "208dfc1ac49f0850ec441b65edfdf4f9d8c313057e332e0217eb6d08d974d242",
+      "proposalReceipt": {
+        "path": "localization/locales/hi/audit/semantic-v1/packet-074.json",
+        "sha256": "e8b65a99e85d340c123258a9ca40a1fadd4f965fe1d0b4e828d2b1a9b510b917"
+      },
+      "target": "श्रमिकों का दल अभी-अभी पहुँचा है। वे काम शुरू करने को तैयार हैं।"
+    },
+    {
+      "id": "english.lang:4099",
+      "decision": "accept",
+      "reason": "The notice specifically orders supplies through the Telegraph Station. The short action says what will be ordered and stays distinct from postponing.",
+      "relatedIds": [
+        "english.lang:4098",
+        "english.lang:4100",
+        "english.lang:4101",
+        "english.lang:23110"
+      ],
+      "sourceUtf16Sha256": "5c7cc33c571187828e1dc550ec5f8d1f364f0b9cdb665cd4f31dd03f172abee7",
+      "reviewedTargetUtf16Sha256": "7f6cb95536b99bee167ada91eb683825884fa9aecdad254784b971eaa3500a9f",
+      "proposalUtf16Sha256": "0a34a721b8a709dfadc1e90ccc22ba0c5cd47d0f719b2f6048840afa9ea17d49",
+      "proposalReceipt": {
+        "path": "localization/locales/hi/audit/semantic-v1/packet-074.json",
+        "sha256": "e8b65a99e85d340c123258a9ca40a1fadd4f965fe1d0b4e828d2b1a9b510b917"
+      },
+      "target": "आपूर्ति मँगाएँ"
+    },
+    {
+      "id": "english.lang:4100",
+      "decision": "revise",
+      "reason": "Use the panel’s logistics term for the company’s allocated shipment capacity. Remove the doubled subject and retain the direction to use that capacity by ordering supplies.",
+      "relatedIds": [
+        "english.lang:4098",
+        "english.lang:4099",
+        "english.lang:4101",
+        "english.lang:21949",
+        "english.lang:23107",
+        "english.lang:23110",
+        "english.lang:23112"
+      ],
+      "sourceUtf16Sha256": "33ed7a26798242a77e747d25d0f4232bfda8b4f3f433555277f4b7b4a8763aa8",
+      "reviewedTargetUtf16Sha256": "a7b9a89616128e641fb64ac57924d7a4d00aae47ca8c3fdaa2ecf40013741227",
+      "proposalUtf16Sha256": "19e7a3343e31cee53f9fbdc7bc6ea2f995cbb376ee7f1affc042535a50663412",
+      "proposalReceipt": {
+        "path": "localization/locales/hi/audit/semantic-v1/packet-074.json",
+        "sha256": "e8b65a99e85d340c123258a9ca40a1fadd4f965fe1d0b4e828d2b1a9b510b917"
+      },
+      "target": "साहब, हम कंपनी की तय की हुई ढुलाई क्षमता की ऊपरी सीमा तक पहुँच गए हैं। हमें इस क्षमता का इस्तेमाल करके टेलीग्राफ केंद्र से आपूर्ति मँगानी चाहिए।"
+    },
+    {
+      "id": "english.lang:4101",
+      "decision": "revise",
+      "reason": "Match the logistics meter and the reminder body. The heading reports that the limit has been reached.",
+      "relatedIds": [
+        "english.lang:4099",
+        "english.lang:4100",
+        "english.lang:21949",
+        "english.lang:23107"
+      ],
+      "sourceUtf16Sha256": "4d9d1520bb23e7638a049633087afafb3dd342216a3ed41637f1d9eb74c1d114",
+      "reviewedTargetUtf16Sha256": "16a0a253cab238bd5d86fbe9de5b1402fad13db9f984f8d5d9a22e1ee5e1778a",
+      "proposalUtf16Sha256": "22cc1a1f73010fba08115123c470ae79959605f647e16922729ecde66b8ffa16",
+      "proposalReceipt": {
+        "path": "localization/locales/hi/audit/semantic-v1/packet-074.json",
+        "sha256": "e8b65a99e85d340c123258a9ca40a1fadd4f965fe1d0b4e828d2b1a9b510b917"
+      },
+      "target": "ढुलाई की सीमा पर पहुँच गए"
+    },
+    {
+      "id": "english.lang:4112",
+      "decision": "revise",
+      "reason": "Report the harassment as alleged while keeping the sequence of confrontation, stabbing and death. Each conditional role is now a complete sentence, so either, both, or neither can render without a dangling case marker.",
+      "relatedIds": [
+        "english.lang:4110",
+        "english.lang:4111",
+        "english.lang:4113",
+        "english.lang:4157"
+      ],
+      "sourceUtf16Sha256": "83b5922e312d0a964f52951a1b2f2b129274152113697df6eb4f4b944a27deea",
+      "reviewedTargetUtf16Sha256": "4408914dc93675ce49f7a6c8250cbfbfde3e694cfa71a73027b52297173fab01",
+      "proposalUtf16Sha256": "d0f609e3bea62fbcaa996c9059f4f1b75aaac73196c4e9d80f5ae6294e7b0d6d",
+      "proposalReceipt": {
+        "path": "localization/locales/hi/audit/semantic-v1/packet-074.json",
+        "sha256": "e8b65a99e85d340c123258a9ca40a1fadd4f965fe1d0b4e828d2b1a9b510b917"
+      },
+      "target": "साहब, एक महिला ने सड़क पर उस आदमी का सामना किया जिस पर उससे छेड़छाड़ करने का आरोप था।|#if militia| वह जन मिलिशिया का एक सदस्य था।|#endif||#if overseers| वह एक पर्यवेक्षक था।|#endif| महिला ने उसे चाकू मार दिया। कुछ ही देर बाद घावों की वजह से उसकी मौत हो गई। लगता है उसका कोई दोस्त नहीं था, उसके साथ काम करने वालों में भी नहीं।"
+    },
+    {
+      "id": "english.lang:4120",
+      "decision": "accept",
+      "reason": "The one-amputee event states the unexpected effect of heat conduction, cold from the unpowered Generator and frostbite despite gloves, followed by one amputation.",
+      "relatedIds": [
+        "english.lang:4119",
+        "english.lang:4121",
+        "english.lang:4124",
+        "english.lang:4125"
+      ],
+      "sourceUtf16Sha256": "070d33dfd60f2859513842527115dd00a3e602deb44aedc8c4dbb0a157cc296a",
+      "reviewedTargetUtf16Sha256": "82a2e9805bbf2b87989da64bf1cecf07c32a6bf15cf1b832af105d241bcda821",
+      "proposalUtf16Sha256": "40ae2c72514b67e2dd3402a11373aa21db1c655105e4a9b212da5f336e119cf4",
+      "proposalReceipt": {
+        "path": "localization/locales/hi/audit/semantic-v1/packet-074.json",
+        "sha256": "e8b65a99e85d340c123258a9ca40a1fadd4f965fe1d0b4e828d2b1a9b510b917"
+      },
+      "target": "साहब, जनरेटर बनाने में इस्तेमाल हो रहे इस्पात मिश्रित घटकों में गर्मी के संचार का एक अनोखा गुण है, जिसका एक अप्रत्याशित दुष्प्रभाव सामने आया है। बंद पड़ा जनरेटर बेहद ठंडा है।\n\nदस्ताने पहनने के बावजूद, लंबे समय तक उसके संपर्क में रहने भर से कुछ लोगों को शीतदंश हो रहा है।\n\nअफ़सोस, हमें उनमें से एक का अंग काटना पड़ा।"
+    },
+    {
+      "id": "english.lang:4124",
+      "decision": "accept",
+      "reason": "The branch explicitly counts more than one amputation. Keep the plural agreement there, the distinct count token, and the full description shared with the single case.",
+      "relatedIds": [
+        "english.lang:4120",
+        "english.lang:4121",
+        "english.lang:4123",
+        "english.lang:4125"
+      ],
+      "sourceUtf16Sha256": "5d235f3eee62983202ffb0aa054a7cf9b2814d52587a7fbba9c8d5eb1ea65e29",
+      "reviewedTargetUtf16Sha256": "ee1f286edc0b59dd8f8b06e3b5674de36f82199b6d4555fce7571ffaea5bd17e",
+      "proposalUtf16Sha256": "e8296459294247ded4710d823c361ac1847e24f3e9c9f9908ac02cfb33983cc2",
+      "proposalReceipt": {
+        "path": "localization/locales/hi/audit/semantic-v1/packet-074.json",
+        "sha256": "e8b65a99e85d340c123258a9ca40a1fadd4f965fe1d0b4e828d2b1a9b510b917"
+      },
+      "target": "साहब, जनरेटर बनाने में इस्तेमाल हो रहे इस्पात मिश्रित घटकों में गर्मी के संचार का एक अनोखा गुण है, जिसका एक अप्रत्याशित दुष्प्रभाव सामने आया है। बंद पड़ा जनरेटर बेहद ठंडा है।\n\nदस्ताने पहनने के बावजूद, लंबे समय तक उसके संपर्क में रहने भर से कुछ लोगों को शीतदंश हो रहा है।\n\nअफ़सोस, हमें {amputees} लोगों के अंग काटने पड़े।"
+    },
+    {
+      "id": "english.lang:4153",
+      "decision": "accept",
+      "reason": "Keep the icebreaker as an expectation conditional on the plan, the missing man’s role, and his friends’ concern. The narrative never asserts that harm occurred.",
+      "relatedIds": [
+        "english.lang:4152",
+        "english.lang:4154"
+      ],
+      "sourceUtf16Sha256": "2f49d4b3f41d0536623eb0f9eeb7f88a6ae610461a7d579513c3e5c68d6b151c",
+      "reviewedTargetUtf16Sha256": "2e1a3aa4ee932966d4fd26146734ab370c57f41859264f1210ef289b3653e155",
+      "proposalUtf16Sha256": "6df31052dec8f225a7fbce7eb32d766ab5e750dedd55acd562d93d903a04b089",
+      "proposalReceipt": {
+        "path": "localization/locales/hi/audit/semantic-v1/packet-075.json",
+        "sha256": "9df10ab56238812eecb25108723464e59174d55078a51e6a300af480707418ed"
+      },
+      "target": "साहब, अगर सब कुछ योजना के मुताबिक़ हुआ, तो बर्फ़ तोड़ने वाला जहाज़ कल यहाँ होना चाहिए। और सबको उसका बेसब्री से इंतज़ार है, क्योंकि हर कोई यहाँ से निकलने को बेताब है। \n\nहमारा एक आदमी जहाज़ आता दिखे तो ख़बर देने के लिए बर्फ़ पर गया था। काफ़ी देर हो गई है और वह अभी तक नहीं लौटा। उसके दोस्तों को फ़िक्र है कि कहीं उसके साथ कुछ हो न गया हो।"
+    },
+    {
+      "id": "english.lang:4157",
+      "decision": "revise",
+      "reason": "Keep the alternate report’s allegation and uncertainty separate from the confirmed death. Move each accused role into a complete conditional sentence and retain the source terminal punctuation.",
+      "relatedIds": [
+        "english.lang:4112",
+        "english.lang:4113",
+        "english.lang:4156",
+        "english.lang:4158"
+      ],
+      "sourceUtf16Sha256": "27c2f542de7e98f89942b182845c3e5c89d31ffd446255a1225c232270786047",
+      "reviewedTargetUtf16Sha256": "ac674675da3be849b1b4c6c36cc64372946bad04c81769e9fafbb3613b758e93",
+      "proposalUtf16Sha256": "9260da8f03914064835b6880a455b9d44011a6a638901a0be5e35c101359356e",
+      "proposalReceipt": {
+        "path": "localization/locales/hi/audit/semantic-v1/packet-075.json",
+        "sha256": "9df10ab56238812eecb25108723464e59174d55078a51e6a300af480707418ed"
+      },
+      "target": "साहब, एक महिला के साथ कथित तौर पर छेड़छाड़ हुई थी।|#if militia| आरोप जन मिलिशिया के एक सदस्य पर था।|#endif||#if overseers| आरोप एक पर्यवेक्षक पर था।|#endif| उस महिला ने फाँसी लगा ली। उसने कोई चिट्ठी नहीं छोड़ी। यह बहुत दुखद है, मगर आपको भला कैसे पता चलता कि कौन सच बोल रहा था या वह ऐसा कदम उठा लेगी!"
+    },
+    {
+      "id": "english.lang:4170",
+      "decision": "revise",
+      "reason": "The ration manipulation is a complaint, not an established finding. Put each institutional attribution in a complete conditional sentence and keep the priority to self first.",
+      "relatedIds": [
+        "english.lang:4169",
+        "english.lang:4171"
+      ],
+      "sourceUtf16Sha256": "c795dc23bc009070e35ade494e24ae962b88bba93addf7ec9faddb624226748f",
+      "reviewedTargetUtf16Sha256": "fdc5a3b5fde6f0a5b7bd1a728bfff967850c5375274826908f27ae051f4888a4",
+      "proposalUtf16Sha256": "fc277dfaa8761324e734db00208b12bae8baac088f195468f9c6a77215f3a93a",
+      "proposalReceipt": {
+        "path": "localization/locales/hi/audit/semantic-v1/packet-075.json",
+        "sha256": "9df10ab56238812eecb25108723464e59174d55078a51e6a300af480707418ed"
+      },
+      "target": "साहब, ठंड आ गई है और लोगों को खाने की कमी की चिंता होने लगी है। शिकायतें हैं कि कुछ लोग खाद्य राशन के बँटवारे पर क़ाबू करने के लिए अपने अधिकार का दुरुपयोग कर रहे हैं और अपने लिए राशन पहले ले रहे हैं।|#if militia| ये शिकायतें जन मिलिशिया के बारे में हैं।|#endif||#if overseers| ये शिकायतें पर्यवेक्षकों के बारे में हैं।|#endif|"
+    },
+    {
+      "id": "english.lang:4184",
+      "decision": "accept",
+      "reason": "The alternate-food dialogue defers the decision. The action expresses consideration without inferring which policy will be adopted.",
+      "relatedIds": [
+        "english.lang:4183",
+        "english.lang:4185",
+        "english.lang:4038"
+      ],
+      "sourceUtf16Sha256": "d24cd998f617781089aa263db882fe9fb8bffcc0e1436fae72f1c31853396039",
+      "reviewedTargetUtf16Sha256": "fb6963fa7498b0815bc39a50f8530f36c21088143a8d8733da4f467e80233339",
+      "proposalUtf16Sha256": "e92fa754019663cc863f630fa5f93401f0e77be5441e2bc089cc944303aa6c9b",
+      "proposalReceipt": {
+        "path": "localization/locales/hi/audit/semantic-v1/packet-075.json",
+        "sha256": "9df10ab56238812eecb25108723464e59174d55078a51e6a300af480707418ed"
+      },
+      "target": "मुझे इस पर सोचना होगा"
+    },
+    {
+      "id": "english.lang:4194",
+      "decision": "revise",
+      "reason": "The choice makes him the next scheduled execution, while the adjacent alternative exiles him. Preserve next rather than first overall.",
+      "relatedIds": [
+        "english.lang:4193",
+        "english.lang:4195"
+      ],
+      "sourceUtf16Sha256": "b4ccf873dd8461f33f36c2479692bf3273baf6e888086ca1ab46be3b178adfa8",
+      "reviewedTargetUtf16Sha256": "dbdc36a6c739c31b85b61109c2f745e281126d3b701cbccc1dfcab7578529ac4",
+      "proposalUtf16Sha256": "25ecd9a776d36fb4fec790f1d7a2cbbd901ba6968ef643907ff70aecabb124d9",
+      "proposalReceipt": {
+        "path": "localization/locales/hi/audit/semantic-v1/packet-075.json",
+        "sha256": "9df10ab56238812eecb25108723464e59174d55078a51e6a300af480707418ed"
+      },
+      "target": "अगला मृत्युदंड नरभक्षी को दिया जाएगा"
+    },
+    {
+      "id": "english.lang:4218",
+      "decision": "accept",
+      "reason": "Retain the sequence of symptoms, the speaker’s initial inference and the final advice. The replacement preserves the single source terminal newline and the quoted witness voice.",
+      "relatedIds": [
+        "english.lang:4217",
+        "english.lang:4219"
+      ],
+      "sourceUtf16Sha256": "264bc5c9b89025a8e7cbb01768325a1bd0ab0d1b5f2491770cedd8c915074b03",
+      "reviewedTargetUtf16Sha256": "db27a5f07974b5412c49246e3702cae2efc7bba371736e83e9addd0a9e195d47",
+      "proposalUtf16Sha256": "2c760db2f505a49e4cbcef6e69e1206934ede401715d664271561d1341debd6f",
+      "proposalReceipt": {
+        "path": "localization/locales/hi/audit/semantic-v1/packet-076.json",
+        "sha256": "6b754bbbc98540807812775a7498935d9f714dae9587fa64fcf250d47cefca64"
+      },
+      "target": "साहब, भयानक ठंड से कुछ लोग गंभीर रूप से बीमार पड़ गए हैं। उनमें से एक की आपबीती सुनकर रोंगटे खड़े हो जाते हैं।\n\n“पहले तो हम बस काँप रहे थे। फिर काँपना बंद हो गया। मुझे लगा कि हमें ठंड की आदत पड़ गई है, लेकिन तभी हेनरी ऊलजलूल बकने लगा। वह सामने ऐसे घूर रहा था जैसे उसे कुछ दिख रहा हो। फिर अचानक बेहोश हो गया। जेम्स हमें बिना कमीज़ के इधर-उधर भागता मिला। उसे कुछ समझ नहीं आ रहा था। बड़ा डर लगा। लोगों को बाहर भेजने से पहले हमें अच्छी तरह सोच लेना चाहिए।”\n"
+    },
+    {
+      "id": "english.lang:4238",
+      "decision": "revise",
+      "reason": "Keep the waking and jumping as one action in natural Hindi, retaining the workers’ description of an omen and the separate motivation effect.",
+      "relatedIds": [
+        "english.lang:4237",
+        "english.lang:4239"
+      ],
+      "sourceUtf16Sha256": "a4f406eb4e5f36e403ef8ef1d8c52a51ca7293b4914d16bbc08ccb5b31b98eb9",
+      "reviewedTargetUtf16Sha256": "57e5193569b4856ed6e2bdc0bfb4e6cce4770a13d8e99dc784c0edf21c46a9e5",
+      "proposalUtf16Sha256": "4842144c36e55d03d308d63b064cb5065baf17136742755b232001eb7e83c983",
+      "proposalReceipt": {
+        "path": "localization/locales/hi/audit/semantic-v1/packet-076.json",
+        "sha256": "6b754bbbc98540807812775a7498935d9f714dae9587fa64fcf250d47cefca64"
+      },
+      "target": "ग़ुस्से भरी चीखें सुनकर पूरे शिविर के लोग नींद से जागते ही उछलकर खड़े हो जाते हैं। दर्जनों विशाल पंछी निर्माण स्थल के ऊपर चक्कर लगा रहे हैं। “उल्लू लौट आए!” डरे हुए श्रमिक कराहते हैं। “यह इशारा है! ऊपरवाला हमें आगाह कर रहा है। हमें यहाँ नहीं होना चाहिए। अब हमारी ख़ैर नहीं!”\n\nकुछ देर बाद पंछी खाड़ी के ऊपर से ओझल हो जाते हैं। हमारे लोग बुरी तरह सहमे हुए हैं।\n\n|#color=FFCD00|हर सुबह प्रेरणा और भी घटेगी।"
+    },
+    {
+      "id": "english.lang:4266",
+      "decision": "accept",
+      "reason": "This option asks the player to consider a relevant law. Retain its tentative force and the named motivation stat.",
+      "relatedIds": [
+        "english.lang:4265",
+        "english.lang:4267"
+      ],
+      "sourceUtf16Sha256": "68a457e1750f10825459a306bbade92e99a252bd460cb8ae2a990e4f6d38af74",
+      "reviewedTargetUtf16Sha256": "beb72a90f2131aaabccc273d21c2243ffabfec3d7c194c323ba775d541a7e94f",
+      "proposalUtf16Sha256": "83aa2d4552afd1bd58a0b983e585ab585df3722db14b7eac93b27e8871fa0028",
+      "proposalReceipt": {
+        "path": "localization/locales/hi/audit/semantic-v1/packet-076.json",
+        "sha256": "6b754bbbc98540807812775a7498935d9f714dae9587fa64fcf250d47cefca64"
+      },
+      "target": "प्रेरणा बढ़ाने वाले किसी कानून पर हस्ताक्षर करने पर विचार करें"
+    },
+    {
+      "id": "english.lang:4278",
+      "decision": "revise",
+      "reason": "Put the topic after the overheard argument, then preserve the disagreement, St Giles, the wage motive and the respectful question to the Captain.",
+      "relatedIds": [
+        "english.lang:4277",
+        "english.lang:4279"
+      ],
+      "sourceUtf16Sha256": "98834e1dfe8a8fe3ef7df084cc00e6779c084f40013d7e6a3f884ee0797f0bfd",
+      "reviewedTargetUtf16Sha256": "97faa91cd3eaf9004f8138e50ffad8bfb735e22a00dbdb3c5eb36b57ea04d53e",
+      "proposalUtf16Sha256": "3ae0d8ed4677b85aa3af56563be253b6121a228486ebb55ae3424e79169a7c5d",
+      "proposalReceipt": {
+        "path": "localization/locales/hi/audit/semantic-v1/packet-077.json",
+        "sha256": "e3648c17ee677ad46a292e16295ce62aa743569af3d6be321f6306b394a2dde4"
+      },
+      "target": "आप दो श्रमिकों की बहस सुनते हैं। सवाल ये है कि दुनिया सचमुच ठंडी पड़ रही है या नहीं। “तुम सच में दुनिया ख़त्म होने की यह बकवास मानते हो? मैं तो बस पैसे के लिए आया हूँ। यह पागलपन ख़त्म होगा तो अपने परिवार को सेंट जाइल्स से कहीं और ले जा सकूँगा।” \n“तो तुम बेवकूफ़ हो। पाला पड़ेगा तो तुम सब मर जाओगे।” वह आपकी ओर मुड़ता है। “ठीक कह रहा हूँ न, साहब?”"
+    },
+    {
+      "id": "english.lang:4301",
+      "decision": "accept",
+      "reason": "The gases are already detected in dangerous amounts. Their level changes over time, and the notice promises advance warning. Keep both styled spans and the 24-hour lead time.",
+      "relatedIds": [
+        "english.lang:4300",
+        "english.lang:4302",
+        "english.lang:23398",
+        "english.lang:23399",
+        "english.lang:23401"
+      ],
+      "sourceUtf16Sha256": "b633bc8e57d31cf5a6031f49068f1a4cd709c84faa48adafccbacac8d61166fe",
+      "reviewedTargetUtf16Sha256": "2c3fac88b84d95f442208062e78633dce32d9d0bd6a962a3230aa6aef0b38cd9",
+      "proposalUtf16Sha256": "e181b4b29b58b42834da16221e6dbe6b913696b0f98c116ba591dcc75b268059",
+      "proposalReceipt": {
+        "path": "localization/locales/hi/audit/semantic-v1/packet-077.json",
+        "sha256": "e3648c17ee677ad46a292e16295ce62aa743569af3d6be321f6306b394a2dde4"
+      },
+      "target": "साहब, एक समस्या है। पूरे निर्माण स्थल पर |#color=FFCD00|ज़हरीली गैसें|#defaultcolor| ख़तरनाक मात्रा में पाई गई हैं। इन्हें साँस में लेने से लोग बीमार पड़ेंगे, मगर हम काम जारी रखवाएँगे। हमारे पास कोई और रास्ता नहीं है। \n\nगैसें अपने स्रोत की गहराइयों से निकल रही हैं और उनकी |#color=FFCD00|विषाक्तता का स्तर लगातार बदलता रहता है|#defaultcolor|। हम उस पर नज़र रखेंगे और किसी भी बदलाव की सूचना आपको 24 घंटे पहले देंगे।"
+    },
+    {
+      "id": "english.lang:4311",
+      "decision": "accept",
+      "reason": "Preserve that people have stopped work, the temporary success of this rescue, and the worker’s two questions about repairs and returning safely.",
+      "relatedIds": [
+        "english.lang:4310",
+        "english.lang:4312"
+      ],
+      "sourceUtf16Sha256": "e478b1c45ecf7ab9b9082c8cc0021bb73657cb51129cf0dbcc6b2a96388572ec",
+      "reviewedTargetUtf16Sha256": "378e360956be1e864fc902814b25fef46833c3c7a6f23acbbada05ac5b4151df",
+      "proposalUtf16Sha256": "139bfd99068be9026dc9d68851a15a24d4a6fbe1d90dc45962645b91f2c34fbc",
+      "proposalReceipt": {
+        "path": "localization/locales/hi/audit/semantic-v1/packet-077.json",
+        "sha256": "e3648c17ee677ad46a292e16295ce62aa743569af3d6be321f6306b394a2dde4"
+      },
+      "target": "साहब, निर्माण स्थल पर लोगों ने काम रोक दिया है!\n\nएक श्रमिक उलटी पड़ी ठेलागाड़ी पर चढ़कर अपने साथियों से चिल्लाकर कहता है, “हमने अपने दोस्तों को बचा लिया, सही है… इस बार! मगर जब तक तय मियाद हमसे ज़्यादा अहम है, ऐसे हादसे होते रहेंगे। अब जो टूट-फूट हुई है, उसे ठीक करने के लिए कौन कमरतोड़ मेहनत करेगा? और हममें से कितने सही-सलामत घर नहीं लौट पाएँगे?”"
+    }
+  ]
+}

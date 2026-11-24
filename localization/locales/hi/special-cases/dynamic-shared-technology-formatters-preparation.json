@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "locale": "hi",
+  "caseId": "FP-DYNAMIC",
+  "packet": "shared time, technology and building formatters",
+  "scopePrefixes": [
+    "General/",
+    "Generated/AgentStatisticsConfig/",
+    "Generated/Templates/",
+    "Generated/UIConfig/",
+    "Population/SocialClasses/",
+    "Resources/Notifications/",
+    "UI/Buttons/",
+    "UI/Expedition/",
+    "UI/PersistentNotifications/",
+    "UI/Quest/",
+    "Technologies/FlyingHuntersUpgrade/",
+    "Technologies/HuntersUpgrade/",
+    "ConfigCommon/DilemmasConfig/"
+  ],
+  "sourceBindingSha256": "8d04ff80bc8d5fe7272ec5ac2e81ac1f6f0fbf31fe9160127cc3c5532cf4be84",
+  "model": {
+    "provider": "openai",
+    "name": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "targetGlossaryLayerSha256": "4309675370e2557bd5af7d29927af72ec8c8c186894bd11ffde0b9fdcea37740",
+  "values": {
+    "english.lang:331": "ले लिया गया: {resources}।",
+    "english.lang:332": "{technology} तकनीक ले ली जाएगी।",
+    "english.lang:704": "बाकी समय: {Time}",
+    "english.lang:719": "{Value} / दिन",
+    "english.lang:720": "{Value} / घं.",
+    "english.lang:721": "{Value} प्रति घंटा",
+    "english.lang:1029": "कार्यकुशलता पर मौजूदा असर:  {Efficiency}",
+    "english.lang:15495": "आसपास एक छोटा गर्म क्षेत्र बनाता है और हर घंटे {TotalUpkeepValue} इकाई कोयला खर्च करता है (बिना किसी बदलाव के)।",
+    "english.lang:15503": "यह इमारत पूरे निर्माण स्थल में ताज़ी हवा पहुँचाती है, जिससे सभी कार्यस्थलों की सुरक्षा बढ़ती है (हर घंटे 25 इकाई कोयले की खपत)।{CustomParameter}",
+    "english.lang:15592": "यहाँ से खाद्य खोजी दल भेज सकते हैं। वे वीराने में रसद ढूँढ़ते हैं और खाद्य खोजी शिविर लगाते हैं, जहाँ से मुख्य शिविर को कच्चा भोजन मिलता है।{CustomParameter}",
+    "english.lang:15667": "इस जोशवर्धक की बातें {Count} कार्यस्थलों तक पहुँचती हैं।",
+    "english.lang:15854": "इस जोशवर्धक की बातें {Count} कार्यस्थलों तक पहुँचती हैं।",
+    "english.lang:15861": "मंदिर तक पहुँच वाले लोग: |#color=4ac5e8|{Level}|#defaultcolor|।",
+    "english.lang:18669": "कार्यकुशलता: {value}",
+    "english.lang:18691": "हड़ताल का खतरा: {LabourStrikeRiskLevel}{LabourStrikeRiskModifiers}\n\n{Description}",
+    "english.lang:18692": "कार्यस्थल की सुरक्षा: {SafetyLevel}{SafetyModifiers}\n\n\n{Description}",
+    "english.lang:18724": "अधिक असंतोष से हड़ताल का खतरा {Risk} बढ़ता है।",
+    "english.lang:21535": "क्र. G113{Number}",
+    "english.lang:21701": "{Resource} का भंडार {Time} तक चलेगा",
+    "english.lang:21783": "बेहतर हथियारों और शिकार का पता लगाने के बेहतर तरीकों से शिकारियों के हैंगर से जाने वाले शिकारी हर शिकार से ज़्यादा कच्चा भोजन लाएँगे (हर शिकार पर {Count} इकाई तक)।",
+    "english.lang:21785": "शिकारियों के हैंगर से जाने वाले शिकारी हर शिकार से {Count} इकाई तक कच्चा भोजन लाएँगे।",
+    "english.lang:21841": "बेहतर बर्फ़ीले जूतों और बेहतर छद्मावरण से शिकारियों की झोपड़ी से जाने वाले शिकारी हर शिकार से ज़्यादा कच्चा भोजन लाएँगे (हर शिकार पर {Count} इकाई तक)।",
+    "english.lang:21843": "शिकारियों की झोपड़ी से जाने वाले शिकारी हर शिकार से {Count} इकाई तक कच्चा भोजन लाएँगे।",
+    "english.lang:21979": "{RESOURCE} की मात्रा कम है",
+    "english.lang:22658": "{Resource} का भंडार {Time} तक चलेगा",
+    "english.lang:15843": "{Level}",
+    "english.lang:22662": "({Percent})",
+    "english.lang:15700": "{Level}",
+    "english.lang:15838": "{Level}",
+    "english.lang:15845": "{Level}",
+    "english.lang:22018": "№ {ScoutNo}"
+  },
+  "intentionalUnchanged": {
+    "english.lang:15843": "Preserve the locked source format.",
+    "english.lang:22662": "Preserve the locked source format.",
+    "english.lang:15700": "Preserve the locked source format.",
+    "english.lang:15838": "Preserve the locked source format.",
+    "english.lang:15845": "Preserve the locked source format.",
+    "english.lang:22018": "Preserve the locked source format."
+  },
+  "review": {
+    "status": "translated and immediately edited",
+    "decisions": [
+      "Keep rate units, generated identifier identity and custom parameters. Preserve the original distinction between gathering, upkeep and research.",
+      "Use the same wording for exact alerts in both display surfaces, and maintain separate hunting equipment, buildings and maximum yields."
+    ],
+    "runtime": "Actual formatter inputs, visibility and final fit remain unverified."
+  },
+  "validated": {
+    "staticExamples": 100,
+    "exampleSha256": "fbe37ac4885f3ba48226f78f2fc4f02f90f3867c10ead4e1dc44968d951bf25e",
+    "priorOverlaySha256": "2d7a8fdae9ed93faf3a75217aadbfcb05978ad62af9c56f5a0f1e0d4c3bc9f51",
+    "combinedProbeLANGSha256": "23b76851d8731dba7d1b7bb0b4c3d510052368f767dd97f421f1c384c5bc2010",
+    "dispositions": 31,
+    "changed": 25,
+    "wholeValueLocksExact": 804
+  }
+}

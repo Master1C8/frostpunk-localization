@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "locale": "hi",
+  "caseId": "FP-COND",
+  "packet": "expedition and interface branches",
+  "sourceBindingSha256": "8d04ff80bc8d5fe7272ec5ac2e81ac1f6f0fbf31fe9160127cc3c5532cf4be84",
+  "targetGlossaryLayerSha256": "4309675370e2557bd5af7d29927af72ec8c8c186894bd11ffde0b9fdcea37740",
+  "model": {
+    "provider": "openai",
+    "name": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "values": {
+    "english.lang:22410": "|#if TLA|खाद्य खोजी दल|#else|खोजी दल|#endif| आ गए हैं और अपने साथ यह सब लाए हैं:",
+    "english.lang:22681": "|#if TLA|खाद्य खोजी दलों का केंद्र|#else|संकेत मीनार|#endif| चालू होना चाहिए, तभी |#if TLA|खाद्य खोजी दल|#else|चौकी दल|#endif| से संपर्क हो सकेगा।",
+    "english.lang:22806": "|#if TLA|आने के {Date} दिन बाद मृत्युदंड दिया गया।|#else|मृत्युदंड दिए जाने से पहले {Date} दिन जीवित रहे।|#endif|",
+    "english.lang:22807": "मृत्युदंड पाने वाले |#if TLA|उपद्रवी|#else|अपराधी|#endif|:",
+    "english.lang:23328": "|#if TLA|निर्माण स्थल पर|#else|शहर में|#endif| जाएँ",
+    "english.lang:23421": "|#if TLA|शिविर लगाएँ|#else|चौकी बनाएँ|#endif|",
+    "english.lang:23436": "|#if TLA|शिविर छोड़ें|#else|चौकी हटाएँ|#endif|",
+    "english.lang:23440": "इस जगह के बारे में और जानने के लिए यहाँ |#if TLA|खाद्य खोजी दल|#else|खोजी दल|#endif| भेजें।",
+    "english.lang:23443": "इस |#if TLA|शिविर|#else|चौकी|#endif| से हर {Interval} में {Cargo} की आपूर्ति होगी|#if TLA| – अगले {Time} में कुल {Resources}|#else||#endif|।",
+    "english.lang:23462": "इस |#if TLA|शिविर|#else|चौकी|#endif| से {Time} तक हर {Interval} में {Cargo} की आपूर्ति होगी।"
+  },
+  "review": {
+    "status": "translated and immediately edited",
+    "scope": "Both textual branches per touched record. Read associated execution, expedition selection and return-message fields together.",
+    "decisions": [
+      "Use established scout, forager, team, Beacon and Foragers’ Quarters labels. Keep distinct camp and outpost actions.",
+      "Use a shared resource-supply construction with no branch-dependent gender agreement. Keep the extra resources and duration only in the original TLA branch.",
+      "Keep distinct executed-after-arrival and survival-before-execution statements. The malformed 22371 field stays byte-exact."
+    ],
+    "runtime": "Game-side reachability and layout remain unverified."
+  },
+  "validated": {
+    "records": 10,
+    "pairedVariantCount": 20,
+    "pairedVariantSha256": "baf02a4e12ff19b2e6128ec04f203bedfc7238b8c455048d1513fb51b107ca42",
+    "wholeValueLocksExact": 804,
+    "nonTextDependenciesVerified": [
+      "configs/frostpunkgameconfig.bin",
+      "configs/frostpunkdilemmasconfig.bin"
+    ],
+    "priorOverlaySha256": "9ec6be78a504735a467bd6fb9c99f15204fe44606535760a6921577b17556517",
+    "combinedProbeLANGSha256": "39dfac90ab58d61dad1cdd24c476429ab1e86da540d75876964b0b859efc6507",
+    "negativeControl": "The source validator rejected a TLA-to-DLC3 predicate mutation and a duration marker moved outside its original branch."
+  }
+}

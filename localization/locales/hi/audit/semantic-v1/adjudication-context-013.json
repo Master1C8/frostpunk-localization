@@ -1,0 +1,410 @@
+{
+  "baseline": {
+    "path": "dist/hi-semantic-preflight-20261124/manifest.json",
+    "sha256": "6c76e106adba4823363f111f35503ae5868ef1801b8f42fa5d80421fcd20ed71",
+    "status": "passed",
+    "units": 23479,
+    "packets": 402,
+    "mandatoryRegressions": 4285
+  },
+  "coverage": {
+    "path": "localization/locales/hi/audit/semantic-v1/coverage-verification.json",
+    "sha256": "f549fe428593c8be1e9b8a88e63ff2c641e2963ca0e3d771c2cded5964212c9c"
+  },
+  "model": {
+    "provider": "openai",
+    "name": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "decisions": [
+    {
+      "id": "english.lang:4474",
+      "decision": "accept",
+      "reason": "The company thanks the player, reports no survivors and suspects a conspiracy without asserting it. The optional union warning joins after a complete sentence. Keep the evacuation conditional and align the shared report wording.",
+      "relatedIds": [
+        "english.lang:4473",
+        "english.lang:4475",
+        "english.lang:4482"
+      ],
+      "sourceUtf16Sha256": "e15878733aa6bc4978fa46d919af39dfca20348e5c824483b6aaf0c152e2ee36",
+      "reviewedTargetUtf16Sha256": "9dac10514373e534adfcede3fbd3e9c0851a62e37677b4d2567a8b89724f096b",
+      "proposalUtf16Sha256": "12f0e0630ca4de5e3f517ab872503e64e03053b49d0f35a4148c3672447c1301",
+      "proposalReceipt": {
+        "path": "localization/locales/hi/audit/semantic-v1/packet-080.json",
+        "sha256": "f2b915f76c19dc83fff3d9d965da82d75aeb0f2dd3f2c2ef0a05504d588b2b94"
+      },
+      "target": "निर्माण स्थल 120 की जाँच करने के लिए धन्यवाद। उन लोगों का जो हश्र हुआ, उसका हमें अफ़सोस है।\n\nयह बड़े दुख की बात है कि आपको कोई जीवित नहीं मिला। शायद हमें कभी पता नहीं चलेगा कि वहाँ क्या हुआ, हालाँकि हमें गहरा शक है कि इसके पीछे श्रमिक संघवादियों की कोई साज़िश थी।|#if union| इसे चेतावनी समझिए और उस छोटे-से श्रमिक संघ पर कड़ी नज़र रखिए जिसे बनाना आपको ठीक लगा था।|#endif|\n\nदुनिया भर से आई ख़बरों के मुताबिक़ ठंड बढ़ने की रफ़्तार धीमी पड़ने का कोई संकेत नहीं है। दूसरी जनरेटर परियोजना रद्द हो चुकी है। अगर लोगों को निकालना ज़रूरी हुआ, तो अब आपका निर्माण स्थल ही लिवरपूल की आख़िरी उम्मीद है।"
+    },
+    {
+      "id": "english.lang:4482",
+      "decision": "revise",
+      "reason": "This variant recognizes the failed search and retains the same conspiracy suspicion, optional warning, and Liverpool conclusion. Make the survivors’ origin and the repeated report spelling explicit.",
+      "relatedIds": [
+        "english.lang:4474",
+        "english.lang:4481",
+        "english.lang:4483"
+      ],
+      "sourceUtf16Sha256": "34ee2ee221fdb9645aaeb14ea90cf96b621a3113cba6a83bec9595c46fb82ff4",
+      "reviewedTargetUtf16Sha256": "ee46803ed4d5f9b91415fc0a3376c4c3015620527866851bee3fe9285e0e1de3",
+      "proposalUtf16Sha256": "405301eaf8b945300bf77a926939cf58468d2c64e171042c424f40c8f29ce25e",
+      "proposalReceipt": {
+        "path": "localization/locales/hi/audit/semantic-v1/packet-080.json",
+        "sha256": "f2b915f76c19dc83fff3d9d965da82d75aeb0f2dd3f2c2ef0a05504d588b2b94"
+      },
+      "target": "निर्माण स्थल 120 से बचे लोगों की आपकी तलाश नाकाम रही, फिर भी हम आपके प्रयास की सराहना करते हैं।\n\nशायद हमें कभी पता नहीं चलेगा कि वहाँ क्या हुआ, हालाँकि हमें गहरा शक है कि इसके पीछे श्रमिक संघवादियों की कोई साज़िश थी।|#if union| इसे चेतावनी समझिए और उस छोटे-से श्रमिक संघ पर कड़ी नज़र रखिए जिसे बनाना आपको ठीक लगा था।|#endif|\n\nदुनिया भर से आई ख़बरों के मुताबिक़ ठंड बढ़ने की रफ़्तार धीमी पड़ने का कोई संकेत नहीं है। दूसरी जनरेटर परियोजना रद्द हो चुकी है। अगर लोगों को निकालना ज़रूरी हुआ, तो अब आपका निर्माण स्थल ही लिवरपूल की आख़िरी उम्मीद है।"
+    },
+    {
+      "id": "english.lang:4490",
+      "decision": "accept",
+      "reason": "The two schedule paragraphs remain separate. The body concerns Generators being ready for use by the deadline, rather than whether someone will switch them on.",
+      "relatedIds": [
+        "english.lang:4489",
+        "english.lang:4491",
+        "english.lang:4494",
+        "english.lang:21953"
+      ],
+      "sourceUtf16Sha256": "9a13883c5775e06d4a20772ed789513ef9e5c8b77663e52421a3193edf36a8b8",
+      "reviewedTargetUtf16Sha256": "a45875c801ffd3c6a6d33c4a0fd1422dacb6353fe2ca51c46bfe97e8e0fa0603",
+      "proposalUtf16Sha256": "0cffddc66950dfebe66b4f47621bce169d1eb70d912a49f517d7991acc1dc5d1",
+      "proposalReceipt": {
+        "path": "localization/locales/hi/audit/semantic-v1/packet-080.json",
+        "sha256": "f2b915f76c19dc83fff3d9d965da82d75aeb0f2dd3f2c2ef0a05504d588b2b94"
+      },
+      "target": "|#if 005_ahead|जनरेटर का सबसे अहम हिस्सा पूरा हो गया है और परियोजना पूरी होने की दिशा में अच्छी प्रगति हुई है। शाबाश।|#endif||#if 005_behind|जनरेटर का सबसे अहम हिस्सा पूरा हो गया है और परियोजना अब पूरी होने को है, ईश्वर का शुक्र है!|#endif|\n\nदेश में राजनीतिक उथल-पुथल के बीच यह ख़बर फैल गई कि ज़्यादातर जनरेटर समय पर इस्तेमाल के लिए तैयार नहीं होंगे। इससे चारों ओर दहशत फैल गई है। अंतरिम सरकार ने लॉटरी की व्यवस्था लागू की है, लेकिन लोगों का कहना है कि उसमें धाँधली है। हालात कभी भी बिगड़ सकते हैं और अधिकारी दंगों से निपटने की तैयारी कर रहे हैं।\n\nदेश अराजकता में डूब रहा है।"
+    },
+    {
+      "id": "english.lang:4494",
+      "decision": "accept",
+      "reason": "The source roster gives this telegram to the General Secretary as an office holder, with no established gender. Keep the institutional voice, the reported possible shutdown and the recommendation for immediate reconnaissance.",
+      "relatedIds": [
+        "english.lang:4493",
+        "english.lang:4495",
+        "english.lang:4466",
+        "english.lang:4490"
+      ],
+      "sourceUtf16Sha256": "379f5f3af83a1a3328de7faf40dcc9106db0cd08926a2e418266c00f13351a63",
+      "reviewedTargetUtf16Sha256": "aa02237ad8ab35e8cd1df855394a343ee39fda6808011da648ab6cbdb0b2ac95",
+      "proposalUtf16Sha256": "fcfc995246a91b1ef79e20ddd2a36969846193c08b5bbe91d4754aeaac436590",
+      "proposalReceipt": {
+        "path": "localization/locales/hi/audit/semantic-v1/packet-080.json",
+        "sha256": "f2b915f76c19dc83fff3d9d965da82d75aeb0f2dd3f2c2ef0a05504d588b2b94"
+      },
+      "target": "यह संदेश सीधे इंपीरियल एक्सप्लोरेशन कंपनी के महासचिव की ओर से है।\n\nआपके निर्माण स्थल से कुछ ही दूर जनरेटर निर्माण स्थल #107 है। उससे हमारा संपर्क टूट गया है। पिछली बार वहाँ से ख़बर आई थी कि जनरेटर के केंद्रक में गंभीर ख़राबी के कारण शायद काम बंद करना पड़े।\n\nहमें चिंता है कि संकट इतना बढ़ गया है कि उसके नतीजे हमारे अनुमान से भी गंभीर हो गए हैं। इसलिए हमारी सलाह है कि हालात का जायज़ा लेने के लिए फ़ौरन एक टोही दल भेजें।"
+    },
+    {
+      "id": "english.lang:4510",
+      "decision": "accept",
+      "reason": "The alert describes more workers considering a strike as discontent rises. It does not say that a strike has already begun.",
+      "relatedIds": [
+        "english.lang:4509",
+        "english.lang:4511",
+        "english.lang:23217"
+      ],
+      "sourceUtf16Sha256": "3120d823a3169f33277c2ea16e9074aeeed0df78eaf17c53378f0f8cd2b5e2db",
+      "reviewedTargetUtf16Sha256": "a577439aee193639bc09b4ec3d618bf78d157b58aa5901571531dce5bfc0f395",
+      "proposalUtf16Sha256": "332de9138683573186dfbc7d1f76549a7bbbc38be5dcce8483b5816f9ba0aef8",
+      "proposalReceipt": {
+        "path": "localization/locales/hi/audit/semantic-v1/packet-080.json",
+        "sha256": "f2b915f76c19dc83fff3d9d965da82d75aeb0f2dd3f2c2ef0a05504d588b2b94"
+      },
+      "target": "साहब, हम आपका ध्यान इस ओर दिलाना चाहते हैं कि हमारे लोगों में असंतोष बहुत ज़्यादा है। असंतोष जितना ज़्यादा होता है, उतने ही ज़्यादा श्रमिक हड़ताल की बात करते हैं।"
+    },
+    {
+      "id": "english.lang:4525",
+      "decision": "accept",
+      "reason": "Keep the separate moderate discontent rise, cessation of ongoing long shifts and 24-hour prohibition on new ones. Preserve all three display lines.",
+      "relatedIds": [
+        "english.lang:4524",
+        "english.lang:4526",
+        "english.lang:4527",
+        "english.lang:4528"
+      ],
+      "sourceUtf16Sha256": "91da84e3c161f04dfcfd17c2d0b803c9af097de0fe6bda3a86a7e44a0daffff6",
+      "reviewedTargetUtf16Sha256": "6a328e5b9a8f3f0e6c25f505279cd4c674fd86233ab7adf4b549c06967b13897",
+      "proposalUtf16Sha256": "2603c1d74448179aaf83cccc4e62b5d5784ab3b44e18ddbe8d5960b66c1a7c9a",
+      "proposalReceipt": {
+        "path": "localization/locales/hi/audit/semantic-v1/packet-081.json",
+        "sha256": "811f316ba9e3cf09455142c52aa3b56d4e657199ea8f78f6e9e15509e235e792"
+      },
+      "target": "असंतोष कुछ बढ़ेगा\nसभी कार्यस्थलों पर लंबी पालियों में काम बंद हो जाएगा \n24 घंटे तक लंबी पालियाँ चालू नहीं की जा सकेंगी"
+    },
+    {
+      "id": "english.lang:4536",
+      "decision": "accept",
+      "reason": "The makeshift memorial and its three small tokens reflect a completed death. The slogan is written on the implicated machine, and the context separately offers to clean it.",
+      "relatedIds": [
+        "english.lang:4531",
+        "english.lang:4533",
+        "english.lang:4535",
+        "english.lang:4537"
+      ],
+      "sourceUtf16Sha256": "07953fc0c49a506ba1342dba4fd8092bf6c4bbfee6a9535c9f04a697fef823f9",
+      "reviewedTargetUtf16Sha256": "184e7526e7997812b729e6ebee61d3ba542e2fa11804a9caf2cb5d19d5c2f3f4",
+      "proposalUtf16Sha256": "bf8bf7b1f5f78a9465e67b1861c90809abb558fb25708b6c0da9fb813db084fb",
+      "proposalReceipt": {
+        "path": "localization/locales/hi/audit/semantic-v1/packet-081.json",
+        "sha256": "811f316ba9e3cf09455142c52aa3b56d4e657199ea8f78f6e9e15509e235e792"
+      },
+      "target": "जहाँ काम करने वाले बच्चे की जान गई, वहाँ लोगों ने उसकी याद में एक छोटा-सा अस्थायी श्रद्धास्थल बना दिया है। उस पर टिन का एक घोड़ा, एक मीठा बन और एक छोटा दस्ताना रखा है। जिस मशीन में बच्चे की मौत हुई, उस पर किसी ने बड़े-बड़े लाल अक्षरों में लिख दिया है, “बच्चे की हत्यारी”।"
+    },
+    {
+      "id": "english.lang:4561",
+      "decision": "accept",
+      "reason": "The adjacent scene establishes that the boy is beside his mother’s grave and believes she may wake. The response asks him to accept that specific loss.",
+      "relatedIds": [
+        "english.lang:4562",
+        "english.lang:4563"
+      ],
+      "sourceUtf16Sha256": "762b99ec97ba764f48ca9bce647f5b7a29a884ed0d7df1b9e1b53317eb2b5fbb",
+      "reviewedTargetUtf16Sha256": "d498751515f5cf3a0708646a4e3c8e3dc0e7882aa8dd895c29be3c3608cff338",
+      "proposalUtf16Sha256": "b58ac60aabf53b4e48f15bf20faa15a9831590d4444b8e517f1bb9f8fd2ce171",
+      "proposalReceipt": {
+        "path": "localization/locales/hi/audit/semantic-v1/packet-081.json",
+        "sha256": "811f316ba9e3cf09455142c52aa3b56d4e657199ea8f78f6e9e15509e235e792"
+      },
+      "target": "उसे अपनी माँ की मौत का सच स्वीकार करना होगा"
+    },
+    {
+      "id": "english.lang:4583",
+      "decision": "accept",
+      "reason": "The recovered sequence is an apparently healthy but tired boy collapsing and dying before his friends. Preserve their shock and the emergency-shift context.",
+      "relatedIds": [
+        "english.lang:4580",
+        "english.lang:4582",
+        "english.lang:4584"
+      ],
+      "sourceUtf16Sha256": "0f3162dc2ff24457c6ac65ab1b803925a43a906a71da7c05f362b38b324fa298",
+      "reviewedTargetUtf16Sha256": "418a3ef1b40ca719b30ec5a2bf31f5478b745a79abfa4d9ce364b3d254d23872",
+      "proposalUtf16Sha256": "22f6d278a04f78ee42235f064c80615c96385bad8bc227c33d6df26c7fa5f272",
+      "proposalReceipt": {
+        "path": "localization/locales/hi/audit/semantic-v1/packet-082.json",
+        "sha256": "62a35a3712f6ff3b6d5d4c02db6d3f3bbf9c5c18e61e4b8d688fa8e9ec89f01c"
+      },
+      "target": "आपातकालीन पाली में काम कर रहा एक लड़का अपने दोस्तों के सामने अचानक गिरकर मर गया। सब सदमे में हैं। वह बिल्कुल स्वस्थ था, बस थका हुआ था।"
+    },
+    {
+      "id": "english.lang:4610",
+      "decision": "accept",
+      "reason": "The refusing option denies an exception in this case. The adjacent choice offers a day off for the daughter, so keep the two actions distinct.",
+      "relatedIds": [
+        "english.lang:4612",
+        "english.lang:4613",
+        "english.lang:4614"
+      ],
+      "sourceUtf16Sha256": "7439356c747e08c51a7f4f01d258db1a5ccc9ee87e08975cea79841bec0343b4",
+      "reviewedTargetUtf16Sha256": "3cee7abcf7ae3e138cd5a80e93546a5def3d1e8230101f86d2f83f7e086d36a9",
+      "proposalUtf16Sha256": "821bc0cadeb920c1d1fa5a905144b6cf49b668637737950aa782f6d6e0920d56",
+      "proposalReceipt": {
+        "path": "localization/locales/hi/audit/semantic-v1/packet-082.json",
+        "sha256": "62a35a3712f6ff3b6d5d4c02db6d3f3bbf9c5c18e61e4b8d688fa8e9ec89f01c"
+      },
+      "target": "हम इस मामले में छूट नहीं देंगे"
+    },
+    {
+      "id": "english.lang:4613",
+      "decision": "accept",
+      "reason": "The mother’s fear concerns an injury that might happen. The possible perception of unfairness attaches to overlooking the refusal this time.",
+      "relatedIds": [
+        "english.lang:4610",
+        "english.lang:4612",
+        "english.lang:4614"
+      ],
+      "sourceUtf16Sha256": "b798e5b1f2942923dbcf48a949d9d100e7bc0f773b42de7f91c9eb751052c769",
+      "reviewedTargetUtf16Sha256": "2d98f92f9de769d2171e208d7662155e3010ba8a919c2e00d8f7763aa409f391",
+      "proposalUtf16Sha256": "e9f568c81acf31301710ed7fb47164295d7cdbbf3553255b76ac8f745eb06238",
+      "proposalReceipt": {
+        "path": "localization/locales/hi/audit/semantic-v1/packet-082.json",
+        "sha256": "62a35a3712f6ff3b6d5d4c02db6d3f3bbf9c5c18e61e4b8d688fa8e9ec89f01c"
+      },
+      "target": "एक माँ ने अपनी बेटी को काम पर भेजने से इनकार कर दिया है। उसे डर है कि बेटी को चोट लग जाएगी। इस बार हम अनदेखा कर सकते हैं, मगर दूसरों को यह नाइंसाफ़ी लग सकती है।"
+    },
+    {
+      "id": "english.lang:4639",
+      "decision": "accept",
+      "reason": "The note follows a completed amputation and says one limb is gone. Preserve the note writer’s recognition that his earlier decision would have doomed him.",
+      "relatedIds": [
+        "english.lang:4638",
+        "english.lang:4640",
+        "english.lang:4653"
+      ],
+      "sourceUtf16Sha256": "0d228cdf20712772947eeab61e2c6c635b25a29fd569f9aff1eaf19092116356",
+      "reviewedTargetUtf16Sha256": "ebeac3753b571c560cf8aa7f153d4631c0cdd8991305be9895d32ea5eed2a298",
+      "proposalUtf16Sha256": "1c46f08fe1d2f46acb944f440d7b3ddb77d809158db3799a2caf3c40651bac99",
+      "proposalReceipt": {
+        "path": "localization/locales/hi/audit/semantic-v1/packet-083.json",
+        "sha256": "2d7191cecf0188d70e6f5c90c399e3ae0be7997b161af278f350b06871f898ac"
+      },
+      "target": "डरे हुए मरीज़ का अंग काटने वाले डॉक्टर के लिए किसी ने एक पर्ची छोड़ी है। उस पर लिखा है, “शुक्रिया। दर्द असहनीय था और डर के मारे मुझे कुछ सूझ नहीं रहा था। मेरा अपना फ़ैसला मेरी जान ले लेता। अब मेरा एक अंग भले ही कट गया हो, पर मैं ज़िंदा रहूँगा।”"
+    },
+    {
+      "id": "english.lang:4649",
+      "decision": "reject",
+      "reason": "The existing text specifies one limb lost, matching the action to amputate his leg. The proposed label could imply a broader loss.",
+      "relatedIds": [
+        "english.lang:4648",
+        "english.lang:4650",
+        "english.lang:4652",
+        "english.lang:4653",
+        "english.lang:4654",
+        "english.lang:54",
+        "english.lang:56"
+      ],
+      "sourceUtf16Sha256": "da931f9d483733909b2e1f325b90edbf50878afb7677673bfdb13243475c0581",
+      "reviewedTargetUtf16Sha256": "a71b1d2dc00b343de0eab01ef9d52ff1e2cf3efd02ca3bf05db799bd407f4337",
+      "proposalUtf16Sha256": "f70b7c0d43573ae932f8c56f162d225f10dc8200956a8031ba3753bde68f2322",
+      "proposalReceipt": {
+        "path": "localization/locales/hi/audit/semantic-v1/packet-083.json",
+        "sha256": "2d7191cecf0188d70e6f5c90c399e3ae0be7997b161af278f350b06871f898ac"
+      },
+      "target": "यह व्यक्ति एक अंग खो देगा"
+    },
+    {
+      "id": "english.lang:4682",
+      "decision": "accept",
+      "reason": "The Mine requests two forms of help: mending its temporary shelters and sending someone to help with work. The revised styling keeps both highlighted requests.",
+      "relatedIds": [
+        "english.lang:4681",
+        "english.lang:4683",
+        "english.lang:4685"
+      ],
+      "sourceUtf16Sha256": "d0d2bebdae0112dee175754ee986a091146fb7ed72c8ba0b496d2e02056fdf7e",
+      "reviewedTargetUtf16Sha256": "0ef4a6704c5a7d6ce8e7f01c8cfbcf5a1ad9e303771f536584cf0afa35e8f886",
+      "proposalUtf16Sha256": "621f670ce76347c35f65309435174c2da0c06b815e5accccb4538ed098ab4923",
+      "proposalReceipt": {
+        "path": "localization/locales/hi/audit/semantic-v1/packet-083.json",
+        "sha256": "2d7191cecf0188d70e6f5c90c399e3ae0be7997b161af278f350b06871f898ac"
+      },
+      "target": "अगर आप |#color=FFCD00|हमारे अस्थायी आश्रयों|#defaultcolor| की मरम्मत में हाथ बँटा सकें और काम में |#color=FFCD00|मदद के लिए किसी को|#defaultcolor| भेज सकें, तो हम आपके बहुत आभारी होंगे।"
+    },
+    {
+      "id": "english.lang:4685",
+      "decision": "accept",
+      "reason": "Healthcare comes first. Only afterward can the Mine consider more coal extraction, which requires rebuilding a mine.",
+      "relatedIds": [
+        "english.lang:4684",
+        "english.lang:4686",
+        "english.lang:4691"
+      ],
+      "sourceUtf16Sha256": "62f1a0035c03724e0402320880bd1c28f17d858002cc3c2bdb0aeaf356b837ed",
+      "reviewedTargetUtf16Sha256": "1b71def61dd867a883bdb0ec4f23754f81f6a79279d3b1006b3b6f153b5733c6",
+      "proposalUtf16Sha256": "ed260db8ea995fbcc678beb265ad52301db2c0eb2229b158c1e5bbed358dff11",
+      "proposalReceipt": {
+        "path": "localization/locales/hi/audit/semantic-v1/packet-083.json",
+        "sha256": "2d7191cecf0188d70e6f5c90c399e3ae0be7997b161af278f350b06871f898ac"
+      },
+      "target": "हमारे पास कुछ बुनियादी सुविधाएँ नहीं हैं और उनकी सख़्त ज़रूरत है। अगर आप |#color=FFCD00|बुनियादी स्वास्थ्य सेवाएँ|#defaultcolor| शुरू करने में हमारी मदद कर सकें, तो हम आपके बहुत आभारी होंगे। उसके बाद हम कोयले की निकासी बढ़ाने पर विचार कर सकते हैं। इसके लिए एक |#color=FFCD00|कोयला खदान|#defaultcolor| फिर से बनानी होगी।"
+    },
+    {
+      "id": "english.lang:4691",
+      "decision": "accept",
+      "reason": "Keep improved healthcare as a current need and greater extraction as conditional on upgrading the mine to steam power.",
+      "relatedIds": [
+        "english.lang:4685",
+        "english.lang:4690",
+        "english.lang:4692"
+      ],
+      "sourceUtf16Sha256": "496758cea73dd93c97f21917f4e9635fc2ba4a7811bff92b0f5cf5ecd593f8fc",
+      "reviewedTargetUtf16Sha256": "cb8d6030e5b37898fc13952375b9166c67c0612bb599f1afa415d0998ecc57ff",
+      "proposalUtf16Sha256": "e4fef5c0cceb0638ebbc52c3504861c35385b575327ddda50029b63d822ae079",
+      "proposalReceipt": {
+        "path": "localization/locales/hi/audit/semantic-v1/packet-083.json",
+        "sha256": "2d7191cecf0188d70e6f5c90c399e3ae0be7997b161af278f350b06871f898ac"
+      },
+      "target": "लोगों को बीमार पड़ने से बचाने के लिए अब भी |#color=FFCD00|बेहतर स्वास्थ्य सेवाओं|#defaultcolor| की ज़रूरत है। अगर हम |#color=FFCD00|अपनी खदान को भाप से चलने लायक बना लें|#defaultcolor|, तो खदान से और ज़्यादा कोयला निकाला जा सकता है। आप क्या कहते हैं?"
+    },
+    {
+      "id": "english.lang:4715",
+      "decision": "revise",
+      "reason": "The offer answers several material or staffing needs. Keep the open-ended need alongside the promise to see what help is possible.",
+      "relatedIds": [
+        "english.lang:4701",
+        "english.lang:4704",
+        "english.lang:4705",
+        "english.lang:4708",
+        "english.lang:4711",
+        "english.lang:4714",
+        "english.lang:4716"
+      ],
+      "sourceUtf16Sha256": "87670a09f93f06046f7b8a68b2e733003de43c0a649be189005a86034dacf4b1",
+      "reviewedTargetUtf16Sha256": "1a33da498b3ab80a3a4a2d7ed3722a41ce719e4147c85dd7150d328e2bf13ded",
+      "proposalUtf16Sha256": "1e472e7d8577e136984b291c7f680c06cbacd5d3b90ccb7c38172b64a52e3ee4",
+      "proposalReceipt": {
+        "path": "localization/locales/hi/audit/semantic-v1/packet-084.json",
+        "sha256": "0a32ace06a675e1a51654f0e1d4bc1844f086dfeba1a1eaf935321cedc3f60d7"
+      },
+      "target": "अगर आपको किसी चीज़ की ज़रूरत है, तो बताइए हम कैसे मदद कर सकते हैं। देखते हैं, हम क्या कर पाएँगे।"
+    },
+    {
+      "id": "english.lang:4736",
+      "decision": "revise",
+      "reason": "The existing housing problems are resolved and the shortage applies to workers. Keep pump repair, expanding cultivated land and recruiting more people as the proposed next steps.",
+      "relatedIds": [
+        "english.lang:4735",
+        "english.lang:4737",
+        "english.lang:4745"
+      ],
+      "sourceUtf16Sha256": "fc55a27081791cea10fc1bb4c911cbb666d074add9f8ad8ffcd788a470ad0c71",
+      "reviewedTargetUtf16Sha256": "a8da30e79e69bf9a96bdc64bd2f3dba234809130a9aea8d8a045239c09ab4da1",
+      "proposalUtf16Sha256": "c6f9ae75b7ce76f4abd3f2c54fc26f7889986fcfbf9e523020301c2fe97ebfec",
+      "proposalReceipt": {
+        "path": "localization/locales/hi/audit/semantic-v1/packet-084.json",
+        "sha256": "0a32ace06a675e1a51654f0e1d4bc1844f086dfeba1a1eaf935321cedc3f60d7"
+      },
+      "target": "अब आवास की समस्या सुलझ गई है और श्रमिकों की कमी भी दूर हो गई है। हम खाद्य उत्पादन बढ़ाने पर ध्यान दे सकते हैं। आपकी बस्ती से थोड़ी मदद मिले, तो हम |#color=FFCD00|पंपों|#defaultcolor| की मरम्मत कर सकते हैं और |#color=FFCD00|खेती का रक़बा बढ़ा सकते हैं|#defaultcolor|। ज़ाहिर है, खेतों में काम करने के लिए |#color=FFCD00|और लोगों|#defaultcolor| की भी ज़रूरत होगी।"
+    },
+    {
+      "id": "english.lang:4745",
+      "decision": "revise",
+      "reason": "Few further ways of helping remain. Accessing the frozen deposits is a possible exception, and their existing gratitude is independent of that choice.",
+      "relatedIds": [
+        "english.lang:4736",
+        "english.lang:4744",
+        "english.lang:4746"
+      ],
+      "sourceUtf16Sha256": "8d9f432d560ec261fe608faab114a48a55ab68e072535a93143ac84a7b9ba97d",
+      "reviewedTargetUtf16Sha256": "1475203393711f24d7562aac926d03745fcb32dc7ab4a03a1e5ba0efa05c1ccb",
+      "proposalUtf16Sha256": "2f5ad30aa42cc7b2409b5d013d204169484031eeb7b194b579b3198da47b5d68",
+      "proposalReceipt": {
+        "path": "localization/locales/hi/audit/semantic-v1/packet-084.json",
+        "sha256": "0a32ace06a675e1a51654f0e1d4bc1844f086dfeba1a1eaf935321cedc3f60d7"
+      },
+      "target": "अब आपकी मदद से करने को ज़्यादा कुछ बाक़ी नहीं है। हाँ, हमारी बस्ती के पास |#color=FFCD00|बर्फ़ में जमी लकड़ी के भंडार|#defaultcolor| बहुत हैं। उन तक पहुँचने में आप शायद हमारी मदद कर सकें। वैसे भी हम आपके एहसानमंद हैं।"
+    },
+    {
+      "id": "english.lang:4784",
+      "decision": "accept",
+      "reason": "The food source is for workers currently living in drafty shelters. Preserve both marked spans and the present condition.",
+      "relatedIds": [
+        "english.lang:4783",
+        "english.lang:4785",
+        "english.lang:4787"
+      ],
+      "sourceUtf16Sha256": "452da3dd61a9c43427cae008d113ea7af9bef2e24e945a89a975ec20404058dd",
+      "reviewedTargetUtf16Sha256": "e491c3cd39ca19a211e5a2e609aeb9cfa10d43829a3f9bb36d71df3f35a28ab3",
+      "proposalUtf16Sha256": "2398e6e75b8851ddbc1bde751f344e1c9e9ab415cfb085766902940ac9461f75",
+      "proposalReceipt": {
+        "path": "localization/locales/hi/audit/semantic-v1/packet-085.json",
+        "sha256": "6edd2fa76df1a9b700463dd4e2591b90660de3af6c639b61703bad99d82c60b0"
+      },
+      "target": "हमें |#color=FFCD00|भोजन का पक्का स्रोत|#defaultcolor| चाहिए, ताकि हम उन |#color=FFCD00|श्रमिकों|#defaultcolor| का पेट भर सकें जो ऐसे आश्रयों में रह रहे हैं जिनमें हवा घुसती रहती है।"
+    },
+    {
+      "id": "english.lang:4787",
+      "decision": "accept",
+      "reason": "The first step concerns opening the obstructed cover to reach the ship’s coal hold. Keep the separate gathering and heat requirements and both highlight bindings.",
+      "relatedIds": [
+        "english.lang:4784",
+        "english.lang:4786",
+        "english.lang:4788"
+      ],
+      "sourceUtf16Sha256": "c69cd7f48fe03f170b97b035367439e53b530bd1872cbbd420db2f487689c37d",
+      "reviewedTargetUtf16Sha256": "4bd892511fbd0f3c7a56463ecec94e9fa439e750a064b52a15c443eaba621a2e",
+      "proposalUtf16Sha256": "8758ec8d97a0237ad1f023825c2e98c0e5ce9a070635156b51d7bc1756b361d4",
+      "proposalReceipt": {
+        "path": "localization/locales/hi/audit/semantic-v1/packet-085.json",
+        "sha256": "6edd2fa76df1a9b700463dd4e2591b90660de3af6c639b61703bad99d82c60b0"
+      },
+      "target": "हमें |#color=FFCD00|संसाधन जुटाने का बेहतर तरीका|#defaultcolor| चाहिए। उनके बिना हम ज़्यादा दिन नहीं टिकेंगे। गर्मी के लिए |#color=FFCD00|कोयले का कोई स्रोत|#defaultcolor| भी चाहिए, ताकि लकड़ी जलाना बंद कर सकें। शुरुआत जहाज़ के कोयला भंडार तक जाने वाले रास्ते का पिचका और बर्फ़ से जाम ढक्कन खोलकर कर सकते हैं।"
+    }
+  ]
+}

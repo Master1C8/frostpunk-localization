@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "locale": "hi",
+  "caseId": "FP-DYNAMIC",
+  "packet": "tooltips, quest timers and world map selection",
+  "scopePrefixes": [
+    "UI/Tooltips/",
+    "UI/WorldMapSelectionPanel/",
+    "Quests/General/"
+  ],
+  "sourceBindingSha256": "8d04ff80bc8d5fe7272ec5ac2e81ac1f6f0fbf31fe9160127cc3c5532cf4be84",
+  "model": {
+    "provider": "openai",
+    "name": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "targetGlossaryLayerSha256": "4309675370e2557bd5af7d29927af72ec8c8c186894bd11ffde0b9fdcea37740",
+  "values": {
+    "english.lang:21653": "बाकी समय: {TimeLeft}",
+    "english.lang:21654": "{TimeLeft} में नतीजा तय होगा",
+    "english.lang:21655": "{TimeLeft} में नतीजा तय होगा",
+    "english.lang:23255": "गर्मी का मूल स्तर: {Value}",
+    "english.lang:23271": "घर का तापमान: {Temperature}",
+    "english.lang:23272": "कार्यस्थल का तापमान: {Temperature}",
+    "english.lang:23273": "कार्यस्थल की सुरक्षा: {Safety}",
+    "english.lang:23275": "कैदी के कार्यस्थल की कार्यकुशलता ({BuildingName})",
+    "english.lang:23301": "चेतावनी! असंतोष अधिकतम सीमा से ऊपर है: {Count}",
+    "english.lang:23306": "मूल कार्यकुशलता: {Value}",
+    "english.lang:23307": "अधिक प्रेरणा की वजह से {BonusValue}।",
+    "english.lang:23308": "कम प्रेरणा की वजह से {BonusValue}।",
+    "english.lang:23310": "एक ऑटोमेटन से: {Count}",
+    "english.lang:23311": "एक बच्चे से: {Count}",
+    "english.lang:23312": "एक कैदी से: {Count}",
+    "english.lang:23313": "एक कर्मचारी से: {Count}",
+    "english.lang:23314": "एक इंजीनियर से: {Count}",
+    "english.lang:23315": "एक श्रमिक से: {Count}",
+    "english.lang:23316": "यहाँ इस वर्ग को काम पर नहीं लगा सकते: {ClassName}।",
+    "english.lang:23339": "शहर की ओर आ रहे समूह: {Count}",
+    "english.lang:23344": "जनरेटर की मरम्मत {Time} में पूरी होगी",
+    "english.lang:23345": "जाँच {Time} में पूरी होगी",
+    "english.lang:23348": "पूरे हुए सुधार ({ImprovementCategory})",
+    "english.lang:23389": "बाहर\nतापमान: {Temperature}{TemperatureFactors} \n\n{PlaceDescription}",
+    "english.lang:23390": "{Place}\nतापमान: {Temperature}{TemperatureFactors} \n\n{PlaceDescription}",
+    "english.lang:23391": "तापमान: {Temperature}{TemperatureFactors} \n\n{PlaceDescription}",
+    "english.lang:23392": "{Place}\nतापमान: {Temperature}{TemperatureFactors} \n\n{PlaceDescription}",
+    "english.lang:23415": "साथ लाए जा रहे जीवित बचे लोग: {SurvivorCount}",
+    "english.lang:23416": "रसद: {RemainingSupplies} (कुल {MaxSupplies} में से)",
+    "english.lang:23417": "{TargetName} की ओर जा रहे हैं",
+    "english.lang:23418": "{TargetName} में काम जारी है...",
+    "english.lang:23419": "मंज़िल तक पहुँचने में: {Time}",
+    "english.lang:23424": "यहाँ चौकी बनाई जा सकती है। अनुमान है कि इससे हर {Interval} में {Cargo} की खेप मिलेगी।",
+    "english.lang:23435": "दिन {ExplorationDay}",
+    "english.lang:23456": "स्थिरता: {Stability}",
+    "english.lang:23378": "{Parameter} : {ParameterName}",
+    "english.lang:23447": "{Amount} {Resource},",
+    "english.lang:23377": "{ParameterName} : {ParameterLevel}"
+  },
+  "intentionalUnchanged": {
+    "english.lang:23378": "Preserve the locked source format.",
+    "english.lang:23447": "Preserve the locked source format.",
+    "english.lang:23377": "Preserve the locked source format."
+  },
+  "review": {
+    "status": "translated and immediately edited",
+    "decisions": [
+      "Keep required versus elapsed time distinct and preserve the four multiline temperature formats and their original line spacing.",
+      "Use compact, quantity-independent captions for resource deliveries and maintain quest timeout behavior and the existing camp versus outpost handling."
+    ],
+    "runtime": "Actual formatter inputs, visibility and final fit remain unverified."
+  },
+  "validated": {
+    "staticExamples": 140,
+    "exampleSha256": "bd3da747eb26b0dbfe042a6f8adbe8eef1e5861e40601c57460070911325f41d",
+    "priorOverlaySha256": "abdf2380e038f8d210d206b65a21630ce600d539526515046d0e35bed160385c",
+    "combinedProbeLANGSha256": "0590b6965cbe084547dfa30269a867eb263c7bd7866c226fdcd24576f68481bb",
+    "dispositions": 38,
+    "changed": 35,
+    "wholeValueLocksExact": 804
+  }
+}

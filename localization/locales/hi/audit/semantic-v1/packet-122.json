@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "locale": "hi",
+  "reviewerRole": "coordinator",
+  "model": {
+    "provider": "openai",
+    "name": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "baselineSha256": "6c76e106adba4823363f111f35503ae5868ef1801b8f42fa5d80421fcd20ed71",
+  "packet": 122,
+  "packetSha256": "bc6eb839ab4b78e925cd14b1bef520e1550a97ec54b9da2220a210e857719e48",
+  "reviewedIds": [
+    "english.lang:6945",
+    "english.lang:6946",
+    "english.lang:6947",
+    "english.lang:6948",
+    "english.lang:6949",
+    "english.lang:6950",
+    "english.lang:6951",
+    "english.lang:6952",
+    "english.lang:6953",
+    "english.lang:6954",
+    "english.lang:6955",
+    "english.lang:6956",
+    "english.lang:6957",
+    "english.lang:6958",
+    "english.lang:6959",
+    "english.lang:6960",
+    "english.lang:6961",
+    "english.lang:6962",
+    "english.lang:6963",
+    "english.lang:6964",
+    "english.lang:6965",
+    "english.lang:6966",
+    "english.lang:6967",
+    "english.lang:6968",
+    "english.lang:6969",
+    "english.lang:6970",
+    "english.lang:6971",
+    "english.lang:6972",
+    "english.lang:6973",
+    "english.lang:6974",
+    "english.lang:6975",
+    "english.lang:6976",
+    "english.lang:6977",
+    "english.lang:6978",
+    "english.lang:6979",
+    "english.lang:6980",
+    "english.lang:6981",
+    "english.lang:6982",
+    "english.lang:6983",
+    "english.lang:6984",
+    "english.lang:6985",
+    "english.lang:6986",
+    "english.lang:6987",
+    "english.lang:6988",
+    "english.lang:6989",
+    "english.lang:6990",
+    "english.lang:6991",
+    "english.lang:6992",
+    "english.lang:6993",
+    "english.lang:6994",
+    "english.lang:6995",
+    "english.lang:6996",
+    "english.lang:6997",
+    "english.lang:6998",
+    "english.lang:6999",
+    "english.lang:7000",
+    "english.lang:7001",
+    "english.lang:7002",
+    "english.lang:7003",
+    "english.lang:7004",
+    "english.lang:7005",
+    "english.lang:7006",
+    "english.lang:7007",
+    "english.lang:7008"
+  ],
+  "mandatoryIds": [
+    "english.lang:6968",
+    "english.lang:6979",
+    "english.lang:7007"
+  ],
+  "findings": [
+    {
+      "id": "english.lang:6957",
+      "correction": "कप्तान, कुछ लोग आपसे तसल्ली पाने के लिए जमा हुए हैं। लंदनवासी दीवारों पर जो संदेश लिखते रहते हैं, उनसे वे परेशान हैं।\n\n“ये नारे सबसे असंतुष्ट लोगों को लुभाते हैं,” वे कहते हैं। “आपकी ढील से लंदनवासियों के हौसले और बढ़ते हैं। शायद अब कोई दूसरा रास्ता अपनाने का वक़्त है?”",
+      "objectiveReason": "The petitioners blame the Captain for emboldening the people writing the slogans. Remove the nearby alternative referent of the discontented residents."
+    },
+    {
+      "id": "english.lang:6968",
+      "correction": "किसी ने भंडार से खाद्य राशन चुरा लिया है। चोरी की मात्रा: {f_rations}। लोग कह रहे हैं कि लंदनवासी अपने सफ़र के लिए रसद जुटा रहे हैं और चोरी उन्हीं ने की है।\n\nलगता है लंदन जाने के इस बेतुके ख़याल को अब ज़्यादा समर्थन मिलने लगा है...",
+      "objectiveReason": "Keep the dynamic amount grammatical even if a single ration is reported. The idea is gaining support. Do not present the city’s sentiment as liking it on an individual level."
+    },
+    {
+      "id": "english.lang:6979",
+      "correction": "कप्तान, लंदनवासी फिर चोरी कर रहे हैं। इस बार उन्होंने भंडार से खाद्य राशन चुराया है। चोरी की मात्रा: {f_rations}।\n\nलोग नाराज़ हैं कि लंदनवासी शहर की ज़रूरतों से पहले अपनी सनक को रख रहे हैं।",
+      "objectiveReason": "Use a count-neutral theft report while preserving that the source states this theft as fact."
+    },
+    {
+      "id": "english.lang:7007",
+      "correction": "किसी ने भंडार से {wood} इकाई लकड़ी चुरा ली है। लोग कह रहे हैं कि लंदनवासी अपने सफ़र के लिए रसद जुटा रहे हैं और चोरी उन्हीं ने की है।\n\nलगता है लंदन जाने के इस बेतुके ख़याल को अब ज़्यादा समर्थन मिलने लगा है...",
+      "objectiveReason": "Use the same qualified summary in the wood theft report."
+    }
+  ],
+  "notes": [
+    "Reviewed all approaches to the crowd petition, first and repeated food theft, the resulting public demands and all responses, and the wood theft variant. Checked that hearsay remains qualified and that guards and Faith Keepers can only possibly recover some resources."
+  ]
+}

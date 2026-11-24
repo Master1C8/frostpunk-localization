@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "locale": "hi",
+  "reviewerRole": "coordinator",
+  "model": {
+    "provider": "openai",
+    "name": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "baselineSha256": "6c76e106adba4823363f111f35503ae5868ef1801b8f42fa5d80421fcd20ed71",
+  "packet": 70,
+  "packetSha256": "f96a703ad1229c166468ce3f9c1d0061215b233084279eb0996bf671ff7296bb",
+  "reviewedIds": [
+    "english.lang:3913",
+    "english.lang:3914",
+    "english.lang:3915",
+    "english.lang:3916",
+    "english.lang:3917",
+    "english.lang:3918",
+    "english.lang:3919",
+    "english.lang:3920",
+    "english.lang:3921",
+    "english.lang:3922",
+    "english.lang:3923",
+    "english.lang:3924",
+    "english.lang:3925",
+    "english.lang:3926",
+    "english.lang:3927",
+    "english.lang:3928",
+    "english.lang:3929",
+    "english.lang:3930",
+    "english.lang:3931",
+    "english.lang:3932",
+    "english.lang:3933",
+    "english.lang:3934",
+    "english.lang:3935",
+    "english.lang:3936",
+    "english.lang:3937",
+    "english.lang:3938",
+    "english.lang:3939",
+    "english.lang:3940",
+    "english.lang:3941",
+    "english.lang:3942",
+    "english.lang:3943",
+    "english.lang:3944",
+    "english.lang:3945",
+    "english.lang:3946",
+    "english.lang:3947",
+    "english.lang:3948",
+    "english.lang:3949",
+    "english.lang:3950",
+    "english.lang:3951",
+    "english.lang:3952",
+    "english.lang:3953",
+    "english.lang:3954",
+    "english.lang:3955",
+    "english.lang:3956",
+    "english.lang:3957",
+    "english.lang:3958",
+    "english.lang:3959",
+    "english.lang:3960",
+    "english.lang:3961",
+    "english.lang:3962",
+    "english.lang:3963"
+  ],
+  "mandatoryIds": [
+    "english.lang:3924"
+  ],
+  "findings": [
+    {
+      "id": "english.lang:3924",
+      "objectiveReason": "Use a complete grammatical observation for each guard branch, including the singular militia and plural overseers. Preserve the trailing space and optional upgrade paragraph, and use the bound Final Challenge name.",
+      "correction": "आख़िरी जहाज़ रवाना होने को हैं।|#if militia| जन मिलिशिया उन पर कड़ी नज़र रख रही है।|#endif||#if overseers| हथियारबंद पर्यवेक्षक उन पर कड़ी नज़र रख रहे हैं।|#endif| कुछ हताश लोग ज़बरदस्ती जहाज़ों पर सवार होने के इरादे से घाट की ओर दौड़ पड़े हैं। अगर हमने बल प्रयोग नहीं किया, तो वे नहीं रुकेंगे।|#if GeneratorFinished|\n\nया फिर, अगर आप आख़िरी चुनौती छोड़ने का फ़ैसला करते हैं, तो हम सब उनके पीछे जा सकते हैं और सर्दी शुरू होने से पहले घर पहुँच सकते हैं।|#endif| "
+    },
+    {
+      "id": "english.lang:3929",
+      "objectiveReason": "Idle here means waiting for a resource selection, with no failure or stoppage stated.",
+      "correction": "गोदियों को आदेश का इंतज़ार है"
+    },
+    {
+      "id": "english.lang:3940",
+      "objectiveReason": "A successful negotiation or use of force sets the end condition for the 24-hour strike. The draft adds uncertainty about that defined outcome.",
+      "correction": "इस इमारत में हड़ताल 24 घंटे तक रहेगी। बातचीत कामयाब होते ही या बल प्रयोग होते ही यह पहले ख़त्म हो जाएगी। "
+    }
+  ],
+  "notes": [
+    "Reviewed the last ships’ monitored and forced-boarding variant, both docks events, the first camp tutorial, the first strike and the Empire request. Compared every requested quantity and both work-safety outcomes.",
+    "Checked the two guards and optional challenge fragments under all eight combinations as a text assembly check."
+  ]
+}
