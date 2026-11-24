@@ -2900,3 +2900,28 @@ Thai contextual rendering, combining marks, word wrapping, narrow UI fields,
 picker, Apply and restart persistence await separately authorized isolated game
 testing. The delivery records zero Thai game launches. Source-only archival
 remains pending the missing mandatory workstation archival protocol.
+
+## Romanian text localization
+
+`RomanianVN` appears as `Română (VN)` and uses GUID
+`564865e6a08d2f509a66152459706dad` on GOG macOS x86_64 content 1.6.1.
+The Romanian entry in [CHECKPOINT.json](localization/CHECKPOINT.json)
+binds the approved 328-entry glossary, all 23,475 ordered LANG records,
+four native display values, the editorial receipts, and the package and runtime
+evidence. The text covers the existing subtitles and credits. The package
+preserves all 16 built-in languages and the 11 earlier VN packs, including Dutch.
+
+Use the checkpoint's `translationConfig.path` and accepted
+`independentEditorialAcceptance` receipt. The receipt identifies the exact
+`closureManifest.path` used by the package builder. Restore the pinned local
+build and review inputs listed there, then use fresh output directories.
+
+```sh
+python3 -B tools/build_ro_draft.py --configuration "$romanian_config" --output dist/ro-source-rebuild-new
+python3 -B tools/build_ro_vn_candidate.py --accepted --closure "$romanian_closure" --output dist/ro-package-rebuild-new
+```
+
+Check the adjacent `.zip.sha256` file from the package directory. Extract the
+verified ZIP and use the included `install.py` with the closed GOG game copy.
+The default command checks compatibility and `--apply` installs the package.
+Select `Română (VN)` under the language settings and choose Apply.

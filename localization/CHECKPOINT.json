@@ -46743,7 +46743,7 @@
         "intentionalRetention": 979
       },
       "semanticAuditReviewedUnits": 23479,
-      "independentEditorialReview": "Cycle 4 exact correction delta frozen. Independent review pending.",
+      "independentEditorialReview": "Cycle 5 exact correction delta frozen. Independent review pending.",
       "packageStatus": "Review candidate verified statically. Editorial acceptance and exact-package runtime remain pending.",
       "draftVerification": {
         "path": "dist/ro-draft-ordinary-349-20261124/verification.json",
@@ -47163,26 +47163,37 @@
             "sha256": "8996ce90344acf74b6266f5453bf7172f3d53872af135c56ecb29a7ebd51b006"
           },
           "receiptDirectory": "dist/ro-independent-review-cycle3-20261124"
+        },
+        {
+          "manifest": {
+            "path": "dist/ro-editorial-delta-cycle4-a-20261124/manifest.json",
+            "sha256": "399e8249a05c924c626d7409edbc3bbd91418bb831973ffed4d4790a4288e24c"
+          },
+          "verification": {
+            "path": "dist/ro-independent-cycle4-verification-20261124.json",
+            "sha256": "036e41b94e96cf45d8666cc8cb937467edc426885838ac9b4d56ce86cb2a5d20"
+          },
+          "receiptDirectory": "dist/ro-independent-review-cycle4-20261124"
         }
       ],
       "independentDeltaScope": {
         "manifest": {
-          "path": "dist/ro-editorial-delta-cycle4-a-20261124/manifest.json",
-          "sha256": "399e8249a05c924c626d7409edbc3bbd91418bb831973ffed4d4790a4288e24c"
+          "path": "dist/ro-editorial-delta-cycle5-a-20261124/manifest.json",
+          "sha256": "9ad3da115f69dff73c7fb5d4f2295f98e88e484c18824c937e3becdd5ba2e4a9"
         },
         "byteIdenticalReproduction": {
-          "path": "dist/ro-editorial-delta-cycle4-b-20261124/manifest.json",
-          "sha256": "399e8249a05c924c626d7409edbc3bbd91418bb831973ffed4d4790a4288e24c"
+          "path": "dist/ro-editorial-delta-cycle5-b-20261124/manifest.json",
+          "sha256": "9ad3da115f69dff73c7fb5d4f2295f98e88e484c18824c937e3becdd5ba2e4a9"
         },
-        "cycle": 4,
-        "units": 479,
-        "packets": 10,
-        "mandatoryInScope": 128,
-        "correctedUnits": 29,
-        "reviewIdsSha256": "baf12e268500ed6a3ae762a43a77aaa42d295319a0b8efc1666fdc5a7db0757d",
+        "cycle": 5,
+        "units": 30,
+        "packets": 1,
+        "mandatoryInScope": 0,
+        "correctedUnits": 4,
+        "reviewIdsSha256": "32cf1145c3028d73fe5f2dc9fc550ae48f554b8ca25eb6505c4bd8bbf32fbecf",
         "target": {
-          "path": "dist/ro-cycle4-build-a-20261124/draft-1e4a48e60145164d.lang",
-          "sha256": "1e4a48e60145164d07e23cd835a91a336fe29310bf3e9d55925977eb7b5f11b6"
+          "path": "dist/ro-cycle5-build-a-20261124/draft-74477bf5a3361fe7.lang",
+          "sha256": "74477bf5a3361fe7aec35f173ce450afc1bd51def587f66d91aa4acba87d5641"
         }
       },
       "firstIndependentReviewCompletion": {
@@ -47489,6 +47500,55 @@
           "output_tokens": 25963,
           "reasoning_output_tokens": 10692,
           "total_tokens": 17717017
+        }
+      },
+      "cycle5CoordinatorCorrections": {
+        "overlay": {
+          "path": "localization/locales/ro/audit/independent-corrections-cycle5.json",
+          "sha256": "6bd4fb837666e2f2aaeb12e987842360f11793815979b09839c15de8312e78af"
+        },
+        "configuration": {
+          "path": "localization/locales/ro/translation-cycle5.json",
+          "sha256": "df88280a71ebafa42d82ea0a82dbbd331c3b892eba01316ce5d88ee646830ac6"
+        },
+        "previousReview": {
+          "path": "dist/ro-independent-cycle4-verification-20261124.json",
+          "sha256": "036e41b94e96cf45d8666cc8cb937467edc426885838ac9b4d56ce86cb2a5d20"
+        },
+        "previousReviewerCheckpoint": {
+          "path": "dist/ro-independent-review-cycle4-20261124/checkpoint-after-010.json",
+          "sha256": "da8769fe540732bc398c8c4e0ac4ea2d155fca3aea38327d3bd6e478da568f13"
+        },
+        "sourceLinkedRulings": {
+          "path": "dist/ro-review-adjudication-cycle4-linked-lords-20261124.json",
+          "sha256": "98f5a30c72c5424645c0ae7aa04b0259753cc3857a15418bcf0b53107d579ef1"
+        },
+        "findings": 2,
+        "acceptedFindings": 2,
+        "linkedScenarioEdits": 2,
+        "totalEdits": 4,
+        "sourceLinkControl": "The exact starving Lords phrase and scenario-phase prefix match 9560, 9590 and 9594. The compiler rejects a changed phrase. The trailing space in 9594 remains exact.",
+        "previousReviewerUsage": {
+          "provider": "openai",
+          "model": "gpt-6.2-sol",
+          "reasoning": "medium",
+          "baselineUtc": "2026-11-24T05:46:45.517Z",
+          "cutoffUtc": "2026-11-24T05:50:26.329Z",
+          "input_tokens": 7118161,
+          "cached_input_tokens": 7083776,
+          "output_tokens": 3922,
+          "reasoning_output_tokens": 593,
+          "total_tokens": 7122083
+        },
+        "coordinatorMixedUsage": {
+          "scope": "Adjudication, runtime QA and coordination. Counters do not separate individual activities.",
+          "baselineUtc": "2026-11-24T05:46:37.635Z",
+          "cutoffUtc": "2026-11-24T05:50:46.346Z",
+          "input_tokens": 4327259,
+          "cached_input_tokens": 4303104,
+          "output_tokens": 9763,
+          "reasoning_output_tokens": 4130,
+          "total_tokens": 4337022
         }
       }
     },

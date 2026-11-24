@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "siteLocale": "ro",
+  "model": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "baseLangSha256": "1e4a48e60145164d07e23cd835a91a336fe29310bf3e9d55925977eb7b5f11b6",
+  "reviewClosure": {
+    "path": "dist/ro-editorial-delta-cycle4-a-20261124/manifest.json",
+    "sha256": "399e8249a05c924c626d7409edbc3bbd91418bb831973ffed4d4790a4288e24c"
+  },
+  "retainedIds": [],
+  "edits": {
+    "english.lang:9560": {
+      "beforeUtf16Sha256": "e2206fcfc30ca1a5749d3992280ff46f2831b68ced2aeeb26bfd3ba8f51cc8c3",
+      "wording": "Căpitane, unii dintre oamenii noștri sunt revoltați că le-ați dat 10 rații de hrană Lorzilor înfometați.\n\n„Parcă suntem iar la Londra! Noi am muncit din greu pentru mâncarea asta, iar ei ce-au făcut ca s-o merite? Nimic! Pentru cele 10 rații pe care le-ați dat Lorzilor, noi, ceilalți, cerem 100.”"
+    },
+    "english.lang:9564": {
+      "beforeUtf16Sha256": "20043b0048e6786425b007615f06a7328d49c68d81bac9827ab952ae1e804f53",
+      "wording": "Căpitane, Lordul înfometat a fost bătut de tovarășii lui. Nu l-au crezut când a zis că i-ați dat doar 1 rație de hrană. L-am trimis la Postul medical."
+    },
+    "english.lang:9590": {
+      "beforeUtf16Sha256": "ff82e5ab35e883c2132c9097b59f1d87b090b92a11d2c78c7bf883c9a7768e94",
+      "wording": "Lorzii înfometați au intrat în oraș. Oamenii noștri nu se bucură că au venit. Lorzii, în schimb, sunt în culmea bucuriei.\n\n„Vă mulțumim, oameni buni! Am fi fost pierduți dacă nu ne primeați.”"
+    },
+    "english.lang:9594": {
+      "beforeUtf16Sha256": "8ca6e909bdf0b06e9ffdb4c8f2f73a73382d9bba61e0a7c31c5de11eaa323603",
+      "wording": "Lorzii înfometați au intrat în oraș. Oamenii noștri nu se bucură că au venit. Lorzii, în schimb, sunt în culmea bucuriei.\n\n„Vă mulțumim, oameni buni! Am fi fost pierduți dacă nu ne primeați.” "
+    }
+  },
+  "adjudication": [
+    {
+      "id": "english.lang:9560",
+      "reviewedTargetUtf16Sha256": "e2206fcfc30ca1a5749d3992280ff46f2831b68ced2aeeb26bfd3ba8f51cc8c3",
+      "objectiveReason": "This body names the starving Lords from the exact event header. Flămânzi gives the ordinary hungry state, while the source and the revised header identify starvation. The 10 and 100 ration quantities remain exact.",
+      "dependencies": [
+        "english.lang:9544",
+        "english.lang:9554",
+        "english.lang:9552",
+        "english.lang:9564"
+      ],
+      "reviewPacket": 5,
+      "wording": "Căpitane, unii dintre oamenii noștri sunt revoltați că le-ați dat 10 rații de hrană Lorzilor înfometați.\n\n„Parcă suntem iar la Londra! Noi am muncit din greu pentru mâncarea asta, iar ei ce-au făcut ca s-o merite? Nimic! Pentru cele 10 rații pe care le-ați dat Lorzilor, noi, ceilalți, cerem 100.”"
+    },
+    {
+      "id": "english.lang:9564",
+      "reviewedTargetUtf16Sha256": "20043b0048e6786425b007615f06a7328d49c68d81bac9827ab952ae1e804f53",
+      "objectiveReason": "The source body calls this Lord starving even though its separate event title says Hungry and angry. Flămând in the body merges those two terms. The first speaker's earlier plea and the revised arc subtitle identify the severe state.",
+      "dependencies": [
+        "english.lang:9552",
+        "english.lang:9560",
+        "english.lang:9562",
+        "english.lang:9565"
+      ],
+      "reviewPacket": 5,
+      "wording": "Căpitane, Lordul înfometat a fost bătut de tovarășii lui. Nu l-au crezut când a zis că i-ați dat doar 1 rație de hrană. L-am trimis la Postul medical."
+    },
+    {
+      "id": "english.lang:9590",
+      "originFindingId": "english.lang:9560",
+      "reviewedTargetUtf16Sha256": "ff82e5ab35e883c2132c9097b59f1d87b090b92a11d2c78c7bf883c9a7768e94",
+      "wording": "Lorzii înfometați au intrat în oraș. Oamenii noștri nu se bucură că au venit. Lorzii, în schimb, sunt în culmea bucuriei.\n\n„Vă mulțumim, oameni buni! Am fi fost pierduți dacă nu ne primeați.”",
+      "dependencies": [
+        "english.lang:9560",
+        "english.lang:9594"
+      ],
+      "sourceTextLink": {
+        "phrase": "the starving lords",
+        "keyPrefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[3a][Lords] S: "
+      },
+      "objectiveReason": "The same named group is described as starving in two survivor-arrival variants of this scenario phase. Keep the exact condition and preserve each row’s original terminal whitespace.",
+      "reviewPacket": 5
+    },
+    {
+      "id": "english.lang:9594",
+      "originFindingId": "english.lang:9560",
+      "reviewedTargetUtf16Sha256": "8ca6e909bdf0b06e9ffdb4c8f2f73a73382d9bba61e0a7c31c5de11eaa323603",
+      "wording": "Lorzii înfometați au intrat în oraș. Oamenii noștri nu se bucură că au venit. Lorzii, în schimb, sunt în culmea bucuriei.\n\n„Vă mulțumim, oameni buni! Am fi fost pierduți dacă nu ne primeați.” ",
+      "dependencies": [
+        "english.lang:9560",
+        "english.lang:9590"
+      ],
+      "sourceTextLink": {
+        "phrase": "the starving lords",
+        "keyPrefix": "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[3a][Lords] S: "
+      },
+      "objectiveReason": "The same named group is described as starving in two survivor-arrival variants of this scenario phase. Keep the exact condition and preserve each row’s original terminal whitespace.",
+      "reviewPacket": 5
+    }
+  ],
+  "packetReceipts": [
+    {
+      "path": "dist/ro-independent-review-cycle4-20261124/packet-001.json",
+      "sha256": "23965af6ab33d1df229f506f5e8a2ea00bc525541efd7d9e1caa6339c446e94b"
+    },
+    {
+      "path": "dist/ro-independent-review-cycle4-20261124/packet-002.json",
+      "sha256": "33efe50a6ba2c7e32aec5814471899722121ffb614738598dd79e81e20e351e9"
+    },
+    {
+      "path": "dist/ro-independent-review-cycle4-20261124/packet-003.json",
+      "sha256": "914bdcadfa7c67ab15ffb9fbf714d49bdf59f32d20a1bbf028755c0f0a7bda69"
+    },
+    {
+      "path": "dist/ro-independent-review-cycle4-20261124/packet-004.json",
+      "sha256": "af39f060ad021c4a13aae3f88787791d87ffebe4fb4e4ebcb06a09cb89e95787"
+    },
+    {
+      "path": "dist/ro-independent-review-cycle4-20261124/packet-005.json",
+      "sha256": "90b77618ebc03e5009df8e394405c39ed8431ddb2e8085bcc80e6aecdeb61dc9"
+    },
+    {
+      "path": "dist/ro-independent-review-cycle4-20261124/packet-006.json",
+      "sha256": "f9af9037186b961bb7a713e77e536af858c857cda6ecc78a0fbb024a124345da"
+    },
+    {
+      "path": "dist/ro-independent-review-cycle4-20261124/packet-007.json",
+      "sha256": "50debfca803d14621b98ba409412706075de008bc4dce245fce0278cf7ab39b4"
+    },
+    {
+      "path": "dist/ro-independent-review-cycle4-20261124/packet-008.json",
+      "sha256": "673fa286676f3ac5956e74df55e36978b9b860d19c4ed3fdaa4f0dc0e676caf5"
+    },
+    {
+      "path": "dist/ro-independent-review-cycle4-20261124/packet-009.json",
+      "sha256": "c58660e0c0c1bcbcae8385fb8c39f303bd699c63a77bc3a43d17f5ddc9dcccda"
+    },
+    {
+      "path": "dist/ro-independent-review-cycle4-20261124/packet-010.json",
+      "sha256": "cb3f1b75b01baa2200cdb2cecc894886d9427dc69a5060518c55fc6c7ad040d0"
+    }
+  ]
+}

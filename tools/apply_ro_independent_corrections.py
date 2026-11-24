@@ -47,12 +47,21 @@ def adjudicated_overlay(closure_ref, review, adjudications, follow_through=(), p
                 rulings[identity] = ruling
     assert seen == receipts and not expected, 'Every independent finding needs exactly one coordinator decision'
     linked = {}
+    source = parse_lang(pin(manifest['source']).read_bytes()) if follow_through else []
     for ruling in follow_through:
         identity, origin = ruling['id'], ruling['originFindingId']
         anchor = rulings[origin]
-        assert 'wording' in anchor and identity in anchor['dependencies'] and identity not in rulings and identity not in linked
+        assert 'wording' in anchor and identity not in rulings and identity not in linked
         prefix, ordinal = identity.split(':', 1)
         assert prefix == 'english.lang' and ruling['objectiveReason'].strip()
+        if identity not in anchor['dependencies']:
+            link = ruling['sourceTextLink']
+            phrase, key_prefix = link['phrase'], link['keyPrefix']
+            assert phrase.strip() and key_prefix.startswith('Generated/') and '/Entries/' in key_prefix
+            match = re.compile(r'\b' + re.escape(phrase) + r'\b', re.IGNORECASE)
+            source_rows = [source[int(i.split(':', 1)[1])] for i in (origin, identity)]
+            if not all(row['key'].startswith(key_prefix) and match.search(row['value']) for row in source_rows):
+                raise ValueError(f'{identity} has no matching source phrase in the declared scenario group')
         assert utf16_sha(rows[int(ordinal)]['value']) == ruling['reviewedTargetUtf16Sha256']
         assert ruling['wording'] and origin in ruling['dependencies']
         linked[identity] = dict(ruling, reviewPacket=anchor['reviewPacket'])
@@ -111,7 +120,7 @@ def main():
     parser.add_argument('--directory', type=Path, required=True)
     parser.add_argument('--adjudications', type=Path, nargs='+', required=True)
     parser.add_argument('--follow-through', type=Path, nargs='+', default=[],
-                        help='Coordinator wording for exact linked dependencies')
+                        help='Coordinator wording for declared dependencies or source-bound scenario repeats')
     parser.add_argument('--presentation', type=Path, help='Coordinator casing decisions for observed exact-package surfaces')
     parser.add_argument('--orthography', type=Path, help='Pinned exact spellings for the reviewed Dreadnought suffixes')
     parser.add_argument('--cycle', type=int, default=2)
