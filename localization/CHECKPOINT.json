@@ -46702,7 +46702,7 @@
       "sourceDenominator": 23479,
       "status": "Complete Persian draft with deterministic preflight passed. Coordinator semantic audit in progress.",
       "scope": "Standard Iranian Persian for GOG macOS x86_64 1.6.1. Text subtitles and credits are included.",
-      "currentStage": "exact-local-package-and-isolated-runtime",
+      "currentStage": "rebuild-accepted-package-after-runtime-renderer-fix",
       "runtimeIdentity": {
         "name": "PersianVN",
         "guidHex": "de706b7220af7453917d079612bee4ed",
@@ -51309,8 +51309,8 @@
           "sha256": "c3e3e4f364bf7ffd18336c7b9418099612a1c296e6bf81ccbf4118c39be6779f"
         },
         "bridgeVerification": {
-          "path": "dist/fa-cumulative-bridge-20261124/manifest.json",
-          "sha256": "50f4912242b4e2411df2859446e806a5fb93cf23244a2d389588e165da68ba3c"
+          "path": "dist/fa-cumulative-bridge-star-banners-20261124/manifest.json",
+          "sha256": "15f2009f4a9dc9e31af90fd4ef7e4ccaedafc3ce0387620d97e713e28232e51d"
         },
         "fontCoverage": {
           "path": "dist/fa-corpus-fonts-06-20261124/receipt.json",
@@ -51318,7 +51318,7 @@
         },
         "bridgeBuilder": {
           "path": "tools/build_fa_cumulative_bridge.py",
-          "sha256": "5c3a9694e23b1b8c5413a441d2899537522d8eb5f6d9a071a286a20adedd92f7"
+          "sha256": "68fee99da64875c4dd704bce91de38000f5ba43c11257482355a5277d6c241ca"
         },
         "fontBuilder": {
           "path": "tools/build_fa_corpus_fonts.py",
@@ -51426,10 +51426,10 @@
           "ownerResponse": "\u0440\u0430\u0437\u0440\u0435\u0448\u0430\u044e",
           "authorized": true,
           "scope": "In-game testing of the exact final installer ZIP in an isolated Frostpunk copy.",
-          "artifactBinding": "Bind the exact accepted package hash before launch.",
+          "artifactBinding": "Bind the revised accepted installer hash before a new isolated launch.",
           "package": {
-            "path": "dist/fa-release-20261124/frostpunk-fa-vn-1.6.1.zip",
-            "sha256": "78f3dc8bcfa0e7680c103861177a51f573ec3329794d42db2e22882ab982d3f3"
+            "path": "dist/fa-release-star-banners-20261124/frostpunk-fa-vn-1.6.1.zip",
+            "sha256": "1e3f97cffafccbc55812a91037642444f7d350e874ba217fa66dbc50fd0ccb2a"
           }
         },
         "previousReviewFontCoverage": {
@@ -51450,24 +51450,115 @@
             "sha256": "57dc3316a95cfbe2ed56e7ae5a6518bc54d1881cb206dbe42a4367adc3ceaf2f"
           }
         ],
+        "supersededInitialFinal": {
+          "delivery": {
+            "build": {
+              "path": "dist/fa-release-20261124/build.json",
+              "sha256": "cbabf4a2995847947f41dc4c70ae35261f7345f9a53439fce2b6645be4a121a6"
+            },
+            "package": {
+              "path": "dist/fa-release-20261124/frostpunk-fa-vn-1.6.1.zip",
+              "sha256": "78f3dc8bcfa0e7680c103861177a51f573ec3329794d42db2e22882ab982d3f3"
+            },
+            "checksum": {
+              "path": "dist/fa-release-20261124/frostpunk-fa-vn-1.6.1.zip.sha256",
+              "sha256": "56754415e915db1514f5d60951e5017f145beff8add227816a7a251b33a6d045"
+            },
+            "packageManifestSha256": "6d6a50e6c387fb6b55b71e51b09bf7e600b0a0a73e2927651f8780cf3e147f2b",
+            "packageBytes": 156295849,
+            "installationReadBack": {
+              "path": "dist/fa-release-20261124/installation-test/receipt.json",
+              "sha256": "3e7dafdda8ad244ee57b984ebbc4ad7e93e0eae20bb6976f1129709052f1db93"
+            },
+            "languagePackSha256": "32e6c0555778f36deecb2bd553830914694eefa18bcc0cd9b50b8cf72095f612",
+            "priorCustomPacksPreserved": 12,
+            "builtInSlotsReplaced": 0,
+            "nativeReadBack": {
+              "sourceSha256": "0d8855638bc3faff4a2cf57dffe326b58418cf7185e348623a4d8115c23a78ca",
+              "targetSha256": "7865a7ddc628f8ffa49728f1eddbe0729a1882ecc7fe00f8e5fedffa9631a502",
+              "bytes": 33251680,
+              "unchangedBytesOutsideTextSlots": true,
+              "physicalStringIdentitiesPreserved": 27099,
+              "changedSourceIds": [
+                "native.__ustring:20364802",
+                "native.__ustring:20365028",
+                "native.__ustring:20365152",
+                "native.__ustring:20365682"
+              ],
+              "changedSlots": [
+                [
+                  20364802,
+                  20364834
+                ],
+                [
+                  20365028,
+                  20365044
+                ],
+                [
+                  20365152,
+                  20365158
+                ],
+                [
+                  20365682,
+                  20365700
+                ]
+              ],
+              "instructionsAndMachOLayoutExact": true,
+              "originalSignature": "invalidated; candidate must not be installed",
+              "signed": false,
+              "installed": false,
+              "runtimeExercised": false
+            },
+            "predecessorReferenceApp": "dist/ro-uppercase-package-candidate-20261124/Frostpunk.app",
+            "sizeReduction": {
+              "commonDeadOverlayBytesRemoved": 133332021,
+              "localizationDeadOverlayBytesRemoved": 8605489
+            },
+            "runtime": "Owner authorized. Exact isolated runtime is pending.",
+            "integrityVerification": {
+              "path": "dist/fa-release-20261124/integrity-verification.json",
+              "sha256": "3627a359479b72f9eba8534bd5a46e48bf592bafb211d4ae9d6f00ced6f192db"
+            },
+            "integrityVerifier": {
+              "path": "tools/verify_fa_delivery.py",
+              "sha256": "ee61d893ff872e57299a72977baa159e7dfb35d70b38845f942bf5476f968b01"
+            },
+            "runtimeAnchors": {
+              "path": "dist/fa-release-20261124/runtime-anchors.json",
+              "sha256": "5b3dff73de99ab70bebe0c679b07cbf06cdc81fbb1d39cd1c8c1d63f43ec164a"
+            },
+            "runtimeAnchorGenerator": {
+              "path": "tools/prepare_fa_runtime_anchors.py",
+              "sha256": "ec630ff7c54441526112e8e81fc596742b5982be7061ec8ee8b4bd8609091409"
+            }
+          },
+          "bridge": {
+            "path": "dist/fa-cumulative-bridge-20261124/manifest.json",
+            "sha256": "50f4912242b4e2411df2859446e806a5fb93cf23244a2d389588e165da68ba3c"
+          },
+          "runtime": {
+            "path": "localization/locales/fa/probe/stock-star-banner-regression.json",
+            "sha256": "68b03dce2c1678ffdc2425f2f98fc3c12722634940c98406711d11eea64b7191"
+          }
+        },
         "final": {
           "build": {
-            "path": "dist/fa-release-20261124/build.json",
-            "sha256": "cbabf4a2995847947f41dc4c70ae35261f7345f9a53439fce2b6645be4a121a6"
+            "path": "dist/fa-release-star-banners-20261124/build.json",
+            "sha256": "c725f1dd715854ba6e9fef6a87e2df0e4f08b64f8609d1754b2482c3f6515611"
           },
           "package": {
-            "path": "dist/fa-release-20261124/frostpunk-fa-vn-1.6.1.zip",
-            "sha256": "78f3dc8bcfa0e7680c103861177a51f573ec3329794d42db2e22882ab982d3f3"
+            "path": "dist/fa-release-star-banners-20261124/frostpunk-fa-vn-1.6.1.zip",
+            "sha256": "1e3f97cffafccbc55812a91037642444f7d350e874ba217fa66dbc50fd0ccb2a"
           },
           "checksum": {
-            "path": "dist/fa-release-20261124/frostpunk-fa-vn-1.6.1.zip.sha256",
-            "sha256": "56754415e915db1514f5d60951e5017f145beff8add227816a7a251b33a6d045"
+            "path": "dist/fa-release-star-banners-20261124/frostpunk-fa-vn-1.6.1.zip.sha256",
+            "sha256": "9c0ed15101cb095e990c48fef96deef903dc63fd65265e66428a7d30e6b06ae0"
           },
-          "packageManifestSha256": "6d6a50e6c387fb6b55b71e51b09bf7e600b0a0a73e2927651f8780cf3e147f2b",
-          "packageBytes": 156295849,
+          "packageManifestSha256": "b10975ba2633c8e789586c2b0517fa6a2fb693d891ce531004eee7e723f968da",
+          "packageBytes": 156296381,
           "installationReadBack": {
-            "path": "dist/fa-release-20261124/installation-test/receipt.json",
-            "sha256": "3e7dafdda8ad244ee57b984ebbc4ad7e93e0eae20bb6976f1129709052f1db93"
+            "path": "dist/fa-release-star-banners-20261124/installation-test/receipt.json",
+            "sha256": "3332cc2afb65abe4c660e16f8b407523a2098aaee32e70d49f8104dac22f2296"
           },
           "languagePackSha256": "32e6c0555778f36deecb2bd553830914694eefa18bcc0cd9b50b8cf72095f612",
           "priorCustomPacksPreserved": 12,
@@ -51515,16 +51606,16 @@
           },
           "runtime": "Owner authorized. Exact isolated runtime is pending.",
           "integrityVerification": {
-            "path": "dist/fa-release-20261124/integrity-verification.json",
-            "sha256": "3627a359479b72f9eba8534bd5a46e48bf592bafb211d4ae9d6f00ced6f192db"
+            "path": "dist/fa-release-star-banners-20261124/integrity-verification.json",
+            "sha256": "cff903fc95dd0087948d0ea9c401a71f5f535c97482172de7b025d090203ec2d"
           },
           "integrityVerifier": {
             "path": "tools/verify_fa_delivery.py",
             "sha256": "ee61d893ff872e57299a72977baa159e7dfb35d70b38845f942bf5476f968b01"
           },
           "runtimeAnchors": {
-            "path": "dist/fa-release-20261124/runtime-anchors.json",
-            "sha256": "5b3dff73de99ab70bebe0c679b07cbf06cdc81fbb1d39cd1c8c1d63f43ec164a"
+            "path": "dist/fa-release-star-banners-20261124/runtime-anchors.json",
+            "sha256": "e299eb0064510fc02d852aa10fb9c6af1791cec46ca626c3e5bce27eba1954bc"
           },
           "runtimeAnchorGenerator": {
             "path": "tools/prepare_fa_runtime_anchors.py",

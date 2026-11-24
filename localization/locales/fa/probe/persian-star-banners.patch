@@ -1,0 +1,54 @@
+--- a/locale_bridge.mm
++++ b/locale_bridge.mm
+@@ -302,6 +302,20 @@
+     }
+     const auto nonJoiners=persian ? std::count(input.begin(),input.end(),char16_t(0x200c)) : 0;
+     return visual.size()==input.size()-nonJoiners;
++}
++
++static bool preparePersianStarBanner(std::u16string_view input,std::u16string &visual) {
++    constexpr std::u16string_view star=u"|Star|";
++    if (input.size()<=2*star.size() || input.substr(0,star.size())!=star ||
++        input.substr(input.size()-star.size())!=star) return false;
++    const auto body=input.substr(star.size(),input.size()-2*star.size());
++    if (body.find(u'\n')!=body.npos) return false;
++    std::u16string shaped;
++    if (!preparePlainMixedArabic(body,shaped,true)) return false;
++    visual=star;
++    visual+=shaped;
++    visual+=star;
++    return true;
+ }
+ 
+ static void drawArabicVisualText(const uint16_t *text,void *settings,void *result,void *remaining) {
+@@ -312,7 +326,9 @@
+         const std::u16string_view input(reinterpret_cast<const char16_t *>(text),length);
+         const bool color=input.find(u'|')!=input.npos;
+         const bool persian=activePersian();
+-        if (length<=0xffff && (color?prepareColorArabic(input,visual,persian):preparePlainMixedArabic(input,visual,persian))) {
++        const bool starBanner=length<=0xffff && persian && preparePersianStarBanner(input,visual);
++        if (length<=0xffff && (starBanner ||
++            (color?prepareColorArabic(input,visual,persian):preparePlainMixedArabic(input,visual,persian)))) {
+             uint32_t limit;
+             memcpy(&limit,static_cast<const unsigned char *>(settings)+0x88,sizeof(limit));
+             if (visual.size()<=limit) {
+@@ -323,12 +339,17 @@
+                 layout.units=nullptr;
+                 layout.lines=nullptr;
+                 static std::atomic<bool> reportedMixed{false},reportedColor{false};
+-                if (!(color?reportedColor:reportedMixed).exchange(true,std::memory_order_relaxed))
++                if (!starBanner && !(color?reportedColor:reportedMixed).exchange(true,std::memory_order_relaxed))
+                     fprintf(stderr,color?"[VN language bridge] Arabic color-span renderer selected\n":
+                                          "[VN language bridge] Plain mixed Arabic visual renderer selected\n");
+                 static std::atomic<bool> reportedPersianPlain{false},reportedPersianColor{false},reportedPersianZwnj{false};
+-                if (persian && !(color?reportedPersianColor:reportedPersianPlain).exchange(true))
++                static std::atomic<bool> reportedPersianStarBanner{false};
++                if (starBanner) {
++                    if (!reportedPersianStarBanner.exchange(true))
++                        fprintf(stderr,"[VN language bridge] Persian star-banner renderer selected\n");
++                } else if (persian && !(color?reportedPersianColor:reportedPersianPlain).exchange(true)) {
+                     fprintf(stderr,"[VN language bridge] Persian visual renderer selected (%s)\n",color?"color":"plain");
++                }
+                 if (persian && input.find(char16_t(0x200c))!=input.npos && !reportedPersianZwnj.exchange(true))
+                     fprintf(stderr,"[VN language bridge] Persian non-joiner shaped and omitted from drawing\n");
+                 originalDrawText(reinterpret_cast<const uint16_t *>(visual.c_str()),settings,result,remaining);
