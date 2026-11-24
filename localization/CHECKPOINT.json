@@ -48452,6 +48452,22 @@
                 "sha256": "53e19c23a3e12413751321390bf5824996f8a20526eca694ca1086a3f6262e26"
               },
               "status": "Built x86_64 with warnings as errors, signed locally and verified. Disassembly confirms r13 is passed as the selected outcome without changing the return address. Runtime and launch guards remain pending. The process has not been launched."
+            },
+            "controlledProbeDispatchFixture": {
+              "harness": {
+                "path": "dist/ro-uppercase-package-candidate-20261124/test-numeric-widget-fixture.c",
+                "sha256": "b22745b2e30933c0a48b8cf8817c87688482c4f61934032ec62d3ec7998e30d2"
+              },
+              "stdout": {
+                "path": "dist/ro-uppercase-package-candidate-20261124/test-numeric-widget-fixture-v2.stdout",
+                "sha256": "71e6c6bbb7504f518c0d757599722faff5fa29883fc4dc05088c4f955309e553"
+              },
+              "stderr": {
+                "path": "dist/ro-uppercase-package-candidate-20261124/test-numeric-widget-fixture-v2.stderr",
+                "sha256": "a89fc346ba38fa56d92e4d1d012acb3bce67cc17431f90ed68479289c1d567f3"
+              },
+              "result": "Passed under x86_64 Rosetta. The actual fixture dispatch exercises the return-address and r13 handoff, test gates and one-shot behavior with a stubbed engine tree, fixed-address string reads and marker file. Both zero and positive stock counts were checked. No game process was launched.",
+              "firstAttempt": "A fixed-address mock mapping was rejected in the disposable harness. The passing harness stubs the engine-owned string reads with the production probe source and dylib unchanged."
             }
           },
           "native.__ustring:20365028": {
