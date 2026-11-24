@@ -48112,12 +48112,14 @@
             "scoutingRouteProof": {
               "path": "dist/ro-release-hud-20261124/scouting-route-proof.json",
               "sha256": "4b4f313e498451d7a83712a309417128731c58a84b8f13de2ddd31a4bf376d95"
-            }
+            },
+            "fixtureTrace": "The exact child lookup is in the shipped engine. A bounded search across all records in five decoded archives found no plain-text marker or tested variant. Runtime-generated names or encoded IDs remain possible."
           },
           "native.__ustring:20365028": {
             "expected": "OPINII",
             "capture": "Native feedback fallback, distinguished from possible LANG controls.",
-            "result": "Unverified. The exercised UI did not produce the null or empty input needed by the feedback fallback."
+            "result": "Unverified. The exercised UI did not produce the null or empty input needed by the feedback fallback.",
+            "fixtureCandidate": "The installed StreetPlacementSystem and DemolishPainter use the feedback entry point with a length-constructed UTF-16 string. Candidate normal UI tests are pending runtime authorization for those actions."
           },
           "native.__ustring:20365152": {
             "expected": "24h",
@@ -48156,6 +48158,10 @@
             "reasoning_output_tokens": 266866,
             "total_tokens": 797571855
           }
+        },
+        "nativeFixtureTrace": {
+          "path": "dist/ro-release-hud-20261124/native-runtime-fixture-trace.json",
+          "sha256": "48ce05b148963ab2626c9e5cd886ed3b3145a2d90cce30e80adb002e8e407936"
         }
       }
     },
