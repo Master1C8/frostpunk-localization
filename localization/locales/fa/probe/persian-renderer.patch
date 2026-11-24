@@ -1,0 +1,227 @@
+--- a/locale_bridge.mm
++++ b/locale_bridge.mm
+@@ -1,3 +1,4 @@
++#include <algorithm>
+ #include <string_view>
+ #import <Foundation/Foundation.h>
+ #include <CommonCrypto/CommonDigest.h>
+@@ -42,8 +43,10 @@
+ static intptr_t slide;
+ static NSDictionary *descriptors;
+ static bool nativeArabicLayout;
++static bool nativePersianLayout;
+ extern "C" {
+     __attribute__((used)) static std::atomic<uintptr_t> arabicName __asm__("_VNArabicLineName"){0};
++    __attribute__((used)) static std::atomic<uintptr_t> persianName __asm__("_VNPersianLineName"){0};
+     __attribute__((used)) static uintptr_t lineCoreAddress __asm__("_VNArabicLineCore");
+     __attribute__((used)) static uintptr_t lineOriginal __asm__("_VNArabicLineOriginal");
+     __attribute__((used)) static uintptr_t lineAdvance __asm__("_VNArabicLineAdvance");
+@@ -61,7 +64,10 @@
+         "testq %rax, %rax\n"
+         "je 1f\n"
+         "cmpq _VNArabicLineName(%rip), %rax\n"
++        "je 2f\n"
++        "cmpq _VNPersianLineName(%rip), %rax\n"
+         "jne 1f\n"
++        "2:\n"
+         "xor %eax, %eax\n"
+         "movq %rax, -0x278(%rbp)\n"
+         "jmpq *_VNArabicLineAdvance(%rip)\n"
+@@ -97,9 +103,14 @@
+ static DrawText originalDrawText;
+ static thread_local bool arabicForwardLayoutActive=false;
+ 
++static bool activePersian() {
++    const uintptr_t persian=persianName.load(std::memory_order_acquire);
++    return persian && activeLanguageName()==persian;
++}
++
+ static bool activeArabic() {
+     const uintptr_t arabic=arabicName.load(std::memory_order_acquire);
+-    return arabic && activeLanguageName()==arabic;
++    return (arabic && activeLanguageName()==arabic) || activePersian();
+ }
+ 
+ struct ArabicIcu {
+@@ -139,7 +150,7 @@
+ }
+ 
+ static bool appendArabicVisualLine(const ArabicIcu &icu,const std::u16string &logical,
+-        const std::vector<std::u16string> &colors,std::u16string &visual) {
++        const std::vector<std::u16string> &colors,std::u16string &visual,bool persian) {
+     if (logical.empty()) return true;
+     const bool styled=!colors.empty();
+     const auto size=static_cast<int32_t>(logical.size());
+@@ -148,7 +159,8 @@
+     constexpr uint32_t shapeWithFixedLength=8|1;
+     auto joinsArabic=[&](char16_t cp) {
+         const auto category=icu.category(cp);
+-        return supportedArabicLetter(cp) || (cp>=0x600 && cp<=0x8ff && category>=6 && category<=8);
++        return supportedArabicLetter(cp) || (persian && cp==0x200c) ||
++            (cp>=0x600 && cp<=0x8ff && category>=6 && category<=8);
+     };
+     for (int32_t begin=0;begin<size;) {
+         if (!joinsArabic(logical[begin])) {
+@@ -190,7 +202,7 @@
+     for (const auto index:order) {
+         if (index<0 || index>=size) return false;
+         const int32_t start=cluster[index];
+-        if (emitted[start]) continue;
++        if (emitted[start] || (persian && logical[start]==0x200c)) continue;
+         emitted[start]=true;
+         if (styled && colors[start]!=shownColor) {
+             shownColor=colors[start];
+@@ -206,7 +218,7 @@
+     return true;
+ }
+ 
+-static bool prepareColorArabic(std::u16string_view input,std::u16string &visual) {
++static bool prepareColorArabic(std::u16string_view input,std::u16string &visual,bool persian) {
+     if (input.size()>0xffff || input.find(u'|')==input.npos) return false;
+     bool arabic=false;
+     for (const char16_t unit:input) {
+@@ -235,7 +247,7 @@
+                 i+=end+1;
+             }
+         } else if (input[i]==u'\n') {
+-            if (!appendArabicVisualLine(icu,logical,colors,visual)) return false;
++            if (!appendArabicVisualLine(icu,logical,colors,visual,persian)) return false;
+             visual.push_back(u'\n');
+             logical.clear();
+             colors.clear();
+@@ -245,10 +257,10 @@
+             colors.push_back(color);
+         }
+     }
+-    return appendArabicVisualLine(icu,logical,colors,visual) && !visual.empty();
+-}
+-
+-static bool preparePlainMixedArabic(std::u16string_view input,std::u16string &visual) {
++    return appendArabicVisualLine(icu,logical,colors,visual,persian) && !visual.empty();
++}
++
++static bool preparePlainMixedArabic(std::u16string_view input,std::u16string &visual,bool persian) {
+     if (input.empty() || input.size()>0xffff) return false;
+     bool arabic=false;
+     bool ascii=false;
+@@ -264,7 +276,7 @@
+         // Other tokenizer controls and pre-shaped or explicitly directed input remain native.
+         if (unit==u'|' || unit<0x20 || (unit>=0xd800 && unit<=0xdfff) ||
+             (unit>=0xfb50 && unit<=0xfdff) || (unit>=0xfe70 && unit<=0xfeff) ||
+-            (unit>=0x200b && unit<=0x200f) || (unit>=0x202a && unit<=0x202e) ||
++            (unit>=0x200b && unit<=0x200f && !(persian && unit==0x200c)) || (unit>=0x202a && unit<=0x202e) ||
+             (unit>=0x2066 && unit<=0x2069)) return false;
+         const bool current=supportedArabicLetter(unit);
+         paragraphArabic|=current;
+@@ -272,18 +284,19 @@
+         arabic|=current;
+         ascii|=(unit>=u'0' && unit<=u'9') || (unit>=u'A' && unit<=u'Z') || (unit>=u'a' && unit<=u'z');
+     }
+-    if (!arabic || !ascii || (paragraphContent && !paragraphArabic)) return false;
++    if (!arabic || (!persian && !ascii) || (paragraphContent && !paragraphArabic)) return false;
+     static const ArabicIcu icu;
+     if (!icu) return false;
+     for (size_t begin=0;begin<input.size();) {
+         const size_t separator=input.find(u'\n',begin);
+         const size_t end=separator==input.npos?input.size():separator;
+-        if (!appendArabicVisualLine(icu,std::u16string(input.substr(begin,end-begin)),{},visual)) return false;
++        if (!appendArabicVisualLine(icu,std::u16string(input.substr(begin,end-begin)),{},visual,persian)) return false;
+         if (separator==input.npos) break;
+         visual.push_back(u'\n');
+         begin=end+1;
+     }
+-    return visual.size()==input.size();
++    const auto nonJoiners=persian ? std::count(input.begin(),input.end(),char16_t(0x200c)) : 0;
++    return visual.size()==input.size()-nonJoiners;
+ }
+ 
+ static void drawArabicVisualText(const uint16_t *text,void *settings,void *result,void *remaining) {
+@@ -293,7 +306,8 @@
+         std::u16string visual;
+         const std::u16string_view input(reinterpret_cast<const char16_t *>(text),length);
+         const bool color=input.find(u'|')!=input.npos;
+-        if (length<=0xffff && (color?prepareColorArabic(input,visual):preparePlainMixedArabic(input,visual))) {
++        const bool persian=activePersian();
++        if (length<=0xffff && (color?prepareColorArabic(input,visual,persian):preparePlainMixedArabic(input,visual,persian))) {
+             uint32_t limit;
+             memcpy(&limit,static_cast<const unsigned char *>(settings)+0x88,sizeof(limit));
+             if (visual.size()<=limit) {
+@@ -307,6 +321,11 @@
+                 if (!(color?reportedColor:reportedMixed).exchange(true,std::memory_order_relaxed))
+                     fprintf(stderr,color?"[VN language bridge] Arabic color-span renderer selected\n":
+                                          "[VN language bridge] Plain mixed Arabic visual renderer selected\n");
++                static std::atomic<bool> reportedPersianPlain{false},reportedPersianColor{false},reportedPersianZwnj{false};
++                if (persian && !(color?reportedPersianColor:reportedPersianPlain).exchange(true))
++                    fprintf(stderr,"[VN language bridge] Persian visual renderer selected (%s)\n",color?"color":"plain");
++                if (persian && input.find(char16_t(0x200c))!=input.npos && !reportedPersianZwnj.exchange(true))
++                    fprintf(stderr,"[VN language bridge] Persian non-joiner shaped and omitted from drawing\n");
+                 originalDrawText(reinterpret_cast<const uint16_t *>(visual.c_str()),settings,result,remaining);
+                 return;
+             }
+@@ -458,6 +477,12 @@
+     if (arabic && activeLanguageName()==arabic) {
+         if (!reportedArabicLayout.exchange(true,std::memory_order_relaxed))
+             fprintf(stderr,"[VN language bridge] Native RTL renderer activated for ArabicVN\n");
++        return true;
++    }
++    if (activePersian()) {
++        static std::atomic<bool> reportedPersianLayout{false};
++        if (!reportedPersianLayout.exchange(true,std::memory_order_relaxed))
++            fprintf(stderr,"[VN language bridge] Native RTL renderer activated for PersianVN\n");
+         return true;
+     }
+     return originalRTLCheck(manager);
+@@ -590,6 +615,8 @@
+             cache().emplace(name,std::move(item));
+             if (nativeArabicLayout && !strcmp(name,"ArabicVN"))
+                 arabicName.store(result->name,std::memory_order_release);
++            if (nativePersianLayout && !strcmp(name,"PersianVN"))
++                persianName.store(result->name,std::memory_order_release);
+             fprintf(stderr,"[VN language bridge] Metadata ready: %s, index %u\n",name,index);
+             return result;
+         }
+@@ -676,6 +703,13 @@
+                 ![descriptors[@"ArabicVN"][@"guidHex"] isEqualToString:@"9dea4028546743d89ec70efe8dd8d9fa"])
+                 fatal("Unexpected Arabic renderer probe identity");
+             nativeArabicLayout=true;
++        }
++        const id persianRTL=descriptors[@"PersianVN"][@"nativeRTLProbe"];
++        if (persianRTL) {
++            if (CFGetTypeID((__bridge CFTypeRef)persianRTL)!=CFBooleanGetTypeID() || ![persianRTL boolValue] ||
++                ![descriptors[@"PersianVN"][@"guidHex"] isEqualToString:@"de706b7220af7453917d079612bee4ed"])
++                fatal("Unexpected Persian renderer probe identity");
++            nativePersianLayout=true;
+         }
+         prepareNativeTexts();
+     }
+@@ -700,23 +734,24 @@
+         {address(0x100e80d20),(void *)drawArabicVisualText,drawBytes,sizeof(drawBytes),-1,0,nullptr},
+     };
+     char error[256];
+-    const size_t hookCount=nativeArabicLayout ? 9 : 3;
++    const bool rtlLayout=nativeArabicLayout || nativePersianLayout;
++    const size_t hookCount=rtlLayout ? 9 : 3;
+     for (size_t i=0;i<hookCount;i++) if (!vn_prepare_hook(&hooks[i],error,sizeof(error))) fatal(error);
+     originalIndexSetter=(IndexSetter)hooks[0].original;
+     originalNameToGuid=(NameToGuid)hooks[1].original;
+     originalGuidToInfo=(GuidToInfo)hooks[2].original;
+-    if (nativeArabicLayout) originalRTLCheck=(RTLCheck)hooks[3].original;
+-    if (nativeArabicLayout) originalShapeCharacter=(ShapeCharacter)hooks[4].original;
+-    if (nativeArabicLayout) {
++    if (rtlLayout) originalRTLCheck=(RTLCheck)hooks[3].original;
++    if (rtlLayout) originalShapeCharacter=(ShapeCharacter)hooks[4].original;
++    if (rtlLayout) {
+         lineOriginal=(uintptr_t)hooks[5].original;
+         lineCoreAddress=(uintptr_t)address(0x102a87c00+0x150);
+         lineAdvance=(uintptr_t)address(0x100e7f52a);
+     }
+-    if (nativeArabicLayout) {
++    if (rtlLayout) {
+         originalBuildLines=(BuildLines)hooks[6].original;
+         originalPlaceLines=(PlaceLines)hooks[7].original;
+     }
+-    if (nativeArabicLayout) originalDrawText=(DrawText)hooks[8].original;
++    if (rtlLayout) originalDrawText=(DrawText)hooks[8].original;
+     const char *probe=getenv("VN_BRIDGE_PROBE_EXIT");
+     if (probe && !strcmp(probe,"prepare")) {
+         fprintf(stderr,"[VN language bridge] PASS: original executable, descriptors, %zu exact prologues and trampolines\n",hookCount);
