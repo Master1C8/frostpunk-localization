@@ -45351,10 +45351,10 @@
       }
     },
     "nl": {
-      "updatedAt": "2026-11-23",
-      "status": "Complete Dutch draft compiled and reproducible. Coordinator semantic audit in progress.",
+      "updatedAt": "2026-11-24",
+      "status": "Verified local Dutch ZIP, exact installation, scoped runtime and canonical source delivery complete.",
       "scope": "Standard Dutch text and fonts for GOG macOS x86_64 content 1.6.1.",
-      "currentStage": "semantic-audit",
+      "currentStage": "complete",
       "runtimeLanguageId": "DutchVN",
       "runtimeGuidHex": "61b262852b8a4a208b61f8e315d4cc08",
       "autonym": "Nederlands (VN)",
@@ -45559,20 +45559,36 @@
         "source": "passed for declared shared static scope",
         "glossary": "passed with retained evidence",
         "translate-edit": "All 23,475 LANG and four native display dispositions drafted and immediately edited. All 11 special scenes static-verified at draft stage.",
-        "semantic-audit": "16,901 of 23,479 units reviewed across 290 of 402 packets, including all 59 subtitle cues and the four native slots.",
-        "editorial": "not-run",
-        "resources": "not-run for final corpus",
-        "package": "not-run",
-        "runtime": "synthetic picker, Apply, restart and scoped gameplay passed; exact final ZIP not run",
+        "semantic-audit": "All 23,479 units across 402 packets, all 4,418 mandatory regressions, all 1,820 findings adjudicated.",
+        "editorial": "Clean independently verified against the exact packaged target.",
+        "resources": "Corpus bitmap coverage verified before and after exact ZIP installation.",
+        "package": "Exact ZIP verified, installed on a clean clone and read back.",
+        "runtime": "Exact installed ZIP passed scoped picker, Apply, persisted new process, scenario text, HUD, native schedule and efficiency summary checks.",
         "screenshot-upload": "not-applicable to local delivery",
-        "screenshot-review": "Scoped source-pixel crops checked for the picker label and objective. HUD and additional visual surfaces pending.",
-        "delivery": "pending"
+        "screenshot-review": "Objective and small HUD visually inspected. Native 24h and accented efficiency summary also verified through captured text.",
+        "delivery": "Verified package and runtime evidence recorded with the canonical Dutch source changes."
       },
       "runtimeAuthorization": {
         "earlyProbe": "Owner explicitly authorized only the isolated Dutch synthetic copy, in background with sound disabled and no access to normal saves.",
-        "finalExactZip": "not requested yet"
+        "finalExactZip": {
+          "status": "Authorized and executed in scope.",
+          "evidence": {
+            "path": "dist/nl-release-20261124/runtime-authorization.json",
+            "sha256": "8033b43294e298d05f7021c58e7239d78797befeae1cb63e0cb58b0db692473b"
+          },
+          "package": {
+            "path": "dist/nl-release-20261124/frostpunk-nl-vn-1.6.1.zip",
+            "sha256": "d1b28f30b7857d3ce044d6e0a9e20d40e8c959da3dfb1a0593e65cc1c7bfa626"
+          }
+        }
       },
-      "editorialAuthorization": "not requested yet",
+      "editorialAuthorization": {
+        "status": "Owner approved exact eighth independent review.",
+        "scope": {
+          "path": "dist/nl-eighth-review-scope-001/manifest.json",
+          "sha256": "15d4b99230e68155199e788fb3d1609deb66d60ceaec8b1d75b1c98c0d38b677"
+        }
+      },
       "usage": {
         "setupChatThroughMeasurementCutoff": {
           "cutoffUtc": "2026-11-23T06:45:39.637Z",
@@ -45586,7 +45602,7 @@
           },
           "scope": "Preparatory chat usage through the measurement cutoff. Cached input and reasoning are subsets. Subsequent verification and report are outside the cutoff."
         },
-        "additionalModelLaunches": 0,
+        "additionalModelLaunches": 11,
         "chatThroughLatestMeasurementCutoff": {
           "cutoffUtc": "2026-11-23T08:24:56.340Z",
           "cumulativeTokens": {
@@ -45598,27 +45614,31 @@
             "total_tokens": 78734547
           },
           "scope": "Cumulative overlapping chat usage through the complete special-scene gate and first ordinary packet. Cached input and reasoning are subsets. Later checking and reporting are outside the cutoff."
+        },
+        "measuredReviewerAndCoordinatorUsage": {
+          "path": "dist/nl-review-model-usage-through-cycle-eight.json",
+          "sha256": "879b7908eca8a2cd035605bd3750a01d3781bc4de95257db18b82e19a483ab93"
         }
       },
-      "nextAction": "Continue the complete coordinator semantic audit from packet 291. Retain findings against the frozen draft until adjudication.",
+      "nextAction": "No further action for the local Dutch text and font delivery.",
       "configuration": {
         "path": "localization/locales/nl/translation.json",
         "sha256": "a491cb10406206998f9cecad988bd4cd7732f08cf1f6f0e333d974eae67c0876"
       },
       "draft": {
-        "status": "Complete LANG and native translation draft with immediate editing; full semantic audit pending",
+        "status": "Rebuilt from final adjudicated inputs and matched the accepted installed target.",
         "sourceOnlyCompilerControl": {
           "path": "dist/nl-source-only-compiler-20261123/verification.json",
           "sha256": "37cf57faafa66f1c1aa822c855d56121d9e2a510a7af0793a33b9e3c4d75220d"
         },
         "compilerCommand": "PYTHONPATH=tools python3 -B -c \"from build_es419_draft import main; main('nl', 'translation.json')\" --output <fresh-dist-directory>",
         "compiledLang": {
-          "path": "dist/nl-ordinary-342-final-20261123/draft-792e7e24bde74adf.lang",
-          "sha256": "792e7e24bde74adfe233a51f8734bc180c0cd804a593a89a0bb54d850003f100"
+          "path": "dist/nl-seventh-delta-preview-001/overlay-build/draft-5877ee9cb5c8930f.lang",
+          "sha256": "5877ee9cb5c8930fb4a18e7ca25e9e4db27507ade98747321a48e8d0d369f17a"
         },
         "compilation": {
-          "path": "dist/nl-ordinary-342-final-20261123/verification.json",
-          "sha256": "e7cb28fb7e06d4c2f791b5315c053a25dc08b65a6b64914b11a4dadee89b1f07"
+          "path": "dist/nl-seventh-combined-source-verification/build/verification.json",
+          "sha256": "91c1e333285c5c44080072b11f6788e011f946219ab3e770655756b97fb7ba2b"
         },
         "batches": 342,
         "dispositions": 23475,
@@ -45643,7 +45663,7 @@
           "cues": 59,
           "sheet": {
             "path": "localization/locales/nl/subtitles/intro-cues.json",
-            "sha256": "ec5ff5b348903484624f31ed1784be9d29a284448eac6da7a4494b1a5208a799"
+            "sha256": "992d9a73ee92dbe021b7e2a33a670a9e08664c96d63e8457985be86308972560"
           },
           "runtime": "not-run"
         },
@@ -45666,7 +45686,7 @@
         "dynamicFieldsTotal": 1351,
         "specialSceneDecisionGate": {
           "path": "localization/locales/nl/special-cases/decisions.json",
-          "sha256": "a8233225e7fab1380837bab8a2276bc2872dea963a7091f0e333773a7339665d"
+          "sha256": "a92f17b97be8771b52c79a3f7c4e19c1cdf743ace29f3ee219e537997a09b3f7"
         },
         "ordinaryDispositions": 21192,
         "ordinaryPlaceNameDependencies": {
@@ -46201,7 +46221,8 @@
         "nativeVerification": {
           "path": "localization/locales/nl/native-text/static-verification.json",
           "sha256": "a9d375e05338cca1d3772def4b17ce1665caa24ef8a92a5edd48e7980d10060a"
-        }
+        },
+        "wholeValueLocksVerified": 804
       },
       "semanticAudit": {
         "baseline": {
@@ -46211,9 +46232,9 @@
         "sourceUnits": 23479,
         "packets": 402,
         "mandatoryRegressions": 4418,
-        "reviewedUnits": 16901,
-        "reviewedPackets": 290,
-        "nextPacket": 291,
+        "reviewedUnits": 23479,
+        "reviewedPackets": 402,
+        "nextPacket": null,
         "receipts": [
           {
             "path": "localization/locales/nl/audit/semantic-001-intros-native-and-building-labels.json",
@@ -46418,10 +46439,261 @@
           {
             "path": "localization/locales/nl/audit/semantic-051-safe-routes-and-refugee-sites.json",
             "sha256": "9fdb98f413bf875b9872a97969aff502d3d4ddf3639f267ffdd3fa3206e4ee7c"
+          },
+          {
+            "path": "localization/locales/nl/audit/semantic-052-wrecks-and-frostland-rescues.json",
+            "sha256": "5df24121e0f67e6205ec5a30d4523d0b13bb55ee2d694a29e7d1e44f333248d3"
+          },
+          {
+            "path": "localization/locales/nl/audit/semantic-053-new-manchester-and-winterhome-sites.json",
+            "sha256": "da06fdc1c2d8c12450187972a1ec5b6ff660ce3a477c703911ba70fe9c8a29b4"
+          },
+          {
+            "path": "localization/locales/nl/audit/semantic-054-shared-frostland-scouting.json",
+            "sha256": "031c2d862c7cf43a62130b4c6a9a2e211bcd27cac5ef133fdda689ba35cc32a6"
+          },
+          {
+            "path": "localization/locales/nl/audit/semantic-055-endless-landmarks-and-salvage.json",
+            "sha256": "1f5e56cebddcb3930377943d2f8328d57af887fcd67ad27c62fb77fdc4fea893"
+          },
+          {
+            "path": "localization/locales/nl/audit/semantic-056-endless-survivors-and-expeditions.json",
+            "sha256": "35c539b8b4e6372926955d91a98c8ed6de76465f9e7886022a473d935ddc0ae8"
+          },
+          {
+            "path": "localization/locales/nl/audit/semantic-057-expeditions-interface-and-archive.json",
+            "sha256": "d7630e4e69a64074de4d8c8104f9f35f040c4e993a18b77f3c813522f680dee7"
+          },
+          {
+            "path": "localization/locales/nl/audit/semantic-058-archive-letters-and-settlement-improvements.json",
+            "sha256": "556eb68364fad232f34156b18277bab30339c772b5a8d5e2506cd45b64710a12"
+          },
+          {
+            "path": "localization/locales/nl/audit/semantic-059-trade-and-base-tutorials.json",
+            "sha256": "880fbb67d2e9237bd7e2d7ff41d77858224e4f40e35f9c051f25ceaf5e495b3f"
+          },
+          {
+            "path": "localization/locales/nl/audit/semantic-060-tutorials-and-early-voices.json",
+            "sha256": "ca7d59f4146efb84fce222b46700e10d3aeae3aae957b16359192bc03f70f303"
+          },
+          {
+            "path": "localization/locales/nl/audit/semantic-061-citizen-voices-and-londoners.json",
+            "sha256": "79183f333ce35f7f3a764c0854a297290891edb36babe166d7734c827efbd3c9"
+          },
+          {
+            "path": "localization/locales/nl/audit/semantic-062-morning-and-leadership-reactions.json",
+            "sha256": "22fa8de388051b09859ad470a5813df40859d2f659cee811655da1449d9d9b7f"
+          },
+          {
+            "path": "localization/locales/nl/audit/semantic-063-faith-order-and-labour-reactions.json",
+            "sha256": "88435c5418eaad9f952127d2cd0011056c687c0bbbd6a6f5cd6e53e749f1b49c"
+          },
+          {
+            "path": "localization/locales/nl/audit/semantic-064-builders-labour-and-rescue-voices.json",
+            "sha256": "cad768cf02c8ec9507a706d4de8290e7c0a470543316cd7a3971e0409bb0d65a"
+          },
+          {
+            "path": "localization/locales/nl/audit/semantic-065-rescue-and-construction-reactions.json",
+            "sha256": "c7d2ec4cabc042b26114c72588ff466264d50ec703c1736b7d0963ee99257a61"
+          },
+          {
+            "path": "localization/locales/nl/audit/semantic-066-accidents-and-scenario-reactions.json",
+            "sha256": "417efc8836c41ef3acbea9c88648af642da2a856fd86b8bf466b2e180710be3e"
+          },
+          {
+            "path": "localization/locales/nl/audit/semantic-067-scenario-dilemmas-and-city-law-voices.json",
+            "sha256": "bcfa715fab59a3fdda0a787a737d3814afe91036cd93a58e7f4eaeee9f277f60"
+          },
+          {
+            "path": "localization/locales/nl/audit/semantic-068-winterhome-evacuation-voices.json",
+            "sha256": "feb1ec91a4288345d61aeecb9bf7afb2bd19dde004423a7da1ca9258c30df1fd"
+          },
+          {
+            "path": "localization/locales/nl/audit/semantic-069-winterhome-and-citizen-statuses.json",
+            "sha256": "01625c57b139ecc16ffab134267ded3f9dd95447d81d36bacee7c5ec8018ff0e"
+          },
+          {
+            "path": "localization/locales/nl/audit/semantic-070-objectives-and-research.json",
+            "sha256": "5755f42ff6f0b217edf291bd8e534b12bf634773ca1c75d69a22e40924c99ea7"
+          },
+          {
+            "path": "localization/locales/nl/audit/semantic-071-research-and-endgame-interface.json",
+            "sha256": "789b0b0b30cadfe14492f862ca46eeee1c6094fac5f97967c3ebb3f6b77fc116"
+          },
+          {
+            "path": "localization/locales/nl/audit/semantic-072-scenario-and-difficulty-labels.json",
+            "sha256": "d6b86620923631be5f7df6f18ccc2c29af0c5e9bd018bc73c2de3b0f0b3e8a1e"
+          },
+          {
+            "path": "localization/locales/nl/audit/semantic-073-menus-and-patch-history.json",
+            "sha256": "1bd93bb43190abf444bda6314aaae46efad2914376e9d9ca39670efbb904a694"
+          },
+          {
+            "path": "localization/locales/nl/audit/semantic-074-construction-and-economy.json",
+            "sha256": "cff9ca42058a412745fa1afaceb291e8353f0745c58285b2389ef6b905e06638"
+          },
+          {
+            "path": "localization/locales/nl/audit/semantic-075-alerts-photo-mode-and-reports.json",
+            "sha256": "4d0b8590c19518b5ce8d6c528e2edb1de0039a7fc14d840b2a4c68d93cc8c534"
+          },
+          {
+            "path": "localization/locales/nl/audit/semantic-076-laws-technology-and-selection-panels.json",
+            "sha256": "90de4c052cd9d49438bd121f619854b74da6e34dade38c5fb4c09e54ca37821a"
+          },
+          {
+            "path": "localization/locales/nl/audit/semantic-077-expeditions-and-generator-controls.json",
+            "sha256": "11abddb366b4d2c3f9636c990146f15a8b4efd4d42ee65a32806e74c2bdf07f0"
+          },
+          {
+            "path": "localization/locales/nl/audit/semantic-078-workforce-and-production.json",
+            "sha256": "132c28473c5994802b03859c7b31492e8bdc8bd0d055bbd4b291ccc4b8ff83eb"
+          },
+          {
+            "path": "localization/locales/nl/audit/semantic-079-building-tabs-and-controls.json",
+            "sha256": "19a634063fd6a43a1ad2ef7e177dfd2f8665185494f817daebc01a078edfcf52"
+          },
+          {
+            "path": "localization/locales/nl/audit/semantic-080-final-tooltips-and-map.json",
+            "sha256": "54682059b14ddfb69fc64309283afe830a982d4e171cd0ba1ae4a3b0dd61ab8c"
           }
         ],
-        "readingCoverage": "partial",
-        "adjudication": "pending"
+        "readingCoverage": "complete",
+        "adjudication": {
+          "verification": {
+            "path": "dist/nl-semantic-correction-preview/corrections.json",
+            "sha256": "5dc73632e4f0d7d96c913040ac10df9e8f5f3aedf3f5aaf4ba4f287fea2e78f0"
+          },
+          "findingsDecided": 1820,
+          "pendingFindings": 0
+        },
+        "verification": {
+          "path": "dist/nl-coordinator-audit-verification.json",
+          "sha256": "7c481c0058e670a3edf2472edda6f814a422a10b3cd75e6602edfb7c7027c5b1"
+        }
+      },
+      "candidate": {
+        "target": {
+          "path": "dist/nl-seventh-delta-preview-001/overlay-build/draft-5877ee9cb5c8930f.lang",
+          "sha256": "5877ee9cb5c8930fb4a18e7ca25e9e4db27507ade98747321a48e8d0d369f17a"
+        },
+        "native": {
+          "path": "localization/locales/nl/native-text/authored.json",
+          "sha256": "866f49b54b25b614a241118e5506a1b3d20c9b5e6009e9aef97808a262c0e67d"
+        },
+        "sourceRebuild": {
+          "path": "dist/nl-seventh-combined-source-verification/verification.json",
+          "sha256": "e8f02f916d0cf7b12bcb739f5a684ec8ff5639f4182ccd1200d902c0df318a76"
+        },
+        "fontCoverage": {
+          "path": "dist/nl-seventh-delta-preview-001/font-coverage.json",
+          "sha256": "4c7ee1038cf6926f260730b9cdb6f3cf373d947b473778193a6ef68e7091964f"
+        },
+        "releaseBinding": {
+          "path": "dist/nl-seventh-delta-preview-001/release-binding.json",
+          "sha256": "d84428399672ada1d43c603913aa077ff5e00a79ca71af77d92185087917a986"
+        },
+        "installerInputs": {
+          "path": "dist/nl-seventh-delta-preview-001/installer-input-replay.json",
+          "sha256": "111f1e5dd56938f235282151e1e6bfb43c676735907647a994bb2cd4c3a12e22"
+        },
+        "runtimeContract": {
+          "path": "dist/nl-seventh-delta-preview-001/visual-runtime-contract.json",
+          "sha256": "e72f4d18fcc20634df1ade8babddb84c3a9353b470440f7f63f078269bf59fa8"
+        },
+        "reviewScope": {
+          "path": "dist/nl-eighth-review-scope-001/manifest.json",
+          "sha256": "15d4b99230e68155199e788fb3d1609deb66d60ceaec8b1d75b1c98c0d38b677"
+        },
+        "reviewInputReplay": {
+          "path": "dist/nl-eighth-review-scope-001/source-target-replay.json",
+          "sha256": "94db5137d1c4b05ffbf8078cab9120a560609ea8748a35d23208dcf28d7e8070"
+        },
+        "finalPackage": {
+          "path": "dist/nl-release-20261124/build.json",
+          "sha256": "16e0195e2b7cfe4c4fdc121e32def5271d3cb76de05d4e04075c4af251cf4bae"
+        },
+        "finalRuntime": {
+          "path": "dist/nl-release-20261124/runtime-verification.json",
+          "sha256": "a0877969e21f4708d8fccae185c235dc9f79feb82a82323cf0696f6c0b8c37f9"
+        }
+      },
+      "independentEditorialReview": {
+        "acceptance": {
+          "path": "dist/nl-independent-eighth-review/editorial-acceptance.json",
+          "sha256": "d675e72ca9875a7c88dedf640af3ec9b40313e00f86a6a74fab465df2e90e197"
+        },
+        "verification": {
+          "path": "dist/nl-independent-eighth-review/cycle-008-verification.json",
+          "sha256": "8f7c9860752916dddcad4775241e4faa0825c93946effd56e871ff60afa6fb17"
+        },
+        "closureChainNewestFirst": [
+          {
+            "path": "dist/nl-eighth-review-scope-001/manifest.json",
+            "sha256": "15d4b99230e68155199e788fb3d1609deb66d60ceaec8b1d75b1c98c0d38b677"
+          },
+          {
+            "path": "dist/nl-seventh-review-scope-001/manifest.json",
+            "sha256": "934637c1855fde05d78995214b2ace8154dec933af4f89e2f4af8d5998ec5845"
+          },
+          {
+            "path": "dist/nl-sixth-review-scope-001/manifest.json",
+            "sha256": "ac6f770767f84b4a74695b4eaf269bd9c5f83e515a0cb1ca96e3321261044c5e"
+          },
+          {
+            "path": "dist/nl-fifth-review-scope-001/manifest.json",
+            "sha256": "6a195738ba1c80340d528b4b51f89496b09c410a350e9a49a17dce77d586fadd"
+          },
+          {
+            "path": "dist/nl-fourth-review-scope-001/manifest.json",
+            "sha256": "32940fd68a8865aecf96236b119c3b2ec324947e9b3d16ce353a2935d3d37d42"
+          },
+          {
+            "path": "dist/nl-third-review-scope-002/manifest.json",
+            "sha256": "85498256e35f80c4e57cde117725da990ca3bd73faf18eddb14048e5ef8c9405"
+          },
+          {
+            "path": "dist/nl-independent-delta-scope-002/manifest.json",
+            "sha256": "77e0578170c8b841a3cde6266c0346484f10d81ac203ef39cc9b495dc5230f3d"
+          },
+          {
+            "path": "dist/nl-editorial-closure-preview/manifest.json",
+            "sha256": "5c00bd02a63d12a9eb020205cd2885e2581103f0eaaa023a44d618920a779496"
+          }
+        ]
+      },
+      "fontCorpusCoverage": {
+        "receipt": {
+          "path": "dist/nl-seventh-delta-preview-001/font-coverage.json",
+          "sha256": "4c7ee1038cf6926f260730b9cdb6f3cf373d947b473778193a6ef68e7091964f"
+        },
+        "installedReceipt": {
+          "path": "dist/nl-release-20261124/installation-test/corpus-font-coverage.json",
+          "sha256": "8de27503a5467aee230f671c74f9dc28d2a0d47eaccb37012f7fa8289cd9a1eb"
+        }
+      },
+      "finalPackage": {
+        "package": {
+          "path": "dist/nl-release-20261124/frostpunk-nl-vn-1.6.1.zip",
+          "sha256": "d1b28f30b7857d3ce044d6e0a9e20d40e8c959da3dfb1a0593e65cc1c7bfa626"
+        },
+        "checksum": {
+          "path": "dist/nl-release-20261124/frostpunk-nl-vn-1.6.1.zip.sha256",
+          "sha256": "8856a4f9b6c63b5f5b16091cda2a79c2e55f9676089999494449946d2f7e23e8"
+        },
+        "installationReadBack": {
+          "path": "dist/nl-release-20261124/installation-test/receipt.json",
+          "sha256": "0e81bd307b7dc9d2573dde221fce295efe72825ae200b77531162c4bc452e6c9"
+        },
+        "packageManifestSha256": "05a8c26101b06f43542f540c84346156fb34eedf29eebcd0eed82d6b27435bd8",
+        "packageSize": 160805012,
+        "build": {
+          "path": "dist/nl-release-20261124/build.json",
+          "sha256": "16e0195e2b7cfe4c4fdc121e32def5271d3cb76de05d4e04075c4af251cf4bae"
+        }
+      },
+      "finalRuntime": {
+        "path": "dist/nl-release-20261124/runtime-verification.json",
+        "sha256": "a0877969e21f4708d8fccae185c235dc9f79feb82a82323cf0696f6c0b8c37f9"
       }
     },
     "fa": {
