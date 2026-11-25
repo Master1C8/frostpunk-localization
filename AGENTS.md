@@ -79,6 +79,19 @@ generic-policy link, when checking current roster coverage.
 
 ## Shared source preparation across locales
 
+For the parallel text-only locales `fil`, `el`, `bg`, `sr`, `sw`, and `he`,
+replay partial text checks with `python3 -B tools/verify_partial_locale_text.py
+<locale> --output dist/<new-check-directory>`. Use each locale's saved handoff
+and stable-ID receipt to resume at the next complete packet. Verify input size
+at packet boundaries and use supported context compaction or an already
+authorized fresh-context continuation when the shared threshold is reached.
+The partial verifier uses the shared text parser and preservation functions
+and writes its receipt only under the supplied new directory.
+For text-only work, skip the shared `validate_source.py --preservation-only`
+entry point because it checks bitmap census metadata and writes the shared
+preservation receipt. Regression: replaying Serbian validates LANG and native
+text without reading the font census or changing the shared receipt.
+
 Prepare and verify the source inventory, assets and special scenes once per
 supported game build. For GOG macOS 1.6.1, reuse the canonical ordered English
 LANG inventory and native display inventory, the extracted assets, and
