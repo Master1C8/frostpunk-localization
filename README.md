@@ -16,6 +16,7 @@ remain unverified. Historical progress notes below retain their original limits.
 - Current status: [CHECKPOINT.json](localization/CHECKPOINT.json).
 - English glossary: [glossary.json](localization/glossary/glossary.json), with [review report](localization/glossary/REPORT.md).
 - Runtime checkpoint: [REPORT.md](localization/probe/runtime-control-20261029/REPORT.md).
+- Screenshot QA: [13-frame capture runbook](localization/qa/SCREENSHOT-RUNBOOK.md) and [capture standard revision 4](localization/qa/screenshot-standard-v4.json).
 - Hidden VN Revival card: record 22, slug `frostpunk`.
 
 The current delivery adds **Русский (VN)** as an independent GUID language.

@@ -1,0 +1,365 @@
+{
+  "schemaVersion": 1,
+  "kind": "frostpunk-vn-visual-capture-standard",
+  "revision": 4,
+  "game": "Frostpunk",
+  "distribution": "GOG macOS x86_64",
+  "contentVersion": "1.6.1",
+  "previousStandard": {
+    "path": "localization/qa/screenshot-standard.json",
+    "revision": 3,
+    "sha256": "0f2329ed8469888c3f15525e96e8698e8cea23dd431097c7d09dfd513ff194b4"
+  },
+  "runbook": "localization/qa/SCREENSHOT-RUNBOOK.md",
+  "coreSlots": [
+    {
+      "order": 1,
+      "slug": "main-menu",
+      "scene": "Main menu after a fresh restart in the selected language. Retain the New Home preset and use the normal Settings/Load menu state.",
+      "checks": [
+        "menu text and locale",
+        "button sizing",
+        "long uppercase labels",
+        "accent and glyph shape",
+        "leading and final characters"
+      ]
+    },
+    {
+      "order": 2,
+      "slug": "graphics-settings",
+      "scene": "Settings > Graphics, normal resolution view. Keep the same scroll position and show the resolution, render scale and graphics quality rows together.",
+      "checks": [
+        "long labels and values",
+        "alignment and clipping",
+        "mixed numerals and Latin abbreviations",
+        "small font and fallback"
+      ]
+    },
+    {
+      "order": 3,
+      "slug": "scenario-opening",
+      "scene": "Start A New Home from the same disposable starting profile, difficulty and unlock state. Capture the opening survival panel before dismissal.",
+      "checks": [
+        "long paragraphs, line order and wrap",
+        "paragraph spacing and alignment",
+        "ascenders, descenders and diacritics",
+        "last line and dismissal label"
+      ]
+    },
+    {
+      "order": 4,
+      "slug": "idle-workforce-tooltip",
+      "scene": "Dismiss the opening panel, pause at the beginning of the starting city and hover the idle workforce indicator. Save after the matching tooltip appears.",
+      "checks": [
+        "small dynamic label",
+        "digit and fraction order",
+        "punctuation and spaces",
+        "tooltip width and alignment with HUD"
+      ]
+    },
+    {
+      "order": 5,
+      "slug": "opening-objective-hud",
+      "scene": "From the same paused city state, dismiss the tooltip and leave the starting coal and generator objective tracker expanded. Keep the clock and top resource bar in frame.",
+      "checks": [
+        "objective fixed labels and dynamic counters",
+        "line breaks and width",
+        "small HUD and date/clock glyphs",
+        "fallback and clipping"
+      ]
+    },
+    {
+      "order": 6,
+      "slug": "last-autumn-scenario-start",
+      "scene": "Open the The Last Autumn scenario start screen and stop at the final Start Scenario step. Bind the Builders scenario, difficulty and same transition state.",
+      "checks": [
+        "DLC-specific text and long buttons",
+        "text wrap",
+        "correct scenario name and layout"
+      ]
+    },
+    {
+      "order": 7,
+      "slug": "last-autumn-intro-subtitle",
+      "scene": "Capture the first subtitle cue of The Last Autumn, track Builders, source interval 00:00:03–00:00:10. Capture at a stable midpoint and prove playback after the cue separately.",
+      "checks": [
+        "subtitle centering and wrap",
+        "safe margins and last characters",
+        "readability against the video"
+      ]
+    },
+    {
+      "order": 8,
+      "slug": "city-event-dialogue",
+      "scene": "A New Home, first guarded city event after the opening. Capture the localized heading, body and confirmation button before dismissing it.",
+      "checks": [
+        "multiline event text",
+        "paragraph spacing and button fit",
+        "no missing final line or visible markup"
+      ]
+    },
+    {
+      "order": 9,
+      "slug": "staffed-workplace-panel",
+      "scene": "A New Home, select the same staffed workplace after reaching the guarded route state. Capture the title, staffing controls, numbers and schedule area together.",
+      "checks": [
+        "dense operational UI",
+        "small numbers and labels",
+        "geometry of value and button columns"
+      ]
+    },
+    {
+      "order": 10,
+      "slug": "book-of-laws-adaptation",
+      "scene": "A New Home, open Book of Laws and select Adaptation. Show the active tab and full law tree from the same fresh scenario state.",
+      "checks": [
+        "active tab and labels",
+        "node widths and line breaks",
+        "script shape and spacing inside small nodes"
+      ]
+    },
+    {
+      "order": 11,
+      "slug": "frostland-expedition-site",
+      "scene": "The Fall of Winterhome, day 2, paused at the same disposable save with the scouts at Weather Station. Open the Frostland site card before pressing Explore. Keep the map, location name, description, possible findings and Explore button in view.",
+      "checks": [
+        "expedition site name and casing",
+        "complete multiline site description",
+        "possible-findings label and payload",
+        "Explore button and field edges",
+        "small text, wrapping and spacing over the map",
+        "mixed RTL/LTR where applicable"
+      ],
+      "knownSourceTextIds": [
+        "english.lang:17394"
+      ]
+    },
+    {
+      "order": 12,
+      "slug": "technology-tree",
+      "scene": "A New Home, open the Technology Tree after staffing the same Workshop in both disposable profiles. Capture the Heating tab with the complete visible tree and no detail panel.",
+      "knownSourceTextIds": [
+        "english.lang:22631",
+        "english.lang:22625"
+      ],
+      "checks": [
+        "visible tree layout and tabs",
+        "node labels and row spacing",
+        "locked and available node legibility"
+      ]
+    },
+    {
+      "order": 13,
+      "slug": "heaters-technology-description",
+      "scene": "From that Heating tab, select Heaters and show the full description and research requirements before starting research.",
+      "knownSourceTextIds": [
+        "english.lang:21738",
+        "english.lang:21739"
+      ],
+      "checks": [
+        "full description and title",
+        "cost, duration and mixed numerals",
+        "wrap, margins and Start button fit"
+      ]
+    }
+  ],
+  "naming": {
+    "native": "<site-locale>-<two-digit-order>-<slug>.png",
+    "preview": "same base name as WebP",
+    "separation": "Keep native originals, preview copies, result records and optional diagnostics in separate folders.",
+    "referenceDiagnostic": "Preserve a historical lossy source in its actual format. It illustrates the slot but is ineligible for the native PNG review manifest."
+  },
+  "sameRoute": {
+    "scenario": "A New Home",
+    "state": "Disposable clean opening profile, beginning of the city, paused for HUD and tooltip",
+    "nativeWindowPixels": [
+      2560,
+      1656
+    ],
+    "capture": "Native game-window PNG, unannotated. Match window size, render scale, HUD scale and text-affecting settings. Evidence with different geometry belongs in a separately labeled comparison series.",
+    "guard": "Prove locale after Apply and fresh restart. Before each transition prove the current screen and the intended next state. Record and stop on unexpected state.",
+    "scenarios": {
+      "slots01To05And08To10": "A New Home",
+      "slots06To07": "The Last Autumn (Builders)",
+      "slot11": "The Fall of Winterhome, Weather Station",
+      "slots12To13": "A New Home, staffed Workshop, Heating tab"
+    }
+  },
+  "captureEvidence": [
+    "locale/runtime ID",
+    "package and font/renderer hashes",
+    "game build",
+    "window dimensions and settings",
+    "scenario profile/save hash",
+    "screen marker and stable visible field IDs",
+    "source PNG hash",
+    "capture method",
+    "restoration and process exit"
+  ],
+  "review": {
+    "previewMaxEdge": 1280,
+    "webpQuality": 80,
+    "upscale": false,
+    "imagesPerAuthorizedContext": 2,
+    "checks": [
+      "layout",
+      "glyphs and readability",
+      "locale and content",
+      "contamination",
+      "RTL and mixed runs where applicable"
+    ],
+    "readability": "Use a source-pixel crop for uncertain details and record source PNG hash and crop bounds.",
+    "acceptance": "Review every native slot. Keep capture and human visual judgments separate; any unresolved slot remains needs-review.",
+    "requiredCoreCount": 13
+  },
+  "extendedChecks": [
+    {
+      "slug": "language-picker",
+      "when": "All new bindings or picker atlas changes",
+      "scene": "Capture the target row with adjacent labels. Record Apply, restart persistence and the guarded return to the menu separately."
+    },
+    {
+      "slug": "main-intro-subtitle",
+      "when": "Subtitles or shaping changes",
+      "scene": "Main scenario cue with a long line or two lines pinned by track, cue index and native time. Confirm continuation after the cue."
+    },
+    {
+      "slug": "native-work-hours",
+      "when": "Native labels or patch/renderer changes",
+      "scene": "Staffed workplace schedule. Record the actual translated hours label, neighboring digits and window geometry."
+    },
+    {
+      "slug": "mixed-direction-paragraph",
+      "when": "RTL language and core frames lack a text-rich mixed-direction example",
+      "scene": "Pin an actual complete game paragraph with stable IDs, Latin text, a date or digits, punctuation, mixed runs and any styled spans. Inspect logical order, shaped order and line breaks."
+    },
+    {
+      "slug": "font-cluster-detail",
+      "when": "Thai, Indic, CJK or combining-mark path needs further exercise",
+      "scene": "Add a stable, text-rich full frame for the affected path; add source-pixel crops only when a reduced view is ambiguous."
+    }
+  ],
+  "fixtures": {
+    "winterhomeDay2": {
+      "path": "localization/runtime/ro-uppercase-numeric-trail-resume-20261124/home/Library/Application Support/11bitstudios/Frostpunk/Default/saves/autosave.save",
+      "sha256": "3ae8f5f5ef81aea0b5044aabea8f1e0a851e42a4b0adeadc921165295afb5727",
+      "availability": "local runtime fixture; copy only into a disposable profile"
+    },
+    "lastAutumnIntro": {
+      "track": "Builders",
+      "cue": 1,
+      "sourceStartSeconds": 3,
+      "sourceEndSeconds": 10,
+      "referenceTimeSeconds": 6.667
+    },
+    "technology": {
+      "sourceKey": "Technologies/BoilerUpgrade1",
+      "label": "Heaters",
+      "tabSourceId": "english.lang:22625",
+      "titleSourceId": "english.lang:21739",
+      "descriptionSourceId": "english.lang:21738"
+    }
+  },
+  "verifiedLocalComparison": {
+    "variants": {
+      "ru-official": {
+        "runtimeId": "Russian",
+        "resource": "russian.lang",
+        "sha256": "e2eee2ca4c4842696907416ec01510a47aa1f07f61c8e21412e6dcf4ba850c5d",
+        "matchesUnmodifiedInstalledSource": true
+      },
+      "ru-vn": {
+        "runtimeId": "RussianVN",
+        "guid": "9ec3af356d50f95ba76987a94fb4b852",
+        "selectorLabel": "Русский (VN)",
+        "resource": "russian-vn.lngp",
+        "sha256": "d56db466a782ec612b01cce9d3db7bebf97813ce79cebd4e48b91af04c80aa74"
+      }
+    },
+    "package": {
+      "path": "dist/hi-local-delivery-20261125/frostpunk-hi-vn-1.6.1.zip",
+      "sha256": "d628a01f45543b385731ff5744f7172ecedce4efbbf3d983111c06a66ea3f361"
+    },
+    "index": {
+      "path": "dist/russian-visual-comparison-20261125/capture-index.json",
+      "sha256": "d3df07a11701a4c6b1b810232711bb80ea111f1d48f3233a53f6b5d1bbc23a50"
+    },
+    "pairCount": 13,
+    "originalsVerified": 26,
+    "status": "capture-pass-review-pending",
+    "technologyFrames": [
+      {
+        "variant": "ru-official",
+        "runtimeId": "Russian",
+        "order": 12,
+        "original": {
+          "path": "dist/russian-visual-comparison-20261125/ru-official/originals/ru-12-technology-tree.png",
+          "sha256": "537e9f70af176a13d36743bb6c92c16972ab824e7220e9b2b0ca8782c0439b28"
+        },
+        "routeEvidence": {
+          "path": "localization/runtime/russian-pair-official-technology-4-20261125/technology-complete.json",
+          "sha256": "158cd86504171e2d5f94968e04a6af534af06027ba3528a6503c35ecc88dfd3f"
+        },
+        "stoppedProcess": {
+          "path": "localization/runtime/russian-pair-official-technology-4-20261125/process-final.json",
+          "sha256": "1b0855b74385d7db58d24cd2877b01f68880838120c870149dc7380a835fa776"
+        },
+        "visualReview": "pending"
+      },
+      {
+        "variant": "ru-official",
+        "runtimeId": "Russian",
+        "order": 13,
+        "original": {
+          "path": "dist/russian-visual-comparison-20261125/ru-official/originals/ru-13-heaters-technology-description.png",
+          "sha256": "bb3c19353e153b8be5bef4f1e8bd2c12ac8ba7f5b81c5023a8b890f08e8791bc"
+        },
+        "routeEvidence": {
+          "path": "localization/runtime/russian-pair-official-technology-4-20261125/technology-complete.json",
+          "sha256": "158cd86504171e2d5f94968e04a6af534af06027ba3528a6503c35ecc88dfd3f"
+        },
+        "stoppedProcess": {
+          "path": "localization/runtime/russian-pair-official-technology-4-20261125/process-final.json",
+          "sha256": "1b0855b74385d7db58d24cd2877b01f68880838120c870149dc7380a835fa776"
+        },
+        "visualReview": "pending"
+      },
+      {
+        "variant": "ru-vn",
+        "runtimeId": "RussianVN",
+        "order": 12,
+        "original": {
+          "path": "dist/russian-visual-comparison-20261125/ru-vn/originals/ru-12-technology-tree.png",
+          "sha256": "8b855b87233139f94cc5fe5e848df33cef95c1195c296b8295f685956ab26058"
+        },
+        "routeEvidence": {
+          "path": "localization/runtime/russian-pair-vn-technology-3-20261125/technology-complete.json",
+          "sha256": "7452c0e5e4ab6c802ca4f922ee5a3a99f7b6b576f43d765d5753e6724e8c4ce7"
+        },
+        "stoppedProcess": {
+          "path": "localization/runtime/russian-pair-vn-technology-3-20261125/process-final.json",
+          "sha256": "c65072059b198bff56ca0a6058c1762775c58e1616fad958f639825933d61bfd"
+        },
+        "visualReview": "pending"
+      },
+      {
+        "variant": "ru-vn",
+        "runtimeId": "RussianVN",
+        "order": 13,
+        "original": {
+          "path": "dist/russian-visual-comparison-20261125/ru-vn/originals/ru-13-heaters-technology-description.png",
+          "sha256": "c1b12081ff100bef86eafe57f25d5a207f1f9bcae3f45cb7228615b82ac90d83"
+        },
+        "routeEvidence": {
+          "path": "localization/runtime/russian-pair-vn-technology-3-20261125/technology-complete.json",
+          "sha256": "7452c0e5e4ab6c802ca4f922ee5a3a99f7b6b576f43d765d5753e6724e8c4ce7"
+        },
+        "stoppedProcess": {
+          "path": "localization/runtime/russian-pair-vn-technology-3-20261125/process-final.json",
+          "sha256": "c65072059b198bff56ca0a6058c1762775c58e1616fad958f639825933d61bfd"
+        },
+        "visualReview": "pending"
+      }
+    ]
+  }
+}

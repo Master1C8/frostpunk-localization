@@ -77,6 +77,16 @@ not every IEC telegram sender; adult and child-inclusive Mine voices stay distin
 Use the versioned source-selection decision and full case evidence, not a bare
 generic-policy link, when checking current roster coverage.
 
+## Localization screenshot QA
+
+For screenshot capture, review, or resumption, open
+[the Frostpunk screenshot runbook](localization/qa/SCREENSHOT-RUNBOOK.md)
+and [capture standard revision 4](localization/qa/screenshot-standard-v4.json).
+The standard has 13 numbered scenes, including the Technology Tree and
+Heaters description. Reuse the same guarded route, disposable profile inputs,
+and native window settings across locales. Confirm current authorization before
+launch and keep native capture evidence separate from visual judgments.
+
 ## Shared source preparation across locales
 
 For the parallel text-only locales `fil`, `el`, `bg`, `sr`, `sw`, and `he`,
