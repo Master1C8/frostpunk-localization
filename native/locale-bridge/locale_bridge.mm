@@ -228,6 +228,66 @@ static bool originalExecutable() {
            !strcmp(hex,"e0998be72b476dcae6c562a90a7fcb2d6b136a7723e41128dbe449b9a3ad1adb");
 }
 
+using ProductionFloat = void (*)(const unsigned char *, void *);
+using ProductionLocalize = void (*)(void *, void *, void *);
+static ProductionFloat originalProductionFloat;
+static ProductionLocalize originalProductionLocalize;
+static thread_local bool localizingProductionPotential;
+
+static bool russianProductionRate(uintptr_t caller, bool inProductionPotential, const std::string &locale) {
+    return locale == "RussianVN" &&
+        (caller == 0x10094ca84 || (caller == 0x100d6c2c0 && inProductionPotential));
+}
+
+static bool localizeAppendedDecimal(char16_t *text, int32_t oldLength, int32_t newLength, int16_t precision) {
+    if (!text || precision <= 0 || oldLength < 0 || newLength <= oldLength ||
+        newLength - oldLength >= 30 || precision >= newLength - oldLength - 1) return false;
+    auto digit = [](char16_t value) { return value >= u'0' && value <= u'9'; };
+    const int32_t separator = newLength - precision - 1;
+    const int32_t first = oldLength + (text[oldLength] == u'-' || text[oldLength] == u'+');
+    if (first >= separator || text[separator] != u'.') return false;
+    for (int32_t i = first; i < separator; ++i) if (!digit(text[i])) return false;
+    for (int32_t i = separator + 1; i < newLength; ++i) if (!digit(text[i])) return false;
+    text[separator] = u',';
+    return true;
+}
+
+static void localizeProductionFloat(const unsigned char *typed, void *output) {
+    const auto caller = reinterpret_cast<uintptr_t>(__builtin_return_address(0)) - slide;
+    bool applicable = false;
+    if (caller == 0x10094ca84 || (caller == 0x100d6c2c0 && localizingProductionPotential)) {
+        std::lock_guard<std::recursive_mutex> guard(lock());
+        applicable = russianProductionRate(caller, localizingProductionPotential, nativeTextLanguage());
+    }
+    int32_t before = 0;
+    int16_t precision = 0;
+    if (applicable) {
+        memcpy(&before, static_cast<unsigned char *>(output) + 8, sizeof(before));
+        memcpy(&precision, typed + 0x18, sizeof(precision));
+    }
+    originalProductionFloat(typed, output);
+    if (!applicable) return;
+    char16_t *text = nullptr;
+    int32_t after = 0;
+    memcpy(&text, output, sizeof(text));
+    memcpy(&after, static_cast<unsigned char *>(output) + 8, sizeof(after));
+    localizeAppendedDecimal(text, before, after, precision);
+}
+
+static void localizeProductionPotential(void *output, void *key, void *args) {
+    const auto caller = reinterpret_cast<uintptr_t>(__builtin_return_address(0)) - slide;
+    if (caller != 0x10094d8aa) {
+        originalProductionLocalize(output, key, args);
+        return;
+    }
+    struct PotentialScope {
+        bool previous = localizingProductionPotential;
+        PotentialScope() { localizingProductionPotential = true; }
+        ~PotentialScope() { localizingProductionPotential = previous; }
+    } scope;
+    originalProductionLocalize(output, key, args);
+}
+
 __attribute__((constructor)) static void installBridge() {
     if (!originalExecutable()) fatal("Unsupported original game executable");
     slide=_dyld_get_image_vmaddr_slide(0);
@@ -255,6 +315,19 @@ __attribute__((constructor)) static void installBridge() {
     static const unsigned char indexBytes[]={0x55,0x48,0x89,0xe5,0x83,0xfe,0x10,0xb8,0x10,0,0,0,0x0f,0x42,0xc6};
     static const unsigned char nameBytes[]={0x55,0x48,0x89,0xe5,0x48,0x8b,0x0f,0x48,0x3b,0x0d,0x1a,0x23,0xcf,0x01};
     static const unsigned char infoBytes[]={0x55,0x48,0x89,0xe5,0x41,0x56,0x53,0x49,0x89,0xfe,0x48,0x8d,0x35,0x87,0x21,0xcf,0x01};
+    static const unsigned char productionFloatBytes[]={0x55,0x48,0x89,0xe5,0x41,0x56,0x53,0x48,0x83,0xec,0x30,0x49,0x89,0xf6};
+    static const unsigned char productionHoverBytes[]={0x55,0x48,0x89,0xe5,0x53,0x48,0x83,0xec,0x48,0x48,0x89,0xfb,0x48,0x8b,0x0e};
+    if (descriptors[@"RussianVN"]) {
+        VNHook production[]={
+            {address(0x100d6c810),(void *)localizeProductionFloat,productionFloatBytes,sizeof(productionFloatBytes),-1,0,nullptr},
+            {address(0x10094e3b4),(void *)localizeProductionPotential,productionHoverBytes,sizeof(productionHoverBytes),-1,0,nullptr},
+        };
+        char error[256];
+        for (auto &hook:production) if (!vn_prepare_hook(&hook,error,sizeof(error))) fatal(error);
+        originalProductionFloat=(ProductionFloat)production[0].original;
+        originalProductionLocalize=(ProductionLocalize)production[1].original;
+        for (auto &hook:production) if (!vn_install_hook(&hook,error,sizeof(error))) fatal(error);
+    }
     VNHook hooks[]={
         {address(0x100bcc880),(void *)setLanguage,indexBytes,sizeof(indexBytes),-1,0,nullptr},
         {address(0x100e59400),(void *)nameToGuid,nameBytes,sizeof(nameBytes),10,14,nullptr},
