@@ -170,7 +170,14 @@ has been established and labeled.
 ### Research tree and Heaters
 
 For a retake of 12 and 13, load a pinned A New Home save with the verified
-Workshop and continue from its panel. To create that state in a fresh profile,
+Workshop and continue from its panel. In the Load window, verify the scenario
+and day of the pinned save. Select the row by its visible scenario label
+and confirm the Load button is enabled before pressing it. In the Arabic
+Day 2 regression, a fixed click to the right of the label missed the save
+row. Selecting the detected A New Home label enabled Load
+and the same save restored the staffed Workshop.
+
+To create that state in a fresh profile,
 wait for the opening and city event to clear and the HUD to populate. Open
 Construction → Tech, hover the Workshop card to verify its identity, select
 it and find a valid road-adjacent placement showing the green blueprint. In
