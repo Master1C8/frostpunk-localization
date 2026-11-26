@@ -21,9 +21,11 @@ layout and glyphs remains a separate step.
 3. Use a verified, task-owned game installation and a fresh disposable profile
    for each locale and route. Match difficulty, unlocks, tutorial and subtitle
    settings, HUD and render scale, graphics settings and native window size.
-   The reference window is **2560 × 1656** pixels. Start the base and research
-   routes from equivalent fresh A New Home profiles. Copy the pinned Winterhome
-   save into each test profile for slot 11.
+   The reference window is **2560 × 1656** pixels. Start opening scenes from
+   equivalent fresh A New Home profiles. For a later-scene retake, reuse a
+   pinned A New Home save once a fresh process has restored the required scene
+   and controls. Copy the pinned Winterhome save into each test profile for
+   slot 11.
 4. Select the intended language, press **Apply**, and restart the test process.
    Verify the actual locale with active payload or bridge evidence and visible
    text. For the Russian comparison, the built-in `Russian` resource is
@@ -77,6 +79,19 @@ simulation long enough for the starting city view to settle. Select the Steel
 Wreckage pile, verify its title, apply maximum worker staffing, and verify the
 change from 0/15 to 15/15 before taking 09.
 
+For a 09 retake, load a copy of a verified save and check the title, worker
+count and shift again after loading. A mid-shift save can restore with low
+efficiency until the simulation runs briefly. Verify efficiency in the
+workplace panel, pause again, and capture the stable state. The Spanish
+Day 2 08:07 checkpoint restored 15/15 workers and 100% efficiency in a fresh
+process after this step. Reuse the accepted opening frames. If the
+workplace readout approaches the rim of its bar, compare both bevels with the
+complete text on the native PNG and review a tight source-pixel crop. A Hindi
+readout with twelve ink rows crossed the lower bevel when aligned at the top of
+an eleven-row interior. Shifting it up one pixel crossed the other bevel. The
+verified correction fit eleven rows inside the bar while retaining the glyph
+width and leaving adjacent controls in place.
+
 ### The Last Autumn
 
 Open the scenario selector, select The Last Autumn (Builders), and record 06 at
@@ -101,10 +116,12 @@ fixture has been established and labeled.
 
 ### Research tree and Heaters
 
-Use a fresh A New Home test profile for 12 and 13. After the opening and city
-event have cleared and the HUD is ready, open Construction → Tech. Hover the
-Workshop card to verify its identity, select it and find a valid road-adjacent
-placement showing the green blueprint. In the recorded 2560 × 1656 viewport,
+For a retake of 12 and 13, load a pinned A New Home save with the verified
+Workshop and continue from its panel. To create that state in a fresh profile,
+wait for the opening and city event to clear and the HUD to populate. Open
+Construction → Tech, hover the Workshop card to verify its identity, select
+it and find a valid road-adjacent placement showing the green blueprint. In
+the recorded 2560 × 1656 viewport,
 the Workshop card center was around (218, 1439), the valid placement was near
 (1280, 977), and the resulting Workshop was selected near (1215, 1080). Use
 those points only when the matching UI or terrain marker is still present.
