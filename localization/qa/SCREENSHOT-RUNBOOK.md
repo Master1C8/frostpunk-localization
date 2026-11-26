@@ -32,20 +32,50 @@ layout and glyphs remains a separate step.
    `russian.lang`. The independent `RussianVN` resource is `russian-vn.lngp`.
    The main menu title alone can look the same in both variants. The opening
    button distinguishes «Нам надо выжить» from «Мы должны выжить».
-5. Run one locale at a time. For unattended capture, use the verified
-   task-owned SDL input queue and native window capture. The prior run used
-   `CFFIXED_USER_HOME` for the disposable profile, a runtime sandbox limiting
-   writes to that profile, `SDL_MAC_BACKGROUND_APP=1`,
-   `SDL_VIDEO_MAC_FULLSCREEN_SPACES=0` and `SDL_AUDIODRIVER=dummy`.
-   Check the target PID and window identity, `active=false`, and the game mute
-   receipt. Build the [OpenAL PCM mute helper](../../tools/frostpunk_qa_mute_pcm.c)
-   with `xcrun clang -arch x86_64 -dynamiclib -framework OpenAL` and ad-hoc sign
-   the resulting dylib. Pin its digest in the task-owned route setup and inject
-   it into the test process. It keeps buffer sizes and sample rates for movie
-   timing. Require `OpenAL PCM replaced with silence` in the game log, then
-   verify actual movie playback separately with videos enabled. Leave system
-   volume as the owner set it. Keep the launcher's deadline, stop marker and
-   process-exit receipt.
+5. Set **Settings → Audio → Master Volume → 0 → Apply** in the disposable
+   Frostpunk profile. Reopen Audio and confirm `0` after a fresh process
+   loads that profile. Pin the saved configuration hash and its UI receipt,
+   then copy the verified profile into later disposable routes. After any
+   language or profile change, verify that the copied setting still applies.
+   Leave macOS audio and the owner's profile untouched. Use the in-game
+   control for all new runs. Historical launchers that inject a mute library
+   or require its log marker must be adapted before reuse. Regression: seeing
+   `0` before Apply proves the current UI selection only. A restored profile
+   needs its own verification. The intro still requires its playback check.
+6. Run one CLI for the current locale and at most one active locale. For
+   unattended capture, use the verified task-owned SDL input queue and native
+   window capture. Keep `CFFIXED_USER_HOME`, write isolation to the disposable
+   profile, `SDL_MAC_BACKGROUND_APP=1` and `SDL_VIDEO_MAC_FULLSCREEN_SPACES=0`.
+   Verify PID, window identity and `active=false`. Keep the launcher's
+   deadline, stop marker and process-exit receipt.
+
+## Plan only the remaining work
+
+Start with the existing 13-slot ledger. List the slots that need capture,
+visual review, or a retake. If the files and evidence still match, carry
+forward completed work. For each remaining capture, select the shortest route
+from a verified fixture. Verify a fixture by restoring a disposable copy in
+a fresh process and checking the target or the next required action. Record
+the input hash and the state proved after restoration. If a fixture fails to
+restore, diagnose that boundary before rebuilding it.
+
+| Slots needing capture | Starting state |
+| --- | --- |
+| 01–02 | Restarted localized menu with the saved profile. Enter Graphics only for 02. |
+| 03 and 08 | Equivalent fresh A New Home opening. Save each frame before dismissing its panel. |
+| 04–05 and 10 | Paused opening city with the first event dismissed and the tracker populated. Reuse a verified save at that state. |
+| 06–07 | The Last Autumn selector and final Builders start screen. Preserve 06 before starting playback. |
+| 09 | Verified Day 2 mid-shift Steel Wreckage save. Confirm staffing and the work readouts. |
+| 11 | Verified Day 2 Winterhome save. Continue only as far as paused scout arrival and the site card. |
+| 12–13 | Verified save with the staffed Workshop. Capture the pending tree or Heaters card and end the route. |
+
+Group pending slots that share a starting state in one pass. Keep the first
+good capture of each slot and stop the route once its pending slots are
+captured. If the current attempt already has the expected scene, finish its
+capture checks there. For a font-size or width change, check the longest
+affected labels, suffixes and margins before approving the retake recipe.
+Regression: both longest generator upgrade labels must keep `III` together
+inside their capsules when validating a Technology Tree font change.
 
 ## Capture slots
 
@@ -106,7 +136,7 @@ clock label binds to `english.lang:22644`. The separate workplace label
 
 Open the scenario selector, select The Last Autumn (Builders), and record 06 at
 the last start screen. If the game displays a continuation prompt, confirm its
-identity before advancing. With videos enabled and audio at zero gain, start the
+identity before advancing. With videos enabled and Master Volume at `0`, start the
 scenario and record 07 as a **native PNG**. Align to movie content because the
 loading delay after pressing Start varies. The historical Hungarian JPEG is a
 timing and scene reference. Save a separate later frame or opening-panel receipt
@@ -167,18 +197,31 @@ reads «Отопление» in official Russian and «Обогрев» in Russi
   workspace keeps the game window offscreen, preserve the attempt and wait
   for an onscreen background window before resuming. Leave the foreground
   application and its workspace under the owner's control.
+- Save the evidence for each slot as soon as its capture checks pass. Keep
+  the exact PNG, its hash and the capture receipt even if a later slot fails.
+  Record a visual judgment as soon as it passes and preserve that accepted
+  PNG. Invalidate a receipt only when an input or defect affects that slot.
+  For a renderer change, check the other views that share the changed control
+  or font before carrying their judgments forward.
 - Record the actual runtime ID, build and package/renderer hashes, profile or
   save hash, native dimensions and settings, scene markers, stable source IDs
   where known, PNG SHA-256, capture method, process exit and restoration status.
 - Verify a full native PNG decode at 2560 × 1656, exact slots 01–13, matching
   route states and hashes, and the task-owned process exit. At an unknown state,
   retain the diagnostic frame and stop that route. After interruption, check the
-  real PID, runner and receipts before starting another attempt. Reuse verified
-  frames from the same inputs and state.
-  If recognition times out after capture, retain the original observation.
+  real PID, runner and receipts before starting another attempt. When an
+  acknowledged action leaves the exact pre-action state visible, recheck the
+  control and window, then retry that action once in the same process. A
+  pending transition needs observation of its expected destination before any
+  further input. On a repeated miss or unknown state, preserve the last frame
+  and diagnose it before another route. If recognition times out after capture,
+  retain the original observation and check it offline first.
   Recover it only when the saved input trace, capture guard, exact PNG and
   offline scene checks establish the same window and requested scene. Record
   which window evidence was retained and which receipt was interrupted.
+  Regression: if Thai OCR misses the HUD day number, inspect the native crop
+  and the same-state HUD evidence. Preserve already verified menu, opening
+  and dialogue frames. Recapture the HUD only if the scene cannot be proved.
 - Prepare model/chat previews with
   `python3 -B ~/.codex/tools/screenshot_preview.py <original.png> --output <new.webp>`.
   WebP previews use quality 80, at most 1280 pixels on the longest edge, with

@@ -83,9 +83,12 @@ For screenshot capture, review, or resumption, open
 [the Frostpunk screenshot runbook](localization/qa/SCREENSHOT-RUNBOOK.md)
 and [capture standard revision 4](localization/qa/screenshot-standard-v4.json).
 The standard has 13 numbered scenes, including the Technology Tree and
-Heaters description. Reuse the same guarded route, disposable profile inputs,
-and native window settings across locales. Confirm current authorization before
-launch and keep native capture evidence separate from visual judgments.
+Heaters description. In the disposable Frostpunk profile, set Master Volume
+to 0 through Settings → Audio → Apply and verify that it survives restart.
+Leave system audio untouched. Track progress per slot, retain accepted PNGs,
+and resume only missing or invalidated slots using the nearest verified save.
+Confirm current authorization before launch and keep native capture evidence
+separate from visual judgments.
 
 ## Shared source preparation across locales
 
