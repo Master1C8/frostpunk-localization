@@ -247,9 +247,14 @@ reads «Отопление» in official Russian and «Обогрев» in Russi
   `python3 -B ~/.codex/tools/screenshot_preview.py <original.png> --output <new.webp>`.
   WebP previews use quality 80, at most 1280 pixels on the longest edge, with
   aspect ratio preserved and no upscaling. Use one or two prepared images per
-  review context. For uncertain small text, use `--crop X Y WIDTH HEIGHT` and
-  keep the original hash and crop bounds. Record per-image visual judgments
-  separately from capture checks.
+  review context. Pair full-scene previews by payload size when they fit.
+  Bind each judgment to its own slot, original hash and delivered preview
+  hash. Review uncertain details using `--crop X Y WIDTH HEIGHT` and keep the
+  original hash and crop bounds. If a paired transfer fails, retry its
+  outstanding frames individually and carry forward completed judgments.
+  Regression: the 13 Ukrainian full frames fit into seven review contexts.
+  The main-menu judgment and the Heating caption finding from the same
+  context remain separate. The caption finding calls for a targeted retake.
 - Keep source instructions and the compact standard in the checkout. Keep raw
   captures and runtime outputs under project-local `dist/` and
   `localization/runtime/`. Reuse one eligible install and disposable profiles
