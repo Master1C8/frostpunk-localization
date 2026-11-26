@@ -47,7 +47,16 @@ layout and glyphs remains a separate step.
    window capture. Keep `CFFIXED_USER_HOME`, write isolation to the disposable
    profile, `SDL_MAC_BACKGROUND_APP=1` and `SDL_VIDEO_MAC_FULLSCREEN_SPACES=0`.
    Verify PID, window identity and `active=false`. Keep the launcher's
-   deadline, stop marker and process-exit receipt.
+   deadline, stop marker and process-exit receipt. Record the launcher path
+   and the signed native engine path separately. After the launcher hands off
+   with `exec`, bind the same PID to the pinned engine path, its owned on-screen
+   window, and a distinct foreground PID. An AppKit lookup without a matching
+   application object requires those independent identity checks. An explicit
+   active or terminated state blocks the route. Regression: the Arabic
+   disposable launcher is `Frostpunk` and the live executable is
+   `Frostpunk.vn-engine`. Comparing the live path to the launcher path would
+   reject a valid background window. The capture keeps the owner's foreground
+   application in place.
 
 ## Plan only the remaining work
 
