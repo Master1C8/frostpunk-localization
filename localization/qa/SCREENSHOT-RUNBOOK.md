@@ -69,6 +69,14 @@ restore, diagnose that boundary before rebuilding it.
 | 11 | Verified Day 2 Winterhome save. Continue only as far as paused scout arrival and the site card. |
 | 12–13 | Verified save with the staffed Workshop. Capture the pending tree or Heaters card and end the route. |
 
+Create the opening-city save while the city is paused, before opening the
+Book of Laws. Bind the save hash to the visible objectives, workforce, day
+and clock, then verify it on the next required restore. If loading resumes
+the clock, pause as soon as the restored city and HUD match. Record the
+saved clock and the paused post-load clock with the scene checks. The
+Indonesian regression loads the pinned 08:15 file and reaches the same
+Day 1 Adaptation tree with 65/80 workforce after pausing at 08:21.
+
 Group pending slots that share a starting state in one pass. Keep the first
 good capture of each slot and stop the route once its pending slots are
 captured. If the current attempt already has the expected scene, finish its
@@ -205,6 +213,11 @@ reads «Отопление» in official Russian and «Обогрев» in Russi
   During a save load, compare the already verified Load control against the
   latest frame before retrying a click. Treat a local text recognizer timeout
   as a pending observation within the load deadline.
+  When recognition adds an internal space to a confirmed interface word,
+  compare the exact normalized candidate against the installed text at the
+  known control. Preserve the scene and window checks. In the Indonesian
+  regression, `PENGATU RAN` matches `PENGATURAN` after whitespace normalization
+  while a truncated `PENGATUR` still fails.
 - Save the evidence for each slot as soon as its capture checks pass. Keep
   the exact PNG, its hash and the capture receipt even if a later slot fails.
   Record a visual judgment as soon as it passes and preserve that accepted
