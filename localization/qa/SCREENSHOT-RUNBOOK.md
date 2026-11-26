@@ -156,6 +156,12 @@ reads «Отопление» in official Russian and «Обогрев» in Russi
   window lookup and capture. Resolve the window again within the current
   route deadline. Keep that observation pending until capture and decode pass.
   A permission failure still stops the route.
+  If the window briefly disappears before a queued input, wait within the
+  current route deadline for the same PID, window ID, bounds and background
+  status. Send the input only after those checks pass. If a fullscreen
+  workspace keeps the game window offscreen, preserve the attempt and wait
+  for an onscreen background window before resuming. Leave the foreground
+  application and its workspace under the owner's control.
 - Record the actual runtime ID, build and package/renderer hashes, profile or
   save hash, native dimensions and settings, scene markers, stable source IDs
   where known, PNG SHA-256, capture method, process exit and restoration status.
