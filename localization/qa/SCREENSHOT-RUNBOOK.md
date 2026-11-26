@@ -197,6 +197,14 @@ reads «Отопление» in official Russian and «Обогрев» in Russi
   workspace keeps the game window offscreen, preserve the attempt and wait
   for an onscreen background window before resuming. Leave the foreground
   application and its workspace under the owner's control.
+  When an already captured frame passes its scene check near the route
+  deadline, give the post-capture window check its own bounded 12 seconds.
+  Archive the PNG only after the same owned window passes this check. For
+  example, if the Technology Tree title matches after the scene timer expires,
+  recheck its window and save the frame when the window evidence still agrees.
+  During a save load, compare the already verified Load control against the
+  latest frame before retrying a click. Treat a local text recognizer timeout
+  as a pending observation within the load deadline.
 - Save the evidence for each slot as soon as its capture checks pass. Keep
   the exact PNG, its hash and the capture receipt even if a later slot fails.
   Record a visual judgment as soon as it passes and preserve that accepted
