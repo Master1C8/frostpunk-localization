@@ -116,6 +116,14 @@ release events through the delayed-release SDL helper.
 Capture 01 and 02 before starting A New Home. Capture 03, dismiss it after the
 button settles, and capture 08 before acknowledging the first city event.
 Wait for the objective tracker to populate before pausing. Capture 04 and 05.
+Compare the visible tracker rows with the objectives for the verified save.
+If a row is missing or markers overlap, check the complete text and formatted
+counter at the draw boundary before moving marker widgets. The Arabic
+regressions cover the opening coal row with `0 / 200` and the Winterhome
+ruins row with `0 / 30`. Both counters use the native `|_|` separators.
+After restoring the rendered rows, verify the objectives, counter order
+and separate marker outlines on the native frame.
+
 Open the Book of Laws, select Adaptation and capture 10. For the reference
 workplace route, sign Emergency Shift, return to the city and resume the
 simulation long enough for the starting city view to settle. Select the Steel
