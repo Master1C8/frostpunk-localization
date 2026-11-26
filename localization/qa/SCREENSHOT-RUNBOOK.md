@@ -37,10 +37,15 @@ layout and glyphs remains a separate step.
    `CFFIXED_USER_HOME` for the disposable profile, a runtime sandbox limiting
    writes to that profile, `SDL_MAC_BACKGROUND_APP=1`,
    `SDL_VIDEO_MAC_FULLSCREEN_SPACES=0` and `SDL_AUDIODRIVER=dummy`.
-   Check the target PID and window identity, `active=false`, and the mute
-   receipt. Use the zero-gain OpenAL helper for the movie route so its clock
-   continues. Enable videos on that route. Keep the launcher's deadline,
-   stop marker and process-exit receipt.
+   Check the target PID and window identity, `active=false`, and the game mute
+   receipt. Build the [OpenAL PCM mute helper](../../tools/frostpunk_qa_mute_pcm.c)
+   with `xcrun clang -arch x86_64 -dynamiclib -framework OpenAL` and ad-hoc sign
+   the resulting dylib. Pin its digest in the task-owned route setup and inject
+   it into the test process. It keeps buffer sizes and sample rates for movie
+   timing. Require `OpenAL PCM replaced with silence` in the game log, then
+   verify actual movie playback separately with videos enabled. Leave system
+   volume as the owner set it. Keep the launcher's deadline, stop marker and
+   process-exit receipt.
 
 ## Capture slots
 
