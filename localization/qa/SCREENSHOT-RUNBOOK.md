@@ -91,6 +91,11 @@ readout with twelve ink rows crossed the lower bevel when aligned at the top of
 an eleven-row interior. Shifting it up one pixel crossed the other bevel. The
 verified correction fit eleven rows inside the bar while retaining the glyph
 width and leaving adjacent controls in place.
+When the restore opens the economy list, check all matching Steel Wreckage
+rows for 15/15 workers and verify the camera after selection. The Chinese route
+found the staffed site below an unstaffed row with the same name. The HUD
+clock label binds to `english.lang:22644`. The separate workplace label
+`english.lang:23026` includes punctuation specific to that field.
 
 ### The Last Autumn
 
@@ -108,11 +113,16 @@ Load the pinned day-2 save listed in the standard and verify its SHA-256 before
 copying it. The same fixture must be used for both locales. The verified route
 continues the story, advances the simulation, dismisses the serious-illness tip
 with its deferral button and waits for the first scout party to arrive and show
-its waiting status. Pause **after** arrival. Select that scout party to open the
-Weather Station card. Match its description to `english.lang:17394` and verify
-the Explore control before capturing 11. Leave Explore unpressed. If the exact
-fixture is unavailable, preserve slot 11 as pending until an equivalent matched
-fixture has been established and labeled.
+its waiting status. The Final Warning can appear just after the scout status
+first changes. Verify the modal's heading, body and choice before dismissing it,
+then confirm the waiting status and **paused Day 2** together in the city.
+Select that scout party to open the Weather Station card. Frostland hides the
+city time controls. Bind its pause and date to the immediately preceding
+same-process receipt and the absence of a resume action during the transition.
+Match the card description to `english.lang:17394` and verify the Explore
+control before capturing 11. Leave Explore unpressed. If the exact fixture is
+unavailable, preserve slot 11 as pending until an equivalent matched fixture
+has been established and labeled.
 
 ### Research tree and Heaters
 
@@ -142,6 +152,10 @@ reads «Отопление» in official Russian and «Обогрев» in Russi
   window by window ID with `/usr/sbin/screencapture -x -o -l "$window_id" "$png_path"`.
   Resolve the game window against the task PID immediately before capture and
   verify the native PNG dimensions before reusing its calibrated coordinates.
+  During a save load, `could not create image from window` can occur between
+  window lookup and capture. Resolve the window again within the current
+  route deadline. Keep that observation pending until capture and decode pass.
+  A permission failure still stops the route.
 - Record the actual runtime ID, build and package/renderer hashes, profile or
   save hash, native dimensions and settings, scene markers, stable source IDs
   where known, PNG SHA-256, capture method, process exit and restoration status.
@@ -150,6 +164,10 @@ reads «Отопление» in official Russian and «Обогрев» in Russi
   retain the diagnostic frame and stop that route. After interruption, check the
   real PID, runner and receipts before starting another attempt. Reuse verified
   frames from the same inputs and state.
+  If recognition times out after capture, retain the original observation.
+  Recover it only when the saved input trace, capture guard, exact PNG and
+  offline scene checks establish the same window and requested scene. Record
+  which window evidence was retained and which receipt was interrupted.
 - Prepare model/chat previews with
   `python3 -B ~/.codex/tools/screenshot_preview.py <original.png> --output <new.webp>`.
   WebP previews use quality 80, at most 1280 pixels on the longest edge, with
