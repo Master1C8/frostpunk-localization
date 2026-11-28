@@ -1,0 +1,114 @@
+{
+  "baseline": {
+    "path": "../../../dist/cli-continue-20261125/bg/attempt-0014/semantic-baseline/manifest.json",
+    "sha256": "f5ed24831bd839d810267c40962fbc76e7302e510ecdb0cd9c2a510c582951d1"
+  },
+  "packet": {
+    "readingPacket": 47,
+    "readingReceipt": {
+      "path": "semantic-receipts/packet-047-f59e3a302fcdd842080cc773638873a551077fe17f79355fd363921903e61156.json",
+      "sha256": "f59e3a302fcdd842080cc773638873a551077fe17f79355fd363921903e61156"
+    },
+    "stableIds": [
+      "english.lang:2542",
+      "english.lang:2544",
+      "english.lang:2554",
+      "english.lang:2556",
+      "english.lang:2567",
+      "english.lang:2572",
+      "english.lang:2577",
+      "english.lang:2588"
+    ]
+  },
+  "model": {
+    "provider": "openai",
+    "name": "gpt-6.2-sol",
+    "reasoning": "medium",
+    "session": "01a211fe-af4c-7ba0-b0bc-b55beda26c18"
+  },
+  "session": "01a212c8-ecff-75f2-8d35-ad7ad1fbb88a",
+  "decisions": [
+    {
+      "id": "english.lang:2542",
+      "decision": "accept",
+      "reason": "Preserve the 24-hour start, two-day maintenance, and source line break.",
+      "relatedIds": [
+        "english.lang:2543",
+        "english.lang:2544"
+      ],
+      "target": "В рамките на 24 часа трябва да пуснете отопление на студени работни места (брой: {count}),\nа след това да го поддържате 2 дни."
+    },
+    {
+      "id": "english.lang:2544",
+      "decision": "accept",
+      "reason": "This shorter assembly obligation keeps its two-day deadline and one-day maintenance period.",
+      "relatedIds": [
+        "english.lang:2542",
+        "english.lang:2545",
+        "english.lang:2556"
+      ],
+      "target": "В рамките на 2 дни трябва да пуснете отопление на студени работни места (брой: {count}), а след това да го поддържате 1 ден."
+    },
+    {
+      "id": "english.lang:2554",
+      "decision": "accept",
+      "reason": "Match the identical protest description for the larger count and 24-hour deadline.",
+      "relatedIds": [
+        "english.lang:2530",
+        "english.lang:2555",
+        "english.lang:2556"
+      ],
+      "target": "В рамките на 24 часа трябва да пуснете отопление на студени работни места (брой: {count_big}), а след това да го поддържате 1 ден."
+    },
+    {
+      "id": "english.lang:2556",
+      "decision": "accept",
+      "reason": "The same English promise as the assembly variant retains identical timing and wording.",
+      "relatedIds": [
+        "english.lang:2544",
+        "english.lang:2554",
+        "english.lang:2557"
+      ],
+      "target": "В рамките на 2 дни трябва да пуснете отопление на студени работни места (брой: {count}), а след това да го поддържате 1 ден."
+    },
+    {
+      "id": "english.lang:2567",
+      "decision": "accept",
+      "reason": "The protest centers on the absence of a means to handle the bodies. Preserve its conditional strike branch.",
+      "relatedIds": [
+        "english.lang:2134",
+        "english.lang:2568"
+      ],
+      "target": "Господине, труповете, оставени по улиците, застрашават здравето на хората и са проява на неуважение към покойниците. Хората са недоволни, че нямаме начин да се погрижим за телата|#if strike| и може да стачкуват, ако пренебрегнете проблема|#endif|."
+    },
+    {
+      "id": "english.lang:2572",
+      "decision": "accept",
+      "reason": "Use the named Deadly safety level for the mechanical restriction on which workplaces gain strike risk.",
+      "relatedIds": [
+        "english.lang:2577"
+      ],
+      "target": "Недоволството ще нарасне значително. Рискът от стачка ще се повиши на всички работни места с ниво на безопасност „Смъртоносно“."
+    },
+    {
+      "id": "english.lang:2577",
+      "decision": "accept",
+      "reason": "Preserve the above-Deadly threshold at every workplace for three days.",
+      "relatedIds": [
+        "english.lang:2572",
+        "english.lang:2578"
+      ],
+      "target": "В продължение на 3 дни ще трябва да поддържате безопасността на всички работни места над нивото „Смъртоносно“"
+    },
+    {
+      "id": "english.lang:2588",
+      "decision": "accept",
+      "reason": "Retain the compensation for hard work, the contrast with thin gruel, and the conditional strike threat.",
+      "relatedIds": [
+        "english.lang:983",
+        "english.lang:2589"
+      ],
+      "target": "Господине, хората се оплакват от качеството на храната. Очакват да ги хранят добре в отплата за тежкия им труд и мнозина се ядосват, когато вместо това получават рядка каша.|#if strike| Ако ги пренебрегнете, може да стачкуват.|#endif|"
+    }
+  ]
+}

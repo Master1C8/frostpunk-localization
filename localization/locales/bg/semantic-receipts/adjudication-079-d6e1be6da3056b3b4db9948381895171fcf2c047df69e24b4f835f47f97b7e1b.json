@@ -1,0 +1,52 @@
+{
+  "baseline": {
+    "path": "../../../dist/cli-continue-20261125/bg/attempt-0014/semantic-baseline/manifest.json",
+    "sha256": "f5ed24831bd839d810267c40962fbc76e7302e510ecdb0cd9c2a510c582951d1"
+  },
+  "packet": {
+    "readingPacket": 79,
+    "readingReceipt": {
+      "path": "semantic-receipts/packet-079-96343c7a3ee6f13da7574f28a396bf84037183cf53bbba357e1d8b872ee6d1cb.json",
+      "sha256": "96343c7a3ee6f13da7574f28a396bf84037183cf53bbba357e1d8b872ee6d1cb"
+    },
+    "stableIds": [
+      "english.lang:4411",
+      "english.lang:4440",
+      "english.lang:4443",
+      "english.lang:4449"
+    ]
+  },
+  "model": {
+    "provider": "openai",
+    "name": "gpt-6.2-sol",
+    "reasoning": "medium",
+    "session": "01a211fe-af4c-7ba0-b0bc-b55beda26c18"
+  },
+  "session": "01a212e2-1c11-7360-999d-9d7ef41dd887",
+  "decisions": [
+    {
+      "id": "english.lang:4411",
+      "decision": "revise",
+      "reason": "Keep the tentative proposal and preserve the two branch joins, including the single audible space after the introduction.",
+      "target": "|#if lettersintrodone|Господине, |#else|Господине, снабдителните кораби от време на време носят поща за екипа. От съображения за сигурност отваряме и четем всички писма, но понякога може да поискаме указания от вас.\n\nВ този случай|#endif| един инженер получи писмо от роднини в Индия. Те пишат, че внезапна слана е опустошила плантацията им и се връщат в Англия, защото колонията потъва в хаос, а населението се вдига на бунт срещу британското управление.\n\n|#if propaganda|Може би можем да използваме тази вест, за да подчертаем колко важна е работата ни тук и да вдъхнем устрем на работниците.|#else|Не бива да допуснем подобна вест да подрони духа на хората ни.|#endif|"
+    },
+    {
+      "id": "english.lang:4440",
+      "decision": "accept",
+      "reason": "The title captures relief from the investigation without claiming a formal acquittal.",
+      "target": "Отърва се"
+    },
+    {
+      "id": "english.lang:4443",
+      "decision": "accept",
+      "reason": "Make the plural actors explicit in the final line while preserving the police's inference and the uncertainty of the reported escape.",
+      "target": "Господине, полицията в Манчестър ни уведомява с писмо, че инженерът, когото им изпратихме, така и не е стигнал до пристанището. Явно е надвил охраната си и е избягал с лодка. Полицията смята това за признание на вина. Полицаите ще продължат да го издирват и ни благодарят за съдействието."
+    },
+    {
+      "id": "english.lang:4449",
+      "decision": "accept",
+      "reason": "The letter distinguishes a controversial policy from the separately narrated youth protests.",
+      "target": "|#if lettersintrodone|Господине, |#else|Господине, снабдителните кораби от време на време носят поща за екипа. От съображения за сигурност отваряме и четем всички писма, но понякога може да поискаме указания от вас.\n\nВ този случай |#endif|майката на един работник му пише, че брат му е застрелян по време на демонстрация срещу задължителната военна служба. Тази нова мярка, въведена през втората година на Балканската война, предизвиква остри спорове. Младежите протестират срещу нея от самото начало, но за пръв път срещу тях са изпратени механизирани улани."
+    }
+  ]
+}

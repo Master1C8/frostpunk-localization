@@ -1,0 +1,23 @@
+{
+  "locale": "sw",
+  "packet": "Generated/DilemmasConfig/Dilemmas/Reconquest Scenario - Diplomacy/Entries/[Diplomacy] New London 01a -Quest/",
+  "stableIds": [
+    "english.lang:8416",
+    "english.lang:8417",
+    "english.lang:8418"
+  ],
+  "sourceAndTargetRowsSha256": "99886da26eefe4ab67f700094f2e8c81fdac0a2c9cc0a3bd1503567552ba7d59",
+  "baselineProjectionSha256": "6dcecd75dba40e2f095b124b927e13c98f786a4d1f1cf8ce3d044755291eabc2",
+  "previousReceipt": {
+    "path": "semantic-review/1540.json",
+    "sha256": "48c8beeb3dc2c124975a8b2477320690fcf06c17cd29548ab2b20c28530e6d2a"
+  },
+  "reviewNotes": "Checked scheduled shipments, each supply-response branch, and both renderings of the Warehouse resource list.",
+  "findings": {
+    "english.lang:8417": {
+      "reason": "Make the maximum possible amount apply to the full list when Steam Cores are present and to Steel alone in the other branch.",
+      "replacement": "Jukumu lenu ni kulichunguza Ghala na kuchukua Feleji |#if SteamCoresFound|na Viini vya Mvuke |#endif|kwa wingi kadiri iwezekanavyo. Tunatarajia angalau shehena moja kila baada ya siku chache. |#if ShipmentForShipment|Tutawatumia chakula baada tu ya ninyi kututumia vifaa.|#else|Tutawatumia chakula kila siku.|#endif|",
+      "baselineTargetSha256": "85e53ac9454820e20a37ef94a5805dbcee2d1684c4eb2c4440f28eb7995c5840"
+    }
+  }
+}

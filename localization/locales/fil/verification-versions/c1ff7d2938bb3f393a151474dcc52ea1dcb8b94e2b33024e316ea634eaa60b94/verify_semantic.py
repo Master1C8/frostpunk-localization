@@ -1,0 +1,200 @@
+"""Record and replay complete-parent Filipino text audit packets."""
+
+import argparse
+import json
+from pathlib import Path
+
+from verify_continuation import atomic_json, binding, immutable_json, ordinary_group, pinned
+from verify_text import (
+    LOCALE, ROOT, SOURCE, apply_values, build_lang, fingerprint, load, ordinal,
+    parse_lang, read, sha, validate_target,
+)
+from localization_review_scope import index_review_groups, resolve_review_groups
+
+
+def load_binding(pin):
+    return load(pinned(ROOT / pin['path'], pin['sha256']))
+
+
+def select_packet(ordered, groups, native_ids, reviewed):
+    ids = [identity for identity in native_ids if identity not in reviewed]
+    if ids:
+        assert ids == native_ids
+        return {'case': 'SEMANTIC-NATIVE', 'prefix': 'native-display',
+                'ids': ids, 'contextIds': native_ids}
+    for row in ordered:
+        if row['id'] in reviewed:
+            continue
+        prefix = ordinary_group(row['key'])
+        members = [item['id'] for item in resolve_review_groups(ordered, [prefix], index=groups)]
+        ids = [identity for identity in members if identity not in reviewed]
+        assert row['id'] in ids
+        return {'case': 'SEMANTIC-LANG', 'prefix': prefix, 'ids': ids, 'contextIds': members}
+    return None
+
+
+def apply_review(review, packet, values, originals, locks, unchanged):
+    assert review['prefix'] == packet['prefix'] and review['reviewedIds'] == packet['ids']
+    assert isinstance(review['notes'], str) and review['notes'].strip()
+    changes = review['corrections']
+    assert changes.keys() <= set(packet['ids']) - locks.keys()
+    for identity, change in changes.items():
+        before = values[identity]
+        after = change['value']
+        assert change['from'] == before and isinstance(after, str) and after != before, identity
+        assert change['reason'].strip() and after.strip(), identity
+        reason = change.get('intentionalUnchanged')
+        assert (after == originals[identity]) == bool(reason and reason.strip()), identity
+        if reason:
+            unchanged[identity] = reason
+        else:
+            unchanged.pop(identity, None)
+        values[identity] = after
+
+
+def main():
+    if not __debug__:
+        raise RuntimeError('Semantic replay requires enabled validation assertions')
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--review', type=Path, help='Locale-local human-authored packet JSON')
+    parser.add_argument('--output', type=Path, help='Assigned diagnostics directory')
+    args = parser.parse_args()
+    assert bool(args.review) == bool(args.output)
+
+    state_path = LOCALE / 'continuation.json'
+    state = read(state_path)
+    assert (state['status'], state['phase']) == ('continue', 'semantic-audit')
+    pins = state['pinnedInputs']
+    draft = load_binding(pins['completeDraft'])
+    draft_proof = load_binding(state['checkpoint']['completeDraftVerification'])
+    assert draft_proof['completeDraft'] == pins['completeDraft']
+    assert not draft_proof['uncoveredEditableIds']
+    proof = load_binding(state['checkpoint']['baselineProof'])
+    ordered = list(map(load, pinned(ROOT / pins['sourceInventory']['path'],
+                                    pins['sourceInventory']['sha256']).splitlines()))
+    groups = index_review_groups(ordered)
+    glossary_pin = pins['targetGlossary']
+    glossary = read(ROOT / glossary_pin['path'])[glossary_pin['key']]
+    compact = json.dumps(glossary, ensure_ascii=False, separators=(',', ':')).encode()
+    assert len(glossary) == 328 and sha(compact) == glossary_pin['compactJsonSha256']
+    registry = load_binding(pins['specialScenes'])
+    load_binding(pins['specialSceneDecisions'])
+    native_path = SOURCE / 'native-string-occurrences.jsonl'
+    native_pin = binding(native_path, proof['nativeInventorySha256'])
+    native_ids = proof['preparedNativeIds']
+    native_source = {row['id']: row for row in map(load, pinned(native_path, native_pin['sha256']).splitlines())
+                     if row['id'] in native_ids}
+    role_path = SOURCE / 'review/native-source-dispositions-20261101/role-ledger.json'
+    native_roles = binding(role_path, proof['nativeSourceRoleLedgerSha256'])
+    role_rows = {row['id']: row for row in load_binding(native_roles)['rows']
+                 if row['category'] == 'confirmed-display-with-authored-adaptation'}
+    assert native_source.keys() == role_rows.keys() == draft['native'].keys() == set(native_ids)
+
+    preservation = load_binding(pins['preservation'])
+    locks = {row['id']: row['value'] for row in preservation['wholeValueLocks']}
+    locks['native.__ustring:20365152'] = '24h'
+    originals = {row['id']: row['value'] for row in ordered}
+    originals.update((identity, row['value']) for identity, row in native_source.items())
+    values = {row['id']: row['value'] for row in draft['lang']}
+    assert [(row['id'], row['key']) for row in draft['lang']] == [
+        (row['id'], row['key']) for row in ordered
+    ]
+    values.update(draft['native'])
+    unchanged = {**draft['intentionalUnchangedLang'], **draft['intentionalUnchangedNative']}
+    assert all(values[identity] == original for identity, original in locks.items())
+
+    reviewed = set()
+    corrections = set()
+    audit = state.get('semanticAudit', {'packets': {}})
+    for saved in audit['packets'].values():
+        packet = select_packet(ordered, groups, native_ids, reviewed)
+        receipt = load_binding(saved['receipt'])
+        review = load_binding(saved['authoredReview'])
+        assert (receipt['packet'], receipt['authoredReview'], receipt['draft']) == (
+            packet, saved['authoredReview'], pins['completeDraft'])
+        apply_review(review, packet, values, originals, locks, unchanged)
+        assert receipt['targetValuesSha256'] == values_hash(packet, values)
+        corrections.update(review['corrections'])
+        reviewed.update(packet['ids'])
+    assert len(reviewed) == state['coverage']['semanticReviewed']
+
+    packet = select_packet(ordered, groups, native_ids, reviewed)
+    assert packet == state['nextPacket']
+    if args.review is None:
+        print(packet['case'], packet['prefix'], len(packet['ids']))
+        for identity in packet['contextIds']:
+            row = native_source[identity] if identity in native_source else ordered[ordinal(identity)]
+            print(identity, row.get('key', role_rows.get(identity, {}).get('reason', '')),
+                  '\n ', repr(originals[identity]), '\n ', repr(values[identity]))
+        return
+
+    output = args.output.resolve(strict=True)
+    review_path = args.review.resolve(strict=True)
+    assert review_path.is_relative_to(LOCALE / 'text/semantic-reviews')
+    assert output.is_relative_to(ROOT / 'dist/cli-continue-20261125/fil')
+    assert review_path.stem not in audit['packets']
+    review_pin = binding(review_path, fingerprint(review_path))
+    review = load_binding(review_pin)
+    apply_review(review, packet, values, originals, locks, unchanged)
+    corrections.update(review['corrections'])
+    lang_corrections = {identity: values[identity] for identity in corrections
+                        if identity not in native_source}
+    lang_path = ROOT / pins['englishLang']['path']
+    source = parse_lang(pinned(lang_path, pins['englishLang']['sha256']))
+    target = [{**row, 'value': draft_row['value']} for row, draft_row in zip(source, draft['lang'])]
+    assert len(source) == len(target) == len(ordered) == 23475
+    spans = {row['id']: row['spans'] for row in preservation['spans']}
+    apply_values(lang_corrections, {i: unchanged[i] for i in lang_corrections if i in unchanged},
+                 source, target, spans, locks)
+    validate_target(source, target)
+    compiled = build_lang(target)
+    assert [(r['ordinal'], r['key'], r['value']) for r in parse_lang(compiled)] == [
+        (r['ordinal'], r['key'], r['value']) for r in target
+    ]
+    for identity in native_ids:
+        value = values[identity]
+        original = originals[identity]
+        value.encode('utf-16le')
+        assert '\0' not in value and value and value.endswith(' ') == original.endswith(' ')
+        assert (value == original) == bool(unchanged.get(identity)), identity
+    reviewed.update(packet['ids'])
+    following = select_packet(ordered, groups, native_ids, reviewed)
+    assert following, 'Final packet requires dependency and correction closure'
+    source_order = list(originals)
+    receipt = {
+        'packet': packet,
+        'authoredReview': review_pin,
+        'draft': pins['completeDraft'],
+        'source': pins['sourceInventory'],
+        'nativeSource': native_pin,
+        'nativeRoles': native_roles,
+        'specialScenes': pins['specialScenes'],
+        'affectedSpecialCases': [case['id'] for case in registry['cases']
+                                 if set(case['sourceIds']) & review['corrections'].keys()],
+        'targetGlossary': glossary_pin,
+        'adapter': binding(Path(__file__).resolve(), fingerprint(Path(__file__).resolve())),
+        'targetValuesSha256': values_hash(packet, values),
+        'correctedLangSha256': sha(compiled),
+        'coveredSemanticIds': [identity for identity in source_order if identity in reviewed],
+    }
+    assert read(state_path) == state, 'Continuation changed before writing the audit receipt'
+    receipt_path = output / f'{review_path.stem}-verification.json'
+    receipt_pin = binding(receipt_path, immutable_json(receipt_path, receipt))
+    audit['packets'][review_path.stem] = {'receipt': receipt_pin, 'authoredReview': review_pin}
+    state['semanticAudit'] = audit
+    state['coverage']['semanticReviewed'] = len(reviewed)
+    state['coverage']['semanticIdsAndReceipt'] = receipt_pin
+    state['checkpoint']['latestVerifiedSemanticPacket'] = review_path.stem
+    state['nextPacket'] = following
+    atomic_json(state_path, state)
+    print(f'Verified {len(packet["ids"])} semantic IDs. '
+          f'{len(reviewed)}/{len(originals)} covered. Next: {following["prefix"]}')
+
+
+def values_hash(packet, values):
+    return sha(json.dumps([[identity, values[identity]] for identity in packet['contextIds']],
+                          ensure_ascii=True, separators=(',', ':')).encode())
+
+
+if __name__ == '__main__':
+    main()

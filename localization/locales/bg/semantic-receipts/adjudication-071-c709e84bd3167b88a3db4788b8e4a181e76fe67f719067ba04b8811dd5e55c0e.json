@@ -1,0 +1,52 @@
+{
+  "baseline": {
+    "path": "../../../dist/cli-continue-20261125/bg/attempt-0014/semantic-baseline/manifest.json",
+    "sha256": "f5ed24831bd839d810267c40962fbc76e7302e510ecdb0cd9c2a510c582951d1"
+  },
+  "packet": {
+    "readingPacket": 71,
+    "readingReceipt": {
+      "path": "semantic-receipts/packet-071-f6451903d1355d4f019d39495b8f3114c72ad1b220ea5688affc7aeaed1f315e.json",
+      "sha256": "f6451903d1355d4f019d39495b8f3114c72ad1b220ea5688affc7aeaed1f315e"
+    },
+    "stableIds": [
+      "english.lang:3972",
+      "english.lang:3985",
+      "english.lang:4000",
+      "english.lang:4003"
+    ]
+  },
+  "model": {
+    "provider": "openai",
+    "name": "gpt-6.2-sol",
+    "reasoning": "medium",
+    "session": "01a211fe-af4c-7ba0-b0bc-b55beda26c18"
+  },
+  "session": "01a212e2-1c11-7360-999d-9d7ef41dd887",
+  "decisions": [
+    {
+      "id": "english.lang:3972",
+      "decision": "accept",
+      "reason": "Names the Bath House building and retains the three-day window.",
+      "target": "Ще имате 3 дни да отворите Баня"
+    },
+    {
+      "id": "english.lang:3985",
+      "decision": "accept",
+      "reason": "Names the specific schedule suspended for three days.",
+      "target": "Ще трябва да спрете да използвате режима „Две смени“ за 3 дни"
+    },
+    {
+      "id": "english.lang:4000",
+      "decision": "accept",
+      "reason": "Names the Public House and retains the three-day window.",
+      "target": "Ще имате 3 дни да отворите Кръчмата"
+    },
+    {
+      "id": "english.lang:4003",
+      "decision": "revise",
+      "reason": "Match the parallel number-neutral shelter tooltip and scope this promise to its own quota.",
+      "target": "Ще имате 2 дни да осигурите подслон. Брой хора, които трябва да подслоните: {count_full_shelter}."
+    }
+  ]
+}

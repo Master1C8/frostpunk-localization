@@ -1,0 +1,45 @@
+{
+  "baseline": {
+    "path": "../../../dist/cli-continue-20261125/bg/attempt-0014/semantic-baseline/manifest.json",
+    "sha256": "f5ed24831bd839d810267c40962fbc76e7302e510ecdb0cd9c2a510c582951d1"
+  },
+  "packet": {
+    "readingPacket": 387,
+    "readingReceipt": {
+      "path": "semantic-receipts/packet-387-2c2b9ca5cf6d3614ba50fbe543d71d5eb947fe5090582e56996dd9b1a4e5ded4.json",
+      "sha256": "2c2b9ca5cf6d3614ba50fbe543d71d5eb947fe5090582e56996dd9b1a4e5ded4"
+    },
+    "stableIds": [
+      "english.lang:22818",
+      "english.lang:22850",
+      "english.lang:22854"
+    ]
+  },
+  "model": {
+    "provider": "openai",
+    "name": "gpt-6.2-sol",
+    "reasoning": "medium",
+    "session": "01a211fe-af4c-7ba0-b0bc-b55beda26c18"
+  },
+  "session": "01a212ef-4fc5-75a0-bede-6d8b9a4368c1",
+  "decisions": [
+    {
+      "id": "english.lang:22818",
+      "decision": "accept",
+      "reason": "Uses the named depot and preserves the two-paragraph template.",
+      "target": "Това Депо за аванпостове организира превозите от {Outpost}.\n\n{Cargo} пристига на всеки {Interval}."
+    },
+    {
+      "id": "english.lang:22850",
+      "decision": "accept",
+      "reason": "Uses an invariant day abbreviation after the displayed quantity.",
+      "target": "{Value} д."
+    },
+    {
+      "id": "english.lang:22854",
+      "decision": "revise",
+      "reason": "Keeps the meal referent in the consumable stock label.",
+      "target": "Ястия, готови за консумация:"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "locale": "sw",
+  "packet": "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]E: [Cut-off] 4 - Last delivery (Sedition-Patrol)/",
+  "stableIds": [
+    "english.lang:3913",
+    "english.lang:3914",
+    "english.lang:3915",
+    "english.lang:3916",
+    "english.lang:3917",
+    "english.lang:3918",
+    "english.lang:3919",
+    "english.lang:3920",
+    "english.lang:3921",
+    "english.lang:3922",
+    "english.lang:3923",
+    "english.lang:3924",
+    "english.lang:3925"
+  ],
+  "sourceAndTargetRowsSha256": "39a4e9f7beed34dc7e8864ced144c0b730848c69fb07db733d8ab6e2b9772b52",
+  "baselineProjectionSha256": "6dcecd75dba40e2f095b124b927e13c98f786a4d1f1cf8ce3d044755291eabc2",
+  "previousReceipt": {
+    "path": "semantic-review/0846.json",
+    "sha256": "8df2aa4cc29cf0aed0c48322dfb17d1b658f57217016dc0b7099a04130e901a9"
+  },
+  "reviewNotes": "Read the patrol variant with both named guard predicates and the final challenge predicate. The desperate group rushes the docks and the alternative is for everyone to head home.",
+  "findings": {
+    "english.lang:3924": {
+      "reason": "The Swahili guard phrase leaves a dangling wa with neither guard and joins two nouns without spacing if both are present. Separate the guard descriptions into complete conditional sentences. This leaves the following crowd sentence grammatical for all text combinations without assuming reachability.",
+      "replacement": "Meli za mwisho zinajiandaa kuondoka.|#if militia| Mgambo wanafuatilia kwa makini.|#endif||#if overseers| Wasimamizi wenye silaha wanafuatilia kwa makini.|#endif| Kundi la watu waliokata tamaa linakimbilia gatini likiwa limedhamiria kupanda meli kwa nguvu. Hawatasimama tusipotumia nguvu.|#if GeneratorFinished|\n\nAu tunaweza sote kuwafuata na kufika nyumbani kabla ya majira ya baridi kuanza, ukiamua kuachana na changamoto ya mwisho.|#endif| ",
+      "baselineTargetSha256": "052b230b403cd7a613c519103d27a83f9e7b59ba452386d497cc49dc9f782bd7"
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "locale": "sw",
+  "keyPrefix": "UI/QuestSchedule/",
+  "stableIds": [
+    "english.lang:22669",
+    "english.lang:22670",
+    "english.lang:22671",
+    "english.lang:22672",
+    "english.lang:22673"
+  ],
+  "dependencyScope": {
+    "path": "../../../dist/cli-continue-20261125/sw/attempt-0039/correction-scope.json",
+    "sha256": "0a60fcb5f7f24b409bd532ca97ae70d8ecd58f5e27b977dea858bc0c6089d9c9"
+  },
+  "candidate": {
+    "path": "../../../dist/cli-continue-20261125/sw/attempt-0039/correction-packet-16-text.jsonl",
+    "sha256": "3f1838099485f00cd9740c6733f5ddd2e54d4c1eae9ed2a895b9713043ca7627"
+  },
+  "previousReceipt": {
+    "path": "semantic-review/correction-closure/2848.json",
+    "sha256": "6712c63739b73318f3447bc63d86d7bcebbb7f7adffbc7203c2076f6bc90141d"
+  },
+  "pairsSha256": "fe3a118a3290f27c742515ad3545c2c87a9f647983a23d15f317b436bc1bcfea",
+  "reviewNotes": "Read plain and status-prefixed schedule progress with deadline. Make ahead and behind idiomatic with respect to the schedule while preserving the color markers and value slot in their respective variants.",
+  "findings": {
+    "english.lang:22669": {
+      "reason": "Use an idiomatic ahead-of-schedule status.",
+      "replacement": "|#color=ffffff|Ratiba imetanguliwa kwa {Time}",
+      "currentTargetSha256": "f94d26790bcec263b04d7287542148c4ef1ae34f76402a70c355cecaed54d8d0"
+    },
+    "english.lang:22670": {
+      "reason": "Preserve the delay relative to the schedule, with the existing color markup.",
+      "replacement": "|#color=e60005|Ratiba imecheleweshwa kwa {Time}",
+      "currentTargetSha256": "faa922fac3d44e06e3cc12977524eaebca0889b4f824c1cfe2cda249cd30ed71"
+    },
+    "english.lang:22672": {
+      "reason": "Match the idiomatic ahead-of-schedule status with its existing status prefix.",
+      "replacement": "Hali: Ratiba imetanguliwa kwa {Time}",
+      "currentTargetSha256": "0a0247c0d1e92df7c189d6510723611d0d2efeac365534c4e855befa04aae169"
+    },
+    "english.lang:22673": {
+      "reason": "Match the idiomatic behind-schedule status with its existing status prefix and color markup.",
+      "replacement": "Hali: |#color=d21820|Ratiba imecheleweshwa kwa {Time}",
+      "currentTargetSha256": "88c26e85a183b18ff8bb78b1e2f0cf96ef47853e64b4077892ccc523378b39f5"
+    }
+  }
+}

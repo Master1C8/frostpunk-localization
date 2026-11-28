@@ -1,0 +1,50 @@
+{
+  "locale": "sw",
+  "packet": "Buildings/Beacon/",
+  "stableIds": [
+    "english.lang:25",
+    "english.lang:26",
+    "english.lang:27",
+    "english.lang:28",
+    "english.lang:29",
+    "english.lang:30",
+    "english.lang:31",
+    "english.lang:32",
+    "english.lang:33",
+    "english.lang:34",
+    "english.lang:35",
+    "english.lang:36",
+    "english.lang:37",
+    "english.lang:38",
+    "english.lang:39",
+    "english.lang:40",
+    "english.lang:41",
+    "english.lang:42",
+    "english.lang:43",
+    "english.lang:44",
+    "english.lang:45",
+    "english.lang:46",
+    "english.lang:47",
+    "english.lang:48",
+    "english.lang:49"
+  ],
+  "sourceAndTargetRowsSha256": "9a90f7951bfacbad1dd242abe6046079feb4d00d504b70e645530277cc24fa51",
+  "baselineProjectionSha256": "6dcecd75dba40e2f095b124b927e13c98f786a4d1f1cf8ce3d044755291eabc2",
+  "previousReceipt": {
+    "path": "semantic-review/0005.json",
+    "sha256": "cff814d67b202ed617411d75af6c96f907e55eff9c944a8972964befb8731f08"
+  },
+  "reviewNotes": "Read the three scenario destinations with the shared scouting clause. Checked distinct arrival and expiry notices, directions, uncertainty markers, and the returned, sent and created citizen counts.",
+  "findings": {
+    "english.lang:26": {
+      "reason": "Scouts bring back both goods and people. The last sentence refers specifically to people watching for arrivals.",
+      "replacement": "Inatuwezesha kuwatuma wapelelezi wakatafute bidhaa na manusura nyikani na warudi nao hadi |#if ScenarioReconquest|kwenye kituo chetu cha mbali|#endif||#if ScenarioBuilders|kwenye kambi yetu|#endif||#if ScenarioBasic|mjini kwetu|#endif|. Waangalizi pia wataona makundi ya watu yanayokaribia.",
+      "baselineTargetSha256": "2fe7bc7dccac93fcebf0b4c4da49b17952cb406b2434a6f035c9a8fbf4eb25c0"
+    },
+    "english.lang:28": {
+      "reason": "Clarify that the sighting could no longer be tracked and the team resumed searching that area.",
+      "replacement": "Timu yetu ya Mnara wa Ishara haijui tena kilipo kile ilichokiona mara ya mwisho. Imeanza kukitafuta tena katika eneo hilo.",
+      "baselineTargetSha256": "a0b1596fe46dc4eeb20b85a91fcdbbbac1d384413df55bbbd17d1a3de7d0f88b"
+    }
+  }
+}

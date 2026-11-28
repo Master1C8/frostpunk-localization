@@ -1,0 +1,109 @@
+{
+  "baseline": {
+    "path": "../../../dist/cli-continue-20261125/bg/attempt-0014/semantic-baseline/manifest.json",
+    "sha256": "f5ed24831bd839d810267c40962fbc76e7302e510ecdb0cd9c2a510c582951d1"
+  },
+  "packet": {
+    "phase": "semantic-audit",
+    "unit": "complete semantic review packet",
+    "number": 358,
+    "path": "../../../dist/cli-continue-20261125/bg/attempt-0014/semantic-baseline/packet-358.jsonl",
+    "sha256": "5e94b0dd30ed4f63d02d464dc02461346c27b6a7fbc98fe29c1fbc9c29455215",
+    "stableIds": [
+      "english.lang:21457",
+      "english.lang:21458",
+      "english.lang:21459",
+      "english.lang:21460",
+      "english.lang:21461",
+      "english.lang:21462",
+      "english.lang:21463",
+      "english.lang:21464",
+      "english.lang:21465",
+      "english.lang:21466",
+      "english.lang:21467",
+      "english.lang:21468",
+      "english.lang:21469",
+      "english.lang:21470",
+      "english.lang:21471",
+      "english.lang:21472",
+      "english.lang:21473",
+      "english.lang:21474",
+      "english.lang:21475",
+      "english.lang:21476",
+      "english.lang:21477",
+      "english.lang:21478",
+      "english.lang:21479",
+      "english.lang:21480",
+      "english.lang:21481",
+      "english.lang:21482",
+      "english.lang:21483",
+      "english.lang:21484",
+      "english.lang:21485",
+      "english.lang:21486",
+      "english.lang:21487",
+      "english.lang:21488",
+      "english.lang:21489",
+      "english.lang:21490",
+      "english.lang:21491",
+      "english.lang:21492",
+      "english.lang:21493",
+      "english.lang:21494",
+      "english.lang:21495",
+      "english.lang:21496",
+      "english.lang:21497",
+      "english.lang:21498",
+      "english.lang:21499",
+      "english.lang:21500",
+      "english.lang:21501",
+      "english.lang:21502",
+      "english.lang:21503",
+      "english.lang:21504",
+      "english.lang:21505",
+      "english.lang:21506",
+      "english.lang:21507",
+      "english.lang:21508",
+      "english.lang:21509",
+      "english.lang:21510",
+      "english.lang:21511",
+      "english.lang:21512",
+      "english.lang:21513",
+      "english.lang:21514",
+      "english.lang:21515",
+      "english.lang:21516"
+    ],
+    "mandatoryIds": [
+      "english.lang:21507",
+      "english.lang:21508",
+      "english.lang:21509",
+      "english.lang:21510"
+    ]
+  },
+  "session": "01a212c8-ecff-75f2-8d35-ad7ad1fbb88a",
+  "findings": [
+    {
+      "id": "english.lang:21485",
+      "previous": "Този човек е тежко болен, но се лекува.",
+      "replacement": "Този човек е тежко болен, но получава лечение.",
+      "reason": "Makes the ongoing treatment explicit and preserves the severity."
+    },
+    {
+      "id": "english.lang:21487",
+      "previous": "Този човек е болен, но се лекува.",
+      "replacement": "Този човек е болен, но получава лечение.",
+      "reason": "Matches the parallel treatment states and preserves ordinary illness severity."
+    },
+    {
+      "id": "english.lang:21489",
+      "previous": "Този човек е неизлечимо болен, но се лекува.",
+      "replacement": "Този човек е неизлечимо болен, но получава лечение.",
+      "reason": "Matches the treatment construction without suggesting the condition is being cured."
+    },
+    {
+      "id": "english.lang:21507",
+      "previous": "[NOT USED] Гладни: {CitizensBelowMaxLevelCount}, от тях гладуващи: {CitizensOnLowestLevelCount}.",
+      "replacement": "[NOT USED] Гладни: {CitizensBelowMaxLevelCount}, от тях умиращи от глад: {CitizensOnLowestLevelCount}.",
+      "reason": "Distinguishes the starving subgroup from ordinary hunger consistently with the status labels and preserves both count tokens."
+    }
+  ],
+  "editorialCheck": "Read all citizen status descriptions, labels and the complete population-report family. Verified the four unused report templates with their two count tokens and checked the Rested panel against the stored exhaustion text."
+}

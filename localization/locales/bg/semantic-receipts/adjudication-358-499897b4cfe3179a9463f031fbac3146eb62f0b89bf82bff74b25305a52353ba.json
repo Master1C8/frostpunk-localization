@@ -1,0 +1,52 @@
+{
+  "baseline": {
+    "path": "../../../dist/cli-continue-20261125/bg/attempt-0014/semantic-baseline/manifest.json",
+    "sha256": "f5ed24831bd839d810267c40962fbc76e7302e510ecdb0cd9c2a510c582951d1"
+  },
+  "packet": {
+    "readingPacket": 358,
+    "readingReceipt": {
+      "path": "semantic-receipts/packet-358-57852935d9d23ac69f4aa8110e4e2e6143b43d452f01de726e409a4ef26ea19e.json",
+      "sha256": "57852935d9d23ac69f4aa8110e4e2e6143b43d452f01de726e409a4ef26ea19e"
+    },
+    "stableIds": [
+      "english.lang:21485",
+      "english.lang:21487",
+      "english.lang:21489",
+      "english.lang:21507"
+    ]
+  },
+  "model": {
+    "provider": "openai",
+    "name": "gpt-6.2-sol",
+    "reasoning": "medium",
+    "session": "01a211fe-af4c-7ba0-b0bc-b55beda26c18"
+  },
+  "session": "01a212ef-4fc5-75a0-bede-6d8b9a4368c1",
+  "decisions": [
+    {
+      "id": "english.lang:21485",
+      "decision": "accept",
+      "reason": "States that the patient receives care.",
+      "target": "Този човек е тежко болен, но получава лечение."
+    },
+    {
+      "id": "english.lang:21487",
+      "decision": "accept",
+      "reason": "Aligns the care predicate with adjacent status variants.",
+      "target": "Този човек е болен, но получава лечение."
+    },
+    {
+      "id": "english.lang:21489",
+      "decision": "accept",
+      "reason": "Aligns the care predicate with adjacent status variants.",
+      "target": "Този човек е неизлечимо болен, но получава лечение."
+    },
+    {
+      "id": "english.lang:21507",
+      "decision": "revise",
+      "reason": "Distinguishes the lowest hunger tier without adding a death event.",
+      "target": "[NOT USED] Гладни: {CitizensBelowMaxLevelCount}, от тях изнемогващи от глад: {CitizensOnLowestLevelCount}."
+    }
+  ]
+}

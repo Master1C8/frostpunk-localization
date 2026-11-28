@@ -1,0 +1,35 @@
+{
+  "locale": "sw",
+  "keyPrefix": "Technologies/HealthcareUpgrade2/",
+  "stableIds": [
+    "english.lang:21833",
+    "english.lang:21834",
+    "english.lang:21835"
+  ],
+  "dependencyScope": {
+    "path": "../../../dist/cli-continue-20261125/sw/attempt-0039/correction-scope.json",
+    "sha256": "0a60fcb5f7f24b409bd532ca97ae70d8ecd58f5e27b977dea858bc0c6089d9c9"
+  },
+  "candidate": {
+    "path": "../../../dist/cli-continue-20261125/sw/attempt-0039/correction-packet-16-text.jsonl",
+    "sha256": "3f1838099485f00cd9740c6733f5ddd2e54d4c1eae9ed2a895b9713043ca7627"
+  },
+  "previousReceipt": {
+    "path": "semantic-review/correction-closure/2818.json",
+    "sha256": "5d9114967b9fcab1829610756cfc3d5962f2752c8ded5ff20623a6c4d94937cc"
+  },
+  "pairsSha256": "43fa07e7f1bb95eaaaf21502cd6063e0b86a891e62a85d7854ebfeb2fa991e54",
+  "reviewNotes": "Read the shared continuation after each branch and confirmed the one-level incremental increase in the description and applied result.",
+  "findings": {
+    "english.lang:21833": {
+      "reason": "Express the second increment directly, keeping the shared and branch-specific facilities intact.",
+      "replacement": "|#if ScenarioReconquest|Zahanati, Hospitali|#else|Zahanati, Hospitali, Nyumba za Uponyaji|#endif| na Nyumba za Utunzaji zitapata ongezeko jingine la joto (kiwango cha joto +1).",
+      "currentTargetSha256": "ce8bbea43e23db74e34dd61a03b51eaa8edb50e580ab72f2decd40454d64147e"
+    },
+    "english.lang:21835": {
+      "reason": "State the additional increase in natural completion wording.",
+      "replacement": "Vituo vyote vya afya sasa vimepata ongezeko jingine la joto (kiwango cha joto +1).",
+      "currentTargetSha256": "d46c0c516e07df359c4eb3d8ad9573aee87028974b0e6ff4942f8601070cf1ba"
+    }
+  }
+}

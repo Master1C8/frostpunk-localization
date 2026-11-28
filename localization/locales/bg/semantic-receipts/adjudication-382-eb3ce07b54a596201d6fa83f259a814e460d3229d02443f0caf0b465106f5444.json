@@ -1,0 +1,59 @@
+{
+  "baseline": {
+    "path": "../../../dist/cli-continue-20261125/bg/attempt-0014/semantic-baseline/manifest.json",
+    "sha256": "f5ed24831bd839d810267c40962fbc76e7302e510ecdb0cd9c2a510c582951d1"
+  },
+  "packet": {
+    "readingPacket": 382,
+    "readingReceipt": {
+      "path": "semantic-receipts/packet-382-1b1162d03f1cefde829326b673a87e3d0a0c750beee6dec28a9940f18a737417.json",
+      "sha256": "1b1162d03f1cefde829326b673a87e3d0a0c750beee6dec28a9940f18a737417"
+    },
+    "stableIds": [
+      "english.lang:22523",
+      "english.lang:22529",
+      "english.lang:22531",
+      "english.lang:22549",
+      "english.lang:22558"
+    ]
+  },
+  "model": {
+    "provider": "openai",
+    "name": "gpt-6.2-sol",
+    "reasoning": "medium",
+    "session": "01a211fe-af4c-7ba0-b0bc-b55beda26c18"
+  },
+  "session": "01a212ef-4fc5-75a0-bede-6d8b9a4368c1",
+  "decisions": [
+    {
+      "id": "english.lang:22523",
+      "decision": "accept",
+      "reason": "Keeps the two counts and care relationship in a consistent terminology pair.",
+      "target": "На лечение: {Count}\n(получават палиативни грижи: {CriticalCount})"
+    },
+    {
+      "id": "english.lang:22529",
+      "decision": "revise",
+      "reason": "Keeps the preformatted count and separator adjacent, with the agreed hunger tier.",
+      "target": "{Count}{Separator} (изнемогващи от глад: {CriticalCount})"
+    },
+    {
+      "id": "english.lang:22531",
+      "decision": "accept",
+      "reason": "Matches the palliative-care subset terminology.",
+      "target": "Получават палиативни грижи: {Count}"
+    },
+    {
+      "id": "english.lang:22549",
+      "decision": "revise",
+      "reason": "Leaves the trailing colon open for the continuation without inventing a list category.",
+      "target": "Наши хора, починали от вчера насам: {Count} души:"
+    },
+    {
+      "id": "english.lang:22558",
+      "decision": "revise",
+      "reason": "Keeps the accounting register and all four variables.",
+      "target": "Произведохме храна: {Gathered}, потребихме {Upkeep} и складирахме {Current} ({Goal}% от целта ни)."
+    }
+  ]
+}

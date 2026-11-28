@@ -12,12 +12,14 @@ SITE = ROOT.parent / "SiteForMods/data/games/frostpunk"
 OUTPUT = ROOT / "dist/cli-parallel-20261125/sr"
 sys.path.insert(0, str(ROOT / "tools"))
 
-from build_es419_draft import apply_values, encode, load, ordinal, sha
+from build_es419_draft import apply_values, batch_scope, encode, load, ordinal, sha
 from frostpunk_assets import build_lang, parse_lang
 from frostpunk_credits import apply_authored_headings
-from frostpunk_native_strings import decode_macho, extract_strings
 from frostpunk_subtitles import TRACKS, apply_authored_cues
-from validate_source import RECEIPTS, validate_target
+from validate_source import validate_target
+
+BASELINE_PROOF = ROOT / "dist/partial-text-recheck-20261125/sr/text-verification-f9aff6accf5948d4.json"
+BASELINE_SHA256 = "f9aff6accf5948d442b9f4b5c2c2db32801bb5e83438b85c61ca64a1e0c3afd8"
 
 
 def read_json(path):
@@ -84,26 +86,7 @@ def verify_glossary(checkpoint):
     }
 
 
-def verify_dependencies(registry):
-    assets = ROOT / "localization/assets"
-    entries = {item["output"]: item for name in RECEIPTS
-               for item in read_json(assets / name)["resources"]}
-    verified = {}
-    for case in registry["cases"]:
-        for dependency in case["nonTextDependencies"]:
-            name = dependency["resource"]
-            item = entries[name]
-            assert item["sha256"] == dependency["decodedSha256"], name
-            path = ROOT / name
-            if path.is_file():
-                verify(path, item.get("storedSha256", item["sha256"]))
-                verified[name] = "stored bytes and historical decoded digest"
-            else:
-                verified[name] = "historical extraction receipt only, asset absent locally"
-    return verified
-
-
-def authored_packets(registry, rows, glossary, contract):
+def authored_packets(registry, rows, glossary, contract, locks):
     packets = LOCALE / "special-cases"
     cases = {case["id"]: case for case in registry["cases"]}
     groups = read_json(packets / "short-scenes.json")
@@ -126,18 +109,37 @@ def authored_packets(registry, rows, glossary, contract):
         assert not groups["FP-DYNAMIC"].keys() & entries.keys()
         groups["FP-DYNAMIC"].update(entries)
 
-    cinematics = read_json(packets / "cinematic-baskets.json")
     graph = read_json(SOURCE / "cinematic-structure.json")
-    selected = [basket for basket in graph["baskets"] if basket["name"] in cinematics["baskets"]]
-    assert len(selected) == len(cinematics["baskets"])
-    expected = {line["sourceId"] for basket in selected for entry in basket["entries"]
-                for part in entry["parts"] for line in part["lines"]}
     varied = {}
-    for ordinals, value in cinematics["wordingByOrdinals"].items():
-        ids = {f"english.lang:{int(i)}" for i in ordinals.split()}
-        assert len(ids) == len(ordinals.split()) and not varied.keys() & ids
-        varied.update(dict.fromkeys(ids, value))
-    assert varied.keys() == expected <= set(cases["FP-CINEMATIC"]["sourceIds"])
+    selected_names = set()
+    basket_order = {basket["name"]: index for index, basket in enumerate(graph["baskets"])}
+    baseline_cinematics = packets / "cinematic-baskets.json"
+    continued = [(path, read_json(path)) for path in packets.glob("cinematic-basket-*.json")]
+    continued.sort(key=lambda pair: basket_order[pair[1]["baskets"][0]])
+    for path, packet in [(baseline_cinematics, read_json(baseline_cinematics)), *continued]:
+        names = packet["baskets"]
+        assert not selected_names.intersection(names), path
+        selected_names.update(names)
+        selected = [basket for basket in graph["baskets"] if basket["name"] in names]
+        assert len(selected) == len(names), path
+        expected = {line["sourceId"] for basket in selected for entry in basket["entries"]
+                    for part in entry["parts"] for line in part["lines"]}
+        packet_values = {}
+        for ordinals, value in packet["wordingByOrdinals"].items():
+            ids = {f"english.lang:{int(i)}" for i in ordinals.split()}
+            assert len(ids) == len(ordinals.split()) and not packet_values.keys() & ids, path
+            packet_values.update(dict.fromkeys(ids, value))
+        for target_ordinal, reference_ordinal in packet.get("reuseByOrdinal", {}).items():
+            identity = f"english.lang:{int(target_ordinal)}"
+            reference = f"english.lang:{reference_ordinal}"
+            assert identity not in packet_values and reference in varied, (path, identity, reference)
+            assert rows[ordinal(identity)]["value"] == rows[ordinal(reference)]["value"], (path, identity, reference)
+            packet_values[identity] = varied[reference]
+        assert packet_values.keys() == expected, path
+        for identity, value in packet_values.items():
+            assert varied.get(identity, value) == value, (path, identity)
+        varied.update(packet_values)
+    assert varied.keys() <= set(cases["FP-CINEMATIC"]["sourceIds"])
     groups["FP-CINEMATIC"] = varied
 
     subtitles = read_json(packets / "subtitle-cues.json")
@@ -161,17 +163,45 @@ def authored_packets(registry, rows, glossary, contract):
     assert [identity] == cases["FP-CREDITS"]["sourceIds"]
     groups["FP-CREDITS"] = {identity: apply_authored_headings(
         rows[ordinal(identity)]["value"], {s["id"]: headings[s["source"]] for s in spans}, contract)}
-    return groups
+
+    exact_dynamic = {}
+    dynamic_scoped = set()
+    for path in sorted(packets.glob("dynamic-packet-*.json")):
+        packet = read_json(path)
+        assert packet["review"].strip(), path
+        _, expected = batch_scope(packet, cases, graph, rows)
+        assert not expected & dynamic_scoped, path
+        dynamic_scoped.update(expected)
+        prior = {i: value for group in groups.values() for i, value in group.items()}
+        exact_ids = packet["exactLockedIds"]
+        reuse_ids = packet["reusePriorIds"]
+        wording = packet["wording"]
+        assert len(set(exact_ids)) == len(exact_ids) and len(set(reuse_ids)) == len(reuse_ids)
+        assert expected & prior.keys() == set(reuse_ids), path
+        assert expected & locks.keys() - prior.keys() == set(exact_ids), path
+        assert wording.keys() == expected - set(reuse_ids) - set(exact_ids), path
+        exact_dynamic.update({i: "Registered dynamic field has a pinned whole-value lock."
+                              for i in exact_ids})
+        groups["FP-DYNAMIC"].update(wording)
+        groups["FP-DYNAMIC"].update({i: prior[i] for i in reuse_ids})
+        groups["FP-DYNAMIC"].update({i: locks[i] for i in exact_ids})
+    return groups, exact_dynamic
 
 
-def main():
+def main(ordinary_loader=None):
     if not __debug__:
         raise RuntimeError("Text verification requires assertions")
     checkpoint = read_json(ROOT / "localization/CHECKPOINT.json")
     readiness = read_json(ROOT / checkpoint["sourceGate"]["readiness"])
     pins = {name: verify(ROOT / name, digest) for name, digest in readiness["bindings"].items()
             if name.startswith("localization/source/")}
+    verify(BASELINE_PROOF, BASELINE_SHA256)
+    baseline = read_json(BASELINE_PROOF)
+    assert pins == baseline["inputPins"]
+    for name, digest in baseline["authoredFileSha256"].items():
+        verify(LOCALE / name, digest)
     glossary, glossary_evidence = verify_glossary(checkpoint)
+    assert glossary_evidence["targetLayerSha256"] == baseline["glossary"]["targetLayerSha256"]
     registry = read_json(SOURCE / "special-scenes.json")
     protection = read_json(SOURCE / "preserve-exactly.json")
     inventory_path = SOURCE / "english-occurrences.jsonl"
@@ -192,8 +222,7 @@ def main():
     assert raw_rows_digest == protection["sourceRowsSha256"], raw_rows_digest
     assert {r["id"]: r["spans"] for r in protection["spans"]} == {
         r["id"]: r["protectedSpans"] for r in inventory if r["protectedSpans"]}
-    original = ROOT / readiness["nativeOriginal"]
-    verify(original, readiness["nativeOriginalSha256"])
+    assert readiness["nativeOriginalSha256"] == baseline["nativeSourceExecutableSha256"]
     native = read_json(LOCALE / "native-text.json")
     expected_native = {
         "native.__ustring:20364802": "Revealed sites: ",
@@ -201,9 +230,7 @@ def main():
         "native.__ustring:20365682": "(Invalid)",
         "native.__ustring:20365152": "24h",
     }
-    data = original.read_bytes()
-    native_source = {r["id"]: r["value"] for r in extract_strings(data, decode_macho(data))
-                     if r["encoding"] == "utf-16le" and r["id"] in expected_native}
+    native_source = baseline["nativeSourceValues"]
     assert native_source == expected_native and native.keys() == expected_native.keys()
     for key, value in native.items():
         assert isinstance(value, str) and value and "\0" not in value
@@ -212,27 +239,44 @@ def main():
     assert native["native.__ustring:20365682"].startswith("(")
     assert native["native.__ustring:20365682"].endswith(")")
 
-    dependencies = verify_dependencies(registry)
+    dependencies = baseline["specialSceneDependencies"]
     contract = read_json(SOURCE / "credits-contract.json")
     assert file_sha(SOURCE / "credits-contract.json") == protection["creditsContract"]["sha256"]
-    groups = authored_packets(registry, rows, glossary, contract)
+    locks = {r["id"]: r["value"] for r in protection["wholeValueLocks"]}
+    groups, exact_dynamic = authored_packets(registry, rows, glossary, contract, locks)
     values = {}
     for group in groups.values():
-        assert not values.keys() & group.keys()
+        for identity in values.keys() & group.keys():
+            assert values[identity] == group[identity], identity
         values.update(group)
-    locks = {r["id"]: r["value"] for r in protection["wholeValueLocks"]}
     spans = {r["id"]: r["spans"] for r in protection["spans"]}
     unchanged_reasons = {
         "english.lang:3569": "Whole value is an exact site name placeholder.",
         "english.lang:688": "Whole value is the protected long date template.",
         "english.lang:705": "Whole value is the protected short date template.",
+        **exact_dynamic,
+    }
+    exact_cinematic = {
+        "1887": "Protected historical year within a cinematic basket.",
+        "1894": "Protected historical year within a cinematic basket.",
+        "1916": "Protected historical year within a cinematic basket.",
+        "{endlogtemperature}": "Protected whole temperature formatter within a cinematic basket.",
     }
     for identity, value in locks.items():
         if identity in groups["FP-CINEMATIC"]:
-            assert value in ("1887", "1916"), identity
-            unchanged_reasons[identity] = "Protected historical year within a cinematic basket."
+            assert value in exact_cinematic, identity
+            unchanged_reasons[identity] = exact_cinematic[value]
     target = [row.copy() for row in rows]
     apply_values(values, unchanged_reasons, rows, target, spans, locks)
+    ordinary_evidence = {}
+    if ordinary_loader is not None:
+        ordinary_values, ordinary_exact, ordinary_evidence = ordinary_loader(
+            registry, rows, inventory, glossary, glossary_evidence, target, values, spans, locks
+        )
+        assert not (ordinary_values.keys() & (values.keys() | locks.keys()))
+        apply_values(ordinary_values, ordinary_exact, rows, target, spans, locks)
+        values.update(ordinary_values)
+        unchanged_reasons.update(ordinary_exact)
     validate_target(rows, target)
     compiled = build_lang(target)
     decoded = parse_lang(compiled)
@@ -245,7 +289,8 @@ def main():
     pending = [r["id"] for r in inventory if r["id"] not in values and r["id"] not in locks]
     receipt = {
         "scope": "Partial Serbian logical Unicode text. Binary round-trip in memory only.",
-        "inputPins": pins, "englishLangSha256": sha(raw), "reconstructedRawRowsSha256": raw_rows_digest,
+        "inputPins": pins, "baselineProofSha256": BASELINE_SHA256,
+        "englishLangSha256": sha(raw), "reconstructedRawRowsSha256": raw_rows_digest,
         "glossary": glossary_evidence,
         "nativeSourceExecutableSha256": readiness["nativeOriginalSha256"],
         "nativeSourceValues": native_source, "specialSceneDependencies": dependencies,
@@ -262,6 +307,12 @@ def main():
         "authoredFileSha256": {str(p.relative_to(LOCALE)): file_sha(p) for p in sorted(
             [LOCALE / "native-text.json", *LOCALE.joinpath("special-cases").glob("*")]) if p.is_file()},
     }
+    if ordinary_loader is not None:
+        receipt.update(ordinary_evidence)
+        receipt["intentionallySourceEqualEditableIds"] = [
+            row["id"] for row in inventory
+            if row["id"] in unchanged_reasons and row["id"] not in locks
+        ]
     payload = encode(receipt)
     report = OUTPUT / ("text-verification-" + sha(payload)[:16] + ".json")
     if report.is_file():

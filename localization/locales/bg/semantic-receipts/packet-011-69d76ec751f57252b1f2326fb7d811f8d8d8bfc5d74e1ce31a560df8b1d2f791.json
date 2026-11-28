@@ -1,0 +1,135 @@
+{
+  "baseline": {
+    "path": "../../../dist/cli-continue-20261125/bg/attempt-0014/semantic-baseline/manifest.json",
+    "sha256": "f5ed24831bd839d810267c40962fbc76e7302e510ecdb0cd9c2a510c582951d1"
+  },
+  "packet": {
+    "phase": "semantic-audit",
+    "unit": "complete semantic review packet",
+    "number": 11,
+    "path": "../../../dist/cli-continue-20261125/bg/attempt-0014/semantic-baseline/packet-011.jsonl",
+    "sha256": "66472ecf011832104533c2d2a0160782e3c029c66467d0d9ffe718e817827672",
+    "stableIds": [
+      "english.lang:445",
+      "english.lang:446",
+      "english.lang:447",
+      "english.lang:448",
+      "english.lang:449",
+      "english.lang:450",
+      "english.lang:451",
+      "english.lang:452",
+      "english.lang:453",
+      "english.lang:454",
+      "english.lang:455",
+      "english.lang:456",
+      "english.lang:457",
+      "english.lang:458",
+      "english.lang:459",
+      "english.lang:460",
+      "english.lang:461",
+      "english.lang:462",
+      "english.lang:463",
+      "english.lang:464",
+      "english.lang:465",
+      "english.lang:466",
+      "english.lang:467",
+      "english.lang:468",
+      "english.lang:469",
+      "english.lang:470",
+      "english.lang:471",
+      "english.lang:472",
+      "english.lang:473",
+      "english.lang:474",
+      "english.lang:475",
+      "english.lang:476",
+      "english.lang:477",
+      "english.lang:478",
+      "english.lang:479",
+      "english.lang:480",
+      "english.lang:481",
+      "english.lang:482",
+      "english.lang:483",
+      "english.lang:484",
+      "english.lang:485",
+      "english.lang:486",
+      "english.lang:487",
+      "english.lang:488",
+      "english.lang:489",
+      "english.lang:490",
+      "english.lang:491",
+      "english.lang:492",
+      "english.lang:493",
+      "english.lang:494",
+      "english.lang:495",
+      "english.lang:496",
+      "english.lang:497",
+      "english.lang:498",
+      "english.lang:499",
+      "english.lang:500",
+      "english.lang:501",
+      "english.lang:502",
+      "english.lang:503",
+      "english.lang:504",
+      "english.lang:505",
+      "english.lang:506",
+      "english.lang:507"
+    ],
+    "mandatoryIds": [
+      "english.lang:448",
+      "english.lang:460",
+      "english.lang:469",
+      "english.lang:470",
+      "english.lang:471",
+      "english.lang:478",
+      "english.lang:483",
+      "english.lang:486",
+      "english.lang:496"
+    ]
+  },
+  "session": "01a2123e-21fd-7831-956c-48cf64760af3",
+  "findings": [
+    {
+      "id": "english.lang:446",
+      "previous": "Вече има експедиция на път.",
+      "replacement": "Вече е в ход експедиция.",
+      "reason": "Render the in-progress status idiomatically without qualifying it as traveling."
+    },
+    {
+      "id": "english.lang:490",
+      "previous": "В тази сграда вече се проучва друга технология.",
+      "replacement": "В тази постройка вече се проучва друга технология.",
+      "reason": "Use the same building term as the adjacent building errors."
+    },
+    {
+      "id": "english.lang:491",
+      "previous": "Няма свободна сграда за проучване на тази технология.",
+      "replacement": "Няма свободна постройка за проучване на тази технология.",
+      "reason": "Use the same building term as the adjacent technology errors."
+    },
+    {
+      "id": "english.lang:492",
+      "previous": "Няма свободни изследователски сгради.",
+      "replacement": "Няма свободни постройки за научни изследвания.",
+      "reason": "Keep the research building type and use the standard building term."
+    },
+    {
+      "id": "english.lang:496",
+      "previous": "Липсва необходимото отключване: {UnlockName}.",
+      "replacement": "Все още не е отключено: {UnlockName}.",
+      "reason": "State that the named item has not been unlocked and avoid the abstract missing unlocking construction."
+    },
+    {
+      "id": "english.lang:503",
+      "previous": "[NOT USED] Господине, в нашия град току-що пристигнаха 6 работници, 11 инженери и 3 деца. На прага на смъртта са, гладни, премръзнали и изтощени. Трябва да изпратим експедицията възможно най-бързо.",
+      "replacement": "[NOT USED] Господине, в нашия град току-що пристигнаха 6 работници, 11 инженери и 3 деца. На прага на смъртта са, изгладнели, премръзнали и изтощени. Трябва да изпратим експедицията възможно най-бързо.",
+      "reason": "Preserve the severity of prolonged hunger in this near-death group."
+    },
+    {
+      "id": "english.lang:504",
+      "previous": "[NOT USED] Господине, в нашия град току-що пристигнаха 7 работници, 3 инженери и 8 деца. Невероятно е, че са преживели пътуването. Казват, че много други са останали по пътя. Трябва да удвоим усилията си.",
+      "replacement": "[NOT USED] Господине, в нашия град току-що пристигнаха 7 работници, 3 инженери и 8 деца. Невероятно е, че са преживели пътуването. Казват, че много други са били оставени по пътя. Трябва да удвоим усилията си.",
+      "reason": "Keep being left behind as something that happened to the people without assigning responsibility."
+    }
+  ],
+  "editorialCheck": "Checked every expedition, general, interaction, law, street, technology, unlock and upgrade warning, as well as the complete Beacon and early survivor groups. Read both street conditional branches and checked the source counts and arrival state in every story variant."
+}

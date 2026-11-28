@@ -1,0 +1,54 @@
+{
+  "locale": "sw",
+  "keyPrefix": "UI/QuestSchedule/",
+  "stableIds": [
+    "english.lang:22669",
+    "english.lang:22670",
+    "english.lang:22671",
+    "english.lang:22672",
+    "english.lang:22673"
+  ],
+  "reviewIds": [
+    "english.lang:22669",
+    "english.lang:22670",
+    "english.lang:22671",
+    "english.lang:22672",
+    "english.lang:22673"
+  ],
+  "dependencyScope": {
+    "path": "../../../dist/cli-continue-20261125/sw/attempt-0066/reconciliation-delta-01/delta-scope.json",
+    "sha256": "1829ceee0621791b0163640934ad58ed46e1eafca1593895219ed81fc58780da"
+  },
+  "candidate": {
+    "path": "../../../dist/cli-continue-20261125/sw/attempt-0066/reconciliation-delta-01/text.jsonl",
+    "sha256": "970cd6f3caa02b762ce538afa50ea860c080748b819bae03053ff64a406e80aa"
+  },
+  "previousReceipt": {
+    "path": "semantic-review/correction-delta-02/1803.json",
+    "sha256": "6a8786efc9860d4b794b8c87384784b0d9fc69899839f855dad07ecb78749e03"
+  },
+  "pairsSha256": "6231533f4830a9055bace689d65afd1ff4c9dc6b6ff4b6e6931f559ac4069271",
+  "reviewNotes": "Read the complete quest schedule group as short and prefixed status indicators paired with the deadline.",
+  "findings": {
+    "english.lang:22669": {
+      "reason": "Express actual progress ahead of the schedule.",
+      "replacement": "|#color=ffffff|Tumetangulia ratiba kwa {Time}",
+      "currentTargetSha256": "5f307f47dc1b557456884946c53ba96978e8bb96bc5abd40f7dd8243f6cb773c"
+    },
+    "english.lang:22670": {
+      "reason": "The status describes falling behind, not postponement of the schedule itself.",
+      "replacement": "|#color=e60005|Tuko nyuma ya ratiba kwa {Time}",
+      "currentTargetSha256": "ce897284ecd583721b8985ba33d0936a0a5c7676727d6618ee3026ba2ed1ed6f"
+    },
+    "english.lang:22672": {
+      "reason": "Use the same ahead-of-schedule state as the standalone label.",
+      "replacement": "Hali: Tumetangulia ratiba kwa {Time}",
+      "currentTargetSha256": "48ba0b200609421f1242869505ffb236d69bb2d3d63ea3de73120dceb1a0bd83"
+    },
+    "english.lang:22673": {
+      "reason": "Use the same behind-schedule state as the standalone label.",
+      "replacement": "Hali: |#color=d21820|Tuko nyuma ya ratiba kwa {Time}",
+      "currentTargetSha256": "fda41aecbc44d4474e48aa73413c1f619308bad3fd549b2486bb0e358cd9bea9"
+    }
+  }
+}

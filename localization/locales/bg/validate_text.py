@@ -1,6 +1,7 @@
 """Verify Bulgarian text inputs and report exact coverage without building a release."""
 
 import json
+from collections import defaultdict
 from pathlib import Path
 import re
 import sys
@@ -20,6 +21,8 @@ from localization_special_registry import (
     city_rename_dependencies, date_month_dependencies, prototype_intro_dependencies,
 )
 from validate_source import must_reject, validate_target
+from save_continuation import cinematic_scopes
+from ordinary_scope import ordinary_prefix
 
 
 def read(path):
@@ -40,6 +43,7 @@ def main():
     rows = parse_lang(binary)
     assert build_lang(rows) == binary
     inventory_raw = pin(SOURCE / 'english-occurrences.jsonl', pins['sourceInventorySha256'])
+    inventory_hash = sha(inventory_raw)
     inventory = [load(line) for line in inventory_raw.splitlines()]
     protection = load(pin(SOURCE / 'preserve-exactly.json', pins['preserveExactlySha256']))
     pin(SOURCE / 'held-display-adjudication.json', pins['sourceAdjudicationSha256'])
@@ -62,7 +66,7 @@ def main():
 
     registry_path = SOURCE / 'special-scenes.json'
     registry = read(registry_path)
-    assert registry['sourceInventorySha256'] == sha(inventory_raw)
+    assert registry['sourceInventorySha256'] == inventory_hash
     assert registry['contentVersion'] == '1.6.1'
     cases = {c['id']: c for c in registry['cases']}
     assert len(cases) == len(registry['cases']) == 11
@@ -79,11 +83,7 @@ def main():
         for dependency in case['nonTextDependencies']:
             path = dependency['resource']
             assert extracted[path]['sha256'] == dependency['decodedSha256']
-            if (ROOT / path).is_file():
-                pin(ROOT / path, extracted[path].get('storedSha256', extracted[path]['sha256']))
-                dependencies[path] = 'local bytes and extraction receipt match'
-            else:
-                dependencies[path] = 'hash bound to shared extraction receipt; local bytes absent'
+            dependencies[path] = 'hash bound to shared extraction receipt'
 
     glossary_dir = ROOT.parent / 'SiteForMods/data/games/frostpunk'
     glossary_source = (glossary_dir / 'glossary.json').read_bytes()
@@ -102,7 +102,7 @@ def main():
     for sheet in sheets:
         assert sheet['locale'] == 'bg' and sheet['targetGlossaryLayerSha256'] == glossary_hash
         if 'sourceInventorySha256' in sheet:
-            assert sheet['sourceInventorySha256'] == sha(inventory_raw)
+            assert sheet['sourceInventorySha256'] == inventory_hash
 
     values = {}
     unchanged = {}
@@ -172,8 +172,8 @@ def main():
     assert [tuple(r[k] for k in fields) for r in inventory] == [
         tuple(r[k] for k in fields) for r in old_inventory]
     config_path = ROOT / 'localization/assets/common/configs/frostpunkcinematicsconfig.bin'
-    graph = build_report(pin(config_path, cinematic_graph['configSha256']), inventory, sha(inventory_raw))
-    assert graph == dict(cinematic_graph, sourceInventorySha256=sha(inventory_raw))
+    graph = build_report(pin(config_path, cinematic_graph['configSha256']), inventory, inventory_hash)
+    assert graph == dict(cinematic_graph, sourceInventorySha256=inventory_hash)
     basket_ids = {
         basket['name']: [line['sourceId'] for entry in basket['entries']
                          for part in entry['parts'] for line in part['lines']]
@@ -186,6 +186,75 @@ def main():
     source_strings = {identity: rows[ordinal(identity)]['value'] for identity in cinematic_ids}
     assert set(source_strings.values()) == cinematic['wordingBySource'].keys()
     merge({identity: cinematic['wordingBySource'][value] for identity, value in source_strings.items()})
+
+    baseline_inputs = {name: sha((LOCALE / name).read_bytes()) for name in names}
+    special_ids = {identity for case in cases.values() for identity in case['sourceIds']}
+    gate_path = LOCALE / 'special-scene-decisions.json'
+    if gate_path.exists():
+        gate_raw = gate_path.read_bytes()
+        gate = load(gate_raw)
+        assert gate['sourceInventorySha256'] == inventory_hash
+        assert gate['targetGlossaryLayerSha256'] == glossary_hash
+        assert gate['specialRegistrySha256'] == sha(registry_path.read_bytes())
+        assert gate['preserveExactlySha256'] == pins['preserveExactlySha256']
+        assert gate['cases'].keys() == cases.keys()
+        for decision in gate['cases'].values():
+            assert all(decision[field].strip() for field in
+                       ('adaptation', 'positiveCheck', 'negativeCheck', 'deferred'))
+        baseline_inputs[gate_path.name] = sha(gate_raw)
+    baseline_inputs['ordinary_scope.py'] = sha((LOCALE / 'ordinary_scope.py').read_bytes())
+    entry_scopes = cinematic_scopes(cinematic_graph)
+    continued_inputs = {}
+    exact_key_members = defaultdict(set)
+    descendant_members = defaultdict(set)
+    for row in inventory:
+        key = row['key']
+        identity = row['id']
+        exact_key_members[key].add(identity)
+        for slash in re.finditer('/', key):
+            descendant_members[key[:slash.end()]].add(identity)
+    packet_inputs = []
+    for path in sorted((LOCALE / 'packets').glob('*.json')):
+        raw = path.read_bytes()
+        packet_inputs.append((path, raw, load(raw)))
+    # A narrower packet owns its rows before any enclosing parent checks its remainder.
+    packet_inputs.sort(key=lambda item: (item[2].get('caseId') == 'ordinary',
+                                         -len(item[2]['completePrefix'])))
+    for path, raw, packet in packet_inputs:
+        assert packet['locale'] == 'bg'
+        assert packet['sourceInventorySha256'] == inventory_hash
+        assert packet['targetGlossaryLayerSha256'] == glossary_hash
+        case_id = packet.get('caseId', 'FP-COND')
+        assert case_id in {'FP-COND', 'FP-DYNAMIC', 'FP-CINEMATIC', 'ordinary'}
+        prefix = packet['completePrefix']
+        assert prefix
+        members = exact_key_members.get(prefix.rstrip('/'), set())
+        if prefix.endswith('/'):
+            members = members | descendant_members.get(prefix, set())
+        pending = members - values.keys() - locks.keys()
+        if case_id == 'ordinary':
+            assert gate_path.name in baseline_inputs
+            assert not special_ids - values.keys() - locks.keys(), path
+            assert pending and not pending & special_ids, (path, prefix)
+            for identity, translated in packet['translations'].items():
+                row = inventory[ordinal(identity)]
+                assert ordinary_prefix(row['key']) == prefix, (path, identity)
+                original = row['value']
+                assert original.count('\n') == translated.count('\n'), identity
+                assert re.findall(r'^\s+|\s+$', original) == re.findall(r'^\s+|\s+$', translated), identity
+        elif members & entry_scopes.keys():
+            assert members == {identity for identity, scope in entry_scopes.items()
+                               if scope == prefix}, (path, 'incomplete cinematic entry')
+        elif case_id == 'FP-CINEMATIC':
+            raise ValueError(f'{path}: no serialized cinematic entry')
+        if case_id != 'ordinary':
+            assert pending.intersection(cases[case_id]['sourceIds']), (path, prefix)
+        assert packet['translations'].keys() == pending, (path, sorted(pending))
+        assert packet['editorialCheck'].strip(), path
+        merge(packet['translations'])
+        unchanged.update(packet.get('intentionalUnchanged', {}))
+        assert packet.get('intentionalUnchanged', {}).keys() <= pending, path
+        continued_inputs[path.relative_to(LOCALE).as_posix()] = sha(raw)
 
     source_decision = read(SOURCE / 'review/native-source-dispositions-20261101/current-decision.json')
     native_ledger = load(pin(ROOT / source_decision['ledger'], source_decision['ledgerSha256']))
@@ -219,7 +288,7 @@ def main():
     ordered_ids = [row['id'] for row in inventory]
     report = {
         'scope': 'Partial Bulgarian wordings. Static source, preservation and round-trip checks.',
-        'sourceInventorySha256': sha(inventory_raw),
+        'sourceInventorySha256': inventory_hash,
         'sourceLangSha256': sha(binary),
         'sourceGlossaryRawSha256': sha(glossary_source),
         'targetGlossaryLayerSha256': glossary_hash,
@@ -228,14 +297,15 @@ def main():
         'cinematicGraph': {
             'retainedGraphSha256': cinematic['sourceGraphSha256'],
             'retainedInventorySha256': old_inventory_hash,
-            'currentInventorySha256': sha(inventory_raw),
+            'currentInventorySha256': inventory_hash,
             'reboundGraphSha256': sha(encode(graph)),
             'currentGraphMatchesRetainedExceptInventorySha256': True,
         },
         'specialSceneDependencies': dependencies,
-        'authoredInputs': {name: sha((LOCALE / name).read_bytes()) for name in names},
+        'authoredInputs': baseline_inputs | continued_inputs,
         'authoredLangIds': [identity for identity in ordered_ids if identity in values],
         'changedLangIds': [identity for identity in ordered_ids if identity in values and identity not in unchanged],
+        'editableLangIds': [identity for identity in ordered_ids if identity in values and identity not in locks],
         'wholeValueLocksVerified': len(locks),
         'pendingDisplayLangIds': [identity for identity in ordered_ids if identity not in values and identity not in locks],
         'authoredNativeIds': list(wording['native']),

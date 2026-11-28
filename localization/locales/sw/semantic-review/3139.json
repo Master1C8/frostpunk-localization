@@ -1,0 +1,27 @@
+{
+  "locale": "sw",
+  "packet": "Generated/ModifiersConfig/Modifiers/[Builders] [Consequences] Search party/",
+  "stableIds": [
+    "english.lang:13140",
+    "english.lang:13141"
+  ],
+  "sourceAndTargetRowsSha256": "027b7ecccf6241ef206d63cefbc4fff0ad56227df18c36cdbb5872bc82269ac4",
+  "baselineProjectionSha256": "6dcecd75dba40e2f095b124b927e13c98f786a4d1f1cf8ce3d044755291eabc2",
+  "previousReceipt": {
+    "path": "semantic-review/3138.json",
+    "sha256": "084a9cd8ce228e1c7694cfe9e926655e4dc126ac0f7cee603706fdda3b533926"
+  },
+  "reviewNotes": "Both displayed sentences refer to the missing-worker search; record the past search action for both fields.",
+  "findings": {
+    "english.lang:13140": {
+      "reason": "The paired search-party status explicitly reports a past search without saying the worker was found. The nominal target drops that time relation.",
+      "replacement": "Mfanyakazi aliyepotea alitafutwa",
+      "baselineTargetSha256": "96de097a9c4479078eab9448b833750ff3e9f1ecdfe3916569e3ff2016faa1c5"
+    },
+    "english.lang:13141": {
+      "reason": "Keep the completed search action in both identical fields of this parent, without asserting a successful outcome.",
+      "replacement": "Mfanyakazi aliyepotea alitafutwa",
+      "baselineTargetSha256": "96de097a9c4479078eab9448b833750ff3e9f1ecdfe3916569e3ff2016faa1c5"
+    }
+  }
+}

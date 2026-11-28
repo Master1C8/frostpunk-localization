@@ -17,11 +17,12 @@ from frostpunk_assets import build_lang, parse_lang
 from frostpunk_cinematics import build_report
 from frostpunk_credits import apply_authored_headings
 from frostpunk_subtitles import TRACKS, apply_authored_cues, frame
+from localization_review_scope import index_review_groups
 from prepare_source_handoff import classify, spans
 from validate_source import must_reject, validate_target
 
 
-def main():
+def main(*, capture_draft=False):
     if not __debug__:
         raise RuntimeError('Validation assertions must be enabled')
     assert sys.argv[1:] == ['--locale', 'el']
@@ -103,11 +104,17 @@ def main():
         authored.update(values)
         inputs[str(path.relative_to(LOCALE))] = sha(path.read_bytes())
 
+    review_group_index = index_review_groups(source)
     for path in sorted((LOCALE / 'batches').glob('*.json')):
         batch = load(path.read_bytes())
         assert (batch['locale'], batch['sourceLocale']) == ('el', 'en'), path
-        _, expected = batch_scope(batch, cases, graph, source)
-        apply_packet(path, batch['translations'], expected, batch['intentionalUnchanged'])
+        _, expected = batch_scope(batch, cases, graph, source, review_group_index=review_group_index)
+        values = batch['translations']
+        unchanged = batch['intentionalUnchanged']
+        required = expected - authored.keys() - locks.keys()
+        assert required <= values.keys() <= expected, path
+        assert (values.keys() & locks.keys()) <= unchanged.keys(), path
+        apply_packet(path, values, required | (values.keys() & locks.keys()), unchanged)
 
     city_ids = cases['FP-DYNAMIC']['cityRenameDependencyGroup']['sourceIds']
     assert set(city_ids) == {r['id'] for r in inventory if r['value'] == 'New London'}
@@ -191,6 +198,7 @@ def main():
     assert native['native.__ustring:20365682'].startswith('(') and native['native.__ustring:20365682'].endswith(')')
     inputs[str(native_path.relative_to(LOCALE))] = sha(native_path.read_bytes())
 
+    settled = authored.keys() | locks.keys()
     report = {
         'siteLocale': 'el',
         'scope': 'Preparatory text validation and in-memory LANG round trip',
@@ -200,7 +208,8 @@ def main():
         'sharedValidatorSha256': {
             name: sha((ROOT / 'tools' / name).read_bytes())
             for name in ('build_es419_draft.py', 'frostpunk_assets.py', 'frostpunk_cinematics.py', 'frostpunk_credits.py',
-                         'frostpunk_subtitles.py', 'prepare_source_handoff.py', 'validate_source.py')
+                         'frostpunk_subtitles.py', 'localization_review_scope.py',
+                         'prepare_source_handoff.py', 'validate_source.py')
         },
         'authoredInputs': inputs,
         'orderedLangRecords': len(source),
@@ -216,9 +225,9 @@ def main():
         'cinematicGraphCurrentInventorySha256': graph['sourceInventorySha256'],
         'cinematicGraphExactAfterInventoryRebinding': True,
         'pendingSpecialLangIds': [row['id'] for row in inventory
-                                  if row['id'] in registered and row['id'] not in authored],
+                                  if row['id'] in registered and row['id'] not in settled],
         'completeSpecialTextCases': [
-            identity for identity, case in cases.items() if set(case['sourceIds']) <= authored.keys()
+            identity for identity, case in cases.items() if set(case['sourceIds']) <= settled
         ],
         'subtitleCues': sum(count for _, count in TRACKS.values()),
         'creditSpans': len(contract['editableSpans']),
@@ -230,6 +239,14 @@ def main():
     print(json.dumps({key: len(value) if isinstance(value, list) else value
                       for key, value in report.items() if key not in ('authoredInputs', 'sharedValidatorSha256')},
                      ensure_ascii=False, indent=2))
+    if capture_draft:
+        assert not report['pendingDisplayLangIds'] and not report['pendingSpecialLangIds']
+        return {
+            'siteLocale': 'el',
+            'lang': [{'id': source['id'], 'key': target['key'], 'value': target['value']}
+                     for source, target in zip(inventory, decoded, strict=True)],
+            'nativeText': native,
+        }
 
 
 if __name__ == '__main__':

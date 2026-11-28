@@ -1,0 +1,73 @@
+{
+  "baseline": {
+    "path": "../../../dist/cli-continue-20261125/bg/attempt-0014/semantic-baseline/manifest.json",
+    "sha256": "f5ed24831bd839d810267c40962fbc76e7302e510ecdb0cd9c2a510c582951d1"
+  },
+  "packet": {
+    "readingPacket": 74,
+    "readingReceipt": {
+      "path": "semantic-receipts/packet-074-050c2393402229f25e5e4272c99603a0d17eb6c49e81d196c9002613bd0aed12.json",
+      "sha256": "050c2393402229f25e5e4272c99603a0d17eb6c49e81d196c9002613bd0aed12"
+    },
+    "stableIds": [
+      "english.lang:4100",
+      "english.lang:4105",
+      "english.lang:4112",
+      "english.lang:4116",
+      "english.lang:4120",
+      "english.lang:4124",
+      "english.lang:4142"
+    ]
+  },
+  "model": {
+    "provider": "openai",
+    "name": "gpt-6.2-sol",
+    "reasoning": "medium",
+    "session": "01a211fe-af4c-7ba0-b0bc-b55beda26c18"
+  },
+  "session": "01a212e2-1c11-7360-999d-9d7ef41dd887",
+  "decisions": [
+    {
+      "id": "english.lang:4100",
+      "decision": "accept",
+      "reason": "The limit applies to company-allocated logistics and the player is advised to use them.",
+      "target": "Господине, достигнахме лимита на логистичните възможности, които компанията ни е предоставила. Трябва да се възползваме от тях и да подадем заявка чрез Телеграфната станция."
+    },
+    {
+      "id": "english.lang:4105",
+      "decision": "accept",
+      "reason": "Retains the tradeoff between reduced efficiency and reduced chance of illness.",
+      "target": "Докато отоплението на строежа работи, ефективността на работниците ще спадне, но вероятността да се разболеят ще е по-малка."
+    },
+    {
+      "id": "english.lang:4112",
+      "decision": "accept",
+      "reason": "Keeps the allegation’s attribution open and preserves both possible affiliations.",
+      "target": "Господине, жената, за която се твърди, че е била подложена на сексуален тормоз от един мъж|#if militia| от Народната милиция|#endif||#if overseers| от Надзорниците|#endif|, го пресрещна на улицата и го намушка с нож. Малко след това той почина от раните си. Изглежда, че не е имал приятели дори сред колегите си."
+    },
+    {
+      "id": "english.lang:4116",
+      "decision": "revise",
+      "reason": "Treat the low supply as a current state, use the named resources, and keep the researched and unresearched kiln branches distinct.",
+      "target": "Господине, запасите от Въглища са оскъдни. Можем да потърсим други източници. \n\nОсвен да събираме Въглища от купчините, можем да ги получаваме от Дървесина, ако |#if kiln|построим Пещи за дървени въглища|#else|проучим технологията за Пещи за дървени въглища и ги построим|#endif|."
+    },
+    {
+      "id": "english.lang:4120",
+      "decision": "revise",
+      "reason": "Keep the lack of power explicit and match the common account across both casualty variants.",
+      "target": "Господине, оказа се, че особената топлопроводимост на стоманените композити, от които строим Генератора, има непредвидени странични ефекти: без захранване Генераторът е много, много студен.\n\nВъпреки ръкавиците, които носят, някои от хората ни получават измръзвания само от продължителния допир с него.\n\nЗа съжаление при един от тях се наложи ампутация."
+    },
+    {
+      "id": "english.lang:4124",
+      "decision": "revise",
+      "reason": "Keep the lack of power explicit, match the common account, and bind the dynamic count to amputations.",
+      "target": "Господине, оказа се, че особената топлопроводимост на стоманените композити, от които строим Генератора, има непредвидени странични ефекти: без захранване Генераторът е много, много студен.\n\nВъпреки ръкавиците, които носят, някои от хората ни получават измръзвания само от продължителния допир с него.\n\nЗа съжаление се наложи да направим ампутации. Брой хора с ампутации: {amputees}."
+    },
+    {
+      "id": "english.lang:4142",
+      "decision": "accept",
+      "reason": "Keeps the absence count, discovery and fatal outcome.",
+      "target": "Господине, тази сутрин имаше хора, които не се явиха на работа. Брой отсъстващи: {occupants}. Колегите им отидоха да проверят какво става и ги завариха замръзнали в леглата им. Студът ги е убил насън."
+    }
+  ]
+}

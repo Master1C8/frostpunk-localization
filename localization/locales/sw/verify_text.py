@@ -1,4 +1,5 @@
 """Verify authored Swahili packets and the full ordered text projection in memory."""
+import argparse
 import collections
 import hashlib
 import json
@@ -12,8 +13,8 @@ sys.path.insert(0, str(ROOT / 'tools'))
 
 from build_ru_draft import unique_object, validate_authored_value
 from frostpunk_assets import build_lang, parse_lang
-from frostpunk_credits import apply_authored_headings
-from frostpunk_subtitles import TRACKS, apply_authored_cues
+from frostpunk_credits import apply_authored_headings, validate_credits
+from frostpunk_subtitles import TRACKS, apply_authored_cues, cues
 from prepare_source_handoff import TOKEN, classify, spans
 from validate_source import validate_target
 
@@ -43,6 +44,12 @@ def literal_numbers(value):
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--audit-projection', type=Path,
+                        help='Write a verified complete ordered source/target projection for editorial review')
+    parser.add_argument('--corrections', type=Path,
+                        help='Apply human-authored corrections against the accepted draft')
+    args = parser.parse_args()
     pins = load(LOCALE / 'input-bindings.json')
     for path, expected in pins['files'].items():
         require(digest((ROOT / path).read_bytes()) == expected, f'Input hash changed: {path}')
@@ -155,6 +162,29 @@ def main():
     for path in (subtitle_path, credit_path):
         authored_files[str(path.relative_to(LOCALE))] = digest(path.read_bytes())
 
+    if args.corrections:
+        corrections = load(args.corrections)
+        subtitle_ids = {f'english.lang:{ordinal}' for ordinal in TRACKS}
+        for identity, correction in corrections.items():
+            require(identity in values and identity not in locks,
+                    f'Correction requires an editable LANG ID: {identity}')
+            require(digest(values[identity].encode('utf-8')) == correction['baselineTargetSha256'],
+                    f'Correction baseline changed at {identity}')
+            replacement = correction['replacement']
+            require(correction['reason'].strip() and replacement != values[identity],
+                    f'Missing reason or ineffective correction at {identity}')
+            if identity == 'english.lang:330':
+                validate_credits(original[330]['value'], replacement, contract)
+            if identity in subtitle_ids:
+                source_value = by_id[identity]['value']
+                wording = {str(cue['index']): cue['text'] for cue in cues(replacement)}
+                require(apply_authored_cues(source_value, wording) == replacement,
+                        f'Subtitle correction changes source framing at {identity}')
+            values[identity] = replacement
+            unchanged.pop(identity, None)
+            if 'intentionalUnchanged' in correction:
+                unchanged[identity] = correction['intentionalUnchanged']
+
     target = [dict(row) for row in original]
     empty_locks = {identity for identity, value in locks.items() if not value}
     require(unchanged.keys() <= values.keys(), 'Unmatched intentional unchanged reason')
@@ -195,6 +225,19 @@ def main():
                 f'Native text framing changed at {identity}')
     authored_files[str(native_path.relative_to(LOCALE))] = digest(native_path.read_bytes())
     missing = [r['id'] for r in inventory if r['id'] not in locks and r['id'] not in values]
+    if args.audit_projection:
+        require(not missing, 'The audit projection requires complete editable coverage')
+        with args.audit_projection.open('x', encoding='ascii') as stream:
+            for source, projected in zip(inventory, decoded):
+                row = {
+                    'id': source['id'], 'key': projected['key'], 'source': source['value'],
+                    'target': projected['value'], 'wholeValueLocked': source['id'] in locks,
+                }
+                stream.write(json.dumps(row, ensure_ascii=True) + '\n')
+            for identity, source in native_source.items():
+                row = {'id': identity, 'source': source['value'],
+                       'target': native['translations'][identity]}
+                stream.write(json.dumps(row, ensure_ascii=True) + '\n')
     print(json.dumps({
         'authoredLangIds': [r['id'] for r in inventory if r['id'] in values],
         'protectedLangIds': [r['id'] for r in inventory if r['id'] in locks],
@@ -208,6 +251,8 @@ def main():
         'untranslatedEditableLang': len(missing),
         'firstUntranslatedEditableLang': missing[0] if missing else None,
         'textProjectionSha256': digest(candidate),
+        'auditProjectionSha256': (digest(args.audit_projection.read_bytes())
+                                  if args.audit_projection else None),
         'authoredFilesSha256': authored_files,
         'specialCaseTextCoverage': {
             case_id: {'authored': sum(identity in values for identity in ids),

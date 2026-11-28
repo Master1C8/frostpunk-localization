@@ -1,0 +1,128 @@
+{
+  "locale": "sw",
+  "packet": "Quests/DefaultObjectiveTexts/",
+  "stableIds": [
+    "english.lang:21589",
+    "english.lang:21590",
+    "english.lang:21591",
+    "english.lang:21592",
+    "english.lang:21593",
+    "english.lang:21594",
+    "english.lang:21595",
+    "english.lang:21596",
+    "english.lang:21597",
+    "english.lang:21598",
+    "english.lang:21599",
+    "english.lang:21600",
+    "english.lang:21601",
+    "english.lang:21602",
+    "english.lang:21603",
+    "english.lang:21604",
+    "english.lang:21605",
+    "english.lang:21606",
+    "english.lang:21607",
+    "english.lang:21608",
+    "english.lang:21609",
+    "english.lang:21610",
+    "english.lang:21611",
+    "english.lang:21612",
+    "english.lang:21613",
+    "english.lang:21614",
+    "english.lang:21615",
+    "english.lang:21616",
+    "english.lang:21617",
+    "english.lang:21618",
+    "english.lang:21619",
+    "english.lang:21620",
+    "english.lang:21621",
+    "english.lang:21622",
+    "english.lang:21623",
+    "english.lang:21624",
+    "english.lang:21625",
+    "english.lang:21626",
+    "english.lang:21627",
+    "english.lang:21628",
+    "english.lang:21629",
+    "english.lang:21630",
+    "english.lang:21631",
+    "english.lang:21632",
+    "english.lang:21633",
+    "english.lang:21634",
+    "english.lang:21635",
+    "english.lang:21636",
+    "english.lang:21637",
+    "english.lang:21638",
+    "english.lang:21639",
+    "english.lang:21640",
+    "english.lang:21641",
+    "english.lang:21642",
+    "english.lang:21643",
+    "english.lang:21644",
+    "english.lang:21645",
+    "english.lang:21646",
+    "english.lang:21647",
+    "english.lang:21648",
+    "english.lang:21649",
+    "english.lang:21650",
+    "english.lang:21651"
+  ],
+  "sourceAndTargetRowsSha256": "dedc8267da2ad99a2be073db7cd2fa118c2e51e041bedfd546f74f6fe3234a23",
+  "baselineProjectionSha256": "6dcecd75dba40e2f095b124b927e13c98f786a4d1f1cf8ce3d044755291eabc2",
+  "previousReceipt": {
+    "path": "semantic-review/5343.json",
+    "sha256": "859bfc89800c1be515e6dbf163dbf87ae87e5b52c050d90c699e868c53f5030b"
+  },
+  "reviewNotes": "Reviewed all 63 objective variants together with their placeholders and exact duplicates. Keep additions, totals, target fractions, resource amounts and per-agent conditions separate. Preserve the displayed type placeholders for both workers and automatons. Restore distinct effect and assignment semantics without making the variables inflect.",
+  "findings": {
+    "english.lang:21598": {
+      "reason": "AgentTypeName can identify a non-human class. Use a neutral class label and leave all placeholders intact.",
+      "replacement": "Ongeza kwa {Count} idadi ya walio katika kundi la {AgentTypeName} wenye lebo {LabelName}",
+      "baselineTargetSha256": "151aa87a511955dec869e9c98c4f10ff8996aaadcf699f4e22e3fabe3a40108a"
+    },
+    "english.lang:21599": {
+      "reason": "Retain the discontent bonus as an explicit modifier to each person instead of assuming the direction of its effect.",
+      "replacement": "Tumia bonasi ya Kutoridhika inayotokana na {ChangeReason} kwa kila mtu",
+      "baselineTargetSha256": "d1860f140783d4db84e5dc9c9ce918d5db7e65e63ce190410d76424ddae95833"
+    },
+    "english.lang:21611": {
+      "reason": "Keep the fraction tied to workplaces rather than an unspecified portion of the work area.",
+      "replacement": "Tumia Mitambo Inayojiendesha katika sehemu hii ya vituo vya kazi: {WorkplacesFraction}",
+      "baselineTargetSha256": "9a6386f80684c1c56e9ce0ea19e362efd3edaa3794b264861681dae56bd500ca"
+    },
+    "english.lang:21612": {
+      "reason": "The dynamic agent class may be non-human, so avoid describing it as necessarily people.",
+      "replacement": "Ajiri idadi kubwa iwezekanavyo kutoka kundi la {AgentType} katika {WorkplaceNames}",
+      "baselineTargetSha256": "bf38c7b435eaada328cd0395e43ce199c1a5eff86bbdcf815bc02f09e8f2d340"
+    },
+    "english.lang:21616": {
+      "reason": "Use a class-neutral equivalent of each AgentType and preserve the extra resource amount.",
+      "replacement": "Kusanya kiasi cha ziada ({Amount}) cha {ResourceName} kwa kila mmoja katika kundi la {AgentType}",
+      "baselineTargetSha256": "db88c6a705f9ec65681b75119f4c6371d44e877c32439fc1847efe6fc80db671"
+    },
+    "english.lang:21619": {
+      "reason": "Use the same neutral class construction for the amount that is not an additional requirement.",
+      "replacement": "Kusanya kiasi cha {Amount} cha {ResourceName} kwa kila mmoja katika kundi la {AgentType}",
+      "baselineTargetSha256": "a63216607b5b55b29aed3731cbe92e49a2884f2d432a53fe4faece9f2d899b91"
+    },
+    "english.lang:21625": {
+      "reason": "Keep the goal expressed as a target total with a type variable that can stand on its own.",
+      "replacement": "Ongeza idadi ya walio katika kundi la {AgentTypeName} ifikie {Count}",
+      "baselineTargetSha256": "4bc5c5c9cdcace57f41ac193b95f4635ff90e563eb3535e8261132227d4a7089"
+    },
+    "english.lang:21626": {
+      "reason": "Keep the requested increase separate from a target total.",
+      "replacement": "Ongeza kwa {Count} idadi ya walio katika kundi la {AgentTypeName}",
+      "baselineTargetSha256": "6f5c174e8341ad51d5ee31d872ad5a9d4806611bd53cd308b585a97c3dda3eea"
+    },
+    "english.lang:21633": {
+      "reason": "Match the neutral group wording of the increase template and retain reduction by a delta.",
+      "replacement": "Punguza kwa {Count} idadi ya walio katika kundi la {AgentTypeName} wenye lebo {LabelName}",
+      "baselineTargetSha256": "ec5de31bebc233c48413719f9bb63a92e571ec77c5c82c65f8bc1d95968da65c"
+    },
+    "english.lang:21634": {
+      "reason": "Match the neutral group wording of the reduction template and retain the target total.",
+      "replacement": "Punguza idadi ya walio katika kundi la {AgentTypeName} wenye lebo {LabelName} ifikie {Count}",
+      "baselineTargetSha256": "436282a6aac9fde660fafabb54792c9f2e828e7390cba8bd2b394ff137084a02"
+    }
+  }
+}
