@@ -24,8 +24,34 @@ python3 -B Scripts/restore_archival_inputs.py \
 Run the macOS build from the [Hindi local installer recipe](README.md#hindi-local-installer)
 and the Windows catalog build from the [installer guide](installer/README.md#multilingual-windows-catalog).
 Use the owned, pinned GOG base builds and the acceptance inputs referenced from
-the checkpoint. A delivery ZIP restore and the installer development build
-exercise separate boundaries from the release build.
+the checkpoint. Restore the macOS build inputs at their checkpoint paths before
+running the release recipe:
+
+```sh
+python3 -B Scripts/restore_private_sources.py --group build-context
+python3 -B Scripts/restore_private_sources.py \
+  --manifest archival-build-context-20261129.json --group macos-release
+gh release download working-source-snapshot-2026-11-03 \
+  --repo Master1C8/frostpunk-localization \
+  --pattern frostpunk-fa-vn-1.6.1.zip --dir dist/fa-release-hud-numbers-20261124
+```
+
+Verify the predecessor ZIP SHA-256
+`c3ffca82c08c1f6daee073a7648312796e2329018f4d2896b9a5d7cc8411af42`.
+Its build and readback receipts identify the expected original GOG app and the
+predecessor installation paths. Use the exact owned macOS GOG 1.6.1 app for
+the original, then apply the verified Persian package in a disposable project
+copy at the predecessor path. The builder checks the original and installed
+trees against the predecessor manifest. Keep the original GOG installation
+and saves outside this operation.
+
+The byte-exact Windows repeat used MinGW with `SOURCE_DATE_EPOCH=1795852842`
+for the installer EXE, the documented catalog and DLL build, and ZIP deflate
+level 2 with the archived member order, timestamps, permissions and README.
+The stock Windows `common.dat` has 600,338,633 bytes and SHA-256
+`ab0219b82434bd48b2aecd363c89faea19e30d68282e5438d3f119981261bb9e`.
+When recovering it from an append-only installed copy, check those exact
+prefix bytes before extracting the picker or measuring the rebuilt append.
 
 ## Historical November 3 archive
 

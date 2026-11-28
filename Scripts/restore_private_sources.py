@@ -75,9 +75,10 @@ def restore(root,archive,locator,groups):
     return {'status':'restored' if missing else 'already-present','files':len(files),'published':published,'groups':list(selected)}
 def main():
     p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument('--manifest',type=Path,default=ROOT/'archival-sources.json')
     p.add_argument('--group',action='append',default=[])
     p.add_argument('--rehearse',help='New project-relative generated rehearsal root')
-    a=p.parse_args();locator=json.loads((ROOT/'archival-sources.json').read_text())
+    a=p.parse_args();locator=json.loads(a.manifest.read_text())
     cache=ROOT/'.build/private-source-recovery'/locator['archiveSha256'][:16];cache.mkdir(parents=True,exist_ok=True)
     archive=cache/relative(locator['asset']);assert archive.parent==cache
     if not archive.exists():
