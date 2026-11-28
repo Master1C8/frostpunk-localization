@@ -129,6 +129,9 @@ ordinary bridge, reported that name in its settings and loaded the custom
 language table. The manager field at offset `0x90` still held the English
 GUID. The visible startup check then caught an access violation in
 `Frostpunk.exe` at RVA `0xF46192`, where the engine wrote through a null
-buffer pointer. The caller and cause remain unresolved. Menu interaction and
-rendering are unverified. This bridge and its single-locale data must stay
-in the probe workflow until that failure is resolved.
+buffer pointer. After restoring and hash-checking the stock archives and
+profile, a matched Parallels launch held a responsive Frostpunk window for
+20 seconds with no Frostpunk application errors recorded. The caller and
+cause remain unresolved. Menu interaction and rendering are unverified. This
+bridge and its single-locale data must stay in the probe workflow until that
+failure is resolved.
