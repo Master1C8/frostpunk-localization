@@ -4,6 +4,7 @@ import json
 import os
 from pathlib import Path
 import shutil
+import stat
 import subprocess
 import sys
 import tempfile
@@ -136,8 +137,12 @@ class WindowsWorkerTest(unittest.TestCase):
             release_files(self.package, pin, "windows")
 
     def test_install_readback_repeat_and_backup(self):
+        locale_payload = self.payload / "locale"
+        locale_payload.chmod(stat.S_IREAD)
+        self.addCleanup(locale_payload.chmod, stat.S_IREAD | stat.S_IWRITE)
         code, status = self.run_worker(self.pin)
         self.assertEqual(code, 0, status)
+        self.assertFalse(locale_payload.stat().st_mode & stat.S_IWRITE)
         self.assertEqual(status, f"SUCCESS\n{self.game}")
         self.assertEqual((self.game / "archive.dat").read_bytes(), b"originaldelta")
         self.assertEqual((self.game / "Localization/custom.bin").read_bytes(), b"new locale")

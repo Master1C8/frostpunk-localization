@@ -117,15 +117,17 @@ function Install-Localization {
             $plan | Add-Member -NotePropertyName Stage -NotePropertyValue $stage
             $plan | Add-Member -NotePropertyName Backup -NotePropertyValue $backup
             $index++
+            $source = $payload
+            if ($file.append) { $source = $plan.Target }
+            [IO.File]::Copy($source, $stage)
+            # File.Copy inherits read-only flags, including on Parallels shares.
+            [IO.File]::SetAttributes($stage, [IO.FileAttributes]::Normal)
             if ($file.append) {
-                [IO.File]::Copy($plan.Target, $stage)
                 $stream = [IO.File]::Open($stage, 'Append')
                 try {
                     $part = [IO.File]::OpenRead($payload)
                     try { $part.CopyTo($stream) } finally { $part.Dispose() }
                 } finally { $stream.Dispose() }
-            } else {
-                [IO.File]::Copy($payload, $stage)
             }
             if ((Get-Sha256 $stage) -cne $file.targetSha256) { throw "Staged file differs: $($file.path)" }
         }
