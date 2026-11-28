@@ -30,7 +30,12 @@ def safe_target(root,name):
         if cursor.is_symlink():raise ValueError('Symlink in source destination')
     p.parent.resolve().relative_to(ROOT)
     return p
-def restore(root,archive,locator,groups):
+def copy_hashed(source,destination,checksums):
+    for block in iter(lambda:source.read(1024**2),b''):
+        destination.write(block)
+        for checksum in checksums:checksum.update(block)
+
+def restore(root,archive,locator,groups,stock_resources=None):
     if sha(archive)!=locator['archiveSha256']:raise ValueError('Private source archive checksum mismatch')
     with zipfile.ZipFile(archive) as z:
         members={}
@@ -59,11 +64,31 @@ def restore(root,archive,locator,groups):
         with tempfile.TemporaryDirectory(prefix='staged-',dir=cache) as work:
             staged=Path(work)
             for name in missing:
-                member=members.get(name)
+                member_name=files[name].get('member',name)
+                relative(member_name)
+                member=members.get(member_name)
                 if member is None or stat.S_ISLNK(member.external_attr>>16):raise ValueError('Missing or symlink source member')
-                data=z.read(member);pin=files[name]
-                if len(data)!=pin['bytes'] or hashlib.sha256(data).hexdigest()!=pin['sha256']:raise ValueError('Source member checksum mismatch: '+name)
-                p=staged/relative(name);p.parent.mkdir(parents=True,exist_ok=True);p.write_bytes(data)
+                pin=files[name]
+                p=staged/relative(name);p.parent.mkdir(parents=True,exist_ok=True)
+                restored=hashlib.sha256()
+                with p.open('xb') as destination:
+                    if 'prefix' in pin:
+                        prefix=pin['prefix'];stock_name=relative(prefix['file'])
+                        if stock_resources is None or stock_name.parent!=Path('.'):
+                            raise ValueError('Provide --stock-resources for '+name)
+                        source=stock_resources/stock_name
+                        if source.is_symlink() or source.stat().st_size!=prefix['bytes']:
+                            raise ValueError('Stock prefix size differs: '+name)
+                        checksum=hashlib.sha256()
+                        with source.open('rb') as stream:copy_hashed(stream,destination,[checksum,restored])
+                        if checksum.hexdigest()!=prefix['sha256']:
+                            raise ValueError('Stock prefix checksum differs: '+name)
+                    with z.open(member) as stream:copy_hashed(stream,destination,[restored])
+                if p.stat().st_size!=pin['bytes'] or restored.hexdigest()!=pin['sha256']:
+                    raise ValueError('Source member checksum mismatch: '+name)
+                if 'mode' in pin:
+                    if pin['mode'] & ~0o777:raise ValueError('Invalid source mode: '+name)
+                    p.chmod(pin['mode'])
             published=0
             for name in missing:
                 target=safe_target(root,name);target.parent.mkdir(parents=True,exist_ok=True)
@@ -76,9 +101,17 @@ def restore(root,archive,locator,groups):
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--manifest',type=Path,default=ROOT/'archival-sources.json')
+    p.add_argument('--archive',help='Select one archive declared by a multi-archive manifest')
+    p.add_argument('--stock-resources',type=Path,help='Exact owned GOG Contents/Resources for pinned stock prefixes')
     p.add_argument('--group',action='append',default=[])
     p.add_argument('--rehearse',help='New project-relative generated rehearsal root')
     a=p.parse_args();locator=json.loads(a.manifest.read_text())
+    if 'archives' in locator:
+        archives=locator['archives']
+        if a.archive not in archives:p.error('Select an archive with --archive')
+        locator=archives[a.archive]
+    elif a.archive is not None:
+        p.error('--archive requires a multi-archive manifest')
     cache=ROOT/'.build/private-source-recovery'/locator['archiveSha256'][:16];cache.mkdir(parents=True,exist_ok=True)
     archive=cache/relative(locator['asset']);assert archive.parent==cache
     if not archive.exists():
@@ -89,5 +122,5 @@ def main():
         subprocess.run(['gh','release','download',locator['releaseTag'],'--repo',locator['repository'],'--pattern',locator['asset'],'--dir',str(cache)],check=True)
     root=ROOT/relative(a.rehearse) if a.rehearse else ROOT
     root.mkdir(parents=True,exist_ok=True)
-    print(json.dumps(restore(root,archive,locator,a.group or ['all']),ensure_ascii=False))
+    print(json.dumps(restore(root,archive,locator,a.group or ['all'],a.stock_resources),ensure_ascii=False))
 if __name__=='__main__':main()
