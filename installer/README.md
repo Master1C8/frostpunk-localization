@@ -101,3 +101,34 @@ inherit the read-only attribute. The worker clears it on the staging copy
 before replacement. A disposable NTFS test reproduced the failed replacement
 and passed after clearing only that attribute, and the main archive probe
 installed successfully directly from the shared folder.
+
+### Windows runtime bridge probe
+
+The x64 bridge under `native/locale-bridge/windows` is specific to the pinned
+GOG executable. It adds a descriptor for the existing `RussianVN` GUID and
+uses the game's own GUID setter for that locale. It binds the executable and
+checks the original instruction prefixes before changing its private memory.
+The game continues to use the system DirectInput implementation. The bridge
+does not rewrite `Frostpunk.exe` on disk.
+
+```sh
+x86_64-w64-mingw32-gcc -std=c11 -O2 -Wall -Wextra -Werror -shared \
+  native/locale-bridge/windows/locale_bridge.c \
+  native/locale-bridge/windows/dinput8.def -Wl,--no-insert-timestamp \
+  -o dist/dinput8.dll
+```
+
+The probe combines the main language archive with the added descriptor and a
+Windows project-config append. GOG reports 1.6.1, while the exact internal
+Windows project config uses 1.6.3. The Windows layout is explicit in
+`frostpunk_custom_locales.py`. The Mac parser keeps its existing default.
+
+The Parallels probe exercised the game's own index setter from the Windows
+message loop. The game saved `RussianVN` and, after a clean restart with the
+ordinary bridge, reported that name in its settings and loaded the custom
+language table. The manager field at offset `0x90` still held the English
+GUID. The visible startup check then caught an access violation in
+`Frostpunk.exe` at RVA `0xF46192`, where the engine wrote through a null
+buffer pointer. The caller and cause remain unresolved. Menu interaction and
+rendering are unverified. This bridge and its single-locale data must stay
+in the probe workflow until that failure is resolved.

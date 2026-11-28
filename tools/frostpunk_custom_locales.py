@@ -36,9 +36,12 @@ def add_autonyms(lang,locales):
     return result
 
 
-def project_font_rules(source):
+def project_font_rules(source, *, platform='macos'):
     """Decode the pinned vendor font rules, retaining the exact suffix bytes."""
-    if len(source)!=10290 or struct.unpack_from('<3I',source)!=(1,6,1):raise ValueError('Unsupported project config')
+    layouts = {'macos': (10290, (1, 6, 1)), 'windows-gog': (10130, (1, 6, 3))}
+    layout = layouts.get(platform)
+    if layout is None or len(source) != layout[0] or struct.unpack_from('<3I', source) != layout[1]:
+        raise ValueError('Unsupported project config')
     expected=struct.pack('<I',12)+b''.join(b'\1'+n.encode()+b'\0' for n in SOURCE_NAMES)
     if source[35:146]!=expected:raise ValueError('Source language list changed')
     if struct.unpack_from('<I',source,159)[0]!=37:raise ValueError('Source font count changed')
@@ -55,8 +58,8 @@ def project_font_rules(source):
     return rules
 
 
-def custom_project_config(source,locales):
-    rules=project_font_rules(source)
+def custom_project_config(source,locales,*,platform='macos'):
+    rules=project_font_rules(source,platform=platform)
     names=[]
     for locale in locales:
         check_locale(locale)
