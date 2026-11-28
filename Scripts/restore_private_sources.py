@@ -58,7 +58,9 @@ def restore(root,archive,locator,groups,stock_resources=None):
         for name,pin in files.items():
             p=safe_target(root,name)
             if os.path.lexists(p):
-                if not p.is_file() or sha(p)!=pin['sha256']:raise ValueError('Existing edited source preserved: '+name)
+                if (not p.is_file() or sha(p)!=pin['sha256']
+                        or 'mode' in pin and stat.S_IMODE(p.stat().st_mode)!=pin['mode']):
+                    raise ValueError('Existing edited source preserved: '+name)
             else:missing.append(name)
         cache=ROOT/'.build/private-source-recovery';cache.mkdir(parents=True,exist_ok=True)
         with tempfile.TemporaryDirectory(prefix='staged-',dir=cache) as work:

@@ -99,6 +99,11 @@ the original first, then pass the alternate path to
 `python3 -B Scripts/restore_history_aliases.py`. Both helpers can stage their
 output using `--rehearse`.
 
+For PNGs listed in `qa-native-metadata`, restore that archive to get the
+capture attribute index. After restoring the PNG bytes and aliases, pass the
+paths to `python3 -B Scripts/restore_qa_metadata.py`. It verifies the PNG hash
+and refuses to replace conflicting attributes.
+
 The original GOG installation, protected saves and unmatched variant files
 belong outside cleanup. See the [historical recovery receipt](archival-history-verification-20261129.json)
 for the verified round trip and the remaining scope.
