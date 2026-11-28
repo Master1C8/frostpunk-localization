@@ -53,6 +53,11 @@ The stock Windows `common.dat` has 600,338,633 bytes and SHA-256
 When recovering it from an append-only installed copy, check those exact
 prefix bytes before extracting the picker or measuring the rebuilt append.
 
+See the [November 29 verification and cleanup receipt](archival-verification-20261129.json)
+for the byte-exact source restore, both reproduced release ZIPs, and the paths
+removed after verification. The source-only cleanup remains open for older
+variant trees and original QA evidence that still require a recovery check.
+
 ## Historical November 3 archive
 
 The owner marked Frostpunk completed for archival on 2026-11-03. Canonical project:
