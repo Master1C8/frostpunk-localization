@@ -108,6 +108,13 @@ The original GOG installation, protected saves and unmatched variant files
 belong outside cleanup. See the [historical recovery receipt](archival-history-verification-20261129.json)
 for the verified round trip and the remaining scope.
 
+The historical Russian v5 installer ZIP was restored and repacked exactly
+using its archived native binaries. A clean source build at the historical
+revision reproduced all 23,475 LANG records and passed the native hook fixture.
+The installed Apple Clang build produced different native binary hashes. A
+byte-exact native rebuild still requires the recorded `clang-2100.3.34.2`
+toolchain. The retired built-in-slot replacement ZIP was already absent.
+
 ## Historical November 3 archive
 
 The owner marked Frostpunk completed for archival on 2026-11-03. Canonical project:

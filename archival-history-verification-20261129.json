@@ -1,19 +1,25 @@
 {
   "schemaVersion": 1,
   "date": "2026-11-29",
-  "status": "recovery-in-progress",
-  "acceptedQa": {
-    "original": 260,
-    "deliveredPng": 247
+  "status": "verified-historical-recovery-and-scoped-cleanup; full-source-only-cleanup-pending",
+  "restorationRecipeCommit": "ff591b32dd4f0ab38193b7eea3390637cfed7f12",
+  "historicalRecoveryManifestSha256": "30dc7dd63b8158e670824d21a213d7878fce0b5c6ca371143f71b09806617d1d",
+  "recovery": {
+    "draft": true,
+    "newArchives": 13,
+    "newArchiveBytes": 3173988046,
+    "restoredArchivePaths": 3061,
+    "acceptedQa": {
+      "original": 260,
+      "deliveredPng": 247
+    },
+    "nativeCaptureMetadataRestored": 414,
+    "editableQaFilesRestored": 1018,
+    "checkpointAndQaBuildZipPathsVerified": 41,
+    "dedicatedReleaseAssetsVerified": 3,
+    "november03QaMembersVerified": 21,
+    "launch": "no game or installer launched"
   },
-  "historyArchivesRecoveredSoFar": [
-    "older-builds-01",
-    "qa-editable-01",
-    "qa-originals-01",
-    "qa-originals-02",
-    "qa-originals-03",
-    "qa-originals-04"
-  ],
   "historicalV5": {
     "zipSha256": "90c950610449015af0f7ece990503e4cf5214d2204bfab3869ec1bf815683f1f",
     "textUnits": 23475,
@@ -22,15 +28,200 @@
     "requiredCompiler": "Apple clang version 21.0.0 (clang-2100.3.34.2)",
     "observedCompiler": "Apple clang version 21.0.0 (clang-2100.4.1.1)"
   },
-  "retiredAlreadyAbsent": [
+  "retiredZipAlreadyAbsent": [
     "dist/releases/frostpunk-independent-ru-text-1.6.1-fed0491edc82-eebc7dca62b1-release.zip"
   ],
+  "cleanup": {
+    "verifiedLocalCopiesRemoved": 4141,
+    "logicalBytes": 383079281624,
+    "observedFreeBytesChangeAcrossCleanupPasses": 12814970880,
+    "passes": {
+      "stock": {
+        "files": 142,
+        "logicalBytes": 297205106296,
+        "observedFreeBytesChange": 8488714240
+      },
+      "qa": {
+        "files": 1970,
+        "logicalBytes": 4357002507,
+        "observedFreeBytesChange": 669143040,
+        "categories": {
+          "qa-originals-01": {
+            "files": 92,
+            "logicalBytes": 559167746
+          },
+          "qa-originals-02": {
+            "files": 105,
+            "logicalBytes": 542983169
+          },
+          "qa-originals-03": {
+            "files": 123,
+            "logicalBytes": 531702975
+          },
+          "qa-originals-04": {
+            "files": 96,
+            "logicalBytes": 333720730
+          },
+          "qa-editable-01": {
+            "files": 1018,
+            "logicalBytes": 6268113
+          },
+          "archive-alias": {
+            "files": 513,
+            "logicalBytes": 2381946170
+          },
+          "git-alias": {
+            "files": 23,
+            "logicalBytes": 1213604
+          }
+        }
+      },
+      "native-metadata": {
+        "files": 414,
+        "logicalBytes": 1952564557,
+        "observedFreeBytesChange": 721317888
+      },
+      "remaining": {
+        "files": 1615,
+        "logicalBytes": 79564608264,
+        "observedFreeBytesChange": 2935795712,
+        "categories": {
+          "older-builds-01": {
+            "files": 7,
+            "logicalBytes": 359998758
+          },
+          "older-builds-02": {
+            "files": 11,
+            "logicalBytes": 359960309
+          },
+          "older-builds-03": {
+            "files": 7,
+            "logicalBytes": 359794857
+          },
+          "older-builds-04": {
+            "files": 11,
+            "logicalBytes": 331501378
+          },
+          "older-builds-05": {
+            "files": 2,
+            "logicalBytes": 300526041
+          },
+          "older-builds-06": {
+            "files": 1,
+            "logicalBytes": 141246532
+          },
+          "qa-evidence-01": {
+            "files": 1465,
+            "logicalBytes": 427688099
+          },
+          "archive-alias": {
+            "files": 2,
+            "logicalBytes": 163262513
+          },
+          "existing-release-asset": {
+            "files": 3,
+            "logicalBytes": 471006830
+          },
+          "recoverable-common-data": {
+            "files": 106,
+            "logicalBytes": 76649622947
+          }
+        }
+      }
+    },
+    "gitCopyRecovery": {
+      "commit": "253cf42860cb5541925bca7541f45179a562d339",
+      "files": {
+        "dist/screenshot-qa-sequential-20261126/ar/v4-verified-20261126/MANIFEST.json": "localization/qa/acceptance-2026-11-28/ar.json",
+        "dist/screenshot-qa-sequential-20261126/bg/v4-verified-20261126/MANIFEST.json": "localization/qa/acceptance-2026-11-28/bg.json",
+        "dist/screenshot-qa-sequential-20261126/cs/v4-verified-20261126/MANIFEST.json": "localization/qa/acceptance-2026-11-28/cs.json",
+        "dist/screenshot-qa-sequential-20261126/el/v4-verified-20261126/MANIFEST.json": "localization/qa/acceptance-2026-11-28/el.json",
+        "dist/screenshot-qa-sequential-20261126/es-419/v4-verified-20261126/MANIFEST.json": "localization/qa/acceptance-2026-11-28/es-419.json",
+        "dist/screenshot-qa-sequential-20261126/fa/v4-verified-20261126/MANIFEST.json": "localization/qa/acceptance-2026-11-28/fa.json",
+        "dist/screenshot-qa-sequential-20261126/fil/v4-verified-20261126/MANIFEST.json": "localization/qa/acceptance-2026-11-28/fil.json",
+        "dist/screenshot-qa-sequential-20261126/he/v4-verified-20261126/MANIFEST.json": "localization/qa/acceptance-2026-11-28/he.json",
+        "dist/screenshot-qa-sequential-20261126/hi/v4-verified-20261126/MANIFEST.json": "localization/qa/acceptance-2026-11-28/hi.json",
+        "dist/screenshot-qa-sequential-20261126/hu/v4-verified-20261126/MANIFEST.json": "localization/qa/acceptance-2026-11-28/hu.json",
+        "dist/screenshot-qa-sequential-20261126/id/v4-verified-20261126/MANIFEST.json": "localization/qa/acceptance-2026-11-28/id.json",
+        "dist/screenshot-qa-sequential-20261126/nl/v4-verified-20261126/MANIFEST.json": "localization/qa/acceptance-2026-11-28/nl.json",
+        "dist/screenshot-qa-sequential-20261126/ro/v4-verified-20261126/MANIFEST.json": "localization/qa/acceptance-2026-11-28/ro.json",
+        "dist/screenshot-qa-sequential-20261126/ru/v4-verified-20261126/MANIFEST.json": "localization/qa/acceptance-2026-11-28/ru.json",
+        "dist/screenshot-qa-sequential-20261126/sr/v4-verified-20261126/MANIFEST.json": "localization/qa/acceptance-2026-11-28/sr.json",
+        "dist/screenshot-qa-sequential-20261126/sw/v4-verified-20261126/MANIFEST.json": "localization/qa/acceptance-2026-11-28/sw.json",
+        "dist/screenshot-qa-sequential-20261126/th/v4-verified-20261126/MANIFEST.json": "localization/qa/acceptance-2026-11-28/th.json",
+        "dist/screenshot-qa-sequential-20261126/uk/v4-verified-20261126/MANIFEST.json": "localization/qa/acceptance-2026-11-28/uk.json",
+        "dist/screenshot-qa-sequential-20261126/vi/v4-verified-20261126/MANIFEST.json": "localization/qa/acceptance-2026-11-28/vi.json",
+        "dist/screenshot-qa-sequential-20261126/zh-TW/v4-verified-20261126/MANIFEST.json": "localization/qa/acceptance-2026-11-28/zh-TW.json",
+        "dist/screenshot-qa-sequential-20261126/coordinator-final-20-locales-native-audit.json": "localization/qa/acceptance-2026-11-28/coordinator-final-20-locales-native-audit.json",
+        "dist/screenshot-qa-sequential-20261126/coordinator-final-20-acceptance-evidence.json": "localization/qa/acceptance-2026-11-28/coordinator-final-20-acceptance-evidence.json",
+        "dist/screenshot-qa-sequential-20261126/queue.json": "localization/qa/acceptance-2026-11-28/queue.json"
+      }
+    },
+    "retainedTrackedEvidence": {
+      "localization/locales/nl/batches/325-ordinary-common-controls-endings-and-expedition-formats.json": "Protected or unsupported path",
+      "localization/qa/screenshot-standard-v4.json": "Protected or unsupported path"
+    },
+    "generatedRehearsalAndCacheCleanup": {
+      "dist/archive-final-20261129": {
+        "files": 6799,
+        "logicalBytes": 11170206045
+      },
+      ".build/private-source-recovery/df3dbd878520c891": {
+        "files": 1,
+        "logicalBytes": 360001127
+      },
+      ".build/private-source-recovery/49a87d6344dcd0eb": {
+        "files": 1,
+        "logicalBytes": 359963800
+      },
+      ".build/private-source-recovery/7680ea41bcab2c87": {
+        "files": 1,
+        "logicalBytes": 359797213
+      },
+      ".build/private-source-recovery/75f83211e214554e": {
+        "files": 1,
+        "logicalBytes": 331504890
+      },
+      ".build/private-source-recovery/935f991480ad1ad7": {
+        "files": 1,
+        "logicalBytes": 300526934
+      },
+      ".build/private-source-recovery/8ae68602742e53d4": {
+        "files": 1,
+        "logicalBytes": 141247119
+      },
+      ".build/private-source-recovery/4196c97aeeb14741": {
+        "files": 1,
+        "logicalBytes": 359895799
+      },
+      ".build/private-source-recovery/191e70cda09797ba": {
+        "files": 1,
+        "logicalBytes": 358465637
+      },
+      ".build/private-source-recovery/765b371134cbe859": {
+        "files": 1,
+        "logicalBytes": 358072124
+      },
+      ".build/private-source-recovery/772764589e1e2c18": {
+        "files": 1,
+        "logicalBytes": 227650710
+      },
+      ".build/private-source-recovery/6ea2c375ce358537": {
+        "files": 1,
+        "logicalBytes": 14225267
+      },
+      ".build/private-source-recovery/bdbe8458cb0829e3": {
+        "files": 1,
+        "logicalBytes": 2614099
+      },
+      ".build/private-source-recovery/f3b8bce04a8eafd4": {
+        "files": 1,
+        "logicalBytes": 23327
+      }
+    },
+    "observedFreeBytesChangeAfterRehearsalCleanup": 14538203136
+  },
   "protectedQaSaves": 4,
-  "stockCleanup": {
-    "blocked": {},
-    "logicalBytes": 297205106296,
-    "observedFreeBytesChange": 8488714240,
-    "stockPathsVerified": 5,
-    "files": 142
-  }
+  "preservedProfilesSha256": "9d044806d7f5ef0c0ec1970a27f8ef463a9a8ade326f3b38d82ef620d6e41fa2",
+  "retainedLocalScope": "Unmatched variant files, intermediate QA files outside the retained evidence set, saves and profiles. No cleanup beyond exact recovery matches."
 }
