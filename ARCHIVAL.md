@@ -1,8 +1,37 @@
 # Source-only archival
 
+## November 29 archive update
+
+The canonical `main` contains editable text source for all 20 VN locales. The
+[November 28 acceptance index](localization/qa/acceptance-2026-11-28/index.json)
+preserves the existing QA records for those locales and binds them to the exact
+artifacts used during review. The two November 28 downloads each package 14
+VN languages.
+
+The configured repository, `Master1C8/frostpunk-localization`, is public. The
+owner authorized syncing source to `origin/main` on November 29. The recovery
+release `working-source-snapshot-2026-11-03` remains an unpublished draft. Its
+new delivery ZIPs total 314,709,487 bytes. Restore the delivery payloads into
+a fresh project-local directory and check every member against the
+[delivery manifest](archival-deliveries-20261129.json):
+
+```sh
+python3 -B Scripts/restore_archival_inputs.py \
+  --manifest archival-deliveries-20261129.json \
+  --rehearse dist/delivery-restore-new
+```
+
+Run the macOS build from the [Hindi local installer recipe](README.md#hindi-local-installer)
+and the Windows catalog build from the [installer guide](installer/README.md#multilingual-windows-catalog).
+Use the owned, pinned GOG base builds and the acceptance inputs referenced from
+the checkpoint. A delivery ZIP restore and the installer development build
+exercise separate boundaries from the release build.
+
+## Historical November 3 archive
+
 The owner marked Frostpunk completed for archival on 2026-11-03. Canonical project:
 /Users/antonkrutov/Desktop/frostpunk. Repository: Master1C8/frostpunk-localization,
-private main. Keep editable tooling/native code, all236 authored Russian batches,
+main. Keep editable tooling/native code, all236 authored Russian batches,
 special-case maps, approved glossary layers, source contracts/decisions, compact
 review/acceptance receipts and dependency/recovery pins. Existing Git history stays.
 Generated paired-row/mechanical snapshots remain recoverable from their historical
