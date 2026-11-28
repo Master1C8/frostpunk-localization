@@ -9,9 +9,9 @@ from pathlib import Path
 import struct
 import tempfile
 
-from frostpunk_archive_overlay import records_from_bytes
+from frostpunk_archive_overlay import append_overrides, records_from_bytes
 from frostpunk_assets import HEADER, build_lang, digest, file_digest, parse_lang, read_payload
-from frostpunk_custom_locales import check_locale
+from frostpunk_custom_locales import add_autonyms, check_locale
 from frostpunk_language_pack import add_pack_to_localizations, build_pack, parse_pack
 
 WINDOWS_BASE = {
@@ -114,9 +114,11 @@ def build(args):
     lang, binding = rebind(mac, windows, original['lang'], locale)
     port = build_pack(lang, guid=guid, name=locale['name'], native_name=locale['nativeName'])
     empty = HEADER + struct.pack('<Q', 0)
-    archive = windows_archive if args.mount == 'main' else {
-        'localizations.dat': b'', 'localizations.idx': empty, 'localizations.str': empty,
-    }
+    if args.mount == 'main':
+        fallback = add_autonyms(windows, [locale])
+        archive = append_overrides(windows_archive, 'localizations', {'english.lang': fallback})
+    else:
+        archive = {'localizations.dat': b'', 'localizations.idx': empty, 'localizations.str': empty}
     probe = add_pack_to_localizations(archive, port, filename=locale['name'].lower() + '.lngp')
     if args.mount == 'custom':
         probe = {'custom_' + name: value for name, value in probe.items()}

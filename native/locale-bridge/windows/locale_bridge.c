@@ -57,6 +57,7 @@ static void (*set_index_original)(void *, unsigned);
 static const unsigned char russian_vn_guid[16] = {
     0x9e,0xc3,0xaf,0x35,0x6d,0x50,0xf9,0x5b,0xa7,0x69,0x87,0xa9,0x4f,0xb4,0xb8,0x52
 };
+static const wchar_t russian_vn_label[] = L"\u0420\u0443\u0441\u0441\u043a\u0438\u0439 (VN)";
 
 static void trace(const char *message) {
     wchar_t path[MAX_PATH];
@@ -100,7 +101,7 @@ static const LanguageInfo *describe_entry(const Entry *entry) {
     const unsigned char *header = *(const unsigned char *const *)(entry->object + 0x18);
     if (!name || strcmp(name, "RussianVN") != 0 || !header) return NULL;
     const wchar_t *label = *(const wchar_t *const *)(header + 0x38);
-    if (!label || wcsncmp(label, L"\u0420\u0443\u0441\u0441\u043a\u0438\u0439 (VN)", 13) != 0) return NULL;
+    if (!label || wcscmp(label, russian_vn_label) != 0) return NULL;
 
     AcquireSRWLockExclusive(&metadata_lock);
     if (!russian_vn.name) {
@@ -111,7 +112,8 @@ static const LanguageInfo *describe_entry(const Entry *entry) {
             russian_vn.name = 0;
             ((void (*)(uintptr_t *, const char *))(game + MAKE_NAME))(&russian_vn.name, name);
             russian_vn.iso = "ru";
-            russian_vn.label = label;
+            // The descriptor lives for the process. Pack header storage can be reloaded.
+            russian_vn.label = russian_vn_label;
             trace("RussianVN metadata ready\r\n");
         }
     }

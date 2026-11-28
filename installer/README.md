@@ -86,9 +86,10 @@ python3 -B tools/build_windows_locale_probe.py \
 ```
 
 The default probe uses the custom localization archive. Use `--mount main`
-to append the added language to the main archive while preserving every
-original payload. These probes exercise discovery. Applying and rendering the
-added language requires separate verification before release.
+to append the added language and its picker label to the main archive. The
+original DAT bytes remain intact. The index points English to an appended
+version with one extra autonym. The prior English records and each other
+original language payload remain byte-for-byte intact.
 
 In Windows 11 ARM64 under Parallels, the custom archive probe left 16
 registered entries. The main archive probe registered `RussianVN` at index
@@ -102,7 +103,7 @@ before replacement. A disposable NTFS test reproduced the failed replacement
 and passed after clearing only that attribute, and the main archive probe
 installed successfully directly from the shared folder.
 
-### Windows runtime bridge probe
+### Windows RussianVN runtime bridge
 
 The x64 bridge under `native/locale-bridge/windows` is specific to the pinned
 GOG executable. It adds a descriptor for the existing `RussianVN` GUID and
@@ -114,24 +115,38 @@ does not rewrite `Frostpunk.exe` on disk.
 ```sh
 x86_64-w64-mingw32-gcc -std=c11 -O2 -Wall -Wextra -Werror -shared \
   native/locale-bridge/windows/locale_bridge.c \
-  native/locale-bridge/windows/dinput8.def -Wl,--no-insert-timestamp \
+  native/locale-bridge/windows/dinput8.def \
+  -Wl,--no-insert-timestamp,--image-base=0x27e5f0000 \
   -o dist/dinput8.dll
 ```
 
-The probe combines the main language archive with the added descriptor and a
-Windows project-config append. GOG reports 1.6.1, while the exact internal
-Windows project config uses 1.6.3. The Windows layout is explicit in
+The runtime package combines the main language archive with the added
+descriptor and a Windows project-config append. GOG reports 1.6.1, while the
+exact internal Windows project config uses 1.6.3. The Windows layout is explicit in
 `frostpunk_custom_locales.py`. The Mac parser keeps its existing default.
 
-The Parallels probe exercised the game's own index setter from the Windows
-message loop. The game saved `RussianVN` and, after a clean restart with the
-ordinary bridge, reported that name in its settings and loaded the custom
-language table. The manager field at offset `0x90` still held the English
-GUID. The visible startup check then caught an access violation in
-`Frostpunk.exe` at RVA `0xF46192`, where the engine wrote through a null
-buffer pointer. After restoring and hash-checking the stock archives and
-profile, a matched Parallels launch held a responsive Frostpunk window for
-20 seconds with no Frostpunk application errors recorded. The caller and
-cause remain unresolved. Menu interaction and rendering are unverified. This
-bridge and its single-locale data must stay in the probe workflow until that
-failure is resolved.
+The first Parallels probe called the index setter from a test hook on the
+Windows message loop. Windows recorded an access violation at RVA
+`0xF46192` for the process that ran the hook. Its error dialog remained
+visible over a later process after the original one exited. The crash caller
+and cause remain unresolved. The installable DLL contains neither the
+forced-selection hook nor the crash tracer.
+
+The Windows picker obtains its label through the active localization table.
+The first actual menu test reached the new row from Default, but the label was
+blank. Apply through the game's UI still saved `RussianVN` and rendered
+distinctive RussianVN strings such as «Титры» in the main menu. The corrected
+data build adds «Русский (VN)» to the English fallback, and the compiled
+descriptor keeps its label in process-lifetime storage.
+
+The corrected one-language package passed the November 28 Parallels check
+on the installed GOG build. Settings showed «Русский (VN)» as a separate
+choice. Apply saved the runtime name `RussianVN` and the main menu displayed
+«Титры», which the built-in Russian pack renders as «Авторы». A fresh
+Frostpunk process loaded the same saved name and displayed the VN wording
+again. This check covered the picker, Apply, and the main menu. The 37
+Windows-only or changed source rows still use English.
+
+The local package uses manifest SHA-256
+`5c8c18d235079f1a13d5eae6887b3f88f2fc334b1008d6e844e3c002d0ead696`.
+See the `windowsGogRussianVN` entry in the [checkpoint](../localization/CHECKPOINT.json).
