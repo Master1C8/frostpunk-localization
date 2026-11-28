@@ -70,6 +70,11 @@ Decoded bytes and counts must match; actual receipt storage paths/hashes can dif
 The source formatter and consumer maps are partial research, and the scripts do not
 produce a translation-ready whole-game handoff or a playable localization.
 
+## macOS and Windows localization installers
+
+See the [installer build and verification guide](installer/README.md) for the
+GOG installer source, development builds, and platform release inputs.
+
 ## Hindi local installer
 
 The Hindi pack adds **हिन्दी (VN)** to GOG macOS x86_64 content 1.6.1.
