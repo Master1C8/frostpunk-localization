@@ -18,7 +18,6 @@ enum {
     BUILTIN_TABLE = 0x1D6E270,
     EMPTY_GUID = 0x2981A98,
     EMPTY_NAME = 0x2981AA8,
-    RUSSIAN_NAME = 0x2981C40,
     JUMP_SIZE = 14
 };
 
@@ -47,17 +46,32 @@ typedef struct {
     unsigned char *original;
 } Redirect;
 
+typedef struct {
+    unsigned char guid[16];
+    const char *name;
+    const char *reference;
+    const char *iso;
+    const wchar_t *label;
+} LocaleDefinition;
+
+static const LocaleDefinition locale_definitions[] = {
+#ifdef FROSTPUNK_LOCALE_REGISTRY_HEADER
+#include FROSTPUNK_LOCALE_REGISTRY_HEADER
+#else
+    {{0x9e,0xc3,0xaf,0x35,0x6d,0x50,0xf9,0x5b,0xa7,0x69,0x87,0xa9,0x4f,0xb4,0xb8,0x52},
+     "RussianVN", "Russian", "ru", L"\u0420\u0443\u0441\u0441\u043a\u0438\u0439 (VN)"},
+#endif
+};
+enum { VN_COUNT = sizeof locale_definitions / sizeof *locale_definitions };
+_Static_assert(VN_COUNT > 0 && VN_COUNT <= 256 - BUILTIN_COUNT, "Custom locale count");
+
 static unsigned char *game;
 static const unsigned char *initializing_manager;
-static LanguageInfo russian_vn;
+static LanguageInfo custom_info[VN_COUNT];
+static BOOL custom_ready[VN_COUNT];
 static SRWLOCK metadata_lock = SRWLOCK_INIT;
 static void (*discover_original)(void *);
 static void (*set_index_original)(void *, unsigned);
-
-static const unsigned char russian_vn_guid[16] = {
-    0x9e,0xc3,0xaf,0x35,0x6d,0x50,0xf9,0x5b,0xa7,0x69,0x87,0xa9,0x4f,0xb4,0xb8,0x52
-};
-static const wchar_t russian_vn_label[] = L"\u0420\u0443\u0441\u0441\u043a\u0438\u0439 (VN)";
 
 static void trace(const char *message) {
     wchar_t path[MAX_PATH];
@@ -96,28 +110,38 @@ static const LanguageInfo *builtin_name(uintptr_t name) {
 }
 
 static const LanguageInfo *describe_entry(const Entry *entry) {
-    if (memcmp(entry->guid, russian_vn_guid, sizeof russian_vn_guid) != 0 || !entry->object) return NULL;
+    if (!entry->object) return NULL;
+    unsigned index = 0;
+    while (index < VN_COUNT && memcmp(entry->guid, locale_definitions[index].guid, sizeof entry->guid) != 0) {
+        index++;
+    }
+    if (index == VN_COUNT) return NULL;
+    const LocaleDefinition *definition = locale_definitions + index;
     const char *name = *(const char *const *)(entry->object + 8);
     const unsigned char *header = *(const unsigned char *const *)(entry->object + 0x18);
-    if (!name || strcmp(name, "RussianVN") != 0 || !header) return NULL;
+    if (!name || strcmp(name, definition->name) != 0 || !header) return NULL;
     const wchar_t *label = *(const wchar_t *const *)(header + 0x38);
-    if (!label || wcscmp(label, russian_vn_label) != 0) return NULL;
+    if (!label || wcscmp(label, definition->label) != 0) return NULL;
 
     AcquireSRWLockExclusive(&metadata_lock);
-    if (!russian_vn.name) {
-        const LanguageInfo *reference = builtin_name(*(const uintptr_t *)(game + RUSSIAN_NAME));
+    LanguageInfo *info = custom_info + index;
+    if (!custom_ready[index]) {
+        void (*make_name)(uintptr_t *, const char *) = (void *)(game + MAKE_NAME);
+        uintptr_t reference_name = 0;
+        make_name(&reference_name, definition->reference);
+        const LanguageInfo *reference = builtin_name(reference_name);
         if (reference) {
-            russian_vn = *reference;
-            memcpy(russian_vn.guid, entry->guid, sizeof russian_vn.guid);
-            russian_vn.name = 0;
-            ((void (*)(uintptr_t *, const char *))(game + MAKE_NAME))(&russian_vn.name, name);
-            russian_vn.iso = "ru";
+            *info = *reference;
+            memcpy(info->guid, definition->guid, sizeof info->guid);
+            info->name = 0;
+            make_name(&info->name, definition->name);
+            info->iso = definition->iso;
             // The descriptor lives for the process. Pack header storage can be reloaded.
-            russian_vn.label = russian_vn_label;
-            trace("RussianVN metadata ready\r\n");
+            info->label = definition->label;
+            custom_ready[index] = info->name != 0;
         }
     }
-    const LanguageInfo *result = russian_vn.name ? &russian_vn : NULL;
+    const LanguageInfo *result = custom_ready[index] ? info : NULL;
     ReleaseSRWLockExclusive(&metadata_lock);
     return result;
 }
@@ -163,7 +187,7 @@ static void set_index(void *settings, unsigned index) {
     const Entry *table = entries(&count);
     if (index >= count || !describe_entry(table + index)) return;
     ((void (*)(void *, const unsigned char *))(game + SET_GUID))(settings, table[index].guid);
-    trace("RussianVN selected by the game settings controller\r\n");
+    trace("VN locale selected by the game settings controller\r\n");
 }
 
 static void write_jump(unsigned char *out, const void *destination) {

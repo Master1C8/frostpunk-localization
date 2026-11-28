@@ -150,3 +150,53 @@ Windows-only or changed source rows still use English.
 The local package uses manifest SHA-256
 `5c8c18d235079f1a13d5eae6887b3f88f2fc334b1008d6e844e3c002d0ead696`.
 See the `windowsGogRussianVN` entry in the [checkpoint](../localization/CHECKPOINT.json).
+
+### Multilingual Windows catalog
+
+`tools/build_windows_locale_catalog.py` ports the text and font assets
+from a pinned cumulative macOS package. The generated registry binds each
+independent GUID and runtime name to one built-in metadata reference.
+The Windows bridge uses this registry for picking a language and loading
+its saved name. The catalog built from the accepted Hindi package adds
+14 VN languages to the 16 stock entries.
+
+```sh
+python3 -B tools/build_windows_locale_catalog.py \
+  --windows WINDOWS_REFERENCE --mac-stock MAC_STOCK_RESOURCES \
+  --mac-compiled MAC_INSTALLED_RESOURCES --mac-package MAC_PACKAGE_ZIP \
+  --mac-manifest-sha256 MAC_MANIFEST_SHA256 --windows-picker WINDOWS_PICKER_GZIP \
+  --output dist/windows-catalog-build
+
+x86_64-w64-mingw32-gcc -std=c11 -O2 -Wall -Wextra -Werror -shared \
+  -I "$PWD/dist/windows-catalog-build" '-DFROSTPUNK_LOCALE_REGISTRY_HEADER="locale-registry.inc"' \
+  native/locale-bridge/windows/locale_bridge.c native/locale-bridge/windows/dinput8.def \
+  -Wl,--no-insert-timestamp,--image-base=0x27e5f0000 \
+  -o dist/windows-catalog-build/payload/dinput8.dll
+```
+
+For the pinned Windows build, `WINDOWS_PICKER_GZIP` consists of 134,415,719
+bytes from offset 15,628,968 of the stock `common.dat`. The builder extends
+this atlas for the language labels, retaining the Windows glyph rows and
+pixels. It adds the new locale-specific fonts and rules separately. The
+compressed picker itself accounts for most of the package size.
+
+On Windows, run `installer/windows/measure-catalog.ps1 -Stock STOCK_COMMON_DAT
+-Catalog CATALOG_DIRECTORY -Output COMMON_RECEIPT.json` against the stock
+archive. It validates the original atlas and hashes the resulting archive by
+streaming the stock bytes and append. Seal with
+`python3 -B tools/seal_windows_locale_catalog.py --catalog CATALOG_DIRECTORY
+--common-receipt COMMON_RECEIPT.json --output OUTPUT_DIRECTORY`.
+
+The 14-language catalog and the complete 20-language installer have separate
+scope. The Windows build retains English for 37 unmatched or changed source
+rows per VN language. macOS-specific executable patches, including native
+labels and renderer hooks, require separate Windows adaptation and testing.
+
+The 158,128,353-byte local package was installed and hash-checked on the
+real GOG copy in Parallels. Frostpunk registered 30 entries and loaded all
+14 additional language tables. A fresh game process reopened the saved
+RussianVN setting. Its language picker displayed «Română (VN)». Applying
+that row saved `RomanianVN` and switched the visible main menu to Romanian,
+including «Genericul». The check covers registration and this menu route.
+See the `windowsGogThirtyLanguageEntries` checkpoint for build identities and
+evidence hashes.
