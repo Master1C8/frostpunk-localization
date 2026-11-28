@@ -55,8 +55,53 @@ prefix bytes before extracting the picker or measuring the rebuilt append.
 
 See the [November 29 verification and cleanup receipt](archival-verification-20261129.json)
 for the byte-exact source restore, both reproduced release ZIPs, and the paths
-removed after verification. The source-only cleanup remains open for older
-variant trees and original QA evidence that still require a recovery check.
+removed after verification.
+
+## Older builds and original QA files
+
+The [historical recovery manifest](archival-history-20261129.json) pins the
+accepted November 28 QA captures, their supporting receipts and the older
+package artifacts identified by the acceptance ledgers and release checkpoints.
+Archives keep one object per SHA-256 and restore every recorded path. The four
+QA save fixtures and other profiles remain local and protected.
+`qa-editable-01` retains the QA entry-point scripts and per-locale recipes.
+
+Select an archive ID from the manifest. To verify a fresh restore, run:
+
+```sh
+python3 -B Scripts/restore_private_sources.py \
+  --manifest archival-history-20261129.json --archive qa-originals-01 \
+  --rehearse dist/history-restore-new
+```
+
+For `qa-evidence-01`, also supply `--stock-resources` pointing to the exact
+owned macOS GOG `Contents/Resources` directory. The Arabic QA `templates.dat`
+is restored from its verified stock prefix and the retained 142,262-byte
+append. Omitting `--rehearse` restores the original project-relative paths
+and refuses to replace changed files. The Hindi, Persian and Windows ZIPs
+already have dedicated assets in the same draft.
+
+The [stock copy index](archival-stock-copies-20261129.json) records byte-exact
+game resource copies from disposable app trees. Restore the paths needed for
+the selected tree before using it. For a `common.dat` with an `append` pin,
+first restore the named installer ZIP from its history archive or dedicated
+draft asset. The helper checks the stock prefix, package and combined result.
+
+```sh
+python3 -B Scripts/restore_stock_copies.py \
+  --stock-resources /path/to/Frostpunk.app/Contents/Resources \
+  'PROJECT_RELATIVE_PATH_FROM_STOCK_INDEX'
+```
+
+The [alias index](archival-history-aliases-20261129.json) names the archive and
+original path for each extra byte-identical screenshot or package copy. Restore
+the original first, then pass the alternate path to
+`python3 -B Scripts/restore_history_aliases.py`. Both helpers can stage their
+output using `--rehearse`.
+
+The original GOG installation, protected saves and unmatched variant files
+belong outside cleanup. See the [historical recovery receipt](archival-history-verification-20261129.json)
+for the verified round trip and the remaining scope.
 
 ## Historical November 3 archive
 
