@@ -115,6 +115,46 @@ The installed Apple Clang build produced different native binary hashes. A
 byte-exact native rebuild still requires the recorded `clang-2100.3.34.2`
 toolchain. The retired built-in-slot replacement ZIP was already absent.
 
+## Remaining build variants and QA copies
+
+The [exact-copy manifest](archival-exact-copies-20261129.json) locates the
+recovery indexes for later cleanup. Restore the indexes into the checkout
+before choosing a path or subtree to recover.
+
+```sh
+python3 -B Scripts/restore_private_sources.py \
+  --manifest archival-exact-copies-20261129.json --group indexes
+```
+
+The primary index uses the exact owned macOS GOG app, immutable Git blobs,
+and members of pinned installer or variant block archives. Download assigned
+variant blocks from the unpublished draft when a path's recipe lists them.
+Each variant archive contains only deduplicated payload blocks and companion
+indexes. The checkpoint blocks also retain the raw segments of older ZIPs and
+other checkpoint-pinned evidence. The restore helper verifies the entire
+resulting file before placing it.
+
+```sh
+gh release download working-source-snapshot-2026-11-03 \
+  --repo Master1C8/frostpunk-localization \
+  --pattern 'Frostpunk-Variant-Blocks-*-20261129.zip' \
+  --dir .build/frostpunk-variant-blocks
+gh release download working-source-snapshot-2026-11-03 \
+  --repo Master1C8/frostpunk-localization \
+  --pattern 'Frostpunk-Checkpoint-Blocks-*-20261129.zip' \
+  --dir .build/frostpunk-checkpoint-blocks
+python3 -B Scripts/restore_exact_copies.py \
+  --index .build/frostpunk-primary-copies-20261129.jsonl.gz \
+  --stock-app /path/to/Frostpunk.app 'PROJECT_RELATIVE_PATH_FROM_INDEX'
+```
+
+The [historical recovery manifest](archival-history-20261129.json) locates the
+Hindi installer and the Hebrew QA overlay when a primary recipe names them.
+The duplicate index uses a retained byte-identical project file. Keep those
+source paths until their own independent recovery has been verified.
+Use `--rehearse` for a fresh test location. The helpers refuse conflicting
+existing files, and no save or profile paths participate in cleanup.
+
 ## Historical November 3 archive
 
 The owner marked Frostpunk completed for archival on 2026-11-03. Canonical project:
