@@ -34,6 +34,26 @@ PowerShell worker on the development host and injects a failure after one
 replacement. The Windows 11 Parallels check also exercised PowerShell 5.1 and
 GOG registry discovery. See the Windows probe below for game runtime coverage.
 
+## Rebuild the 20-language macOS GOG 1.6.1 bridge
+
+Restore the release bridge source into a fresh directory under `dist/`. This
+recipe pins the source revision used to produce the signed bridge.
+
+```sh
+stage=dist/macos-vn20-bridge-source
+mkdir "$stage"
+git archive 8ae56e64e319e0c88a7a8170080d143a57abe29f native/locale-bridge | tar -x -C "$stage"
+git apply --directory="$stage" native/locale-bridge/gog-1.6.1-vn20.patch
+python3 -B "$stage/native/locale-bridge/build.py" --output "$stage/build"
+codesign --verify --strict "$stage/build/VNFrostpunkLanguages.dylib"
+shasum -a 256 "$stage/build/VNFrostpunkLanguages.dylib"
+```
+
+Apple Clang `clang-2100.4.1.1` reproduced the signed bridge with SHA-256
+`fcb72172abd24c80d14c073b1fb5b24bec6e59e163b6ddfb01e60bde1e42be02`.
+The build runs the bridge fixture. The macOS release still needs the
+independent installer check against the complete stock GOG app.
+
 ## Package a reviewed release
 
 Build each platform separately. Supply the extracted package and its approved
