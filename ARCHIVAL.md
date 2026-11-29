@@ -155,6 +155,13 @@ source paths until their own independent recovery has been verified.
 Use `--rehearse` for a fresh test location. The helpers refuse conflicting
 existing files, and no save or profile paths participate in cleanup.
 
+The [exact-copy verification receipt](archival-exact-copies-verification-20261129.json)
+records the cold recovery of the variant and checkpoint archives, the six
+file recovery checks and the removal of 635,467 verified copies. Full
+source-only cleanup remains pending. The unmatched files and symbolic links
+remain at their local paths, including the distinct QA captures and the donors
+needed by the duplicate index.
+
 ## Historical November 3 archive
 
 The owner marked Frostpunk completed for archival on 2026-11-03. Canonical project:
