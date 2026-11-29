@@ -1,5 +1,25 @@
 # Source-only archival
 
+## November 29 source-only closeout
+
+The checkout retains editable source for all 20 languages, Git metadata, and
+protected local saves and profiles. The owner authorized removing superseded
+builds, intermediate reports and QA frames after required recovery was verified.
+The [closeout receipt](archival-source-only-finalization-20261129.json) records
+the cleanup and the checks against the unpublished GitHub recovery draft.
+
+The final editorial receipts reference a small set of exact evidence files.
+Restore those files into a fresh project-local directory with:
+
+```sh
+python3 -B Scripts/restore_private_sources.py \
+  --manifest archival-editorial-evidence-20261129.json \
+  --rehearse dist/editorial-evidence-restore
+```
+
+The accepted original QA captures, their native capture metadata and the
+normal build inputs use the recovery manifests below.
+
 ## November 29 archive update
 
 The canonical `main` contains editable text source for all 20 VN locales. The
@@ -104,9 +124,9 @@ capture attribute index. After restoring the PNG bytes and aliases, pass the
 paths to `python3 -B Scripts/restore_qa_metadata.py`. It verifies the PNG hash
 and refuses to replace conflicting attributes.
 
-The original GOG installation, protected saves and unmatched variant files
-belong outside cleanup. See the [historical recovery receipt](archival-history-verification-20261129.json)
-for the verified round trip and the remaining scope.
+The original GOG installation and protected saves were excluded from cleanup.
+The [historical recovery receipt](archival-history-verification-20261129.json)
+records the verified round trip and the scope of that pass.
 
 The historical Russian v5 installer ZIP was restored and repacked exactly
 using its archived native binaries. A clean source build at the historical
@@ -118,8 +138,8 @@ toolchain. The retired built-in-slot replacement ZIP was already absent.
 ## Remaining build variants and QA copies
 
 The [exact-copy manifest](archival-exact-copies-20261129.json) locates the
-recovery indexes for later cleanup. Restore the indexes into the checkout
-before choosing a path or subtree to recover.
+primary recovery index and the historical duplicate index. Restore the indexes
+into the checkout before choosing a path or subtree to recover.
 
 ```sh
 python3 -B Scripts/restore_private_sources.py \
@@ -150,17 +170,15 @@ python3 -B Scripts/restore_exact_copies.py \
 
 The [historical recovery manifest](archival-history-20261129.json) locates the
 Hindi installer and the Hebrew QA overlay when a primary recipe names them.
-The duplicate index uses a retained byte-identical project file. Keep those
-source paths until their own independent recovery has been verified.
+The historical duplicate index names the local donors used during its cleanup
+pass. The source-only closeout retired intermediate donors. Use the primary
+index for the paths that have independent recovery recipes.
 Use `--rehearse` for a fresh test location. The helpers refuse conflicting
 existing files, and no save or profile paths participate in cleanup.
 
 The [exact-copy verification receipt](archival-exact-copies-verification-20261129.json)
-records the cold recovery of the variant and checkpoint archives, the six
-file recovery checks and the removal of 635,467 verified copies. Full
-source-only cleanup remains pending. The unmatched files and symbolic links
-remain at their local paths, including the distinct QA captures and the donors
-needed by the duplicate index.
+records the cold recovery of the variant and checkpoint archives, the six file
+recovery checks and the removal of 635,467 verified copies in the earlier pass.
 
 ## Historical November 3 archive
 
