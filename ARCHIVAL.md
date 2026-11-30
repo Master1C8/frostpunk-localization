@@ -1,5 +1,44 @@
 # Source-only archival
 
+## November 30 release with 20 VN languages
+
+VN Revival serves both GOG 1.6.1 ZIPs with 20 independent VN languages.
+The [delivery pins](archival-deliveries-20261130.json) identify the ZIPs in the
+unpublished recovery draft and bind every member. The
+[verification record](archival-delivery-verification-20261130.json) binds the
+public download bytes, each decoded pack, and preservation of the built-in
+languages.
+
+Restore both ZIPs from the draft and verify their members:
+
+```sh
+python3.12 -B Scripts/restore_archival_inputs.py \
+  --manifest archival-deliveries-20261130.json \
+  --rehearse dist/vn20-remote-recovery
+```
+
+Rebuild the retained release ZIPs from the verified inputs. The Windows
+recipe rebuilds the Win32 installer with MinGW-w64 GCC 16.2.0 and the pinned
+build timestamp. For macOS, supply the owned, exact GOG 1.6.1 app from
+offline installer build 1927 (46330), with The Last Autumn, On The Edge and
+The Rifts metadata. The macOS recipe applies the installer to a disposable
+copy, refreshes the ad-hoc signature and verifies the installed tree against
+the manifest. Both builds must reproduce the original ZIP SHA-256.
+
+```sh
+stage=dist/vn20-remote-recovery
+python3.12 -B Scripts/rebuild_vn20_delivery.py windows \
+  --archive .build/archival-recovery/270887ec0a3c87c6/frostpunk-gog-windows-1.6.1-vn-20.zip \
+  --output "$stage/rebuilt-windows.zip"
+python3.12 -B Scripts/rebuild_vn20_delivery.py macos \
+  --archive .build/archival-recovery/a3ab472ea0afe583/frostpunk-gog-macos-1.6.1-vn-20.zip \
+  --stock /path/to/exact/GOG/Frostpunk.app \
+  --output "$stage/rebuilt-macos.zip"
+```
+
+The [installer guide](installer/README.md#rebuild-the-20-language-macos-gog-161-bridge)
+pins the editable source for the signed release bridge.
+
 ## November 29 source-only closeout
 
 The checkout retains editable source for all 20 languages, Git metadata, and
