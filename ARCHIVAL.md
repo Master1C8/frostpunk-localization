@@ -39,6 +39,33 @@ python3.12 -B Scripts/rebuild_vn20_delivery.py macos \
 The [installer guide](installer/README.md#rebuild-the-20-language-macos-gog-161-bridge)
 pins the editable source for the signed release bridge.
 
+To regenerate the resource payloads, use the exact Windows stock resources
+listed in the [installer guide](installer/README.md#multilingual-windows-catalog),
+the same Mac stock app, and the retained QA and predecessor inputs. Place the
+following named ZIPs in one generated input directory under `dist/`:
+
+- The two November 28 delivery ZIPs in
+  [the predecessor pins](archival-deliveries-20261129.json).
+- The build-context ZIP named in [the source pins](archival-sources.json).
+- The exact-copy index and the four variant block ZIPs named in
+  [the exact-copy pins](archival-exact-copies-20261129.json).
+- `frostpunk-he-qa-overlay.zip` and `frostpunk-sr-qa-layout-and-law-v3.zip`
+  recovered through [the historical inputs](archival-history-20261129.json).
+
+```sh
+python3.12 -B Scripts/rebuild_vn20_resources.py \
+  --output dist/vn20-source-resources \
+  --macos-release .build/archival-recovery/a3ab472ea0afe583/frostpunk-gog-macos-1.6.1-vn-20.zip \
+  --macos-stock /path/to/exact/GOG/Frostpunk.app \
+  --windows-stock /path/to/exact/Windows/GOG/Frostpunk \
+  --archives dist/vn20-source-inputs
+```
+
+Compare the generated Windows payloads and macOS resource triplets to the
+hashes in the verification record. The source recipe pins the native font
+data and pack inputs for this delivery. Use a fresh generated directory and
+review new inputs when preparing a later release.
+
 ## November 29 source-only closeout
 
 The checkout retains editable source for all 20 languages, Git metadata, and
