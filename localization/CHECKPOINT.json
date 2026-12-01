@@ -5251,7 +5251,16 @@
           "outputDirectory": "dist/af-editorial-closure-1-integrated",
           "recipe": "localization/locales/af/prepare_review_closure.py",
           "reproductionCommand": "python3 -B localization/locales/af/prepare_review_closure.py --output dist/<fresh-closure-directory>",
-          "reproduction": "A second generation matched the manifest and all seven evidence files byte for byte."
+          "reproduction": "A second generation matched the manifest and all seven evidence files byte for byte.",
+          "reviewPacketPlan": {
+            "path": "localization/locales/af/audit/review-packets-1.json",
+            "sha256": "fd15953c2266e2c1a6e64bc7d6d2935858077889523303c23972fd4bae90de92",
+            "packetCount": 281,
+            "reader": "localization/locales/af/read_review_packet.py",
+            "readerSha256": "fe32d87044858c19e12b747cf2b847a5da93f25f065d3e642abe21d600d01d55",
+            "reproduction": "Two generations matched byte for byte with exact review coverage.",
+            "readCommand": "python3 -B localization/locales/af/read_review_packet.py --packet <number>"
+          }
         }
       },
       "nextAction": "Complete the independent review of the generated closure and mandatory editorial regression catalog."
