@@ -76,9 +76,9 @@
     "FP-CINEMATIC"
   ],
   "verification": {
-    "command": "python3 -B localization/locales/af/verify_text.py --packet localization/locales/af/special-cases/literary-text.json --credits-headings localization/locales/af/special-cases/credits-headings.json --subtitle-cues localization/locales/af/special-cases/subtitle-cues.json --packet localization/locales/af/special-cases/conditional-interface.json --packet localization/locales/af/special-cases/conditional-outcomes.json --packet localization/locales/af/special-cases/conditional-protests.json --packet localization/locales/af/special-cases/conditional-correspondence.json --packet localization/locales/af/special-cases/dynamic-date-city-prototype.json --packet localization/locales/af/special-cases/dynamic-buildings-weather-time.json --packet localization/locales/af/special-cases/dynamic-tooltips-expeditions.json --packet localization/locales/af/special-cases/dynamic-menu-notes.json --packet localization/locales/af/special-cases/dynamic-economy.json --packet localization/locales/af/special-cases/dynamic-selection-panel.json --packet localization/locales/af/special-cases/dynamic-other-panels.json --packet localization/locales/af/special-cases/dynamic-population-losses.json --packet localization/locales/af/special-cases/dynamic-scenario-notifications.json --packet localization/locales/af/special-cases/dynamic-expedition-controls.json --packet localization/locales/af/special-cases/dynamic-abilities-and-objectives.json --packet localization/locales/af/special-cases/dynamic-default-objectives.json --packet localization/locales/af/special-cases/dynamic-londoners.json",
-    "orderedDecisionValuesSha256": "8ca20e70d63ba7801afb0300bf261cdc780eef039d95a68a94d4527d19d79225",
-    "packetAuthoredRecords": 802,
+    "command": "python3 -B localization/locales/af/verify_text.py --packet localization/locales/af/special-cases/literary-text.json --credits-headings localization/locales/af/special-cases/credits-headings.json --subtitle-cues localization/locales/af/special-cases/subtitle-cues.json --packet localization/locales/af/special-cases/conditional-interface.json --packet localization/locales/af/special-cases/conditional-outcomes.json --packet localization/locales/af/special-cases/conditional-protests.json --packet localization/locales/af/special-cases/conditional-correspondence.json --packet localization/locales/af/special-cases/dynamic-date-city-prototype.json --packet localization/locales/af/special-cases/dynamic-buildings-weather-time.json --packet localization/locales/af/special-cases/dynamic-tooltips-expeditions.json --packet localization/locales/af/special-cases/dynamic-menu-notes.json --packet localization/locales/af/special-cases/dynamic-economy.json --packet localization/locales/af/special-cases/dynamic-selection-panel.json --packet localization/locales/af/special-cases/dynamic-other-panels.json --packet localization/locales/af/special-cases/dynamic-population-losses.json --packet localization/locales/af/special-cases/dynamic-scenario-notifications.json --packet localization/locales/af/special-cases/dynamic-expedition-controls.json --packet localization/locales/af/special-cases/dynamic-abilities-and-objectives.json --packet localization/locales/af/special-cases/dynamic-default-objectives.json --packet localization/locales/af/special-cases/dynamic-londoners.json --packet localization/locales/af/special-cases/dynamic-frostland-events.json --packet localization/locales/af/special-cases/dynamic-promises.json --packet localization/locales/af/special-cases/dynamic-scenario-events.json",
+    "orderedDecisionValuesSha256": "2e2cc7e4bb7588cc1ec55136678d508cd6110f5518e3abdfe7d9b29abb3e8e06",
+    "packetAuthoredRecords": 1173,
     "fullGroupsReviewed": 9,
     "editorial": "Reviewed the six literary and reaction groups, all 139 distinct credits headings, all 59 opening cues and all 99 conditional records.",
     "preservation": "Shared verifier passed unchanged ordered keys, locks, format tokens, markup and whitespace. Numeric and literary invariants were checked separately.",
@@ -271,6 +271,30 @@
       "recordCount": 23,
       "review": "Read and edited all 23 dynamic Londoners records. Distinguished the Faith Keepers and Guard endings, tentative versus asserted theft, and the different changes to Hope and faction size.",
       "verification": "Checked positive and negative faction change signs, exact source whitespace and color tokens, and count substitutions for food rations and wood. The same farewell wording is used only where the original shared it.",
+      "runtime": "Substitution, in-game layout and rendering not run."
+    },
+    {
+      "path": "localization/locales/af/special-cases/dynamic-frostland-events.json",
+      "sha256": "b88a96bfc8682a3cf5c31f23996cb104cf09bf9534da4ba8079a7be59240e02d",
+      "recordCount": 228,
+      "review": "Read and edited 72 source-wording groups across 228 ordered Frostland outcomes. Reviewed repeated wording in its choice context, including the exceptional bridge-success resource outcome. Retained distinct voices, recipients, departure versus arrival, escalation and lost versus surviving groups.",
+      "verification": "Checked exact source occurrence coverage, context-matched repetitions, mine construction versus resource recovery, distinct survivor branches, proper names, and the bear-cave negative fixture with one lost survivor placeholder.",
+      "runtime": "Substitution, in-game layout and rendering not run."
+    },
+    {
+      "path": "localization/locales/af/special-cases/dynamic-promises.json",
+      "sha256": "6245dc1d5a733e5473745182e62c6e2fa19d690c00b2c8f6b8f4c46005cb441d",
+      "recordCount": 49,
+      "review": "Read and edited 21 wording groups for the 49 promise descriptions in this packet. Retained start deadlines, holding durations, the defined subset of cold homes, housing better than tents, and the distinction between number of people and quality of care.",
+      "verification": "Checked separate ordinary and hard promises, count-neutral quantity examples, source numbers, variable case, and the required line break in the heating promise.",
+      "runtime": "Substitution, in-game layout and rendering not run."
+    },
+    {
+      "path": "localization/locales/af/special-cases/dynamic-scenario-events.json",
+      "sha256": "eb3fdba477d24b8b567344ecdf15ce2bfa0fe711d6a0fb11d5a6a7e6743ccc42",
+      "recordCount": 94,
+      "review": "Read and edited 81 wording groups across 94 remaining Dilemma records, including the fatal and nonfatal accidents, separate law and morale effects, settlement voices, escalating endgame, and all counted Winterhome departures and raids.",
+      "verification": "Checked source counts, signs and rates, pending versus completed outcomes, untouched Technology icon sequence, repeated context-bound descriptions, and count-neutral resource and rescue examples.",
       "runtime": "Substitution, in-game layout and rendering not run."
     }
   ]
