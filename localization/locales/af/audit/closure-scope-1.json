@@ -1,0 +1,93 @@
+{
+  "cycle": 1,
+  "sharedSourceRegressions": {
+    "path": "localization/locales/ru/audit/regressions-20261101-v3/spec.json",
+    "components": [
+      "all-special-scenes",
+      "interface-and-input",
+      "owner-recorded-source-fidelity",
+      "generator-capability",
+      "case208-anonymous-voice-separation",
+      "confirmed-native-display"
+    ]
+  },
+  "sourceLinkedSelectors": [
+    {
+      "id": "craven-and-refugees-faction",
+      "reason": "Match the approved title and distinguish the refugee faction from titles, speakers and generic status.",
+      "sourceRegex": ["\\b(?:Lord\\s+Craven|high[- ]?born|lords?)\\b"],
+      "targetRegex": ["\\b(?:lord\\s+Craven|adellikes?)\\b"]
+    },
+    {
+      "id": "guard-or-faith-keepers-prerequisite",
+      "reason": "The paired prerequisites include punctuation and case variants. The building and the faction remain distinct.",
+      "sourceRegex": ["\\brequires an active guard station or faith keepers\\b"],
+      "targetRegex": ["\\bvereis ’n aktiewe Wagpos of Geloofswagte\\b"]
+    },
+    {
+      "id": "roundup-ability-and-law",
+      "reason": "The law, the single ability activation and multiple recorded events have separate count and UI roles.",
+      "sourceRegex": ["\\bround[- ]?ups?\\b"],
+      "targetRegex": ["\\bgrootskaalse inhegtenisnemings?\\b"]
+    },
+    {
+      "id": "fishers-village-and-fishing-village",
+      "reason": "Compare text labels and locative uses without merging separate source site or relic identities.",
+      "sourceRegex": ["\\b(?:fishing|fishers['’]?) village\\b"],
+      "targetRegex": ["\\bvissersdorpie\\b"]
+    },
+    {
+      "id": "frostland-locations-and-ui",
+      "reason": "Check curved and joined map labels, the definite article in prose, and the consistent regional identity in all linked surfaces.",
+      "sourceRegex": ["\\bfrost[- ]?land\\b"],
+      "targetRegex": ["\\b(?:die )?Rypveld\\b"]
+    },
+    {
+      "id": "safe-route-construction",
+      "reason": "The displayed improvement, prerequisites, construction objective, camp repeats and trade updates identify the same route concept.",
+      "sourceRegex": ["\\bsafe[- ]routes?\\b"],
+      "targetRegex": ["\\bveilige roetes?\\b"]
+    },
+    {
+      "id": "temperature-floors-and-injury",
+      "reason": "Distinguish the named temperature floor, operation and frostbite from descriptive cold and the result of amputation.",
+      "sourceRegex": ["\\bat least (?:Cold|Chilly|Liveable)\\b", "\\bfrost[- ]?bite(?:s)?\\b"],
+      "targetRegex": ["\\b(?:koud|kil|leefbaar) of warmer\\b", "\\bv(?:riesbeserings?|rieswonde?)\\b"]
+    },
+    {
+      "id": "resource-collection-and-named-materials",
+      "reason": "Generic salvage, raw material costs, carry/drop decisions and quantitative item rewards require matching terminology without merging their underlying types.",
+      "sourceRegex": ["\\b(?:take|leave|gather|retrieve|collect|salvage|send) (?:the |the remaining |some )?(?:resources|raw materials)\\b", "\\b(?:resources|raw materials) will be (?:taken|collected|sent)\\b"],
+      "targetRegex": ["\\b(?:neem|los|samel) (?:die |geen )?(?:hulpbronne|grondstowwe)\\b"]
+    },
+    {
+      "id": "new-london-formatter-and-title",
+      "reason": "The expected city name, generated titles, actor label and text references have a shared glossary obligation.",
+      "sourceRegex": ["\\bnew[ -]london(?:ers?)?\\b"],
+      "targetRegex": ["\\bnieu[ -]londen(?:aars?)?\\b"]
+    },
+    {
+      "id": "linked-interface-terms",
+      "reason": "Find both Tech Tree forms, reload effect and worker-role distinctions when a different surface uses an abbreviated name.",
+      "sourceRegex": ["\\b(?:tech(?:nology)? tree|faster reloading|reloading stations?|wood crates)\\b"],
+      "targetRegex": ["\\b(?:tegnologieboom|vinniger aflaai|oorlaaistasies?|kratte bouhout|houtkratte)\\b"]
+    },
+    {
+      "id": "source-bound-scene-callbacks",
+      "reason": "These source references cross generated parents or packets, including the two scientist notices, the uncertain origin of lichens and the exact steel bridge rewards.",
+      "sourceIds": [
+        "english.lang:4784",
+        "english.lang:5875",
+        "english.lang:5899",
+        "english.lang:6073",
+        "english.lang:6160",
+        "english.lang:6161",
+        "english.lang:7984",
+        "english.lang:8004",
+        "english.lang:8028",
+        "english.lang:13750",
+        "english.lang:21945"
+      ]
+    }
+  ]
+}
