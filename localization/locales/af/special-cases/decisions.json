@@ -76,9 +76,9 @@
     "FP-CINEMATIC"
   ],
   "verification": {
-    "command": "python3 -B localization/locales/af/verify_text.py --packet localization/locales/af/special-cases/literary-text.json --credits-headings localization/locales/af/special-cases/credits-headings.json --subtitle-cues localization/locales/af/special-cases/subtitle-cues.json --packet localization/locales/af/special-cases/conditional-interface.json --packet localization/locales/af/special-cases/conditional-outcomes.json --packet localization/locales/af/special-cases/conditional-protests.json --packet localization/locales/af/special-cases/conditional-correspondence.json --packet localization/locales/af/special-cases/dynamic-date-city-prototype.json --packet localization/locales/af/special-cases/dynamic-buildings-weather-time.json --packet localization/locales/af/special-cases/dynamic-tooltips-expeditions.json --packet localization/locales/af/special-cases/dynamic-menu-notes.json",
-    "orderedDecisionValuesSha256": "9d0db4780f103cbd53135519ef12d138bd666343628c3fa7c256f15bf56a8339",
-    "packetAuthoredRecords": 313,
+    "command": "python3 -B localization/locales/af/verify_text.py --packet localization/locales/af/special-cases/literary-text.json --credits-headings localization/locales/af/special-cases/credits-headings.json --subtitle-cues localization/locales/af/special-cases/subtitle-cues.json --packet localization/locales/af/special-cases/conditional-interface.json --packet localization/locales/af/special-cases/conditional-outcomes.json --packet localization/locales/af/special-cases/conditional-protests.json --packet localization/locales/af/special-cases/conditional-correspondence.json --packet localization/locales/af/special-cases/dynamic-date-city-prototype.json --packet localization/locales/af/special-cases/dynamic-buildings-weather-time.json --packet localization/locales/af/special-cases/dynamic-tooltips-expeditions.json --packet localization/locales/af/special-cases/dynamic-menu-notes.json --packet localization/locales/af/special-cases/dynamic-economy.json --packet localization/locales/af/special-cases/dynamic-selection-panel.json --packet localization/locales/af/special-cases/dynamic-other-panels.json --packet localization/locales/af/special-cases/dynamic-population-losses.json",
+    "orderedDecisionValuesSha256": "51c88590a87e616cecb042466d0aaaff8904822c4808f41c9b10a851a861de2d",
+    "packetAuthoredRecords": 581,
     "fullGroupsReviewed": 9,
     "editorial": "Reviewed the six literary and reaction groups, all 139 distinct credits headings, all 59 opening cues and all 99 conditional records.",
     "preservation": "Shared verifier passed unchanged ordered keys, locks, format tokens, markup and whitespace. Numeric and literary invariants were checked separately.",
@@ -199,6 +199,38 @@
         "Golden Path": "Goue pad",
         "The Scientific Method, vol. 2": "Die wetenskaplike metode, deel 2"
       },
+      "runtime": "Substitution, in-game layout and rendering not run."
+    },
+    {
+      "path": "localization/locales/af/special-cases/dynamic-economy.json",
+      "sha256": "0f98328a8cceb8641d31270626f3fb09628006856464a77cad80e2a2341569ca",
+      "recordCount": 22,
+      "review": "Reviewed economy labels, bed capacity, severe illness, the palliative count and building categories. Daily flows keep their exact positive or negative signs.",
+      "verification": "Matched all 22 residual economy IDs, tested sign parity for the four rate templates and preserved color/icon identities.",
+      "runtime": "Substitution, in-game layout and rendering not run."
+    },
+    {
+      "path": "localization/locales/af/special-cases/dynamic-selection-panel.json",
+      "sha256": "b038f943915da2fdf6327cd5fc34cf2d1af135d7f2116c59f2b25519ee77d851",
+      "recordCount": 107,
+      "review": "Reviewed all 107 residual selection strings. Retained operating requirements, production inputs versus outputs, research rates, active efficiency, and the separate citizen and incarceration roles.",
+      "verification": "Checked detached count variants, evacuation and expedition amounts, the ventilation total and count, and long production and cargo strings. The matching shortage template accepted two Resource substitutions and rejected losing one.",
+      "runtime": "Substitution, in-game layout and rendering not run."
+    },
+    {
+      "path": "localization/locales/af/special-cases/dynamic-other-panels.json",
+      "sha256": "26dfc5ba0f844d80ab6e0d43d3a52a433b8d8277da5666fbb5cc4201111bcced",
+      "recordCount": 105,
+      "review": "Reviewed all 105 remaining dynamic records in OtherPanels. Kept health, palliative care, severe hunger, exhaustion and cold exposure distinct. Reported separate death causes, automaton failures, exile and escape.",
+      "verification": "Checked detached loss and sickness counts, all source numerals and percent signs, duplicate depletion captions, and distinctions between freezing as exposure and death.",
+      "runtime": "Substitution, in-game layout and rendering not run."
+    },
+    {
+      "path": "localization/locales/af/special-cases/dynamic-population-losses.json",
+      "sha256": "20f5883e09fa44fdc461a51239041dbd4b7edcdabd5dff09870d0f98d50b181c",
+      "recordCount": 34,
+      "review": "Reviewed all 34 loss-type notifications. Preserved the ironic quotes, event outcomes and loss lists. Kept evacuation, escape, expulsion and repatriation separate from death; kept the overdose generic as in the display text.",
+      "verification": "Checked full ordered scope, repeated source templates and the presence or absence of the loss count as appropriate. Rechecked causes represented in the other panels.",
       "runtime": "Substitution, in-game layout and rendering not run."
     }
   ]
