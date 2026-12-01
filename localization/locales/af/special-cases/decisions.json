@@ -76,9 +76,9 @@
     "FP-CINEMATIC"
   ],
   "verification": {
-    "command": "python3 -B localization/locales/af/verify_text.py --packet localization/locales/af/special-cases/literary-text.json --credits-headings localization/locales/af/special-cases/credits-headings.json --subtitle-cues localization/locales/af/special-cases/subtitle-cues.json --packet localization/locales/af/special-cases/conditional-interface.json --packet localization/locales/af/special-cases/conditional-outcomes.json --packet localization/locales/af/special-cases/conditional-protests.json --packet localization/locales/af/special-cases/conditional-correspondence.json --packet localization/locales/af/special-cases/dynamic-date-city-prototype.json --packet localization/locales/af/special-cases/dynamic-buildings-weather-time.json --packet localization/locales/af/special-cases/dynamic-tooltips-expeditions.json --packet localization/locales/af/special-cases/dynamic-menu-notes.json --packet localization/locales/af/special-cases/dynamic-economy.json --packet localization/locales/af/special-cases/dynamic-selection-panel.json --packet localization/locales/af/special-cases/dynamic-other-panels.json --packet localization/locales/af/special-cases/dynamic-population-losses.json --packet localization/locales/af/special-cases/dynamic-scenario-notifications.json --packet localization/locales/af/special-cases/dynamic-expedition-controls.json --packet localization/locales/af/special-cases/dynamic-abilities-and-objectives.json --packet localization/locales/af/special-cases/dynamic-default-objectives.json --packet localization/locales/af/special-cases/dynamic-londoners.json --packet localization/locales/af/special-cases/dynamic-frostland-events.json --packet localization/locales/af/special-cases/dynamic-promises.json --packet localization/locales/af/special-cases/dynamic-scenario-events.json --packet localization/locales/af/special-cases/cinematic-general.json",
-    "orderedDecisionValuesSha256": "4a80b31310c575b7e6efe56c4731eebe5f1f5ead7da63e690b5756e0f0edba92",
-    "packetAuthoredRecords": 1245,
+    "command": "python3 -B localization/locales/af/verify_text.py --packet localization/locales/af/special-cases/literary-text.json --credits-headings localization/locales/af/special-cases/credits-headings.json --subtitle-cues localization/locales/af/special-cases/subtitle-cues.json --packet localization/locales/af/special-cases/conditional-interface.json --packet localization/locales/af/special-cases/conditional-outcomes.json --packet localization/locales/af/special-cases/conditional-protests.json --packet localization/locales/af/special-cases/conditional-correspondence.json --packet localization/locales/af/special-cases/dynamic-date-city-prototype.json --packet localization/locales/af/special-cases/dynamic-buildings-weather-time.json --packet localization/locales/af/special-cases/dynamic-tooltips-expeditions.json --packet localization/locales/af/special-cases/dynamic-menu-notes.json --packet localization/locales/af/special-cases/dynamic-economy.json --packet localization/locales/af/special-cases/dynamic-selection-panel.json --packet localization/locales/af/special-cases/dynamic-other-panels.json --packet localization/locales/af/special-cases/dynamic-population-losses.json --packet localization/locales/af/special-cases/dynamic-scenario-notifications.json --packet localization/locales/af/special-cases/dynamic-expedition-controls.json --packet localization/locales/af/special-cases/dynamic-abilities-and-objectives.json --packet localization/locales/af/special-cases/dynamic-default-objectives.json --packet localization/locales/af/special-cases/dynamic-londoners.json --packet localization/locales/af/special-cases/dynamic-frostland-events.json --packet localization/locales/af/special-cases/dynamic-promises.json --packet localization/locales/af/special-cases/dynamic-scenario-events.json --packet localization/locales/af/special-cases/cinematic-general.json --packet localization/locales/af/special-cases/cinematic-techhaven-winterhome.json --packet localization/locales/af/special-cases/cinematic-refugees.json",
+    "orderedDecisionValuesSha256": "82e96ed805a77fa4760b4c3629f8ffe0e26bb287584796ad912e5ad1d70d1ca1",
+    "packetAuthoredRecords": 1453,
     "fullGroupsReviewed": 9,
     "editorial": "Reviewed the six literary and reaction groups, all 139 distinct credits headings, all 59 opening cues and all 99 conditional records.",
     "preservation": "Shared verifier passed unchanged ordered keys, locks, format tokens, markup and whitespace. Numeric and literary invariants were checked separately.",
@@ -323,6 +323,39 @@
       "review": "Read every pair in serialized order and checked its neighboring slot wording where referenced. Retain compelled and chosen rationing, both responses to illness, and dignified burial versus leaving bodies in the snow. NeutralGeneral retains its reversed order of the illness alternatives.",
       "verification": "Matched the exact 72 occurrence identities under 36 parts and 22 slot references. The order control confirmed that the General first pair is 1520 followed by 1519 and differs from ordinal sorting. Reused the same target wording only where assembled meaning agrees.",
       "pending": "Recheck these boundaries against the final surrounding Afrikaans wording. Timing and display width await visual QA."
+    },
+    {
+      "path": "localization/locales/af/special-cases/cinematic-techhaven-winterhome.json",
+      "sha256": "e88c632c944eecc9e12601067476dea958f04b6644af9ab9caea340d615ae548",
+      "baskets": [
+        "TechHaven",
+        "Winterhome"
+      ],
+      "recordCount": 119,
+      "partsReviewed": 49,
+      "slotReferences": 48,
+      "serializedIdsSha256": "5fe7da7848e2d5648ab813f0a23f889e87df435e0f88b9f72bf441abda8c1887",
+      "review": "Read both complete baskets in their serialized parts and checked the seven ending branches across these and the Refugees baskets in configured slot order. Kept the Arks narrator’s finite first-person clause before all three outcomes, the separate New Manchester outcomes and the Winterhome passenger, supply and evacuation distinctions.",
+      "verification": "Checked the continuation joins, constrained child evacuation, Dreadnought names and all three exact passenger formatters at 0, 1, 21 and 1250. The matched caption rejected a changed passenger formatter. The three passenger strings also cover dynamic case IDs.",
+      "sameSourceContextException": {
+        "english.lang:1913": "Complete independent caption.",
+        "english.lang:1931": "Inverted verb order after 1930’s opening time phrase."
+      },
+      "runtime": "Playback, predicate reachability, timing and layout not run."
+    },
+    {
+      "path": "localization/locales/af/special-cases/cinematic-refugees.json",
+      "sha256": "d26b12be7f2aba0da7903af3e2fc574ef783301a6a216f94fe4eea8b91351cff",
+      "baskets": [
+        "Refugees"
+      ],
+      "recordCount": 89,
+      "partsReviewed": 22,
+      "slotReferences": 7,
+      "serializedIdsSha256": "ecc8a5b5e800b93de0b3842b124603f812fee183340f5476862a0e3d2a999f39",
+      "review": "Read all 89 Refugees fields in their serialized parts, including the old montage basket. Kept arrival and exclusion, violence, forced labour, reconciliation and the competing justice and revenge interpretations distinct.",
+      "verification": "Checked exact source IDs and active configured slot order. The old montage’s wording is included in the source scope, while the typed ending points to the newer basket. Checked continuing sentences and exact numerals without inferring runtime reachability.",
+      "runtime": "Playback, predicate reachability, timing and layout not run."
     }
   ]
 }
