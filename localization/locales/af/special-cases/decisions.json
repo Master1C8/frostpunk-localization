@@ -76,9 +76,9 @@
     "FP-CINEMATIC"
   ],
   "verification": {
-    "command": "python3 -B localization/locales/af/verify_text.py --packet localization/locales/af/special-cases/literary-text.json --credits-headings localization/locales/af/special-cases/credits-headings.json --subtitle-cues localization/locales/af/special-cases/subtitle-cues.json --packet localization/locales/af/special-cases/conditional-interface.json --packet localization/locales/af/special-cases/conditional-outcomes.json --packet localization/locales/af/special-cases/conditional-protests.json --packet localization/locales/af/special-cases/conditional-correspondence.json --packet localization/locales/af/special-cases/dynamic-date-city-prototype.json --packet localization/locales/af/special-cases/dynamic-buildings-weather-time.json --packet localization/locales/af/special-cases/dynamic-tooltips-expeditions.json --packet localization/locales/af/special-cases/dynamic-menu-notes.json --packet localization/locales/af/special-cases/dynamic-economy.json --packet localization/locales/af/special-cases/dynamic-selection-panel.json --packet localization/locales/af/special-cases/dynamic-other-panels.json --packet localization/locales/af/special-cases/dynamic-population-losses.json --packet localization/locales/af/special-cases/dynamic-scenario-notifications.json --packet localization/locales/af/special-cases/dynamic-expedition-controls.json --packet localization/locales/af/special-cases/dynamic-abilities-and-objectives.json --packet localization/locales/af/special-cases/dynamic-default-objectives.json --packet localization/locales/af/special-cases/dynamic-londoners.json --packet localization/locales/af/special-cases/dynamic-frostland-events.json --packet localization/locales/af/special-cases/dynamic-promises.json --packet localization/locales/af/special-cases/dynamic-scenario-events.json",
-    "orderedDecisionValuesSha256": "2e2cc7e4bb7588cc1ec55136678d508cd6110f5518e3abdfe7d9b29abb3e8e06",
-    "packetAuthoredRecords": 1173,
+    "command": "python3 -B localization/locales/af/verify_text.py --packet localization/locales/af/special-cases/literary-text.json --credits-headings localization/locales/af/special-cases/credits-headings.json --subtitle-cues localization/locales/af/special-cases/subtitle-cues.json --packet localization/locales/af/special-cases/conditional-interface.json --packet localization/locales/af/special-cases/conditional-outcomes.json --packet localization/locales/af/special-cases/conditional-protests.json --packet localization/locales/af/special-cases/conditional-correspondence.json --packet localization/locales/af/special-cases/dynamic-date-city-prototype.json --packet localization/locales/af/special-cases/dynamic-buildings-weather-time.json --packet localization/locales/af/special-cases/dynamic-tooltips-expeditions.json --packet localization/locales/af/special-cases/dynamic-menu-notes.json --packet localization/locales/af/special-cases/dynamic-economy.json --packet localization/locales/af/special-cases/dynamic-selection-panel.json --packet localization/locales/af/special-cases/dynamic-other-panels.json --packet localization/locales/af/special-cases/dynamic-population-losses.json --packet localization/locales/af/special-cases/dynamic-scenario-notifications.json --packet localization/locales/af/special-cases/dynamic-expedition-controls.json --packet localization/locales/af/special-cases/dynamic-abilities-and-objectives.json --packet localization/locales/af/special-cases/dynamic-default-objectives.json --packet localization/locales/af/special-cases/dynamic-londoners.json --packet localization/locales/af/special-cases/dynamic-frostland-events.json --packet localization/locales/af/special-cases/dynamic-promises.json --packet localization/locales/af/special-cases/dynamic-scenario-events.json --packet localization/locales/af/special-cases/cinematic-general.json",
+    "orderedDecisionValuesSha256": "4a80b31310c575b7e6efe56c4731eebe5f1f5ead7da63e690b5756e0f0edba92",
+    "packetAuthoredRecords": 1245,
     "fullGroupsReviewed": 9,
     "editorial": "Reviewed the six literary and reaction groups, all 139 distinct credits headings, all 59 opening cues and all 99 conditional records.",
     "preservation": "Shared verifier passed unchanged ordered keys, locks, format tokens, markup and whitespace. Numeric and literary invariants were checked separately.",
@@ -296,6 +296,33 @@
       "review": "Read and edited 81 wording groups across 94 remaining Dilemma records, including the fatal and nonfatal accidents, separate law and morale effects, settlement voices, escalating endgame, and all counted Winterhome departures and raids.",
       "verification": "Checked source counts, signs and rates, pending versus completed outcomes, untouched Technology icon sequence, repeated context-bound descriptions, and count-neutral resource and rescue examples.",
       "runtime": "Substitution, in-game layout and rendering not run."
+    }
+  ],
+  "cinematicSource": {
+    "assemblyGraph": "localization/source/cinematic-structure.json",
+    "graphSha256": "ec5f8980678666f92e089d04803a870e9af94ab1bce50299d89d6c7db5d4c02b",
+    "sourceConfigSha256": "d823f326e91148ea66cd7389f1cbd5ad78ac77032fd4b9dfc4ccc05bafb4b935",
+    "sourceGraphInventorySha256": "462108912a07339d271aed04b73c223bc42ece2af4c7163c0987e735639356eb",
+    "currentInventorySha256": "ab78e54cb50b095c8ef45cfe2e3cb4200dba2c00dc53bb8778b1e9aac9103230",
+    "verification": "Replayed the byte-exact in-memory config codec with the graph’s historical inventory and the current inventory. The decoded graphs agree apart from their inventory fingerprints. All 840 cinematic IDs, key/value pairs and value spans are unchanged.",
+    "scope": "Serialized order and source identities are verified. The recorded missing slide references, external predicate meanings, reachable combinations and actual playback remain inherited source or runtime questions."
+  },
+  "cinematicPackets": [
+    {
+      "path": "localization/locales/af/special-cases/cinematic-general.json",
+      "sha256": "1501994897d7768c3d2cbc3249594e9684882286949eeb143d859bb2e2a69dc5",
+      "baskets": [
+        "FaithGeneral",
+        "General",
+        "NeutralGeneral",
+        "OrderGeneral"
+      ],
+      "recordCount": 72,
+      "partsReviewed": 36,
+      "serializedIdsSha256": "64fdd320a468833b60767d516ab0e405375cde7fb7a0eda29bd287dc2a0d4dad",
+      "review": "Read every pair in serialized order and checked its neighboring slot wording where referenced. Retain compelled and chosen rationing, both responses to illness, and dignified burial versus leaving bodies in the snow. NeutralGeneral retains its reversed order of the illness alternatives.",
+      "verification": "Matched the exact 72 occurrence identities under 36 parts and 22 slot references. The order control confirmed that the General first pair is 1520 followed by 1519 and differs from ordinal sorting. Reused the same target wording only where assembled meaning agrees.",
+      "pending": "Recheck these boundaries against the final surrounding Afrikaans wording. Timing and display width await visual QA."
     }
   ]
 }
