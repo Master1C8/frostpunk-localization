@@ -2,14 +2,14 @@
   "locale": "af",
   "nativeName": "Afrikaans",
   "localizationType": "standard",
-  "status": "experimental draft; needs editorial review",
+  "status": "experimental candidate; editorial repair checks pending",
   "model": {
     "provider": "openai",
     "model": "gpt-6.2-sol",
     "reasoningEffort": "high"
   },
   "entryCount": 328,
-  "candidateRawSha256": "5dbd5c158ec7f050c05b4522f4df0bc203c922b6a5ec202a078521e27ae69697",
+  "candidateRawSha256": "d208ca20d0ef695f6b35ef20735608914faf895875980a093c7ef2ff3f48ec3c",
   "sourceRawSha256": "137dc08638889288c5a0ae22dd557b15034113ea394bf3ddd73dcd68b2541171",
   "sourceCanonicalSha256": "eb81a152e9e07c75a3cd533def8b64025b8e005144b56f8405e7b85196de79aa",
   "storage": "Frostpunk experimental glossary candidate. The shared VN Revival glossary catalog does not support af.",
@@ -19,10 +19,151 @@
     "pairedAuthorRead": {
       "initialCandidateRawSha256": "5cb93aad0c1fcd4bb6a84343f942ded740e29e6e0faf568cda2b8b5e69e44f33",
       "read": "Complete source and target term and meaning fields, canonical ordinals 1–328.",
-      "correctedOrdinals": [19, 23, 44, 55, 96, 132, 166, 170, 171, 187, 188, 190, 199, 213, 216, 221, 223, 229, 242, 244, 285, 287, 289, 312, 318, 328],
+      "correctedOrdinals": [
+        19,
+        23,
+        44,
+        55,
+        96,
+        132,
+        166,
+        170,
+        171,
+        187,
+        188,
+        190,
+        199,
+        213,
+        216,
+        221,
+        223,
+        229,
+        242,
+        244,
+        285,
+        287,
+        289,
+        312,
+        318,
+        328
+      ],
       "recheck": "Read the 26 corrected target terms and meanings. Full dependency closure and the separate Afrikaans fluency read remain pending."
     },
-    "secondLayer": "not run"
+    "secondLayer": {
+      "reviewer": "Coordinator self-review, openai/gpt-6.2-sol/high",
+      "pairedFidelityRead": {
+        "reviewedCandidateRawSha256": "0b395d39a04670db202b7a019aaa6ebc54682bd2ef9f4052c0451e6ffff9ddd3",
+        "orderedInclusiveOrdinalRanges": [
+          [
+            1,
+            60
+          ],
+          [
+            61,
+            115
+          ],
+          [
+            116,
+            200
+          ],
+          [
+            201,
+            328
+          ]
+        ],
+        "fields": [
+          "term",
+          "meaning"
+        ],
+        "findings": {
+          "63": "Preserve risk conditions without suggesting that only the numerical risk level matters.",
+          "115": "Keep whether treatment is available dependent on laws.",
+          "185": "Clarify the headcount requirement.",
+          "195": "Use an idiomatic formulation for the loudspeaker measure.",
+          "217": "State explicitly what the associated action does and which residents it sends.",
+          "239": "Remove repeated wording while preserving time, activity and path.",
+          "312": "Attach the loss to the Prometheus without an ambiguous relative clause.",
+          "316": "Keep the spouse explicitly male without implying the author’s gender.",
+          "326": "Clarify that the player portrays the scenario-local leader.",
+          "327": "Clarify that the player portrays the scenario-local leader."
+        }
+      },
+      "separateFluencyRead": "pending"
+    },
+    "orderedIdsSha256": "a248ab4d13410f61c5feca5a0c5d0e876589e8ff0a19806a3252e7625d5d6578",
+    "reviewProtocolRawSha256": "9a77e6fc05c2c9a6b1858f1d2208b51ba924510e1961fdac50cbec0531c248a2",
+    "glossaryRulesRawSha256": "c55839aea87caef725e59c03e6006f1e8ced9007204d9be49cc1f81373f06c45",
+    "glossaryEvidenceRawSha256": "59f5cd9394e7f627b3167f4f2c784d5c7757d5bd3f408bc7471b173df3297fde",
+    "firstLayerFluencyRead": {
+      "reviewer": "Coordinator self-review, openai/gpt-6.2-sol/high",
+      "reviewedCandidateRawSha256": "5dbd5c158ec7f050c05b4522f4df0bc203c922b6a5ec202a078521e27ae69697",
+      "orderedInclusiveOrdinalRanges": [
+        [
+          1,
+          65
+        ],
+        [
+          66,
+          130
+        ],
+        [
+          131,
+          195
+        ],
+        [
+          196,
+          260
+        ],
+        [
+          261,
+          328
+        ]
+      ],
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "findings": {
+        "clarity and idiom": [
+          1,
+          23,
+          44,
+          46,
+          73,
+          101,
+          106,
+          112,
+          123,
+          146,
+          148,
+          151,
+          187,
+          203,
+          217,
+          240,
+          250,
+          301,
+          312,
+          316,
+          328
+        ],
+        "severe-illness cross-references": [
+          87,
+          88,
+          105,
+          115,
+          156,
+          202,
+          204
+        ],
+        "Class Segregation compound and cross-reference": [
+          159,
+          220
+        ]
+      },
+      "revisedCandidateRawSha256": "0b395d39a04670db202b7a019aaa6ebc54682bd2ef9f4052c0451e6ffff9ddd3"
+    },
+    "pending": "Complete first-layer dependent-use rechecks for all three edit batches. Complete the separate second-layer fluency read and review all its invalidated meanings and uses."
   },
   "decisions": {
     "frostpunk-craven": {
@@ -38,8 +179,10 @@
     "referenceRepresentation": "source-reference-v1",
     "englishReferenceTokens": 9918,
     "englishReferenceSha256": "d8d47cd55f85233f8f313abf78dc0c1310e62178ecf13710979b7990cb13a71f",
-    "afrikaansReferenceTokens": 13200,
-    "afrikaansReferenceSha256": "49f75aeff172d10691c38d9eb929d04f4ab42fe6e319e2b5950c1334471b1f52",
-    "afrikaansCandidateFileTokens": 17182
+    "afrikaansReferenceTokens": 13263,
+    "afrikaansReferenceSha256": "4612358ee82da3c2510fe4f76441e3e617dc1b79830942d62f85a1e5ca1bfcbc",
+    "afrikaansCandidateFileTokens": 17245,
+    "measuredCandidateRawSha256": "d208ca20d0ef695f6b35ef20735608914faf895875980a093c7ef2ff3f48ec3c",
+    "afrikaansReferenceTokenDelta": 63
   }
 }
