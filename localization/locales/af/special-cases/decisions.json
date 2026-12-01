@@ -57,19 +57,30 @@
       "sourceScope": "Use the four shared source tracks and their recorded video dependency references.",
       "decision": "Edit only cue prose. Keep Effie’s first-person diary distinct from its crew’s shared experience, retain the other scenarios’ local collective narrators, and preserve pauses and open sentences across cue boundaries.",
       "review": "Read all 59 source and target cues in playback order and reviewed their connected sentences and density. Full framing and cue timings match. The validator rejected a 1 ms timestamp shift and a missing cue. Width, sync and video rendering remain unverified."
+    },
+    "FP-COND": {
+      "status": "reviewed for text-only delivery",
+      "sourceScope": "The four authored conditional packets exactly cover the 99 ordered case identities in the shared registry.",
+      "decision": "Retain each predicate, scoped token and choice identity. Keep distinct threat certainty, strike effects, political allegations, crew morale, project timing and outcomes. Use the same neutral event address, separate formal Company telegram voice, and shared glossary forms across each branch.",
+      "review": "Read all 99 source and target records. Reviewed their local scenario alternatives and the detached examples at the highest-risk joins, including alternate introductions and the two independent New London shipment conditions. Checked exact source identity, numeric literals, whitespace and controls. A matching positive test accepted the translated expedition task; changing its SteamCoresFound predicate was rejected.",
+      "sourceAnomalies": {
+        "english.lang:22371": "Preserve the original nested opener and unclosed outer branch. Only the Braziers and Steam Hubs labels change.",
+        "english.lang:8473": "Preserve the source’s literal |else| marker exactly. Both displayed alternatives are translated. Actual interpretation of the marker remains a source runtime question."
+      },
+      "detachedExamplesGenerated": 204,
+      "runtime": "not run"
     }
   },
   "pending": [
-    "FP-COND",
     "FP-DYNAMIC",
     "FP-CINEMATIC"
   ],
   "verification": {
-    "command": "python3 -B localization/locales/af/verify_text.py --packet localization/locales/af/special-cases/literary-text.json --credits-headings localization/locales/af/special-cases/credits-headings.json --subtitle-cues localization/locales/af/special-cases/subtitle-cues.json --packet localization/locales/af/special-cases/conditional-interface.json",
-    "orderedDecisionValuesSha256": "accad4b90d51cc5f1820a7f443bc5916081d8c2119e461d7fa90096f467c71cf",
-    "packetAuthoredRecords": 58,
-    "fullGroupsReviewed": 8,
-    "editorial": "Reviewed the six literary and reaction groups, the 139 distinct credits headings and all 59 opening cues. The current packets contain 33 authored LANG decisions.",
+    "command": "python3 -B localization/locales/af/verify_text.py --packet localization/locales/af/special-cases/literary-text.json --credits-headings localization/locales/af/special-cases/credits-headings.json --subtitle-cues localization/locales/af/special-cases/subtitle-cues.json --packet localization/locales/af/special-cases/conditional-interface.json --packet localization/locales/af/special-cases/conditional-outcomes.json --packet localization/locales/af/special-cases/conditional-protests.json --packet localization/locales/af/special-cases/conditional-correspondence.json",
+    "orderedDecisionValuesSha256": "a91ae98d2f17df47ea9c051626debb1d20f1900dceaa7c110dcee1246cda1b30",
+    "packetAuthoredRecords": 132,
+    "fullGroupsReviewed": 9,
+    "editorial": "Reviewed the six literary and reaction groups, all 139 distinct credits headings, all 59 opening cues and all 99 conditional records.",
     "preservation": "Shared verifier passed unchanged ordered keys, locks, format tokens, markup and whitespace. Numeric and literary invariants were checked separately.",
     "runtime": "not run",
     "visual": "not run"
@@ -122,6 +133,24 @@
       "recordCount": 25,
       "review": "Read all 25 source and target values. Checked 49 detached text examples across 24 well-formed rows, including the three separately enabled scenario alternatives in the Beacon description. The source’s malformed 22371 control skeleton and its existing issues are preserved; only the two label strings were translated. Its renderer behavior awaits runtime QA.",
       "preservation": "Static preservation and numeric parity passed. The matched control case accepted the translated settlement estimate and rejected moving the Resources placeholder across its branch boundary."
+    },
+    {
+      "path": "localization/locales/af/special-cases/conditional-outcomes.json",
+      "sha256": "89d242e75861357aa09506eb7a85a6a1e8b26aca54f57147067e4ba7919815f6",
+      "recordCount": 34,
+      "generatedDetachedExamples": 68
+    },
+    {
+      "path": "localization/locales/af/special-cases/conditional-protests.json",
+      "sha256": "768c3bd457d84e371fcb22ca0c5d3e6e917b0cdcbaf73f95f4aca76c444048ca",
+      "recordCount": 20,
+      "generatedDetachedExamples": 40
+    },
+    {
+      "path": "localization/locales/af/special-cases/conditional-correspondence.json",
+      "sha256": "128c72f238787e7a9e500db6662011cf528df643d180086e71c0bcb61f3e1526",
+      "recordCount": 20,
+      "generatedDetachedExamples": 47
     }
   ]
 }
