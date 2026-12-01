@@ -136,7 +136,7 @@
         "orderedLangRecords": 23475,
         "confirmedNativeDisplayUnits": 4
       },
-      "translatedReviewedUnits": 1996,
+      "translatedReviewedUnits": 2286,
       "currentStage": "ordinary text",
       "status": "Reviewed glossary and all 11 special-scene groups passed the approved text-only entry gate. Ordinary game text is in progress.",
       "glossary": {
@@ -196,9 +196,9 @@
         "nativeDecisions": 4,
         "review": "Read the four confirmed display roles and source values. Kept the trailing count separator, uppercase fallback label, exact compact hour notation, and parentheses around the invalid-objective label.",
         "verification": "Verified all four original UTF-16LE spans and terminators by byte comparison. Checked detached counts and the invalid fallback in four existing objective templates. The altered 25h control was rejected. Runtime rendering, executable adaptation and layout remain unrun.",
-        "authoredLangDecisions": 1992,
-        "verificationCommand": "python3 -B localization/locales/af/verify_text.py --packet localization/locales/af/special-cases/literary-text.json --credits-headings localization/locales/af/special-cases/credits-headings.json --subtitle-cues localization/locales/af/special-cases/subtitle-cues.json --packet localization/locales/af/special-cases/conditional-interface.json --packet localization/locales/af/special-cases/conditional-outcomes.json --packet localization/locales/af/special-cases/conditional-protests.json --packet localization/locales/af/special-cases/conditional-correspondence.json --packet localization/locales/af/special-cases/dynamic-date-city-prototype.json --packet localization/locales/af/special-cases/dynamic-buildings-weather-time.json --packet localization/locales/af/special-cases/dynamic-tooltips-expeditions.json --packet localization/locales/af/special-cases/dynamic-menu-notes.json --packet localization/locales/af/special-cases/dynamic-economy.json --packet localization/locales/af/special-cases/dynamic-selection-panel.json --packet localization/locales/af/special-cases/dynamic-other-panels.json --packet localization/locales/af/special-cases/dynamic-population-losses.json --packet localization/locales/af/special-cases/dynamic-scenario-notifications.json --packet localization/locales/af/special-cases/dynamic-expedition-controls.json --packet localization/locales/af/special-cases/dynamic-abilities-and-objectives.json --packet localization/locales/af/special-cases/dynamic-default-objectives.json --packet localization/locales/af/special-cases/dynamic-londoners.json --packet localization/locales/af/special-cases/dynamic-frostland-events.json --packet localization/locales/af/special-cases/dynamic-promises.json --packet localization/locales/af/special-cases/dynamic-scenario-events.json --packet localization/locales/af/special-cases/cinematic-general.json --packet localization/locales/af/special-cases/cinematic-techhaven-winterhome.json --packet localization/locales/af/special-cases/cinematic-refugees.json --packet localization/locales/af/special-cases/cinematic-builders-dlc3.json --packet localization/locales/af/special-cases/cinematic-faith-order.json --packet localization/locales/af/special-cases/cinematic-neutral-mixed.json --require-special --packet localization/locales/af/text/native-display.json --packet localization/locales/af/text/blueprints.json",
-        "orderedDecisionValuesSha256": "35edcdc90e1d52ca72d5e959e9ecb489e1feaeb1d338458c48611cc40ec1a8cd",
+        "authoredLangDecisions": 2282,
+        "verificationCommand": "python3 -B localization/locales/af/verify_text.py --packet localization/locales/af/special-cases/literary-text.json --credits-headings localization/locales/af/special-cases/credits-headings.json --subtitle-cues localization/locales/af/special-cases/subtitle-cues.json --packet localization/locales/af/special-cases/conditional-interface.json --packet localization/locales/af/special-cases/conditional-outcomes.json --packet localization/locales/af/special-cases/conditional-protests.json --packet localization/locales/af/special-cases/conditional-correspondence.json --packet localization/locales/af/special-cases/dynamic-date-city-prototype.json --packet localization/locales/af/special-cases/dynamic-buildings-weather-time.json --packet localization/locales/af/special-cases/dynamic-tooltips-expeditions.json --packet localization/locales/af/special-cases/dynamic-menu-notes.json --packet localization/locales/af/special-cases/dynamic-economy.json --packet localization/locales/af/special-cases/dynamic-selection-panel.json --packet localization/locales/af/special-cases/dynamic-other-panels.json --packet localization/locales/af/special-cases/dynamic-population-losses.json --packet localization/locales/af/special-cases/dynamic-scenario-notifications.json --packet localization/locales/af/special-cases/dynamic-expedition-controls.json --packet localization/locales/af/special-cases/dynamic-abilities-and-objectives.json --packet localization/locales/af/special-cases/dynamic-default-objectives.json --packet localization/locales/af/special-cases/dynamic-londoners.json --packet localization/locales/af/special-cases/dynamic-frostland-events.json --packet localization/locales/af/special-cases/dynamic-promises.json --packet localization/locales/af/special-cases/dynamic-scenario-events.json --packet localization/locales/af/special-cases/cinematic-general.json --packet localization/locales/af/special-cases/cinematic-techhaven-winterhome.json --packet localization/locales/af/special-cases/cinematic-refugees.json --packet localization/locales/af/special-cases/cinematic-builders-dlc3.json --packet localization/locales/af/special-cases/cinematic-faith-order.json --packet localization/locales/af/special-cases/cinematic-neutral-mixed.json --require-special --packet localization/locales/af/text/native-display.json --packet localization/locales/af/text/blueprints.json --packet localization/locales/af/text/buildings.json",
+        "orderedDecisionValuesSha256": "8360116084aac56cf440e07a980536b27f6fe176e20614ec6b91c683a6d68830",
         "langPackets": [
           {
             "path": "localization/locales/af/text/blueprints.json",
@@ -206,10 +206,20 @@
             "completePrefix": "Blueprints/",
             "reviewedRecords": 13,
             "review": "Read and edited all 13 source and target values. Reused approved resource labels, preserved each deprecated marker, and kept production capability separate from faster gathering."
+          },
+          {
+            "path": "localization/locales/af/text/buildings.json",
+            "sha256": "f44fcbfc6799da6f0a1691e469f1feebb4b868b6a576309ebd968e2f5f672ddc",
+            "completePrefix": "Buildings/",
+            "reviewedRecords": 317,
+            "newDecisions": 290,
+            "reusedDecisions": 24,
+            "exactSourceLocks": 3,
+            "review": "Reviewed all 66 building groups with their names, effects, tooltips, status variants and requirements. Checked 60 distinct square names, duplicate source captions, numeric values, approved labels and the exact placeholder prefixes. The family check rejected an omitted name and a changed expedition resource count."
           }
         ]
       },
-      "nextAction": "Continue the ordinary Buildings families in complete source parents, reusing authored special-scene records in their contexts. Then continue the ordered corpus and full semantic audit."
+      "nextAction": "Continue the remaining ordinary families in complete source parents, reusing the reviewed special-scene and glossary wording. Then finish the full semantic audit."
     },
     "es-419": {
       "runtimeLanguageId": null,
