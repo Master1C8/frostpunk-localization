@@ -76,9 +76,9 @@
     "FP-CINEMATIC"
   ],
   "verification": {
-    "command": "python3 -B localization/locales/af/verify_text.py --packet localization/locales/af/special-cases/literary-text.json --credits-headings localization/locales/af/special-cases/credits-headings.json --subtitle-cues localization/locales/af/special-cases/subtitle-cues.json --packet localization/locales/af/special-cases/conditional-interface.json --packet localization/locales/af/special-cases/conditional-outcomes.json --packet localization/locales/af/special-cases/conditional-protests.json --packet localization/locales/af/special-cases/conditional-correspondence.json",
-    "orderedDecisionValuesSha256": "a91ae98d2f17df47ea9c051626debb1d20f1900dceaa7c110dcee1246cda1b30",
-    "packetAuthoredRecords": 132,
+    "command": "python3 -B localization/locales/af/verify_text.py --packet localization/locales/af/special-cases/literary-text.json --credits-headings localization/locales/af/special-cases/credits-headings.json --subtitle-cues localization/locales/af/special-cases/subtitle-cues.json --packet localization/locales/af/special-cases/conditional-interface.json --packet localization/locales/af/special-cases/conditional-outcomes.json --packet localization/locales/af/special-cases/conditional-protests.json --packet localization/locales/af/special-cases/conditional-correspondence.json --packet localization/locales/af/special-cases/dynamic-date-city-prototype.json",
+    "orderedDecisionValuesSha256": "43e21fc1d4a7440798af0355cd0c10d1ea4cab71634edd883d80fa1608a1661d",
+    "packetAuthoredRecords": 199,
     "fullGroupsReviewed": 9,
     "editorial": "Reviewed the six literary and reaction groups, all 139 distinct credits headings, all 59 opening cues and all 99 conditional records.",
     "preservation": "Shared verifier passed unchanged ordered keys, locks, format tokens, markup and whitespace. Numeric and literary invariants were checked separately.",
@@ -151,6 +151,21 @@
       "sha256": "128c72f238787e7a9e500db6662011cf528df643d180086e71c0bcb61f3e1526",
       "recordCount": 20,
       "generatedDetachedExamples": 47
+    }
+  ],
+  "dynamicPackets": [
+    {
+      "path": "localization/locales/af/special-cases/dynamic-date-city-prototype.json",
+      "sha256": "e775ce0225d7699d86a851d169337932ed20814d3ad82be641bad4b66c233da2",
+      "recordCount": 67,
+      "linkedGroups": [
+        "dateMonthDependencyGroup",
+        "cityRenameDependencyGroup",
+        "prototypeIntroDependencyGroup"
+      ],
+      "review": "Reviewed all month forms, both date frames, all 40 New London labels and the full prototype intro. Eleven identical conventional month forms have per-ID unchanged reasons. The two date framing locks are inherited from the source.",
+      "verification": "Verified exact linked-ID coverage and rejected the missing-October fixture. Substituted 1 and 21 into both frames for each month (48 examples). Verified equality of the expected achievement name and all 39 other labels with the glossary, matched the pinned quest provenance, and preserved all four angle annotations in source order.",
+      "runtime": "Locale lookup, achievement triggering, and annotation substitution remain unverified."
     }
   ]
 }
