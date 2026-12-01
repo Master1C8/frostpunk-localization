@@ -136,7 +136,7 @@
         "orderedLangRecords": 23475,
         "confirmedNativeDisplayUnits": 4
       },
-      "translatedReviewedUnits": 1979,
+      "translatedReviewedUnits": 1983,
       "currentStage": "ordinary text",
       "status": "Reviewed glossary and all 11 special-scene groups passed the approved text-only entry gate. Ordinary game text is in progress.",
       "glossary": {
@@ -190,7 +190,17 @@
         "authoredLangDecisions": 1979,
         "gate": "passed for the approved text-only scope"
       },
-      "nextAction": "Translate the four confirmed native display units and ordinary LANG packets in complete parent contexts. Reuse the reviewed glossary and special-scene decisions. Complete the full semantic audit and independent closure once all text is authored."
+      "ordinaryText": {
+        "nativePacket": "localization/locales/af/text/native-display.json",
+        "nativePacketSha256": "0520bf173bd204b7d7d630fad1c17dfb85b32eafa6ee9239e4c6c95d22bd3446",
+        "nativeDecisions": 4,
+        "review": "Read the four confirmed display roles and source values. Kept the trailing count separator, uppercase fallback label, exact compact hour notation, and parentheses around the invalid-objective label.",
+        "verification": "Verified all four original UTF-16LE spans and terminators by byte comparison. Checked detached counts and the invalid fallback in four existing objective templates. The altered 25h control was rejected. Runtime rendering, executable adaptation and layout remain unrun.",
+        "authoredLangDecisions": 1979,
+        "verificationCommand": "python3 -B localization/locales/af/verify_text.py --packet localization/locales/af/special-cases/literary-text.json --credits-headings localization/locales/af/special-cases/credits-headings.json --subtitle-cues localization/locales/af/special-cases/subtitle-cues.json --packet localization/locales/af/special-cases/conditional-interface.json --packet localization/locales/af/special-cases/conditional-outcomes.json --packet localization/locales/af/special-cases/conditional-protests.json --packet localization/locales/af/special-cases/conditional-correspondence.json --packet localization/locales/af/special-cases/dynamic-date-city-prototype.json --packet localization/locales/af/special-cases/dynamic-buildings-weather-time.json --packet localization/locales/af/special-cases/dynamic-tooltips-expeditions.json --packet localization/locales/af/special-cases/dynamic-menu-notes.json --packet localization/locales/af/special-cases/dynamic-economy.json --packet localization/locales/af/special-cases/dynamic-selection-panel.json --packet localization/locales/af/special-cases/dynamic-other-panels.json --packet localization/locales/af/special-cases/dynamic-population-losses.json --packet localization/locales/af/special-cases/dynamic-scenario-notifications.json --packet localization/locales/af/special-cases/dynamic-expedition-controls.json --packet localization/locales/af/special-cases/dynamic-abilities-and-objectives.json --packet localization/locales/af/special-cases/dynamic-default-objectives.json --packet localization/locales/af/special-cases/dynamic-londoners.json --packet localization/locales/af/special-cases/dynamic-frostland-events.json --packet localization/locales/af/special-cases/dynamic-promises.json --packet localization/locales/af/special-cases/dynamic-scenario-events.json --packet localization/locales/af/special-cases/cinematic-general.json --packet localization/locales/af/special-cases/cinematic-techhaven-winterhome.json --packet localization/locales/af/special-cases/cinematic-refugees.json --packet localization/locales/af/special-cases/cinematic-builders-dlc3.json --packet localization/locales/af/special-cases/cinematic-faith-order.json --packet localization/locales/af/special-cases/cinematic-neutral-mixed.json --require-special --packet localization/locales/af/text/native-display.json",
+        "orderedDecisionValuesSha256": "8ab56f8d16a3f5255f7ced706f238b8324a442a16955f72d04ba2eff25c42fca"
+      },
+      "nextAction": "Continue ordinary LANG translation from complete ordered parents, starting with Blueprints and building interfaces. Keep the exact text-only coverage, then complete full semantic audit and independent closure."
     },
     "es-419": {
       "runtimeLanguageId": null,
