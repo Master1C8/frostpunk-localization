@@ -170,7 +170,19 @@
         "ownerDecisionDate": "2026-12-01",
         "ownerDecision": "Proceed with experimental Afrikaans text-only while in-game rendering remains unverified."
       },
-      "nextAction": "Finish glossary repair and dependent-use reviews. Complete the second layer’s separate fluency read, verify the final glossary and refresh the table. Then prepare locale decisions for the 11 special-scene groups before ordinary game text."
+      "staticTextBaseline": {
+        "verifier": "localization/locales/af/verify_text.py",
+        "verifierSha256": "6a2972adcd13fef79665015e428cdd7f7765a518ecd659d65f5cc2109986a5b0",
+        "command": "python3 -B localization/locales/af/verify_text.py",
+        "exactSourceLocks": 804,
+        "orderedLockIdsSha256": "7743ad42e9ea5f0b393342f863dff3ef454cb84b58483d7eaf97746be9af21c4",
+        "lockedDecisionValuesSha256": "d606b133160f14008b18caa4b3cb5b3ab77fa0fdd2676a47aa5b2ce59bc2100a",
+        "pendingTextDecisions": 22675,
+        "specialSceneUnion": 2283,
+        "specialSceneLockedRecords": 304,
+        "verification": "Baseline and mixed LANG/native fixture passed. Eight targeted rejections exercised exact locks, placeholders, native numbers, trailing whitespace, unchanged rationale, duplicate JSON identities, duplicate packet decisions and incomplete coverage."
+      },
+      "nextAction": "Review the dependent uses of 57 distinct changed glossary entries across three correction batches and complete the second layer’s separate fluency read. Verify the final glossary and refresh the table, then prepare the 11 special-scene groups before ordinary game text."
     },
     "es-419": {
       "runtimeLanguageId": null,
