@@ -14,6 +14,7 @@ sys.path.insert(0, str(ROOT / "tools"))
 from build_ru_draft import unique_object, validate_authored_value
 from frostpunk_assets import parse_lang
 from frostpunk_credits import DEFAULT_CONTRACT, apply_authored_headings
+from frostpunk_subtitles import TRACKS, apply_authored_cues
 from validate_source import validate_target
 
 LOCALE = "af"
@@ -83,7 +84,7 @@ def load_source(checkpoint):
     return parsed, ids, locks, native, scope
 
 
-def verify_packets(source, ids, locks, native, packet_paths, credits_path=None):
+def verify_packets(source, ids, locks, native, packet_paths, credits_path=None, subtitle_path=None):
     originals = {identity: row["value"] for identity, row in zip(ids, source)}
     originals.update(native)
     targets = {}
@@ -138,6 +139,19 @@ def verify_packets(source, ids, locks, native, packet_paths, credits_path=None):
             originals[identity], {span["id"]: headings[span["source"]] for span in spans}, contract
         )
         packet_hashes[str(credits_path)] = sha256(data)
+    if subtitle_path is not None:
+        data = subtitle_path.read_bytes()
+        tracks = json.loads(data, object_pairs_hook=unique_object)
+        subtitle_ids = {f"{LANG_PREFIX}{ordinal}" for ordinal in TRACKS}
+        if not isinstance(tracks, dict) or tracks.keys() != subtitle_ids:
+            raise ValueError("Subtitle packet must cover all four source tracks")
+        for identity, wording in tracks.items():
+            if identity in targets or identity in locks or identity not in originals:
+                raise ValueError(f"Conflicting subtitle source identity: {identity}")
+            if not isinstance(wording, dict):
+                raise ValueError(f"Expected cue-to-wording object: {identity}")
+            targets[identity] = apply_authored_cues(originals[identity], wording)
+        packet_hashes[str(subtitle_path)] = sha256(data)
     # Use source order and original key bytes. The temporary source fallback
     # lets the same preservation checks run before all packets are authored.
     ordered_target = [
@@ -147,9 +161,9 @@ def verify_packets(source, ids, locks, native, packet_paths, credits_path=None):
     return targets, packet_hashes
 
 
-def verify(checkpoint, packs, require_complete, credits_path=None):
+def verify(checkpoint, packs, require_complete, credits_path=None, subtitle_path=None):
     source, ids, locks, native, scope = load_source(checkpoint)
-    targets, hashes = verify_packets(source, ids, locks, native, packs, credits_path)
+    targets, hashes = verify_packets(source, ids, locks, native, packs, credits_path, subtitle_path)
     covered = set(locks) | set(targets)
     missing = (set(ids) | set(native)) - covered
     if require_complete and missing:
@@ -185,10 +199,12 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--packet", action="append", type=Path, default=[])
     parser.add_argument("--credits-headings", type=Path)
+    parser.add_argument("--subtitle-cues", type=Path)
     parser.add_argument("--require-complete", action="store_true")
     args = parser.parse_args()
     checkpoint = json.loads((ROOT / "localization/CHECKPOINT.json").read_bytes())["locales"][LOCALE]
-    print(json.dumps(verify(checkpoint, args.packet, args.require_complete, args.credits_headings), indent=2))
+    report = verify(checkpoint, args.packet, args.require_complete, args.credits_headings, args.subtitle_cues)
+    print(json.dumps(report, indent=2))
 
 
 if __name__ == "__main__":

@@ -51,20 +51,25 @@
       "sourceScope": "Use the pinned source record and the editable spans in the shared credits contract.",
       "decision": "Translate all 201 reviewed display-heading and role spans. Keep all names, companies, legal notices, licenses, style markers and unlisted text exact.",
       "review": "Read and edited the 139 distinct English and Afrikaans heading pairs. The shared adapter maps them to exactly 201 spans across the original 1,277 lines. Static checks rejected incomplete heading coverage, injected markup, an altered personal name, and an altered copyright year. In-game line fit remains unverified."
+    },
+    "FP-SUBTITLE": {
+      "status": "reviewed for text-only delivery",
+      "sourceScope": "Use the four shared source tracks and their recorded video dependency references.",
+      "decision": "Edit only cue prose. Keep Effie’s first-person diary distinct from its crew’s shared experience, retain the other scenarios’ local collective narrators, and preserve pauses and open sentences across cue boundaries.",
+      "review": "Read all 59 source and target cues in playback order and reviewed their connected sentences and density. Full framing and cue timings match. The validator rejected a 1 ms timestamp shift and a missing cue. Width, sync and video rendering remain unverified."
     }
   },
   "pending": [
     "FP-COND",
     "FP-DYNAMIC",
-    "FP-CINEMATIC",
-    "FP-SUBTITLE"
+    "FP-CINEMATIC"
   ],
   "verification": {
-    "command": "python3 -B localization/locales/af/verify_text.py --packet localization/locales/af/special-cases/literary-text.json --credits-headings localization/locales/af/special-cases/credits-headings.json",
-    "orderedDecisionValuesSha256": "44f4bce90f9d46645b9ccfb7f69a560a005ef15585ccb1ae0ee8dbd3dd73edd5",
-    "packetAuthoredRecords": 29,
-    "fullGroupsReviewed": 7,
-    "editorial": "Reviewed 29 source records in the first six groups and all 139 distinct credits headings, with 29 total authored LANG decisions.",
+    "command": "python3 -B localization/locales/af/verify_text.py --packet localization/locales/af/special-cases/literary-text.json --credits-headings localization/locales/af/special-cases/credits-headings.json --subtitle-cues localization/locales/af/special-cases/subtitle-cues.json",
+    "orderedDecisionValuesSha256": "d1ce332eda889695d3e19cfd410f575828b9f2b7409f3aecfd56c91bbed4e8f7",
+    "packetAuthoredRecords": 33,
+    "fullGroupsReviewed": 8,
+    "editorial": "Reviewed the six literary and reaction groups, the 139 distinct credits headings and all 59 opening cues. The current packets contain 33 authored LANG decisions.",
     "preservation": "Shared verifier passed unchanged ordered keys, locks, format tokens, markup and whitespace. Numeric and literary invariants were checked separately.",
     "runtime": "not run",
     "visual": "not run"
@@ -75,5 +80,39 @@
     "contractSha256": "1de01b6345f8f1c6533b02e6bbb731d8df49087b0f9441ecfa372636a377ca2f",
     "uniqueHeadings": 139,
     "editableSpanCount": 201
+  },
+  "subtitleCues": {
+    "path": "localization/locales/af/special-cases/subtitle-cues.json",
+    "sha256": "362dd9bdf2edbb4c1402304232382db3e20d962086f959411880d5663f73f33c",
+    "tracks": [
+      {
+        "id": "english.lang:22046",
+        "cueCount": 17,
+        "longestSourceCueCharacters": 91,
+        "longestTargetCueCharacters": 102,
+        "maxTargetCharactersPerSecond": 14.57
+      },
+      {
+        "id": "english.lang:22047",
+        "cueCount": 15,
+        "longestSourceCueCharacters": 105,
+        "longestTargetCueCharacters": 108,
+        "maxTargetCharactersPerSecond": 12.33
+      },
+      {
+        "id": "english.lang:22048",
+        "cueCount": 21,
+        "longestSourceCueCharacters": 78,
+        "longestTargetCueCharacters": 89,
+        "maxTargetCharactersPerSecond": 16.25
+      },
+      {
+        "id": "english.lang:22049",
+        "cueCount": 6,
+        "longestSourceCueCharacters": 45,
+        "longestTargetCueCharacters": 54,
+        "maxTargetCharactersPerSecond": 12.0
+      }
+    ]
   }
 }
