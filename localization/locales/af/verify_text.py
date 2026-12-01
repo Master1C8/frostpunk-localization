@@ -161,7 +161,7 @@ def verify_packets(source, ids, locks, native, packet_paths, credits_path=None, 
     return targets, packet_hashes
 
 
-def verify(checkpoint, packs, require_complete, credits_path=None, subtitle_path=None):
+def verify(checkpoint, packs, require_complete, credits_path=None, subtitle_path=None, *, require_special=False):
     source, ids, locks, native, scope = load_source(checkpoint)
     targets, hashes = verify_packets(source, ids, locks, native, packs, credits_path, subtitle_path)
     covered = set(locks) | set(targets)
@@ -169,6 +169,10 @@ def verify(checkpoint, packs, require_complete, credits_path=None, subtitle_path
     if require_complete and missing:
         raise ValueError(f"Missing {len(missing)} text decisions")
     special = set().union(*scope.values())
+    missing_special = special - covered
+    if require_special and missing_special:
+        first = next(identity for identity in ids if identity in missing_special)
+        raise ValueError(f"Missing {len(missing_special)} special-scene text decisions, including {first}")
     decisions = {**locks, **targets}
     ordered_decisions = [[key, decisions[key]] for key in [*ids, *native] if key in covered]
     decision_bytes = json.dumps(ordered_decisions, ensure_ascii=True, separators=(",", ":")).encode()
@@ -200,10 +204,12 @@ def main():
     parser.add_argument("--packet", action="append", type=Path, default=[])
     parser.add_argument("--credits-headings", type=Path)
     parser.add_argument("--subtitle-cues", type=Path)
+    parser.add_argument("--require-special", action="store_true")
     parser.add_argument("--require-complete", action="store_true")
     args = parser.parse_args()
     checkpoint = json.loads((ROOT / "localization/CHECKPOINT.json").read_bytes())["locales"][LOCALE]
-    report = verify(checkpoint, args.packet, args.require_complete, args.credits_headings, args.subtitle_cues)
+    report = verify(checkpoint, args.packet, args.require_complete, args.credits_headings,
+                    args.subtitle_cues, require_special=args.require_special)
     print(json.dumps(report, indent=2))
 
 
