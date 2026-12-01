@@ -7,7 +7,7 @@
   "textOnly": true,
   "packet": {
     "path": "localization/locales/af/special-cases/literary-text.json",
-    "sha256": "68951627272ef3100975c3c935b4cfc0c2e028cab9333ba68718f975525ebbc5"
+    "sha256": "bf40f04432350cd1135ac5eb93d29e0f72f57562cdda6c52ebdb6db1c14986f3"
   },
   "decisions": {
     "FP-FOLIO": {
@@ -91,21 +91,28 @@
     "orderedDecisionValuesSha256": "def04678070893985a2efc183632634ddd19ef4ff7f46673e786978a3a7f9423",
     "packetAuthoredRecords": 1979,
     "fullGroupsReviewed": 11,
-    "editorial": "All eleven special-scene groups have reviewed text decisions. The full corpus semantic audit and independent closure remain pending.",
+    "editorial": "All eleven special-scene groups have reviewed text decisions. The full corpus baseline semantic pass is complete and the corrections are integrated. Independent closure is pending.",
     "preservation": "Shared verifier passed unchanged ordered keys, locks, format tokens, markup and whitespace. Numeric and literary invariants were checked separately.",
     "runtime": "not run",
-    "visual": "not run"
+    "visual": "not run",
+    "currentTextReview": {
+      "applicationReceipt": "localization/locales/af/audit/application-1.json",
+      "orderedDecisionValuesSha256": "f136b53f5abda9952b3f1b5b281851957bffbc47a6a4752636664e30214455a5",
+      "command": "python3 -B localization/locales/af/replay_review.py --verify-integrated",
+      "runtime": "not run",
+      "visual": "not run"
+    }
   },
   "creditsHeadings": {
     "path": "localization/locales/af/special-cases/credits-headings.json",
-    "sha256": "3aec8f9699ba4489e920000a7869fdc3715434686184a409cd9c84b02fb1f95b",
+    "sha256": "b0efe04e9d217e367da67981c558367c8aa43e4f03ccabc9ba3842032f3a2fed",
     "contractSha256": "1de01b6345f8f1c6533b02e6bbb731d8df49087b0f9441ecfa372636a377ca2f",
     "uniqueHeadings": 139,
     "editableSpanCount": 201
   },
   "subtitleCues": {
     "path": "localization/locales/af/special-cases/subtitle-cues.json",
-    "sha256": "362dd9bdf2edbb4c1402304232382db3e20d962086f959411880d5663f73f33c",
+    "sha256": "76a7cbb26dcf38689bc1adc04be611eeac05756d38eb0ca0a03bd4dd7ffea5e7",
     "tracks": [
       {
         "id": "english.lang:22046",
@@ -119,7 +126,7 @@
         "cueCount": 15,
         "longestSourceCueCharacters": 105,
         "longestTargetCueCharacters": 108,
-        "maxTargetCharactersPerSecond": 12.33
+        "maxTargetCharactersPerSecond": 15.0
       },
       {
         "id": "english.lang:22048",
@@ -132,34 +139,34 @@
         "id": "english.lang:22049",
         "cueCount": 6,
         "longestSourceCueCharacters": 45,
-        "longestTargetCueCharacters": 54,
-        "maxTargetCharactersPerSecond": 12.0
+        "longestTargetCueCharacters": 55,
+        "maxTargetCharactersPerSecond": 12.22
       }
     ]
   },
   "conditionalPackets": [
     {
       "path": "localization/locales/af/special-cases/conditional-interface.json",
-      "sha256": "509ec0820342d49e33773b498060297246eabff91b5e92fb86430649d68e9c48",
+      "sha256": "d56d59a40f0708c6fdfadea6759dd5eb6b915dc8125de4ad3279ed20b590a0fc",
       "recordCount": 25,
       "review": "Read all 25 source and target values. Checked 49 detached text examples across 24 well-formed rows, including the three separately enabled scenario alternatives in the Beacon description. The source’s malformed 22371 control skeleton and its existing issues are preserved; only the two label strings were translated. Its renderer behavior awaits runtime QA.",
       "preservation": "Static preservation and numeric parity passed. The matched control case accepted the translated settlement estimate and rejected moving the Resources placeholder across its branch boundary."
     },
     {
       "path": "localization/locales/af/special-cases/conditional-outcomes.json",
-      "sha256": "89d242e75861357aa09506eb7a85a6a1e8b26aca54f57147067e4ba7919815f6",
+      "sha256": "14ad66e071d477f259ded69d8515c3cede801d58435ed8dbba0b4affba022703",
       "recordCount": 34,
       "generatedDetachedExamples": 68
     },
     {
       "path": "localization/locales/af/special-cases/conditional-protests.json",
-      "sha256": "768c3bd457d84e371fcb22ca0c5d3e6e917b0cdcbaf73f95f4aca76c444048ca",
+      "sha256": "91881ae43faab6bc7b0435e00a9c614ce257d9749579435df6dd8a8f2ffef7de",
       "recordCount": 20,
       "generatedDetachedExamples": 40
     },
     {
       "path": "localization/locales/af/special-cases/conditional-correspondence.json",
-      "sha256": "128c72f238787e7a9e500db6662011cf528df643d180086e71c0bcb61f3e1526",
+      "sha256": "cd7e114f9c4824e5bbccde16c1cf3d73b8493028b3f0952c49e7874adff2637c",
       "recordCount": 20,
       "generatedDetachedExamples": 47
     }
@@ -167,7 +174,7 @@
   "dynamicPackets": [
     {
       "path": "localization/locales/af/special-cases/dynamic-date-city-prototype.json",
-      "sha256": "e775ce0225d7699d86a851d169337932ed20814d3ad82be641bad4b66c233da2",
+      "sha256": "c8174f7e213661abfd1c6dd4d6e6fe64c9ff82f4e6ef2e6c58bbc94ce4ac5840",
       "recordCount": 67,
       "linkedGroups": [
         "dateMonthDependencyGroup",
@@ -180,7 +187,7 @@
     },
     {
       "path": "localization/locales/af/special-cases/dynamic-buildings-weather-time.json",
-      "sha256": "a95c78d9d947822ebc0b3c2d5368fc1463559cd44e16ed4a73d91d883679d1eb",
+      "sha256": "bec1374579bbc457af2d6fd85d7e7b771865277670cc96d8b9af39d73d01b0a4",
       "recordCount": 61,
       "review": "Read and edited building yields, expedition returns, construction requirements, the original unused storm report, all 13 temperature-change tooltips, time units and the schedule/tracker text. Counts use numeric labels or invariant units. Functioning buildings and minimum quantities remain distinct.",
       "verification": "Checked detached 0, 1, 21 and 1250 substitutions in count-sensitive labels, as well as an example resource list and schedule duration. Static checks preserved line breaks, all numerals, the source deprecation prefix, and icon and color identities. A wrong ResourceList substitution was rejected.",
@@ -222,7 +229,7 @@
     },
     {
       "path": "localization/locales/af/special-cases/dynamic-selection-panel.json",
-      "sha256": "b038f943915da2fdf6327cd5fc34cf2d1af135d7f2116c59f2b25519ee77d851",
+      "sha256": "4f5bdfd3df6a8e0b1319741c253714dc794ab31bc76dedf35bb516f9836a14dd",
       "recordCount": 107,
       "review": "Reviewed all 107 residual selection strings. Retained operating requirements, production inputs versus outputs, research rates, active efficiency, and the separate citizen and incarceration roles.",
       "verification": "Checked detached count variants, evacuation and expedition amounts, the ventilation total and count, and long production and cargo strings. The matching shortage template accepted two Resource substitutions and rejected losing one.",
@@ -230,7 +237,7 @@
     },
     {
       "path": "localization/locales/af/special-cases/dynamic-other-panels.json",
-      "sha256": "26dfc5ba0f844d80ab6e0d43d3a52a433b8d8277da5666fbb5cc4201111bcced",
+      "sha256": "10cd7972ef59e4e9a4a4962821ebb368b6ac1c82aafa44876b4b240ae2aa6dfe",
       "recordCount": 105,
       "review": "Reviewed all 105 remaining dynamic records in OtherPanels. Kept health, palliative care, severe hunger, exhaustion and cold exposure distinct. Reported separate death causes, automaton failures, exile and escape.",
       "verification": "Checked detached loss and sickness counts, all source numerals and percent signs, duplicate depletion captions, and distinctions between freezing as exposure and death.",
@@ -238,7 +245,7 @@
     },
     {
       "path": "localization/locales/af/special-cases/dynamic-population-losses.json",
-      "sha256": "20f5883e09fa44fdc461a51239041dbd4b7edcdabd5dff09870d0f98d50b181c",
+      "sha256": "c664cc6b1222461675fcac5eab1f694431d31f8098755b49baaf03d70f929bd3",
       "recordCount": 34,
       "review": "Reviewed all 34 loss-type notifications. Preserved the ironic quotes, event outcomes and loss lists. Kept evacuation, escape, expulsion and repatriation separate from death; kept the overdose generic as in the display text.",
       "verification": "Checked full ordered scope, repeated source templates and the presence or absence of the loss count as appropriate. Rechecked causes represented in the other panels.",
@@ -246,7 +253,7 @@
     },
     {
       "path": "localization/locales/af/special-cases/dynamic-scenario-notifications.json",
-      "sha256": "95a10d1cc50159f0a963e8e5b9cfa444d229f7e869adc8eb86011417856e65cb",
+      "sha256": "7a8eb2b94d24280a602d159580cc39783fb1d3650add121fec39e0cbf350aebd",
       "recordCount": 28,
       "review": "Read and edited 28 scenario, world-map and gameplay messages. Kept title and body variants, wounded and killed outcomes, and faction versus generic losses distinct.",
       "verification": "Checked exact casing of placeholder identities and parity with the earlier depletion, resource warning, breakdown and death notifications.",
@@ -254,7 +261,7 @@
     },
     {
       "path": "localization/locales/af/special-cases/dynamic-expedition-controls.json",
-      "sha256": "aa0a23fe449651cb9ca0da206d50ad05d85b6fb4c7d2d20c985cb397bba10850",
+      "sha256": "d9563505ccbdbf907666356bc76f74bcba759f7ddc00a950610834f64a4e433a",
       "recordCount": 46,
       "review": "Read and edited blocked actions, cargo direction, expedition loss counts, asset labels and assignment outcomes. The two source-identical unit-symbol templates have an exact unchanged decision.",
       "verification": "Checked arrival versus storage blockage, count-neutral staffing examples, the repeated source blank-line padding, and the two safety and strike risk modifier joins. The matched safety tooltip rejected a strike-risk token in its safety modifier slot.",
@@ -262,7 +269,7 @@
     },
     {
       "path": "localization/locales/af/special-cases/dynamic-abilities-and-objectives.json",
-      "sha256": "9ca06fe9e9e5ae537910187decc79eacfc4b5523f8a419ba74e86e68ea02ac5a",
+      "sha256": "26a78f8715c0c8a6b6debb2e94f630f597359a81f7f3138bc0c5846a8dae9383",
       "recordCount": 40,
       "review": "Read and edited all 40 remaining ability, discovery, diary, game-error, authored objective, and building-description patterns. Retained levels, on/off wording, exact actor-dependent requirements and settlement bounds.",
       "verification": "Checked paired on/off text, numeric thermal and safety effects, matching rescue-supply templates, and the unchanged CustomParameter injection points.",
@@ -278,7 +285,7 @@
     },
     {
       "path": "localization/locales/af/special-cases/dynamic-londoners.json",
-      "sha256": "a51e2700eab44d237514a4dc17c76652e0b0b6dd22f98ce6253f04a854c11dcb",
+      "sha256": "b2ac4d20d81c54d816f74679418f82f4f81944be39b67fe6a75bd071e9208fd5",
       "recordCount": 23,
       "review": "Read and edited all 23 dynamic Londoners records. Distinguished the Faith Keepers and Guard endings, tentative versus asserted theft, and the different changes to Hope and faction size.",
       "verification": "Checked positive and negative faction change signs, exact source whitespace and color tokens, and count substitutions for food rations and wood. The same farewell wording is used only where the original shared it.",
@@ -286,7 +293,7 @@
     },
     {
       "path": "localization/locales/af/special-cases/dynamic-frostland-events.json",
-      "sha256": "b88a96bfc8682a3cf5c31f23996cb104cf09bf9534da4ba8079a7be59240e02d",
+      "sha256": "b955bec3917766eb243b6bfcddf57abe97cac7f5f3b6f411c9abab25f535d4d8",
       "recordCount": 228,
       "review": "Read and edited 72 source-wording groups across 228 ordered Frostland outcomes. Reviewed repeated wording in its choice context, including the exceptional bridge-success resource outcome. Retained distinct voices, recipients, departure versus arrival, escalation and lost versus surviving groups.",
       "verification": "Checked exact source occurrence coverage, context-matched repetitions, mine construction versus resource recovery, distinct survivor branches, proper names, and the bear-cave negative fixture with one lost survivor placeholder.",
@@ -294,7 +301,7 @@
     },
     {
       "path": "localization/locales/af/special-cases/dynamic-promises.json",
-      "sha256": "6245dc1d5a733e5473745182e62c6e2fa19d690c00b2c8f6b8f4c46005cb441d",
+      "sha256": "9268f3d1b0fb28c4bf9425520c00037d7f6f40aec483119d7beae215bb42cb13",
       "recordCount": 49,
       "review": "Read and edited 21 wording groups for the 49 promise descriptions in this packet. Retained start deadlines, holding durations, the defined subset of cold homes, housing better than tents, and the distinction between number of people and quality of care.",
       "verification": "Checked separate ordinary and hard promises, count-neutral quantity examples, source numbers, variable case, and the required line break in the heating promise.",
@@ -302,7 +309,7 @@
     },
     {
       "path": "localization/locales/af/special-cases/dynamic-scenario-events.json",
-      "sha256": "eb3fdba477d24b8b567344ecdf15ce2bfa0fe711d6a0fb11d5a6a7e6743ccc42",
+      "sha256": "699bd76e7d4eb789cb2032c1666a6d689c92bd7b591305502c9c2d4e334c5169",
       "recordCount": 94,
       "review": "Read and edited 81 wording groups across 94 remaining Dilemma records, including the fatal and nonfatal accidents, separate law and morale effects, settlement voices, escalating endgame, and all counted Winterhome departures and raids.",
       "verification": "Checked source counts, signs and rates, pending versus completed outcomes, untouched Technology icon sequence, repeated context-bound descriptions, and count-neutral resource and rescue examples.",
@@ -321,7 +328,7 @@
   "cinematicPackets": [
     {
       "path": "localization/locales/af/special-cases/cinematic-general.json",
-      "sha256": "1501994897d7768c3d2cbc3249594e9684882286949eeb143d859bb2e2a69dc5",
+      "sha256": "ce97b4c9303bf85ef5a03a6cfacd9253b8f99a8d4d518700ebe11489775f5436",
       "baskets": [
         "FaithGeneral",
         "General",
@@ -337,7 +344,7 @@
     },
     {
       "path": "localization/locales/af/special-cases/cinematic-techhaven-winterhome.json",
-      "sha256": "e88c632c944eecc9e12601067476dea958f04b6644af9ab9caea340d615ae548",
+      "sha256": "01c0c7ce65e570880c1f2201328fc82cb18b376f5dd6d92e8a46deae3e778c57",
       "baskets": [
         "TechHaven",
         "Winterhome"
@@ -356,7 +363,7 @@
     },
     {
       "path": "localization/locales/af/special-cases/cinematic-refugees.json",
-      "sha256": "d26b12be7f2aba0da7903af3e2fc574ef783301a6a216f94fe4eea8b91351cff",
+      "sha256": "bb29d0f48a68f7450c9bd1f0b05a465b835691822eb39c13b6ae01256895d6da",
       "baskets": [
         "Refugees"
       ],
@@ -370,7 +377,7 @@
     },
     {
       "path": "localization/locales/af/special-cases/cinematic-builders-dlc3.json",
-      "sha256": "691b4ae3ab2c806ccec08f388f286fcf65a4358fbaa7cd526232492fc7f37f3b",
+      "sha256": "e3c5a0f7a2bf3c351d8236f5ea2fec76fa187ceaa9632005fffb2d4530109470",
       "baskets": [
         "Builders - neutral",
         "DLC3"
@@ -386,7 +393,7 @@
     },
     {
       "path": "localization/locales/af/special-cases/cinematic-faith-order.json",
-      "sha256": "77cab7750b8f6629c2ba778856c5adca3aead8ff9b8aadfb5c460e8c4e417e6c",
+      "sha256": "b1bd7c5a2586b9f46828e73079861d426c60d047f446474db13adc4d79b648c8",
       "baskets": [
         "Faith",
         "Order"
@@ -401,7 +408,7 @@
     },
     {
       "path": "localization/locales/af/special-cases/cinematic-neutral-mixed.json",
-      "sha256": "1870b10742dd33607e7d53250991cd165f04b7c3898632361be522cd834deb03",
+      "sha256": "09a05631d465038ee8ee747b5fb412512a668a59893dea492ac36320787bf062",
       "baskets": [
         "FaithMixed",
         "Neutral",
