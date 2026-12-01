@@ -1,0 +1,216 @@
+{
+  "locale": "af",
+  "phase": "full semantic audit, partial receipt",
+  "build": "Frostpunk GOG macOS 1.6.1",
+  "reviewedBy": "Coordinator, openai/gpt-6.2-sol/high",
+  "sourceInventorySha256": "ab78e54cb50b095c8ef45cfe2e3cb4200dba2c00dc53bb8778b1e9aac9103230",
+  "nativeRoleLedgerSha256": "575d2adc55c662cd685384da8ec6c54cfc4ac12259d8f04ca54423e9e15dbd55",
+  "glossarySha256": "8c5465e3c60cfc5c2a4ed0888e615547f76f7ac7646f3d97d13f3db10e61fb3b",
+  "specialSceneRegistrySha256": "81b1dd09a742ccd249a160cdae8a3a2b0ca982df855add0b5a0d47f5ec6b582b",
+  "baselineCommit": "813c20d1e7caa1e689f5c019dddcf40454b39ded",
+  "baselineOrderedDecisionValuesSha256": "b7f20e28829252c3286ff774d6b8859dc3643feb539b4ea7f677d40a2cb2643e",
+  "auditWorkflowSha256": "3fa62673e36744beab611c70ae3720ccbfc15ce39e7443db7cd97dbfeaa9a129",
+  "localizationPromptSha256": "d32a7f54b3a0634fb31b1c510249eb219e101076cd41cef140636b435e3bae4e",
+  "boundedExecutionSha256": "12f02f44cd1b1ca9c04735fa4e3b0cb16a0983bc8accb61021ff89d637899c11",
+  "canonicalOrder": "English LANG ordinal, then native ledger order.",
+  "pairedHashRecipe": "SHA-256 of compact ASCII-escaped JSON lines [id,key,source,target] in canonical order, LF after every line. Use verify_text.load_source and verify_text.verify_packets from baselineCommit with the pinned CHECKPOINT command and content. Whole-value locks use the exact source value.",
+  "reviewedIdsSha256": "33627b27f669bf616ff5a6a5fe41169ec1209b2a4d9b46266bd2691339249d41",
+  "reviewed": 200,
+  "packets": [
+    {
+      "first": "english.lang:14133",
+      "last": "english.lang:14161",
+      "count": 29,
+      "pairedSha256": "4633430a78feecdf5d1cee18082a30cfd99569f8bc9f5ed52f3ecef1b6f59146",
+      "exactLocks": 0,
+      "review": "Complete Refugees scenario quest parents. Compared the named rescue locations, incoming groups, food, shelter, healthcare, class conflict and explicit control and threshold conditions."
+    },
+    {
+      "first": "english.lang:14162",
+      "last": "english.lang:14192",
+      "count": 31,
+      "pairedSha256": "dc31b5998b4d045f85281df49079c66db8c845076dab67a922de3969c02058f7",
+      "exactLocks": 0,
+      "review": "Complete Arks scenario quest parents. Compared Factory plans and research, automation and operating counts, search and storm conditions, and the three ordered Nieu-Manchester relief objectives with both exact variables."
+    },
+    {
+      "first": "english.lang:14193",
+      "last": "english.lang:14242",
+      "count": 50,
+      "pairedSha256": "961cf594ef8fd4f84977931157822f3fd7d787e92466ddf0100b3a5202ef5766",
+      "exactLocks": 0,
+      "review": "Complete Winterhome scenario quest parents. Compared when the Generator is on, failed or repaired, launch and staffing prerequisites, optional goals, ordered supplies and people to evacuate, and transport timing."
+    },
+    {
+      "first": "english.lang:14243",
+      "last": "english.lang:14282",
+      "count": 40,
+      "pairedSha256": "5b6350167206def7564ed933d762917c2c0f046d734afabcc163963e4cb0612f",
+      "exactLocks": 0,
+      "review": "All ordinary food, health building, treatment and triage Simple Snops. Compared titles and descriptions with each visible objective and checked all difficulty variants."
+    },
+    {
+      "first": "english.lang:14283",
+      "last": "english.lang:14300",
+      "count": 18,
+      "pairedSha256": "b5dcd71299873773fa576f33b806c87845d56b1cbdf8b23ae071d8fe3ee92497",
+      "exactLocks": 0,
+      "review": "All shelter Simple Snops. Compared the named population sets and differences between title, short objective and description, keeping the source half-citizens versus half-homeless distinction."
+    },
+    {
+      "first": "english.lang:14301",
+      "last": "english.lang:14332",
+      "count": 32,
+      "pairedSha256": "2868cc01e14770fc1dc6fdad626dfe42f925437e25e6cb790a3c5bf84a7dae34",
+      "exactLocks": 0,
+      "review": "All home and work warmth and Builders food Simple Snops. Compared reach and maintain wording, exact category labels, difficulty variants, and the fishing or foraging alternatives."
+    }
+  ],
+  "findings": [
+    {
+      "id": "english.lang:14140",
+      "reason": "The quest covers dealing with incoming groups. Its title is broader than speaking to them. Compare the same English titles at 9525, 9622 and 12360 in their own contexts before applying.",
+      "proposedText": "Tree die lords tegemoet"
+    },
+    {
+      "id": "english.lang:14153",
+      "reason": "The objective is to open facilities where treatment can be given.",
+      "proposedText": "Maak nuwe behandelingsfasiliteite oop"
+    },
+    {
+      "id": "english.lang:14180",
+      "reason": "The requirement is to have at least six operating in the city. Match the description and caption, including their punctuation difference.",
+      "proposedText": "Sorg dat minstens 6 outomate in die stad werk."
+    },
+    {
+      "id": "english.lang:14181",
+      "reason": "The requirement is to have at least six operating in the city. Match the description and caption, including their punctuation difference.",
+      "proposedText": "Sorg dat minstens 6 outomate in die stad werk"
+    },
+    {
+      "id": "english.lang:14205",
+      "reason": "The objective asks for engineers to be present on the site by the Dreadnought.",
+      "proposedText": "Sorg dat daar ingenieurs op die terrein by die Dreadnought is."
+    },
+    {
+      "id": "english.lang:14216",
+      "reason": "The imminent failure of the Generator triggers the final launch preparations.",
+      "proposedText": "Die Generator sal binnekort ingee. Voltooi die voorbereidings en laat die Dreadnought vertrek."
+    },
+    {
+      "id": "english.lang:14243",
+      "reason": "Starvation threatens the people. The objectives can still avert that outcome.",
+      "proposedText": "Verhongering dreig"
+    },
+    {
+      "id": "english.lang:14245",
+      "reason": "Starvation threatens the people. The objectives can still avert that outcome.",
+      "proposedText": "Verhongering dreig"
+    },
+    {
+      "id": "english.lang:14248",
+      "reason": "Starvation threatens the people. The objectives can still avert that outcome.",
+      "proposedText": "Verhongering dreig"
+    },
+    {
+      "id": "english.lang:14251",
+      "reason": "Starvation threatens the people. The objectives can still avert that outcome.",
+      "proposedText": "Verhongering dreig"
+    },
+    {
+      "id": "english.lang:14255",
+      "reason": "Starvation threatens the people. The objectives can still avert that outcome.",
+      "proposedText": "Verhongering dreig"
+    },
+    {
+      "id": "english.lang:14272",
+      "reason": "The objective is to see that treatment is provided, rather than just offered. Keep the description and objective punctuation.",
+      "proposedText": "Sorg dat mense behandeling kry."
+    },
+    {
+      "id": "english.lang:14273",
+      "reason": "The objective is to see that treatment is provided, rather than just offered. Keep the description and objective punctuation.",
+      "proposedText": "Sorg dat mense behandeling kry"
+    },
+    {
+      "id": "english.lang:14275",
+      "reason": "The objective is to see that treatment is provided, rather than just offered. Keep the description and objective punctuation.",
+      "proposedText": "Sorg dat mense behandeling kry."
+    },
+    {
+      "id": "english.lang:14276",
+      "reason": "The objective is to see that treatment is provided, rather than just offered. Keep the description and objective punctuation.",
+      "proposedText": "Sorg dat mense behandeling kry"
+    },
+    {
+      "id": "english.lang:14278",
+      "reason": "The objective is to see that treatment is provided, rather than just offered. Keep the description and objective punctuation.",
+      "proposedText": "Sorg dat mense behandeling kry."
+    },
+    {
+      "id": "english.lang:14279",
+      "reason": "The objective is to see that treatment is provided, rather than just offered. Keep the description and objective punctuation.",
+      "proposedText": "Sorg dat mense behandeling kry"
+    },
+    {
+      "id": "english.lang:14314",
+      "reason": "These prompts require reaching the temperature threshold. The separate keep objectives at 14320 and 14322 retain maintenance wording.",
+      "proposedText": "Sorg dat werkplekke minstens die vlak KOUD bereik"
+    },
+    {
+      "id": "english.lang:14316",
+      "reason": "These prompts require reaching the temperature threshold. The separate keep objectives at 14320 and 14322 retain maintenance wording.",
+      "proposedText": "Sorg dat werkplekke minstens die vlak KOUD bereik"
+    },
+    {
+      "id": "english.lang:14318",
+      "reason": "These prompts require reaching the temperature threshold. The separate keep objectives at 14320 and 14322 retain maintenance wording.",
+      "proposedText": "Sorg dat werkplekke minstens die vlak KOUD bereik"
+    },
+    {
+      "id": "english.lang:14324",
+      "reason": "These prompts require reaching the temperature threshold. The separate keep objectives at 14320 and 14322 retain maintenance wording.",
+      "proposedText": "Sorg dat werkplekke minstens die vlak KOUD bereik"
+    },
+    {
+      "id": "english.lang:14326",
+      "reason": "These prompts require reaching the temperature threshold. The separate keep objectives at 14320 and 14322 retain maintenance wording.",
+      "proposedText": "Sorg dat werkplekke minstens die vlak KOUD bereik"
+    },
+    {
+      "id": "english.lang:14327",
+      "reason": "Starvation threatens the people. The objectives can still avert that outcome.",
+      "proposedText": "Verhongering dreig"
+    },
+    {
+      "id": "english.lang:14330",
+      "reason": "Starvation threatens the people. The objectives can still avert that outcome.",
+      "proposedText": "Verhongering dreig"
+    }
+  ],
+  "sourceObservations": [
+    {
+      "id": "english.lang:14187",
+      "observation": "All three relief stages use the exact same source and target, retain the resource and automaton variable order, and preserve the final space."
+    },
+    {
+      "id": "english.lang:14211",
+      "observation": "The optional deck conversion text is identical in the normal evacuation and final-hours parents. Other optional fields retain their own source capitalization and punctuation."
+    },
+    {
+      "id": "english.lang:14237",
+      "observation": "The Winterhome follow-up objectives call the next transport die volgende ontruimingsrit. Compare the isolated Evacuation Centre button at 15779 during correction closure to align the transport term and available cargo or passenger actions."
+    },
+    {
+      "id": "english.lang:14284",
+      "observation": "The half-shelter description names the homeless people and its short objective names all citizens as the denominator. Both variant parents preserve each respective source group."
+    },
+    {
+      "id": "english.lang:14320",
+      "observation": "The maintain-warmth prompt names the same KOUD category as the reach prompt. Their verbs describe distinct duration requirements."
+    }
+  ],
+  "scopeNote": "Proposed text is reviewed against its source group. No correction was applied. Repeated strings and dependent contexts outside the current range remain due for review.",
+  "runtime": "not run",
+  "visual": "not run"
+}
