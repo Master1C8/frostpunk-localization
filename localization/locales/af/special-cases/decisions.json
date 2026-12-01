@@ -76,9 +76,9 @@
     "FP-CINEMATIC"
   ],
   "verification": {
-    "command": "python3 -B localization/locales/af/verify_text.py --packet localization/locales/af/special-cases/literary-text.json --credits-headings localization/locales/af/special-cases/credits-headings.json --subtitle-cues localization/locales/af/special-cases/subtitle-cues.json --packet localization/locales/af/special-cases/conditional-interface.json --packet localization/locales/af/special-cases/conditional-outcomes.json --packet localization/locales/af/special-cases/conditional-protests.json --packet localization/locales/af/special-cases/conditional-correspondence.json --packet localization/locales/af/special-cases/dynamic-date-city-prototype.json --packet localization/locales/af/special-cases/dynamic-buildings-weather-time.json --packet localization/locales/af/special-cases/dynamic-tooltips-expeditions.json --packet localization/locales/af/special-cases/dynamic-menu-notes.json --packet localization/locales/af/special-cases/dynamic-economy.json --packet localization/locales/af/special-cases/dynamic-selection-panel.json --packet localization/locales/af/special-cases/dynamic-other-panels.json --packet localization/locales/af/special-cases/dynamic-population-losses.json",
-    "orderedDecisionValuesSha256": "51c88590a87e616cecb042466d0aaaff8904822c4808f41c9b10a851a861de2d",
-    "packetAuthoredRecords": 581,
+    "command": "python3 -B localization/locales/af/verify_text.py --packet localization/locales/af/special-cases/literary-text.json --credits-headings localization/locales/af/special-cases/credits-headings.json --subtitle-cues localization/locales/af/special-cases/subtitle-cues.json --packet localization/locales/af/special-cases/conditional-interface.json --packet localization/locales/af/special-cases/conditional-outcomes.json --packet localization/locales/af/special-cases/conditional-protests.json --packet localization/locales/af/special-cases/conditional-correspondence.json --packet localization/locales/af/special-cases/dynamic-date-city-prototype.json --packet localization/locales/af/special-cases/dynamic-buildings-weather-time.json --packet localization/locales/af/special-cases/dynamic-tooltips-expeditions.json --packet localization/locales/af/special-cases/dynamic-menu-notes.json --packet localization/locales/af/special-cases/dynamic-economy.json --packet localization/locales/af/special-cases/dynamic-selection-panel.json --packet localization/locales/af/special-cases/dynamic-other-panels.json --packet localization/locales/af/special-cases/dynamic-population-losses.json --packet localization/locales/af/special-cases/dynamic-scenario-notifications.json --packet localization/locales/af/special-cases/dynamic-expedition-controls.json --packet localization/locales/af/special-cases/dynamic-abilities-and-objectives.json --packet localization/locales/af/special-cases/dynamic-default-objectives.json --packet localization/locales/af/special-cases/dynamic-londoners.json",
+    "orderedDecisionValuesSha256": "8ca20e70d63ba7801afb0300bf261cdc780eef039d95a68a94d4527d19d79225",
+    "packetAuthoredRecords": 802,
     "fullGroupsReviewed": 9,
     "editorial": "Reviewed the six literary and reaction groups, all 139 distinct credits headings, all 59 opening cues and all 99 conditional records.",
     "preservation": "Shared verifier passed unchanged ordered keys, locks, format tokens, markup and whitespace. Numeric and literary invariants were checked separately.",
@@ -231,6 +231,46 @@
       "recordCount": 34,
       "review": "Reviewed all 34 loss-type notifications. Preserved the ironic quotes, event outcomes and loss lists. Kept evacuation, escape, expulsion and repatriation separate from death; kept the overdose generic as in the display text.",
       "verification": "Checked full ordered scope, repeated source templates and the presence or absence of the loss count as appropriate. Rechecked causes represented in the other panels.",
+      "runtime": "Substitution, in-game layout and rendering not run."
+    },
+    {
+      "path": "localization/locales/af/special-cases/dynamic-scenario-notifications.json",
+      "sha256": "95a10d1cc50159f0a963e8e5b9cfa444d229f7e869adc8eb86011417856e65cb",
+      "recordCount": 28,
+      "review": "Read and edited 28 scenario, world-map and gameplay messages. Kept title and body variants, wounded and killed outcomes, and faction versus generic losses distinct.",
+      "verification": "Checked exact casing of placeholder identities and parity with the earlier depletion, resource warning, breakdown and death notifications.",
+      "runtime": "Substitution, in-game layout and rendering not run."
+    },
+    {
+      "path": "localization/locales/af/special-cases/dynamic-expedition-controls.json",
+      "sha256": "aa0a23fe449651cb9ca0da206d50ad05d85b6fb4c7d2d20c985cb397bba10850",
+      "recordCount": 46,
+      "review": "Read and edited blocked actions, cargo direction, expedition loss counts, asset labels and assignment outcomes. The two source-identical unit-symbol templates have an exact unchanged decision.",
+      "verification": "Checked arrival versus storage blockage, count-neutral staffing examples, the repeated source blank-line padding, and the two safety and strike risk modifier joins. The matched safety tooltip rejected a strike-risk token in its safety modifier slot.",
+      "runtime": "Substitution, in-game layout and rendering not run."
+    },
+    {
+      "path": "localization/locales/af/special-cases/dynamic-abilities-and-objectives.json",
+      "sha256": "9ca06fe9e9e5ae537910187decc79eacfc4b5523f8a419ba74e86e68ea02ac5a",
+      "recordCount": 40,
+      "review": "Read and edited all 40 remaining ability, discovery, diary, game-error, authored objective, and building-description patterns. Retained levels, on/off wording, exact actor-dependent requirements and settlement bounds.",
+      "verification": "Checked paired on/off text, numeric thermal and safety effects, matching rescue-supply templates, and the unchanged CustomParameter injection points.",
+      "runtime": "Substitution, in-game layout and rendering not run."
+    },
+    {
+      "path": "localization/locales/af/special-cases/dynamic-default-objectives.json",
+      "sha256": "b62bd33e0bf0b6994065210fd7aef201d73ebd726eb1d3cf826e6868fb12e5c8",
+      "recordCount": 84,
+      "review": "Read and edited all 84 remaining non-Dilemma and non-cinematic patterns. Preserved the prisoner-number prefix as an exact identity. Retained point-in-time deadlines, additional versus total targets, and relative versus absolute objectives.",
+      "verification": "Checked count-neutral quantity and worker samples at 0, 1, 21 and 1250, long building and site names, repeated rate and deadline alternatives, and the order of the unused health state placeholders.",
+      "runtime": "Substitution, in-game layout and rendering not run."
+    },
+    {
+      "path": "localization/locales/af/special-cases/dynamic-londoners.json",
+      "sha256": "a51e2700eab44d237514a4dc17c76652e0b0b6dd22f98ce6253f04a854c11dcb",
+      "recordCount": 23,
+      "review": "Read and edited all 23 dynamic Londoners records. Distinguished the Faith Keepers and Guard endings, tentative versus asserted theft, and the different changes to Hope and faction size.",
+      "verification": "Checked positive and negative faction change signs, exact source whitespace and color tokens, and count substitutions for food rations and wood. The same farewell wording is used only where the original shared it.",
       "runtime": "Substitution, in-game layout and rendering not run."
     }
   ]
