@@ -153,12 +153,15 @@
       "sharedSource": {
         "recoveryManifest": "archival-sources.json",
         "recoveryRoot": "dist/af-source-recovery-20261201",
+        "provenanceRecoveryRoot": "dist/af-source-provenance-20261201",
         "inventorySha256": "ab78e54cb50b095c8ef45cfe2e3cb4200dba2c00dc53bb8778b1e9aac9103230",
         "englishLangSha256": "de699eadec1bae4a6e538be511cc0569946c6ed29383ddbdcf6115e6095bacd2",
         "preserveExactlySha256": "7b84b124eda9fdcd5b89ee7a853425f6864354fa544c5cec3a1476d8ce62fa3e",
         "specialScenesSha256": "81b1dd09a742ccd249a160cdae8a3a2b0ca982df855add0b5a0d47f5ec6b582b",
         "nativeSourceSha256": "0d8855638bc3faff4a2cf57dffe326b58418cf7185e348623a4d8115c23a78ca",
-        "verification": "Verified 14 archived inputs, byte-identical LANG parse/build round trip, exact ordered source values and keys, 804 whole-value locks, 2002 rows with protected spans, and 11 special-scene groups bound to the source inventory. Original native executable hash matches the shared inventory."
+        "nativeRoleLedgerSha256": "575d2adc55c662cd685384da8ec6c54cfc4ac12259d8f04ca54423e9e15dbd55",
+        "verifiedNativeDisplayIds": ["native.__ustring:20364802", "native.__ustring:20365028", "native.__ustring:20365152", "native.__ustring:20365682"],
+        "verification": "Verified 14 build-context inputs and four provenance files, byte-identical LANG parse/build round trip, exact ordered source values and keys, 804 whole-value locks, and 2002 rows with protected spans. Matched all 14 unique dependencies of the 11 special-scene groups to extraction receipts and compared bytes for the two dependencies restored locally. Verified the four native display spans and their UTF-16 terminators against the pinned executable."
       },
       "feasibility": {
         "sharedMatrix": "localization/probe/feasibility-matrix.json",
