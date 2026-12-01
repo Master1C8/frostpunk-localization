@@ -45,23 +45,35 @@
       "sourceScope": "Use the full case sourceIds in the pinned shared registry.",
       "decision": "Translate both original Chinese greetings into Afrikaans. Keep 11 bit studios as sender and retain separate Earth Pig and Metal Rat year references.",
       "review": "The first message thanks followers and the second retains the production joke. Neither greeting became a present-year greeting or a character’s line."
+    },
+    "FP-CREDITS": {
+      "status": "reviewed for text-only delivery",
+      "sourceScope": "Use the pinned source record and the editable spans in the shared credits contract.",
+      "decision": "Translate all 201 reviewed display-heading and role spans. Keep all names, companies, legal notices, licenses, style markers and unlisted text exact.",
+      "review": "Read and edited the 139 distinct English and Afrikaans heading pairs. The shared adapter maps them to exactly 201 spans across the original 1,277 lines. Static checks rejected incomplete heading coverage, injected markup, an altered personal name, and an altered copyright year. In-game line fit remains unverified."
     }
   },
   "pending": [
     "FP-COND",
     "FP-DYNAMIC",
     "FP-CINEMATIC",
-    "FP-SUBTITLE",
-    "FP-CREDITS"
+    "FP-SUBTITLE"
   ],
   "verification": {
-    "command": "python3 -B localization/locales/af/verify_text.py --packet localization/locales/af/special-cases/literary-text.json",
-    "orderedDecisionValuesSha256": "86533eadb79c0b0bdd3f210118c1ff2c394795571a4180cfeedb172778fb70b7",
-    "packetAuthoredRecords": 28,
-    "fullGroupsReviewed": 6,
-    "editorial": "Read all 29 source records, authored 28 target values, and rechecked each group for meaning, natural wording and the registered acceptance scenarios.",
+    "command": "python3 -B localization/locales/af/verify_text.py --packet localization/locales/af/special-cases/literary-text.json --credits-headings localization/locales/af/special-cases/credits-headings.json",
+    "orderedDecisionValuesSha256": "44f4bce90f9d46645b9ccfb7f69a560a005ef15585ccb1ae0ee8dbd3dd73edd5",
+    "packetAuthoredRecords": 29,
+    "fullGroupsReviewed": 7,
+    "editorial": "Reviewed 29 source records in the first six groups and all 139 distinct credits headings, with 29 total authored LANG decisions.",
     "preservation": "Shared verifier passed unchanged ordered keys, locks, format tokens, markup and whitespace. Numeric and literary invariants were checked separately.",
     "runtime": "not run",
     "visual": "not run"
+  },
+  "creditsHeadings": {
+    "path": "localization/locales/af/special-cases/credits-headings.json",
+    "sha256": "3aec8f9699ba4489e920000a7869fdc3715434686184a409cd9c84b02fb1f95b",
+    "contractSha256": "1de01b6345f8f1c6533b02e6bbb731d8df49087b0f9441ecfa372636a377ca2f",
+    "uniqueHeadings": 139,
+    "editableSpanCount": 201
   }
 }
