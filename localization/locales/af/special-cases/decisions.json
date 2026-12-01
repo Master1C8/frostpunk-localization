@@ -76,9 +76,9 @@
     "FP-CINEMATIC"
   ],
   "verification": {
-    "command": "python3 -B localization/locales/af/verify_text.py --packet localization/locales/af/special-cases/literary-text.json --credits-headings localization/locales/af/special-cases/credits-headings.json --subtitle-cues localization/locales/af/special-cases/subtitle-cues.json --packet localization/locales/af/special-cases/conditional-interface.json --packet localization/locales/af/special-cases/conditional-outcomes.json --packet localization/locales/af/special-cases/conditional-protests.json --packet localization/locales/af/special-cases/conditional-correspondence.json --packet localization/locales/af/special-cases/dynamic-date-city-prototype.json --packet localization/locales/af/special-cases/dynamic-buildings-weather-time.json --packet localization/locales/af/special-cases/dynamic-tooltips-expeditions.json --packet localization/locales/af/special-cases/dynamic-menu-notes.json --packet localization/locales/af/special-cases/dynamic-economy.json --packet localization/locales/af/special-cases/dynamic-selection-panel.json --packet localization/locales/af/special-cases/dynamic-other-panels.json --packet localization/locales/af/special-cases/dynamic-population-losses.json --packet localization/locales/af/special-cases/dynamic-scenario-notifications.json --packet localization/locales/af/special-cases/dynamic-expedition-controls.json --packet localization/locales/af/special-cases/dynamic-abilities-and-objectives.json --packet localization/locales/af/special-cases/dynamic-default-objectives.json --packet localization/locales/af/special-cases/dynamic-londoners.json --packet localization/locales/af/special-cases/dynamic-frostland-events.json --packet localization/locales/af/special-cases/dynamic-promises.json --packet localization/locales/af/special-cases/dynamic-scenario-events.json --packet localization/locales/af/special-cases/cinematic-general.json --packet localization/locales/af/special-cases/cinematic-techhaven-winterhome.json --packet localization/locales/af/special-cases/cinematic-refugees.json",
-    "orderedDecisionValuesSha256": "82e96ed805a77fa4760b4c3629f8ffe0e26bb287584796ad912e5ad1d70d1ca1",
-    "packetAuthoredRecords": 1453,
+    "command": "python3 -B localization/locales/af/verify_text.py --packet localization/locales/af/special-cases/literary-text.json --credits-headings localization/locales/af/special-cases/credits-headings.json --subtitle-cues localization/locales/af/special-cases/subtitle-cues.json --packet localization/locales/af/special-cases/conditional-interface.json --packet localization/locales/af/special-cases/conditional-outcomes.json --packet localization/locales/af/special-cases/conditional-protests.json --packet localization/locales/af/special-cases/conditional-correspondence.json --packet localization/locales/af/special-cases/dynamic-date-city-prototype.json --packet localization/locales/af/special-cases/dynamic-buildings-weather-time.json --packet localization/locales/af/special-cases/dynamic-tooltips-expeditions.json --packet localization/locales/af/special-cases/dynamic-menu-notes.json --packet localization/locales/af/special-cases/dynamic-economy.json --packet localization/locales/af/special-cases/dynamic-selection-panel.json --packet localization/locales/af/special-cases/dynamic-other-panels.json --packet localization/locales/af/special-cases/dynamic-population-losses.json --packet localization/locales/af/special-cases/dynamic-scenario-notifications.json --packet localization/locales/af/special-cases/dynamic-expedition-controls.json --packet localization/locales/af/special-cases/dynamic-abilities-and-objectives.json --packet localization/locales/af/special-cases/dynamic-default-objectives.json --packet localization/locales/af/special-cases/dynamic-londoners.json --packet localization/locales/af/special-cases/dynamic-frostland-events.json --packet localization/locales/af/special-cases/dynamic-promises.json --packet localization/locales/af/special-cases/dynamic-scenario-events.json --packet localization/locales/af/special-cases/cinematic-general.json --packet localization/locales/af/special-cases/cinematic-techhaven-winterhome.json --packet localization/locales/af/special-cases/cinematic-refugees.json --packet localization/locales/af/special-cases/cinematic-builders-dlc3.json",
+    "orderedDecisionValuesSha256": "0af43fc500e4e7ef0319def90f60382d2ce058e5439cc027950898b18a48eb10",
+    "packetAuthoredRecords": 1609,
     "fullGroupsReviewed": 9,
     "editorial": "Reviewed the six literary and reaction groups, all 139 distinct credits headings, all 59 opening cues and all 99 conditional records.",
     "preservation": "Shared verifier passed unchanged ordered keys, locks, format tokens, markup and whitespace. Numeric and literary invariants were checked separately.",
@@ -356,6 +356,22 @@
       "review": "Read all 89 Refugees fields in their serialized parts, including the old montage basket. Kept arrival and exclusion, violence, forced labour, reconciliation and the competing justice and revenge interpretations distinct.",
       "verification": "Checked exact source IDs and active configured slot order. The old montage’s wording is included in the source scope, while the typed ending points to the newer basket. Checked continuing sentences and exact numerals without inferring runtime reachability.",
       "runtime": "Playback, predicate reachability, timing and layout not run."
+    },
+    {
+      "path": "localization/locales/af/special-cases/cinematic-builders-dlc3.json",
+      "sha256": "691b4ae3ab2c806ccec08f388f286fcf65a4358fbaa7cd526232492fc7f37f3b",
+      "baskets": [
+        "Builders - neutral",
+        "DLC3"
+      ],
+      "recordCount": 156,
+      "partsReviewed": 52,
+      "slotReferences": 72,
+      "exactSourceLocks": 12,
+      "serializedIdsSha256": "810d0646db697575395fe672247b7295ffc440226bf1554a81dd3aa0837282ca",
+      "review": "Read both complete source and target baskets in serialized order. Preserve the Builders narrator’s shifts between individual and collective responsibility, the named capacities and chance levels, and the On the Edge differences between opposition and conquest, support and control, and city versus refugee rescue.",
+      "verification": "Checked configured slot order for nine endings, all six closing territory cards, every protected year, and the DLC3 1379/1378/1377 join. Checked detached city and population substitutions, and separate worker, engineer and convict deaths at 0, 1, 21 and 1250. The matched New London caption rejected a wrong population formatter.",
+      "runtime": "Selection, playback, layout and actual substitution not run."
     }
   ]
 }
