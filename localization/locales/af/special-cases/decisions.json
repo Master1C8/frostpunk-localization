@@ -1,0 +1,67 @@
+{
+  "locale": "af",
+  "sourceInventorySha256": "ab78e54cb50b095c8ef45cfe2e3cb4200dba2c00dc53bb8778b1e9aac9103230",
+  "specialRegistrySha256": "81b1dd09a742ccd249a160cdae8a3a2b0ca982df855add0b5a0d47f5ec6b582b",
+  "glossarySha256": "8c5465e3c60cfc5c2a4ed0888e615547f76f7ac7646f3d97d13f3db10e61fb3b",
+  "reviewer": "Coordinator self-review, openai/gpt-6.2-sol/high",
+  "textOnly": true,
+  "packet": {
+    "path": "localization/locales/af/special-cases/literary-text.json",
+    "sha256": "68951627272ef3100975c3c935b4cfc0c2e028cab9333ba68718f975525ebbc5"
+  },
+  "decisions": {
+    "FP-FOLIO": {
+      "status": "reviewed for text-only delivery",
+      "sourceScope": "Use the full case sourceIds in the pinned shared registry.",
+      "decision": "Use Eerste folio for the object and keep the translated Shakespeare quotations distinct from Henry Wetherby’s letter. The barren winter gives way to hope, and the second quotation retains the bride and embrace images.",
+      "review": "Both quotations, addressee, signature, publication year and play count survived. Neither quotation was reassigned to the letter writer."
+    },
+    "FP-TRAIN": {
+      "status": "reviewed for text-only delivery",
+      "sourceScope": "Use the full case sourceIds in the pinned shared registry.",
+      "decision": "Keep Crève-neige in French. The stationmaster suspends departures and laughs. The scouts suspect a joke and still have no idea what the term means in the outcome.",
+      "review": "The exact site placeholder and all original keys survived. Choice and outcome still give the player no definition."
+    },
+    "FP-AUNT-BERTHA": {
+      "status": "reviewed for text-only delivery",
+      "sourceScope": "Use the full case sourceIds in the pinned shared registry.",
+      "decision": "Retain the four English strings as the alleged letter rearrangements and add short Afrikaans glosses so the mechanical examples and the absurd ones remain intelligible. The letter’s sender and alleged code stay unconfirmed.",
+      "review": "All four strings survive in order. Intercept, dismiss and censor retain their distinct actions; the motivation increase and TERREUR prerequisite survive."
+    },
+    "FP-PLACEHOLDER-VERSE": {
+      "status": "reviewed for text-only delivery",
+      "sourceScope": "Use the full case sourceIds in the pinned shared registry.",
+      "decision": "Keep the visible two-line developer placeholder and rhyme wegraak/kwytraak. Edit the surrounding text without supplying the absent event narrative.",
+      "review": "Two lines and emphatic case survive. The death count still uses the exact occupants placeholder and the option requires Grootskaalse inhegtenisnemings."
+    },
+    "FP-REACTION-ALLUSIONS": {
+      "status": "reviewed for text-only delivery",
+      "sourceScope": "Use the full case sourceIds in the pinned shared registry.",
+      "decision": "Preserve the automaton’s biep sound separately from its first-person animal metaphor. Keep Johnny named in the question and the city-burning and no-future lines in their original pools.",
+      "review": "All five rows keep their exact keys. No external speaker or confirmed reference was added."
+    },
+    "FP-CN-GREETINGS": {
+      "status": "reviewed for text-only delivery",
+      "sourceScope": "Use the full case sourceIds in the pinned shared registry.",
+      "decision": "Translate both original Chinese greetings into Afrikaans. Keep 11 bit studios as sender and retain separate Earth Pig and Metal Rat year references.",
+      "review": "The first message thanks followers and the second retains the production joke. Neither greeting became a present-year greeting or a character’s line."
+    }
+  },
+  "pending": [
+    "FP-COND",
+    "FP-DYNAMIC",
+    "FP-CINEMATIC",
+    "FP-SUBTITLE",
+    "FP-CREDITS"
+  ],
+  "verification": {
+    "command": "python3 -B localization/locales/af/verify_text.py --packet localization/locales/af/special-cases/literary-text.json",
+    "orderedDecisionValuesSha256": "86533eadb79c0b0bdd3f210118c1ff2c394795571a4180cfeedb172778fb70b7",
+    "packetAuthoredRecords": 28,
+    "fullGroupsReviewed": 6,
+    "editorial": "Read all 29 source records, authored 28 target values, and rechecked each group for meaning, natural wording and the registered acceptance scenarios.",
+    "preservation": "Shared verifier passed unchanged ordered keys, locks, format tokens, markup and whitespace. Numeric and literary invariants were checked separately.",
+    "runtime": "not run",
+    "visual": "not run"
+  }
+}
