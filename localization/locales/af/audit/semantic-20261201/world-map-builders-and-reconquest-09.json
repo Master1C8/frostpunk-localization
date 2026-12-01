@@ -1,0 +1,293 @@
+{
+  "locale": "af",
+  "phase": "full semantic audit, partial receipt",
+  "build": "Frostpunk GOG macOS 1.6.1",
+  "reviewedBy": "Coordinator, openai/gpt-6.2-sol/high",
+  "sourceInventorySha256": "ab78e54cb50b095c8ef45cfe2e3cb4200dba2c00dc53bb8778b1e9aac9103230",
+  "nativeRoleLedgerSha256": "575d2adc55c662cd685384da8ec6c54cfc4ac12259d8f04ca54423e9e15dbd55",
+  "glossarySha256": "8c5465e3c60cfc5c2a4ed0888e615547f76f7ac7646f3d97d13f3db10e61fb3b",
+  "specialSceneRegistrySha256": "81b1dd09a742ccd249a160cdae8a3a2b0ca982df855add0b5a0d47f5ec6b582b",
+  "baselineCommit": "813c20d1e7caa1e689f5c019dddcf40454b39ded",
+  "baselineOrderedDecisionValuesSha256": "b7f20e28829252c3286ff774d6b8859dc3643feb539b4ea7f677d40a2cb2643e",
+  "auditWorkflowSha256": "3fa62673e36744beab611c70ae3720ccbfc15ce39e7443db7cd97dbfeaa9a129",
+  "localizationPromptSha256": "d32a7f54b3a0634fb31b1c510249eb219e101076cd41cef140636b435e3bae4e",
+  "boundedExecutionSha256": "12f02f44cd1b1ca9c04735fa4e3b0cb16a0983bc8accb61021ff89d637899c11",
+  "canonicalOrder": "English LANG ordinal, then native ledger order.",
+  "pairedHashRecipe": "SHA-256 of compact ASCII-escaped JSON lines [id,key,source,target] in canonical order, LF after every line. Use verify_text.load_source and verify_text.verify_packets from baselineCommit with the pinned CHECKPOINT command and content. Whole-value locks use the exact source value.",
+  "reviewedIdsSha256": "fb12cefd29497d9ee8d106b6fef07340eecefd23c1aaf8433acd543c923eea21",
+  "reviewed": 455,
+  "packets": [
+    {
+      "first": "english.lang:16042",
+      "last": "english.lang:16049",
+      "count": 8,
+      "pairedSha256": "e9c9f4c4b24a41d5a0c8366017c678cdb64a0d937ccb81237d605e2584127ad9",
+      "exactLocks": 0,
+      "review": "All four city map templates. Checked each location name and distinct Generator, outpost or home description."
+    },
+    {
+      "first": "english.lang:16050",
+      "last": "english.lang:16129",
+      "count": 80,
+      "pairedSha256": "513b1a84f5fe96ad271ac88476a913ef70626ec6efbd1292e65345c17c16264c",
+      "exactLocks": 0,
+      "review": "Builders wildlife, hunting camp, nesting and fishing sites. Checked standard and cold-weather descriptions, completed states, and repeated map and event descriptions including their paragraph boundaries."
+    },
+    {
+      "first": "english.lang:16130",
+      "last": "english.lang:16205",
+      "count": 76,
+      "pairedSha256": "cb2d8083bd98b4796a78c3b63e79de8b99bad3bff89c4b6326ffbe84820ddbc2",
+      "exactLocks": 0,
+      "review": "Builders avalanche, construction site, collapsed mine, fugitives and landmark groups through Rusting Rails. Compared discoveries against distant sightings, source line breaks, and the repeated Three Graves text."
+    },
+    {
+      "first": "english.lang:16206",
+      "last": "english.lang:16280",
+      "count": 75,
+      "pairedSha256": "ac347b2da0aeaafd4236705035fca22259e9dcc49737b681274a9c15343dcf72",
+      "exactLocks": 0,
+      "review": "Builders sites from Rock Arch through Field Kitchen. Compared supply, rail and shelter states, the locomotive\u2019s French name, observation angle, storm variants, and repeated source event prose."
+    },
+    {
+      "first": "english.lang:16281",
+      "last": "english.lang:16349",
+      "count": 69,
+      "pairedSha256": "5e73668355601ced2e9094c035006dc7186ff59190e96b37a0025f1307575aa3",
+      "exactLocks": 0,
+      "review": "Remaining Builders sites. Compared ice and open-water variants, the trapped animals, the workers\u2019 clothing and condition, recorded site numbers, cargo, and the lookout clues."
+    },
+    {
+      "first": "english.lang:16350",
+      "last": "english.lang:16419",
+      "count": 70,
+      "pairedSha256": "205bb549746c4f1aa2804b7837247b13354b87615d54146f214563e2436f4487",
+      "exactLocks": 0,
+      "review": "Early Reconquest sites from ruined inn through Windy Beach. Compared identification, remnants and survivorship against the visible evidence, including the duplicate Warmbronne settlement entry."
+    },
+    {
+      "first": "english.lang:16420",
+      "last": "english.lang:16496",
+      "count": 77,
+      "pairedSha256": "0f528a3a38285a3f55dd40a44c85de761bad449b8f92385a9c0d1dd508c5797b",
+      "exactLocks": 0,
+      "review": "Reconquest from Tesla City through Ice Caverns. Compared settlement, terrain, ownership, and successive levels of certainty in the full parents."
+    }
+  ],
+  "findings": [
+    {
+      "id": "english.lang:16063",
+      "reason": "Gentle refers to the gradient of the banks where the animal tracks appear.",
+      "proposedText": "Die spruit se oewers loop geleidelik af en is vol dierespore."
+    },
+    {
+      "id": "english.lang:16093",
+      "reason": "The birds carry fish. How they carry it is unspecified in both versions.",
+      "proposedText": "Ons kan \u2019n groot bevrore meer in die verte sien. Vo\u00ebls vlieg uit daardie rigting en dra vis saam."
+    },
+    {
+      "id": "english.lang:16095",
+      "reason": "The birds carry fish. How they carry it is unspecified in both versions.",
+      "proposedText": "Ons kan lig op \u2019n groot wateroppervlak in die verte sien blink. Vo\u00ebls vlieg uit daardie rigting en dra vis saam."
+    },
+    {
+      "id": "english.lang:16101",
+      "reason": "Swiftly describes the speed of the stream.",
+      "proposedText": "\u2019n Klein waterval aan \u2019n vinnig vloeiende spruit."
+    },
+    {
+      "id": "english.lang:16160",
+      "reason": "Signs of activity include more than visible movement. Match the same sentence in map and event prose.",
+      "proposedText": "Ons kan daar \u2019n paar nywerheidsgeboue sien. Geen rook of ander tekens van bedrywigheid nie.\n\nDis \u2019n steenkoolmyn, maar dit is n\u00e1 \u2019n instorting ontruim."
+    },
+    {
+      "id": "english.lang:16162",
+      "reason": "Signs of activity include more than visible movement. Match the same sentence in map and event prose.",
+      "proposedText": "Ons kan daar \u2019n paar nywerheidsgeboue sien. Geen rook of ander tekens van bedrywigheid nie."
+    },
+    {
+      "id": "english.lang:16165",
+      "reason": "The party is following fugitives from the site and has yet to establish whether they are survivors or perpetrators.",
+      "proposedText": "Dis waar ons die voortvlugtiges van Terrein 120 se spoor verloor het."
+    },
+    {
+      "id": "english.lang:16167",
+      "reason": "The party is following fugitives from the site and has yet to establish whether they are survivors or perpetrators.",
+      "proposedText": "Ons het die voortvlugtiges tot in die voorheuwels gevolg, maar hier hul spoor verloor. Vars sneeu het al die voetspore bedek."
+    },
+    {
+      "id": "english.lang:16174",
+      "reason": "The identification of the graves is confirmed before the scouts read the headstones. Apply it to all three repeated composite sources and the concise discovery description.",
+      "proposedText": "Dit blyk dat die kolle grafte is. Op die grafstene staan: Lob, Proloff en Belleau. Wie was hulle? Hoekom is hulle op so \u2019n afgele\u00eb plek begrawe? Ons sal nooit weet nie."
+    },
+    {
+      "id": "english.lang:16176",
+      "reason": "The identification of the graves is confirmed before the scouts read the headstones. Apply it to all three repeated composite sources and the concise discovery description.",
+      "proposedText": "Drie kolle staan uit op die le\u00eb vlakte wat tot by die horison strek.\n\nDit blyk dat die kolle grafte is. Op die grafstene staan: Lob, Proloff en Belleau. Wie was hulle? Hoekom is hulle op so \u2019n afgele\u00eb plek begrawe? Ons sal nooit weet nie."
+    },
+    {
+      "id": "english.lang:16192",
+      "reason": "The identification of the graves is confirmed before the scouts read the headstones. Apply it to all three repeated composite sources and the concise discovery description.",
+      "proposedText": "Drie kolle staan uit op die le\u00eb vlakte wat tot by die horison strek.\n\nDit blyk dat die kolle grafte is. Op die grafstene staan: Lob, Proloff en Belleau. Wie was hulle? Hoekom is hulle op so \u2019n afgele\u00eb plek begrawe? Ons sal nooit weet nie."
+    },
+    {
+      "id": "english.lang:16219",
+      "reason": "The scouts see dozens of crates and infer fleet-scale capacity. The next sentence establishes that most crates are empty.",
+      "proposedText": "Die pakhuis staan vol kratte vir die vervoer van stoomkerne \u2013 tientalle kratte, met plek vir genoeg kerne om \u2019n hele vloot Dreadnoughts aan te dryf. Die meeste kratte is leeg."
+    },
+    {
+      "id": "english.lang:16233",
+      "reason": "The view is broad across the plain, and the dark spots are fairly close.",
+      "proposedText": "Die heuwel is nie baie hoog nie, maar dit bied \u2019n wye uitsig oor die vlakte. Ons sien \u2019n ry donker kolle nie ver hiervandaan nie."
+    },
+    {
+      "id": "english.lang:16235",
+      "reason": "The view is broad across the plain, and the dark spots are fairly close.",
+      "proposedText": "\u2019n Heuwel met \u2019n rotsagtige kruin styg bo die vlakte uit.\n\nDie heuwel is nie baie hoog nie, maar dit bied \u2019n wye uitsig oor die vlakte. Ons sien \u2019n ry donker kolle nie ver hiervandaan nie."
+    },
+    {
+      "id": "english.lang:16238",
+      "reason": "The view is broad, and the visited UI version explicitly calls the plain white.",
+      "proposedText": "Die heuwel is nie baie hoog nie, maar dit bied \u2019n wye uitsig oor die wit vlakte. Ons sien \u2019n ry donker kolle nie ver hiervandaan nie."
+    },
+    {
+      "id": "english.lang:16249",
+      "reason": "The straight section belongs to the enormous track, with the individual rails and sleepers described separately.",
+      "proposedText": "\u2019n Reguit stuk van \u2019n reusagtige spoorlyn."
+    },
+    {
+      "id": "english.lang:16262",
+      "reason": "The scouts see the silhouette down the track and identify the locomotive in the later field.",
+      "proposedText": "Ons kyk langs die spoorlyn af en sien \u2019n yslike silhoe\u00ebt."
+    },
+    {
+      "id": "english.lang:16276",
+      "reason": "The identification of the graves is confirmed before the scouts read the headstones. Apply it to all three repeated composite sources and the concise discovery description.",
+      "proposedText": "Drie kolle staan uit op die le\u00eb vlakte wat tot by die horison strek.\n\nDit blyk dat die kolle grafte is. Op die grafstene staan: Lob, Proloff en Belleau. Wie was hulle? Hoekom is hulle op so \u2019n afgele\u00eb plek begrawe? Ons sal nooit weet nie."
+    },
+    {
+      "id": "english.lang:16278",
+      "reason": "The cold-weather variant dates the last use to shortly before the onset of winter and observes ice in the pots.",
+      "proposedText": "Ons het geen kos in die veldkombuis gekry nie, hoewel dit kort voordat die winter aangebreek het, gebruik moes gewees het. Daar is ys in die twee groot potte binne."
+    },
+    {
+      "id": "english.lang:16288",
+      "reason": "Keep both the frozen surface and the position at the bottom of the gorge.",
+      "proposedText": "Op die bodem van die kloof borrel die spruit onder die ys."
+    },
+    {
+      "id": "english.lang:16289",
+      "reason": "The scouts hear the stream below while at the site. Retain the ice and gorge floor in the sound description.",
+      "proposedText": "Hier naby sy oorsprong is die spruit nou en wild. Ons hoor die spruit borrel waar dit onder die ys op die bodem van die kloof vloei."
+    },
+    {
+      "id": "english.lang:16295",
+      "reason": "The reindeer are trapped in the valley. Use a relative clause so the state clearly modifies the animals.",
+      "proposedText": "Ons het die ho\u00eb sneeumuur uitgeklim wat die lawine opgehoop het en \u2019n trop rendiere gevind wat in \u2019n klein vallei vasgekeer was."
+    },
+    {
+      "id": "english.lang:16308",
+      "reason": "Keep the workers\u2019 severe hunger clear and let the two source variants separately name injuries and frostbites.",
+      "proposedText": "Tientalle werkers bekyk ons agterdogtig toe ons nader kom. Dis \u2019n droewige skouspel. Hulle is uitgehonger en hul vodde bedek nie eens hul beserings nie."
+    },
+    {
+      "id": "english.lang:16310",
+      "reason": "Keep the workers\u2019 severe hunger clear and let the two source variants separately name injuries and frostbites.",
+      "proposedText": "Tientalle werkers bekyk ons agterdogtig toe ons nader kom. Dis \u2019n droewige skouspel. Hulle is uitgehonger en hul vodde bedek nie eens hul beserings en vrieswonde nie."
+    },
+    {
+      "id": "english.lang:16316",
+      "reason": "The marks warn against dropping the crates. Clarify how they were applied and what they say.",
+      "proposedText": "Hierdie swaar houtkratte word gebruik om waardevolle of breekbare goedere te vervoer. Opvallende tekens is met \u2019n stensil daarop aangebring en waarsku dat \u2019n mens die kratte nie moet laat val nie."
+    },
+    {
+      "id": "english.lang:16326",
+      "reason": "The haulers are already stationary, rather than shown coming to a stop.",
+      "proposedText": "Bandspore in die sneeu lei na verskeie swaar vragvoertuie wat in die verte stilstaan."
+    },
+    {
+      "id": "english.lang:16327",
+      "reason": "The haulers are already stationary, rather than shown coming to a stop.",
+      "proposedText": "Bandspore lei na verskeie swaar vragvoertuie wat in die verte stilstaan."
+    },
+    {
+      "id": "english.lang:16344",
+      "reason": "Restore the strength of most likely while retaining the scout\u2019s inference.",
+      "proposedText": "Dis heel waarskynlik waar die ysbere die liggaam van ons uitkyk heen gesleep het."
+    },
+    {
+      "id": "english.lang:16353",
+      "reason": "Recover the chimneys as the antecedent of their collapsed remains.",
+      "proposedText": "Hier het inderdaad eens \u2019n groot gebou gestaan. Te oordeel na die grootte en getal skoorstene, was dit dalk \u2019n herberg. Maar nou is daar tussen die sneeu en ys net die ingestorte oorblyfsels van die skoorstene."
+    },
+    {
+      "id": "english.lang:16397",
+      "reason": "The mountains obstruct travel. The apparent opening may allow the scouts to cross.",
+      "proposedText": "Die bergreeks versper ons pad, maar dit lyk of daar \u2019n groot opening daarin is."
+    },
+    {
+      "id": "english.lang:16416",
+      "reason": "The wind carried off part of the covered beach and exposed the bedrock below.",
+      "proposedText": "Daar is toe geen stad in die holte nie. Geweldige winde het \u2019n deel van die ys- en sneeubedekte strand weggewaai en die kaal rots daaronder ontbloot."
+    },
+    {
+      "id": "english.lang:16418",
+      "reason": "Keep the visible shape and whiteness, plus the guess that a settlement might lie at the bottom of the hole.",
+      "proposedText": "\u2019n Donker, ovaalvormige kol val ons op in die uitgestrekte wit landskap. Dis \u2019n gat in die sneeu, en wie weet, dalk is daar \u2019n nedersetting op die bodem?"
+    },
+    {
+      "id": "english.lang:16449",
+      "reason": "The object discarded in the gully was the cages containing the guards\u2019 bodies. Use a verb that fits cages.",
+      "proposedText": "\u2019n Kloof waarin gevangenes hokke met die liggame van hul wagte gegooi het."
+    },
+    {
+      "id": "english.lang:16451",
+      "reason": "The discovery explicitly overturns the earlier identification as rocks.",
+      "proposedText": "Toe ons nader kom, sien ons dis nie rotse nie, maar yslike geroeste hokke. Daar l\u00ea bevrore lyke binne en om die hokke. Di\u00e9 mense is \u2019n tyd gelede doodgemaak \u2013 diere het reeds aan hul bevrore lyke gevreet. Hulle l\u00ea ongeorden versprei sonder \u2019n teken van respek."
+    },
+    {
+      "id": "english.lang:16479",
+      "reason": "The fence encloses the tents. The people outside it remain unconfirmed as guards.",
+      "proposedText": "Ons sien tente wat deur \u2019n doringdraadheining omring word en verskeie mense, waarskynlik wagte, wat \u2019n hele ent van die kamp af patrolleer."
+    },
+    {
+      "id": "english.lang:16486",
+      "reason": "Billowing smoke rises in clouds from the makeshift chimney.",
+      "proposedText": "Die gebou was eens erg beskadig, maar is herstel om \u2019n mate van skuiling teen die weer te bied. Rook stoot in wolke uit die ge\u00efmproviseerde skoorsteen."
+    },
+    {
+      "id": "english.lang:16488",
+      "reason": "The repairs look recent and the smoke suggests current occupation.",
+      "proposedText": "Ons sien \u2019n lang gebou wat lyk of dit onlangs herstel is en nou bewoon word. Rook styg bo die dak uit."
+    }
+  ],
+  "sourceObservations": [
+    {
+      "id": "english.lang:16057",
+      "observation": "The normal visited text places the carcass on earth and the UI variant on snow. The target retains both surfaces and exactly preserves the empty line in the composite event text."
+    },
+    {
+      "id": "english.lang:16192",
+      "observation": "The Nature\u2019s Sculpture instant effect and the Field Kitchen instant effect at 16276 contain the complete Three Graves event text from 16176. Retain the stored scene and names in all three, and keep their separate map captions."
+    },
+    {
+      "id": "english.lang:16242",
+      "observation": "The scouts have heard the name Cr\u00e8ve-neige but do not yet know what it denotes. The wreck\u2019s later display name retains the same written form."
+    },
+    {
+      "id": "english.lang:16278",
+      "observation": "The base Field Kitchen description mentions water and a recent use. The visited UI variant mentions ice and a use shortly before winter. Each target retains its own clues."
+    },
+    {
+      "id": "english.lang:16310",
+      "observation": "The UI variant adds frostbites to the workers\u2019 injuries. It remains present separately from the standard description."
+    },
+    {
+      "id": "english.lang:16407",
+      "observation": "The Reconquest Warmbronne settlement uses the same description as the shared site at 17519. Both retain the approximate resident count and the two greenhouses."
+    }
+  ],
+  "scopeNote": "Proposed text is reviewed against its source group. No correction was applied. Repeated strings and dependent contexts outside the current range remain due for review.",
+  "runtime": "not run",
+  "visual": "not run"
+}
