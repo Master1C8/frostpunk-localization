@@ -65,9 +65,9 @@
     "FP-CINEMATIC"
   ],
   "verification": {
-    "command": "python3 -B localization/locales/af/verify_text.py --packet localization/locales/af/special-cases/literary-text.json --credits-headings localization/locales/af/special-cases/credits-headings.json --subtitle-cues localization/locales/af/special-cases/subtitle-cues.json",
-    "orderedDecisionValuesSha256": "d1ce332eda889695d3e19cfd410f575828b9f2b7409f3aecfd56c91bbed4e8f7",
-    "packetAuthoredRecords": 33,
+    "command": "python3 -B localization/locales/af/verify_text.py --packet localization/locales/af/special-cases/literary-text.json --credits-headings localization/locales/af/special-cases/credits-headings.json --subtitle-cues localization/locales/af/special-cases/subtitle-cues.json --packet localization/locales/af/special-cases/conditional-interface.json",
+    "orderedDecisionValuesSha256": "accad4b90d51cc5f1820a7f443bc5916081d8c2119e461d7fa90096f467c71cf",
+    "packetAuthoredRecords": 58,
     "fullGroupsReviewed": 8,
     "editorial": "Reviewed the six literary and reaction groups, the 139 distinct credits headings and all 59 opening cues. The current packets contain 33 authored LANG decisions.",
     "preservation": "Shared verifier passed unchanged ordered keys, locks, format tokens, markup and whitespace. Numeric and literary invariants were checked separately.",
@@ -114,5 +114,14 @@
         "maxTargetCharactersPerSecond": 12.0
       }
     ]
-  }
+  },
+  "conditionalPackets": [
+    {
+      "path": "localization/locales/af/special-cases/conditional-interface.json",
+      "sha256": "509ec0820342d49e33773b498060297246eabff91b5e92fb86430649d68e9c48",
+      "recordCount": 25,
+      "review": "Read all 25 source and target values. Checked 49 detached text examples across 24 well-formed rows, including the three separately enabled scenario alternatives in the Beacon description. The source’s malformed 22371 control skeleton and its existing issues are preserved; only the two label strings were translated. Its renderer behavior awaits runtime QA.",
+      "preservation": "Static preservation and numeric parity passed. The matched control case accepted the translated settlement estimate and rejected moving the Resources placeholder across its branch boundary."
+    }
+  ]
 }
