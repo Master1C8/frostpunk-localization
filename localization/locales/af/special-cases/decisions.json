@@ -76,9 +76,9 @@
     "FP-CINEMATIC"
   ],
   "verification": {
-    "command": "python3 -B localization/locales/af/verify_text.py --packet localization/locales/af/special-cases/literary-text.json --credits-headings localization/locales/af/special-cases/credits-headings.json --subtitle-cues localization/locales/af/special-cases/subtitle-cues.json --packet localization/locales/af/special-cases/conditional-interface.json --packet localization/locales/af/special-cases/conditional-outcomes.json --packet localization/locales/af/special-cases/conditional-protests.json --packet localization/locales/af/special-cases/conditional-correspondence.json --packet localization/locales/af/special-cases/dynamic-date-city-prototype.json",
-    "orderedDecisionValuesSha256": "43e21fc1d4a7440798af0355cd0c10d1ea4cab71634edd883d80fa1608a1661d",
-    "packetAuthoredRecords": 199,
+    "command": "python3 -B localization/locales/af/verify_text.py --packet localization/locales/af/special-cases/literary-text.json --credits-headings localization/locales/af/special-cases/credits-headings.json --subtitle-cues localization/locales/af/special-cases/subtitle-cues.json --packet localization/locales/af/special-cases/conditional-interface.json --packet localization/locales/af/special-cases/conditional-outcomes.json --packet localization/locales/af/special-cases/conditional-protests.json --packet localization/locales/af/special-cases/conditional-correspondence.json --packet localization/locales/af/special-cases/dynamic-date-city-prototype.json --packet localization/locales/af/special-cases/dynamic-buildings-weather-time.json --packet localization/locales/af/special-cases/dynamic-tooltips-expeditions.json --packet localization/locales/af/special-cases/dynamic-menu-notes.json",
+    "orderedDecisionValuesSha256": "9d0db4780f103cbd53135519ef12d138bd666343628c3fa7c256f15bf56a8339",
+    "packetAuthoredRecords": 313,
     "fullGroupsReviewed": 9,
     "editorial": "Reviewed the six literary and reaction groups, all 139 distinct credits headings, all 59 opening cues and all 99 conditional records.",
     "preservation": "Shared verifier passed unchanged ordered keys, locks, format tokens, markup and whitespace. Numeric and literary invariants were checked separately.",
@@ -166,6 +166,40 @@
       "review": "Reviewed all month forms, both date frames, all 40 New London labels and the full prototype intro. Eleven identical conventional month forms have per-ID unchanged reasons. The two date framing locks are inherited from the source.",
       "verification": "Verified exact linked-ID coverage and rejected the missing-October fixture. Substituted 1 and 21 into both frames for each month (48 examples). Verified equality of the expected achievement name and all 39 other labels with the glossary, matched the pinned quest provenance, and preserved all four angle annotations in source order.",
       "runtime": "Locale lookup, achievement triggering, and annotation substitution remain unverified."
+    },
+    {
+      "path": "localization/locales/af/special-cases/dynamic-buildings-weather-time.json",
+      "sha256": "a95c78d9d947822ebc0b3c2d5368fc1463559cd44e16ed4a73d91d883679d1eb",
+      "recordCount": 61,
+      "review": "Read and edited building yields, expedition returns, construction requirements, the original unused storm report, all 13 temperature-change tooltips, time units and the schedule/tracker text. Counts use numeric labels or invariant units. Functioning buildings and minimum quantities remain distinct.",
+      "verification": "Checked detached 0, 1, 21 and 1250 substitutions in count-sensitive labels, as well as an example resource list and schedule duration. Static checks preserved line breaks, all numerals, the source deprecation prefix, and icon and color identities. A wrong ResourceList substitution was rejected.",
+      "runtime": "Substitution, in-game layout and rendering not run."
+    },
+    {
+      "path": "localization/locales/af/special-cases/dynamic-tooltips-expeditions.json",
+      "sha256": "a10f6d3c43495fb9b37861ae2037a05a47663f2f6fc509d367fd03801eb72457",
+      "recordCount": 34,
+      "review": "Read and edited the pending dynamic tooltips, eight world-map entries, and both non-patch menu templates. Preserve attainment versus ongoing work, and keep all six single-worker productivity roles distinct.",
+      "verification": "Checked detached long resource delivery, counts and a building-name temperature example. Temperature and temperature-factor identities remain adjacent as in the original.",
+      "runtime": "Substitution, in-game layout and rendering not run."
+    },
+    {
+      "path": "localization/locales/af/special-cases/dynamic-menu-notes.json",
+      "sha256": "34e6ac0cd1253123f0170c1abc98e423d5dc1611b744d387e1072d99369bc9ab",
+      "recordCount": 19,
+      "review": "Read and edited the 19 historical patch-note records. All bullet content, versions, platforms, input shortcuts, expansion names and numerical quantities are covered. The repeated version 1.3.3 bullet groups share the same wording.",
+      "verification": "Checked exact bullet position, source number parity, keyboard shortcuts, hardware names, and repeated groups.",
+      "laterTerminologyBindings": {
+        "Frozen Grove": "Bevrore bos",
+        "Snowdrifts": "Sneeuhope",
+        "Hanging Rock": "Hangrots",
+        "Crags": "Rotskranse",
+        "A Christmas Carol": "’n Kerslied",
+        "Urban Planner": "Stadsbeplanner",
+        "Golden Path": "Goue pad",
+        "The Scientific Method, vol. 2": "Die wetenskaplike metode, deel 2"
+      },
+      "runtime": "Substitution, in-game layout and rendering not run."
     }
   ]
 }
