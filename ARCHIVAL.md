@@ -1,5 +1,63 @@
 # Source-only archival
 
+## December 2 release with 21 VN languages
+
+The [delivery manifest](archival-deliveries-20261202.json) pins the macOS and
+Windows GOG 1.6.1 downloads with Afrikaans (VN), the reviewed 328-entry glossary
+workbook, and the original macOS launch evidence. It records their SHA-256
+digests, sizes and member hashes. All four are in the existing unpublished
+recovery draft. Restore them into a fresh project-local directory:
+
+```sh
+python3.12 -B Scripts/restore_archival_inputs.py \
+  --manifest archival-deliveries-20261202.json \
+  --rehearse dist/vn21-recovery
+```
+
+The exact original ZIP and XLSX files are in `.build/archival-recovery/`, in
+the directory named by the first 16 characters of each digest. The macOS
+launch evidence records a separate one-language test build. The owner
+confirmed it worked. The evidence does not establish runtime coverage of the
+cumulative ZIPs. The Windows build retains 37 build-specific English rows.
+
+### Rebuild the Afrikaans update
+
+Use Python 3.12, MinGW-w64 GCC 16.2.0 and the macOS signing tools. Supply the
+exact owned macOS GOG 1.6.1 app from build 1927 (46330) and the Windows GOG
+build `59827525015101244`. Restore the original editing data and the two
+pinned VN20 packages. The latter are required predecessor inputs.
+
+```sh
+stage=dist/vn21-rebuild
+mac_stock=/path/to/owned/Frostpunk.app
+windows_common=/path/to/owned/Windows/Frostpunk/common.dat
+mkdir -p "$stage/windows-stock"
+python3.12 -B Scripts/restore_private_sources.py --group build-context \
+  --rehearse dist/af-source-recovery-20261201
+python3.12 -B Scripts/restore_archival_inputs.py \
+  --manifest archival-deliveries-20261130.json --rehearse "$stage/predecessor"
+cp .build/archival-recovery/a3ab472ea0afe583/frostpunk-gog-macos-1.6.1-vn-20.zip "$stage/base-macos.zip"
+cp .build/archival-recovery/270887ec0a3c87c6/frostpunk-gog-windows-1.6.1-vn-20.zip "$stage/base-windows.zip"
+ditto "$mac_stock" "$stage/Frostpunk.app"
+python3.12 -B "$stage/predecessor/.build/accepted-delivery-20261130/macos/install.py" \
+  --apply "$stage/Frostpunk.app"
+cp "$windows_common" "$stage/windows-stock/common.dat"
+python3.12 -B Scripts/build_afrikaans_release.py macos --work "$stage" --mac-stock "$mac_stock"
+python3.12 -B Scripts/build_afrikaans_release.py windows --work "$stage" --mac-stock "$mac_stock"
+```
+
+Verify the rebuilt ZIP members against the delivery manifest. The rebuild
+uses the current ZIP timestamps. Recover the exact distributed ZIPs from the
+draft when their original archive-level digests are required. The installer
+preparation and both builds operate on disposable files without launching
+the game.
+
+The December 2 recovery rehearsal restored all four deliverables and both
+predecessor packages from GitHub. The rebuilt ZIPs matched every archived
+member byte for byte. Repacking those members with the archived ZIP
+metadata reproduced both original SHA-256 digests. The verification record
+is included in the delivery manifest.
+
 ## November 30 release with 20 VN languages
 
 VN Revival serves both GOG 1.6.1 ZIPs with 20 independent VN languages.
