@@ -137,8 +137,8 @@
         "confirmedNativeDisplayUnits": 4
       },
       "translatedReviewedUnits": 22675,
-      "currentStage": "editorial",
-      "status": "The integrated Afrikaans text, native length checks and reproducible review scope are complete. Independent editorial review is pending.",
+      "currentStage": "text-complete",
+      "status": "Experimental Afrikaans text localization independently reviewed and verified.",
       "glossary": {
         "candidate": "localization/glossary/locales/af/candidate.json",
         "reviewStatus": "localization/glossary/locales/af/review-status.json",
@@ -160,7 +160,12 @@
         "specialScenesSha256": "81b1dd09a742ccd249a160cdae8a3a2b0ca982df855add0b5a0d47f5ec6b582b",
         "nativeSourceSha256": "0d8855638bc3faff4a2cf57dffe326b58418cf7185e348623a4d8115c23a78ca",
         "nativeRoleLedgerSha256": "575d2adc55c662cd685384da8ec6c54cfc4ac12259d8f04ca54423e9e15dbd55",
-        "verifiedNativeDisplayIds": ["native.__ustring:20364802", "native.__ustring:20365028", "native.__ustring:20365152", "native.__ustring:20365682"],
+        "verifiedNativeDisplayIds": [
+          "native.__ustring:20364802",
+          "native.__ustring:20365028",
+          "native.__ustring:20365152",
+          "native.__ustring:20365682"
+        ],
         "verification": "Verified 14 build-context inputs and four provenance files, byte-identical LANG parse/build round trip, exact ordered source values and keys, 804 whole-value locks, and 2002 rows with protected spans. Matched all 14 unique dependencies of the 11 special-scene groups to extraction receipts and compared bytes for the two dependencies restored locally. Verified the four native display spans and their UTF-16 terminators against the pinned executable."
       },
       "feasibility": {
@@ -184,11 +189,11 @@
       },
       "specialScenePreparation": {
         "decisions": "localization/locales/af/special-cases/decisions.json",
-        "decisionsSha256": "ced9320ef789e08be480a68b35ab32014933fabc17ac46c66f15d6985c64c87d",
+        "decisionsSha256": "5ab3ca1f88938f0edba7f0f4dfbde6dbe20b1d9044492ce10e1665ab47b28478",
         "reviewedGroups": 11,
         "registeredGroups": 11,
         "authoredLangDecisions": 1979,
-        "gate": "passed for the approved text-only scope"
+        "gate": "All 11 groups bind the accepted independent text revision. Runtime and visual checks were not run."
       },
       "ordinaryText": {
         "nativePacket": "localization/locales/af/text/native-display.json",
@@ -198,7 +203,7 @@
         "verification": "Verified all four original UTF-16LE spans and terminators by byte comparison. Checked detached counts and the invalid fallback in four existing objective templates. The altered 25h control was rejected. Runtime rendering, executable adaptation and layout remain unrun.",
         "authoredLangDecisions": 22671,
         "verificationCommand": "python3 -B localization/locales/af/verify_text.py --packet localization/locales/af/special-cases/literary-text.json --credits-headings localization/locales/af/special-cases/credits-headings.json --subtitle-cues localization/locales/af/special-cases/subtitle-cues.json --packet localization/locales/af/special-cases/conditional-interface.json --packet localization/locales/af/special-cases/conditional-outcomes.json --packet localization/locales/af/special-cases/conditional-protests.json --packet localization/locales/af/special-cases/conditional-correspondence.json --packet localization/locales/af/special-cases/dynamic-date-city-prototype.json --packet localization/locales/af/special-cases/dynamic-buildings-weather-time.json --packet localization/locales/af/special-cases/dynamic-tooltips-expeditions.json --packet localization/locales/af/special-cases/dynamic-menu-notes.json --packet localization/locales/af/special-cases/dynamic-economy.json --packet localization/locales/af/special-cases/dynamic-selection-panel.json --packet localization/locales/af/special-cases/dynamic-other-panels.json --packet localization/locales/af/special-cases/dynamic-population-losses.json --packet localization/locales/af/special-cases/dynamic-scenario-notifications.json --packet localization/locales/af/special-cases/dynamic-expedition-controls.json --packet localization/locales/af/special-cases/dynamic-abilities-and-objectives.json --packet localization/locales/af/special-cases/dynamic-default-objectives.json --packet localization/locales/af/special-cases/dynamic-londoners.json --packet localization/locales/af/special-cases/dynamic-frostland-events.json --packet localization/locales/af/special-cases/dynamic-promises.json --packet localization/locales/af/special-cases/dynamic-scenario-events.json --packet localization/locales/af/special-cases/cinematic-general.json --packet localization/locales/af/special-cases/cinematic-techhaven-winterhome.json --packet localization/locales/af/special-cases/cinematic-refugees.json --packet localization/locales/af/special-cases/cinematic-builders-dlc3.json --packet localization/locales/af/special-cases/cinematic-faith-order.json --packet localization/locales/af/special-cases/cinematic-neutral-mixed.json --require-special --packet localization/locales/af/text/native-display.json --packet localization/locales/af/text/blueprints.json --packet localization/locales/af/text/buildings.json --packet localization/locales/af/text/environment-and-small-families.json --packet localization/locales/af/text/errors-expeditions.json --packet localization/locales/af/text/endings-general.json --packet localization/locales/af/text/abilities.json --packet localization/locales/af/text/statistics-alignment.json --packet localization/locales/af/text/activities-and-production.json --packet localization/locales/af/text/citizen-needs-and-overlays.json --packet localization/locales/af/text/diary.json --packet localization/locales/af/text/dilemmas-categories-alternative-food.json --packet localization/locales/af/text/dilemmas-builders-basic-needs.json --packet localization/locales/af/text/dilemmas-builders-accidents.json --packet localization/locales/af/text/dilemmas-builders-consequences-2738-2862.json --packet localization/locales/af/text/dilemmas-builders-consequences-2863-2988.json --packet localization/locales/af/text/dilemmas-builders-consequences-2989-3062.json --packet localization/locales/af/text/dilemmas-builders-consequences-3063-3176.json --packet localization/locales/af/text/dilemmas-builders-consequences-3177-3278.json --packet localization/locales/af/text/dilemmas-builders-consequences-3279-3438.json --packet localization/locales/af/text/dilemmas-builders-endings-and-failures.json --packet localization/locales/af/text/dilemmas-builders-frostland.json --packet localization/locales/af/text/dilemmas-builders-scenario-3685-3807.json --packet localization/locales/af/text/dilemmas-builders-scenario-3808-3925.json --packet localization/locales/af/text/dilemmas-builders-scenario-3926-4101.json --packet localization/locales/af/text/dilemmas-builders-scenario-4102-4247.json --packet localization/locales/af/text/dilemmas-builders-scenario-4248-4358.json --packet localization/locales/af/text/dilemmas-builders-scenario-4359-4511.json --packet localization/locales/af/text/dilemmas-builders-temp-and-base-consequences.json --packet localization/locales/af/text/dilemmas-custom-diplomacy.json --packet localization/locales/af/text/dilemmas-custom-scenario-4819-4927.json --packet localization/locales/af/text/dilemmas-custom-scenario-4928-5058.json --packet localization/locales/af/text/dilemmas-default.json --packet localization/locales/af/text/dilemmas-disability-automatons.json --packet localization/locales/af/text/dilemmas-endgame.json --packet localization/locales/af/text/dilemmas-failures.json --packet localization/locales/af/text/dilemmas-faith-consequences.json --packet localization/locales/af/text/dilemmas-faith-breakpoint.json --packet localization/locales/af/text/dilemmas-frostland-story-5843-5964.json --packet localization/locales/af/text/dilemmas-frostland-story-5965-6074.json --packet localization/locales/af/text/dilemmas-frostland-story-6075-6167.json --packet localization/locales/af/text/dilemmas-shared-frostland-6168-6322.json --packet localization/locales/af/text/dilemmas-shared-frostland-6323-6497.json --packet localization/locales/af/text/dilemmas-shared-frostland-6498-6665.json --packet localization/locales/af/text/dilemmas-generic-frostland-6666-6690.json --packet localization/locales/af/text/dilemmas-holiday-6691-6753.json --packet localization/locales/af/text/dilemmas-londoners-6754-6882.json --packet localization/locales/af/text/dilemmas-londoners-6883-7078.json --packet localization/locales/af/text/dilemmas-main-scenario-7079-7152.json --packet localization/locales/af/text/dilemmas-order-consequences-7153-7310.json --packet localization/locales/af/text/dilemmas-order-post-breakpoint-7311-7391.json --packet localization/locales/af/text/dilemmas-order-main-7392-7431.json --packet localization/locales/af/text/dilemmas-reconquest-endless-disputes-7432-7511.json --packet localization/locales/af/text/dilemmas-reconquest-endless-crises-7512-7583.json --packet localization/locales/af/text/dilemmas-reconquest-endless-incidents-7584-7688.json --packet localization/locales/af/text/dilemmas-reconquest-endless-improvements-7689-7809.json --packet localization/locales/af/text/dilemmas-reconquest-frostland-7810-7956.json --packet localization/locales/af/text/dilemmas-reconquest-frostland-7957-8122.json --packet localization/locales/af/text/dilemmas-reconquest-diplomacy-8123-8206.json --packet localization/locales/af/text/dilemmas-reconquest-diplomacy-8207-8268.json --packet localization/locales/af/text/dilemmas-reconquest-diplomacy-8269-8356.json --packet localization/locales/af/text/dilemmas-reconquest-diplomacy-8357-8467.json --packet localization/locales/af/text/dilemmas-reconquest-diplomacy-8468-8580.json --packet localization/locales/af/text/dilemmas-reconquest-diplomacy-8581-8642.json --packet localization/locales/af/text/dilemmas-reconquest-diplomacy-8643-8783.json --packet localization/locales/af/text/dilemmas-reconquest-scenario-8784-8915.json --packet localization/locales/af/text/dilemmas-reconquest-scenario-8916-9063.json --packet localization/locales/af/text/dilemmas-refugees-frostland-9064-9236.json --packet localization/locales/af/text/dilemmas-refugees-unused-9237-9334.json --packet localization/locales/af/text/dilemmas-refugees-scenario-9335-9498.json --packet localization/locales/af/text/dilemmas-refugees-scenario-9499-9682.json --packet localization/locales/af/text/dilemmas-refugees-scenario-9683-9865.json --packet localization/locales/af/text/dilemmas-season-pass-9866-9884.json --packet localization/locales/af/text/dilemmas-snops-9885-10026.json --packet localization/locales/af/text/dilemmas-snops-10027-10116.json --packet localization/locales/af/text/dilemmas-sociotech-hints-10117-10189.json --packet localization/locales/af/text/dilemmas-arks-10190-10293.json --packet localization/locales/af/text/dilemmas-arks-10294-10437.json --packet localization/locales/af/text/dilemmas-winterhome-endings-10438-10465.json --packet localization/locales/af/text/dilemmas-winterhome-frostland-10466-10601.json --packet localization/locales/af/text/dilemmas-winterhome-malfunctions-10602-10731.json --packet localization/locales/af/text/dilemmas-winterhome-malfunctions-10732-10859.json --packet localization/locales/af/text/dilemmas-winterhome-backup-10860-10948.json --packet localization/locales/af/text/dilemmas-winterhome-wip-10949-11034.json --packet localization/locales/af/text/dilemmas-winterhome-scenario-11035-11141.json --packet localization/locales/af/text/dilemmas-winterhome-scenario-11142-11249.json --packet localization/locales/af/text/dilemmas-winterhome-scenario-11250-11325.json --packet localization/locales/af/text/dilemmas-winterhome-scenario-11326-11411.json --packet localization/locales/af/text/dilemmas-mini-snops-11412-11443.json --packet localization/locales/af/text/economy-endless-and-expansions-11444-11607.json --packet localization/locales/af/text/errors-hints-and-controls-11608-11786.json --packet localization/locales/af/text/ability-builder-promises-11787-11846.json --packet localization/locales/af/text/builders-messages-11847-11935.json --packet localization/locales/af/text/builders-messages-11936-12036.json --packet localization/locales/af/text/builders-messages-12037-12138.json --packet localization/locales/af/text/consequences-custom-notifications-12139-12160.json --packet localization/locales/af/text/default-messages-12161-12239.json --packet localization/locales/af/text/default-messages-12240-12344.json --packet localization/locales/af/text/scenario-notifications-12345-12460.json --packet localization/locales/af/text/narrative-endgame-notifications-12461-12567.json --packet localization/locales/af/text/tutorial-notifications-12568-12675.json --packet localization/locales/af/text/winterhome-and-interface-notifications-12676-12822.json --packet localization/locales/af/text/modifiers-buildings-and-laws-12823-12994.json --packet localization/locales/af/text/modifiers-builders-laws-12995-13155.json --packet localization/locales/af/text/modifiers-strikes-and-scenarios-13156-13365.json --packet localization/locales/af/text/workplace-activity-and-population-13366-13513.json --packet localization/locales/af/text/quests-endless-and-main-objectives-13514-13888.json --packet localization/locales/af/text/quests-outpost-and-builders-13889-14132.json --packet localization/locales/af/text/quests-scenarios-and-promises-14133-14332.json --packet localization/locales/af/text/scenarios-and-settings-14333-14528.json --packet localization/locales/af/text/society-categories-and-shifts-14529-14633.json --packet localization/locales/af/text/society-builders-work-and-welfare-14634-14752.json --packet localization/locales/af/text/society-builders-care-and-promotion-14753-14864.json --packet localization/locales/af/text/society-enforcement-and-adaptation-14865-14973.json --packet localization/locales/af/text/society-adaptation-and-faith-14974-15090.json --packet localization/locales/af/text/society-faith-order-and-people-15091-15246.json --packet localization/locales/af/text/technologies-exploration-foundry-15247-15389.json --packet localization/locales/af/text/technologies-docks-and-repairs-15390-15494.json --packet localization/locales/af/text/template-builders-buildings-15495-15740.json --packet localization/locales/af/text/templates-buildings-resources-and-cities-15741-16049.json --packet localization/locales/af/text/expedition-sites-builders-16050-16349.json --packet localization/locales/af/text/expedition-sites-reconquest-16350-16667.json --packet localization/locales/af/text/expedition-sites-refugees-16668-16919.json --packet localization/locales/af/text/expedition-sites-story-16920-17267.json --packet localization/locales/af/text/expedition-sites-arks-and-winterhome-17268-17517.json --packet localization/locales/af/text/expedition-sites-shared-coast-and-mountains-17518-17762.json --packet localization/locales/af/text/expedition-sites-shared-relics-and-landmarks-17763-18057.json --packet localization/locales/af/text/expedition-sites-shared-resources-and-survivors-18058-18395.json --packet localization/locales/af/text/templates-expeditions-and-variants-18396-18635.json --packet localization/locales/af/text/generated-ui-and-unlocks-18636-18735.json --packet localization/locales/af/text/worldmap-relics-actions-and-categories-18736-18825.json --packet localization/locales/af/text/worldmap-expansion-improvements-18826-18947.json --packet localization/locales/af/text/worldmap-endless-improvements-and-statistics-18948-19124.json --packet localization/locales/af/text/main-tutorial-and-interaction-19125-19201.json --packet localization/locales/af/text/tutorial-panels-and-weather-19202-19459.json --packet localization/locales/af/text/citizen-storm-cannibalism-and-city-19460-19621.json --packet localization/locales/af/text/citizen-londoners-and-final-survival-19622-19768.json --packet localization/locales/af/text/citizen-failures-and-protests-19769-19876.json --packet localization/locales/af/text/citizen-morning-faith-and-high-discontent-19877-19984.json --packet localization/locales/af/text/citizen-morning-faith-and-mood-19985-20092.json --packet localization/locales/af/text/citizen-morning-order-and-refugees-20093-20245.json --packet localization/locales/af/text/citizen-builders-acts-and-early-laws-20246-20364.json --packet localization/locales/af/text/citizen-builders-law-reactions-20365-20450.json --packet localization/locales/af/text/citizen-builders-consequences-20451-20618.json --packet localization/locales/af/text/citizen-builders-safety-and-strikes-20619-20744.json --packet localization/locales/af/text/citizen-outpost-refugees-and-arks-20745-20922.json --packet localization/locales/af/text/citizen-sequences-and-law-reactions-20923-21052.json --packet localization/locales/af/text/citizen-law-weather-and-winterhome-morning-21053-21216.json --packet localization/locales/af/text/citizen-winterhome-and-prisoners-21217-21356.json --packet localization/locales/af/text/population-activities-and-statuses-21357-21588.json --packet localization/locales/af/text/quest-and-resource-captions-21589-21705.json --packet localization/locales/af/text/technologies-main-heating-and-automatons-21706-21829.json --packet localization/locales/af/text/technologies-main-industry-and-tiers-21830-21936.json --packet localization/locales/af/text/ui-tutorial-controls-and-format-21937-22045.json --packet localization/locales/af/text/ui-menu-and-settings-22050-22275.json --packet localization/locales/af/text/ui-panels-overlays-and-quests-22276-22673.json --packet localization/locales/af/text/ui-selection-buildings-and-expeditions-22674-22858.json --packet localization/locales/af/text/ui-selection-generator-and-workforce-22859-23031.json --packet localization/locales/af/text/ui-selection-resource-and-tab-controls-23032-23220.json --packet localization/locales/af/text/ui-tables-tooltips-and-world-map-23221-23474.json --require-complete",
-        "orderedDecisionValuesSha256": "9304033108b3b72ee55a7824e1f43d9cd4968605e10f35b3eda35a35dcffe3d4",
+        "orderedDecisionValuesSha256": "1dbac824a5d123e99eba859992de5530070c4804c0c092219efc4818be0c7f52",
         "langPackets": [
           {
             "path": "localization/locales/af/text/blueprints.json",
@@ -209,7 +214,7 @@
           },
           {
             "path": "localization/locales/af/text/buildings.json",
-            "sha256": "3430bab5b2f5a1ac66aa1cce706fb41c0b0091223c46cd4f84f850d1d4fede71",
+            "sha256": "4e73d7e107811855d866761b9ef8fc87f264c777d0bef1feafbb462d285138bb",
             "completePrefix": "Buildings/",
             "reviewedRecords": 317,
             "newDecisions": 290,
@@ -219,7 +224,7 @@
           },
           {
             "path": "localization/locales/af/text/environment-and-small-families.json",
-            "sha256": "10f96e92a7f40c25dc66eadafa441a040d1f69e9b3967260c3bddf06d1c7bc28",
+            "sha256": "e754c15d90637cf05ebe16e9b87f6a62b455fd0c190be358fb95b74ccf73222d",
             "completePrefixes": [
               "ConfigCommon/",
               "DEMO/",
@@ -238,7 +243,7 @@
           },
           {
             "path": "localization/locales/af/text/errors-expeditions.json",
-            "sha256": "62942a38e240e38d3f1aedd13973a70e208095b6f5649bc7c82ee9fc4a13907c",
+            "sha256": "347e50a0ad4669271ac4351c65ee8b934d1541a34b5b4df4a13387488e08051d",
             "completePrefixes": [
               "Errors/",
               "Expeditions/"
@@ -264,7 +269,7 @@
           },
           {
             "path": "localization/locales/af/text/abilities.json",
-            "sha256": "fed70a92964cb3be2f6997a472848741a785d95afc69052e7c37447baaa26dc9",
+            "sha256": "bfdaaf6288e25cdfe8ffcba3316edd93c8c519c45914d33567212dd1fc265bb1",
             "completePrefixes": [
               "Generated/AbilitiesConfig/"
             ],
@@ -303,7 +308,7 @@
           },
           {
             "path": "localization/locales/af/text/citizen-needs-and-overlays.json",
-            "sha256": "467582c6046ddc216d10ffedd54b0ffa6a61e5d7251ef143e49806b59b7aafd6",
+            "sha256": "dec3856f935ea060eb85adddec87f5d9b5d35362586f3bf4b7ae70c939c944af",
             "completePrefixes": [
               "Generated/CitizenNeedsConfig/",
               "Generated/ComponentSets/"
@@ -316,7 +321,7 @@
           },
           {
             "path": "localization/locales/af/text/diary.json",
-            "sha256": "3443f8001d55b8ad216d57386c25cdba57af3741758ce80d49aac085e0d21a20",
+            "sha256": "53d7c8ff906f1310c251ac215f5859957f5f2c6f11351f55f68011c926216835",
             "completePrefixes": [
               "Generated/DiaryConfig/"
             ],
@@ -328,7 +333,7 @@
           },
           {
             "path": "localization/locales/af/text/dilemmas-categories-alternative-food.json",
-            "sha256": "d35ac984a2aa50f9f3e44e4ee86338420eb9b4d6e71c3f6a1b2628b6499a155b",
+            "sha256": "038c7b48d0c6e52f7cb9c8f26f4735e7154f12b1992d668e9a2fcfd330d5f367",
             "completePrefixes": [
               "Generated/DilemmasConfig/Categories/",
               "Generated/DilemmasConfig/Dilemmas/Alternative food source/"
@@ -341,7 +346,7 @@
           },
           {
             "path": "localization/locales/af/text/dilemmas-builders-basic-needs.json",
-            "sha256": "a55acfad8be78f4130036ab42299e13349e74569cb7feccdbfdf952eb5a53dca",
+            "sha256": "79d338a65f64a0aec8a2a06e308184fa55aaa7506c981ba011e7a121abb735ed",
             "completePrefixes": [
               "Generated/DilemmasConfig/Dilemmas/Builders - Simple Version Snops/"
             ],
@@ -353,7 +358,7 @@
           },
           {
             "path": "localization/locales/af/text/dilemmas-builders-accidents.json",
-            "sha256": "cb91573dd235ab32990573a40dd1f15bd4cdcb0e9f76cf283cfa1afb4ae58bd9",
+            "sha256": "6d8dff168592c1238de2a3b10740700231e7fc128f838c6e79ce36261988dc22",
             "completePrefixes": [
               "Generated/DilemmasConfig/Dilemmas/Builders Accidents/"
             ],
@@ -365,7 +370,7 @@
           },
           {
             "path": "localization/locales/af/text/dilemmas-builders-consequences-2738-2862.json",
-            "sha256": "5daf52ed3def3e01041c5b8ef2ffd2e49aaaa17bf1d09886e89adfd275ff4c54",
+            "sha256": "77ac404ce32d424c5a361c4dbd42f0e310c50dd3891b56a6d2749af409cd3ee2",
             "completePrefixes": [
               "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/S: Field pharmacy - first amputations/",
               "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/S: Field pharmacy - first death/",
@@ -398,7 +403,7 @@
           },
           {
             "path": "localization/locales/af/text/dilemmas-builders-consequences-2863-2988.json",
-            "sha256": "80e821ea1d888480435c8b9e893af592af75b75104721c6bd557610507d6c227",
+            "sha256": "ab7e52b672c26eb1e6350731781ea12f19eff9cd07ee06e9155b0444cbad4455",
             "completePrefixes": [
               "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Bath House - Hanky-panky/",
               "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Factory Inspectorate - Bonus/",
@@ -426,7 +431,7 @@
           },
           {
             "path": "localization/locales/af/text/dilemmas-builders-consequences-2989-3062.json",
-            "sha256": "0e40b234e39472e0cf53e0cf7bbff3ead618742d4e265546c7f94865ed7ce28a",
+            "sha256": "f2ef895cc09e61b44e173fdd8b089353595b654885cb2ce726e9e1a1362e928f",
             "completePrefixes": [
               "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: OnSite Burials - Introduced/",
               "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Overseers Station - Rising tensions/",
@@ -446,7 +451,7 @@
           },
           {
             "path": "localization/locales/af/text/dilemmas-builders-consequences-3063-3176.json",
-            "sha256": "31bdd5c7a56bca504ddf572ff7309bb466719285c78a77d764eb92852caa190c",
+            "sha256": "15d731660ec0cc7decfed4a7b3fb33608ae8975f8f8fbecd979eaae93e480512",
             "completePrefixes": [
               "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Penal Colony - Streched thin/",
               "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Penal Colony - The great escape/",
@@ -475,7 +480,7 @@
           },
           {
             "path": "localization/locales/af/text/dilemmas-builders-consequences-3177-3278.json",
-            "sha256": "a9cb8a9058510eebc56e1c2c84c99c74d2e07c800dbdb3a23f651d4bdbf028d9",
+            "sha256": "cc0b3e919a8033864cae4c95844cd6c80f46cbf4cfc55002110660b5891423c4",
             "completePrefixes": [
               "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Security Outpost - Burn baby burn/",
               "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Security Outpost - Discipline and punish/",
@@ -502,7 +507,7 @@
           },
           {
             "path": "localization/locales/af/text/dilemmas-builders-consequences-3279-3438.json",
-            "sha256": "37670fbdfc14e8cec3e4c4ecd6df54adecf424018e347ad17e5d54a0a387e388",
+            "sha256": "7dfe11aa22a9b36c288683acf49d4499c515bbb52299cfc5935c27bfd6133053",
             "completePrefixes": [
               "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Stimulating Supplements - Cold turkey/",
               "Generated/DilemmasConfig/Dilemmas/Builders Consequences/Entries/[sB]S: Stimulating Supplements - First Overdosage/",
@@ -539,7 +544,7 @@
           },
           {
             "path": "localization/locales/af/text/dilemmas-builders-endings-and-failures.json",
-            "sha256": "5df5d21c0c1564a4ab99250a77352a43cb6371df80f6de501b2b10f66dd22360",
+            "sha256": "0a6b76cf1b7275f815650de8f7420602703b95f8ed0e60632934a59602061f1d",
             "completePrefixes": [
               "Generated/DilemmasConfig/Dilemmas/Builders Endings/",
               "Generated/DilemmasConfig/Dilemmas/Builders FAILS/"
@@ -552,7 +557,7 @@
           },
           {
             "path": "localization/locales/af/text/dilemmas-builders-frostland.json",
-            "sha256": "52d822062535fb0f7cd32c0e697eabf3416e2cc9eb0f870b790fcab1d0e713c6",
+            "sha256": "0b01423174b878bd9515d42acbfdb2f1219fde5733e60ca614565872724f340d",
             "completePrefixes": [
               "Generated/DilemmasConfig/Dilemmas/Builders Scenario - Frostland/"
             ],
@@ -564,7 +569,7 @@
           },
           {
             "path": "localization/locales/af/text/dilemmas-builders-scenario-3685-3807.json",
-            "sha256": "2e55bc7b50a654b5d1682b5924861545b578d8a6158d0b2b2a6c8ae9115c6051",
+            "sha256": "37e40802f26f56534ee1c4b878b1c592f947b807dadab3dfbb71343d6fd8ce4b",
             "completePrefixes": [
               "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/E: Intro - Builders/",
               "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/S: Generator construction safety problems/",
@@ -592,7 +597,7 @@
           },
           {
             "path": "localization/locales/af/text/dilemmas-builders-scenario-3808-3925.json",
-            "sha256": "dfcca7ac8f81e242e8c190577c98af687a50fde70113b64780bb8e2acc435ad0",
+            "sha256": "90a5ed37f6d46e8fcef27e035d1e92f9aff5ec9b2573c8ad3813578a90be6ea7",
             "completePrefixes": [
               "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]E: [Crisis] 1 - First Work Accident (Safety Unlock)/",
               "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]E: [Crisis] 3a - Tunnel Explosion (safe)/",
@@ -615,7 +620,7 @@
           },
           {
             "path": "localization/locales/af/text/dilemmas-builders-scenario-3926-4101.json",
-            "sha256": "b94e816ca916041fbb3532aec1566fe0e595f919b4918720a53c8b5b411ccd03",
+            "sha256": "cd7015a73e85dc75279befe44880048d515c513a0cc8ac6bef58cc1d2ba4dadd",
             "completePrefixes": [
               "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: Docks are not working/",
               "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: Docks resources are not gathered/",
@@ -639,7 +644,7 @@
           },
           {
             "path": "localization/locales/af/text/dilemmas-builders-scenario-4102-4247.json",
-            "sha256": "d62a4dc02ddee6596356f8a6ac5a546e9281a15d576c044184679386874f122f",
+            "sha256": "0937f7bef55976e7500ccc012b05e4a93bdf467b23da64382ade73324dd3f46d",
             "completePrefixes": [
               "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Act III] A little bit of warmth/",
               "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Act III] Best served cold/",
@@ -675,7 +680,7 @@
           },
           {
             "path": "localization/locales/af/text/dilemmas-builders-scenario-4248-4358.json",
-            "sha256": "b7f1aca795f607df7c16df9cd9288b6e91c741c8b392a42992d0006eb0a2ab07",
+            "sha256": "f7862d5b6c9858613a113357080308059e77f1100ee093b7fade1588f527276d",
             "completePrefixes": [
               "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Act I] 1 - In the beginning/",
               "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Act I] 2 - All work and no play/",
@@ -703,7 +708,7 @@
           },
           {
             "path": "localization/locales/af/text/dilemmas-builders-scenario-4359-4511.json",
-            "sha256": "0db078b31eec5a21211599a0e5d0f81939a15852e3b301faa588b3ea8b2b36ab",
+            "sha256": "564ac43fdd36897a6fa2629a5c219ff8161f5e79158bf462e8adb5ffa31a4abc",
             "completePrefixes": [
               "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Letters] Father I/",
               "Generated/DilemmasConfig/Dilemmas/Builders Scenario/Entries/[sB]S: [Letters] Father II/",
@@ -743,7 +748,7 @@
           },
           {
             "path": "localization/locales/af/text/dilemmas-builders-temp-and-base-consequences.json",
-            "sha256": "e2d63f1625efece5754ebe6317d660711fe8b966ba03e2f429946426b98e55ac",
+            "sha256": "73cd54a8291dd1a643671df9661006b30bdae9bcc9a206f6a6abf8dd65140226",
             "completePrefixes": [
               "Generated/DilemmasConfig/Dilemmas/Builders TEMP/",
               "Generated/DilemmasConfig/Dilemmas/Consequences/"
@@ -756,7 +761,7 @@
           },
           {
             "path": "localization/locales/af/text/dilemmas-custom-diplomacy.json",
-            "sha256": "a43bdf010b5a97f246e0421a477e0cd473b0685dce843f26de8efa39c7ccd09f",
+            "sha256": "11eeb0021eab52636c02808039a9fff75b3727161833ded9085350eaeff593ad",
             "completePrefixes": [
               "Generated/DilemmasConfig/Dilemmas/CustomScenario - Diplomacy/"
             ],
@@ -768,7 +773,7 @@
           },
           {
             "path": "localization/locales/af/text/dilemmas-custom-scenario-4819-4927.json",
-            "sha256": "bce7b66a8456d9b7c943e6bc1b82c60f3df2dac9c92fd5befc1b00959e69df7b",
+            "sha256": "9c0c5adb773df8001053816c7473c99027974c0170fc9dcf359e6c5112506ded",
             "completePrefixes": [
               "Generated/DilemmasConfig/Dilemmas/CustomScenario/Entries/Intro/",
               "Generated/DilemmasConfig/Dilemmas/CustomScenario/Entries/IntroEndless/",
@@ -808,7 +813,7 @@
           },
           {
             "path": "localization/locales/af/text/dilemmas-custom-scenario-4928-5058.json",
-            "sha256": "261be98ebb9188e5dad9f8b82cd6982f95427813496a1f9022e46e679369ac7d",
+            "sha256": "0380601b689537667b4d66ffc4ace228a86cf6c03e45d4c2e69e2c623abba78a",
             "completePrefixes": [
               "Generated/DilemmasConfig/Dilemmas/CustomScenario/Entries/[Malfunction] Core/",
               "Generated/DilemmasConfig/Dilemmas/CustomScenario/Entries/[Malfunction] Pumping system/",
@@ -860,7 +865,7 @@
           },
           {
             "path": "localization/locales/af/text/dilemmas-disability-automatons.json",
-            "sha256": "58c598e772f5059dadeff7b165884631a03e6b030bacc67e017551d548c75428",
+            "sha256": "13d81009a182432fb931f0764d51582af39e9be025e7e633a8b1778bf2b8f02c",
             "completePrefixes": [
               "Generated/DilemmasConfig/Dilemmas/Disability and Automatons/"
             ],
@@ -872,7 +877,7 @@
           },
           {
             "path": "localization/locales/af/text/dilemmas-endgame.json",
-            "sha256": "3c0ebc012944864607d07603c43be5e5c6f36f82db86ee0fa89838b5b243b803",
+            "sha256": "d45597b2837683412e50c96bb77b932926c3c67cb0a0e6d40b16d876df661c22",
             "completePrefixes": [
               "Generated/DilemmasConfig/Dilemmas/Endgame/"
             ],
@@ -884,7 +889,7 @@
           },
           {
             "path": "localization/locales/af/text/dilemmas-failures.json",
-            "sha256": "a40a4bd39a61eb5884417c9c5bce4b96db20275cf156a219c0761de3d4363397",
+            "sha256": "6dcf253aef6e01bb5d9a9a47c0eed2255947328a1627ada9e17c9c56fff11575",
             "completePrefixes": [
               "Generated/DilemmasConfig/Dilemmas/Fails/"
             ],
@@ -896,7 +901,7 @@
           },
           {
             "path": "localization/locales/af/text/dilemmas-faith-consequences.json",
-            "sha256": "c5bb5eb46498e31158a4fcd35b18c497d1d95db336d2aa8266ab096d68c94ea7",
+            "sha256": "5d33de6f530ce094c51558d69ecf3bd272f0c5a77d1d866019f2913b8e55a996",
             "completePrefixes": [
               "Generated/DilemmasConfig/Dilemmas/Faith - consequences/"
             ],
@@ -908,7 +913,7 @@
           },
           {
             "path": "localization/locales/af/text/dilemmas-faith-breakpoint.json",
-            "sha256": "31ac06ad92106015b172fa95d20f6cb4358d7f0637fa93d1b88498aec2a0e0e8",
+            "sha256": "a161055285ba168bcc42496ff1a9d2fd5cfdc36c61f13993f2506de60aed142c",
             "completePrefixes": [
               "Generated/DilemmasConfig/Dilemmas/Faith - post breakpoint/",
               "Generated/DilemmasConfig/Dilemmas/Fanatism/"
@@ -921,7 +926,7 @@
           },
           {
             "path": "localization/locales/af/text/dilemmas-frostland-story-5843-5964.json",
-            "sha256": "c4a3e8eee13a4ec7d66b11803cc1a8b6e18a7c0886ef7c2c2cc550d0b46b0482",
+            "sha256": "c4bb6578a72da18e275a95fabbb4d012a55ef2db1de7cb203eb861b938da816a",
             "completePrefixes": [
               "Generated/DilemmasConfig/Dilemmas/Frostland Story/Entries/[Frostland] 001 Lost Expedition/",
               "Generated/DilemmasConfig/Dilemmas/Frostland Story/Entries/[Frostland] 002 Crash Site/",
@@ -946,7 +951,7 @@
           },
           {
             "path": "localization/locales/af/text/dilemmas-frostland-story-5965-6074.json",
-            "sha256": "c27dbed27ae820a1c2baaaecad1bfa6ff5554eaa2ba41447f3b207b3bb1c5bd2",
+            "sha256": "b2776fcb026d03c34702dc503c1f771a70c5f1b761ce540d0d08e7ea762ebf12",
             "completePrefixes": [
               "Generated/DilemmasConfig/Dilemmas/Frostland Story/Entries/[Frostland] 015 Coal Mine/",
               "Generated/DilemmasConfig/Dilemmas/Frostland Story/Entries/[Frostland] 016 Tesla City/",
@@ -967,7 +972,7 @@
           },
           {
             "path": "localization/locales/af/text/dilemmas-frostland-story-6075-6167.json",
-            "sha256": "4d116e99192b7b50c86ee499072ab17201677c9b834bd0476711e3b6eb95e9e2",
+            "sha256": "5e6b92600d18be325a8cf41cec731798be3b4d27403ab923ae20aecd22364adf",
             "completePrefixes": [
               "Generated/DilemmasConfig/Dilemmas/Frostland Story/Entries/[Frostland] A0. Ice Crevasse/",
               "Generated/DilemmasConfig/Dilemmas/Frostland Story/Entries/[Frostland] A1. Camp Vulcan/",
@@ -990,7 +995,7 @@
           },
           {
             "path": "localization/locales/af/text/dilemmas-shared-frostland-6168-6322.json",
-            "sha256": "d062464970d8dfd4045c988ca0f35cbe1c2c6a8f963ec0d77802df39f7cf54fa",
+            "sha256": "b358847280dfcb2b0c5b24584cbf06441e82387ddbabeaeaba689d8afdf2dda8",
             "completePrefixes": [
               "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-coast]resources01/",
               "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-coast]resources02/",
@@ -1032,7 +1037,7 @@
           },
           {
             "path": "localization/locales/af/text/dilemmas-shared-frostland-6323-6497.json",
-            "sha256": "5383f91c06bbe3f547de968d9cd699150936ea1432bfc48ec935c5d114dc6983",
+            "sha256": "1656b138b9166dd59ffdc558a7b4bdfbb81f72f2189e35ee31a27552a6b4a017",
             "completePrefixes": [
               "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-plain]memento_easy/",
               "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-plain]memento_first/",
@@ -1069,7 +1074,7 @@
           },
           {
             "path": "localization/locales/af/text/dilemmas-shared-frostland-6498-6665.json",
-            "sha256": "52ac009a7051fa4112cfce6e16d418283808ee63841877797253fed52968b4c2",
+            "sha256": "4566e5b3086ff608a2c88678539a3456b8f05ef6b17cbd23f2f6079e663454e4",
             "completePrefixes": [
               "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-plain]survivors01/",
               "Generated/DilemmasConfig/Dilemmas/Frostland _SHARED/Entries/[t-plain]survivors02/",
@@ -1094,7 +1099,7 @@
           },
           {
             "path": "localization/locales/af/text/dilemmas-generic-frostland-6666-6690.json",
-            "sha256": "910c8a26d96330aa507663a529a875b7c72cdce8b48f9babe28e35eecf8d4f45",
+            "sha256": "04ca70e091a70239ddf44d9f6a0f25d6342e792d672a3bbb2a4055139aba0a01",
             "completePrefixes": [
               "Generated/DilemmasConfig/Dilemmas/Generic Frostland/Entries/Random Site - nothing has been found/",
               "Generated/DilemmasConfig/Dilemmas/Generic Frostland/Entries/Random Site - nothing of importance/",
@@ -1131,7 +1136,7 @@
           },
           {
             "path": "localization/locales/af/text/dilemmas-londoners-6754-6882.json",
-            "sha256": "bfc2dcf464dee7db6205ae71a3e4e522fab0ab3df69f4d9e817ab56ecd438cb7",
+            "sha256": "55110d17eff38fbb73a5b679abb91f48f28a50156dfc6c8dcb28495add5a0932",
             "completePrefixes": [
               "Generated/DilemmasConfig/Dilemmas/Londoners/Entries/!![PostFear - LONDON WIN - Bittersweet victory] S: Londoner quest succes/",
               "Generated/DilemmasConfig/Dilemmas/Londoners/Entries/!![PostFear - LONDON WIN - Sweet victory] S: Londoner quest succes/",
@@ -1159,7 +1164,7 @@
           },
           {
             "path": "localization/locales/af/text/dilemmas-londoners-6883-7078.json",
-            "sha256": "7d6d888420486eaebc137aa48a2f8cbdc5fa8e108e5a6796347e08da13684d5d",
+            "sha256": "5aed0d36163c0528851e8472d20df740fa78803a12c6a50d215580f5912800bc",
             "completePrefixes": [
               "Generated/DilemmasConfig/Dilemmas/Londoners/Entries/[Graffity - G1]S: First graffiti/",
               "Generated/DilemmasConfig/Dilemmas/Londoners/Entries/[Graffity - G2]S: Small graffiti/",
@@ -1191,7 +1196,7 @@
           },
           {
             "path": "localization/locales/af/text/dilemmas-main-scenario-7079-7152.json",
-            "sha256": "a140e20631dfa7c9fadaf16f6b1e8e681b2f07043370035055d65b3b477b8fa3",
+            "sha256": "3c001f9220b633d30fb8f3bcd15a284758bf6802c32618d565ab07c08f742397",
             "completePrefixes": [
               "Generated/DilemmasConfig/Dilemmas/Main Scenario + GAME ENDING EVENTS/Entries/Intro/",
               "Generated/DilemmasConfig/Dilemmas/Main Scenario + GAME ENDING EVENTS/Entries/Winterhome decision/",
@@ -1215,7 +1220,7 @@
           },
           {
             "path": "localization/locales/af/text/dilemmas-order-consequences-7153-7310.json",
-            "sha256": "b105bc0071f74593862326ceed805a81782b5a9630257f634f642f15502b8704",
+            "sha256": "f31284ff36abdf25574dfb840795ed6bc140de43cdcbdf6fd436d94f71eaf805",
             "completePrefixes": [
               "Generated/DilemmasConfig/Dilemmas/Order - consequences/Entries/[Order] S: Agitator/",
               "Generated/DilemmasConfig/Dilemmas/Order - consequences/Entries/[Order] S: Forceful Persuasion - Accidental death aftermatch/",
@@ -1249,7 +1254,7 @@
           },
           {
             "path": "localization/locales/af/text/dilemmas-order-post-breakpoint-7311-7391.json",
-            "sha256": "0ee8e9eae5e0f599715c2277bd8c6043e6a8459c0f1d0da92f58c5d46244c3dc",
+            "sha256": "26cec7310e1187d5efd446159b878c206a1f8b5114c61ae9224ca0da1a036c16",
             "completePrefixes": [
               "Generated/DilemmasConfig/Dilemmas/Order - post breakpoint/Entries/S: Order - cyclic consequence - guards over reach/",
               "Generated/DilemmasConfig/Dilemmas/Order - post breakpoint/Entries/S: Order - cyclic consequence - punishment/",
@@ -1291,7 +1296,7 @@
           },
           {
             "path": "localization/locales/af/text/dilemmas-reconquest-endless-disputes-7432-7511.json",
-            "sha256": "9d03d002fa7078d41ea700b91c28c200832bbdeb5d16b00b5ab9121042cbce5e",
+            "sha256": "a60c1fa3b0f0de53182ad21832d6ca155e6c58c2e6a59b1f2d3513b0dd78a95d",
             "completePrefixes": [
               "Generated/DilemmasConfig/Dilemmas/Reconquest Endless/Entries/[Conflicts] COAL HSvsCM/",
               "Generated/DilemmasConfig/Dilemmas/Reconquest Endless/Entries/[Conflicts] COAL HSvsSC/",
@@ -1334,7 +1339,7 @@
           },
           {
             "path": "localization/locales/af/text/dilemmas-reconquest-endless-incidents-7584-7688.json",
-            "sha256": "602091a11de49dcb21f21fe253667638bbcf6d5be054c5f00b22331454a9f0a1",
+            "sha256": "127be3df1eda6b128d0b5d824cd6164bcf65a5a13a2d0f04407e13423542c448",
             "completePrefixes": [
               "Generated/DilemmasConfig/Dilemmas/Reconquest Endless/Entries/[Generic] Children's Mine - Brawl/",
               "Generated/DilemmasConfig/Dilemmas/Reconquest Endless/Entries/[Generic] Children's Mine - Customs/",
@@ -1360,7 +1365,7 @@
           },
           {
             "path": "localization/locales/af/text/dilemmas-reconquest-endless-improvements-7689-7809.json",
-            "sha256": "d1ea72833ef5d0b8a09bc8e3ba6e2a3e5c45380ef507ffa3d99e68d551e1829d",
+            "sha256": "91f075176687fc25bb8c14743d389d84058d08d8502227e6e87f55f3e06ff44b",
             "completePrefixes": [
               "Generated/DilemmasConfig/Dilemmas/Reconquest Endless/Entries/[Improvements] Children's Mine 01 - Workforce/",
               "Generated/DilemmasConfig/Dilemmas/Reconquest Endless/Entries/[Improvements] Children's Mine 02 - Basic Healthcare/",
@@ -1389,7 +1394,7 @@
           },
           {
             "path": "localization/locales/af/text/dilemmas-reconquest-frostland-7810-7956.json",
-            "sha256": "e5e10c930c2f41c676f02397b2a36b12f9ae2a3cf3877c197ddf8fb0c9b67314",
+            "sha256": "451720e2bb4db26720ab4745c2a620747ca436db4fec023e653c1f4577d0fdd1",
             "completePrefixes": [
               "Generated/DilemmasConfig/Dilemmas/Reconquest Frostland/Entries/02. Demolished Tavern/",
               "Generated/DilemmasConfig/Dilemmas/Reconquest Frostland/Entries/03. Mountain Shelter/",
@@ -1420,7 +1425,7 @@
           },
           {
             "path": "localization/locales/af/text/dilemmas-reconquest-frostland-7957-8122.json",
-            "sha256": "4c312aeb57501d4fd1bfd4f75c795e752ffc090a9c43078313c13314ddb53a55",
+            "sha256": "cfe9e4a9817e8d17dbd3ca77506a5183a76617dc16cd950dad038c62b0c2010a",
             "completePrefixes": [
               "Generated/DilemmasConfig/Dilemmas/Reconquest Frostland/Entries/23. Ice Caverns/",
               "Generated/DilemmasConfig/Dilemmas/Reconquest Frostland/Entries/24. The Mine of the Lost Children/",
@@ -1455,7 +1460,7 @@
           },
           {
             "path": "localization/locales/af/text/dilemmas-reconquest-diplomacy-8123-8206.json",
-            "sha256": "355b911eb8cd3644f728662772be8191130ddfef78a22e5108140936fd6f36ac",
+            "sha256": "73a684d30eb7e6cd2d162c0941cdb0f7f7703181274e0483aa0931e216d55aab",
             "completePrefixes": [
               "Generated/DilemmasConfig/Dilemmas/Reconquest Scenario - Diplomacy/Entries/[Act3] Children's Mine - Help for New London/",
               "Generated/DilemmasConfig/Dilemmas/Reconquest Scenario - Diplomacy/Entries/[Act3] Children's Mine - Help for Outpost 11/",
@@ -1482,7 +1487,7 @@
           },
           {
             "path": "localization/locales/af/text/dilemmas-reconquest-diplomacy-8207-8268.json",
-            "sha256": "8ab5cd7c283a2d367ea0370a70de9b62a32fa558c34e3aa4a0342962b17f00dd",
+            "sha256": "ceb85fe5984671a7dea96f2b17b4ac504d8f96fc8725c88ef19ce1537e18a035",
             "completePrefixes": [
               "Generated/DilemmasConfig/Dilemmas/Reconquest Scenario - Diplomacy/Entries/[Consequences] Children's Mine - Canteen built/",
               "Generated/DilemmasConfig/Dilemmas/Reconquest Scenario - Diplomacy/Entries/[Consequences] Children's Mine - Children returned - sneak/",
@@ -1505,7 +1510,7 @@
           },
           {
             "path": "localization/locales/af/text/dilemmas-reconquest-diplomacy-8269-8356.json",
-            "sha256": "cf45fb2265d5dab276e1bc9920b96ae75fea2a28c3ef77bd4d560fd5f15412cd",
+            "sha256": "9a24112919d88d5a89cf4c32e23b234e1bf1fc31ff79aa3cae55beb9011182fe",
             "completePrefixes": [
               "Generated/DilemmasConfig/Dilemmas/Reconquest Scenario - Diplomacy/Entries/[Consequences] Shipwreck Camp - Doctors on site/",
               "Generated/DilemmasConfig/Dilemmas/Reconquest Scenario - Diplomacy/Entries/[Consequences] Shipwreck Camp - Graveyard in the forest/",
@@ -1532,7 +1537,7 @@
           },
           {
             "path": "localization/locales/af/text/dilemmas-reconquest-diplomacy-8357-8467.json",
-            "sha256": "c3d2af86aaa8bfd72e2c47d566a2c98464c78c26f36233f587465cb38264453e",
+            "sha256": "ee1a668f9184a2825ccea94b075df2ba9e651db55e90a85515340fb0a24af614",
             "completePrefixes": [
               "Generated/DilemmasConfig/Dilemmas/Reconquest Scenario - Diplomacy/Entries/[Diplomacy] Children's Mine 00 -Hub/",
               "Generated/DilemmasConfig/Dilemmas/Reconquest Scenario - Diplomacy/Entries/[Diplomacy] Children's Mine 00 -NLHelp/",
@@ -1564,7 +1569,7 @@
           },
           {
             "path": "localization/locales/af/text/dilemmas-reconquest-diplomacy-8468-8580.json",
-            "sha256": "3356d711c9aa42220534f2f500ef7da32ff3d8891fa23e6b1c9557a19856da76",
+            "sha256": "bc0110e61bbb558f53f4d624c390f5e73713e227042daeed30c70b21ca1113dd",
             "completePrefixes": [
               "Generated/DilemmasConfig/Dilemmas/Reconquest Scenario - Diplomacy/Entries/[Diplomacy] Seedling Farm 0 - initialisation/",
               "Generated/DilemmasConfig/Dilemmas/Reconquest Scenario - Diplomacy/Entries/[Diplomacy] Seedling Farm 00 - Initial contact/",
@@ -1599,7 +1604,7 @@
           },
           {
             "path": "localization/locales/af/text/dilemmas-reconquest-diplomacy-8581-8642.json",
-            "sha256": "575057023e5c7f0f799fa6e7ed47e3f55a1f4ba2ece289fb68b3ace3aeab0f80",
+            "sha256": "0f47bf7561e3beb6b1122f61b2572268657cea73d4f44b1aa8deea387d385dbd",
             "completePrefixes": [
               "Generated/DilemmasConfig/Dilemmas/Reconquest Scenario - Diplomacy/Entries/[Improvements] Children's Mine 01 - Sick Kids/",
               "Generated/DilemmasConfig/Dilemmas/Reconquest Scenario - Diplomacy/Entries/[Improvements] Children's Mine 02 - Unemployed/",
@@ -1622,7 +1627,7 @@
           },
           {
             "path": "localization/locales/af/text/dilemmas-reconquest-diplomacy-8643-8783.json",
-            "sha256": "5bf4e5280e1a59ba63be7196df5094f68f4d076c2d5d73e729b19d363761573b",
+            "sha256": "f9964edfa590c07587032e1ef4758340d9365ce6e5dedd846816e1077e49869c",
             "completePrefixes": [
               "Generated/DilemmasConfig/Dilemmas/Reconquest Scenario - Diplomacy/Entries/[Improvements] Hot Springs 1 - Treating The Sick/",
               "Generated/DilemmasConfig/Dilemmas/Reconquest Scenario - Diplomacy/Entries/[Improvements] Hot Springs 2 - Geyser Eruption/",
@@ -1657,7 +1662,7 @@
           },
           {
             "path": "localization/locales/af/text/dilemmas-reconquest-scenario-8784-8915.json",
-            "sha256": "6180180984fa8321de4d929c0bbf38fca77a231145961f28dcc09387be92fa3a",
+            "sha256": "e14df11ced722f7b0212ad8ce22a2f56f6f4c83b9e27dc152296ceafcc04c4aa",
             "completePrefixes": [
               "Generated/DilemmasConfig/Dilemmas/Reconquest Scenario/Entries/[Act 0-0] Intro - Start/",
               "Generated/DilemmasConfig/Dilemmas/Reconquest Scenario/Entries/[Act 0-1] Operation not established warning/",
@@ -1697,7 +1702,7 @@
           },
           {
             "path": "localization/locales/af/text/dilemmas-reconquest-scenario-8916-9063.json",
-            "sha256": "54451a294b59e8a48c25d88238f9b1047cf15145461444af30f8c62b80689ff1",
+            "sha256": "223a48a72ce66459046366437f7d6e2194547daba7645adbd5d85ec8128bf8e8",
             "completePrefixes": [
               "Generated/DilemmasConfig/Dilemmas/Reconquest Scenario/Entries/[Fail] Operation not established end/",
               "Generated/DilemmasConfig/Dilemmas/Reconquest Scenario/Entries/[Frostland] First Settlement Depot built/",
@@ -1736,7 +1741,7 @@
           },
           {
             "path": "localization/locales/af/text/dilemmas-refugees-frostland-9064-9236.json",
-            "sha256": "340a5f6a447f96cbe3177011ece877c60b738ec485dd55a8251cf53492254001",
+            "sha256": "3c3e55a7f7cf833a8693e63503c935be7754e6f0d3df7d3560b0709baf7befe2",
             "completePrefixes": [
               "Generated/DilemmasConfig/Dilemmas/Refugees Scenario - Frostland/Entries/Black Spire - dead/",
               "Generated/DilemmasConfig/Dilemmas/Refugees Scenario - Frostland/Entries/White Pass - dead/",
@@ -1773,7 +1778,7 @@
           },
           {
             "path": "localization/locales/af/text/dilemmas-refugees-unused-9237-9334.json",
-            "sha256": "2a84eb8a228e931fc3e93acec43e22e4be1f06d60c529a49f43f0754846db3d5",
+            "sha256": "c882348029a063693c5cbd0e4e61284654646e9244f63e06a9c064b8bb3970f6",
             "completePrefixes": [
               "Generated/DilemmasConfig/Dilemmas/Refugees Scenario - unused/Entries/S: Overpopulation limit/",
               "Generated/DilemmasConfig/Dilemmas/Refugees Scenario - unused/Entries/S: People afraid overcrowding/",
@@ -1804,7 +1809,7 @@
           },
           {
             "path": "localization/locales/af/text/dilemmas-refugees-scenario-9335-9498.json",
-            "sha256": "2c6a774f1ad071ebbb7f00d15e7b42a99e7166b055ef5c1bea2378e292bdb97e",
+            "sha256": "bb67b82154231e5ea10d2ebd1de110cc9dcbc9f1e96b5ec0eeb45f37045a5928",
             "completePrefixes": [
               "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[0]E: Intro/",
               "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[1][OurPeople] E: Save Refugees - Most we saved/",
@@ -1851,7 +1856,7 @@
           },
           {
             "path": "localization/locales/af/text/dilemmas-refugees-scenario-9499-9682.json",
-            "sha256": "07ff74bb50309eb19ef8842707a897f63e7cca31123e48b0a6584027c90a0057",
+            "sha256": "68e15de6cda068791765b4c73c82c2f6366debcc7402cdd3c7452c48c40c5e78",
             "completePrefixes": [
               "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[3a][Lords] E: Lords01 - HUNGER/",
               "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[3a][Lords] S: Before Sick Lords - no quest/",
@@ -1896,7 +1901,7 @@
           },
           {
             "path": "localization/locales/af/text/dilemmas-refugees-scenario-9683-9865.json",
-            "sha256": "25e33df97a6611d403dece5e9d3272024a5f6426327f6e2c5264b2fe687d99df",
+            "sha256": "5f5b434546eede7dd4823002238405f044245a027956232ace1741d88f0ae702",
             "completePrefixes": [
               "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[4a][Class Conflict] 01 S: Canteen/",
               "Generated/DilemmasConfig/Dilemmas/Refugees Scenario/Entries/[4a][Class Conflict] 02 S: House/",
@@ -1946,7 +1951,7 @@
           },
           {
             "path": "localization/locales/af/text/dilemmas-snops-9885-10026.json",
-            "sha256": "1789d9dcdd0e5b3ee45a6251f9a1711d8ac67cafbae0d27fe0f380184754c2fa",
+            "sha256": "d8138bf2d26c4b641ffabf7b3733106da778bd00eedd71a36890b9662112a8ae",
             "completePrefixes": [
               "Generated/DilemmasConfig/Dilemmas/Simple Version Snops/Entries/[Health - Storm] Ultimat/",
               "Generated/DilemmasConfig/Dilemmas/Simple Version Snops/Entries/[Health] Assembly/",
@@ -1970,7 +1975,7 @@
           },
           {
             "path": "localization/locales/af/text/dilemmas-snops-10027-10116.json",
-            "sha256": "e69fb9d0314163043f4c1563939f6bb24b675cd1c9019b0240ed002bbea1ec1d",
+            "sha256": "b2f783d0d41bff95741277360269c7e5ceebd8c8ab70c2d7d3eb3e81b8bd6f10",
             "completePrefixes": [
               "Generated/DilemmasConfig/Dilemmas/Simple Version Snops/Entries/[Temperature - Home] Assembly/",
               "Generated/DilemmasConfig/Dilemmas/Simple Version Snops/Entries/[Temperature - Home] CTA/",
@@ -1989,7 +1994,7 @@
           },
           {
             "path": "localization/locales/af/text/dilemmas-sociotech-hints-10117-10189.json",
-            "sha256": "415098b10f1c7f9c4128cbde391f6c3df7a497c6c746500fb01443facb014b8d",
+            "sha256": "1b40c152e785b32e226a2ab67e105ee61c59bb364e17261d22c52f5bd89ed675",
             "completePrefixes": [
               "Generated/DilemmasConfig/Dilemmas/Sociotech Hints/Entries/[Sociotech Hints]S: Cemetery relocation/",
               "Generated/DilemmasConfig/Dilemmas/Sociotech Hints/Entries/[Sociotech Hints]S: Childwork/",
@@ -2013,7 +2018,7 @@
           },
           {
             "path": "localization/locales/af/text/dilemmas-arks-10190-10293.json",
-            "sha256": "e81cbc749731c48e8649ec78a0168d0c34baf4ab4c0e6a292419d1b083d46380",
+            "sha256": "dd2010f5bd40064f6a001b82b023f326c7b1a20c10a64807e1be79fbef3d77a4",
             "completePrefixes": [
               "Generated/DilemmasConfig/Dilemmas/TechHaven Scenario/Entries/E: Intro - Arks/",
               "Generated/DilemmasConfig/Dilemmas/TechHaven Scenario/Entries/Searching for steamcores/",
@@ -2044,7 +2049,7 @@
           },
           {
             "path": "localization/locales/af/text/dilemmas-arks-10294-10437.json",
-            "sha256": "b5e5557c718142e5c4fcae990fe2078107feeff1ac4ba5e4a08111629ca1382e",
+            "sha256": "5db300d00b0d9cdf47355017dc75b913d1de1508115c9e4de3dfc710407730d9",
             "completePrefixes": [
               "Generated/DilemmasConfig/Dilemmas/TechHaven Scenario/Entries/[NM] A Cry for help/",
               "Generated/DilemmasConfig/Dilemmas/TechHaven Scenario/Entries/[NM] Doubt among your people/",
@@ -2079,7 +2084,7 @@
           },
           {
             "path": "localization/locales/af/text/dilemmas-winterhome-endings-10438-10465.json",
-            "sha256": "cf77c0397e99c8250b8ea8f447a41caafd2420a44cd7428a3e0ee4a2cd39b46d",
+            "sha256": "6d7845cfbebe157203922c875def3e122fae48bc0b490ebabeaf7bb3bedbb12b",
             "completePrefixes": [
               "Generated/DilemmasConfig/Dilemmas/Winterhome Endings/Entries/[End] E: Generator blew up - dreadnought start-without_people/",
               "Generated/DilemmasConfig/Dilemmas/Winterhome Endings/Entries/[End] E: Generator blew up - dreadnought start/",
@@ -2097,7 +2102,7 @@
           },
           {
             "path": "localization/locales/af/text/dilemmas-winterhome-frostland-10466-10601.json",
-            "sha256": "febc26bae9eb8b27436bf55eaa24f9ff2ac279cda069b9b4f02c1cfa9cb178c8",
+            "sha256": "6b72000b2b4e0774ec8e2e2e15e9f6c38e961cc279cc02f19d5926cc74a93fa7",
             "completePrefixes": [
               "Generated/DilemmasConfig/Dilemmas/Winterhome Frostland/Entries/Trail South Discovered/",
               "Generated/DilemmasConfig/Dilemmas/Winterhome Frostland/Entries/[dread01] Dreadnought/",
@@ -2126,7 +2131,7 @@
           },
           {
             "path": "localization/locales/af/text/dilemmas-winterhome-malfunctions-10602-10731.json",
-            "sha256": "52618df153edf45f59a946aa8febee03041f3d23e0c3c666154c2f7bfc064612",
+            "sha256": "aeed42aa29a1e0104f5a4ba6b90dbfef0cf71bb1413419c8d214b8d844f19ba2",
             "completePrefixes": [
               "Generated/DilemmasConfig/Dilemmas/Winterhome Malfunctions [temp folder]/Entries/E: Generator Stress 100% - evacuation avalible/",
               "Generated/DilemmasConfig/Dilemmas/Winterhome Malfunctions [temp folder]/Entries/E: Generator Stress 100% - evacuation unavalible/",
@@ -2162,7 +2167,7 @@
           },
           {
             "path": "localization/locales/af/text/dilemmas-winterhome-malfunctions-10732-10859.json",
-            "sha256": "43101355a899d333ebf5053a6775ba1a8dd913bc85d2e145bce495c4c3ef7b42",
+            "sha256": "aa0dc927c958ea81679b0a33d13a4c0d7e6d99fd3e203b5eda372342436b1bba",
             "completePrefixes": [
               "Generated/DilemmasConfig/Dilemmas/Winterhome Malfunctions [temp folder]/Entries/S: Evacuation center cripples/",
               "Generated/DilemmasConfig/Dilemmas/Winterhome Malfunctions [temp folder]/Entries/S: People worried about Generator malfunction 1/",
@@ -2195,7 +2200,7 @@
           },
           {
             "path": "localization/locales/af/text/dilemmas-winterhome-backup-10860-10948.json",
-            "sha256": "70eca71a57d2622e3e8c43c607a3640ef55e0ed36bba3e67f7a019c3b88fc645",
+            "sha256": "89c28326b85de57e133ad8220477c3027466f7a368f6468aa7a35692aa1ae30a",
             "completePrefixes": [
               "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario (backup)/Entries/E: Generator is dying/",
               "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario (backup)/Entries/E: Intro/",
@@ -2229,7 +2234,7 @@
           },
           {
             "path": "localization/locales/af/text/dilemmas-winterhome-wip-10949-11034.json",
-            "sha256": "f0dc91e7f597b3e4b71214a72bc32096de978b113639969375f011b8bf092ed0",
+            "sha256": "4aeea70dc8d01aca516b835e2a2f0a56c10e9016591c0c56b0beb3fdee7249a0",
             "completePrefixes": [
               "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario [WIP Kuba]/Entries/S: CYCLIC Desperate escape/",
               "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario [WIP Kuba]/Entries/S: CYCLIC Desperate riot/",
@@ -2250,7 +2255,7 @@
           },
           {
             "path": "localization/locales/af/text/dilemmas-winterhome-scenario-11035-11141.json",
-            "sha256": "a035ad3585ead89cf301cf70fb5440bde431281161f6ab57a27275eafea67eff",
+            "sha256": "22687bd1614e95fa9cf26036a094e0ba88c445eb4a967b478172569ad5b11240",
             "completePrefixes": [
               "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario/Entries/E: Dreadnought is ready/",
               "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario/Entries/E: Ending - Dreadnought has launched/",
@@ -2282,7 +2287,7 @@
           },
           {
             "path": "localization/locales/af/text/dilemmas-winterhome-scenario-11142-11249.json",
-            "sha256": "08d212aca44cf5d1307736db64fb3f0a642c49bb6fa1a5e482743a7dfa4a5f0c",
+            "sha256": "de1b405a13bb7c2cbb5ce1bdd1b43bffbc34b53df22ffef235b43253d278281c",
             "completePrefixes": [
               "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario/Entries/S: Limited Space1/",
               "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario/Entries/S: Lonely Father - begin/",
@@ -2312,7 +2317,7 @@
           },
           {
             "path": "localization/locales/af/text/dilemmas-winterhome-scenario-11250-11325.json",
-            "sha256": "d0a537844147c3ff649f66db593fd00b5f195825d8943a92c6c2fb6119628c8f",
+            "sha256": "de24f87478989e50af54b764145afdeb690a0aba6fc9ee771855bbbccb16b851",
             "completePrefixes": [
               "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario/Entries/[1]S: Clearing the ruins/",
               "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario/Entries/[1]S: Most ruins cleared/",
@@ -2333,7 +2338,7 @@
           },
           {
             "path": "localization/locales/af/text/dilemmas-winterhome-scenario-11326-11411.json",
-            "sha256": "cc2cb3511e64697ca7ba8ca3fa7bb861ad353a4e3a98933c3c517cb7a496a5cc",
+            "sha256": "d106a51160f8ab72fe84bf77896e772e1bbcbd53fe6ab7009673d7afd9aac8cd",
             "completePrefixes": [
               "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario/Entries/[LondonLie2]S: Truth comes out/",
               "Generated/DilemmasConfig/Dilemmas/Winterhome Scenario/Entries/[LondonLie3]E: No more lies/",
@@ -2370,7 +2375,7 @@
           },
           {
             "path": "localization/locales/af/text/economy-endless-and-expansions-11444-11607.json",
-            "sha256": "08e0b9c54e81bce9ddcd8e0ea2023a4e16229604a5666764572fb8e88ff8568e",
+            "sha256": "4f850bcbffb7d30d0f82995e7632c0bc592d919efa949a9f13b439c1691e10b0",
             "completePrefixes": [
               "Generated/EconomyConfig",
               "Generated/EndlessModeConfig",
@@ -2385,7 +2390,7 @@
           },
           {
             "path": "localization/locales/af/text/errors-hints-and-controls-11608-11786.json",
-            "sha256": "f88437e93ee2e60d3170201aa17aa5407359f0e7d8d8fed503842793f1824114",
+            "sha256": "3ea2d1d6ff73032e16691657f381b432f0a60fa330bc2dfe1437be14c5d6f73e",
             "completePrefixes": [
               "Generated/GameErrorsConfig",
               "Generated/HintsConfig",
@@ -2399,7 +2404,7 @@
           },
           {
             "path": "localization/locales/af/text/ability-builder-promises-11787-11846.json",
-            "sha256": "2a7153d3cf53872421cce91b0e0d61342bd7e5ad95344c897dd623c80dd300c7",
+            "sha256": "2e3f4f1839ef952acf967303fc28bfcd3436bd2d0dc755ac2429cfcb30d9da98",
             "completePrefixes": [
               "Generated/MessagesConfig/Messages/Abilities",
               "Generated/MessagesConfig/Messages/Builders - SNOPS"
@@ -2412,7 +2417,7 @@
           },
           {
             "path": "localization/locales/af/text/builders-messages-11847-11935.json",
-            "sha256": "999bf81e0e98b5cfa0499bbc1891973fc29fd1eee3e206289576a53452e6ae34",
+            "sha256": "8cd020486562b29bc3ed1a18aad14412e2adf017785ae8099a4aee8457314840",
             "completePrefixes": [
               "Generated/MessagesConfig/Messages/Builders Scenario/Entries/[Ability] Internal promotion",
               "Generated/MessagesConfig/Messages/Builders Scenario/Entries/[Builders] 001 BASIC FACILITIES - BEGIN",
@@ -2470,7 +2475,7 @@
           },
           {
             "path": "localization/locales/af/text/builders-messages-11936-12036.json",
-            "sha256": "841ac33a1c4987d7a07cdaf23de6280f4af26c01123bf18ba1bd42b986408f27",
+            "sha256": "e0e0aa25451474df57fe26c4b9af5825064be0575f06d616d1eed96060b9a362",
             "completePrefixes": [
               "Generated/MessagesConfig/Messages/Builders Scenario/Entries/[Builders] Open House of Pleasure FAIL",
               "Generated/MessagesConfig/Messages/Builders Scenario/Entries/[Builders] Open House of Pleasure SUCCESS",
@@ -2536,7 +2541,7 @@
           },
           {
             "path": "localization/locales/af/text/builders-messages-12037-12138.json",
-            "sha256": "0857842b588255c7f2086b7c5209a15aca8b1333b65ebaee7f7e8f8e0c9b5a99",
+            "sha256": "96782a6d2475efbb5962c1d07e62b1002a186c440180a5993afac2448aa06738",
             "completePrefixes": [
               "Generated/MessagesConfig/Messages/Builders Scenario/Entries/[Quest] SOCIOTECH Bathhouse FAIL",
               "Generated/MessagesConfig/Messages/Builders Scenario/Entries/[Quest] SOCIOTECH Bathhouse SUCCESS",
@@ -2599,7 +2604,7 @@
           },
           {
             "path": "localization/locales/af/text/consequences-custom-notifications-12139-12160.json",
-            "sha256": "d2fe72a0c45cd418913399a0c6cea5b3c3b73ab46ba644a17986966e7e456880",
+            "sha256": "be63a393129aee5e740f7fa26bd128c4656b947ece85aead06060af5e3e03da7",
             "completePrefixes": [
               "Generated/MessagesConfig/Messages/Consequences",
               "Generated/MessagesConfig/Messages/CustomScenario"
@@ -2612,7 +2617,7 @@
           },
           {
             "path": "localization/locales/af/text/default-messages-12161-12239.json",
-            "sha256": "6b8946dcd6292f865f44a3a50657b311565335e4b036aed3140cbe023e4fdc41",
+            "sha256": "548477daaaebbae7ddf2d07badfa942b7da95555280b157cdcd0bbbf1785f0f8",
             "completePrefixes": [
               "Generated/MessagesConfig/Messages/Default/Entries/Another person froze in the night",
               "Generated/MessagesConfig/Messages/Default/Entries/Building of faith destroyed",
@@ -2664,7 +2669,7 @@
           },
           {
             "path": "localization/locales/af/text/default-messages-12240-12344.json",
-            "sha256": "ce38a76b8ef47390f827e6f71fd09c905fde89a432313592df4e4e2c6e65e965",
+            "sha256": "b72468ca9655a4a879d7c18771a9f324c3fef97caae4daf537e307a1c0033e77",
             "completePrefixes": [
               "Generated/MessagesConfig/Messages/Default/Entries/[Quest] Food FAIL",
               "Generated/MessagesConfig/Messages/Default/Entries/[Quest] Food SUCCESS",
@@ -2729,7 +2734,7 @@
           },
           {
             "path": "localization/locales/af/text/scenario-notifications-12345-12460.json",
-            "sha256": "35b09c294bab4ebd01c83536966c4c02b3be56c724c7a5843ea7c2ba9f7258e3",
+            "sha256": "9ef335de5e9bfcb7e53fc63fcd6fb181471d88918a868699b7001503b919735e",
             "completePrefixes": [
               "Generated/MessagesConfig/Messages/Londoners",
               "Generated/MessagesConfig/Messages/Main Narrative Line - Scenarios"
@@ -2742,7 +2747,7 @@
           },
           {
             "path": "localization/locales/af/text/narrative-endgame-notifications-12461-12567.json",
-            "sha256": "f4dca7324359f98d42d488dfcea75b8f17ace2a2802aa5b78cba57d62fd84912",
+            "sha256": "c2af88999e098af494acace97188d4298a1541f4cde18087a123729384c2ed1d",
             "completePrefixes": [
               "Generated/MessagesConfig/Messages/Main Narrative Line",
               "Generated/MessagesConfig/Messages/Main Scenario Endgame",
@@ -2757,7 +2762,7 @@
           },
           {
             "path": "localization/locales/af/text/tutorial-notifications-12568-12675.json",
-            "sha256": "307ecacaf90b363e96bfc4d0d85474acf1f5a5de56dca8ecdf432bfd8f1b8b46",
+            "sha256": "983558e8072908d94387b79546c94323896e46e3c640fa6a7fa750ded2073089",
             "completePrefixes": [
               "Generated/MessagesConfig/Messages/Tutorial"
             ],
@@ -2769,7 +2774,7 @@
           },
           {
             "path": "localization/locales/af/text/winterhome-and-interface-notifications-12676-12822.json",
-            "sha256": "9618ba8a943480c376ec110a96024de747808a46baa9367ad1502044b3dba56f",
+            "sha256": "efc260a571f99246ab67c7d3cc3ef2ff5ca161721b69165f686d678b2025439c",
             "completePrefixes": [
               "Generated/MessagesConfig/Messages/Winterhome Scenario",
               "Generated/MessagesConfig/Messages/World Map",
@@ -2784,7 +2789,7 @@
           },
           {
             "path": "localization/locales/af/text/modifiers-buildings-and-laws-12823-12994.json",
-            "sha256": "f238d874a7df521db5f1fb1a133db6472f3560c2622b37325a1e30a258df89ad",
+            "sha256": "cbc3e349d08f6685a76239825db4f3878b4187c394f4ed8f6a99482bbf671b1f",
             "completePrefixes": [
               "Generated/ModifiersConfig/Modifiers/Boiler",
               "Generated/ModifiersConfig/Modifiers/Boiler2",
@@ -2994,7 +2999,7 @@
           },
           {
             "path": "localization/locales/af/text/modifiers-strikes-and-scenarios-13156-13365.json",
-            "sha256": "da5e6902212e986004e560fc9a445ad3c080b96cf7f97c279c2e9dff6f7ae6f1",
+            "sha256": "35d25ae50bf9dc7947dae6d44bc1362286ed2480d68a55231d29a5b0e0dafe5b",
             "completePrefixes": [
               "Generated/ModifiersConfig/Modifiers/[Builders] [Consequences] Strike Risk +1 for 2 days (Impunity for strikers) Global",
               "Generated/ModifiersConfig/Modifiers/[Builders] [Consequences] Strike Risk +1 for 2 days (Impunity for strikers) Local",
@@ -3151,7 +3156,7 @@
           },
           {
             "path": "localization/locales/af/text/workplace-activity-and-population-13366-13513.json",
-            "sha256": "e7ee26edaaa895efb646241f24305616fcc4a70e7b338c8349cf339de936c980",
+            "sha256": "95bc63f2fd1fdd1dee49b09d9d927a11a2c26b368eee150afaf28e6860dc48d8",
             "completePrefixes": [
               "Generated/PlaceActivityConfig",
               "Generated/PopulationConfig"
@@ -3164,7 +3169,7 @@
           },
           {
             "path": "localization/locales/af/text/quests-endless-and-main-objectives-13514-13888.json",
-            "sha256": "e10ff7a2cf0905cd66c99cf384c8e1e77c1eda515d2fe9d1b9f8f095876ae621",
+            "sha256": "287670907258e0f5bf6f812836c03606ab74a441042b17a2615a9ff9b2a8f7db",
             "completePrefixes": [
               "Generated/QuestsConfig/Quest schedules",
               "Generated/QuestsConfig/Quests/Achievements",
@@ -3180,7 +3185,7 @@
           },
           {
             "path": "localization/locales/af/text/quests-outpost-and-builders-13889-14132.json",
-            "sha256": "07d62f8feba5a5344a54dbca8b4d6243e4d6e42979fd7df44e78ee0f82392966",
+            "sha256": "16f548012850802ad7ceefcedbf18bc0fbc60cd19f1217eabefbf1377bf143b1",
             "completePrefixes": [
               "Generated/QuestsConfig/Quests/Reconquest",
               "Generated/QuestsConfig/Quests/Scenario Builders"
@@ -3193,7 +3198,7 @@
           },
           {
             "path": "localization/locales/af/text/quests-scenarios-and-promises-14133-14332.json",
-            "sha256": "b5db8dd47fc1b92fbae0d556bc7812275431e2ae7687e32f81dea5ce3564ed3e",
+            "sha256": "a4aad67ec0c683a1d8b71d92ea8e456beae57143f766b096a59538a3ee4f1c2f",
             "completePrefixes": [
               "Generated/QuestsConfig/Quests/Scenarios",
               "Generated/QuestsConfig/Quests/Simple Snops"
@@ -3206,7 +3211,7 @@
           },
           {
             "path": "localization/locales/af/text/scenarios-and-settings-14333-14528.json",
-            "sha256": "949f56af7f4294f01eed77ad393e5c033671ea1d1bb3bfa306aafe3a69728643",
+            "sha256": "218c17ca79e32dad7e999a624cb4e6a1820340fe894db46d54a73404e43cca0f",
             "completePrefixes": [
               "Generated/ScenariosConfig",
               "Generated/SettingsConfig"
@@ -3219,7 +3224,7 @@
           },
           {
             "path": "localization/locales/af/text/society-categories-and-shifts-14529-14633.json",
-            "sha256": "32ac73d43f431d88e0acb1abcb8970b0bb50803da189f376178462305b3f7a9c",
+            "sha256": "a1a2f7fe07c8c9e45ea5da74cf2bb11a6bca12cc9614cf91f893c6d699c86718",
             "completePrefixes": [
               "Generated/SocietyConfig/Opposition : Enforcers ratio texts",
               "Generated/SocietyConfig/Opposition consequences tresholds",
@@ -3247,7 +3252,7 @@
           },
           {
             "path": "localization/locales/af/text/society-builders-work-and-welfare-14634-14752.json",
-            "sha256": "e4e478c4cb78736eb3a7740292965f3cf1e4a3c8d5231202e9de31ff5dad441b",
+            "sha256": "39d0ba3f55a9de6d29a22493966f294bcccf7294bb27c36a863c8ba88c794d70",
             "completePrefixes": [
               "Generated/SocietyConfig/Sociotechs/Builders [Labour - level 2] Emergency Shift",
               "Generated/SocietyConfig/Sociotechs/Builders [Labour - level 3] Emergency shift compensations",
@@ -3277,7 +3282,7 @@
           },
           {
             "path": "localization/locales/af/text/society-builders-care-and-promotion-14753-14864.json",
-            "sha256": "7f4231ea38c87e2e9d294fc9fe1a1d1db0a04be45791a803a7fb6bbfedb04f76",
+            "sha256": "3f528229511fdb4d5f199a5a16a08e2c721f3e2b4e4d740503abf7db6a1f2f14",
             "completePrefixes": [
               "Generated/SocietyConfig/Sociotechs/Builders [LifeConditions - level 0] Life Sustain",
               "Generated/SocietyConfig/Sociotechs/Builders [LifeConditions - level 0] Morgue",
@@ -3308,7 +3313,7 @@
           },
           {
             "path": "localization/locales/af/text/society-enforcement-and-adaptation-14865-14973.json",
-            "sha256": "2291aca6fd5026007806105cd04dc148e0f9c2991b0e8666ca6a18505f4fd553",
+            "sha256": "bac10c7c2db9b7a8781ad406a19cce1dbcd60e609c6f75ac103baad515d9b0ad",
             "completePrefixes": [
               "Generated/SocietyConfig/Sociotechs/Builders [Right - level 1] Overseers",
               "Generated/SocietyConfig/Sociotechs/Builders [Right - level 2] Security Outpost",
@@ -3337,7 +3342,7 @@
           },
           {
             "path": "localization/locales/af/text/society-adaptation-and-faith-14974-15090.json",
-            "sha256": "3b3e0c445b6aa345d100003d4118d4323a0caa0335c0602d37ddf879a17a931a",
+            "sha256": "e65677537a2ecebf064520bcf7911203167626e87bf90932cd6ab32eb1cceaa6",
             "completePrefixes": [
               "Generated/SocietyConfig/Sociotechs/[Adaptation- level 1] Burial Ceremony",
               "Generated/SocietyConfig/Sociotechs/[Adaptation- level 1] Care House",
@@ -3367,7 +3372,7 @@
           },
           {
             "path": "localization/locales/af/text/society-faith-order-and-people-15091-15246.json",
-            "sha256": "29abb5c96b144ba9590ee2bd3ebb6895e2d8fe70d8d3871292abd59e7697f67e",
+            "sha256": "f56909f0eabf8558ed458a7f5906212fea41eb1135f9c85662cb6edcda8eb6bd",
             "completePrefixes": [
               "Generated/SocietyConfig/Sociotechs/[Faith - level 5] Public conversion",
               "Generated/SocietyConfig/Sociotechs/[Faith - level 6] FANATIZM",
@@ -3402,7 +3407,7 @@
           },
           {
             "path": "localization/locales/af/text/technologies-exploration-foundry-15247-15389.json",
-            "sha256": "9e17779c62ca9ffb74a64ba88f00e8fb380d7b334ba64f822e9a3b296c1d2560",
+            "sha256": "7878898b22f287e92669622ccc6b37bf424a92459656f3ad50c686b0e013bfd3",
             "completePrefixes": [
               "Generated/TechnologiesConfig/Technologies/E 1_Beacon",
               "Generated/TechnologiesConfig/Technologies/E 2_AutomatonScouts_TechHeaven",
@@ -3465,7 +3470,7 @@
           },
           {
             "path": "localization/locales/af/text/technologies-docks-and-repairs-15390-15494.json",
-            "sha256": "6cc8bcb018128aa3b48d7cd085ebadbd7010221a85c97753e816d434cb6ae3be",
+            "sha256": "edfedcf18675feca06da16982864ffbf35b4edd9e49c719f56aa943999d10548",
             "completePrefixes": [
               "Generated/TechnologiesConfig/Technologies/[Builders] RD 0_Docksv1",
               "Generated/TechnologiesConfig/Technologies/[Builders] RD 1_Docks faster reload",
@@ -3517,7 +3522,7 @@
           },
           {
             "path": "localization/locales/af/text/template-builders-buildings-15495-15740.json",
-            "sha256": "4cd1147bf8d0f9c2fd1e28e222e7d4b058a95e68505dbcb3bfdfceadbc8ee379",
+            "sha256": "948430b43966bc92bb4a137112a89c39631b83a264ac51c99c98b15ceeaa8344",
             "completePrefixes": [
               "Generated/Templates/GameEntities/Buildings/Builders"
             ],
@@ -3529,7 +3534,7 @@
           },
           {
             "path": "localization/locales/af/text/templates-buildings-resources-and-cities-15741-16049.json",
-            "sha256": "b0b8d497d676ea68cbcee0c0cc0249b6dcd3083f9545ccc91e8927e6fe9d2f78",
+            "sha256": "dfebabe2c73475fe9021e095cf94bf242cf4fe7bf39b793632fbfccaaf838dfa",
             "completePrefixes": [
               "Generated/Templates/GameEntities/Buildings/Cultural",
               "Generated/Templates/GameEntities/Buildings/EngineersLab",
@@ -3559,7 +3564,7 @@
           },
           {
             "path": "localization/locales/af/text/expedition-sites-builders-16050-16349.json",
-            "sha256": "285aefdbea368b41e378c1213b2c56bd9ae0a3a065c4f6e265c3c98e915acc4e",
+            "sha256": "58e933216a0e8450b3302753751e00c32424ad89823a90e60011d03e6c2c747e",
             "completePrefixes": [
               "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Builders"
             ],
@@ -3571,7 +3576,7 @@
           },
           {
             "path": "localization/locales/af/text/expedition-sites-reconquest-16350-16667.json",
-            "sha256": "a4fc920813bc9f6ba16bce0dc8c85e934d88e04361bf5a377b13907d2963bc55",
+            "sha256": "927b4c0209a5d36060eee5377eee25c2389971be0ce0b38a789ad1ebede1c0b6",
             "completePrefixes": [
               "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Reconquest"
             ],
@@ -3583,7 +3588,7 @@
           },
           {
             "path": "localization/locales/af/text/expedition-sites-refugees-16668-16919.json",
-            "sha256": "1625c9b10239261bfedf2d136fb2e8c6e1c26dc36ab9f85283c0016caf4bd5de",
+            "sha256": "e4bc78d696dcc2bb0329dc8f8af7eaf4941c010b2746f73022b5d1515e8cec6d",
             "completePrefixes": [
               "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Refugees"
             ],
@@ -3595,7 +3600,7 @@
           },
           {
             "path": "localization/locales/af/text/expedition-sites-story-16920-17267.json",
-            "sha256": "d6218e4706c4209a58c5771d49432f5013f35618e54050bee8cfb62f7ea63a2d",
+            "sha256": "7bd9f02b55c1889252dfff99de7b00e21ab099799ff8d6e9c7f5f33055bb158a",
             "completePrefixes": [
               "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Story"
             ],
@@ -3607,7 +3612,7 @@
           },
           {
             "path": "localization/locales/af/text/expedition-sites-arks-and-winterhome-17268-17517.json",
-            "sha256": "24f7f6f7fdad85eb857b9fc046b0e99c34f1eb638721bb255cf2e2466976d1e6",
+            "sha256": "b690d478ec62d76fd1ca212ddae43a35760cb13e8a8d2e95598783889708fc0f",
             "completePrefixes": [
               "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/TechHaven",
               "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/Winterhome"
@@ -3620,7 +3625,7 @@
           },
           {
             "path": "localization/locales/af/text/expedition-sites-shared-coast-and-mountains-17518-17762.json",
-            "sha256": "0ce77cfbf1922542780ecfb958a4972221bf073c31fdc70c0bfc51de54a8795c",
+            "sha256": "080681ff04111f5020bd82fead0bf0e908dc446dc3efa6bdce1c87c3d08ad89c",
             "completePrefixes": [
               "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[settlement] Ark Springs",
               "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[settlement] Creve-Neige Ville",
@@ -3660,7 +3665,7 @@
           },
           {
             "path": "localization/locales/af/text/expedition-sites-shared-relics-and-landmarks-17763-18057.json",
-            "sha256": "dc9c9927f7ee7e8ded05d33ae1025dfdb1fd6bd880dc72a4bcf03e1b47516b4c",
+            "sha256": "b29b2eb1dc659d47ffd9d71142cfdf1e42e2c651c5a6c620205e8e7878177a97",
             "completePrefixes": [
               "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-plain][cultural]Memento1",
               "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-plain][cultural]Memento10",
@@ -3727,7 +3732,7 @@
           },
           {
             "path": "localization/locales/af/text/expedition-sites-shared-resources-and-survivors-18058-18395.json",
-            "sha256": "64d47b23c246c343edf1578bc398f1ed1b439c34b4cb332c2152b98eba1149ef",
+            "sha256": "66183d527865f32dd19b3c7e7f661ffd2b6c7daa98037d2e76d30c2b523bc634",
             "completePrefixes": [
               "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-plain]resources01",
               "Generated/Templates/GameEntities/WorldMap/ExpeditionSites/_SHARED/[t-plain]resources01_survivorsReplacement",
@@ -3808,7 +3813,7 @@
           },
           {
             "path": "localization/locales/af/text/worldmap-relics-actions-and-categories-18736-18825.json",
-            "sha256": "24beeaba4152392c7521687106682793dc5b1a51bf63946ce2f16faf2e18d436",
+            "sha256": "ece96c727c87c989ab61156004e7074b8a795635566360e22984f06cf066020f",
             "completePrefixes": [
               "Generated/WorldMapConfig/Abadon depletable outpost button text",
               "Generated/WorldMapConfig/Abandon outpost button text",
@@ -3831,7 +3836,7 @@
           },
           {
             "path": "localization/locales/af/text/worldmap-expansion-improvements-18826-18947.json",
-            "sha256": "50a90ff197f0630cca24e1f11f332b1a50c95abc9b30f4e1ee39d35bda0afdff",
+            "sha256": "81aac3d421ffbe3dffbe37d0009bef4718098920d8d25e1516e7a4b2e354f22e",
             "completePrefixes": [
               "Generated/WorldMapConfig/Settlement improvements/Ark Springs [0] Food Transport",
               "Generated/WorldMapConfig/Settlement improvements/Ark Springs [1] Basic Homes",
@@ -3903,7 +3908,7 @@
           },
           {
             "path": "localization/locales/af/text/worldmap-endless-improvements-and-statistics-18948-19124.json",
-            "sha256": "68c482840a579e7ddc91a31680dc982bb863629c808ecf5a6b2448dfaef7bfc0",
+            "sha256": "c19dad310aa7f82b3c487fca5a65ce50c44ff09da23bb1bd3b548d78726a9797",
             "completePrefixes": [
               "Generated/WorldMapConfig/Settlement improvements/[Endless] Ark Springs [0] Crysis: Damage Control - coal",
               "Generated/WorldMapConfig/Settlement improvements/[Endless] Ark Springs [0] Crysis: Damage Control - wood",
@@ -3996,7 +4001,7 @@
           },
           {
             "path": "localization/locales/af/text/main-tutorial-and-interaction-19125-19201.json",
-            "sha256": "219fb5ac32e785411119e35f0b70aeb2e9654106b8f89463e66a2427a634aa39",
+            "sha256": "d870b495508cc95174d728ac7bb8fe03874b074ea1a8e5bff673303364611753",
             "completePrefixes": [
               "Interaction/CommandConfirmations",
               "Interaction/Warnings",
@@ -4062,7 +4067,7 @@
           },
           {
             "path": "localization/locales/af/text/tutorial-panels-and-weather-19202-19459.json",
-            "sha256": "daa5a8556130ddf312f7c32bdd99f96b3259b0f3a682f49eea1c443fec008e7c",
+            "sha256": "2bf65812244799441bd466a6c02f6a7f6be381e2a7f032682c61a1b2a7ff6c4e",
             "completePrefixes": [
               "Messages/Tutorial/TutorialCustom",
               "Messages/Tutorial/[Builders] ConvictsPenalCoplony",
@@ -4086,7 +4091,7 @@
           },
           {
             "path": "localization/locales/af/text/citizen-storm-cannibalism-and-city-19460-19621.json",
-            "sha256": "4478ccffa65478922c030e234531be63d958c52a63401c7014d0a26c1329ec96",
+            "sha256": "5cbc5e5228cb2c47128d7bd3396eeec1c305ea4493a54bffa6d64f47a443dacf",
             "completePrefixes": [
               "Oneliners/Act3",
               "Oneliners/Cannibalism",
@@ -4102,7 +4107,7 @@
           },
           {
             "path": "localization/locales/af/text/citizen-londoners-and-final-survival-19622-19768.json",
-            "sha256": "6d1098edce25b40684d848e9e34a55ca58c85c727ba17e203f00e084a2d64b3e",
+            "sha256": "57970a79b91bbe15f5b9b1c72bd88a220b21274011592e5584725ebd199a47a4",
             "completePrefixes": [
               "Oneliners/Extra"
             ],
@@ -4114,7 +4119,7 @@
           },
           {
             "path": "localization/locales/af/text/citizen-failures-and-protests-19769-19876.json",
-            "sha256": "3e402e56ede8a5dd1bec403372a52c730349787b56070972fd66807257d7a85b",
+            "sha256": "66fb5e9bf01465ed17f8fad16731e3ed051743d274c27a9d865ef344dafe249d",
             "completePrefixes": [
               "Oneliners/Fails",
               "Oneliners/FirstAutomaton",
@@ -4132,7 +4137,7 @@
           },
           {
             "path": "localization/locales/af/text/citizen-morning-faith-and-high-discontent-19877-19984.json",
-            "sha256": "fdcacc5e358fdd5505dec4b4624d9da8e04f6060c0b5079c855d4ccb3d0a010c",
+            "sha256": "b56ba7850bd8a562fa7b361464e3e10343a2bbe1df8a67a42d669acfb59845c9",
             "completePrefixes": [
               "Oneliners/MorningOneliners/FaithLight",
               "Oneliners/MorningOneliners/HighDiscontentHighHope",
@@ -4147,7 +4152,7 @@
           },
           {
             "path": "localization/locales/af/text/citizen-morning-faith-and-mood-19985-20092.json",
-            "sha256": "6d38c5adbf0e36aa09a7589e802f17225cee2db0c255aaa1b44faea3a48e9c77",
+            "sha256": "1d1644284ac1f4be32d9cc7494b43d8e9d953799bf36ee28dbed8b24e3aff39e",
             "completePrefixes": [
               "Oneliners/MorningOneliners/LightFaith",
               "Oneliners/MorningOneliners/LowDiscontentHighHope",
@@ -4165,7 +4170,7 @@
           },
           {
             "path": "localization/locales/af/text/citizen-morning-order-and-refugees-20093-20245.json",
-            "sha256": "96a96c6545648a6dc8bd27a69c92db33705cbf3d1df78fc6043b8ab36bc491b9",
+            "sha256": "e838b76d7ffb4930f69286fdef2f2778535943dd8994a4bc453392b83c65c8d8",
             "completePrefixes": [
               "Oneliners/MorningOneliners/OrderLight",
               "Oneliners/MorningOneliners/PostBreakPoint",
@@ -4183,7 +4188,7 @@
           },
           {
             "path": "localization/locales/af/text/citizen-builders-acts-and-early-laws-20246-20364.json",
-            "sha256": "c05530399b50507709db2e4bfa7f434e93a9d3dcb5828bad5ff9afa0fef3b9c2",
+            "sha256": "31170891d0b9f81c4aca09113b9aab9b422a313ec1ed1bda2e76aa4a67802a02",
             "completePrefixes": [
               "Oneliners/ScenarioBuilders/Act2",
               "Oneliners/ScenarioBuilders/Act3",
@@ -4215,7 +4220,7 @@
           },
           {
             "path": "localization/locales/af/text/citizen-builders-law-reactions-20365-20450.json",
-            "sha256": "59aeef50ce7edc7bb61afeb203b82c8a520b149e2659c13ff2655376022f7545",
+            "sha256": "95419b4e21ee23f18882576b0e95cc1744962f008b64e20fe87c3c2d82f40f4c",
             "completePrefixes": [
               "Oneliners/ScenarioBuilders/BOL/InternalPromotion",
               "Oneliners/ScenarioBuilders/BOL/LabourUnion",
@@ -4247,7 +4252,7 @@
           },
           {
             "path": "localization/locales/af/text/citizen-builders-consequences-20451-20618.json",
-            "sha256": "7001a0cd282d38f6491f5340cf0ef53b07c8ce5c9137a5f58b96e15f91001d86",
+            "sha256": "9f7ec6a67ca504147c64fd8f4137b79c54a7f0955d907afc85b537d4a19970bd",
             "completePrefixes": [
               "Oneliners/ScenarioBuilders/Consequences/S: Field pharmacy accidents",
               "Oneliners/ScenarioBuilders/Consequences/S: Penal Colony - First convicts",
@@ -4297,7 +4302,7 @@
           },
           {
             "path": "localization/locales/af/text/citizen-builders-safety-and-strikes-20619-20744.json",
-            "sha256": "9fcae7521bf9b85e5df6255134b72f970c2e410335d78b17eba26af78f9477f4",
+            "sha256": "406bbef80fd5a1cae7640e11bb8d9466d06c15d32751020d2d647cd14e08b232",
             "completePrefixes": [
               "Oneliners/ScenarioBuilders/Convict death (CTA)",
               "Oneliners/ScenarioBuilders/ConvictsEscape",
@@ -4323,7 +4328,7 @@
           },
           {
             "path": "localization/locales/af/text/citizen-outpost-refugees-and-arks-20745-20922.json",
-            "sha256": "814de2638c2bc6222e8000ce82d8d1867fc2e197586675c66367aabaa3680629",
+            "sha256": "684b7c1729d091eb7bb5483480c60da657f7f21c3190edfe31b40899c5976570",
             "completePrefixes": [
               "Oneliners/ScenarioReconquest",
               "Oneliners/ScenarioRefugees",
@@ -4337,7 +4342,7 @@
           },
           {
             "path": "localization/locales/af/text/citizen-sequences-and-law-reactions-20923-21052.json",
-            "sha256": "452c45f91aefa8b8e5f8ef4429e93c3b09d5bd6235f1316e7229855e16bb1560",
+            "sha256": "094c600217227d82c78f485760f8280db4a3b451cd0250796595d37ba1f646b6",
             "completePrefixes": [
               "Oneliners/Sequences_new",
               "Oneliners/SociotechReactions/AlternativeFoodSource",
@@ -4371,7 +4376,7 @@
           },
           {
             "path": "localization/locales/af/text/citizen-law-weather-and-winterhome-morning-21053-21216.json",
-            "sha256": "e971dcbb274a6cccb2e8003f994ea1cba0019db0837ce77591b28894133444c3",
+            "sha256": "5a52b6335589aa330c79d309d8427cb3c236ec41d70ee2389b101c542117ef52",
             "completePrefixes": [
               "Oneliners/SociotechReactions/HardWorkRigor",
               "Oneliners/SociotechReactions/HospitalOfTheChurch",
@@ -4412,7 +4417,7 @@
           },
           {
             "path": "localization/locales/af/text/citizen-winterhome-and-prisoners-21217-21356.json",
-            "sha256": "75413514e81b094487b72695b551d737dfe820ba4d07e70d507339e11fef7223",
+            "sha256": "ab635eddaab759a6306ce16cfff3ca3dfd1eb4d0ce85b3207f829a706f5c0527",
             "completePrefixes": [
               "Oneliners/WinterhomeScenario",
               "Oneliners/prisonersRunningFree"
@@ -4425,7 +4430,7 @@
           },
           {
             "path": "localization/locales/af/text/population-activities-and-statuses-21357-21588.json",
-            "sha256": "018cbb4023bb9445d396ad7cb59366d9f29427e5b5fe9343223836c05a56c24c",
+            "sha256": "4d50dd2ecd9723b58d9dc5655d69cec8706eea97499a1b51355c16a49e1e2d78",
             "completePrefixes": [
               "Population"
             ],
@@ -4437,7 +4442,7 @@
           },
           {
             "path": "localization/locales/af/text/quest-and-resource-captions-21589-21705.json",
-            "sha256": "9c14812ebd9f21a1a50502aee8c74271355ce8cc8ef55051a308283339aad391",
+            "sha256": "8ddf2a58f86651009f44d69a50774f3da72cf4b76a082faafe1d80dbce898860",
             "completePrefixes": [
               "Quests",
               "Resources",
@@ -4452,7 +4457,7 @@
           },
           {
             "path": "localization/locales/af/text/technologies-main-heating-and-automatons-21706-21829.json",
-            "sha256": "d1c52cde40267fad6b106f20ede875e7d28f73e84aa20475c115e8ce0b6c2283",
+            "sha256": "bccb2cc1d09a53313fcf9bdfc9de710e6c93304b1b42d8863763eccd9f1e41d7",
             "completePrefixes": [
               "Technologies/AdvCoalMine",
               "Technologies/AdvSteelMine",
@@ -4509,7 +4514,7 @@
           },
           {
             "path": "localization/locales/af/text/technologies-main-industry-and-tiers-21830-21936.json",
-            "sha256": "25bfd044659d3a31928aa270ced28ef9174459dc388be97ee3bd8f846e9d679e",
+            "sha256": "e1e1560b938f16c880101416106ff51563fae44d5b61c68e1003182d1685c3fd",
             "completePrefixes": [
               "Technologies/HealthcareUpgrade",
               "Technologies/HealthcareUpgrade2",
@@ -4561,7 +4566,7 @@
           },
           {
             "path": "localization/locales/af/text/ui-tutorial-controls-and-format-21937-22045.json",
-            "sha256": "e942c358623433e3ab78ca7a6efb9c44160c7cb6881345f94cb6ac88e79a72f9",
+            "sha256": "6cbd292508c685bafa173409d87d795ad08bf7014eb445d06e129464f8e8d900",
             "completePrefixes": [
               "Tutorial",
               "UI/Buttons",
@@ -4578,7 +4583,7 @@
           },
           {
             "path": "localization/locales/af/text/ui-menu-and-settings-22050-22275.json",
-            "sha256": "d56dbb863dc4be103db2c2726cfdd6c9c442900ccd467b5c757d5b013aeb88a2",
+            "sha256": "0339a82e085e1ab6d4d0363dc914fdd4f5805a894f55c6f8f3c3e9f4818daab3",
             "completePrefixes": [
               "UI/Menu"
             ],
@@ -4590,7 +4595,7 @@
           },
           {
             "path": "localization/locales/af/text/ui-panels-overlays-and-quests-22276-22673.json",
-            "sha256": "182543bbd96d1ccfd6a83875d6dbd8f5d699a7c4bdac79f7ecee587ee2e5ad5d",
+            "sha256": "e194bc31d946653e03aaec420ae50650451050fe3415c69b04a46f0bef63f79a",
             "completePrefixes": [
               "UI/OtherPanels",
               "UI/OverlayButtonsPanel",
@@ -4606,7 +4611,7 @@
           },
           {
             "path": "localization/locales/af/text/ui-selection-buildings-and-expeditions-22674-22858.json",
-            "sha256": "26de706fbcffec76963db7773c1ccbc1823234e9159665e40e738e230600ad92",
+            "sha256": "cede00aecf443232a8391e94b3083e857599236ff989a89e57075d7d63bd842e",
             "completePrefixes": [
               "UI/SelectionPanel/Controls/AffectedPlacesDetails",
               "UI/SelectionPanel/Controls/Ambulatorium",
@@ -4648,7 +4653,7 @@
           },
           {
             "path": "localization/locales/af/text/ui-selection-generator-and-workforce-22859-23031.json",
-            "sha256": "78b41a76634d01695118b0bee400d47e3de3048ece4c2d5935d1a627e06da6ce",
+            "sha256": "d3bbb5fd0a6ec02d10302993a133aba37a11174a24665d5f261fdb2584349b86",
             "completePrefixes": [
               "UI/SelectionPanel/Controls/GeneratorMain",
               "UI/SelectionPanel/Controls/GuardsToConvictsRatioControl",
@@ -4676,7 +4681,7 @@
           },
           {
             "path": "localization/locales/af/text/ui-selection-resource-and-tab-controls-23032-23220.json",
-            "sha256": "60f8852fd4aca93075b09744d2379fec4cfc26cb9a8159b71835ecaee16a9621",
+            "sha256": "8c4c1b79b85049f4df6537fe3ce914bb2e6eb36721c82c9da8b81698594f32a1",
             "completePrefixes": [
               "UI/SelectionPanel/Controls/PlacesWithPassiveEffects",
               "UI/SelectionPanel/Controls/Plaster",
@@ -4727,7 +4732,7 @@
           },
           {
             "path": "localization/locales/af/text/ui-tables-tooltips-and-world-map-23221-23474.json",
-            "sha256": "e30d69e4194c6faee67a4e37822bef5538c8e6a39a446c7a56b84cbd2434b5fa",
+            "sha256": "047df86c466feebdb616e1a45fabbd1e30d232716df9ec32577ee29aaaf84ab8",
             "completePrefixes": [
               "UI/Tables",
               "UI/Tooltips",
@@ -4753,16 +4758,16 @@
         "authoredNativeDecisions": 4,
         "exactSourceLocks": 804,
         "pendingTextDecisions": 0,
-        "orderedDecisionValuesSha256": "9304033108b3b72ee55a7824e1f43d9cd4968605e10f35b3eda35a35dcffe3d4",
+        "orderedDecisionValuesSha256": "1dbac824a5d123e99eba859992de5530070c4804c0c092219efc4818be0c7f52",
         "orderedLockIdsSha256": "7743ad42e9ea5f0b393342f863dff3ef454cb84b58483d7eaf97746be9af21c4",
         "boundTextPackets": 189,
         "specialSceneGroups": 11,
         "specialSceneUniqueRecords": 2283,
-        "staticVerification": "Replayed the adjudicated decisions and consistency edits against the pinned baseline. Exact IDs, protected values, keys, placeholders, markup, whitespace, credits frames and subtitle timing match the source contracts.",
-        "numericParity": "Per-value digit-token multisets agree for 22,666 directly authored LANG values and four native decisions.",
-        "terminology": "Rechecked the affected Refugees faction name, Frostland article, Safe Route label and paired temperature objectives and recorded source-bound consistency corrections.",
-        "editorial": "Verified all baseline semantic receipt boundaries and integrated corrections. The dependency closure and regression inputs are registered. Independent review is pending.",
-        "independentEditorialReview": "not run",
+        "staticVerification": "Exact ordered source identities, locks, control markup, placeholders, credits, subtitling and native display capacities verified.",
+        "numericParity": "Digit-token multisets match for all 22670 directly authored decisions.",
+        "terminology": "The accepted text retains both verified layers of the 328-entry Afrikaans glossary.",
+        "editorial": "Full coordinator semantic pass, full independent dependency closure and clean exact independent correction reread verified.",
+        "independentEditorialReview": "accepted",
         "runtime": "not run",
         "visual": "not run",
         "nativeSlotFit": "All four authored values fit the verified original UTF-16 field capacities. Three were shortened."
@@ -5000,8 +5005,8 @@
           "staticChecksSha256": "b17c1c87f7c309445d756ac34d0fab096e2d34d93c97b63f7d5b5cdceb5e2727",
           "independentEditorialStatus": "pending"
         },
-        "independentReview": "Pending an authorized independent reviewer. The exact first review scope and text revision are prepared.",
-        "nextPacket": "Complete the independent review of the generated closure and mandatory editorial regression catalog.",
+        "independentReview": "accepted",
+        "nextPacket": null,
         "baselineReadComplete": true,
         "baselineCoverageIdsSha256": "b54730ae0f12358001f6e7c824f6e0d50afe654ffcc0722ad24c68e26a80a4d4",
         "adjudication": {
@@ -5261,9 +5266,13 @@
             "reproduction": "Two generations matched byte for byte with exact review coverage.",
             "readCommand": "python3 -B localization/locales/af/read_review_packet.py --packet <number>"
           }
+        },
+        "independentAcceptance": {
+          "path": "localization/locales/af/audit/independent-20261202/final-verification.json",
+          "sha256": "85a4514be7ddab41aa0ede308fce87bca737a709d488c5bdcc3cda51e4ebce42"
         }
       },
-      "nextAction": "Complete the independent review of the generated closure and mandatory editorial regression catalog."
+      "nextAction": null
     },
     "es-419": {
       "runtimeLanguageId": null,

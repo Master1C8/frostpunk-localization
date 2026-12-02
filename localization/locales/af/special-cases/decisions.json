@@ -7,7 +7,7 @@
   "textOnly": true,
   "packet": {
     "path": "localization/locales/af/special-cases/literary-text.json",
-    "sha256": "bf40f04432350cd1135ac5eb93d29e0f72f57562cdda6c52ebdb6db1c14986f3"
+    "sha256": "138372df0b7cec6ca6fb008980a2342db113b4f624c3115b18ad42744d15ba75"
   },
   "decisions": {
     "FP-FOLIO": {
@@ -20,7 +20,11 @@
       "status": "reviewed for text-only delivery",
       "sourceScope": "Use the full case sourceIds in the pinned shared registry.",
       "decision": "Keep Crève-neige in French. The stationmaster suspends departures and laughs. The scouts suspect a joke and still have no idea what the term means in the outcome.",
-      "review": "The exact site placeholder and all original keys survived. Choice and outcome still give the player no definition."
+      "review": "The exact site placeholder and all original keys survived. Choice and outcome still give the player no definition.",
+      "independentTextReview": {
+        "path": "localization/locales/af/audit/independent-20261202/final-verification.json",
+        "sha256": "85a4514be7ddab41aa0ede308fce87bca737a709d488c5bdcc3cda51e4ebce42"
+      }
     },
     "FP-AUNT-BERTHA": {
       "status": "reviewed for text-only delivery",
@@ -38,13 +42,21 @@
       "status": "reviewed for text-only delivery",
       "sourceScope": "Use the full case sourceIds in the pinned shared registry.",
       "decision": "Preserve the automaton’s biep sound separately from its first-person animal metaphor. Keep Johnny named in the question and the city-burning and no-future lines in their original pools.",
-      "review": "All five rows keep their exact keys. No external speaker or confirmed reference was added."
+      "review": "All five rows keep their exact keys. No external speaker or confirmed reference was added.",
+      "independentTextReview": {
+        "path": "localization/locales/af/audit/independent-20261202/final-verification.json",
+        "sha256": "85a4514be7ddab41aa0ede308fce87bca737a709d488c5bdcc3cda51e4ebce42"
+      }
     },
     "FP-CN-GREETINGS": {
       "status": "reviewed for text-only delivery",
       "sourceScope": "Use the full case sourceIds in the pinned shared registry.",
       "decision": "Translate both original Chinese greetings into Afrikaans. Keep 11 bit studios as sender and retain separate Earth Pig and Metal Rat year references.",
-      "review": "The first message thanks followers and the second retains the production joke. Neither greeting became a present-year greeting or a character’s line."
+      "review": "The first message thanks followers and the second retains the production joke. Neither greeting became a present-year greeting or a character’s line.",
+      "independentTextReview": {
+        "path": "localization/locales/af/audit/independent-20261202/final-verification.json",
+        "sha256": "85a4514be7ddab41aa0ede308fce87bca737a709d488c5bdcc3cda51e4ebce42"
+      }
     },
     "FP-CREDITS": {
       "status": "reviewed for text-only delivery",
@@ -68,21 +80,33 @@
         "english.lang:8473": "Preserve the source’s literal |else| marker exactly. Both displayed alternatives are translated. Actual interpretation of the marker remains a source runtime question."
       },
       "detachedExamplesGenerated": 204,
-      "runtime": "not run"
+      "runtime": "not run",
+      "independentTextReview": {
+        "path": "localization/locales/af/audit/independent-20261202/final-verification.json",
+        "sha256": "85a4514be7ddab41aa0ede308fce87bca737a709d488c5bdcc3cda51e4ebce42"
+      }
     },
     "FP-CINEMATIC": {
       "status": "reviewed for text-only delivery",
       "sourceScope": "All 840 graph-bound LANG records. Reuse the pinned typed assembly graph and original English inventory.",
       "decision": "Translate in serialized sequence order with scenario-specific first-person voices and captions. Retain independent law alternatives, chronological outcomes, geographic names, population formatters, locked years and whole temperature tokens.",
       "review": "Reviewed all authored captions as whole basket parts and checked configured slot order across 219 references. Checked compound sentences, paired predicate alternatives, precise named outcomes and detached population variants. Reconciled the older and current English graph inventories.",
-      "sourceLimits": "Three recorded slide references have no stored English row in the pinned inventory. The supplied resources and absence evidence are reused. Selection, reachability, timing and visual display remain unverified."
+      "sourceLimits": "Three recorded slide references have no stored English row in the pinned inventory. The supplied resources and absence evidence are reused. Selection, reachability, timing and visual display remain unverified.",
+      "independentTextReview": {
+        "path": "localization/locales/af/audit/independent-20261202/final-verification.json",
+        "sha256": "85a4514be7ddab41aa0ede308fce87bca737a709d488c5bdcc3cda51e4ebce42"
+      }
     },
     "FP-DYNAMIC": {
       "status": "reviewed for text-only delivery",
       "sourceScope": "All 1,351 shared registry IDs, including protected formats and the overlapping conditional and cinematic records.",
       "decision": "Keep each runtime token bound to its source identity. Use count-neutral constructions and unit abbreviations where needed. Keep the date/month links, the New London name equality, the prototype annotations, directions, rates, and dependent scenario wording intact.",
       "review": "Reviewed the complete authored wording and exact locks in the case scope. Reuse the individually recorded dynamic, conditional, literary and cinematic packet checks. Final overlap reconciliation and the single-missing-caption control passed.",
-      "runtime": "Formatter evaluation, input normalization, achievement triggering, rendering and actual token values unverified."
+      "runtime": "Formatter evaluation, input normalization, achievement triggering, rendering and actual token values unverified.",
+      "independentTextReview": {
+        "path": "localization/locales/af/audit/independent-20261202/final-verification.json",
+        "sha256": "85a4514be7ddab41aa0ede308fce87bca737a709d488c5bdcc3cda51e4ebce42"
+      }
     }
   },
   "pending": [],
@@ -97,13 +121,17 @@
     "visual": "not run",
     "currentTextReview": {
       "applicationReceipt": "localization/locales/af/audit/application-1.json",
-      "orderedDecisionValuesSha256": "9304033108b3b72ee55a7824e1f43d9cd4968605e10f35b3eda35a35dcffe3d4",
+      "orderedDecisionValuesSha256": "1dbac824a5d123e99eba859992de5530070c4804c0c092219efc4818be0c7f52",
       "command": "python3 -B localization/locales/af/verify_text.py --packet localization/locales/af/special-cases/literary-text.json --credits-headings localization/locales/af/special-cases/credits-headings.json --subtitle-cues localization/locales/af/special-cases/subtitle-cues.json --packet localization/locales/af/special-cases/conditional-interface.json --packet localization/locales/af/special-cases/conditional-outcomes.json --packet localization/locales/af/special-cases/conditional-protests.json --packet localization/locales/af/special-cases/conditional-correspondence.json --packet localization/locales/af/special-cases/dynamic-date-city-prototype.json --packet localization/locales/af/special-cases/dynamic-buildings-weather-time.json --packet localization/locales/af/special-cases/dynamic-tooltips-expeditions.json --packet localization/locales/af/special-cases/dynamic-menu-notes.json --packet localization/locales/af/special-cases/dynamic-economy.json --packet localization/locales/af/special-cases/dynamic-selection-panel.json --packet localization/locales/af/special-cases/dynamic-other-panels.json --packet localization/locales/af/special-cases/dynamic-population-losses.json --packet localization/locales/af/special-cases/dynamic-scenario-notifications.json --packet localization/locales/af/special-cases/dynamic-expedition-controls.json --packet localization/locales/af/special-cases/dynamic-abilities-and-objectives.json --packet localization/locales/af/special-cases/dynamic-default-objectives.json --packet localization/locales/af/special-cases/dynamic-londoners.json --packet localization/locales/af/special-cases/dynamic-frostland-events.json --packet localization/locales/af/special-cases/dynamic-promises.json --packet localization/locales/af/special-cases/dynamic-scenario-events.json --packet localization/locales/af/special-cases/cinematic-general.json --packet localization/locales/af/special-cases/cinematic-techhaven-winterhome.json --packet localization/locales/af/special-cases/cinematic-refugees.json --packet localization/locales/af/special-cases/cinematic-builders-dlc3.json --packet localization/locales/af/special-cases/cinematic-faith-order.json --packet localization/locales/af/special-cases/cinematic-neutral-mixed.json --require-special --packet localization/locales/af/text/native-display.json --packet localization/locales/af/text/blueprints.json --packet localization/locales/af/text/buildings.json --packet localization/locales/af/text/environment-and-small-families.json --packet localization/locales/af/text/errors-expeditions.json --packet localization/locales/af/text/endings-general.json --packet localization/locales/af/text/abilities.json --packet localization/locales/af/text/statistics-alignment.json --packet localization/locales/af/text/activities-and-production.json --packet localization/locales/af/text/citizen-needs-and-overlays.json --packet localization/locales/af/text/diary.json --packet localization/locales/af/text/dilemmas-categories-alternative-food.json --packet localization/locales/af/text/dilemmas-builders-basic-needs.json --packet localization/locales/af/text/dilemmas-builders-accidents.json --packet localization/locales/af/text/dilemmas-builders-consequences-2738-2862.json --packet localization/locales/af/text/dilemmas-builders-consequences-2863-2988.json --packet localization/locales/af/text/dilemmas-builders-consequences-2989-3062.json --packet localization/locales/af/text/dilemmas-builders-consequences-3063-3176.json --packet localization/locales/af/text/dilemmas-builders-consequences-3177-3278.json --packet localization/locales/af/text/dilemmas-builders-consequences-3279-3438.json --packet localization/locales/af/text/dilemmas-builders-endings-and-failures.json --packet localization/locales/af/text/dilemmas-builders-frostland.json --packet localization/locales/af/text/dilemmas-builders-scenario-3685-3807.json --packet localization/locales/af/text/dilemmas-builders-scenario-3808-3925.json --packet localization/locales/af/text/dilemmas-builders-scenario-3926-4101.json --packet localization/locales/af/text/dilemmas-builders-scenario-4102-4247.json --packet localization/locales/af/text/dilemmas-builders-scenario-4248-4358.json --packet localization/locales/af/text/dilemmas-builders-scenario-4359-4511.json --packet localization/locales/af/text/dilemmas-builders-temp-and-base-consequences.json --packet localization/locales/af/text/dilemmas-custom-diplomacy.json --packet localization/locales/af/text/dilemmas-custom-scenario-4819-4927.json --packet localization/locales/af/text/dilemmas-custom-scenario-4928-5058.json --packet localization/locales/af/text/dilemmas-default.json --packet localization/locales/af/text/dilemmas-disability-automatons.json --packet localization/locales/af/text/dilemmas-endgame.json --packet localization/locales/af/text/dilemmas-failures.json --packet localization/locales/af/text/dilemmas-faith-consequences.json --packet localization/locales/af/text/dilemmas-faith-breakpoint.json --packet localization/locales/af/text/dilemmas-frostland-story-5843-5964.json --packet localization/locales/af/text/dilemmas-frostland-story-5965-6074.json --packet localization/locales/af/text/dilemmas-frostland-story-6075-6167.json --packet localization/locales/af/text/dilemmas-shared-frostland-6168-6322.json --packet localization/locales/af/text/dilemmas-shared-frostland-6323-6497.json --packet localization/locales/af/text/dilemmas-shared-frostland-6498-6665.json --packet localization/locales/af/text/dilemmas-generic-frostland-6666-6690.json --packet localization/locales/af/text/dilemmas-holiday-6691-6753.json --packet localization/locales/af/text/dilemmas-londoners-6754-6882.json --packet localization/locales/af/text/dilemmas-londoners-6883-7078.json --packet localization/locales/af/text/dilemmas-main-scenario-7079-7152.json --packet localization/locales/af/text/dilemmas-order-consequences-7153-7310.json --packet localization/locales/af/text/dilemmas-order-post-breakpoint-7311-7391.json --packet localization/locales/af/text/dilemmas-order-main-7392-7431.json --packet localization/locales/af/text/dilemmas-reconquest-endless-disputes-7432-7511.json --packet localization/locales/af/text/dilemmas-reconquest-endless-crises-7512-7583.json --packet localization/locales/af/text/dilemmas-reconquest-endless-incidents-7584-7688.json --packet localization/locales/af/text/dilemmas-reconquest-endless-improvements-7689-7809.json --packet localization/locales/af/text/dilemmas-reconquest-frostland-7810-7956.json --packet localization/locales/af/text/dilemmas-reconquest-frostland-7957-8122.json --packet localization/locales/af/text/dilemmas-reconquest-diplomacy-8123-8206.json --packet localization/locales/af/text/dilemmas-reconquest-diplomacy-8207-8268.json --packet localization/locales/af/text/dilemmas-reconquest-diplomacy-8269-8356.json --packet localization/locales/af/text/dilemmas-reconquest-diplomacy-8357-8467.json --packet localization/locales/af/text/dilemmas-reconquest-diplomacy-8468-8580.json --packet localization/locales/af/text/dilemmas-reconquest-diplomacy-8581-8642.json --packet localization/locales/af/text/dilemmas-reconquest-diplomacy-8643-8783.json --packet localization/locales/af/text/dilemmas-reconquest-scenario-8784-8915.json --packet localization/locales/af/text/dilemmas-reconquest-scenario-8916-9063.json --packet localization/locales/af/text/dilemmas-refugees-frostland-9064-9236.json --packet localization/locales/af/text/dilemmas-refugees-unused-9237-9334.json --packet localization/locales/af/text/dilemmas-refugees-scenario-9335-9498.json --packet localization/locales/af/text/dilemmas-refugees-scenario-9499-9682.json --packet localization/locales/af/text/dilemmas-refugees-scenario-9683-9865.json --packet localization/locales/af/text/dilemmas-season-pass-9866-9884.json --packet localization/locales/af/text/dilemmas-snops-9885-10026.json --packet localization/locales/af/text/dilemmas-snops-10027-10116.json --packet localization/locales/af/text/dilemmas-sociotech-hints-10117-10189.json --packet localization/locales/af/text/dilemmas-arks-10190-10293.json --packet localization/locales/af/text/dilemmas-arks-10294-10437.json --packet localization/locales/af/text/dilemmas-winterhome-endings-10438-10465.json --packet localization/locales/af/text/dilemmas-winterhome-frostland-10466-10601.json --packet localization/locales/af/text/dilemmas-winterhome-malfunctions-10602-10731.json --packet localization/locales/af/text/dilemmas-winterhome-malfunctions-10732-10859.json --packet localization/locales/af/text/dilemmas-winterhome-backup-10860-10948.json --packet localization/locales/af/text/dilemmas-winterhome-wip-10949-11034.json --packet localization/locales/af/text/dilemmas-winterhome-scenario-11035-11141.json --packet localization/locales/af/text/dilemmas-winterhome-scenario-11142-11249.json --packet localization/locales/af/text/dilemmas-winterhome-scenario-11250-11325.json --packet localization/locales/af/text/dilemmas-winterhome-scenario-11326-11411.json --packet localization/locales/af/text/dilemmas-mini-snops-11412-11443.json --packet localization/locales/af/text/economy-endless-and-expansions-11444-11607.json --packet localization/locales/af/text/errors-hints-and-controls-11608-11786.json --packet localization/locales/af/text/ability-builder-promises-11787-11846.json --packet localization/locales/af/text/builders-messages-11847-11935.json --packet localization/locales/af/text/builders-messages-11936-12036.json --packet localization/locales/af/text/builders-messages-12037-12138.json --packet localization/locales/af/text/consequences-custom-notifications-12139-12160.json --packet localization/locales/af/text/default-messages-12161-12239.json --packet localization/locales/af/text/default-messages-12240-12344.json --packet localization/locales/af/text/scenario-notifications-12345-12460.json --packet localization/locales/af/text/narrative-endgame-notifications-12461-12567.json --packet localization/locales/af/text/tutorial-notifications-12568-12675.json --packet localization/locales/af/text/winterhome-and-interface-notifications-12676-12822.json --packet localization/locales/af/text/modifiers-buildings-and-laws-12823-12994.json --packet localization/locales/af/text/modifiers-builders-laws-12995-13155.json --packet localization/locales/af/text/modifiers-strikes-and-scenarios-13156-13365.json --packet localization/locales/af/text/workplace-activity-and-population-13366-13513.json --packet localization/locales/af/text/quests-endless-and-main-objectives-13514-13888.json --packet localization/locales/af/text/quests-outpost-and-builders-13889-14132.json --packet localization/locales/af/text/quests-scenarios-and-promises-14133-14332.json --packet localization/locales/af/text/scenarios-and-settings-14333-14528.json --packet localization/locales/af/text/society-categories-and-shifts-14529-14633.json --packet localization/locales/af/text/society-builders-work-and-welfare-14634-14752.json --packet localization/locales/af/text/society-builders-care-and-promotion-14753-14864.json --packet localization/locales/af/text/society-enforcement-and-adaptation-14865-14973.json --packet localization/locales/af/text/society-adaptation-and-faith-14974-15090.json --packet localization/locales/af/text/society-faith-order-and-people-15091-15246.json --packet localization/locales/af/text/technologies-exploration-foundry-15247-15389.json --packet localization/locales/af/text/technologies-docks-and-repairs-15390-15494.json --packet localization/locales/af/text/template-builders-buildings-15495-15740.json --packet localization/locales/af/text/templates-buildings-resources-and-cities-15741-16049.json --packet localization/locales/af/text/expedition-sites-builders-16050-16349.json --packet localization/locales/af/text/expedition-sites-reconquest-16350-16667.json --packet localization/locales/af/text/expedition-sites-refugees-16668-16919.json --packet localization/locales/af/text/expedition-sites-story-16920-17267.json --packet localization/locales/af/text/expedition-sites-arks-and-winterhome-17268-17517.json --packet localization/locales/af/text/expedition-sites-shared-coast-and-mountains-17518-17762.json --packet localization/locales/af/text/expedition-sites-shared-relics-and-landmarks-17763-18057.json --packet localization/locales/af/text/expedition-sites-shared-resources-and-survivors-18058-18395.json --packet localization/locales/af/text/templates-expeditions-and-variants-18396-18635.json --packet localization/locales/af/text/generated-ui-and-unlocks-18636-18735.json --packet localization/locales/af/text/worldmap-relics-actions-and-categories-18736-18825.json --packet localization/locales/af/text/worldmap-expansion-improvements-18826-18947.json --packet localization/locales/af/text/worldmap-endless-improvements-and-statistics-18948-19124.json --packet localization/locales/af/text/main-tutorial-and-interaction-19125-19201.json --packet localization/locales/af/text/tutorial-panels-and-weather-19202-19459.json --packet localization/locales/af/text/citizen-storm-cannibalism-and-city-19460-19621.json --packet localization/locales/af/text/citizen-londoners-and-final-survival-19622-19768.json --packet localization/locales/af/text/citizen-failures-and-protests-19769-19876.json --packet localization/locales/af/text/citizen-morning-faith-and-high-discontent-19877-19984.json --packet localization/locales/af/text/citizen-morning-faith-and-mood-19985-20092.json --packet localization/locales/af/text/citizen-morning-order-and-refugees-20093-20245.json --packet localization/locales/af/text/citizen-builders-acts-and-early-laws-20246-20364.json --packet localization/locales/af/text/citizen-builders-law-reactions-20365-20450.json --packet localization/locales/af/text/citizen-builders-consequences-20451-20618.json --packet localization/locales/af/text/citizen-builders-safety-and-strikes-20619-20744.json --packet localization/locales/af/text/citizen-outpost-refugees-and-arks-20745-20922.json --packet localization/locales/af/text/citizen-sequences-and-law-reactions-20923-21052.json --packet localization/locales/af/text/citizen-law-weather-and-winterhome-morning-21053-21216.json --packet localization/locales/af/text/citizen-winterhome-and-prisoners-21217-21356.json --packet localization/locales/af/text/population-activities-and-statuses-21357-21588.json --packet localization/locales/af/text/quest-and-resource-captions-21589-21705.json --packet localization/locales/af/text/technologies-main-heating-and-automatons-21706-21829.json --packet localization/locales/af/text/technologies-main-industry-and-tiers-21830-21936.json --packet localization/locales/af/text/ui-tutorial-controls-and-format-21937-22045.json --packet localization/locales/af/text/ui-menu-and-settings-22050-22275.json --packet localization/locales/af/text/ui-panels-overlays-and-quests-22276-22673.json --packet localization/locales/af/text/ui-selection-buildings-and-expeditions-22674-22858.json --packet localization/locales/af/text/ui-selection-generator-and-workforce-22859-23031.json --packet localization/locales/af/text/ui-selection-resource-and-tab-controls-23032-23220.json --packet localization/locales/af/text/ui-tables-tooltips-and-world-map-23221-23474.json --require-complete",
       "runtime": "not run",
       "visual": "not run",
       "nativeFitReceipt": {
         "path": "localization/locales/af/audit/native-fit-1.json",
         "sha256": "7e4bc73653074d41a1e2cac9c0824a36335ab1e3b57081048f5ff3d0abe73d1c"
+      },
+      "independentAcceptance": {
+        "path": "localization/locales/af/audit/independent-20261202/final-verification.json",
+        "sha256": "85a4514be7ddab41aa0ede308fce87bca737a709d488c5bdcc3cda51e4ebce42"
       }
     }
   },
@@ -158,19 +186,19 @@
     },
     {
       "path": "localization/locales/af/special-cases/conditional-outcomes.json",
-      "sha256": "14ad66e071d477f259ded69d8515c3cede801d58435ed8dbba0b4affba022703",
+      "sha256": "8994bb0a9c74d46abef20127f9b6f106b2852e2b6641126776bb97997b6bc429",
       "recordCount": 34,
       "generatedDetachedExamples": 68
     },
     {
       "path": "localization/locales/af/special-cases/conditional-protests.json",
-      "sha256": "91881ae43faab6bc7b0435e00a9c614ce257d9749579435df6dd8a8f2ffef7de",
+      "sha256": "2eeb8bf5070deaf185e5a28ebf0552e759d7fc95b1a14e991ce08ba70fc0e0e2",
       "recordCount": 20,
       "generatedDetachedExamples": 40
     },
     {
       "path": "localization/locales/af/special-cases/conditional-correspondence.json",
-      "sha256": "cd7e114f9c4824e5bbccde16c1cf3d73b8493028b3f0952c49e7874adff2637c",
+      "sha256": "02acbc05b9ea6ca43c10f85d841db81e34df2e1e848a255fe6db2cd2f4945c34",
       "recordCount": 20,
       "generatedDetachedExamples": 47
     }
@@ -191,7 +219,7 @@
     },
     {
       "path": "localization/locales/af/special-cases/dynamic-buildings-weather-time.json",
-      "sha256": "bec1374579bbc457af2d6fd85d7e7b771865277670cc96d8b9af39d73d01b0a4",
+      "sha256": "a172ba1eff515e6c45d27e1eb486316e36ce55050ad9279c250b2ac9183b232a",
       "recordCount": 61,
       "review": "Read and edited building yields, expedition returns, construction requirements, the original unused storm report, all 13 temperature-change tooltips, time units and the schedule/tracker text. Counts use numeric labels or invariant units. Functioning buildings and minimum quantities remain distinct.",
       "verification": "Checked detached 0, 1, 21 and 1250 substitutions in count-sensitive labels, as well as an example resource list and schedule duration. Static checks preserved line breaks, all numerals, the source deprecation prefix, and icon and color identities. A wrong ResourceList substitution was rejected.",
@@ -199,7 +227,7 @@
     },
     {
       "path": "localization/locales/af/special-cases/dynamic-tooltips-expeditions.json",
-      "sha256": "a10f6d3c43495fb9b37861ae2037a05a47663f2f6fc509d367fd03801eb72457",
+      "sha256": "025bc08f209177871de1d32856b4ffff2fbacb7487ff6ed65a626c129380a5d8",
       "recordCount": 34,
       "review": "Read and edited the pending dynamic tooltips, eight world-map entries, and both non-patch menu templates. Preserve attainment versus ongoing work, and keep all six single-worker productivity roles distinct.",
       "verification": "Checked detached long resource delivery, counts and a building-name temperature example. Temperature and temperature-factor identities remain adjacent as in the original.",
@@ -207,7 +235,7 @@
     },
     {
       "path": "localization/locales/af/special-cases/dynamic-menu-notes.json",
-      "sha256": "34e6ac0cd1253123f0170c1abc98e423d5dc1611b744d387e1072d99369bc9ab",
+      "sha256": "9cba7f5f773890aab16bc00079f2ef0a5de5ea7e95380ef0e1b0339c34204313",
       "recordCount": 19,
       "review": "Read and edited the 19 historical patch-note records. All bullet content, versions, platforms, input shortcuts, expansion names and numerical quantities are covered. The repeated version 1.3.3 bullet groups share the same wording.",
       "verification": "Checked exact bullet position, source number parity, keyboard shortcuts, hardware names, and repeated groups.",
@@ -233,7 +261,7 @@
     },
     {
       "path": "localization/locales/af/special-cases/dynamic-selection-panel.json",
-      "sha256": "4f5bdfd3df6a8e0b1319741c253714dc794ab31bc76dedf35bb516f9836a14dd",
+      "sha256": "79de41eeb3d99c9d681e06e4731307cbbcfd737559d081ae5d349008c404fa13",
       "recordCount": 107,
       "review": "Reviewed all 107 residual selection strings. Retained operating requirements, production inputs versus outputs, research rates, active efficiency, and the separate citizen and incarceration roles.",
       "verification": "Checked detached count variants, evacuation and expedition amounts, the ventilation total and count, and long production and cargo strings. The matching shortage template accepted two Resource substitutions and rejected losing one.",
@@ -241,7 +269,7 @@
     },
     {
       "path": "localization/locales/af/special-cases/dynamic-other-panels.json",
-      "sha256": "10cd7972ef59e4e9a4a4962821ebb368b6ac1c82aafa44876b4b240ae2aa6dfe",
+      "sha256": "88c4872e92970ec9127aa1721ef27c51bc7b43680283c2f4fda8e3785a79947b",
       "recordCount": 105,
       "review": "Reviewed all 105 remaining dynamic records in OtherPanels. Kept health, palliative care, severe hunger, exhaustion and cold exposure distinct. Reported separate death causes, automaton failures, exile and escape.",
       "verification": "Checked detached loss and sickness counts, all source numerals and percent signs, duplicate depletion captions, and distinctions between freezing as exposure and death.",
@@ -257,7 +285,7 @@
     },
     {
       "path": "localization/locales/af/special-cases/dynamic-scenario-notifications.json",
-      "sha256": "7a8eb2b94d24280a602d159580cc39783fb1d3650add121fec39e0cbf350aebd",
+      "sha256": "e8cff9f8a7f5e1d0df42e94541366322d3b3f8f719c2f4bdab7e0200344b67f3",
       "recordCount": 28,
       "review": "Read and edited 28 scenario, world-map and gameplay messages. Kept title and body variants, wounded and killed outcomes, and faction versus generic losses distinct.",
       "verification": "Checked exact casing of placeholder identities and parity with the earlier depletion, resource warning, breakdown and death notifications.",
@@ -265,7 +293,7 @@
     },
     {
       "path": "localization/locales/af/special-cases/dynamic-expedition-controls.json",
-      "sha256": "d9563505ccbdbf907666356bc76f74bcba759f7ddc00a950610834f64a4e433a",
+      "sha256": "ec6e5cf35602d52933a5e0de5c87e00337a1e7d503cdedb236c07649a3342cf9",
       "recordCount": 46,
       "review": "Read and edited blocked actions, cargo direction, expedition loss counts, asset labels and assignment outcomes. The two source-identical unit-symbol templates have an exact unchanged decision.",
       "verification": "Checked arrival versus storage blockage, count-neutral staffing examples, the repeated source blank-line padding, and the two safety and strike risk modifier joins. The matched safety tooltip rejected a strike-risk token in its safety modifier slot.",
@@ -273,7 +301,7 @@
     },
     {
       "path": "localization/locales/af/special-cases/dynamic-abilities-and-objectives.json",
-      "sha256": "26a78f8715c0c8a6b6debb2e94f630f597359a81f7f3138bc0c5846a8dae9383",
+      "sha256": "c8aaf659abc9baf91c309e35d602ba91e0030f8b33583cc6385234113928eea7",
       "recordCount": 40,
       "review": "Read and edited all 40 remaining ability, discovery, diary, game-error, authored objective, and building-description patterns. Retained levels, on/off wording, exact actor-dependent requirements and settlement bounds.",
       "verification": "Checked paired on/off text, numeric thermal and safety effects, matching rescue-supply templates, and the unchanged CustomParameter injection points.",
@@ -281,7 +309,7 @@
     },
     {
       "path": "localization/locales/af/special-cases/dynamic-default-objectives.json",
-      "sha256": "b62bd33e0bf0b6994065210fd7aef201d73ebd726eb1d3cf826e6868fb12e5c8",
+      "sha256": "0097f4d7fe79f7a93c7c06411ea50a3e85b03c8df0f03ca27d526ef08f827412",
       "recordCount": 84,
       "review": "Read and edited all 84 remaining non-Dilemma and non-cinematic patterns. Preserved the prisoner-number prefix as an exact identity. Retained point-in-time deadlines, additional versus total targets, and relative versus absolute objectives.",
       "verification": "Checked count-neutral quantity and worker samples at 0, 1, 21 and 1250, long building and site names, repeated rate and deadline alternatives, and the order of the unused health state placeholders.",
@@ -289,7 +317,7 @@
     },
     {
       "path": "localization/locales/af/special-cases/dynamic-londoners.json",
-      "sha256": "b2ac4d20d81c54d816f74679418f82f4f81944be39b67fe6a75bd071e9208fd5",
+      "sha256": "18997978e91dc2ef443762936ff63c57a35d41a1f7c5da4a2c64733a4226b512",
       "recordCount": 23,
       "review": "Read and edited all 23 dynamic Londoners records. Distinguished the Faith Keepers and Guard endings, tentative versus asserted theft, and the different changes to Hope and faction size.",
       "verification": "Checked positive and negative faction change signs, exact source whitespace and color tokens, and count substitutions for food rations and wood. The same farewell wording is used only where the original shared it.",
@@ -297,7 +325,7 @@
     },
     {
       "path": "localization/locales/af/special-cases/dynamic-frostland-events.json",
-      "sha256": "b955bec3917766eb243b6bfcddf57abe97cac7f5f3b6f411c9abab25f535d4d8",
+      "sha256": "9e00542c8da95aeb573c24b498146e9d2b845b728183b7dccf1456b217b8e1c3",
       "recordCount": 228,
       "review": "Read and edited 72 source-wording groups across 228 ordered Frostland outcomes. Reviewed repeated wording in its choice context, including the exceptional bridge-success resource outcome. Retained distinct voices, recipients, departure versus arrival, escalation and lost versus surviving groups.",
       "verification": "Checked exact source occurrence coverage, context-matched repetitions, mine construction versus resource recovery, distinct survivor branches, proper names, and the bear-cave negative fixture with one lost survivor placeholder.",
@@ -305,7 +333,7 @@
     },
     {
       "path": "localization/locales/af/special-cases/dynamic-promises.json",
-      "sha256": "9268f3d1b0fb28c4bf9425520c00037d7f6f40aec483119d7beae215bb42cb13",
+      "sha256": "d7291a49dab52ca2c97dde42bc99b31dcfa2c5608a26729619a2931f5df6428a",
       "recordCount": 49,
       "review": "Read and edited 21 wording groups for the 49 promise descriptions in this packet. Retained start deadlines, holding durations, the defined subset of cold homes, housing better than tents, and the distinction between number of people and quality of care.",
       "verification": "Checked separate ordinary and hard promises, count-neutral quantity examples, source numbers, variable case, and the required line break in the heating promise.",
@@ -313,7 +341,7 @@
     },
     {
       "path": "localization/locales/af/special-cases/dynamic-scenario-events.json",
-      "sha256": "699bd76e7d4eb789cb2032c1666a6d689c92bd7b591305502c9c2d4e334c5169",
+      "sha256": "f5408bf289f26f94ced9bd0c32952c249680384afc1a29f6bfbfbf5cc87a980b",
       "recordCount": 94,
       "review": "Read and edited 81 wording groups across 94 remaining Dilemma records, including the fatal and nonfatal accidents, separate law and morale effects, settlement voices, escalating endgame, and all counted Winterhome departures and raids.",
       "verification": "Checked source counts, signs and rates, pending versus completed outcomes, untouched Technology icon sequence, repeated context-bound descriptions, and count-neutral resource and rescue examples.",
@@ -348,7 +376,7 @@
     },
     {
       "path": "localization/locales/af/special-cases/cinematic-techhaven-winterhome.json",
-      "sha256": "01c0c7ce65e570880c1f2201328fc82cb18b376f5dd6d92e8a46deae3e778c57",
+      "sha256": "7b6e3fc29c79380e97177b932eca9c3727f507a61da065705e1f88a552fb2217",
       "baskets": [
         "TechHaven",
         "Winterhome"
@@ -381,7 +409,7 @@
     },
     {
       "path": "localization/locales/af/special-cases/cinematic-builders-dlc3.json",
-      "sha256": "e3c5a0f7a2bf3c351d8236f5ea2fec76fa187ceaa9632005fffb2d4530109470",
+      "sha256": "816995be75d34914dc7c1c4de38fe05580ec91d51cd711bceb57cca4d12c0ccc",
       "baskets": [
         "Builders - neutral",
         "DLC3"
