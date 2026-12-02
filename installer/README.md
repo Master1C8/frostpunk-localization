@@ -54,6 +54,26 @@ Apple Clang `clang-2100.4.1.1` reproduced the signed bridge with SHA-256
 The build runs the bridge fixture. The macOS release still needs the
 independent installer check against the complete stock GOG app.
 
+## Add Afrikaans to the 20-language GOG packages
+
+Use the two verified November 30 ZIPs from
+`archival-deliveries-20261130.json` as `base-macos.zip` and
+`base-windows.zip` in a new project-local `dist/` directory. Put a disposable
+`Frostpunk.app` there and apply the exact base macOS installer to that copy.
+Place the Windows `common.dat` in the same directory under `windows-stock/`.
+The builder verifies the original Windows archive prefix, including when the
+file already has an append from the previous VN installer.
+
+```sh
+python3 -B Scripts/build_afrikaans_release.py macos --work dist/afrikaans-release --mac-stock /path/to/stock/Frostpunk.app
+python3 -B Scripts/build_afrikaans_release.py windows --work dist/afrikaans-release --mac-stock /path/to/stock/Frostpunk.app
+```
+
+Both ZIPs add the independent `AfrikaansVN` GUID and preserve the 20 previous
+language payloads byte for byte. macOS includes the four verified native
+display bindings. The Windows recipe carries forward the stock English text
+where the Windows source differs from or has no exact match in macOS.
+
 ## Package a reviewed release
 
 Build each platform separately. Supply the extracted package and its approved
